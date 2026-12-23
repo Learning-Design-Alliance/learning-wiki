@@ -51,5 +51,4 @@ Moderation testing across all grades and outcomes found no significant sex moder
 - [Sex-specific subgroup models show the same functional forms for boys and girls, though cubic coefficients for boys were not significant after correction](sex-subgroup-functional-forms-similar.md) — related
 - [Sex does not moderate the baseline BMI × BMI-change effect on academic performance](sex-does-not-moderate-bmi-change-effect.md) — related
 - [ACE-outcome associations did not differ between girls and boys](no-gender-differences-ace-associations.md) — related
-- Gender, BMI, and sleep habits are not significantly associated with academic motivation in rehabilitation students — related
 - [Lower BMI, higher healthy diet score, and better sleep quality are associated with high language performance in girls but not boys](bmi-diet-sleep-quality-girls-language-performance.md) — reports the opposite

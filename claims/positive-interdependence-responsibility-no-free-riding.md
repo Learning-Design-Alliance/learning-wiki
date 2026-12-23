@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding
-description: Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding
+title: "All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding"
+description: "All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding"
 id: positive-interdependence-responsibility-no-free-riding
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding
+# All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
@@ -46,7 +46,7 @@ Scager K, Boonstra J, Peeters T, Vulperhorst J, Wiegant F. (2016). Collaborative
 
 `q2 · i?` · `qualitative · r3`
 
-Focus group result: interdependence was experienced as responsibility toward teammates rather than externally imposed accountability; one participant said he felt responsibility toward others because as soon as he dropped the ball the rest had to work harder.
+Focus group result: in the six of nine groups that discussed it, interdependence was experienced as responsibility toward teammates rather than externally imposed accountability; one participant said he felt responsibility toward others because as soon as he dropped the ball the rest had to work harder.
 
 > "students in all nine focus groups experienced a sense of positive interdependence in terms of needing one another in order to succeed and achieve their goal."
 

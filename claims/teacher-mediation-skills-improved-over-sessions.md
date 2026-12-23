@@ -47,4 +47,3 @@ Repeated measures ANOVA on GOTI composite scores from video-coded sessions 2, 6,
 ## Related Claims
 - [Teachers' mediation skills at the 10th session correlated moderately with children's language improvement, suggesting a dose–response relation](mediation-dose-response-language-gains.md) — related
 - [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](think-bright-outperformed-control-all-outcomes.md) — related
-- [The peer-assisted mediation group outperformed the tutor-intervention group across the ten treatment-session writing assignments.](peer-mediation-outperformed-across-sessions.md) — related

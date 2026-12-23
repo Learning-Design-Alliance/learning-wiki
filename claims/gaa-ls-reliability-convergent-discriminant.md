@@ -52,7 +52,6 @@ Study 2 reliability and validity analysis. "AVE values ranged from .60 to .66, s
 - [The ten-construct instrument showed strong psychometric quality, with the four ARCS dimensions forming a psychometrically sound higher-order motivation construct](utaut3-arcs-instrument-psychometric-validity.md) — related
 - [Existing online SRL questionnaires show reliability problems, with most having at least one scale outside the acceptable Cronbach's alpha range](existing-online-srl-scales-reliability-issues.md) — related
 - [SFAILQ shows high reliability, convergent validity with digital literacy (r = 0.49–0.68), and discriminant validity (HTMT below 0.80)](sfailq-reliability-convergent-discriminant.md) — related
-- [The SKT-SRL shows acceptable-to-very good internal consistency across subscales](skt-srl-reliability.md) — related
 - [The five-dimension structure and scale were validated with 308 graduate students, showing acceptable reliability and validity](scale-validation-308-graduate-students.md) — related
 - [The revised questionnaire shows satisfactory internal consistencies for each cognitive load type across Studies 1 and 2](cognitive-load-questionnaire-satisfactory-internal-consistencies.md) — related
 - [AITAQS dimension reliabilities fall within 0.721–0.745 Cronbach's α, exceeding acceptability thresholds, with all CR values above 0.7 though some AVE values fall below 0.5.](aitaqs-reliability-alpha-cr-ave.md) — related
@@ -88,4 +87,3 @@ Study 2 reliability and validity analysis. "AVE values ranged from .60 to .66, s
 - [The ECAQ total score correlates highly with related socioemotional measures and negatively with emotional lability, supporting convergent and discriminant validity](ecaq-convergent-discriminant-validity.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
 - [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related
-- [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related

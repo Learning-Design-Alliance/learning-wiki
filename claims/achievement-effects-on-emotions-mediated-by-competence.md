@@ -37,12 +37,12 @@ Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2021).
 
 `q3 · i?` · `associational · r2`
 
-Four-variate reciprocal-effects SEM tested indirect effects of math achievement at Time 1 on emotions at Time 3 mediated by appraisals at Time 2. The abstract reports that "the effects of achievement on the emotions were mediated by perceived competence"; the truncated text does not print the indirect-effect coefficients.
+Four-variate reciprocal-effects SEM tested indirect effects of math achievement at Time 1 on emotions at Time 3 mediated by appraisals at Time 2. The abstract reports that "the effects of achievement on the emotions were mediated by perceived competence"; the indirect effects through perceived control were small but significant in all three emotion models (printed as ß = .035 for enjoyment, .018 for anger and .023 for boredom, the last two with confidence intervals below zero, so apparently missing a minus sign), while those through perceived value were not significant.
 
 > "As posited in CVT, the effects of achievement on the emotions were mediated by perceived competence."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: indirect effects of achievement on anger (.018) and boredom (.023) are printed positive with confidence intervals entirely below zero: minus signs are missing
 
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied

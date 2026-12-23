@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining
-description: Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining
+title: "A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain"
+description: "A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain"
 id: video-modeling-suits-active-deep-learning
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2011
-source_checked: 2026-12-23
 sources:
   - id: wee-2011
     resource: "http://weelookang.blogspot.com/2011/05/video-analysis-and-modeling-tool-for.html"
@@ -21,15 +20,15 @@ sources:
     rigour: 1
 ---
 
-# Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining
+# A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` The authors' initial findings from using Tracker with their students suggest video modeling pedagogy suits active and deep learning because students predict by keying values, observe by comparing real data with the model, and explain by choice of values. [→ Wee 2011](#wee-2011)
+`q1 i?` From using Tracker with their students, the authors argue, without reporting data, that video modeling pedagogy suits active and deep learning because students predict by keying values, observe by comparing real data with the model, and explain by choice of values. [→ Wee 2011](#wee-2011)
 
 ## Evidence
 
@@ -48,13 +47,10 @@ The authors' own classroom experience using Tracker with their students, framed 
 
 ## Related Claims
 - [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — related
-- A proposed Tracker activity has students key a constant-vx dynamic model against real video data so they can see for themselves that x-direction velocity is constant in projectile motion — a narrower finding that bears on this claim
-- Comparing an incorrect applied-force model (fx = 10 N) with real data shows students why projectile motion has no x-direction acceleration — a narrower finding that bears on this claim
-- Students can derive an accurate gravitational acceleration value from Tracker's parabola fit of a falling-ball video — a narrower finding that bears on this claim
-- [Authentic video outperformed virtual simulation on the higher-order analysis and support dimensions of observation assignments](av-advantage-analysis-support-dimensions.md) — related
+- [The same student groups scored higher on the analysis and support dimensions after an authentic-video workshop than after the virtual-simulation workshop that preceded it, a difference confounded with order, topic and an added teacher session](av-advantage-analysis-support-dimensions.md) — related
 - [Student video analysis of vertical jumps yields a free-fall acceleration estimate close to the local value of g](video-jump-analysis-estimates-g-near-local-value.md) — a narrower finding that bears on this claim
 - [For a fixed initial velocity and no air resistance, projectile range is maximized at an elevation angle of π/4 radians](projectile-maximum-range-pi-over-four.md) — related
-- [Dynamic particle models with incorrect force values, juxtaposed against real video data, compel students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — a narrower finding that bears on this claim
+- [The authors argue that setting dynamic particle models with incorrect force values against real video data prompts students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — a narrower finding that bears on this claim
 - [In the classroom activity, students extended the parabolic motion model with a velocity-dependent drag force to accurately predict a kicked soccer ball's trajectory](soccer-ball-drag-computational-extension.md) — a narrower finding that bears on this claim
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](teachers-report-improved-understanding-video-modeling.md) — possibly the same claim (merge candidate)
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — related

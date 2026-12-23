@@ -61,7 +61,7 @@ A secondary, identical repeated-measures ANOVA on the traditional cohort (n = 19
 > "Consistent with the findings from the intensive cohort, the repeated-measures ANOVA for the traditional group (see Table 26) similarly revealed no statistically significant main effect for course type, F(2, 51) = 0.11, p = 0.893."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The group effect on grades (p = 0.042) disappears in the authors' expanded model (F(1, 56) = 1.24, p = 0.271), which they acknowledge.
 
 ## Related Claims
 - [Engineering students under an intensive learning model achieved significantly higher final grades in mathematics courses than students under the traditional parallel-course model](intensive-model-higher-final-grades.md) — related

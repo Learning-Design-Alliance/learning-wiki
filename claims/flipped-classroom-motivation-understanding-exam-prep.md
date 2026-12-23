@@ -42,10 +42,9 @@ Mann-Whitney U comparison of questionnaire responses on a three-point Likert-typ
 > "More students in the flipped classroom group agreed that the clerkship could help to improve their motivation in learning ocular trauma (P = 0.012), understand the course material (P = 0.029), and prepare for the examination (P = 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Ocular trauma post-test statistics disagree with each other: means and SDs 16.91 ± 1.67 vs 14.92 ± 1.01 give t of about 6 and d = 1.44, but the printed t = 2.64 (df = 74), P = 0.01 implies d of about 0.6. The i3 code rests on the printed 1.44. The article also has a published erratum (Med Educ Online 2017, 22(1), 1406198).
 
 ## Related Claims
 - [Flipped-classroom students scored significantly higher than lecture-based students on ocular trauma post-test questions in an ophthalmology clerkship](flipped-classroom-higher-ocular-trauma-posttest.md) — related
 - [Students exposed to the flipped classroom reported largely positive perceptions, with 84% finding pre-class materials helpful and 76% reporting improved understanding](student-perceptions-flipped-classroom-gondar.md) — related
-- [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
 - [Micro-course plus flipped classroom students reported significantly higher satisfaction than traditionally taught controls on learning interest, theoretical understanding, and communication skills](micro-course-fc-higher-satisfaction-interest-understanding-communication.md) — related

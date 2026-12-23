@@ -48,4 +48,3 @@ Generalisation observations were made under baseline conditions after all three 
 ## Related Claims
 - [Behavioural Skills Training increased healthcare staff's correct use of task analysis and least-to-most prompting during activities of daily living, with across-cases effect sizes of d = 5.85, d = 5.17 and d = 9.44 for the three ADLs](bst-increases-staff-lm-prompting-adls.md) — related
 - [BST-trained staff maintained correct L-M prompting at two-week follow-up, with correct responses ranging from 70% to 100% (mean = 93.11%)](bst-prompting-maintained-two-weeks.md) — related
-- Staff rated BST as socially valuable, reporting increased awareness of how to promote independence and willingness to recommend it, but mixed interest in future training and concern that time was an issue — related

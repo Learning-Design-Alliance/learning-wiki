@@ -45,8 +45,6 @@ Whole-brain group by time ANOVA on fMRI data from 42 children (n = 24 exercise, 
 
 
 ## Related Claims
-- Change in brain activation was largely uncorrelated with change in health, cognition, and task performance, except one parietal-activation correlation with antisaccade error latency — related
-- Exercise altered brain activation during antisaccade performance: increased bilateral prefrontal and decreased bilateral posterior parietal activity versus controls — related
 - [No significant group by time differences in antisaccade or flanker task performance despite brain activation changes](no-performance-changes-despite-activation-changes.md) — related
 - [Overweight children assigned to aerobic exercise show increased flanker-task activation in the incongruent vs. fixation contrast relative to controls, surviving pretest adjustment only in left STG/insula](exercise-increases-flanker-incongruent-activation.md) — related
 - [No significant fMRI activation changes occurred in the anterior cingulate cortex for either group, and children matched young adults in ACC activation](no-acc-activation-changes-physical-activity-children.md) — related

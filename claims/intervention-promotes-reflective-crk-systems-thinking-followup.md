@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teacher education interventions can promote student teachers' reflective CRK for teaching systems thinking, with a significant improvement emerging at follow-up"
-description: "Teacher education interventions can promote student teachers' reflective CRK for teaching systems thinking, with a significant improvement emerging at follow-up"
+title: "Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses"
+description: "Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses"
 id: intervention-promotes-reflective-crk-systems-thinking-followup
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Teacher education interventions can promote student teachers' reflective CRK for teaching systems thinking, with a significant improvement emerging at follow-up
+# Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` A significant improvement in student teachers' CRK for teaching systems thinking was measured at the follow-up test, with η²=.125. [→ Rosenkränzer 2016](#rosenkranzer-2016)
+`q3 i2` Adjusted for pretest, reflective CRK for teaching systems thinking differed significantly among the three course groups and the control group at follow-up (η²=.125), but not at posttest (p=.08). [→ Rosenkränzer 2016](#rosenkranzer-2016)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Rosenkränzer, F., Kramer, T., Hörsch, C., Schuler, S., & Rieß, W. (2016). Pro
 
 `q3 · i2` · `causal · r2`
 
-Quasi-experimental study with three treatment courses and a control group (108 student teachers), measuring reflective CRK via a videotaped lesson at three time points. The follow-up test showed "a significant improvemen t", F(3,103)=4.916, p=.003, η2=.125.
+Quasi-experimental study with three treatment courses and a control group (108 student teachers), measuring reflective CRK via a videotaped lesson at three time points. Groups were self-selected (blind to course content), not randomised. The posttest difference was not significant (F(3,103)=2.34, p=.08). The article says the follow-up test showed "a significant improvemen t", F(3,103)=4.916, p=.003, η2=.125.
 
 > "In follow up test M=1.67 (SD=1.14), a significant improvemen t in student teachers CRK for teaching systems thinking was measured, F (3,103)=4.916, p=.003, η2=.125."
 

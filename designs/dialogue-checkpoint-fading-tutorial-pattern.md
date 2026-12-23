@@ -62,4 +62,4 @@ The tutorial's instructional design pattern combines guided inquiry sequences th
 -
 
 ## Key Sources
-- Jaya Shivangani Kashyap, Robert Devaty and Chandralekha Singh. (2024). When Support Hides Progress: Insights from a Physics Tutorial on Solving Laplace's Equation Using Separation of Variables in Cartesian Coordinates. https://www.google.com/search?q=%22When+Support+Hides+Progress%22+physics+tutorial+Laplace
+- Jaya Shivangani Kashyap, Robert Devaty and Chandralekha Singh. (2024). When Support Hides Progress: Insights from a Physics Tutorial on Solving Laplace's Equation Using Separation of Variables in Cartesian Coordinates. [doi:10.3390/educsci15101345](https://doi.org/10.3390/educsci15101345)

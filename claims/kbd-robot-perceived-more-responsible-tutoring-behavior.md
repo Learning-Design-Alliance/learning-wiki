@@ -46,7 +46,7 @@ Welch two-sample t-test in the preregistered two-group between-subjects experime
 
 
 ## Related Claims
-- [Qualitative transcript analysis showed the KBD robot used Socratic questioning, slide-grounded sourced claims, and explained feedback far more often, while the control robot produced false statements and never cited sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related
+- [In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources](kbd-manipulation-check-behavioral-differences-transcripts.md) — related
 - [KBD configuration produced no significant between-condition differences in system acceptance, intrinsic motivation, or subjective learning effectiveness in a single tutoring session](kbd-no-difference-acceptance-motivation-subjective-learning.md) — related
 - [An exploratory path model suggests perceived responsible behavior mediates the association between KBD and both learner motivation and acceptance](kbd-path-model-responsible-behavior-predicts-motivation-acceptance.md) — related
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related

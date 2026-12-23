@@ -71,7 +71,7 @@ Single-factor repeated-measures ANOVA for the control group; printed means pre-t
 - [Unpretested groups showed no significant difference between their own post-test and retention test scores](7e-unpretested-posttest-retention-stability.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
 - [Within the experimental group, involvement rose from pre-test through post-test and was retained four weeks later](mosaic-involvement-gains-retained-four-weeks.md) — related
-- [The formative-assessment-embedded group retained higher NOS and SK scores than the control group on a retention test four weeks after the intervention](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
+- [In one nonequivalent-groups study, the formative-assessment-embedded group still scored higher than the control group on rating scales of views of the nature of science and scientific knowledge at a retention test given after four weeks](formative-assessment-embedded-explicit-reflective-higher-retention-nos-sks.md) — related
 - [Knowledge gained through performing-arts teaching persisted: permanence-test scores four weeks later showed no significant drop from posttest and remained higher than the control group](performing-arts-knowledge-permanence.md) — related
 - [Learning from interactive whiteboard lessons supported by visual materials persisted, with only a small significant decline four weeks after the post-test](iwb-visual-persistence-of-learning.md) — related
 - [Retention scores four weeks after treatment significantly favored both experiment groups over control group 2](retention-favors-experiment-groups-over-control2.md) — related
@@ -87,4 +87,4 @@ Single-factor repeated-measures ANOVA for the control group; printed means pre-t
 - [Asynchronous-group retention scores fell significantly below their pre-test scores](asynchronous-retention-below-pretest.md) — related
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — reports the opposite
-- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — related
+- [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — related

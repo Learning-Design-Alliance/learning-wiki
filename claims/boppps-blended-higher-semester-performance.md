@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students
-description: BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students
+title: "Nursing students in BOPPPS-based blended classes had higher final exam grades than those in lecture-based classes (78.18 vs 73.09)"
+description: "Nursing students in BOPPPS-based blended classes had higher final exam grades than those in lecture-based classes (78.18 vs 73.09)"
 id: boppps-blended-higher-semester-performance
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students
+# Nursing students in BOPPPS-based blended classes had higher final exam grades than those in lecture-based classes (78.18 vs 73.09)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Yehua Dai 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Nursing students taught with the BOPPPS-based blended model achieved significantly higher total semester performance than students taught with conventional lecture-based methods (P < 0.001). [→ Yehua Dai 2026](#yehua-dai-2026)
+`q2 i?` Nursing students taught with the BOPPPS-based blended model had significantly higher final exam grades (78.18 vs 73.09) and total semester performance than students taught with conventional lecture-based methods (both P < 0.001). [→ Yehua Dai 2026](#yehua-dai-2026)
 
 ## Evidence
 
@@ -38,16 +38,16 @@ Yehua Dai, Qi He & Lixia Lei. (2026). Effect of the BOPPPS-based blended teachin
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental study with cluster allocation of four classes (97 BOPPPS, 96 conventional) in the Fundamentals of Nursing course. The printed Table 2 row shows "Total semester performance 89.73 ± 6.67[88.00, 89.61] 84.24 ± 6.20[84.47, 86.19] < 0.001"; no standardized effect size is reported.
+Quasi-experimental study with cluster allocation of four classes (97 BOPPPS, 96 conventional) in the Fundamentals of Nursing course. The printed Table 2 row shows "Total semester performance 89.73 ± 6.67[88.00, 89.61] 84.24 ± 6.20[84.47, 86.19] < 0.001"; no standardized effect size is reported. The printed totals do not match the stated 70/20/10 weighting of exam, class performance and attendance, so the final exam grades (78.18 ± 9.31 vs 73.09 ± 8.72) are the safer result.
 
 > "Total semester performance 89.73 ± 6.67[88.00, 89.61] 84.24 ± 6.20[84.47, 86.19] < 0.001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Total semester performance cannot be right as printed: 89.73 lies outside its own 95% CI [88.00, 89.61] and 84.24 outside [84.47, 86.19], and the stated weights give about 81.4 and 76.6.
 
 ## Related Claims
-- [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](boppps-blended-higher-academic-self-efficacy.md) — related
-- [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](boppps-blended-higher-learning-engagement.md) — related
+- [Nursing students in BOPPPS-based blended classes reported higher academic self-efficacy than those in lecture-based classes, for both learning ability and learning behavior](boppps-blended-higher-academic-self-efficacy.md) — related
+- [Nursing students in BOPPPS-based blended classes reported higher learning engagement than those in lecture-based classes, across vigor, dedication and concentration](boppps-blended-higher-learning-engagement.md) — related
 - [Nursing undergraduates in the smart-classroom blended group scored significantly higher on theoretical assessment, experimental assessment, and subjective questions than the lecture-based control group](smart-classroom-blended-higher-theory-and-practical-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related

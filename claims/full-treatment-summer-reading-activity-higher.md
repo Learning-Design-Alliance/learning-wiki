@@ -46,5 +46,4 @@ September reading survey implementation check in the randomized experiment, usin
 
 ## Related Claims
 - [Assignment to READS increased children's self-reported summer book reading by about 1.1 books, with a larger increase in high poverty than moderate poverty schools.](reads-increased-self-reported-summer-reading.md) — related
-- [About half of children in each treatment condition returned a postcard indicating they read part or all of at least one book](postcard-return-half-treatment-children.md) — related
 - [Books with oral reading and comprehension scaffolding raised ITBS Total Reading scores significantly above control in a randomized summer reading experiment](itbs-gain-oral-comprehension-scaffolding-vs-control.md) — related

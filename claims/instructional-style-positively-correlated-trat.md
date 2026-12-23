@@ -46,10 +46,8 @@ Multilevel linear regression adjusted for online accesses and session attendance
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — related
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
-- [Both course sections show the same team-over-individual RAT trend despite a significant difference in scores between the sections](rat-section-difference-same-trend.md) — related
 - [Team-based readiness assurance test scores significantly exceeded individual readiness assurance test scores in an interdisciplinary TBL session](t-rat-exceeds-i-rat-interdisciplinary-tbl.md) — related
 - [TBL sessions improved knowledge acquisition: tRAT and end-of-session test scores were significantly higher than iRAT scores (p < 0.0001).](tbl-improved-knowledge-acquisition-irat-comparison.md) — related
-- [Seven of nine readiness assurance questions achieved the maximum score during the t-RAT](seven-of-nine-max-t-rat.md) — related
-- [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — related
+- [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — related
 - [Number of online accesses, not instructional style, predicted individual knowledge acquisition (IRAT) scores](online-accesses-predict-irat-not-instructional-style.md) — related
 - [Undersized two-student teams scored significantly lower on readiness assurance tests than regular-sized five-to-seven-student teams](undersized-tbl-teams-lower-rat-scores.md) — related

@@ -52,4 +52,4 @@ Based on their empirical observations, the authors suggest that to offer learner
 -
 
 ## Key Sources
-- Damien Djaouti; Julian Alvarez. (2012). PERSPECTIVE: THE CREATION OF NEWSGAMES AS A TEACHING METHOD - EMPIRICAL OBSERVATIONS. https://scholar.google.com/scholar?q=Perspective+The+Creation+of+Newsgames+as+a+Teaching+Method
+- Damien Djaouti; Julian Alvarez. (2012). PERSPECTIVE: THE CREATION OF NEWSGAMES AS A TEACHING METHOD - EMPIRICAL OBSERVATIONS. [doi:10.48550/arXiv.2601.06139](https://doi.org/10.48550/arXiv.2601.06139)

@@ -46,4 +46,3 @@ Age-group comparison in the survey of 83 practicing dental professionals: the "4
 
 ## Related Claims
 - [Junior college–trained practitioners perceived lower school–clinical alignment in root canal treatment education than bachelor's and master's degree holders](junior-college-lower-perceived-rct-alignment.md) — related
-- Shanghai-area practitioners reported higher school–clinical congruence and lower perceived difficulty than practitioners from other regions — related

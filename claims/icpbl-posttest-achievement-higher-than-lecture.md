@@ -45,7 +45,6 @@ Post-test comparison in the quasi-experiment's findings: students taught with In
 
 
 ## Related Claims
-- Both the experimental and the control group improved significantly from pre-test to post-test — related
 - [Experimental group scored higher than the control group on the open questionnaire about the learning process](icpbl-questionnaire-participation-higher.md) — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Process writing approach combined with video-based mobile learning produced higher post-test writing scores than conventional process writing instruction for Indonesian vocational EFL learners](video-based-mobile-learning-process-writing-improves-efl-writing.md) — related

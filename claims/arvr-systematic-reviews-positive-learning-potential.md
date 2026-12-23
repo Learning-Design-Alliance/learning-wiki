@@ -42,7 +42,7 @@ Narrative synthesis of recent peer-reviewed literature on educational applicatio
 > "Evidence from recent systematic reviews suggests positive potential for learning, engagement, competence development, and skill training"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [IVR holds considerable potential in higher education disciplines requiring practical applications, such as simulation-based training and testing](ivr-potential-practical-application-disciplines.md) — a narrower finding that bears on this claim

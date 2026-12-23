@@ -47,7 +47,7 @@ Focal case from the interviews: Blake, an undergraduate, combined C=Q/V and V=Ed
 ## Related Claims
 - [A journeyman student can nest Calculation, Physical Mapping, and Invoking Authority framings within an overarching framing that values coherence among lines of reasoning](overarching-coherency-valuing-framing.md) — a broader claim this one bears on
 - [Students who totally forget an equation can make progress by switching to qualitative reasoning grounded in physical analogies](qualitative-analogy-reasoning-after-total-forgetting.md) — related
-- [Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
+- [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](modellus-real-time-correspondence-resolved-difficulties.md) — related
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — related
 - [Recalling a fundamental equation (V=Ed) enables chaining intermediate qualitative dependencies to determine how capacitance depends on plate separation](recalled-equations-support-dependency-chaining.md) — related
 - [Working a derivation at the board, combined with class discussion, supported student K's construction of an understanding of capacitors adding in series that her prior E&M courses had not imparted](board-derivation-task-k-series-capacitance-shift.md) — related

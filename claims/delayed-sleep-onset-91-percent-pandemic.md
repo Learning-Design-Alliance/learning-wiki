@@ -49,7 +49,6 @@ Results of the questionnaire study (Table 2): "91.1% (112/123)" reported longer 
 - [Sleep](../learner-variables/sleep.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Average performers take much longer to fall asleep than Excellent performers — related
 - [Students with higher final exam scores show significantly higher actigraphy sleep efficiency and shorter sleep onset latency than lower-scoring peers](higher-exam-scores-higher-se-shorter-sol-actigraphy.md) — related
 - [Final exam scores correlate positively with sleep efficiency, negatively with sleep onset latency, and negatively with the MADs of SE, SOL, and TST](exam-score-correlations-sleep-parameters.md) — related
 - [A consistent bedtime routine is associated with better sleep outcomes in young children, with a dose-dependent relationship between nights per week of routine adherence and sleep benefits](bedtime-routine-dose-dependent-sleep-benefits.md) — related

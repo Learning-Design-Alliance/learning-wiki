@@ -47,5 +47,4 @@ Quasi-experimental ANCOVA (pretest as covariate) comparing an experimental group
 ## Related Claims
 - [FIT-based adaptive feedback raises VR learners' motivation more than static feedback](fit-adaptive-feedback-raises-vr-motivation.md) — related
 - [FIT-based adaptive feedback reduces learning anxiety in VR hands-on learning more than static feedback](fit-adaptive-feedback-reduces-vr-anxiety.md) — related
-- [Experimental and control groups were equivalent in prior knowledge before the VR intervention](vr-groups-equivalent-prior-knowledge.md) — related
 - [VR-based simulation of sustainable manufacturing scenarios yields a larger post-test improvement (25%) than traditional instruction (10%) in undergraduate engineering education](vr-treatment-25-percent-posttest-improvement-vs-control.md) — a broader claim this one bears on

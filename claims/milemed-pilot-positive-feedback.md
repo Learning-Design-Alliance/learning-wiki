@@ -45,7 +45,6 @@ Pilot evaluation of a beta app version with a cohort of 13 students using an ano
 
 
 ## Related Claims
-- Students specifically praised the app's original visual materials as pedagogically helpful and ethnically inclusive — a narrower finding that bears on this claim
 - [Gamified mobile microlearning improved written exam scores but not global clinical performance assessments in psychiatry clerkship students](gamified-microlearning-exam-only.md) — related
 - [Students most frequently reported attending lectures for examination preparation and easier understanding, whereas staff emphasized structured presentation and classroom discussions](students-attend-lectures-exam-preparation-staff-structured-presentation.md) — related
 - [Overall perceptions of alignment between examinations and course material were moderate to high across all respondent groups](moderate-high-perceived-exam-course-alignment.md) — related

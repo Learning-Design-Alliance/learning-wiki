@@ -59,7 +59,6 @@ Chi-square and ANOVA comparisons of sociodemographic variables across the four p
 - [Competence and error-tendency scores differ by academic achievement, clinical department, self-perceived competence, and confidence in nursing skills](manova-academic-department-self-perceived-differences.md) — related
 - [Age, department satisfaction, and prior encounter with or making of medical errors showed no significant differences in competence or error tendency](no-significant-differences-age-satisfaction-error-experience.md) — reports the opposite
 - [No significant association of regulation type, sex, age, or mentoring style with form completion or competence](no-association-regulation-mentoring-completion-competence.md) — reports the opposite
-- Compassion competence differed by work experience and grade point average but not by gender or age, and caring behaviours showed no sociodemographic differences except semester — related
 - [Position and palliative care-related education or training, along with work experience, autonomous learning capacity and job satisfaction, show significant bivariate differences in core competency](bivariate-differences-position-training-learning-satisfaction.md) — related
 - [Professional title, position and work experience significantly predict membership in the medium palliative care core competency group](title-position-experience-predict-medium-competency-group.md) — a narrower finding that bears on this claim
 - [Gender, age, workplace setting, years of experience, family history, caring experience, and tertiary education show no significant association with ADKS scores](demographics-null-adks-jeddah.md) — related
@@ -74,4 +73,3 @@ Chi-square and ANOVA comparisons of sociodemographic variables across the four p
 - [The three study groups showed no significant baseline differences in clinical competence or socio-demographic and job characteristics](baseline-equivalence-three-groups.md) — related
 - [Higher work experience is associated with higher clinical competence in all dimensions except ensuring quality](work-experience-higher-competence-except-ensuring-quality.md) — related
 - [Self-confidence in learning was significantly higher among nurses with more work experience, while satisfaction did not differ by work experience](self-confidence-higher-more-work-experience-simulation.md) — related
-- Sociodemographic characteristics were balanced across the two groups, with most students aged 21-22, high school graduates, unemployed, and voluntary midwifery entrants — related

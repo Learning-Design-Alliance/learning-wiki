@@ -71,4 +71,3 @@ Analysis of GCSE, A-Level and textbook structured questions (n=1151) with majori
 - [Blind LLM grading of undergraduate physics solutions is substantially more lenient than human grading, driven by mathematical hallucinations](llm-blind-grading-lenient-hallucinations.md) — related
 - [LLM marking agrees with human markers on only about half of graded Physics answers, and assigns higher, less variable normalized scores than humans](llm-marking-concordance-with-humans-about-half.md) — related
 - [Providing official reference solutions consistently reduces LLM marking error on structured physics questions](official-solutions-reduce-llm-marking-error.md) — related
-- Expert validators showed strong agreement on the website’s pedagogical validity, technical quality, and curriculum alignment under the LRMDS framework — related

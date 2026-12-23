@@ -68,4 +68,3 @@ Antecedent regressions (Table 3) on 508 teachers with Hofstede-based individual 
 - [AI-EdTech self-efficacy and AI understanding no longer predict trust once perceived benefits and concerns are accounted for, suggesting mediation](self-efficacy-trust-mediated-by-benefits-concerns.md) — related
 - [Perceived benefits and concerns about AI-EdTech significantly predict K-12 teachers' trust in AI-EdTech, explaining 49% of variance in trust](benefits-concerns-predict-teacher-trust-ai-edtech.md) — related
 - [Teachers' trust in AI-EdTech differs geographically: higher in Brazilian, Israeli and Japanese samples than in Norwegian, Swedish and American samples](geographic-differences-teacher-trust-ai-edtech.md) — related
-- Hofstede's five-dimension cultural model is frequently mapped as a guide to user interface design in HCI — related

@@ -46,5 +46,5 @@ Thematic synthesis of four exploratory studies (qualitative and mixed-methods de
 
 ## Related Claims
 - [All four included studies demonstrated reciprocal learning for both mentors and mentees, extending beyond knowledge acquisition to leadership and professional identity development](reverse-mentoring-reciprocal-learning-both-parties.md) — related
-- [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
+- [Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
 - [The near-peer structure of the track was perceived to create a psychologically safe learning environment that facilitated peer teaching.](pedagogical-internship-track-near-peer-safety.md) — related

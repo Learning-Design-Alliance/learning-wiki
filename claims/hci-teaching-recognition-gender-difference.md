@@ -48,5 +48,4 @@ The same perception survey showed gender differences in recognition of the teach
 - [Girls using the individual teacher-feedback treatment significantly increase metacognitive skills and motivation more than boys](girls-benefit-more-individual-treatment.md) — reports the opposite
 - [Gender-interest stereotypes create a gender gap in interest in a computer science activity: girls, but not boys, show lower interest when the stereotype is present](stereotype-creates-gender-gap-cs-activity-study4.md) — related
 - [Boys scored significantly higher than girls on the EARTH-2 and on response consistency](boys-score-higher-than-girls-earth2.md) — related
-- Women earn substantial shares of bachelor's degrees in most math and science fields but remain underrepresented in computer sciences, physics, and engineering — a broader claim this one bears on
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — a broader claim this one bears on

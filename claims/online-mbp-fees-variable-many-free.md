@@ -45,4 +45,3 @@ Survey item on fees charged for teachers' most recent online MBP. The article re
 
 
 ## Related Claims
-- Online MBP teachers are predominantly cis-gender females with high education and income, and mostly white — related

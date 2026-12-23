@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students
-description: A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students
+title: "First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally"
+description: "First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally"
 id: gamified-order-raises-bpns-sport-sciences
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students
+# First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1`–`i2`
@@ -47,7 +47,7 @@ Latre-Navarro, L., Quintas-Hijós, A., & Sáez-Bondía, M.-J. (2023). The combin
 
 `q2 · i2` · `causal · r1`
 
-Natural experiment with a non-randomized controlled design; 116 first-year sport sciences students completed pre and post measures. The post-intervention independent-samples t-test found higher BPNS in the gamified ORDER group, "with a medium effect size (d = 0.54)".
+Natural experiment with a non-randomized controlled design (one university, teacher and syllabus per condition); 116 first-year sport sciences students completed pre and post measures. The post-intervention independent-samples t-test found higher BPNS in the gamified ORDER group, "with a medium effect size (d = 0.54)".
 
 > "A post-intervention t-test for independent samples revealed higher BPNS scores in the experimental group compared to the control group (t(110) = 2.98, p = 0.004; MD = 3.24 [95% CI, 1.08–5.39]), with a medium effect size (d = 0.54)."
 
@@ -65,8 +65,8 @@ In the same natural experiment, the factorial repeated measures ANOVA 2 × 2 (ti
 
 
 ## Related Claims
-- [The gamified ORDER anatomy program produced higher autonomy need satisfaction than conventional anatomy teaching](gamified-order-raises-autonomy-satisfaction.md) — a narrower finding that bears on this claim
-- [The gamified ORDER anatomy program produced higher competence need satisfaction than conventional anatomy teaching](gamified-order-raises-competence-satisfaction.md) — a narrower finding that bears on this claim
+- [Students in a gamified ORDER (drawing-based) anatomy program reported higher autonomy satisfaction than students at another university taught conventionally](gamified-order-raises-autonomy-satisfaction.md) — a narrower finding that bears on this claim
+- [Students in a gamified ORDER (drawing-based) anatomy program reported higher competence satisfaction than students at another university taught conventionally](gamified-order-raises-competence-satisfaction.md) — a narrower finding that bears on this claim
 - [Relatedness satisfaction declined over time in the control group but showed no significant treatment or interaction effect](relatedness-declines-control-no-treatment-effect.md) — a narrower finding that bears on this claim
 - [A gamified exergaming intervention improves basic psychological needs in primary-school PE compared with a traditional didactic intervention](gamified-exergaming-improves-basic-psychological-needs-pe.md) — a broader claim this one bears on
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — a broader claim this one bears on

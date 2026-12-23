@@ -50,6 +50,5 @@ Quasi-experimental multilevel regression of posttest on pretest within teacher f
 ## Related Claims
 - [Teachers implemented interactive instruction principles more faithfully than strategic or linguistic/metalinguistic principles in their first year of SIWI professional development](siwi-fidelity-interactive-first.md) — related
 - [SIWI improved written language accuracy and complexity outcomes, especially for personal narrative writing](siwi-written-language-gains-elementary-dhh.md) — related
-- Treatment and comparison groups differed significantly at pretest on most writing and language measures, favoring comparison — related
 - [SIWI improves deaf students' genre writing traits relative to business-as-usual instruction, with effect sizes of d = 0.70 for information reports and d = 1.11 for recounts](siwi-improves-genre-writing-traits.md) — related
 - [SIWI raises deaf students' genre-specific writing motivation for both recounts and information reports](siwi-raises-writing-motivation.md) — related

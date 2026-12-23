@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After baseline adjustment, the teaching method effect on CCQ at T2 was non-significant for most items except CCQ3, which favored the SIM-first group
-description: After baseline adjustment, the teaching method effect on CCQ at T2 was non-significant for most items except CCQ3, which favored the SIM-first group
+title: "After baseline adjustment, teaching method had no significant effect on self-rated competence at T2 for four of five CCQ items; only CCQ3 differed, and the article does not say in which direction"
+description: "After baseline adjustment, teaching method had no significant effect on self-rated competence at T2 for four of five CCQ items; only CCQ3 differed, and the article does not say in which direction"
 id: t2-teaching-method-effect-nonsignificant-except-ccq3
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# After baseline adjustment, the teaching method effect on CCQ at T2 was non-significant for most items except CCQ3, which favored the SIM-first group
+# After baseline adjustment, teaching method had no significant effect on self-rated competence at T2 for four of five CCQ items; only CCQ3 differed, and the article does not say in which direction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The baseline-adjusted linear mixed-effects model for CCQ at T2 showed a non-significant main effect of teaching method for most CCQs; CCQ3 (recognizing serious or emergency GI conditions) was significant (F=4.2, p=0.045), favoring SIM-first. [→ Mak Lung-Yi 2026](#mak-lung-yi-2026)
+`q3 i?` The baseline-adjusted linear mixed-effects model for CCQ at T2 showed a non-significant main effect of teaching method for most CCQs; CCQ3 (self-rated ability to recognize serious or emergency GI conditions) was significant (F=4.2, p=0.045), with no direction stated. [→ Mak Lung-Yi 2026](#mak-lung-yi-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Baseline-adjusted LMM for CCQ at T2 in the randomized cross-over trial (n=56 ana
 > "after strictly adjusting for these baseline individual differences, the main effect of teaching method remained statistically non-significant for most CCQs except CCQ3 "I am able to recognize serious or emergency GI conditions and appreciate the correct management plan"."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints an adjusted T2 difference of 0.492 for CCQ3 while Table 1 gives nearly equal T2 means (3.68 vs 3.74) from nearly equal baselines; the two are hard to reconcile and the direction is not stated.
 
 ## Related Claims
 - [Self-perceived endoscopy-related competence (CCQ) improved significantly from baseline after the first teaching activity in both SIM-first and CON-first groups](sbme-360-video-ccq-improves-both-sequences.md) — related

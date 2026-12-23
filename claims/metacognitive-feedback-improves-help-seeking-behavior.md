@@ -87,7 +87,7 @@ Study 1 bottom-out hint requests: Control 70% of hint sequences vs. Help 48%, t(
 - [Metacognitive help-seeking feedback did not improve domain-level learning gains in either study](help-seeking-feedback-no-domain-gain.md) — related
 - [The help-seeking model's real-time assessment of help-seeking behavior correlates with independent measures of help seeking](help-seeking-model-construct-validity.md) — related
 - [Metacognitive feedback did not reduce help avoidance or improve performance on paper-based help-seeking measures in Study 1](help-tutor-no-effect-avoidance-paper-measures.md) — related
-- [Comprehensive help-seeking support in Study 2 reduced faulty hint requests and hint levels while in effect](study2-comprehensive-support-reduces-hint-errors.md) — a narrower finding that bears on this claim
+- [While comprehensive help-seeking support was in effect in Study 2, students in the supported classes made fewer faulty hint requests and asked for lower hint levels than comparison classes](study2-comprehensive-support-reduces-hint-errors.md) — a narrower finding that bears on this claim
 - [Help Tutor metacognitive instruction produced no domain-level geometry learning gains and no lasting help-seeking procedural knowledge](help-tutor-no-domain-learning-gains.md) — related
 - [The Help Tutor improved students' in-tutor help-seeking behavior, but only for a subset of help-seeking action types](help-tutor-improved-in-tutor-help-seeking.md) — related
 - [Students' help-seeking error frequencies correlate strongly across different Cognitive Tutor units and cohorts (r = 0.89)](help-seeking-errors-stable-across-units.md) — related

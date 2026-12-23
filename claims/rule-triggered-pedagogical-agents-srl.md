@@ -48,7 +48,7 @@ The introduction reports, citing Dever et al. (this issue), an experiment in whi
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [As cited second-hand in an AI-literacy framework paper: ChatGPT use improved short-term essay scores but triggered metacognitive laziness with no significant knowledge-transfer gains](chatgpt-metacognitive-laziness-fan-2025.md) — related
 - [Evidence suggests over-reliance on generative AI may negatively affect students' self-regulated learning behaviors, potentially harming retention and transfer to novel contexts](genai-overreliance-harms-self-regulated-learning.md) — related
-- [Personalized scaffolds increased frequencies of high cognition and monitoring relative to control, but learning outcomes did not differ between conditions.](scaffolds-changed-srl-processes-not-outcomes.md) — related
+- [Students given personalized scaffolds showed more high cognition and monitoring than a control group, but learning outcomes did not differ between conditions](scaffolds-changed-srl-processes-not-outcomes.md) — related
 - [Pedagogical interventions and scaffolds increase learners' use of self-regulated reading strategies](pedagogy-increases-self-regulated-reading-strategies.md) — related
 - [Computer-based metacognitive scaffolding shows limited evidence of long-term retention or transfer of the scaffolded skills](limited-evidence-long-term-metacognitive-retention.md) — related
 - [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](pedagogical-agent-metacognitive-support-raises-self-regulation.md) — related

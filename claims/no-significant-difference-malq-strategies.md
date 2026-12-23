@@ -51,4 +51,3 @@ Post-intervention MALQ (adapted from Vandergrift et al., 2006, 21 items, 6-point
 ## Related Claims
 - [Online learners reported more mental translation while listening than traditional classroom learners](online-learners-more-mental-translation.md) — related
 - [Online learners reported stronger directed attention but also more giving up when comprehension failed, compared with traditional classroom learners](directed-attention-differences-online-traditional.md) — related
-- Pre-test listening proficiency was equivalent between the online and traditional classroom groups — related

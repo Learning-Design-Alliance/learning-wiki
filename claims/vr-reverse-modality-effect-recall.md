@@ -43,7 +43,7 @@ ANCOVA in a between-subjects experiment (N = 61) comparing visual-only (n = 31) 
 > "the visual-only condition scored significantly higher than the audio-visual condition on recall (H1: F(1,58) = 9.60, p = .002, ηp2 = 0.14)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Bayes factors labelled BF0- compare the null hypothesis with one direction, yet the article reads them as evidence for the opposite direction; the posterior medians near zero (e.g. -0.059 for recall) do not show a reversed effect. The claim vr-reverse-modality-bayesian-evidence repeats the authors' reading.
 
 ## Related Claims
 - [No difference in extraneous cognitive load between modality conditions in VR, contrary to the modality principle](vr-modality-no-extraneous-load-difference.md) — related
@@ -56,7 +56,6 @@ ANCOVA in a between-subjects experiment (N = 61) comparing visual-only (n = 31) 
 - [In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes](modality-effect-stronger-in-virtual-reality.md) — reports the opposite
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersive VR L2 vocabulary learning outperforms word-to-word association, especially for struggling learners, with manipulable-context words learned better](ivr-vocabulary-beats-association-strugglers-gain-more.md) — related
-- Early research on audio-visual materials in teacher training was repeated in 1958 and 1968, providing a 30-year view — related
 - [Text-graphic composite modality yields the highest knowledge acquisition efficiency despite moderate cognitive load](text-graphic-composite-optimal-learning-efficiency.md) — related
 - [A multimodal combination of L2 text, L2 audio, and image yields the highest recall and is preferred over text-only presentation during mobile multitasking](multimodal-text-audio-image-highest-recall.md) — related
 - [Number of learning modalities used in Learn Your Way was not significantly related to recall performance](modality-breadth-no-performance-effect.md) — related

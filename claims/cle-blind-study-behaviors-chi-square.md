@@ -48,5 +48,5 @@ Observational comparison in the blind-students study, summarized in Table 3 as C
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Blind students taught with CLE performed significantly better in Thai language development than traditionally taught students at the .01 level, with one small kindergarten group as an exception](cle-blind-students-significant-thai-language.md) — related
+- [Blind students taught with CLE gained more in Thai language performance than traditionally taught students in grades 1 and 2, but not in kindergarten](cle-blind-students-significant-thai-language.md) — related
 - [A meta-analysis of 76 CLE research studies found students taught with CLE models 1-3 in Thai and English achieved at much higher percentages than traditionally taught students, with printed effect sizes from d = 0.60 to d = 8.55](cle-meta-analysis-large-effects-thai-english.md) — related

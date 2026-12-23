@@ -13,7 +13,7 @@ generated:
 # Cooperative Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 47 claims (32 for, 13 mixed, 2 against) · 37 studies (23 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 10 of 37 report an effect size · 45 claims rest on one study
+> **Evidence** · 45 claims (30 for, 13 mixed, 2 against) · 36 studies (22 causal, 10 quant-synthesis, 2 review, 1 associational, 1 qualitative), `q2`–`q3` · 11 of 36 report an effect size · 43 claims rest on one study
 
 ## Description
 Cooperative learning organizes instruction so that small groups of learners work interdependently toward a shared goal, with each member responsible for both their own learning and their teammates' learning. It is distinguished from mere group work by deliberate structuring: positive interdependence, individual accountability, promotive interaction, social skills, and group processing (Johnson & Johnson's five elements).
@@ -55,23 +55,23 @@ Cooperative learning reliably improves achievement when group goals and individu
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Cooperative learning gains were large for observation and interpretation but small for analysis in 4th graders](../claims/cooperative-learning-skill-specific-ct-gains.md) [~W]
-- [Cooperative learning reduced disparities between students' critical thinking scores, with lower performers gaining most](../claims/cooperative-learning-reduces-score-disparities.md) [+W]
+- [Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class](../claims/cooperative-learning-reduces-score-disparities.md) [+W]
 - [Pre-event skill surveys enable balanced, skill-diverse team formation, but participants reported that more detailed skill screening would have benefited teams](../claims/pre-event-skill-survey-team-formation.md) [+W]
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](../claims/mcscl-teaching-method-moderator.md) [~W]
 - [Individualized instruction shows low effects compared to cooperative and collaborative learning](../claims/individualized-instruction-low-effects-versus-collaborative.md) [+W]
-- [Pre-to-post gains in cooperative science learning occur for listing cell organelles (d = 0.70) but not for describing their functions](../claims/structure-gains-not-function-gains.md) [~W]
+- [After a short lecture and a cooperative model-building task, students listed more cell organelles than before (d = 0.70) but described their functions no better](../claims/structure-gains-not-function-gains.md) [~W]
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](../claims/cooperative-collaborative-larger-effects-than-pbl-peer-led.md) [+W]
 - [Cooperative learning produces a medium, positive, significant effect on mathematics achievement compared with traditional methods (d++ = 0.59)](../claims/cooperative-learning-medium-positive-effect-math-achievement.md) [+W]
 - [Achievement effects of cooperative learning are similar across experiment durations of 3–8, 9–14, and 15–20 weeks](../claims/cooperative-learning-achievement-duration-moderator.md) [+W]
-- [Cooperative learning is more effective in classes of 1-30 students than in classes of more than 30 students](../claims/cooperative-learning-small-class-size-more-effective.md) [~W]
-- [Cooperative learning has a small, positive, significant effect on attitudes towards mathematics (d++ = 0.16)](../claims/cooperative-learning-small-effect-attitude-math.md) [+W]
+- [Cooperative learning has large effects on vocational students' mathematics outcomes in both smaller (1-30) and larger (more than 30) samples, with no tested difference between them](../claims/cooperative-learning-small-class-size-more-effective.md) [~W]
+- [Cooperative learning's pooled effect on attitudes towards mathematics is small and uncertain (d++ = 0.16, 95% CI includes zero)](../claims/cooperative-learning-small-effect-attitude-math.md) [+W]
 - [Cooperative learning has a medium positive effect (0.89) on vocational high school students' mathematics learning outcomes compared with conventional learning](../claims/cooperative-learning-vhs-math-medium-effect.md) [+W]
 - [Achievement effects do not differ significantly across cooperative learning techniques; unstructured and STAD show the highest point estimates](../claims/cooperative-learning-technique-moderator.md) [+W]
 - [Cooperative learning has a medium positive effect on mathematics achievement in Turkey (average ES = 0.840, random-effects model)](../claims/cooperative-learning-medium-positive-math-effect-turkey.md) [+W]
 - [The effect of cooperative learning on mathematics achievement differs significantly by implemented technique, with multiple intelligence-assisted and STAD techniques largest](../claims/cooperative-technique-moderator-significant-stad-mi.md) [~W]
 - [Among applications for retention of pre-service teachers, the Learning Together Technique had the highest effect size (d=2,0606, huge) and the Jigsaw Technique the lowest (d=0,5461, medium)](../claims/learning-together-highest-retention-jigsaw-lowest-meta-analysis.md) [+W]
 - [The effect of cooperative learning on mathematics achievement does not differ significantly by educational level](../claims/educational-level-moderator-not-significant.md) [~W]
-- [Jigsaw II instruction produced a statistically significant pre-to-post achievement gain in the control group](../claims/jigsaw-ii-significant-pre-post-gain.md) [~W]
+- [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the control group taught with Jigsaw II](../claims/jigsaw-ii-significant-pre-post-gain.md) [~W]
 - [Class X students taught geography principles with the make a match model scored higher on the post-test than students taught with the conventional model](../claims/make-a-match-higher-posttest-geography-principles.md) [+W] — attached 2026-11-01 from Arisanty et al. (2019), which proposed "Make a match card-matching cooperative learning technique".
 - [STAD cooperative learning alone and traditional teaching have approximately equal effects on undergraduate achievement in electrochemical cells](../claims/stad-alone-equals-traditional-teaching-electrochemical-cells.md) [-W]
 - [Gender did not significantly interact with concept mapping to affect achievement, but a significant interaction of group and method emerged for cooperative learning](../claims/gender-method-interaction-effects-trigonometry.md) [~W]
@@ -85,12 +85,9 @@ Cooperative learning reliably improves achievement when group goals and individu
 - [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](../claims/lt-student-satisfaction-high-french-literature.md) [+W]
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](../claims/jigsaw-and-control-both-gain-significantly-pre-to-post.md) [+W]
 - [Average and low achievers taught with the structural method outperformed their counterparts taught with the contextual method on the posttest](../claims/structural-method-better-average-low-achievers-posttest.md) [+W]
-- Both the animation-enriched and cooperative-learning-enriched 5E models improved seventh-graders' scientific attitudes relative to the 5E model alone, with no difference between the two enriched groups [+W] — attached 2026-11-02 from İkramettin Daşdemir (2016), which proposed "Cooperative-learning-enriched 5E implementation with question-asking groups of four"; tests this page's relationship.
 - [Cooperative learning produced higher General Science posttest achievement than traditional teaching among 9th-grade students](../claims/cooperative-learning-higher-general-science-achievement.md) [+W] — attached 2026-11-03 from Qaisara Parveen (2012), which proposed "Cooperative learning material package: five lesson plans, five worksheets and five quizzes with Slavin-style group scoring"; tests this page's relationship.
 - [The cooperative learning group improved significantly from pretest to posttest](../claims/cooperative-group-pretest-posttest-gain.md) [+W]
-- [Jigsaw cooperative learning produces more positive student attitudes toward learning than traditional lecture-based instruction in Vietnamese higher education.](../claims/jigsaw-learning-positive-attitudes-vietnamese-higher-ed.md) [+W]
 - [Cooperative learning showed a significant cross-level interaction with pretest computation competence at posttest, with higher-pretest students benefiting more from CL than control peers](../claims/cl-pretest-cross-level-interaction-posttest.md) [~W]
-- [The study's results contrast with claims that students in Islamic countries cannot be taught through cooperative learning](../claims/ctbl-contradicts-ab-raza-islamic-countries-claim.md) [+W]
 - [A 10-week structured intervention including cooperative learning produced no statistically significant main effects on non-counting computation competence of grade-2 persistent counters relative to a control group at posttest](../claims/structured-cooperative-intervention-no-main-effect-posttest.md) [-W]
 - [Both CTBL and GI groups improved significantly from pre-test to post-test](../claims/ctbl-gi-both-significant-gains.md) [+W]
 - [An eight-week Greek traditional dance program taught with the team-cooperative method significantly reduced hostile social skills in elementary pupils compared with order-style teaching](../claims/traditional-dance-cooperative-reduces-hostile-skills.md) [+W] — attached 2026-12-02 from Masadis et al. (2019), which proposed "Interdisciplinary Greek traditional dance social-skills program with team-cooperative grouping"; tests this page's relationship.

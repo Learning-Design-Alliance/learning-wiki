@@ -47,5 +47,4 @@ Comparative per-question analysis shown in Figure 2 (OSU N = 37, CU N = 103, dat
 ## Related Claims
 - [OSU students scored over 50% lower on a separation-of-variables question (Q1) and almost 40% lower on a boundary-conditions question (Q15) than CU students, revealing curriculum gaps](cue-reveals-osu-separation-variables-boundary-condition-gaps.md) — related
 - [OSU students scored lower on the CUE post-test than CU students (36.6% vs 47.8%) but showed similar normalized learning gains (~33%) in PER-based courses](osu-cue-posttest-lower-scores-similar-gains.md) — related
-- OSU students scored on average 36.5±2.4% on the CUE post-test, lower than the 47.8±1.9% reported at CU — related
 - [Exposure to separation of variables in quantum-mechanics contexts did not transfer to E&M problem solving at OSU](separation-variables-no-transfer-to-em.md) — related

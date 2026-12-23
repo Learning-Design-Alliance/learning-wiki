@@ -71,7 +71,7 @@ A Best Evidence Medical Education review of case-based learning in prequalificat
 | [Bonney 2015](https://doi.org/10.1128/jmbe.v16i1.846) | q2 · causal · r2 | i? | this claim |
 | [Thistlethwaite et al. 2012](https://doi.org/10.3109/0142159x.2012.680939) | q3 · review · r3 | i? | this claim |
 | [Zhao J 2026](https://doi.org/10.3389/feduc.2026.1907589) | q2 · review · r2 | i? | [Case-based learning benefits were reported particularly when GenAI was embedded in faculty](genai-cbl-faculty-guided-conditional-benefits.md) (qualifies) |
-| [Alrazeeni 2026](https://doi.org/10.1177/23779608261424597) | q2 · review · r2 | i? | [AI-driven case simulations in ambulatory settings support diagnostic reasoning and anticip](ai-ambulatory-case-simulations-diagnostic-reasoning.md) (qualifies) |
+| [Alrazeeni 2026](https://doi.org/10.1177/23779608261424597) | q2 · review · r2 | i? | AI-driven case simulations in ambulatory settings support diagnostic reasoning and anticip (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -96,7 +96,6 @@ A Best Evidence Medical Education review of case-based learning in prequalificat
 - [Collaborative learning improves outcomes.](collaborative-learning-improves-outcomes.md) — most case-based formats are collaborative; the group process may mediate exam gains
 - [Activation improves learning.](activation-improves-learning.md) — effective case analysis depends on learners activating relevant prior knowledge before and during case work
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
-- Interactive LRE methods engage students, who value LRE classes as relevant and interesting — related
 - [Mastery Learning Improves Outcomes](mastery-learning-improves-outcomes.md) — related
 - [In one NVCC summer bridge cohort, 100 percent of students continued to the next semester, described as much higher than normal retention rates](nvcc-bridge-program-full-retention.md) — related
 - [A flexible hypertext course group averaged 76% on achievement tests against 59% for a direct-design group that studied different software, so the contrast confounds design with content](cft-hypertext-design-higher-achievement-scores.md) — related

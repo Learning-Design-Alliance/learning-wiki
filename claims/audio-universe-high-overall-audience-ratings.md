@@ -49,7 +49,6 @@ Audience evaluation of the show using paper and online feedback forms in English
 - [BVI and non-BVI audiences responded similarly on most questions, with BVI audiences marginally more likely to rate the sounds 'very useful' (73% vs 61%)](bvi-non-bvi-similar-with-marginal-usefulness-difference.md) — related
 - [Despite positive feedback, the show was incorporated into regular planetarium programming by only two known planetariums, limiting fully inclusive use](limited-regular-programming-uptake.md) — related
 - [Watching the show shifted audience perceptions of accessibility: 74% were more convinced astronomy is accessible to BVI people and 82% wanted to find out more about science](show-shifted-accessibility-perceptions.md) — related
-- 91.4% of surveyed students rated the three-day AI bootcamp's overall quality as high or very high — related
 - [The completed planetarium show drew turnout on par with other ETSU shows and overwhelmingly positive audience feedback](appalachian-show-positive-audience-reception.md) — related
 - [Audiences perceived the original AUTSS sonifications as enjoyable and useful irrespective of their level of vision](autss-sonifications-enjoyable-useful-irrespective-of-vision.md) — related
 - [A pilot BVI-accessible planetarium show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](dark-tour-of-universe-pilot-success.md) — related

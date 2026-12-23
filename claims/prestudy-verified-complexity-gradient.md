@@ -45,7 +45,6 @@ Pre-study (N=67 students) with three system-paced learning units on space phenom
 
 
 ## Related Claims
-- [ICL ratings track the manipulated complexity sequence: increasing across units in the increasing condition and decreasing in the decreasing condition](icl-ratings-track-complexity-sequence.md) — related
 - [ECL ratings also follow the complexity sequence, rising in the increasing condition and falling in the decreasing condition, though ECL was not manipulated](ecl-ratings-follow-complexity-sequence.md) — related
 - [GCL ratings move opposite to the hypothesised pattern, decreasing in the increasing-complexity condition and increasing in the decreasing-complexity condition](gcl-ratings-opposite-hypothesized-pattern.md) — related
 - [Differentiated-AI EAP versions showed limited passage-level structural separation, with automated complexity metrics failing to classify intended proficiency labels](limited-structural-separation-differentiated-versions.md) — related

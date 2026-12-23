@@ -13,7 +13,7 @@ generated:
 # Nanjing brocade VR training system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A VR training system developed by Ting Guo et al. for teaching Nanjing brocade weaving through a simulated loom, guided practice, real-time evaluation, haptic feedback, and multi-user collaboration.
@@ -22,8 +22,7 @@ A VR training system developed by Ting Guo et al. for teaching Nanjing brocade w
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction](../claims/vr-weaving-training-shortens-mastery-time.md) [+M]
-- [Field deployment in five heritage training units yields a 91.5% overall pass rate among 1,200 trainees with 4.5 average satisfaction](../claims/vr-weaving-field-deployment-pass-rate.md) [+M]
+- [VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master](../claims/vr-weaving-training-shortens-mastery-time.md) [+M]
 
 ## Related Products and Programmes
 -

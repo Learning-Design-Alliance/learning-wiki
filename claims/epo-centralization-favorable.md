@@ -48,4 +48,3 @@ Open-ended survey item Q24 on the value of centralizing EPO; 81 responses were d
 - [Lack of time is the most cited barrier to EPO engagement, and allocated work-week time and explicit job-description recognition are the most requested enablers](epo-barrier-lack-of-time.md) — related
 - [Teachers reported that rubric-aligned AI feedback saved time on repetitive comments, enabling focus on higher-order instruction](teachers-report-time-savings-higher-order-instruction.md) — related
 - [Educators benefit from AI chatbots through time-saving administrative assistance and improved pedagogy](chatbot-educator-time-saving-pedagogy.md) — related
-- The dominant motivation for EPO engagement among DES researchers is a desire to educate the general public, followed by personal enjoyment — related

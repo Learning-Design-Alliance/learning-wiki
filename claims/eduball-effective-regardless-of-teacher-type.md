@@ -52,4 +52,4 @@ Second one-way ANCOVA comparing experimental groups E1 (classroom teacher), E2 (
 - [Within all Eduball groups, cognitive-skill effect sizes over the year were huge or very large and locomotor effect sizes very large or large](eduball-within-group-effect-sizes-large.md) — related
 - [Eduball-based PE caused no deterioration in gross motor development, and locomotor skills did not differ between groups at post-test](eduball-no-gross-motor-deterioration.md) — related
 - [Eduball-based physical education stimulates greater non-native (English) language learning than traditional PE in second-grade children](eduball-pe-improves-l2-more-than-traditional-pe.md) — related
-- [PE intervention type did not significantly affect motor skill or motor cognition outcomes](pe-type-no-effect-ms-mc.md) — related
+- [PE program type did not significantly affect motor skill, and results for motor cognition were mixed](pe-type-no-effect-ms-mc.md) — related

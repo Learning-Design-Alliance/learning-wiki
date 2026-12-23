@@ -65,5 +65,4 @@ Question-level analysis of the same 36-student cohort's assessment responses; th
 
 
 ## Related Claims
-- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - [LTM-taught students retain chemistry learning significantly better than traditionally taught students one month later](ltm-better-retention-chemistry.md) — related

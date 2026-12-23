@@ -47,4 +47,3 @@ MMA-P community detection on FCI pretest and post-test responses found "Only thr
 ## Related Claims
 - [MMA-P recovers incorrect communities similar to MMA while also identifying correct and mixed communities](mma-p-recovers-incorrect-communities-similar-to-mma.md) — related
 - [Modified Module Analysis identified 9 groups of incorrect FCI answers on the pretest and 11 on the post-test, in most cases mappable to common misconceptions](mma-identifies-incorrect-answer-groups.md) — related
-- Most FCI incorrect-answer groups were shared across gender (6 pretest and 8 post-test groups), and instruction changed the gendered group structure: two male-only pretest groups disappeared while three post-test groups were new — related

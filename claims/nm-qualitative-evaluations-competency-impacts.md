@@ -51,7 +51,6 @@ The review's synthesis of 27 well-described qualitative evaluations, which used 
 ## Related Claims
 
 - [A systematic review through 2019 identified 55 unique narrative medicine programmes in academic health sciences, of which 75% reported some form of evaluation with inconsistent methods](55-nm-programmes-75-percent-evaluated-inconsistent-methods.md)
-- Participant satisfaction with narrative medicine programmes was high, with 87.9% combined agreement with satisfaction measures — related
 - [A quarter of NM programmes (n=14, 25.5%) provided no evaluation details, and no programme used a well-described evaluation to assess gains in writing competence or confidence](nm-programmes-missing-evaluation-writing-competence.md) — related
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](nm-significant-gains-empathy-perspective-taking.md) — related
 - [Innovative andragogical strategies — simulation, narrative medicine, reflective writing — enhance empathy, compassion, and communication skills in medical students](innovative-teaching-practices-soft-skills-medical-students.md) — a broader claim this one bears on

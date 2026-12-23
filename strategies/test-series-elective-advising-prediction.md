@@ -46,4 +46,4 @@ The article closes by proposing that a refined battery be built for course-selec
 -
 
 ## Key Sources
-- Stone, Charles Leonard. (1920). The significance of alpha in colleges. The Journal of Educational Psychology. https://www.google.com/search?q=%22The+significance+of+alpha+in+colleges%22+Stone
+- Stone, C. L. (1922). The Significance of Alpha in Colleges. *Journal of Educational Psychology, 13*(5), 298-302. [doi:10.1037/h0072649](https://doi.org/10.1037/h0072649)

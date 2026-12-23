@@ -68,4 +68,4 @@ Same Soil group analysis at the last grand design challenge: "the decision matri
 
 ## Related Claims
 - [In the Nature and Sea case, identifying the problem improved across DBL activities: criteria and constraints were misjudged in the first two activities and determined appropriately in the last two](dbl-case-criteria-constraints-development.md) — related
-- [Two case groups showed difficulties in the generating-alternatives step, producing fewer solution proposals in the last grand design challenge than in earlier ones](dbl-case-generating-alternatives-difficulties.md) — related
+- [Two case groups produced fewer solution proposals in the last grand design challenge than in earlier ones, which the authors read as difficulty for one group and left open for the other](dbl-case-generating-alternatives-difficulties.md) — related

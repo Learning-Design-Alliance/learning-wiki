@@ -45,9 +45,3 @@ Review synthesis of 14 integrated CCM studies reports findings "consistent with 
 
 
 ## Related Claims
-- Malaria CCM can reduce child mortality: a three-arm cluster RCT in Ghana reported a 44% reduction in all-cause child mortality among febrile children treated with ACT and antibiotic — related
-- Health system factors are the most important determinants of CHW performance in malaria programs — related
-- CHW diagnosis of pneumonia under integrated CCM is variable, with median agreement with clinician gold standard of 63.7% — related
-- Large population coverage and multiple tasks are associated with poor CHW performance, though integrated multitasking can be sustained with support — related
-- CHWs trained with rapid diagnostic tests treat according to results: 97.7% of RDT-positive patients received ACTs, while only 8.4% of RDT-negative patients did — related
-- Studies with positively discussed supervision showed higher median appropriate malaria treatment (97.8%) than studies with negative supervision comments (78.0%) — related

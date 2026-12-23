@@ -46,7 +46,6 @@ Secondary analysis comparing CSES percentage change between genders among the 80
 
 ## Related Claims
 - [Scenario-based ALS simulation training produces a significantly higher increase in combined self-efficacy perception than regular internship alone in final-year medical students](als-simulation-raises-self-efficacy-perception.md) — related
-- No significant gender differences in self-efficacy, optimism, resilience, perceived stress or GPA among medical undergraduates — related
 - [Self-reported CSES-Perception scores showed no statistically significant pre-post change in any study group, with only descriptive shifts between groups](no-significant-perception-empathy-change.md) — related
 - [Clinical virtual simulation does not change nursing students' general self-efficacy perceptions after a single lesson](cvs-no-self-efficacy-effect.md) — related
 - [Improvements in coping self-efficacy and professionalism perceptions could not be attributed to either single tutorial: between-group differences were not statistically significant](no-between-group-difference-single-tutorials.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education
-description: Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education
+title: "A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking"
+description: "A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking"
 id: grading-harms-maker-education-outcomes
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-23
 sources:
   - id: lundberg-rasmussen-2018
     resource: "https://eric.ed.gov/?id=EJ1179517"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Grading practices can diminish interest, encourage easier paths, and reduce quality of thinking in maker education
+# A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims

@@ -45,7 +45,6 @@ Survey subgroup comparison of the 25 respondents disaggregated by postgraduate t
 
 
 ## Related Claims
-- GPs hold favourable attitudes towards asking about IPV/FV but only one quarter believe patients can make appropriate choices, with registrars more likely to agree — related
 - [GPs ask about IPV/FV far more often with children showing unexplained signs (79%) than with pregnant women (29%), despite knowing pregnancy raises risk](ipfv-enquiry-gap-pregnant-women.md) — related
 - [Regional and rural GPs report lowest confidence in safety planning and referrals, with half or fewer confident in identifying IPV/FV by history, signs and symptoms](rural-gp-low-confidence-safety-planning-referrals.md) — related
 - [Lack of central service coordination and timely local supports is a key barrier, and the UK IRIS programme significantly increased IPV/FV identification and referral rates](service-coordination-barrier-iris-increased-identification.md) — related

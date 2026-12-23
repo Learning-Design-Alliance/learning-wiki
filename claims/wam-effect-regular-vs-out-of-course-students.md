@@ -65,8 +65,6 @@ In the same BQR analysis, the WAM effect for out-of-course undergraduates (refer
 
 ## Related Claims
 - [Older age at Bachelor graduation positively predicts non-continuation, with relevance growing across quantiles of drop-out propensity](age-at-graduation-positive-dropout-effect.md) — related
-- The Bachelor-Master drop-out rate at the School of Economics grew by 10 percentage points between the 2009-2010 and 2012-2013 cohorts — related
 - [Bachelor graduates in Economics show higher non-continuation after the first cycle than graduates in Business Management](economics-graduates-higher-dropout-than-business-management.md) — related
 - [Experiencing the MD 270/04 academic regulations is associated with lower Bachelor-Master non-continuation, an effect significant at lower quantiles that logistic regression does not detect](md27004-regulations-lower-noncontinuation-quantiles.md) — related
 - [Bachelor graduates who complete their first cycle later than the legal duration (out-of-course) have a higher probability of not continuing to a Master programme at the same institution](out-of-course-higher-bachelor-master-dropout.md) — related
-- Undergraduates with a household economic indicator (ISEE) of at least 30000 euro have a significantly higher drop-out probability, while the first three ISEE classes do not differ — related

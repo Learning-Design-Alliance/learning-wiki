@@ -65,6 +65,5 @@ Frequency analysis across the corpus found "127 instances" in which authors ment
 
 
 ## Related Claims
-- [Immediate Own Motion was the largest class of embodied learning environments, with motion sensor technology used in 30 of its 34 environments](class-i-immediate-own-motion-largest-motion-sensors.md) — related
 - [Embodied learning environments using students' own motion immediately linked to its graphical representation are most effective in terms of learning outcomes for graphing motion](immediate-own-motion-most-effective-graphing-motion.md) — related
 - [Students' courses of action differed by instrumentation: photogate and tape-timer groups centred on numbers and dots with motion concepts rare, while probeware groups centred on motion concepts](lab-discourse-differs-by-instrumentation.md) — related

@@ -60,4 +60,4 @@ The article recommends that instructors support persistence of all students, esp
 -
 
 ## Key Sources
-- Alexandru Maries, Kyle Whitcomb, and Chandralekha Singh. (2020). Gender Inequities Throughout STEM: Compared to Men, Women with Significantly Higher Grades Drop STEM Majors. https://www.google.com/search?q=Gender+Inequities+Throughout+STEM+Compared+to+Men+Women+with+Significantly+Higher+Grades+Drop+STEM+Majors+Maries+Whitcomb+Singh
+- Alexandru Maries, Kyle Whitcomb, and Chandralekha Singh. (2020). Gender Inequities Throughout STEM: Compared to Men, Women with Significantly Higher Grades Drop STEM Majors. [doi:10.48550/arXiv.2202.02438](https://doi.org/10.48550/arXiv.2202.02438)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The NSF advantage over FCFS appears only above an arrival-rate threshold (λ > 0.06); under relaxed queues no strategy makes a difference"
-description: "The NSF advantage over FCFS appears only above an arrival-rate threshold (λ > 0.06); under relaxed queues no strategy makes a difference"
+title: "In a simulated office-hours queue, the New Student First advantage over first-come-first-served appears only above an arrival-rate threshold (λ > 0.06); in a relaxed queue no strategy makes a significant difference"
+description: "In a simulated office-hours queue, the New Student First advantage over first-come-first-served appears only above an arrival-rate threshold (λ > 0.06); in a relaxed queue no strategy makes a significant difference"
 id: arrival-rate-threshold-nsf-advantage
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# The NSF advantage over FCFS appears only above an arrival-rate threshold (λ > 0.06); under relaxed queues no strategy makes a difference
+# In a simulated office-hours queue, the New Student First advantage over first-come-first-served appears only above an arrival-rate threshold (λ > 0.06); in a relaxed queue no strategy makes a significant difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` When λ > 0.06, choosing NSF over FCFS significantly increases the percentage of students who receive help (p<0.05). [→ Z. Gao 2024](#z-gao-2024)
-`q2 i?` Under relaxed load (λ = 0.05), no significant differences among the four strategies on any metric. [→ Z. Gao 2024 (2)](#z-gao-2024-2)
+`q2 i?` In the simulation, when λ > 0.06, choosing NSF over FCFS significantly increases the percentage of students who receive help (p<0.05). [→ Z. Gao 2024](#z-gao-2024)
+`q2 i?` Under simulated relaxed load (λ = 0.05), no significant differences among the four strategies on any metric. [→ Z. Gao 2024 (2)](#z-gao-2024-2)
 
 ## Evidence
 
@@ -64,6 +64,6 @@ Relaxed-load simulation (λ = 0.05): long-wait requests were almost always 0 and
 
 
 ## Related Claims
-- [Under busy or normal queue load, the New Student First (NSF) strategy significantly increases the percentage of students who receive help compared with FCFS, LWF, and VLWF](nsf-strategy-increases-helped-students-busy-normal-queues.md) — related
-- [Choice of scheduling strategy does not significantly affect the number of resolved requests or students' overall wait time](scheduling-strategy-no-effect-resolved-requests-wait-time.md) — reports the opposite
+- [In a simulated office-hours queue, the New Student First strategy raises the percentage of students who receive help, over all three alternatives at busy load and over first-come-first-served at normal load](nsf-strategy-increases-helped-students-busy-normal-queues.md) — related
+- [In a simulated office-hours queue, the choice of scheduling strategy does not significantly affect the number of resolved requests or students' overall wait time](scheduling-strategy-no-effect-resolved-requests-wait-time.md) — reports the opposite
 - [Code commit features before a help request show no correlation with interaction time, and commit-based scheduling strategies perform no better than FCFS](code-commit-features-no-correlation-interaction-time.md) — related

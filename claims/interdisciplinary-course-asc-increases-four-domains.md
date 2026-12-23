@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Course participation significantly increases biology-, chemistry-, physics- and technology-related academic self-concepts of pre-service primary teachers
-description: Course participation significantly increases biology-, chemistry-, physics- and technology-related academic self-concepts of pre-service primary teachers
+title: "Pre-service primary teachers who took an interdisciplinary course showed larger rises in biology-, chemistry-, physics- and technology-related academic self-concept than a non-participating group"
+description: "Pre-service primary teachers who took an interdisciplinary course showed larger rises in biology-, chemistry-, physics- and technology-related academic self-concept than a non-participating group"
 id: interdisciplinary-course-asc-increases-four-domains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Course participation significantly increases biology-, chemistry-, physics- and technology-related academic self-concepts of pre-service primary teachers
+# Pre-service primary teachers who took an interdisciplinary course showed larger rises in biology-, chemistry-, physics- and technology-related academic self-concept than a non-participating group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -48,5 +48,5 @@ Affective pre-post measurement of CK-related academic self-concepts in the quasi
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change](interdisciplinary-course-significant-ck-gains.md) — related
+- [Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change](interdisciplinary-course-significant-ck-gains.md) — related
 - [Both weekly and block course formats are assumed beneficial for academic self-concept development in heterogeneous learner groups with different majors](weekly-and-block-formats-benefit-asc-heterogeneous-groups.md) — related

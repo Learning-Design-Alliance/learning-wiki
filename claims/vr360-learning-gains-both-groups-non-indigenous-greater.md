@@ -50,6 +50,5 @@ A nonequivalent-groups pretest-posttest quasi-experiment with 64 grade 3-6 stude
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- [Learning achievement varied more within the Indigenous group than within the non-Indigenous group, which the authors attribute to differences in prior knowledge, comprehension, cultural familiarity and engagement](vr360-greater-achievement-variability-indigenous-group.md) — related
 - [Staff at one university Indigenous centre report that many students, Indigenous and non-Indigenous, show keen interest in local Indigenous culture and take part avidly when it is taught](local-indigenous-culture-student-interest.md) — related
-- [VR game-based learning significantly improved elementary students' environmental knowledge relative to Web-based learning](vr-dgbl-improves-environmental-knowledge.md) — a broader claim this one bears on
+- [VR game-based learning raised elementary students' scores on an environmental-knowledge scale with self-report items relative to Web-based learning](vr-dgbl-improves-environmental-knowledge.md) — a broader claim this one bears on

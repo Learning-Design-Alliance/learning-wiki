@@ -13,7 +13,7 @@ sources:
   - id: liu-d-2026
     title: Liu D 2026
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
@@ -21,11 +21,11 @@ sources:
 # No significant gender or Group × Gender effects on SGTM outcomes, with limited power for interactions
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Neither the main effect of gender nor the Group × Gender interaction was statistically significant for the primary outcomes, but the study had limited power for interaction effects. [→ Liu D 2026](#liu-d-2026)
+`q3 i0` Neither the main effect of gender nor the Group × Gender interaction was statistically significant for the primary outcomes, but the study had limited power for interaction effects. [→ Liu D 2026](#liu-d-2026)
 
 ## Evidence
 
@@ -33,9 +33,9 @@ sources:
 
 Liu D, Lu Q, Shao J, Axi J, Qiu J and Li D (2026) Selective psychological benefits of small-group teaching model in junior high school physical education: a randomized pretest–posttest controlled study of physical self-esteem and self-efficacy. Front. Psychol. 17:1873632. https://doi.org/10.3389/fpsyg.2026.1873632
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
-ANCOVA main effect and interaction tests on posttest self-efficacy in the randomized trial (n = 80). The quote shows "F = 0.226, p = 0.636"; no standardized effect size is printed as the basis for the null finding, so impact is coded i? (no magnitude reported; not a null effect).
+ANCOVA main effect and interaction tests on posttest self-efficacy in the randomized trial (n = 80). The quote shows "F = 0.226, p = 0.636"; the printed Group × Gender effects are negligible (ηp2 = 0.003 for self-efficacy, 0.000 for physical self-esteem), but the authors warn that power for interactions was limited.
 
 > "The main effect of gender was not statistically significant, F = 1.433, p = 0.235, ηp2 = 0.019. The Group × Gender interaction was also not statistically significant, F = 0.226, p = 0.636, ηp2 = 0.003."
 

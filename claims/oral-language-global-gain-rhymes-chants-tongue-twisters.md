@@ -41,7 +41,7 @@ Paired-samples Student's t-test comparing pretest and posttest global oral langu
 > "Regarding the overall oral language score, the mean increased from 41.50 before the intervention to 46.01 after the intervention. The difference was statistically significant, t (340) = −6.039; p = 0.001, with a 95% confidence interval between −5.991 and −3.047."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed SDs of the paired differences (e.g. 13.819 for the global score, against 10.263 and 9.251 at the two tests) are what two uncorrelated samples would give, so the same 341 children's pre and post scores appear unrelated; pre and post records may not have been matched. Table 5's percentages are also divided by 682, not 341.
 
 ## Learner Variables
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied

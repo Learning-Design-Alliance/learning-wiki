@@ -43,7 +43,7 @@ The review's synthesis of the Eyesi cataract evidence base in its virtual realit
 > "Twenty-eight studies assessed the Eyesi cataract training modules, collectively demonstrating all five sources of validity evidence, with data strongly supporting each parameter (score = 2) except for response processes, which had more limited evidence (score = 1) [11–38]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 defines level 4 as target effects and level 5 as collateral effects, but the abstract calls the Eyesi's level 5 'target effects'.
 
 ## Related Claims
 - [Validity evidence across ophthalmic simulators is sparse: only two studies provided evidence for all five sources of validity assessment, and the Eyesi Surgical is the most extensively assessed model with 33 validity studies.](only-two-studies-all-five-validity-sources-eyesi-most-assessed.md) — related

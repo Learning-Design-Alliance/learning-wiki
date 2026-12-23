@@ -57,7 +57,7 @@ Observational study of 70 students across 5 middle-school classrooms using a cog
 <!-- merged 2026-12-10 from gaming-frequency-negative-learning-correlation: that page's entry for this study, which differed from the one above, kept verbatim.
 ### Baker et al. 2004
 
-Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems
+Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. [doi:10.1007/978-3-540-30139-4_50](https://doi.org/10.1007/978-3-540-30139-4_50)
 
 `q2 · i?`
 

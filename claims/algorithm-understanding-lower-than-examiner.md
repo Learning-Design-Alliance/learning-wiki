@@ -45,5 +45,3 @@ Self-rated understanding comparison within the algorithm condition of the online
 
 
 ## Related Claims
-- Participants rated the algorithm expert as highly credible, with similar scale compression to the firearms examiner — related
-- Juror Likert responses to forensic evidence show scale compression, with most responses in the top two scale categories regardless of experimental condition — a broader claim this one bears on

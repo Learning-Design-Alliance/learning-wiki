@@ -48,6 +48,5 @@ Exploratory experiment in which 24 university students read randomly paired, unc
 ## Related Claims
 - [In Experiment 3, externally imposed (forced) effort enhanced semantic understanding but did not raise interest or liking, and the Sense-Like correlation disappeared in forced-effort trials](forced-effort-understanding-not-appreciation-experiment3.md) — related
 - [In Experiment 2's delayed memory tests, recognition of sentence pairs was best for Chosen-effort trials, while memory for the processing context was poorest for Blocked-effort trials](delayed-memory-engagement-effort-experiment2.md) — related
-- Understanding, interest, and liking were strongly positively correlated across all three experiments of cross-sentence semantic processing — related
 - [In Experiment 2, active engagement alone raised all three evaluations, while completing the elaboration added a benefit specifically to understanding; processing time increased monotonically across trial types](engagement-effort-dissociation-evaluations-experiment2.md) — related
-- [Think-aloud self-monitoring increased the time taken to complete the problem-solving session](think-aloud-monitoring-increases-completion-time.md) — related
+- [Students who thought aloud and rated their own performance after each problem took longer to complete the study session than control students (d = 0.66)](think-aloud-monitoring-increases-completion-time.md) — related

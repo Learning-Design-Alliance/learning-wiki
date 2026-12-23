@@ -43,14 +43,12 @@ Qualitative strand findings on critical AI literacy from teacher reports in the 
 > "Students were surprised when they discovered AI can make mistakes. It became an opportunity to teach critical thinking rather than passive acceptance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 contradicts the text: the table prints gains of 1.10 to 1.61 with d of 1.58 to 2.06 and p < .001, with "[insert]" left in the confidence-interval cells, while section 4.7 and the abstract report differences of -0.01 to 0.40, none significant. No quantitative result from this article should be used; the four claims here rest on its qualitative strand only.
 
 ## Related Claims
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
 - [Faculty members and students identify both user-related and algorithm-related ethical risks in AI use in education](user-and-algorithm-related-ethical-risks-ai-education.md) — related
-- Students raised ethical concerns about GenAI-assisted data comic creation, most frequently misinformation, bias, ownership, and reduced trustworthiness — related
 - [Teachers report concerns about infrastructure, reliability, age appropriateness, teacher competence, and student over-reliance on AI](teacher-constraints-responsible-ai-integration.md) — related
-- Reviewed studies consistently raise concerns about AI accuracy, overreliance, academic integrity, and reduced critical engagement in Arab EL2 contexts — related
 - [LLM responses that are incomplete or incorrect prompt students to question, verify and improve the information, fostering critical thinking through cycles of validation and correction](llm-errors-prompt-validation-cycles-critical-thinking.md) — related
 - [Successful AI integration in Arab EL2 classrooms consistently depends on teacher mediation, institutional support, and responsible-use practices](teacher-mediation-institutional-support-ai-integration.md) — a broader claim this one bears on
 - [Students evolved from passive users of GenAI to critical evaluators, developing strategies for bias detection and source validation](students-passive-users-to-critical-evaluators-genai.md) — related

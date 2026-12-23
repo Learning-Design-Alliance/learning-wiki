@@ -42,7 +42,7 @@ Correlational analysis within the pro-active conditions of the experiment compar
 > "Learners take notice of the pro-active promptings more systematically when HT tutors are accessible (r=0.489 VVS at 0.001) than when they are not ( r=0.012 NS at 0.860)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Learners use navigational help less when a human tutor is accessible, contradicting the expected direction](human-tutor-presence-reduces-navigational-help-use.md) — related

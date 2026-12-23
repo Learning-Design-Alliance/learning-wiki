@@ -45,5 +45,4 @@ Chi-square test comparing binary overall pass judgments on the Pre-CC OSCE betwe
 
 
 ## Related Claims
-- In multivariable logistic regression, neither group, GPA, nor their interaction significantly predicted Pre-CC OSCE performance — related
 - [Six-month neonatal resuscitation pass rates did not differ significantly between VR, video and control refresher-training groups](ehbb-no-between-group-difference-6-month-pass-rates.md) — related

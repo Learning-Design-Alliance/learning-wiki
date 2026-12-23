@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class
-description: Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class
+title: "Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes"
+description: "Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes"
 id: pd-discrepancy-negative-for-rest-of-class
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class
+# Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Karin D. Könings 2010: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q2 i?` Participatory design reduced co-designers' perceived-desired discrepancy in class 4 but had negative or absent effects for non-co-designing classmates. [→ Karin D. Könings 2010](#karin-d-konings-2010)
+`q2 i?` Co-designers' perceived-desired discrepancy fell more than controls' in class 4 but rose more in class 5; for non-co-designing classmates it rose more (classes 1, 5 and 6) or fell less (class 2) than for controls. [→ Karin D. Könings 2010](#karin-d-konings-2010)
 
 ## Evidence
 
@@ -49,6 +49,6 @@ Per-class ANOVA results on perceived-desired discrepancy scores: positive for co
 
 - [Co-designers' perceptions improved in some classes but unexpectedly decreased more than controls in others](pd-codesigner-perceptions-mixed.md)
 - [Teachers who held participatory design meetings reported changes in educational practice far more frequently than control teachers](pd-teachers-reported-more-changes.md)
-- [Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class](pd-disagreement-decreased-codesigners.md) — reports the opposite
-- [Perceived discrepancy between actual teaching performance and goals motivates teachers to change their teaching](performance-goal-discrepancy-motivates-teacher-change.md) — related
-- [Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones](pd-relevant-scales-more-positive-effects.md) — related
+- [Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes](pd-disagreement-decreased-codesigners.md) — reports the opposite
+- [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](performance-goal-discrepancy-motivates-teacher-change.md) — related
+- [With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects](pd-relevant-scales-more-positive-effects.md) — related

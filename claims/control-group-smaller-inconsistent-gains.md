@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.
-description: Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.
+title: "Students taught conventionally showed smaller and less consistent pretest-to-posttest gains than students taught with animation-supported instruction across most connection dimensions"
+description: "Students taught conventionally showed smaller and less consistent pretest-to-posttest gains than students taught with animation-supported instruction across most connection dimensions"
 id: control-group-smaller-inconsistent-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Conventional teaching produced smaller and less consistent improvements than animation-supported instruction across most connection dimensions.
+# Students taught conventionally showed smaller and less consistent pretest-to-posttest gains than students taught with animation-supported instruction across most connection dimensions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Kuzu O and Taşdelen Z 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` In the control group, statistically significant improvements were very large only for connection among concepts (d = 1.38) and different learning domains (d = 1.29), with no statistically significant differences in the other dimensions and components. [→ Kuzu O and Taşdelen Z 2026](#kuzu-o-and-tasdelen-z-2026)
+`q2 i?` In the control group, statistically significant improvements were very large only for connection among concepts (d = 1.38) and different learning domains (d = 1.29), with smaller significant gains in internal connection (d = 1.02), interdisciplinary connection (d = .64), external connection (d = .53), natural sciences (d = .45), and humanities and cultural studies (d = .44), and no statistically significant differences in the remaining dimensions and components. [→ Kuzu O and Taşdelen Z 2026](#kuzu-o-and-tasdelen-z-2026)
 
 ## Evidence
 
@@ -46,8 +46,8 @@ Table 11 paired comparisons for the control group (n = 21): significant gains fo
 
 
 ## Related Claims
-- [Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45).](animation-largest-gains-concepts-representations.md) — related
-- [Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360).](animation-instruction-improves-mathematical-connection-skills.md) — related
+- [In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)](animation-largest-gains-concepts-representations.md) — related
+- [Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)](animation-instruction-improves-mathematical-connection-skills.md) — related
 - [The experimental group's MCST scores rose from low to high achievement from pretest to posttest within the animation condition (d = 2.05).](animation-group-pretest-posttest-gain-very-large.md) — related
 - [The control group also improved significantly from pre-test to post-test under direct instruction, but less than the experimental group](control-group-smaller-significant-gain-direct-instruction.md) — related
 - [The control group also improved from pre-test to post-test under conventional teaching, but less than the experimental group](control-group-also-improved-conventional-teaching.md) — related

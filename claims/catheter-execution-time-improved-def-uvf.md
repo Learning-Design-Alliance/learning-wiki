@@ -42,8 +42,8 @@ Time-to-perform analysis in the randomized study's catheter results: "The time r
 > "The time required to execute the exercises also significantly improved in the DEF Group (p = 0.0001) and UVF Group (p = 0.0004)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent for the venous catheter: the DEF group has the largest drop from post-test to OSCE (20.13 to 17.33, d = -1.55), yet only the smaller IVF and UVF drops are reported as significant; "no significant improvement between T1 and T2 in the UVF group (p > 0.9)" conflicts with the significant UVF deterioration T1-T2 (p = 0.042) and appears to mean T0-T2.
 
 ## Related Claims
-- [All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related
+- [Venous catheter performance rose significantly from pre-test to post-test in all three feedback groups, with the largest gain in the DEF group (dDEF = 2.75)](feedback-modalities-improve-venous-catheter-performance.md) — related
 - [IVF and UVF groups showed statistically significant deterioration in venous catheter performance from post-test to six-week OSCE](video-feedback-groups-deteriorate-catheter-at-osce.md) — related

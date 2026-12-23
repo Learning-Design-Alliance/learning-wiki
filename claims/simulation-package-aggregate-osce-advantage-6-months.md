@@ -47,5 +47,5 @@ Between-cluster comparison of mean aggregate OSCE scores at T3 using 2-independe
 
 ## Related Claims
 - [After delayed access to the simulation package, Cluster B's skills recovered and the two clusters performed similarly at 12 months](delayed-package-access-restored-skills-12-months.md) — related
-- [Skill decay by 6 months occurred in the cluster without package access, with score losses on ANC, ECEB and BAB OSCEs](skill-decay-without-package-access-6-months.md) — related
+- [By 6 months, mean skill scores had fallen on the ANC, BAB and HBB OSCEs in the cluster without package access, and were flat on ECEB](skill-decay-without-package-access-6-months.md) — related
 - [Primary assessment performance declines significantly between the end of the course and 3–4 months later, but remains above the pre-course level](abcde-performance-declines-but-remains-above-baseline.md) — related

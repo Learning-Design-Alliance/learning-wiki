@@ -66,7 +66,6 @@ Responses to the statement "Without Facebook I would be lonely": "only 3 per cen
 ## Related Claims
 - [First-year students specifically joined Facebook before university registration to make new face-to-face friends at university while keeping in touch with friends and family from home.](facebook-pre-registration-friend-making.md) — related
 - [First-year students used Facebook mainly for social purposes and only secondarily for informal student-to-student academic purposes, rarely for formal teaching.](facebook-social-not-formal-teaching.md) — related
-- A quarter of first-year students reported their academic work was often or very often adversely affected by time spent on Facebook. — related
 - [Students' online and offline social worlds coexisted and were used in different ways for different relationship types, rather than one simply converting into the other.](online-offline-relationships-coexisting.md) — related
 - [Students were generally opposed to tutors contacting them via Facebook for formal teaching, though a majority saw some role for departmental and module-level administrative uses.](student-opposition-tutor-facebook-contact.md) — related
 - [Facebook use in higher education is associated with increased teacher-student and student-student interaction](facebook-increases-teacher-student-student-student-interaction.md) — related
@@ -74,7 +73,5 @@ Responses to the statement "Without Facebook I would be lonely": "only 3 per cen
 - [Students initially doubted Facebook as an educational space but came to see it as a real resource for keeping the group in contact and fostering dialogue](facebook-initially-doubted-became-resource.md) — related
 - [Social Relations is perceived as the most important purpose of Facebook usage among students.](social-relations-most-important-usage-purpose.md) — related
 - [Students reported high engagement perceptions, including feeling connected with the university through Facebook conversations with classmates](facebook-course-engagement-perceptions.md) — related
-- One Life improves friendship development skills, particularly with the opposite sex — related
 - [Students reported moderate to high digital readiness while valuing face-to-face instructor contact](students-moderately-highly-digitally-ready.md) — related
 - [Social support from family, friends, peers and seniors was a universally reported positive factor for international medical students' academic success](international-student-social-support-factor.md) — related
-- Higher loneliness scores are associated with higher depression scores and lower social satisfaction among university students — related

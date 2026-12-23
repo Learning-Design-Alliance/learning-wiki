@@ -45,6 +45,5 @@ Satisfaction was measured at the end of the training sessions with a 23-question
 
 
 ## Related Claims
-- Before teaching, lecture and concept map groups did not differ significantly in puerperal sepsis learning scores — related
 - [Learning scores increased significantly within both the lecture and the concept map groups after puerperal sepsis training](within-group-learning-gains-both-methods.md) — related
 - [At Kirkpatrick's reaction level, the concept map group rated program objectives and relevance higher than the lecture group, but engagement did not differ significantly](kirkpatrick-reaction-subscales-concept-map-mixed.md) — related

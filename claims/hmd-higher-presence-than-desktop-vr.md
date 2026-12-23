@@ -1,7 +1,7 @@
 ---
 type: claim
-title: HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation
-description: HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation
+title: "Students using HMD VR reported significantly higher presence than students using 3D desktop VR"
+description: "Students using HMD VR reported significantly higher presence than students using 3D desktop VR"
 id: hmd-higher-presence-than-desktop-vr
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation
+# Students using HMD VR reported significantly higher presence than students using 3D desktop VR
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -51,4 +51,3 @@ Manipulation check using the IPQ (α = 0.851) administered after the assessment 
 - [HMD VR improves learning achievement more effectively than desktop VR in a virtual ecological environment for the Taipei tree frog](hmd-vr-more-effective-than-desktop-vr-tree-frog.md) — related
 - [VET students using VR with HMDs detected significantly more housing defects than students using a desktop computer](hmd-vr-more-defects-than-desktop-vet.md) — related
 - [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related
-- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related

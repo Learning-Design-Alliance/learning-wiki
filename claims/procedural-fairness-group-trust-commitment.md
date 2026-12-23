@@ -49,4 +49,3 @@ Narrative synthesis drawing on research from Fortune 500 management teams and Ne
 - [Perceived fairness partially mediates the effect of decision-making agent on decision acceptance, accounting for 67.52% of the total effect](perceived-fairness-mediates-agent-acceptance.md) — related
 - [User acceptance of AI-driven decisions depends on explanation type, with sensitivity-analysis and certification explanations increasing acceptance](explanation-type-ai-decision-acceptance.md) — related
 - [Explanatory feedback alone raises both perceived fairness and decision acceptance, and the indirect effect of agent on acceptance is significant only when explanations are provided](explanatory-feedback-main-effects-and-conditional-indirect-effect.md) — related
-- Higher degrees of trust at individual and group levels are associated with attitudinal and performance outcomes including quality of group decisions — related

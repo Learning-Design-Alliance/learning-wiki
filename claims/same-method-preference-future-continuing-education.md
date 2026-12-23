@@ -46,5 +46,4 @@ Post-test questionnaire preference item administered to both groups. All web-bas
 
 ## Related Claims
 - [More than 75% of remote-learning students wanted continued access to recorded lectures, review sessions, and online course materials after classes return to face-to-face format](students-want-recorded-lectures-kept.md) — related
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [Web-based and face-to-face continuing education produce no significant difference in nurses' AIDS knowledge between groups](web-based-equals-face-to-face-nurse-aids-knowledge.md) — related

@@ -46,7 +46,4 @@ The protocol's Aims section states the hypothesised effect of the Thrive program
 
 ## Related Claims
 - [A prior intervention (Healthy Start Program) was associated with increased educator confidence, skills and knowledge at six months, but gains were not retained at 12 months.](healthy-start-gains-not-retained-12-months.md) — related
-- The Thrive protocol hypothesises the intervention will build the capacity of the family day care organisation, assessed by an audit of organisational structure, workforce development, resource allocation and leadership. — related
-- The trial uses a wait-list control cluster randomised design with field workers (n = 5) as clusters, each supervising 10-15 educators, and a sample of approximately 70 consenting educators and field workers. — related
 - [Social and emotional learning programs promote competencies, reduce behavior problems, and improve engagement and achievement, with sustained longer-term benefits](sel-programs-improve-behavior-engagement-achievement.md) — a broader claim this one bears on
-- The Thrive protocol hypothesises the intervention will increase field workers' knowledge and confidence in promoting children's social and emotional wellbeing. — related

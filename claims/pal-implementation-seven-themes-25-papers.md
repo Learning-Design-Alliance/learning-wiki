@@ -45,7 +45,6 @@ A five-stage thematic synthesis (PRISMA-guided searches of seven databases, Gars
 
 
 ## Related Claims
-- Perceived pupil benefits of PAL were the most widely reported theme, led by educational outcomes — related
 - [Ten of the 14 Theoretical Domains Framework domains aligned with PAL implementation themes](ten-of-fourteen-tdf-domains-aligned-pal.md) — related
 - [Time was the most pervasive resource barrier, identified by two-thirds of studies](time-barrier-two-thirds-pal-studies.md) — related
 - [Five barriers hinder implementation of physically active university teaching: uncertainty, lack of space, lack of time, students' unwillingness to move, and organisational social norms](five-barriers-physically-active-teaching.md) — related

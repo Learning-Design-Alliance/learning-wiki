@@ -47,5 +47,4 @@ Cross-sectional survey of 670 KNUST undergraduates using the 20-item NMP-Q scale
 
 ## Related Claims
 - [Nomophobia level is statistically significantly associated with academic achievement among KNUST students, with absence of nomophobia associated with first-class attainment](nomophobia-level-associated-with-academic-achievement.md) — related
-- Nomophobia and smartphone addiction are highly prevalent among Filipino high school students — related
 - [No statistically significant differences in nomophobia scores across academic level, residential status, marital status, college, or student habits](no-sociodemographic-differences-nomophobia-scores.md) — related

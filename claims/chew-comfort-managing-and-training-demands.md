@@ -85,6 +85,5 @@ Qualitative finding from a focus group with SOGON representatives: they argued C
 ## Related Claims
 - [CHEWs were confident measuring blood pressure but, where equipment was unavailable, relied on observed symptoms to identify pre-eclampsia](chew-blood-pressure-and-symptom-based-detection.md) — related
 - [Concern that the ‘Standing Order’ does not explicitly authorize CHEWs to treat pre-eclampsia made some providers hesitant to manage the condition](standing-order-scope-limit-chew-treatment-hesitation.md) — reports the opposite
-- Community-based health care providers in Ogun State were capable of identifying pre-eclampsia symptoms, initiating care and referring women with the condition — possibly the same claim (merge candidate)
 - [LHW supervisors recognize the need for increased training on pre-eclampsia and eclampsia focused on identifying women at high risk, while very few traditional birth attendants perceive such a need](lhw-supervisors-training-need-pre-eclampsia.md) — related
 - [Knowledge and use of magnesium sulphate among community health workers was sub-optimal, with diazepam repeatedly stated as the treatment of choice](mgso4-knowledge-suboptimal-diazepam-default.md) — related

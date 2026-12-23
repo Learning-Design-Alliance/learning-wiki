@@ -45,9 +45,7 @@ Human evaluation in Section 5.3 manually counts total and erroneous steps in 60 
 
 
 ## Related Claims
-- Downstream accuracy does not decrease monotonically as supervision outcome error rate rises from 0% to 100%. — related
 - [Combining hard task supervision with corresponding subtask supervision improves performance over sole hard task supervision and beats doubling training epochs or merging rephrased hard supervision.](combining-hard-and-subtask-supervision-improves-performance.md) — related
 - [Changes in outcome error rate hurt subtask supervision performance more than hard task supervision performance.](error-rate-impact-larger-for-subtask-supervision.md) — related
-- Under similar outcome error rates, teacher models with lower step-wise error rates produce supervision that yields higher downstream accuracy, with gaps up to roughly 12% on MATH. — a narrower finding that bears on this claim
 - [In combined hard-plus-subtask supervision, the teacher model's step-wise error rate determines the gain: lower step-wise error rates yield higher combined-supervision accuracy.](step-wise-error-rate-governs-combined-supervision-gains.md) — a narrower finding that bears on this claim
 - [GPT-4 generates targeted corrective feedback for 66% of student errors, but 35% of hints are too general, incorrect, or give away the answer](gpt4-feedback-66-percent-targeted-35-percent-flawed.md) — related

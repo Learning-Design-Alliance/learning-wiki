@@ -45,7 +45,7 @@ Quasi-experiment comparing RCDP ACLS simulation to traditional simulation in nur
 
 
 ## Related Claims
-- [RCDP ACLS simulation with standardized prebriefing and video-based formative feedback produces greater ACLS self-efficacy gains than traditional simulation in nursing students](rcdp-acls-simulation-greater-self-efficacy-gains.md) — related
+- [Nursing students given RCDP ACLS simulation with standardized prebriefing and video-based formative feedback reported larger ACLS self-efficacy gains than a non-randomised group given traditional simulation](rcdp-acls-simulation-greater-self-efficacy-gains.md) — related
 - [Within the RCDP experimental group, ACLS performance skill and team communication rose significantly from the first to the second simulation](rcdp-second-simulation-performance-communication-gains.md) — related
 - [In the same RCT, the experimental group showed greater score gains than the control group in both written examination (22.24 ± 5.20 vs. 10.64 ± 5.96) and practical operation (21.80 ± 4.71 vs. 12.12 ± 4.79) outcomes](pbl-virtual-simulation-greater-score-gains-trauma-orthopedics.md) — related
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related

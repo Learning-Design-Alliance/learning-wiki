@@ -45,7 +45,6 @@ Qualitative analysis of pre/post Draw-an-Engineer-Test drawings from eight conse
 
 
 ## Related Claims
-- Non-Engineering control group showed only minor drawing changes, with two students changing their engineer depiction and three indicating HSS connections — related
 - [Traditional Engineering control group showed minimal perception changes, with course content appearing not to influence image or HSS integration themes](traditional-engineering-group-minimal-changes.md) — related
 - [Water Module students found the active, integrative teaching style stimulating for independent and critical thinking despite initial discomfort](water-module-active-learning-reception.md) — related
 - [Water Module interviewees shifted toward viewing engineering as requiring broader knowledge and people skills, with one considering engineering as a career](water-module-interview-perception-shifts.md) — a narrower finding that bears on this claim

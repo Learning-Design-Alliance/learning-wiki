@@ -53,5 +53,5 @@ Paired-sample t-test comparison of pre-test and post-test responses from student
 - [All nine SRL constructs scored significantly higher in the post-COVID cohorts than in the pre-pandemic 2018–2019 group](srl-constructs-higher-after-covid-ztest.md) — related
 - [Engagement decreased significantly in the control group over the academic term during emergency remote teaching](engagement-decreased-control-group-ert-term.md) — related
 - [Pre-service teachers' TPCK, attitudes toward digital collaboration, and motivational orientations showed no statistically significant change over one semester](no-semester-change-teacher-digital-collaboration-competences.md) — related
-- [A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching](srl-intervention-increased-srl-efl-undergraduates.md) — related
+- [EFL undergraduates given a 10-week intracurricular program on self-regulated learning (SRL) during emergency remote teaching reported higher SRL afterwards than a non-randomised group from another degree program](srl-intervention-increased-srl-efl-undergraduates.md) — related
 - [Overall AAPS scores did not change significantly from pre-survey to post-survey over the course of the intervention](aaps-prepost-change-not-significant-3dp-study.md) — related

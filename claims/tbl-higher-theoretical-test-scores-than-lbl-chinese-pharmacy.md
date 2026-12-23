@@ -42,7 +42,7 @@ Meta-analysis of 12 randomized controlled studies involving 1271 participants (6
 > "Compared with the ones receiving traditional LBL pedagogy, students receiving TBL pedagogy were tend to get higher marks in objective theoretical tests (SMD = 2.55, 95% CI [1.56, 3.55], p < 0.00001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
 - [TBL improves theoretical test scores in both experiments-oriented and theory-oriented pharmacy courses](tbl-effective-experiments-and-theory-oriented-courses.md) — a narrower finding that bears on this claim

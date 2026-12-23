@@ -52,6 +52,5 @@ Compression-quality secondary endpoints from the manikin data at skill assessmen
 - [CPR feedback devices during training improve compression rate compliance immediately after training (SMD 0.45)](feedback-devices-improve-rate-compliance-acquisition.md) — reports the opposite
 - [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related
 - [No significant differences between mixed reality and manikin groups in compression rate, optimal-rate percentage, time to call for a defibrillator, or no-flow time](no-difference-cc-rate-defibrillator-time-noflow.md) — related
-- [Before training, the experimental and control groups did not differ significantly on any chest compression parameter](baseline-equivalence-cpr-feedback-groups.md) — related
 - [Compression depth differed only marginally between groups and compression rate, relaxation rate, and depth accuracy showed no significant differences](vr-cpr-compression-depth-rate-no-difference.md) — related
 - [CPR correct percentage improved in both groups; the between-group difference in change descriptively favoured the intervention group but was not statistically significant, with significant within-group gains only in the intervention group](cpr-correct-percentage-between-group-change-not-significant.md) — related

@@ -47,7 +47,5 @@ Experimental study with 18 class-one pupils with hearing impairment randomly ass
 ## Related Claims
 - [No significant age effect on reading performance of pupils with hearing impairment taught with the embossed picture technique](no-age-effect-embossed-picture-reading.md) — related
 - [No significant difference in reading performance across degrees of hearing loss when taught with the embossed picture technique](no-hearing-loss-degree-effect-embossed-reading.md) — related
-- ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [All three PRIMR ICT interventions (TAC tutor tablets, teacher tablets, and pupil e-readers) produced statistically significant literacy gains over the control group in grade 2](primr-ict-three-interventions-significant-literacy-gains.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

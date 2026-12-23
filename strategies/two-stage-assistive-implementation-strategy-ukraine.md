@@ -17,7 +17,7 @@ sources:
 # Two-stage implementation strategy for assistive technologies in Ukrainian arts universities: integrate low-cost tools and universal design for learning first, then attract grant funding for complex systems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article proposes a staged adoption pathway that begins with "інтеграція низькозатратних асистивних засобів і принципів універсального дизайну навчання" — low-cost assistive means combined with universal design for learning principles — and only subsequently pursues "залученням грантового фінансування для складніших систем", i.e. grant funding for the complex hardware sector. The strategy pairs the taxonomy's implementability ranking with Ukraine's wartime resource constraints, presenting an actionable sequencing recommendation for music HEIs rather than a single technology purchase.
@@ -41,7 +41,6 @@ The article proposes a staged adoption pathway that begins with "інтегра�
 
 ## Claims
 
-- [The article grounds its implementation recommendations in the wartime conditions of Ukrainian arts higher education institutions](../claims/music-assistive-tech-wartime-ukraine-context.md) [+W]
 - [Ukrainian-language scholarship on inclusive music education is mostly theoretical, concerned with the school context and teacher preparation, with systematic empirical data on students and veterans with disabilities in music universities lacking](../claims/ukrainian-inclusive-music-literature-gap.md) [+W]
 
 ## Related Strategies

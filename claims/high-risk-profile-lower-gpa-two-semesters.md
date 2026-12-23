@@ -49,7 +49,6 @@ Prospective observational cohort of 106 preclinical medical students followed ac
 - [Risk stratification does not predict requirement to repeat a semester](risk-groups-no-prediction-repeat-semester.md) — related
 - [High perceived stress combined with elevated cortisol tertile is associated with poorer perceived memory performance](high-stress-high-cortisol-poorer-perceived-memory.md) — related
 - [Poverty predicts children's cortisol and executive function, partially mediated by parental sensitive caregiving](poverty-cortisol-executive-function-mediation.md) — related
-- Living with one's family is associated with increased odds of a high GPA among Saudi physical therapy students — related
 - [Higher GPA rankings are associated with higher JHLES scores among Chinese medical students (p < 0.001)](gpa-ranking-associated-with-jhles-scores.md) — related
 - [Among low-performing medical undergraduates (lower GPA quartile), low optimism, low resilience and high perceived stress predict poor academic performance](low-optimism-low-resilience-high-stress-predict-poor-gpa-medical-students.md) — related
 - [High academic performance (upper GPA quartile) in medical undergraduates is not predicted by self-efficacy, optimism, resilience or perceived stress](psychological-variables-do-not-predict-high-gpa-upper-quartile.md) — related
@@ -58,4 +57,4 @@ Prospective observational cohort of 106 preclinical medical students followed ac
 - [Higher perceived stress and higher hair cortisol were each associated with lower Year-1 performance](stress-measures-associated-lower-performance.md) — related
 - [High levels of the stress hormone cortisol inhibit memory encoding and retrieval and disrupt synaptic plasticity, while mild elevations can boost memory performance](cortisol-high-levels-inhibit-memory-plasticity.md) — related
 - [Optimal academic performance is associated with lower Year-1 stress and partly explains selection-method differences](academic-performance-explains-selection-stress-gap.md) — related
-- [Higher academic GPA, good computer skills, and prior information about the pre-licensure examination predicted lower post-intervention perceived stress, while smoking predicted higher stress, in a regression explaining 54% of variance](regression-predictors-post-intervention-stress-nursing.md) — related
+- [Among final-year nursing students, higher GPA, good computer skills and knowing about the licensure exam were associated with lower perceived stress before that exam, and smoking with higher stress](regression-predictors-post-intervention-stress-nursing.md) — related

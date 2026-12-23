@@ -44,5 +44,4 @@ Item-level analysis of the 81-participant pre–post test shown in Figure 2; the
 
 ## Related Claims
 - [Commercial divers' routine safety measures center on diving computers (69.1%) and depth rank-up (38.3%), while emergency-linked measures remain below 10%](diver-safety-measure-prevalence.md) — related
-- Correct answer rates in the Kahoot! quiz exceeded 50% for all questions except one (28.8%) — related
 - [A short answer-explanation video significantly increases commercial divers' OSH knowledge scores immediately after viewing (mean correct answers 6.1 to 8.6, p < 0.0001)](correct-response-rate-46-6-to-66-3.md) — a broader claim this one bears on

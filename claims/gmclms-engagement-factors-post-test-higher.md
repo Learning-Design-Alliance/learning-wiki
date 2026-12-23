@@ -44,7 +44,7 @@ Post-test independent-samples t-test on the Arabic-adapted Dixson engagement sca
 > "Table 8 shows that students in the experimental group achieved a significantly higher mean score of engagement post-test (engagement factors items) scores than students in the control group (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: achievement t values are about twice what the means and SDs give (total 30.82 SD 5.76 vs 11.38 SD 3.94, n = 30 each, gives t of about 15, printed 32.2), engagement t values are far too small (skills gives about 31, printed 3.1), and the engagement total (33.64) is less than the sum of its factors (87.3).
 
 ## Learner Variables
 - [Motivation](../learner-variables/motivation.md) — outcome: measured as an outcome of the instruction studied

@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1994
 sources:
   - id: van-ijzendoorn-1994
-    resource: "https://scholar.google.com/scholar?q=Meta-analytic+confirmation+of+the+nonword+reading+deficit+in+developmental+dyslexia"
-    title: "Marinus H. van IJzendoorn, Adriana G. Bus. (1994). Meta-analytic confirmation of the nonword reading deficit in developmental dyslexia. Reading Research Quarterly, 29/3. https://scholar.google.com/scholar?q=Meta-analytic+confirmation+of+the+nonword+reading+deficit+in+developmental+dyslexia"
+    resource: "https://doi.org/10.2307/747877"
+    title: "Marinus H. van IJzendoorn, Adriana G. Bus. (1994). Meta-analytic confirmation of the nonword reading deficit in developmental dyslexia. Reading Research Quarterly, 29/3. [doi:10.2307/747877](https://doi.org/10.2307/747877)"
     author: Marinus H. van IJzendoorn, Adriana G. Bus
     q: 3
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### van Ijzendoorn 1994
 
-Marinus H. van IJzendoorn, Adriana G. Bus. (1994). Meta-analytic confirmation of the nonword reading deficit in developmental dyslexia. Reading Research Quarterly, 29/3. https://scholar.google.com/scholar?q=Meta-analytic+confirmation+of+the+nonword+reading+deficit+in+developmental+dyslexia
+Marinus H. van IJzendoorn, Adriana G. Bus. (1994). Meta-analytic confirmation of the nonword reading deficit in developmental dyslexia. Reading Research Quarterly, 29/3. [doi:10.2307/747877](https://doi.org/10.2307/747877)
 
 `q3 · i2` · `quant-synthesis · r2`
 

@@ -48,7 +48,6 @@ Content analysis of interviews with 10 teacher-centred-group students found "the
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Students in the multimedia group reported that the tool provided an easy learning environment, concretion and visuality](mbio-students-report-easy-environment-concretion-visuality.md) — related
 - [Desire to learn and curiosity, anywhere-anytime viewing, doing practice, and occupational relevance were the most prominent motivation-increasing factors](flipped-classroom-motivation-factors.md) — related
 - [A 1982 bilingual-education teacher-training packet asserts, citing Krashen, that repetitive drill and grammar-focused instruction are ineffective for second language acquisition](drill-and-grammar-focus-ineffective-for-l2-acquisition.md) — related
 - [Teacher-centred students reported cognitive difficulties including inefficient, transient, superficial and rote learning](tcbio-inefficient-transient-superficial-rote-learning.md) — related

@@ -90,11 +90,8 @@ A meta-analysis of 24 identified studies (15 quasi-experimental and 9 randomized
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - [Systematic Phonics Improves Word Reading](phonics-instruction-outperforms-whole-word-for-generalization.md) — related
 - [Scaffolded Close Reading Improves Comprehension For Struggling Readers](scaffolded-close-reading-improves-comprehension-for-struggling-readers.md) — related
-- Kindergarteners using Bridge to Reading showed greater growth in phonological awareness and phonics/word recognition (ES +0.22 each) — related
 - [Interventions targeting different reading and skill content domains show mostly small differences, with average effect sizes of 0.14–0.22 all statistically significant](content-domain-effects-similar-range.md) — a narrower finding that bears on this claim
-- Multisensory literacy strategies help students with low working memory become better at decoding — related
 - [Multisyllabic word-reading instruction for struggling readers in grades 4–9 has strong evidence, based on 32 studies](strong-evidence-multisyllabic-word-reading-instruction-grades-4-9.md) — related
-- Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [Instruction that includes systematic phonics leads to better spelling and reading outcomes than instruction that does not](systematic-phonics-benefits-spelling-and-reading.md) — related
 - [No significant differences emerged between word-reading intervention approaches, though whole word recognition showed trends toward null effects](no-significant-differences-between-word-reading-approaches.md) — related
@@ -129,5 +126,5 @@ A meta-analysis of 24 identified studies (15 quasi-experimental and 9 randomized
 - [Writing and spelling instruction improve reading outcomes, including for students with reading difficulties](writing-spelling-instruction-reading-outcomes.md) — related
 - [No RCT evidence exists for tutor-led one-to-one word recognition or decoding instruction, or for oral language comprehension intervention, at secondary level](secondary-reading-evidence-gaps-decoding-oral-language.md) — related
 - [Eight weeks of specific phonics training produces large significant valid treatment effects on irregular word accuracy, word reading fluency and reading comprehension in poor readers](phonics-training-large-valid-effects-poor-readers.md) — a narrower finding that bears on this claim
-- [Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — possibly the same claim (merge candidate)
+- [Among treatments for children and adolescents with reading disabilities, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — possibly the same claim (merge candidate)
 - [Structured, small-group, research-based language and literacy instruction produces measurable early gains, strongest for children with initially weaker language skills](structured-small-group-language-instruction-gains.md) — a narrower finding that bears on this claim

@@ -69,6 +69,6 @@ The same ANOVA on post-interruption sequence errors in Experiment 1 "revealed si
 ## Related Claims
 - [A mnemonic acronym does not significantly improve speed or accuracy of uninterrupted execution of a learnt sequential task](acronym-no-benefit-uninterrupted-execution.md) — related
 - [After long interruptions, sequence errors are fewest at the central position of the procedure, regardless of acronym availability](central-position-fewer-sequence-errors-long-interruptions.md) — related
-- [Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions](error-type-shift-skip-repeat-interruption.md) — related
+- [In a sequential task, skipping a step is more common than repeating one in uninterrupted trials, but not after interruptions, where repeating is about as common](error-type-shift-skip-repeat-interruption.md) — related
 - [Interruption-task accuracy correlates with resumption time only in the no-acronym group](interruption-accuracy-resumption-correlation-no-acronym-only.md) — related
 - [A two-word mnemonic acronym produced mixed evidence of chunked task representation and position-specific resumption benefits](acronym-structure-chunked-representation-mixed-evidence.md) — related

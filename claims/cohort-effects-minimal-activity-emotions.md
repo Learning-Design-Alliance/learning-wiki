@@ -49,5 +49,4 @@ Descriptive analysis of fourteen cohorts' mean activity-emotion scores (Fig. 2).
 - [Emotional variability in L2 learning episodes is primarily intraindividual (62–68%), with modest lag-1 inertia (r ≈ .17–.19) and weak long-term trends or weekly cycles](l2-emotion-variability-within-person-inertia-modest.md) — related
 - [Most variance in students' epistemic emotions was situational (within-person) fluctuation, with 18–37% due to between-person variability.](within-person-fluctuation-dominates-epistemic-emotions.md) — related
 - [The cohort covariate's contribution to explained variance in all three writing measures fell well below the small-effect threshold](cohort-covariate-effect-below-small-threshold.md) — related
-- Existing SLA emotion research methods cannot capture the dynamic nature of emotions in language learning situations — related
 - [No statistically significant difference in total scores was found among the seven cohorts, with cohort membership explaining less than 1% of variance in scores.](pbl-bridge-course-no-cohort-differences.md) — related

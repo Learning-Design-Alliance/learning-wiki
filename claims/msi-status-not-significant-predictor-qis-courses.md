@@ -71,8 +71,5 @@ Cross-correlation analysis of the regression's independent variables (Appendix C
 - [Active QIS courses at US institutions are disproportionately concentrated at R1 private research universities, and most institutions offer none](qis-courses-concentrated-at-r1-private-institutions.md) — related
 - [QIS education programs appear rarer in rural states and at institutions serving higher populations of low-income students](qis-programs-rarer-in-rural-states.md) — related
 - [At minority-serving institutions, quantum was always taught (100%), atomic was taught less often (73%), and relativity slightly more often (73%) than in the larger dataset](modern-physics-topics-at-minority-serving-institutions.md) — related
-- Required quantum course counts show the same trend at Minority Serving Institutions as in the larger dataset — related
 - [Minority Serving Institutions show higher mean quantum hours (79.4) than the larger sample, suggesting no disparity in instructional time](msi-quantum-hours-higher-mean.md) — related
-- 61 U.S. institutions offer 89 distinct QISE programs, concentrated at PhD-granting institutions — related
-- One-third of sampled institutions offer no course mentioning quantum, with significant differences by Carnegie classification and MSI status — reports the opposite
 - [Minority Serving Institutions show the same institutional-type pattern, with quantum and QISE courses concentrated at masters and PhD-granting MSIs](msi-quantum-course-availability-pattern.md) — related

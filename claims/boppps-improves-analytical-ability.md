@@ -48,6 +48,6 @@ Random-effects pooling of three studies (486 participants) with continuous analy
 - [BOPPPS teaching improves clinical thinking ability compared with traditional teaching](boppps-improves-clinical-thinking-ability.md) — related
 - [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — related
 - [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](boppps-improves-final-examination-scores.md) — related
-- [BOPPPS teaching improves learning initiative compared with traditional teaching](boppps-improves-learning-initiative.md) — related
-- [BOPPPS teaching improves learning retention skills compared with traditional teaching](boppps-improves-learning-retention.md) — related
-- [BOPPPS teaching improves student satisfaction compared with traditional teaching](boppps-improves-student-satisfaction.md) — related
+- [Learning initiative was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-learning-initiative.md) — related
+- [Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies](boppps-improves-learning-retention.md) — related
+- [Student satisfaction was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-student-satisfaction.md) — related

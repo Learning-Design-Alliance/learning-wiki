@@ -50,4 +50,3 @@ Multivariate logistic regression on the 904-teacher survey (Table 3). Teachers w
 - [Private-school teachers and primary/successive middle-high school teachers spent more hours teaching nutrition than public-school and kindergarten teachers](school-type-level-teaching-hours.md) — related
 - [Higher educational attainment was associated with better qualification up to a plateau at the doctoral level](education-level-qualification-plateau-doctorate.md) — related
 - [Educational level was significantly associated with total BLS knowledge score, with bachelor's and master's degree holders scoring higher.](education-level-associated-bls-knowledge-score.md) — related
-- Most Shanghai health teachers have taught nutrition but few spend ≥1 hour per school year on it — related

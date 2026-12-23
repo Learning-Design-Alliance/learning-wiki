@@ -74,8 +74,8 @@ Pooled analysis of two studies measuring student satisfaction, using a fixed-eff
 - [GAI-assisted teaching significantly increases student satisfaction with teaching compared with traditional teaching (SMD = 1.52; OR = 5.58)](gai-teaching-increases-student-satisfaction.md) — related
 - [Residents report higher satisfaction with narrative medicine education than lecture-based learning, but the effect is not robust to publication-bias adjustment](narrative-medicine-satisfaction-publication-bias.md) — related
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
-- [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
-- [TBL increases student satisfaction and engagement in ethics education](tbl-increases-ethics-satisfaction-engagement.md) — related
+- [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related
+- [Students rate TBL in ethics education favorably, and one study found higher satisfaction and engagement than with lectures](tbl-increases-ethics-satisfaction-engagement.md) — related
 - [Team-based learning showed significantly higher performance than traditional learning in one included study](tbl-significantly-higher-performance-hossain.md) — related
 - [Most new teaching methods reduce dissatisfaction relative to LBL, with WeChat-based combinations most favoured by residents](new-methods-reduce-dissatisfaction-versus-lbl.md) — related
 - [Students in the SCL group report greater satisfaction than those in the LBL group](scl-greater-student-satisfaction.md) — related
@@ -86,7 +86,7 @@ Pooled analysis of two studies measuring student satisfaction, using a fixed-eff
 - [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — possibly the same claim (merge candidate)
 - [TBL outperforms lecture-based learning on short-term cognitive outcomes such as theoretical exam performance](tbl-superior-lecture-short-term-cognitive.md) — related
 - [VR teaching raises teaching interest and teaching satisfaction relative to traditional approaches](vr-teaching-interest-satisfaction.md) — related
-- [TBL significantly increases students' learning attitude compared with LBL (pooled SMD = 3.23)](tbl-increases-learning-attitude.md) — related
+- [Students taught with TBL reported a more positive learning attitude than students taught with lectures in four nonrandomized Chinese studies (pooled SMD = 3.23)](tbl-increases-learning-attitude.md) — related
 - [Students report higher satisfaction and more positive emotional responses with simulation-based teaching than with traditional practical instruction](simulation-higher-satisfaction-positive-emotions.md) — a narrower finding that bears on this claim
 - [Students report positive accountability, preference for TBL over lectures, and satisfaction on the TBL-SAI after the course](tbl-sai-positive-student-assessment.md) — related
 - [Nursing students in TBL show higher classroom engagement, more positive attitudes, and higher satisfaction than LBL students](tbl-higher-engagement-satisfaction-nursing.md) — related

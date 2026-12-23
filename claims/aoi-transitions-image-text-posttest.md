@@ -45,7 +45,7 @@ Individual-level Pearson correlations during the poster phase of the within-grou
 
 
 ## Related Claims
-- [Control experiment shows streamlined-book effects are not due to enhanced text saliency and replicate the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
+- [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
 - [Rubric-based feedback specifically increases PL4-to-task gaze transitions, which predict subsequent task performance](rubric-based-feedback-increases-pl4-gaze-transitions.md) — related
 - [Gaze similarity is stable across tasks: poster-phase gaze and transition measures correlate with game-phase gaze similarity](gaze-similarity-stable-across-tasks.md) — related
 - [Dyads with high gaze similarity during poster reading attain high average first posttest scores in informal learning](gaze-similarity-poster-learning-gain.md) — related

@@ -61,9 +61,9 @@ Same multiple linear regression model (n = 91, adjusted R² = 0.219) in which "c
 > "while cognitive maturity showed a positive correlation (β = 1.467, 95% CI: 0.298 to 2.635, p = 0.016"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the seven post-training subscale means sum to 256.88, not the printed total of 261.747 (the pre-training means do sum to 249.93), so the total gain would be about 6.9, not 11.813; the SDs of the changes do not match the printed confidence intervals and p values; the self-confidence interval (-3.891 to -0.131) excludes zero while p = 0.075.
 
 ## Related Claims
 - [CTDI-CV total critical thinking disposition scores rose from pre-test to post-test among young dental healthcare professionals in one uncontrolled pre-post study of one-year anti-involution training (mean pre-post difference 11.813 ± 6.752).](ait-increased-ctdi-cv-total-score-dental-clinics.md) — related
 - [Cognitive maturity scores rose from pre-test to post-test; this was the largest statistically significant change among the seven critical thinking dimensions after anti-involution training, in one uncontrolled pre-post study.](cognitive-maturity-largest-gain-after-ait.md) — related
-- [Baseline CTDI-CV total score and five subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](baseline-ctdi-subscales-negatively-correlated-ait-gains.md) — related
+- [Baseline CTDI-CV total score and six subscales were negatively correlated with CTDI-CV score changes from pre-test to post-test after AIT, in one group with no comparison group, while profession, gender, and open-mindedness showed no correlation.](baseline-ctdi-subscales-negatively-correlated-ait-gains.md) — related

@@ -57,4 +57,4 @@ The authors propose, as the next step of their research program, an educational 
 -
 
 ## Key Sources
-- Gousopoulos, D., Kapotis, E., & Kalkanis, G. (2014). Students' Difficulties in Understanding the Basic Principles of Relativity After Standard Instruction. https://scholar.google.com/scholar?q=Students+Difficulties+in+Understanding+the+Basic+Principles+of+Relativity+After+Standard+Instruction
+- Gousopoulos, D., Kapotis, E., & Kalkanis, G. (2014). Students' Difficulties in Understanding the Basic Principles of Relativity After Standard Instruction. [doi:10.48550/arXiv.2311.09914](https://doi.org/10.48550/arXiv.2311.09914)

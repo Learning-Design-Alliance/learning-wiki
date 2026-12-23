@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses"
-description: "Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses"
+title: "Although a class taught through error analysis scored much higher than a parallel class, major conceptual errors in proportional reasoning persisted in students' test responses"
+description: "Although a class taught through error analysis scored much higher than a parallel class, major conceptual errors in proportional reasoning persisted in students' test responses"
 id: conceptual-errors-persist-error-analysis
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses
+# Although a class taught through error analysis scored much higher than a parallel class, major conceptual errors in proportional reasoning persisted in students' test responses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -52,4 +52,4 @@ In the conclusion, the authors report that "major conceptual errors were emerged
 - [The 'motion implies force' preconception — confusion between velocity and net force — is pervasive among students even after instruction](motion-implies-force-preconception.md) — a broader claim this one bears on
 - [Student errors on underestimated fraction items reflect systematic misconception patterns rather than random error](fraction-errors-systematic-misconception-patterns.md) — related
 - [Misconceptions about atoms, compounds and mixtures detected at pre-test persisted or re-emerged at post-test in both experimental and control groups](misconceptions-persist-posttest-both-groups.md) — a broader claim this one bears on
-- [Error analysis-based learning produced a statistically significant improvement in seventh-grade students' proportional reasoning post-test scores, with a large effect](error-analysis-proportional-reasoning-gain.md) — related
+- [Seventh graders in a class taught proportion through error analysis scored higher on the proportional reasoning post-test than a parallel class taught without it, a large difference](error-analysis-proportional-reasoning-gain.md) — related

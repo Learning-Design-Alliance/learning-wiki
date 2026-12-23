@@ -17,7 +17,7 @@ sources:
 # Provide students with a faculty-level list of EBM-related terms and explicitly teach the use of PubMed/Medline and the Cochrane Library
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (6 for, 1 against) · 3 studies (2 associational, 1 review), `q2`–`q3` · 1 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (6 for, 1 against) · 3 studies (2 associational, 1 review), `q2`–`q3` · 0 of 3 report an effect size · 7 claims rest on one study
 
 ## Description
 Two concrete recommendations follow from the survey's knowledge and retrieval findings. First, the authors suggest "a list of EBM-related terms which is constructed at faculty level, handed out and recommended for medical and health sciences faculty students during their studies might improve the transmission of EBM-related knowledge," targeting poorly understood terms such as intention-to-treat analysis. Second, the marked under-use of the Cochrane Library and PubMed by untrained students leads them to emphasise "teaching how to use these data retrieval systems for medical decision making."

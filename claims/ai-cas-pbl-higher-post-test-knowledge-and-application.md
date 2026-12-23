@@ -84,7 +84,6 @@ For clinical application analysis (21.56 ± 4.53 vs 18.75 ± 5.39 vs 14.59 ± 9.
 
 
 ## Related Claims
-- [AI-CAS-PBL students reported high perceived usefulness and ease of use of the AI agent and positive cognitive apprenticeship experience](ai-cas-pbl-high-tam-mctq-descriptives.md) — related
 - [AI-CAS-PBL students scored higher than conventional PBL and LBL students on all four post-intervention clinical reasoning rubric outcomes](ai-cas-pbl-higher-clinical-reasoning-rubric.md) — related
 - [Questionnaire surveys favor PBL over LBL for theoretical knowledge mastery, clinical diagnostic thinking, teamwork, problem solving, document consultation, learning interest, and learning efficiency](pbl-questionnaire-advantages-chinese-srt.md) — related
 - [The PBL-CBL group achieved significantly higher total post-course test scores than the traditional LBL group in fundamental nursing](pbl-cbl-higher-total-test-scores-anaphylactic-shock.md) — related

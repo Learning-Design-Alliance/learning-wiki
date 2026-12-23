@@ -46,13 +46,10 @@ Pre/post survey of students and teachers attending the PSC summer camp at the Gr
 
 ## Related Claims
 - [STEM teachers participating in learning teams deepen their mathematics and science content knowledge and feel more prepared to teach it](stem-plcs-deepen-teacher-content-knowledge.md) — related
-- After the Capstone event, most student participants believed they were part of a community of scientists (93%) and advancing science (97%) — related
 - [Both ISS and OSS participants reported improved interprofessional communication, collaboration and teamwork skills and new understanding of other team members' roles](iss-oss-improve-teamwork-and-role-understanding.md) — related
 - [A short-term Lego Mindstorms EV3 summer camp improved elementary students' computational thinking and programming skills, with 6 of 9 students showing substantial improvement](ev3-camp-improves-ct-programming-skills.md) — related
 - [Participation in PSC II significantly increased high school teachers' confidence in conducting scientific research (d = 0.63)](psc-teacher-confidence-in-research-increase.md) — related
 - [Participation in PSC II significantly increased high school teachers' competency in teaching science and the research process (d = 0.53)](psc-teacher-teaching-competency-increase.md) — related
 - [The organisers found the ten-week online camp was too long, with participation ebbing and flowing and late-summer attendance depending heavily on participants' holidays](eiayc-2020-event-too-long-participation-ebbed.md) — related
-- Student camp participants reported a positive experience, particularly greater understanding of quantum computing, recognition that mistakes are part of the scientific process, and increased likelihood of taking related classes — related
 - [Teachers reported strong positive impacts after the QCaMP teacher camp, including increased confidence delivering quantum, computing, math, and physics instruction](qcamp-teacher-survey-positive-impacts.md) — related
-- In a prior single-institution pilot, over 80% of outreach participants reported positive impact on conceptual understanding and over 85% on teamwork and networking — related
 - [Students' perceived understanding of quantum science, computing, and physics improved significantly from pre to post camp](qcamp-understanding-gains-significant.md) — related

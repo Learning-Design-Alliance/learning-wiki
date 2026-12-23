@@ -48,6 +48,5 @@ Crossover pilot trial at the International Medical Robotics Academy with ten par
 - [Thread the rings 2 shows slower second-console times, with a significant time-to-proficiency difference for the console-B-first group](thread-rings-second-console-slower.md) — reports the opposite
 - [Quality and efficiency metrics (economy of motion, master workspace range) are equivalent across the two robotic platforms, with one significant workspace-range exception](quality-efficiency-metrics-equivalent.md) — related
 - [Risk and safety metrics show no increased error risk on either robotic platform, supporting safe contemporaneous multi-console training](risk-safety-metrics-equivalent.md) — related
-- All ten participants perceived multi-platform access as beneficial and console skills as transferrable across platforms — related
 - [Second console times were slower on average by the end of the intensive simulation protocol, potentially due to fatigue](fatigue-slows-second-console-times.md) — related
 - [The transfer process violates the ergodicity assumption, so group-mean analyses conceal person-specific transferrer types](ergodicity-violation-conceals-transferrer-types.md) — related

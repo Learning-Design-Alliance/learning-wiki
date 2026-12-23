@@ -64,6 +64,5 @@ GEE repeated-measures analysis of self-efficacy scores, reported in the Results 
 
 
 ## Related Claims
-- Pre-test scores differed between groups: pre-clinical nurses scored higher on cognition and attitude, NPGY nurses higher on skills, self-efficacy and teamwork — related
 - [Cognition, attitude, skills, self-efficacy and teamwork scores rose from pre-test to post-test within the total sample of NPGY and pre-clinical nurses after high-realistic dyspnea simulation teaching](dyspnea-simulation-prepost-gains-all-five-outcomes.md) — related
 - [Self-efficacy (SESS) scores did not differ significantly between or within the high-fidelity and simulation laboratory groups](sess-self-efficacy-no-difference.md) — related

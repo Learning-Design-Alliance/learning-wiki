@@ -42,7 +42,7 @@ One of three experiments run in the online class to improve grading accuracy. Th
 > "We performed three experiments to improve grading accuracy. We found that giving students feedback about their grading bias increased subsequent accuracy."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related

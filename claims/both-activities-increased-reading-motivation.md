@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both Gen-AI and traditional science reading activities significantly increased intrinsic reading motivation within groups
-description: Both Gen-AI and traditional science reading activities significantly increased intrinsic reading motivation within groups
+title: "Self-reported intrinsic reading motivation rose from pretest to posttest in both the Gen-AI and the traditional science reading groups"
+description: "Self-reported intrinsic reading motivation rose from pretest to posttest in both the Gen-AI and the traditional science reading groups"
 id: both-activities-increased-reading-motivation
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# Both Gen-AI and traditional science reading activities significantly increased intrinsic reading motivation within groups
+# Self-reported intrinsic reading motivation rose from pretest to posttest in both the Gen-AI and the traditional science reading groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Paired-sample t-tests showed both the Gen-AI integrated and traditional reading activities significantly increased students’ intrinsic reading motivation from pre- to post-test. [→ Wang X 2026](#wang-x-2026)
+`q2 i?` Paired-sample t-tests showed that students’ self-reported intrinsic reading motivation rose significantly from pre- to post-test in both the Gen-AI integrated and the traditional reading group. [→ Wang X 2026](#wang-x-2026)
 
 ## Evidence
 
@@ -43,7 +43,6 @@ Within-group paired t-tests in the quasi-experiment: experimental group mean ros
 
 
 ## Related Claims
-- [Gen-AI integrated science reading activity significantly improves primary school students’ intrinsic reading motivation more than traditional reading activity (ANCOVA η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
-- Groups did not differ in intrinsic reading motivation at pre-test but differed significantly at post-test — related
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — related
+- [Sixth-graders in a Gen-AI integrated science reading class reported higher intrinsic reading motivation than a traditional reading class after adjusting for pretest (η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — related
 - [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — a broader claim this one bears on

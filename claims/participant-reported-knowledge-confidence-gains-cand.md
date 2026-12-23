@@ -49,4 +49,3 @@ Self-report proportions from the program's outcome assessment at post. The artic
 - [Participants' self-rated oncology knowledge and confidence in applying theory to cases shifted markedly upward after the course](ccd-oncology-self-rated-knowledge-shift.md) — related
 - [Postgraduate online students' perceived awareness, understanding and application of self-regulated learning rose from pre-test to post-test after using the ePSRL Management System, in one group with no comparison group](epsrl-increases-perceived-srl-awareness-understanding-application.md) — related
 - [Most participants held positive perceptions of the training programme immediately after completing it](rvt-positive-post-programme-perceptions.md) — related
-- Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students — related

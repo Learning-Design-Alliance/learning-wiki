@@ -45,7 +45,4 @@ Rewrite-teacher sweep with a fixed Qwen3-8B student initialization (Appendix Tab
 
 
 ## Related Claims
-- Draft conditioning and answer-assisted repair matter most for transfer performance — related
-- ReDiST supervision achieves the highest reported point estimates across all four benchmarks in the primary Qwen3-8B comparison, including 58.4% MuSiQue EM and 68.6% 2Wiki EM — related
 - [Answer-only and original-trace supervision rank differently on source-task versus cross-benchmark performance](answer-only-original-trace-rank-reversal.md) — a broader claim this one bears on
-- ReDiST gains extend across four target students from two model families, though its advantage over competing strategies depends on the student — related

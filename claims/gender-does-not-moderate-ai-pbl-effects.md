@@ -78,4 +78,3 @@ The Group × Gender row for Post_Academic_Achievement in the ANCOVA summary tabl
 - [Gender did not significantly influence metacognitive awareness posttest scores, and gender did not interact with teaching approach](no-gender-effect-metacognitive-awareness.md) — related
 - [The interaction between teaching method and gender significantly influences empathy and actual behaviors but not immersion](interaction-teaching-method-gender-empathy-behavior.md) — related
 - [Gender significantly influences empathy and actual behaviors but not immersion in environmental education](gender-influences-empathy-behaviors-not-immersion.md) — related
-- [AI-assisted assessment produced higher posttest cognitive load total scores than traditional assessment in a web design course (ANCOVA, controlling for pretest and gender)](aaam-higher-posttest-cognitive-load.md) — related

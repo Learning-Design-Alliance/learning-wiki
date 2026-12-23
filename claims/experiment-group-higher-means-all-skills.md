@@ -47,17 +47,11 @@ Descriptive statistics and ANOVA summary tables from the SPSS version 21 analysi
 ## Related Claims
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
-- Form Four students taught statistical reasoning with Fathom outperformed control-group students on posttest statistical reasoning scores after controlling for pretest — related
 - [The Experimental group significantly outperformed the Control group on each post-test variable, including Content, Organization, Expression and Mechanical Accuracy](process-approach-posttest-all-variables.md) — related
 - [Normalized gain in mathematical critical thinking was 0.83 in the e-book class versus 0.76 in the conventional-textbook class](n-gain-083-ebook-vs-076-control.md) — related
-- Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology — related
 - [SimCalc replacement units produced statistically significant pretest-to-posttest gains in conceptual understanding with student-level effect sizes of .63, .50, and .56 in three Texas experiments](simcalc-texas-experiments-effect-sizes.md) — related
-- Both groups improved from pretest to posttest, with most experimental students passing the KKM threshold of 60 — related
-- CPS sections showed larger pre-posttest gains than the control group despite lower pretest preparedness — related
-- Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's — related
 - [Students taught with the contextual mathematical thinking learning model showed significantly higher enhancement of higher-order thinking ability than the control group](cmtl-model-higher-gain-than-control.md) — related
 - [Higher-order thinking ability improved significantly in both the experimental and control groups after learning activities](within-group-hots-gains-significant.md) — related
 - [Overall, the experimental group's posttest average was significantly higher than the control group's despite both groups declining from pretest to posttest.](wikipedia-corpus-overall-posttest-significant-advantage.md) — related
-- Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences — related
 - [Posttest scores exceeded pretest scores on all printed descriptive statistics (mean 15.27 to 17.36, median 15.50 to 18.00, minimum 8 to 11, maximum 19 to 20)](pretest-posttest-descriptives-5e-pasco.md) — related
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — related
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — related

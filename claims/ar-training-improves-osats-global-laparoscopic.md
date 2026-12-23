@@ -52,7 +52,7 @@ Meta-analysis pooling three studies reporting OSATS Global. The article reports 
 - [Adjunctive VR classroom training produces higher validated robotic skills scores than self-directed simulator learning alone in novice trainees](vr-classroom-training-higher-rosats-novices.md) — related
 - [Three comparative studies reported superior outcomes for distance simulation over traditional training, involving augmented reality telementoring, remote robotic teaching, and a virtual classroom](distance-simulation-superior-outcomes-three-studies.md) — related
 - [AI tutoring yields a small, statistically significant improvement in expert-rated OSATS scores versus expert instruction, with low certainty](ai-tutoring-small-osats-advantage-low-certainty.md) — related
-- [Simulation-based training improves global rating scores in laparoscopic surgery](simulation-training-improves-global-ratings.md) — related
+- [Simulation-based training raised global rating scores in laparoscopic surgery in some studies but not in others](simulation-training-improves-global-ratings.md) — related
 - [Augmented reality training improves surgical skill metrics, and 3D-printing models offer realistic, low-cost simulation, for resident training](ar-3d-printing-simulation-urology-resident-training.md) — a broader claim this one bears on
 - [Structured video-assisted coaching improves laparoscopic performance in a simulated bleeding exercise, while simple repetition does not](video-assisted-coaching-improves-bleeding-exercise-performance.md) — related
 - [Self-directed learning by video did not produce a statistically significant difference in total OSATS score between surgery resident groups](sdl-video-no-significant-osats-difference.md) — related

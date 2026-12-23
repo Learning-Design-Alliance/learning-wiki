@@ -46,7 +46,7 @@ Predetermined subgroup analysis of knowledge scores by learning duration across 
 
 ## Related Claims
 - [GAI-based teaching yields higher knowledge scores in practice courses but not theory courses](gai-knowledge-gains-practice-courses.md) — related
-- [TBL effects on theoretical knowledge and practical skills are larger in interventions lasting more than 4 weeks](tbl-effect-larger-interventions-over-four-weeks.md) — related
+- [TBL effects on practical skills are larger in interventions lasting more than 4 weeks, but effects on theoretical knowledge are about the same](tbl-effect-larger-interventions-over-four-weeks.md) — related
 - [Communication-skill effects of modern teaching methods are significant only for short durations (≤5 weeks) and second-year students](communication-effects-limited-to-short-duration-sophomores.md) — related
 - [Short-duration (<24 weeks) interventions positively impact reading comprehension (SMD = 0.24)](short-duration-interventions-improve-reading-comprehension.md) — related
 - [GAI-based teaching outperforms traditional teaching in practical skill development](gai-superior-practical-skill-development.md) — related

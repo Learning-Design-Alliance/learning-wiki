@@ -45,7 +45,6 @@ Qualitative analysis of student feedback from the AI-assisted cohort. The articl
 
 
 ## Related Claims
-- The authors report that the task-guided, immediate-feedback chatbot system increased learning engagement and reduced cognitive load for AI terminology learners. — reports the opposite
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [AI guilt exerts social and psychological impacts on secondary students including stress, anxiety, diminished self-efficacy, and social stigma](ai-guilt-social-psychological-impacts.md) — related
 - [Students remained cautious about relying on GenAI throughout the creative process, citing imperfect outputs and perceived loss of ownership](student-cautions-genai-ownership-and-output-quality.md) — related

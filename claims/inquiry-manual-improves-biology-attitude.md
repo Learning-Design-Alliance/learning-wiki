@@ -65,8 +65,7 @@ Baseline comparison of attitudes using Liang Hongwen's 30-item, 4-point learning
 Problems in the article itself, found on checking this page against it: Table 6's t = -11.00 does not fit its own means and SDs (3.48 ± .201 vs 3.74 ± .154, 30 per class), which give about -5.6.
 
 ## Related Claims
-- Five biology experts rated the developed inquiry-based laboratory manual as highly acceptable across five evaluation aspects with an overall mean of 4.89 — related
 - [Experimental-group students using the inquiry laboratory manual scored significantly higher on the biology achievement post-test than control-group students using existing textbooks](inquiry-manual-improves-biology-achievement.md) — related
 - [Students using the inquiry laboratory manual showed significantly higher interest in biology after the intervention than the control group](inquiry-manual-improves-biology-interest.md) — related
-- [Guided inquiry-based laboratory instruction (GIBLEI) produced significantly higher overall attitudes toward biology than traditional laboratory instruction among Ethiopian grade 10 students](giblei-overall-attitude-posttest-advantage.md) — related
-- [GIBLEI increased enthusiasm toward biology more than traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related
+- [Ethiopian grade 10 students taught with guided inquiry-based laboratory instruction (GIBLEI) reported significantly more positive overall attitudes toward biology than those in traditional laboratory instruction](giblei-overall-attitude-posttest-advantage.md) — related
+- [GIBLEI students reported higher enthusiasm toward biology at posttest than students in traditional laboratory instruction](giblei-enthusiasm-posttest-advantage.md) — related

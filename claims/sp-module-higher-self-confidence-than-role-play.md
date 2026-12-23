@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)
-description: Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)
+title: "Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them"
+description: "Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them"
 id: sp-module-higher-self-confidence-than-role-play
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Student self-confidence is higher after the SP module than after the peer role-play module (d = 0.37)
+# Students' self-rated counseling confidence was higher in the SP group than in the peer role-play group after the modules (d = 0.37), but it had also been higher before them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small

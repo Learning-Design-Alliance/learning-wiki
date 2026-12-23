@@ -45,5 +45,4 @@ Longitudinal questionnaire study of 547 9th-grade students surveyed at three tim
 
 
 ## Related Claims
-- Dropout intentions increased over the school year among 9th-grade students — a broader claim this one bears on
 - [The negative association between teacher justice and dropout-intention growth holds after controlling for gender, nationality, motivation and perceived learning difficulty](teacher-justice-association-robust-to-controls.md) — possibly the same claim (merge candidate)

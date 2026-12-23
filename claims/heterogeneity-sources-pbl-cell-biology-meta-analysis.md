@@ -60,7 +60,7 @@ Subgroup analysis (Table 3) classified studies by teacher sameness, examination 
 > "We demonstrated that 3 factors, including different teachers, similar or same examination paper, and over 100 students, contributed to the heterogeneity in the combined effect through subgroup analysis."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints identical means and spreads for Li 2007 and Yu 2006 (78.24, 8.36 against 69.42, 7.95) and the same lecture-group values for Tang 2014 and Lan 2018 (80.32, 4.14), so the pooled SMDs may rest on duplicated or miscopied data; the column headed SEM also holds values the size of SDs.
 
 ## Related Claims
 
@@ -69,5 +69,4 @@ Subgroup analysis (Table 3) classified studies by teacher sameness, examination 
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [Same-teacher subgroups show no heterogeneity while different-teacher subgroups are highly heterogeneous (I2 = 96.4%)](same-teacher-subgroup-homogeneous-different-teacher-heterogeneous.md) — related
 - [Student expertise level and course type explain heterogeneity in PBL+LBL versus LBL effects](expertise-and-course-type-heterogeneity-pbl-lbl.md)
-- [Included PBL studies show very high heterogeneity, limiting generalizability of pooled effect sizes](pbl-meta-analysis-high-heterogeneity-limits-generalizability.md) — related
 - [PBL meta-analytic results show a lack of homogeneity (Q = 954.27), indicating moderating factors need examination](pbl-outcomes-heterogeneity-q-954.md) — related

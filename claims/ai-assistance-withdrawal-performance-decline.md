@@ -55,4 +55,3 @@ The paper attributes to Darvishi et al. the finding that "When AI assistance is 
 - [Product-outcome studies report GenAI-related gains on product-quality measures but do not assess durable, transferable learning](genai-product-outcome-gains-superficial.md) — related
 - [Learners often fail to regulate their own learning in computer-based learning environments](learners-fail-self-regulation-in-cbles.md) — a broader claim this one bears on
 - [In Experiment 2, autonomy declined among lower achievers exposed to on-demand AI help (d = -0.383), especially in the technical-psychological dimension (d = -0.549)](on-demand-ai-help-lowers-low-achiever-autonomy.md) — a narrower finding that bears on this claim
-- Without structured inquiry scaffolds, some students accepted AI-generated answers uncritically, short-circuiting analytical reasoning — related

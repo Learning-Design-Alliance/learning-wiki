@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.
-description: Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.
+title: "A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher"
+description: "A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher"
 id: peer-mediation-beats-tutor-intervention-writing
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Erfani, S. S., & Nikbin, S. (2015). The Effect of Peer-Assisted Mediation vs. Tutor-Intervention within Dynamic Assessment Framework on Writing Development of Iranian Intermediate EFL Learners. English Language Teaching, 8(4). https://doi.org/10.5539/elt.v8n4p128"
     author: "Erfani, S. S., & Nikbin, S."
     q: 2
-    i: 3
+    i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Peer-assisted mediation within dynamic assessment produced significantly greater writing development than tutor-intervention for intermediate EFL learners.
+# A peer-assisted mediation class scored higher than a tutor-intervention class on a writing posttest, but it had also started higher
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` The peer-assisted mediation group scored significantly higher than the tutor-intervention group on the writing posttest (t(58) = 3.27, p < .01, R = .582). [→ Erfani 2015](#erfani-2015)
+`q2 i?` The peer-assisted mediation group scored significantly higher than the tutor-intervention group on the writing posttest (8.81 vs 6.77; t(58) = 3.27, p < .01), but it was already higher at pretest (7.70 vs 6.14) and the test did not adjust for that. [→ Erfani 2015](#erfani-2015)
 
 ## Evidence
 
@@ -35,17 +35,16 @@ sources:
 
 Erfani, S. S., & Nikbin, S. (2015). The Effect of Peer-Assisted Mediation vs. Tutor-Intervention within Dynamic Assessment Framework on Writing Development of Iranian Intermediate EFL Learners. English Language Teaching, 8(4). https://doi.org/10.5539/elt.v8n4p128
 
-`q2 · i3` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Independent t-test on writing posttest scores for two intact groups of 30 intermediate EFL learners each; peer group M = 8.81 vs. tutor group M = 6.77, with the article reporting "R = .582 it represents a large effect size".
+Independent t-test on writing posttest scores for two intact groups of 30 intermediate EFL learners each; peer group M = 8.81 vs. tutor group M = 6.77, with pretest means of 7.70 and 6.14 that the comparison did not adjust for. The printed effect size does not follow from the printed t, which gives about .39; the article reports "R = .582 it represents a large effect size".
 
 > "The results of the independent t-test (t(58) = 3.27, P < .01, R = .582 it represents a large effect size) (Table 9) indicated that there was a significant difference between the peer-assisted mediation and tutor-intervention groups' mean scores on the post test of writing."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 22 prints identical means (7.79) for both groups with t = 2.65, which is impossible; the R = .582 printed for t(58) = 3.27 should be about .39.
 
 ## Related Claims
 - [Both peer-assisted mediation and tutor-intervention significantly improved learners' attitudes toward writing, with no significant difference between the two conditions.](both-conditions-improve-writing-attitude.md) — related
 - [Learners' writing scores rose significantly from pretest to posttest within the peer-assisted mediation group.](peer-mediation-within-group-writing-gain.md) — a narrower finding that bears on this claim
 - [Tutor-intervention did not produce a statistically significant improvement in writing scores from pretest to posttest within the tutor group.](tutor-intervention-no-significant-writing-gain.md) — a narrower finding that bears on this claim
-- [The peer-assisted mediation group outperformed the tutor-intervention group across the ten treatment-session writing assignments.](peer-mediation-outperformed-across-sessions.md) — a narrower finding that bears on this claim

@@ -49,5 +49,4 @@ In the same weight-allocation survey of 181 Saudi undergraduates, learnability a
 - [System interactivity is the least important usability category and instructional assessment fifth in Saudi students' evaluation of an e-learning system](interactivity-least-important-usability-category-saudi.md) — related
 - [Experimental students' perceptions of Edmodo were highly positive, ranking pedagogical purposes highest and social interaction lowest](highly-positive-student-perceptions-of-edmodo.md) — related
 - [In retrospective ratings, thumbnail ranked first (1.80) and number of comments last (−1.88) among YouTube features deemed important for selection](questionnaire-thumbnail-top-comments-last.md) — related
-- Most Saudi students in the sample had received no training in using the e-learning system — related
 - [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — related

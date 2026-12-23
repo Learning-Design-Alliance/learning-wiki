@@ -47,5 +47,5 @@ The review reports this second-hand from Corter et al. (2011), comparing hands-o
 ## Related Claims
 - [Remote-lab students recognize nonidealities in data more often than hands-on-lab students, while simulation students focus more on their learning process](lab-format-differences-lindsay-good.md) — related
 - [Students using simulations achieve conceptual understanding similar to students in hands-on labs when both can manipulate variables](simulation-similar-conceptual-understanding-zacharia.md) — related
-- [Virtual labs increase confidence but cannot fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
+- [Medical students reported familiarity and confidence after virtual labs, but the labs did not fully replace hands-on experimental learning](virtual-labs-cannot-replace-hands-on-learning.md) — related
 - [In mixed-gender introductory physics lab groups, the Tinkerer role tends to be taken by men and the Secretary (note-taking/data) role by women](secretary-tinkerer-gendered-task-division.md) — related

@@ -17,7 +17,7 @@ sources:
 # Apply Rapid Cycle Deliberate Practice to interprofessional emergency undocking training with facilitator-interrupted cycles and performance-based progression
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (3 for, 2 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 4 claims (2 for, 1 mixed, 1 against) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 RCDP is a simulation-based instructional strategy in which facilitators interrupt performance, give directive feedback, and guide immediate repetition until learners progress by correctly executing all critical actions in sequence. In this study it was applied to emergency undocking in two phases (recognition and initiation; undocking and resuscitation initiation), with 40–50 min per team and no predefined number of repetitions.
@@ -41,12 +41,10 @@ RCDP is a simulation-based instructional strategy in which facilitators interrup
 
 ## Claims
 
-- [Participants reported high satisfaction and self-confidence after RCDP-based training](../claims/high-satisfaction-self-confidence-rcdp-undocking.md) [+W]
 - [Non-technical TEAM performance improved in Team 1 but declined in Team 2 after RCDP training](../claims/rcdp-nontechnical-team-performance-divergent.md) [~W]
 - [RCDP-based emergency undocking training was followed by higher technical checklist scores in both interprofessional teams, though neither reached 70%](../claims/rcdp-raises-emergency-undocking-technical-scores.md) [+W]
 - [Time to the operational undocking endpoint decreased in both teams after RCDP training](../claims/rcdp-shortens-undocking-endpoint-time.md) [+W]
 - [Five checklist items received no positive post-intervention ratings in either team after RCDP training, in a pre-post study with no comparison group](../claims/residual-checklist-deficiencies-after-rcdp.md) [-W]
-- [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](../claims/team-icc-wide-confidence-intervals.md) [~W]
 
 ## Related Strategies
 

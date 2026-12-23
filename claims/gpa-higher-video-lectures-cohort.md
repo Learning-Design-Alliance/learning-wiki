@@ -46,9 +46,7 @@ Baseline comparison in Table 1 of the retrospective cohort. GPA means were "2.5 
 
 ## Related Claims
 - [The GPA × group interaction was significant for CBT performance, with a stronger GPA–CBT association in the video lectures cohort](gpa-cbt-association-stronger-video-cohort.md) — related
-- The P2 face-to-face and virtual cohorts differed significantly in age, race/ethnicity distribution, and cumulative GPA before the course — related
 - [CBT knowledge scores were significantly higher in the on-demand video lectures cohort, with a small effect size (d = 0.411)](cbt-scores-higher-video-lectures-cohort.md) — related
-- Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts — related
 - [TBL and lecture cohorts show no baseline differences in admissions data](tbl-lecture-cohorts-baseline-comparable.md) — related
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
 - [Students in the PBL-online group had significantly higher grade point averages in their internship semester than the traditional group, but the two groups were not equivalent at baseline](pbl-online-group-gpa-difference.md) — related

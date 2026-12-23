@@ -17,7 +17,7 @@ sources:
 # Use the Pecha Kucha format as a time-efficient way to deliver sustainability content in crowded health sciences curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 15 claims (10 for, 5 mixed) · 2 studies (2 causal), `q2`–`q3` · 2 of 2 report an effect size · 15 claims rest on one study
+> **Evidence** · 14 claims (10 for, 4 mixed) · 2 studies (2 causal), `q2`–`q3` · 2 of 2 report an effect size · 14 claims rest on one study
 
 ## Description
 The article recommends the Pecha Kucha presentation format — 20 slides shown automatically for 20 seconds each, about 6 min 40 s per presentation — as a practical option for delivering sustainability education when instructional time is scarce. In the trial the same carbon footprint content was delivered in roughly 40 min via Pecha Kucha versus 80–120 min via conventional presentation, and outcomes were not statistically distinguishable between formats. The authors frame this as "a practical educational strategy for delivering sustainability-related content in health professions education".
@@ -44,16 +44,15 @@ The article recommends the Pecha Kucha presentation format — 20 slides shown a
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](../claims/pk-ancova-group-effect.md) [+W]
 - [Within-group improvement in total CFS was statistically significant only in the conventional presentation group, with a positive but non-significant trend in the Pecha Kucha group](../claims/pk-within-group-only-conventional.md) [~W]
 - [A significant Group × Time interaction (η2p = 0.062) indicated that carbon footprint awareness changed differently across the three groups over time](../claims/pk-gxtime-total-cfs.md) [+W]
-- [Electricity utilization awareness showed a significant Group × Time interaction (η2p = 0.055) but no significant main effects](../claims/pk-electricity-gxtime.md) [+W]
-- [Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time](../claims/pk-food-consumption-group-effect.md) [~W]
+- [The Group × Time interaction for electricity utilization awareness (p = 0.036, η2p = 0.055) did not meet the study's corrected significance threshold for subscales](../claims/pk-electricity-gxtime.md) [+W]
+- [The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold](../claims/pk-food-consumption-group-effect.md) [~W]
 - [Transportation and fuel consumption subscales showed no significant group, time, or Group × Time effects across the study groups](../claims/pk-transportation-fuel-null.md) [~W]
-- [Presentation skills under the Pecha Kucha format were not influenced by year of study, with second-year students scoring lower than under traditional PowerPoint](../claims/pk-skills-not-influenced-by-year-of-study.md) [~W]
-- [Self-reported mastery of learning content rose significantly, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study, with an effect size of 1.48](../claims/pecha-kucha-mastery-learning-content-gain.md) [+W]
-- [Pecha Kucha presentations yielded significantly higher creating-of-presentation-materials scores than traditional PowerPoint presentations, with an effect size of 0.53](../claims/pecha-kucha-material-creation-gain.md) [+W]
-- [Pecha Kucha presentations yielded significantly higher preparation-of-presentation-content scores than traditional PowerPoint presentations, with an effect size of 0.61](../claims/pecha-kucha-content-preparation-gain.md) [+W]
+- [Self-reported mastery of learning content rose significantly, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study](../claims/pecha-kucha-mastery-learning-content-gain.md) [+W]
+- [Nursing students' self-rated creation of presentation materials was higher with Pecha Kucha at endline than with traditional PowerPoint at baseline in one uncontrolled pre-post study, with an effect size of 0.53](../claims/pecha-kucha-material-creation-gain.md) [+W]
+- [Nursing students' self-rated preparation of presentation content was higher with Pecha Kucha at endline than with traditional PowerPoint at baseline in one uncontrolled pre-post study, with an effect size of 0.61](../claims/pecha-kucha-content-preparation-gain.md) [+W]
 - [Increases in nursing students' knowledge of the Pecha Kucha presentation format were significantly associated with increases in their presentation skills](../claims/pk-knowledge-presentation-skills-association.md) [+W]
-- [Nursing students' self-rated overall presentation skills rose from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study, with a change of 0.78](../claims/pecha-kucha-overall-presentation-skills-gain.md) [+W]
-- [Pecha Kucha presentations yielded significantly higher sharing-of-presentation-materials scores than traditional PowerPoint presentations, with a large effect size of 4.7](../claims/pecha-kucha-material-sharing-gain.md) [+W]
+- [Nursing students' self-rated overall presentation skills rose by 0.47 points from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study](../claims/pecha-kucha-overall-presentation-skills-gain.md) [+W]
+- [Nursing students' self-rated sharing of presentation materials was higher with Pecha Kucha at endline (4.51) than with traditional PowerPoint at baseline (4.04) in one uncontrolled pre-post study](../claims/pecha-kucha-material-sharing-gain.md) [+W]
 - [Under traditional PowerPoint presentations, nursing students' presentation skills were associated with study program, source of student income, and opportunity for individual presentations](../claims/traditional-powerpoint-presentation-skill-factors.md) [~W]
 
 ## Related Strategies

@@ -48,7 +48,5 @@ Survey acceptability results from the same 46-participant cohort: participants r
 - [A tailored SIMBA programme significantly increases LEDs' self-reported confidence in managing acute medical scenarios, with greater gains in simulated than non-simulated cases](simba-boosts-led-confidence-acute-care.md) — related
 - [SIMBA participation was followed by self-reported improvements across all six ACGME competencies, largest in patient management and patient care](simba-improves-acgme-competencies.md) — related
 - [All surveyed students perceive the near-peer tutorial as superior to lectures, textbooks, or videos for learning musculoskeletal examination](near-peer-tutorial-superior-to-traditional-resources.md) — related
-- Most students endorse the service learning model and would recommend it for future students — related
 - [Participants rated the CCC note-taking strategy highly acceptable on a social validity survey](ccc-social-validity-high-acceptability.md) — related
-- Students rated near-peer lectures and small-group seminars highly on relevance, delivery and tutor knowledge — related
 - [Experimental-group teachers reported high social validity for the brief praise training programme](high-social-validity-brief-praise-training.md) — related

@@ -47,12 +47,10 @@ Grade-distribution analysis in the 17 secondary-mover schools. The summary repor
 
 ## Related Claims
 
-- The rise in diploma earning came from declining dropout rates, which fell from 35 to 11 percent, not from declines in other outcomes — related
 - [Gains in sophomore performance were unequal: about one in five Latino and Black young men were off-track at the end of sophomore year](sophomore-gains-unequal-by-race-gender.md) — related
 - [Freshman OnTrack remains a strong predictor of high school graduation even as on-track rates have risen](freshman-ontrack-predictiveness-held-over-time.md) — related
 - [Three freshman warning indicators—off-track status, any course failure, and attendance below 85 percent—identify 70 percent of eventual non-graduates](freshman-warning-indicators-identify-70-percent-nongraduates.md) — related
 - [Grade inflation has not significantly attenuated the signaling power of grades, with some evidence of an increase (Pattison, Grodsky, and Muller, attributed)](grade-inflation-no-attenuation-signaling-power.md)
-- High school course grades improved in spring 2020 and remained higher than pre-pandemic levels through spring 2021, with a slight rise in Fs — related
 - [Higher course grades predict larger ACT gains regardless of starting PLAN score; students with Ds or Fs lose ground](good-grades-predict-act-gains.md) — related
 - [Student performance declines from freshman to sophomore year, with course failures rising in every subject and attendance declining sharply](performance-declines-freshman-to-sophomore.md) — reports the opposite
 - [Percent-scale grading did not simply inflate grades: percent-scale students earned about 20% more A's yet also failed more, with only a small average grade shift and a narrower 4-point distribution](percent-scale-more-as-and-more-fails-not-inflation.md) — related

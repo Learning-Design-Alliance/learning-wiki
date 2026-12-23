@@ -55,4 +55,4 @@ Tolerability questionnaire completed immediately after training by the mixed rea
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — reports the opposite
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — reports the opposite
-- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — related
+- [Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students](vrada-tolerability-minimal-adverse-effects.md) — related

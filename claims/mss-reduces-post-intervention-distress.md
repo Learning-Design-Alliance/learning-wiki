@@ -42,7 +42,7 @@ Prespecified secondary outcome (CORE–OM post-intervention) in the same randomi
 > "In analysis of secondary outcomes, mindfulness training reduced distress immediately after the course compared with support as usual (table 3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [MSS participants reported fewer problems affecting study and university experience, with no difference in how often they would consider leaving their course](mss-fewer-problems-affecting-study-experience.md) — related

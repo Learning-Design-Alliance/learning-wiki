@@ -45,8 +45,6 @@ Statistical models of school safety using CPS survey data, census data, and poli
 
 
 ## Related Claims
-- Charter high schools with strong academic reputations and safety records attracted students with higher eighth-grade test scores, attendance, and grades relative to their feeder pools — related
-- Most CPS charter high schools enrolled students with eighth-grade test scores similar to or lower than their neighborhood feeder pools but with higher eighth-grade attendance — related
 - [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incoming test scores, course level, and school](ninth-grade-gpa-demographic-variation.md) — related
 - [Neighborhood poverty concentration and parental press for academic achievement each had negative effects on students' civic commitments](poverty-concentration-and-parental-academic-press-negative-civic-effects.md) — related
 - [Schools with strong essential supports were more likely to sit in communities with strong social capital, low crime, and low density of abused or neglected children](strong-supports-linked-community-social-capital-low-crime.md) — related
@@ -55,5 +53,4 @@ Statistical models of school safety using CPS survey data, census data, and poli
 - [School poverty (%FRL) accounts for about 50% of a school's median student achievement](frl-accounts-for-half-of-school-achievement.md) — related
 - [Multiple dimensions of school climate were associated with lower school absences, with stronger relationships after the pandemic than before](school-climate-associated-with-lower-absences-post-pandemic.md) — related
 - [Census-based neighborhood poverty is positively associated with school attachment after controls](neighborhood-poverty-positive-school-attachment.md) — related
-- Neighborhood crime rates differ dramatically between elementary schools students rate as safest and least safe — related
 - [Classroom, teacher, and neighborhood variables generally show no statistically significant relationship with achievement in the models](teacher-neighborhood-controls-null-achievement.md) — related

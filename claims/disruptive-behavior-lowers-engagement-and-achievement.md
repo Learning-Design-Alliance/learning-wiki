@@ -43,16 +43,14 @@ Background statement in the Campbell review's executive summary, attributed to S
 > "Classrooms with frequent disruptive behaviors have less academic engaged time, and the students in disruptive classrooms tend to have lower grades and do poorer on standardized tests (Shinn, Ramsey, Walker, Stieber, & O'Neill, 1987)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The conclusion that all 12 studies favoured treatment contradicts the printed effect-size range (-0.05 to 1.74). Qbetween = .07 (df 1) is printed with p = .54, the same p as for Q = .38; it would be about .79. In Table 2 the 'Other' SE (.29) does not match its z (6.36).
 
 ## Related Claims
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related
 - [Self Monitoring Improves On Task Behavior](self-monitoring-improves-on-task-behavior.md) — related
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
-- Greater parental financial investment associated with lower grades but higher graduation likelihood (review attribution) — related
 - [Classroom behavior problems are linked to worse novice-teacher outcomes, while a welcoming staff and strong school leadership are linked to more positive outcomes](classroom-behavior-problems-school-climate-novice-outcomes.md) — related
-- Teachers report that disruptive behaviors of students in foster care are easily misinterpreted and that purely disciplinary responses can make things worse — related
 - [More teacher time using A2i software is associated with less classroom time in disruption and discipline events](a2i-use-fewer-disruptions.md) — related
 - [Nearly half of Chicago eighth graders and more than a third of tenth graders rate their classes as disruptive or very disruptive, and teachers corroborate frequent disruption](chicago-classroom-disruption-widespread.md) — related
 - [Classroom Level Adversity is associated with lower classroom quality, more student externalizing behavior, and poorer teacher well-being (as reported in prior studies cited by the essay)](classroom-level-adversity-associated-outcomes.md) — related

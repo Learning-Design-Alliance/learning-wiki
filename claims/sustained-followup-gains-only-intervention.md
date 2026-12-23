@@ -15,7 +15,7 @@ sources:
     title: "Kahraman BB, Acun A, Bilgiç S. (2026). The effect of cooperative learning approach with concept maps on nursing students' knowledge acquisition on symptom management in cancer patients: a randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-026-08666-1"
     author: Kahraman BB, Acun A, Bilgiç S.
     q: 3
-    i: 2
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` In the control group, the time×baseline interaction was stronger (F = 21.104, p < 0.001, partial η² = 0.329) than the intervention group's interaction, and the control group's own time effect had partial η² = 0.139. [→ Kahraman BB 2026](#kahraman-bb-2026)
+`q3 i?` From post-test to the 4-week follow-up, mean knowledge scores rose in the intervention group (72.67 to 79.22) and fell in the control group (75.56 to 61.56); the control group's change depended more strongly on baseline scores (time×baseline partial η² = 0.329). [→ Kahraman BB 2026](#kahraman-bb-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Kahraman BB, Acun A, Bilgiç S. (2026). The effect of cooperative learning approach with concept maps on nursing students' knowledge acquisition on symptom management in cancer patients: a randomized controlled trial. BMC Medical Education. https://doi.org/10.1186/s12909-026-08666-1
 
-`q3 · i2` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Repeated-measures ANCOVA (Results section) for the control group: "the main effect of time was also statistically significant" (F = 6.920, p = 0.012, partial η² = 0.139), but the time×baseline interaction was stronger in the control group (F = 21.104, p < 0.001, partial η² = 0.329), indicating change largely influenced by baseline scores.
 

@@ -44,14 +44,13 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 
 ## Related Claims
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [AI reduces foreign language anxiety and strengthens self-efficacy and self-confidence, supporting the Affective Foundation Pathway](ai-reduces-fl-anxiety-private-practice.md) — related
 - [Open-ended learner feedback revealed four themes: trust in AI scaffolding, feedback clarity, engagement, and task authenticity](cyberagents-qualitative-four-themes.md) — related
 - [Adaptive AI feedback provides tailored scaffolding and AI simulates authentic interaction scenarios (Contextual Affordance Pathway)](ai-contextual-affordances-scaffolding-simulation.md) — related
 - [A unique form of anxiety experienced in response to learning or using an L2 was identified in the mid-1980s](fla-identified-mid-1980s.md) — related
 - [Students reported greater engagement, motivation and language use after MLE-mediated English lessons](students-report-engagement-after-mle-lessons.md) — related
 - [Students in both groups valued the AI speaking app for autonomous practice, and AI-GFCA students reported reduced anxiety and more peer interaction](interview-positive-learning-experience.md) — a narrower finding that bears on this claim
-- Review-reported studies: writing portfolios were valued for improving writing and reflection and reported to reduce EFL learners' test anxiety — related
 - [Four EFL learners interviewed about synchronous online forum discussion described seven themes: positive feelings, motivation, interaction, writing-skill gains and autonomy, alongside practical challenges and a cultural issue](ofd-learner-perceptions-seven-themes.md) — related
 - [Interviewed learners unanimously perceived improvement in their listening comprehension and valued podcasts as a supplementary tool](interview-themes-listening-achievement-supplementary.md) — related
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
@@ -68,10 +67,8 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
 - [Personalization, feedback, learner autonomy, and adaptive learning pathways are reported as core mechanisms by which AI enhances EFL learning across skills, per Kundu & Bej (2025)](ai-personalization-feedback-autonomy-core-mechanisms-efl.md) — a broader claim this one bears on
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — related
-- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
 - [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](five-themes-ai-empathy-simulation-interviews.md) — related
 - [Qualitative findings indicated increased student motivation, interest, and interaction during AI-chatbot-supported English learning activities](ai-chatbot-motivation-interest-interaction.md) — related
 - [Qualitative findings indicate AI chatbots facilitated immediate feedback, contextualized practice, and enhanced learner engagement](ai-chatbot-qualitative-benefits-medical-english.md) — related
 - [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — related
-- Chatbot-assisted narrative writing increased student motivation and engagement and reduced affective barriers — a narrower finding that bears on this claim
 - [Students using the chatbot reported interactive, personalized, and clarifying instructional experiences across four interview themes](students-report-chatbot-engagement-personalization-clarity.md) — related

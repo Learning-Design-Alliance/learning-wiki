@@ -66,7 +66,6 @@ Recurrent-pattern analysis of the process models; pre-service groups repeated st
 ## Related Claims
 - [In-service teachers used motivational regulation significantly more frequently than pre-service teachers during collaborative problem-solving](in-service-higher-motivational-regulation-frequency.md) — related
 - [Pre-service teachers showed stronger sequential transitions linking controlling with monitoring and planning, while in-service teachers more often followed sociocognitive challenges with monitoring](pre-service-controlling-monitoring-planning-sequences.md) — related
-- Most coding categories showed no statistically significant frequency differences between pre-service and in-service teachers — related
 - [Pre-service teachers used sociocognitive controlling strategies significantly more frequently than in-service teachers during collaborative problem-solving](pre-service-higher-sociocognitive-controlling-frequency.md) — related
 - [Under TAIA the teacher enacted an inquiry-centered instructional loop with repeated within-phase support sequences, identified through lag sequential analysis](taia-inquiry-centered-loop-lsa.md) — related
 - [Students using interactive socioemotional or regulated constructive patterns were more productive cognitively and in knowledge productivity](socioemotional-regulated-patterns-more-productive.md) — related

@@ -67,4 +67,3 @@ Wilcoxon signed-rank test on flow map correctness parameter (misconception rate)
 ## Related Claims
 - [Experimental-group students taught with concept cartoons showed significant gains on all four flow map parameters, including correctness (misconception reduction)](concept-cartoons-improve-all-flowmap-parameters.md) — related
 - [Neither group showed a statistically significant pre-to-post change in Force and Motion misconceptions over the five-week unit](no-significant-prepost-fmct-change-either-group.md) — related
-- Control group viola playing skills did not change significantly over the experimental period — reports the opposite

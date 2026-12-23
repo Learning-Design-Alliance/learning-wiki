@@ -47,5 +47,3 @@ Cross-sectional study of 241 schoolchildren in northern Sudan; multiple linear r
 ## Related Claims
 - [Older age is associated with better academic performance and lower odds of poor performance among adolescents](age-associated-academic-performance-adolescents.md) — related
 - [Vitamin D deficiency is associated with increased odds of poor academic performance among adolescents](vitamin-d-deficiency-poor-academic-performance-odds.md) — related
-- Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis — related
-- BMI Z-score, anemia, parental education, and parental occupation show no association with academic performance in this sample — related

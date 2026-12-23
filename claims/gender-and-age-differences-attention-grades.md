@@ -65,12 +65,10 @@ Model 3 covariate effect; authors explain that older retained learners may inclu
 
 ## Related Claims
 - [A 20-week school-based physical activity intervention significantly predicted better end-of-year academic results in disadvantaged South African primary school children (B = 0.34, p = 0.032), operating through maintenance of grades rather than gains](pa-intervention-maintains-academic-performance-cluster-rct.md) — related
-- Boys show greater fitness and physical activity than girls, but academic achievement does not differ by sex in this sample — reports the opposite
 - [Higher self-reported physical activity, grip strength, and VO2 max are independently associated with better concentration performance in disadvantaged children](fitness-activity-associated-concentration-performance.md) — related
 - [Girls had lower physical fitness but higher academic achievement than boys in the cohort](sex-differences-fitness-achievement-bivariate.md) — related
 - [Older children and boys show worse outcomes within the sample: age relates to very poor performance and sex to special education](age-sex-demographic-differences-school-functioning.md) — related
 - [Students with better aerobic fitness present better-processed elements and smaller omission errors, and girls and older students show better cognitive functioning scores](better-fitness-better-attention-scores.md) — reports the opposite
-- Gender differences: boys more often below grade in reading and non-eligible for higher education; girls show higher internalizing problems at age 20 — reports the opposite
 - [Baseline scores, older age, and male gender predicted post-intervention motor competence](baseline-age-gender-predict-post-motor-competence.md) — related
 - [Hispanic children scored significantly lower than non-Hispanic children on post-intervention 12-skills, while boys and girls were not differentially impacted](all4kids-ethnicity-gap-no-sex-difference.md) — related
 - [Within the experimental group, SEL scores were higher for primary and lower secondary students, non-disadvantaged students and female students](promehs-sel-moderators-school-gender-disadvantage.md) — related

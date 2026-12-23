@@ -13,7 +13,7 @@ generated:
 # PARLO (Proficiency-based Assessment and Reassessment of Learning Outcomes) standards-based grading system
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 PARLO is a teacher-implemented standards-based grading framework developed by Kramer et al. that organizes judgments around learning outcomes, personalized feedback, remediation, and reassessment, with support from PARLO Tracker software.
@@ -24,7 +24,6 @@ PARLO is a teacher-implemented standards-based grading framework developed by Kr
 ### Claims
 
 - [PARLO raised ninth-grade end-of-course algebra and geometry test scores by a statistically significant 0.33 SD in a cluster randomized trial.](../claims/parlo-0-33-sd-algebra-geometry-achievement.md) [+M]
-- [PARLO teachers were significantly more likely than control teachers to plan a proficiency-based assessment system and to use traffic-light progress monitoring.](../claims/parlo-teacher-implementation-fidelity.md) [+W]
 - [89% of interviewed PARLO teachers reported that reassessment opportunities led directly to better student learning of mathematics content.](../claims/parlo-reassessment-teacher-theme.md) [+W]
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](../claims/parlo-no-achievement-covariate-interactions.md) [+W]
 - [PARLO had no statistically significant main effects on ninth graders' intrinsic value, utility value, expectancies for success, or long-term motivation in mathematics.](../claims/parlo-no-main-effects-motivation-subcales.md) [-W]

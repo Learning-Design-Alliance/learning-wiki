@@ -38,7 +38,7 @@ Fernandes, D., Buschek, D., Tankelevitch, L., Kosch, T., & Welsch, R. (2026). Ex
 
 `q3 · i?` · `causal · r2`
 
-Trial-level Type-2 ROC area computed per participant from ten items did not differ across conditions (F(2,555)=0.97, p=.380); the confidence-gap ANOVA likewise showed no condition difference (F(2,555)=0.84, p=.432).
+Trial-level Type-2 ROC area computed per participant from ten items did not differ across conditions (F(2,552)=0.87, p=.418); the confidence-gap ANOVA likewise showed no condition difference (F(2,552)=0.78, p=.461).
 
 > "Mean AUROC2 was nearly identical across conditions (Answer-only:𝑀= 0.586,𝑆𝐷= 0.206;Full-trace: 𝑀= 0.562,𝑆𝐷= 0.192;Summary-trace: 𝑀= 0.587,𝑆𝐷=0.202) and conditions did not differ,𝐹(2,555)=0.97,𝑝=.380,𝜂 2 =.003."
 
@@ -50,9 +50,8 @@ Trial-level Type-2 ROC area computed per participant from ten items did not diff
 ## Related Claims
 
 - [Self Assessment Accuracy Is Low Without Training](self-assessment-accuracy-is-low-without-training.md) — the general claim this finding bears on, with the studies behind it
-- [Full reasoning traces impaired task performance relative to both answer-only and summary-trace conditions in AI-assisted LSAT reasoning](full-traces-impair-ai-assisted-reasoning-performance.md) — related
+- [In AI-assisted LSAT reasoning, participants shown full reasoning traces from an open-weight model scored lower than participants shown only answers or summary traces from GPT-5](full-traces-impair-ai-assisted-reasoning-performance.md) — related
 - [Full reasoning traces worsened calibration bias and Brier scores relative to both other conditions](full-traces-worsen-calibration-and-brier-scores.md) — related
-- Guided-LLM students showed the strongest self-assessment calibration, with the highest well-calibrated rate and strongest self-assessment–performance correlations — related
 - [Review-attributed evidence: user confidence in model answers exceeds model internal confidence, and explanation design narrows the gap](calibration-gap-configuration-dependent.md) — related
 - [Tell and no-agent conditions showed no significant JoL–confidence correlations, with mixed results for progress and mastery](tell-none-conditions-mixed-jol-correlations.md) — related
 - [Participants substantially overestimated their performance in all trace conditions, with the largest overestimation under full traces](overestimation-largest-under-full-traces.md) — related

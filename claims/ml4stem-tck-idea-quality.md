@@ -47,4 +47,3 @@ Rubric-based rating of teachers' posted teaching ideas after the TaL session; ea
 ## Related Claims
 - [Short-duration TPACK-based professional development improved teachers' ML knowledge and interest (ML4STEM)](ml4stem-teacher-pd-initial-evidence.md) — a broader claim this one bears on
 - [Science teachers show higher TCK understanding levels than math teachers in the ML4STEM study.](science-math-tck-gap.md) — related
-- Teachers' post-TaL technology knowledge is not significantly associated with their technology content knowledge. — related

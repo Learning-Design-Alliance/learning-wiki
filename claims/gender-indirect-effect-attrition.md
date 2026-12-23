@@ -47,4 +47,3 @@ From the implications section of the LSAGS analysis. The article reports that "g
 ## Related Claims
 - [Advisor encouragement to attain goals is one of the two direct effects on working out of astronomy in 2015, with each step of advisor encouragement changing the likelihood of working in astronomy substantially](advisor-encouragement-direct-effect-attrition-2015.md) — related
 - [Having a mentor other than one's advisor during graduate school did not affect whether one was working in astronomy or physics after earning a PhD and completing any postdocs](extra-mentor-no-effect-on-retention.md) — related
-- Four factors directly affected working out of astronomy in 2012: changing advisors, not taking a post-doc, relocating for a spouse or partner, and limiting career options for someone else — related

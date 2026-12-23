@@ -49,5 +49,5 @@ Semi-structured interviews with 10 PBL-group students, transcribed, member-verif
 - [PBL enhances EFL students' cognitive engagement in speaking activities more than CTM](pbl-enhances-cognitive-engagement.md) — related
 - [PBL enhances EFL students' emotional engagement in speaking activities more than CTM](pbl-enhances-emotional-engagement.md) — related
 - [In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning](pbl-deeper-meaningful-enjoyable-learning-interviews.md) — related
-- [Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
+- [In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status](pbl-thesis-skills-autonomy-dignity-interviews.md) — related
 - [Interviewed learners reported flow signs of enjoyment, engagement, reduced self-consciousness, and intense concentration after the EI intervention](interview-flow-signs-enjoyment-engagement-concentration.md) — related

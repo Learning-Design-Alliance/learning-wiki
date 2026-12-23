@@ -34,4 +34,4 @@ AGE is a pool-based active learning model for automated grading systems (AGSs) t
 
 ## Key Sources
 - Mohammad Iqbal, Tsamara Rana Nugraha and Hsing-Kuo Pao. (2024). Active Grade Estimator on Short Answer Assessment. https://doi.org/10.21203/rs.3.rs-5651820/v1
-- Yi-Ting Huang, Meng Chang Chen, and Yeali S. Sun. (2012). Bringing personalized learning into computer-aided question generation. https://scholar.google.com/scholar?q=Bringing+personalized+learning+into+computer-aided+question+generation
+- Yi-Ting Huang, Meng Chang Chen, and Yeali S. Sun. (2012). Bringing personalized learning into computer-aided question generation. [doi:10.48550/arxiv.1808.09735](https://doi.org/10.48550/arxiv.1808.09735)

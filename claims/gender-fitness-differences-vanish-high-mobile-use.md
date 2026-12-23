@@ -68,5 +68,4 @@ Post-hoc pairwise comparisons in the high mobile-phone-use group found no signif
 
 ## Related Claims
 - [High mobile-phone-use students show lower physical fitness than low- and medium-use students](high-mobile-use-lower-physical-fitness.md) — related
-- Intergroup fitness differences appear in boys but not girls — related
 - [No effect modification by sex on either academic achievement or physical fitness in the fitness–commencement relation](no-sex-effect-modification-fitness-pathways.md) — reports the opposite

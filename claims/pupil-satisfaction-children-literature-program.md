@@ -46,15 +46,9 @@ Students' feedback questionnaire administered to both experimental groups after 
 
 ## Related Claims
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
-- [Educators reported high satisfaction with Story Friends, but some found repeated listens and scheduling challenging](story-friends-social-validity-teachers.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [A children-literature-based EFL program significantly improved fifth-grade pupils' cognitive life skills versus control](childrens-literature-program-improves-cognitive-life-skills.md) — related
-- Teachers and pupils reported positive experiences of the Saturday programme, including improved social skills, relationships and confidence — related
 - [Teachers report high satisfaction and willingness to recommend We Have Skills!](whs-high-social-validity-satisfaction.md) — related
 - [Songs and practice opportunities may support skill retention and peer bonding](whs-songs-practice-retention-bonding.md) — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [Student feedback on extra-credit creative physics projects was overwhelmingly positive, with students reporting enjoyment and deeper physics thinking](positive-feedback-extra-credit-physics-humanities-projects.md) — related
-- Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments — related
 - [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related
-- Social validity of the RR intervention was positive among teachers and mixed among students — related
-- Students evaluated both chatbot types positively, overwhelmingly recommending them for other courses despite perceiving them as no substitute for a teacher — related

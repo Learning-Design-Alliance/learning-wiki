@@ -48,4 +48,4 @@ In the same randomized controlled trial (n = 50, podcast n = 25, control n = 25)
 - [Baseline OSCE scores on the generative AI platform did not differ between the podcast and control groups](ai-osce-baseline-scores-equivalent-groups.md) — related
 - [Fourth-year medical students assigned to an OSCE preparation podcast scored significantly higher on post-intervention nephrology OSCE stations than controls](osce-podcast-higher-post-osce-score.md) — related
 - [Most students in the podcast group found the OSCE preparation podcast useful and would use it again](osce-podcast-high-satisfaction-and-reuse.md) — related
-- [Higher episode completion (>50%) is independently associated with greater learning gain, and the centre effect on gain is mediated by engagement](podcast-dose-response-learning-gain.md) — related
+- [Medical students who reported listening to more than half of six AI revision podcasts gained more from pre-test to post-test, after adjusting for baseline score and centre](podcast-dose-response-learning-gain.md) — related

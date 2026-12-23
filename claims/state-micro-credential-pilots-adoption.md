@@ -47,11 +47,6 @@ A document scan and state engagement conducted for the brief identified the name
 
 ## Related Claims
 - [Micro-credentials incorporate prominent features of effective professional development: they are content-focused, job-embedded, and incorporate active learning](micro-credentials-features-of-effective-professional-development.md) — related
-- Nine states offered CEUs for Digital Promise micro-credentials by 2017, but no coherent framework existed for valuing micro-credentials — related
 - [State policy activity toward competency-based and personalized learning is broad but shallow: seventeen states reached advanced adoption while most efforts remain limited to pilots](state-cbl-policy-activity-pilots-limited.md) — a broader claim this one bears on
 - [State certification directors are cautious yet hopeful about micro-credentials, citing quality control and compensation-system fit as concerns](state-directors-micro-credential-concerns.md) — related
-- As of mid-2017 the Digital Promise micro-credential ecosystem had drawn over 5,000 submissions from educators in approximately 550 districts, with about 55 percent of portfolio submitters awarded a micro-credential — related
-- In Kettle Moraine School District, about 80 percent of teachers earned at least one pre-approved micro-credential over three years, raising base salaries by $100 to $600 — related
 - [Potential early adopters of micro-credentials are driven by intrinsic motivations and heavy informal professional learning, while late adopters are more experienced and driven by extrinsic motivations](early-vs-late-adopter-motivation-profiles.md) — related
-- Micro-credential reflections push educators toward metacognition and self-evaluation — related
-- A teacher-focused outreach strategy reached 5,104 educators in person or via live interactive Zoom during the Heliophysics Big Year, with surveyed teachers reporting an average downstream reach of over 500 people each — related

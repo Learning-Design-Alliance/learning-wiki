@@ -46,7 +46,4 @@ The editorial's critique of then-current scales: it asks whether they measure im
 
 
 ## Related Claims
-- The editorial argues that the real task of composition work is thought building rather than refining form of expression — related
 - [The editorial proposes building thought-content scales from roughly ten topics of child interest, administered to many children, to yield a profile of thinking power](thought-content-scale-proposal-profile.md) — a narrower finding that bears on this claim
-- The editorial predicts thought-content scales would amply repay their construction cost through diagnostic value and studies of higher thought processes — related
-- The editorial frames remediation of weak thinking fields versus intensive cultivation of strong fields, and transfer across fields, as open questions — related

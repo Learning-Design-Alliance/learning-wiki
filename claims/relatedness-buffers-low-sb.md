@@ -51,4 +51,3 @@ Subgroup probit regressions after a median split on relatedness, reported in the
 - [Autonomy does not amplify the belonging–persistence relationship; low-autonomy students show a steeper belonging–intent-to-persist slope, suggesting a compensatory pattern](autonomy-compensatory-sb-ip.md) — related
 - [Competence amplifies the effect of sense of belonging on intent to persist](competence-amplifies-sb-ip.md) — related
 - [Sense of belonging significantly predicts intent to persist among physics and astronomy graduate students](sb-significantly-predicts-ip-physics-grad.md) — a broader claim this one bears on
-- Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification — related

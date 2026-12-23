@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users"
-description: "Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users"
+title: "Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users had shorter average fixations on the tie-dye fabric and virtual hand than controller users"
+description: "Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users had shorter average fixations on the tie-dye fabric and virtual hand than controller users"
 id: fixation-patterns-differ-by-interaction-modality
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users
+# Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users had shorter average fixations on the tie-dye fabric and virtual hand than controller users
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,5 +45,5 @@ AOI-based eye-tracking analysis in the Process Simulation phase of the N = 68 ex
 ## Related Claims
 - [Controller interaction imposes lower cognitive load in pattern design, while natural interaction imposes lower cognitive load in craft process simulation](cognitive-load-flips-across-design-and-simulation-phases.md) — related
 - [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — related
-- [Both interaction modalities improved tie-dye knowledge, but natural interaction yielded significantly higher delayed post-test scores after pre-test adjustment](natural-interaction-higher-delayed-knowledge-gains.md) — related
+- [Learners using natural interaction scored significantly higher on a one-week delayed tie-dye knowledge test than controller users after pre-test adjustment; both groups scored above their own pre-test](natural-interaction-higher-delayed-knowledge-gains.md) — related
 - [Natural interaction produced significantly higher flow experience and self-efficacy than controller interaction in the tie-dye IVR-SG](natural-interaction-higher-flow-and-self-efficacy.md) — related

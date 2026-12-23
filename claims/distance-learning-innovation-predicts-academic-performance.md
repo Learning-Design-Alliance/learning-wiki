@@ -47,4 +47,3 @@ Regression analysis in the same 906-student questionnaire study. The article rep
 ## Related Claims
 - [Academic resilience is the strongest predictor of adolescents' distance learning innovation in the reverse regression model](academic-resilience-strongest-predictor-innovation.md) — related
 - [Adolescents' distance learning innovation is strongly positively associated with academic resilience in a correlational questionnaire study](distance-learning-innovation-predicts-academic-resilience.md) — related
-- Adolescents' distance learning innovation is only weakly associated with distance learning self-efficacy — related

@@ -47,5 +47,4 @@ Bootstrap mediation analyses (PROCESS macro, 5,000 resamples) relating very pret
 ## Related Claims
 - [Within the very preterm sample, more erroneous antisaccades correlate with more inattention and lower IQ, but not significantly with academic performance](erroneous-antisaccades-correlate-inattention-iq.md) — related
 - [In a cross-sectional model, attention problems relate to both non-verbal and verbal math performance only indirectly, through working memory (and, for MR, reading)](attention-problems-mediated-by-working-memory-math.md) — related
-- Very preterm born adolescents show larger antisaccade costs than full-term peers in saccade latency, landing error, and proportion of correct saccades — related
 - [Very preterm birth does not affect basic oculomotor function in control conditions of either task](vp-basic-oculomotor-function-intact.md) — related

@@ -64,7 +64,7 @@ Same study; the learning-flow subdomain of merging action-awareness showed a sta
 
 
 ## Related Claims
-- [Both groups reported overall flow significantly above the scale median, but the experimental group was significantly above the median in action-awareness merging and time distortion while the control group was not](flow-subdimensions-significant-only-in-game-group.md) — related
+- [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](flow-subdimensions-significant-only-in-game-group.md) — related
 - [In a cohort of 43 practitioners, three Flow State Scale subscales — merging of action and awareness, unambiguous feedback, and loss of self-consciousness — had significantly higher self-reported scores at the second than the first high-fidelity simulation course in one uncontrolled pre-post study](hfs-improves-fss-subscales-delivery-room.md) — related
 - [No significant between-group difference was found in overall flow status, flow antecedents, or flow experience](no-between-group-flow-difference.md) — related
 - [Most Flow State Scale measures showed no significant change between the two simulation courses: 29 of 36 items and 5 of 9 subscales did not differ significantly](most-fss-measures-unchanged.md) — related

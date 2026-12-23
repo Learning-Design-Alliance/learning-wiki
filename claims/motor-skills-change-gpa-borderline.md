@@ -52,6 +52,5 @@ Linear growth curve modeling in the 954-student cohort found the association bet
 - [Better motor skills predict better academic achievement one year later, but the association is not systematic across time points.](motor-skills-predict-future-gpa.md) — related
 - [Adding KTK motor competence significantly improved GPA prediction over age and BMI, but KTK MQ was not significant in the full model](ktk-mq-improves-prediction-not-significant-full-model.md) — possibly the same claim (merge candidate)
 - [Better academic achievement predicts better motor skills, aerobic fitness, and muscular fitness one year later.](gpa-predicts-future-fitness.md) — related
-- Body mass index was negatively associated with GPA scores in children — related
 - [Adding physical fitness measures did not significantly enhance GPA prediction beyond motor competence, age, and BMI](fitness-block-did-not-enhance-gpa-prediction.md) — related
 - [GPA correlates positively and significantly with almost all motor competence and physical fitness measures but negatively with BMI in young school-aged children](gpa-correlates-positively-motor-competence-fitness-negatively-bmi.md) — related

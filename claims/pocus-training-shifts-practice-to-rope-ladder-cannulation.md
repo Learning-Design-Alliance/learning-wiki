@@ -47,5 +47,3 @@ Observed practice change reported in the discussion of the three-site implementa
 ## Related Claims
 - [POCUS was rapidly adopted in practice, with 179 uses across the three sites in the two months after training](pocus-high-uptake-two-months-post-training.md) — related
 - [A four-module POCUS education programme significantly increased haemodialysis nurses' perceived confidence in ultrasound-based vascular access assessment (n = 15)](pocus-training-increases-nurse-cannulation-confidence.md) — related
-- Patients reported that POCUS-assisted cannulation supported nurse competency and increased their confidence in needle placement (n = 17) — related
-- Documented cannulation difficulties rose from under 2% to 5% of treatments after POCUS implementation, attributed mainly to increased reporting — related

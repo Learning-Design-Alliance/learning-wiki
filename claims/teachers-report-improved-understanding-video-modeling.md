@@ -66,9 +66,9 @@ Second teacher reflection in section VI: "video modeling pedagogy is suitable fo
 
 ## Related Claims
 - [Through graphical comparison, students discover that the accuracy and stability of the finite difference method depend on timestep size](fd-timestep-accuracy-stability.md) — related
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — possibly the same claim (merge candidate)
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — possibly the same claim (merge candidate)
 - [Tracker video analysis lets students infer kinematics quantities from real video, yielding values consistent with gravitational acceleration](tracker-video-analysis-infers-kinematics-values.md) — related
-- [Dynamic particle models with incorrect force values, juxtaposed against real video data, compel students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — related
+- [The authors argue that setting dynamic particle models with incorrect force values against real video data prompts students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — related
 - [Student video analysis of vertical jumps yields a free-fall acceleration estimate close to the local value of g](video-jump-analysis-estimates-g-near-local-value.md) — related
 - [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — related
 - [Secondary students taught with Tracker-based computer laboratory lessons showed large within-group pre-post gains on toss-up and free fall kinematics](tracker-lessons-large-kinematics-gains.md) — related

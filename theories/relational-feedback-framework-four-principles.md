@@ -17,7 +17,7 @@ sources:
 # Relational feedback framework for designing feedback that strengthens student–instructor relationships
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The relational feedback framework, proposed by Dai and colleagues (2025) and adopted as this study's theoretical basis, holds that feedback can enhance its effectiveness by strengthening students' relationships with the learning community, including instructors and peers. It prescribes four principles: "feedback should (i) clarify students' performance, (ii) contain actionable information for students to improve their learning, (iii) encourage students to communicate with the learning community, and (iv) evoke students' positive emotions." The study operationalized these principles in intervention emails sent to predictively identified at-risk students.
@@ -41,7 +41,6 @@ The relational feedback framework, proposed by Dai and colleagues (2025) and ado
 ### Claims
 
 - [Relational Feedback Email Increases Activity Visits](../claims/relational-feedback-email-increases-activity-visits.md) [+M]
-- [At Risk Students Satisfied Prefer Frequent Feedback](../claims/at-risk-students-satisfied-prefer-frequent-feedback.md) [+M]
 - [Strengthening the student-educator relationship can contribute positively to marginalised students' self-efficacy and sense of belonging in higher education](../claims/student-educator-relationship-builds-self-efficacy-and-belonging.md) [+W]
 
 ## Related Theories

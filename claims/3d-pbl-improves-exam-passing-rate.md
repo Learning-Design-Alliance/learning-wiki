@@ -15,7 +15,7 @@ sources:
     title: "Li Ting, Hu Yidan, Song Ruohong, Liu Hangyu, Gao Xin, Wang Fei, Xiao Chengwei, Liu Xilin. (2025). Unveiling the ultimate advantage: a meta-analysis of 3D visualization and problem-based learning in orthopedic education. BMC Medical Education. https://doi.org/10.1186/s12909-025-06654-5"
     author: Li Ting, Hu Yidan, Song Ruohong, Liu Hangyu, Gao Xin, Wang Fei, Xiao Chengwei, Liu Xilin
     q: 2
-    i: 2
+    i: 3
     kind: quant-synthesis
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # 3D + PBL improves passing rate of exams in orthopedic education
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2` · `i2` medium
+> **Evidence** · 1 study · quant-synthesis `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` 3D + PBL teaching significantly improved the passing rate of exams compared to LBL teaching (OR = 8.13, 95% CI: 2.44–27.10, P = 0.0006). [→ Li Ting 2025](#li-ting-2025)
+`q2 i3` 3D + PBL teaching significantly improved the passing rate of exams compared to LBL teaching (OR = 8.13, 95% CI: 2.44–27.10, P = 0.0006). [→ Li Ting 2025](#li-ting-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Li Ting, Hu Yidan, Song Ruohong, Liu Hangyu, Gao Xin, Wang Fei, Xiao Chengwei, Liu Xilin. (2025). Unveiling the ultimate advantage: a meta-analysis of 3D visualization and problem-based learning in orthopedic education. BMC Medical Education. https://doi.org/10.1186/s12909-025-06654-5
 
-`q2 · i2` · `quant-synthesis · r2`
+`q2 · i3` · `quant-synthesis · r2`
 
 Meta-analysis of two RCTs (N = 128) found "3D + PBL teaching significantly improved the passing rate of exams compared to LBL teaching". GRADE certainty was very low; no significant heterogeneity was observed (I2 = 0%).
 

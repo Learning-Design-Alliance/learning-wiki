@@ -26,7 +26,7 @@ A 48-item visual- and text-based test developed by Silva et al. to assess Portug
 
 - [Cooperative learning with Think-Pair-Share and RoundTable was followed by larger critical thinking gains than traditional teaching in 4th graders, in a two-class quasi-experiment](../claims/tps-roundtable-cooperative-learning-critical-thinking-gains.md) [+M] (critical thinking measured with the CTTBE)
 - [Cooperative learning gains were large for observation and interpretation but small for analysis in 4th graders](../claims/cooperative-learning-skill-specific-ct-gains.md) [+M] (gains reported per CTTBE subscale)
-- [Cooperative learning reduced disparities between students' critical thinking scores, with lower performers gaining most](../claims/cooperative-learning-reduces-score-disparities.md) [+M]
+- [Critical thinking scores became less spread out in a class taught with cooperative learning, where lower performers gained most, while the spread grew in a traditionally taught class](../claims/cooperative-learning-reduces-score-disparities.md) [+M]
 
 ## Related Products and Programmes
 

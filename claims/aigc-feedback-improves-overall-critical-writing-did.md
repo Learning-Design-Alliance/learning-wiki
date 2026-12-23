@@ -47,6 +47,6 @@ Difference-in-differences analysis of a double-blind randomized controlled trial
 ## Related Claims
 - [AIGC feedback effects were strongest for organization and content, with more modest gains in language usage and writing motivation](aigc-feedback-organization-content-strongest-gains.md) — related
 - [AI-generated (GPT-4) feedback produced no greater linguistic progress than human tutor feedback among ENL students over six weeks](gpt4-feedback-no-superior-linguistic-progress-enl.md) — reports the opposite
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [In a 16-week quasi-experiment, A-Level STEM students receiving high-frequency automated marking scored 16.8 percentage points higher on a blind-graded final mock exam than control students with human marking](automated-marking-16-point-mock-gain-a-level-stem.md) — related
 - [Undergraduate data science students receiving structured AI feedback showed higher post-test critical thinking than matched controls receiving instructor feedback (adjusted difference 5.64 points)](structured-ai-feedback-higher-critical-thinking-psm.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis
-description: Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis
+title: "Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses"
+description: "Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses"
 id: rcr-knowledge-moderators-individual-guidelines
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Knowledge acquisition in RCR training benefits from individualized learning and application of ethical guidelines, and is hindered by mandatory status and purely theoretical emphasis
+# Knowledge gains in RCR training were larger in courses with individual learning and applied ethical guidelines, and smaller in mandatory and purely theoretical courses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
@@ -51,5 +51,4 @@ Meta-regression of knowledge-related learning from the included RCR studies; the
 - [High-school students and researchers tended to learn more from RCR training than higher-education students and non-research professionals](rcr-learner-group-differences-judgment.md) — related
 - [RCR courses produce a pooled mean effect of g = 0.52, with knowledge (0.64) and behavior (0.69) outcomes showing larger average effects than judgment (0.41)](rcr-training-pooled-main-effects.md) — related
 - [Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use](attitudes-after-one-supervised-use.md) — related
-- A blend of learning activities works best: students find learning by doing essential but not exclusively experiential learning — related
 - [Mandatory in-class group work improves students' respect, honesty and fairness toward assignment guidelines and class ethics compared with individual homework](group-work-improves-respect-for-assignment-guidelines.md) — related

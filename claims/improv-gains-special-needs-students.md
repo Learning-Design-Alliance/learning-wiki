@@ -50,7 +50,6 @@ Subgroup analysis within the Study 1 quasi-experimental comparison at the inner-
 - [Writing Skills](../learner-variables/writing-skills.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [A sequence of collaborative improv games increased word and sentence usage in high school students' journal writing](improv-games-increase-writing-fluency.md) — a broader claim this one bears on
+- [High school students' journal entries grew more in words and sentences during a sequence of collaborative improv games than in comparison writing classes or a prior baseline period](improv-games-increase-writing-fluency.md) — a broader claim this one bears on
 - [After improv exposure, growth in sentence usage exceeded growth in word usage, suggesting 'Yes, and...' was internalized as a writing prompt](sentence-over-word-growth-yes-and.md) — related
-- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [Peer response groups increase the number of idea units in English learners' writing but show no significant effect on composition quality or sentences written (Prater & Bermudez, 1993)](peer-response-groups-writing-idea-units.md) — related

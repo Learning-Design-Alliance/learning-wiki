@@ -42,10 +42,8 @@ Exploratory subgroup analysis (Results) of the 86-participant paired sample. A n
 > "No statistically significant differences were observed between medical and public health students in post-intervention improvement (74.21 ± 37.82 vs. 84.36 ± 41.15; t = − 0.89, P = 0.38). Similarly, no significant differences were identified according to gender, marital status, age group, or cumulative GPA (all P > 0.05)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed subgroup improvements cannot be right: medical 74.21 (n = 72) and public health 84.36 (n = 14) are both above the whole-sample improvement of 72.77 (n = 86). The overall t of 18.28 also does not fit the printed mean difference 72.77 ± 38.49, which gives about 17.5.
 
 ## Related Claims
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
 - [In one single-group pre-post study, clinical reasoning ability as the main outcome did not differ by general characteristics (p > .05)](general-characteristics-no-confounding-effects.md) — related
 - [None of the studied background variables (age group, sex, sexual orientation, marital status, IPV survivor status) significantly relate to changes in IPV self-efficacy](no-background-variable-effect-on-ipv-se-change.md) — related
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related

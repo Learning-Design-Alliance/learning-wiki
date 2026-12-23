@@ -39,7 +39,7 @@ A standardized 10-item questionnaire developed by John Brooke for measuring perc
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](../claims/vr-als-system-sus-76-good-usability.md) [+W]
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](../claims/termbot-sus-usability-83-25.md) [+W]
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](../claims/malinowskis-lens-sus-83.md) [+W]
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+M]
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+M]
 
 ## Related Products and Programmes
 

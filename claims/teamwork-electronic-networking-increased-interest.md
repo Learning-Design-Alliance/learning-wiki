@@ -46,7 +46,7 @@ Qualitative instructor commentary (Teacher B) from the Results section of the qu
 
 ## Related Claims
 - [Mobile-3G classroom use produced off-task use, network difficulties and classroom-design problems, and network troubles were linked to reduced student liking](mobile-classroom-issues-off-task-network-design.md) — reports the opposite
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
 - [Teachers commonly attribute increased student engagement to ILC-influenced instruction](ilc-attributed-student-engagement-gains.md) — a broader claim this one bears on
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [More PBL than LBL students report satisfaction with improved self-study ability (RR = 1.44)](pbl-satisfaction-self-study-ability.md) — related

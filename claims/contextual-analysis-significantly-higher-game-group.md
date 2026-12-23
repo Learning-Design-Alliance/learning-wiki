@@ -65,4 +65,4 @@ Qualitative analysis of open-ended questionnaire responses: control-group learne
 
 ## Related Claims
 - [Both the online role-playing game-based guide and the traditional online guide produced significant pretest-to-posttest learning effectiveness gains, with no significant difference between the two groups](game-guide-and-traditional-guide-both-significant-learning-gains.md) — related
-- [Motivation increased significantly from before activity to in activity in the game-based group but showed no significant stage-to-stage change in the traditional guide group](role-playing-guide-motivation-increase-during-activity.md) — related
+- [Self-reported motivation rose from before to during the activity in the game-based group and not significantly in the traditional guide group, but the groups did not differ at any stage](role-playing-guide-motivation-increase-during-activity.md) — related

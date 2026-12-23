@@ -46,7 +46,6 @@ Same 39-faculty quasiexperimental before-and-after study; nonparametric confirma
 
 ## Related Claims
 - [RSI scores differed from pre-test to post-test in one group with no comparison group (non-parametric Wilcoxon signed-rank test, p = 0.04776)](wilcoxon-confirms-rsi-difference.md) — related
-- [Wilcoxon Signed-Rank testing confirms a statistically significant positive median shift in theoretical scores after the WPMV module (p = 0.001)](wpmv-wilcoxon-median-shift-significant.md) — related
 - [An online nutrition course increased family medicine residents' nutrition knowledge test scores (p = 0.027) in a small pre-post study](online-nutrition-course-knowledge-increase-residents.md) — related
 - [After a 30-minute session on mentoring, nursing faculty rated their desire to mentor and mentorship's value as support higher than before, while perceived time burden did not change significantly](item-level-wtm-gains-time-burden-null.md) — a broader claim this one bears on
 - [Post-session self-reported knowledge of the session topic increased significantly (64.4% reported increase, P < 0.001)](post-session-knowledge-increase-64-percent.md) — related

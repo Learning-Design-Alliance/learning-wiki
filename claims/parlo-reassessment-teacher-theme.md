@@ -50,4 +50,3 @@ Qualitative theme from 84 semi-structured interviews with 35 PARLO teachers over
 - [PARLO raised ninth-grade end-of-course algebra and geometry test scores by a statistically significant 0.33 SD in a cluster randomized trial.](parlo-0-33-sd-algebra-geometry-achievement.md) — related
 - [PARLO's achievement benefit did not statistically differ by course enrollment, pretest score, baseline expectancy, race, or gender.](parlo-no-achievement-covariate-interactions.md) — related
 - [Qualitative interviews identify wiser engagement, greater self-efficacy, better emotion regulation, and greater resilience as perceived performance changes](qualitative-teacher-performance-changes-mbsr.md) — related
-- [PARLO teachers were significantly more likely than control teachers to plan a proficiency-based assessment system and to use traffic-light progress monitoring.](parlo-teacher-implementation-fidelity.md) — related

@@ -45,4 +45,3 @@ Observational comparison of teacher reliability during the clerkship study perio
 
 
 ## Related Claims
-- The gamified class attended more sessions and arrived late less often than the control class (78% vs 65% average attendance) — related

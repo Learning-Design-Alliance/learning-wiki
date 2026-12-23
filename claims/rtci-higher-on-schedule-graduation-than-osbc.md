@@ -48,7 +48,6 @@ Problems in the article itself, found on checking this page against it: Table 2'
 - [RTCi students scored significantly higher on the OSCE clinical skills examination than OSBC students](rtci-higher-osce-scores-than-osbc.md) — related
 - [RTCi and OSBC groups did not differ significantly in grade-weighted study scores after one year](rtci-osbc-no-significant-study-score-difference.md) — related
 - [RTCi students published significantly more papers per student than OSBC students, across all three journal-quality categories](rtci-higher-publication-output-than-osbc.md) — related
-- Limitations of the RTCi-OSBC trial: sample size, participant homogeneity, and short research duration may limit findings — related
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — related
 - [Nanshan (organ system-based curriculum) students scored significantly higher than traditional clinical medicine students on the OSCE Medical History Collection and Physical Examination modules](osbc-nanshan-higher-osce-history-physical-exam.md) — related
 - [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

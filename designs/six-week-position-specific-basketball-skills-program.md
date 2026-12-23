@@ -17,7 +17,7 @@ sources:
 # Six-week position-specific individual basketball skills development program
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A structured 80-minute individualized training session delivered 3 days per week for 6 weeks alongside regular team training. Players were "categorized into three primary positions: guards (n = 11), forwards (n = 9), and centers (n = 3)", and training plans were tailored to positional requirements. Sessions followed a printed four-phase structure (warm-up, main programme, cool-down, spot shooting), with position-specific drills such as pick-and-roll situations against passive defence and free-throw sets of 10 makes in a row.
@@ -40,8 +40,6 @@ A structured 80-minute individualized training session delivered 3 days per week
 - management of sport competition anxiety
 
 ### Claims
-- [Basketball Skills Program Reduces Competition Anxiety](../claims/basketball-skills-program-reduces-competition-anxiety.md) [+M]
-- [Basketball Skills Program Increases Mt Confidence](../claims/basketball-skills-program-increases-mt-confidence.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

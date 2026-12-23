@@ -49,8 +49,6 @@ Mann-Whitney U-test results (Table IV: p-values 0.021, 0.579, 0.131 for MCQ, pro
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group](mcq-authoring-higher-exam-mcq-score.md) — related
-- [Students surveyed reported highly positive attitudes toward the MCQ-authoring method and perceived benefits for understanding and problem-solving](survey-positive-attitudes-mcq-authoring.md) — related
+- [Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test](mcq-authoring-higher-exam-mcq-score.md) — related
 - [No difference between Sierra Leonean and UK trainees on the MCQ test, nine of 12 performance parameters, assessors' global impression, or completion time](no-difference-mcq-nine-parameters-global-impression.md) — related
-- Learners' metacognitive reading strategy type (global, problem-solving, or support) showed no statistically significant effect on reading test scores — related
 - [Successful readers out-use less successful readers on global and support strategies but not problem-solving strategies](successful-readers-global-support-strategy-difference.md) — related

@@ -45,7 +45,7 @@ The review states as background that "the learning experiences of children are e
 
 
 ## Related Claims
-- [Both gesture and picture enrichment enhanced children's test performance compared with non-enriched learning, with benefits persisting up to 6 months for concrete and abstract words](enrichment-benefits-persist-six-months.md) — related
+- [Gesture enrichment enhanced children's vocabulary test performance compared with non-enriched learning for up to 6 months, and picture enrichment did not differ from gesture enrichment](enrichment-benefits-persist-six-months.md) — related
 - [Gesture-enriched learning improves 8-year-olds' L2 vocabulary translation and free recall compared with non-enriched learning, persisting up to 6 months](gesture-enrichment-l2-vocabulary-children.md) — related
 - [Gesture and picture enrichment produced similar benefits on children's L2 vocabulary learning, contrary to adult findings favoring gestures](gesture-picture-similar-benefits-children.md) — related
 - [Children's age did not moderate gesture enrichment benefits on vocabulary test performance in Experiment 1](age-does-not-moderate-gesture-enrichment.md) — related

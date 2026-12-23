@@ -53,5 +53,4 @@ The article's abstract states this as a framing claim about why "Student growth 
 - [Value-added error rates apply to measuring both teacher and school performance in the upper elementary grades using student test score gain data](value-added-error-rates-teacher-and-school-upper-elementary.md) — related
 - [A low alpha for an error-prone covariate can attenuate, inflate, or artificially produce a spurious effect (phantom effect) in the coefficient of a perfectly reliable predictor](low-alpha-covariate-phantom-effect.md) — related
 - [Unprincipled inclusion of covariates ('garbage-can regression') can introduce rather than remove bias](garbage-can-regression-fallibility.md) — related
-- Estimated teacher performance is decomposed into persistent performance, transitory performance, match quality, and value-added error — related
 - [Random-assignment experiments find non-experimental teacher value-added predicts student achievement under random assignment, with coefficients statistically indistinguishable from one](vam-experimental-predictive-validity.md) — a narrower finding that bears on this claim

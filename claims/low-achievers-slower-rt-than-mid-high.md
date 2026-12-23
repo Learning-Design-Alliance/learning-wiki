@@ -48,9 +48,7 @@ One-way ANOVA over low (N = 101), mid (N = 415) and high achievers (N = 102) fou
 - [Processing Speed](../learner-variables/processing-speed.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Visual reaction time differed across BMI groups, with normal-weight students faster than underweight students, while auditory reaction time showed no effect — related
 - [Auditory and visual reaction time are moderately negatively correlated with academic performance in undergraduate medical and dental students](rt-moderate-negative-correlation-academic-performance.md) — a broader claim this one bears on
-- Female students had significantly faster reaction times than male students within each academic performance group — related
 - [Female students had faster visual reaction times and better academic performance than male students](female-faster-vrt-better-academic-performance.md) — related
 - [Reaction times and gender are the only independent predictors of academic performance, explaining 11% of variance](rt-and-gender-independent-predictors-academic-performance.md) — related
 - [High basic-knowledge scorers also showed significantly slower total reaction times across all fifteen questions than low scorers](high-scorers-slower-total-reaction-times.md) — reports the opposite

@@ -48,7 +48,7 @@ Narrative review principle attributed to Klingberg et al. (2005) and framed as c
 - [Whether EF gains are produced depends on how an activity is done: traditional tae kwon do reduced aggression while modern competitive martial arts worsened outcomes in juvenile delinquents](how-activity-done-matters-ef.md) — related
 - [EF training demands must keep increasing as children improve, or few gains will be seen](progressive-challenge-ef-training.md) — related
 - [Accumulated deliberate practice is associated with performance, explaining a domain-dependent share of its variance: about a quarter in games, 4% in education and under 1% in professions](deliberate-practice-improves-performance.md) — related
-- [Deliberate practice can expand short-term memory capacity beyond the conventional seven-item limit](deliberate-practice-expands-memory-capacity.md) — related
+- [A dissertation retells Ericsson's digit-recall experiment, in which deliberate practice let a subject recall far more than seven digits](deliberate-practice-expands-memory-capacity.md) — related
 - [Amount of accumulated deliberate practice distinguishes more from less accomplished musicians](deliberate-practice-hours-differentiate-musicians.md) — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — related
 - [Largest EF-training benefits emerge on the most demanding EF tasks and task conditions, so outcome measures must test the limits of children's EF abilities](demanding-tasks-reveal-ef-training-benefits.md) — related

@@ -52,7 +52,6 @@ Heterogeneity assessment of the 38-study random effects meta-analysis. The artic
 - [Study location accounts for 11.38% of the between-study heterogeneity in FCI gender gap estimates](study-location-explains-11-percent-heterogeneity.md) — related
 - [Effect sizes for gender differences in L2 achievement are highly heterogeneous across studies (I² = 89.82%)](high-heterogeneity-l2-gender-effect-sizes.md) — related
 - [Mean FCI scores differ significantly between male and female students at a moderate magnitude favoring male students (g = 0.61) across international PER studies](fci-gender-gap-moderate-favoring-males.md) — related
-- Effect size estimates for hands-on science interventions are highly heterogeneous across studies — related
 - [Effect sizes across the included studies are highly heterogeneous (I² = 91.37%), indicating moderating factors](high-heterogeneity-innovative-models-critical-thinking.md) — related
 - [Most individual studies report positive gender gaps in mean FCI scores, with effect sizes ranging from -0.15 to 1.5](fci-individual-study-gaps-range.md) — related
 - [Study location (NA vs non-NA) significantly moderates the FCI gender gap, with wider gaps in NA-based studies](study-location-moderates-fci-gender-gap.md) — related

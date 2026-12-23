@@ -60,8 +60,6 @@ Document analysis of 98 computer science syllabi from 54 R1 universities, coded 
 - [A majority of faculty believe student evaluation methods require significant change, and preferences tilt toward disclosure-based permission regimes over bans](faculty-demand-assessment-transformation-permission-regimes.md) — related
 - [Nearly all top-50 universities provide faculty GenAI guidelines, with 94% emphasizing establishing and communicating course-specific GenAI policies](faculty-guidelines-course-specific-genai-policies.md) — related
 - [Most students favour allowing ChatGPT in assessments if tasks require original thinking or guidance is provided](students-favor-guided-chatgpt-allowed-assessments.md) — related
-- Most university AI policies are written as neutral suggested guidelines rather than strongly subjective or objective mandates — related
-- Institutions diverge in default GenAI permission stances, ranging from unauthorized-unless-authorized to program-level carve-outs where instructors may not ban AI use — related
 - [Academic publishers permit declared GenAI use and AI-text detection tools show significant limitations, undermining prohibition-and-detection approaches](genai-publishers-permit-declared-use.md) — related
 - [By analogy with mathematics, where computers severely reduced the need for computation, syntax and algorithmic implementation in computing education might shift to AI assistive tools while learners retain design and evaluation](syntax-implementation-shift-to-ai-assistive-tools.md) — related
 - [Scores were significantly higher on course components where CodeTutor was allowed than where it was prohibited](codetutor-allowed-higher-scores.md) — related

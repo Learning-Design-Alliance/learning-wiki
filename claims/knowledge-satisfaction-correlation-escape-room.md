@@ -42,9 +42,8 @@ Pearson correlation analysis among the outcomes (n = 43) found knowledge "positi
 > "intensive care knowledge was positively correlated with satisfaction (r = 0.705, P < 0.01), other outcomes were not correlated (all P > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the post-training T-TAQ total is 149.77 ± 8.90 on a scale whose maximum is 150 (30 items scored 1 to 5), and the five post-training dimension scores add up to only about 144.
 
 ## Related Claims
 - [Prior escape room game experience relates to knowledge and satisfaction but not teamwork attitudes](escape-room-experience-predicts-knowledge-satisfaction.md) — related
 - [Intensive care knowledge scores rose from pre-test to post-test after escape room training among ICU new nurses, in one uncontrolled pre-post study](escape-room-intensive-care-knowledge-gains.md) — related
-- [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](escape-room-satisfaction-willingness-icu-new-nurses.md) — related

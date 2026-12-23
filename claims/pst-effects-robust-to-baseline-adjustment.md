@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA
-description: Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA
+title: "Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers"
+description: "Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers"
 id: pst-effects-robust-to-baseline-adjustment
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA
+# Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` After adjusting for baseline imbalances, adjusted post-test scores remained significantly higher in the PST group than the control group for SP and DP. [→ Tutal V 2026](#tutal-v-2026)
+`q3 i3` After adjusting for baseline imbalances, adjusted post-test ratings of perceived capacity remained significantly higher in the PST group than the control group for simple (SP) and dangerous (DP) attacks. [→ Tutal V 2026](#tutal-v-2026)
 
 ## Evidence
 

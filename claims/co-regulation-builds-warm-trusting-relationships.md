@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Using co-regulation strategies helped facilitators and youth build warm, trusting relationships
-description: Using co-regulation strategies helped facilitators and youth build warm, trusting relationships
+title: "Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships"
+description: "Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships"
 id: co-regulation-builds-warm-trusting-relationships
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-23
 sources:
   - id: tingey-2023
     resource: "https://www.acf.hhs.gov/opre"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# Using co-regulation strategies helped facilitators and youth build warm, trusting relationships
+# Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -54,11 +53,9 @@ Section II.C qualitative findings from facilitator interviews and youth focus gr
 - [School-level constraints prevented two of nine sites from using the four-part written praise strategy](school-constraints-blocked-written-praise-two-sites.md) — related
 - [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
 - [Social dynamics — trust, friendship, openness, and rudeness — shape the effectiveness of dialogic interactions](trust-and-social-dynamics-shape-dialogic-effectiveness.md) — related
-- Participants and school staff reported improved attendance and reduced tardiness among Compass Care students — related
 - [Educator social-emotional competency and wellbeing contribute to warm student-teacher relationships and to trusted adults who model stress management for students](educator-wellbeing-supports-student-relationships.md) — related
 - [Antecedent-focused emotion regulation strategies are linked to higher-quality teacher-student interactions and better classroom management](antecedent-emotion-regulation-better-interactions.md) — related
 - [School designs supporting caring, continuous student-teacher relationships better address trauma and strengthen achievement than traditional factory-model schools](relationship-centered-designs-beat-factory-model.md) — related
 - [Compass Care participants reported increased student self-advocacy and confidence in asking for help](compass-care-student-self-advocacy.md) — related
-- Compass Care participants reported trusting relationships with staff that improved students' comfort, safety, and emotional expression at school — related
 - [Students welcomed the professional writers’ specialist expertise, encouragement and help with idea generation in co-taught lessons](professional-writers-expertise-welcomed-students.md) — related
 - [Students in grades 5-9 reported generally positive experiences with Brain Agents, citing improvements in self-awareness, focus, and emotional regulation](brain-agents-positive-student-experience.md) — related

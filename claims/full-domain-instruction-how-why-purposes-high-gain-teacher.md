@@ -42,7 +42,7 @@ Multiple case study coding of five transcribed sessions per teacher for eight st
 > "the H-teacher's students who made large gains (high change score students) were provided with domain instruction during acquisition/early consolidation phases that fully conveyed how and why readers set purposes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says eight case-study students, but the coding tables and figures list six.
 
 ## Related Claims
 - [Feedback on domain information (partial and full feedback on how and why readers set purposes) was provided only to the high-gain teacher's high-change students](domain-feedback-key-ingredient-scaffolding.md) — related

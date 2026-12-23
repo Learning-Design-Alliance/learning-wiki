@@ -17,7 +17,7 @@ sources:
 # CDIO-ILB structure: three same-semester courses (one foundational at 50%, two supporting at 25% each) around an industry-driven PBL project
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An integrated learning block (ILB) is formed by the interconnectivity of at least two courses; at Sheridan's School of MEET it combines three engineering courses offered in the same semester with a unified mission and learning outcomes. The block's deliverables are based on designing an engineering system or subunit in a project-based learning environment, with the design course as the "Foundational Course (50%)" and two supporting courses at 25% each, coordinated by a CDIO-ILB coordinator. An ILB committee with course leads, the coordinator, the Associate Dean, and industry invitees governs the block.
@@ -39,7 +39,6 @@ An integrated learning block (ILB) is formed by the interconnectivity of at leas
 - CDIO competencies (Conceive, Design, Implement, Operate)
 
 ### Claims
-- [First Year Cdio Ilb Twelve Teams Three Projects](../claims/first-year-cdio-ilb-twelve-teams-three-projects.md) [+M]
 
 ## Related Designs
 - 

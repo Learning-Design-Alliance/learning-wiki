@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1971
 sources:
   - id: chase-1971
-    resource: "https://scholar.google.com/scholar?q=Perception+in+Chess+Chase+Simon"
-    title: "Chase, W. G., & Simon, H. A. (1971). Perception in Chess. Carnegie-Mellon University Report #71-16. https://scholar.google.com/scholar?q=Perception+in+Chess+Chase+Simon"
+    resource: "https://doi.org/10.1016/0010-0285(73)90004-2"
+    title: "Chase, W. G., & Simon, H. A. (1971). Perception in Chess. Carnegie-Mellon University Report #71-16. https://doi.org/10.1016/0010-0285(73)90004-2"
     author: "Chase, W. G., & Simon, H. A."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Chase 1971
 
-Chase, W. G., & Simon, H. A. (1971). Perception in Chess. Carnegie-Mellon University Report #71-16. https://scholar.google.com/scholar?q=Perception+in+Chess+Chase+Simon
+Chase, W. G., & Simon, H. A. (1971). Perception in Chess. Carnegie-Mellon University Report #71-16. https://doi.org/10.1016/0010-0285(73)90004-2
 
 `q2 · i?` · `causal · r1`
 

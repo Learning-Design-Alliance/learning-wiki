@@ -65,4 +65,3 @@ Secondary analysis of the high-achievement threshold (≥85 points) in the same 
 ## Related Claims
 - [PBL interns show higher diagnostic accuracy and higher guideline-concordant therapeutic decision-making than lecture-taught interns in esophageal cancer teaching](pbl-diagnostic-accuracy-guideline-concordance-esophageal.md) — related
 - [Structured PBL is associated with higher overall clinical reasoning scores than conventional lectures in esophageal cancer teaching for medical interns](pbl-higher-clinical-reasoning-esophageal-cancer-interns.md) — related
-- Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts — related

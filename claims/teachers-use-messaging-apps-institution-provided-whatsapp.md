@@ -45,5 +45,4 @@ First online survey (Google Forms, Spanish) of 282 university and vocational tea
 
 
 ## Related Claims
-- Changes in messaging-app use during the COVID-19 pandemic were significantly related to teachers' sector, discipline, and gender — related
 - [Teachers rate agenda facilitation and FAQ answering as the most useful chatbot use cases, and the two preferences are significantly associated](agenda-faq-top-chatbot-use-cases.md) — related

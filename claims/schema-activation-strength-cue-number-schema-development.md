@@ -65,6 +65,4 @@ Second hypothesis of the same claim, derived from social presence theory: text-b
 
 ## Related Claims
 - [CASTLE's cognitive influence hypothesis states that (para-)social processes influence selection, organization, integration, and retrieval of information](parasocial-processes-influence-cognitive-processing.md) — related
-- CASTLE's activation hypothesis states that social cues activate social schemata and trigger social processes — a broader claim this one bears on
 - [Degree of anthropomorphism attributed to the agent was shaped by both interaction modality and, within audio conditions, voice accent](anthropomorphism-shaped-by-modality-and-accent.md) — related
-- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — related

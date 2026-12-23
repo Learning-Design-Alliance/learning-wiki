@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SES NXT reduces youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)"
-description: "SES NXT reduces youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)"
+title: "SES NXT reduces parent- or youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)"
+description: "SES NXT reduces parent- or youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)"
 id: ses-nxt-reduces-school-attendance-difficulties
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# SES NXT reduces youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)
+# SES NXT reduces parent- or youth-reported difficulties going to and staying at school relative to waitlist (Cohen's d = 0.79)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium

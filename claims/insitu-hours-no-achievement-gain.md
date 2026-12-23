@@ -46,4 +46,3 @@ Comparison of the two conditions in the quasi-experiment: the applied experience
 
 ## Related Claims
 - [Pre-service teachers in an embedded-design inclusive education course recorded significantly higher pedagogical content knowledge posttest scores than peers in an applied-experience condition](embedded-design-higher-pck-posttest.md) — related
-- The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge — related

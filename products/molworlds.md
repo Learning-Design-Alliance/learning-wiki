@@ -22,7 +22,7 @@ MolWorlds is a computer-based, 13-level narrative-driven adventure simulation ga
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Game-based learning resolved more misconceptions than baseline while the interactive simulation showed only a trending improvement, with no difference between the two interventions](../claims/cl-gbl-immediate-misconception-resolution.md) [+M]
+- [Students who played a learning game resolved more misconceptions than a non-randomised baseline group, simulation users only tended to, and the randomised game and simulation groups did not differ](../claims/cl-gbl-immediate-misconception-resolution.md) [+M]
 - [The game-based learning environment generated longer voluntary use than the simulation, especially among frequent game-players](../claims/cl-gbl-longer-voluntary-use-gamers.md) [+M]
 
 ## Related Products and Programmes

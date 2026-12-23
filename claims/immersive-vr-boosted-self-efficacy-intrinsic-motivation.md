@@ -51,10 +51,10 @@ The review reports, citing Makransky et al. (2019), a comparison of three learni
 ## Related Claims
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — a broader claim this one bears on
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
 - [Conventional training received significantly higher ratings for perceived realism and immersion than VR-based training (r=0.774)](conventional-training-higher-realism-immersion.md) — reports the opposite
-- [Students' ratings for medical safety awareness and radiation protection rose significantly from pre-test to post-test after VR-based training in one single-group pre-post study with no comparison group (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
+- [Students rated their medical safety awareness and radiation protection higher after VR-based training than after conventional training, which all of them completed first (r=0.856)](vr-training-higher-safety-awareness-ratings.md) — related
 - [All participants reported higher teaching self-efficacy after the teaching-simulation training](teaching-simulation-training-raises-self-efficacy.md) — related
 - [In a piloted virtual reality WIL, most students reported improved crisis-problem-solving understanding and high enjoyment](vr-wil-crisis-pilot-outcomes.md) — related
 - [VR improved movement-based transfer test performance versus reading in security training, while learning in VR without the possibility to act was detrimental](vr-transfer-benefit-but-actionless-vr-detrimental.md) — related
@@ -63,7 +63,6 @@ The review reports, citing Makransky et al. (2019), a comparison of three learni
 - [Mental simulation training increased children's reading motivation in both grades, while control-group motivation showed no significant change](mental-simulation-training-raises-reading-motivation.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
 - [Integrating virtual reality and gamification increased students' learning outcomes, motivation, engagement, and self-efficacy](gamified-vr-increased-learning-outcomes-motivation-engagement-self-efficacy.md) — a broader claim this one bears on
-- An LX design integrating an immersive VR simulation in an inquiry-based Physics learning environment was enacted with 109 high-school students and evaluated for conceptual learning gains — related
 - [Trainee teachers who receive voice training with VR classroom simulations show greater improvement in communication self-efficacy in noise than those receiving an information session only](vr-voice-training-greater-self-efficacy-gains-than-information-only.md) — related
 - [Virtual-reality delirium training increased nurses' empathy and knowledge, with larger empathy gains when VR preceded didactic instruction](vr-delirium-empathy-order-effect.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
@@ -85,7 +84,7 @@ The review reports, citing Makransky et al. (2019), a comparison of three learni
 - [VR and AR interventions in higher education science programs span the academic crossing, from introductory courses to advanced laboratory work](vr-ar-applied-across-academic-stages.md) — a broader claim this one bears on
 - [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
 - [Highly immersive didactic VR significantly improves mental states in young adulthood, raising activation, excitement, tone and euphoria and reducing asthenia](high-immersion-vr-improves-mental-states.md) — related
-- [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — a broader claim this one bears on
+- [In a review of VR-based learning, 18 of 37 primary studies (48.6%) reported affective benefits such as motivation and engagement, fewer than reported cognitive benefits (24, 64.9%)](vr-affective-outcomes-most-consistently-reported.md) — a broader claim this one bears on
 - [Students rated the immersive VR flight-simulation experience higher than the desktop experience on realism, immersion/usability, satisfaction/value, and overall training quality](vr-flight-sim-favorable-experience.md) — related
 - [Secondary physics students in a class using VR simulations reported higher motivation than a class doing conventional laboratory work](vr-instruction-higher-learner-motivation.md) — related
 - [Secondary physics students in a class using VR simulations scored higher on a conceptual post-test than a class doing conventional laboratory work](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related

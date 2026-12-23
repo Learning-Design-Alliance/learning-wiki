@@ -47,4 +47,3 @@ Internal modified Delphi at the authors' institution: seven participants watched
 
 ## Related Claims
 - [An external Delphi panel of 13 expert RARP surgeons reached 100% consensus on a final inventory of 13 critical steps and 52 sub-steps after three iterations](delphi-rarp-inventory-13-steps-52-substeps.md) — related
-- Panel feedback led to removal of 4 sub-steps and addition of 2 skip patterns covering anterior versus posterior prostate approach and timing of lymph node dissection — related

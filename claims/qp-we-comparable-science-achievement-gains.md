@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Question prompt and worked example scaffolds produce comparable gains in primary students' scientific achievement"
-description: "Question prompt and worked example scaffolds produce comparable gains in primary students' scientific achievement"
+title: "Primary students' science achievement rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two"
+description: "Primary students' science achievement rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two"
 id: qp-we-comparable-science-achievement-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Question prompt and worked example scaffolds produce comparable gains in primary students' scientific achievement
+# Primary students' science achievement rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -42,12 +42,12 @@ Quasiexperimental study of 68 fourth-grade students in two intact classes analyz
 > "the posttest scores of both QP ( M pre = 48.76, M post = 72.12; t (33) = 7.62, p < 0.001) and WE ( M pre = 45.41, M post = 71.71; t (33) = 7.68, p < 0.001) were significantly higher than their respective pretest scores"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed figures conflict: reasoning posttest means (worked examples 0.73, question prompts 1.02) contradict the reported worked-example advantage; the satisfaction interaction F(1,66) = 4.46 gives p = 0.038, not 0.0038; intrinsic load t = 1.62 does not fit d = 0.78.
 
 ## Related Claims
-- [Both scaffolds equally improve primary students' claim-construction skills, with no group advantage](claim-skills-equal-across-scaffolds.md) — related
-- [Worked examples raise learning satisfaction while question prompts do not; both scaffolds raise relevance comparably](satisfaction-gain-only-for-worked-examples.md) — related
-- [Worked examples outperform question prompts for improving primary students' evidence skills in scientific argumentation](worked-examples-beat-question-prompts-evidence-skills.md) — related
-- [Worked examples outperform question prompts for improving primary students' reasoning skills in scientific argumentation](worked-examples-beat-question-prompts-reasoning-skills.md) — related
-- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](worked-examples-advantage-low-prior-knowledge-students.md) — related
-- [Worked examples impose lower extraneous cognitive load than question prompts, with equal intrinsic load](worked-examples-lower-extraneous-cognitive-load.md) — related
+- [Primary students' claim-construction skills rose from pretest to posttest with either question prompts or worked examples, with no significant difference between the two](claim-skills-equal-across-scaffolds.md) — related
+- [Primary students' self-rated learning satisfaction rose with worked examples but not significantly with question prompts, while self-rated relevance rose with both](satisfaction-gain-only-for-worked-examples.md) — related
+- [Primary students taught with worked examples gained more in evidence skills for scientific argumentation than a class taught with question prompts](worked-examples-beat-question-prompts-evidence-skills.md) — related
+- [Primary students taught with worked examples were reported to gain more in reasoning skills for scientific argumentation than a class taught with question prompts](worked-examples-beat-question-prompts-reasoning-skills.md) — related
+- [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — related
+- [Primary students taught with worked examples reported lower extraneous cognitive load than a class taught with question prompts, with no significant difference in intrinsic load](worked-examples-lower-extraneous-cognitive-load.md) — related

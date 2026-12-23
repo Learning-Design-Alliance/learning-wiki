@@ -46,6 +46,5 @@ Correlational analysis of main questionnaire responses cross-tabulating reported
 
 ## Related Claims
 - [Around 80% of engineering students found EVS handsets useful or very useful for their Mathematics learning](evs-students-rate-handsets-useful.md) — a broader claim this one bears on
-- 88% of engineering students consider EVS appropriate for teaching Mathematics despite the difficulty of writing suitable questions — related
 - [Students rank understanding-checks, problem identification and interactivity as the top benefits of EVS use, with fun ranked last](evs-benefit-ranking-feedback-top.md) — related
 - [Even students who do not view handsets as useful report being more likely to participate in classes where handsets are used](evs-participation-among-sceptical-students.md) — related

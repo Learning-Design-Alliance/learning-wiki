@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-testing yields significantly better retention than pre-testing when total retrieval-practice time is held comparable (position effect)
-description: Post-testing yields significantly better retention than pre-testing when total retrieval-practice time is held comparable (position effect)
+title: "Post-testing yields significantly better retention than pre-testing with the same quiz questions, even though the pre-testing group spent longer in training (position effect)"
+description: "Post-testing yields significantly better retention than pre-testing with the same quiz questions, even though the pre-testing group spent longer in training (position effect)"
 id: quiz-position-post-beats-pre-latimier
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Post-testing yields significantly better retention than pre-testing when total retrieval-practice time is held comparable (position effect)
+# Post-testing yields significantly better retention than pre-testing with the same quiz questions, even though the pre-testing group spent longer in training (position effect)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Leveling up lessons preceding the source lesson improves Review Exercise accuracy, indicating transfer of learning benefits across lessons within a skill
-description: Leveling up lessons preceding the source lesson improves Review Exercise accuracy, indicating transfer of learning benefits across lessons within a skill
+title: "Duolingo learners who had leveled up the lessons before a source lesson answered its Review Exercises more accurately, which the authors interpret as transfer across lessons within a skill"
+description: "Duolingo learners who had leveled up the lessons before a source lesson answered its Review Exercises more accurately, which the authors interpret as transfer across lessons within a skill"
 id: leveling-up-benefit-transfers-across-lessons
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Leveling up lessons preceding the source lesson improves Review Exercise accuracy, indicating transfer of learning benefits across lessons within a skill
+# Duolingo learners who had leveled up the lessons before a source lesson answered its Review Exercises more accurately, which the authors interpret as transfer across lessons within a skill
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Learners who leveled up lessons preceding the Review Exercise source lesson, without leveling the source lesson itself, showed clear improvements in Review Exercise accuracy. [→ Lucy Portnoff 2021](#lucy-portnoff-2021)
+`q2 i?` Learners who leveled up lessons preceding the Review Exercise source lesson, without leveling the source lesson itself, answered Review Exercises more accurately than learners who had not leveled up either; learners chose whether to level up. [→ Lucy Portnoff 2021](#lucy-portnoff-2021)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Lucy Portnoff, Erin Gustafson, Klinton Bicknell and Joseph Rollinson. (2021). Me
 
 `q2 · i?` · `causal · r2`
 
-Secondary result of the same Review Exercise regression discontinuity analysis: the article reports "clear improvements in Review Exercise accuracy stemming from leveling up any lessons preceding the source lesson", which the authors interpret as the benefit of studying one lesson transferring to other lessons. No effect size is printed.
+Secondary contrast from the same Review Exercise regression model, but not its cut-off comparison, so self-selection into leveling up is not controlled: the article reports "clear improvements in Review Exercise accuracy stemming from leveling up any lessons preceding the source lesson", which the authors interpret as the benefit of studying one lesson transferring to other lessons. No effect size is printed.
 
 > "Although the learners captured in the Lower Level coefficients had not leveled up the source lesson to Level 1, we see clear improvements in Review Exercise accuracy stemming from leveling up any lessons preceding the source lesson."
 

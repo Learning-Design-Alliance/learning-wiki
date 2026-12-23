@@ -48,4 +48,3 @@ Instrument development analysis via SPSS: product moment correlation rxy for the
 ## Related Claims
 - [AITAQS dimension reliabilities fall within 0.721–0.745 Cronbach's α, exceeding acceptability thresholds, with all CR values above 0.7 though some AVE values fall below 0.5.](aitaqs-reliability-alpha-cr-ave.md) — related
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
-- All wireframe-outcome test items in the study were valid and reliable (Cronbach's Alpha > 0.60) — related

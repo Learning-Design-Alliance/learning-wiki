@@ -40,7 +40,7 @@ The authors recommend combining conceptual change texts with web devices: "Throu
 ## Claims
 
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](../claims/video-animation-features-student-perspectives.md) [+W]
-- [The quantity of videos and 3D animations was related to success in remedying misconceptions: where materials were quite limited, incorrect or partly true answers remained high](../claims/material-quantity-related-to-misconception-remediation.md) [~W]
+- [The authors judged that incorrect or partly true answers stayed high in units with few videos and 3D animations, but did not test the relationship](../claims/material-quantity-related-to-misconception-remediation.md) [~W]
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](../claims/videos-3d-animations-remedy-misconceptions.md) [+W]
 
 ## Related Strategies

@@ -61,7 +61,7 @@ This article reports, citing the review by Sharif, Narain and Ogowewo (2025) spa
 > "While evidence suggests that these immersive technologies can foster deeper learning and motivation, findings regarding their overall effectiveness compared to traditional teaching methods are mixed. Factors such as cognitive load, individual learner differences, and technical challenges significantly influence outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed control-group statistics cannot be right: a gain of 0.78 with SD 0.577 in 40 students is reported as t = 0.246, not significant (it gives t of about 8.5), the gain does not equal 12.78 minus 12.10, and online learning environment has the same problem (gain 1.10, SD 0.810, t = 0.079). The post-test comparison (t = 7.590) does fit its means and SDs.
 
 ## Related Claims
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related

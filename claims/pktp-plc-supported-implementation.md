@@ -46,7 +46,7 @@ Developmental evaluation of PKTP's first full year (2016-17) across 18 classroom
 
 ## Related Claims
 
-- [Participation in mathematics PLC changed teachers' collaboration norms, understanding of mathematics and its teaching, and ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
+- [Studies of mathematics PLC describe participating teachers as changing their collaboration norms, their understanding of mathematics and its teaching, and their ability to design and carry out teaching](plc-participation-changes-teacher-norms-understanding-practice.md) — the general claim this finding bears on, with the studies behind it
 - [PKTP family learning activities created opportunities for informal teacher-family relationships and a greater sense of community](pktp-family-activities-built-informal-relationships.md) — related
 - [Online professional development offers potential advantages of reduced travel costs, increased convenience, and community building among participants](online-pd-reduces-travel-supports-community.md) — related
 - [Attending to affect in co-design supports community formation and cross-scale transfer](attending-to-affect-in-co-design-supports-community-and-cross-scale-transfer.md) — related
@@ -57,6 +57,5 @@ Developmental evaluation of PKTP's first full year (2016-17) across 18 classroom
 - [Geographic distance and insufficient internet bandwidth can derail rural schools' plans for cross-school professional learning communities](rural-distance-and-bandwidth-derail-plans-for-cross-school-plcs.md) — related
 - [Participating in scoring performance assessments builds teacher capacity in several ways](scoring-activities-build-teacher-capacity.md) — related
 - [Teachers participating in learning studies develop an increased ability to discern critical features of a learning object and shift from general to content-specific ways of offering the object of learning](teachers-learning-study-critical-features-shift.md) — related
-- PLC was implemented in different ways and with different levels of understanding across schools, and was judged not ready for a large-scale trial — related
 - [Teacher interviews indicate the intervention may work partly through improved classroom management, efficient lesson planning, and PLC-supported collaborative discussion](interview-mechanisms-management-planning-plc.md) — related
 - [During a rural mathematics oTPD, teachers adopted more careful and concise mathematics language and used communities of practice to deepen understanding](otpd-community-practice-math-discourse-language.md) — related

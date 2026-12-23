@@ -40,11 +40,10 @@ One-way between-subjects ANOVA on tracked navigation data from the learning stag
 > "the mean percentage spent navigating inside the conceptual 5 × 5 object grid for desktop learning (M = 0.24, SD = 0.06) was significantly lower than the mean percentage spent navigating inside the conceptual 5 × 5 object grid for HMD learning (M = 0.80, SD = 0.08) and real world learning (M = 0.78, SD = 0.04)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed results conflict: the avatar effect in the low detail environment is given in opposite directions in the results section and in the abstract and discussion, and its p = 0.026 exceeds the stated alpha of .025; the HMD versus desktop mean difference (-0.083) lies outside its printed 95% CI (-0.254 to -0.089).
 
 ## Related Claims
-- [Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning](real-world-hmd-desktop-placement-error-ordering.md) — related
-- [HMD learning produced statistically significant higher object placement accuracy than desktop learning in the high detail virtual environment](hmd-beats-desktop-high-detail-object-location-memory.md) — related
+- [Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop](real-world-hmd-desktop-placement-error-ordering.md) — related
+- [In a high-detail virtual environment, participants who learned object locations with a head-mounted display placed them more accurately than those who learned on a desktop](hmd-beats-desktop-high-detail-object-location-memory.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
-- [Fidelity and level of immersion interacted, as did fidelity and avatar, in determining object placement error](fidelity-immersion-avatar-interactions-placement-error.md) — related
 - [XR participants spent longer in the learning activity than Desktop participants (mean session time 723.7 s vs 578.5 s)](xr-longer-session-time-engagement.md) — related

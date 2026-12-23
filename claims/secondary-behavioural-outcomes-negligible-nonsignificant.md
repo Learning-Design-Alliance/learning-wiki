@@ -43,10 +43,7 @@ The review's multilevel meta-analysis of secondary behavioural outcomes reports 
 
 ## Related Claims
 - [Universal school-based SEL programs improve students' behaviour, with a small and, in recent randomised trials, negligible effect on academic achievement](sel-programs-improve-behavior-and-achievement.md) — reports the opposite
-- Properly conducted LRE programs can reduce delinquent tendencies and improve citizenship attitudes — reports the opposite
 - [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — reports the opposite
-- Adolescent substance use is associated with low academic outcomes, delinquency, and risky sexual behaviors, per cited prior work — related
-- Individualized homework outperforms non-individualized homework in achievement, attitudes, and conduct — related
 - [Environmentally focused interventions appear to be particularly effective for reducing delinquency and drug use](environmentally-focused-interventions-delinquency-drug-use.md) — reports the opposite
 - [Self-regulation interventions showed positive associations with distal outcomes: academic achievement in 11 of 13 studies (85%), substance abuse in 4 of 5 (80%), and conduct disorders, social skills, depression, behavioral problems, and school suspensions in all reporting studies.](sr-interventions-positive-distal-outcomes-academic-substance-conduct.md) — related
 - [SEL interventions improve attitudes, self-regulation, behaviour, and academic performance across reported effect-size ranges](sel-interventions-improve-school-outcomes.md) — reports the opposite
@@ -55,5 +52,4 @@ The review's multilevel meta-analysis of secondary behavioural outcomes reports 
 - [Greenspace schoolyards improve students' social interactions and relationships, but not pro-social behaviour](greenspace-schoolyards-improve-social-relationships.md) — related
 - [Empathy's association with student outcomes, especially cognitive achievement, is weakest and largely non-significant](teacher-empathy-student-outcomes-weakest.md) — related
 - [School-only substance use interventions such as HeadOn and SUPEP improved knowledge and attitudes without corresponding behavioural change](school-only-interventions-knowledge-attitude-no-behaviour-change.md) — related
-- SPOKES showed no statistically significant effect on secondary social and behavioural outcomes at immediate post-test — a narrower finding that bears on this claim
 - [The Learning Together Intervention improves well-being and reduces bullying, police contact and substance use in secondary schools (SIGN grade A)](learning-together-intervention-secondary-wellbeing-bullying.md) — related

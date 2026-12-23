@@ -65,4 +65,3 @@ Cohort-level questionnaire results on GenAI usage (Fig. 1(b)). The article repor
 
 
 ## Related Claims
-- GenAI-related misconduct allegations rose from 11.9% of all misconduct cases in 2023 to 36.9% in 2025 against a stable total caseload — related

@@ -64,16 +64,11 @@ The same behavioral correlation analysis in the Results section shows sentence c
 
 
 ## Related Claims
-- Reading-defined regions uniquely predict distinct cognitive subcomponents: LSTG for phonetic representation, LSMG for phonological awareness, and LITG for orthography-phonology mapping — related
-- For sentence comprehension regions, LPHP thickness is correlated with morphological awareness and RV1 thickness with orthography-semantic mapping — related
-- The word-reading and comprehension cortical regions are specific to their respective reading level: cross-level correlations were nonsignificant after FDR correction — related
 - [Morphological awareness is a significantly stronger correlate of adult reading comprehension than phonological awareness and RAN](morphological-awareness-stronger-than-phonological-ran.md) — related
 - [Semantic ability correlates with phonological awareness, rapid naming, and both decoding measures in children with dyslexia](semantics-correlates-pa-ran-decoding.md) — related
 - [The oral–silent reading difference increases with reading experience, plausibly because a less extensive orthographic lexicon forces dyslexic readers to rely on phonological processing during silent reading](oral-silent-divergence-increases-with-reading-experience.md) — related
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](phonological-orthographic-efficiency-predicts-esl-reading.md) — related
-- In Chinese children aged 10-12, oral word reading efficiency is positively correlated with cortical thickness in the LSTG, LITG, LSMG and RSTG — related
 - [Pseudoword decoding, orthographic knowledge, and phonological awareness show moderate relationships with adult reading comprehension (rs .34–.42)](moderate-metalinguistic-pseudoword-adult-comprehension.md) — related
-- Phonological awareness significantly predicts Chinese word reading even among children taught without any phonetic coding system — related
 - [In Morris et al. (2012), the phonological (phonics-including) intervention alone showed no significant reading benefits, while conditions adding orthographic and semantic instruction did](morris-2012-phonology-alone-not-significant.md) — related
 - [The correlation between morphological awareness and reading comprehension is r = .536 in school-aged readers of English](ma-reading-comprehension-correlation.md) — related
 - [Developmentally, the association of code-based strategies with Chinese word reading decreases while that of meaning-based strategies (morphological awareness and vocabulary) increases](developmental-shift-code-based-to-meaning-based-word-reading.md) — reports the opposite

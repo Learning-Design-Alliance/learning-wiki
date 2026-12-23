@@ -66,6 +66,5 @@ Problems in the article itself, found on checking this page against it: The cont
 ## Related Claims
 - [Casper SJT and MMI scores are significantly associated with Service award receipt](casper-mmi-predict-service-awards.md) — related
 - [Admissions-assessment associations with award outcomes show domain specificity aligned with assessment constructs](admissions-assessment-domain-specificity.md) — a broader claim this one bears on
-- Cohort year effects did not significantly improve model fit for any award outcome — related
 - [MCAT scores are significantly associated with receipt of an Academic award in medical school](mcat-predicts-academic-awards.md) — related
 - [Top-quintile MCAT performers were not significantly more likely to receive an Academic award](mcat-top-quintile-academic-award-null.md) — related

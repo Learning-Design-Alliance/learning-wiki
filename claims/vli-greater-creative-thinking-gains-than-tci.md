@@ -49,7 +49,6 @@ Quasi-experiment with 60 VLI and 60 TCI female learners; paired t-tests on Gilfo
 
 ## Related Claims
 - [Both high and low proficiency VLI subgroups outperformed their TCI counterparts in posttest creative thinking](vli-outperformed-tci-both-proficiency-levels.md) — a narrower finding that bears on this claim
-- VLI and TCI groups did not differ significantly in creative thinking before instruction — related
 - [Low-proficiency learners showed the largest creative thinking gains under virtual learning instruction](vli-largest-gains-low-proficiency-learners.md) — a narrower finding that bears on this claim
 - [VLI learners held more positive attitudes toward the learning situation than TCI learners](vli-more-positive-attitudes-than-tci.md) — related
 - [Instruction through Telegram groups produces significantly higher intermediate EFL reading comprehension post-test scores than traditional classroom instruction](telegram-group-instruction-improves-reading-comprehension-posttest.md) — related

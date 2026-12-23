@@ -46,5 +46,3 @@ FCE feature-group experiments built three models per group (all features, exclud
 
 
 ## Related Claims
-- A broad linguistic feature set yields 73.2% classification accuracy for three-level proficiency scoring of TOEFL11 essays — related
-- The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Exploratory HDBSCAN clustering suggests integrated cross-domain familiarity, including conceptual PBF knowledge, characterizes the highest pre-learning performers
-description: Exploratory HDBSCAN clustering suggests integrated cross-domain familiarity, including conceptual PBF knowledge, characterizes the highest pre-learning performers
+title: "In an exploratory clustering of 48 students, the three with the broadest familiarity across manufacturing, 3D printing and powder bed fusion averaged the highest pre-learning scores"
+description: "In an exploratory clustering of 48 students, the three with the broadest familiarity across manufacturing, 3D printing and powder bed fusion averaged the highest pre-learning scores"
 id: hdbscan-familiarity-profiles-prelearning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Exploratory HDBSCAN clustering suggests integrated cross-domain familiarity, including conceptual PBF knowledge, characterizes the highest pre-learning performers
+# In an exploratory clustering of 48 students, the three with the broadest familiarity across manufacturing, 3D printing and powder bed fusion averaged the highest pre-learning scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Yang 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The cluster with moderate manufacturing and AM familiarity and the least conceptual PBF knowledge achieved the highest average pre-learning scores, while clusters with misaligned familiarity scored lower. [→ Yang 2026](#yang-2026)
+`q2 i?` The three-student cluster with moderate manufacturing and AM familiarity and conceptual but not hands-on PBF knowledge had the highest average pre-learning score (63.64%), while clusters with misaligned familiarity scored lower. [→ Yang 2026](#yang-2026)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Yang, Y., Kobir, M. H., Ahmed, T., Olsen, A. A., Deb, S., & Jones, J. (2026). Vi
 
 `q2 · i?` · `causal · r1`
 
-Unsupervised HDBSCAN clustering of 48 participants' self-rated familiarity profiles (Silhouette score 0.9482, 3 noise points removed) against pre-learning performance; Cluster 1 averaged 63.64% pre-learning performance while misaligned clusters scored 36.36% and 27.27%. The article frames this as exploratory and hypothesis-generating.
+Unsupervised HDBSCAN clustering of 48 participants' self-rated familiarity profiles (Silhouette score 0.9482, 3 noise points removed) against pre-learning performance; Cluster 1 averaged 63.64% pre-learning performance while misaligned clusters scored 36.36% and 27.27%. Clusters held 2 to 9 students. The article's text says Cluster 1 had the least conceptual PBF knowledge, but its Table 5 codes that cluster as familiar with PBF conceptually, the highest PBF familiarity of any cluster. The article frames this as exploratory and hypothesis-generating.
 
 > "Participants in Cluster 1, who demonstrated moderate familiarity with manufacturing and AM, coupled with the least conceptual knowledge of PBF, consistently achieved the highest performance scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's standard deviations for the declarative and procedural percentages (1.03% to 2.95%) cannot be SDs: the printed t of 2.0974 only follows if they are variances. The text says only pre-learning total score predicted a post-learning outcome, but Table 7 shows pre-learning declarative score also did (p < 0.01).
 
 ## Related Claims
 - [Self-rated technical familiarity did not reliably predict pre-learning performance](self-rated-familiarity-null-predictor.md) — reports the opposite

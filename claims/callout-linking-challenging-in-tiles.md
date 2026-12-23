@@ -48,5 +48,5 @@ Wilcoxon signed-rank test on item Q9 in the same 21-participant user study; the 
 
 ## Related Claims
 - [Laymen authors rate the IN-Tiles immersive authoring toolkit significantly above neutral on all evaluation aspects, with a short familiarization time](in-tiles-laymen-ratings-above-neutral.md) — related
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](vr-forge-study-positive-ratings.md) — related
 - [IN-Tiles and the non-immersive VR Forge toolkit received statistically indistinguishable AttrakDiff ratings](in-tiles-attrakdiff-similar-to-vr-forge.md) — related

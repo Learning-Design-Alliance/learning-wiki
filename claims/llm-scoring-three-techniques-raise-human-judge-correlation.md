@@ -48,7 +48,6 @@ Evaluation of three LLM scoring improvements on Alternative Uses Test responses 
 ## Related Claims
 - [Ensemble modeling of multiple LLM scorers yields performance gains in automated divergent thinking scoring](ensemble-models-performance-gains-llm-scoring.md) — a narrower finding that bears on this claim
 - [Weighted probabilistic scoring improves LLM-based scoring by considering a broader range of completion possibilities](weighted-probabilistic-scoring-broader-completion-possibilities.md) — possibly the same claim (merge candidate)
-- Majority-vote ensembling across three runs produced only modest accuracy gains (1% to 5%) with no model showing degradation — a narrower finding that bears on this claim
 - [Ensembles of operational raters outperform the LLMs: two raters suffice on average across aspects, but larger ensembles are needed for individual aspects](rater-ensembles-outperform-llms-feedback.md) — related
 - [The response-level confidence score correlates positively and significantly with scoring accuracy](confidence-score-correlates-scoring-accuracy.md) — related
 - [Both pedagogy-expertise-weighted and unanimous-vote ensembles frequently worsen LLM alignment with student learning](ensembling-worsens-llm-alignment-with-learning.md) — related

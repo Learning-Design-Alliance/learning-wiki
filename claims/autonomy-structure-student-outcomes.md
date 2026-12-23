@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both autonomy support and structure elevate students' motivation, engagement, and need satisfaction with moderate to large effect sizes"
-description: "Both autonomy support and structure elevate students' motivation, engagement, and need satisfaction with moderate to large effect sizes"
+title: "Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations"
+description: "Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations"
 id: autonomy-structure-student-outcomes
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Alexandra Patzak, Xiaorong Zhang. (2025). Blending Teacher Autonomy Support and Provision of Structure in the Classroom for Optimal Motivation: A Systematic Review and Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-025-09994-2"
     author: Alexandra Patzak, Xiaorong Zhang
     q: 3
-    i: "?"
+    i: 2
     kind: quant-synthesis
     rigour: "?"
 ---
 
-# Both autonomy support and structure elevate students' motivation, engagement, and need satisfaction with moderate to large effect sizes
+# Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Autonomy support and structure each relate positively to student motivation, engagement, and need satisfaction. [→ Alexandra Patzak 2025](#alexandra-patzak-2025)
+`q3 i2` Autonomy support and structure each correlate positively with student autonomous motivation (r = .31 and .28), engagement (.35 and .33), sense of autonomy (.47 and .43) and sense of competence (.36 and .41). [→ Alexandra Patzak 2025](#alexandra-patzak-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Alexandra Patzak, Xiaorong Zhang. (2025). Blending Teacher Autonomy Support and Provision of Structure in the Classroom for Optimal Motivation: A Systematic Review and Meta-Analysis. Educational Psychology Review. https://doi.org/10.1007/s10648-025-09994-2
 
-`q3 · i?` · `quant-synthesis · r?`
+`q3 · i2` · `quant-synthesis · r?`
 
-Meta-analysis of 170 correlations with student learning outcomes (85 with autonomy support, 85 with structure) from the 94 included studies. The synthesis reports both constructs "elevated students' motivation, engagement, and need satisfaction with moderate to large effect sizes"; the individual pooled values are not printed in the text provided.
+Meta-analysis of 170 correlations with student learning outcomes (85 with autonomy support, 85 with structure) from the 94 included studies. The synthesis reports both constructs "elevated students' motivation, engagement, and need satisfaction with moderate to large effect sizes"; the pooled correlations run from r = .28 to .47, fall to between .15 and .29 once the other construct is held constant, and are small for achievement (.15 and .12). Most included studies were cross-sectional (78), so these are associations, not effects.
 
 > "Autonomy support and structure both elevated students' motivation, engagement, and need satisfaction with moderate to large effect sizes."
 

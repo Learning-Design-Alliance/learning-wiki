@@ -43,17 +43,14 @@ Bonferroni post-hoc comparison of treatment groups' adjusted mean scores on the 
 > "The results from post -hoc analysis (Table 7) indicated that the mean algebra achievement scores of the students taught with the BL strategy were significantly higher than those taught with the traditional method. The mean algebra achievement scores of students taught with the PBL were significantly higher than those taught with the traditional method."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's blended-learning posttest mean (34.36) cannot be right: Table 5's subgroup means and Table 6's sums of squares both give about 24.36, which makes the BL gain about 8.0, not 17.98.
 
 ## Related Claims
-- [Descriptive gains in algebra achievement were largest for the blended learning group, followed by PBL and then TLM](bl-largest-descriptive-gain-algebra.md) — related
-- Bonferroni-corrected posttest means favored the blended group (16.45 vs 12.90) after controlling for pretest performance — reports the opposite
 - [Sidak post hoc tests showed blended learning and e-learning each significantly outperformed traditional teaching, but did not differ significantly from each other](sidak-posthoc-blended-elearning-traditional.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test researcher-designed higher-order test than students taught with the traditional method](pbl-beats-traditional-method-rdt-further-mathematics.md) — related
 - [Senior secondary students taught Further Mathematics with problem-based learning scored significantly higher on a post-test teacher-made test than students taught with the traditional method](pbl-beats-traditional-method-tmt-further-mathematics.md) — related
 - [Instructional strategy has a statistically significant main effect on senior secondary students' achievement in algebra, with a large partial eta squared of .136](treatment-main-effect-algebra-achievement.md) — related
 - [Blended problem-based learning produced significantly higher posttest academic achievement than PBL and traditional lecture instruction](bpbl-higher-academic-achievement-than-pbl-and-lecture.md) — related
-- Small-group problem-based instruction (PBIS) produced the highest adjusted mathematics achievement among the four treatment conditions — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [Blended PBL produces greater knowledge gain between pre-test and post-test than original PBL in Japanese medical students](bpbl-greater-knowledge-gain.md) — related
 - [Students taught with blended learning differ significantly in mathematical problem-solving ability from those taught with problem-based learning when mathematical resilience is considered](blended-vs-pbl-problem-solving-difference-by-resilience.md) — related

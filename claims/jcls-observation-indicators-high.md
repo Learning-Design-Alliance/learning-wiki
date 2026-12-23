@@ -45,10 +45,5 @@ Observation of the 22 valid experimental-group learners using indicators for eng
 
 
 ## Related Claims
-- Second graders learning multiplication with the JCLS rated constructivist learning significantly higher than the blackboard control group — related
-- Second graders learning multiplication with the JCLS rated joyful learning significantly higher than the control group, though the p-value was near the significance boundary — related
-- Second graders learning multiplication with the JCLS rated experiential learning significantly higher than peers learning with a traditional blackboard — related
-- Children perceived the JCLS as highly useful and easy to use, with PU and PEOU means near the scale maximum — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Chladni-figure activities made resonance directly observable for students in the sound learning path](chladni-figures-resonance-observability.md) — related
 - [Classroom observation: collaborative TPS/m-Learning lessons showed more active students, presentation courage, and a fun learning atmosphere](observed-engagement-gains-tps-mlearning.md) — related

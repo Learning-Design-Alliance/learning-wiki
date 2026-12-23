@@ -42,7 +42,7 @@ Frequency analysis across both experiments (Fig 7), with words classified via th
 > "The similar pattern of results obtained across the three frequency conditions shows that the memory advantage in the base-centric condition extends to low-frequency and novel words. This is consistent with the hypothesis that the base-centric morphological matrix is a useful tool for learning new words."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives overall Experiment 1 recall as 28.3%, which the three printed condition means (17.6%, 24.2%, 29.0%) cannot average to; no claim uses that figure.
 
 ## Related Claims
 - [Experiment 2 shows base-centric matrix study supports much higher recall of morphologically complex words than affix-centric and control conditions](base-centric-matrix-higher-recall-exp2.md) — related

@@ -42,7 +42,7 @@ Same transcript analysis: the simpler closed tasks produced mostly superficial e
 > "Completing (fill-in-the-blanks) and organizing (closed-shuffled) maps were characterized by a significantly higher proportion of superficial exploratory talk."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect sizes do not fit their F values: F(2,223)=5.86 gives eta squared .05 (printed .12) and F(3,223)=7.1 gives .09 (printed .20); F(3,24)=14.7 for the I+C structure implies about 28 students where Table 2 lists 89, and the Table 2 recall means and SDs imply a much larger task effect than F=7.1. The study calls itself quasi-experimental but says students were randomly assigned.
 
 ## Related Claims
 - [Self-constructing a complete concept map produces better delayed recall than completing, sorting a map, or writing a summary, with the largest effect in the I+C structure](self-constructed-cm-better-recall.md) — related

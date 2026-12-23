@@ -64,6 +64,6 @@ ANCOVA with posttest OSCE as dependent variable and baseline OSCE plus prior rot
 
 
 ## Related Claims
-- [Prior neurology rotation experience did not moderate the effect of teaching modality on knowledge or OSCE outcomes (interaction P=.97)](no-rotation-experience-moderation.md) — related
+- [Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge](no-rotation-experience-moderation.md) — related
 - [Facilitated interactive video and simulation-based training produce no statistically significant difference in 3-week BLS OSCE performance when both follow the same standardized lecture](bls-video-vs-simulation-osce-no-difference.md) — related
 - [Posttest neurological examination knowledge scores were higher in the synchronous remote teaching group than in the in-person group, with a moderate unadjusted effect size that covariate adjustment reduced to nonsignificance](remote-teaching-higher-posttest-knowledge.md) — related

@@ -46,8 +46,5 @@ Observational cohort analysis of Unesp Physics graduation curves (Fig. 1) shows 
 
 
 ## Related Claims
-- Biology graduation rates are significantly higher for SU and EP students than for PPI students at Unesp — related
 - [Across all Unesp STEM programs, Calculus I success follows a systematic hierarchy with SU highest, EP intermediate, and PPI lowest](calculus-i-success-hierarchy-su-ep-ppi.md) — related
 - [Admission exam grades differ systematically by track and predict Calculus I success across score terciles](admission-exam-grades-predict-calculus-success.md) — related
-- UNESP's admissions process shifts high-performing quota applicants into the universal-system category, so entry-route groups differ systematically in pre-university conditions — related
-- Approximately 52% of universal-system and public-school Biology students at UNESP graduate within 8 years — related

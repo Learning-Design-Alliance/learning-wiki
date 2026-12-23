@@ -48,6 +48,5 @@ Retention test following the four-week PBL algebra unit in the same quasi-experi
 ## Related Claims
 - [Male and female students taught algebra with problem-based learning show no statistically significant difference in achievement scores](pbl-no-gender-achievement-difference.md) — related
 - [Under cooperative learning instruction, there was no statistically significant gender difference in trigonometry achievement, though female students scored higher on average](cooperative-learning-no-gender-difference-trigonometry.md) — related
-- Within-gender comparisons showed males taught with LMM scored slightly higher than males taught with LMC, while females taught with LMM scored higher than females taught with LMC. — related
 - [Female students outperformed males in non-linear PBL in one of five years, with no difference in the other four](gender-differences-non-linear-pbl-one-year-only.md) — related
 - [Female students leave more problems blank than male students, a small but significant difference](females-leave-more-blanks-than-males.md) — related

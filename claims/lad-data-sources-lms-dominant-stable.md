@@ -49,5 +49,4 @@ Inductive coding of data sources across the 39-study corpus: LMS activity logs 2
 - [The dominant LAD affordances are comparison, awareness and monitoring, all oriented toward describing practice](lad-affordances-describe-practice.md) — related
 - [Formal learning environments such as LMS and VLE are the most common data source for learning analytics tools, used by 82 of 137 reviewed tools](formal-environments-dominant-la-data-source.md) — a broader claim this one bears on
 - [Activity data from default logging mechanisms is the dominant data type in LA tools, and most tools implement custom data models rather than standards](activity-data-and-custom-data-models-dominant.md) — a broader claim this one bears on
-- Text-based and log data dominate the student data used by AI systems for lecturer decision-making — related
 - [Most student-facing LADs remain at low technological maturity, with over half evaluated in courses but not repeatedly implemented](lad-low-technological-maturity.md) — related

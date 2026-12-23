@@ -48,4 +48,3 @@ Authors' interpretation of a checklist completed by the two authors on four webs
 ## Related Claims
 - [Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing](comparative-technical-study-four-english-websites.md) — possibly the same claim (merge candidate)
 - [Students made fewer fixations on an education portal homepage with few images than on an image-heavy e-commerce homepage, which they found overloaded](education-sites-deliver-needs-better-than-ecommerce.md) — related
-- [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — related

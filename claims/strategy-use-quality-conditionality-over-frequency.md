@@ -47,5 +47,3 @@ The commentary summarizes the three key findings Dinsmore extracts from his revi
 ## Related Claims
 
 - [Neither self-report nor eye tracking can reliably distinguish strategic from habituated behavior in empirical practice](measurement-cannot-separate-strategic-from-habituated.md) — related
-- The special issue's contributions divide between narrative-review and systematic-review methodologies — related
-- Unexplicated definitions of key constructs introduce conceptual ambiguity that makes theory integration far less likely — related

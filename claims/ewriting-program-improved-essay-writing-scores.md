@@ -45,7 +45,7 @@ Paired-samples t-test on 30-point essay scores of 33 second-year Thai EFL learne
 
 
 ## Related Claims
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [In one uncontrolled pre-post study, tertiary students' argumentative essay writing scores in EFL writing classes rose significantly from pre-test to post-test after reflective blogfolios](reflective-blogfolios-improved-argumentative-writing.md) — related
 - [Students taught by a teacher with no flipped-learning experience showed statistically significant improvements in EFL composition writing proficiency over a 15-week flipped course](flipped-learning-significant-writing-gains-nfe-group.md) — related
 - [Female English majors' Advanced Writing achievement scores were significantly higher at post-test than pre-test after flipped learning, in one uncontrolled pre-post study](flipped-learning-significant-gain-advanced-writing.md) — related

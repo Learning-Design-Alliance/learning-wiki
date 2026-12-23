@@ -46,4 +46,3 @@ Theme 2 of the thematic analysis of student reflections and interviews from the 
 
 ## Related Claims
 - [Role-playing patients led students to reflect on the experiences of complex geriatric patients, including frustration when their perspectives were dismissed](gps-care-complex-patient-perspective-reflections.md) — related
-- Students perceived longer-term impacts of the SBE intervention on curriculum advancement, quality of care, and the dental profession — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases"
-description: "Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases"
+title: "In four novices, visual scanning of a patient video broadened immediately after personalized VR heatmap-plus-verbal feedback, with PND above 70% in many participants and phases"
+description: "In four novices, visual scanning of a patient video broadened immediately after personalized VR heatmap-plus-verbal feedback, with PND above 70% in many participants and phases"
 id: vr-eye-tracking-feedback-improves-novice-scanning
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Personalized VR heatmap-plus-verbal feedback produces an immediate, strong improvement in novice visual scanning, with PND exceeding 70% in many participants and phases
+# In four novices, visual scanning of a patient video broadened immediately after personalized VR heatmap-plus-verbal feedback, with PND above 70% in many participants and phases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q3`
@@ -41,7 +41,7 @@ Saito K, Suzuki M, Iso N, Cho K, Okabe T, Matsumoto T and Yamamoto J (2026) Inte
 
 `q3 · i?` · `causal · r1`
 
-Single-case multiple-baseline (A-B) intervention with four novice physical therapy students; intervention effects were analyzed with a Local Linear Trend model and PND computed on upsampled state values, "reached 100% in many cases".
+Single-case multiple-baseline (A-B) intervention with four novice therapy students (the abstract says physical therapy, the methods occupational therapy); intervention effects were analyzed with a Local Linear Trend model and PND computed as the share of modelled, upsampled values above the forecast from baseline, "reached 100% in many cases".
 
 > "The fact that the PND reached 100% in many cases provides quantitative proof of an extremely strong, immediate effect, signifying that every post-intervention data point showed improvement over all baseline data points."
 

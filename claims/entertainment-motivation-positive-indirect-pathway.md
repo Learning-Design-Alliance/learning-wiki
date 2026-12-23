@@ -53,4 +53,3 @@ Mediation analyses in the 5764-participant survey; the entertainment pathway ind
 - [Perceived AI literacy does not significantly moderate the direct association between AI dependence and self-reported creativity](ai-literacy-no-moderation-direct-association.md) — related
 - [The indirect association through social motivation is model-dependent: negative in the unconditional model but positive and attenuating with higher perceived AI literacy in the moderated model](social-motivation-model-dependent-indirect-pathway.md) — related
 - [Escape motivation carries a significant negative indirect association between AI dependence and self-reported creativity](escape-motivation-negative-indirect-pathway.md) — related
-- Instrumental motivation shows a small negative indirect association in the moderated model, contrary to the hypothesized positive pathway, with sign reversal across model specifications — related

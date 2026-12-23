@@ -71,4 +71,3 @@ Descriptive perception results from the same post-course questionnaire of the 50
 - [More than 90% of VM-experienced students advocated combining traditional and virtual microscopy in histology laboratory sessions](students-prefer-hybrid-lm-vm.md) — related
 - [Most VM users held positive perceptions of VM as a histology learning tool, but most doubted it could fully replace traditional microscopy](vm-positive-perceptions-replacement-doubt.md) — related
 - [Student-generated annotated e-workbooks were rated the most valuable resource for examination preparation.](student-generated-eworkbooks-best-revision-resource.md) — related
-- Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult. — related

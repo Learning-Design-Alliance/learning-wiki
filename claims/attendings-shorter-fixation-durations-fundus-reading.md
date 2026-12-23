@@ -49,7 +49,6 @@ Observational eye-tracking study with five participants per experience group (PG
 - [Diagnostic accuracy on fundus images increases significantly with ophthalmology training level, from 53.33% in PGY2s to 96.00% in attendings](fundus-diagnostic-accuracy-increases-with-experience.md) — related
 - [Qualitative heat-map analysis shows junior residents scan sporadically before reaching the pathology while attendings show an initial focus on inflammatory regions followed by systematic peripheral examination](expert-global-focal-gaze-pattern-fundus.md) — related
 - [Average saccade length decreases progressively with ophthalmology experience, with attendings' saccades significantly shorter than PGY2s'](saccade-length-decreases-with-experience.md) — related
-- Blink rate decreases with ophthalmology experience, though PGY4 residents show a higher blink rate than PGY3s — related
 - [Higher- and lower-level referees show no significant differences in fixation and saccade measures](no-expertise-differences-referee-gaze-behavior.md) — reports the opposite
 - [Coverage, search-pattern heterogeneity, interruptions, and review time showed no statistically significant change with feedback](secondary-search-metrics-no-significant-change.md) — related
 - [Expertise differences in visual attention to abnormalities depend on task type: fixation on lesions decreases in detection-only tasks but increases when interpretation is added](attention-to-abnormalities-task-dependent.md) — related

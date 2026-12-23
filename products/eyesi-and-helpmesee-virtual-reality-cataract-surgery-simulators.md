@@ -30,7 +30,7 @@ EyeSi and HelpMeSee are virtual-reality cataract-surgery simulation systems deve
 - **EyeSi Surgical Simulator for cataract surgery training**: A virtual reality surgical simulator, the EyeSi Surgical Simulator (VRmagic, Mannheim, Germany), described by the review as 'the most commonly used simulator worldwide for training aspiring surgeons in cataract surgery'. The review reports Ireland has 'only one EyeSi simulator available for use in Ireland and there are no formal teaching classes or programmes in place to help guide trainees', and argues trainees should engage in self-directed simulation and e-learning before live surgeries. (Liam Bourke et al. (2025))
 
 ### Claims
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](../claims/vrs-safer-than-supervised-cataract-training.md) [+M]
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](../claims/vrs-safer-than-supervised-cataract-training.md) [+M]
 - [The EyeSi Surgical Simulator can differentiate VRS novices from experts, providing construct validity evidence](../claims/eyesi-differentiates-novices-from-experts-vrs.md) [+M]
 - [Repeated simulator attempts improve VRS performance, with expert groups showing no further improvement](../claims/vrs-simulator-performance-curves-improve.md) [+M]
 - [No evidence currently supports transfer of simulator-based VRS training to the operating room](../claims/no-evidence-vrs-simulator-transfer-operating-room.md) [~M]

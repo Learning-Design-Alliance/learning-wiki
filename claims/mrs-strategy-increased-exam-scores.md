@@ -47,4 +47,4 @@ Multilevel analysis of exam score with GPA as predictor in the 2x2 factorial int
 
 ## Related Claims
 - [The Monitoring Exercise protected against overconfidence in the second exam score prediction but showed no significant effect on exam scores](monitoring-exercise-reduced-overconfidence-only.md) — related
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](regulatory-support-no-increase-srl-aptitude.md) — related
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related

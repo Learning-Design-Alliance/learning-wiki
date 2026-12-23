@@ -85,10 +85,8 @@ Discussion reports "overall self-confidence (a medium effect: η p 2 = 0.151), a
 
 ## Related Claims
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
-- [Following the intervention, experimental-group students scored higher than controls on all four social skills and total social skills, with effects from small to medium](sel-training-pe-social-skills-outcomes.md) — related
+- [After social-emotional skills training in physical education, students rated their own social skills higher than controls on all four skills and in total, with small to medium effects](sel-training-pe-social-skills-outcomes.md) — related
 - [The DeCo-S.E. program produced statistically significant gains in preschoolers' social skills (PKBS-2 Scale A) in the experimental group compared with insignificant change in the control group](deco-se-improves-preschool-social-skills.md) — related
 - [A substance-specific life skills program was associated with a middle-term increase in adolescent self-esteem, while an untreated control group showed no change](life-skills-intervention-increased-adolescent-self-esteem.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
 - [A 6-week model-based mental toughness training program produced a significant Group × Time interaction effect on basketball sports school students' mental toughness skills](rm-manova-group-time-interaction-mental-toughness.md) — a broader claim this one bears on
-- [The program increased mental toughness confidence more than regular team training alone](basketball-skills-program-increases-mt-confidence.md) — related
-- [The program increased mental toughness consistency more than regular team training alone](basketball-skills-program-increases-mt-consistency.md) — related

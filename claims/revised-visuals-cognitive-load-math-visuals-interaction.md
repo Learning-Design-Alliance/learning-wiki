@@ -44,6 +44,7 @@ Same eye-tracking experiment; analyses of average fixation length on math-releva
 > "Similar to the text analyses, there was an interaction of condition and prior knowledge on average fixation length on the math-relevant visuals, F(2, 51) = 8.58, p < .001 (see Figure 2). For participants in the low prior knowledge group, the average fixation length for math-relevant visuals was longer in the original condition than in the revised condition F(1, 21) = 5.53, p = .02."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Several printed F and p values do not agree with the printed df, e.g. F(1, 15) = 9.74, p = .003 (gives about .007), F(1, 15) = 9.82, p = .002 and F(2, 51) = 52.41, p = .01 (gives < .001); and the sentence on the middle group's total fixation on math visuals states the opposite direction from the conclusion that follows it.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it

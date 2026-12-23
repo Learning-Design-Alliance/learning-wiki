@@ -43,7 +43,7 @@ Meta-analysis of randomized controlled trials in Chinese obstetrics and gynecolo
 > "the meta-analysis results showed the PBL group significantly increased theoretical knowledge scores by a standardized mean of 3.17 compared with those of the traditional teaching model (95% CI: 2.28, 4.07, Fig. 4). However, the heterogeneity was still significant in the pooled effect (I2 = 98%, P < .01)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints an impossible interval for clinical practice (3.63 to 2.71; the results section has 1.63 to 2.71). The results give the same participant counts (239 and 256) for the eight satisfaction studies and the five clinical-operation studies, and the clinical-operation interval (0.93 to 1.37) is too narrow for a random-effects estimate at I2 = 98%, so that estimate is doubtful.
 
 ## Related Claims
 - [PBL significantly increases student satisfaction compared with traditional teaching in Chinese gynecology and obstetrics education (RR 1.29)](pbl-increases-student-satisfaction-china-obgyn.md) — related
@@ -54,7 +54,7 @@ Meta-analysis of randomized controlled trials in Chinese obstetrics and gynecolo
 - [TBL is associated with higher theoretical knowledge scores than LBL in Chinese neurology education (SMD = 1.16)](tbl-higher-theoretical-knowledge-scores-neurology-china.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
 - [PBL teaching yields higher procedural skill and clinical skill scores than traditional teaching in orthopaedics education](pbl-higher-skill-scores-orthopaedics.md) — related
-- [PBL improves theoretical knowledge scores in Chinese radiology education compared with traditional teaching (pooled SMD = 1.20)](pbl-higher-theoretical-scores-chinese-radiology.md) — related
+- [Chinese radiology students taught with PBL score higher on theoretical knowledge tests than traditionally taught students (pooled SMD = 1.20, non-randomised studies)](pbl-higher-theoretical-scores-chinese-radiology.md) — related
 - [PBL significantly increases theoretical knowledge scores compared with LBL in Chinese pediatric medical education (SMD 1.16)](pbl-increases-theoretical-knowledge-scores-pediatric-china.md) — related
 - [PBL is associated with higher theoretical examination scores than traditional lecture-based teaching in Chinese pharmacy education (SMD = 1.17)](pbl-higher-theoretical-scores-chinese-pharmacy.md) — related
 - [PBL-based theoretical teaching significantly increased the proportion of obstetrics students rating their learning experience agree or totally agree, from 68.5% to 92.2%](pbl-raises-positive-theoretical-learning-ratings-obstetrics.md) — related

@@ -46,4 +46,3 @@ Contingency-table analysis (Table 4) of baseline-to-follow-up NCGE change catego
 
 ## Related Claims
 - [Eighth-grade students taught with Mapping the Beat music workshops showed greater growth in geographic knowledge than control students (effect size=.854)](music-workshops-increase-geographic-knowledge.md) — related
-- Cohort 1 cross-sectional effects in years 2 and 3 were mixed: significant without pretest control (ES = 0.36) but not significant with it (ES = 0.23, 0.24) — related

@@ -64,7 +64,7 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [Retention differs by content: organ-system knowledge is better retained than general knowledge, and abnormal-process items improved while normal-process items declined](content-type-differences-retention.md) — related
 - [Despite decline from post-simulation levels, delayed procedural skill scores remain significantly above pre-simulation baseline](delayed-scores-above-baseline.md) — related
 - [TEE view-interpretation performance declined significantly from 1 week to 1 month after training in both groups](tee-retention-declines-week-to-month.md) — related
-- [Executive function gains from the intervention were partially retained one month later despite significant reduction](ef-gains-partially-retained-one-month.md) — related
+- [One month after the game sessions, children's executive function scores had fallen from post-test but stayed above pre-test](ef-gains-partially-retained-one-month.md) — related
 - [Follow-up knowledge scores remained higher in the intervention groups than in the control groups 2 months after the intervention](fcnpe-followup-scores-still-higher.md) — related
 - [Confidence declined between post-course and 6 months for flexible bronchoscopy and cortical mastoidectomy but not for rigid bronchoscopy or tracheostomy](confidence-decay-bronchoscopy-mastoidectomy-6-months.md) — a narrower finding that bears on this claim
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related
@@ -72,11 +72,11 @@ One-month follow-up in the 45-nurse trial showed between-group differences remai
 - [Students who used the iLearnTech AI chatbot retained Basic Technology content better four weeks after the intervention](chatbot-improves-retention-jss.md) — related
 - [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](school-type-retention-difference-delayed-posttest.md) — related
 - [TB knowledge scores at 3–5-month follow-up remained above baseline, though not all follow-up comparisons reached statistical significance](tuberculosis-alert-knowledge-retention-follow-up.md) — related
-- [Gains from the AI-literacy intervention were 86% retained at a three-month delayed post-test, with the between-group difference remaining significant (t = 6.82, p < 0.01)](delayed-post-test-86-percent-retention.md) — a narrower finding that bears on this claim
+- [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](delayed-post-test-86-percent-retention.md) — a narrower finding that bears on this claim
 - [One-month delayed assessments showed statistically significant retention of performance gains, with large effect sizes (d = 1.42 and d = 1.20)](gamified-srs-medium-term-retention.md) — related
 - [The indicator 'instructions for medication use' showed reduced performance at delayed follow-up despite overall gains](instructions-for-medication-use-declined-at-followup.md) — a narrower finding that bears on this claim
 - [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — possibly the same claim (merge candidate)
-- [The VR group improved 25.93% from diagnostic to 15-day retention while the control group declined 9.87%](vr-group-25-93-gain-versus-control-9-87-decline.md) — related
+- [Between the post-practice and 15-day tests, mean physiology scores fell in the dissection-lab group (7.04 to 6.34) but held in the VR group (7.92 to 7.99)](vr-group-25-93-gain-versus-control-9-87-decline.md) — related
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
 - [QI knowledge and attitude scores were higher one month after the workshop than before it, in one uncontrolled pre-post study](qi-workshop-gains-persist-one-month.md) — related
 - [Employees trained with the VRICA virtual reality programme reported higher engagement than matched employees given e-learning, while the article contradicts itself on blended training](vrica-post-training-engagement-higher.md) — related

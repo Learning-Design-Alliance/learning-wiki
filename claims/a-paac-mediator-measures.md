@@ -50,8 +50,6 @@ Protocol statement of the trial's secondary aim and mediation analysis plan (Bar
 - [A 9-month afterschool physical activity program improved cardiorespiratory fitness and the cognitive control of working memory, with ERP evidence of more effective cognitive control](kamijo-afterschool-fitness-working-memory.md) — related
 - [Sex, body mass index, muscle strength, cardiorespiratory function, inhibition, working memory, and shifting are key factors collaboratively influencing primary school students' academic achievement, with shifting rated most important by most algorithms](ef-fitness-demographics-key-factors-academic-achievement.md) — a broader claim this one bears on
 - [BMI and aerobic fitness were eliminated from the regression models and showed no effect on mathematics scores](bmi-aerobic-fitness-no-math-effect.md) — related
-- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — related
-- Body mass index was negatively associated with GPA scores in children — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
 - [Physically active lessons show no effect on health outcomes (BMI and cardiovascular fitness)](active-lessons-no-effect-health-outcomes.md) — related

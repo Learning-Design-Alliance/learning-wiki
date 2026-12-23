@@ -46,6 +46,6 @@ Same regression approach applied to final-exam condition-topic scores; "conditio
 
 ## Related Claims
 - [PF students outperformed AL students on condition-topic midterm items by nearly five percentage points after controlling for prior performance](pf-beats-al-midterm-biology.md) — related
-- [PF still showed a positive, significant effect for combined medium- and high-achieving students on the midterm](pf-effect-med-high-combined.md) — related
-- [PF benefit for low-performing students persisted marginally on the final exam while effects for medium and high achievers were non-significant](pf-final-exam-ability-split.md) — reports the opposite
+- [Medium- and high-achieving students in the PF section, taken together, also scored higher on the midterm topics than their AL peers](pf-effect-med-high-combined.md) — related
+- [On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers](pf-final-exam-ability-split.md) — reports the opposite
 - [Humanistic qualities/rapport shows no significant improvement, revealing a persistent humanistic gap](humanistic-gap-no-significant-rapport-improvement.md) — related

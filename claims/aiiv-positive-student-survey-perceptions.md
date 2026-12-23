@@ -48,6 +48,5 @@ Qualitative survey during a two-week pilot in two courses; 56 responses to an ei
 - [Students taught with AI-generated instructional videos perform comparably to students taught with human instructional videos on course quizzes](aiiv-comparable-quiz-performance-hiv.md) — related
 - [In an exploratory pilot (n=8), students rated LEA's usability, Chat Mode, Quiz Mode, learning outcomes, and trust mostly positively, with Chat Mode the strongest performer](lea-pilot-positive-usability-chat-quiz-trust.md) — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
-- In a voluntary group survey, all 12 module-activity items had a median of 4, with M5 implementation items rated highest — related
 - [90% of MOOC exit survey respondents agreed or strongly agreed that the virtual patient exercise was helpful to their learning](vp-mooc-90-percent-helpful.md) — related
 - [Eight of 37 respondents reported OSCEai scenarios or elements that were confusing or not representative of real-life practice](osceai-limitations-realism-confusion.md) — related

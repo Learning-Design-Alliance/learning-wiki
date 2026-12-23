@@ -62,10 +62,10 @@ Descriptive comparison by curricular orientation in Table 1; the author attribut
 > "the students who completed English curriculum in their Secondary Science Program had the least afordance of teleologic-anthropomorphic reasoning when compared to their counterparts who had the Arabic curriculum."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 4 gives a chi-square of -.308 (chi-square cannot be negative; it looks like a correlation); the interaction p is .096 in Table 3 and .098 in the text; the text attributes the model's whole adjusted R squared (.675) to the interventions; Table 1 shows ages 16-17 were not lowest for Statics (1.37 against 1.05 for ages 18-19) although the text says recent graduates were least overall.
 
 ## Related Claims
 - [Anthropomorphic explanations of 15 abstract physics concepts differed significantly from pre-test to post-test in one group with no comparison group](anthropomorphic-explanations-corrected-by-pedagogical-interventions.md) — related
-- [Classroom pedagogical interventions significantly reduce teleologic and anthropomorphic language, with curricular exposure but not age as a significant factor](interventions-reduce-teleologic-anthropomorphic-language-curriculum-not-age.md) — related
+- [After classroom interventions in one group of 48 physics students, teleologic and anthropomorphic language differed by secondary curriculum but not by age](interventions-reduce-teleologic-anthropomorphic-language-curriculum-not-age.md) — related
 - [Students' teleologic explanations and anthropomorphic languages correlate with age and are associated with curricular undertaking](teleologic-anthropomorphic-language-related-to-age-and-curriculum.md) — related
-- [The interaction of interventions with age and curricular undertaking is not significant at the .05 level](intervention-age-curriculum-interaction-not-significant.md) — related
+- [After classroom interventions, age and secondary curriculum did not interact significantly in 48 physics students' teleologic and anthropomorphic language](intervention-age-curriculum-interaction-not-significant.md) — related

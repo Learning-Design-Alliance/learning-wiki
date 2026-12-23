@@ -17,7 +17,7 @@ sources:
 # Design lessons that explicitly and gradually fade from concrete to abstract representations in three linked steps
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 10 claims (7 for, 3 mixed) · 5 studies (2 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 1 of 5 report an effect size · 10 claims rest on one study
+> **Evidence** · 9 claims (6 for, 3 mixed) · 5 studies (2 causal, 1 quant-synthesis, 1 review, 1 theoretical), `q2`–`q4` · 1 of 5 report an effect size · 9 claims rest on one study
 
 ## Description
 A lesson-design recipe drawn from the study's fading condition: introduce the concept with representations that activate real-world knowledge, explicitly link them to an intermediate set of representations stripped of extraneous details but maintaining some iconicity, then fade into more flexible, abstract representations. The article states educators can design lessons and activities that "explicitly and gradually fade from concrete to abstract representations."
@@ -39,7 +39,6 @@ A lesson-design recipe drawn from the study's fading condition: introduce the co
 
 ## Claims
 
-- [Transfer accuracy showed a condition by transfer phase interaction, qualifying main effects of condition and transfer phase](../claims/condition-transfer-phase-interaction-transfer-accuracy.md) [+W]
 - [In a nonparametric analysis, the fading condition was more likely to achieve the maximum transfer score, and the concrete–generic difference was not significant at any time point](../claims/fading-max-score-logistic-regression.md) [+W]
 - [The generic condition's immediate advantage over the concrete condition dissipated by one and three weeks after learning](../claims/generic-advantage-dissipates-over-weeks.md) [~W]
 - [At immediate transfer, the concrete condition performed significantly worse than the generic condition](../claims/generic-beats-concrete-immediate-transfer.md) [+W]

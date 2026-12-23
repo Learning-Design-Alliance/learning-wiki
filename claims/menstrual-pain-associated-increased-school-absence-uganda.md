@@ -69,6 +69,4 @@ Endline survey of the analysis population of 2683 participants who reported a me
 - [Perceived pain relief is associated with less menstruation-related school absence, while use of effective pain management strategies shows no evidence of association with absenteeism.](pain-relief-associated-less-menstruation-absence.md) — related
 - [Severe menstrual pain in adolescence is associated with more school absence, including persistent absence](menstrual-pain-school-absence-alspac.md) — related
 - [Qualitative interviews suggest menstrual pain hinders school engagement, leading to reduced class attendance and participation, and that education sessions dispel misconceptions and increase confidence.](qualitative-pain-hinders-engagement-misconceptions.md) — related
-- The association between menstrual pain and school absence differed by oral contraceptive use, though without statistical evidence of interaction — related
-- Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades — related
 - [Inadequate sanitation facilities discourage girls' attendance, with 99% of girls' toilets unsuitable for menstrual hygiene management](girls-toilets-menstrual-hygiene-barrier-nepal.md) — related

@@ -47,8 +47,6 @@ Moving average time-to-proficiency analysis of chronological case series at two 
 
 ## Related Claims
 - [The two centers differed in case mix and outcomes: UMCU performed more expert-level and higher-R0 cases, KUH had more conversions and greater blood loss](center-differences-case-mix-and-outcomes.md) — related
-- The two centers followed opposite volume-complexity trajectories during implementation — related
-- Estimated blood loss decreased modestly as institutional case numbers progressed, while higher IWATE difficulty increased blood loss — related
 - [Odds of early complications decreased with institutional case number, independent of individual surgeon differences](complication-odds-decrease-institutional-experience.md) — related
 - [No significant differences in learning progression between individual console surgeons](no-surgeon-level-learning-progression-differences.md) — related
 - [Competency, proficiency, and mastery in robotic distal pancreatectomy are reached after 46, 63, and 73 procedures respectively at international expert centers](rdp-learning-curve-competency-proficiency-mastery-46-63-73.md) — related

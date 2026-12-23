@@ -43,8 +43,8 @@ The review recommends that objectively assessed 3D simulation practice be incorp
 
 ## Claims
 
-- [Simulation-based training on 3D congenital heart models is consistently associated with improved technical performance scores across the included studies](../claims/3d-cardiac-model-training-improves-technical-scores.md) [+W]
-- [Repeated simulation on 3D heart models reduces procedural completion time, with reported reductions of 15% to 25% and lesion-specific gains](../claims/3d-cardiac-simulation-time-reductions-15-25-percent.md) [+W]
+- [Repeated practice on 3D congenital heart models is consistently associated with higher technical scores, shorter procedure times or both across the included studies](../claims/3d-cardiac-model-training-improves-technical-scores.md) [+W]
+- [Procedural completion time fell across repeated simulation attempts on 3D heart models, with reported reductions of 15% to 25% and larger falls for some lesion-specific tasks](../claims/3d-cardiac-simulation-time-reductions-15-25-percent.md) [+W]
 - [Limited evidence suggests 3D model simulation training may transfer to clinical outcomes such as reduced cross-clamp and cardiopulmonary bypass time](../claims/3d-simulation-clinical-outcome-transfer-cross-clamp.md) [+W]
 - [Structured scoring systems show progressively higher checklist and procedure-specific scores across repeated simulation sessions](../claims/checklist-score-gains-repeated-simulation-sessions.md) [+W]
 - [Objective assessment tools in 3D cardiac simulation training are heterogeneous, and many lack evidence of reliability, discrimination, or construct validity](../claims/heterogeneous-objective-assessment-validity-gap.md) [-W]

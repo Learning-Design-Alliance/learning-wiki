@@ -47,10 +47,7 @@ Paired-samples analysis of the experimental group (N = 30): mean rose from 9.980
 ## Related Claims
 - [The control group showed no significant change in speaking fluency from pre-test to post-test](control-group-no-fluency-change.md) — related
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
-- The treatment group's vocabulary size increased significantly from pre-test to post-test, by about 17 correct answers — related
 - [Experimental group showed significant pre-to-post gains on vocabulary test score](experimental-group-pre-post-vocabulary-gains.md) — related
-- Within the experimental group, oral communicative-competency scores rose significantly from pre-test to post-test after hybrid learning — related
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — a broader claim this one bears on
-- [Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — possibly the same claim (merge candidate)
-- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — related
-- [Paired pre-to-post analysis showed a statistically significant overall gain with Cohen's d = 2.25, though the authors note gains were driven disproportionately by the experimental group](paired-within-group-gain-dci-study.md) — related
+- [Speaking fluency scores rose significantly from pre-test to post-test among intermediate Saudi EFL learners given explicit lexical chunk instruction, a gain the author does not attribute securely to the instruction](lexical-chunk-instruction-prepost-fluency-gain.md) — possibly the same claim (merge candidate)
+- [Post-test speaking fluency was reported as not significantly different between the lexical-chunk group and the control group, although the printed means and SDs do not fit that result](no-significant-posttest-fluency-difference.md) — related

@@ -45,13 +45,9 @@ Theoretical argument in this curriculum-analysis article, citing the National Re
 
 
 ## Related Claims
-- Concrete physical science topics on minerals and on elements, compounds, and mixtures move into the NGSS fifth-grade DCIs, reflecting the view that early adolescent minds learn best through concrete examples — related
-- The NGSS deepens high school cellular and molecular biology standards toward macromolecule interactions, hierarchical cell development, and broader homeostasis mechanisms — related
 - [The NGSS embeds inquiry within its content standards rather than supplying separate explicit inquiry standards as the Tennessee standards did](ngss-embeds-inquiry-within-content-standards.md) — related
 - [The NGSS genetics standards move away from rigid Mendelian and Central Dogma inheritance models toward modeling, probability, and evidence-based claims, and drop the ethical-ramifications standard as developmentally inappropriate](ngss-genetics-standards-favor-modeling-over-rigid-inheritance.md) — related
-- The NGSS middle grades additions introduce Earth and space science standards on geologic history, natural hazards, and uneven resource distribution, and physical science standards on synthetic materials and thermal energy — related
 - [A 7th grader is described as likely unable to master the steps of cell division or understand chromosome-number maintenance beyond memorization](seventh-grader-cell-division-memorization-only.md) — possibly the same claim (merge candidate)
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
-- Scientific argumentation based learning significantly improves eighth-grade students' academic achievement in the unit of cell division and inheritance compared to traditional teaching. — related
 - [The authors argue that simplifying Big Data courses to easy content bores computer science students and prevents grasp of fundamentals](simplified-big-data-content-boredom-argument.md) — related
 - [The Indonesian national curriculum's Phase E/F structure creates room for project-based cultural-context learning in physics](indonesian-curriculum-phase-e-f-project-room.md) — related

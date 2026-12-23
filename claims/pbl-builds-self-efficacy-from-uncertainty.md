@@ -48,12 +48,9 @@ Focus group thematic analysis; participants recalled feeling overwhelmed during 
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Teachers perceived the Task-First Approach as building student persistence through productive uncertainty — related
 - [Working with a GPT-4-based virtual patient e-learning tool improved dental students' self-perceived confidence to perform endodontic diagnostics independently](ai-virtual-patient-improved-endodontic-diagnostic-confidence.md) — related
-- Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful — related
 - [Use of the AI virtual patient tool was associated with improved self-perceived structured diagnostic approach, initial-diagnosis confidence, and patient-explanation confidence](ai-virtual-patient-structured-approach-gains.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Undergraduate dental students perceive institutional structures such as organized learning weeks and skill practice opportunities as supporting agency, while limited access to resources and high-stakes grading create strain](pbl-institutional-support-strain-perceptions.md) — related
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — related
 - [A reflective essay argues that working through initially overwhelming physics problems lets learners begin to develop confidence, within and beyond the physics classroom](physics-problems-build-confidence.md) — related
-- The study concludes AI chatbots are an effective and innovative learning tool that improves academic outcomes and builds students' confidence in understanding learning materials — related

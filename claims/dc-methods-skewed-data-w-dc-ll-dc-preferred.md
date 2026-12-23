@@ -66,7 +66,7 @@ Recommendation drawn from both the simulated and operational dataset results, su
 
 
 ## Related Claims
-- [The greatest differences among the three DC estimates occur when the cut score is set at the mode of a skewed score distribution](dc-estimate-differences-largest-at-mode.md) — related
+- [The greatest differences among the three DC estimates occur when the cut score is set at or near the mode of a skewed score distribution](dc-estimate-differences-largest-at-mode.md) — related
 - [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](dc-lowest-at-score-distribution-peak.md) — related
 - [The LL-DC, PS-DC, and W-DC methods produce similar decision consistency estimates (within 0.044) for normally or close to normally distributed datasets](dc-methods-similar-normal-distributions.md) — related
 - [Applied to GED data, the simulation method yields consistency estimates similar to the split-half approach and accuracy estimates for the overall rule](ged-simulation-classification-accuracy-estimates.md) — related

@@ -52,9 +52,7 @@ Interaction-test analysis (Multimedia Appendix 4) of the matched GM-ITE 2022 coh
 - [No significant interaction between experience level and training effect was observed, suggesting video and AR training benefits across residency years](no-experience-training-interaction.md) — related
 - [Only 10.0% of resident physicians provided a correct CSV-IE diagnosis, and those who did had significantly higher GM-ITE scores](csv-ie-correct-diagnosis-rate-and-gm-ite-score.md) — related
 - [Attrition at time 3 was high (73.6%) but responders and nonresponders did not differ significantly in age or sex](time3-attrition-missing-at-random.md) — related
-- Baseline characteristics including age, sex, previous experience, and resident versus intern status did not significantly influence clinical intubation time — related
 - [Logs indicating future patient-care changes differed significantly by postgraduate year, with PGY-1 residents recording the most and a dip in PGY-2 and -3](pgy-subgroup-future-care-change-logs.md) — related
-- Subgroup analysis finds no interaction between intervention and subgroup, though benefit appears uneven across sex and handedness — related
 - [Baseline communication ratings did not differ significantly by PGY level or gender](no-baseline-communication-difference-pgy-gender.md) — related
 - [No significant difference in DBS knowledge scores by resident sex or age](no-sex-age-difference-dbs-knowledge.md) — related
-- [Educational benefits of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — reports the opposite
+- [Higher clarity ratings and knowledge scores among viewers of AI-enhanced videos held across training levels, with no significant interaction between video condition and training level](ai-enhanced-benefits-consistent-across-training-levels.md) — reports the opposite

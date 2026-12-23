@@ -44,7 +44,7 @@ In the L3 stage of the RCT, the stepwise CBME group had significantly shorter op
 > "Under supervised instruction, the experimental group outperformed the control group in breast-conserving surgery, with significantly shorter operative time (120 ± 15 min vs. 180 ± 20 min, P < 0.001), lower intraoperative blood loss (35.2 ± 8.7 mL vs. 58.4 ± 12.3 mL, P < 0.001), and better cosmetic outcomes (92% vs. 78%, P = 0.043)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several chi-square values do not follow from the printed counts: 49/50 vs 43/50 gives about 4.9 (P = .027), not 6.742 (P = .009); 47/50 vs 41/50 gives about 3.4 (P = .065), not 4.769 (P = .029).
 
 ## Related Claims
 - [Stepwise CBME training significantly improves ultrasound-guided biopsy pathological concordance rate compared to conventional training](stepwise-cbme-improves-biopsy-concordance.md) — related

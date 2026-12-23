@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Training effects on efficacy for involving students in learning were not significant overall but emerged for Health Sciences teachers
-description: Training effects on efficacy for involving students in learning were not significant overall but emerged for Health Sciences teachers
+title: "Self-rated efficacy for involving students in learning did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences"
+description: "Self-rated efficacy for involving students in learning did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences"
 id: student-engagement-efficacy-health-sciences-gain
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# Training effects on efficacy for involving students in learning were not significant overall but emerged for Health Sciences teachers
+# Self-rated efficacy for involving students in learning did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
@@ -61,5 +61,5 @@ Second multilevel model adding a Health Sciences-specific treatment effect, supp
 
 ## Related Claims
 - [Teacher Training Self Efficacy Faculty Moderation](teacher-training-self-efficacy-faculty-moderation.md)
-- [Training effects on efficacy for classroom management were not significant overall but emerged for Health Sciences, Psychology, and Economics and Business teachers](classroom-management-efficacy-faculty-specific-gains.md) — related
-- [The training program significantly improved teacher self-efficacy for instructional strategies across all faculties](instructional-strategies-efficacy-all-faculties.md) — related
+- [Self-rated efficacy for classroom management did not rise more overall among university teachers who attended a self-regulated learning training than among non-attenders, but did in Health Sciences, Psychology, and Economics and Business](classroom-management-efficacy-faculty-specific-gains.md) — related
+- [University teachers who chose to attend a self-regulated learning training gained more in self-rated efficacy for instructional strategies than matched non-attenders, across all faculties](instructional-strategies-efficacy-all-faculties.md) — related

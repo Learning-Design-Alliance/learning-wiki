@@ -48,17 +48,13 @@ The report quotes Mead's 1971 article "Early Childhood Experience and Later Educ
 
 ## Related Claims
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
-- Morpheme difficulty orders were similar across first-language backgrounds, suggesting universals in language acquisition — related
 - [Mead argued education functions as a mechanism of social and cultural change, not only cultural transmission](mead-education-as-mechanism-of-social-change.md) — related
 - [Multimodal, culturally grounded formative assessment supports engagement and agency](multimodal-culturally-grounded-assessment-supports-engagement-and-agency.md) — related
 - [A learner's mother language affects second language acquisition, particularly in production of absent sounds](mother-tongue-affects-sla-production.md) — related
 - [Reviews and clinical guidance recommend supporting a bilingual student's heritage language alongside English; no study cited here tests whether doing so aids English acquisition](heritage-language-preservation-supports-english-acquisition.md) — related
 - [Mead observed that rapid change makes yesterday's knowledge useless, requiring education to teach coping with change rather than fixed content](mead-rapid-change-obsoletes-knowledge.md) — related
 - [Exceptional mismatches between test rank and school grade are explicable by social circumstances](test-grade-mismatches-explained-by-home-conditions.md) — related
-- African children are primarily schooled in English from Grade 4 onwards, and the language-in-education policy has failed to promote indigenous African languages — a narrower finding that bears on this claim
 - [Teachers in South African multilingual classrooms use code-switching, offering English content but switching to the mother tongue for elaboration and discussion](teachers-code-switch-english-to-mother-tongue.md) — related
 - [First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues](international-mother-tongue-programs-better-off.md) — related
 - [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](mother-tongue-better-start-better-performance.md) — related
 - [Failure to use mother tongue as the medium of instruction during at least the fundamental years has lasting detrimental impacts on students](mother-tongue-fundamental-years-detrimental-impact.md) — related
-- Field notes documented implementation difficulties: initial group membership, mother-tongue use, and group-composition complaints — related
-- Implementation challenges of mother tongue-based multilingual education stem mainly from poor or absent policy planning — related

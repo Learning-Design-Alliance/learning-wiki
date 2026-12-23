@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Discipline subgroups show PBL more appropriate in other health disciplines and acceptable in medicine compared to nursing and dentistry
-description: Discipline subgroups show PBL more appropriate in other health disciplines and acceptable in medicine compared to nursing and dentistry
+title: "The advantage of PBL over lectures is largest in other health disciplines and nursing, and smaller in medicine and dentistry"
+description: "The advantage of PBL over lectures is largest in other health disciplines and nursing, and smaller in medicine and dentistry"
 id: pbl-discipline-subgroup-pattern
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Discipline subgroups show PBL more appropriate in other health disciplines and acceptable in medicine compared to nursing and dentistry
+# The advantage of PBL over lectures is largest in other health disciplines and nursing, and smaller in medicine and dentistry
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Within-discipline comparison showed the largest effect for other disciplines (SMD=1.20, 95% CI 0.52–1.88) and smaller effects for medicine (0.64), nursing (0.90) and dentistry (0.66). [→ Sayyah Mehdi 2017](#sayyah-mehdi-2017)
+`q3 i?` Within-discipline comparison showed the largest effect for other disciplines (SMD=1.20, 95% CI 0.52–1.88) then nursing (0.90), dentistry (0.66) and medicine (0.64), with overlapping confidence intervals. [→ Sayyah Mehdi 2017](#sayyah-mehdi-2017)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Sayyah Mehdi, Shirbandi Kiarash, Saki-Malehi Amal, Rahim Fakher. (2017). Use of 
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Discipline subgroup analysis in Table 2: other (2 studies) 1.20 (0.52, 1.88); nursing (10 studies) 0.90 (0.56, 1.24); medicine (5 studies) 0.64 (0.16, 1.13); dentistry (4 studies) 0.66 (0.25, 1.08). The article states PBL is "a more appropriate method in another discipline".
+Discipline subgroup analysis in Table 2: other (2 studies) 1.20 (0.52, 1.88); nursing (10 studies) 0.90 (0.56, 1.24); medicine (5 studies) 0.64 (0.16, 1.13); dentistry (4 studies) 0.66 (0.25, 1.08). The article states PBL is "a more appropriate method in another discipline" and ranks medicine above nursing and dentistry, which its own Table 2 does not show.
 
 > "The result showed that PBL is a more appropriate method in another discipline and an acceptable method in medicine compared to nursing and dentistry"
 
@@ -46,4 +46,3 @@ Discipline subgroup analysis in Table 2: other (2 studies) 1.20 (0.52, 1.88); nu
 
 ## Related Claims
 - [CBL, PBL, and TBL each significantly improve nursing students' problem-solving abilities](cbl-pbl-tbl-problem-solving-subgroups.md) — related
-- PBL has been used successfully for over 30 years and continues to gain acceptance in multiple disciplines — related

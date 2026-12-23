@@ -47,8 +47,6 @@ Perception survey administered before the workshop to 169 participants using a s
 
 ## Related Claims
 - [Learner satisfaction, enjoyment, and willingness to repeat training are similar between VR and HFS despite lower VR familiarity](vr-hfs-satisfaction-similar.md) — related
-- Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games — related
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
 - [Despite generational familiarity with technology, students uniformly requested more familiarization with VR hardware and free exploration before managing a virtual patient](students-requested-vr-hardware-familiarization.md) — related
 - [Prior online learning experience (familiarity and perceived usefulness) is positively associated with medical students' evaluation of and satisfaction with ongoing formal online education](prior-experience-positive-perceptions-online-education.md) — related
-- Most students were already familiar with gamification and were willing to integrate educational games into the teaching-learning process — related

@@ -45,11 +45,7 @@ Self-administered satisfaction survey with Likert-type scores from 0 to 5, creat
 
 
 ## Related Claims
-- Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents — related
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Experimental-group students reported very high satisfaction with the scenario-based simulation course, averaging above 4.4 of 5 across 11 items](simulation-course-high-satisfaction.md) — related
-- Students showed high satisfaction with the ICM-based module, rating it very good (13.66±1.04 of 15) and supporting permanent curricular integration — related
 - [Participants rated the course modules very highly, with mean overall satisfaction 9.6–9.8 on a 0–10 scale](high-satisfaction-obstetric-simulation-modules.md) — related
 - [Participants rated the course 7 out of 10 overall, with scores ranging from 2 to 10, and a quarter considered the diagnostic tests module inadequate.](course-satisfaction-7-of-10-nurses.md) — related
-- [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related

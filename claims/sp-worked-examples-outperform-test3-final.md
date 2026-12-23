@@ -47,5 +47,4 @@ Randomized comparison of three 4-day College Algebra sections: control (n=177) r
 
 ## Related Claims
 - [The middle prior-knowledge group benefited most from Supplemental Practice, significantly outperforming the middle control group on current points, test 3, final, quizzes, and course GPA](middle-prior-knowledge-group-benefits-most.md) — related
-- Students taught college algebra via the scientific heuristic method performed significantly better on the post-test than students taught by direct instruction — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related

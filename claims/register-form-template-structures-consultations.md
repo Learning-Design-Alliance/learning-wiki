@@ -46,6 +46,5 @@ In the interview analysis, nurses reported that "the registration form was an ex
 
 ## Related Claims
 - [Nurses' initial training for register work was insufficient, but knowledge improved quickly through learning and doing](insufficient-initial-training-learning-by-doing-register-work.md) — related
-- Nurses took main responsibility for register work, and lack of routines and collaboration made the work time-consuming — related
 - [Working with a medical quality register increased rheumatology nurses' knowledge about pregnancy and rheumatic diseases](revnatus-register-work-increased-nurse-knowledge.md) — related
 - [Observing nurse role models shapes nursing students' clinical behavior, communication, and professional values during delirium care](nurse-role-models-shape-student-development.md) — related

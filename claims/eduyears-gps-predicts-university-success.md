@@ -51,6 +51,5 @@ A genome-wide polygenic score derived from a 2016 GWA study of years of educatio
 - [EduYears polygenic scores predict achievement increasingly with age (about 4% at KS1 to 10% at GCSE) and show largely stable effects, with less than 1% age-specific prediction](eduyears-gps-increasing-stable-prediction-achievement.md) — related
 - [Students in state non-selective schools have lower EduYears polygenic scores than students in grammar (d = 0.41) and private (d = 0.37) schools, with no significant difference between grammar and private schools](lower-eduyears-gps-in-non-selective-schools.md) — related
 - [Polygenic score predictive power for educational attainment increases with discovery sample size and is projected to approach the SNP heritability bound](pgs-predictive-power-increases-with-discovery-sample-size.md) — related
-- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [After controlling for selection factors and EduYears GPS, genetic differences between school types disappear and school type explains less than 1% of GCSE variance (down from 7%)](school-type-explains-under-1-percent-gcse-after-controls.md) — related
 - [EduYears GPS prediction of university achievement does not differ between STEM and humanities degree subjects](no-gps-prediction-difference-stem-humanities.md) — related

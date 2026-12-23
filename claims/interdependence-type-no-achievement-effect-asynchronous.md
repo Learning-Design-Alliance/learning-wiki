@@ -52,7 +52,7 @@ Experiment with 280 undergraduate business majors blocked by high/low affiliatio
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | Brewer 2003 | q3 · causal · r2 | i? | this claim; [In one experiment with undergraduate business majors in asynchronous online small groups, ](reward-interdependence-benefit-attitudes.md) (qualifies); [Higher numbers of interactions are associated with higher posttest scores in asynchronous ](interaction-quantity-correlates-posttest-online-groups.md) (qualifies) |
-| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q2 · design · r2 | i? | [A student-led small-group discussion assessment sustained online participation and produce](student-led-discussion-task-sustains-online-participation.md) (qualifies); [Fortnightly web conferences with open-ended discussion supported students' academic and so](web-conferences-support-online-community.md) (qualifies) |
+| [Pittaway 2014](https://doi.org/10.14221/ajte.2014v39n7.10) | q2 · design · r2 | i? | [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](student-led-discussion-task-sustains-online-participation.md) (qualifies); [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](web-conferences-support-online-community.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion

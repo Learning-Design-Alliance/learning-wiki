@@ -57,9 +57,7 @@ Multiple-response competency item completed by the 107 questionnaire respondents
 - [FMSo residents frequently teach clinical examination and diagnosis skills but place less emphasis on professionalism, empathy, and family communication](residents-teach-clinical-skills-not-professionalism.md) — related
 - [Clinical instructors perceive SBE as developing multidisciplinary teamwork and communication skills currently missing in Malawian nursing and midwifery education](sbe-multidisciplinary-teamwork-skills.md) — related
 - [Lecturers and clinical instructors perceive SBE as a gap-filler that relieves overloaded curricula and congested clinical sites in Malawian nursing and midwifery education](sbe-gap-filler-overloaded-curricula-malawi.md) — related
-- Students perceive that frequent use of SBE would sharpen lecturers' and clinical instructors' own clinical skills and knowledge — related
 - [Students report uniformly positive attitudes toward the SSC, with all reporting improved communication and comprehension](ssc-positive-student-attitudes.md) — related
-- Students perceived foundational robotic knowledge as important to their OR role and their performance ratings from residents and faculty — related
 - [International medical students define academic success as mastery of medical knowledge, clinical skills and communication skills, not only grades](mbbs-success-beyond-grades.md) — related
 - [Students reported that the SBE intervention changed their attitudes, including increased empathy and professionalism, beyond skills alone](sbe-attitude-change-empathy-professionalism.md) — related
 - [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](sbe-smallest-gains-communication-interprofessional-skills.md) — related
@@ -67,5 +65,4 @@ Multiple-response competency item completed by the 107 questionnaire respondents
 - [Health students and professionals perceive communication skill development as the standout gain from clinical simulation with dramatization](communication-standout-gain-dramatization-simulation.md) — related
 - [Both ISS and OSS participants reported improved interprofessional communication, collaboration and teamwork skills and new understanding of other team members' roles](iss-oss-improve-teamwork-and-role-understanding.md) — related
 - [Post-course, NE290 students reported gains toward the ethical-responsibility and new-knowledge ABET outcomes but rated the teamwork outcome lowest](ne290-abet-outcomes-survey-results.md) — related
-- Faculty report external collaboration was important to student learning gains, student attitudes, and their own course satisfaction — related
 - [IBL implementation is associated with improvements in collaboration, communication, and empathy, with the largest gains in Finland and the smallest in the United States](ibl-social-skills-gains-by-country.md) — related

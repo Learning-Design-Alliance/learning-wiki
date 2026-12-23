@@ -45,38 +45,33 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 
 ## Related Claims
 
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — the general claim this finding bears on, with the studies behind it
-- Real-world and racially diverse examples in courseware content helped students retain, comprehend, and relate to statistics — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — the general claim this finding bears on, with the studies behind it
 - [Students want curriculum connected to real life, careers, and life skills, and report that the majority of the high school curriculum lacks real-world application](students-want-curricular-relevance-and-life-skills.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — reports the opposite
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — reports the opposite
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](students-valued-independence-and-real-world-relevance.md) — a narrower finding that bears on this claim
 - [Students rated real-world projects and discussions with structured or guiding questions as the most beneficial learner-to-content strategies](real-world-projects-structured-questions-top-content-strategies.md) — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
 - [Incorporating the ACT into high-stakes accountability has not, by itself, produced instructional practices teaching more high-level skills](act-accountability-alone-insufficient-for-rigor.md) — related
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Teachers rated Session 1 DVD episodes and Prankster Planet as the most appealing TEC elements and worksheets as least appealing](tec-element-appeal-rankings.md) — related
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
 - [Students most strongly felt like data scientists during the open-ended final project, supporting disciplinary authenticity](final-project-felt-like-data-scientist.md) — related
 - [Working with live, real-world datasets promoted students' perception of real-world authenticity and career transferability in a high school data science curriculum](live-real-world-datasets-real-world-authenticity.md) — a narrower finding that bears on this claim
 - [Most experimental-group students liked the digital-storytelling mathematics courses and wanted the application to continue](students-liked-digital-storytelling-math-courses.md) — a narrower finding that bears on this claim
-- Intervention students reported fiction videos made instruction more interesting and helped them understand difficult concepts, but rated hands-on labs as most helpful — a narrower finding that bears on this claim
 - [Students report that daily-life WebQuest tasks made learning fun and that group work strengthened solutions and motivation](student-opinions-webquest-daily-life-groupwork.md) — a narrower finding that bears on this claim
 - [Students reported the learner-centred authenticity project as one of the most challenging yet relevant courses in their degree](students-found-authenticity-course-challenging-relevant.md) — related
 - [Learners rejected teacher-centered lecturing as the preferred way to learn reading](learners-reject-lecture-preference-for-reading.md) — a narrower finding that bears on this claim
-- Learning-preference differences by discipline: political science students least interested in project-based classes — related
 - [Students perceive wellness course content as immediately applicable to daily life, which they describe as heightening motivation and sustained engagement](perceived-relevance-heightens-engagement.md) — related
 - [Students who identify working with peers as helpful experience more group work, while those citing size or learning activities experience more lecture](practices-shape-perceived-helpfulness.md) — related
 - [Students in the high-tech group reported higher engagement and perceived value than low-tech students, who wanted more high-tech exposure](high-tech-simulation-qualitative-engagement.md) — related
-- Facilitators perceive CBL as a powerful educational tool, believing active learning promotes retention of knowledge — related
 - [Letting students choose their simulation scenario topic from real-world sources increases interest, motivation, and felt responsibility for learning CPR](student-chosen-scenario-increases-motivation-responsibility.md) — related
 - [Students identified authentic cases, collaborative learning, feedback, worksheets, journal writing, and appropriate difficulty as beneficial, with time constraints and workload as challenges](focus-group-benefits-challenges-flipped-reasoning.md) — related
 - [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — related
 - [In a small school focus group, 100% agreed the Planeterrella presentation was interesting and science affects everyday life, and 75% wanted to learn more about science careers](planeterrella-focus-group-interest-careers.md) — a narrower finding that bears on this claim
 - [Working with real data helps students understand the evidence behind scientific world views and discard mistaken preconceptions](real-data-helps-discarding-preconceptions.md) — related
 - [Students reported that pairing hands-on real tools with virtual tools helped them verify and understand both instruments](students-report-real-and-virtual-tools-mutually-supporting.md) — a narrower finding that bears on this claim
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [Students in one small course reported that worksheets and computer exercises helped them understand the lecture's content, and they scored about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
 - [Hands-on activities are the school science activities meeting the highest degree of learner interest](hands-on-activities-highest-science-interest.md) — related
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Inquiry-based Real-Time Physics labs promoted peer discussion of physics concepts, but students struggled with troubleshooting and independent investigation](rtp-labs-promoted-peer-concept-discussion.md) — related
@@ -94,8 +89,6 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Hands-on, real-world, active learning STEM activities appeared to promote positive STEM dispositions and greater interest in STEM careers](hands-on-real-world-stem-promotes-dispositions.md) — related
 - [Students learn from applying material to new problems rather than from lectures or reading (authors' teaching experience)](students-learn-by-applying-bnin-exercises.md) — related
 - [Teamwork, collaboration, and real-world design application items drew the strongest agreement within the Establish Connections subscale](teamwork-realworld-strongest-connections-items.md) — related
-- Focus-group students valued the ball activities as their favorite part of class and related them to the theory — related
-- [Majorities of PBL students reported learning to apply functions as models, to plan research projects, and to see mathematics' applicability in their careers](student-perceptions-pbl-biotech-math.md) — related
 - [Review findings on intervention characteristics: school-based, hands-on, risk-targeted and single-focus interventions](healthy-eating-intervention-characteristics-findings.md) — related
 - [Instructors rate current instructional methods weakest for student engagement and workforce preparation](instructors-rate-engagement-workforce-prep-weakest.md) — related
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim

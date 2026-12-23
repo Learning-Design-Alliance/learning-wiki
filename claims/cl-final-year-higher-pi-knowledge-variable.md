@@ -46,4 +46,4 @@ Cross-study comparison by academic year in the review's knowledge synthesis. The
 
 ## Related Claims
 - [Knowledge scores from alternative pressure injury instruments also remain suboptimal, with most studies reporting scores below 60%](cl-alternative-knowledge-tools-suboptimal.md) — related
-- [Participant seniority moderates the benefit of HF simulation: residents and third/fourth-year students benefit, first-year students do not](participant-seniority-moderates-hf-benefit.md) — related
+- [HF simulation's knowledge benefit was significant among residents and third/fourth-year students but not first-year students, and its skill benefit only among residents](participant-seniority-moderates-hf-benefit.md) — related

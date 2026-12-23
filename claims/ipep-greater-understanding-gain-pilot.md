@@ -51,4 +51,4 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Cancer-related anxiety reductions favored the intervention arm but were not statistically significant versus standard of care](cancer-related-anxiety-nonsignificant-pilot.md) — related
 - [Treatment-related anxiety reductions were greater but not statistically significant with the immersive education program versus standard of care](treatment-related-anxiety-nonsignificant-pilot.md) — related
 - [Untested workflow measures gave a mixed picture of whether adding an immersive education program sped up radiation treatment sessions](workflow-efficiency-exploratory-trends-ipep.md) — related
-- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — related
+- [Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison](vr360-education-short-term-anxiety-reduction-rt.md) — related

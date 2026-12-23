@@ -46,7 +46,3 @@ Observational analysis of published selection policies for the 2025 intake. The 
 
 
 ## Related Claims
-- Only 51 of 174 accredited ophthalmology training programs in the Western world publish a publicly available selection criteria policy — related
-- The ANZ ophthalmology program allocates 57.6% of its CV scoring points to diversity, equity, and inclusion factors — related
-- The most important CV selection criteria across Western ophthalmic training bodies are research experience, academic achievements, references and ophthalmology-related extracurricular activities — related
-- Research experience is valued in a majority of programs with published selection policies, but publications and presentations are specified far less often — related

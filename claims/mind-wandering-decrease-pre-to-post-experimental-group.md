@@ -48,5 +48,5 @@ Paired-samples t-test on the 40 experimental-group students comparing pre- and p
 - [Attention](../learner-variables/attention.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A proposed counseling program reduced mind wandering among students of the experimental group compared to the control group at post-test](counseling-program-reduces-mind-wandering-versus-control.md) — related
+- [University students who took a seven-session counseling program reported significantly less mind wandering at post-test than a control group in a quasi-experiment](counseling-program-reduces-mind-wandering-versus-control.md) — related
 - [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — related

@@ -48,7 +48,5 @@ Five-semester observational study of an introductory astronomy course at an urba
 - [Surveys show that only a minority of adults and introductory astronomy students correctly understand that the universe is expanding](expanding-universe-misconception-minority-surveys.md) — related
 - [Continued practice with graphing and proportional-relationship activities improves students' weak math skills over the semester](math-practice-graphing-improves-over-semester.md) — related
 - [Working with real data helps students understand the evidence behind scientific world views and discard mistaken preconceptions](real-data-helps-discarding-preconceptions.md) — related
-- Students perceived their understanding of metabolism as significantly improved over the semester — related
 - [Periodic in-class surveys showed improved self-confidence in all identified skills, with lab and class activities cited far more often than the blog](in-class-surveys-confidence-improved-lab-and-activities-cited.md) — related
 - [A CLASS-based computer lab comparing ΛCDM with exotic cosmological models enabled students to grasp the impact of cosmological parameters on CMB observables](class-exotic-models-cmb-lab-student-understanding.md) — a narrower finding that bears on this claim
-- Pilot post-tests of the Powers of the Universe module show 78% of students preferred powers of ten notation and 98% expanded their understanding of the scale of the Universe — related

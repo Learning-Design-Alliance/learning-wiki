@@ -50,7 +50,6 @@ Distractor-choice analysis of ENEM 2009 question 27 (astronaut/Hubble item, corr
 - [On ENEM 2010_Q81 on buoyancy, misconceptions about weight reduction and force balance were present in nearly half of respondents](enem-buoyancy-misconceptions-2010-q81.md) — related
 - [ENEM force-and-motion items (2013_Q87, 2014_Q67, 2014_Q82) show persistent non-scientific conceptions that force is proportional to velocity and that motion requires a continuous force](enem-force-motion-misconceptions-2013-2014.md) — related
 - [Secondary-school completers show persistent difficulties with basic physics concepts in mechanics, thermal phenomena and geometric optics on ENEM 2009–2014 items](enem-persistent-physics-concept-difficulties.md) — related
-- Brazilian high-school graduating students answer on average only about one third of Enem Natural Sciences items correctly, with the mean slowly decreasing from 2009 to 2014 — related
 - [67% of Boyacá secondary students cannot identify the four fundamental interactions of nature](boyaca-students-fundamental-forces-67-percent-unclear.md) — related
 - [The term microgravity, used without its exact meaning, can strengthen the misconception that gravity is small far from Earth, where it remains about 8.4 m/s² at 400 km](microgravity-term-strengthens-gravity-misconception.md) — related
 - [After crown preparation training most students answered bur, margin and cusp-reduction questions correctly, but only a third gave the correct finish line depth](crown-prep-knowledge-misconceptions.md) — related

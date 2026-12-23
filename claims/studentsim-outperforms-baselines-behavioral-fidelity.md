@@ -68,6 +68,6 @@ Cross-domain comparison in the behavioral fidelity results section: "The trained
 
 ## Related Claims
 - [Across all three domains, trained StudentSim simulators outperform every baseline on guidance responsiveness (R), with the largest gap on open-ended guidance modes](studentsim-outperforms-baselines-guidance-responsiveness.md) — related
-- [A 4B per-student simulator solves a held-out Socratic-guidance chess case where prompted GPT-5.4 fails, indicating multi-turn training adds guidance-following capability beyond hint copying](studentsim-socratic-case-beats-prompted-frontier-llm.md) — related
+- [In one held-out chess position, a 4B per-student simulator followed Socratic guidance to the best move where prompted GPT-5.4 did not, a single case its authors read as evidence for multi-turn training](studentsim-socratic-case-beats-prompted-frontier-llm.md) — related
 - [Using a trained StudentSim as the reward for chess tutor RL yields a tutor that expert human raters score best on accuracy, guidance quality, and personalization among the rewards studied](studentsim-reward-yields-best-rated-chess-tutor.md) — related
 - [BEAGLE achieves higher behavioral fidelity to real student cognitive-behavior distributions than LLM prompting and agent baselines on a Particle Simulator task (DKL = 0.31 vs. baselines ≥ 0.53)](beagle-behavioral-fidelity-beats-baselines.md) — related

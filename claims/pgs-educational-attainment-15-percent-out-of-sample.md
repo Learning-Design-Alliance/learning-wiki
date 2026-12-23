@@ -46,7 +46,6 @@ The commentary reports the latest GWAS of educational attainment, from a sample 
 
 
 ## Related Claims
-- College completion prevalence differs hugely between the top and bottom deciles of the polygenic score distribution (60% versus 10%) — related
 - [Polygenic score predictions of education strengthen as GWAS discovery sample sizes increase](pgs-prediction-strength-grows-gwas-sample-size.md) — a broader claim this one bears on
 - [Sample ancestry significantly moderates polygenic score predictions of educational attainment, with stronger predictions in European-ancestry samples](pgs-attainment-ancestry-moderator.md) — related
 - [Polygenic score predictions are reduced in African American relative to European ancestry samples, significantly so only for educational attainment](pgs-predictions-reduced-african-american-samples.md) — related

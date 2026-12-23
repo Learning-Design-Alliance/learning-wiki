@@ -48,5 +48,4 @@ Rubric-based assessment of group-submitted Jupyter Notebook exercises in the two
 ## Related Claims
 - [Most student groups voluntarily adopted Python and Jupyter Notebooks for data analysis in their first-semester lab experiments, rising from 83% to 100%](python-jn-group-adoption-first-semester.md) — related
 - [Optional Python and Jupyter Notebook use rose from 83% of groups in the first lab experiment to complete adoption in the second, with skill progression from LAB1 to LAB2](python-adoption-lab1-to-lab2.md) — related
-- Post-survey: the large majority of students found the Python introduction feasible or easy, and none chose 'Very difficult' — related
 - [Post-survey: most students found JN activities interesting and planned future use, but only half felt capable of using JNs for data analysis](jn-interest-confidence-gap-post-survey.md) — related

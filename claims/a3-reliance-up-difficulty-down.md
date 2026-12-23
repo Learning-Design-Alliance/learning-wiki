@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Student reliance on AI increased with the upgraded tools while perceived difficulty applying knowledge decreased
-description: Student reliance on AI increased with the upgraded tools while perceived difficulty applying knowledge decreased
+title: "A course cohort with upgraded AI tools reported heavier reliance on AI and less difficulty applying knowledge than the previous year's cohort"
+description: "A course cohort with upgraded AI tools reported heavier reliance on AI and less difficulty applying knowledge than the previous year's cohort"
 id: a3-reliance-up-difficulty-down
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Student reliance on AI increased with the upgraded tools while perceived difficulty applying knowledge decreased
+# A course cohort with upgraded AI tools reported heavier reliance on AI and less difficulty applying knowledge than the previous year's cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -60,7 +60,7 @@ Single-item Likert question on perceived application difficulty in the same end-
 
 
 ## Related Claims
-- [An AI upgrade from a GPT-3.5-era to a GPT-4o-era toolset yielded significant gains in authentic ill-structured project performance with no loss of AI-free foundational exam performance](a3-authentic-gains-without-exam-loss.md) — related
+- [A small course cohort with GPT-4o-era tools scored higher on an AI-assisted ill-structured project than the previous year's cohort with GPT-3.5-era tools, with no significant difference on an AI-free exam](a3-authentic-gains-without-exam-loss.md) — related
 - [Over-reliance on genAI led to false model assumptions, wasted time, and skipped learning of modeling fundamentals](genai-over-reliance-risks-modeling-fundamentals.md) — related
-- [The AI upgrade shifted top-ranked help-seeking from classmates (2024) to experimenting on one's own (2025), with online-resource and AI consultation rising and instructor help falling to last place](a3-help-seeking-shift-toward-autonomy.md) — related
-- [The AI upgrade shifted the course's affective climate from mixed and objective sentiment (2024) to predominantly positive and subjective sentiment (2025)](a3-sentiment-critique-to-endorsement.md) — related
+- [The cohort with upgraded AI tools (2025) ranked experimenting on one's own first for help-seeking, where the 2024 cohort ranked classmates first; online resources and AI ranked higher and the instructor last](a3-help-seeking-shift-toward-autonomy.md) — related
+- [Course comments about AI were more often positive and subjective in the 2025 cohort with upgraded tools than in the 2024 cohort](a3-sentiment-critique-to-endorsement.md) — related

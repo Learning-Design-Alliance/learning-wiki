@@ -47,5 +47,4 @@ A repeated measures analysis of variance across the two conditions and three adm
 ## Related Claims
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — related
 - [A preliminary mixed linear model found no significant change in correct scores from the intervention to the post-intervention phase in one uncontrolled pre-post study](no-learning-effects-repeated-exposure-vla-task.md) — related
-- A significant Administration Time × School interaction emerged, with one blended school showing no decline while the other and the comparison school declined — related
 - [Go-trial accuracy was lower under reward conditions, an effect mediated by task version and administration order](reward-lowered-go-trial-accuracy-order-dependent.md) — related

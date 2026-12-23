@@ -46,6 +46,4 @@ Expert heuristic review (Usability Review II) of the final website by the same h
 
 
 ## Related Claims
-- [The initial website scored 63% overall on the Travis checklist, with the lowest category scores for Home Page, Task Orientation & Site Functionality, Page Layout & Visual Design, and Help, Feedback & Error Tolerance](initial-review-63-percent-lowest-categories.md) — related
-- [Some missing checklist items represented important usability aspects, notably the absence of search functionality on the site](missing-search-functionality-usability-gap.md) — related
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related

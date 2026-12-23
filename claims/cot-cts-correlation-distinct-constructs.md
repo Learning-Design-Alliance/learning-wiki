@@ -49,9 +49,7 @@ Validity analysis of the measurement model in the 533-student sample; Table 7 re
 - [Volume-based offloading profiles differentiate learners primarily by prior knowledge, and offloading volume is negatively associated with essay authorship](volume-based-offloading-profiles-prior-knowledge-authorship.md) — related
 - [Higher reliance on AI tools is correlated with lower critical-thinking performance, mediated by cognitive offloading](ai-reliance-correlated-lower-critical-thinking-offloading.md) — related
 - [Cognitive offloading to generative AI is associated with reduced learner engagement, lower critical thinking, and lower-quality reasoning](cognitive-offloading-reduces-engagement-critical-thinking.md) — related
-- Critical Evaluation and Dependent reliance emerge as empirically distinct constructs, with near-zero correlation between the two facets — related
 - [Cross-sectional studies associate dependence-oriented conversational-AI scores with fatigue, lower critical thinking, procrastination, cognitive failures, and poorer well-being](cross-sectional-dependence-scores-correlate-fatigue-critical-thinking-wellbeing.md) — related
-- Critical thinking is rarely defined in HCI research about AI, with fundamental construct and criterion validity challenges — related
 - [Authorship captures a more distinct aspect of artistic evaluation than other performance dimensions](authorship-distinct-performance-dimension.md) — related
 - [The survey instrument's nine constructs show convergent and discriminant validity in this sample](genai-motivation-survey-measurement-validity.md) — related
 - [Uncertainty is conceptually distinct from failure: it is an epistemic and metacognitive state, while failure is defined relative to an evaluative criterion](uncertainty-distinct-from-failure.md) — related

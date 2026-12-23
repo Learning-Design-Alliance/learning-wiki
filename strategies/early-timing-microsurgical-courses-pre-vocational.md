@@ -43,7 +43,7 @@ The article argues that "an opportunity to hasten learning and reduce patient co
 
 - [The article reports that corneal suturing practice on pig eyes significantly improves path length, hand movements, and time taken, as measured by OSATs and ICSAD video-based assessment.](../claims/pig-eye-corneal-suturing-improves-osats-icsad.md) [+W]
 - [An intensive 5-day cataract surgery simulation program lowered posterior capsule rupture rates versus standard training, with competency gains normalizing by 15 months](../claims/cataract-simulation-lower-rupture-competency-normalizes.md) [+M]
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](../claims/vrs-safer-than-supervised-cataract-training.md) [+M]
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](../claims/vrs-safer-than-supervised-cataract-training.md) [+M]
 
 ## Related Strategies
 

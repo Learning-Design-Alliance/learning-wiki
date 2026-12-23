@@ -42,7 +42,7 @@ Across-participants brain–behavior regression in the fMRI study: left striatal
 > "We found that, during choice cues, left striatal activation was significantly related to memory for objects presented in the choice condition (simple regression, r = 0.38, p = 0.05, one-tailed)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: the laterality x condition interaction is given as F(1) = 33.74 with p = 0.04 (that F implies p < 0.001 with about 20 participants), and the eye-tracking study of 16 participants reports paired tests with 19 degrees of freedom, the same as the fMRI study.
 
 ## Related Claims
 - [Anticipatory activation in the left striatum is greater when participants are cued to an upcoming opportunity to choose than when cued to a fixed selection](anticipatory-striatal-activation-choice-cues.md) — related

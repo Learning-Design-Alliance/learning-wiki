@@ -9,7 +9,6 @@ generated:
   at: 2026-10-22
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-22
 sources:
   - id: charlotte-dignath-marcel-v-j-veenman-2021
     resource: "https://doi.org/10.1007/s10648-020-09534-0"
@@ -33,10 +32,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Kistner et al. found teachers' direct instructional support strongly associated with students' use of self-regulation strategies. [→ Charlotte Dignath & Marcel V. J. Veenman 2021](#charlotte-dignath-marcel-v-j-veenman-2021)
+`q2 i?` Lau (2012) found teachers' direct instructional support strongly associated with students' use of self-regulation strategies. [→ Charlotte Dignath & Marcel V. J. Veenman 2021](#charlotte-dignath-marcel-v-j-veenman-2021)
 `q2 i?` The same study found indirect activation of SRL, measured as degree of autonomy, negatively associated with students' reading performance. [→ Charlotte Dignath & Marcel V. J. Veenman 2021 (2)](#charlotte-dignath-marcel-v-j-veenman-2021-2)
 
 ## Evidence
@@ -47,7 +46,7 @@ Charlotte Dignath & Marcel V. J. Veenman. (2021). The Role of Direct Strategy In
 
 `q2 · i?` · `review · r2`
 
-A review of 17 classroom-observation studies; this entry gives its account of one of them, Kistner et al. (2015), an observation study using the ATES instrument examining teachers' direct and indirect promotion of SRL in relation to teachers' pedagogical beliefs. The review reports that "Teachers' direct instructional support was strongly associated with students' use of self-regulation strategies"; the study lacked student achievement data.
+A review of 17 classroom-observation studies; this entry gives its account of one of them, Lau (2012), an observation study of tenth-grade language classrooms in Hong Kong using Perry's observation scheme and students' self-reported strategy use. The review's text attributes the finding to Lau (2012), though its Table 4 prints it under Kistner et al. (2015). The review reports that "Teachers' direct instructional support was strongly associated with students' use of self-regulation strategies".
 
 > "Teachers' direct instructional support was strongly associated with students' use of self-regulation strategies."
 
@@ -57,7 +56,7 @@ Charlotte Dignath & Marcel V. J. Veenman. (2021). The Role of Direct Strategy In
 
 `q2 · i?` · `review · r2`
 
-Same ATES-based observation study by Kistner et al. The review reports that "Indirect activation of SRL, measured as the degree of autonomy, was negatively associated with students ' reading performance", a counterintuitive finding the review reports without further explanation.
+Same observation study by Lau (2012). The review reports that "Indirect activation of SRL, measured as the degree of autonomy, was negatively associated with students ' reading performance", a counterintuitive finding the review reports without further explanation.
 
 > "Indirect activation of SRL, measured as the degree of autonomy, was negatively associated with students ' reading performance."
 

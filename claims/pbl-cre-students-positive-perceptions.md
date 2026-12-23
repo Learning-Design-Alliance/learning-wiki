@@ -46,6 +46,5 @@ End-of-course 15-item survey (Likert plus open-ended) administered to 40 second-
 
 ## Related Claims
 - [Groups in the CRE earned a mean research skill score of 19.11 out of 27, with literature search scoring highest and presenting data lowest](cre-research-skill-rubric-scores.md) — related
-- In a voluntary group survey, all 12 module-activity items had a median of 4, with M5 implementation items rated highest — related
 - [Students cite research skill development, collaboration skills, active learning, and increased motivation as the most beneficial aspects of the PBL-based CRE](cre-open-ended-benefits.md) — a narrower finding that bears on this claim
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related

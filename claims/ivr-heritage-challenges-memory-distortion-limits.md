@@ -43,8 +43,6 @@ Author-reported limitations of the JaiAlive pilot: "environmental distractions, 
 
 ## Related Claims
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
-- Quality of Experience for the olfactory IVR system was high, with all dimensions above 4.0 except distraction — related
-- The iVR reconstruction validated explicit knowledge of the Jai-Alai among participants unfamiliar with the space. — related
 - [Participants in the JaiAlive iVR pilot reported strong presence and nostalgia and shared stories, especially those with lived experience of the Jai-Alai](jaialive-ivr-presence-nostalgia-lived-experience.md) — related
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — a broader claim this one bears on
 - [Medical students experienced strong immersion in VR simulation due to realistic environments, but reduced interactivity constrained authenticity](vr-immersion-strong-but-interactivity-limited.md) — related

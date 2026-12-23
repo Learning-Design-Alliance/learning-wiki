@@ -46,5 +46,5 @@ Friedman tests on paper-based True-or-False comprehension scores found no condit
 
 ## Related Claims
 - [Eye movement measures during Chinese passage reading show a main effect of presentation condition and a presentation-by-group interaction, with the spacing effect differing between native speakers and L2 learners](eye-movement-omnibus-spacing-group-interaction-csl.md) — related
-- [Initial landing positions fell further into the word for spaced than unspaced text, native speakers fixated closer to word center than L2 learners, and L2 learners targeted word beginnings in unspaced text but word centers in spaced text](landing-positions-spacing-word-center-csl.md) — related
+- [When reading Chinese, native speakers' eyes landed closer to word centers than L2 learners' did, and word spacing shifted landing positions only slightly toward the center](landing-positions-spacing-word-center-csl.md) — related
 - [Interword spacing did not affect native Chinese speakers' reading behaviors except that they skipped word-spaced text less often](native-speakers-unaffected-by-spacing-except-skip-rate.md) — related

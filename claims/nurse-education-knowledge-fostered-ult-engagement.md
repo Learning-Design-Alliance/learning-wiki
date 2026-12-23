@@ -47,7 +47,6 @@ Qualitative interview study of 30 purposively sampled RCT participants analysed 
 ## Related Claims
 - [Experiencing the benefits of curative treatment — absence of flares and improved wellbeing — motivated long-term adherence to ULT](experiencing-benefits-motivated-long-term-adherence.md) — related
 - [Involving patients in shared decision-making about treatment options helped them make informed decisions and addressed patient-specific concerns](shared-decision-making-informed-ult-decisions.md) — related
-- Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy — related
 - [Twenty-two studies support health education as a key nursing competency in biologics therapy](twenty-two-studies-health-education-competency.md) — related
 - [Periodic nurse contact, monitoring and ongoing dialogue encouraged participants to persist with ULT during up-titration](ongoing-dialogue-monitoring-encouraged-persistence.md) — related
 - [Awareness of the up-titration goal increased patients' confidence in ULT efficacy and encouraged them to begin and engage with therapy](uptitration-goal-awareness-increased-confidence.md) — related

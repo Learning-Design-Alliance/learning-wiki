@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones
-description: Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones
+title: "With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects"
+description: "With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects"
 id: pd-relevant-scales-more-positive-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones
+# With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -48,5 +48,5 @@ A cross-class chi-square on the direction of ANOVA effects found 16 of 25 signif
 
 - [Co-designers' perceptions improved in some classes but unexpectedly decreased more than controls in others](pd-codesigner-perceptions-mixed.md)
 - [Teachers who held participatory design meetings reported changes in educational practice far more frequently than control teachers](pd-teachers-reported-more-changes.md)
-- [Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class](pd-discrepancy-negative-for-rest-of-class.md) — related
+- [Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes](pd-discrepancy-negative-for-rest-of-class.md) — related
 - [Student awareness of improvement differed sharply by role: most co-designers noticed improvement, most control students noticed none](pd-student-change-question-differences.md) — related

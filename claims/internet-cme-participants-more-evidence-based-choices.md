@@ -45,7 +45,6 @@ Controlled trial in which physicians who completed internet CME activities and m
 
 
 ## Related Claims
-- Effect sizes among the 48 internet CME activities were highest for the cardiology and neurology activities — related
 - [Interactive case-based internet CME activities showed a significantly higher effect size than text-based clinical update activities](interactive-case-based-internet-cme-higher-effect-size.md) — a narrower finding that bears on this claim
 - [Primary care physicians who attended a half-day multiformat interactive COPD CME program were 50% more likely than matched nonparticipants to make evidence-based clinical choices on case vignettes](cme-copd-50-percent-nonoverlap-effect.md) — related
 - [CME participants were more likely than matched nonparticipants to recognize COPD pathophysiology and women's greater susceptibility to the toxic effects of smoking](cme-copd-pathophysiology-gender-susceptibility-gains.md) — related

@@ -46,6 +46,5 @@ Thematic analysis of post-course interviews with five students per group: instru
 
 ## Related Claims
 - [In video-conferencing environments, instructors' positive attitude toward technology and interactive teaching style relate to perceived learning effectiveness, with teaching style most influential](instructor-interactive-style-videoconferencing-engagement.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Student engagement in online courses is associated with satisfaction, motivation, reduced isolation, and improved performance](engagement-benefits-satisfaction-motivation-isolation-performance.md) — a broader claim this one bears on
 - [Staying motivated was the most pervasive challenge of learning remotely, and students missed instructor feedback, peer collaboration, and hands-on experiences](motivation-and-lost-interaction-challenges-remote.md) — related

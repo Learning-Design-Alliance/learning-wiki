@@ -46,5 +46,5 @@ The article reports prerequisite-test significance values for the book's influen
 
 ## Related Claims
 - [The 4C model's influence on cognitive-domain outcomes was not statistically significant](4c-cognitive-domain-not-significant.md) — related
-- [The 4C learning model influenced students' psychomotor and affective learning outcomes](4c-influences-psychomotor-affective-outcomes.md) — related
+- [Psychomotor and affective learning outcomes were reported to differ significantly between a class taught with the 4C model and a class taught with lectures](4c-influences-psychomotor-affective-outcomes.md) — related
 - [Indonesian instructional books with a scientific approach produced higher posttest scientific-writing scores than lecturing-method books in first-year university students](scientific-approach-book-improves-scientific-writing.md) — related

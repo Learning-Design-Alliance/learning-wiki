@@ -48,7 +48,6 @@ This is the brief's own conceptual argument for the Balance criterion, not a tes
 ## Related Claims
 - [Fewer than 18% of 136 examined SEL frameworks explicitly reference culture and diversity](fewer-than-18-percent-sel-frameworks-reference-culture.md) — related
 - [Among specific student constructs, academic content, discipline issues, and interpersonal competencies were the most frequently measured outcomes in character education program studies](character-ed-most-measured-student-constructs.md) — related
-- Civic competence items cluster into four epistemological components (knowledge, skills, attitudes, actions) in community-based learning course surveys — related
 - [Measuring SEL involves a tradeoff between measuring narrower discrete skills and measuring broader competencies](sel-measurement-narrow-skills-versus-broad-competency-tradeoff.md) — related
 - [EdTech messaging about AI over-emphasizes individual, cognitive learning while curricular frameworks emphasize social, contextual learning](edtech-ai-messaging-individual-vs-social-curricula.md) — related
 - [The Business Case Discussion gives admissions readers evidence of applicants' business mindsets, defined as cognitive and intrapersonal skills rather than business expertise](business-case-discussion-reveals-business-mindsets.md) — related
@@ -59,6 +58,5 @@ This is the brief's own conceptual argument for the Balance criterion, not a tes
 - [Interpersonal skills, including communication, active listening, and gaining buy-in, are heavily emphasized by ID/ET professionals](interpersonal-skills-emphasized-by-id-et-professionals.md) — related
 - [Educators prioritize a creative mindset including creative problem-solving, diversity of perspectives, and playful inquiry](makerspace-creative-mindset-competency.md) — related
 - [Intrapersonal and interpersonal competencies are widely represented across curricula whereas organizational-level competencies appear in relatively few studies](mlm-organizational-competencies-underrepresented.md) — related
-- The expert workshop yielded key insights including the value of an educational-psychological perspective and the need to differentiate Modalities — related
 - [The framework comprises nine key areas of competency spanning knowledge, skills, attitudes and organisational competences](nine-competency-areas-inpatient-framework.md) — a narrower finding that bears on this claim
 - [Students' aversive attitudes toward reflective mentoring groups stem from three sources: unclear goals and benefits, hindering interpersonal behaviors, and negative intrapersonal attitudes](three-sources-aversive-attitudes-reflective-groups.md) — a narrower finding that bears on this claim

@@ -70,5 +70,4 @@ Forced-entry regression adding age, gender, immigrant background, multilingual b
 - [School-level socio-economic disadvantage significantly predicted immigrant students' self-efficacy and achievement but not valuing in exploratory multilevel tests](school-ses-disadvantage-predicts-efficacy-achievement-not-valuing.md) — reports the opposite
 - [First-sitting MRCP Part 1 pass rates are univariably associated with age, sex, ethnicity, graduate status, parental occupation and school type](mrcp-part1-univariable-sociodemographic-associations.md) — reports the opposite
 - [Univariate analyses show significant first-attempt pass-rate differences at MRCS by gender, ethnicity, age, graduate status and socioeconomic measures (all p < 0.05)](univariate-sociodemographic-associations-mrcs.md) — reports the opposite
-- Gender, age, school location, and socioeconomic background showed no significant main effects on post-test achievement — related
 - [Socioeconomic status, multilingual background and immigrant background did not significantly predict fifth graders' mass-estimation scores in a strategy-instruction trial](equitable-gains-across-background-variables.md) — related

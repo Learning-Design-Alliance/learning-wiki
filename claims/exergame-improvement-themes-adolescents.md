@@ -46,5 +46,5 @@ Inductive Thematic Analysis of open-ended comments collected after four weeks, c
 
 ## Related Claims
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
-- [Thematic analysis found the game fostered intuitive, explorative learning of abstract photoelectric-effect concepts](game-enables-intuitive-explorative-learning.md) — related
+- [Students described an educational game as supporting intuitive, explorative learning of abstract photoelectric-effect concepts](game-enables-intuitive-explorative-learning.md) — related
 - [Dynamic tailoring produced no differences on subjective game engagement, competence, or narrative involvement measures](no-geq-engagement-differences-tailoring.md) — related

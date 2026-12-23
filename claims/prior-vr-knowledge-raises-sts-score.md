@@ -67,5 +67,5 @@ Post hoc Scheffe comparison following the significant ANOVA on VR knowledge leve
 - [Demographic variables do not predict peer leaders' critical thinking gains](demographics-not-indicators-ct-gains.md) — related
 - [Student evaluations did not differ significantly by gender, prior peer evaluation experience, group leader role, after-class study approach, or learning style](plam-evaluation-null-across-student-characteristics.md) — related
 - [Gender differences do not affect students' critical thinking abilities in controversial religious issues learning](gender-no-effect-critical-thinking-controversial-issues.md) — related
-- [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [Students' systems thinking skill scores measured via VR scenarios do not differ significantly from scores on the traditional systems skills instrument, supporting construct validity of the VR scenarios](vr-scenario-sts-scores-match-instrument.md) — related

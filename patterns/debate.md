@@ -29,7 +29,7 @@ sources:
 # Debate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (10 for, 18 mixed, 3 against) · 36 studies (17 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 36 report an effect size · 24 claims rest on one study
+> **Evidence** · 30 claims (10 for, 17 mixed, 3 against) · 35 studies (16 causal, 7 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 5 of 35 report an effect size · 23 claims rest on one study
 
 ## Description and scope
 
@@ -122,9 +122,9 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [WSDC debate instruction significantly improved tenth-grade EFL students' speaking skill achievement within the experimental group](../claims/wsdc-debate-improves-efl-speaking-skill.md) [+W] — attached 2026-11-01 from Iman (2017), which proposed "Thirteen-step classroom debate instructional procedure from teacher explanation to summary".
 - [Dental students' knowledge of their assigned controversial topics rose from pre-test to post-test in a single-group study without a control group](../claims/debate-increased-dental-students-topic-knowledge.md) [+W] — attached 2026-12-11 from Meschi M et al. (2024), which proposed "Three-phase classroom debate design: preparation, implementation, and feedback with tutor supervision and a judge panel".
 - [Dental students' self-rated perceptions of their critical thinking, presentation, reasoning, data-analysis, database-use and primary-literature abilities rose significantly from pre-test to post-test in a single-group pre-post study after debate](../claims/debate-increased-perceived-cognitive-skills-dentistry.md) [+W] — attached 2026-12-11 from Meschi M et al. (2024), which proposed "Three-phase classroom debate design: preparation, implementation, and feedback with tutor supervision and a judge panel".
-- [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](../claims/dvz-improves-critical-thinking-post-test.md) [+W] — attached 2026-12-12 from Aarar et al. (2025), which proposed "Implement debating via Zoom as an instructional strategy for developing secondary EFL students' critical thinking, argumentation writing, and social skills".
-- [Debating via Zoom significantly improved students' argumentation (evidence-based) writing from pre-test to post-test, with the experimental group ahead on essay introduction](../claims/dvz-improves-argumentation-writing.md) [+W] — attached 2026-12-12 from Aarar et al. (2025), which proposed "Implement debating via Zoom as an instructional strategy for developing secondary EFL students' critical thinking, argumentation writing, and social skills"; tests this page's relationship.
-- [Debating via Zoom improved students' social skills, with question-answering confidence and free expression reaching significance](../claims/dvz-improves-social-skills.md) [+W] — attached 2026-12-12 from Aarar et al. (2025), which proposed "Implement debating via Zoom as an instructional strategy for developing secondary EFL students' critical thinking, argumentation writing, and social skills".
+- [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](../claims/dvz-improves-critical-thinking-post-test.md) [+W] — attached 2026-12-12 from Aarar et al. (2025), which proposed "Implement debating via Zoom as an instructional strategy for developing secondary EFL students' critical thinking, argumentation writing, and social skills".
+- [Students in classes that debated via Zoom scored higher than non-randomised comparison classes on argumentation writing at post-test, including the essay introduction](../claims/dvz-improves-argumentation-writing.md) [+W] — attached 2026-12-12 from Aarar et al. (2025), which proposed "Implement debating via Zoom as an instructional strategy for developing secondary EFL students' critical thinking, argumentation writing, and social skills"; tests this page's relationship.
+- [Students' self-reported ratings of how far debating via Zoom helps social skills rose from before to after the debates in the experimental group, with no significant change in the control group](../claims/dvz-improves-social-skills.md) [+W] — attached 2026-12-12 from Aarar et al. (2025), which proposed "Implement debating via Zoom as an instructional strategy for developing secondary EFL students' critical thinking, argumentation writing, and social skills".
 
 ## Illustrative design instance and observation record
 
@@ -142,8 +142,7 @@ This pattern is scoped to structured adversarial argument on a question that adm
 
 - [More controversial, unresolved AI-coder debates produce higher discussion-prompted coding accuracy, while compromising and collaborating modes reduce it](../claims/claim-controversial-debates-improve-discussion-prompted-accuracy.md) [~W]
 - Defending Consistent Positions Improves Advocacy [+W]
-- [Students in the GD and TD conditions did not differ significantly in time online or in adding, editing, or deleting elements in the Debate-tool.](../claims/no-condition-difference-tool-activity.md) [~W]
-- [Adding reflective activities to dialogic argumentation produced greater content-knowledge gains on the intervention topic than argumentation practice alone](../claims/reflection-boosts-topic-knowledge-gains.md) [~W]
+- [A class that added reflective activities to dialogic argumentation showed greater content-knowledge gains on the intervention topic than a class that only practised argumentation](../claims/reflection-boosts-topic-knowledge-gains.md) [~W]
 - [Effects of pedagogical debate on students' viewpoints differ between scientific and socio-scientific domains](../claims/debate-viewpoint-change-domain-differentiated.md) [~W]
 - [Debating freely before re-analysing the debate as a diagram was more beneficial than concurrent discussion and diagram co-creation](../claims/debate-then-diagram-sequencing-beneficial.md) [~W]
 - [Suspension of belief was the only SHOM dimension enhanced by the argumentation process](../claims/suspension-of-belief-enhanced.md) [~W]
@@ -191,7 +190,7 @@ Debate is the short-form canonical pattern for structured instructional argument
 ## Claims
 - [Coaches and students perceive distinct strengths and weaknesses of parliamentary debate relative to other formats](../claims/survey-identifies-perceived-strengths-weaknesses-of-parliamentary-debate.md) [~W]
 - [Parliamentary rules ban published evidence and omit cross examination, which the author argues undermines argumentation training](../claims/parliamentary-rules-ban-evidence-and-omit-cross-examination.md) [-W]
-- [Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices](../claims/unconstrained-topic-writing-yields-frivolous-resolutions.md) [~W]
+- [One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices](../claims/unconstrained-topic-writing-yields-frivolous-resolutions.md) [~W]
 - [Self-explanation improves conceptual understanding and problem-solving performance.](../claims/self-explanation-improves-conceptual-understanding.md) [~S]
 - [Contingent scaffolding improves learning more than fixed or absent support.](../claims/contingent-scaffolding-improves-learning.md) [~M]
 - [Self-monitoring improves self-regulation and supports better learning decisions.](../claims/self-monitoring-improves-self-regulation.md) [~M]
@@ -406,7 +405,7 @@ This pattern holds that academic debate can serve as a laboratory for studying a
 ### Claims
 
 - Defending Consistent Positions Improves Advocacy [+W]
-- [Unconstrained topic writing produces frivolous resolutions that perpetuate non-argumentative practices](../claims/unconstrained-topic-writing-yields-frivolous-resolutions.md) [~W]
+- [One debate educator argues that unregulated topic writing lets frivolous resolutions into parliamentary debate and perpetuates non-argumentative practices](../claims/unconstrained-topic-writing-yields-frivolous-resolutions.md) [~W]
 - [Parliamentary rules ban published evidence and omit cross examination, which the author argues undermines argumentation training](../claims/parliamentary-rules-ban-evidence-and-omit-cross-examination.md) [~W]
 
 ## Related Patterns

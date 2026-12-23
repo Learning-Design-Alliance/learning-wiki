@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)
-description: AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)
+title: "Trainees shown AI-enhanced videos scored higher on an immediate knowledge test than trainees shown standard faculty-recorded videos (7.3 percentage points, d = 0.76)"
+description: "Trainees shown AI-enhanced videos scored higher on an immediate knowledge test than trainees shown standard faculty-recorded videos (7.3 percentage points, d = 0.76)"
 id: ai-enhanced-videos-higher-knowledge-acquisition
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# AI-enhanced videos produced significantly higher short-term knowledge acquisition than standard faculty-recorded videos (7.3 percentage points, d = 0.76)
+# Trainees shown AI-enhanced videos scored higher on an immediate knowledge test than trainees shown standard faculty-recorded videos (7.3 percentage points, d = 0.76)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -43,11 +43,11 @@ Knowledge was assessed immediately post-viewing with a 40-item multiple-choice e
 > "Mean scores were 76.8% (SD 9.2) AI-enhanced versus 69.5% (SD 10.4) standard, representing difference of 7.3% points (95% CI 4.9–9.7; t = 5.93, p < 0.001) and large effect size (Cohen’s d = 0.76"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The clarity comparison prints t = 11.37, but its means, SDs and group sizes give about 9.5; the CI and d fit the lower value.
 
 ## Related Claims
-- [Knowledge gains from AI-enhanced videos were consistent across all five pediatric surgery topics, with no single topic disproportionately driving the overall effect](ai-enhanced-knowledge-gains-consistent-across-topics.md) — a narrower finding that bears on this claim
-- [Locally deployed AI-enhanced lecture videos produced significantly higher perceived educational clarity than standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)](ai-enhanced-videos-higher-educational-clarity.md) — related
+- [Viewers of AI-enhanced videos scored higher on knowledge than viewers of standard videos on all five pediatric surgery topics, with no single topic driving the overall difference](ai-enhanced-knowledge-gains-consistent-across-topics.md) — a narrower finding that bears on this claim
+- [Trainees shown AI-enhanced lecture videos rated educational clarity higher than trainees shown standard faculty-recorded videos in pediatric surgery teaching (d = 1.24)](ai-enhanced-videos-higher-educational-clarity.md) — related
 - [Lecture, teacher‐guided e‐learning and self‐study take‐home packets produce no significant difference in nurses' knowledge acquisition in a short‐term certification course](no-difference-three-instructional-methods-nurse-knowledge.md) — related
 - [NeuroChat produced no significant difference in short-term learning outcomes (quiz and essay scores) compared to the control chatbot](neurochat-no-learning-outcome-difference.md) — related
 - [Medical students and residents show no significant difference in long-term knowledge retention (Test 2, after at least two months) between Virtual Patient training and a video-recorded lecture](vp-vs-lecture-similar-long-term-retention.md) — related

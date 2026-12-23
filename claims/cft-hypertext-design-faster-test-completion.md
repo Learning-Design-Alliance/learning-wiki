@@ -57,4 +57,4 @@ Platform-tracked timing data from the Moodle e-learning system after the experim
 - [Students using the AVDS tool completed the performance test faster than controls](avds-tool-shortens-completion-time.md) — related
 - [Competition increases time spent answering questions but not reading time or in-game accuracy](competition-response-time-accuracy-null.md) — related
 - [Students in the individualized tablet lesson progressed far enough to reach a competitive game activity that the frontal-instruction control group could not reach due to time constraints](individualized-pacing-reached-game-activity.md) — related
-- [Compared with controls, the experimental group showed roughly 50% higher task-completion efficiency and a more than 50% higher diversity index for comprehensive-planning schemes](efficiency-and-diversity-gains-versus-control.md) — related
+- [Urban planning students using boundary-managed generative AI spent about 50% less time on survey coding and population prediction than controls, and their comprehensive-planning schemes were more than 50% more diverse](efficiency-and-diversity-gains-versus-control.md) — related

@@ -45,7 +45,7 @@ Experiment 2 retention test on the braking-system explanation, scored as idea un
 
 
 ## Related Claims
-- [All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson](mayer-anderson-1992-retention-pumps.md) — related
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related
 - [Concurrent animation with narration improved problem-solving transfer over all other formats in the brake lesson replication](mayer-anderson-1992-concurrent-problem-solving-brakes.md) — related
 - [Pre-training improved retention in Experiments 1 and 2 but not in Experiment 3](pretraining-retention-benefit-mixed-across-experiments.md) — related
 - [Part and whole presentation orders produced equivalent retention in both experiments](retention-equivalent-across-presentation-orders.md) — related

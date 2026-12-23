@@ -48,7 +48,6 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 
 ## Related Claims
 - [Students report heightened autonomy in English learning through self-directed regulation, personalized feedback, and active evaluation of ChatGPT suggestions](chatgpt-autonomy-self-directed-learning.md) — related
-- EFL students perceive AI-generated writing feedback as a competent source that improves vocabulary, grammar, structure, coherence, and values its immediacy — related
 - [Students experience a perceived sense of support and connectedness through conversational ChatGPT interaction, though this is not genuine human relatedness](chatgpt-perceived-relatedness-support.md) — related
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [EFL proficiency significantly shapes chatbot interaction: high-proficiency learners over-engage in dialogue while low-proficiency learners over-rely on feedback requests](proficiency-shapes-chatbot-interaction.md) — related
@@ -64,4 +63,3 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 - [Chatbot interaction effects differ by learner proficiency, so lessons must be differentiated by level](chatbot-effects-differ-by-proficiency-level.md) — related
 - [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](ai-chatbots-improve-vocabulary-grammar-writing-efl.md) — related
 - [L2 learners use ChatGPT more during planning and idea generation than during grammar and text editing in writing tasks, per Hwang et al. (2025)](chatgpt-writing-stage-use-planning-over-editing.md) — related
-- Integrating a conversational chatbot into project-based learning enhances oral fluency and communicative self-efficacy in A1 students — related

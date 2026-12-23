@@ -45,7 +45,6 @@ Section 3.2.5 (Table 5) evaluates Variance of Acc@K curricula for three models o
 
 
 ## Related Claims
-- Curriculum direction systematically shifts model internal states: forward CL yields more cautious internal states than reverse CL for perplexity and logit-gap metrics — related
 - [No curriculum strategy dominates universally: the advantage of forward versus reverse ordering depends jointly on model capability, task complexity, and the difficulty metric](no-universal-curriculum-strategy-llm.md) — reports the opposite
 - [Problem-difficulty-based curricula consistently outperform random shuffling, with gains of up to 3–6% on easier datasets](problem-difficulty-curricula-beat-shuffled-baseline.md) — related
 - [Logit-gap (confidence margin) curricula consistently outperform the shuffled baseline, with Reverse CL providing the most consistent gains](logit-gap-curricula-reverse-most-consistent.md) — related

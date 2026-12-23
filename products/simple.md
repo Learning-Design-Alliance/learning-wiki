@@ -28,4 +28,4 @@ SIMPLE is a LISP-like teaching programming language created by Claudius M. Kessl
 -
 
 ## Key Sources
-- Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. https://scholar.google.com/scholar?q=Learning+Flow+of+Control+Recursive+and+Iterative+Procedures
+- Claudius M. Kessler and John R. Anderson. (1986). Learning Flow of Control: Recursive and Iterative Procedures. Human-Computer Interaction, Volume 2, pp. 135-165. [doi:10.1207/s15327051hci0202_2](https://doi.org/10.1207/s15327051hci0202_2)

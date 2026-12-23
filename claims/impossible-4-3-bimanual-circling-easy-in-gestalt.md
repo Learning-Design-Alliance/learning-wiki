@@ -46,5 +46,4 @@ Apparatus experiment by Mechsner et al. (2001) in which unseen hands drive visib
 
 ## Related Claims
 - [Students solving bimanual proportion tasks spontaneously develop attentional anchors, such as an imaginary diagonal line, that guide coordinated movement](attentional-anchors-emerge-math-trainer.md) — related
-- The bimanual finger-oscillation symmetry tendency is perceptual rather than neuromuscular: the symmetrical pattern stays stable across congruous and incongruous hand positions while the parallel pattern disintegrates with speed — related
 - [Difficulty maintaining a 90° phase-shifted bimanual circling pattern reflects an unsuitable strategy rather than neuromuscular constraint, and spatial or imagined marks render the task easy](phase-shifted-circling-cue-strategy.md) — related

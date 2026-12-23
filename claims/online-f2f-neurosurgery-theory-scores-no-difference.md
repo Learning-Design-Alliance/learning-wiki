@@ -52,5 +52,4 @@ Comparative study of 87 face-to-face and 84 online fourth-year medical students 
 - [Face-to-face students rate learning motivation, clinical thinking, communication and teamwork higher, while self-learning skills and basic knowledge mastery do not differ](self-evaluation-f2f-vs-online-neurosurgery.md) — related
 - [Virtual and face-to-face teaching produce similar performance on MISTELS and SUTT measures other than peg transfer time](virtual-f2f-similar-mis-performance.md) — related
 - [Students' academic performance in online anatomy teaching shows no statistically significant difference from face-to-face teaching](online-anatomy-teaching-no-performance-difference.md) — related
-- [Confidence levels were similar across modalities overall, but F2F training produced higher confidence in practical skills like triaging](f2f-higher-confidence-triage-skills.md) — related
-- [Second-year e-learning students did not show statistically significant knowledge improvement](second-year-elearning-knowledge-gain-not-significant.md) — related
+- [Overall confidence did not differ between modalities, but more face-to-face than e-learning students reported confidence about triage principles](f2f-higher-confidence-triage-skills.md) — related

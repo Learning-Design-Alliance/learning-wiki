@@ -45,6 +45,6 @@ Randomized controlled trial in which ten surgical residents each performed six l
 
 
 ## Related Claims
-- [Simulation-based training improves global rating scores in laparoscopic surgery](simulation-training-improves-global-ratings.md) — a broader claim this one bears on
+- [Simulation-based training raised global rating scores in laparoscopic surgery in some studies but not in others](simulation-training-improves-global-ratings.md) — a broader claim this one bears on
 - [Virtual reality training improves OSATS scores compared with no additional training for junior trainees in laparoscopic cholecystectomy](vrt-improves-osats-versus-nat-laparoscopic-cholecystectomy.md) — related
 - [Trainees rate intraoperative video training positively, and opinions do not differ significantly between INVEST-experienced and MAM-only trainees](invest-trainee-opinion-positive.md) — related

@@ -47,7 +47,7 @@ Students answered eight questions adapted from Sinclair (1999) immediately follo
 - [Postgraduate students in a CLIL Spanish class demonstrated greater autonomy at posttest than students in a traditional textbook class, with 40% reaching the 'largely aware' level versus 12% in the control group](../claims/clil-class-greater-autonomy-posttest.md) [+W]
 - [Level-1 ('largely unaware') answers were more frequent in the control group (40%) than the experimental group (16%), while level-2 answers were nearly equal (44% vs 48%)](../claims/level1-difference-control-vs-experimental.md) [+W]
 - [Portfolio analysis showed 85% of experimental-group students completed all portfolio parts versus 57% of control-group students](../claims/portfolio-completion-85-versus-57.md) [+W]
-- [Most experimental-group students (61%) showed evidence of reflection in their portfolio writing](../claims/portfolio-reflection-61-percent-experimental.md) [+W]
+- [Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing](../claims/portfolio-reflection-61-percent-experimental.md) [+W]
 
 ## Related Strategies
 

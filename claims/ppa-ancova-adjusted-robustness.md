@@ -42,10 +42,10 @@ Sensitivity ANCOVA analysis with post-test score as dependent variable, group as
 > "After adjustment for baseline performance, the between-group difference post-test remained statistically significant for every outcome. Adjusted group effects were as follows: Go/No-Go errors, F(1,45) = 36.32, p < 0.001, η2p = 0.447;"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The BVMT-R memory results (eta squared 0.937, g = 5.14, exactly zero change in every control child) are called implausible by the authors themselves; no claim rests on them, except that the ANCOVA claim's 'every outcome' includes them.
 
 ## Related Claims
-- [Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA](pst-effects-robust-to-baseline-adjustment.md) — related
+- [Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers](pst-effects-robust-to-baseline-adjustment.md) — related
 - [After baseline adjustment, only mindfulness and common humanity remained significantly higher in the experimental group; self-kindness, self-judgment, isolation, and over-identification did not differ](ancova-adjusted-self-compassion-partial-nulls.md) — related
 - [The BOPPPS advantage in knowledge and skills remained statistically significant after ANCOVA adjustment for baseline scores](ancova-adjusted-boppps-effects.md) — related
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related

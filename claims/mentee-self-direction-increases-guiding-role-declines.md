@@ -46,5 +46,5 @@ One-way ANOVA across year groups on Situation 22 (mentor assuming a guiding role
 
 ## Related Claims
 - [Mentees in successive years of the programme experienced more mentor emphasis on reflection, personal issues and professional identity development, with mentor presence roughly constant](mentoring-emphasis-increases-over-programme-years.md) — related
-- [Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development](mentors-may-inhibit-concern-development.md) — related
+- [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related
 - [Mentors and mentees show both alignment and gaps in perceived critical incidents, with cultural sensitivity a top gap for both groups](mentoring-alignment-gaps-cultural-sensitivity.md) — related

@@ -48,10 +48,8 @@ Thematic analysis using NVivo of the recorded online Zoom focus group with 25 ML
 - [Domain Context](../learner-variables/domain-context.md) — outcome: instruction changes it
 
 ## Related Claims
-- 76% of surveyed ML2 teachers believed VR tools are effective for learning, though only 56% believed so for language learning specifically — related
 - [Serious games can provide an authentic physical context and task for professional competencies, though a few successful games lacked an authentic physical context or an authentic task](serious-games-authentic-context-task.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
-- Teachers rated VR's potential effect on ML2 students' learning outcomes at a mean of 6.80 on a 10-point scale, with a significant age-related difference — related
 - [Teachers reported VR could enable Maltese speaking practice at a level unachievable in classrooms or online, especially for students abroad](vr-speaking-practice-unachievable-classroom.md) — possibly the same claim (merge candidate)
 - [Guided tours alone are insufficient for building facility navigation skills, so the authors designed a VR game to add attention, active engagement, feedback and repetition](guided-tours-insufficient-vr-game-adds-engagement.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related

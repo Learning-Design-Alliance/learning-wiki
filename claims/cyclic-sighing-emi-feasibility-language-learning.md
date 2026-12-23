@@ -49,4 +49,3 @@ Descriptive implementation analysis of app-logged data from a 20-day two-arm RCT
 - [Cyclic sighing weakly buffers boredom accumulation across days but shows no within-day time-locked modulation](breathwork-weakly-buffers-boredom-accumulation.md) — related
 - [Anxiety relief from cyclic sighing is time-locked to learning-proximal moments, with lower anxiety at 11:00/13:00/15:00 prompts than at 20:00 during intervention](breathwork-anxiety-relief-time-locked-learning-proximal.md) — related
 - [During breathwork, heart-rate coupling to anxiety and enjoyment weakened, and this altered affect–physiology coupling persisted into the post-intervention phase](breathwork-weakens-hr-emotion-coupling-persistent.md) — related
-- Participants engaged with the intervention materials largely as intended, with 96% completing Session 1 and 84% recalling a negative mentor interaction — related

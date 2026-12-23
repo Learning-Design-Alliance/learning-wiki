@@ -48,6 +48,5 @@ Descriptive analysis of Likert responses on a postsimulation survey completed by
 - [In situ fall simulation can be run within a typical nursing home shift, averaging 16.3 minutes including debrief](in-situ-fall-simulation-feasible-within-shift.md) — related
 - [Participants overwhelmingly perceived the interprofessional in situ simulation program as a medical education tool that could improve patient safety culture](simulation-perceived-improving-safety-culture.md) — related
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related
-- Postfall assessment was the most commonly identified key learning from the fall simulation, followed by postfall huddles and preventive interventions — related
 - [More than 90% of participating second-year medical students endorsed each objective on the post-simulation Likert survey](pidd-simulation-likert-90-percent-endorsement.md) — related
 - [Most surveyed students perceived MOON as useful and reported it helped them follow the execution order](moon-user-study-perceived-usefulness.md) — related

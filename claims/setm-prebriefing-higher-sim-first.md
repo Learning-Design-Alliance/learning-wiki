@@ -42,7 +42,7 @@ SET-M completed immediately after simulation training in the randomized cross-ov
 > "Among the four subscales, 'pre-briefing' sub-category score was significantly higher for SIM-first group compared to CON-first group (mean 5.5 vs. 5.0, p = 0.026). The other sub-categories and the overall SET-M score did not show statistical significance (Table 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints an adjusted T2 difference of 0.492 for CCQ3 while Table 1 gives nearly equal T2 means (3.68 vs 3.74) from nearly equal baselines; the two are hard to reconcile and the direction is not stated.
 
 ## Related Claims
 - [Enjoyment of teaching increased across timepoints for the CON-first group but remained similar for the SIM-first group](enjoyment-increased-con-first-only.md) — related

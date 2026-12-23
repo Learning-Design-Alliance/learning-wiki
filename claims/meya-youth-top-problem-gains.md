@@ -47,5 +47,4 @@ Caregiver-rated Youth Top Problems totals compared from last baseline session to
 ## Related Claims
 - [MEYA online self-instruction increased practitioners' adherence to evidence-based practices for autistic youth in a multiple baseline study](meya-training-increased-practitioner-adherence.md) — related
 - [Practitioners' scores on a 20-item content quiz about MEYA procedures rose significantly from baseline to session 3 and post-training in one group with no comparison group](meya-content-quiz-knowledge-increase.md) — related
-- Practitioners rated MEYA as acceptable, understandable, and feasible on the URP-I — related
 - [MEYA training produced a smaller, still-significant increase in practitioners' competence than in adherence](meya-training-increased-practitioner-competence.md) — related

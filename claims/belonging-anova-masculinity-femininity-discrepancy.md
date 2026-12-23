@@ -50,7 +50,5 @@ One-way ANOVA comparing mean belonging and stigma consciousness across negative,
 ## Related Claims
 - [Androgyny discrepancies are associated with heightened gender stigma consciousness but not with sense of belonging](androgyny-discrepancy-no-belonging-association.md) — related
 - [In the authors’ cross-institutional replication, negative femininity discrepancies and positive masculinity discrepancies were associated with lower sense of belonging in introductory physics](replication-masculinity-femininity-discrepancies-belonging.md) — possibly the same claim (merge candidate)
-- Gender stigma consciousness is positively correlated with all three directional discrepancy patterns — related
 - [Gender and course type predict gender stigma consciousness and sense of belonging in introductory physics](gender-course-type-predict-belonging-stigma.md) — related
 - [Students’ gender appraisal discrepancies relate to belonging through feeling not personally known by physics peers and through pressure to alter gender expression to fit in](discrepancies-belonging-not-known-pressure-to-fit-in.md) — related
-- Women in introductory physics show positive masculinity discrepancies, perceiving themselves as more masculine than they believe others perceive them — related

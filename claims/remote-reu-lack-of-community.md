@@ -64,7 +64,6 @@ Interview data across the program; because in-person interaction was absent, men
 
 
 ## Related Claims
-- Almost every remote REU mentee described achieving their goals and most intended to apply to graduate programs — related
 - [Mentees in remote REUs emphasized the importance of a quality mentor-mentee relationship, which developed more gradually without in-person contact](mentor-mentee-relationship-quality-remote-reu.md) — related
 - [Mentees' sense of belonging grew out of community and social interactions and from scientific contribution](belonging-from-interaction-and-contribution.md) — related
 - [Barriers in mentor-mentee relationships and differing expectations introduced challenges in remote REU programs](remote-reu-mentor-mentee-barriers.md) — related

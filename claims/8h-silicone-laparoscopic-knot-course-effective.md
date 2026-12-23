@@ -47,4 +47,3 @@ Instructor-graded evaluation of knots on silicone molds after the 8-hour courses
 ## Related Claims
 - [Well-executed knot percentages do not differ statistically across the four knot-execution parameters](no-difference-across-knot-exercise-parameters.md) — related
 - [Knot performance does not differ statistically by prior video-surgery experience](video-experience-no-difference-knot-performance.md) — related
-- Students rate the 8-hour silicone-model course positively, with 83.3% positive answers overall — related

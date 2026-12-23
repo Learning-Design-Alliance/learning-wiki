@@ -68,7 +68,7 @@ sources:
 # Educators should act as mediators and facilitators of learning rather than content disseminators
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 60 claims (40 for, 19 mixed, 1 against) · 58 studies (12 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 58 report an effect size · 55 claims rest on one study
+> **Evidence** · 59 claims (39 for, 19 mixed, 1 against) · 58 studies (12 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 58 report an effect size · 54 claims rest on one study
 
 ## Conditional relationship
 
@@ -185,7 +185,6 @@ Claims and theory pages cited by the earlier page, its folded pages or later lin
 
 - [A 2010 narrative review reports that even very advanced L2 learners read more slowly than native speakers and miss subtle anaphoric interpretation distinctions](../claims/l2-skill-never-fully-native-like.md) [~W] — narrative review; bears on setting goals for advanced L2 learners, not on the teacher's role
 - [Elaborated coding was associated with higher reading scores among the observed children](../claims/elaborated-coding-higher-reading-scores.md) [+W] — from the same early-childhood study as the code-shifting claim, but it links children's talk to reading, not teacher mediation to either; listed in the study's framing model with no statistic printed
-- [Findings on teacher mediation patterns differ from the Gahagans' conclusion of no difference in teacher verbal mediation](../claims/findings-differ-from-gahagans-no-difference.md) [+W] — says teachers' mediating talk varies measurably between classrooms, which the observation section already assumes; no outcome attached
 - [Proportions of variance explained follow a curvilinear pattern across the six taxonomy levels](../claims/curvilinear-variance-pattern-across-taxonomy-levels.md) [+W] — (not about this page) a 1971 causal-model analysis of Bloom's taxonomy's hierarchy; nothing about the teacher's role
 
 **Theory pages, not claims** (they hold the rationale for steps 3 and 4; no marker, since a theory page carries no recorded evidence of its own):
@@ -196,7 +195,7 @@ Claims and theory pages cited by the earlier page, its folded pages or later lin
 - [Passive dissemination showed no evidence of improving literacy attainment for the subgroup of pupils who have ever been eligible for free school meals](../claims/passive-dissemination-no-impact-everfsm-subgroup.md) [~W] — attached 2026-11-01 from Lord et al. (2017), which proposed "Passive 'push' dissemination of evidence-based materials alone is insufficient to change pupil outcomes; schools need support to navigate, prioritise and apply research information"; tests this page's relationship.
 - [Teacher-mediated learning activity with an animation film produces greater gains in Solar System knowledge than individual viewing alone in first-graders](../claims/teacher-mediated-animation-film-solar-system-gains.md) [+M] — attached 2026-11-01 from Vereș et al. (2020), which proposed "Mediate animated film content through teacher-led discussion and follow-up activities, because children need adult mediation to understand and retain film-presented content"; tests this page's relationship.
 - [Interactive media alone did not increase questioning and opinion expression; verbal interaction still depended on teacher prompting](../claims/sahat-verbal-interaction-teacher-prompting.md) [+W] — attached 2026-12-01 from Sahat Patar Lumban Gaol et al. (2026), which proposed "Orchestrate interactive multimedia as a teacher-led learning activity: functional interactivity must be paired with cognitive-social interactivity"; tests this page's relationship.
-- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](../claims/teacher-guided-genai-higher-literacy.md) [+M] — attached 2026-12-23 from Wang X et al. (2026), which proposed "Embed GenAI use in teacher education within structured teacher guidance rather than as independent exploration"; tests this page's relationship.
+- [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](../claims/teacher-guided-genai-higher-literacy.md) [+M] — attached 2026-12-23 from Wang X et al. (2026), which proposed "Embed GenAI use in teacher education within structured teacher guidance rather than as independent exploration"; tests this page's relationship.
 - [Student teams built LEGO figures more accurately when the facilitator gave step-by-step instructions and support (transformational condition, always second) than when shown only the finished image (transactional condition, always first)](../claims/transformational-leadership-perfect-construction-accuracy.md) [~W] — attached 2026-12-23 from Ventura M et al. (2025), which proposed "Integrate transformational leadership into teacher education programs to promote positive emotional climates and effective collaborative learning environments"; tests this page's relationship.
 
 ## Objective and learner-valued goal
@@ -905,7 +904,6 @@ Analysis of variance over the six teacher talk categories revealed a characteris
 - Teacher Mediation Strongest Variable Child Elaborated Coding [+M]
 - [More children who could shift codes were found in the classroom of the highest mediating teacher](../claims/code-shifting-highest-mediating-teacher.md) [+W]
 - [Elaborated coding was associated with higher reading scores among the observed children](../claims/elaborated-coding-higher-reading-scores.md) [+W]
-- [Findings on teacher mediation patterns differ from the Gahagans' conclusion of no difference in teacher verbal mediation](../claims/findings-differ-from-gahagans-no-difference.md) [+W]
 - [High teacher mediation is associated with more children talking and higher frequency of both elaborated and restricted talk](../claims/high-mediation-more-child-talk-both-codes.md) [+W]
 - [Teacher mediation interacts with SES: the SES gap in elaborated utterances appears only in the low-mediating classroom](../claims/mediation-ses-interaction-elaborated-utterances.md) [+W]
 - [Proportions of variance explained follow a curvilinear pattern across the six taxonomy levels](../claims/curvilinear-variance-pattern-across-taxonomy-levels.md) [+W]

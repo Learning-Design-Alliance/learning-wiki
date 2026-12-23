@@ -65,8 +65,8 @@ Same randomized trial, preparedness-to-care scale. The difference in pre-post ch
 
 
 ## Related Claims
-- [Pre-post diagnostic ability was equivalent between groups for the acute stress disorder and bereavement cases, and neither group improved significantly on the PTSD case](vp-sp-equivalent-diagnostic-ability-live-cases.md) — related
-- [Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations](virtual-patients-equivalent-to-standardized-patients.md) — possibly the same claim (merge candidate)
+- [Swapping two of four live standardized patients for virtual ones made no significant difference to diagnostic gains on the two cases both groups saw live, and neither group improved on the PTSD case](vp-sp-equivalent-diagnostic-ability-live-cases.md) — related
+- [Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers](virtual-patients-equivalent-to-standardized-patients.md) — possibly the same claim (merge candidate)
 - [Participants who experienced both modalities rated live standardized patients (3.55) and virtual patients (3.50) equally effective, with no significant difference between the two](vp-sp-equal-rated-effectiveness-cme.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related
 - [The VP group showed a greater increase than the control group in ability to correctly diagnose the sub-diagnostic distress case, a difference that approached significance (P = .054)](vp-greater-subdiagnostic-distress-diagnosis-gain.md) — related

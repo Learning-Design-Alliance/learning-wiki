@@ -49,4 +49,3 @@ Exact solving experiment using two Prolog constraint-based solvers on reduced si
 - [A genetic algorithm can find near-faultless curricula for full-scale FIC/DK-P instances despite intractability of exact methods](ga-near-faultless-curricula-ficdkp.md) — related
 - [Increasing the number of courses per semester does not necessarily make FIC/DK-P easier to solve well](more-courses-not-easier-ficdkp.md) — related
 - [Problem instance variability strongly affects FIC/DK-P solvability](ficdkp-instance-dependency.md) — related
-- Using decay prediction as a search heuristic improves computational efficiency of exact solving over full evaluation — related

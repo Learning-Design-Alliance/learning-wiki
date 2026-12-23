@@ -52,4 +52,3 @@ Repeated measures ANOVA/dependent t tests on the researcher-designed 10-question
 - [Both microlearning and webinars significantly increase EMTs' knowledge of cardiac arrhythmia diagnosis and treatment over three measurement periods](microlearning-and-webinar-increase-emt-knowledge.md) — related
 - [Online and classroom delivery of discipline-specific writing instruction show no differences on most outcomes, with mixed final-grade results across online sections](online-classroom-writing-instruction-comparable.md) — related
 - [Writing self-efficacy improves from pre- to post-course in first-year nursing students taking a discipline-specific scholarly writing course, but remains stable during a time-control period](wse-improves-pre-post-discipline-specific-writing-course.md) — related
-- [The article reports significant improvement specifically in coherence and APA-style citation in the AI-trained group](coherence-citation-significant-improvement.md) — related

@@ -45,5 +45,4 @@ Thematic analysis of open-ended survey responses from the 23 students who comple
 
 
 ## Related Claims
-- Inductive coding of open-ended responses yielded four themes: virtual format issues, work-life balance, influential group dynamics, and improved connection in-person — related
 - [Non-technical skill outcomes of TBL are mixed, with positive findings for communication, decision-making, self-study and emotional intelligence](tbl-non-technical-skills-mixed.md) — related

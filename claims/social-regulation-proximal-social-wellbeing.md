@@ -47,6 +47,6 @@ The review's narrative synthesis of bullying and cyberbullying studies found "de
 
 ## Related Claims
 - [Adolescents with ASD are described as frequent targets of cyberbullying because they may miss social cues and lack self-advocacy skills](asd-teens-cyberbullying-targets-missed-cues.md) — related
-- [Playing REMind significantly increased children's perceived self-efficacy for defending peers](remind-increased-self-efficacy-for-defending.md) — related
+- [Children's perceived self-efficacy for defending peers was higher after playing REMind than before, in one group of 18 without a comparison](remind-increased-self-efficacy-for-defending.md) — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Games and platforms in the reviewed literature most frequently target cyberbullying, privacy and personal information, and netiquette and social media](games-platforms-frequent-topics-cyberbullying-privacy-netiquette.md) — related

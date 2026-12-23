@@ -46,8 +46,6 @@ Country-specific regressions of media use and online vigilance on academic perfo
 
 ## Related Claims
 
-- Country differences in media use, multitasking, vigilance and academic performance are statistically significant but small in magnitude — related
 - [General media use behaviours predict 8% of variance in academic performance among Southern African university students, with media multitasking the strongest negative predictor](general-media-use-predicts-academic-performance-southern-africa.md) — related
 - [Online vigilance correlates negatively with academic performance in the full sample and strongly in Namibia, but not in the South African or Botswana samples](online-vigilance-correlates-country-pattern.md) — related
-- Adding online vigilance to the media use model increases explained variance in academic performance only from 8% to 9% for the full sample — related
 - [Instant messaging is a positive predictor of academic performance in the full-sample regression models](instant-messaging-positive-predictor-academic-performance.md)

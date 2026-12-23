@@ -45,6 +45,5 @@ One-sample t-test on item W2 (reform fully meets cultivation of medical talents 
 
 
 ## Related Claims
-- Serious deficiency in laboratory or practical classes within medical advanced mathematics courses, nearly absent in Batch-2 universities — related
 - [Teachers perceive a significant disconnect between medical advanced mathematics teaching content and the actual needs of professional talents](disconnect-medical-math-content-professional-needs.md) — related
 - [No significant difference in teachers' perception of whether the medical advanced mathematics curriculum system is valid or adequate](no-difference-curriculum-system-validity-perception.md) — related

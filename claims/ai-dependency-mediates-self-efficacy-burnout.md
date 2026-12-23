@@ -55,7 +55,6 @@ PROCESS Model 4 mediation with 5,000 bootstrap resamples on the 276-respondent s
 - [Academic self-efficacy is negatively associated with AI dependency among university students](self-efficacy-negatively-associated-ai-dependency.md) — related
 - [Metacognitive self-regulation mediates the relationships between all three AI interaction mechanisms and both higher-order outcomes](msr-mediation-ai-interaction-outcomes.md) — related
 - [Both academic self-efficacy and AI self-efficacy are negatively associated with reported AI dependency, supporting a unified compensatory mechanism](self-efficacy-negatively-predicts-ai-dependency.md) — related
-- Burnout is the strongest predictor of principals' motivation to quit and mediates other predictors — related
 - [School burnout negatively predicts autonomous motivation during home-based learning, but does not mediate the mindset-motivation relationship](school-burnout-predicts-lower-autonomous-motivation-no-mediation.md) — related
 - [Learning motivation has a significant negative effect on learning burnout among medical students on the SRT](learning-motivation-negative-burnout-srt.md) — related
 - [Academic burnout is negatively related to both measures of academic performance in university students](academic-burnout-negatively-related-performance.md) — related

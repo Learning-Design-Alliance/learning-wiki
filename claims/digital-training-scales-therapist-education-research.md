@@ -45,6 +45,5 @@ The article's digital training section states that conventional therapist traini
 
 
 ## Related Claims
-- Digital technology addresses global dissemination barriers: treatment gaps exceed 90% in India and China, and 38 identified innovations use digital technology to disseminate psychological treatments — related
 - [The online testing method was acceptable and feasible, with 86.7% of invited clinicians completing a test](online-competence-test-completion-feasibility.md) — related
 - [e-Learning studies show knowledge gains, with one study finding greater knowledge than a two-day workshop](elearning-knowledge-gains.md) — related

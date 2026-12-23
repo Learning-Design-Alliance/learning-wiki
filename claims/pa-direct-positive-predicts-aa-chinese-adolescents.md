@@ -52,7 +52,6 @@ Mediation analysis (PROCESS Model 6, bootstrap 5000 resamples) in a cross-sectio
 - [Physical activity, self-concept, physical-mental health, and academic achievement are all significantly positively intercorrelated (N = 458)](pa-sc-pmh-aa-positive-correlations.md) — related
 - [Chronic physical activity shows a medium positive effect on academic achievement while acute physical activity shows a null effect](chronic-pa-medium-acute-pa-null-effect.md) — related
 - [Mental health mediates the positive effect of physical activity on academic achievement at low and medium activity levels but not at high levels](mental-health-mediation-physical-activity-achievement.md) — related
-- Physical activity and fast-food consumption show no significant direct or brain-mediated association with adolescent academic achievement — reports the opposite
 - [Medium physical activity is associated with higher achievement, but the association is not significant once socio-cognitive factors are added](medium-physical-activity-achievement-mixed.md) — related
 - [Cognition partially mediates the physical activity–academic performance association, which weakens but remains significant when cognition is included](cognition-partially-mediates-pa-academic-performance.md) — related
 - [Chronic and acute participation in physical activity is beneficially related to brain health and cognition](physical-activity-beneficial-brain-health-cognition-children.md) — related

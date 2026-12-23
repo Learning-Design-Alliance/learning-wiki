@@ -45,4 +45,4 @@ Figure 3 analysis of groups of 4 comparing correct vs incorrect students' partic
 
 
 ## Related Claims
-- [Unsuccessful retrieval attempts confer a smaller benefit to future performance than successful retrievals, whose advantage grows with item difficulty](unsuccessful-retrieval-smaller-benefit-than-successful.md) — related
+- [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) — related

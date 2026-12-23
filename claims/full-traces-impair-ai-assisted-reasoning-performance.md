@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Full reasoning traces impaired task performance relative to both answer-only and summary-trace conditions in AI-assisted LSAT reasoning
-description: Full reasoning traces impaired task performance relative to both answer-only and summary-trace conditions in AI-assisted LSAT reasoning
+title: "In AI-assisted LSAT reasoning, participants shown full reasoning traces from an open-weight model scored lower than participants shown only answers or summary traces from GPT-5"
+description: "In AI-assisted LSAT reasoning, participants shown full reasoning traces from an open-weight model scored lower than participants shown only answers or summary traces from GPT-5"
 id: full-traces-impair-ai-assisted-reasoning-performance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Full reasoning traces impaired task performance relative to both answer-only and summary-trace conditions in AI-assisted LSAT reasoning
+# In AI-assisted LSAT reasoning, participants shown full reasoning traces from an open-weight model scored lower than participants shown only answers or summary traces from GPT-5
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2`–`r3` · `q3` · `i2` medium
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Fernandes 2026: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i2` Participants solving ten LSAT-style problems with an open-weight verbose-trace model scored significantly worse in the Full-trace condition than in the Answer-only condition (d = -0.54) and the Summary-trace condition (d = -0.48). [→ Fernandes 2026](#fernandes-2026)
+`q3 i2` Participants solving ten LSAT-style problems scored significantly worse in the Full-trace condition, which used an open-weight verbose-trace model, than in the Answer-only condition (d = -0.54) and the Summary-trace condition (d = -0.50), which both used GPT-5. [→ Fernandes 2026](#fernandes-2026)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Fernandes, D., Buschek, D., Tankelevitch, L., Kosch, T., & Welsch, R. (2026). Ex
 
 `q3 · i2` · `causal · r2`
 
-Preregistered between-subjects experiment (N = 559) with three trace-format conditions. The omnibus ANOVA on achieved performance was significant with η² = .052; means were 6.18 (Answer-only), 5.46 (Full-trace), 6.11 (Summary-trace) of ten items.
+Preregistered between-subjects experiment (N = 556) with three trace-format conditions. The omnibus ANOVA on achieved performance was significant with η² = .054; means were 6.18 (Answer-only), 5.46 (Full-trace), 6.13 (Summary-trace) of ten items.
 
 > "Achieved performance differed significantly across conditions (see Table 1 and Figure 4), 𝐹( 2, 556)= 15.10,𝑝<. 001,𝜂2 =. 052."
 
@@ -56,7 +56,7 @@ Fernandes, D., Buschek, D., Tankelevitch, L., Kosch, T., & Welsch, R. (2026). Ex
 
 `q3 · i2` · `causal · r3`
 
-Pairwise comparisons from the same experiment show the Full-trace condition performed significantly worse than both named alternatives, with d = -0.54 versus Answer-only and d = -0.48 versus Summary-trace.
+Pairwise comparisons from the same experiment show the Full-trace condition performed significantly worse than both named alternatives, with d = -0.54 versus Answer-only and d = -0.50 versus Summary-trace.
 
 > "Full-traceparticipants performed significantly worse thanAnswer-only( 𝑡( 368)=− 5.15,𝑝<. 001,𝑑=− 0.54) andSummary-trace( 𝑡( 370)=− 4.64,𝑝<. 001,𝑑=− 0.48)."
 

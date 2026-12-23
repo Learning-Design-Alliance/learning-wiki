@@ -44,7 +44,7 @@ sources:
 > **Design limits** · Wiley 2001 (2): the intervention came bundled with another change · Wiley 2001 (3): the intervention came bundled with another change (read from the study by two models, 2026-12-12)
 
 ## Subclaims
-`q3 i?` Pairwise comparisons in Experiment 2 showed the two-window/argument condition outperformed the essay conditions on all measures, though no interactions were significant. [→ Wiley 2001](#wiley-2001)
+`q3 i?` Pairwise comparisons in Experiment 2 showed the two-window/argument condition scored higher than the essay conditions on all measures at a lenient threshold (ps < .08, not all below .05), and no interactions were significant. [→ Wiley 2001](#wiley-2001)
 `q3 i?` The window main effect in Experiment 2 reached significance only for proportion of transformed sentences. [→ Wiley 2001 (2)](#wiley-2001-2)
 `q3 i?` There were no trends for the window effect or interaction on the critical analogy task in Experiment 2. [→ Wiley 2001 (3)](#wiley-2001-3)
 

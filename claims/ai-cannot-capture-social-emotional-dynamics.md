@@ -60,12 +60,9 @@ Theme summary from Section 4.2 of the speed-dating study; teachers reacted negat
 
 ## Related Claims
 - [EdTech messaging about AI over-emphasizes individual, cognitive learning while curricular frameworks emphasize social, contextual learning](edtech-ai-messaging-individual-vs-social-curricula.md) — related
-- Emotions form a critical piece of how, what, when, and why people learn, so education should leverage the emotional aspects of learning — related
 - [Teachers' engagement growth was negotiated through balancing challenges and cognitive load, with some experiences of strain and isolation](ai-pd-cognitive-strain-isolation.md) — related
 - [Students hesitated to share learning data except with their own teachers, while teachers insisted on data access for instruction and feared selective sharing by low-performing students would undermine the system's usefulness](data-sharing-hesitation-versus-teacher-access.md) — related
-- Emotion was the rarest essay theme, raised ambivalently by a minority of students — related
 - [Negative emotions are perceived to have either positive or negative impacts on learning, with faculty more likely than students to recognize their functional benefits](negative-emotions-dual-impact-faculty-see-benefits.md) — related
 - [Students raised concerns that performance forecasts cannot capture personal circumstances affecting study](forecast-concerns-personal-circumstances.md) — related
-- Only 21.5% of teachers believe the policy of giving each student a computer should extend to all courses and stages of the school system. — related
 - [AI feedback positioned as more objective than human judgment threatens professional identity and power dynamics in supervisory relationships](ai-feedback-professional-identity-power-risk.md) — related
 - [Teacher attitudes toward gamification are context-dependent, ranging from professional-competency gains to concerns about classroom control and exam scores](teacher-attitudes-gamification-context-dependent.md) — related

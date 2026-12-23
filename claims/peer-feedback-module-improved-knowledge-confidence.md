@@ -47,5 +47,4 @@ Pilot pre/post assessment of 25 interprofessional learners (13 general surgery r
 ## Related Claims
 - [Formal training in delivering peer feedback is rare among interprofessional trauma simulation learners](peer-feedback-training-rare.md) — related
 - [All learners found the peer feedback received during the simulations useful to their daily clinical practice](peer-feedback-useful-daily-practice.md) — related
-- All participants agreed the simulation achieved each of the ICCAS interprofessional competencies — related
 - [Learners' self-assessed ability to contribute to TTCA-24 teamwork domains improved after the simulation event, as team member and as team leader](ttca24-self-assessment-improved.md) — related

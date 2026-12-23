@@ -45,5 +45,4 @@ Observational subgroup comparison reported in Results (Figure 3 shows accuracy b
 
 
 ## Related Claims
-- Nonexpert SPLASH sensitivity was 90.6% for moderate or severe RHD, higher than for all definite or borderline disease — related
 - [A 6-day blended training program enabled 15 of 18 nonexpert practitioners (doctors, nurses, and health workers without tertiary qualifications) to pass written and practical assessments in SPLASH echocardiography](six-day-training-nonexperts-pass-splash-assessments.md) — related

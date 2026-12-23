@@ -42,7 +42,7 @@ Hospital multivariate regression (Table 4), Satisfaction and Experience dimensio
 > "Nurses 1.4 (0.3;2.5)*"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Results text and Table 2 disagree on the hospital Usefulness and Performance totals (27.3 vs 25.7 in the text, 36.6 vs 34.6 in the table; only the table fits the item means), and the age coefficient's 95% CI (−0.11 to 0.02) includes zero while p < 0.01 is printed.
 
 ## Related Claims
 - [Participants rated the VR learning experience positively with minimal cybersickness, yet most did not prefer VR over prosection as a drawing reference](vr-satisfaction-but-not-preferred-reference.md) — related

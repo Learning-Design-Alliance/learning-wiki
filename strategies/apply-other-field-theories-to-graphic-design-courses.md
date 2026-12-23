@@ -42,10 +42,10 @@ The article recommends importing theories or principles from other disciplines, 
 
 ## Claims
 
-- [Narrative theory instruction improved students' image creativity scores for poster design](../claims/narrative-theory-improved-image-creativity-scores.md) [+W]
-- [Narrative theory instruction improved students' thematic concept scores for poster design](../claims/narrative-theory-improved-thematic-concept-scores.md) [+W]
-- [Narrative theory instruction improved students' visual aesthetic scores for poster design](../claims/narrative-theory-improved-visual-aesthetic-scores.md) [+W]
-- [Narrative theory instruction improved overall public welfare poster design performance in a 4-week university graphic design course](../claims/narrative-theory-instruction-improved-total-poster-design-score.md) [+W]
+- [Students taught with narrative theory scored higher on image creativity in poster design than a matched group taught by the case method](../claims/narrative-theory-improved-image-creativity-scores.md) [+W]
+- [Students taught with narrative theory scored higher on thematic concept in poster design than a matched group taught by the case method](../claims/narrative-theory-improved-thematic-concept-scores.md) [+W]
+- [Students taught with narrative theory scored higher on visual aesthetics in poster design than a matched group taught by the case method](../claims/narrative-theory-improved-visual-aesthetic-scores.md) [+W]
+- [Students taught with narrative theory scored higher on overall public welfare poster design than a matched group taught by the case method over 4 weeks](../claims/narrative-theory-instruction-improved-total-poster-design-score.md) [+W]
 - [Narrative theory instruction did not significantly change expressive technique scores for poster design](../claims/narrative-theory-no-significant-expressive-technique-difference.md) [~W]
 - [Some control group students without narrative instruction solved design problems by imitating famous designers' works](../claims/control-students-imitated-famous-designers-works.md) [+W]
 

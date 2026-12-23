@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course
-description: Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course
+title: "Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course"
+description: "Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course"
 id: analogical-scaffolding-raises-quiz-scores-most-groups
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course
+# Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`

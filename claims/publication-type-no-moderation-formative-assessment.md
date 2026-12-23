@@ -45,10 +45,6 @@ Mixed-effects subgroup analysis comparing 33 effect sizes from published article
 
 
 ## Related Claims
-- Effect of learning stations does not differ significantly by study type (article vs master's thesis) — related
-- The effect of multiple intelligence practices does not differ significantly by type of study (article, master's thesis, doctoral thesis) — related
-- Effect sizes differ significantly by publication type, with master's theses and articles showing higher effects than PhD theses. — reports the opposite
-- [Effect sizes of PBL on science achievement differ significantly by publication type, with conference proceedings showing a negative effect](pbl-effect-differs-by-publication-type.md) — related
+- [Effect sizes of PBL on science achievement differ significantly by publication type, with no gain shown in the two conference papers](pbl-effect-differs-by-publication-type.md) — related
 - [Type of publication does not significantly moderate the effect of constructivism on attitudes towards lessons](publication-type-not-significant-moderator-constructivism-attitudes.md) — related
-- Academic achievement effects of STEM practices differ significantly by publication type and education level but not by lesson type — related
 - [Education level does not significantly moderate the effect of formative assessment on student learning](education-level-no-moderation-formative-assessment.md) — related

@@ -50,6 +50,4 @@ The article reports, citing Borup et al. (2015), survey evidence from instructor
 - [Borup et al. (2015) found video feedback more convenient for student support and text-based feedback more convenient for exploratory feedback](borup-2015-video-affective-text-efficiency.md) — related
 - [Students reported mixed, task-dependent perceptions of the efficiency and speed of voice versus text input](mixed-efficiency-speed-perceptions.md) — related
 - [Despite video feedback's benefits, instructors and students might prefer text-based feedback](instructors-students-might-prefer-text-feedback.md) — possibly the same claim (merge candidate)
-- Borup et al.'s work juxtaposed two different modalities of learning and feedback — a broader claim this one bears on
-- Teacher candidates and instructors hold perceptions of feedback in blended learning environments, as examined by Borup et al. (2015) — a broader claim this one bears on
 - [Research has shown that video feedback can help increase conversational and affective communication](video-feedback-increases-conversational-affective-communication.md) — related

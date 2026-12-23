@@ -64,7 +64,7 @@ Paired-samples pre/post comparison within the same quasi-experiment; the results
 
 
 ## Related Claims
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [AI-mediated active learning produces significantly larger EFL writing gains than traditional teacher-centered instruction in a 15-week quasi-experiment](ai-mediated-active-learning-writing-gains.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [More than 70% of ChatGPT-feedback students reported positive affective engagement in English academic writing](chatgpt-positive-affective-engagement-efl-writing.md) — related

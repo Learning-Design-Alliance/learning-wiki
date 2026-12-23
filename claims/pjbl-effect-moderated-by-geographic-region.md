@@ -46,7 +46,7 @@ Moderator analysis within the meta-analysis compared effect sizes across West As
 
 ## Related Claims
 - [The effect of project-based learning on English proficiency is moderated by developmental stage](pjbl-effect-moderated-by-developmental-stage.md) — related
-- [The effect of project-based learning on English proficiency differs significantly by level of education](pjbl-effect-moderated-by-education-level.md) — related
+- [The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)](pjbl-effect-moderated-by-education-level.md) — related
 - [STEM enactment effectiveness differs significantly by Asian region, with Southeast Asia showing the largest effect (E.S. = 1.211)](stem-effectiveness-southeast-asia-highest-region.md) — related
 - [Geographical region significantly moderates AI literacy intervention effects, with Europe and East Asia outperforming North America](geographic-region-moderates-ai-literacy-effects.md) — related
 - [The effect of embodied learning does not vary significantly across regions](embodied-learning-region-null-moderator.md) — related

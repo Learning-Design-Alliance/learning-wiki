@@ -46,7 +46,7 @@ Mann-Whitney U comparisons of section scores in the same quasi-experiment. Print
 
 ## Related Claims
 - [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — related
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](boppps-advantage-single-choice-only.md) — related
 - [Output tasks with higher involvement load improved immediate L2 vocabulary retention over a comprehension task, but sentence-making did not significantly beat blank-filling](ilh-partial-support-immediate-overall-retention.md) — related
 - [In Experiment 3, restudy plus a second retrieval attempt increased short-answer retrieval success, and final performance showed a format × question type interaction in which multiple-choice outperformed short-answer on inference questions](exp3-restudy-interaction-inference.md) — related
-- [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — a broader claim this one bears on
+- [Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards](jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) — a broader claim this one bears on

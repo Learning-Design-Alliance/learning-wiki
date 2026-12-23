@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In two reviewed studies, CB-PA improvements in attention measures were moderated by other variables such as cognitive engagement and timing
-description: In two reviewed studies, CB-PA improvements in attention measures were moderated by other variables such as cognitive engagement and timing
+title: "In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing"
+description: "In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing"
 id: cbpa-effects-moderated-cognitive-engagement-timing
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# In two reviewed studies, CB-PA improvements in attention measures were moderated by other variables such as cognitive engagement and timing
+# In two studies in one review, any attention benefit of classroom-based physical activity depended on other variables, such as cognitive engagement or timing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -37,7 +37,7 @@ Ruhland Stefanie, Lange Klaus W. (2021). Effect of classroom-based physical acti
 
 `q2 · i?` · `review · r2`
 
-Narrative synthesis in the review's Results; it reports improvements "moderated by other variables, such as cognitive engagement48 or timing of the CB-PA.56" (Schmidt et al., 2016; Hill et al., 2010 per Table 2).
+Narrative synthesis in the review's Results; it reports improvements "moderated by other variables, such as cognitive engagement48 or timing of the CB-PA.56" (Schmidt et al., 2016; Hill et al., 2010 per Table 2). Table 2 records "No direct PA impact on attention" for Schmidt et al., with changes in positive affect mediating the link between cognitive engagement and attention, so the text's "improvement" is stronger than the table for that study.
 
 > "2 studies found an improvement in the same measures, which was, however, moderated by other variables, such as cognitive engagement48 or timing of the CB-PA.56"
 

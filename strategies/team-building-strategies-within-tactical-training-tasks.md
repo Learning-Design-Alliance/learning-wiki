@@ -41,12 +41,12 @@ A strategy set that embeds team-building into the team's regular technical-tacti
 
 ## Claims
 
-- [Team-building strategies embedded in technical-tactical training tasks improved role clarity and team identification in young elite footballers](../claims/tactical-team-building-improves-role-clarity-and-identification.md) [+M]
-- [The intervention improved collective efficacy and perceived team performance but not individual performance](../claims/tactical-team-building-improves-collective-efficacy-team-performance.md) [+M]
-- [The intervention improved commitment to the team and teammate inside sacrifice relative to the control group](../claims/tactical-team-building-improves-commitment-and-sacrifice.md) [+M]
-- [The intervention improved both task and social dimensions of group cohesion](../claims/tactical-team-building-improves-group-cohesion.md) [+M]
-- [The intervention improved positive intra-team communication dimensions and reduced negative conflict, with distinctiveness as an exception](../claims/tactical-team-building-improves-intra-team-communication.md) [+M]
-- [The intervention improved transactive memory specialization and credibility but not coordination](../claims/tactical-team-building-improves-tms-specialization-credibility.md) [+M]
+- [Young elite footballers whose team did team building within tactical training rated role clarity and team identification more favorably over time than a comparison team](../claims/tactical-team-building-improves-role-clarity-and-identification.md) [+M]
+- [Footballers whose team did team building within tactical training rated collective efficacy and team performance more favorably over time than a comparison team, but not their individual performance](../claims/tactical-team-building-improves-collective-efficacy-team-performance.md) [+M]
+- [Footballers whose team did team building within tactical training rated team commitment and teammates' sacrifice more favorably by follow-up than a comparison team](../claims/tactical-team-building-improves-commitment-and-sacrifice.md) [+M]
+- [Footballers whose team did team building within tactical training rated task and social cohesion more favorably by follow-up than a comparison team](../claims/tactical-team-building-improves-group-cohesion.md) [+M]
+- [Footballers whose team did team building within tactical training reported more accepting communication and less negative conflict by follow-up, relative to a comparison team](../claims/tactical-team-building-improves-intra-team-communication.md) [+M]
+- [Footballers whose team did team building within tactical training rated transactive memory specialization more favorably over time than a comparison team, but not coordination](../claims/tactical-team-building-improves-tms-specialization-credibility.md) [+M]
 
 ## Related Strategies
 

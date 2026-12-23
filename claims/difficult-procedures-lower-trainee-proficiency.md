@@ -46,6 +46,5 @@ Logistic mixed-effects model of 142 evaluation forms from the structured LapApp 
 
 ## Related Claims
 - [Procedures rated difficult take significantly longer than non-difficult procedures, while trainee experience shows no significant operating-time difference](difficult-procedures-longer-operating-time.md) — related
-- Perforated appendicitis is strongly associated with procedures rated difficult by the trainer — related
 - [In challenging procedures, identifying the appendix is the procedural step with the lowest trainee proficiency](identifying-appendix-lowest-proficiency-challenging-cases.md) — related
 - [Trainees who have performed more than 30 appendectomies are far more likely to be rated proficient than less experienced trainees](experienced-trainees-more-likely-proficient-appendectomy.md) — related

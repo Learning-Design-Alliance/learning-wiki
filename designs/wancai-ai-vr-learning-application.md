@@ -17,7 +17,7 @@ sources:
 # Wancai-VR-based AI–VR learning application with language content, interactive scenario, and AI companion modules
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The desktop, non-immersive learning application used as the experimental intervention was "built upon the Wancai VR platform, a desktop-based non-immersive VR environment facilitating 3D scene construction, multimodal resource integration, and virtual character embedding". It integrates three modules: a Language Content Module organising curricular content into situated 3D scenarios; an Interactive VR Scenario Module using navigation, event triggering, and object interaction via keyboard and mouse; and an AI Learning Companion Module embedding an NLP-based AI partner constrained by prompt engineering to the primary English syllabus, giving real-time feedback on vocabulary, grammar, pronunciation, and pragmatics.

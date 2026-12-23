@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes"
-description: "A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes"
+title: "Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes"
+description: "Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes"
 id: escape-room-reduces-stigma-nursing-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A digital escape room on severe mental illness reduces nursing students' stigmatizing attitudes more than transmissive lecture, with large effect sizes
+# Nursing students who played a digital escape room on severe mental illness reported less stigmatizing attitudes afterwards than classes taught by lecture, with large effect sizes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -43,13 +43,11 @@ Quasi-experimental pre-post study with control group of 253 nursing students; in
 > "However, for the "Stigmatizing Attitudes Questionnaire AQ14" the changes that occurred in the factors of this questionnaire are of a significant magnitude and are considered large effect sizes (d > .80), in this case there is a statistical difference in stigmatizing public attitudes in favor of the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The gender MANOVA is reported as Pillai F = 1.421, p = .000 and read as no difference by sex; the p value contradicts both the F value and the conclusion.
 
 ## Related Claims
-- [The escape room's effect on stigmatizing attitudes does not differ by gender](escape-room-stigma-effect-no-gender-difference.md) — related
-- [Escape-room gains in stigmatizing attitudes are maintained at 6 months, though post-test to follow-up change is very small in magnitude](escape-room-stigma-gains-maintained-six-months.md) — related
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
-- Stigmatizing beliefs about mental illness were prevalent, including agreement that patients with mental illness are more prone to violence (48.6%) — related
+- [Six months after the escape room, nursing students' self-reported stigma remained below its pre-test level, with only a very small rise since post-test (no comparison group at follow-up)](escape-room-stigma-gains-maintained-six-months.md) — related
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — related
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — a broader claim this one bears on
 - [An immersive cinematic escape room approach improved nurses' disaster preparedness over time compared with traditional teaching](immersive-cinematic-escape-room-improved-preparedness.md) — related
 - [Students learning software modeling through an educational escape room outperform students taught by traditional lecture in knowledge acquisition (ANCOVA-adjusted post-test, r = 0.25)](escape-room-outperforms-lecture-software-modeling.md) — related

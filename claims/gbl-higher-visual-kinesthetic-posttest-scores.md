@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students
-description: Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students
+title: "Adding game-based learning sessions to the standard curriculum produces higher self-reported visual and kinesthetic learning strategy scores than the standard curriculum alone in physiotherapy students"
+description: "Adding game-based learning sessions to the standard curriculum produces higher self-reported visual and kinesthetic learning strategy scores than the standard curriculum alone in physiotherapy students"
 id: gbl-higher-visual-kinesthetic-posttest-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students
+# Adding game-based learning sessions to the standard curriculum produces higher self-reported visual and kinesthetic learning strategy scores than the standard curriculum alone in physiotherapy students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -28,8 +28,8 @@ sources:
 > **Design limits** · Neslihan Altuntaş Yılmaz and İrem Caner 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Post-intervention visual learning strategy scores were significantly higher in the intervention group than in the control group (p = 0.001). [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)
-`q3 i?` Post-intervention kinesthetic learning strategy scores were significantly higher in the intervention group than in the control group (p = 0.034). [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)
+`q3 i?` Post-intervention self-reported visual learning strategy scores were significantly higher in the intervention group than in the control group (p = 0.001). [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)
+`q3 i?` Post-intervention self-reported kinesthetic learning strategy scores were significantly higher in the intervention group than in the control group (p = 0.034). [→ Neslihan Altuntaş Yılmaz and İrem Caner 2026](#neslihan-altuntas-ylmaz-and-irem-caner-2026)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ Between-group independent samples t-tests on the 94 completers of the parallel-g
 > "Post-intervention comparisons between groups showed that visual learning strategy scores were significantly higher in the intervention group than in the control group (p = 0.001). In addition, kinesthetic learning strategy scores differed significantly between groups, with higher scores in the intervention group compared to the control group (p = 0.034)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 cannot be right against Tables 2 and 3: auditory scores rose by about 0.06 in both groups and ended at 3.29 vs 3.28 (p = 1.000), yet the auditory interaction is F = 32.852, partial eta squared 0.230; kinesthetic scores rose 0.16 vs about 0.02, yet that interaction is F = 0.000. The partial eta squared values also imply about 110 error degrees of freedom, not the 92 that 94 students give.
 
 ## Related Claims
 - [Within-group learning strategy scores increase in all domains in the GBL group but show no significant change in the control group](gbl-within-group-learning-strategy-increases.md) — related

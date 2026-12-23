@@ -47,7 +47,5 @@ Narrative review of fMRI studies in typically developing children (Table 1), rep
 
 ## Related Claims
 - [Children with DD show greater brain activation than TD children in parietal, occipito-temporal and prefrontal regions during both addition and subtraction](dd-hyperactivation-multiple-regions.md) — related
-- Children with dyscalculia show mixed findings of both hyper-activation and hypo-activation in the arithmetic network during calculation — related
 - [DD children fail to disengage the default mode network during demanding arithmetic, showing aberrant coupling with task-positive IPS regions](dd-failure-disengage-dmn-arithmetic.md) — related
 - [Children with DD show hyper-connectivity, not reduced connectivity, between the IPS and fronto-parietal and default mode networks during arithmetic](dd-ips-hyperconnectivity-fronto-parietal-dmn.md) — related
-- In children, small numerical distances elicit right-hemisphere-dominant activity while large distances recruit left dorsolateral prefrontal cortex and intraparietal sulcus, per the primary studies the review reports — related

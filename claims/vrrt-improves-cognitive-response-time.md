@@ -54,5 +54,4 @@ In the same RCT, the Group × Time interaction on cognitive-task response time w
 - [VR reaction training increases the Bereitschaftspotential, an index of motor preparation, in the experimental group only](vrrt-increases-bp-motor-preparation.md) — related
 - [VR reaction training shows a trend toward increased prefrontal pN amplitude, reflecting cognitive top-down preparation](vrrt-pn-prefrontal-trend.md) — related
 - [Short-term Beat Saber VR training produced no significant changes in reaction time or motor time in amateur e-athletes](vr-beat-saber-training-no-rt-mt-gains.md) — related
-- The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement — a broader claim this one bears on
 - [VR pursuit training in the Helix-Arena produced a significantly greater pre-to-post reaction-time improvement than PC training on the TAP attention-shift invalid-instructor subtest in healthy adults](helix-vr-attention-shift-invalid-instructor-improvement.md) — related

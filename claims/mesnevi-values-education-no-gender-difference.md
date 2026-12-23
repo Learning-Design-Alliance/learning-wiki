@@ -47,8 +47,6 @@ Mann-Whitney U analysis of the 31-student experimental group (15 female, 16 male
 ## Related Claims
 - [The experimental group showed significantly more positive attitudes towards learning English than the control group on the post-test attitude scale](e-mind-maps-attitude-posttest-advantage.md) — related
 - [Posttest attitude differences did not vary by family income level](mesnevi-values-education-no-income-difference.md) — related
-- Case-study instruction affected male and female students' environmental attitudes at the same level — related
-- Male participants rated TQM applicability higher than female participants in all scale dimensions — related
 - [Novices and experienced participants rated the simulator similarly with no significant differences in perceptions](similar-simulator-perceptions-novice-experienced.md) — related
 - [Knowledge improvement after the SDL package does not differ significantly by gender](no-gender-difference-sdl-ecg-knowledge-gain.md) — related
 - [Perception of individual CBL features did not differ significantly by gender, but female students' total perception score was significantly higher than males' (median 100.0 vs 96.5, P = 0.049)](gender-differences-cbl-perception-physiotherapy.md) — related
@@ -61,4 +59,3 @@ Mann-Whitney U analysis of the 31-student experimental group (15 female, 16 male
 - [No statistically significant gender differences in pretest or posttest mathematics anxiety in either group](peer-tutoring-anxiety-no-gender-differences.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — related
 - [No significant differences in attitudes towards sustainable development by gender before or after the service-learning project](no-gender-differences-asd-sl.md) — related
-- Male participants were more familiar with mobile device use than female participants — related

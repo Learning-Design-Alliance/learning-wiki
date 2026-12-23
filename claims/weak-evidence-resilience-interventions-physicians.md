@@ -45,7 +45,6 @@ Systematic review and meta-analysis (PROSPERO-registered, PRISMA-reported) of re
 
 
 ## Related Claims
-- Subgroup analysis for primary care physicians showed burnout improvements that did not differ from the overall observational results — related
 - [The randomized trial providing analyzable burnout data showed no statistically significant improvement in any burnout subscale](rct-burnout-null-result.md) — related
 - [Two small pilot RCTs measuring resilience with validated scales reported significant improvement](pilot-rcts-significant-resilience-gains.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

@@ -66,5 +66,3 @@ The discussion enumerates the soft skills that "emerged" in the interviews: "lea
 ## Related Claims
 - [Despite prior basic life support training and CPR participation, nursing professionals report insecurity providing arrest care in Primary Health Care because such events are not routine there.](phc-cpr-insecurity-nonroutine.md) — related
 - [Faculty identify clinical simulation as enabling intentional definition and integrated observation of multiple soft skills in nursing education](clinical-simulation-soft-skills-nursing.md) — related
-- Nursing faculty widely recognize soft skills as essential to undergraduate nursing education, with some considering them more determinant than technical skills — a broader claim this one bears on
-- Availability of materials, adequate physical structure, service routine and work processes are reported as determining factors for arrest care in Primary Health Care. — related

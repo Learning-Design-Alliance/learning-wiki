@@ -76,4 +76,3 @@ Across all tasks, mean completion time was "higher with AIfred (349.5 seconds vs
 - [AIfred is faster for early image-generation modifications but ChatGPT becomes faster at four modifications, with no overall significant time difference](aifred-image-generation-completion-time.md) — related
 - [In a 30-participant user study, proactive paradigms are preferred over user-initiated interaction, with lower workload, fewer window switches, shorter editing time, and higher acceptance](user-study-proactive-paradigms-preferred.md) — related
 - [Robotic projected AI assistance yields 60% higher short-term learning transfer than screen-based ChatGPT once assistance is withdrawn](aifred-higher-short-term-learning-transfer.md) — related
-- [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related

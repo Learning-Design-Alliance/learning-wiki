@@ -24,7 +24,7 @@ The article argues, following Buchner and Kerres (2023), that research should mo
 
 ### Claims
 - [Gymnasium students retained and continued improving knowledge at one month while comprehensive school students' scores remained at pre-test levels](../claims/school-type-retention-difference-delayed-posttest.md) [+M]
-- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence](../claims/horos-cardiac-visualization-no-additional-longitudinal-effect.md) [+M]
+- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence](../claims/horos-cardiac-visualization-no-additional-longitudinal-effect.md) [+M]
 
 ## Related Research Methods
 -

@@ -46,6 +46,3 @@ Correlational chi-square analysis within the survey (N=171) of knowledge by year
 
 ## Related Claims
 - [Despite high confidence, podiatrists demonstrated gaps in CPR protocol knowledge, with correct answers ranging from 20 to 94%](podiatrists-cpr-knowledge-gaps.md) — related
-- Older and more experienced podiatrists more accurately estimated the low survival rate of out-of-hospital cardiac arrest — related
-- Most podiatrists had received CPR training within the past two years, with no demographic differences in training or topics taught — related
-- Podiatrists in private practice more strongly agreed it was their duty to perform CPR at work than those in other settings — related

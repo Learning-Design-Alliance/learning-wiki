@@ -45,9 +45,9 @@ Qualitative thematic analysis of classroom observation logs and focus group disc
 
 ## Related Claims
 - [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — related
-- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](dci-shifts-passive-to-active-inquiry.md) — possibly the same claim (merge candidate)
+- [Observers recorded active, data-driven inquiry in a class taught with DCI, where the conventionally taught class mostly took notes and responded to the instructor](dci-shifts-passive-to-active-inquiry.md) — possibly the same claim (merge candidate)
 - [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
 - [DCI implementation faced technical friction from unstable connectivity and a steep corpus-literacy learning curve students experienced as increased workload](dci-implementation-barriers-friction.md) — related
 - [Some students in a corpus-based (DCI) class said that having corpus data behind their word choices made them less afraid of errors and more confident](dci-corpus-data-reduces-anxiety-builds-agency.md) — related
 - [DCI implementation faced barriers of unstable connectivity, device limitations, and an initial cognitive-load 'heaviness' requiring scaffolding](dci-implementation-barriers-friction-cognitive-load.md) — related
-- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](dci-model-improves-esp-posttest-scores.md) — related
+- [An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)](dci-model-improves-esp-posttest-scores.md) — related

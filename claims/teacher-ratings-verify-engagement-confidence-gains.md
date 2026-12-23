@@ -46,4 +46,3 @@ Structured post-intervention teacher observation ratings of the experimental gro
 
 ## Related Claims
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](tibetcpr-high-usability-sus-84-3.md) — related
-- [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related

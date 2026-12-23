@@ -37,7 +37,7 @@ Rania Abdelghani, Peter Kaiser, and Kou Murayama. (2026). Regulating the AI Tuto
 
 `q2 · i?` · `associational · r2`
 
-Preliminary AI-reported descriptive results from the forethought phase of the classroom study, in which 98 Grade-9 students selected learning goals before chatting. The article reports these as descriptive percentages with no inferential test, quoting that choices were "strongly learning-oriented".
+Preliminary descriptive results from the forethought phase of the classroom study, in which 98 Grade-9 students selected learning goals before chatting. The article reports these as descriptive percentages with no inferential test, quoting that choices were "strongly learning-oriented".
 
 > "students selected on average4.66of 8 goals, suggesting broad rather than focused intentions. Choices were strongly learning-oriented: step-by- step examples (82.9%), tips and strategies (80.3%), practice problems (71.1%), concept explanations (69.7%), and checking understanding (69.7%). Only11.8% selected “just give me the final solutions”"
 

@@ -52,5 +52,3 @@ The brief's summary reports that "more students are off-track and further behind
 - [Post-pandemic classrooms present teachers with students in the same grade who differ more in learning needs than before the pandemic](same-grade-students-differ-more-in-needs.md) — related
 - [Kindergarten test scores from more than 400,000 U.S. students contain patterns that can predict academic success or identify students at risk of falling further behind by third grade](kindergarten-scores-predict-third-grade-trajectories-400000-students.md) — related
 - [Kindergarten test scores show patterns that can predict academic success or identify students at risk of falling further behind by third grade](kindergarten-scores-predict-third-grade-trajectories.md) — related
-- Pandemic-era findings support the theory that COVID-19 left students behind academically across the board while worsening existing educational inequities — related
-- The share of academically at-risk students increased after the pandemic, requiring a response of matching magnitude — possibly the same claim (merge candidate)

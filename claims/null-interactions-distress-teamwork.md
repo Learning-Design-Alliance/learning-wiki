@@ -67,7 +67,6 @@ Outcome-specific two-way ANOVAs (Table 3) showed no statistically significant gr
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Baseline teamwork perceptions and stress differed significantly across the three self-selected course groups, with marked sex imbalance between partnered dance and football](baseline-imbalance-selection-bias.md) — related
 - [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
 - [Victim age (adult vs. child) did not significantly affect public perceptions in this vignette experiment, contrary to prior findings](victim-age-no-effect-perceptions-vignette.md) — related
 - [The interpersonal trust group-by-wave interaction across partnered Latin dance, conventional Latin dance, and football was statistically significant after Holm adjustment, with a small effect size](partnered-dance-its-interaction-significant.md) — related

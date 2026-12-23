@@ -61,4 +61,4 @@ A summative assessment format in which a class is randomly divided into teams th
 -
 
 ## Key Sources
-- Daniel Dziob, Łukasz Kwiatkowski, Dagmara Sokołowska. (2015). Studying the impact of the class tournament as an assessment method on student achievements in physics courses. https://scholar.google.com
+- Daniel Dziob, Łukasz Kwiatkowski, Dagmara Sokołowska. (2015). Studying the impact of the class tournament as an assessment method on student achievements in physics courses. [doi:10.48550/arxiv.1512.08663](https://doi.org/10.48550/arxiv.1512.08663)

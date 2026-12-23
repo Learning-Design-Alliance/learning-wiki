@@ -47,5 +47,4 @@ Comparisons of indicator proportions across curricula aimed at different age ban
 ## Related Claims
 - [Most early childhood curricula include concrete pedagogical activities fostering spatial skills](most-curricula-include-concrete-spatial-activities.md) — related
 - [Nearly all of fifty-two countries' early childhood curricula mention diverse spatial skills](spatial-skills-nearly-all-52-country-curricula.md) — related
-- Spatial-skills representation in early childhood curricula is widespread in both Global North and Global South — related
 - [Curricula recognize development and malleability of spatial skills but not sociodemographic diversity](curricula-recognize-malleability-not-sociodemographic-diversity.md) — related

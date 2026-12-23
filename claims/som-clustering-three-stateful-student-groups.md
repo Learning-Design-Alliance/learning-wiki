@@ -83,6 +83,4 @@ The article reports that the three largest SOM clusters together "amount to 76% 
 
 ## Related Claims
 - [Affinity propagation clustering of gameplay attempts yielded an interpretable six-cluster solution (part.6)](affinity-propagation-six-cluster-solution.md) — related
-- Markov chain analysis yields nine finer-grained behavioral clusters that map predominantly onto the three broader behavior types — related
 - [Three distinct learner profiles emerge from function art activities: Repetitivists, Simplists, and Multifunctionists](function-art-three-learner-profiles.md) — related
-- Most passing students started the Stateful Diesel exercise, but only 73 students formed the unified analysis intersection across SDE, exam, MPEX, and TCS — related

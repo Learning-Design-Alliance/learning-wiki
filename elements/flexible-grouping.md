@@ -13,7 +13,7 @@ generated:
 # Flexible Grouping
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (11 for, 8 mixed, 1 against) · 14 studies (4 causal, 4 design, 3 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q3` · 2 of 14 report an effect size · 20 claims rest on one study
+> **Evidence** · 19 claims (10 for, 8 mixed, 1 against) · 14 studies (5 causal, 3 qualitative, 3 design, 1 quant-synthesis, 1 review, 1 associational), `q2`–`q3` · 2 of 14 report an effect size · 19 claims rest on one study
 
 ## Description
 
@@ -73,7 +73,7 @@ The element has two parts: a decision rule and a mechanism. The decision rule sa
 - [Outlier-score student with similar module readiness](../claims/outlier-score-student-similar-module-readiness.md) [~M]: one score can mask readiness.
 - [LML-based MECG groups outperformed random groups on 4 of 6 scales](../claims/lml-mecg-groups-outperform-random-four-scales.md) [+M]: heterogeneous composition by algorithm helped on several team-performance scales.
 - [CHAEA-based MECG groups differed from random only in maturity](../claims/chaea-mecg-groups-differ-random-only-maturity.md) [~M]: the profile instrument used for grouping matters.
-- [MECG achieved lower entropy than random and genetic grouping in synthetic classrooms](../claims/mecg-lower-entropy-than-random-genetic.md) [+W]: simulation only, showing the method meets its own heterogeneity objective.
+- MECG achieved lower entropy than random and genetic grouping in synthetic classrooms [+W]: simulation only, showing the method meets its own heterogeneity objective.
 - [Group composition and productivity](../claims/group-composition-productivity-effects.md) [~W]: associational results differ across high, average and low groups, so no single composition is best.
 - [Self-selected and random groups outperformed ability grouping; groups of three to five outperformed pairs](../claims/group-formation-and-size-moderate-small-group-effects.md) [~M]: a caution about ability-based placement and a hint about group size.
 - [Homogeneous readiness grouping is problematic](../claims/homogeneous-grouping-readiness-problematic.md) [-M]: keep readiness groups temporary.

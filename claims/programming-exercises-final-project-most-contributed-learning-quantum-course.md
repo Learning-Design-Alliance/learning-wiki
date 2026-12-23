@@ -43,7 +43,6 @@ End-of-course feedback from 14 of 35 students who completed the course; the arti
 
 ## Related Claims
 - [Students began with no quantum computing knowledge and by course end could implement quantum algorithms, with some contributing katas back to the public open-source repository](students-contributed-katas-open-source-by-course-end.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Students most strongly felt like data scientists during the open-ended final project, supporting disciplinary authenticity](final-project-felt-like-data-scientist.md) — related
 - [Many students in beginner-programmer introductory physics classes report that the game-like programming exercise was enjoyable or fun](planetoids-exercise-enjoyment-survey.md) — related
 - [Qiskit-based exercises agree with theoretical predictions and support introducing quantum computing to undergraduates](qiskit-agrees-with-theory-classroom-effectiveness.md) — related

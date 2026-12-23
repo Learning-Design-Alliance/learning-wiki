@@ -49,7 +49,7 @@ Secondary matched-pair regression analyses of the five WGCTA-framework dimension
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Debating via Zoom improved secondary students' critical thinking, with the experimental group outperforming the control group in all tested dimensions after the intervention](dvz-improves-critical-thinking-post-test.md) — related
+- [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](dvz-improves-critical-thinking-post-test.md) — related
 - [The training program improved four of five critical thinking subtests (identifying assumptions, interpretation, discussion, deduction) but not the conclusion subtest](subtest-gains-except-conclusion.md) — related
 - [Mind mapping produced no significant changes in critical thinking as measured by HSRT total scores and subscores](mind-mapping-no-hsrt-critical-thinking-change.md) — related
 - [Undergraduate data science students receiving structured AI feedback showed higher post-test critical thinking than matched controls receiving instructor feedback (adjusted difference 5.64 points)](structured-ai-feedback-higher-critical-thinking-psm.md) — a broader claim this one bears on

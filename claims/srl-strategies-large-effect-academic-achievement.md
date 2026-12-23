@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies
-description: Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies
+title: "Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational"
+description: "Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational"
 id: srl-strategies-large-effect-academic-achievement
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies
+# Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
 > **Currency** · newest study 2017 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Across 21 studies combined under a random effects model, self-regulated learning strategies show a large effect on academic achievement (d = 0.859). [→ Ergen 2017](#ergen-2017)
+`q3 i3` Across 21 studies combined under a random effects model, self-regulated learning strategies show a large pooled association with academic achievement (d = 0.859); 12 of the studies are correlational, and the nine experimental studies alone give d = 0.767. [→ Ergen 2017](#ergen-2017)
 
 ## Evidence
 
@@ -54,11 +54,9 @@ Meta-analysis of 21 Turkish empirical (9) and relational (12) studies, total sam
 - [Creativity-based learning applications show a large, positive pooled effect on students' academic achievement (ES = 0.850)](cbl-large-positive-effect-academic-achievement.md) — related
 - [A meta-analysis of three differentiated-instruction studies reports a pooled effect of 0.729 on academic achievement whose 95% confidence interval (−3.66 to 5.12) spans zero](di-medium-positive-effect-academic-achievement.md) — related
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
-- The pooled effect of self-regulated learning does not differ significantly between empirical and relational study designs — related
-- Effect sizes across the included studies were highly heterogeneous (I2 = 97.30%), requiring a random effects model — related
 - [The pooled effect of self-regulated learning does not differ significantly by school level](srl-effect-no-school-level-difference.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — related
-- [Self-regulated learning interventions have a moderate effect (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
+- [In a meta-analysis of 15 intervention and association studies, self-regulated learning had a moderate pooled effect size (0.65) on learning outcomes in online and blended environments](srl-interventions-moderate-effect-online-blended.md) — related
 - [Self-regulated learning ability significantly moderates Gen-AI's effect on HOT: high-SRL students show ES = 0.863 versus ES = 0.284 for low-SRL students](genai-srl-moderator.md) — related
 - [Self-regulated learning is associated with increased academic achievement and improved learning outcomes for students](srl-associated-with-achievement.md) — a broader claim this one bears on
 - [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — related

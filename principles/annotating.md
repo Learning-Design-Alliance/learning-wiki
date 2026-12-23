@@ -13,7 +13,7 @@ generated:
 # Annotating
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 32 claims (10 for, 17 mixed, 5 against) · 38 studies (16 causal, 8 review, 6 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 9 of 38 report an effect size · 23 claims rest on one study
+> **Evidence** · 32 claims (10 for, 17 mixed, 5 against) · 38 studies (16 causal, 8 review, 6 quant-synthesis, 4 associational, 2 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 8 of 38 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -100,7 +100,7 @@ Part 1 should weaken if well-selected learner highlighting fails to improve perf
 
 ## Claims
 
-- [In the generalized condition, compliance with several suggested actions was associated with higher essay scores, with one exception: note-taking after the last scaffold was associated with lower essay scores.](../claims/compliance-suggested-actions-essay-scores-mixed.md) [~W]
+- [In the generalized condition, executing several suggested actions tended to go with higher essay scores in exploratory tests, with one exception: note-taking after the last scaffold was associated with lower essay scores](../claims/compliance-suggested-actions-essay-scores-mixed.md) [~W]
 - [High-learning groups show a significantly shorter time gap between initiating annotations and re-annotations than low-learning groups, indicating reduced attention distance](../claims/high-learning-groups-shorter-reannotation-time-gap.md) [~W]
 - [High- and low-learning groups do not differ significantly in the quantity or breadth of initiating annotations and re-annotations](../claims/reannotation-quantity-breadth-no-group-difference.md) [~W]
 - [Epistemic network analysis shows high-learning groups integrate re-annotations with knowledge-confirming discourse more densely than low-learning groups](../claims/ena-high-learning-dense-reannotation-discourse-networks.md) [~W]

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: WebQuest-based mathematics instruction improves retention of data, counting and probability learning three months after instruction
-description: WebQuest-based mathematics instruction improves retention of data, counting and probability learning three months after instruction
+title: "Ninth graders taught data, counting and probability with WebQuests scored higher than a control class on a delayed test three months later"
+description: "Ninth graders taught data, counting and probability with WebQuests scored higher than a control class on a delayed test three months later"
 id: webquests-improve-math-retention-delayed-posttest
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-23
 sources:
   - id: yenmez-2017
     resource: "https://doi.org/10.13189/ujer.2017.050913"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# WebQuest-based mathematics instruction improves retention of data, counting and probability learning three months after instruction
+# Ninth graders taught data, counting and probability with WebQuests scored higher than a control class on a delayed test three months later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Ninth-grade students taught with WebQuests scored significantly higher than control students on a delayed posttest three months after instruction. [→ Yenmez 2017](#yenmez-2017)

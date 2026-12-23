@@ -66,10 +66,7 @@ Only math-response teachers were asked about lack of math content knowledge as a
 ## Related Claims
 - [Despite very different district implementation strategies for ELA and math, 2016 survey responses showed few differences between teachers responsible for each set of standards](ccss-few-ela-math-response-group-differences.md) — related
 - [Around half of teachers reported meeting in grade-level teams at least weekly and observing colleagues' classrooms at least quarterly to implement the CCSS](ccss-teacher-collaboration-grade-level-teams-observations.md) — related
-- Teachers reported feeling more familiar with and more prepared to teach the CCSS in 2016 than in 2015, with elementary and ELA-group teachers higher than high school and math-group teachers — related
-- Elementary teachers were much more likely than high school teachers to report the CCSS would have a great deal of impact on teaching and learning in 2016 — related
 - [Elementary teachers were more likely than high school teachers to report that standards-related professional development had extensive impact on their teaching practices](ccss-pd-impact-on-teaching-practices-elementary-more.md) — related
 - [Time to plan, more than tools or training, was the largest reported barrier to implementing LVN strategies](time-biggest-barrier-strategy-implementation.md) — related
 - [Nearly all respondents said inadequate school time and opportunities for collaboration made cross-sector collaboration more difficult](inadequate-time-and-opportunities-hinder-collaboration.md) — related
 - [Nearly half of sources discussing assessment (29 of 63, 46%) maintain that assessment strategies for RI teaching are absent or inadequate](ri-assessment-measures-absent-or-inadequate.md) — related
-- Administrators and teachers perceived collaborative group work and mathematical discourse as the strongest contributors to JEMP student achievement — related

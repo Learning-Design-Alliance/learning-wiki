@@ -65,7 +65,5 @@ Census of total word counts across Exercise Set sections, excluding code templat
 
 ## Related Claims
 - [PICUP Exercise Sets concentrate at the First Year and Beyond the First Year levels, with only 2 High School and 6 Advanced Exercise Sets](picup-es-course-level-concentration.md) — related
-- Line graphs are the most common engagement element in the PICUP Collection, followed by three-dimensional graphics — related
-- Mechanics and Electricity & Magnetism dominate PICUP Course Contexts, with many junior/senior-level subjects unrepresented and 60 unique topics identified — related
 - [PICUP learning objectives split nearly evenly between physics-only and computational-training goals, with few addressing both](picup-es-objective-balance-physics-computation.md) — related
 - [Over two-thirds of PICUP Exercise Sets provide code for only a single programming platform despite a three-platform recommendation, though nearly all (57 of 62) are platform agnostic](picup-es-single-platform-dominance.md) — related

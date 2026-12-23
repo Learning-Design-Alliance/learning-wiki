@@ -45,4 +45,3 @@ Correlational check across the full sample of 360 because age was unbalanced bet
 
 
 ## Related Claims
-- For arthropod hostility ratings, Bayesian repeated measures ANOVA supports both main effects, and Bayesian model averaging shows strong inclusion support for the main factors but only weak support for the interaction — related

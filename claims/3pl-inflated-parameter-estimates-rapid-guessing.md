@@ -88,4 +88,3 @@ Test information functions computed from each model's parameter estimates and pl
 - [In simulation, the standard 3PL clearly overestimated test information while the effort-moderated model slightly underestimated it, even with only 2.3% rapid guesses](test-information-overestimated-standard-3pl.md) — related
 - [In a low-stakes computer-based test with rapid guessing, response patterns were more likely under the effort-moderated model than under the standard 3PL model](effort-moderated-better-fit-rapid-guessing.md) — related
 - [Correlations between proficiency estimates and external variables were consistently higher for the effort-moderated model than the standard 3PL model](effort-moderated-higher-convergent-validity.md) — related
-- [Computational expressions approximate the posterior mean and variance of ability under the three-parameter logistic (3PL) model](posterior-mean-variance-approximations-3pl.md) — related

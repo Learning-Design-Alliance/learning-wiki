@@ -50,9 +50,7 @@ Randomised experiment: 36 intermediate female EFL learners aged 16 to 22 at a la
 - [Vocabulary](../learner-variables/vocabulary.md) — outcome: instruction changes it
 
 ## Related Claims
-- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
-- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [A storytelling approach produced significantly higher vocabulary posttest scores than traditional instruction for young Iranian EFL learners](storytelling-approach-vocabulary-posttest-advantage-young-efl.md) — related
 - [Authentic-video instruction produced significantly higher post-test prosodic ability than traditional instruction for Iranian intermediate EFL learners](authentic-videos-improve-prosodic-ability.md) — related
 - [Iranian intermediate EFL learners who learned adjectives through authentic tasks outperformed learners who studied dictionary extracts on a vocabulary post-test](authentic-task-outperformed-dictionary-extract-adjectives.md) — related
@@ -60,6 +58,6 @@ Randomised experiment: 36 intermediate female EFL learners aged 16 to 22 at a la
 - [Instructional video materials significantly improve vocabulary learning of Iranian EFL learners compared with no video treatment](instructional-video-improves-efl-vocabulary.md) — related
 - [Evidence for vocabulary instruction effects in the upper elementary grades is limited to a single study](vocabulary-instruction-limited-evidence-one-study.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
-- [Chatbot-based punctuation practice produced significantly higher posttest scores than traditional paper exercises in a quasi-experimental pretest-posttest study](chatbot-practice-improves-punctuation-posttest-scores.md) — a narrower finding that bears on this claim
+- [Students who practised punctuation with a chatbot scored 3.7 points higher than those using paper exercises, but the study's own confidence interval includes no difference](chatbot-practice-improves-punctuation-posttest-scores.md) — a narrower finding that bears on this claim
 - [Chatbot-assisted self-regulated vocabulary learning improves EFL learners' incidental vocabulary knowledge more than traditional instruction](chatbot-srl-improves-incidental-vocabulary.md) — related
 - [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related

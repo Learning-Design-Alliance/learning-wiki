@@ -47,4 +47,4 @@ Simple-effect test in Experiment 3 within the high-knowledge group. The article 
 ## Related Claims
 - [Less knowledgeable learners performed significantly better after worked examples than problem solving in coordinate geometry](worked-examples-benefit-novices.md) — related
 - [Adaptive fading of worked examples based on current skill level produced better learning outcomes than fixed fading or tutored problem solving](adaptive-fading-worked-examples-benefits.md) — related
-- [Lower-prior-knowledge learners scored higher on an algebra posttest after full-worked than completion-worked examples, while higher-prior-knowledge learners' non-significant advantage ran the other way](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) — related
+- [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) — related

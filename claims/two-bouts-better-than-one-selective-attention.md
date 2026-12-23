@@ -48,7 +48,7 @@ Randomized controlled trial within the review (Altenburg et al., 2016; n = 56, a
 - [Duration and intensity of PA bouts may moderate attention effects, consistent with an inverted-U hypothesis](pa-duration-intensity-inverted-u-attention.md) — related
 - [Acute physical activity has a positive effect on attention in preadolescent children (g = 0.43)](acute-physical-activity-improves-attention-preadolescents.md) — a broader claim this one bears on
 - [Evidence for effects of acute bouts of physical activity on children's attention is weak and inconclusive](acute-physical-activity-children-attention-weak-evidence.md) — related
-- [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — a broader claim this one bears on
+- [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — a broader claim this one bears on
 - [Mediated structured play yields relatively robust evidence of efficacy, varying by interventionist, target and measured outcome](mediated-structured-play-efficacy.md) — related
 - [Evidence on selective attention from classroom physical activity breaks is inconclusive, with one study reporting a negative effect](pa-breaks-selective-attention-inconclusive.md) — related
 - [Acute physical activity increases on-task classroom behavior, with off-task behavior patterns differing by time of day](acute-physical-activity-increases-on-task-behavior.md) — related

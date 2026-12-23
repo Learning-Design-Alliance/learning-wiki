@@ -46,5 +46,4 @@ Descriptive item analysis of the 9-item LNT scale and 6-item technology scale am
 
 ## Related Claims
 - [Environmental factors (lighting, noise, temperature, technology) show no significant relationship with academic performance in this cohort](environmental-factors-no-gpa-relationship.md) — related
-- Environmental factors show no significant relationship with psychological health in this cohort — related
 - [About half (51.79%) of medical science students were satisfied with e-learning during the COVID-19 pandemic across 24 cross-sectional studies](medical-students-elearning-satisfaction-51-79-percent-covid.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The intervention produced a large treatment effect on sixth graders' recognition of taught bound roots"
-description: "The intervention produced a large treatment effect on sixth graders' recognition of taught bound roots"
+title: "Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students"
+description: "Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students"
 id: large-treatment-effect-root-recognition-grade-6
 aliases: [rave-improves-morphological-awareness-year1]
 status: review
@@ -29,11 +29,11 @@ sources:
     rigour: 1
 ---
 
-# The intervention produced a large treatment effect on sixth graders' recognition of taught bound roots
+# Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`–`q3` · `i3` large
-> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 

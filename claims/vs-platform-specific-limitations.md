@@ -48,7 +48,6 @@ Discussion-section comparison across the 17 included studies, of which 10 used c
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
-- Integrating immersive VR simulations in science classrooms introduces new challenges and there is a lack of learning designs to inform practice — related
 - [Reported barriers to immersive and VP-based communication training include limited authenticity of non-verbal interaction, unrealistic student perceptions, high institutional resource requirements, technical challenges, and scalability constraints](vp-communication-implementation-barriers-authenticity-resources.md) — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
 - [External and internal barriers, including cybersickness, logistics, workload and lack of time, limited residents' use of VR simulation](barriers-limit-residents-vr-use.md) — related
@@ -60,9 +59,7 @@ Discussion-section comparison across the 17 included studies, of which 10 used c
 - [Uptake of immersive VR training is limited by health-related headset unsuitability while AR achieves full uptake](immersive-vr-uptake-health-limits.md) — related
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
-- Later meta-analysis finds small positive effect of headset immersive VR versus non-immersive instruction, moderated by learner level and domain — related
 - [The most frequent potential challenges of IVR in physics education are discomfort, unreliable interaction, orchestration issues, high costs, and extraneous cognitive load](ivr-challenges-physics-learning-review.md) — a broader claim this one bears on
 - [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — related
 - [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — related
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — related
-- [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related

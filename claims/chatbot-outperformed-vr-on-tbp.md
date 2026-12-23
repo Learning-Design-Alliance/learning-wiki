@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Following Holm correction, the chatbot group significantly outperformed the VR group on the TBP, completing approximately 22% more steps (AME 0.22). [→ King Seth Andrew 2026](#king-seth-andrew-2026)
+`q3 i?` Following Holm correction, the chatbot group significantly outperformed the VR group on the TBP, completing about 22 percentage points more of the steps correctly, roughly 4 of 18 (AME 0.22). [→ King Seth Andrew 2026](#king-seth-andrew-2026)
 
 ## Evidence
 
@@ -47,4 +47,4 @@ Posttest simple effect from the randomized trial's binomial GLMM, comparing the 
 ## Related Claims
 - [The pattern of FCT skill transfer from pretest to posttest differs by training modality and probe modality (significant three-way interaction)](fct-transfer-three-way-interaction.md) — a broader claim this one bears on
 - [Chatbot- and VR-trained groups did not differ significantly on the VR-based observed mastery probe at posttest](no-group-difference-on-omp.md) — related
-- [Multicomponent FCT training in either VR or chatbot modality significantly improves trainees' FCT implementation performance from pretest to posttest](fct-training-gains-both-modalities.md) — related
+- [Trainees' FCT implementation performance rose significantly from pretest to posttest after multicomponent training in either VR or chatbot modality, with no untrained comparison group](fct-training-gains-both-modalities.md) — related

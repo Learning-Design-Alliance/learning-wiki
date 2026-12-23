@@ -45,4 +45,4 @@ The article narrates an elementary school mathematics experiment in which teache
 
 
 ## Related Claims
-- [Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms](distributed-classroom-reading-lessons-improve-phonics.md) — related
+- [Year 1 children taught phonics in three 2-minute daily sessions gained more over two weeks than children in another class taught in one 6-minute daily session](distributed-classroom-reading-lessons-improve-phonics.md) — related

@@ -43,9 +43,8 @@ Repeated measures ANOVA on the overall rally score (each stroke Z-scored then su
 > "The results revealed a significant time by group interaction effect, F(1, 48) = 27.65, p < 0.01, η2 = 0.37, indicating that the intervention group had a significantly better performance than the control group (p < 0.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed p < 0.001 for the final serve and groundstroke group differences does not fit Table 1: the means and SDs with n = 25 per group give about t = 2.16 (p = .04) and t = 2.57 (p = .01).
 
 ## Related Claims
 - [The authors interpret the rally improvement as indirect evidence that instructional self-talk facilitates shifting of attention between sequential stimuli](self-talk-attention-shifting-interpretation.md) — related
-- [A five-week narrow internal instructional self-talk intervention improved serve, groundstroke, and volley performance of young beginner tennis players, who outperformed controls at final assessment](self-talk-improves-tennis-strokes-rally.md) — related
-- [The two groups did not differ significantly in stroke performance at baseline, with a marginal (non-significant) serve difference checked by ANCOVA](self-talk-study-baseline-equivalence-serve-ancova.md) — related
+- [Young beginner tennis players who practised a five-week narrow internal instructional self-talk plan gained more on serve, groundstroke, and volley than players at another academy who trained without it](self-talk-improves-tennis-strokes-rally.md) — related

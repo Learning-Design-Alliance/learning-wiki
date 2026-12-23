@@ -42,7 +42,7 @@ Post-hoc exploratory comparison of novice versus non-novice residents' ORSIM per
 > "In the test model with complex airway, the difference in performance between novice and non-novice residents was statistically significant in ORSIM scenario 4 (retropharyngeal mass) and were not statistically significant in ORSIM scenario 3 (tongue tumor) and ORSIM scenario 5 (vestibular mass)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right as printed: the non-novice AirSim change is a median of 4 with an interquartile range of 8-9 (the median lies outside it, probably a lost minus sign), and trainee-rated realism in the 3D-printed group has a standard deviation of 0.0.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes

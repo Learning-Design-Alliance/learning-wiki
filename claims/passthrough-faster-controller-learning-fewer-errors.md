@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adaptive video passthrough enabled faster controller learning with fewer errors than animated virtual controllers
-description: Adaptive video passthrough enabled faster controller learning with fewer errors than animated virtual controllers
+title: "Adaptive video passthrough let users enter controller commands faster and with fewer errors than animated virtual controllers"
+description: "Adaptive video passthrough let users enter controller commands faster and with fewer errors than animated virtual controllers"
 id: passthrough-faster-controller-learning-fewer-errors
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Adaptive video passthrough enabled faster controller learning with fewer errors than animated virtual controllers
+# Adaptive video passthrough let users enter controller commands faster and with fewer errors than animated virtual controllers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`

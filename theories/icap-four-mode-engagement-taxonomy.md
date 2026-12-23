@@ -43,8 +43,6 @@ ICAP defines four modes of cognitive engagement — Interactive, Constructive, A
 
 ### Claims
 
-- Included AI literacy activities spanned all four ICAP modes, with passive modes in nine studies, active in five, constructive in seven, and interactive in eight [+W] — attached 2026-10-11 from A Hingle (2024), which proposed "ICAP framework: Interactive-Constructive-Active-Passive hierarchy of learning modes".
-- The largest learning gain in the ICAP hierarchy occurs when moving from the Active to the Constructive mode [+W] — attached 2026-10-11 from A Hingle (2024), which proposed "ICAP framework: Interactive-Constructive-Active-Passive hierarchy of learning modes"; tests this page's relationship.
 - [Scaffolded assistant support marks richer constructive participation at the conversation level across all six task settings](../claims/scaffolded-support-constructive-participation.md) [+W] — attached 2026-10-11 from Chen et al. (2026), which proposed "Turn-level behavioural signatures of informal learning: ICAP engagement depth and scaffolding translated into role-specific labels for naturalistic human–LLM logs".
 - [Fully offloading schoolwork to generative AI without personal input forgoes meaningful engagement and skill development](../claims/full-ai-offloading-forgoes-engagement-and-skills.md) [+W] — attached 2026-10-12 from Rummel et al. (2026), which proposed "ICAP framework: four modes of cognitive engagement from passive to interactive".
 - [Using generative AI as a dialogic partner for brainstorming, feedback, and co-construction can support constructive and interactive learning](../claims/ai-dialogic-partner-constructive-interactive-learning.md) [+W] — attached 2026-10-12 from Rummel et al. (2026), which proposed "ICAP framework: four modes of cognitive engagement from passive to interactive".
@@ -76,7 +74,7 @@ ICAP defines four modes of cognitive engagement — Interactive, Constructive, A
 
 ## The evidence by question
 - *Which kind of activity: manipulating material, generating beyond it, or building on a partner's ideas?* [Constructive learning beats active and passive learning](../claims/constructive-learning-beats-active-passive.md) [+M]
-- *Can a course's activities and learners' talk be coded reliably into ICAP modes, so a designer can audit a design?* [The ICAP Framework was found effective for assessing potential for active learning in an asynchronous online environment and identifying where design improvements are needed](../claims/icap-effective-audit-tool-asynchronous-online.md) [+M]
+- *Can a course's activities and learners' talk be coded reliably into ICAP modes, so a designer can audit a design?* [The authors of one course audit judged the ICAP Framework effective for assessing the potential for active learning in asynchronous online study and for showing where designs need improvement](../claims/icap-effective-audit-tool-asynchronous-online.md) [+M]
 - *Does AI support move learners into constructive and interactive engagement, or let them stay passive?* [Scaffolded assistant support marks richer constructive participation at the conversation level across all six task settings](../claims/scaffolded-support-constructive-participation.md) [+M]
 
 ## Related Theories

@@ -17,7 +17,7 @@ sources:
 # Adopt microlearning-based training to support digital skill acquisition and learner autonomy in higher education
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that universities integrate microlearning as an educational strategy for digital skill development, stating "Universities should consider adopting microlearning-based training to support digital skill acquisition and enhance learner autonomy." The recommendation is grounded in the study's quasi-experimental results in an applied-education context and is operationalised through an ADDIE-designed programme of short sequential interactive video units with an accompanying application for hands-on practice.
@@ -41,10 +41,9 @@ The article recommends that universities integrate microlearning as an education
 
 ## Claims
 
-- [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](../claims/full-completion-and-repeat-viewing-microlearning-modules.md) [+W]
-- [Microlearning-based training produced higher post-test cognitive achievement in electronic visual note-taking than traditional instruction (moderate effect d = 0.75)](../claims/microlearning-higher-cognitive-achievement-note-taking.md) [+W]
-- [Microlearning-based training produced higher post-test digital self-efficacy than traditional instruction (moderate-to-large effect d = 0.86)](../claims/microlearning-higher-digital-self-efficacy.md) [+W]
-- [Microlearning-based training produced higher post-test practical performance in electronic visual note-taking than traditional instruction (moderate effect d = 0.63)](../claims/microlearning-higher-practical-performance-note-taking.md) [+W]
+- [Female college students taught electronic visual note-taking by microlearning scored higher on a post-test of knowledge than students taught traditionally (d = 0.75)](../claims/microlearning-higher-cognitive-achievement-note-taking.md) [+W]
+- [Female college students trained by microlearning reported higher post-test digital self-efficacy than students taught traditionally (d = 0.86)](../claims/microlearning-higher-digital-self-efficacy.md) [+W]
+- [Female college students taught electronic visual note-taking by microlearning scored higher on an observed practical performance checklist than students taught traditionally (d = 0.63)](../claims/microlearning-higher-practical-performance-note-taking.md) [+W]
 
 ## Related Strategies
 

@@ -64,10 +64,9 @@ Experiment 1 analysis of 48 subjects revealed a significant four-way interaction
 
 
 ## Related Claims
-- [When the orienting task prevented interitem associations, the within-list lag effect was attenuated after long retention intervals and this attenuation was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
+- [When the orienting task prevented interitem associations, the within-list lag effect was significant in immediate recall of the latest list and absent after a 1-day interval, though the interaction only approached significance; the absence was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
 - [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: recall is better after short spacing at short retention intervals but better after long spacing at long retention intervals](proportionality-rule-long-spacing-weeks.md) — related
 - [With constant judgment standards, the same-different orienting task at repetitions did not affect the within-list lag effect, arguing against inattention and encoding-variability explanations](same-different-task-no-lag-interaction.md) — related
-- Verbal learning tasks with intervals filled with other to-be-learned items test the discriminative-contrast hypothesis rather than the spacing effect — related
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - [Eliminating differential storage of structural components reduces the free-recall spacing effect at moderate to long lags](free-recall-lag-effect-structural-components.md) — related
 - [Retention did not differ between contents tested 3 versus 4 days after learning](retention-similar-3-vs-4-days.md) — related

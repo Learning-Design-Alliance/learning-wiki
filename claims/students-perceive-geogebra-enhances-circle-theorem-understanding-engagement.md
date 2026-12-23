@@ -47,6 +47,5 @@ Qualitative phase: semi-structured interviews with 10 students analysed thematic
 ## Related Claims
 - Cl 001
 - [Students taught with GeoGebra®-based dynamic visualization achieved significantly higher post-test mastery of circle theorems than students taught with conventional instruction](geogebra-dynamic-visualization-higher-circle-theorem-posttest.md) — related
-- [Among senior high school students taught with GeoGebra®, circle theorem performance scores rose significantly from pre-test to post-test in one uncontrolled pre-post study](geogebra-experimental-group-significant-sign-test-improvement.md) — related
-- [Students' challenges with dynamic visualization (limited ICT skills, device access, technical problems) were largely transitional and diminished with practice](dynamic-visualization-challenges-transitional-with-practice.md) — related
-- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
+- [Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study](geogebra-experimental-group-significant-sign-test-improvement.md) — related
+- [Students interviewed about dynamic visualization said its challenges (limited ICT skills, device access, technical problems) eased as they became familiar with the software](dynamic-visualization-challenges-transitional-with-practice.md) — related

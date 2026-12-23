@@ -54,4 +54,4 @@ The pattern is a three-stage sequence: (1) subgroup programming of a free-fall f
 -
 
 ## Key Sources
-- Mateo Dutra, Álvaro Suárez and Arturo C. Martí. (2025). Code in Motion: Integrating Computational Thinking with Kinematics Exploration. https://www.google.com/search?q=Code+in+Motion+Integrating+Computational+Thinking+with+Kinematics+Exploration
+- Mateo Dutra, Álvaro Suárez and Arturo C. Martí. (2025). Code in Motion: Integrating Computational Thinking with Kinematics Exploration. [doi:10.1119/5.0269475](https://doi.org/10.1119/5.0269475)

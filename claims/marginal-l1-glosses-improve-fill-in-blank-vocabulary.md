@@ -64,7 +64,7 @@ Post-ANOVA Bonferroni comparisons on the fill-in-the-blank test showed the recei
 
 
 ## Related Claims
-- [The gloss-giver group outscored the receiver and control groups on the fill-in-the-blank test at the posttests](giver-group-best-fill-in-blank-posttests.md) — related
+- [The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest](giver-group-best-fill-in-blank-posttests.md) — related
 - [The gloss-giver group made the most favorable vocabulary-learning progress over time compared with the receiver and control groups](giver-group-most-favorable-progress-over-time.md) — related
 - [Overall post-hoc analyses found no significant difference between giver and receiver groups on either test](no-significant-giver-receiver-difference-overall.md) — related
 - [Earlier meta-analyses, as reported second-hand, find that glosses improve L2 vocabulary learning and that text-and-picture glosses outperform single-mode glosses](glossing-medium-large-effects-l2-vocabulary.md) — a broader claim this one bears on

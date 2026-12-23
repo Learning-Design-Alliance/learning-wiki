@@ -47,4 +47,3 @@ Expert panel evaluation of the developed CBT curriculum, reported descriptively 
 ## Related Claims
 - [CBT training raised primary teachers' brain-based learning management competency from pre-test to post-test with statistical significance at .05](cbt-training-raises-teachers-brain-based-competency-pre-post.md) — related
 - [Experts rate the implemented constructionism imagineering learning model via metaverse as appropriate at the highest level overall (Mean = 4.67, S.D. = 0.08)](cilm-implemented-assessment-highest.md) — related
-- Experts rated the initial curriculum highest on AI/robotics integration and teamwork (both M=4.60) and lowest on communication (M=3.40) and assessment (M=3.60) — related

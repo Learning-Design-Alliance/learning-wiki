@@ -43,7 +43,6 @@ Repeated-measures main effect of measurement (week) from the same 3×13 Two-Way 
 Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the imagery-score interaction is given as F(2,27)=2.784, p<.05 (that is the error sum of squares in Table 4 and would give p of about .08; the printed mean squares give F of about 220, and about 990 for time, not 219.434); groups also differ sharply already at week 1.
 
 ## Related Claims
-- The imagery-training program and group assignment interacted significantly on muscle activation, indicating the training programs had different effects — related
 - [The VRBI imagery model produced significantly higher rectus femoris muscle activation than the VMBR+VM and control groups in bodybuilders and fitness athletes](vrbi-higher-muscle-activation-than-vmbr-vm.md) — related
 - [Average muscle activation peaked at week 7 in the VRBI group and week 8 in the VMBR+VM group, a timing difference that was not tested](vrbi-peak-activation-one-week-earlier.md) — related
 - [Self-rated kinesthetic motor imagery ability rose more under VRBI than under VMBR+VM or control conditions](vrbi-improves-kinesthetic-imagery-skills.md) — related

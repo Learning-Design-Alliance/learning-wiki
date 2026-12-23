@@ -49,4 +49,3 @@ Descriptive pre/post percentages on the heuristic thinking (trial and error) ite
 - [Students' self-reported endorsement of videogames for developing visual memory and retentiveness rose sharply from pre-test to post-test after the experience, in one uncontrolled pre-post study](videogame-experience-visual-memory-item-shift.md) — related
 - [Developers unanimously agreed Prompt Coach improved their prompt-writing skills and reported strong trust, personalization, and adoption readiness](prompt-coach-positive-learner-perceptions.md) — related
 - [Students remained largely disagreeing that the videogame supports self-regulation of learning (continuous assessment)](videogame-self-regulation-item-stays-negative.md) — related
-- [Students had little prior VR experience in educational settings: no student had used VR in class or to learn history](limited-prior-vr-familiarity-primary-students.md) — related

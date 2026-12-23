@@ -64,6 +64,5 @@ Correlation analyses between baseline SUVR or SUVR change and BTT training progr
 
 
 ## Related Claims
-- Exploratory whole-brain voxel-wise analysis reveals a decrease in SV2A tracer binding in the left temporal pole from PRE to POST, to be interpreted with caution — related
 - [No significant longitudinal changes in gray matter volume or cortical thickness in the visuomotor VOIs, and no associations between GM metrics and learning progress](no-gmv-act-changes-motor-learning.md) — related
 - [Baseline cortical thickness in (pre)SMA is positively associated with baseline SV2A tracer binding, but no other VOIs show this relationship and changes in GM are not associated with changes in SV2A binding](presma-cortical-thickness-sv2a-baseline-association.md) — related

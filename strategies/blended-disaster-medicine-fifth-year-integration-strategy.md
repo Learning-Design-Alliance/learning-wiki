@@ -44,11 +44,11 @@ The article recommends delivering disaster medicine education as a blended curri
 
 ## Claims
 
-- [E-learning and face-to-face disaster medicine training both significantly improve knowledge and 1-month retention with no significant difference between modalities](../claims/elearning-f2f-comparable-disaster-medicine-knowledge.md) [+W]
-- [Confidence levels were similar across modalities overall, but F2F training produced higher confidence in practical skills like triaging](../claims/f2f-higher-confidence-triage-skills.md) [+W]
-- [Fifth-year students achieved the highest knowledge gains, particularly in the e-learning group](../claims/fifth-year-students-highest-disaster-medicine-gains.md) [+W]
+- [Medical students' disaster medicine knowledge rose after both e-learning and face-to-face training and stayed higher at 1 month, with no significant difference between modalities](../claims/elearning-f2f-comparable-disaster-medicine-knowledge.md) [+W]
+- [Overall confidence did not differ between modalities, but more face-to-face than e-learning students reported confidence about triage principles](../claims/f2f-higher-confidence-triage-skills.md) [+W]
+- [Among e-learning students, the fifth-year group had the largest mean knowledge gain at 1 month (10.1 points); in face-to-face training the fourth-year group gained most](../claims/fifth-year-students-highest-disaster-medicine-gains.md) [+W]
 - [Student qualitative feedback emphasized course relevance and demanded interactive practical sessions and curriculum integration](../claims/qualitative-feedback-practical-sessions-demand.md) [+W]
-- [Satisfaction was similarly high across e-learning and face-to-face modalities, though F2F was preferred overall except among fifth-year students](../claims/satisfaction-similar-across-modalities.md) [+W]
+- [Satisfaction ratings did not differ significantly between e-learning and face-to-face disaster medicine training, overall or in any year group](../claims/satisfaction-similar-across-modalities.md) [+W]
 
 ## Related Strategies
 

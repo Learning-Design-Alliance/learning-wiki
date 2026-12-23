@@ -65,8 +65,8 @@ Subscale mixed-design ANOVA in the three-arm RCT on the Fuel Consumption subscal
 
 ## Related Claims
 - [Both Pecha Kucha and conventional presentation groups achieved significantly higher post-test carbon footprint awareness than the no-intervention control in a three-arm RCT](pk-both-groups-vs-control-cfs.md) — related
-- [Electricity utilization awareness showed a significant Group × Time interaction (η2p = 0.055) but no significant main effects](pk-electricity-gxtime.md) — related
-- [Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time](pk-food-consumption-group-effect.md) — related
+- [The Group × Time interaction for electricity utilization awareness (p = 0.036, η2p = 0.055) did not meet the study's corrected significance threshold for subscales](pk-electricity-gxtime.md) — related
+- [The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold](pk-food-consumption-group-effect.md) — related
 - [A significant Group × Time interaction (η2p = 0.062) indicated that carbon footprint awareness changed differently across the three groups over time](pk-gxtime-total-cfs.md) — related
 - [On a real closed circuit, the DI course reduced fuel consumption and speed variability and increased following distance, per linear mixed-effects models](closed-circuit-lmm-fuel-speed-dispersion-distance.md) — related
 - [After the DI course, WDC simulator drivers showed lower speed variability, lower distance variability, lower platoon-length fluctuation, and lower fuel consumption, with no change in mean speed](wdc-simulator-posttest-lower-speed-variability-fuel.md) — related

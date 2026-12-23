@@ -65,6 +65,5 @@ Teacher-report questionnaire data on the same 64 students, collected on 10-point
 
 
 ## Related Claims
-- Posttraumatic nightmares of war-affected youth feature pervasive life threat, loss of control and self-efficacy themes, and frequent surreal elements — related
 - [Nightmare frequency and intensity are associated with reduced school functioning in war-affected youth](nightmare-frequency-intensity-linked-school-functioning.md) — related
 - [Frequent daytime sleepiness is associated with impaired academic achievement, attention, and learning motivation in school-aged children](frequent-daytime-sleepiness-impaired-school-performance.md) — related

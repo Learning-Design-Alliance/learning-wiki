@@ -60,6 +60,5 @@ In Study 2, the same non-parametric tests with Bonferroni-Holm corrections again
 
 
 ## Related Claims
-- Students' perceptions of inclusion and peer victimisation were correlated with student-reported classroom and school climate at baseline — related
 - [Teacher training in restorative practices did not significantly change student-reported school and classroom climate across two studies](rp-training-no-significant-climate-effects.md) — related
 - [Recruiting students in inclusive classes for evaluating RP teacher training was feasible, but pre-post attrition was high](feasible-recruitment-high-attrition-rp-studies.md) — related

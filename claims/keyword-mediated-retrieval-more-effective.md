@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Keyword-mediated retrieval was more effective than other retrieval routes for correct recall (Experiment 2)
-description: Keyword-mediated retrieval was more effective than other retrieval routes for correct recall (Experiment 2)
+title: "Final-test responses reported as keyword-mediated were correct more often than those reported through other retrieval routes (Experiment 2)"
+description: "Final-test responses reported as keyword-mediated were correct more often than those reported through other retrieval routes (Experiment 2)"
 id: keyword-mediated-retrieval-more-effective
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Keyword-mediated retrieval was more effective than other retrieval routes for correct recall (Experiment 2)
+# Final-test responses reported as keyword-mediated were correct more often than those reported through other retrieval routes (Experiment 2)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium

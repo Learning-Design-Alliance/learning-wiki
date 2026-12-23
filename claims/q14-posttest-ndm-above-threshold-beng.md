@@ -46,5 +46,4 @@ Alluvial and graphical analysis of Q14 (Figure 8) for the 2022 cohorts. The auth
 
 ## Related Claims
 - [Physical Science students' pre-to-post FCI answer choices were more chaotic, while Engineering students converged on either the persistent misconception or the correct answer](bphys-chaotic-alluvial-choices.md) — related
-- UJ pre-test nDMs matched international trends for Q4, Q28, Q19, and Q9, but were lower for Q2 and Q14 compared with Spanish and Saudi cohorts — related
 - [UJ cohorts departed significantly from Spanish cohorts on Q2 (displacement time depends on mass) and Q14 (ego-centred reference frame)](uj-q2-q14-departure-from-spanish-cohorts.md) — related

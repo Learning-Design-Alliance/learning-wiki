@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: SUS9 con
 
 ## Related Claims
 - [XR learners' in-lesson scores were more variable and less consistent than Desktop learners' scores, with some participants struggling with the technology](xr-greater-score-variability.md) — related
-- Prior knowledge of neural networks was comparable between groups, but the XR group took significantly longer to complete the pre-questionnaire (d = −1.2) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — a broader claim this one bears on
 - [XR participants spent longer in the learning activity than Desktop participants (mean session time 723.7 s vs 578.5 s)](xr-longer-session-time-engagement.md) — related
 - [Undergraduate/graduate participants learning neural networks in an XR headset report higher user satisfaction and are more likely to recommend the system than desktop users](xr-higher-satisfaction-and-recommendation-than-desktop.md) — related

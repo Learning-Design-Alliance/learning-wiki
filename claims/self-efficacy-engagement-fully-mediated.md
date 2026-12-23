@@ -53,7 +53,6 @@ SEM results from the survey of 1435 undergraduates showed the direct path "β = 
 - [Teaching presence was positively related to cognitive presence but had no direct relationship with learning engagement; cognitive presence fully mediated the teaching presence–engagement relationship](teaching-presence-cognitive-mediation-engagement.md) — related
 - [Cognitive presence was positively related to learning engagement and mediated relationships of teaching presence (full) and self-regulation (partial) with engagement](cognitive-presence-direct-and-mediation-engagement.md) — related
 - [Self-efficacy for learning was positively related to teaching presence, self-regulation, and cognitive presence among Korean undergraduates during COVID-19](self-efficacy-positive-relationships-presences-self-regulation-covid.md) — related
-- Teachers' self-innovativeness has a significant positive effect on their accountability among Israeli teachers during COVID-19 distance teaching — related
 - [Student engagement fully mediates the relationships between lecturer charismatic leadership/technology use and learning performance](engagement-fully-mediates-performance.md) — related
 - [Instructional communication fully mediates the relationship between general pedagogical knowledge and student engagement](ic-fully-mediates-gpk-engagement.md) — related
 - [Self-efficacy has no significant direct effect on English learning performance; its effect is indirect through burnout](self-efficacy-effect-on-performance-mediated-by-burnout.md) — related

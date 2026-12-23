@@ -54,4 +54,4 @@ The PICASSO platform (Innovation and Design Platform for the Analysis and Simula
 -
 
 ## Key Sources
-- K Hammani, J. Fatome, and C Finot. (2018). Applications of sinusoidal phase modulation in temporal optics to highlight some properties of the Fourier transform. https://www.google.com/search?q=%22Applications+of+sinusoidal+phase+modulation+in+temporal+optics%22
+- K Hammani, J. Fatome, and C Finot. (2018). Applications of sinusoidal phase modulation in temporal optics to highlight some properties of the Fourier transform. [doi:10.1088/1361-6404/ab1a54](https://doi.org/10.1088/1361-6404/ab1a54)

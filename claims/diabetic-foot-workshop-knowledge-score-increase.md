@@ -84,7 +84,6 @@ Distribution of individual score change in the matched cohort: "No change in kno
 
 ## Related Claims
 - [In one uncontrolled pre-post study, participants' self-rated confidence in foot assessment rose from before to after the workshop, while the self-reported belief that only a podiatrist can stratify foot risk fell](workshop-confidence-and-podiatrist-belief-shift.md) — related
-- Baseline use of the NHMRC foot risk guidelines was low and assessment resources were scarce in rural and remote health services — related
 - [Foot deformity recognition showed the largest observed pre-test-to-post-test change, with small muscle wasting recognition rising from 34 % to 85 % in one uncontrolled study](foot-deformity-recognition-gains-workshop.md) — a narrower finding that bears on this claim
 - [An interactive workshop produced higher post-test knowledge scores than an e-learning course of equivalent content among nurses](interactive-workshop-outperforms-elearning-nurse-knowledge.md) — a broader claim this one bears on
 - [Intermediate diabetic foot risk stratification remained poor from pre-test to post-test in one single-group pre-test/post-test study, with no improvement for non-palpable pulses](intermediate-foot-risk-stratification-poor-after-training.md) — related

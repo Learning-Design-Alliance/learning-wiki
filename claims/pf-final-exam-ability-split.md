@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PF benefit for low-performing students persisted marginally on the final exam while effects for medium and high achievers were non-significant
-description: PF benefit for low-performing students persisted marginally on the final exam while effects for medium and high achievers were non-significant
+title: "On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers"
+description: "On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers"
 id: pf-final-exam-ability-split
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# PF benefit for low-performing students persisted marginally on the final exam while effects for medium and high achievers were non-significant
+# On the final exam, low-performing students in the PF section scored almost seven points higher than AL peers, a difference that fell short of significance (p = .060), with no significant differences for medium or high achievers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -46,5 +46,5 @@ Final-exam ability split (Table 3): Low b = 6.83, p = 0.060; Med b = −3.87, p 
 
 ## Related Claims
 - [PF advantage on condition topics did not reach significance on the final exam overall](pf-final-exam-null-overall.md) — reports the opposite
-- [Low-achieving students gained the most from PF on the midterm, scoring about eight points higher than AL peers](pf-largest-gain-low-achievers-midterm.md) — related
+- [The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points](pf-largest-gain-low-achievers-midterm.md) — related
 - [Students with lower GPA benefited from blended learning on final scores, while high-GPA students did not differ by format](gpa-moderates-blended-learning-benefit.md) — related

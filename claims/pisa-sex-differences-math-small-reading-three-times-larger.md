@@ -106,12 +106,9 @@ Same PISA secondary analysis, Results section. The article reports the average r
 - [Boys outperform girls on algebra word problems, function mapping, equation memory, and arithmetic fluency, with no sex differences on other mathematics measures](sex-differences-specific-math-measures-geary-2023.md) — a narrower finding that bears on this claim
 - [Gender differences in mathematics and science achievement are negligible among top-performing math students, while female students show better reading achievement](achievement-gaps-top5-math-negligible-reading-female.md) — related
 - [Among top-performing math students, male students show strongly math-oriented math–reading achievement profiles whereas female students' profiles are more balanced](math-reading-profile-gender-tilt-top5.md) — related
-- Measured by arithmetic mean or refined median, the Point Scale sex difference is slight relative to its probable error — related
 - [Low iron stores were associated with worse school performance in girls but not boys, with sex-specific patterns in reading outcomes](iron-stores-school-performance-sex-differences.md) — related
 - [Male students showed a larger descriptive effect size (ES = +0.36) than female students (ES = +0.22), but the difference was not statistically significant](air-reading-gender-difference-not-significant.md) — related
-- Self-affirmation eliminated the female reading advantage over boys observed in the comparison group — related
 - [A female reading advantage was found, but males outperformed females in math and science in lower- and upper-income groups](gender-advantage-reading-not-math-science.md) — a narrower finding that bears on this claim
-- Male students report slightly higher classroom engagement than female students in the sample — related
 - [Female students outperformed male students in reading and writing in both grades 3 and 6, while math achievement was similar](female-students-outperformed-males-reading-writing.md) — reports the opposite
 - [Same-sex pairs of relatives are slightly but systematically more correlated on school performance than opposite-sex pairs](same-sex-pairs-slightly-more-correlated.md) — related
 - [Emotional, self-esteem, and family HRQoL dimensions are all associated with high mathematics performance in both sexes; for language, only family-related HRQoL is significant in boys](hrqol-dimensions-math-emotional-self-esteem-family.md) — related
@@ -127,6 +124,5 @@ Same PISA secondary analysis, Results section. The article reports the average r
 - [Girls' mathematics self-concept was significantly lower than boys' and the gap persisted throughout the intervention](girls-math-self-concept-lower-persisted.md) — related
 - [Male students scored on average 2.6 points higher than female students on the SEPA-math post-test, a difference that was not statistically significant](sex-difference-posttest-not-significant.md) — a narrower finding that bears on this claim
 - [Girls outperformed boys on the ANS task overall, a gender difference the authors note stands in contrast to prior meta-analytic work](girls-outperform-boys-ans-overall.md) — reports the opposite
-- [Reading comprehension post-test scores differed by gender in favor of female third-grade students](gender-effect-favoring-females-third-grade-reading-comprehension.md) — a narrower finding that bears on this claim
 - [Females show more mathematics anxiety than males despite similar performance, and mathematics anxiety independently predicts girls' performance after controlling for test anxiety](gender-differences-math-anxiety-girls-performance.md) — related
 - [Boys and girls do not differ significantly in mathematics achievement](no-gender-difference-math-achievement.md) — reports the opposite

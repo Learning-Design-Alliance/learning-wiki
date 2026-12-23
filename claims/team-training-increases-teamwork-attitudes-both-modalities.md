@@ -49,6 +49,6 @@ RCT of 120 students; repeated measures of the ATHCT (Cronbach alpha .83) and ISV
 - [Repeated-measures ANOVA found no significant group-by-time interaction or between-group differences in attitude trends over three time points](no-group-time-interaction-attitudes.md) — related
 - [At 2-month follow-up, ISVS gains were retained in the virtual group but not the simulation group, and ATHCT gains were not retained in either group](followup-isvs-retained-virtual-not-simulation.md) — related
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
-- [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
+- [VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes](vr-noninferior-live-simulation-team-communication.md) — related
 - [Virtual reality team training produced communication performance posttest scores not significantly different from live simulation training](vr-live-simulation-no-difference-communication-performance.md) — related
 - [Immersive VR simulation is noninferior to live simulation for developing teamwork and communication skills](vr-noninferior-to-live-simulation-teamwork-communication.md) — related

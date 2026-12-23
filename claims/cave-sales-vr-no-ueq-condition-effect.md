@@ -48,4 +48,3 @@ Within-subjects RM-ANOVA with 20 university students across four conditions on t
 - [In a CAVE-based VR sales simulation, condition had no significant effect on presence (IPQ) or social presence (SPQ)](cave-sales-vr-no-presence-condition-effect.md) — related
 - [Descriptive trends showed higher user-experience ratings in friendly-user conditions and the lowest ratings in the unfriendly-user, unfriendly-environment condition, though differences were not statistically tested as significant](friendly-conditions-descriptive-ux-trend.md) — related
 - [Presence remained stable across friendly and unfriendly conditions in the CAVE sales simulation, with the highest IPQ score in the unfriendly-user, unfriendly-environment condition](presence-stable-unfriendly-conditions.md) — related
-- An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education — related

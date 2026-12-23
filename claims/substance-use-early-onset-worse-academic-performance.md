@@ -45,8 +45,6 @@ Cross-sectional survey; Table 5 reports Kendall tau = −0.075 (hashish) to tau 
 
 
 ## Related Claims
-- Lower academic performance in medical students is associated with previous use of tobacco, marijuana, amphetamines or ecstasy, and hypnotics or sedatives — a narrower finding that bears on this claim
-- The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use — a narrower finding that bears on this claim
 - [In univariate analysis, performance was associated with age, gender, nationality, substance and tobacco use, stress, academic year, prior failure, revision hours, satisfaction and motivation; only the DREEM atmosphere subscale was significant among DREEM domains](univariate-associations-performance-factors.md) — related
 - [Avoiding tobacco, alcohol, and khat use during university is associated with better academic performance](substance-avoidance-associated-better-performance.md) — a narrower finding that bears on this claim
 - [Fewer non-HPS students had consumed hashish or marijuana at least once](non-hps-fewer-hashish-marijuana-once.md) — related

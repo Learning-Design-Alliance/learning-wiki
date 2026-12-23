@@ -68,4 +68,3 @@ Same multigroup structural equation model of the randomized controlled trial dat
 - [Grade 2 Setswana literacy skill longitudinally predicted Grade 4 English reading skill only in the treatment condition](grade2-setswana-to-grade4-english-treatment-only.md) — related
 - [English reading skill did not predict later Setswana literacy skill after accounting for other skills in the model](no-l2-english-to-l1-setswana-longitudinal-relation.md) — related
 - [Setswana literacy skill at earlier time points strongly predicted later Setswana literacy skill, except weakly from the beginning of Grade 1](setswana-literacy-strong-stability-across-grades.md) — related
-- [Literacy skills within each assessment wave were moderately to very strongly related, with weak exceptions at Time 1](within-wave-literacy-skills-moderately-strongly-correlated.md) — a broader claim this one bears on

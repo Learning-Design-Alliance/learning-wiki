@@ -38,7 +38,7 @@ Ehlert K, Kunene N. (2026). Exploring the use of immersive virtual reality for h
 
 `q2 · i?` · `review · r2`
 
-Gap identification from the descriptive synthesis of the scoping review. The review reports that "Evidence from low- and middle-income countries was limited, and few studies evaluated long-term retention or transfer to clinical practice." No counts of affected studies are printed.
+Gap identification from the descriptive synthesis of the scoping review. The review reports that "Evidence from low- and middle-income countries was limited, and few studies evaluated long-term retention or transfer to clinical practice." Of the 39 studies, 19 came from Europe, 10 from Asia, 5 from North America, 3 from Australia and 1 each from South America and Africa. Most measured immediate outcomes only.
 
 > "Evidence from low- and middle-income countries was limited, and few studies evaluated long-term retention or transfer to clinical practice."
 

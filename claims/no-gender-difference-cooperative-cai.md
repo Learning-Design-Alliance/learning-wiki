@@ -45,7 +45,3 @@ ANCOVA of the 40-student cooperative CAI group (19 males, 21 females) with pre-t
 
 
 ## Related Claims
-- Secondary students exposed to CAI in either individualised or cooperative settings outperformed students taught biology by conventional classroom instruction — related
-- No significant gender difference in biology performance among students taught with individualised CAI — related
-- No significant gender difference in performance among undergraduates exposed to e-learning — related
-- Students using cooperative CAI outperformed students using individualised CAI in biology post-test scores — related

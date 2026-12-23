@@ -66,7 +66,6 @@ In the same trial, the EZ scale parameters BEA, TEN, STIM and SPAN after resusci
 ## Related Claims
 - [The SAM environment significantly increases objective stress (cardiac reactivity) during 5-minute lay resuscitation](sam-environment-raises-cardiac-reactivity-during-resuscitation.md) — related
 - [No significant difference in overall resuscitation quality was found with the SAM environment, though fewer compressions had correct hand position and checklist errors rose](sam-stress-does-not-reduce-resuscitation-quality-overall.md) — related
-- The SAM is perceived by students as contributing to a realistic environment with high satisfaction (pilot study) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — related
 - [Post-intervention self-reported state anxiety (STAI) did not significantly differ between the simulation-intervention and control groups](stai-no-difference-post-simulation.md) — related
 - [Both breathing interventions lower self-reported stress and raise internal relaxation before simulated critical scenarios](breathing-lowers-stress-raises-relaxation.md) — related

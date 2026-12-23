@@ -45,7 +45,5 @@ Self-administered cross-sectional questionnaire administered in January 2017 to 
 
 
 ## Related Claims
-- Eritrean optometry technicians are unevenly distributed, with four of six Zobas below the WHO-recommended ratio of one refractionist per 50,000 population — related
-- Eritrea's optometry technician cadre shows high attrition, with 75.5% of graduates still active in the country's eye care services — related
 - [Eritrean optometry technicians report low and varied confidence across all practice domains, with the lowest confidence in dispensing](eritrea-ot-low-confidence-dispensing-lowest.md) — related
 - [Eritrean optometry technicians report especially low confidence in pediatric refraction and ocular emergency management](eritrea-ot-low-confidence-pediatric-emergency.md) — related

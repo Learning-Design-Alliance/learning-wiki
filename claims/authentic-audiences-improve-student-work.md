@@ -90,7 +90,7 @@ A review of research on the cognitive and social processes of writing, conceptio
 | [Cohen & Riel 1989](https://doi.org/10.3102/00028312026002143) | q3 · causal · r2 | i? | this claim |
 | Block & Strachan 2019 | q3 · causal · r? | i? | this claim |
 | [Magnifico 2010](https://doi.org/10.1080/00461520.2010.493470) | q2 · review · r? | i? | this claim |
-| showcase | q1 · design · r2 | i? | [Public capstone ePortfolio showcases gave students an authentic audience and renewed energ](public-capstone-epportfolio-showcase-audience-effect.md) (supports) |
+| showcase | q1 · design · r2 | i? | [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) (supports) |
 | Yu-Ling You; Shih-Guey Joe 2001 | q2 · qualitative · r2 | i? | [Skilled EFL writers possess audience awareness, keeping readers in mind to judge whether t](skilled-writers-audience-awareness.md) (supports) |
 | de Beaugrande 1977 | q1 · theoretical · r3 | i? | [The prior knowledge of the intended audience determines a text's information density, rate](audience-prior-knowledge-determines-information-density.md) (qualifies) |
 | [Jiaojiao Zhao 2026](https://doi.org/10.48550/arxiv.2606.09041) | q1 · qualitative · r1 | i? | [Presenting prototypes to community partners created a sense of accountability among studen](community-presentation-created-accountability-pressure.md) (supports) |
@@ -119,7 +119,7 @@ A review of research on the cognitive and social processes of writing, conceptio
 - [The article argues extrinsic rewards such as grades can reduce intrinsic motivation and should be phased out](extrinsic-rewards-undermine-intrinsic-motivation-argument.md) — related
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](simucase-lacks-behavioral-authenticity.md) — related
-- [Public capstone ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — a narrower finding that bears on this claim
+- [In one capstone, the authors report that public ePortfolio showcases gave students an authentic audience and renewed energy and focus for integrative work](public-capstone-epportfolio-showcase-audience-effect.md) — a narrower finding that bears on this claim
 - [Meaningful L2 learning is achieved through a conducive environment and authentic tasks and materials](authentic-tasks-meaningful-l2-learning.md) — related
 - [Peer response groups increase the number of idea units in English learners' writing but show no significant effect on composition quality or sentences written (Prater & Bermudez, 1993)](peer-response-groups-writing-idea-units.md) — related
 - [In Pilot District 3, majorities of students agreed that Compact Writing Assignments gave them topic choice and that autonomy and varied expression formats improved engagement and writing quality](compact-writing-assignments-student-choice-engagement.md) — related
@@ -131,8 +131,6 @@ A review of research on the cognitive and social processes of writing, conceptio
 - [Instructional designers employ teaching activities such as self-reflection, authentic learning, and collaborative work to foster dispositions, but application is inconsistent](teaching-activities-foster-dispositions.md) — related
 - [Presenting prototypes to community partners created a sense of accountability among students that extended beyond grading](community-presentation-created-accountability-pressure.md) — related
 - [Selecting personal-experiences sources is more likely in a personal context without an external audience than in a university context](personal-context-raises-personal-experiences-selection.md) — related
-- Blogging activities improved students' writing skills and helped develop writer identities across studies — related
-- The literature review found strong meta-analytic support for three programme components (audience/purpose emphasis, formative assessment, shared writing) but no evidence for imitation of oral scripts, gestures or visual displays — a broader claim this one bears on
 - [Creating a community context with mediational tools toward a genuine purpose for writing is more effective than fixing individual writing attitudes](community-context-writing-attitudes.md) — a broader claim this one bears on
 - [In an in-class implementation, student-led discussion of a contrastive paper set was community-centered, with students importing ideas from literary analysis such as writing for an audience](implementation-one-community-centered-negotiated-understanding.md) — a narrower finding that bears on this claim
 - [Engaging in science communication improves the communicator's own understanding of their research](outreach-improves-communicator-understanding.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction
-description: Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction
+title: "Speaking fluency scores rose significantly from pre-test to post-test among intermediate Saudi EFL learners given explicit lexical chunk instruction, a gain the author does not attribute securely to the instruction"
+description: "Speaking fluency scores rose significantly from pre-test to post-test among intermediate Saudi EFL learners given explicit lexical chunk instruction, a gain the author does not attribute securely to the instruction"
 id: lexical-chunk-instruction-prepost-fluency-gain
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Speaking fluency scores rose from pre-test to post-test, with a statistically significant difference, among intermediate Saudi EFL learners in one single-group pre-post study of explicit lexical chunk instruction
+# Speaking fluency scores rose significantly from pre-test to post-test among intermediate Saudi EFL learners given explicit lexical chunk instruction, a gain the author does not attribute securely to the instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -36,12 +36,12 @@ Albelihi HHM (2022) Intermediate English as a Foreign Language learners' formula
 
 `q2 · i?` · `causal · r1`
 
-Within-group pre-post comparison of the experimental group's speaking fluency scores, analyzed with a t-test in SPSS. The article reports "some improvement in speaking ﬂuency with a mean score of (2.04)" and a two-tailed significance value of 0.000.
+Within-group pre-post comparison of the experimental group (n=30) of a two-group study, analyzed with a t-test in SPSS; the author notes that uncontrolled variables may explain the gain. The article reports "some improvement in speaking ﬂuency with a mean score of (2.04)" and a two-tailed significance value of 0.000.
 
 > "According to Table 1, students displayed some improvement in speaking ﬂuency with a mean score of (2.04). The diﬀerence between students’ scores in the pre-speaking ﬂuency test and post-speaking ﬂuency test is signiﬁcant, as the sig (two-tailed) value showed 0.000."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally impossible: 10.05 (SD 1.9686) vs 12.021 (SD 1.3752), n=30 each, gives t of about 4.5 (p<.001), but t=1.9733 and p=0.3971 are printed (and t=1.97 with df 58 would itself be p of about .05). Table 1 prints df = 2 for 30 pairs.
 
 ## Related Claims
 - [Lexical chunks instruction significantly improved the speaking fluency of Iranian EFL intermediate learners compared with a control group](lexical-chunks-instruction-improves-efl-speaking-fluency.md) — related
@@ -51,4 +51,4 @@ Within-group pre-post comparison of the experimental group's speaking fluency sc
 - [Lexical bundles instruction significantly improved Iranian EFL learners' paragraph writing production fluency from pretest to posttest](lexical-bundles-instruction-improved-writing-fluency-pre-post.md) — related
 - [Experimental-group gain in speaking performance was markedly higher than the control-group gain, with fluency showing the most substantial improvement](tps-gain-score-fluency-most-improved.md) — related
 - [Drama-based instruction with modern English drama texts increased EFL students' speaking fluency scores compared with a control group](drama-texts-increase-speaking-fluency.md) — related
-- [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — related
+- [Post-test speaking fluency was reported as not significantly different between the lexical-chunk group and the control group, although the printed means and SDs do not fit that result](no-significant-posttest-fluency-difference.md) — related

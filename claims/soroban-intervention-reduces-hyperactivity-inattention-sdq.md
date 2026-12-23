@@ -40,13 +40,13 @@ Secondary exploratory SDQ hyperactivity/inattention outcome of the randomized co
 > "Significant post-intervention differences were additionally found between groups, t(80) = 3.064, p = 0.003, Hedges' g = 0.67, 95% CI [0.23, 1.11]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: Table 2 and the figure captions show lability/negativity rising in the intervention group while the discussion reports a reduction, and SDQ baseline gaps (emotional symptoms 6.41 ± 0.54 vs 5.43 ± 0.76) are too large to be plausible under individual randomisation.
 
 ## Related Claims
 - [The intervention reduces behavioral problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-behavioral-problems-sdq.md) — related
-- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
+- [Teacher-rated emotional symptoms (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
 - [CalmSpace children were rated as showing greater attention and concentration skills than waitlist controls on the hyperactivity/inattention subscale at Post1](calm-space-hyperactivity-attention-improvement.md) — possibly the same claim (merge candidate)
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — reports the opposite
 - [Parent-rated behavior differences favoring the intervention were significant unadjusted but only the Cognitive Problems/Inattention scale remained significant after adjustment](cprs-inattention-favors-intervention-adjusted.md) — related
-- [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related
+- [Teacher-rated peer relationship problems (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related
 - [The combined intervention improves teacher-rated emotional regulation in young primary school children](soroban-motor-games-intervention-improves-emotional-regulation.md) — related

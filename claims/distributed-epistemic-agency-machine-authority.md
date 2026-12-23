@@ -50,10 +50,8 @@ Third macro-transformation reported in Section 4.3, drawing on distributed cogni
 ## Related Claims
 
 - [ChatGPT users differentiated information less (never by credibility) and rarely verified information compared to Google users](chatgpt-reduced-differentiation-verification.md) — the general claim this finding bears on, with the studies behind it
-- AI methodologies may redistribute epistemic agency, moving researchers from primary analyst to interpreter and validator of AI-generated outputs — related
 - [LEARN reconceptualises scaffolding for GAI contexts as interactive, dialogic, and epistemically regulated interrogation of AI outputs](gai-scaffolding-reconceptualised-epistemic-regulation.md) — related
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — related
-- Human epistemic accountability operates as a boundary condition with three tests: contestability, provenance, and non-delegation of moral and intellectual credit — related
 - [AI's role in shaping interaction, epistemic agency, and shared regulation in collaborative learning remains under-theorized](ai-role-collaborative-learning-undertheorized.md) — related
 - [Cognitive offloading to AI during early learning can stifle development of stable knowledge and skills](ai-offloading-stifles-early-development.md) — related
 - [GenAI reconfigures group knowledge development from individual to distributed, AI-co-constructed processes](genai-reconfigures-group-knowledge-development.md) — a broader claim this one bears on
@@ -64,15 +62,11 @@ Third macro-transformation reported in Section 4.3, drawing on distributed cogni
 - [Client interviews suggest a recurring shift from treating AI as a passive answer machine (\"Oracle\") to engaging it as a collaborative tool under human direction (\"Process Partner\")](oracle-to-process-partner-shift.md) — related
 - [Productive cognitive offloading to AI can shift into cognitive surrender, abdicating learner intellectual agency](cognitive-offloading-shifts-to-cognitive-surrender.md) — related
 - [Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading](genai-delegation-erodes-epistemic-agency.md) — related
-- Epistemological belief dimensions offer an understanding of human-GAI engagement — related
 - [Automation bias toward fluent LLM output surrenders learners' epistemic agency](automation-bias-surrenders-epistemic-agency.md) — possibly the same claim (merge candidate)
 - [Learners using a GenAI system issued prompts that offloaded tasks that may have been important for them to perform themselves, such as differentiating concepts and deciding what to learn](genai-prompt-offloading-learning-tasks.md) — related
-- AIED's Open Learner Models tradition has, since the early 1990s, developed and evaluated designs giving users agency and control over system data, pre-figuring Russell's human-centred AI proposals. — related
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — related
-- Teacher-researchers shifted epistemic stances from a positivistic perspective to a more grounded framework — related
 - [Epistemic overtrust is a key risk: learners may accept AI outputs because they appear authoritative even when reasoning is incomplete, biased, or unsupported](epistemic-overtrust-ai-feedback-risk.md) — related
 - [Nurses' role boundaries become blurred under human-machine collaboration due to absent norms and responsibility divisions](blurred-nurse-role-boundaries-under-hmc.md) — related
 - [ChatGPT interactions shifted some groups' awareness of critical aspects of acoustic levitation, sometimes toward unproductive foci](chatgpt-shifts-student-structure-of-awareness.md) — a narrower finding that bears on this claim
 - [Using GenAI as a dialogic agent in secondary school poetry tasks engendered critical thinking and creativity, with students verifying ChatGPT responses through follow-up research](dialogic-genai-engenders-critical-thinking.md) — related
 - [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related
-- [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](jutlp-shift-passive-objects-to-agentic-partners.md) — related

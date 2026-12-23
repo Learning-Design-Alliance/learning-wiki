@@ -70,10 +70,7 @@ The same ITBS trend analysis reports that "Positive trends in ITBS reading score
 ## Related Claims
 - [All six CPS age cohorts saw a slight 2001 decline in math scores of less than one month, which a Rasch-score re-analysis suggests reflects an actual drop in learning rather than test-form effects](2001-math-decline-confirmed-by-rasch-analysis.md) — related
 - [CPS elementary ITBS scores improved across the 1990s in both reading and math for all age groups, but trend gains flattened after 1998](cps-itbs-decade-gains-flattened-after-1998.md) — related
-- CPS academic productivity gains peaked in 1997, with 1999 gains uniformly lower than 1997 gains at all grades — related
 - [A Rasch-score re-analysis corroborates slowing and in some cases declining test score trends, with nine-year-olds an exception](rasch-reanalysis-corroborates-slowing-trends.md) — related
 - [Grouping students by age instead of grade is a viable alternative for tracking ITBS score trends, mirroring the grade-group findings](age-group-reporting-viable-alternative.md) — related
-- After adjustments for inclusion-rule changes, CPS elementary test scores continued to improve through 1999, with long-term math gains across all grades but slowing reading improvement at ages 9, 11, and 12 — a broader claim this one bears on
-- Standardized test scores change so slowly that even schools making exceptional gains may appear stagnant — related
 - [Achievement progress is steeper for students tested at younger ages, especially in math](younger-students-steeper-achievement-gains.md) — related
 - [CPS elementary school productivity improvements stalled after 1997, with no evidence of significant productivity growth since then](cps-productivity-improvements-stalled-after-1997.md) — a broader claim this one bears on

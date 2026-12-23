@@ -24,7 +24,7 @@ An open-access paper-and-pencil assessment developed by Lopes et al. for measuri
 
 ### Claims
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](../claims/cl-greater-cct-gains-than-lecture.md) [+M]
-- [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](../claims/cooperative-methods-raise-cct-skills-over-lecture.md) [+M]
+- [Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class](../claims/cooperative-methods-raise-cct-skills-over-lecture.md) [+M]
 
 ## Related Products and Programmes
 -

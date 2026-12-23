@@ -61,7 +61,7 @@ The cost comparison counted Zoom and support-staff expenditures for the virtual 
 > "Even so, the virtual RWs catered to more than three times as many students as the in-person RWs at about 5% the total cost (Table 6)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [More than 1000 students used the MyOpenMath astronomy assessments over four years, and the associated Zero Textbook Cost course saved students an estimated combined total of 100,000 USD over three years](myopenmath-astronomy-1000-students-100k-savings.md) — related

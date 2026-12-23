@@ -46,4 +46,3 @@ The review's synthesis of model-accuracy studies (Table 7) across in-class, VR, 
 ## Related Claims
 - [AIET assessment of engineering competency is fragmented, with meta-competency seriously lacking](fragmented-aiet-competency-assessment.md) — related
 - [Cognitive dimension is the primary focus of AIET competency assessment in engineering education](cognitive-dimension-dominates-aiet-assessment.md) — related
-- AIET research reports multiple assessment forms: summative, formative, self-, and peer-assessment — related

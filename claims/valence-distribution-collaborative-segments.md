@@ -49,4 +49,3 @@ Descriptive frequencies from the video-coded segments of 10 groups: "neutral in 
 - [Neutral-valence segments show a significant negative relationship with physiological activation](neutral-valence-negative-relationship-activation.md) — related
 - [Physiologically activating group states are rare but co-occur with visible emotional expressions more often than deactivating states](simultaneous-physiological-activation-with-emotional-expressions.md) — related
 - [Socially-related factors trigger mixed-valence physiological activation; task-related factors trigger activation without emotional expressions](social-factors-trigger-mixed-activation-task-factors-neutral.md) — related
-- Achievement boredom is an unpleasant, physiologically deactivating emotion — related

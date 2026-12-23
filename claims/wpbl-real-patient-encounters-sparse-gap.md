@@ -45,7 +45,5 @@ Narrative synthesis finding across the review's training domain and repeated in 
 
 
 ## Related Claims
-- Experiential knowledge from clinicians and patients is underrepresented in the obstetric emergency literature — related
 - [Simulation dominates the literature on obstetric emergency knowledge-building, but evidence for sustained behaviour change and clinical impact remains limited](simulation-dominates-oe-training-limited-clinical-impact.md) — related
-- Barriers to obstetric emergency knowledge-building are both structural and cultural, and inequalities permeate all domains driving inequities in outcomes — related
 - [Supervision is critical for applying obstetric emergency knowledge, with increased complications during periods of reduced oversight](supervision-critical-reduced-oversight-complications.md) — related

@@ -46,7 +46,6 @@ The WWC's intervention rating for the math achievement domain, based on one stud
 
 ## Related Claims
 - [The Expert Mathematician shows a positive but not statistically significant effect on middle school math achievement (effect size 0.35, improvement index +14 percentile points)](expert-mathematician-potentially-positive-math-achievement.md) — possibly the same claim (merge candidate)
-- Random assignment in the Baker (1997) trial produced pretest differences favoring the comparison curriculum, controlled by using the pretest as a covariate — related
 - [The WWC rated JOBSTART as having potentially positive effects on completing school, based on a small extent of evidence from a single study](jobstart-wwc-potentially-positive-rating.md) — related
 - [The WWC rates Connect with Kids as having potentially positive effects on behavior, limited by only one qualifying study](cwk-potentially-positive-rating-single-study.md) — related
 - [The WWC rated TEEMSS as having potentially positive effects on general science achievement with a small extent of evidence](teemss-potentially-positive-effects-small-evidence.md) — related

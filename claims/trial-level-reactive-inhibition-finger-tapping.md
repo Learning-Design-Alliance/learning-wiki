@@ -45,7 +45,6 @@ Experiment 1: last-sequence minus second-sequence RT difference averaged over th
 
 
 ## Related Claims
-- Neither consolidation-disruption nor breakdown-of-inhibition hypotheses are supported for the finger-tapping task; only tenuous support exists for the resource hypothesis — related
 - [An intervening declarative cued-recall task placed late in finger-tapping training does not reduce the post-rest performance gain (Experiment 1)](late-declarative-task-no-impairment-experiment-1.md) — related
 - [No significant association exists between intervening-task performance and post-rest motor gain in any experiment](no-association-declarative-performance-motor-gain.md) — related
 - [A declarative task placed early in training is associated with a small, transient reduction in post-rest gain (Experiment 3), with only weak statistical support](early-declarative-task-transient-impairment-experiment-3.md) — related

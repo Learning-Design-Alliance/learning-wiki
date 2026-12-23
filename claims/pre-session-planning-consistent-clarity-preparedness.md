@@ -46,5 +46,4 @@ Anonymous 8-item post-module survey (Cronbach's alpha 0.82–0.89) completed by 
 
 ## Related Claims
 - [Under structured pre-session planning, students across four repeatedly taught groups reported no significant differences in perceptions of structure and organization](pre-session-planning-consistent-structure-perceptions.md) — related
-- Perceptions of structure, clarity, and tutor preparedness were strongly positively correlated within each teaching group — related
 - [Tutoring sessions were implemented with high procedural fidelity (mean 93.4%)](treatment-fidelity-peer-tutoring-sessions.md) — related

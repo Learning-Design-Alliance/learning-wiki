@@ -46,7 +46,6 @@ Cross-sectional online survey of 396 MALL users in EFL contexts, analyzed with P
 
 ## Related Claims
 - [Behavioral intention has a statistically significant but weak positive effect on actual MALL usage behavior in EFL learning](bi-weak-effect-actual-mall-use.md) — related
-- The measurement model showed adequate reliability and convergent validity, and BI and UB models showed substantial explanatory power — related
 - [Social influence has a small positive impact on MALL use in EFL acquisition among Vietnamese learners](social-influence-modest-attitude-mall.md) — a narrower finding that bears on this claim
 - [Behavioral intention translates only weakly into self-reported use behavior, and the extended UTAUT model explains intention formation better than enactment](intention-use-gap-t2i-creative-education.md) — reports the opposite
 - [Performance expectancy, effort expectancy, and social influence positively predict behavioral intention to use ChatGPT among Lesotho higher education students](pe-ee-si-predict-chatgpt-intention-lesotho.md) — related
@@ -56,6 +55,5 @@ Cross-sectional online survey of 396 MALL users in EFL contexts, analyzed with P
 - [Performance expectancy significantly predicts both behavioral intention and actual use of MALL.](performance-expectancy-predicts-intention-and-use.md) — related
 - [MALL effect sizes show no visible correlation with grade level or sample size](mall-effect-independent-of-grade-and-sample-size.md) — related
 - [In extended UTAUT models, attitude is a significant positive predictor of both behavioral intention and use behavior](attitude-significant-predictor-bi-ub-utaut.md) — related
-- Performance expectancy remains the best predictor of behavioral intention in the attitude-extended UTAUT model when attitude predicts use behavior — related
 - [The hypothesized intention-by-perceived-control interaction received little empirical support](tpb-intention-control-interaction-unsupported.md) — related
-- [Interview-based thematic analysis supports high user acceptance of WETA across all four core UTAUT constructs, led by performance expectancy](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related
+- [In interviews, six WETA students spoke most often about its usefulness for their writing, and less often about ease of use, peer and teacher support, and technical conditions](weta-utaut-user-acceptance-performance-expectancy-dominant.md) — related

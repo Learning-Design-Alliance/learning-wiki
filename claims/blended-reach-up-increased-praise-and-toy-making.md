@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Caregivers in the blended-delivery intervention group were more likely to praise their child when the child behaved well and to have made toys for their child
-description: Caregivers in the blended-delivery intervention group were more likely to praise their child when the child behaved well and to have made toys for their child
+title: "Caregivers in the blended-delivery intervention group were more likely to report praising their child for behaving well and making toys for the child"
+description: "Caregivers in the blended-delivery intervention group were more likely to report praising their child for behaving well and making toys for the child"
 id: blended-reach-up-increased-praise-and-toy-making
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Caregivers in the blended-delivery intervention group were more likely to praise their child when the child behaved well and to have made toys for their child
+# Caregivers in the blended-delivery intervention group were more likely to report praising their child for behaving well and making toys for the child
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Caregivers in the intervention group were more likely to use praise when their child behaved well and to have made toys for their child. [→ Chang SM 2026](#chang-sm-2026)
+`q3 i?` Caregivers in the intervention group were more likely to report using praise when their child behaved well (83.1% vs 73.4%) and having made toys for their child (43.9% vs 30.6%). [→ Chang SM 2026](#chang-sm-2026)
 
 ## Evidence
 

@@ -48,4 +48,3 @@ Hierarchical linear regression (M2) in the cross-sectional survey of 1977 medica
 - [Medical students' academic adaptability negatively predicts academic burnout (Beta = −0.705, P<0.01)](adaptability-negatively-predicts-burnout-medical-students.md) — related
 - [Medical students' academic adaptability positively predicts immersion in learning (Beta = 0.655, P<0.01)](adaptability-positively-predicts-immersion-learning.md) — related
 - [Mental health, learning adaptation and academic self-efficacy show significant pairwise correlations among freshmen](correlations-mental-health-adaptation-self-efficacy.md) — related
-- Chinese medical students report middle-level adaptability, immersion, and performance and low-level burnout — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: 3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education
-description: 3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education
+title: "3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them"
+description: "3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them"
 id: 3d-pbl-most-effective-orthopedic-teaching-china
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# 3D-PBL is the most effective orthopedic teaching method across all measured outcomes in Chinese undergraduate and postgraduate education
+# 3D-PBL outperformed lecture-based learning on all six measured outcomes in Chinese orthopedic education with high-quality evidence, but ranked first on only two of them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across six outcomes in a Bayesian network meta-analysis of 50 RCTs, 3D-PBL was the most effective teaching method, supported by high-quality evidence. [→ Gu Peng 2026](#gu-peng-2026)
+`q3 i?` Across six outcomes in a Bayesian network meta-analysis of 50 RCTs, the authors judged 3D-PBL the most effective teaching method overall because its evidence was high quality; it ranked first only for communication skills and self-directed learning, while PACS-CBL ranked first on both exam scores and MDT-CBL on learning interest and clinical reasoning, on low-quality evidence. [→ Gu Peng 2026](#gu-peng-2026)
 
 ## Evidence
 

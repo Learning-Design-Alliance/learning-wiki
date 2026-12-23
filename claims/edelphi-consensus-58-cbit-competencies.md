@@ -58,9 +58,7 @@ Three-round e-Delphi study (March–May 2024) with an international expert panel
 - [A three-round Delphi panel of 30 Korean experts derived six core shared competencies for physician–nurse collaboration in primary care, all meeting consensus criteria](delphi-six-shared-competencies-primary-care.md) — related
 - [Delphi experts judged interprofessional team approaches essential in primary care for chronic disease, rehabilitation, end-of-life, and mental health cases, with physicians, nurses, and social workers as essential team members](delphi-team-approach-essential-cases-composition.md) — related
 - [A four-round Delphi process with educators and students reached consensus on goals, content priorities, and implementation strategies for the OSCE preparatory tool](delphi-consensus-osce-tool-goals.md) — related
-- 31% of graduates' interventions were interprofessional, involving teams of different health professionals — related
 - [An expert panel prioritized nine of 23 improvement actions, grouped into program competitiveness, prebriefing, and debriefing categories](expert-panel-nine-prioritized-actions.md) — related
-- Intervention reasoning requires collaborative and interprofessional activities in addition to cognitive processes — related
 - [A three-round Delphi study with 25 Finnish experts identified 52 health education teacher competencies, categorized into eight core competence domains](delphi-52-he-teacher-competencies-eight-domains.md) — related
 - [The UK working group adapted the 32 US OMEC competencies into 29 competencies through an iterative expert-consensus process](omec-competencies-adapted-to-29-uk-competencies.md) — related
 - [An international Delphi panel of 19 experienced urologists reached consensus on a reference set of RARP performance metrics](delphi-consensus-rarp-metrics.md) — related
@@ -71,8 +69,6 @@ Three-round e-Delphi study (March–May 2024) with an international expert panel
 - [The consensus core competencies align with competencies emphasized in prior national and international studies](core-competencies-align-prior-studies.md) — related
 - [A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control](delphi-consent-hcri-competencies-brazil.md) — related
 - [The top 10 competencies found in this study show 80% congruency with a prior two-country ranking study and 90% with its German cohort](top10-competency-congruency-prior-ranking-study.md) — related
-- The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care — related
-- A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related
 - [A two-round Delphi with 22 experts produced competency-based CPD curricula differentiated by professional title (primary, intermediate, senior)](delphi-competency-cpd-curriculum-military-nurses.md) — related
 - [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related
 - [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related

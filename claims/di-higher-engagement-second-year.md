@@ -46,7 +46,7 @@ Learning engagement measured with a researcher-developed nine-item questionnaire
 
 
 ## Related Claims
-- [Differentiated instruction produced significantly better application exercise performance than traditional instruction among second-year students, with the study's largest effect size](di-application-exercises-second-year-largest-effect.md) — related
-- [Differentiated instruction produced significantly higher knowledge quiz scores than traditional instruction among second-year vocational pharmacy students](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related
+- [Second-year vocational pharmacy students scored higher on application exercises after a differentiated session than after the traditional session that preceded it (r = 0.52)](di-application-exercises-second-year-largest-effect.md) — related
+- [Second-year vocational pharmacy students scored higher on knowledge quizzes after a differentiated session than after the traditional session that preceded it (r = 0.42)](di-higher-quiz-scores-second-year-vocational-pharmacy.md) — related
 - [First-year students showed no statistically significant differences between differentiated and traditional instruction in quiz performance](di-quiz-no-significant-first-year.md) — related
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related

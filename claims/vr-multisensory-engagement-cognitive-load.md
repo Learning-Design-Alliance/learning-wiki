@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load
-description: Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load
+title: "Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load"
+description: "Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load"
 id: vr-multisensory-engagement-cognitive-load
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load
+# Students in the multi-sensory VR condition had higher engagement scores than traditionally instructed students, without excessive perceived cognitive load
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,18 +38,16 @@ Shaxlo Xudaykulova, Ganisher Tagayev, Nozimakhon Yigitalieva, Murodjon Axmedov, 
 
 `q3 · i?` · `causal · r2`
 
-Five-point Likert survey of participants in the quasi-experimental study (n = 120 across both groups). The article reports 88% of VR participants felt more immersed and 83% reported greater empathy with historical actors; mean perceived cognitive load was 2.9/5. Table 4 reports engagement scores of 0.82 (VR) vs 0.56 (Traditional) and cognitive load 2.9 vs 3.1; no effect size is printed for these contrasts.
+Five-point Likert survey of participants in the quasi-experimental study (n = 120 across both groups). The article reports 88% of VR participants felt more immersed and 83% reported greater empathy with historical actors; mean perceived cognitive load was 2.9/5. Table 4 reports engagement scores (a composite of active time and response accuracy, not a survey rating) of 0.82 (VR) vs 0.56 (Traditional) and cognitive load 2.9 vs 3.1; no effect size is printed for these contrasts.
 
 > "About 88% of the VR participants said they felt engulfed better, and 83% said they had a better empathy with the historical actors. Perceived cognitive load was also not excessive (mean = 2.9/5) indicating that multisensory input did not overpower learners."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports two different sets of results for the same outcomes: spatial gain 29.4% vs 9.8% (d = 0.91) in the Results and 31.6% vs 10.2% (d = 0.88) in the abstract and conclusion; perspective-taking 52.8 to 84.6 vs 54.3% to 82.7%; and the control gain G = 0.21 does not follow from its own means (0.24).
 
 ## Related Claims
-- [Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
+- [Students taught with multi-sensory VR simulation gained more in spatial understanding and reconstruction accuracy than traditionally instructed students (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
-- [A multi-sensory VR health education tool increased post-test prostate cancer knowledge more than a traditional multimedia lecture among community-dwelling middle-aged and older men](vr-mpcp-increased-pca-knowledge-versus-lecture.md) — related
-- [The VR tool reduced self-reported mental load compared with the multimedia lecture (d = 1.78)](vr-mpcp-reduced-mental-load.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
 - [Desktop VR with scaffolded interaction and reflective self-explanation reduces extraneous and intrinsic cognitive load compared to traditional instruction](desktop-vr-scaffolded-self-explanation-cognitive-load.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related

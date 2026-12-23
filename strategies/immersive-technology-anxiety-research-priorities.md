@@ -17,7 +17,7 @@ sources:
 # Research priorities: validated instruments, direct immersive-versus-facilitated-simulation comparisons, AR and MR designs, and follow-up beyond the immediate post-test
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The review sets out a priority list for future research on immersive technologies and anxiety in undergraduate nursing students. As the review states, "Future studies should use validated anxiety instruments, compare immersive and facilitated simulation directly, and measure anxiety beyond the immediate post-intervention period." It additionally calls for comparative designs including AR and MR, equivalent prebriefing and debriefing across arms, full reporting of immersion level, device, dose and facilitation for replication, separate reporting of stress, fear and physiological outcomes, and economic evaluations.
@@ -40,7 +40,6 @@ The review sets out a priority list for future research on immersive technologie
 
 - [Anxiety was measured only immediately after the intervention in most included studies, so durability of any effect is unknown](../claims/anxiety-measured-immediately-post-intervention-only.md) [+W]
 - [Direction of anxiety findings varies with the comparator: immersive interventions favoured over usual preparation, but facilitated simulation favoured over immersive technology](../claims/comparator-determines-anxiety-finding-direction.md) [+W]
-- [Twenty-three studies (2021–2026, 12 countries, 1,429 students) map immersive technology use for anxiety in undergraduate nursing students, with mixed findings](../claims/scoping-map-immersive-technology-nursing-anxiety.md) [+W]
 
 ## Related Strategies
 - 

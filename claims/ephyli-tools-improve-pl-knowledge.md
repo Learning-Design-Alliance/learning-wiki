@@ -46,8 +46,6 @@ Pre/post learning assessment using a 20-item multiple-choice questionnaire compl
 
 
 ## Related Claims
-- Both ePhyLi tools scored slightly below the SUS usability benchmark of 68, indicating marginal usability issues — related
-- Student-teachers reported strong self-perceived learning and confidence in applying physical literacy concepts after using the ePhyLi tools — related
 - [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — related
 - [Student-teachers whose university built the e-book into weekly lectures gained more physical literacy knowledge than those at universities using autonomous study or a mixed approach](curricular-integration-best-learning-gains.md) — related
 - [The largest knowledge gains occurred in the personal and environmental influences domain of physical literacy](largest-gains-personal-environmental-domain.md) — a narrower finding that bears on this claim

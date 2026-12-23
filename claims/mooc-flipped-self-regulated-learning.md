@@ -65,5 +65,4 @@ The results section's summary of the self-regulated learning analysis states the
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching produced significantly greater improvement in basketball skill level than traditional classroom teaching.](mooc-flipped-basketball-skill-level.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' cooperation ability more than traditional classroom teaching.](mooc-flipped-cooperation-ability.md) — related
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — related
-- Flipped and traditional groups showed no significant pre-test differences in self-regulated learning or social connectedness before the intervention — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' study engagement more than traditional classroom teaching.](mooc-flipped-study-engagement.md) — related

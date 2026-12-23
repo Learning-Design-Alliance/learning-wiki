@@ -99,7 +99,7 @@ Ask for four facts when the brief omits them: **the unit criterion and how it is
 
 - *Does making progress depend on reaching a unit criterion, with correction and a recheck, raise examination performance over conventional pacing?* [Mastery Learning Improves Outcomes](../claims/mastery-learning-improves-outcomes.md) [+M]
 - *Which variant: how high a criterion, group-paced or self-paced, and measured how?* [Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group](../claims/mastery-learning-effects-vary-with-standard-pacing-and-test-type.md) [~M]
-- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Mastery learning implementation did not reduce material covered or instructional pace, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
+- *What does it cost in time and coverage, and what happens when learners do not reach the criterion?* [Teachers trained in mastery learning reported covering as much material as in prior years, contradicting the Robin Hood contention](../claims/mastery-learning-did-not-slow-pace-or-scope.md) [~M]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

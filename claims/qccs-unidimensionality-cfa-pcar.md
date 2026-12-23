@@ -69,4 +69,3 @@ Principal components analysis of residuals after fitting the Rasch model to v2.2
 - [Confirmatory factor analysis of PIQL response data does not support the intended three-group structure of ratio/proportion, covariation, and negativity items](cfa-fails-piql-three-construct-groups.md) — related
 - [Recent PIQL versions are unidimensional, and the authors interpret the single construct as Physics Quantitative Literacy, suggesting the three facets may develop simultaneously](piql-unidimensional-single-construct.md) — related
 - [Adapted PCE and MSLQ scales show good model fit and internal consistency for measuring collective and self-efficacy in simulation contexts](adapted-pce-mslq-scales-valid-in-simulation-context.md) — related
-- Confirmatory factor analysis validated a unidimensional structure for the oral expression rubric, with excellent fit indices and loadings from 0.562 to 0.707 — related

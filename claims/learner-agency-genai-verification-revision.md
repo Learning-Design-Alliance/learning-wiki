@@ -45,9 +45,7 @@ This is the article's own statement of its second contribution, derived from a f
 
 ## Related Claims
 - [Assessment design functions as a pedagogical condition shaping how students engage with GenAI during learning](assessment-design-shapes-genai-engagement.md) — related
-- Students, not AI, are the actors associated with knowing, judging and verifying in GenAI higher-education abstracts — related
 - [In interviews with 25 engineering students at one Swedish university, students described GenAI as acceptable when it stimulates reflection and directly copying its outputs as cheating, and one used its fallibility as a prompt to double-check](genai-ethics-reflection-versus-copying-boundaries.md) — related
-- Human guidance remains essential for ethical grounding when integrating AI with situated learning, including resisting complacency toward generative AI outputs — related
 - [Students exercise ethical agency in GenAI use through human-AI collaboration strategies, personal ethical frameworks, strategic calibration of use, and resistance to over-reliance](student-ethical-agency-genai-use.md) — related
 - [AI's role in shaping interaction, epistemic agency, and shared regulation in collaborative learning remains under-theorized](ai-role-collaborative-learning-undertheorized.md) — a broader claim this one bears on
 - [Detection-oriented integrity approaches are increasingly misaligned with GenAI-augmented assessment (theoretical argument)](detection-approaches-misaligned-genai-assessment.md) — related
@@ -60,7 +58,7 @@ This is the article's own statement of its second contribution, derived from a f
 - [Non-expert students exhibit intuitive behaviors towards LLM-based AI systems when prompt engineering](student-intuitive-prompting-behaviors.md) — related
 - [AI-supported design learning demands integrative capabilities, judgement, and learner agency rather than a single new skill](ai-design-integration-judgement-agency.md) — related
 - [AI-supported design iteration consists of generation, selection, evaluation, and revision rather than one-off generation](ai-iteration-generation-selection-evaluation-revision.md) — a narrower finding that bears on this claim
-- [Verification behavior lagged rising AI use: minimal or conditional verification more than doubled (5 to 12) over the semester](verification-lagged-rising-ai-use.md) — a narrower finding that bears on this claim
+- [Students' reported checking of AI output did not rise uniformly with their reported use: descriptions of only minimal or conditional verification more than doubled (5 to 12) over the semester](verification-lagged-rising-ai-use.md) — a narrower finding that bears on this claim
 - [Human judgement is central to accurate and ethical human-AI knowledge building](human-judgement-central-ai-knowledge-building.md) — related
 - [Prompt engineering is an emerging essential skill — a new computational literacy — for AI-augmented programming environments](prompt-engineering-emerging-computational-literacy.md) — related
 - [LLMs almost never revise their initial bias judgments when prompted to self-verify, revising in only 0.1% of cases](llms-rarely-revise-bias-judgments-self-verification.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Self-management ability measured by other scales showed no significant difference between the flipped-classroom and control groups
-description: Self-management ability measured by other scales showed no significant difference between the flipped-classroom and control groups
+title: "In one quasi-experiment, nursing students' self-management scores on the CALNS did not differ significantly between flipped-classroom and control groups"
+description: "In one quasi-experiment, nursing students' self-management scores on the CALNS did not differ significantly between flipped-classroom and control groups"
 id: fc-self-management-other-scales-no-significant-difference
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Self-management ability measured by other scales showed no significant difference between the flipped-classroom and control groups
+# In one quasi-experiment, nursing students' self-management scores on the CALNS did not differ significantly between flipped-classroom and control groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Pooled self-management ability scores measured by other scales showed no significant difference between the two groups (SMD = 1.23, 95% CI [−0.28, 2.74], P = 0.11). [→ Liu Y-Q 2018](#liu-y-q-2018)
+`q3 i3` In one included quasi-experiment (Hui), CALNS self-management scores showed no significant difference between the two groups (SMD = 1.23, 95% CI [−0.28, 2.74], P = 0.11); in another study, ALC self-management scores favored the flipped classroom (SMD = 0.79). [→ Liu Y-Q 2018](#liu-y-q-2018)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Liu Y-Q, Li Y-F, Lei M-J, Liu P-X, Theobald J, Meng L-N, Liu T-T, Zhang C-M, Jin
 
 `q3 · i3` · `quant-synthesis · r3`
 
-The review reports, citing Hui et al.'s CALNS levels of self-directed learning ability, that pooled self-management ability scores showed no significant difference between the two groups (SMD = 1.23, 95% CI [−0.28, 2.74], P = 0.11); equivalence was not tested.
+The review reports, citing Hui et al.'s CALNS levels of self-directed learning ability, that self-management ability scores in this single study showed no significant difference between the two groups (SMD = 1.23, 95% CI [−0.28, 2.74], P = 0.11); equivalence was not tested.
 
 > "while the scores of self-management ability (SMD = 1.23, 95% CI [−0.28, 2.74], P = 0.11) showed no significant difference between the two groups"
 
@@ -45,6 +45,5 @@ The review reports, citing Hui et al.'s CALNS levels of self-directed learning a
 
 
 ## Related Claims
-- [Flipped classroom teaching improves nursing students' self-directed learning](fc-improves-self-directed-learning.md) — related
-- [Flipped classroom teaching improves nursing students' learning motivation, self-learning ability, self-management skills, and information literacy on the SRL scale](fc-improves-srl-scale-domains.md) — reports the opposite
-- [Self-control showed a significant difference between the flipped-classroom and control groups in the review's reported Jahromi et al. subscale analysis (SMD = −0.79)](fc-self-control-significant-difference-jahromi.md) — related
+- [Flipped classroom teaching raises nursing students' self-rated self-directed learning compared with traditional teaching](fc-improves-self-directed-learning.md) — related
+- [Nursing students in flipped classrooms rate their learning motivation, self-learning ability, self-management skills, and information literacy higher on the SRL scale than traditionally taught students](fc-improves-srl-scale-domains.md) — reports the opposite

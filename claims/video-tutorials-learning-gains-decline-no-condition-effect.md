@@ -72,7 +72,6 @@ Post hoc tests on the same repeated measures ANOVA of performance test percentag
 - [All conditions achieved significant knowledge gains with no condition, gender, or interaction effects](knowledge-gains-identical-across-conditions.md) — related
 - [Delirium knowledge gains from simulation-based education were sustained over time in repeated-survey and delayed-assessment studies](sbe-delirium-knowledge-sustained-gains.md) — related
 - [Undergraduates who complete either an interactive GotS tutorial or a screencast score significantly higher on a database-searching post-test than an uninstructed control group](online-tutorials-outperform-control-database-searching.md) — related
-- E-assessment interventions did not significantly increase teacher educators' use or evaluation of the targeted assessment procedures compared to control programs — related
 - [Significant Time × Group interaction shows experimental group maintained scores while control group declined at final examination](mooc-hfs-time-group-interaction-retention.md) — related
 - [The untrained control group improved substantially from repeated exposure to the assessment tasks, which may have underestimated differences between structured and unstructured training](control-group-improvement-repeated-exposure.md) — related
 - [Across all six repeated assessments, Cochran's Q showed significant differences for knowledge, OSCE A, and OSCE B, with the training-one pre-assessment significantly different from most later measures.](hbb-cochrans-q-all-measures-significant.md) — related
@@ -80,8 +79,6 @@ Post hoc tests on the same repeated measures ANOVA of performance test percentag
 - [Rubikon learners scored 25% higher on the post-test than learners using video tutorials with a regular or AR-rendered cube, with pre-test and completion time controlled](rubikon-higher-posttest-gains.md) — related
 - [No significant assessment-to-retention changes for Task 2 or Task 3 in any group](no-significant-retention-changes-task2-task3.md) — related
 - [Completing UED significantly improves students' experimental design skills on an independent MV-EDAT transfer task](ued-improves-mv-edat-transfer.md) — related
-- [Performance test scores differed significantly among the post-learning, OSCE and retention timepoints (repeated-measures ANOVA)](repeated-measures-anova-performance-timepoints.md) — related
-- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
 - [Process competence grew significantly in both video conditions but not in the control group, with a trend-level interaction](stage3-process-video-gains-control-null-trend-interaction.md) — related
 - [RA knowledge did not change significantly during the intervention in any experimental condition](ra-knowledge-unchanged-all-conditions.md) — related

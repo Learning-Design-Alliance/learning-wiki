@@ -47,5 +47,5 @@ Omnibus interaction analysis in the Solomon four-group design (two-way ANOVA). T
 ## Related Claims
 - [Students receiving chatbot-assisted instruction achieved significantly higher mathematics performance than students receiving traditional instruction](chatbot-assisted-instruction-higher-math-performance.md) — related
 - [Solomon four-group pilot found significant pre-post gains from EPIGAME play with no testing effects and no pretest-by-treatment interaction](study1-solomon-no-testing-effect.md) — related
-- [Multimedia treatment, prior science level, and unit pre-test level each independently influence electricity achievement, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — a broader claim this one bears on
+- [Multimedia treatment, prior science level and unit pre-test level were each related to electricity achievement gains, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — a broader claim this one bears on
 - [No significant interaction between teaching group and gender on either HOTS or mathematics learning motivation](kara-no-group-gender-interaction-hots-motivation.md) — related

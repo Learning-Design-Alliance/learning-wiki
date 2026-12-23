@@ -46,9 +46,7 @@ Qualitative phase: semi-structured interviews with 20 fifth- and sixth-grade tea
 
 
 ## Related Claims
-- System support was only marginally present in teachers' accounts, and most teachers who raised it felt they did not receive proper support. — a narrower finding that bears on this claim
 - [Most pedagogical-category statements were positive: teachers perceived online distance teaching as an opportunity to diversify teaching methods and maintain routine.](online-teaching-pedagogy-majority-positive.md) — a narrower finding that bears on this claim
 - [Emotional experiences in online distance teaching were dominated by negatives — frustration, sadness, and detachment driven by lack of student feedback and visual contact.](online-teaching-emotional-negatives-dominate.md) — a narrower finding that bears on this claim
-- Cognitive experiences of online teaching were mixed: 53% of statements reported workload and stimulus overload while 47% expressed a sense of self-efficacy. — a narrower finding that bears on this claim
 - [A grounded theory analysis of 107 data sources identifies the multifactorial nature of learning clinical reasoning as core category, with five main categories each encompassing four to six related concepts](grounded-theory-multifactorial-clinical-reasoning-learning.md) — related
 - [Novice programmers' expressed support needs fall into five categories, with topic explanation/resource recommendation (653) and technical support (615) most frequent](five-support-need-categories-novice-programmers.md) — related

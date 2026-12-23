@@ -59,7 +59,7 @@ RVE meta-regression Model 2 (Table 6) with dosage moderators; log2 duration coef
 - [Intervention creativity ratings relate to practice frequency, session duration and teacher qualification, but not intervention duration or intensity](intervention-characteristics-associated-with-creativity-rating.md) — related
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
 - [Actual app use was sporadic and short — about once per week for 10–15 minutes, roughly 120 minutes total — which the authors say cannot explain the significant difference between groups](busuu-low-usage-cannot-explain-gains.md) — related
-- [Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective](short-exposure-sufficient-gains.md) — related
+- [Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations](short-exposure-sufficient-gains.md) — related
 - [The review concludes that interventions with higher integration levels, short duration, and teacher professional development produce higher effect sizes](ilst-moderators-integration-duration-tpd.md) — related
 - [Intervention duration, target language, outcome type, allocation, and school location significantly moderate flipped language classroom effects](flipped-language-classroom-significant-moderators.md) — related
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — reports the opposite

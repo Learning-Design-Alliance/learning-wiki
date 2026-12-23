@@ -52,4 +52,4 @@ The article recommends that, in addition to the analogy intervention, students b
 -
 
 ## Key Sources
-- Lin, S.-Y. and Singh, C. (2008). Using Analogies to Learn Introductory Physics. Department of Physics and Astronomy, University of Pittsburgh. https://www.google.com/search?q=%22Using+Analogies+to+Learn+Introductory+Physics%22
+- Lin, S.-Y. and Singh, C. (2008). Using Analogies to Learn Introductory Physics. Department of Physics and Astronomy, University of Pittsburgh. [doi:10.48550/arXiv.1602.06388](https://doi.org/10.48550/arXiv.1602.06388)

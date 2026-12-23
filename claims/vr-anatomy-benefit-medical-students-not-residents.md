@@ -42,10 +42,10 @@ Subgroup analysis by learner type across the 15 trials (12 studies of medical st
 > "the moderator analysis revealed significant benefits of VR in the subgroup of medical students (SMD = 0.51; 95% CI 0.02–1.01, p = 0.04), whereas VR have no significant influence on residents (SMD = 0.67; 95% CI -0.45–1.01, p = 0.24)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 (meta-regression) prints confidence intervals that do not fit their coefficients and standard errors, e.g. year −0.12, SE 0.20, CI −3.06 to 0.67; intervention −0.33, SE 0.79, CI −0.53 to 0.27. The residents' upper limit is 1.01 in the text and 1.79 in Table 2.
 
 ## Related Claims
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — a broader claim this one bears on
-- [Participant seniority moderates the benefit of HF simulation: residents and third/fourth-year students benefit, first-year students do not](participant-seniority-moderates-hf-benefit.md) — related
+- [HF simulation's knowledge benefit was significant among residents and third/fourth-year students but not first-year students, and its skill benefit only among residents](participant-seniority-moderates-hf-benefit.md) — related
 - [VR-based training yields higher standardized knowledge examination scores than model simulation for otorhinolaryngology residents](vr-training-higher-knowledge-examination-scores-ent-residents.md) — reports the opposite
 - [Effects are consistent across intervention types: clinical simulation (SMD 0.46), VR (SMD 0.47), and AR/MR (SMD 0.44) with no statistically significant subgroup differences](empathy-effect-consistent-across-modalities.md) — related

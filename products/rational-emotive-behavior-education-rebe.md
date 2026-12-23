@@ -13,7 +13,7 @@ generated:
 # Rational emotive behavior education (REBE)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A structured curriculum-based intervention derived from rational emotive behavior therapy that teaches learners to replace irrational beliefs with rational ones and develop more self-enhancing ways of thinking, feeling, and acting.
@@ -26,8 +26,6 @@ A structured curriculum-based intervention derived from rational emotive behavio
 ### Claims
 - [Rational emotive behavior education significantly reduces computer anxiety among primary school teachers enrolled in e-learning at posttest](../claims/rebe-reduces-computer-anxiety-posttest.md) [+M]
 - [The effect of REBE on computer anxiety is larger at follow-up than at posttest](../claims/rebe-computer-anxiety-follow-up-larger-effect.md) [+M]
-- [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](../claims/ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) [+M]
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](../claims/ree-stress-reduction-maintained-followup.md) [+M]
 
 ## Related Products and Programmes
 -

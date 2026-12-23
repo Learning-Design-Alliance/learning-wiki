@@ -23,7 +23,7 @@ A Thomas Gordon parent-training programme that develops active listening, I-mess
 - **Parent Effectiveness Training as a theoretical framework for enhancing parental active mediation**: Parent Effectiveness Training (PET), developed by Thomas Gordon, is grounded in humanistic psychology and communication theory and trains core interpersonal skills including "active listening, I-messages, and collaborative problem-solving". The article proposes PET aligns with active mediation because dialogue-based regulation supports adolescents' internalization of norms and self-regulation, consistent with self-determination theory. PET may enhance active mediation by increasing parental communication self-efficacy, strengthening responsiveness to adolescents' needs, and promoting dialogue-based rather than control-based regulation strategies. (Yan Chen et al. (2026))
 
 ### Claims
-- [A six-session PET-based parent training program significantly increases parents' active mediation of adolescents' smartphone use relative to no intervention](../claims/parent-training-increases-active-mediation.md) [+M]
+- [A six-session PET-based parent training program increased parents' self-reported active mediation of adolescents' smartphone use relative to no intervention](../claims/parent-training-increases-active-mediation.md) [+M]
 
 ## Related Products and Programmes
 -

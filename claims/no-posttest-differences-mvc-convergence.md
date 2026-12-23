@@ -67,7 +67,7 @@ Repeated-measures ANOVA on virus-spread pretest versus Task 2 reasoning scores s
 ## Related Claims
 - [Exploration-first students show more advanced MVC reasoning on the transfer task than Instruction-first students](exploration-first-transfer-mvc-reasoning.md) — related
 - [Exploration-first students transfer MVC-strategy Efficiency better, with condition-by-Task-2 interactions for Efficiency and Quality](exploration-first-transfers-mvc-efficiency.md) — reports the opposite
-- [Instruction before exploration yields immediate MVC-strategy advantages in the first exploration task, driven by shorter exploration time](instruction-first-immediate-mvc-strategy-task1.md) — related
+- [Instruction before exploration shortened time spent in the first exploration task, but did not significantly improve the quantity, quality or efficiency of students' multivariable causality strategy](instruction-first-immediate-mvc-strategy-task1.md) — related
 - [Guidance during initial problem solving does not translate into better learning from subsequent instruction](initial-guidance-does-not-improve-learning-from-instruction.md) — related
 - [Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting](condition-multivariate-effect-posttest-effort.md) — related
 - [PS-I with a virus transmission simulation showed better transfer of multivariable causality to a new context, despite similar end-of-intervention performance to I-PS](ps-i-simulation-better-mvc-transfer.md) — related

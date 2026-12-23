@@ -64,7 +64,6 @@ Null finding reported in the Discussion of the same study: no significant correl
 
 
 ## Related Claims
-- No significant difference was found in the occurrence of sharp object injuries between male and female dental students — related
 - [60.7% of dental students who experienced sharp object injuries did not report them, most commonly because the injury was perceived as minor (44.1%)](majority-injuries-unreported-perceived-minor.md) — related
 - [Before the intervention, most dental students lacked knowledge of correct post-injury response and PEP awareness rose from 40.2% to 92%](pep-knowledge-low-before-intervention-40-to-92.md) — related
 - [The educational intervention changed dental students' attitudes toward the prevalence and reporting of sharp object injuries, but not toward ignorance or preventability](intervention-changes-reporting-prevalence-attitudes.md) — related

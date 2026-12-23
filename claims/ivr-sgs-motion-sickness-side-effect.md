@@ -50,7 +50,6 @@ The review reports that only one eligible study (Smith & Ericson, 2009) used a q
 - [No significant safety issues arose in VR-IWS use; one young participant reported minor dizziness in one session only](vr-iws-no-significant-safety-issues.md) — related
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
-- Reviews of eduXR experiences reveal human interface issues, motion sickness, and problems with interaction affordances — a broader claim this one bears on
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
 - [SVVR training is well tolerated, with only mild discomfort and no discontinuation due to adverse effects](svvr-training-well-tolerated-mild-discomfort.md) — related
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](vr-technical-issues-cybersickness.md) — related
@@ -65,7 +64,6 @@ The review reports that only one eligible study (Smith & Ericson, 2009) used a q
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related
 - [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
-- [Serious adverse events were comparable between the intensive and regular training groups](roleplay-training-serious-adverse-events-comparable.md) — related
-- [TPV did not reduce motion sickness and was less preferred than FPV despite higher global usefulness ratings for FPV](tpv-no-sickness-reduction-lower-preference.md) — related
+- [Third-person view did not reduce motion sickness and was rated less useful overall than first-person view in a VR excavator simulator](tpv-no-sickness-reduction-lower-preference.md) — related
 - [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — a narrower finding that bears on this claim
 - [Technical problems with Second Life were the most frequent disadvantage in open comments, though most were mild or occasional and 10 of the 12 serious ones were resolved](technical-problems-dominant-disadvantage.md) — related

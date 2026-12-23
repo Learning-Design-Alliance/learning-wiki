@@ -54,4 +54,3 @@ Analysis of platform logging data (logins, completed learning units, total usage
 - [Knowledge, skill and ITU changes did not correlate significantly with usage time or number of learning units completed](epa-coach-outcomes-no-usage-correlation.md) — related
 - [Intention to use the ePHR decreased significantly in the overall sample but not within either age group](epa-coach-itu-decrease-overall-sample.md) — related
 - [No significant differences between young-old and older adults in knowledge or skill gains](epa-coach-no-age-group-differences.md) — related
-- Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed — related

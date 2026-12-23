@@ -50,6 +50,5 @@ In the bootstrap mediation models of CRF effects on language and mathematics gra
 ## Related Claims
 - [Inhibition Cognitive Flexibility Partially Mediate Crf Achievement](inhibition-cognitive-flexibility-partially-mediate-crf-achievement.md)
 - [Schoolchildren in higher CRF categories had significantly higher language and mathematics grades, with exceptions by gender](crf-higher-categories-higher-grades-spanish-schoolchildren.md) — related
-- Cardiorespiratory fitness is associated with working memory and cognitive flexibility but not inhibition in children — related
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and grammar, spelling, and vocabulary grades](ef-mediate-crf-gsv-grades.md) — related
 - [Executive functions partially mediate the relationship between cardiorespiratory fitness and mathematics grades](ef-mediate-crf-math-grades.md) — related

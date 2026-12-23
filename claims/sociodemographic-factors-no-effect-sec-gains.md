@@ -42,10 +42,8 @@ Repeated-measures ANOVA on the pre/post SECS results with each socio-demographic
 > "However, when using the ANOVA to analyse the influence of the factors with repeated measures, these do not appear for any of the six factors (p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Feature-level paired t-tests are printed as t(2) = -6.928 and t(1) = -35.000 for a sample of 98, so they cannot be tests on participants; Results also say the non-significant factors "influence the results of the scale", contradicting the discussion.
 
 ## Related Claims
-- Post-test social entrepreneurship scores did not differ significantly across socio-demographic groups, though descriptive means favoured older students, high school access, and higher family education — related
 - [In one uncontrolled one-group pre-test/post-test study, pre-service teachers' self-reported social entrepreneurship competence, overall and in all three feature categories, was significantly higher after a physical education service-learning programme](sl-programme-improves-sec-pst.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
-- No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores — related

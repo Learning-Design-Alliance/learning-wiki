@@ -48,4 +48,4 @@ Null results from the RCT's first two courses (n = 56 and n = 42), with applianc
 - [Appliance quality was slightly higher under 15-point grading than pass/fail in all three courses, but the overall difference was not statistically significant](15-point-grading-slightly-higher-appliance-quality-not-significant-overall.md) — a broader claim this one bears on
 - [In course 3 (Fränkel functional regulator type 3), the 15-point grading group produced significantly better appliances than the pass/fail group (p = 0.0222)](course3-15-point-grading-significant-better-appliance-quality.md) — related
 - [Female participants outperformed males in appliance quality across all three courses (p = 0.0207)](female-students-better-orthodontic-appliance-quality.md) — related
-- [Probability of failing is higher under traditional methodology](traditional-methodology-higher-failure-probability.md) — related
+- [Failing is more common under traditional teaching than under the flipped classroom](traditional-methodology-higher-failure-probability.md) — related

@@ -46,4 +46,3 @@ From the one-class growth model of the 612-student sample: "The initial levels o
 
 
 ## Related Claims
-- Adolescents' math and L1 self-concept and interest development across Grades 7–9 is best described by a single homogeneous trajectory profile — related

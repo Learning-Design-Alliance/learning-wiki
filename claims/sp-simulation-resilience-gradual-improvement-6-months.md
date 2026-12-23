@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BRCS resilience improved gradually up to 6 months after the simulation programme
-description: BRCS resilience improved gradually up to 6 months after the simulation programme
+title: "Nursing students' self-rated resilience (BRCS) rose gradually up to 6 months after a standardised patient simulation programme, in a single-group pre-post study"
+description: "Nursing students' self-rated resilience (BRCS) rose gradually up to 6 months after a standardised patient simulation programme, in a single-group pre-post study"
 id: sp-simulation-resilience-gradual-improvement-6-months
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# BRCS resilience improved gradually up to 6 months after the simulation programme
+# Nursing students' self-rated resilience (BRCS) rose gradually up to 6 months after a standardised patient simulation programme, in a single-group pre-post study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -42,10 +42,10 @@ Repeated-measures GLM ANOVA with gender as covariate, n = 41: BRCS resilience ro
 > "BRCS 13.41 (2.31) 14.56 (2.21) 15.39 (2.46) 3.97 2 0.02 0.09 −1.15** −0.83* −1.98***"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The attitude result is printed two ways: the text gives F = 0.51, p = 0.60 and Table 2 gives F = 0.86, p = 0.43. The table's footnote also prints its significance stars as p > 0.05, p > 0.005 and p > 0.001.
 
 ## Related Claims
-- [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](sp-simulation-self-efficacy-improved-maintained-6-months.md) — related
+- [After standardised patient simulation, nursing students' self-rated communication self-efficacy (SE‐12) rose from pre-test to post-test and remained higher at 6 months, in a single-group pre-post study](sp-simulation-self-efficacy-improved-maintained-6-months.md) — related
 - [After standardised patient simulation, HP‐CSS perceived communication skills rose from pre-test to post-test and remained higher at 6 months in nursing students in a single-group pre-post study](sp-simulation-communication-skills-improved-maintained.md) — related
 - [Confidence scores continued to increase from immediately after the course to long-term follow-up](hds-e-curriculum-confidence-gains-long-term.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related

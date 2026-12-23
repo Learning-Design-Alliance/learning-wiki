@@ -46,4 +46,3 @@ Qualitative feedback from a first test in November 2024 with students at the Int
 
 ## Related Claims
 - [About ten ASP students gained hands-on experience assembling and taking data with a QuarkNet cosmic ray detector and trying Cosmic Watch detectors](asp2022-cosmic-ray-workshop-hands-on.md) — related
-- Learners measured real cosmic-ray muons with a portable detector and reenacted a particle collision — related

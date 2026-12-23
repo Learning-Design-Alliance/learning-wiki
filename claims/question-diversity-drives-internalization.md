@@ -45,4 +45,3 @@ Diversity experiments (Fig. 4) under Closed-SFT varying question count and respo
 
 
 ## Related Claims
-- Self-play with SFT enables knowledge internalization from self-generated noisy tasks (Closed-SFT-self 22.5%), while pure-RL self-play (Absolute Zero) fails completely — related

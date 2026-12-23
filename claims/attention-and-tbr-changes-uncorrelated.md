@@ -47,7 +47,5 @@ Exploratory analysis added in response to peer review: Pearson and Spearman corr
 
 ## Related Claims
 - [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related
-- The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
-- The program was associated with a greater reduction in resting Fz theta/beta ratio than no intervention, as an exploratory neurophysiological outcome — related
 - [The magnitude of the program's effect on TBR depended on baseline TBR, being larger at higher pre-test values](tbr-group-effect-depends-on-pretest-level.md) — related
 - [At post-test the experimental group scored higher on d2 TN-E and lower on Fz theta/beta ratio than the control group](posttest-between-group-differences-attention-and-tbr.md) — related

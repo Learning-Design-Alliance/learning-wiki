@@ -39,7 +39,7 @@ The authors recommend that educators "need to be aware of the need for e-learnin
 
 ## Claims
 
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 

@@ -54,4 +54,4 @@ The project supported educators seeing themselves as part of the region's comput
 -
 
 ## Key Sources
-- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction. https://creativecommons.org/licenses/by/4.0/
+- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction.

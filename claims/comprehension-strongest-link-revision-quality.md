@@ -63,7 +63,7 @@ Exploratory indirect-effect analysis with diagnostic accuracy as predictor, acti
 
 - [Diagnostic Review revisions contained larger shares of meaning-change, organization, and content/argument work, while Control revisions remained more dependent on surface-level editing](revision-architecture-meaning-change-versus-surface.md) — the general claim this finding bears on, with the studies behind it
 - [Group-by-cycle interactions were significant for diagnostic accuracy, comprehension, revision quality, and self-assessment accuracy, but not for actionability](group-cycle-interactions-formative-outcomes.md) — related
-- [The Diagnostic Review class scored higher on diagnostic accuracy, actionability, comprehension, revision quality, and self-assessment accuracy across all three cycles](diagnostic-review-higher-process-indicators.md) — related
+- [The Diagnostic Review class had higher AI-teacher diagnostic agreement, feedback actionability, feedback comprehension and revision quality than the Control class in all three cycles, and higher self-assessment accuracy in cycles 2 and 3 only](diagnostic-review-higher-process-indicators.md) — related
 - [Qualitative analysis found staged disclosure sometimes withheld inaccurate diagnostic details, but some errors still shaped student revisions](staged-disclosure-diagnostic-error-patterns.md) — related
 - [Perceived usefulness of response-level LLM feedback is most strongly associated with actionability and perceived accuracy](usefulness-associated-actionability-accuracy.md) — related
 - [Feedback engagement, but not writing self-efficacy, statistically accounted for the feedback effect on revised-essay quality](engagement-not-self-efficacy-carries-performance-effect.md) — related

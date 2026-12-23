@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A multicultural and contextual understanding-based textbook effectively improved Buddhist college students' scientific writing skills, with significant differences between the experimental group and control groups 1 and 2 (one-way ANOVA, Fcal > Ftable: 47.74 > 3.09)"
-description: "A multicultural and contextual understanding-based textbook effectively improved Buddhist college students' scientific writing skills, with significant differences between the experimental group and control groups 1 a..."
+title: "Buddhist college students taught with a multicultural, contextual textbook scored higher on scientific writing than two groups taught with conventional textbooks (one-way ANOVA, F = 47.74)"
+description: "Buddhist college students taught with a multicultural, contextual textbook scored higher on scientific writing than two groups taught with conventional textbooks (one-way ANOVA, F = 47.74)"
 id: anova-significant-difference-multicultural-textbook-scientific-writing
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# A multicultural and contextual understanding-based textbook effectively improved Buddhist college students' scientific writing skills, with significant differences between the experimental group and control groups 1 and 2 (one-way ANOVA, Fcal > Ftable: 47.74 > 3.09)
+# Buddhist college students taught with a multicultural, contextual textbook scored higher on scientific writing than two groups taught with conventional textbooks (one-way ANOVA, F = 47.74)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q3`
@@ -84,7 +84,4 @@ Descriptive pre-post results reported in the Discussion section for control grou
 
 
 ## Related Claims
-- [The authors report that learning with the multicultural-contextual textbook made Buddhist college students actively generate ideas in writing scientific papers](textbook-made-students-actively-generate-ideas.md) — related
-- [The authors report that the textbook effectively led Buddhist college students to develop mutual respect, friendship, and caring](multicultural-textbook-fostered-mutual-respect-friendship-caring.md) — related
-- [Students, lecturers and policymakers gave positive interview responses to the multicultural-contextual scientific writing textbook](positive-stakeholder-responses-multicultural-writing-textbook.md) — related
 - [A one-way ANOVA found no significant difference in writing proficiency among the five pre-test groups](pretest-anova-five-groups-no-difference.md) — related

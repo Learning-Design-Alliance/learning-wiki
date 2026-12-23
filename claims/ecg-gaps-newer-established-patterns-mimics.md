@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pretest knowledge gaps affect newer and established high-risk ACS ECG patterns equally, with STEMI mimics frequently misinterpreted by emergency care providers
-description: Pretest knowledge gaps affect newer and established high-risk ACS ECG patterns equally, with STEMI mimics frequently misinterpreted by emergency care providers
+title: "Emergency care providers' knowledge gaps affected newer and established high-risk ACS ECG patterns equally before and after a 30-minute session, and STEMI mimics were still often misread"
+description: "Emergency care providers' knowledge gaps affected newer and established high-risk ACS ECG patterns equally before and after a 30-minute session, and STEMI mimics were still often misread"
 id: ecg-gaps-newer-established-patterns-mimics
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Pretest knowledge gaps affect newer and established high-risk ACS ECG patterns equally, with STEMI mimics frequently misinterpreted by emergency care providers
+# Emergency care providers' knowledge gaps affected newer and established high-risk ACS ECG patterns equally before and after a 30-minute session, and STEMI mimics were still often misread
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -45,7 +45,7 @@ Descriptive result from the trial's test items: knowledge gaps "affected both ne
 
 
 ## Related Claims
-- [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
+- [Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
 - [Interns recognize high-alarm ECG conditions well (STEMI 85.9%, ventricular fibrillation 84%) but perform poorly on nuanced abnormalities (second-degree block 41.8%)](ecg-pattern-recognition-high-alarm-versus-nuanced.md) — related
 - [Asystole was the best-recognised ECG emergency (69.9% correct) while third-degree A-V block was the least recognised](asystole-best-recognised-ecg-emergency.md) — related
 - [Accuracy on basic ECG electrophysiology items is high but drops sharply on complex patterns](ecg-basic-high-complex-low-accuracy.md) — related

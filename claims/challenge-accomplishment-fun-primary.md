@@ -46,14 +46,12 @@ Focus group thematic analysis (N = 12 students): students described preferring m
 
 ## Related Claims
 - [Primary school students aged 9–12 perceive a sense of agency—choice over content, personalization, self-directed performance, and task completion—as a core element of fun in learning](agency-student-perceived-fun-element-primary.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — a broader claim this one bears on
 - [Chinese college ESP learners show high amotivation-subscale, external-regulation, identified-regulation and intrinsic (knowledge, accomplishment) item means](esp-learners-mixed-motivational-propensities.md) — related
 - [Students perceive diversity in learning—varied content, outdoor and technology-supported approaches, and physical activity—as essential to fun in learning](diversity-in-learning-fun-element.md) — related
 - [Linguistically varying an instructional video into easy, moderate, and difficult versions does not significantly affect students’ expectancies of success or intrinsic task value compared with the moderate version](linguistic-condition-no-effect-expectancy-value-beliefs.md) — related
 - [Experienced effort-by-need frustration is neither a necessary requirement nor a typical concomitant of high-quality learning](need-frustration-not-necessary-for-learning.md) — related
 - [Two major challenges undermine gamification's effect on intrinsic motivation: students' lack of perceived competence and lack of perceived autonomy](gamification-challenges-competence-autonomy.md) — related
-- Expert reviewers judged the suggestopedia approach and model activities useful for guiding fun, directed learning and stimulating critical story development — related
 - [Frontal teaching keeps learners within LOTS-like activities and gives a misguided idea of context-search effort](frontal-teaching-lots-context-misguidance.md) — related
 - [Medical students perceive elearning as intrinsically lower value than face-to-face teaching, generating a sense of injustice that obstructs engagement](elearning-injustice-theme-medical-students.md) — related
 - [Authors judge the revised tiered scheme successful, with advanced tasks rewarding and learnable by choice](authors-judge-tiered-scheme-works-student-feedback.md) — a narrower finding that bears on this claim

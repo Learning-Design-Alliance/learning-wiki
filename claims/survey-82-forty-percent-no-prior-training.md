@@ -47,6 +47,5 @@ Stakeholder survey open November 2023 to January 2024, completed by 82 UK resear
 
 ## Related Claims
 - [Early e-learning evaluation (n=6) showed mean perceived knowledge about designing trials including adults lacking capacity rose from 7.2 to 8.8 on a 10-point scale](elearning-knowledge-score-7-2-to-8-8.md) — related
-- Researchers report that a lack of knowledge about legal, ethical, and methodological issues is the root of the exclusion of adults lacking capacity to consent from trials — a broader claim this one bears on
 - [A post-webinar evaluation survey (n=29) indicated increased awareness of the importance of including adults lacking capacity in trials and commitments to change research practice](post-webinar-survey-awareness-commitment.md) — related
 - [Survey respondents rated top tips (76%), case studies (72%), videos (56%), additional resources (55%), and forums/discussion groups (48%) as extremely useful learning formats](learning-preferences-top-tips-case-studies-videos.md) — related

@@ -58,7 +58,6 @@ One-way ANCOVAs (baseline mindset covariate) comparing intervention (n = 72) and
 - [Learning biologically primary words is rated as more enjoyable and more interesting than learning biologically secondary words](primary-words-more-enjoyable-interesting.md) — related
 - [Adults recall more biologically primary knowledge words than biologically secondary knowledge words in a paired vocabulary learning task](primary-words-recalled-better-than-secondary-words.md) — related
 - [Field experiment: strategic mindset intervention benefited academically prepared students' strategy use, with no significant benefit detected for average or lower-performing students](strategic-mindset-field-intervention-moderated-by-preparedness.md) — related
-- The TextNow programme produced no statistically significant difference in enjoyment of reading or motivation to read compared with the comparison group — related
 - [The difference between groups in finding the training method enjoyable and effective was not statistically significant](pechakucha-enjoyable-effective-null.md) — a narrower finding that bears on this claim
 - [Adult learners show no statistically significant difference in recall performance across the four learning conditions](ai-synthetic-video-no-recall-difference.md) — related
 - [Perseverance benefits of a mindset intervention were significant only early in a challenging task and largest for students with pre-existing fixed mindsets](intervention-perseverance-benefits-limited-to-early-questions.md) — related

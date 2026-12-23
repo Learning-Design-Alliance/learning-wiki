@@ -49,4 +49,3 @@ Comparison of the Google-derived versus HON-derived website samples using indepe
 - [ChatGPT interactions during case-based learning were superficial and short, used like a search engine rather than a dialogic tutor](chatgpt-used-like-google-not-tutor.md) — related
 - [HCP-addressed websites on oral cancer screening show high overall reliability, with a mean DISCERN overall rating of 4.18±1.05 indicating minimal shortcomings](oral-cancer-screening-websites-high-discern-quality.md) — related
 - [Readability of HCP-addressed oral cancer screening websites is difficult, with reading grade level well above that recommended for patient health materials](oral-cancer-websites-difficult-readability.md) — related
-- Included oral cancer screening websites are mostly government or nonprofit affiliated, with low specialization: only 5 (22.7%) exclusively about oral cancer screening — related

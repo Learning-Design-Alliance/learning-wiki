@@ -23,7 +23,7 @@ A four-level peer-feedback framework developed for assessing and developing nurs
 
 ### Claims
 - [Students and teachers identified reflective critical thinking as one of the most significant contributions of the peer feedback model](../claims/peer-feedback-critical-reflective-thinking-contribution-nursing.md) [+M]
-- [Peer feedback contributed positively to nursing students' construction of professional identity, a finding the article reports as new](../claims/peer-feedback-professional-identity-nursing-students.md) [+M]
+- [Nursing students' accounts suggest peer feedback helped them build a professional identity, a finding the article reports as new](../claims/peer-feedback-professional-identity-nursing-students.md) [+M]
 
 ## Related Products and Programmes
 -

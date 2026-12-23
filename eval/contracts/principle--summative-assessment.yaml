@@ -331,15 +331,7 @@ actions:
     source:
       anchor: Default design, while the relationship is untested
       quote: Check the scorers before releasing results.
-    evidence:
-    - claim: engineering-rubric-low-scoring-reliability
-      marker: -W
-      anchor: Default design, while the relationship is untested
-      contrast: descriptive
-      scope:
-        slot: outcome
-        in:
-        - skill-performance
+    evidence: []
     next_observation: Compare scorer marks on the same scripts and settle differences before marking the rest.
 exits:
   capability-reported:
@@ -435,7 +427,7 @@ briefs:
     set-criteria-and-cut: evidence-supported-in-scope
     low-stakes-retrieval: extrapolated
     include-whole-task: untested-default
-    check-scorers: evidence-supported-in-scope
+    check-scorers: extrapolated
 - id: opposing-brief
   label: 'Invented opposing test brief: a single-sitting general-achievement test with criteria set after marking, no prior
     same-level practice and an unchecked scorer.'

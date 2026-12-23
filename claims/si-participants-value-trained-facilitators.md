@@ -47,10 +47,7 @@ Annual post-event surveys of National Academies Summer Institute participants, a
 ## Related Claims
 - [Trained facilitators report that institutional support is essential to implementing research mentor training](institutional-support-barrier-rmt-implementation.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
-- Trainees rate the simulation experience highly and overwhelmingly agree simulation training is essential in cardiovascular fellowship — related
 - [South African SLTs overwhelmingly view Makaton as valuable and effective, yet very few feel very confident using it](slt-makaton-value-confidence-gap.md) — related
-- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — related
-- Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course — related
 - [Students unanimously rated working with standardized clients as beneficial and a valuable learning experience, developing communication skills and a sense of reality](standardized-clients-valuable-realistic-learning.md) — related
 - [Junior anesthesiology residents completing an RCDP-based ACLS simulation curriculum report high satisfaction and expect improved clinical performance](rcdp-acls-residents-high-satisfaction.md) — related
 - [Few PFP participants feel education is valued by the physics research community, yet most plan to incorporate PER results in their teaching](pfp-per-incorporation-intentions.md) — related

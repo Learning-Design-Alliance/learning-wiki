@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes
-description: Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes
+title: "Field-trial participants were generally satisfied, but only 39% agreed they could easily and quickly correct a mistake"
+description: "Field-trial participants were generally satisfied, but only 39% agreed they could easily and quickly correct a mistake"
 id: field-trial-satisfaction-recovery-difficulty
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes
+# Field-trial participants were generally satisfied, but only 39% agreed they could easily and quickly correct a mistake
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2021**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Field-trial participants reported satisfaction with the application (78%), ease of learning (72%), and clear information (86%), but 61% encountered difficulties recovering from problems or mistakes. [→ Garzo A 2018](#garzo-a-2018)
+`q2 i?` Field-trial participants reported satisfaction with the application (78%), ease of learning (72%), and clear on-screen presentation (86%), but only 39% agreed that they could fix a mistake easily and quickly (36% were neutral and 25% disagreed). [→ Garzo A 2018](#garzo-a-2018)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Garzo A, Silva PA, Garay-Vitoria N, Hernandez E, Cullen S, Cochen De Cock V, Iha
 
 `q2 · i?` · `design · r3`
 
-End-of-trial questionnaires completed by participants after the three-month field trial (one participant did not complete the questionnaire). "participants were satisfied with the application (78%)" and "it was easy to learn (72%)"; the article also reports most participants encountered difficulties recovering from problems or mistakes (61%).
+End-of-trial questionnaires completed by participants after the three-month field trial (one participant did not complete the questionnaire). "participants were satisfied with the application (78%)" and "it was easy to learn (72%)"; the article also reports that 61% had difficulties recovering from problems or mistakes, but in its Table 5 that figure adds the 36% who answered neutral to the 25% who disagreed.
 
 > "The results indicate that in general participants were satisfied with the application (78%), it was easy to learn (72%), the information provided by the system was easy to understand (72%) and clear enough (86%)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: the text says 61% of participants had difficulty recovering from mistakes, but Table 5 shows 39% agree, 36% neutral, 25% disagree: neutral answers were counted as difficulty
 
 ## Related Claims
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
@@ -53,4 +53,3 @@ End-of-trial questionnaires completed by participants after the three-month fiel
 - [DVRS students rated the simulator as user-friendly, with clear automatic scoring and timely, effective feedback](dvrs-students-rate-usability-and-feedback-positively.md) — related
 - [Students report high acceptance of the virtual system: 98.9% improved comprehension, 89.3% willing to adopt it, and 97.2% overall satisfaction](high-satisfaction-and-willingness-virtual-simulation.md) — related
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
-- [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](final-system-sus-78-6-field-trials.md) — related

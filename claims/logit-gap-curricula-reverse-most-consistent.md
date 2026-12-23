@@ -45,7 +45,6 @@ Section 3.2.3 (Table 3) evaluates curricula built from the logit gap for all thr
 
 
 ## Related Claims
-- Curriculum direction systematically shifts model internal states: forward CL yields more cautious internal states than reverse CL for perplexity and logit-gap metrics — related
 - [Problem-difficulty-based curricula consistently outperform random shuffling, with gains of up to 3–6% on easier datasets](problem-difficulty-curricula-beat-shuffled-baseline.md) — related
 - [Reverse curricula on decision variability outperform forward curricula in most settings, with the gap narrowing on harder benchmarks](decision-variability-reverse-wins-most-settings.md) — related
 - [Sorting training paragraphs by length improves over random baselines, but the article reports no clear recipe on whether increasing or decreasing order is preferred](length-sorting-improves-no-clear-recipe.md) — related

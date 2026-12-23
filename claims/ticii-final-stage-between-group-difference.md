@@ -44,7 +44,5 @@ Pearson's chi-square test applied to final-stage level distributions of the cont
 
 
 ## Related Claims
-- [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — related
 - [Descriptively, the experimental group's high-level proportion rose from 13.9% to 47.9% and its low-level proportion fell from 39.6% to 9.7%, far exceeding the control group's modest shift](ticii-descriptive-distribution-shift.md) — a narrower finding that bears on this claim
 - [A group-level Mann–Whitney test across the 35 intact groups confirmed the between-condition difference is statistically robust (p < .001; rank-biserial r = 0.99)](group-level-mann-whitney-check.md) — a broader claim this one bears on
-- [The nine-module TICII-informed methodical system comprises eight types of methodical tasks, project-based activities, pedagogical simulations, and the EduAI platform, targeting seven functional competence criteria](ticii-methodical-system-components.md) — related

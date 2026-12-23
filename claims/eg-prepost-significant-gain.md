@@ -50,4 +50,4 @@ Paired Samples t-test on the experimental group (df 17, mean difference -5.72, S
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
-- [Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control](multimodal-genai-ct-dispositions-main-effect.md) — related
+- [In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest](multimodal-genai-ct-dispositions-main-effect.md) — related

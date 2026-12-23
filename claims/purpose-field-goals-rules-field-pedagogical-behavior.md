@@ -46,4 +46,3 @@ Hybrid deductive-inductive qualitative analysis of Purpose and Rules and Guideli
 
 ## Related Claims
 - [Log-based evaluation showed chatbot alignment was stronger for responsiveness (88.9%) and persona (81.5%) than for rules (70.4%) and purpose (59.3%)](log-based-alignment-responsiveness-persona-rules-purpose.md) — related
-- A hybrid human-AI workflow using GPT-4o with retrieval-augmented generation supported efficient inductive thematic analysis while preserving researcher judgment — related

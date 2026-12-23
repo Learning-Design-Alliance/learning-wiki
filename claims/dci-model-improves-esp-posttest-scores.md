@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)"
-description: "The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)"
+title: "An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)"
+description: "An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)"
 id: dci-model-improves-esp-posttest-scores
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)
+# An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -41,13 +41,11 @@ Independent-samples t-test on post-test scores in a quasi-experimental non-equiv
 > "The t-test results (Table6) conﬁrm a statistically signiﬁcant diﬀerence between the experimental and control groups (t (28) = −5.295,p < 0.001).Themagnitudeofthisdiﬀerenceisunderscoredbyaverylargeeﬀectsize(Cohen’sd=−1.933)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The descriptive tables disagree: Table 3 gives the experimental group a post-test mean of 26.69 with subscores that fit 13 students, not 15, while Table 4 gives 26.80 for n = 15.
 
 ## Related Claims
-- [Paired pre-to-post analysis showed a statistically significant overall gain with Cohen's d = 2.25, though the authors note gains were driven disproportionately by the experimental group](paired-within-group-gain-dci-study.md) — related
 - [Project-based ESP instruction improves tertiary ESP students' acquisition of specialization-related English vocabulary compared with conventional instruction](pbl-esp-vocabulary-gains-qassim.md) — related
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
 - [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — possibly the same claim (merge candidate)
 - [Post-test ESP scores were descriptively less spread out in a corpus-based (DCI) class than in a conventional class, but the variances did not differ significantly](dci-outcomes-more-homogeneous-lower-cv.md) — related
-- Within-group ESP scores rose significantly from pre-test to post-test across the six-week intervention — related
 - [Observers described students in a corpus-based (DCI) class as checking corpus data and debating it with peers, while a conventional class mostly took notes and answered prompts](dci-shift-passive-to-active-inquiry.md) — related

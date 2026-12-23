@@ -46,7 +46,7 @@ Independent-samples t-tests on coded dialogue percentages showed students contri
 
 
 ## Related Claims
-- [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related
+- [PhD students who developed a research proposal in dialogue with a generative AI chatbot wrote higher-rated proposals than those who discussed it with a peer](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related
 - [GAI chatbot responses contained more prior-knowledge, elaboration and coordination talk than peer responses in CPS dialogues](gai-chatbot-more-prior-knowledge-elaboration-coordination-responses.md) — related
 - [Despite longer AI-led sessions, the proportion of student-generated dialogue was markedly and significantly lower with the AI than with the teacher in both grades](ai-conversational-dominance-lower-student-contribution.md) — a broader claim this one bears on
 - [GenAI can foster psychologically safe team interaction while risking reduced human interaction over time](genai-team-interaction-safety-and-reduction.md) — related

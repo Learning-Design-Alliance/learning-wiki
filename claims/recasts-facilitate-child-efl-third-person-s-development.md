@@ -48,8 +48,8 @@ Quasi-experimental pretest-posttest study of 92 Grade-5 learners in three intact
 ## Related Claims
 
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — the general claim this finding bears on, with the studies behind it
-- [Metalinguistic feedback and recasts, but not clarification requests, significantly improve Iranian EFL learners' wh-question performance on an immediate post-test](metalinguistic-recasts-effective-immediate-wh-questions.md) — related
-- [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — related
+- [Iranian EFL classes given metalinguistic feedback or recasts scored higher than a control class on an immediate wh-question grammaticality test, while a class given clarification requests did not](metalinguistic-recasts-effective-immediate-wh-questions.md) — related
+- [In a study of four intact EFL classes, the class given metalinguistic feedback outscored the class given recasts on an immediate wh-question grammaticality test, but not significantly on the delayed test](metalinguistic-beats-recasts-immediate-not-delayed.md) — related
 - [Task complexity shows no significant effect on child learners' oral production of the target form when receiving recasts](task-complexity-no-effect-child-oral-production.md) — related
 - [Higher task complexity is associated with lower written production of the target form among child learners receiving recasts](task-complexity-negatively-related-child-written-production.md) — related
 - [Metalinguistic feedback's gains on wh-question performance decline over a ten-day delay while recast gains hold, leaving the two no different](recasts-more-enduring-than-metalinguistic-feedback.md) — related

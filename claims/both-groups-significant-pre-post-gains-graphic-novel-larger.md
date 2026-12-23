@@ -45,13 +45,7 @@ Wilcoxon within-group comparisons in the same quasi-experiment: both groups "sig
 
 
 ## Related Claims
-- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — possibly the same claim (merge candidate)
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
-- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
-- Both experimental and control groups improved their proportional reasoning scores from pretest to posttest — related
 - [Both experimental and control groups improved significantly on all questions and conceptual questions from pre- to post-test after using PyKinetic](pykinetic-improves-python-learning.md) — related
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related
 - [No significant difference existed between the graphic-novel and control groups on the pre-test](no-pretest-difference-graphic-novel-control.md) — related
-- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
-- Both groups improved from pre-test to post-test, but the experiment group's within-group gains in mastery goal and achievement were larger than the control group's — related
-- Both the experimental and the control group improved significantly from pre-test to post-test — related

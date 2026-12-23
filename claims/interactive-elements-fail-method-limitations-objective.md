@@ -1,7 +1,7 @@
 ---
 type: claim
-title: None of the interactive elements helped a majority of students assess the limitations of the applied methods — the only queried learning objective not supported
-description: None of the interactive elements helped a majority of students assess the limitations of the applied methods — the only queried learning objective not supported
+title: "In a survey of seven students in one course, no interactive element was rated by a majority as helping them assess the limitations of the methods, the only queried learning objective without such support"
+description: "In a survey of seven students in one course, no interactive element was rated by a majority as helping them assess the limitations of the methods, the only queried learning objective without such support"
 id: interactive-elements-fail-method-limitations-objective
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# None of the interactive elements helped a majority of students assess the limitations of the applied methods — the only queried learning objective not supported
+# In a survey of seven students in one course, no interactive element was rated by a majority as helping them assess the limitations of the methods, the only queried learning objective without such support
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` For assessing the limits of the methods, no interactive element helped a majority of students; this was the only queried learning objective where none of the elements helped a majority (H1.2 not confirmed). [→ Gregor Feldbauer und Marcel Steffen 2017](#gregor-feldbauer-und-marcel-steffen-2017)
+`q2 i?` For assessing the limits of the methods, none of the interactive elements was rated as helpful by a majority of the seven responding students; this was the only queried learning objective where that was so (H1.2 not confirmed). [→ Gregor Feldbauer und Marcel Steffen 2017](#gregor-feldbauer-und-marcel-steffen-2017)
 
 ## Evidence
 
@@ -45,6 +45,6 @@ End-of-semester questionnaire (F2, N = 7) in the Classroom Action Research study
 
 
 ## Related Claims
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
-- [A majority of students voluntarily took part in the research-proposal element, and the computer exercises and proposals gave students insights into research processes](research-proposal-participation-and-insights.md) — related
-- [The interactive elements, especially the computer exercises and the research proposal, raised students' interest in lecture-related research questions and showed how lecture content is applied in research](interactive-elements-raise-research-interest.md) — related
+- [Students in one small course reported that worksheets and computer exercises helped them understand the lecture's content, and they scored about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — related
+- [A majority of students in one small course took up a voluntary research-proposal task that earned exam bonus points, and students reported that it and the computer exercises gave them insights into research processes](research-proposal-participation-and-insights.md) — related
+- [Seven students in one course reported that the interactive elements, especially the computer exercises and the research proposal, increased their interest in lecture-related research questions and showed them how lecture content is applied in research](interactive-elements-raise-research-interest.md) — related

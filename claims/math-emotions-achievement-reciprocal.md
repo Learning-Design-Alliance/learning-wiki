@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves
-description: Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves
+title: "Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included"
+description: "Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included"
 id: math-emotions-achievement-reciprocal
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves
+# Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
@@ -38,12 +38,12 @@ Lara Forsblom, Reinhard Pekrun, Kristina Loderer, and Francisco Peixoto. (2021).
 
 `q3 · i?` · `associational · r3`
 
-Bivariate cross-lagged SEM of class-related enjoyment, anger, and boredom (AEQ-PA scales) with end-of-year school grades in math across three annual waves. The article reports the reciprocal relations were "fully confirmed for all three emotions"; no effect sizes are printed for the paths.
+Bivariate cross-lagged SEM of class-related enjoyment, anger, and boredom (AEQ-PA scales) with end-of-year school grades in math across three annual waves. The article reports the reciprocal relations were "fully confirmed for all three emotions"; no effect sizes are printed for the paths. In the four-variate models that also included perceived competence and value, emotions no longer had any significant effects on achievement.
 
 > "In line with Hypothesis 2, the proposed reciprocal relations between emotions and math achievement were fully confirmed for all three emotions (Figure 3). Prior enjoyment positively predicted subsequent math achievement, and prior math achievement positively predicted subsequent enjoyment."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: indirect effects of achievement on anger (.018) and boredom (.023) are printed positive with confidence intervals entirely below zero: minus signs are missing
 
 ## Related Claims
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related

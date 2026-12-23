@@ -63,7 +63,7 @@ Help-seeking is a core self-regulatory behavior: students who seek help adaptive
 
 ## Claims
 
-- [Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking](../claims/ai-help-seeking-is-a-skill.md) [~W]
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](../claims/ai-help-seeking-is-a-skill.md) [~W]
 
 ## Related Strategies
 

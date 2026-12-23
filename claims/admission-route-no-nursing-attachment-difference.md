@@ -45,4 +45,3 @@ Null finding from the three-cohort comparative study on the first-year nursing a
 
 
 ## Related Claims
-- Competence performance decreases across later admission years, with admission year an independent predictor (β = −0.237) — related

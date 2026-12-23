@@ -64,7 +64,6 @@ Subset comparison for the highest-ability band in the same quasi-experiment. The
 
 
 ## Related Claims
-- The traditionally taught Control group outperformed the Facebook group on the pretest, entering the semester with higher English aptitude — related
 - [Tertiary EFL students whose instruction was supplemented with Facebook tasks showed almost double the average test improvement of a traditionally taught comparison group over one semester](facebook-supplemented-efl-larger-average-improvement.md) — related
 - [The 70-80% ability subset was the only out-of-trend result, with a sudden improvement spike in the Facebook group and uniformly positive course ratings](seventy-eighty-subset-anomaly-spike.md) — related
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related

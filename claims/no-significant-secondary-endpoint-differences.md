@@ -46,7 +46,7 @@ Secondary-endpoint comparison at CHE II in the FAS (n = 18), reported in Table 6
 
 ## Related Claims
 - [Six weeks of ex vivo laparoscopic basic-skills simulation training significantly improves residents' GOALS-scored operating-room performance between their first and second laparoscopic cholecystectomy](laparoscopic-simulation-training-improves-goals-performance.md) — a broader claim this one bears on
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — related
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — related
 - [Naïve surgical residents show a wide baseline range of laparoscopic skill, and a single repeated cholecystectomy alone yields minimal improvement](wide-baseline-skill-range-minimal-control-gain.md) — related
 - [The GOALS domain depth perception improved significantly more after simulation training, while the other four domains did not differ significantly](depth-perception-domain-significant-gain.md) — related
 - [No significant difference in operating-room camera navigation performance between simulation-trained camera, procedure, and control groups](no-transfer-or-camera-navigation-difference.md) — related

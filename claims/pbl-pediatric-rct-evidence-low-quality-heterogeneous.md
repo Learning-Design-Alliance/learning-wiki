@@ -37,7 +37,7 @@ Ma Yimei MM, Lu Xiaoxi MD, Hayashi Shogo. (2019). The effectiveness of problem-b
 
 `q2 · i?` · `quant-synthesis · r2`
 
-Risk-of-bias assessment of the 12 included RCTs (Fig. 2) using Cochrane guidelines: "none of them described the allocation concealment or blinding methods", and the authors state the methodologic qualities were not high. All three outcomes showed I2 above 85%.
+Risk-of-bias assessment of the 12 included RCTs (Fig. 2) using Cochrane guidelines: "none of them described the allocation concealment or blinding methods", and the authors state the methodologic qualities were not high. All three outcomes showed I2 of 85% or more.
 
 > "Although most of the studies in this meta-analysis were designed as RCTs, there were still 3 studies that did not describe their methods for random sequence generation, and none of them described the allocation concealment or blinding methods."
 
@@ -47,7 +47,7 @@ Risk-of-bias assessment of the 12 included RCTs (Fig. 2) using Cochrane guidelin
 ## Related Claims
 - [Evidence for PBL's DREEM advantage comes from six small Chinese RCTs with randomization and blinding weaknesses](pbl-dreem-evidence-limited-chinese-rcts.md) — possibly the same claim (merge candidate)
 - [The evidence base for GAI-based teaching in medical education is of low quality with substantial heterogeneity and reporting gaps](gai-teaching-evidence-low-quality-heterogeneous.md) — related
-- [Evidence for AI-powered PBL/CBL is limited: small study count, some concerns risk of bias, and no long-term effectiveness data](ai-pbl-cbl-evidence-limitations.md) — related
+- [Evidence for AI-powered PBL/CBL is limited: six RCTs, all with some concerns about risk of bias, and insufficient evidence of long-term effectiveness](ai-pbl-cbl-evidence-limitations.md) — related
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
 - [Allocation concealment was a non-significant moderator of physical-activity effects on working memory performance](allocation-concealment-non-significant-moderator-wmp.md) — related
 

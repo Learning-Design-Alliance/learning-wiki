@@ -47,17 +47,9 @@ The authors' interpretive discussion (not a tested result) linking topic distrib
 ## Related Claims
 - [Topic modelling yielded 16 topics dominated by four: AI in Education & Pedagogy (39.43%), Applied ML & Data Science (21.33%), AI Ethics Risk & Governance (20.83%), and ChatGPT for Teaching, Writing & Coding (7.13%)](four-dominant-bertopic-topics-aied-twitter.md) — related
 - [Public sentiment toward AI in education on Twitter was predominantly positive (81.65% of tweets) across 2019–2024](twitter-aied-discourse-predominantly-positive-sentiment.md) — related
-- Twitter discourse on AI in education is more practice-oriented and pedagogically granular than policy documents, practitioner accounts, and media coverage — related
-- Discourse on AI in education peaked sharply in 2023 with the rise of generative AI tools such as ChatGPT before declining in 2024 — related
-- Healthcare dominates citation impact in practice-based AI ethics research, while education contributes disproportionately to interpretive debates despite fewer publications — related
-- ChatGPT research in programming education prioritizes classroom practice and learner interaction, with limited attention to assessment design and governance — related
-- University AI policy themes fall into three main categories: usage and education, technology and tools, and governance and potential risks — related
-- The marginality of Generator, Reimaginator, and Synthesizer entanglements reflects institutional accommodation of individualistic competence expectations rather than technological limitation — related
-- AIED 2024 shows educators as prominent stakeholders, with more papers in the middle of the end-user axis — related
 - [Expert participants produced predominantly optimistic scenarios with limited discussion of tensions, limits, or unintended consequences](optimistic-scenario-bias-limitation.md) — related
 - [Constructive engagement is ecologically organized: amplified by explicit learning-oriented framing, higher in coding than writing, and more visible in sustained exchanges](constructive-engagement-contextual-organization.md) — related
 - [Cognitive technologies serve as instruments of cultural redefinition, changing rather than just amplifying what people do](cognitive-technologies-cultural-redefinition.md) — related
 - [The AIED community shows two blind spots: disengagement from responsible AI debates and persistent focus on dominant learners under a deficit model.](aied-blind-spots-responsible-ai-dominant-learners.md) — related
 - [Optimistic Advocates view ChatGPT as a time-saving tool for storyboarding, content editing, and differentiating learning experiences](optimistic-advocates-time-saving-storyboarding-editing.md) — related
 - [Assessment tools may disproportionately favour technical skills because they are easier to measure, contributing to underrepresentation of relational competencies](assessment-tools-favour-measurable-technical-skills.md) — related
-- Twitter users' concerns about ChatGPT in education converge on five frequently discussed categories: academic integrity, impact on learning outcomes and skill development, limitation of capabilities, policy and social concerns, and workforce challenges — related

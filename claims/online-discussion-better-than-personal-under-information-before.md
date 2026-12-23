@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Noroozi 2012: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-29)
 
 ## Subclaims
-`q3 i?` Under the information-before (IB) timing condition, pairs discussing online (OD) outperformed pairs discussing in person (PD) on knowledge construction. [→ Noroozi 2012](#noroozi-2012)
+`q3 i?` When information came before the tasks, students who discussed online (OD) scored higher on a later individual test of knowledge construction than students who discussed in person (PD) (M = 3.21 vs 2.90); when information came during the tasks, the type of discussion made no significant difference. [→ Noroozi 2012](#noroozi-2012)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Noroozi, O., Busstra, M. C., Mulder, M., Biemans, H. J. A., Tobi, H., Geelen, A.
 
 `q3 · i?` · `causal · r2`
 
-Reported contrast from the sequential experiment's second phase: within the IB timing condition, students randomly assigned to online discussion using the Drewlite chat tool showed better knowledge construction on test 2 than pairs discussing face-to-face in front of a shared computer. The detailed post-hoc statistics appear in the portion of the Results beyond the supplied text.
+Reported contrast from the sequential experiment's second phase: within the IB timing condition, students randomly assigned to online discussion using the Drewlite chat tool showed better knowledge construction on test 2 than pairs discussing face-to-face in front of a shared computer. The means were 3.21 (online) and 2.90 (personal), F = 12.94, p < 0.01; with information presented during the tasks the means were 3.08 and 3.15 (p = 0.48). No effect size is printed.
 
 > "When supportive information had been presented before each learning task cluster, online discussion led to better results than personal discussion."
 

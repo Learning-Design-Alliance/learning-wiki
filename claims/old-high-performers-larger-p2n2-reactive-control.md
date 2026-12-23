@@ -45,7 +45,6 @@ Target-locked ERP analysis of the P2/N2 complex at FCz. A main effect of Group (
 
 
 ## Related Claims
-- CNV and P2/N2 amplitudes are correlated in old high performers but not in other groups — related
 - [Executive-control tasks discriminate old performance groups while speed, attention and memory tests show less consistent or no differences](executive-control-tasks-discriminate-old-groups.md) — related
 - [Interference control declines with increasing age and increasing Stroop task difficulty in speed, consistency and accuracy](interference-control-declines-age-task-difficulty.md) — related
 - [Old high performers reach a Stroop performance level comparable to middle-aged or even young adults](old-high-performers-comparable-middle-aged-young.md) — related

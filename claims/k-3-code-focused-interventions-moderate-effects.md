@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Across the K-3 intervention meta-analyses, code-focused interventions produced an overall average ES of 0.54 on standardized code-focused reading measures. [→ Al Otaiba 2023](#al-otaiba-2023)
+`q3 i2` In one K-3 meta-analysis of 72 studies (Wanzek et al., 2015), reading interventions, most of them code-focused, had an overall average ES of 0.54 on standardized code-focused reading measures. [→ Al Otaiba 2023](#al-otaiba-2023)
 `q3 i1` Across 33 methodologically rigorous WWC-qualified studies in Grades 1-3, reading interventions yielded an overall average ES of 0.39 on reading outcomes. [→ Al Otaiba 2023 (2)](#al-otaiba-2023-2)
 
 ## Evidence

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "NCLB had negative effects on AI/AN education, including declines in Navajo students' standardized test scores of up to 50 percent over three years under scripted English-only programs"
-description: "NCLB had negative effects on AI/AN education, including declines in Navajo students' standardized test scores of up to 50 percent over three years under scripted English-only programs"
+title: "A 2015 WestEd report attributes harm to AI/AN education to NCLB, citing research in which Navajo students' standardized test scores fell by as much as 50 percent over three years in highly scripted English programs"
+description: "A 2015 WestEd report attributes harm to AI/AN education to NCLB, citing research in which Navajo students' standardized test scores fell by as much as 50 percent over three years in highly scripted English programs"
 id: nclb-negative-effects-ai-an-students
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# NCLB had negative effects on AI/AN education, including declines in Navajo students' standardized test scores of up to 50 percent over three years under scripted English-only programs
+# A 2015 WestEd report attributes harm to AI/AN education to NCLB, citing research in which Navajo students' standardized test scores fell by as much as 50 percent over three years in highly scripted English programs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r1`–`r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Standardized test scores of Navajo students taught through highly scripted English programs declined as much as 50 percent over the three-year period studied, per research the report cites. [→ Nelson-Barber 2015](#nelson-barber-2015)
-`q2 i?` NCLB eroded programs based in students' cultures and rolled back tribal sovereignty in AI/AN education through greater state and federal control. [→ Nelson-Barber 2015 (2)](#nelson-barber-2015-2)
+`q2 i?` The report says, citing earlier work, that NCLB eroded programs based in students' cultures and rolled back tribal sovereignty in AI/AN education through greater state and federal control. [→ Nelson-Barber 2015 (2)](#nelson-barber-2015-2)
 
 ## Evidence
 
@@ -64,8 +64,6 @@ The report's synthesis of prior research states NCLB "eroding programs that were
 
 
 ## Related Claims
-- Structural/policy research terms consistently decreased between eras, with accountability down 73 percent and NCLB mentions down 97 percent following ESSA's 2015 replacement of NCLB — related
-- Research priority shifts between eras correlate with federal policy changes and national events, as when chronic absenteeism research emerged only after ESSA created federal reporting requirements — related
 - [The NCLB era's focus on targets and sanctions without educator capacity-building or component alignment was a key barrier to implementing new standards](nclb-targets-sanctions-without-capacity-barrier.md) — related
 - [State tests under NCLB measured little higher-order thinking, with only 2 percent of math items qualifying](nclb-tests-low-higher-order-content.md) — related
 - [High-stakes testing accountability is pervasive in American K-12 schooling while its efficacy remains contested](high-stakes-testing-pervasive-efficacy-contested.md) — a broader claim this one bears on

@@ -45,8 +45,8 @@ Multilevel analysis of knowledge assignment scores in the experimental classroom
 
 
 ## Related Claims
-- [When controlling for task effort, low contingent support improved multiple-choice achievement with short independent working time whereas high contingent support improved it with long independent working time](contingency-by-working-time-interaction-achievement.md) — related
-- [Low contingent support increased task effort when independent working time was short; with long independent working time task effort decreased under both contingencies but less so with high contingency](contingency-working-time-task-effort-interaction.md) — related
+- [With task effort controlled, multiple-choice scores rose with low contingent support when groups worked alone for short periods, and with high contingent support when they worked alone for long periods](contingency-by-working-time-interaction-achievement.md) — related
+- [Students' self-reported task effort rose under low contingent support when independent working time was short; when it was long, effort fell under both, but less with high contingency](contingency-working-time-task-effort-interaction.md) — related
 - [Higher levels of contingent support were related to higher appreciation of support, regardless of measurement occasion or independent working time](contingency-relates-to-appreciation-of-support.md) — related
 - [Teachers who completed a scaffolding intervention program increased the contingency of their support far more than non-participating teachers](scaffolding-intervention-increases-teacher-contingency.md) — related
 - [The scaffolding intervention unintentionally increased small groups' independent working time, roughly doubling it from premeasurement to postmeasurement](scaffolding-intervention-increases-independent-working-time.md) — related

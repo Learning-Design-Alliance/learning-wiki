@@ -47,7 +47,7 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 ## Related Claims
 - [Students identified mannequin realism limitations, technical and operational issues, and restricted access to simulation labs as barriers to SBL in oral radiology](barriers-sbl-oral-radiology-realism-technical-access.md) — related
 - [Dental students hold overall positive perceptions of simulation-based learning in oral radiology, with a combined mean of 4.27 on a 5-point Likert scale](dental-students-positive-perceptions-sbl-oral-radiology.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Educator open-ended responses yield four themes: ChatGPT dominance, need for methodological guidance, ethical concerns, and infrastructure barriers](educator-ai-barriers-four-themes.md) — related
 - [Four factors influence learners' non-use of OLRs: personal study habits, content value, time cost, and resource delivery](four-factors-influence-olr-non-use.md) — related
 - [Focus groups identify structured practice, limited emotional realism, and recommendations for case variety and curriculum integration](aisp-focus-group-three-themes.md) — related
@@ -65,7 +65,6 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Qualitative analysis of 492 participant quotes suggests the observed behavioral changes resulted from sense-making emerging from five themes about the training experience](vr-training-sense-making-five-themes.md) — related
 - [Test-group students reported that the simulator's hands-on experience was easy to use, useful, and increased their confidence in performing hearing screenings](hss-qualitative-hands-on-confidence.md) — related
 - [Dental students' views on the pre-clinical to clinical transition cluster into three themes: familiarity with the clinical environment, preparation prior to clinical sessions, and the benefit of practical experience.](three-themes-dental-transition-focus-groups.md) — related
-- Students hold mixed perceptions of whether EPA observations support clinical development — related
 - [New dental-specific themes include practical guidance, a safe training environment, resident–patient relationships, career education and comprehensive treatment planning](new-dental-specific-teacher-themes.md) — related
 - [Post-workshop reflections from graduate nursing students yielded three themes: awakening creativity and empowerment, valuing HCD skills, and reviewing the intervention experience](hcd-workshop-qualitative-themes.md) — related
 - [Focus groups identified five themes about riAniMO: realism, team strength, reduced training burden, facilitator feedback, and evaluation transparency](rianimo-focus-group-five-themes.md) — related
@@ -81,7 +80,6 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Qualitative responses reveal students' difficulty feeling compassion despite showing empathic behaviour after communication skills training](difficulty-feeling-compassion-despite-empathic-behaviour.md) — related
 - [Qualitative feedback identified challenge, realism, clinical value, educator value, absence of context and physical environment as themes, with the virtual patient seen as more challenging but yielding similar benefit](qualitative-themes-placement-experience.md) — related
 - [Qualitative analysis of open-ended responses identified four themes in nursing students' perceptions of the IPSE experience: communication, role awareness, a better way of learning, and future IPSE](ipse-open-ended-four-themes.md) — related
-- Students identified SBL strengths of practice opportunity (86%), protected learning environment (77%), and knowledge retention (75%) — related
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
 - [Group-based feedback identified empowerment gains and new counselling concepts, alongside barriers including negative professional reactions](group-feedback-empowerment-barriers.md) — related
 - [Students report learning a lot, finding the content interesting, and enjoying working like researchers](prise-qualitative-experience-themes.md) — related
@@ -89,7 +87,6 @@ Qualitative thematic analysis of open-ended responses independently coded by two
 - [Three categories of self-reported barriers to open-ended physics labs emerged: time constraints, teachers' perceptions of their students' abilities, and teachers' perceptions of their own abilities.](three-barrier-categories-open-ended-physics-labs.md) — related
 - [Network analysis of open-ended survey responses from outreach-facilitating physics students reveals six distinct experience clusters with Q=0.476](six-clusters-outreach-experience-network-analysis.md) — related
 - [Students cite prior knowledge, peer support, instructor support, and clear instructions as the main factors contributing to lab comfort](lab-comfort-factors-themes.md) — related
-- Nurses valued the simulation most for its relevance to practice, instructional strategies, and fostering problem solving — related
 - [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related
 - [Students' open-ended feedback named familiarizing with the clinical fields and excellent instructors as major strengths, and short duration and the high population of participants in each group as the major weakness](ece-qualitative-strengths-and-weaknesses.md) — related
 - [Qualitative data revealed student resistance to the flipped classroom across three themes: struggling with new roles, hesitance to collaborate, and mixed responses to online activities](qualitative-student-resistance-three-themes.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gibbs' reflective cycle training improves all three reflective ability dimensions (reviewing, reflecting, extending nursing practice) relative to control"
-description: "Gibbs' reflective cycle training improves all three reflective ability dimensions (reviewing, reflecting, extending nursing practice) relative to control"
+title: "Nurses trained with Gibbs' reflective cycle rated themselves higher than a conventionally trained ward on all three reflective ability dimensions (reviewing, reflecting on, and extending nursing practice)"
+description: "Nurses trained with Gibbs' reflective cycle rated themselves higher than a conventionally trained ward on all three reflective ability dimensions (reviewing, reflecting on, and extending nursing practice)"
 id: gibbs-cycle-training-improves-reflective-dimensions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Gibbs' reflective cycle training improves all three reflective ability dimensions (reviewing, reflecting, extending nursing practice) relative to control
+# Nurses trained with Gibbs' reflective cycle rated themselves higher than a conventionally trained ward on all three reflective ability dimensions (reviewing, reflecting on, and extending nursing practice)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -46,9 +46,9 @@ Table 4 dimension-level comparisons in the quasi-experiment: post-training betwe
 
 
 ## Related Claims
-- [Gibbs' reflective cycle training improves all three Caring Behavior Inventory dimensions (support and guarantee, knowledge and skills, respect and contact) relative to control](gibbs-cycle-training-improves-cbi-dimensions.md) — related
-- [Gibbs' reflective cycle-based humanistic care training raises infectious disease nurses' total Caring Behavior Inventory scores more than conventional training (Cohen's d = 0.67)](gibbs-cycle-training-improves-cbi-total.md) — related
-- [Gibbs' reflective cycle-based training raises infectious disease nurses' total reflective ability scores more than conventional training (Cohen's d = 0.72)](gibbs-cycle-training-improves-reflective-ability.md) — related
+- [Infectious disease nurses trained with Gibbs' reflective cycle rated their caring behaviors higher on all three Caring Behavior Inventory dimensions than a conventionally trained ward](gibbs-cycle-training-improves-cbi-dimensions.md) — related
+- [Infectious disease nurses trained with Gibbs' reflective cycle had higher self-rated Caring Behavior Inventory totals than a conventionally trained ward (Cohen's d = 0.67)](gibbs-cycle-training-improves-cbi-total.md) — related
+- [Infectious disease nurses trained with Gibbs' reflective cycle rated their reflective ability higher than a conventionally trained ward (Cohen's d = 0.72)](gibbs-cycle-training-improves-reflective-ability.md) — related
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ empathy scores over eight weeks, while control-group empathy did not change significantly](gibbs-narrative-writing-empathy-increase.md) — related
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ communication skill scores over eight weeks, while control-group scores changed minimally and non-significantly](gibbs-narrative-writing-communication-increase.md) — related
 - [After the intervention, the intervention group scored significantly higher than the control group on both empathy and communication skills](post-intervention-between-group-differences-empathy-communication.md) — related

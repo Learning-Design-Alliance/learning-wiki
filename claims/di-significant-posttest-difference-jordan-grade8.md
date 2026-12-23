@@ -48,7 +48,6 @@ Quasi-experimental pre-test/post-test two-group study of 60 grade-8 students in 
 - [Differentiated instruction had a very large effect size (Cohen's d = 2.5132) on the experimental group's achievement while one-size-fits-all had a negligible effect (d = 0.009295)](di-large-effect-size-2-51-vs-0-009.md) — possibly the same claim (merge candidate)
 - [Sixth-grade students taught English grammar with the brainstorming method achieved significantly higher post-test scores than students taught with traditional methods](brainstorming-improves-english-grammar-achievement-sixth-grade.md) — related
 - [The context-based instructional design produced higher post-test cognitive achievement than the existing curriculum when prior readiness was controlled](context-based-ecosystem-design-higher-achievement.md) — related
-- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [Story-mapping instruction produced higher short story writing post-test scores than traditional instruction in tenth-grade EFL students](story-mapping-improves-short-story-writing-posttest.md) — related
 - [Think–Pair–Share instruction produces a large statistically significant achievement advantage over traditional teaching in third-grade science](tps-large-achievement-advantage-third-grade-science.md) — related
@@ -56,4 +55,4 @@ Quasi-experimental pre-test/post-test two-group study of 60 grade-8 students in 
 - [Tiered differentiated teaching in sixth-grade algebra raises corrected posttest achievement more than existing teaching](tiered-differentiated-teaching-algebra-posttest-advantage.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [Students' self-reported empowered learning scores rose significantly from pre-test to post-test in the group given differentiated instruction](di-boosts-empowered-learning-experimental-group.md) — related
-- [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](di-post-test-empowered-learning-exceeds-control.md) — related
+- [Post-test self-reported empowered learning scores were significantly higher in the differentiated instruction group than in the control group, which had also scored lower at pre-test](di-post-test-empowered-learning-exceeds-control.md) — related

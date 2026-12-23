@@ -45,7 +45,7 @@ The authors' conclusion across both tests and all three testing occasions states
 
 
 ## Related Claims
-- [The gloss-giver group outscored the receiver and control groups on the fill-in-the-blank test at the posttests](giver-group-best-fill-in-blank-posttests.md) — related
+- [The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest](giver-group-best-fill-in-blank-posttests.md) — related
 - [On the translation test, the giver group outperformed both other groups and the receiver group outperformed the control group at the posttests](translation-test-giver-receiver-control-ordering.md) — related
 - [Overall post-hoc analyses found no significant difference between giver and receiver groups on either test](no-significant-giver-receiver-difference-overall.md) — reports the opposite
 - [Both giving and receiving marginal L1 glosses improve L2 vocabulary learning on a fill-in-the-blank test relative to no glosses](marginal-l1-glosses-improve-fill-in-blank-vocabulary.md) — related

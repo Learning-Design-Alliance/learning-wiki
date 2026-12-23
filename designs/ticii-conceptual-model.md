@@ -17,7 +17,7 @@ sources:
 # The TICII conceptual model (Transformation-Individualization-Competence-Inclusivity-Integration)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The TICII model integrates five components serving as the conceptual basis for the methodical system: Transformation (qualitative renewal of instructional activity), Individualization (a trajectory adapted to each student's needs), Competence (seven functional sub-components), Inclusivity (positive dynamics for students at all starting levels), and Integration (coherent operation of system, platform, and assessment). Its key distinction, per the article, is that it "treats competence not as a static state but as a dynamic process governed by a recurring cycle of diagnosis, individualization, monitoring, and reflection". In this study the five dimensions guided design; the evaluated outcome was overall AI competence, not each dimension separately.
@@ -38,7 +38,6 @@ The TICII model integrates five components serving as the conceptual basis for t
 
 ### Claims
 - [Ticii Final Stage Between Group Difference](../claims/ticii-final-stage-between-group-difference.md) [+M]
-- [Ticii Methodical System Components](../claims/ticii-methodical-system-components.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

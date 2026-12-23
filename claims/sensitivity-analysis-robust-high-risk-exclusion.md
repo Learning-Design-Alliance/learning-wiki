@@ -46,4 +46,3 @@ Sensitivity analysis in the random-effects meta-analysis excluding the two studi
 
 ## Related Claims
 - [ChatGPT accuracy on health licensing examinations is highest in pharmacy and lowest in nursing](chatgpt-accuracy-field-order-pharmacy-nursing.md) — related
-- [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — possibly the same claim (merge candidate)

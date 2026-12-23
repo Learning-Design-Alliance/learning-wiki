@@ -46,4 +46,3 @@ Analysis of the demographic form data (age, gender, residence, marital status, a
 
 ## Related Claims
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related

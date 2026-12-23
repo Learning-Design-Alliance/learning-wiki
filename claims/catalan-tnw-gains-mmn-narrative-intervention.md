@@ -70,4 +70,4 @@ Between-group contrast from the same linear mixed-effects model (Model A) on Cat
 ## Related Claims
 - [Gains in Catalan lexical diversity were driven by greater language productivity: when TNW was controlled, the experimental group's rate of lexical diversity decreased](catalan-ndw-length-controlled-gains-productivity-driven.md) — related
 - [The intervention significantly increased raw counts of different words (NDW) in Catalan pre-to-post, with an uncertain medium effect](catalan-ndw-raw-counts-increase.md) — related
-- [The intervention produced no significant change in Spanish narrative productivity or lexical diversity, indicating the Catalan gains were language-specific](spanish-output-unchanged-language-specific-gains.md) — related
+- [No significant change in Spanish narrative productivity or lexical diversity was detected after the Catalan intervention, but the tests had very low power (7–13%)](spanish-output-unchanged-language-specific-gains.md) — related

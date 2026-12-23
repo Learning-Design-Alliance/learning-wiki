@@ -65,4 +65,3 @@ Argument from the same section: psychology's discovery and improvement of means 
 
 ## Related Claims
 - [Fatigue depends on age, sex, lesson length and number, time of day, weekday, recesses, holidays, rest, sleep, nature of work, school program, and teacher personality (Offner's laws of fatigue)](laws-of-fatigue-school-conditions.md) — related
-- In Yoakum's pattern-tapping study, errors tended to appear in groups whose number, spacing, size, and place depended on the subject's initial physiological condition — related

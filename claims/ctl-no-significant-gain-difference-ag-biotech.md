@@ -48,7 +48,5 @@ Quasi-experimental non-equivalent control-group study with two treatment groups 
 - [Both treatment groups showed large pretest-to-posttest gains in scientific concept mastery, with the contextual group gaining 30.00 points and the comparison group 26.72 points](both-treatments-large-prepost-gains.md) — possibly the same claim (merge candidate)
 - [The treatment groups showed no pre-existing differences on college GPA, high school GPA, class rank, or SAT scores](no-preexisting-covariate-differences.md) — related
 - [Both instructional conditions produced statistically significant pre-test to post-test gains in NOS and SK views, with larger effect sizes in the experimental group](both-conditions-significant-prepost-gains-larger-experimental-effect-sizes.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Both high and low baseline-ability groups improved significantly, with larger raw gains in the low group but no statistically significant between-group difference](low-group-gained-more-than-high-group-dti.md) — related
-- Treatment and control groups differed significantly in ability at both pre-unit and post-unit tests, despite the non-significant difference-in-differences — related
 - [Strong treatment-by-prepost interaction in the predicted direction on overall Rational Number Test scores](moss-case-treatment-prepost-interaction-rational-number-test.md) — related

@@ -17,7 +17,7 @@ sources:
 # Pair interactive videos with teacher-led grammar practice and adopt multi-session, multi-school designs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends integrating H5P interactive videos into Saudi MOE platforms and combining them with grammar workshops, because grammar and vocabulary gains were modest. It recommends: "(a) multi-session protocols, (b) control-group trials across schools, (c) H5P integration in MOE platforms". These recommendations follow directly from the observed weakest gains and the design limitations.
@@ -40,8 +40,6 @@ The article recommends integrating H5P interactive videos into Saudi MOE platfor
 ## Claims
 
 - [In one single-group pre-post study with no comparison group, overall EFL writing scores of eighth graders rose significantly from pre-test to post-test after a single 10-minute interactive video session (t(24) = 4.72, p < .001)](../claims/interactive-video-improved-efl-writing-overall-t24.md) [+W]
-- [Post-intervention subskill means ranged from grammar lowest (M = 3.5, SD = 0.25) to comprehension highest (M = 4.0, SD = 0.18), with the largest gain reported as d = 0.82](../claims/interactive-video-subskill-posttest-means.md) [~W]
-- [Student reflections indicated high motivation (80%), engagement (92%), and grammar difficulty (48%) after the interactive video session](../claims/student-reflections-motivation-engagement-grammar-challenge.md) [~W]
 
 ## Related Strategies
 

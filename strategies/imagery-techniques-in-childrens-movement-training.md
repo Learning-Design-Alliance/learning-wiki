@@ -17,7 +17,7 @@ sources:
 # Incorporate imagery techniques into children's movement training and annual planning to support skill learning and motor learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends using imagery techniques during children's movement training, stating that "The use of imagery techniques during movement training in children can contribute positively to skill learning." It further suggests including imagery studies in children's annual planning to support early problem-solving and motor learning, and recommends demonstrating the importance of mental training with different mental training techniques. The strategy follows from the study's finding that imagery-based training improved specific skill-track station scores and finishing time.
@@ -40,8 +40,7 @@ The article recommends using imagery techniques during children's movement train
 
 - [Track finishing time improved most in the combined motor skill + imagery group (−07:47:24 ± 03:48:16), with the control group slowing, and the combined group's post-test time differed significantly from the control group](../claims/combined-group-largest-finishing-time-improvement.md) [+W]
 - [The combined motor skill + imagery group showed the largest gain in skill-track total score (23.60 ± 8.80), followed by the motor skill group, the imagery group, and the control group](../claims/combined-group-largest-track-score-gain.md) [+W]
-- [The control group showed no significant pre-to-post difference in track total score or finishing time, and the four groups did not differ at pre-test on any station score or track measure](../claims/control-group-no-change-and-pretest-equivalence.md) [+W]
-- [Eight weeks of motor skill, imagery, or combined training produces significant between-group differences in post-test scores on seven of eight skill-track stations in 13-year-old boys](../claims/motor-imagery-between-group-station-score-differences.md) [+W]
+- [After eight weeks of motor skill, imagery, combined or no training, post-test scores differed significantly between groups on six of eight skill-track stations in 13-year-old boys](../claims/motor-imagery-between-group-station-score-differences.md) [+W]
 - [Significant within-group pre-to-post improvements were station-specific: target ball throwing in the motor skill group, target ball throwing and slalom in the imagery group, and ball transport, target throwing, and ball driving/shooting in the combined group](../claims/station-specific-within-group-improvements.md) [+W]
 
 ## Related Strategies

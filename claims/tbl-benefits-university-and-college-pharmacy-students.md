@@ -42,9 +42,9 @@ Subgroup analysis of theoretical test scores by education background, reported i
 > "TBL pedagogy was beneficial to both students who experienced 4-year program education from universities (SMD = 1.69, 95% CI [1.10, 2.28], p < 0.00001) and the ones who received 3-year program education from colleges (SMD = 4.37, 95% CI [1.33, 7.40], p < 0.00001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed p values do not fit their confidence intervals (e.g. SMD = 4.37, 95% CI [1.33, 7.40] is given p < 0.00001 but implies about .005; RR = 1.45 [1.04, 2.02] is given p < 0.0001 but implies about .03); the results stay significant.
 
 ## Related Claims
-- [Among female-only medical college (3-year program) students, TBL significantly increased examination scores with minimal heterogeneity (SMD = 0.47)](tbl-female-medical-college-subgroup-effect.md) — related
+- [In three nonrandomized studies of female-only medical college (3-year program) students, those taught with TBL scored higher on examinations than those taught with lectures, with minimal heterogeneity (SMD = 0.47)](tbl-female-medical-college-subgroup-effect.md) — related
 - [TBL improves theoretical test scores in both experiments-oriented and theory-oriented pharmacy courses](tbl-effective-experiments-and-theory-oriented-courses.md) — related
 - [TBL pedagogy yields higher objective theoretical test scores than traditional LBL in Chinese pharmacy education](tbl-higher-theoretical-test-scores-than-lbl-chinese-pharmacy.md) — a broader claim this one bears on

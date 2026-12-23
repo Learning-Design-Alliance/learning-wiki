@@ -48,4 +48,3 @@ Comparison of the grade distributions of Accuracy and Certainty-Based Score (Acc
 - [CBM roughly preserves the score distribution but reorders students within the group](cbm-reorders-students-within-group.md) — related
 - [Pass rates and grade distributions in the general biology course itself are not significantly different between flipped and non-flipped sections](pass-rates-not-different-flipped.md) — related
 - [Students who expect better data to leave the distribution unchanged justify this with inherent physical or measurement principles, mainly in quantum and distribution scenarios](principles-reasoning-better-data-stays-same.md) — related
-- Most medical students perceive CBM as fair and useful, mainly for revision exams — related

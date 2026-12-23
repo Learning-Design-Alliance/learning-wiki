@@ -64,9 +64,7 @@ The same hypothesis testing supported the responsible-use path with the model's 
 
 
 ## Related Claims
-- The path model explains 53.8% of variance in intention to use frequently, 25.9% in intention to verify information, and 65.0% in responsible use — related
 - [Acceptance and positive emotions are the strongest positive predictors of students' intention to use ChatGPT frequently](acceptance-positive-emotions-predict-chatgpt-use-intention.md) — related
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — related
-- Perceived opportunity, perceived usefulness, and negative emotions do not significantly predict students' intention to use ChatGPT frequently — related
 - [Perceived risk and boredom negatively predict students' intention to use ChatGPT frequently](risk-boredom-negatively-predict-chatgpt-intention.md) — related
 - [ChatGPT use frequency and intention to use are strongly positively correlated](use-frequency-intention-correlated.md) — related

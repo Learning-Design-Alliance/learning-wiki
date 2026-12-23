@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group"
-description: Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group
+title: "Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation"
+description: "Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation"
 id: self-peer-assessment-inquiry-process-scaffolded-advantage
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2014
-source_checked: 2026-12-23
 sources:
   - id: sirpa-kärkkäinen-2014
     resource: "https://eric.ed.gov/?id=EJ1129505"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group
+# Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2014 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In self- and peer assessment of the Three Stage Model, there were no big differences between the groups, though the scaffolded group's inquiry process and its Decision-making Stage (argumentation) were rated very good and the unscaffolded group's good. [→ Sirpa Kärkkäinen 2014](#sirpa-karkkainen-2014)

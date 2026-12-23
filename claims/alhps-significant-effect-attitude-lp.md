@@ -48,4 +48,3 @@ Regression analysis using PROCESS macro (v.4) for SPSS in the quasi-experimental
 - [Attitude towards LP word tasks also relates to performance indirectly, mediated by the active learning heuristic problem solving approach](attitude-performance-indirect-effect-alhps-mediation.md) — related
 - [Students' attitude towards linear programming word tasks has a direct and significant positive effect on their post-test performance](attitude-performance-direct-relationship-lp-word-tasks.md) — related
 - [Ugandan eleventh-grade students generally held negative attitudes towards learning linear programming word tasks](negative-attitude-lp-word-tasks-ugandan-grade11.md) — related
-- Students' ability to process results has a small positive relationship with their attitudes toward the learning environment — related

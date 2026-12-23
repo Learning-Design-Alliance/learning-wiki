@@ -45,5 +45,5 @@ Authors' interpretive discussion (not a tested result) contrasting their finding
 
 
 ## Related Claims
-- [Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period](vpar-pre-post-odds-gain-734.md) — related
+- [The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group](vpar-pre-post-odds-gain-734.md) — related
 - [The article attributes the discrepancy with inspection-time studies to methodology, arguing standardized measures are sensitive enough to detect processing speed deficits in ASD](standardized-measures-detect-asd-processing-speed-deficit.md) — related

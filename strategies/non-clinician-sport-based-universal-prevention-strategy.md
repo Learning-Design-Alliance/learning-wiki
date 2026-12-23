@@ -39,11 +39,11 @@ The article recommends positioning sport-based skill instruction as a scalable T
 
 ## Claims
 
-- [The IA curriculum increases students' daily use of mental skills relative to controls](../claims/ia-curriculum-increases-daily-skill-use.md) [+W]
-- [The IA curriculum increases students' perceived control during sport challenges relative to controls, with a small effect](../claims/ia-curriculum-increases-perceived-control-sport.md) [+W]
-- [The IA play-based curriculum increases elementary-to-middle-school students' persistence under challenge relative to an activity-matched control](../claims/ia-curriculum-increases-persistence-under-challenge.md) [+W]
-- [The IA curriculum's effects generalize across elementary and middle school populations in both randomized and quasi-experimental designs](../claims/ia-effects-generalize-across-age-groups.md) [+W]
-- [IA increases resilience adaptability in middle school students (CD-RISC-2) relative to controls, with a small post hoc effect](../claims/ia-increases-resilience-cd-risc-2.md) [+W]
+- [Students taught the IA curriculum reported larger gains than controls in using breathing techniques on most days](../claims/ia-curriculum-increases-daily-skill-use.md) [+W]
+- [Students taught the IA curriculum reported larger gains than controls in perceived control during sport challenges, a small difference](../claims/ia-curriculum-increases-perceived-control-sport.md) [+W]
+- [Elementary and middle school students taught the play-based IA curriculum reported larger gains in persistence under challenge than controls given activity without the mental skills training](../claims/ia-curriculum-increases-persistence-under-challenge.md) [+W]
+- [Self-reported gains with the IA curriculum pointed the same way in a randomised elementary study and a quasi-experimental middle school study, but anxiety and resilience were measured only in middle school](../claims/ia-effects-generalize-across-age-groups.md) [+W]
+- [Middle school athletes who received IA in team practice reported larger gains in resilience (CD-RISC-2) than peers not selected for the team](../claims/ia-increases-resilience-cd-risc-2.md) [+W]
 - [IA showed no significant group × time effects on four IA Survey items: feeling better when down, temper during sports, feeling better during sport, and feeling better at home](../claims/ia-null-items-emotion-feel-better.md) [-W]
 
 ## Related Strategies

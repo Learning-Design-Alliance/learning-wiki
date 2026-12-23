@@ -43,7 +43,7 @@ Illustrative analysis reported in the article's abstract, using a 1987 American 
 > "the standard practice of using maximum likelihood or empirical Bayes techniques may seriously underestimate the uncertainty in estimated ability when the pretest sample is only moderately large."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [EM-algorithm-based computing procedures make marginal maximum likelihood estimation of item parameters practical](em-algorithm-makes-mml-practical.md) — related

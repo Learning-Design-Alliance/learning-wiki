@@ -1,7 +1,7 @@
 ---
 type: claim
-title: CoNewsReader increases comment exploration interest among students who typically do not read comments
-description: CoNewsReader increases comment exploration interest among students who typically do not read comments
+title: "Students who rarely read news comments said CoNewsReader could increase their interest in exploring them"
+description: "Students who rarely read news comments said CoNewsReader could increase their interest in exploring them"
 id: conewsreader-noncomment-readers-engagement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# CoNewsReader increases comment exploration interest among students who typically do not read comments
+# Students who rarely read news comments said CoNewsReader could increase their interest in exploring them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A complementary study with 8 participants who typically do not read comments and 2 participants in a daily social media reading scenario found CoNewsReader increases interest in comment exploration and supports critical reading processes. [→ Kangyu Yuan 2026](#kangyu-yuan-2026)
+`q2 i?` A complementary study with 8 participants who typically do not read comments and 2 participants in a daily social media reading scenario found that seven of the eight said CoNewsReader could increase their interest in exploring and reading comments. [→ Kangyu Yuan 2026](#kangyu-yuan-2026)
 
 ## Evidence
 

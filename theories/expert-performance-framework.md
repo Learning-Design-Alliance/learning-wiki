@@ -39,10 +39,10 @@ The expert-performance approach studies objectively measurable, reproducibly sup
 ### Claims
 
 - [Amount of accumulated deliberate practice distinguishes more from less accomplished musicians](../claims/deliberate-practice-hours-differentiate-musicians.md) [+W]
-- [Early training produces neural and physiological adaptations that can be misattributed to innate talent](../claims/early-training-adaptations-misread-as-talent.md) [+W]
+- [A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent](../claims/early-training-adaptations-misread-as-talent.md) [+W]
 - [Expert performers counteract automaticity by building increasingly complex mental representations, unlike everyday skill learning](../claims/experts-counteract-automaticity-mental-representations.md) [+W]
 - [Historical increases in peak performance contradict fixed innate upper limits](../claims/historical-improvements-reject-immutable-limits.md) [+W]
-- [Heritability of everyday abilities cannot be extrapolated to expert performance; twins almost never reach elite levels](../claims/no-heritability-extrapolation-to-expert-performance.md) [+W]
+- [The expert-performance perspective argues that heritability of everyday abilities cannot be extrapolated to expert performance, noting that twins almost never reach elite levels](../claims/no-heritability-extrapolation-to-expert-performance.md) [+W]
 - [A review reports that relative-age effects tied to cohort cutoff dates bias selection into elite youth soccer and hockey](../claims/relative-age-effect-talent-selection-bias.md) [+W]
 
 ## Related Theories

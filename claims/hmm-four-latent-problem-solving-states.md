@@ -59,7 +59,6 @@ The HMM transition matrix showed self-transition probabilities of 0.87 for incom
 
 ## Related Claims
 - [Across problems, students show strong self-transitions indicating stable strategic pathways](across-problem-stable-strategic-pathways.md) — related
-- Spending more time in the Mixed latent state is not significantly related to any outcome measure — related
 - [Type 2 groups showed a communication–behaviour-synergistic transition, Type 1 a behaviour-oriented, and Type 3 a communication-oriented transition in hidden Markov models](hmm-transitional-regularities-pattern-types.md) — related
 - [A Hidden Markov Model over knowledge states identifies Analytical Thinking (A5) as the learning bottleneck with the lowest forward transition probability](hmm-identifies-a5-bottleneck.md) — related
 - [Replay-dominant and optimal-ending latent states predict higher conceptual knowledge, flexibility, and state test performance relative to the Incomplete-dominant state](replay-dominant-optimal-ending-states-predict-outcomes.md) — related

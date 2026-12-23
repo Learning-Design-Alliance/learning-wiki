@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers' spontaneous in-the-moment reactions draw on internalised earlier values rather than the curriculum's constitutive values"
-description: "Teachers' spontaneous in-the-moment reactions draw on internalised earlier values rather than the curriculum's constitutive values"
+title: "One teacher said that in-the-moment reactions draw on deeply internalised values from upbringing rather than on professional learning, which the author reads as values of last resort"
+description: "One teacher said that in-the-moment reactions draw on deeply internalised values from upbringing rather than on professional learning, which the author reads as values of last resort"
 id: spontaneous-reactions-draw-on-internalised-values
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Teachers' spontaneous in-the-moment reactions draw on internalised earlier values rather than the curriculum's constitutive values
+# One teacher said that in-the-moment reactions draw on deeply internalised values from upbringing rather than on professional learning, which the author reads as values of last resort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` In moment-by-moment classroom situations, teachers reported that their spontaneous reactions came from deeply internalised values from their own upbringing rather than from what they had learnt and believed in as professionals. [→ Norberg 2003](#norberg-2003)
+`q2 i?` Reflecting on conflicts with disruptive boys, one teacher reported that spontaneous reactions came from what their own teachers and parents had said rather than from what they had learnt and believed in; both teachers in that discussion acknowledged that earlier experiences influence their conduct. [→ Norberg 2003](#norberg-2003)
 
 ## Evidence
 

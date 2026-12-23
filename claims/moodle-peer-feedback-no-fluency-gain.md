@@ -50,4 +50,3 @@ Paired-sample t-test on the Moodle group's writing fluency, defined by the artic
 ## Related Claims
 - [Both Moodle and Facebook e-peer feedback significantly improved students' writing accuracy](e-peer-feedback-improves-writing-accuracy-both-platforms.md) — related
 - [The Facebook group's post-test paragraphs contained significantly more words than the Moodle group's](facebook-post-test-fluency-exceeds-moodle.md) — related
-- The Moodle and Facebook groups were statistically comparable in writing accuracy and fluency before the intervention — related

@@ -62,7 +62,7 @@ Experiment 2 final test given one week after training on GRE-style vocabulary: p
 > "as lag was increased, Day 2 (1 week later) performance increased from 20% at lag ⫽ 1 to 30% at lag ⫽ 96, with a significant difference between short and long (ⱖ16) lags, F(1, 34) ⫽ 36.84, p ⬍ .01."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For Experiment 2 errors of omission the article prints F(1, 34) = 2.93, p < .05, but that F gives about p = .10; the lag benefit after errors of commission (F = 18.83) is not affected.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied

@@ -43,8 +43,8 @@ Perception-based secondary outcome from trainee-reported questionnaires (0–10 
 > "effectiveness were 8.6 ± 1.0 in the 3D-printed model group and 7.9 ± 1.0 (p = 0.050) in the AirSim manikin group (Fig. 4)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right as printed: the non-novice AirSim change is a median of 4 with an interquartile range of 8-9 (the median lies outside it, probably a lost minus sign), and trainee-rated realism in the 3D-printed group has a standard deviation of 0.0.
 
 ## Related Claims
-- [FBI training with either 3D-printed difficult airway models or AirSim manikins significantly improved global rating scale operative performance, with no significant between-group difference in improvement](grs-fbi-improvement-both-models-no-group-difference.md) — related
+- [Residents' self-rated operative performance on a global rating scale rose from before to after FBI training with either 3D-printed difficult airway models or AirSim manikins, with no significant difference in improvement between the randomised groups](grs-fbi-improvement-both-models-no-group-difference.md) — related
 - [Exploratory post-hoc analysis: among non-novice residents, FBI time improved significantly only in the 3D-printed model group](non-novice-fbi-time-improved-only-3d-printed.md) — related

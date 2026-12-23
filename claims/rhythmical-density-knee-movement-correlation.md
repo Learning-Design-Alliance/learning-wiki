@@ -48,5 +48,4 @@ Correlational analysis of smoothed knee curves (functional PCA smoothing) agains
 
 - [Passages of higher rhythmical density elicit more frequent but smaller knee flexions than lower-density passages](higher-density-passages-smaller-more-frequent-flexions.md) — a narrower finding that bears on this claim
 - [Micro-flexions (>1 Hz) occur more frequently in the immobile condition than the expressive condition](microflexion-more-frequent-immobile-condition.md) — related
-- Knee flexion causally predicts pitch expectation in expressive playing (Granger causality) — related
 - [Knee flexion also predicts pitch expectation when players are instructed to be immobile](knee-flexion-predicts-pitch-expectation-immobile.md)

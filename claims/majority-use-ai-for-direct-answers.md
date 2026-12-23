@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The majority of AI-assisted participants self-report using the AI primarily to get answers directly, a pattern validated against chatlogs
-description: The majority of AI-assisted participants self-report using the AI primarily to get answers directly, a pattern validated against chatlogs
+title: "The majority of participants given an AI assistant reported using it primarily to get answers directly"
+description: "The majority of participants given an AI assistant reported using it primarily to get answers directly"
 id: majority-use-ai-for-direct-answers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The majority of AI-assisted participants self-report using the AI primarily to get answers directly, a pattern validated against chatlogs
+# The majority of participants given an AI assistant reported using it primarily to get answers directly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,7 +38,7 @@ Grace Liu, Brian Christian, Tsvetomira Dumbalska, Michiel A. Bakker, Rachit Dube
 
 `q2 · i?` · `causal · r2`
 
-Self-report multiple-choice question at the end of Experiment 2's AI condition. Chatlog records validated the reports: of 37 self-reported non-users, 83.8% did not message the AI at all and 94.1% messaged fewer than three times.
+Self-report multiple-choice question at the end of Experiment 2's AI condition. The printed chatlog check covers only those who reported no use: of 37 self-reported non-users, 83.8% did not message the AI at all and 94.1% messaged fewer than three times.
 
 > "We found that the majority of participants (61%, N= 189) in the AI condition self-report that they used the AI primarily to get answers directly."
 

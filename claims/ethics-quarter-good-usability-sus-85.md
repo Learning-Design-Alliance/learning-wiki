@@ -63,6 +63,4 @@ Cross-sectional survey of 95 Finnish nurse managers after the EQ intervention wi
 - [University students rated two learning management systems at a mean SUS score of 76, a benchmark for judging other systems](lms-perceived-usability-satisfactory-mean-sus-76-27.md) — related
 - [The IVR prototype achieved a high System Usability Scale score of 85.88, superior to over 96 percent of evaluated systems](ivr-prototype-sus-85-88.md) — related
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
-- [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
 - [The contextual VR condition was rated far more usable than the non-contextual condition on a modified SUS-style scale](contextual-vr-usability-4-62-noncontextual-2-96.md) — related
-- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related

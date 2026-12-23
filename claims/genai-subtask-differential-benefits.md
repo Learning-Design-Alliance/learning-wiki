@@ -48,10 +48,10 @@ Analysis of the eight rubric sub-tasks (Table 1): organization Z = −1.89, p =.
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: instruction changes it
 
 ## Related Claims
-- [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
+- [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
 - [Gains from automated scoring concentrated in linguistic accuracy and logical coherence but were absent in information fidelity and delivery fluency](automated-scoring-gains-uneven-across-dimensions.md) — related
 - [ChatGPT-generated text shows inaccuracy, weak logical flow, lack of critical elaboration and non-originality in an author's first-hand test](chatgpt-output-inaccuracy-nonoriginality.md) — related
 - [ChatGPT-assisted revision significantly improved abstract clarity and conciseness ratings](chatgpt-revision-improves-clarity-conciseness.md) — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — reports the opposite
-- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
+- [Pre-service language teachers taught with an AI-integrated LMS model gained more than a conventional-LMS group on all four communicative dimensions, most in communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
 - [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — related

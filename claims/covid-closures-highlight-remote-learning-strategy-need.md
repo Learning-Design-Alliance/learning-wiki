@@ -50,7 +50,6 @@ This is the authors' stated motivation, offered without supporting data on this 
 - [Reliable Internet access was a larger barrier to remote and hybrid learning than device access, especially in urban areas](internet-access-larger-barrier-than-devices.md) — related
 - [Evidence on what works in remote learning is scant, prompting schools and teachers to try many approaches](remote-learning-evidence-scant-2020.md) — related
 - [COVID-19 school closures will likely impact student academic achievement](covid-closures-likely-impact-achievement.md) — related
-- Remote interventions were being considered as a means to support equity and inclusion during COVID disruptions — a narrower finding that bears on this claim
 - [Remote proctoring supported assessment continuity and uninterrupted student progression during institutional closures](remote-proctoring-supported-continuity-closures.md) — a narrower finding that bears on this claim
 - [New York charter schools kept students connected during closure through community events, multi-channel communication, and existing structures, with about two-thirds taking above-and-beyond steps for inactive students](maintaining-student-connection-strategies-closure.md) — related
 - [Planning start time was unrelated to how quickly schools began remote instruction; schools averaged 3 school days between building closure and the start of instruction](planning-timing-no-link-to-instruction-start.md) — related
@@ -61,4 +60,3 @@ This is the authors' stated motivation, offered without supporting data on this 
 - [Students reported that pandemic suspension of laboratory activities negatively impacted their learning, even with remote experiments, and preferred in-person lab work](students-prefer-in-person-labs-over-remote.md) — related
 - [A low-cost hybrid Modern Optics lab at the University of Georgia used under-$5 kits and student smartphones to run five remote core labs, with results consistently reliable especially for polarization and diffraction](uga-hybrid-optics-lab-five-dollar-kits.md) — a narrower finding that bears on this claim
 - [Stellector had not been applied to the public at the time of writing due to the Covid-19 pandemic, so its educational potential remains untested](stellector-no-public-evaluation-pandemic.md) — related
-- During the COVID-19 closure of educational institutions in Burkina Faso, the National Public Health School was unable to maintain teaching continuity using ICTs, suspending educational activities for approximately 2.5 months — a narrower finding that bears on this claim

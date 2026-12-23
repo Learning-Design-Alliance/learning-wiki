@@ -48,4 +48,3 @@ Across individual demonstration interviews at the University of Maine and classr
 ## Related Claims
 - [Classical analogies can hinder learning of quantum topics such as wave–particle duality and tunnelling](classical-analogies-hinder-quantum-topics.md) — related
 - [Upper-level quantum mechanics students incorrectly claim a particle loses energy when it tunnels through a rectangular potential barrier, transferring classical reasoning](qm-tunneling-classical-energy-loss-difficulty.md) — related
-- On a familiar analogous linear-motion problem (bullet embedding in a block), all five professors asked responded correctly, showing familiarity drives expert performance — related

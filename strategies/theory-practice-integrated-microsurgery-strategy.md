@@ -50,7 +50,7 @@ The integrated model opened each module with a clinically relevant problem-based
 - [Integrated-group students showed higher post-training learning motivation and course satisfaction, with no between-group difference in perceived workload](../claims/integrated-higher-motivation-satisfaction-workload-null.md) [+W]
 - [The integrated group achieved higher post-training self-directed learning readiness than the conventional group](../claims/integrated-higher-sdlrs.md) [+W]
 - [The integrated theory–practice group showed greater skill improvement than the conventional group after baseline adjustment in a non-randomized cohort of undergraduates](../claims/integrated-model-greater-skill-improvement-ancova.md) [+W]
-- [Both cohorts had significantly higher practical microsurgical skill scores at post-training than at baseline](../claims/both-cohorts-improved-practical-skills.md) [+W]
+- [Both cohorts had significantly better (lower) practical microsurgical skill scores at post-training than at baseline](../claims/both-cohorts-improved-practical-skills.md) [+W]
 - [Thematic analysis identified hands-on practice, contextualization, educator variety, and clinical application as key student-perceived themes](../claims/thematic-themes-scenario-feedback.md) [+W]
 
 ## Related Strategies

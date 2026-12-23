@@ -46,6 +46,4 @@ The abstract reports the study's conclusion that "elaborate production methods, 
 
 ## Related Claims
 - [Phonics effects in the Galuschka et al. (2014) meta-analysis were similar in size to several alternative interventions, with no evidence phonics was more effective](galuschka-phonics-effect-size-similar-to-alternatives.md) — related
-- Sound was recorded on an inexpensive tape recorder for the filmstrip materials — a narrower finding that bears on this claim
-- The filmstrip scripts were written and recorded by the same teacher who gave the classroom lecture — related
 - [Sound filmstrips and classroom lectures produced no significant difference in learning among graduate engineering students](sound-filmstrips-no-significant-difference-lectures.md) — a narrower finding that bears on this claim

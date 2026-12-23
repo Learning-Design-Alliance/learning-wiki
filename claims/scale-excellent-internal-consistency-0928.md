@@ -53,7 +53,6 @@ Psychometric evaluation of the 72-item instrument administered via a digital tes
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [Certified preceptors reported high satisfaction with the certification system, with every questionnaire item scoring above 4.7 on a 5-point scale (Cronbach's α = 0.936)](preceptor-certification-satisfaction-above-4-7.md) — related
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
-- The self-assessment questionnaire measuring cognition, skill, and attitude showed good validity and reliability in this sample — related
 - [The adapted MIQ shows excellent internal consistency in this sample (Cronbach's alpha 0.90 at baseline and 0.88 post-workshop)](adapted-miq-internal-consistency-pvc.md) — related
 - [The FVS system showed internal consistency of task scores (Cronbach's α = 0.781) in the Ghanaian setting](fvs-internal-consistency-cronbach-ghana.md) — related
 - [The palliative care communication scale shows high internal consistency (overall Cronbach's α = 0.928) and 2-week test-retest reliability of 0.89](palliative-communication-scale-reliability-alpha-0928-retest-089.md) — related
@@ -64,7 +63,3 @@ Psychometric evaluation of the 72-item instrument administered via a digital tes
 - [The knowledge section of the liberal birthing position questionnaire shows good reliability and structural validity, with four factors explaining 41.0% of variance and Cronbach's alpha of 0.890](knowledge-section-28-items-reliable-valid.md) — related
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related
 - [A study-specific 15-item instructor satisfaction questionnaire showed high internal consistency (Cronbach's α = 0.982) and a one-component structure explaining 84.2% of variance](instructor-satisfaction-questionnaire-psychometrics.md) — related
-- [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
-- [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
-- The Persian self-assessment questionnaire of clinical leadership competencies showed high reliability in this residency sample (Cronbach’s alpha 0.956) — related
-- The Sustainability Achievement Test showed acceptable reliability and sampling adequacy (Cronbach's α = 0.866, KMO = 0.903) — related

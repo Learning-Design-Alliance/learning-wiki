@@ -17,7 +17,7 @@ sources:
 # Use peer observers with profession-matched checklists during simulation scenarios to shift debriefing control from facilitators to participants
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the MINTS-DR courses, colleagues not involved in a scenario observed the performance on a display screen and were given NTS checklists matching their own profession before the scenario began. After each scenario they filled in the checklists and provided feedback to their colleagues during debriefing, referring to their forms. The authors report this moved the locus of control from the facilitators to the observers, with facilitators supporting rather than leading the feedback.
@@ -38,7 +38,6 @@ In the MINTS-DR courses, colleagues not involved in a scenario observed the perf
 
 ## Claims
 
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [In the debriefings, students who observed a scenario via live video join facilitators in attempts to reconceptualise the experiences expressed by scenario participants, using audiovisual appearances as a resource](../claims/peer-students-reconceptualisation-supported.md) [+W]
 
 ## Related Patterns

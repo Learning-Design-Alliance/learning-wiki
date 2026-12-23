@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Instructional condition significantly affects posttest academic writing quality, with a larger modality effect for writing quality (d = 0.46) than for CT dispositions (d = 0.34)
-description: Instructional condition significantly affects posttest academic writing quality, with a larger modality effect for writing quality (d = 0.46) than for CT dispositions (d = 0.34)
+title: "Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)"
+description: "Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)"
 id: multimodal-genai-writing-quality-main-effect
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Instructional condition significantly affects posttest academic writing quality, with a larger modality effect for writing quality (d = 0.46) than for CT dispositions (d = 0.34)
+# Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -26,7 +26,7 @@ sources:
 > **Design limits** · He Y 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` Condition had a significant main effect on posttest writing quality (partial η² = .314). [→ He Y 2026](#he-y-2026)
+`q2 i3` Posttest writing quality differed significantly by condition (partial η² = .314). [→ He Y 2026](#he-y-2026)
 
 ## Evidence
 
@@ -47,6 +47,6 @@ One-way ANCOVA on posttest writing quality (rubric total out of 20, two blind ra
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control](multimodal-genai-ct-dispositions-main-effect.md) — related
-- [The GenAI modality effect on CT dispositions is uneven across subdimensions, reaching Bonferroni-corrected significance only for openness and analytical thinking](ct-subdimension-multimodal-advantage-openness-analytical.md) — related
+- [In inquiry-based writing, the class using multimodal GenAI had higher self-reported CT dispositions at posttest than the text-based GenAI and no-GenAI classes, adjusting for pretest](multimodal-genai-ct-dispositions-main-effect.md) — related
+- [Across multimodal GenAI, text-based GenAI and no-GenAI classes, differences in self-reported CT dispositions were largest for openness and analytical thinking, with the multimodal class highest](ct-subdimension-multimodal-advantage-openness-analytical.md) — related
 - [The multimodal advantage in writing quality is strongest for evidence use and analytical depth, and weaker for argument structure and coherence](writing-subdimensions-evidence-use-analytical-depth.md) — a narrower finding that bears on this claim

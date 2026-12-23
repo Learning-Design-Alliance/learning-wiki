@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher orchestration of collaborative-learning scripts is at least as important as the quality of the script design itself
-description: Teacher orchestration of collaborative-learning scripts is at least as important as the quality of the script design itself
+title: "An exploratory case study suggests that a teacher's classroom orchestration of a collaboration script matters, not simply the design of the script"
+description: "An exploratory case study suggests that a teacher's classroom orchestration of a collaboration script matters, not simply the design of the script"
 id: teacher-orchestration-over-script-design
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Teacher orchestration of collaborative-learning scripts is at least as important as the quality of the script design itself
+# An exploratory case study suggests that a teacher's classroom orchestration of a collaboration script matters, not simply the design of the script
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`

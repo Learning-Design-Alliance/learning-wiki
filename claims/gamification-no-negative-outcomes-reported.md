@@ -46,5 +46,5 @@ Systematic review synthesis of 44 quantitative and mixed-methods studies of gami
 
 ## Related Claims
 - [Research quality on gamification in health professions education is low, with few well-controlled studies](gamification-research-quality-low-mersqi.md) — related
-- [An escape room group achieved higher declarative mental health knowledge than case-based learning, but elevated anxiety and motivation negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — reports the opposite
+- [In one study cited by a review, nursing students in an escape room scored higher on declarative mental health knowledge and reported more anxiety than a case-based learning group, and their motivation and satisfaction were negatively correlated with knowledge acquisition](escape-room-mental-health-knowledge-anxiety-motivation-tradeoff.md) — reports the opposite
 - [Assessment plus conflict/challenge combinations increased use of learning material and sometimes improved learning outcomes](assessment-challenge-combo-increases-use-and-outcomes.md) — related

@@ -72,6 +72,3 @@ Content validity evaluation by six nursing faculty and clinical nurses using an 
 - [Content validity of the debriefing protocol's core questions was high, with total CVI of 0.92](debriefing-protocol-cvi-092.md) — related
 - [Face and content validity of the C-Scale-I reached perfect indices (S-FVI/Ave = 1.00; S-CVI/Ave = 1.00)](c-scale-i-face-content-validity-perfect-indices.md) — related
 - [Expert panels rated the questionnaire's content validity as good, with S-CVI of 0.98 (knowledge) and 0.93 (attitude)](content-validity-s-cvi-knowledge-attitude.md) — related
-- [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
-- [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related
-- [Content, media, and language experts rated the project-based e-book highly valid, with all percentages above the 81% threshold and minor-revision recommendations](expert-validation-project-based-ebok-high.md) — related

@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [First-year nursing students given short anatomy videos scored higher on the second anatomy exam than on the first](educational-pills-intervention-prepost-exam-improvement.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
-- [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
+- [Notable grades were far more common in the cohorts taught with the flipped classroom than in earlier cohorts taught traditionally (39% vs 6%)](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related

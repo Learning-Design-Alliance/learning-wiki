@@ -47,7 +47,6 @@ Post-activity self-report survey asking students to compare the Particle Builder
 
 ## Related Claims
 - [Students rated Particle Builder more enjoyable and more effective for learning than regular classroom lessons](particle-builder-higher-enjoyment-than-lessons.md) — related
-- 68% of students reported learning more than in a normal lesson, while 32% found the game more difficult — related
 - [Playing Particle Builder significantly improved high school students' understanding of particle physics concepts](particle-builder-significant-learning-gains.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
 - [A double lesson of Particle Builder produced an average gain of 0.16, comparable to 1.5 weeks of traditional instruction (gain 0.17) and below a quark-puzzle control group (0.23)](particle-builder-double-lesson-gain-comparable-traditional-instruction.md) — related

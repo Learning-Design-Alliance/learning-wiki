@@ -29,7 +29,7 @@ MISE's nine-component systemic reform strategy is a district-level framework for
 - **MISE's nine-component systemic reform strategy**: MISE's reform theory held that professional development alone would not change practice; the strategy "was systemic and was based on studies of previous efforts to improve teaching." It comprised nine components: making science teaching improvement a district priority; developing a leadership team sharing an inquiry-based vision; developing curriculum frameworks, selecting instructional materials, and building materials-management systems; supporting aligned assessments including formative, end-of-unit, and district-wide performance assessments; building district capacity to plan and deliver professional development; developing district and school instructional leaders; developing profession (Corcoran (2003))
 
 ### Claims
-- [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](../claims/leader-teacher-diffusion-uneven.md) [+M]
+- [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](../claims/leader-teacher-diffusion-uneven.md) [+M]
 - High Hours Professional Development Linked Reform Practice [+M]
 
 ## Related Products and Programmes

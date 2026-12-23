@@ -55,7 +55,6 @@ The review reports, citing Allam et al. (2024), a multi-national cross-sectional
 - [Faculty concerns centered on academic integrity (80%) and over-reliance on AI by students or faculty (70%), and their most requested development topic was AI ethics and academic integrity (70%)](faculty-ai-concerns-integrity-ethics-training-demand.md) — related
 - [Teacher educators show shallow understanding of GenAI tools and gaps in aligning AI use with pedagogical goals](teacher-educators-shallow-genai-understanding-gaps.md) — related
 - [A widely used healthcare algorithm underestimated the medical needs of Black patients because it used healthcare spending as a proxy for health status](healthcare-algorithm-bias-black-patients.md) — related
-- Six metacognition research topics show significantly increasing trends, including healthcare education and assessment and feedback — related
 - [General English teachers hold positive perceptions of e-learning, though some institutions lack the infrastructure to use sophisticated electronic tools](teachers-positive-perceptions-elearning-saudi.md) — related
 - [Most nurses in the sample used generative AI tools although very few had received formal training in their use](generative-ai-use-exceeds-formal-training-nurses.md) — a narrower finding that bears on this claim
 - [Most nurse educators in the validation sample lacked required pedagogical training for their role](nurse-educators-lack-pedagogical-training.md) — related

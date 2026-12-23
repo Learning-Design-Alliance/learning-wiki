@@ -46,10 +46,9 @@ Same quasi-experimental pretest–posttest study (n=50, 25 per group). Mann-Whit
 
 ## Related Claims
 - [PBL-treated undergraduates produced more accurate problem solutions than non-PBL controls after one semester](pbl-improves-solution-accuracy-malaysian-undergraduates.md) — related
-- Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions — a broader claim this one bears on
 - [AI-supported PBL students reported higher computational thinking on a self-report scale than traditional-lecture students, controlling for pretest scores](ai-pbl-higher-posttest-computational-thinking.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [Experimental-group post-test descriptive scores on conceptual understanding exceeded control-group scores](bbl-polyhedron-descriptive-means-higher.md) — related
 - [AI-PBL students achieve high normalized learning gains (g = 0.73) in computational thinking and academic achievement while control students record low gains (g ≤ 0.20)](ai-pbl-high-ngain-versus-control-low.md) — related
-- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

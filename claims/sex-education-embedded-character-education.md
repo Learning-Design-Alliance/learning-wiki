@@ -45,5 +45,3 @@ The review quotes the conference report's own statement that embedding sex educa
 
 
 ## Related Claims
-- The conference's General Education Section agreed that segregating sex education arouses undue consciousness and apprehension that interferes with the best emotional results — related
-- Biology courses alone are judged inadequate for sex instruction and should be supplemented by more personal and direct means such as special lectures. — related

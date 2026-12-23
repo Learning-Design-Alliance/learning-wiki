@@ -66,7 +66,6 @@ Elizabeth Forward Amplify usage data shown in Figure 8; the report states these 
 ## Related Claims
 - [A matched-comparison analysis found no effect of the TenMarks summer program on NWEA MAP math scores](tenmarks-summer-no-effect-map.md) — related
 - [In the reviewed RCT, students averaged 21.8 hours of DreamBox usage, below the developer's recommended 90 minutes per week](dreambox-usage-21-8-hours-below-recommended-dose.md) — related
-- Classworks students used the program an average of 11 minutes per week over 30 weeks — related
 - [Early trends suggest students of teachers using ASSISTments as the sole math edtech tool may have benefited more than students where it was part of a suite of tools](assistments-sole-tool-early-trends.md) — related
 - [The report attributes stagnant learning results to program implementation rather than to the ed-tech tools themselves](implementation-not-tools-stagnant-results.md) — related
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](cal-gains-require-35-minutes-weekly-practice.md) — related
@@ -74,7 +73,5 @@ Elizabeth Forward Amplify usage data shown in Figure 8; the report states these 
 - [Middle school students used BrainPOP ESL far more than high school students and reported more positive experiences with the tool](brainpop-middle-school-more-engaged-than-high-school.md) — related
 - [Additional time on EdTech decreases schoolchildren's motivation and engagement in subject material](additional-edtech-time-decreases-motivation-engagement.md) — related
 - [Students in treatment schools used the Core5 digital component for an average of 78.4 minutes per week, with usage varying by grade](core5-digital-component-usage-patterns.md) — related
-- Mean new vocabulary learned per hour declined as students increased difficulty level, so time spent was not the primary determinant of learning — related
-- Implementation of the LRS was variable, with many teachers not meeting weekly usage targets — related
 - [Children in this sample averaged more than 3 hours of screen time per day, about three times recommended limits](children-exceed-3-hours-daily-screen-time.md) — related
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related

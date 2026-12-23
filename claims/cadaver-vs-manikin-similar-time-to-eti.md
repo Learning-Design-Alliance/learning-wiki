@@ -49,4 +49,3 @@ Randomized controlled trial of 78 fourth-year medical students stratified by bas
 - [Students trained on a cadaver reported higher satisfaction with the training than students trained on a manikin](cadaver-training-higher-satisfaction.md) — related
 - [First-pass endotracheal intubation success did not differ between cadaver-trained and manikin-trained students](cadaver-vs-manikin-first-pass-success-null.md) — related
 - [Percentage of glottic opening achieved did not differ significantly between cadaver- and manikin-trained students](cadaver-vs-manikin-pogo-null.md) — related
-- Students rating themselves extremely confident after training demonstrated decreased time to successful ETI, but only four students chose this rating — related

@@ -47,5 +47,4 @@ Program director survey responses indicated informal teaching "occurs in 86% of 
 ## Related Claims
 - [Formal goals of care conversation teaching is incorporated into 63% of responding residency programs, most commonly didactic lectures](gcc-formal-teaching-63-percent-programs.md) — related
 - [Seventy-three percent of responding programs assess goals of care conversation skills, most commonly through direct observation and feedback](gcc-skills-assessed-73-percent-programs.md) — related
-- Program directors believe most clinical faculty are at least somewhat prepared to teach goals of care conversations — related
 - [Most program directors are interested in incorporating further goals of care conversation teaching and assessment into their programs](program-director-interest-gcc-teaching-resources.md) — related

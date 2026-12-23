@@ -46,4 +46,3 @@ Descriptive comparison in the Findings section of the 2017-18 questionnaire (N =
 
 
 ## Related Claims
-- [Students report understanding the notion of problem finding after the course (M = 4.69) and rate the course excellent (M = 4.52)](pf-course-understanding-and-excellence-ratings.md) — related

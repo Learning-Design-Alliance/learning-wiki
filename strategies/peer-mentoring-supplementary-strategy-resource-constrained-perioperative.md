@@ -17,7 +17,7 @@ sources:
 # Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Based on its AORN evidence appraisal, the review issues a "conditional recommendation for implementing mentorship in Iran's perioperative nursing training," holding that "mentorship should be adapted as a supplementary strategy based on the specific educational needs, institutional resources, and student populations." Because the advantage over traditional training was not consistent across outcomes, implementation requires attention to program design, duration, mentor selection, and evaluation of benefits and challenges.
@@ -43,9 +43,8 @@ Based on its AORN evidence appraisal, the review issues a "conditional recommend
 
 ## Claims
 
-- [Mentorship was reported to improve academic progress, satisfaction with clinical education, learning-environment quality, and self-confidence versus traditional faculty-led instruction](../claims/mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) [+M]
-- [Mentorship reduced clinical stress in two included studies versus traditional faculty-led methods](../claims/mentorship-reduced-clinical-stress.md) [+M]
-- [Mentorship interventions in the included studies most frequently targeted perioperative competence (23.07%) and clinical stress (15.38%), mapped across ten key themes](../claims/mentorship-ten-themes-frequency-effect-sizes.md) [+M]
+- [Single studies in a review reported higher student ratings of motivation (labelled academic progress), clinical-education satisfaction, learning environment and self-confidence with mentorship than with faculty-led instruction](../claims/mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) [+M]
+- [Two included studies, one of them non-randomised, reported lower self-rated clinical stress with mentorship than with traditional faculty-led methods](../claims/mentorship-reduced-clinical-stress.md) [+M]
 
 ## Related Strategies
 

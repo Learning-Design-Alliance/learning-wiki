@@ -53,4 +53,4 @@ Recruit and support prospective research students differently depending on which
 -
 
 ## Key Sources
-- Tra Huynh, Adrian M. Madsen, and Eleanor C. Sayre. (2019). Undergraduate Researcher Personas. https://scholar.google.com/scholar?q=%22Undergraduate+Researcher+Personas%22
+- Tra Huynh, Adrian M. Madsen, and Eleanor C. Sayre. (2019). Undergraduate Researcher Personas. [doi:10.22318/icls2020.1557](https://doi.org/10.22318/icls2020.1557)

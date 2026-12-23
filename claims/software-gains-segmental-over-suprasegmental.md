@@ -47,4 +47,3 @@ Paired-samples t test comparing score gains on the two aspect families for Group
 ## Related Claims
 - [Instruction mode differentially affected suprasegmental but not segmental gains across the three groups](instruction-mode-affects-suprasegmental-gains.md) — related
 - [CAPT software shows promising results for segmental pronunciation, while prosodic features and fluency still require further research and development](capt-strong-segmentals-weak-prosody.md) — related
-- All three groups improved over ten weeks, with intonation gains preceding gains in timing and segmental pronunciation — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills"
-description: "The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills"
+title: "The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation"
+description: "The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation"
 id: video-4-step-complex-subparts-item-analysis
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The video-based 4-step Approach's short-term advantage is confined to the more complex subparts of both skills
+# The video-based 4-step Approach's short-term advantage appeared in most subparts of both skills, including the more complex ones, but not in the extraoral examination or tamponade fixation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Item-based analysis found significant short-term differences favoring the 4-step group only in the complex subparts (neurological and midface examination; material preparation and catheter insertion), with no differences in the easier subparts and none at T2. [→ Seifert Lukas B. 2020](#seifert-lukas-b-2020)
+`q3 i?` Item-based analysis found significant short-term differences favoring the 4-step group in the neurological, midface and intraoral examination and in material preparation and catheter insertion, with none in the extraoral examination or tamponade fixation and none at T2; the neurological and intraoral differences were significant for only one of the two examiners. [→ Seifert Lukas B. 2020](#seifert-lukas-b-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Seifert Lukas B., Schnurr Benedikt, Stefanescu Maria-Christina, Sader Robert, Ru
 
 `q3 · i?` · `causal · r2`
 
-Item-based subgroup analysis of checklist items (Mann-Whitney-U tests) in the same trial found significant T1 differences favoring the 4-step group only in the named complex subgroups; for the tamponade, "no significant differences in the subgroup ‘fixation of the tamponade’" at T1 and none at T2 for any subgroup.
+Item-based subgroup analysis of checklist items (Mann-Whitney-U tests) in the same trial found significant T1 differences favoring the 4-step group in the neurological, midface and intraoral examination subgroups and in material preparation and catheter insertion, though the authors' discussion names only the more complex ones; for the tamponade, "no significant differences in the subgroup ‘fixation of the tamponade’" at T1 and none at T2 for any subgroup.
 
 > "The results of the item-based analysis support the assumption that the ‘4-step Approach’ is particularly useful for more complex motor skills since significant differences were found only for the more complex sub-parts of the SFE (neurological and midface examination) and the insertion of Bellocq’s tamponade (material preparation and catheter insertion)."
 

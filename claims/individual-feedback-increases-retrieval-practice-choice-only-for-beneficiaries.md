@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Individual performance feedback increased retrieval practice choice only among students who had actually benefited from retrieval practice (Experiment 1)
-description: Individual performance feedback increased retrieval practice choice only among students who had actually benefited from retrieval practice (Experiment 1)
+title: "After individual performance feedback, retrieval practice choice rose only among students who had actually benefited from retrieval practice (Experiment 1, no comparison group)"
+description: "After individual performance feedback, retrieval practice choice rose only among students who had actually benefited from retrieval practice (Experiment 1, no comparison group)"
 id: individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Individual performance feedback increased retrieval practice choice only among students who had actually benefited from retrieval practice (Experiment 1)
+# After individual performance feedback, retrieval practice choice rose only among students who had actually benefited from retrieval practice (Experiment 1, no comparison group)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3` · `i3` large
@@ -65,5 +65,5 @@ Follow-up comparisons in Experiment 1 by benefit subgroup: the retrieval-benefit
 
 ## Related Claims
 - [Students who benefited from retrieval practice rated it as more effective after receiving individual feedback, while other groups showed no statistically significant change (Experiment 1)](individual-feedback-changes-retrieval-practice-beliefs-only-for-beneficiaries.md) — related
-- [Only individual performance feedback, not general instruction about the testing effect, produced long-term increases in retrieval practice use, and only for students who benefited from retrieval practice](individual-feedback-superior-to-general-instruction-long-term.md) — a broader claim this one bears on
+- [On day 15 only students whose individual feedback showed a retrieval practice benefit still chose it more often than at baseline; students given general instruction did not, though the two groups did not differ directly](individual-feedback-superior-to-general-instruction-long-term.md) — a broader claim this one bears on
 - [In an exploratory Experiment 1 subgroup analysis, the preference for blocked studying after feedback disappeared among students who actually performed better with interleaved studying](feedback-subgroup-better-interleaved-learners.md) — related

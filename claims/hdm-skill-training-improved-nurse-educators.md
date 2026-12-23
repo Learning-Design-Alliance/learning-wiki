@@ -45,7 +45,7 @@ Randomized controlled trial (Rohini et al. 2025, India) of a Hospital Disaster M
 
 
 ## Related Claims
-- [Game-based training with precision teaching improved disaster knowledge and behavioral fluency more than case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
+- [In a quasi-experimental study reported in a review, nursing students given game-based training with precision teaching scored higher on disaster knowledge and behavioral fluency than students given case-based training, with no significant fluency decline at one month](game-based-precision-teaching-improved-fluency.md) — related
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — a broader claim this one bears on
 - [Adding a tabletop exercise to lecturing produced consistently greater improvements in nurses' disaster preparedness than lecturing alone](tabletop-plus-lecture-beats-lecture-alone.md) — related
 - [A multimodality simulation disaster education program improved hospital nurses' disaster competencies across outcomes](multimodality-simulation-improved-disaster-competency.md) — related

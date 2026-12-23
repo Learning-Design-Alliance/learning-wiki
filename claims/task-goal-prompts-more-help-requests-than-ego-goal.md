@@ -45,7 +45,7 @@ Goal-focus experiment in which 159 Israeli 2nd and 6th graders worked individual
 
 
 ## Related Claims
-- [Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals](early-help-seeking-predicts-later-independent-solving.md) — related
+- [Children who requested help for early unsolved puzzles solved more later puzzles on their own](early-help-seeking-predicts-later-independent-solving.md) — related
 - [Initial skill moderated help seeking only under ego goals, with intermediate-skill children requesting more help than high- or low-skill children](ego-goal-curvilinear-skill-effect-help-seeking.md) — related
 - [Task goals increased requests for instrumental hints but did not affect requests for executive solutions](task-goal-increases-hint-requests-not-solutions.md) — related
 - [Praise for intelligence, rather than for effort, after success undermines children's motivation and performance after a later failure](feedback-praise-reduces-learning.md) — a broader claim this one bears on

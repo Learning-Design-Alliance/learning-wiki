@@ -51,7 +51,7 @@ Between-group independent-samples t-tests on the Sport Motivation Scale in the q
 - [The sports education model raises students' interest/enjoyment in physical education lessons more than the direct teaching model](sem-raises-interest-enjoyment-over-direct-teaching.md) — related
 - [The sports education model raises students' perceived competence in physical education more than the direct teaching model](sem-raises-perceived-competence-over-direct-teaching.md) — related
 - [The sports education model raises students' value/benefit and effort/importance attitudes more than the direct teaching model](sem-raises-value-benefit-and-effort-importance.md) — related
-- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [After 20 lessons, high school students taught table tennis through the Sport Education Model performed significantly better than traditionally taught peers on all four skill indicators](sem-table-tennis-posttest-skill-advantage.md) — related
 - [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — related

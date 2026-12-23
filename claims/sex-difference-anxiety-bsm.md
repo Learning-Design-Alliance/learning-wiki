@@ -69,5 +69,4 @@ Pixel-count analysis of activated and deactivated body regions by sex found "fem
 
 ## Related Claims
 - [Academic emotions exhibit distinct bodily signatures, with positive emotions producing widespread activation and negative emotions differing by type](academic-emotion-bsm-signatures.md) — related
-- Humanities and science learning evoke distinct bodily sensation map profiles in high school students — related
 - [Male and female bodily sensation maps are most similar for science subjects and less similar for negative and neutral emotions](cross-sex-bsm-spearman-consistency.md) — related

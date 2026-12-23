@@ -61,7 +61,7 @@ Variance-pooled t-test on post-test speaking scores of the experimental (N 29) a
 > "The results of calculation of the t-test  demonstrated that t-count was 6.812 while the t-table with the db of 51 and the significance level of 5% was 2.021."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The t value is 6.812 in the findings and Table 6 but 4.313 in the discussion (the printed means and variances give about 6.8), and the article swaps which class (1A or 1B) was the experimental group between the abstract and the method.
 
 ## Related Claims
 - [Think-Pair-Share instruction produces significantly higher eleventh-grade EFL speaking performance than conventional teacher-centered instruction in this study context](tps-improves-efl-speaking-performance-sman5-palu.md) — related

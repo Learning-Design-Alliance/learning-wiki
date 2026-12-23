@@ -46,4 +46,3 @@ This is the authors' design rationale, not a tested comparison: the article stat
 
 ## Related Claims
 - [The nano board's RGB light sensor supports crude Beer-Lambert spectrometry experiments, including for iPhone owners](nano-board-rgb-beer-lambert-spectrometry.md) — a narrower finding that bears on this claim
-- The article argues smartphone sensors are an accessible innovation but open questions remain about future learning gains — a broader claim this one bears on

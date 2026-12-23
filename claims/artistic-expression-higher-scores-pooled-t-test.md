@@ -46,7 +46,6 @@ Pooled Student's t-test comparing 43 E.G. students with 35 C.G. students across 
 Problems in the article itself, found on checking this page against it: The ANOVA is described as experimental against control, but its printed critical F (2.34) fits six year-by-condition groups, not two; it finds Design significant and Idea not, the reverse of the pooled t-tests.
 
 ## Related Claims
-- One-factor ANOVA across academic years shows significant group differences for Design, Presentation and Feasibility, a marginal trend for Rating, and no significant difference for Idea — related
 - [Non-parametric Mann-Whitney U tests on the pooled sample corroborate significant E.G.–C.G. differences on Idea, Presentation, Feasibility and Rating, but not Design](mann-whitney-pooled-corroborates-differences.md) — possibly the same claim (merge candidate)
 - [The largest pooled differences between artistic-expression and control groups appeared in Feasibility and Rating](feasibility-rating-largest-pooled-differences.md) — related
 - [Between-group differences varied by academic year: significant in Feasibility and Rating in 2021–2022, only in Feasibility in 2022–2023, and non-significant in all parameters in 2023–2024](year-by-year-effects-inconsistent.md) — related

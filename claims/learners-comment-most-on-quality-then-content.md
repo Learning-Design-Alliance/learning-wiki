@@ -48,4 +48,3 @@ Qualitative coding of 1000 randomly selected comments from each of academic year
 - [The quality of educational content matters most to online learners, more than interactivity or website design](content-quality-matters-most-to-learners.md) — possibly the same claim (merge candidate)
 - [In two online comparisons, a rubric changed what peer reviewers commented on (one study) and helped peer raters place writing in quality tiers, most for complex criteria (the other); the first study says the rubric restrained reflective thinking](rubrics-improve-peer-feedback-quality.md) — related
 - [Thematic analysis of 120 free-form comments identified four themes: improved learning experience, engagement, collaborative learning and skill development](cartooning-feedback-four-themes.md) — related
-- Students' written comments about the SP activity clustered around realism, self-reflection, learning opportunities and practice — related

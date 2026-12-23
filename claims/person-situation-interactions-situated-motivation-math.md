@@ -105,10 +105,9 @@ Negative interaction between content difficulty and high-school math achievement
 - [Academic Self-Concept](../learner-variables/academic-self-concept.md) — outcome: instruction changes it
 
 ## Related Claims
-- Variance in beginning STEM students' test-specific motivation and performance during a math test is primarily between-student, with smaller content-level and residual situation-specific components — related
 - [Students' situation-specific and average test performance predict their test-specific self-concept, intrinsic and utility values, and perceived costs](test-performance-predicts-situation-specific-motivation.md) — related
 - [Higher high-school math grades and advanced math course-taking predict higher test-specific motivation even after controlling for test performance](prior-math-achievement-predicts-test-specific-motivation-beyond-performance.md) — related
 - [Female students and students with lower prior achievement experienced more negative motivational changes](gender-gpa-moderate-motivational-change.md) — related
-- [Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students](baseline-performance-contact-interaction-math.md) — a narrower finding that bears on this claim
+- [Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures](baseline-performance-contact-interaction-math.md) — a narrower finding that bears on this claim
 - [Reading amplifies math growth most strongly for children with average-to-high reading and below-average math performance; at the lowest reading levels there is negligible or no expected math growth](reading-amplification-strongest-below-average-math.md) — related
 - [The moderating effect of motivation on assessment–transfer validity diminishes at higher motivation levels, losing significance above a motivation level of 5.040](motivation-moderation-threshold-johnson-neyman.md) — related

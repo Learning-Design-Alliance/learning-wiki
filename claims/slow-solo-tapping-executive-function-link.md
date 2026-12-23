@@ -84,7 +84,6 @@ Step-2 model-change test in the inhibition model; parallel non-significant chang
 
 ## Related Claims
 - [Cognitive flexibility shows no significant association with sensorimotor synchronization in any task condition](cognitive-flexibility-no-sms-association.md) — related
-- Exploratory ROI volume–behavior correlations within SES groups did not survive FDR correction — related
 - [Sport-specific disciplines relate to distinct executive functions: tennis and football with inhibitory control and working memory, with a larger tennis association in males](sport-disciplines-executive-functions-tennis-football.md) — related
 - [Hand asymmetries in synchronization vary by task: left-hand variability is greater in sequential unimanual tasks but slightly reversed in the 50 bpm bimanual task](hand-asymmetry-reversal-bimanual-sms.md) — related
 - [A co-tapping partner reduces synchronization variability significantly more at 150 bpm metronome (near children's SMT) than in music or slow bimanual tasks](social-scaffolding-sms-smt-aligned-contexts.md) — related
@@ -92,4 +91,3 @@ Step-2 model-change test in the inhibition model; parallel non-significant chang
 - [Across all three task types, joint tapping yields modestly but reliably lower synchronization variability than solo tapping in 4–5-year-olds](joint-tapping-main-effect-variability.md) — related
 - [HRV improvement predicts academic grades, working memory, and self-pressure, but not Stroop cognitive flexibility](hrv-predicts-grades-memory-not-stroop.md) — related
 - [The overall pattern of associations between interaction patterns and AI knowledge outcomes was unlikely to have occurred by chance](correlation-pattern-nonrandom-monte-carlo.md) — related
-- Structural connectivity differences between experts and novices appear only as uncorrected trends, with no expertise-related differences surviving FDR correction — a narrower finding that bears on this claim

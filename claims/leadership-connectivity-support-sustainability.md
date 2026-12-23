@@ -73,9 +73,7 @@ The article asserts this in its discussion of the Organization loop, citing Howa
 - [Participants identified staff turnover as a critical factor threatening sustainability of pilot solutions](turnover-threatens-sustainability-inclusive-innovation.md) — related
 - [Key officials describe a shift from a punitive top-down accountability approach to a collaborative, improvement-focused model that fostered trust and communication](ri-charter-shift-punitive-to-collaborative-culture.md) — related
 - [Purposeful research design can inform sustainability and scalability, but must be balanced with leadership and professional learning](research-design-informs-sustainability-scalability.md) — a narrower finding that bears on this claim
-- Sustainability is a dimension and requirement of scalability — related
 - [The Unstructured Bureaucratic institutional type is the least enabling context for elearning, showing little evidence of either top-down or bottom-up change](unstructured-bureaucracy-least-enabling.md) — a narrower finding that bears on this claim
-- Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement — a narrower finding that bears on this claim
 - [Low staff turnover and a supportive, open school culture support sustainability of educational innovations](staff-turnover-school-culture-sustainability.md) — related
 - [Individual stakeholder attitudes and trust among staff influence sustainability of educational innovations](teacher-attitudes-trust-sustainability.md) — related
 - [A bottom-up approach giving community nurses ownership and flexibility to adapt the innovation facilitated implementation](bottom-up-ownership-flexibility-facilitator.md) — a narrower finding that bears on this claim

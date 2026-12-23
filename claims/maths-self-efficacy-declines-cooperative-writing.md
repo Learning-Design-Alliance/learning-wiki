@@ -45,7 +45,7 @@ Wilcoxon signed-rank test on the Mathematics subscale of the EAEA in the experim
 
 
 ## Related Claims
-- [Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese](cooperative-learning-raises-portuguese-self-efficacy.md) — related
+- [6th graders' self-reported self-efficacy in Portuguese rose significantly from pre-test to post-test in a class taught creative writing with cooperative learning](cooperative-learning-raises-portuguese-self-efficacy.md) — related
 - [General school self-efficacy showed no statistically significant pre-to-post change in either the cooperative or the lecture group](general-school-self-efficacy-no-change-cooperative-writing.md) — related
 - [Paired sample t-tests show a significant and positive pre-to-post change in general IPV self-efficacy and in the knowledge, skills and attitudes subscales after simulation-based IPV training](ipv-se-significant-increase-after-simulation-training.md) — related
 - [Within the experimental group, AI-supported instruction produced statistically significant pre-to-post gains on media reading, media writing, and total media literacy](experimental-group-within-group-gains-all-subscales.md) — related

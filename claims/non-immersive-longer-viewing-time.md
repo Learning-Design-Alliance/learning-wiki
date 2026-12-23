@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students with non-immersive videos spent significantly longer viewing the material than students with immersive videos (142.27 vs 47.63 minutes)
-description: Students with non-immersive videos spent significantly longer viewing the material than students with immersive videos (142.27 vs 47.63 minutes)
+title: "Students with non-immersive videos reported viewing the material for significantly longer than students with immersive videos (142.27 vs 47.63 minutes)"
+description: "Students with non-immersive videos reported viewing the material for significantly longer than students with immersive videos (142.27 vs 47.63 minutes)"
 id: non-immersive-longer-viewing-time
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Students with non-immersive videos spent significantly longer viewing the material than students with immersive videos (142.27 vs 47.63 minutes)
+# Students with non-immersive videos reported viewing the material for significantly longer than students with immersive videos (142.27 vs 47.63 minutes)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

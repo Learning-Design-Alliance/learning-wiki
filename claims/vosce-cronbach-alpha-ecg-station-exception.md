@@ -67,8 +67,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [A seven-station virtual OSCE showed Cronbach's alpha of 0.67 across stations, with no station deletion improving alpha](virtual-osce-cronbach-alpha-067.md) — related
 - [OSCE scores across three virtual-patient stations show low reliability (Cronbach's alpha 0.415)](vp-low-reliability-osce.md) — related
-- [OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
+- [OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
 - [Overall OSCE internal consistency is acceptable but varies widely across stations](osce-internal-consistency-varies-across-stations.md) — related
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related
 - [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](vosce-split-half-reliability.md) — related
-- Positive and significant correlations between individual station scores and total v-OSCE score were observed for all stations except the EKG station — possibly the same claim (merge candidate)

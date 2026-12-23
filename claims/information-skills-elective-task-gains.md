@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)"
-description: A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)
+title: "Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)"
+description: "Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)"
 id: information-skills-elective-task-gains
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-23
 sources:
   - id: kyriakoulis-konstantinos-2016
     resource: "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5066070/"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)
+# Medical students scored higher on search-related tasks after a multifaceted information-skills course than before it, including assessing reliability/validity of web information (2.59 to 3.77)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
-> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In one pre-post study without a control group, a multifaceted course (exercises, small group discussion, didactic lecture) was followed by higher mean scores across tasks including defining the topic (3.06 to 3.87), finding evidence-based information (3.03 to 3.87), and assessing reliability/validity of information on the web (2.59 to 3.77). [→ Kyriakoulis Konstantinos 2016](#kyriakoulis-konstantinos-2016)
@@ -54,6 +53,6 @@ This systematic review summarises one included study (Morley et al., 2012), a pr
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [Civic Online Reasoning Instruction Improves Evaluation](civic-online-reasoning-instruction-improves-evaluation.md) — related
 - [An interactive forum organized in six 120-minute sessions produced a median pre-post overall score difference of 13% (P<0.001) among medical students](interactive-forum-score-improvement.md) — related
-- [An elective EBM course for pharmacy students improved pre-post course scores from 8.6/15 to 13.7/15, with preceptors and students reporting improved literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
+- [Pharmacy students' course scores rose from 8.6/15 before an elective EBM course to 13.7/15 after it, and preceptors and students reported better literature critique and interpretation confidence](pharmacy-elective-course-gains-and-preceptor-views.md) — related
 - [Students' competency scores concerning search strategy design and conducting a search rose from pre-test to post-test in one uncontrolled pre-post study](training-improves-search-strategy-design.md) — a narrower finding that bears on this claim
 - [Students had no strategy for assessing the reliability of health news other than to google it](students-assess-health-claims-only-via-google-searches.md) — related

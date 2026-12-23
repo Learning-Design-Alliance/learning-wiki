@@ -50,7 +50,6 @@ End-of-course faculty questionnaire (n = 6, three per semester) summarized descr
 - [GP-trainees showed high acceptance of the converted digital seminar format, with 99% willing to participate in an online seminar again and 58% satisfied or very satisfied with the implementation.](kwbw-webinar-high-acceptance-gp-trainees.md) — related
 - [Most simulator-access students reported the program improved their code management ability and said they would use it again](simulator-users-positive-subjective-satisfaction.md) — related
 - [Students rate digital simulated-person communication seminars highly, with 63% giving a very good and 37% a good overall grade](digital-sp-seminars-high-student-acceptance.md) — related
-- [Physicians reported satisfaction and self-anticipated practice change after the gamified case series](physicians-self-report-practice-change-and-satisfaction.md) — related
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related
 - [Mobile VR and video refresher training were highly acceptable, with about 95–98% of respondents willing to use their assigned intervention again](ehbb-high-acceptability-vr-video.md) — related
 - [Participants overwhelmingly recommend the oncology CCD elective and report strong perceived gains in clinical reasoning](ccd-oncology-high-recommendation-and-reasoning-gains.md) — related

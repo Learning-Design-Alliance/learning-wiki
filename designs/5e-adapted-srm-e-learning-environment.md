@@ -17,7 +17,7 @@ sources:
 # 5E-adapted e-learning environment for the Scientific Research Methods course
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 A web-based learning environment built for the compulsory Scientific Research Methods course in faculties of educational sciences, in which the course contents were adapted to the constructivist 5E model and checked by expert opinion. The article states that "The course contents were adapted to one of the constructivist approach models, 5E, in the e-learning environment, and an expert opinion was received to confirm its compliance." The environment is supported by multimedia elements and delivered through a Moodle interface, and its usability was evaluated with 42 teacher candidates.
@@ -38,8 +38,6 @@ A web-based learning environment built for the compulsory Scientific Research Me
 - scientific research methods course content
 
 ### Claims
-- [93 Percent Usability Test Success 5E Srm Environment](../claims/93-percent-usability-test-success-5e-srm-environment.md) [+M]
-- [Website Usability Scale Good Ratings](../claims/website-usability-scale-good-ratings.md) [+M]
 
 ## Patterns Used
 - [5E Instructional Model](../patterns/5e-instructional-model.md): structuring the Scientific Research Methods course content as the five-phase Engage–Explore–Explain–Elaborate–Evaluate constructivist cycle, adapted to the Moodle e-learning environment for teacher candidates

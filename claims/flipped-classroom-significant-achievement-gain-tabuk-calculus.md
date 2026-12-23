@@ -45,12 +45,11 @@ Quasi-experiment with a control group (taught traditionally, no video access) an
 
 
 ## Related Claims
-- [Flipped classroom instruction produced higher instructional material motivation scores than traditional instruction](flipped-classroom-higher-motivation-imms.md) — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-motivation-imms.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — related
 - [A blended/hybrid flipped calculus course with an FC Orientation module improved student learning performance and perceptions significantly over the traditional lecture format](spencer-2022-hybrid-fc-improved-performance.md) — a broader claim this one bears on
 - [No statistically significant difference in calculus achievement was found among students by major (medicine, applied medical science, engineering, computer science, science)](no-achievement-difference-by-major-flipped-calculus.md) — related
-- Active learning instruction produced significantly higher overall final exam scores than traditional lecture instruction in a preparatory-year writing and research course — related
 - [Medical students taught under the reformed biochemistry model (stomatology cohorts) earned significantly higher final-exam grades than traditionally taught peers (clinical medicine cohorts) across 2020–2022, with mean differences of 2.76–3.92 points](biochem-reform-higher-exam-scores-three-cohorts.md) — related
 - [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [Flipped classroom instruction produces higher post-test social connectedness scores than traditional lecturing among Saudi preparatory-year university students](flipped-classroom-raises-social-connectedness-preparatory-2019.md) — related

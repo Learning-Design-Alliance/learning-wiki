@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped classroom significantly improved pre-service teachers' perception and comprehension of English pronunciation on the Oxford listening test"
-description: "Flipped classroom significantly improved pre-service teachers' perception and comprehension of English pronunciation on the Oxford listening test"
+title: "Pre-service teachers' scores on an Oxford listening test of pronunciation perception rose after a flipped classroom course (no control result reported)"
+description: "Pre-service teachers' scores on an Oxford listening test of pronunciation perception rose after a flipped classroom course (no control result reported)"
 id: flipped-efl-pronunciation-perception-gain
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom significantly improved pre-service teachers' perception and comprehension of English pronunciation on the Oxford listening test
+# Pre-service teachers' scores on an Oxford listening test of pronunciation perception rose after a flipped classroom course (no control result reported)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -55,7 +55,7 @@ Birova L, Ruiz-Cecilia R and Guijarro-Ojeda JR (2023). Flipped classroom in EFL:
 
 `q2 · i?` · `causal · r1`
 
-T-test of pre/post Oxford listening scores for the experimental group after the flipped intervention: "the experimental group showed a significant improvement of 7.0 ± 1.7 (p < 0.0001, t = 4.154, df = 70)".
+T-test of pre/post Oxford listening scores for the experimental group after the flipped intervention, with no control-group result reported for this test: "the experimental group showed a significant improvement of 7.0 ± 1.7 (p < 0.0001, t = 4.154, df = 70)".
 
 > "As a group, the experimental group showed a significant improvement of 7.0 ± 1.7 (p < 0.0001, t = 4.154, df = 70)."
 
@@ -63,6 +63,4 @@ T-test of pre/post Oxford listening scores for the experimental group after the 
 
 
 ## Related Claims
-- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
-- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — related
-- Experimental and control intact classes were comparable in English level before treatment, with no significant OPT difference — related
+- [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related

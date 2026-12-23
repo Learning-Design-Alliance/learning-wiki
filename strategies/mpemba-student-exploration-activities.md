@@ -59,4 +59,4 @@ The article proposes a set of eight student investigation activities on cooling 
 -
 
 ## Key Sources
-- Marek Balážovič, Boris Tomášik. (2011). Mpemba Effect, Shechtman's Quasicrystals and Students' Exploring Activities. https://www.google.com/search?q=Mpemba+Effect+Shechtman%27s+Quasicrystals+and+Students%27+Exploring+Activities+Balazovic+Tomasik
+- Marek Balážovič, Boris Tomášik. (2011). Mpemba Effect, Shechtman's Quasicrystals and Students' Exploring Activities. [doi:10.1088/0031-9120/47/5/568](https://doi.org/10.1088/0031-9120/47/5/568)

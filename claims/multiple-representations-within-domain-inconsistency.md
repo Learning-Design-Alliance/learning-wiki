@@ -46,6 +46,5 @@ Observation from the coding process in experiment one: although every child had 
 
 
 ## Related Claims
-- Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels — related
 - [Nunes et al. spelling stages map onto RR representational levels: stage 2 with E1A, stage 3 with E1B, and stages 4-5 with E2 and E3](spelling-stages-map-onto-rr-levels.md) — related
 - [Spelling production and recognition accuracy both increase as representational explicitness increases from E1A to E3](accuracy-increases-with-representational-explicitness.md) — related

@@ -48,6 +48,5 @@ Discipline subgroup analyses of knowledge outcomes: medicine (n=3418, Hedges g =
 - [Digital blended learning shows no significant pooled knowledge effect overall, but a positive effect in the medicine subgroup](digital-blended-learning-mixed-effect.md) — related
 - [Flipped classroom significantly improves theoretical exam scores over lecture-based learning in Chinese undergraduate preventive medicine courses (pooled SMD 0.99)](fc-theoretical-exam-smd-099-preventive-medicine.md) — related
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — related
-- Most included studies sampled medical students (n=13), with few studies among nursing, pharmacy, physiotherapy, dentistry, or mixed disciplines — related
 - [Flipped and blended learning shows mixed effectiveness in diabetes education, dependent on learner preparation and integration with experiential practice](flipped-blended-mixed-preparation-dependent.md) — related
-- [Subject-level subgroup analyses show positive blended-learning effects in most courses but cannot rank disciplines](blended-learning-subgroup-subject-heterogeneous.md) — related
+- [Subject-level subgroup analyses show positive blended-learning effects in several basic medical courses but cannot rank disciplines](blended-learning-subgroup-subject-heterogeneous.md) — related

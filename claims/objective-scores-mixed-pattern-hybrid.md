@@ -61,7 +61,6 @@ Kruskal-Wallis H test across the four classes on objective scores, "χ2 = 28.713
 
 
 ## Related Claims
-- Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE — related
 - [Students taught with the fully developed HBOPPPS hybrid model earned significantly higher final examination total scores than students taught with offline BOPPPS or the immature hybrid model](hboppps-higher-final-exam-total-scores.md) — related
 - [HBOPPPS raised subjective-question scores significantly, but objective-question scores did not improve over offline BOPPPS](hboppps-subjective-not-objective-score-gains.md) — reports the opposite
 - [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

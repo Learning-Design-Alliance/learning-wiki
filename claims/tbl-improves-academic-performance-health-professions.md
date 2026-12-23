@@ -46,4 +46,4 @@ The review's narrative synthesis of 36 included studies (20 non-randomized exper
 
 
 ## Related Claims
-- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related
+- [Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study](tbl-improves-engagement.md) — related

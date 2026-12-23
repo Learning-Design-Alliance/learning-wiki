@@ -67,5 +67,5 @@ Repeated multivariate ANOVA on the randomized sample's pre- and post-interventio
 - [Web-based SRL training interventions produced statistically significant group by time interactions on the SRL subscales planning, self-motivation, volition, elaboration and metacognition, but not on goal-setting or reflection](web-based-srl-training-subscale-interactions-planning-metacognition-volition.md) — related
 - [The GenAI feedback group showed a statistically significant post-intervention improvement in the Task Strategies dimension of SRL compared with the tutor group](genai-feedback-improved-task-strategies-srl.md) — related
 - [Neither diary-keeping nor diary-plus-instruction improved university students' academic performance](no-academic-performance-improvement.md) — related
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](regulatory-support-no-increase-srl-aptitude.md) — related
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — related

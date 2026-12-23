@@ -67,6 +67,5 @@ Paired t-test on the intention scale: scores rose from "MI = 3.01 (SDI = 0.57)" 
 - [Attitude and subjective norm, but not self-efficacy or TPACK, significantly predicted pre-service teachers' behavioral intention to use digital incremental scaffolds](attitude-and-subjective-norm-predict-scaffold-intention.md) — related
 - [TPACK (β = 0.35) and attitude (β = 0.57) significantly predicted pre-service teachers' self-efficacy for using digital incremental scaffolds](tpack-and-attitude-predict-scaffold-self-efficacy.md) — related
 - [A guided asynchronous online training course produced a large increase in pre-service biology teachers' self-efficacy for using digital incremental scaffolds (d = 1.33)](online-training-raises-pst-self-efficacy-digital-scaffolds.md) — related
-- After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14) — related
 - [The online training significantly increased pre-service teachers' TPACK (d = 0.70) and subjective norm (d = 0.55), the latter with the smallest effect of the five constructs](online-training-raises-pst-tpack-and-subjective-norm.md) — related
 - [Teachers' attitudes toward GenAI tools significantly predict their behavioural intention to integrate them](attitude-predicts-intention-genai.md) — related

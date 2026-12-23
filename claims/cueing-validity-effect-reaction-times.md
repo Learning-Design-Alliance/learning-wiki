@@ -46,6 +46,5 @@ Repeated-measures GLM on spatial cueing reaction times in 72 participants showed
 
 ## Related Claims
 - [Reaction times differ significantly across all three cue conditions, with fastest RT for valid cues and slowest for no-cue stimuli](rt-differs-across-cue-conditions.md) — related
-- A significant main effect of stimuli category exists on reaction time in the Posner cue task — a broader claim this one bears on
 - [Goal-relevant stimuli acquired a larger conditioned response than goal-irrelevant stimuli during Pavlovian aversive conditioning](goal-relevance-larger-conditioned-response-acquisition.md) — related
 - [Participants with high achievement motivation showed a learning bias toward goal-relevant stimuli, whereas participants with lower achievement motivation did not](high-achievement-motivation-learning-bias-simple-slopes.md) — related

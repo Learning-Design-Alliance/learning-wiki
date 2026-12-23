@@ -66,7 +66,7 @@ Rasch mean-squares analysis showed S5 (infit 1.79, outfit 1.77) and H2 (infit 1.
 
 ## Related Claims
 - [The vast majority of Spanish Math (91%) and Reading (98%) items show no misfit across fall, winter, and spring terms](spanish-items-longitudinal-fit-no-misfit.md) — related
-- [Items flagged as DIF in booklet comparisons displayed non-uniform DIF in their item characteristic curves](flagged-dif-items-displayed-non-uniform-dif.md) — related
+- [The four items flagged as DIF under every method and purification condition displayed non-uniform DIF in their item characteristic curves](flagged-dif-items-displayed-non-uniform-dif.md) — related
 - [DIF analyses indicate the vast majority of MAP Growth items show negligible differential item functioning across gender and racial/ethnic groups](map-growth-negligible-dif-gender-race-ethnicity.md) — related
 - [Most Spanish test items show negligible differential item functioning across gender and Hispanic–White comparisons](spanish-dif-negligible-most-items.md) — related
 - [The overall CT–PCK Survey functioned similarly across teacher characteristic groups, though some items showed raw differential item functioning above 0.64 logits](ct-pck-dif-dtf-findings.md) — related

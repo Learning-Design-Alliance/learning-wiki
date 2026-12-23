@@ -50,15 +50,9 @@ Analysis of California Commission on Teacher Credentialing 2021–22 and 2022–
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Residencies recruit a more diverse teacher workforce than typical entry pathways — related
 - [Residency graduates report strongly positive perceptions of their preparation, and principals tend to perceive them as more effective than other novice teachers](residency-graduates-perceived-effective.md) — related
-- Candidates of color complete Michigan teacher preparation programs at lower rates than they enroll: nearly 20% of enrollees but only 12% of completers in 2022-23 were people of color — related
 - [Teacher residency programs enroll a more diverse candidate pool than traditional preparation programs, per a national comparison for 2016–17.](residencies-enroll-more-candidates-of-color.md) — related
-- TRGP-funded residents made up between 20 and 40 percent of all California residents between 2020-21 and 2022-23, and about 11 percent of teacher preparation completers self-identified as residency-prepared in 2022-23 — related
-- California publicly reports school-level educator workforce race data but lags two years and publishes no data on preparation-program candidates, completers, or retention of educators of color — related
-- Claremont's resident cohort grew from 5 residents in 2020 to 34 full-time residents in 2022–23 and became increasingly diverse — a narrower finding that bears on this claim
 - [CSUB residency participants are more racially diverse than California's general teacher population and better reflect the diversity of CSUB's student body than other credentialing pathways](csub-residencies-diversify-teacher-workforce.md) — a narrower finding that bears on this claim
-- Tennessee's educator diversity efforts leave two recruitment pathways unfunded: minority serving institutions and teacher academies/dual enrollment — related
 - [The Teacher Residency Grant Program supported nearly 1,400 funded residents through 2023, with residency programs graduating nearly 5,000 residents between 2021 and 2024, many in shortage fields and most residents people of color](trgp-supported-residents-shortage-fields.md) — related
 - [Targeted recruitment of teacher leaders is associated with candidates more likely to become and remain principals](targeted-principal-candidate-recruitment-outcomes.md) — related
 - [Alder nearly doubled the proportion of enrolled residents from historically underrepresented groups, from 45% in 2010–11 to 83% in 2022–23](alder-underrepresented-enrollment-growth.md) — a narrower finding that bears on this claim

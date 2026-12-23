@@ -46,9 +46,7 @@ Prospective observational comparison of 369 ischemic stroke patients (247 pre-in
 
 
 ## Related Claims
-- Median door-to-groin puncture times exceeded the AHA 90-minute goal in both the pre- and post-intervention periods — related
 - [Proportions of patients meeting door-to-CT and door-to-needle targets did not differ significantly between pre- and post-intervention periods](stroke-metric-goal-proportions-no-difference.md) — related
 - [EM and neurology residents showed substantial agreement on NIHSS scores during the dual-scoring pilot](em-neurology-resident-nihss-substantial-agreement.md) — related
 - [NIHSS certification is associated with higher stroke knowledge scores among nurses and with staying current with best practices, per the review's cited evidence](nihss-certification-enhances-nursing-practice.md) — related
 - [Instructor-led online NCD training increased health professionals' knowledge, as in the Catalonian EMS stroke course](instructor-led-online-ncd-knowledge-gains.md) — related
-- Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience — related

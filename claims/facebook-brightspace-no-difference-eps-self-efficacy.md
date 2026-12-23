@@ -61,7 +61,7 @@ Descriptive result from the same quasi-experimental pretest–posttest study: '8
 > "However, 80% of the students improved their self-efficacy in public speaking English, regardless of the platform."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: the same means and SDs (7.75, 1.48; 7.63, 0.98) are printed for both self-efficacy scales, they exceed the 5-point maximum of the public speaking scale, and 75% of 15 students is not a whole number.
 
 ## Related Claims
 - [Peer feedback interactions on Facebook and Brightspace produced no statistically significant difference in learners' peer feedback self-efficacy](facebook-brightspace-no-difference-peer-feedback-self-efficacy.md) — related

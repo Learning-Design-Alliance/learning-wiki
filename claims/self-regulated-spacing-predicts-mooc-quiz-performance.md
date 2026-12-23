@@ -48,5 +48,5 @@ Regression analysis of MOOC log data from 747 course completers, with student an
 ## Related Claims
 - [Higher-ability students are more likely to space their study in a self-regulated online course](higher-ability-students-space-more.md) — related
 - [Students who spaced their study more also performed better on the MOOC final exam](spacing-predicts-final-exam-mooc.md) — related
-- [Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals](retention-interval-no-spacing-interaction.md) — related
+- [Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval](retention-interval-no-spacing-interaction.md) — related
 - [The positive relationship between spacing and quiz performance is greater for students who complete fewer activities](spacing-buffers-passive-learning.md) — related

@@ -55,5 +55,4 @@ A generalized linear mixed-model analysis across six quarters of Biology 180, wi
 - [Active learning narrows achievement gaps for disadvantaged and underrepresented students](active-learning-narrows-achievement-gaps.md) — related
 - [Student academic ability varied across quarters but not systematically with changes in course structure](student-ability-varied-not-with-structure.md) — related
 - [Drop rates did not vary with course structure except for an increase in the final high-enrollment quarter](drop-rate-stable-except-autumn-2009.md) — related
-- In preintervention quarters, PEER students received lower first-exam scores than their classmates in introductory biology — related
-- [Prescribed active-learning course designs significantly lowered the failure rate in introductory biology compared with a modified Socratic version of the same course](prescribed-active-learning-lower-failure-rate-biology.md) — a narrower finding that bears on this claim
+- [The failure rate in introductory biology was lower in the first term of prescribed active learning than in an earlier version of the course (10.9% vs. 15.6%), but the difference was not significant in the repeat term](prescribed-active-learning-lower-failure-rate-biology.md) — a narrower finding that bears on this claim

@@ -47,5 +47,4 @@ Video coding analysis of 30 students recorded in 5-s segments during the collabo
 
 ## Related Claims
 - [Posterior alpha power is higher during idle and off-task states than during on-task states in cooperative learning](alpha-higher-idle-offtask-than-ontask.md) — related
-- [High-school students in cooperative learning appear on-task about 60% of the time, off-task 11%, and idle 13%](on-task-60-percent-cooperative-learning.md) — related
 - [Theta power is higher during on-task than idle or off-task states, but is a less robust engagement indicator than alpha power](theta-higher-ontask-than-idle-offtask.md) — related

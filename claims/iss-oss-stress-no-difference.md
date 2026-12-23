@@ -73,5 +73,5 @@ Post hoc analysis showing simulation-based medical education triggered objective
 - [Both simulation settings produced a similar knowledge gain of approximately 13 percentage points from pre to post training](sim-knowledge-gain-13-percent-both-settings.md) — related
 - [Positive and negative factors in simulation (practical organisation, cases, reversed hierarchies, involvement, debriefing) were unrelated to the ISS or OSS setting](simulation-factors-unrelated-to-setting.md) — related
 - [Salivary cortisol responses did not differ between AR and manikin simulations](cortisol-no-difference-ar-manikin.md) — related
-- [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related
+- [No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training](stai6-change-no-difference-btsf-em-residents.md) — related
 - [Loose parts play reduced salivary cortisol acutely during the 24th session, with no overall pre–post or between-group differences](lpp-acute-cortisol-decrease-24th-session.md) — related

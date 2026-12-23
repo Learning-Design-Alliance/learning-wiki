@@ -48,9 +48,7 @@ Mixed-effects linear regression of Uganda National Examination Board examination
 - [Among Ugandan secondary school girls, menstrual pain during the last menstrual period is associated with increased school absence overall and during menstruation.](menstrual-pain-associated-increased-school-absence-uganda.md) — related
 - [Qualitative interviews suggest menstrual pain hinders school engagement, leading to reduced class attendance and participation, and that education sessions dispel misconceptions and increase confidence.](qualitative-pain-hinders-engagement-misconceptions.md) — related
 - [Poorer mental health, menstrual knowledge, knowledge of pain management and menstrual self-efficacy are associated with lower use of effective pain management and lower reported pain relief.](mental-health-knowledge-self-efficacy-pain-management.md) — related
-- The association between menstrual pain and school absence differed by oral contraceptive use, though without statistical evidence of interaction — related
 - [Menstrual pain shows a weaker and less consistent association with educational attainment than heavy or prolonged bleeding](menstrual-pain-gcse-attainment-weaker.md) — related
 - [Severe menstrual pain in adolescence is associated with more school absence, including persistent absence](menstrual-pain-school-absence-alspac.md) — related
 - [Heavy or prolonged menstrual bleeding in adolescence is associated with more school absence, including persistent absence of 10% or more](heavy-menstrual-bleeding-school-absence-alspac.md) — related
-- Complete-case sensitivity analyses attenuated some associations, with no evidence for pain and achieving five A*-C grades — related
 - [Perceived pain relief is associated with less menstruation-related school absence, while use of effective pain management strategies shows no evidence of association with absenteeism.](pain-relief-associated-less-menstruation-absence.md) — related

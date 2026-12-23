@@ -47,5 +47,4 @@ Results section comparison on the same UC Merced capstone datasets (Fall 2023 an
 ## Related Claims
 - [Manual team formation required over 20 hours of instructor effort, while the algorithm produced assignments in milliseconds](algorithm-reduces-instructor-workload-milliseconds.md) — related
 - [A dynamic skill-weighted matching algorithm achieves higher percentage of skills fulfilled than manual and random assignment across both evaluated semesters](dynamic-skill-matching-higher-skill-coverage.md) — related
-- MAB assignment yields higher average rewards (student outcomes) than uniform random assignment during experiments — related
 - [Former capstone students' team-formation priorities centered on interesting topics, preferred teammates, and skill or career alignment](student-team-formation-priorities-survey.md) — related

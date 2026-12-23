@@ -46,4 +46,3 @@ Secondary analysis of provincial simulation programme evaluation pre- and post-s
 - [Facilitators to interprofessional socialisation among healthcare educators include educator role, individual personalities, institutional encouragement, pre-existing relationships and interprofessional work settings](facilitators-to-interprofessional-socialisation.md) — related
 - [No significant relationships were found between demographic co-variates and interprofessional socialisation scores](no-significant-covariate-relationships-with-is-scores.md) — related
 - [Opportunities to strengthen interprofessional socialisation include enhanced institutional support, opportunities for socialisation and more collaboration](opportunities-to-strengthen-interprofessional-socialisation.md) — related
-- Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators — related

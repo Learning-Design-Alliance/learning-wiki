@@ -47,7 +47,5 @@ Descriptive policy analysis in the background section of the case study. The art
 
 ## Related Claims
 - [Graduate enrolment in physics at the four partner universities is small relative to undergraduate enrolment, challenging continuity of the educational pathway](small-graduate-enrolment-physics-romania.md) — related
-- US public education could lose $11.5 billion in annual state revenues by 2030–31 as enrollment declines, with 40 states and DC projected to see further declines — related
 - [Per-student special education costs fall with enrollment up to an ideal size, then rise as diseconomies of scale set in](special-education-economies-of-scale-ideal-enrollment.md) — related
 - [A nationally coordinated inter-university master's programme in high-energy physics completed its first academic year, demonstrating the feasibility of the collaborative model](nmp-hep-first-year-feasibility.md) — related
-- 68 percent of K–12 districts experienced enrollment declines between 2018–19 and 2023–24 while still operating roughly the same number of schools — related

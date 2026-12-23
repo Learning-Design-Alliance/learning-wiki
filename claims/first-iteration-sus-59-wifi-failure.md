@@ -62,8 +62,7 @@ Task-level results from the same Wizard-of-Oz evaluation showed WiFi connection 
 > "One negative result is that none of the participants succeeded in connecting to WiFi (task number 5) using the standard Android user interface."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: the text says 61% of participants had difficulty recovering from mistakes, but Table 5 shows 39% agree, 36% neutral, 25% disagree: neutral answers were counted as difficulty
 
 ## Related Claims
-- [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](final-system-sus-78-6-field-trials.md) — related
-- [Second mobile application iteration improved SUS rating from 59 to 75 after design simplification](second-iteration-sus-75-improvement.md) — related
+- [The simplified second iteration of the mobile application was rated 75 on SUS by four users, against 59 for the first iteration from four other users](second-iteration-sus-75-improvement.md) — related

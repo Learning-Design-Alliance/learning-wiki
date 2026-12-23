@@ -17,7 +17,7 @@ sources:
 # Toolbox assignments applying taught reading strategies directly to the paired content course material
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 After in-class demonstration of strategies such as vocabulary development systems, information processing, textbook reading, exam preparation, metacognition, and critical thinking, students complete a toolbox assignment applying the learned strategies to the environmental science textbook for the next class. The article reports that "Students enjoyed these assignments and reported a positive impact on their environmental science scores." Appendix examples include SEE-I vocabulary cards, a self-scored exam-readiness activity, and Socratic questioning.
@@ -44,9 +44,8 @@ After in-class demonstration of strategies such as vocabulary development system
 
 ## Claims
 
-- [Under-prepared students in a paired reading-plus-content course model made statistically significant pre-to-post gains on six of seven ELLI lifelong learning dimensions, with Learning Relationships the exception](../claims/paired-course-significant-elli-gains-six-dimensions.md) [+W]
+- [Under-prepared students in a paired reading-plus-content course reported significant pre-to-post gains on six of seven ELLI lifelong learning dimensions (a self-report inventory), with Learning Relationships the exception](../claims/paired-course-significant-elli-gains-six-dimensions.md) [+W]
 - [Paired-course students achieved an 84% success rate in environmental science and an 84% fall-to-spring retention rate versus 73% for a similar-SAT comparison group](../claims/paired-course-success-and-retention-rates.md) [+W]
-- [Students were highly satisfied with the paired course model and its components, with 100% willing to advise a new student to take the paired courses](../claims/paired-course-high-student-satisfaction.md) [+W]
 
 ## Related Strategies
 

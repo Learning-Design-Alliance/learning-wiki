@@ -40,7 +40,7 @@ The report organizes the AI embedded in early literacy products into four types:
 ### Claims
 
 - [Educators report ASR features can be inaccurate for learners' diverse accents, dialects, and speech patterns](../claims/asr-inaccuracy-diverse-accents.md) [-W]
-- [ASR transcription serves as a diagnostic tool identifying individual learners' pronunciation errors, with function words most commonly mispronounced](../claims/asr-diagnostic-identification-pronunciation-errors.md) [+M]
+- [ASR transcripts flagged individual Korean learners' pronunciation errors, which the authors suggest could make ASR a diagnostic tool; errors with function words were most common](../claims/asr-diagnostic-identification-pronunciation-errors.md) [+M]
 - [Students responded positively to ASR pronunciation training and the Rainbow passage, but were mixed on technical aspects of recording and voice typing](../claims/positive-student-response-asr-pronunciation-training.md) [+M]
 
 ## Related Theories

@@ -43,7 +43,7 @@ The review reports, citing Feudner et al., an RCT (n = 63: 32 residents, 31 medi
 > "A randomised controlled trial (RCT) by Feudner et al. showed that those who trained with the Eyesi achieved significant improvements in their capsulorhexis performance in the wet lab compared with the no-training, control group [14]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 defines level 4 as target effects and level 5 as collateral effects, but the abstract calls the Eyesi's level 5 'target effects'.
 
 ## Related Claims
 - [A randomised controlled trial reported within the review found virtual reality training was comparable to wet-lab training for residents' first capsulorhexis in the operating room.](virtual-reality-training-comparable-to-wet-lab-capsulorhexis.md) — related

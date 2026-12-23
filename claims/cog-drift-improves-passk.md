@@ -45,6 +45,5 @@ Pass@k analysis in Section 6, Figure 3: pass@k plotted for k from 1 to 128 using
 
 
 ## Related Claims
-- Cog-DRIFT outperforms GRPO and guided-exploration baselines, unlocking gains on originally unsolvable problems (+10.11% Qwen, +8.64% Llama on BigMath-Hard) — related
 - [Learning from reformulated problems transfers back to original open-ended hard problems, and more generative formats transfer better](reformulation-transfers-back-to-open-ended.md) — related
 - [Exposure to a diverse mixture of reformulations is critical for transfer; single-format training does not improve over no training](reformulation-diversity-critical.md) — related

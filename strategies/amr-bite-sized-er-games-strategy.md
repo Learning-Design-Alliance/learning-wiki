@@ -17,7 +17,7 @@ sources:
 # Design escape room games that break complex One Health threats like antimicrobial resistance into bite-sized units for medical and veterinary curricula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 3 studies (2 design, 1 review), `q2`–`q3` · 0 of 3 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (1 review, 1 design), `q2` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The review recommends designing educational escape rooms that address broad global health threats such as antimicrobial resistance, arguing such games 'can effectively break complex topics into manageable' bite-sized units that increase motivation and enhance knowledge acquisition, skills, and attitudes. It grounds this in ERs' capacity to simulate real-world, collaborative, interdisciplinary problem-solving scenarios, and positions targeted games as a way to enrich medical and veterinary curricula.
@@ -42,10 +42,9 @@ The review recommends designing educational escape rooms that address broad glob
 ## Claims
 
 - [Escape room participants scored significantly higher on final exams than non-participants in a quasi-experimental human physiology study](../claims/carrasco-er-participants-higher-final-exam.md) [+W]
-- [Educational escape rooms increase medical students' engagement, motivation, knowledge, and confidence](../claims/er-engagement-motivation-knowledge-gains.md) [+W]
+- [Reviewed studies, most of them single-group, report higher engagement, motivation, knowledge and confidence among medical students after educational escape rooms](../claims/er-engagement-motivation-knowledge-gains.md) [+W]
 - [In the review's included dermatology study, the medical escape room was equally effective as case-based learning, with a significant post-test increase in the ER group](../claims/faysal-er-vs-cbl-dermatology-posttest.md) [+W]
 - [Paediatric radiology escape room knowledge gains were sustained at a two-week follow-up in the review's included study](../claims/liu-pediatric-radiology-sustained-retention.md) [+W]
-- [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](../claims/escape-room-student-satisfaction.md) [+W]
 - [A research-based escape room was rated 3.7 ± 0.31 out of 5 for overall experience by health professions student participants](../claims/morad-escape-overall-experience-rating.md) [+W]
 
 ## Related Patterns

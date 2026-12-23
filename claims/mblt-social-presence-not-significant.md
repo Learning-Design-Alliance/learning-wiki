@@ -49,7 +49,6 @@ Mann-Whitney U comparison of CoI social presence scores between control and expe
 - [The metaverse intervention produced significantly larger L2 vocabulary learning gains than traditional technology-based instruction, with a large effect size](mblt-larger-vocabulary-learning-gains.md) — related
 - [Metaverse-based vocabulary lessons significantly increased teaching, cognitive, and overall presence relative to traditional instruction](mblt-teaching-cognitive-overall-presence-gains.md) — related
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](mblt-user-engagement-descriptive-profile.md) — related
-- [Pre-training first aid test scores showed no statistically significant difference between the metaverse and traditional teaching groups (P = 0.134)](pretraining-first-aid-scores-equivalent-groups.md) — related
 - [Social presence elicited by virtual humans did not differ significantly between the VH-VR and VH-MR conditions](social-presence-vh-vr-vh-mr-no-difference.md) — related
 - [The STEM-focused metaverse approach marginalizes humanities and social sciences, where in-person interaction remains crucial](metaverse-stem-focus-marginalizes-humanities.md) — related
 - [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related

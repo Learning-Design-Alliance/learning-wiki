@@ -66,7 +66,6 @@ The paper cites the O'Connor et al. (2000) adoption study of Romanian orphans: l
 ## Related Claims
 - [Estimated technologies show self-productivity and complementarity, with sensitive periods differing by skill type: early for cognitive, later for noncognitive skills](estimated-technology-self-productivity-complementarity.md) — a narrower finding that bears on this claim
 - [Socioemotional (noncognitive) skills foster cognitive skills, and early programs can boost adult social performance without permanently raising IQ](noncognitive-skills-foster-cognitive-perry.md) — a narrower finding that bears on this claim
-- Age of second-language acquisition relates to cortical thickness differences in the inferior frontal gyrus among bilinguals — related
 - [Children aged two to three acquire language more rapidly without teaching than college students taught by methods derived from older psychology](child-language-acquisition-outpaces-taught-college-students.md) — a narrower finding that bears on this claim
 - [Academic and nonacademic skills developed in preschool and early elementary years are foundational to important longer-term outcomes](early-years-skills-foundational-longer-term-outcomes.md) — a broader claim this one bears on
 - [Verbal analytical ability is not a significant predictor of second language success for childhood arrivals](verbal-analytical-ability-not-predictor-childhood-arrivals.md) — related

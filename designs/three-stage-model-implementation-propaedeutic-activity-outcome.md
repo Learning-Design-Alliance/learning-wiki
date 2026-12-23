@@ -56,4 +56,4 @@ The method of implementing the structural-functional model for teachers' profess
 -
 
 ## Key Sources
-- Elena A. Shakuto, Evgenij M. Dorozhkin and Anastasia A. Kozlova. (2016). Management of Teacher Scientific-Methodical Work in Vocational Educational Institutions on the Basis of Project-Target Approach. International Journal of Environmental & Science Education, 11(16), 8834-8845. https://creativecommons.org/licenses/by/4.0/
+- Elena A. Shakuto, Evgenij M. Dorozhkin and Anastasia A. Kozlova. (2016). Management of Teacher Scientific-Methodical Work in Vocational Educational Institutions on the Basis of Project-Target Approach. International Journal of Environmental & Science Education, 11(16), 8834-8845. https://eric.ed.gov/?id=EJ1118908

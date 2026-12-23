@@ -78,6 +78,5 @@ ANCOVA of English expressive vocabulary (Woodcock-Johnson III Picture Vocabulary
 - [Group differences in receptive language did not hold when controlling for SES, and receptive language was the covariate retained in the main analyses](receptive-language-group-differences-ses-mediated.md) — related
 - [Simultaneous and sequential DLL learners show opposite vocabulary patterns in English versus the home language](simultaneous-sequential-vocabulary-differences.md) — related
 - [Bilingual children score higher in English than Spanish, with the language effect larger in the expressive modality](english-spanish-language-by-modality-interaction.md) — related
-- Monolingual and bilingual kindergarteners differ in English oral proficiency screening performance even after meeting the same inclusion cutoff — related
 - [Bilingual children on average have lower skill in each language than monolinguals, but equal or exceed monolinguals in total language knowledge across both languages](bilingual-per-language-lag-total-knowledge-equal.md) — related
 - [Low SES Latino dual language learners at ages 4-5 score one to two standard deviations below monolingual norms in receptive and expressive vocabulary and auditory comprehension](latino-dual-learners-school-readiness-gap.md) — a narrower finding that bears on this claim

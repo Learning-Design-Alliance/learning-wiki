@@ -49,7 +49,6 @@ Bayesian network meta-analysis of method satisfaction degree reported in 2 studi
 - [For literature reading ability in TACE teaching, PBL combined with CBL ranked best, followed by PBL alone](pbl-cbl-best-literature-reading-ability-tace.md) — related
 - [In TACE clinical teaching in China, combining PBL and CBL shows more effectiveness than other compared teaching methods across nine measured outcomes](pbl-cbl-combination-most-effective-tace-teaching.md) — a broader claim this one bears on
 - [For clinical thinking capacity in TACE teaching, PBL combined with CBL ranked best, followed by CBL alone](pbl-cbl-best-clinical-thinking-capacity-tace.md) — related
-- [For learning interest and learning efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
-- [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone](pbl-tbl-best-practical-skills-scores-tace.md) — related
-- [Students were generally satisfied with the PBL approach across the included studies](pbl-medical-psychology-student-satisfaction.md) — related
+- [For questionnaire-rated learning interest and efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL, with PBL plus TBL tested in only one study](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
+- [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study](pbl-tbl-best-practical-skills-scores-tace.md) — related
 - [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](lt-student-satisfaction-high-french-literature.md) — related

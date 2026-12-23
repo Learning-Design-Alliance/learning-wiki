@@ -46,10 +46,7 @@ Pre/post survey administration by teachers across the five terms (217 responses 
 
 ## Related Claims
 - [Math circle participants reported positive mathematics attitudes, with most respondents indicating mathematics was important, interesting, liked, and that they felt confident solving problems](math-circle-positive-attitude-survey.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Post-session survey responses indicated students found the session relevant and worthwhile, valuing database search skills and citation management software](post-session-survey-perceptions-positive.md) — related
-- Most integrated-course participants reported the format maximized learning time, inspired interest, enhanced understanding of key concepts, and allotted theory-practice time appropriately — related
-- VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again — related
 - [The scGY program affirmed or strengthened most participants' intent to pursue a healthcare career, while helping a few rule the path out](scgy-career-affirmation-and-exploration.md) — related
 - [Students responded positively to the transiting-planet inquiry activity, with 90% writing positive post-activity survey responses](transiting-planets-inquiry-90-percent-positive-feedback.md) — related
 - [Approximately two-thirds of pilot students affirmed learning biology-relevant lab skills, with negative responses disappearing by spring](nexus-labs-biology-relevant-skills-perception.md) — related
@@ -69,7 +66,6 @@ Pre/post survey administration by teachers across the five terms (217 responses 
 - [Research indicates typical physics lab courses do not reach desired learning goals](typical-lab-courses-do-not-reach-goals.md) — related
 - [Interns reported enhanced skills toward a STEM career and a majority wanted to pursue particle physics research after their undergraduate degree](internship-enhanced-stem-skills-particle-physics-intent.md) — related
 - [A significant majority of interns expressed willingness to share their research experience with prospective interns during future informational webinars](interns-willing-share-experience-webinars.md) — related
-- Annual student feedback reports at least 70% felt more confident and enthusiastic about pursuing a STEM career — related
 - [Astronomy coursework can both inspire choice of the major and, when lacking, undermine confidence and persistence](coursework-astronomy-choice-persistence.md) — related
 - [Students who engage with STEM professionals and science-related activities are more likely to pursue STEM degrees, per figures a report cites](stem-engagement-increases-degree-pursuit.md) — related
 - [Tutor communication engagement correlated positively with students' motivation to pursue a STEM career](tutor-engagement-stem-motivation-correlation.md) — related
@@ -79,7 +75,4 @@ Pre/post survey administration by teachers across the five terms (217 responses 
 - [Intro2QC workshop sessions received positive informal feedback, with a large majority of responders rating the workshop experience 8 or higher out of 10](intro2qc-positive-informal-feedback.md) — related
 - [First-year students reported learning about relativity and increased interest from the Real Time Relativity simulation laboratory](rtr-students-reported-learning-and-interest.md) — related
 - [In the pilot cohort's summative assessment, 100% of students felt the lab should be a required curriculum element and 100% felt they gained valuable transferable skills, while the response on lab rigor was mixed.](iron-oxide-lab-summative-assessment-positive-response.md) — related
-- Students reported the PCTO research experience as formative and as shaping their interest in research careers — related
 - [The course shaped career and interest goals for most students, while 15% reported learning they do not want to pursue a research career](phage-discovery-career-goal-influence.md) — related
-- Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia — a narrower finding that bears on this claim
-- Most students report positive attitudes toward STEM-based instruction for soft-skills development — related

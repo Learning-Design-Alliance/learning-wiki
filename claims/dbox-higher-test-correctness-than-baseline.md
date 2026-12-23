@@ -42,7 +42,7 @@ Within-subjects user study with 24 participants comparing DBox against a baselin
 
 
 ## Related Claims
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — a broader claim this one bears on
 - [In math problem solving, a tutor LLM alone significantly improved unassisted test accuracy over no-agent control, while peer-like error agents alone did not reach significance](tutor-alone-significant-peers-alone-not-math.md) — related
 - [In a randomized experiment on fraction problems, participants who used an AI assistant solved fewer unassisted test problems and skipped more than control participants](ai-assistance-impairs-unassisted-fraction-performance-exp1.md) — reports the opposite

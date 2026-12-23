@@ -9,7 +9,6 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-05
 sources:
   - id: er-2017
     resource: "https://doi.org/10.13189/ujer.2017.050516"
@@ -33,10 +32,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2017 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The jigsaw group's mean rose 22.18 points from pre-test (X= 62.17) to final test (X= 83.70), a dependent t test difference of t= -18.320, p (.000) <.05. [→ Er 2017](#er-2017)
+`q2 i?` The jigsaw group's mean rose from 62.17 at pre-test to 83.70 at final test (the article prints the rise as 22.18 points, but these means differ by 21.53), a dependent t test difference of t= -18.320, p (.000) <.05. [→ Er 2017](#er-2017)
 `q2 i?` The control group's mean rose 10.66 points from pre-test (X= 61.30) to final test (X= 71.96), significant at t= -8.662, p (.000)<.05. [→ Er 2017 (2)](#er-2017-2)
 
 ## Evidence
@@ -62,11 +61,9 @@ Within-group dependent t test in the traditionally taught control group (n=23): 
 > "It can be see that there is a 10.66 point increase between the ari thmetic average of the preliminary test results (X= 61.30) and final test results (X= 71.96) of the students in the control group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: final-test t = 41.318 for means 83.04 and 71.96 (SD 6.61 and 6.17, n = 23 each), which give t of about 5.9; the jigsaw final mean is 83.70 in Table 7 and 83.04 in Table 8; the 22.18-point rise matches neither.
 
 ## Related Claims
-- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
-- Both groups improved significantly from pre-test to post-test, but the blended learning group's average gain (16.11) was roughly twice the control group's gain (9.62) — related
 - [Fourth graders taught science with the Jigsaw strategy acquired more scientific concepts than peers taught the traditional way](jigsaw-improves-scientific-concept-acquisition-fourth-grade.md) — related
 - [Teaching 7th-grade social studies with the jigsaw technique produced higher post-test achievement scores than traditional instruction](jigsaw-higher-achievement-science-within-time.md) — related
 - [The jigsaw group showed a statistically significant pre-to-post achievement gain, while the tutorial group's within-group gain was not statistically significant](jigsaw-within-group-achievement-gain-dental.md) — related

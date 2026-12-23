@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` Extensive interventions for students with reading difficulties yielded a mean ES of 0.10 on reading comprehension outcomes. [→ Al Otaiba 2023](#al-otaiba-2023)
+`q3 i0` Extensive interventions (75 or more sessions) for students with reading difficulties in Grades 4-12, not upper elementary alone, yielded a mean ES of 0.10 on reading comprehension outcomes. [→ Al Otaiba 2023](#al-otaiba-2023)
 `q3 i0` In the upper-elementary-focused synthesis, the mean effect on standardized foundational outcomes was 0.09, with only unstandardized outcomes (ES = 0.83) significant. [→ Al Otaiba 2023 (2)](#al-otaiba-2023-2)
 
 ## Evidence
@@ -46,7 +46,7 @@ Al Otaiba, S., McMaster, K., Wanzek, J., & Zaru, M. W. (2023). What We Know and 
 
 `q3 · i0` · `review · r2`
 
-Meta-analysis of extensive reading interventions for students with identified learning disabilities and/or reading difficulties; it reported "a mean ES of 0.10 of extensive interventions on reading comprehension outcomes" (ES = 0.10, a very small effect).
+Meta-analysis of extensive reading interventions (75 or more sessions) for students in Grades 4-12 with identified learning disabilities and/or reading difficulties; it reported "a mean ES of 0.10 of extensive interventions on reading comprehension outcomes" (ES = 0.10, a very small effect).
 
 > "Wanzek et al. (2013) reported a mean ES of 0.10 of extensive interventions on reading comprehension outcomes."
 

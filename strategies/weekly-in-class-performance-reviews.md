@@ -52,4 +52,4 @@ The author recommends that teachers using self-directed computer applications im
 -
 
 ## Key Sources
-- Whitaker, J. T. (2016). Evaluating the Effectiveness of Computer Applications in Developing English Learning. International Journal of Environmental & Science Education, 11(18), 12947-12958. http://creativecommons.org/licenses/by/4.0/
+- Whitaker, J. T. (2016). Evaluating the Effectiveness of Computer Applications in Developing English Learning. International Journal of Environmental & Science Education, 11(18), 12947-12958. https://eric.ed.gov/?id=EJ1126629

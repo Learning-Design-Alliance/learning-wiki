@@ -17,7 +17,7 @@ sources:
 # Adopt DPBL as an alternative teaching approach in higher education courses
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends DPBL as an alternative to pure direct instruction in higher education: "Therefore, DPBL approach was suggested as an alternative approach for teaching process." Implementation follows the three-phase sequence, blending explicit lecturer explanation with group problem identification, real-world problem solving, and a closing summary. The article states "this model was simple and easy to be implemented in the classroom."
@@ -46,8 +46,7 @@ The article recommends DPBL as an alternative to pure direct instruction in high
 
 - [Students reported lower difficulty in the DPBL approach than in the direct instruction approach](../claims/dpbl-lower-student-difficulty-than-direct-instruction.md) [+W]
 - [Third-year Computer Networks students at an Indonesian university responded more positively to the DPBL teaching approach than to direct instruction](../claims/dpbl-more-positive-student-response-than-direct-instruction.md) [+W]
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+W]
-- [Lecturers rated DPBL activities as appropriate and effective for improving creative thinking and teamwork skills](../claims/lecturers-rated-dpbl-appropriate-and-effective.md) [+W]
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](../claims/dpbl-outperformed-direct-instruction-outcomes.md) [+W]
 
 ## Related Patterns
 - [Direct Problem-Based Learning (DPBL)](../patterns/direct-problem-based-learning.md): carries out the whole pattern

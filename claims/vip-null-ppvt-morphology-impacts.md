@@ -50,8 +50,6 @@ In the same WWC subsample analysis of the randomized controlled trial, the PPVT-
 ## Related Claims
 - [VIP shows potentially positive effects on reading achievement for fifth-grade English language learners (effect size 0.50, not statistically significant)](vip-potentially-positive-reading-achievement.md) — related
 - [VIP produces a statistically significant effect on Word Mastery (taught-word definition selection) for English language learners, effect size 1.03](vip-word-mastery-significant-effect.md) — related
-- Morphology+ showed larger positive effects in the informational text (+0.17) and vocabulary (+0.18) subdomains than the overall reading effect — related
-- Content-Focused Coaching shows a larger effect for English learners (+0.46) than for non-English learners (+0.18) — related
 - [The intervention showed substantively important but WWC-unconfirmed effects on English language development, with non-significant CTBS Language and Writing outcomes](ic-ll-english-language-development-unconfirmed.md) — related
 - [Tier-2 vocabulary intervention had no effect on standardized measures of overall vocabulary knowledge (posttest PPVT)](tier2-intervention-no-effect-standardized-vocabulary.md) — related
 - [The intervention showed no significant effect on the canonical PPVT form B general vocabulary measure](ppvt-b-null-vocabulary-effect.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections
-description: BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections
+title: "In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions"
+description: "In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions"
 id: boppps-advantage-single-choice-only
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections
+# In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -46,7 +46,7 @@ Mann-Whitney U tests comparing final examination submodules between experimental
 
 ## Related Claims
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
-- [Talking story books significantly improved Saudi young EFL learners' understanding of talking-story-book content relative to the control group](talking-story-books-understanding-true-false.md) — related
+- [Saudi young EFL learners taught with talking story books scored higher on true-false questions about the stories than a control group taught traditionally](talking-story-books-understanding-true-false.md) — related
 - [No statistically significant difference between the BOPPPS and traditional teaching groups on multiple-choice (theoretical) question scores](boppps-his-no-difference-multiple-choice.md) — related
 - [Single-choice and short-answer examination scores did not differ significantly between the experimental and control groups](boppps-no-difference-single-choice-short-answer.md) — reports the opposite
 - [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — related

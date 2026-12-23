@@ -51,7 +51,6 @@ Signs restored: the PDF's extracted text had lost its minus signs.
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- The study is the first to examine whether the teacher-child relationship moderates the link between peer rejection and language competence — related
 - [Peer rejection shows a significant negative correlation with language competence but no main effect on later language competence after controls](peer-rejection-correlation-no-main-effect-language.md) — related
 - [Peer rejection is negatively related to later language competence only for children with above-median teacher-child conflict, not below-median conflict](peer-rejection-language-link-only-above-median-conflict.md) — related
 - [The interaction of peer rejection and teacher-child closeness/conflict significantly predicts later language competence in multilevel models](peer-rejection-teacher-relationship-interaction-language.md) — a broader claim this one bears on

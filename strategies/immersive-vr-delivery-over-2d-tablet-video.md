@@ -17,7 +17,7 @@ sources:
 # Deliver pre-CAG patient education as an immersive VR video rather than a 2D tablet video
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A concrete implementable tactic drawn from the study's design: prepare the procedure-explanation video once, then present it to patients through immersive headsets rather than a flat 2D tablet display before cardiac catheterization. The article's comparison treated the two formats as the key manipulation, with the immersive format producing the significantly larger anxiety reduction.

@@ -47,13 +47,10 @@ Statistical discourse analysis combined with content analysis and discourse anal
 
 
 ## Related Claims
-- The field lacks micro-level S-SRL theory and methodological guidelines, and studies have not connected temporal/sequential characteristics to learning gains — related
 - [Statistical discourse analysis of collaborative learning shows metacognitive planning organizes subsequent cognitive activity while relational activities help enact it](sda-planning-organizes-subsequent-cognition.md) — possibly the same claim (merge candidate)
 - [Scaffolded conditions in Betty's Brain showed scaffolding-induced strategy use within the scaffolding time window although the three conditions did not differ in learning gains](scaffolding-alters-strategy-use-not-learning-gains.md) — related
 - [Metacognitive scaffolding did not significantly affect group performance of collaborating triads, though the effect size indicated a small to medium positive effect](scaffolding-no-significant-group-performance-effect.md) — related
 - [Providing cognitive and metacognitive group awareness information did not have the expected impact on learning outcomes despite knowledge and confidence gains](group-awareness-information-no-impact-on-learning-outcomes.md) — related
-- [Personalized scaffolds increased frequencies of high cognition and monitoring relative to control, but learning outcomes did not differ between conditions.](scaffolds-changed-srl-processes-not-outcomes.md) — related
+- [Students given personalized scaffolds showed more high cognition and monitoring than a control group, but learning outcomes did not differ between conditions](scaffolds-changed-srl-processes-not-outcomes.md) — related
 - [Computer-based metacognitive scaffolding shows limited evidence of long-term retention or transfer of the scaffolded skills](limited-evidence-long-term-metacognitive-retention.md) — related
-- The KnowCat computer-supported collaborative learning environment was evaluated for its impact on metacognitive knowledge development — related
 - [The interactive training program did not develop planning, locus of control, or self-confidence, which the authors attribute to prior knowledge and insufficient activities](program-failed-planning-locus-self-confidence.md) — related
-- [Collaborative learning is student-centered while cooperative learning is teacher-centered, though both build on student interaction](collaborative-vs-cooperative-learning-distinction.md) — related

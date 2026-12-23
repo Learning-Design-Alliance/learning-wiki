@@ -47,4 +47,3 @@ Instructors' qualitative observations from the fall 2020 AST 113/SES 123 lab stu
 ## Related Claims
 - [Introductory astronomy students rate the AHaH tool good to excellent at roughly 90% rates for understanding, interest, and answering questions](ahah-survey-90-percent-approval.md) — related
 - [Students responded positively to the transiting-planet inquiry activity, with 90% writing positive post-activity survey responses](transiting-planets-inquiry-90-percent-positive-feedback.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related

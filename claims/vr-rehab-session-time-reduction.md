@@ -46,7 +46,6 @@ System evaluation within the randomized trial of 60 injured tennis players. The 
 Problems in the article itself, found on checking this page against it: Printed statistics conflict: final functional recovery is 91% for women and 89% for men (Table 3), yet 92% for the VR group and 84% for controls; F(4,116) does not fit 60 people in 2 groups at 3 time points; sessions are said to be 32% shorter although the protocol fixed 60 minutes for both groups; follow-up is planned at 3 months but reported at 6 and 12.
 
 ## Related Claims
-- Users rated the VR tennis rehabilitation system 4.4 of 5.0 for satisfaction and the system ran with 99.7% uptime — related
 - [Injured tennis players given VR-based rehabilitation reached higher functional recovery scores after 8 weeks than players given conventional rehabilitation](vr-rehab-higher-functional-recovery-tennis.md) — related
 - [VR sessions are about 21 minutes shorter and US $103.68 less expensive per single-learner session than HFS, with savings amplifying at scale](vr-acls-time-cost-savings.md) — related
 - [I-VR interventions were typically short and isolated: 72% single exposure, durations of 6–30 minutes averaging 13 minutes](ivr-short-single-exposure-interventions.md) — related

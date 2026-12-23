@@ -46,5 +46,4 @@ Instruction-tuning comparison of Math-Text, Math-Code, and their mix on identica
 
 
 ## Related Claims
-- Adding comments to mathematical code-based rationales improves LLM math reasoning, with concise comments slightly outperforming detailed comments — related
 - [General-domain coding instruction alone boosts PoT math performance, but mixing it with Math-Code reduces effectiveness relative to Math-Code alone](general-code-limited-benefit-math-reasoning.md) — related

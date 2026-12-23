@@ -49,7 +49,5 @@ Quasi-experimental study of forty male foundation-year students at King Abdulazi
 - [Students most strongly endorsed the perceived advantages of mobile learning, with 70.3% responding positively to the advantages items](perceived-advantages-mobile-learning-70-percent.md) — related
 - [Students' agreement on the disadvantages of mobile learning was weaker and more uncertain, with 45.3% positive, 25.3% negative and 21.3% neutral](disadvantages-items-weaker-more-uncertain.md) — related
 - [In one 30-student study of high-school English learners (Lu 2008, reported in a review), vocabulary learned by mobile phone showed greater gains than vocabulary learned from print](sms-vocabulary-learning-beats-paper-materials.md) — related
-- EFL university students report varied preferences for music, drawing, photography, acting, internet use, mobile-phone use, cooking and travelling while studying English — related
 - [Technology effects on TEFL outcomes trend upward across educational levels (primary g = 0.29, secondary g = 0.35, tertiary g = 0.44), though between-level differences are not statistically significant](tefl-tech-effects-increase-by-educational-level.md) — a broader claim this one bears on
-- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [Banning mobile phones in school significantly improved PISA scores, equivalent to nearly a year of learning in science](school-mobile-phone-bans-improve-pisa-science.md) — related

@@ -45,7 +45,6 @@ Non-parametric Mann-Whitney U test on the same pooled E.G./C.G. rubric scores, u
 Problems in the article itself, found on checking this page against it: The ANOVA is described as experimental against control, but its printed critical F (2.34) fits six year-by-condition groups, not two; it finds Design significant and Idea not, the reverse of the pooled t-tests.
 
 ## Related Claims
-- One-factor ANOVA across academic years shows significant group differences for Design, Presentation and Feasibility, a marginal trend for Rating, and no significant difference for Idea — related
 - [Pooled over three academic years, students using artistic expression tools scored significantly higher than control students on Idea, Presentation, Feasibility and Rating, but not on Design](artistic-expression-higher-scores-pooled-t-test.md) — possibly the same claim (merge candidate)
 - [The largest pooled differences between artistic-expression and control groups appeared in Feasibility and Rating](feasibility-rating-largest-pooled-differences.md) — related
 - [Mann-Whitney is generally superior to ANCOVA for data with an extreme asymmetry distribution](mann-whitney-superior-extreme-asymmetry.md) — related

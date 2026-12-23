@@ -43,7 +43,7 @@ The meta-analysis of 56 investigations reports that "Segmentation also reduces t
 > "Segmentation also reduces the overall cognitive load and increases learning time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Working Memory](../learner-variables/working-memory.md) — outcome: instruction changes it

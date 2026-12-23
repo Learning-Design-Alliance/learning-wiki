@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral
-description: Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral
+title: "Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency"
+description: "Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency"
 id: vr-forge-study-positive-ratings
 status: review
 generated:
@@ -19,7 +19,7 @@ sources:
     rigour: 2
 ---
 
-# Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral
+# Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`

@@ -46,11 +46,8 @@ This is background cited by the report, attributed to CREDO's National Charter S
 
 ## Related Claims
 - [Demand for Rhode Island charter seats surged, with 30,000 applications submitted for 2,500 available seats in 2024–2025](ri-charter-demand-30000-applications-2500-seats.md) — related
-- Charter attendance in Rhode Island is associated with positive, significant one-year growth gains in reading (0.16 SD) and math (0.15 SD) relative to matched TPS controls — related
 - [A larger share of Rhode Island charter schools outperform local options (43% reading, 57% math) than the national rates found in the 2013 CREDO Study (25% reading, 29% math)](ri-charter-schools-outperform-share-vs-credo-2013.md) — related
 - [Charter school students show more annual learning growth in reading and math than matched traditional public school peers](charter-students-more-days-learning-reading-math.md) — possibly the same claim (merge candidate)
-- Charter attendance is associated with higher learning gains for Black and Hispanic students, including those in poverty, relative to matched TPS controls — related
-- Charter attendance is associated with improved learning gains for students in poverty, special education students, and English language learners relative to TPS — related
 - [Some charter school students grow faster than their traditional public school peers](some-charter-students-grow-faster-than-tps-peers.md) — a broader claim this one bears on
 - [Black, Hispanic, and poverty-affected charter students grow faster than traditional public school peers but gains remain below those of white peers](charter-minority-poverty-gains-below-white-peers.md) — related
 - [CMO-affiliated charter schools outpace traditional public schools in reading and math while stand-alone charters gain in reading only](cmo-schools-advance-reading-math-standalone-reading-only.md) — related

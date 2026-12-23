@@ -43,7 +43,7 @@ Field experiment aggregating achievement data at the tutorial-group level across
 > "The effect of staff versus peer tutoring was small - average score in the staff tutoring condition: 6.79; peer tutoring: 6.64. This difference, however, is statistically significant, F(1,733) -- 9.42, p < 0.002."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Student tutors are rated as more cognitively congruent than staff tutors in problem-based tutorial groups](student-tutors-more-cognitively-congruent-than-staff.md) — related
@@ -53,7 +53,7 @@ Field experiment aggregating achievement data at the tutorial-group level across
 - [No differences between student and staff tutors in focus on cooperation among group members](no-difference-tutor-cooperation-orientation.md) — related
 - [Focus group data indicate student tutors show more cognitive congruency than staff tutors, explaining content more clearly and in student-friendly terms](student-tutors-cognitive-congruency-focus-group.md) — related
 - [Students taught by rigorously selected and well trained student tutors show no significant achievement differences from students taught by staff tutors in first-year PBL courses](student-tutors-no-achievement-difference-pbl.md) — reports the opposite
-- [Tutorial group size moderates SDL gains in PBL: small and medium groups gained SDL, large groups declined](tutorial-group-size-moderates-sdl.md) — related
+- [In one study, scores on a self-directed learning readiness questionnaire rose over a PBL course in groups of three and six and fell in groups of nine](tutorial-group-size-moderates-sdl.md) — related
 - [No achievement difference between staff- and peer-tutored groups in the first curriculum year](no-achievement-difference-year-one-peer-staff.md) — reports the opposite
 - [Staff tutors rated higher on using subject-matter knowledge and relevance, but peer tutors rated higher on these behaviors in year one](tutor-behavior-ratings-interaction-year.md) — related
 - [Interns taught with OBE-integrated PBL achieve their career plans one year after graduation at a higher rate than lecture-taught peers](obe-pbl-career-plan-achievement-one-year.md) — related

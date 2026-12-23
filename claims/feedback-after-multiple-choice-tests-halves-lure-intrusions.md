@@ -43,6 +43,7 @@ The chapter reports studies where students restudied correct answers after multi
 > "On ﬁnal short-answer tests, providing initial feedback cut the rate of lure intrusions in half (e.g., it was reduced from 20% to roughly 10% in Butler et al., 2007 ). Both immediate and delayed feedback formats were equally effective at reducing lure intrusions."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 

@@ -13,7 +13,7 @@ generated:
 # socratictest.com
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 associational), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 socratictest.com is a custom platform developed by Ilya Mikhelson to administer Socratic Test assessments with adaptive conversation, evidence logging, and human-AI grading workflows.
@@ -23,9 +23,7 @@ socratictest.com is a custom platform developed by Ilya Mikhelson to administer 
 
 ### Claims
 
-- [Pilot students reported the conversational format forced explanation of reasoning, with a majority agreeing it combats rote memorization](../claims/socratic-test-pilot-beyond-recall.md) [+W]
 - [One pilot instructor reported the adaptive proctor differentiated students at multiple proficiency boundaries and decoupled conceptual mastery from computational speed](../claims/socratic-test-faculty-differentiation.md) [+W]
-- [Over 80% of pilot students agreed the AI proctor accurately understood their responses and scaffolded them appropriately](../claims/socratic-test-pilot-scaffolding-acceptance.md) [+W]
 - [In a Spring 2026 pilot (N=98), 52% of students reported lower stress during the AI-mediated Socratic Test than in traditional exams](../claims/socratic-test-pilot-lower-stress.md) [+W]
 
 ## Related Products and Programmes

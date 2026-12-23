@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)"
-description: "The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)"
+title: "Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)"
+description: "Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)"
 id: flipped-jigsaw-increased-total-academic-motivation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The flipped-jigsaw method significantly increased nursing students' total academic motivation scores after nine online sessions (p = 0.002)
+# Nursing students' self-reported academic motivation was significantly higher after nine online flipped-jigsaw sessions than before (p = 0.002)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

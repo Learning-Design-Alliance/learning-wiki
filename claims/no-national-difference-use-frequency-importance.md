@@ -45,7 +45,4 @@ Mann–Whitney U tests comparing Polish and Turkish students after Shapiro–Wil
 
 
 ## Related Claims
-- Among fourteen examined applications, Duolingo was the most widely used by Polish and Turkish EFL pre-service teachers, followed by Quizlet and Cambly — related
 - [Female participants tended to outperform male participants in online SRL, while no substantial age differences were found](gender-difference-online-srl-females.md) — related
-- Polish and Turkish participants differed significantly in how they learned about the applications, with teacher recommendation least common and a moderate-level association — related
-- Most participants started using language-learning applications during the pandemic and reported that their self-regulated learning habits changed during it — related

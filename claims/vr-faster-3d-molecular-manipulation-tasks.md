@@ -45,11 +45,7 @@ Controlled user study (n = 32, Latin-square rotation across VR, mouse, touchscre
 
 
 ## Related Claims
-- The helicene screw-sense task shows little overall rate enhancement in VR, but median VR completion time is 30-40% less than on a touchscreen — possibly the same claim (merge candidate)
 - [Interactive 3D mixed-reality environments let learners 'play' with STEM problems, which the authors argue improves understanding of theory and applications](mr-3d-play-with-stem-problems.md) — a broader claim this one bears on
-- Participants overwhelmingly prefer VR for molecular manipulation tasks, citing depth perception, walking around the molecule, and two-handed control — related
-- Knot-tying in a polypeptide is very difficult with mouse or touchscreen but shows the most dramatic VR advantage, replicated across cohorts — a narrower finding that bears on this claim
-- For the methane-through-nanotube task, VR accomplishment rates and times are approximately a factor of two faster than on other platforms — a narrower finding that bears on this claim
 - [Students in virtual environments reached competency benchmarks faster, with instructors reporting reduced preparation time](virtual-lab-competency-time-efficiency.md) — related
 - [Users judge interaction with Oculus Touch controllers in VR significantly more natural than mouse-and-keyboard interaction on desktop](vr-interaction-more-natural-than-desktop.md) — related
 - [Mouse-controlled movement in 3D virtual environments is faster than keyboard-controlled movement for acquired brain injury patients, with no difference in wall collisions](mouse-faster-than-keyboard-navigation-abi.md) — related

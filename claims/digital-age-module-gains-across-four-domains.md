@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Shogbesan YO 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` The experimental group demonstrated substantial gains in Digital Literacy, Instructional Planning, Collaborative Learning, and Technology Integration for Teaching and Assessment compared with the control condition. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
+`q3 i?` The experimental group's self-ratings rose from pre-test to post-test in Digital Literacy, Instructional Planning, Collaborative Learning, and Technology Integration for Teaching and Assessment while the control group's printed means did not change. [→ Shogbesan YO 2026](#shogbesan-yo-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ Shogbesan YO, Iwintolu RO, Akindahunsi OF, Zakariya YF, Apata SB and Abdulganiyu
 
 `q3 · i?` · `causal · r?`
 
-Descriptive preliminary analysis of pre- and post-test scores (Table 3) for the experimental and control groups. For example, experimental post-test Technology Integration was 32.97 ± 7.34 versus 21.22 ± 9.31 in the control group.
+Descriptive preliminary analysis of pre- and post-test scores (Table 3) for the experimental and control groups. For example, experimental post-test Technology Integration was 32.97 ± 7.34 versus 21.22 ± 9.31 in the control group. The scores are self-ratings, and the table prints identical pre-test and post-test means and SDs for the control group in every domain.
 
 > "the experimental group demonstrated substantial
 gains in Digital Literacy, Instructional Planning, Collaborative
@@ -45,6 +45,8 @@ Assessment, reﬂecting enhanced competencies after exposure to
 the intervention."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Table 3 prints identical pre-test and post-test means and SDs for the control group in all four domains (for example 16.32 ± 6.48 both times), which cannot be right for 139 people measured twice eight weeks apart.
+
 The article prints the same control-group mean and standard deviation before and after the course in Table 3, so the control comparison is doubtful.
 
 

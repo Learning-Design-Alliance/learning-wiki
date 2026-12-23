@@ -65,7 +65,6 @@ Same Figure 4.2.1 analysis: the article attributes physical engineering students
 
 ## Related Claims
 - [Post-video soft matter interest rose to a similar level regardless of the highest degree students planned to pursue](degree-plans-do-not-change-post-video-interest-level.md) — related
-- All dimensions of perceived learning outcomes differ significantly across major categories, with Education, Food/Pharmaceuticals and Transportation students scoring higher than Civil Engineering, Biology/Chemical and Electronics students — reports the opposite
 - [In a survey of 590 Slovak masterclass participants, 72% expressed interest in pursuing a career in natural sciences (including informatics) or engineering](slovak-survey-career-interest.md) — related
 - [Post-program surveys show most students felt more likely to pursue STEM, more comfortable in university labs, and found the program appropriately challenging](discovery-survey-attitudes-comfort-pursuit.md) — related
 - [Third- and fourth-year undergraduate students had the highest post-video levels, and their interest and understanding of soft matter rose the most from pre-video to post-video, in a single-group pre-post survey with no comparison group.](third-fourth-year-students-largest-soft-matter-gains.md) — related

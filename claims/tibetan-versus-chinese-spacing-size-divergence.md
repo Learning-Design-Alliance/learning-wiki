@@ -43,7 +43,7 @@ Authors' interpretive discussion (type e): they attribute Tibetan's stronger ful
 
 
 ## Related Claims
-- [Interword spacing facilitates Tibetan sentence reading, and the facilitative effect increases as spacing size increases](spacing-facilitates-tibetan-reading-increasing-with-size.md) — a narrower finding that bears on this claim
+- [Full-width interword spacing gave Tibetan readers shorter fixations and longer saccades, but did not shorten total sentence reading time](spacing-facilitates-tibetan-reading-increasing-with-size.md) — a narrower finding that bears on this claim
 - [Full-width spaces provided a stronger facilitative effect on lexical recognition for low-proficiency Tibetan readers](full-width-spaces-stronger-facilitation-low-proficiency-readers.md) — a narrower finding that bears on this claim
 - [Full-width spacing shortened regressive duration, gaze duration, and total fixation duration and reduced fixation counts in local word analysis](full-width-spacing-eases-local-lexical-processing-tibetan.md) — a narrower finding that bears on this claim
 - [Pinyin text was the hardest condition for native Chinese speakers, who spent significantly longer processing it and made more fixations and regressions than in the three character conditions](pinyin-text-hardest-native-speakers.md) — related

@@ -46,6 +46,5 @@ Pre- and posttest monitoring of 22 elective participants (six fourth-year medica
 
 ## Related Claims
 - [A resident needs assessment survey with 66 responses identified the four pulmonary topics the modules covered](needs-assessment-selected-module-topics.md) — related
-- The obstructive sleep apnea module showed the largest score improvement (21%) and the chronic cough module the smallest (9%) — a narrower finding that bears on this claim
 - [Score improvement varied by training level: second-year residents improved most while third-year residents scored highest and improved least](training-level-differences-module-gains.md) — related
 - [Module completion varied across the four modules, from 73% for OSA to 100% for asthma](variable-module-completion-rates.md) — related

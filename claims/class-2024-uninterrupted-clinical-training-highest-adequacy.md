@@ -50,8 +50,6 @@ Authors' discussion of the same retrospective cohort results: the class with uni
 - [65.9% of root canal fillings performed by third-year preclinical dental students on extracted teeth met predefined technical adequacy criteria](preclinical-root-canal-filling-adequacy-65-9-percent.md) — related
 - [Among students, training content that included simulative models was statistically significant, with higher preparation and enjoyment rates than extracted teeth alone (p < 0.003)](student-training-included-simulative-models-significant.md) — related
 - [The technical quality of molar root canal treatment provided by undergraduate dental students is generally insufficient, with only 39.6% of treatments deemed sufficient](ug-student-molar-rct-quality-insufficient.md) — related
-- Reasons for inadequate root canal treatments did not differ significantly across graduation years — related
-- Overfilling-related inadequacy was most frequent in the Class of 2022 (30.3%) and underfilling-related inadequacy in the Class of 2024 (27.4%) — related
 - [Adequacy of root canal treatments differed statistically significantly across graduation years (p = 0.049, Cramér's V = 0.156)](rct-adequacy-differs-across-graduation-cohorts.md) — a broader claim this one bears on
 - [The 2020 COVID-19 cohort with reduced simulation exposure scored among the lowest on the summative exam, but reduced practice alone cannot be blamed](covid-2020-reduced-simulation-lowest-exam.md) — related
 - [Descriptively, more hybrid-group students agreed that training prepared them for clinical practice, but the live-demonstration group most often rated training duration sufficient](hybrid-highest-readiness-perceptions-descriptive.md) — related

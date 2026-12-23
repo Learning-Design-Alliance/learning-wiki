@@ -52,4 +52,4 @@ PB1 human-evaluation results for Electromagnetism question EM Q4, scored against
 - [ChatGPT-4o's BEMA errors fall into three difficulty types, with spatial coordination of representations and rules the most prevalent](three-chatbot-difficulty-types-bema.md) — related
 - [All evaluated models struggle with spatial reasoning and precise visual replication on Turtle Graphics tasks](vlms-struggle-spatial-reasoning-visual-precision.md) — related
 - [LLM factual errors during collaborative circuit debugging occurred almost exclusively after image inputs, attributed to limited 3D spatial reasoning from breadboard or PCB photos](llm-factual-errors-after-image-inputs-3d-reasoning.md) — related
-- [A role-engineered Gem guides students through conceptual and spatial reasoning in electromagnetic induction using pre-trained knowledge without instructor-provided Knowledge files](gem-socratic-electromagnetic-induction-reasoning.md) — related
+- [In an author-generated dialogue, a role-engineered Gem guided conceptual and spatial reasoning in electromagnetic induction without instructor-provided Knowledge files](gem-socratic-electromagnetic-induction-reasoning.md) — related

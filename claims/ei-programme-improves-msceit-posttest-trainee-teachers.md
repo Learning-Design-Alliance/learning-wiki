@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The EI programme produces significantly higher post-test ability EI (MSCEIT) than control, with a large effect size
-description: The EI programme produces significantly higher post-test ability EI (MSCEIT) than control, with a large effect size
+title: "Trainee teachers given a curriculum-integrated EI programme score higher on post-test ability EI (MSCEIT) than control classes, with a large difference"
+description: "Trainee teachers given a curriculum-integrated EI programme score higher on post-test ability EI (MSCEIT) than control classes, with a large difference"
 id: ei-programme-improves-msceit-posttest-trainee-teachers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The EI programme produces significantly higher post-test ability EI (MSCEIT) than control, with a large effect size
+# Trainee teachers given a curriculum-integrated EI programme score higher on post-test ability EI (MSCEIT) than control classes, with a large difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -42,8 +42,8 @@ Independent-samples t test at post-test (Table 1) comparing experimental and con
 > "MSCEIT total score 117.72 .00 − 13.42 97.23 .00 − 543.85 40.50 − 624.23 − 463.47 1.93"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints paired effect sizes that cannot be right (d = .13 for t = -14.52 with n = 93; d = .12 for t = -9.83); no claim uses them.
 
 ## Related Claims
-- [An eight-session curriculum-integrated EI programme produces significantly higher post-test self-reported EI (EQ-i) than control, with a large effect size](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related
+- [Trainee teachers given an eight-session curriculum-integrated EI programme score higher on post-test self-reported EI (EQ-i) than control classes, with a large difference](ei-programme-improves-eq-i-posttest-trainee-teachers.md) — related
 - [Multilevel modelling shows intervention type significantly predicts MSCEIT post-test score, with control students expected to score 534.89 points lower](multilevel-msceit-intervention-effect-significant.md) — related

@@ -46,5 +46,4 @@ Questionnaire administered after the four filmstrip presentations found "Forty p
 
 ## Related Claims
 - [The rate of delivery of material in the sound filmstrips was felt to be too fast](filmstrip-delivery-rate-too-fast.md) — related
-- Sound was recorded on an inexpensive tape recorder for the filmstrip materials — related
 - [Sound filmstrips and classroom lectures produced no significant difference in learning among graduate engineering students](sound-filmstrips-no-significant-difference-lectures.md) — related

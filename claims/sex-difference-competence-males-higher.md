@@ -64,12 +64,10 @@ Multiple linear regression on the survey data identified sex and admission year 
 
 
 ## Related Claims
-- Male pre-service teachers provided more total feedback than females in this study, contrary to previous research — related
 - [Female participants report slightly higher overall retrospective CRM learning gains than male participants](gender-difference-retrospective-crm-gain.md) — reports the opposite
 - [Female participants significantly outperformed male participants in total scores, specimen preparation, and microscopic examination](sex-differences-competency-hainan.md) — reports the opposite
 - [Female students scored significantly higher than males on several post-test competency domains despite no pre-test gender differences](sbl-gender-differences-post-test-females-higher.md) — reports the opposite
 - [Male secondary students report significantly higher STEM career interest than female students across AI, computer science, and engineering at baseline](baseline-male-higher-stem-career-interest-ai-literacy.md) — related
-- Female students used the application more and learned more vocabulary, while male students scored higher on performance rating and posttest — related
 - [Female physicians rate all six competency domains higher than male physicians](female-physicians-higher-competency-domain-scores.md) — related
 - [Male sex of the depicted physician was positively associated with medical students' ratings of trustworthiness, competence, professionalism and appropriateness of actions](male-sex-positively-correlated-physician-ratings.md) — related
 - [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — reports the opposite

@@ -48,5 +48,4 @@ Two-center two-stage crossover RCT of 95 student midwives; satisfaction measured
 
 
 ## Related Claims
-- All participating student nurse-midwives reported high post-intervention satisfaction and self-confidence with simulation-based education on postpartum hemorrhage — related
 - [At 6 months, the simulation group reported significantly higher confidence than the theory-only group in diagnosis, management, transfusion and teamwork, except uterotonic use where confidence was higher in the theory-trained group](confidence-higher-in-simulation-group-at-six-months.md) — related

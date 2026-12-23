@@ -41,8 +41,8 @@ When adopting the critical action technique, the article recommends process tran
 
 ## Claims
 
-- [6% to 46% of above-median OSCE students failed to perform critical actions correctly in 9 of 10 cases](../claims/above-median-osce-students-fail-critical-actions.md) [+W]
-- [Below-median OSCE students sometimes performed critical actions correctly (2% to 28% in 6 of 10 cases)](../claims/below-median-osce-students-perform-critical-actions.md) [+W]
+- [In 9 of 10 OSCE cases, 6% to 46% of the students tested scored above the median overall yet failed to perform the critical actions correctly](../claims/above-median-osce-students-fail-critical-actions.md) [+W]
+- [In 6 of 10 OSCE cases, 2% to 28% of the students tested scored below the median overall yet performed the critical actions correctly](../claims/below-median-osce-students-perform-critical-actions.md) [+W]
 - [Total OSCE score discriminates critical action performance imperfectly (blood pressure ROC area 0.688)](../claims/osce-total-score-imperfect-critical-action-discrimination.md) [+W]
 - [Students with higher overall OSCE scores are more likely to perform critical actions correctly](../claims/osce-total-score-predicts-critical-action-performance.md) [+W]
 

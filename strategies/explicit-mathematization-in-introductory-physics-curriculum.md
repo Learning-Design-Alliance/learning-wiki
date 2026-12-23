@@ -56,4 +56,4 @@ The article recommends that instructors and education researchers "explore how t
 -
 
 ## Key Sources
-- Suzanne White Brahmia, Andrew Boudreaux, Stephen E. Kanim. (2013). Obstacles to mathematization in introductory physics. https://scholar.google.com/scholar?q=Obstacles+to+mathematization+in+introductory+physics
+- Suzanne White Brahmia, Andrew Boudreaux, Stephen E. Kanim. (2013). Obstacles to mathematization in introductory physics. [doi:10.48550/arXiv.1601.01235](https://doi.org/10.48550/arXiv.1601.01235)

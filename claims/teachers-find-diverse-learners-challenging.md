@@ -48,4 +48,3 @@ working with the groups referred to either specifically or generically as divers
 
 
 ## Related Claims
-- A 2-year professional development study gathered data on teachers' abilities and perceptions regarding delivery of computer-supported complex systems curricula — related

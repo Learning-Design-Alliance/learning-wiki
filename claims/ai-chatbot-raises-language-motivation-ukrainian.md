@@ -68,7 +68,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Chatbot use produces large gains in Ukrainian language competence, largest in grammar, versus traditional instruction](ai-chatbot-large-language-competence-gains.md) — related
 - [Students learning Ukrainian with an AI chatbot reported more interest in the language and less anxiety than students taught by traditional methods](chatbot-motivation-anxiety-shifts.md) — related
 - [More students taught with chatbots than students taught traditionally reported interest, enjoyment, less fear of mistakes and confidence in their knowledge](chatbot-motivation-confidence-ukrainian-students.md) — related
-- Chatbot integration improves motivation, academic achievement, language skills, and reduces anxiety, per the study's stated conclusion — a broader claim this one bears on
 - [Chatbot use significantly reduces anxiety in language learning compared with traditional instruction](ai-chatbot-reduces-language-anxiety.md) — related
 - [Secondary students learning Ukrainian with chatbots showed a larger rise in speech acts per lesson than students taught traditionally](chatbot-increased-speech-acts-secondary-ukrainian.md) — related
 - [Students learning Ukrainian with an AI chatbot scored higher on grammatical and lexical competence than students taught by traditional methods](chatbot-ukrainian-competence-gains.md) — related

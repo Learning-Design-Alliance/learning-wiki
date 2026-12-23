@@ -50,7 +50,6 @@ Descriptive gap analysis in the N=113 study defining the test gap as the differe
 ## Related Claims
 - [Adaptive scaffolding policies (BKT and DRL) significantly improve posttest performance over a non-adaptive control in a logic ITS](adaptive-icap-scaffolding-improves-posttest-logic-tutor.md) — related
 - [BKT scaffolding significantly benefits low prior knowledge students, who outperformed low prior knowledge controls](bkt-benefits-low-prior-knowledge-students.md) — related
-- Pre-test scores strongly predict post-test scores but not normalized learning gains — related
 - [Under a dominant α-process, the normalized gain contains no pretest-score term and is uncorrelated with pretest score if α is uncorrelated with pretest score](normalized-gain-pretest-uncorrelated-alpha-process.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, and condition-by-prior-knowledge interactions are not significant](drl-benefits-high-prior-knowledge-students.md) — related
@@ -59,12 +58,12 @@ Descriptive gap analysis in the N=113 study defining the test gap as the differe
 - [Adaptive task difficulty in an ITS did not improve second-graders' mathematics posttest performance compared with an identical non-adaptive ITS](task-difficulty-adaptation-no-learning-benefit-second-grade.md) — related
 - [Study performance moderated the training effect: high-achieving students benefited at posttest, low performers did not](study-performance-moderates-training-effect.md) — related
 - [Pretest accuracy moderated the training effect for typical full-fledged arguments: students with high pretest scores benefited most](pretest-accuracy-moderates-typical-argument-training.md) — related
-- [Scaffolding mitigated the limiting effect of low prior knowledge: prior knowledge predicted posttest irrelevant-evidence reasoning only under the control condition](scaffolds-mitigate-prior-knowledge-limit.md) — related
-- [Teacher-judged logical reasoning combined with prior knowledge to predict learning only under the control condition; scaffolding almost fully diminished the disadvantage of lower logical reasoning](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
+- [Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in classes without extra scaffolds, but not significantly in scaffolded classes](scaffolds-mitigate-prior-knowledge-limit.md) — related
+- [Teacher-judged logical reasoning combined with prior knowledge to predict third-graders' learning from irrelevant evidence only in classes taught without the extra scaffolds, not in scaffolded classes](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
 - [Low Prior Knowledge students achieved significantly higher normalized learning gains than High Prior Knowledge students](lpk-normalized-gain-exceeds-hpk.md) — related
 - [BKT adaptivity in a mixed-reality Intelligent Science Station improves children's post-test learning of scientific principles compared to random task selection](bkt-adaptivity-mixed-reality-improves-science-learning.md) — related
 - [Descriptive results suggest the gap between high-achieving and low-achieving students narrowed during the music-mathematics intervention](music-math-intervention-reduced-achievement-gap.md) — related
 - [Group × pre-achievement interaction favored high achievers in the experimental group and narrowed the high–low gap](group-level-interaction-reduced-achievement-gap.md) — a narrower finding that bears on this claim
 - [GPP effects are moderated by prior knowledge: low prior knowledge students gain rule accuracy while high prior knowledge students gain efficiency](gpp-prior-knowledge-moderation.md) — related
 - [Learner-adapted instruction based on rapid diagnostic monitoring produced significantly higher knowledge gains than randomly assigned instruction](learner-adapted-format-higher-gains.md) — related
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related

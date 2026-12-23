@@ -48,7 +48,6 @@ Editorial account (the editors report, describing Saqr & López-Pernas's network
 
 ## Related Claims
 
-- CSCL relations matter in two ways: interventions informed by empirical studies can support collaboration, and CSCL environments can foster key competencies — related
 - [A worked network example shows diffusion-based centralities capturing uptake and argumentation more accurately than traditional centrality measures](worked-example-diffusion-captures-uptake.md) — a narrower finding that bears on this claim
 - [Two computational models were proposed and validated for assessing collaboration in CSCL conversations](two-computational-models-collaboration-assessment-validated.md) — related
 - [Student roles discovered by clustering diffusion-based centralities were validated with coded data and relate meaningfully to academic performance](clustering-diffusion-centralities-validated-roles.md) — possibly the same claim (merge candidate)

@@ -47,7 +47,6 @@ Review-level finding from the discussion of implementation across the nine inclu
 
 
 ## Related Claims
-- Students rated CM and TK course offerings as satisfactory or very satisfactory at all study sites — related
 - [Culinary medicine and teaching-kitchen courses improve German undergraduate medical students' diet-related knowledge, skills and attitudes](cm-tk-improve-diet-related-competencies-german-medical-students.md) — related
 - [Göttingen CM elective improved counselling skills, knowledge, attitudes, well-being and eating habits in both virtual and in-person formats, while cooking frequency did not change](goettingen-cm-gains-virtual-in-person-cooking-frequency-null.md) — a narrower finding that bears on this claim
 - [Participation in a German culinary medicine elective improved medical students' counselling competencies, nutritional knowledge, attitudes, well-being and eating habits](culinary-medicine-elective-improves-counselling-competencies.md) — related

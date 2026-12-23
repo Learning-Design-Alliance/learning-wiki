@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: ghorbel-a-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1695403"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i2` medium
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 > **Design limits** · Ghorbel A 2026: groups were assigned but students were analysed as independent · Ghorbel A 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -58,12 +57,12 @@ Ghorbel A, Yaakoubi M, Alsaeed MI, Said NB, Masmoudi L, Scharenberg S, Gharbi A 
 
 `q2 · i2` · `causal · r2`
 
-ART analysis of floor routine scores for 54 analyzed students in the same quasi-experiment. The omnibus group × test time interaction was "significant [F(1,52) = 5.53; p < 0.05]" with ηp² = 0.124; the article labels this medium though its own thresholds call ≥ 0.14 large.
+ART analysis of floor routine scores for 54 analyzed students in the same quasi-experiment. The omnibus group × test time interaction was "significant [F(1,52) = 5.53; p < 0.05]" with ηp² = 0.124, medium by the article's thresholds (0.06 to 0.14); F(1,52) = 5.53 corresponds to 0.096, the value the article prints for the same contrast elsewhere.
 
 > "Furthermore, the interaction effect between “group” and “test time” was also significant [F(1,52) = 5.53; p < 0.05], demonstrating a medium effect size (ηp 2 = 0.124)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interaction effect size for motor performance is printed as 0.124 and as 0.096; F(1,52) = 5.53 gives 0.096. The abstract attaches ηp² = 0.51 to the group difference in knowledge, but that is the effect of test time; the group interaction is 0.096.
 
 ## Related Claims
 - [The DYKV group showed significantly greater gains in gymnastics-specific knowledge retention than the traditional approach group](dykv-greater-knowledge-retention-gains-gymnastics.md) — related

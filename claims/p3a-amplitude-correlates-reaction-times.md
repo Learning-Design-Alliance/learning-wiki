@@ -50,6 +50,5 @@ The authors' correlational analysis (Table 2 reports Pearson r coefficients, n =
 
 ## Related Claims
 - [Dyslexic adult readers fail to show the P3a modulation to phonologically acceptable but orthographically unexpected sentence completions seen in controls](dyslexia-absent-p3a-phonologically-acceptable-misspellings.md) — related
-- Behavioral performance on the toddler Oddball task is uncorrelated with target P3 amplitudes and latencies — related
 - [Longer target P3 latencies are associated with poorer sustained attention in toddlers](longer-p3-latency-poorer-toddler-sustained-attention.md) — related
 - [Higher-fit children exhibited larger P3 amplitude and shorter P3 latency with better task performance compared to lower-fit children](higher-fit-children-larger-p3-shorter-latency-hillman-2005.md) — related

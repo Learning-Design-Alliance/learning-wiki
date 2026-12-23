@@ -45,7 +45,6 @@ Post-training comparison on the Chinese version of the Critical Thinking Ability
 
 
 ## Related Claims
-- Baseline characteristics did not differ significantly between the TA+CBL and CBL-only groups before the teaching rounds — related
 - [New nurses in TA+CBL teaching rounds achieve higher case analysis scores than nurses in CBL-only rounds](ta-cbl-rounds-higher-case-analysis-scores.md) — related
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — a narrower finding that bears on this claim
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — related

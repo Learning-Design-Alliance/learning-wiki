@@ -51,7 +51,6 @@ REACH is Chicago Public Schools' teacher-evaluation programme combining classroo
 - [A majority of teachers believed REACH relied too heavily on standardized tests, with special education teachers especially critical](../claims/teachers-hesitant-student-growth-evaluation.md) [-W]
 - [Most teachers judged their REACH evaluators fair and able to assess instruction accurately](../claims/teachers-view-evaluator-ratings-fair-accurate.md) [+W]
 - [Under REACH fewer teachers received ratings in the top two categories than under the prior checklist system](../claims/reach-fewer-teachers-top-rating-categories-than-checklist.md) [+W] — (also cited [~W])
-- Missed observations left 24 percent of non-tenured teachers without a REACH rating, concentrated in a smaller number of schools undergoing organizational change [~W] — (also cited [-W]); (also cited [+W])
 - [The Danielson Framework identified far more teachers as low-performing than the prior CPS checklist (8 percent vs 0.3 percent)](../claims/framework-identifies-more-unsatisfactory-teachers.md) [+W]
 - [REACH evaluation ratings rose over time, with nearly 9 in 10 teachers receiving one of the top two ratings by 2016-17](../claims/reach-ratings-increased-over-time.md) [+W] — (also cited [~W])
 - [Fewer non-tenured teachers were rated in the top two categories under REACH (58%) than under the previous checklist system (87%)](../claims/reach-fewer-top-two-ratings-than-checklist.md) [+W] — (also cited [~W])

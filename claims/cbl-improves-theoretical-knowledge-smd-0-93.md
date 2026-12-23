@@ -51,6 +51,6 @@ Random-effects meta-analysis of ten RCTs (791 CBL, 809 LBL students) pooling the
 - [CBL integrated with the PGEE syllabus significantly improved theoretical scores (pooled MD = 4.60, 95%CI 3.37–5.83) with high heterogeneity](cbl-pgee-syllabus-improves-theoretical-scores.md) — a narrower finding that bears on this claim
 - [Flipped classroom improves theoretical test scores over lecture-based learning in Chinese pharmacy education (SMD = 1.08)](fc-improves-theoretical-test-scores-chinese-pharmacy.md) — related
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
 - [Combined CBL interventions yield larger effects than standalone CBL on theoretical knowledge (SMD 1.29 vs 0.44)](combined-cbl-larger-effect-than-standalone.md) — related

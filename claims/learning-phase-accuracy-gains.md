@@ -84,7 +84,7 @@ Learning-phase ANOVA in the same experiment: "The interaction between condition 
 
 ## Related Claims
 - [Children asked to explain correct answers, with or without also explaining incorrect answers, were more likely to notice both variables and formulate a correct rule than children who only received feedback](explanation-conditions-component-processes.md) — related
-- [Asking children to explain both correct and incorrect answers promoted acquisition of the Correct Rule more than explaining only correct answers or explaining own answers](explain-correct-and-incorrect-answers-learning.md) — related
+- [Asking children to explain correct answers, alone or together with incorrect ones, promoted acquisition of the Correct Rule more than feedback alone; adding incorrect answers showed only a non-significant trend toward further gain](explain-correct-and-incorrect-answers-learning.md) — related
 - [Being asked to explain the experimenter's reasoning produced larger accuracy gains on length-inconsistent conservation problems than explaining one's own reasoning or feedback alone](explain-experimenter-reasoning-improves-conservation-learning.md) — related
 - [Self-explanation promotes invention of correct procedures, including briefly used transition procedures, and helps children discover procedures while explaining how another child solved a problem](self-explanation-promotes-procedure-invention.md) — related
 - [Prompting LLMs to explain before answering improves their accuracy on mechanics conceptual questions](explanation-first-prompting-improves-llm-mechanics-accuracy.md) — related

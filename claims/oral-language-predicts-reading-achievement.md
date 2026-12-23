@@ -72,7 +72,6 @@ The article reports, citing Sticht's paper "Listening and Reading," that written
 
 ## Related Claims
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
-- Listening proficiency transfers to other language skills, including reading and writing, in second language learners — related
 - [Sticht's Law holds that reading skill cannot exceed listening skill](sticht-law-reading-cannot-exceed-listening.md) — a narrower finding that bears on this claim
 - [The author of a 1997 conference paper reports finding no research supporting reverse transfer of skills from literacy to oral language](reverse-transfer-literacy-to-oral-unsupported.md) — related
 - [Teachers' ratings on 16 English-readiness KEA items at kindergarten entry predicted Hispanic/Latino children's English literacy achievement almost 6 years later](kea-english-readiness-ratings-predict-literacy-six-years.md) — related

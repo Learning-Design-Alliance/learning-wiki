@@ -61,7 +61,7 @@ The review reports these moderator subgroup estimates from Yang et al.'s (2024) 
 > "Yang et al. (2024) reported g = 0.842 for the practice-oriented instructional approach, g = 0.406 for independent VR, and g = 0.357 for presentation-based VR, although the between-approach comparison of these g values was not significant. Likewise, the numerical difference between low-immersionVR (g = 0.615) and high-immersionVR (g = 0.377) was larger, but not statistically significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives g = 0.461 for the university science-laboratory experiment, while the body and Table 1 give presence d = 1.30 and poorer learning d = 0.80 for it.
 
 ## Related Claims
 - [VR practical-skills synthesis in science and engineering education reports g = 0.477 with very high heterogeneity (I² = 83.691%)](ivr-practical-skills-g0477-high-heterogeneity.md) — related

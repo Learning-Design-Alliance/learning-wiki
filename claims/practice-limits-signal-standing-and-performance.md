@@ -12,7 +12,7 @@ newest_evidence: 1917
 sources:
   - id: hollingworth-1917
     resource: "https://doi.org/10.1037/h0065606"
-    title: "Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)"
+    title: "Hollingworth, H. L. (1917). Mentality Tests: A Symposium. [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)"
     author: Hollingworth, H. L.
     q: 1
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: 2
   - id: hollingworth-1917-2
     resource: "https://doi.org/10.1037/h0065606"
-    title: "Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth. [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)"
+    title: "Hollingworth, H. L. (1917). Mentality Tests: A Symposium. [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)"
     author: Hollingworth, H. L.
     q: 1
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Hollingworth 1917
 
-Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)
+Hollingworth, H. L. (1917). Mentality Tests: A Symposium. [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)
 
 `q1 · i?` · `theoretical · r2`
 
@@ -52,7 +52,7 @@ In his symposium commentary, Hollingworth argues from his reading of present res
 
 ### Hollingworth 1917 (2)
 
-Hollingworth, H. L. (1917). Mentality Tests: A Symposium. https://www.google.com/search?q=%22Mentality+Tests%3A+A+Symposium%22+Hollingworth. [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)
+Hollingworth, H. L. (1917). Mentality Tests: A Symposium. [doi:10.1037/h0065606](https://doi.org/10.1037/h0065606)
 
 `q1 · i?` · `theoretical · r1`
 
@@ -64,7 +64,5 @@ The same commentary asserts, as the author's interpretation without reported dat
 
 
 ## Related Claims
-- Students tended to hold the same relative rank from the first to the last trials of practice, with a small positive correlation between initial and final standing. — related
 - [Integrative models indicate much of the apparent ordinal-rank effect reflects distributionally scaled relative achievement, while contextual means remain the most robust comparative indicator](integrative-contextual-scaling-ordinal-standing-not-sufficient.md) — related
-- Dearborn's study found university students maintain to a marked degree the same relative ranking they held in high school — related
 - [Seriously disengaged initial testers who stopped rapid-guessing on retest showed large RIT gains, averaging about 6 points in Reading and 12 in Math](serious-disengagement-retest-zero-guessing-gains.md) — related

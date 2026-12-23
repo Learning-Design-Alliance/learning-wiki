@@ -67,5 +67,4 @@ The same video-coded analysis found children in the control group stayed longer 
 ## Related Claims
 - [Cognitive control strategies enhanced young children's coding skills, with attention during learning related to coding outcomes](cognitive-control-strategies-improve-coding-skills-attention-linked.md) — related
 - [Cognitive control strategies helped young children maintain attention during real coding lessons](cognitive-control-strategies-maintain-young-children-attention-coding.md) — related
-- Negative emotions were rare during coding learning in both groups, precluding statistical analysis — related
 - [Strategy-group children maintained stable attention across lessons while control-group attention varied by lesson](stable-attention-across-lessons-strategy-group.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Listening to normal-speed speech improves delayed cued recall by 27% relative to time-compressed (2x) speech in university students"
-description: "Listening to normal-speed speech improves delayed cued recall by 27% relative to time-compressed (2x) speech in university students"
+title: "Listening to normal-speed speech improves delayed cued recall by 27 percentage points over time-compressed (2x) speech in university students (68.1% against 41.1% correct)"
+description: "Listening to normal-speed speech improves delayed cued recall by 27 percentage points over time-compressed (2x) speech in university students (68.1% against 41.1% correct)"
 id: normal-speed-beats-2x-compressed-delayed-cued-recall
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Listening to normal-speed speech improves delayed cued recall by 27% relative to time-compressed (2x) speech in university students
+# Listening to normal-speed speech improves delayed cued recall by 27 percentage points over time-compressed (2x) speech in university students (68.1% against 41.1% correct)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -48,6 +48,4 @@ Within-subjects counterbalanced experiment with 40 Lebanese university students,
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [No significant effect of story presentation order on cued recall in the within-subjects design](no-order-effect-story-presentation-recall.md) — related
 - [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
-- [University students report above-average use of time-compressed speech and lean toward judging it negatively for learning](students-report-frequent-compressed-speech-use-negative-attitude.md) — related

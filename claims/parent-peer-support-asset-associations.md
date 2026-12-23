@@ -48,7 +48,6 @@ Standardized direct paths from the NSAL-A path analysis (n = 1,170) from context
 - [Social Supports](../learner-variables/social-supports.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Psychological distress shows no significant total or mediated association with suspensions among Black adolescents — related
 - [School bonding significantly mediates the association between psychological distress and grades and expulsions among Black adolescents](school-bonding-mediates-distress-grades-expulsions.md) — related
 - [Self-esteem significantly mediates the association between psychological distress and grade repetition among Black adolescents](self-esteem-mediates-distress-grade-repetition.md) — related
 - [Educational expectations significantly mediate the association between psychological distress and grades, grade repetition, and expulsions among Black adolescents](educational-expectations-mediate-distress-educational-outcomes-black-adolescents.md) — related

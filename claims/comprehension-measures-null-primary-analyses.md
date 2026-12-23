@@ -65,6 +65,6 @@ Primary analysis of the WJ-III Passage Comprehension subtest: treatment effect n
 
 ## Related Claims
 - [No statistically significant group differences on untimed word reading, word attack, or passage comprehension measures, though a small effect favored treatment on passage comprehension](no-significant-untimed-reading-measure-differences.md) — related
-- [Treatment effects were moderated by site and age, with Tier 2 students in the smaller site making gains particularly when younger and with higher pretest scores](site-age-moderation-tier2-effects.md) — related
+- [Tier 2 treatment effects varied by site and age depending on the measure: Word Attack gains appeared in the smaller site for younger students with higher pretest scores, TAKS gains in the larger site](site-age-moderation-tier2-effects.md) — related
 - [No statistically significant treatment differences on the other measured reading outcomes (Word Attack, TOSREC, TOWRE sight words, WJ-III Passage Comprehension, AIMSweb Mazes); the TOWRE Phonemic Decoding advantage did not survive multiple-comparison correction](grade8-reading-no-significant-differences-other-outcomes.md) — related
 - [The intervention produced no significant effects on word reading, fluency, or broader reading comprehension measures](tier2-intervention-no-effects-word-reading-fluency-comprehension.md) — related

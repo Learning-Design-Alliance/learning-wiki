@@ -28,4 +28,4 @@ A de-identified dataset created by SISTC researchers by integrating enrollment, 
 - [Arizona linked education–child welfare student database](arizona-linked-educationchild-welfare-student-database.md)
 
 ## Key Sources
-- Gheisari, S., & Salarian, H. (2024). Analysis and Prediction of At-Risk Students using Machine Learning Algorithms. https://scholar.google.com/scholar?q=Analysis+and+Prediction+of+At-Risk+Students+using+Machine+Learning+Algorithms
+- Gheisari, S., & Salarian, H. (2024). Analysis and Prediction of At-Risk Students using Machine Learning Algorithms. [doi:10.1007/978-3-031-96096-3_7](https://doi.org/10.1007/978-3-031-96096-3_7)

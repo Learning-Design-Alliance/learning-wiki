@@ -41,7 +41,7 @@ The intervention is a three-session structured sequence in which students first 
 
 ## Claims
 
-- [The cooperative learning with concept maps intervention produced a large post-test group effect on self-directed learning ability (partial η² = 0.529)](../claims/concept-map-cooperative-self-directed-learning-effect.md) [+W]
+- [Nursing students taught by cooperative learning with concept maps rated their self-directed learning higher at post-test than students given standard instruction (partial η² = 0.529)](../claims/concept-map-cooperative-self-directed-learning-effect.md) [+W]
 - [Sustained knowledge gains at 4-week follow-up were observed only in the intervention group; the control group's improvement was temporary and strongly dependent on baseline scores](../claims/sustained-followup-gains-only-intervention.md) [+W]
 - [The intervention's change over time was significantly moderated by students' baseline knowledge scores, with weaker baseline dependence than in the control group](../claims/baseline-score-moderation-knowledge-change.md) [+W]
 

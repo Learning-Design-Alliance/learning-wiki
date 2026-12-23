@@ -66,7 +66,6 @@ In the graphing MANCOVA (n = 120 students analysed, of 199 who took part, after 
 
 ## Related Claims
 - [Student attributes showed no main effects on outcomes except interest in science in graphing, and did not interact with sequence](attributes-no-interaction-with-sequence.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Prior knowledge strongly predicts post-test application and transfer scores in both topics](pretest-predicts-inquiry-outcomes.md) — related
 - [Order of worked examples and problem solving had no significant effect on application and transfer scores in experimental design or graphing](we-ps-sequence-no-effect-inquiry-competencies.md) — related
 - [For biochemistry students with relatively higher topic-specific prior knowledge, instruction-first (I-PS) outperformed problem-solving-first (PS-I) on a near-transfer test](i-ps-beats-ps-i-near-transfer-higher-prior-knowledge.md) — related
@@ -75,9 +74,6 @@ In the graphing MANCOVA (n = 120 students analysed, of 199 who took part, after 
 - [Immediate unsupported application on a new passage showed no material-condition effect and no Proficiency × Material interaction, indicating no short-term dependence cost](no-short-term-dependence-cost-unsupported-application.md) — related
 - [Neither instructional sequence produced significant far-transfer effects in either experiment](no-significant-far-transfer-effect-either-sequence.md) — related
 - [Conceptual feedback significantly reduces the effect of prior knowledge on achievement](conceptual-feedback-nullifies-prior-knowledge-effect.md) — reports the opposite
-- Prior knowledge favored the lecture condition at pretest and conditions were equivalent at posttest 2 — related
-- Prior knowledge of AMOLED displays was low and did not differ between the video and text/image groups before instruction — related
 - [Prior knowledge of the law-related learning topic was low and did not differ between the four experimental groups](prior-knowledge-low-and-equivalent-across-groups.md) — related
 - [Prior VR experience did not interact with condition, indicating VR experience did not improve learning in the VR condition](vr-experience-no-interaction-learning.md) — related
 - [The association between elaborated-feedback use and post-test scores is not moderated by prior knowledge, platform performance, or response confidence](feedback-effect-no-moderation-prior-knowledge.md) — related
-- The pre-test to mid-test relationship did not differ across conditions: the pre-test by condition interaction was not statistically significant (p=.241) — related

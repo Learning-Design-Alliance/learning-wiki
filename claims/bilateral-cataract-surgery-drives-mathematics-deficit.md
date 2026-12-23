@@ -46,7 +46,6 @@ Subgroup analysis of pooled adjusted mathematics scores by operation status. The
 
 ## Related Claims
 - [Children with cataract score significantly lower in pooled mathematics tests after adjustment for confounders](cataract-children-lower-pooled-mathematics-scores.md) — related
-- Socioeconomic differences between cataract and control groups did not explain the mathematics score difference — related
 - [No significant difference in pooled reading scores between children with and without cataract](no-reading-score-difference-cataract-children.md) — related
 - [Cataract children without test scores had more somatic disease, neurodevelopmental disorders and bilateral surgery](cataract-nonparticipants-more-comorbidity-bilateral-surgery.md) — related
 - [Grade-specific analyses show reading differences for bilateral cataract surgery not seen in pooled analyses](grade-specific-reading-differences-bilateral-cataract.md) — related

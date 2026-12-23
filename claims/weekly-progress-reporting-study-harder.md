@@ -45,6 +45,5 @@ Participant interview statement from the IPA findings on memorable PBL rules; Ge
 
 
 ## Related Claims
-- IPA of ten pre-service physics teachers' interviews identifies four themes of their online PBL experience, including self-efficacy and self-reflection — a broader claim this one bears on
 - [Students valued replayable video explanations in online PBL for repeatedly reviewing material and benchmarking assignments](replayable-video-explanations-valued.md) — related
 - [Undergraduate dental students perceive peer collaboration and facilitator guidance as key enablers of agency, while uneven participation and inconsistent facilitation are barriers](pbl-peer-facilitator-enablers-barriers.md) — related

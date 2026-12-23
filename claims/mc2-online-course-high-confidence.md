@@ -46,4 +46,3 @@ Questionnaire analysis of the online micro-credential course MC2 (n = 5) using a
 
 ## Related Claims
 - [Three professional development formats enabled teachers with little prior Einsteinian physics knowledge to gain content knowledge and confidence to teach it from Year 3 to Year 10](three-pd-formats-upskill-teachers-einsteinian-physics.md) — a broader claim this one bears on
-- Teachers participating in the micro-credential collaborative reported positive receptivity, with 84 percent agreeing micro-credentials were significant to their computational thinking learning — related

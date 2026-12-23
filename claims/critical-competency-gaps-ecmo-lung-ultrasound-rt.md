@@ -49,7 +49,6 @@ Cross-sectional survey of 181 RT leaders (Cronbach's alpha 0.821) using gap anal
 - [Non-technical competencies such as communication, teamwork, and decision-making are frequently neglected in RT competency assessment](non-technical-competencies-neglected-rt-assessment.md) — related
 - [RT leaders overwhelmingly endorse competency-based education and a global CBE framework for standardizing RT training](rt-leaders-endorse-global-cbe-standardization.md) — related
 - [Reported RT competency deficiencies differ significantly by country, experience level, and educational qualification](rt-gap-reporting-varies-country-experience-qualification.md) — related
-- Perceptions of RT competency frameworks vary by career stage and qualification, with mid-career practitioners and certification-only holders more skeptical — related
 - [Institutional RT training structures are inconsistent, with simulation facilities present in only 61.17% of departments and high-risk low-volume competencies incorporated in 54.37%](inconsistent-institutional-rt-training-structures.md) — related
 - [Knowledge of bronchoscopy rose among non-physician critical care staff from pre-test to post-test after a one-day simulation-based workshop in one uncontrolled pre-post study](one-day-bronchoscopy-workshop-nonmd-knowledge-gains.md) — related
 - [Staff most rarely reported an established ECMO referral pathway, routine ARDS care auditing, and lung-ultrasound resources as available, with high uncertainty about their existence](low-reported-availability-ecmo-pathway-auditing.md) — related

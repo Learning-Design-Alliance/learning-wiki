@@ -46,5 +46,5 @@ Group comparison in the same quasi-experimental field study, measured with a fou
 
 ## Related Claims
 - [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — related
-- [IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship](ivr-larger-knowledge-gain-retail-vet.md) — related
+- [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related

@@ -48,4 +48,3 @@ Second qualitative theme from the reflection-journal analysis; participants desc
 - [AI training for pre-service primary teachers is predominantly short-term interventions embedded within existing courses rather than standalone AI courses](ai-training-short-term-embedded-existing-courses.md) — related
 - [Pre-service teachers in an embedded-design inclusive education course recorded significantly higher pedagogical content knowledge posttest scores than peers in an applied-experience condition](embedded-design-higher-pck-posttest.md) — related
 - [Embedded design quiz performance exceeded the 80% mastery threshold on all three quizzes while applied experience quiz scores ranged from 34-80%](embedded-design-mastery-quiz-threshold.md) — related
-- The embedded design and applied experience groups did not differ significantly on the pretest of pedagogical content knowledge — related

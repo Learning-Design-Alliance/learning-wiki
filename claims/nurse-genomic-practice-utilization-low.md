@@ -68,6 +68,5 @@ Same utilization analysis: 39.5% never used family history to facilitate a clini
 - [Nurse confidence in core genomic tasks remained low in 2023, with mixed changes since 2010 across specific confidence items](nurse-genomic-confidence-low-mixed-change.md) — related
 - [Learners self-report changes in clinical practice behavior after using Gen-Equip modules, including family history taking, seeking specialist advice, and referral](gen-equip-self-reported-practice-change.md) — related
 - [Baseline self-assessed competency was highest for family-history/pedigree identification and lowest for selecting appropriate genetic/genomic tests](baseline-competency-varies-by-individual-genomic-competency.md) — related
-- Most VSP-trained students reported the training benefited history collection, condition analysis, diagnosis, treatment, and clinical thinking abilities — related
 - [Registered nurses' genomic knowledge scores were unchanged from 2010 to 2023, with a median score of 9/12 among item completers](nurse-genomic-knowledge-unchanged-2010-2023.md) — related
 - [Finnish nurses self-assess their understanding of genomics as poor while their actual Knowledge Score is relatively good (mean 9.12/12)](nurses-self-assess-genomics-poor-despite-good-knowledge-score.md) — related

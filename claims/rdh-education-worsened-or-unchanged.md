@@ -45,7 +45,6 @@ Within the systematic review, 33 moderate-to-high-quality articles examined resi
 
 
 ## Related Claims
-- Failure rates on oral surgical board examinations have risen substantially in the decade after RDH restrictions — related
 - [RDH restrictions show no overall improvement in patient safety, with increased complication rates reported in high-acuity surgical patients](rdh-no-patient-safety-improvement-increased-morbidity.md) — related
 - [16-hour duty maximums are associated with worsened education, decreased operative time and exposure, and no improved educational outcomes](16-hour-maximums-worsened-education-or-exposure.md) — a narrower finding that bears on this claim
 - [Residents and program directors predominantly perceive that 16-hour duty maximums worsen patient safety and education](rdh-perceived-worsened-safety-education.md) — related

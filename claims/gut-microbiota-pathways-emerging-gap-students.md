@@ -45,12 +45,3 @@ Narrative synthesis of gut microbiota-related pathways across included studies. 
 
 
 ## Related Claims
-- Included AI-VP studies lack consistent theoretical frameworks and standardized outcome measures, preventing statistical aggregation — related
-- Only a limited subset of student lifestyle-cognition studies include direct biological or psychophysiological measures — a broader claim this one bears on
-- Poorer sleep quality is associated with lower proportions of the gut microbial phyla Verrucomicrobia and Lentisphaerae in healthy older adults — related
-- Sleep quality remains a significant predictor of Stroop Color-Word performance independent of Lentisphaerae proportion, while the Lentisphaerae-Stroop relationship reduces to non-significance — related
-- Greater Lentisphaerae proportion is associated with better Stroop Color-Word performance independent of carbohydrate intake — related
-- Sleep quality and Verrucomicrobia are not independently associated with Stroop Word performance — related
-- Poorer sleep quality is associated with poorer Stroop Word and Color-Word performance in healthy older adults after controlling for hypertension and carbohydrate intake — related
-- Higher Verrucomicrobia proportion is associated with better Stroop Word performance after controlling for carbohydrate intake and hypertension — related
-- [Mechanisms of feedback-enhanced journaling (self-monitoring, self-evaluation, behavioral adjustment) were not directly measured](journaling-feedback-mechanisms-untested.md) — related

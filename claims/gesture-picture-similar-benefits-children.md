@@ -42,10 +42,10 @@ Experiment 3 compared gesture enrichment with picture enrichment (words accompan
 > "Gesture-enriched learning was hypothesized to boost learning outcomes more than picture-enriched learning on the basis of previous findings in adults. Unexpectedly, however, we observed similar benefits of gesture and p icture enrichment on children 's L2 learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 1 prints identical interaction statistics for L1-L2 and L2-L1 translation (F(1, 53) = 22.57 and F(2, 106) = 3.51), and Experiment 2 prints η2p = 0.09 for F(2, 84) = 81.15 (about 0.66); likely copying or typing errors. The main effects of gesture enrichment are internally consistent.
 
 ## Related Claims
-- [Both gesture and picture enrichment enhanced children's test performance compared with non-enriched learning, with benefits persisting up to 6 months for concrete and abstract words](enrichment-benefits-persist-six-months.md) — related
+- [Gesture enrichment enhanced children's vocabulary test performance compared with non-enriched learning for up to 6 months, and picture enrichment did not differ from gesture enrichment](enrichment-benefits-persist-six-months.md) — related
 - [Gesture-enriched learning improves 8-year-olds' L2 vocabulary translation and free recall compared with non-enriched learning, persisting up to 6 months](gesture-enrichment-l2-vocabulary-children.md) — related
 - [Picture and gesture enrichment benefit children's learning of both concrete and abstract L2 words](enrichment-benefits-abstract-and-concrete-words.md) — related
 - [Gesture-enriched L2 vocabulary learning benefits 14-year-olds more than picture enrichment, while 12-year-olds benefit equivalently from both](gesture-beats-picture-enrichment-only-for-14-year-olds.md) — related

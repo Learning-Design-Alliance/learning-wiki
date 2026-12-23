@@ -67,7 +67,6 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [Junior high students in a 12-week values-guided basketball program reported less interpersonal difficulty than a class in conventional physical education](basketball-intervention-improves-interpersonal-relationships.md) — related
 - [Junior high students in a 12-week values-guided basketball program reported more prosocial behavior than a class in conventional physical education](basketball-intervention-improves-prosocial-behavior.md) — related
-- The time × group interaction is significant for empathy, interpersonal relationships, and prosocial behavior, indicating different temporal trends between groups — related
 - [Self-reported empathy was higher after a 12-week values-guided basketball program than after conventional physical education, where it did not change significantly](basketball-intervention-improves-empathy.md) — related
 - [Social support partially mediates the relationship between empathy and prosocial behavior](social-support-partial-mediator-empathy-prosocial.md) — related
 - [Learning motivation and learning engagement chain-mediate the peer relationship–achievement link, with the motivation pathway strongest](chain-mediation-motivation-engagement-strongest-pathway.md) — related

@@ -47,8 +47,5 @@ Independent samples t-test on pre-SPMAT scores of the 38 students (18 experiment
 
 ## Related Claims
 - [PBL produced no statistically significant post-test achievement difference compared with traditional instruction on the structure and properties of matter in seventh grade](pbl-no-significant-achievement-effect-structure-properties-matter.md) — related
-- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
-- The experimental and control groups did not differ significantly on the pre test — a broader claim this one bears on
 - [Experimental and control groups did not differ significantly in pre-test science achievement before the intervention](7e-study-pretest-equivalence.md) — related
 - [Before instruction, the PBL and control groups did not differ significantly in mixtures achievement](pretest-equivalence-mixtures-groups.md) — related
-- Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit — possibly the same claim (merge candidate)

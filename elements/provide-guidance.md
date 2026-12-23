@@ -13,7 +13,7 @@ generated:
 # Provide guidance
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (9 for, 8 mixed, 2 against) · 32 studies (14 causal, 7 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q4` · 4 of 32 report an effect size · 11 claims rest on one study
+> **Evidence** · 18 claims (9 for, 7 mixed, 2 against) · 31 studies (14 causal, 6 review, 4 quant-synthesis, 3 theoretical, 2 qualitative, 1 associational, 1 design), `q1`–`q4` · 4 of 31 report an effect size · 10 claims rest on one study
 
 ## Description
 Providing guidance means supplying learners with scaffolding, models, worked examples, or coaching support while they acquire new knowledge or skills. The instructor or system structures the task enough to prevent unproductive search and error, then progressively withdraws support as competence develops.
@@ -61,7 +61,6 @@ Guidance reduces the working-memory burden of early learning by narrowing the sp
 - [RIDE communication instruction and RIDE plus CHT both increase team regulation relative to no support](../claims/support-increases-team-regulation.md) [+M] — attached 2026-10-19 from Saab et al. (2012), which proposed "RIDE rules: computerized instruction in effective collaboration communication"; tests this page's relationship.
 - [Guidance tools supporting collaboration are relatively uncommon in educational VRLs, integrated in only 13 of 62 reviewed systems](../claims/guidance-tools-uncommon-vrls.md) [~W]
 - [Interaction-oriented pedagogical guidance was more effective than task-oriented guidance for 16-year-old students using video tools in history lessons](../claims/interaction-guidance-more-effective-than-task-guidance.md) [~W]
-- [Use of worked examples in the Cognitive Tutor Algebra course was discouraged by collaborating instructors](../claims/worked-examples-discouraged-cognitive-tutor-algebra.md) [~W]
 - [More than 70% of teachers' help giving to students with ASD consisted of providing direct feedback, explaining, or instructing](../claims/teacher-help-giving-dominantly-direct.md) [+W]
 
 ## The evidence by question

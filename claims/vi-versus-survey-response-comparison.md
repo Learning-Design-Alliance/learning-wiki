@@ -47,4 +47,3 @@ Comparison of website-data responses from the 163 VI completers against the 577-
 ## Related Claims
 - [Vancomycin knowledge gaps concentrate on loading dose, maintenance dose, and timing of first trough level, with target trough range best answered](vancomycin-knowledge-gaps-loading-dose-timing.md) — possibly the same claim (merge candidate)
 - [First-attempt correct-answer rates in the Vancomycin Interactive mirror the survey gradient: 82% for pharmacists, 68% for doctors, 65% for nurses](vi-first-attempt-rates-profession-pattern.md) — related
-- Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues — related

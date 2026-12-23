@@ -47,4 +47,3 @@ In the same full-sample SEM, "youth SSS was marginally associated with youth-rep
 ## Related Claims
 - [Family income has a significant indirect effect on youth academic achievement through parent and youth economic perceptions](income-indirect-achievement.md) — related
 - [Parent and youth economic perceptions are selectively linked: needs worries align, parent wants worries relate to lower youth SSS, but parent and youth SSS are unrelated](parent-youth-perception-links.md) — related
-- Youth who worry more about their family's economic needs have lower parent-reported academic achievement — related

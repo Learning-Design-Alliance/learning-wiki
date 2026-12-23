@@ -45,7 +45,6 @@ Mann-Whitney U-tests compared the traditional (n = 7 after outlier removal) and 
 
 
 ## Related Claims
-- Students' ICT attitude was not significantly related to emotions experienced after the craft lesson — related
 - [Participants wanted more interaction with the 360° environment and perceived teacher presence as crucial when a skill is new or difficult](360-vle-interaction-and-teacher-presence-needs.md) — related
 - [Higher ICT competence and craft competence were significantly associated with highly positive post-lesson emotions](competences-significant-emotion-clusters.md) — related
 - [The 1st-person 360° view clarified working posture and tool handling, and the HMD helped half of participants focus on the demonstration](first-person-360-hmd-observation-concentration.md) — related

@@ -47,4 +47,3 @@ Qualitative examination of a scatterplot comparing interaction network total deg
 ## Related Claims
 - [Peer recognition is largely stable across semesters, but celebrity status can change dramatically in either direction even with the same students and instructor](celebrity-status-fluctuates-across-physics-sequence.md) — related
 - [In-class outspokenness is the most prominent reason students give for recognizing strong physics peers, cited in about 40% of explanations in each semester](outspokenness-most-prominent-recognition-reason.md) — related
-- Women disproportionately under-nominate men as strong in the spring offering of the lecture course, contrary to prior predictions — related

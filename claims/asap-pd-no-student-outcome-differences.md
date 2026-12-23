@@ -47,6 +47,6 @@ Two-level hierarchical linear modeling of child outcomes (engagement and communi
 ## Related Claims
 - [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related
 - [Lead teachers in ASAP-PD professional development classrooms described more knowledge of ASAP content and more use of its procedures in interviews than those in materials-only classrooms](asap-pd-improves-educator-knowledge-procedures.md) — related
-- [Video-anchored parent and teacher ratings showed significant perceived skill gains pre to post, driven by parents in the ASAP-PD group](vars-perceived-gains-asap-pd.md) — related
+- [Parents' and teachers' video-anchored ratings of autistic preschoolers' skills rose from pre-test to post-test across the full sample, with no significant difference between ASAP-PD and materials-only groups](vars-perceived-gains-asap-pd.md) — related
 - [ASAP implementation and general classroom practices were low overall and highly variable across classrooms, with fidelity rarely reaching 75%](asap-implementation-low-variable.md) — related
-- [ASAP-PD showed no group differences in observed classroom implementation of ASAP focused practice compared with materials-only classrooms](asap-pd-no-observed-fidelity-difference.md) — related
+- [Observed classroom implementation of ASAP focused practice did not differ significantly between ASAP-PD and materials-only classrooms, although the printed difference was large (d = 1.02) and only 12 classrooms were compared](asap-pd-no-observed-fidelity-difference.md) — related

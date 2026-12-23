@@ -46,6 +46,5 @@ Non-equivalent control group design with 83 third-year science teaching students
 
 
 ## Related Claims
-- Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course — related
 - [Prospective science teachers taught through problem-based learning scored slightly higher on a science process skills test than a traditionally taught class](pbl-significant-difference-science-process-skills.md) — related
 - [Prospective science teachers taught through problem-based learning reported more positive attitudes towards chemistry than a traditionally taught class](pbl-significant-difference-attitudes-toward-chemistry.md) — related

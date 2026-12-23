@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation
-description: VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation
+title: "VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes"
+description: "VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes"
 id: vr-noninferior-live-simulation-team-communication
 aliases: [vr-interprofessional-no-difference-live-simulation]
 status: review
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation
+# VR-based nurse-physician team training led to communication performance similar to live simulation, with similar gains in interprofessional attitudes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 review `r2` · `q2`–`q3`
@@ -76,9 +76,8 @@ The review attributes this to Liaw et al.'s 2020 integration of computer-based V
 - [Neonatal resuscitation VR gamification showed no significant anxiety improvement over simulation and control groups](neonatal-resuscitation-vr-no-significant-anxiety-gain.md) — related
 - [VR/haptics intravenous simulator training reduced state anxiety in all groups with no significant group differences](vr-haptics-iv-simulator-anxiety-no-group-difference.md) — related
 - [3D printed foot models produced similar anxiety and confidence changes to standard teaching and increased self-confidence and task self-efficacy in scalpel skill practice](3d-printed-foot-models-scalpel-skills.md) — related
-- Simulation-based IPE research in South Korea consists of ten studies concentrated on undergraduate nursing and medical students, with interventions lasting 2 hours to 2 weeks — related
 - [Significant improvements in confidence, performance, management, communication, anxiety and knowledge scores were reported following ISS, but four controlled comparisons found no significant difference versus control or comparison training](iss-ntos-outcomes-mixed-controlled-comparisons.md) — related
-- [Educational programs incorporating realistic simulations, virtual technologies, and interprofessional exercises are most effective in improving technical skills, confidence, and crisis management](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
+- [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — related
 - [A Kolb-based VR simulation program produces significantly greater improvement in problem-solving ability than e-book-based case simulation among nursing students](vr-experiential-simulation-improves-dka-problem-solving.md) — related
 - [Communication and interprofessional skills showed the smallest self-efficacy improvements after SBE, possibly due to a ceiling effect](sbe-smallest-gains-communication-interprofessional-skills.md) — related
 - [Medical students' total interpersonal communication competence scores on the GICC-15 rose from pre-test to post-test after a 3-hour interprofessional communication training, in one single-group pre-post study](ipe-training-improves-total-gicc-15-scores.md) — related

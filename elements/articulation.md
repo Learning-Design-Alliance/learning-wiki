@@ -62,7 +62,6 @@ Articulation strengthens metacognition and conceptual clarity because converting
 - [The most prevalent verbalization type was labeling text parts as important without stating any reason for selection](../claims/labeling-text-parts-most-prevalent-verbalization.md) [-W]
 - [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](../claims/metacognitive-prompts-improve-collaborative-communication.md) [+W]
 - [Children develop and demonstrate task-specific strategies through peer interaction, including instructing others and explaining why strategies work](../claims/task-specific-strategies-scaffolded-peer-interaction.md) [+W]
-- T3's comparatively small story-content effect is attributed to its lack of specific story-content cue questions, while verbalizing aloud during pre-writing helped story quality [+W] — attached 2026-11-01 from Michael Dunn (2013), which proposed "Think-Talk-Text (T3) mnemonic strategy for verbal pre-writing planning"; tests this page's relationship.
 
 ## Related Elements
 - [Self-Explanation](self-explanation.md) — the private, prompted form of articulation; articulation adds a social or diagnostic audience

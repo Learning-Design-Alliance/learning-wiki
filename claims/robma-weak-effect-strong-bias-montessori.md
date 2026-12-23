@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Robust Bayesian meta-analysis finds weak evidence for a genuine Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias
-description: Robust Bayesian meta-analysis finds weak evidence for a genuine Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias
+title: "Robust Bayesian meta-analysis finds weak evidence against a Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias"
+description: "Robust Bayesian meta-analysis finds weak evidence against a Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias"
 id: robma-weak-effect-strong-bias-montessori
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# Robust Bayesian meta-analysis finds weak evidence for a genuine Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias
+# Robust Bayesian meta-analysis finds weak evidence against a Montessori effect, model-averaged estimates near zero, and strong evidence of publication bias
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` RoBMA model-averaged effect estimates across designs were near zero (e.g., gpp = 0.15), with strong evidence for heterogeneity and publication bias but only modest evidence for a non-zero grand-mean effect. [→ León 2024](#leon-2024)
+`q2 i?` RoBMA model-averaged effect estimates across designs were small (0.04 to 0.21; gp = 0.15 across designs), with weak evidence against an effect (BF10 = 0.44 to 0.94) and strong evidence for heterogeneity and publication bias. [→ León 2024](#leon-2024)
 
 ## Evidence
 
@@ -45,5 +45,5 @@ Robust Bayesian meta-analysis across 36 submodels on the aggregated data. The te
 
 
 ## Related Claims
-- [Meta-analysis of Montessori studies yields nominally large positive pooled effects (gΔ = 1.03; gpp = 0.84) with extreme heterogeneity (I² > 95%)](montessori-large-pooled-effects-extreme-heterogeneity.md) — reports the opposite
+- [Meta-analysis of Montessori studies yields nominally large positive pooled effects (gΔ = 1.03; gp = 0.84) with extreme heterogeneity (I² > 95%)](montessori-large-pooled-effects-extreme-heterogeneity.md) — reports the opposite
 - [Findings favoring Montessori are robust despite some evidence of publication bias favoring Montessori in small studies](montessori-publication-bias-sensitivity-robust.md) — reports the opposite

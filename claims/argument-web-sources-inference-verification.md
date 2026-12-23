@@ -68,6 +68,5 @@ Planned comparison within the web-source condition of Experiment 1: "the argumen
 - [Argument writing tasks produce better understanding of electronic text than narrative or essay writing](argument-writing-task-better-understanding-electronic-text.md) — a broader claim this one bears on
 - [Writing from multiple web sources produced more transformed and causal essays than writing from a textbook chapter (Experiment 1)](multiple-web-sources-transformed-causal-essays.md) — related
 - [Sentence recognition was best when text format matched the writing task in Experiment 1, with no significant writing-task effect in Experiment 2](format-match-sentence-recognition.md) — related
-- [Scientific web site materials were more difficult than history materials](science-materials-more-difficult-than-history.md) — related
 - [Students who wrote arguments from web sources were more likely to recognize the deep-structure analogy to the Potato Famine (Experiments 1 and 2)](argument-web-sources-deep-analogy-recognition.md) — related
 - [The argument-writing advantage persisted when the single source text was itself an argument (Experiment 2)](argument-advantage-single-argument-source.md) — related

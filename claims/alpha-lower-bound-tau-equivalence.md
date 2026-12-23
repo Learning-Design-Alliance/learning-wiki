@@ -42,7 +42,7 @@ Editorial exposition of the tau-equivalent model grounding. The article states t
 > "In practice, Cronbach's alpha is a lower-bound estimate of reliability because heterogeneous test items would violate the assumptions of the tau-equivalent model."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's worked example (reliability 0.80 squared, giving 0.36 error variance) cannot be right: a reliability coefficient is not squared, so error variance is 0.20. The claim resting on it is marked remove although it quotes the article correctly.
 
 ## Related Claims
 - [Cronbach's alpha does not generally indicate the reliability of knowledge tests because knowledge is a heterogeneous construct](alpha-not-reliability-knowledge-tests.md) — related

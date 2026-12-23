@@ -14,7 +14,7 @@ grain_size: course
 # Content-Pedagogy-Practice Integration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (19 for, 9 mixed, 1 against) · 24 studies (10 causal, 7 qualitative, 4 design, 2 quant-synthesis, 1 review), `q1`–`q3` · 6 of 24 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (19 for, 8 mixed, 1 against) · 23 studies (10 causal, 7 qualitative, 4 design, 1 quant-synthesis, 1 review), `q1`–`q3` · 6 of 23 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -110,13 +110,12 @@ This is a course-level architecture. It is not a lesson routine, and it needs pl
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Students in the Physics 180 course all improved their understanding of electricity and magnetism, with mean pre-test 54% and post-test 74% and an average individual gain of 51% (N=13, p<0.001)](../claims/physics180-prepost-conceptual-gains.md) [+M]
-- [Participation in an interdisciplinary science-and-technology course produces significant short-term and long-term content knowledge gains, while a non-participating baseline group shows no significant change](../claims/interdisciplinary-course-significant-ck-gains.md) [+M]
+- [Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change](../claims/interdisciplinary-course-significant-ck-gains.md) [+M]
 - [A practical, experiential course emphasis is the best predictor of effective research integrity training across learning outcomes](../claims/rcr-experiential-emphasis-best-predictor.md) [+M]
-- [The interactive elements, especially the computer exercises and the research proposal, raised students' interest in lecture-related research questions and showed how lecture content is applied in research](../claims/interactive-elements-raise-research-interest.md) [+M]
+- [Seven students in one course reported that the interactive elements, especially the computer exercises and the research proposal, increased their interest in lecture-related research questions and showed them how lecture content is applied in research](../claims/interactive-elements-raise-research-interest.md) [+M]
 - [Teaching practice was the most prominent PCK element discussed at both the beginning and end of the study](../claims/teaching-practice-most-prominent-pck-element.md) [~M]
 - [Subtle teacher guidance, not imposition, enables interdisciplinary integration in small-group deliberation](../claims/subtle-teacher-guidance-not-imposition-enables-interdisciplinary-integration.md) [~M]
 - [A single meeting of self-regulating pre-service teachers contained an almost complete expansive mini-cycle of learning actions, with all expansive actions except consolidating the new practice](../claims/single-meeting-almost-complete-expansive-mini-cycle.md) [~M]
-- [Most included ILS&T interventions were multidisciplinary, used guided inquiry or design, and lasted 20-50 hours](../claims/ilst-intervention-characteristics-descriptives.md) [~M]
 - [A teacher focus group identified five areas characterizing intensive instruction courses: course characteristics, learning methods, assessment, teacher characteristics, and student characteristics](../claims/focus-group-five-iic-areas.md) [~M]
 
 ## Related Patterns

@@ -42,7 +42,7 @@ Welch's one-way ANOVA on eye-tracking metrics from prototype 3, comparing viewin
 > "Both the stick figure viewing time (F(2,11.5) = 8.292, p = 0.006) and the fixations per second metrics (F(2,10.9) = 5.557, p = 0.022) were significantly based on the severity of the dementia."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: r(6) = 0.534 cannot have p = 0.001, nor r(6) = 0.118 p = 0.069, at 6 degrees of freedom; and the test values for the two exercises in the text are swapped or differ from Tables 2 and 4.
 
 ## Related Claims
 - [Visual attention between virtual and non-virtual elements depends on question type: the virtual-over-real fixation difference is more pronounced for conceptual than procedural questions](question-type-moderates-virtual-fixation-difference.md) — related

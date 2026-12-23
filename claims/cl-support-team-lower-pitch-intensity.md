@@ -64,7 +64,5 @@ Pre-post Wilcoxon comparison for radiological technology students (Multimedia Ap
 
 
 ## Related Claims
-- Increased F0 variability and mean F0 are associated with perceived politeness in Thai interprofessional communication, particularly among medical and nursing students — related
 - [Nursing students spoke with significantly increased pitch and loudness after TeamSTEPPS virtual simulation training](cl-nursing-students-pitch-intensity-increase.md) — reports the opposite
-- Pharmacy students showed only one significant acoustic change (minimum of intensity) after TeamSTEPPS training — related
 - [Medical students spoke with significantly higher and more variable pitch after TeamSTEPPS virtual simulation training](cl-medical-students-higher-pitch-post-teamstepps.md) — reports the opposite

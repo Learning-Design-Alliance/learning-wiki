@@ -42,6 +42,7 @@ Narrative review synthesis of spacing research. The review states it focuses on 
 > "We focus on how these strategies enhance learning in various domains across the lifespan, with an emphasis on research in applied educational settings."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

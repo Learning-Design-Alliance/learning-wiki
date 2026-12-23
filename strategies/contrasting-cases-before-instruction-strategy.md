@@ -17,7 +17,7 @@ sources:
 # Use contrasting cases before instruction to prepare learners for future learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The chapter recommends the contrasting-cases methodology of perceptual learning as preparation for instruction: before formal explanation, learners analyze contrasting cases, such as simplified data sets from classic experiments, to differentiate phenomena and discover patterns. Experiences with contrasting cases "can affect what one notices about subsequent events and how one interprets them," shaping hypotheses and learning goals for later learning from experts.

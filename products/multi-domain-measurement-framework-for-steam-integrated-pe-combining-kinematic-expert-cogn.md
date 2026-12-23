@@ -13,7 +13,7 @@ generated:
 # Multi-domain measurement framework for STEAM-integrated PE combining kinematic, expert, cognitive, and motivational indicators
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A study-developed assessment battery combining smartphone-based kinematic measures, expert performance ratings, a criterion-referenced STEAM knowledge test, and an autonomous-motivation measure for evaluating STEAM-integrated physical education.
@@ -22,7 +22,7 @@ A study-developed assessment battery combining smartphone-based kinematic measur
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Creative disposition does not significantly change over an 8-week STEAM-integrated PE intervention](../claims/steam-rb-creative-disposition-null.md) [~M]
+- [Self-rated creative disposition does not differ significantly between STEAM-integrated and traditional PE after 8 weeks](../claims/steam-rb-creative-disposition-null.md) [~M]
 
 ## Related Products and Programmes
 -

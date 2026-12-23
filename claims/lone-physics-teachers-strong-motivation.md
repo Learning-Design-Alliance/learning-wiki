@@ -65,6 +65,5 @@ The same AIP survey data, cited in the article's section on empowering teachers,
 
 
 ## Related Claims
-- Two-thirds of the nation's more than 21,000 physics teachers do not have a degree in physics or physics education — related
 - [Reconceiving a Methods of Physics Teaching course for inservice teachers solves the enrollment problem that plagued preservice-only versions](methods-course-inservice-enrollment-solution.md) — related
 - [Most US high school physics teachers are under-prepared in physics and largely unaware of physics education research](physics-teachers-underprepared-unaware-of-per.md) — related

@@ -46,7 +46,6 @@ Authors' theoretical interpretation in the LM-GM under SDT section, illustrating
 
 
 ## Related Claims
-- Behavioral science research shows accountability comes in many forms that activate different mechanisms — a broader claim this one bears on
 - [GenAI can support learner agency through self-regulated learning, self-efficacy, and feedback literacy under appropriate conditions](genai-agency-supportive-patterns.md) — related
 - [The authors contend that a new design paradigm must be developed if academic learning is to take place in educational games](new-design-paradigm-needed-for-game-learning.md) — related
 - [The PR:EPARe game, designed with LM-GM, showed positive outcomes in a cluster-randomized controlled trial of self-reported psychosocial preparedness for avoiding coercion](lm-gm-prerepare-rct-positive-outcomes.md) — related

@@ -47,8 +47,6 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 
 
 ## Related Claims
-- Prior use of adaptive courseware in blended STEM courses eased the transition to fully remote instruction for instructors and students — related
-- Opportunities for peer collaboration largely disappeared when STEM courses went remote, with few instructors sustaining collaborative activities online — reports the opposite
 - [Guided Notes Improve Note Accuracy](guided-notes-improve-note-accuracy.md) — related
 - [Active Learning Improves Exam Performance](active-learning-improves-exam-performance.md) — a broader claim this one bears on
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — related
@@ -65,12 +63,12 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [Guided notes increase achievement and participation compared with lecture outlines, lecture only, or lecture plus slides](guided-notes-increase-achievement-participation.md) — related
 - [The intervention increased student engagement with remote activities and motivation to return to in-person classes](nudges-increase-engagement-motivation.md) — related
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
-- [The online mode impeded practical learning for students in practice-based subjects, though video demonstrations helped in some cases](online-mode-impeded-practical-learning.md) — related
+- [Students in practice-based subjects reported that the online mode impeded their practical learning, though video demonstrations helped in some cases](online-mode-impeded-practical-learning.md) — related
 - [User testing showed free-form note-taking frustrated users, prompting a redesign to drag-and-drop scaffolding that reduced frustration and improved engagement](drag-and-drop-notebook-scaffolding-redesign.md) — a narrower finding that bears on this claim
 - [Guided notes benefit achievement more relative to student-generated notes than relative to professor-provided full lecture notes](guided-notes-vs-note-type-moderator.md) — related
 - [The authors observed higher course motivation among students using the analogy-based simulations](observed-motivation-analogy-simulation-students.md) — related
 - [Active-learning sequence improved student engagement](active-learning-improved-student-engagement.md) — related
-- [Facilitator observations indicated higher student engagement than in lecture-based sessions](facilitator-observed-higher-engagement-than-lectures.md) — related
+- [Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared](facilitator-observed-higher-engagement-than-lectures.md) — related
 - [Students in remote biology discussion sections report substantially less group work and more lecture than students in in-person sections](remote-sections-less-group-work-more-lecture.md) — related
 - [Students who identify working with peers as helpful experience more group work, while those citing size or learning activities experience more lecture](practices-shape-perceived-helpfulness.md) — related
 - [Some students remained passive in pandemic e-learning, giving up and taking no effective action to support their learning](passive-surrender-elearning-challenges.md) — reports the opposite
@@ -86,4 +84,4 @@ Qualitative case studies of 28 STEM courses at nine institutions; interviews and
 - [K-12 flipped classrooms combine instructional videos with varied pre-class activities (reading, note-taking, online exercises) and in-class activities (brief review, individual practice, small-group work, presentations)](k12-flipped-learning-activities-inventory.md) — related
 - [Focus group students reported the PALS space was conducive to learning and helped them engage with peers](focus-groups-space-conducive-to-learning.md) — related
 - [Students expressed positive motivation for e-learning despite access challenges, while noting it lacked teacher interaction](positive-motivation-elearning-zambia-students.md) — related
-- [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
+- [Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related

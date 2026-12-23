@@ -116,8 +116,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](../claims/tracker-video-modeling-iterative-self-invented-models.md) [+W]
 - [Review analysis uncovered eight mediating factors for students' understanding of graphing motion, mentioned in 127 instances across the 62 learning environments](../claims/eight-mediating-factors-embodied-graphing-motion.md) [~M]
 - [In a 7-student narrative-to-graph study, conceptual actions 4–7 were not achieved and only two students moderately achieved the central action 5](../claims/narrative-graphic-actions-not-achieved.md) [-M]
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](../claims/video-modeling-suits-active-deep-learning.md) [+W]
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](../claims/modellus-multiple-representations-interpretation.md) [+W]
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](../claims/video-modeling-suits-active-deep-learning.md) [+W]
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](../claims/modellus-multiple-representations-interpretation.md) [+W]
 - [Students shifted from canonical representations toward invented, visually communicative models of acceleration, using co-variation of turtle variables such as pen-width with step-size](../claims/invented-communicative-models-covariation.md) [~M]
 - [Smartphones with real-time microsensors can accompany a Classical Mechanics course across its main topics](../claims/smartphones-accompany-classical-mechanics-course.md) [+W]
 

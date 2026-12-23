@@ -17,7 +17,7 @@ sources:
 # Embed fixed, time-limited digital practice blocks with immediate item-level feedback, brief explanations, post-item animations or videos, and scripted debriefing within an existing class
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article's practical-considerations section enumerates how educators can implement the tested classroom arrangement: reserve fixed practice windows aligned with objectives, use task-based exercises with immediate correctness feedback and brief explanations, provide targeted animations or videos after item responses within the same block, and close each block with standardized script-based debriefing. Both groups shared the same instructor, lesson plan, and 120-min structure with 3 × 15-min practice blocks.
@@ -46,7 +46,6 @@ The article's practical-considerations section enumerates how educators can impl
 - [Digital-textbook practice produced higher day 7 knowledge scores than printed practice, though retention magnitude was not estimated](../claims/digital-textbook-higher-day7-knowledge.md) [+M]
 - [Digital-textbook practice produced higher immediate post-test knowledge than time-matched printed practice (adjusted difference 2.21 points), a randomized trial finding in introductory echocardiography](../claims/digital-textbook-practice-higher-immediate-knowledge-echo.md) [+M]
 - [Unadjusted comparisons likewise favored digital-textbook practice on all three outcomes, with post-test Cohen's d = 0.873](../claims/unadjusted-outcomes-favor-digital-textbook.md) [+M]
-- [Knowledge-test items showed uneven discrimination, with one pre-test and two post-test items negatively discriminating](../claims/uneven-item-discrimination-echo-knowledge-tests.md) [-M]
 
 ## Related Strategies
 - 

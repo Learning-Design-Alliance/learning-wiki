@@ -66,19 +66,13 @@ Washington interviews. A child welfare agency administrator reports that formal 
 
 ## Related Claims
 - [In both Colorado and Washington, youth in foster care and youth experiencing homelessness are consistently prioritized in policy and practice, while migrant and justice-involved youth remain less reliably supported](hmy-foster-homeless-prioritized-migrant-justice-overlooked.md) — related
-- Washington advances cross-sector coordination through a policy-driven, centralized model anchored in legislation such as Project Education Impact and standardized definitions — reports the opposite
 - [Colorado's financial incentives for community alternatives and an interagency agreement were followed by a decline in residential institutional placements](colorado-deinstitutionalization-incentives-declined-placements.md) — related
 - [Districts use no consistent way of referring to English Learner programs and their offices](no-consistent-el-program-terminology.md) — related
-- Inconsistent and insufficient data make it difficult to measure California's ECE investment and unmet demand, including no unique child identifier and no centralized waiting list — related
 - [Insufficient data systems, LCFF funding limits, transportation barriers, and child welfare capacity constraints impede coordinated support for students in foster care](foster-care-coordination-challenges.md) — related
 - [Instruments show conceptual inconsistency: the same terms label different competence aspects, and disciplinary origin does not significantly correlate with definition or terminology choice](inconsistent-terminology-competence-aspects-autism-instruments.md) — related
 - [BTA implementation data are often partial, inconsistent, or unreliable, hindering accountability at scale](bta-data-collection-inconsistent-texas.md) — related
 - [A partnership developed an approach for identifying at-risk students using school data linked with child welfare, justice, human services, and public benefits data.](linked-school-human-services-data-identify-near-term-academic-risk.md) — related
-- Direct service providers and statewide nonprofits play indispensable connector roles between youth needs and policy in both states — related
 - [California's ECE data collection is fragmented and unaggregated, limiting its utility for improving the system](california-ece-fragmented-data-systems.md) — related
 - [Public schools in the NAZ Zone identified 25 percent of students as homeless or highly mobile in 2008-2009](naz-schools-25-percent-homeless-highly-mobile.md) — related
-- The article reports that research terminology such as 'diagnosis' and 'analysis' is used ambiguously and needs more careful definition — related
-- State confidentiality laws and varying FERPA interpretation restrict researcher access to SLDS records — related
-- No single term is universally used to describe formalized boundary-spanning roles in PDSs — related
 - [Lack of central service coordination and timely local supports is a key barrier, and the UK IRIS programme significantly increased IPV/FV identification and referral rates](service-coordination-barrier-iris-increased-identification.md) — related
 - [The literature converges on key competencies in sustainability despite apparent terminological disagreement](convergence-on-key-competencies-sustainability.md) — related

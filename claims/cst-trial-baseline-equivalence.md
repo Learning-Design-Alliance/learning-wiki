@@ -48,6 +48,4 @@ In the randomised trial (61 per arm), blinded baseline OSCE scores on both rubri
 - [CST improves GCRS communication domains of initiation, verbal communication, structuring, information provision and aiding understanding, but not building the relationship or incorporating the patient's perspective](cst-gcrs-domain-gains-selective.md) — related
 - [Communication simulation training raises senior medical students' informed consent OSCE scores under the UCD rubric versus standard clinical learning (mean grade C to B+, effect size 0.79)](cst-improves-consent-osce-ucd-rubric.md) — related
 - [Medical students' confidence in obtaining patient consent rose significantly from pre-test to post-test within the CST group](cst-raises-consent-confidence.md) — related
-- The GCR and control groups were equivalent in grammar performance before treatment — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
-- The two groups did not differ significantly in writing quality before the treatment — related

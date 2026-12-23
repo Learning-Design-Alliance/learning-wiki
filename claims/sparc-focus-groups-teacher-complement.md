@@ -47,7 +47,6 @@ Qualitative thematic analysis of open-ended survey responses and 4 focus groups 
 ## Related Claims
 - [In the 2024 pilot, most students reported increased STEM interest and rated SPARC effective or superior to traditional instruction](sparc-2024-pilot-engagement-perceptions.md) — possibly the same claim (merge candidate)
 - [88% of students said hands-on activities helped them understand Einsteinian concepts, and 70% wanted to learn more Einsteinian physics](hands-on-activities-helped-clarity-einsteinian-concepts.md) — related
-- GPT4-coded sentiment of students' open-ended general feedback about the intervention was overwhelmingly positive — related
 - [Students valued the independence, real-world relevance, hands-on work, and collaboration in challenge based lessons](students-valued-independence-and-real-world-relevance.md) — related
 - [Students most value learning how AI works and prefer hands-on, interactive workshop activities over direct instruction](students-value-how-ai-works-prefer-hands-on.md) — related
 - [Students and teachers valued assigned roles in reading discussions, mostly in the first lessons, but found teacher feedback on the group work too thin](students-teachers-evaluated-tele-positively.md) — related

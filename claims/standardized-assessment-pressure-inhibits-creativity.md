@@ -46,9 +46,6 @@ Synthesis of the four articles (6% of the sample) that explicitly addressed broa
 
 
 ## Related Claims
-- The vast majority of studies on adolescent creativity (94%) did not take social contextual factors into account — related
 - [Teachers viewed district pacing calendars and standardized assessments as impediments when they pressured rushing through material regardless of mastery](pacing-calendars-standardized-assessments-impediments.md) — possibly the same claim (merge candidate)
-- Principals most commonly cited time for teacher planning, difficulty removing poor teachers, community social problems, apathetic parents, test-score pressure, and problem students as roadblocks — related
-- The same four roadblocks to school improvement topped principals' rankings across ten years of surveys, with subgroup contrasts in emphasis — related
 - [Participants identified assessment redesign approaches for helping all students feel successful, centering relevance, lowered stakes, choice, emotional support, and preparation](assessment-redesign-insights-tlc-convening.md) — related
 - [Curriculum and assessment design factors, including modular structure, feedback timing, and overlap between consecutive assessments, are proposed to moderate feedback use](curriculum-design-moderates-feedback-use.md) — related

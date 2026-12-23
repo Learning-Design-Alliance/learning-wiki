@@ -47,10 +47,8 @@ Weighted least-squares Fisherian model fitted to correlations from 936,708 Norwe
 
 ## Related Claims
 - [Excluding relatives-in-law raises Fisherian model fit to R² = 0.988 with h² = 0.801, but this parameter set underestimates step-sibling and co-cousin correlations](bio-only-fisherian-fit-underestimates-relatives-in-law.md) — related
-- Monozygotic twins correlate far more strongly (~0.85) than dizygotic twins and siblings (~0.50), suggesting nonadditive genetic effects or gene–environment interplay — possibly the same claim (merge candidate)
 - [The best-fitting NTFD model estimates heritability of educational attainment at 51% and total shared environmental influence at 26%, disaggregated into twin-specific (16%) and sibling-shared (10%) components](ntfd-best-fit-aste-51-26.md) — related
 - [Twin-specific shared environments account for a substantial portion of CTD shared-environment estimates for educational attainment and cannot be interpreted as between-family environmental differences](twin-specific-environments-not-between-family.md) — related
 - [Educational achievement is highly heritable across school years and subjects, with twin heritability around 60% and SNP heritability around 30%](educational-achievement-heritability-60-percent-twin-30-snp.md) — related
 - [A Classical Twin Design model of educational attainment in the TwinLife sample estimates shared environmental influence at 43% and additive genetic influence at 34%](ctd-ea-ace-twinlife-43-c.md) — related
 - [GPAΔ is strikingly highly heritable (85%), exceeding the heritability of achievement itself (67%)](gpad-heritability-85-percent-exceeds-achievement.md) — related
-- Partners show high similarity in genetic factors for educational attainment (r = .73) — related

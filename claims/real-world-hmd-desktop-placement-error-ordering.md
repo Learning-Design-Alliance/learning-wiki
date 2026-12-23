@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning
-description: Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning
+title: "Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop"
+description: "Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop"
 id: real-world-hmd-desktop-placement-error-ordering
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning
+# Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -40,14 +40,12 @@ Kruskal–Wallis test comparing placement error across the three learning system
 > "real-world learning resulted in statistically significant lower placement error (M = 0.09, SD = 0.04), followed by HMD learning (M = 0.27, SD = 0.16), and desktop learning (M = 0.45, SD = 0.21), respectively."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed results conflict: the avatar effect in the low detail environment is given in opposite directions in the results section and in the abstract and discussion, and its p = 0.026 exceeds the stated alpha of .025; the HMD versus desktop mean difference (-0.083) lies outside its printed 95% CI (-0.254 to -0.089).
 
 ## Related Claims
 - [Desktop learners spent far less navigation time inside the object grid than HMD and real-world learners, whose navigation resembled real-world navigation](desktop-navigation-outside-object-grid.md) — related
-- [Fidelity and level of immersion interacted, as did fidelity and avatar, in determining object placement error](fidelity-immersion-avatar-interactions-placement-error.md) — related
-- [HMD learning produced statistically significant higher object placement accuracy than desktop learning in the high detail virtual environment](hmd-beats-desktop-high-detail-object-location-memory.md) — related
+- [In a high-detail virtual environment, participants who learned object locations with a head-mounted display placed them more accurately than those who learned on a desktop](hmd-beats-desktop-high-detail-object-location-memory.md) — related
 - [Review-reported OST-HMD telementoring studies describe improved information exchange, fewer focus shifts, reduced placement error and improved trainee surgical confidence](telementoring-ost-hmd-reported-benefits.md) — related
-- [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — reports the opposite
 - [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related

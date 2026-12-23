@@ -49,10 +49,10 @@ Two individual case profiles (Figures 9 and 10) presented to illustrate variatio
 
 ## Related Claims
 - [Teachers' concerns follow a developmental trend from lower to higher stages during curriculum implementation](stages-of-concern-developmental-trend.md) — related
-- [After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop](workshop-shifts-concerns-toward-user-profile.md) — related
+- [After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group](workshop-shifts-concerns-toward-user-profile.md) — related
 - [Management concerns never predominated for any group in the SCIS implementation, contrary to other innovation studies](management-concerns-never-predominated-scis.md) — related
 - [After brief 1–2 day training, participants showed behaviors consistent with movement from Stage 0–1 toward Stage 1–2, and sustained courses were associated with Stage 3–4 behaviors (observational; no pre/post measure or comparison group)](ncstate-brief-training-stage-movement.md) — related
-- [Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development](mentors-may-inhibit-concern-development.md) — related
+- [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related
 - [Not all educators develop impact concerns even when colleagues do; concern change cannot be forced by an outside agent](not-all-educators-develop-impact-concerns.md) — related
 - [Teachers' AI integration followed a developmental trajectory from self to task and impact concerns](ai-integration-self-task-impact-trajectory.md) — related
 - [Teachers at a December 2013 regional symposium raised wide-ranging concerns about implementing the NGSS, including intensive professional development needs, time management, differentiation, and assessment fit](teacher-concerns-ngss-implementation-symposium.md) — related

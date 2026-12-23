@@ -47,4 +47,3 @@ Meta-regression of continuous covariates on effect size in the same meta-analysi
 ## Related Claims
 - [Publication year and instructional duration do not significantly predict variation in small-group learning effect sizes in metaregression](metaregression-year-duration-nonsignificant-predictors.md) — related
 - [Intervention duration in weeks and study-quality characteristics did not significantly moderate extensive reading effects](er-duration-study-characteristics-null-moderators.md) — related
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related

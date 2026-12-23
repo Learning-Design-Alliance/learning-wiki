@@ -50,10 +50,5 @@ Independent sample t-tests comparing male (n = 61) and female (n = 59) students 
 ## Related Claims
 - [LTM-taught students achieve significantly higher overall chemistry achievement than traditionally taught students](ltm-higher-overall-chemistry-achievement.md) — related
 - [No significant gender difference in performance among undergraduates taught with blended learning](no-gender-difference-blended-learning-performance.md) — related
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
-- No significant difference in achievement between male and female students taught with the demonstration method — related
-- The effect of games-based instruction on algebraic expressions achievement interacted significantly with gender, favoring male students — related
 - [The article infers male students performed better than female students using WBI, although its reported gender comparison was not statistically significant](wbi-gender-difference-inference-unsupported.md) — related
-- No statistically significant gender difference in chemistry achievement among students taught through computer-based simulations — related
-- No significant achievement difference between male and female students taught physics with computer-assisted STAD — related
 - [No significant gender differences on any component of achievement or retention](no-gender-difference-components.md) — a narrower finding that bears on this claim

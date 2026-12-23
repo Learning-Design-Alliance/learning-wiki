@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Academic participants failed to complete 5 of 20 scenario tasks, with difficulties concentrated in creating a Web Macerası, adding tasks and steps, and writing feedback with scores.
-description: Academic participants failed to complete 5 of 20 scenario tasks, with difficulties concentrated in creating a Web Macerası, adding tasks and steps, and writing feedback with scores.
+title: "Some academics could not complete 5 of 20 scenario tasks: creating and updating a Web Macerası, adding tasks and steps, and writing feedback with scores"
+description: "Some academics could not complete 5 of 20 scenario tasks: creating and updating a Web Macerası, adding tasks and steps, and writing feedback with scores"
 id: instructors-failed-5-of-20-tasks
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Academic participants failed to complete 5 of 20 scenario tasks, with difficulties concentrated in creating a Web Macerası, adding tasks and steps, and writing feedback with scores.
+# Some academics could not complete 5 of 20 scenario tasks: creating and updating a Web Macerası, adding tasks and steps, and writing feedback with scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -48,4 +48,3 @@ Observational results from the 20-task instructor scenario (Şekil 8 completion 
 ## Related Claims
 - [Student participants completed 12 of 19 scenario tasks, with most difficulty in passport application, file upload, and locating feedback and scores.](students-completed-12-of-19-tasks.md) — related
 - [In a heuristic walkthrough usability test, both the student and academic participant groups completed the scenario tasks with approximately 75% success.](web-macerasi-usability-75-percent-success.md) — a broader claim this one bears on
-- [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](task-completion-times-both-groups.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect
-description: Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect
+title: "Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect"
+description: "Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect"
 id: larp-improved-six-sec-subdimensions
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect
+# Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The sub-dimensions Assertiveness, Sociability, Empathy, Co-operation, Tolerance, and Curiosity showed significant pre-post improvement in the experimental group. [→ Zhang J 2025](#zhang-j-2025)
+`q3 i?` The sub-dimensions Assertiveness, Sociability, Empathy, Co-operation, Tolerance, and Curiosity showed significant pre-post improvement on a self-report questionnaire in the experimental group. [→ Zhang J 2025](#zhang-j-2025)
 `q3 i3` Assertiveness showed a significant group×time interaction with ηp² = 0.157, a large effect by the article's cutoffs. [→ Zhang J 2025 (2)](#zhang-j-2025-2)
 
 ## Evidence
@@ -69,8 +69,8 @@ Table 7 repeated-measures ANOVA row for Assertiveness: time × group ηp² = 0.1
 - [The Energy and Trust sub-dimensions showed no significant improvement after the educational LARP program](larp-no-gains-energy-trust.md) — related
 - [Interviewed students reported fostering tolerance through diverse in-game interactions](larp-qualitative-tolerance-theme.md) — related
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related
-- [Fourth-grade students gained in child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
+- [Fourth-grade program students changed more favorably than the comparison group on child-reported self-regulation and teacher-reported emotional control, but teacher-reported sociability favored the comparison group](fourth-grade-self-regulation-emotional-control-gains.md) — related
 - [Third-grade students in the program gained in child-reported assertiveness and teacher-reported sociability](third-grade-assertiveness-sociability-gains.md) — related
-- [No intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and none on peer relations for third graders](no-effects-most-ses-dimensions.md) — related
-- [Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change](teamwork-subdimension-no-significant-change.md) — related
-- [The intervention produced significant effects across all three empathy subdimensions, with moderate effects on cognitive empathy and large effects on emotional and behavioral empathy](drama-literature-empathy-subdimension-effects.md) — related
+- [In the overall sample no intervention effects were found for most self-regulation and communication dimensions across student, family, and teacher reports, and the authors report none on peer relations for third graders](no-effects-most-ses-dimensions.md) — related
+- [After a year-long accompaniment course students rated their deep look, personal development and effective communication higher than before it, but their teamwork self-ratings did not change significantly](teamwork-subdimension-no-significant-change.md) — related
+- [Fourth-graders in a class given an inclusive-literature and drama program rated themselves higher than a comparison class on cognitive, emotional, and behavioral empathy, with a smaller difference on cognitive empathy](drama-literature-empathy-subdimension-effects.md) — related

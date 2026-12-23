@@ -46,6 +46,6 @@ Independent samples t-test on final examination scores (444 experimental versus 
 
 ## Related Claims
 - [Students in the blended learning group scored significantly higher on the mid-term pathophysiology examination than students in the traditional lecture group](blended-midterm-higher-than-lecture.md) — related
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [In one nonrandomised quasi-experiment, a BOPPPS-based blended teaching class scored significantly higher on final examination and process assessment than a traditional lecture-based class](boppps-higher-final-exam-process-assessment.md) — related
 - [Post-SCT scores were significantly higher after e-LbC instruction of painless vision loss than after interactive lecture instruction of painful vision loss](elbc-post-sct-higher-than-lecture.md) — related

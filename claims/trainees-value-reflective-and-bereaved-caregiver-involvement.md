@@ -68,9 +68,7 @@ Thematic synthesis of self-reflection exercises and debriefing across the review
 - [Grief training outcomes were usually measured by immediate self-assessment showing increased knowledge and comfort, with few studies measuring patient care, physician well-being or longitudinal effects](grief-training-outcomes-self-assessed-few-longitudinal.md) — related
 - [Grief training in medical education is most often delivered as short voluntary workshops focused on transmitting knowledge about death, dying and bereavement](grief-training-short-voluntary-knowledge-focused-workshops.md) — related
 - [PKTP family learning activities created opportunities for informal teacher-family relationships and a greater sense of community](pktp-family-activities-built-informal-relationships.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Feedback facilitators such as faculty coaches can increase trainee receptivity to patient feedback](feedback-facilitators-increase-receptivity.md) — related
-- The framework embeds communication, consent, and debriefing objectives alongside technical procedural skills — related
 - [Two-thirds of attendees reflected on their attitudes towards dying, death and grief and about one in five changed their attitude because of the seminar](seminar-prompted-attitude-reflection-and-change-eolc.md) — related
 - [Debriefing sessions after patient encounters serve three purposes: exchanging informative questions, reassuring trainees, and checking trainees' performance](debriefing-sessions-three-purposes.md) — related
 - [Direct experience with the attitude object changes attitudes more effectively than secondary information](direct-experience-changes-attitudes.md) — related

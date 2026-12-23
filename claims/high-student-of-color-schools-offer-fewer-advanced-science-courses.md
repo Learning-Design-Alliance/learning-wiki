@@ -50,10 +50,6 @@ Analysis of 2017-18 CRDC data on Chemistry and Physics offerings by school quint
 
 ## Related Claims
 - [U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced mathematics courses than low-poverty schools](high-poverty-schools-offer-fewer-advanced-math-courses.md) — related
-- U.S. high schools with high enrollments of students from low-income families are less likely to offer advanced science courses than low-poverty schools — related
 - [U.S. high schools with high student of color enrollment are less likely to offer advanced mathematics courses than schools with low student of color enrollment](high-student-of-color-schools-offer-fewer-advanced-math-courses.md) — related
 - [State-level disparities in advanced course access are large, with New York showing a 54-percentage-point Calculus gap between low- and high-student-of-color-enrollment schools](state-disparities-advanced-course-access-new-york.md) — a narrower finding that bears on this claim
-- Massachusetts high schools with majority-Black or majority-Latino enrollment are much less likely to offer any AP course than majority-White schools — related
-- Automatic (opt-out) enrollment policies increase enrollment and success of students of color and low-income students in advanced courses, per research the brief cites — related
 - [Washington State's automatic-enrollment academic acceleration policy is associated with more equitable advanced course offerings, reversing the typical gap](washington-automatic-enrollment-equity-course-access.md) — related
-- Schools serving large numbers of students of color and students from low-income families have significantly fewer resources than schools serving more affluent White students — a broader claim this one bears on

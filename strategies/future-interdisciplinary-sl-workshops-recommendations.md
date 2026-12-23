@@ -17,7 +17,7 @@ sources:
 # Extend interdisciplinary Service-Learning with practical mathematical materials, non-PE specialists and longitudinal designs
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 1 mixed, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The authors' forward-looking design recommendations for improving interdisciplinary Service-Learning between Mathematics and Physical Education. They state that "future research should expand the sample and extend this interdisciplinary approach between mathematics and physical education to other groups of trainee teachers, including those who do not specialise in physical education, in order to achieve a more balanced integration of both disciplines", and that future workshops should use practical mathematical materials and modelling tools, with longitudinal designs to examine sustained effects.
@@ -41,11 +41,10 @@ The authors' forward-looking design recommendations for improving interdisciplin
 
 ## Claims
 
-- [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](../claims/service-learning-increases-socioeducational-commitment.md) [+M]
-- [Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis](../claims/service-learning-increases-intrinsic-motivation-pe.md) [+W]
+- [Student teachers’ self-reported socioeducational commitment, including awareness of social justice and socioeducational action, was higher after a Service-Learning project than before it, in one group with no comparison group](../claims/service-learning-increases-socioeducational-commitment.md) [+M]
+- [Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group](../claims/service-learning-increases-intrinsic-motivation-pe.md) [+W]
 - [Self-reported attitudes toward Mathematics did not significantly change from pre-test to post-test in one group with no comparison group after Service-Learning in this interdisciplinary PE–Mathematics intervention](../claims/service-learning-no-change-mathematics-attitudes.md) [-W]
 - [Autonomous motivation toward PE is positively associated with student teachers' socioeducational commitment after the intervention](../claims/autonomous-motivation-associated-socioeducational-commitment.md) [+W]
-- [Higher overall motivation was related to lower social justice awareness, and externally regulated motivation was negatively related to attitudes toward Mathematics](../claims/higher-motivation-lower-social-justice-awareness.md) [~W]
 
 ## Related Strategies
 

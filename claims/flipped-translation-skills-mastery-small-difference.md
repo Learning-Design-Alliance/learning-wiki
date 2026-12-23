@@ -43,14 +43,14 @@ Questionnaire skills-mastery domain from the post-experiment survey of both clas
 > "The mastery of translation skills shows less great difference than in the previous two domains, with two means of 3.86 and 3.76 and two standard deviations of 0.79 and 0.89."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints t = -3.456 with p = .011 for 84.4 (SD 8.716, n = 32) against 79.8 (SD 12.364, n = 33); those figures give t of about 1.7 (p about .09), and a t of 3.456 would give p of about .001.
 
 ## Related Claims
-- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
+- [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
 - [Interviewed students in the flipped class reported strong interest and greater initiative, crediting checklists, role division and translation logs](flipped-translation-interview-engagement.md) — related
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](flipped-translation-self-evaluation-higher.md) — related
-- [Classroom participation was rated significantly higher in the flipped project-based class than in the control class](flipped-translation-classroom-participation-higher.md) — related
+- [Students in the flipped project-based class rated their classroom participation higher than students in the control class did](flipped-translation-classroom-participation-higher.md) — related
 - [Students in both classes reported low satisfaction with the traditional summative assessment model](summative-assessment-dissatisfaction-translation.md) — related
 - [Flipped learning reduces but does not eradicate writer's block in ESP business students relative to traditional teaching](flipped-learning-reduces-writers-block-not-eradicated.md) — related
 - [No difference between 3DP and lecture-based groups in self-reported mastery of basic knowledge](3dp-pbl-no-difference-basic-knowledge-mastery.md) — related

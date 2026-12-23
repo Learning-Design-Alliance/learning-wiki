@@ -48,6 +48,4 @@ Quasi-experiment with 60 Thai second-year hotel and tourism students, 30 per gro
 - [Attitudes toward the benefits of portfolios for learning differ significantly in favor of weblog-based electronic portfolios, while attitudes toward portfolios as assessment do not](attitude-benefits-differ-assessment-do-not.md) — related
 - [Weblog-based electronic portfolio students wrote substantially longer reflections and showed greater pride, ownership, and out-of-class engagement than paper-based portfolio students](weblog-portfolio-longer-reflections-pride-ownership.md) — related
 - [Students in both portfolio groups hold highly positive attitudes toward portfolio use for learning and assessment](positive-attitudes-both-portfolio-types.md) — related
-- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
-- The experimental and control groups were homogeneous in English proficiency before the intervention — related
 - [Portfolio assessment scores (completeness and section evaluations) did not change significantly from the paper-based portfolio to the e-portfolio in one group with no comparison group.](eportfolio-assessment-scores-unchanged.md) — related

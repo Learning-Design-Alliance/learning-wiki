@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students taught via the AI-driven Smart Learning Platform reported small but statistically significant SEEQ improvements in Learning, Group Interaction and Knowledge Breadth versus a traditionally taught prior cohort
-description: Students taught via the AI-driven Smart Learning Platform reported small but statistically significant SEEQ improvements in Learning, Group Interaction and Knowledge Breadth versus a traditionally taught prior cohort
+title: "Students taught via the AI-driven Smart Learning Platform rated their course slightly higher on perceived learning value, group interaction and knowledge breadth than a traditionally taught prior cohort, with identical medians"
+description: "Students taught via the AI-driven Smart Learning Platform rated their course slightly higher on perceived learning value, group interaction and knowledge breadth than a traditionally taught prior cohort, with identical medians"
 id: slp-seeq-learning-interaction-breadth-gains
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Students taught via the AI-driven Smart Learning Platform reported small but statistically significant SEEQ improvements in Learning, Group Interaction and Knowledge Breadth versus a traditionally taught prior cohort
+# Students taught via the AI-driven Smart Learning Platform rated their course slightly higher on perceived learning value, group interaction and knowledge breadth than a traditionally taught prior cohort, with identical medians
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i1` small

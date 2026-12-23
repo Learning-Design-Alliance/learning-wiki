@@ -110,9 +110,6 @@ The three entries here are a review's recommendation, a practitioner account and
 - [Italian grammatical gender stays incompletely mastered by L2 learners and heritage speakers alike, and a gendered first language helps only conditionally.](italian-gender-stays-incomplete-for-l2-and-heritage-speakers.md) — related
 - [Teacher repetition and translation as unplanned scaffolding can hinder rather than facilitate learning](repetition-translation-scaffolding-hinders-learning.md) — related
 - [Rizal Experiment showed literacy achieved more quickly in local and national languages but finding glossed over](rizal-experiment-local-language-faster-literacy.md) — related
-- Adults may have superior language learning capabilities in vocabulary and language structure — related
-- Meta-analyses consistently validate extensive reading benefits across languages and populations, with program length as a moderator — related
-- Bilingual children acquire vocabulary and syntax in each language more slowly than monolingual children, yet show cognitive advantages and can match or surpass monolingual peers with support — related
 - [Small-scale studies suggest age 15-16 with intermediate English proficiency (reading GE 5) is a good immigration age](arrival-age-15-16-ge5-good-immigration-age.md) — related
 - [Older-arriving ESL learners transfer L1 knowledge efficiently, but learning slows once they outgrow their L1](l1-transfer-efficient-until-outgrown.md) — related
 - [Native-speaker children have about 2,500 words at school entry and vocabulary growth becomes exponential once independent reading begins](ns-vocabulary-2500-entry-exponential-growth.md) — related
@@ -127,8 +124,7 @@ The three entries here are a review's recommendation, a practitioner account and
 - [Children aged two to three acquire language more rapidly without teaching than college students taught by methods derived from older psychology](child-language-acquisition-outpaces-taught-college-students.md) — related
 - [In the ToTAL trial, instruction in the mother tongue of Haitian Creole was associated with gains in French on skills that were not explicitly taught.](haitian-creole-instruction-french-gains.md) — a narrower finding that bears on this claim
 - [First-language and bilingual programs in Peru, Bolivia, and the United States show students are better off acquiring knowledge in their mother tongues](international-mother-tongue-programs-better-off.md) — related
-- The review reports that students acquire literacy most efficiently in their native language and that expecting literacy in a foreign language hampers academic achievement — related
 - [Children who begin their education in their mother tongue make a better start and continue to perform better than those who start school in a new language](mother-tongue-better-start-better-performance.md) — related
 - [Bilingual learners may fail to notice even obvious cross-language cognates unless explicitly trained in language similarity awareness](bilinguals-miss-cognates-without-awareness-training.md) — related
-- [Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success](linguistically-relevant-teaching-l1-springboard.md) — related
+- [Half the studies in a synthesis of service-learning with ELLs argue that teachers should use ELLs' first language as a springboard for L2 acquisition](linguistically-relevant-teaching-l1-springboard.md) — related
 - [Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer](foundational-literacy-essential-in-bilingual-contexts.md) — related

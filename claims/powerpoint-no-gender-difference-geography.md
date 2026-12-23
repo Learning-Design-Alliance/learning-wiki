@@ -45,12 +45,8 @@ Post-test comparison of 21 male and 24 female students within the 45-student Pow
 
 
 ## Related Claims
-- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
-- No significant difference in achievement between male and female students taught Technical Drawing with PowerPoint presentation — related
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
 - [No statistically significant gender difference in achievement among ninth graders taught with practical presentations](no-gender-difference-practical-presentations-achievement.md) — related
 - [The experimental group's Geography achievement scores rose significantly from pre-test to post-test after PowerPoint instruction](powerpoint-pre-post-gain-geography.md) — related
 - [Gender did not significantly influence the achievement of Nigerian SS1 students taught the mole concept with mastery learning instructional strategy.](mastery-learning-gender-no-significant-effect-mole-concept.md) — related
 - [Remote-learning experiences showed no significant differences across country, academic stage, gender, or team collaboration](mga-no-group-differences-remote-cs.md) — related
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](mastery-learning-no-gender-difference-circle-geometry.md) — related
-- Gender-based learning outcome and SDL means are reported descriptively but were not tested for significance — related

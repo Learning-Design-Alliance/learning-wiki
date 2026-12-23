@@ -42,11 +42,11 @@ Two-way ANOVA on overall reading comprehension test scores covering memory, comp
 > "reading position and type of text display had no significant effect on overall reading comprehension ability (F = 0.10, p = .825 > .05; F = 1.40, p = .480 > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 1 gives a static total mean of 52.70 below all three of its cell means (60.09, 62.50, 56.53) and a standing total of 50.56 against cells of 62.50, 61.36 and 50.68; position and display have 3 df for three levels; F(3, 247) = 4.40 is printed with p = .052.
 
 ## Related Claims
 - [Text display type, but not reading position, significantly affects cognitive load in mobile reading, with mixed text highest](mixed-text-highest-cognitive-load-mobile-reading.md) — related
-- [Mixed text display with sitting position yields the best comprehension-question performance in mobile reading](mixed-text-sitting-best-comprehension-questions.md) — related
+- [With mixed text display, comprehension-question scores were lowest when students read while walking, compared with sitting or standing, in mobile reading](mixed-text-sitting-best-comprehension-questions.md) — related
 - [Reading position, but not text display type, affects application-question comprehension in mobile reading](position-not-display-application-questions.md) — related
-- [Walking position and static display improve memory-question comprehension in mobile reading](walking-position-static-display-memory-questions.md) — related
+- [On memory questions, students scored higher when walking than when sitting, and with static than with mixed text, in mobile reading](walking-position-static-display-memory-questions.md) — related
 - [Static and dynamic text displays support sustained attention better than mixed text in mobile reading](static-dynamic-displays-beat-mixed-sustained-attention.md) — related

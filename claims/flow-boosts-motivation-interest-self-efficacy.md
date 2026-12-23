@@ -52,4 +52,4 @@ PLS-SEM path tests in the randomized IVR/Desktop VR experiment (N = 209), measur
 - [Flow state assessed by the short flow state scale is positively correlated with intrinsic motivation in surgical novices](flow-state-positive-correlation-intrinsic-motivation.md) — related
 - [Presence positively affects the flow state in VR learning, explaining 65.1% of flow variance](presence-drives-flow-vr-learning.md) — related
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related
-- [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related
+- [In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores](sem-paths-presence-motivation-engagement.md) — related

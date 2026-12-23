@@ -47,7 +47,6 @@ The article's abstract asserts that disengaged responding "often biases observed
 
 ## Related Claims
 - [Test disengagement could undermine inferences drawn from observed achievement scores](disengagement-undermines-score-inferences.md) — a narrower finding that bears on this claim
-- Filtered students had much lower effort-moderated achievement, suggesting motivation filtering may bias mean estimates — related
 - [Validating decision rules for detecting disengaged survey responses is problematic because surveys have no correct answers](survey-disengagement-detection-validation-problem.md) — related
 - [Content alignment between a test and its content domain represents key evidence for validating test score inferences](alignment-key-validation-evidence-score-inferences.md) — related
 - [Conditioning results from multiple disengagement detection methods on response times shows how the conditional approach aids threshold setting and misclassification avoidance](conditioning-detection-methods-on-response-times.md) — related

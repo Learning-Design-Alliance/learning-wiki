@@ -45,4 +45,3 @@ Qualitative coding of the 1,888 free-form advisor comments in the MAAPS meeting 
 
 
 ## Related Claims
-- Conditional dependence of advisor actions and student outcomes given algorithmically available features is a necessary condition for expertly targeted action and sufficient for weakened criteria (impactful or non-algorithmic action) — related

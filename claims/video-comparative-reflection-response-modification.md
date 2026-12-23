@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Comparing their decisions with other teachers' reflections led a majority (70% to 80%) of pre-service teachers to modify or entirely re-invent their responses to classroom challenges"
-description: "Comparing their decisions with other teachers' reflections led a majority (70% to 80%) of pre-service teachers to modify or entirely re-invent their responses to classroom challenges"
+title: "After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges"
+description: "After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges"
 id: video-comparative-reflection-response-modification
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Comparing their decisions with other teachers' reflections led a majority (70% to 80%) of pre-service teachers to modify or entirely re-invent their responses to classroom challenges
+# After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Hewitt et al.'s video-based study, comparison with other teachers' reflections led the majority of participants (70% to 80%) to modify or re-invent their original responses. [→ Kaśka Porayska-Pomsta 2016](#kaska-porayska-pomsta-2016)
+`q2 i?` In Hewitt et al.'s video-based study, the majority of participants (70% to 80%) modified or re-invented their original responses after comparing them with other teachers' reflections; no comparison group is described. [→ Kaśka Porayska-Pomsta 2016](#kaska-porayska-pomsta-2016)
 
 ## Evidence
 

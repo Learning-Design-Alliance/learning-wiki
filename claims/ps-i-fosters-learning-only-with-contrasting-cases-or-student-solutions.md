@@ -43,10 +43,11 @@ The review's synthesis of the mapped PS-I implementations associated design feat
 > "The review shows that PS-I fosters learning only if specific design features (namely contrasting cases or building instruction on student solutions) are implemented."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 
-- [PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — the general claim this finding bears on, with the studies behind it
+- [PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — the general claim this finding bears on, with the studies behind it
 
 - [Erroneous examples improve conceptual understanding by forcing comparison with correct models.](erroneous-examples-build-conceptual-knowledge.md) — the general claim this finding bears on, with the studies behind it
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
@@ -61,4 +62,3 @@ The review's synthesis of the mapped PS-I implementations associated design feat
 - [PS-I instructional designs can improve conceptual understanding and transfer when design principles are met](ps-i-improves-conceptual-understanding-transfer.md) — possibly the same claim (merge candidate)
 - [Knowledge gains occur in all conditions; collaboration shows no significant advantage, and the no-tool control group outperforms both tool conditions on interrelations and the annotation condition on transfer](enhanced-tools-no-conceptual-understanding-advantage.md) — related
 - [The simple reverse-engineering approach to aligning products with Science of Learning principles risks false positives and a narrow perspective on learning](reverse-engineering-alignment-false-positives.md) — a broader claim this one bears on
-- The authors conclude dialect shifting is malleable and that explicitly contrasting home and school language enhances dialect-shifting instruction — related

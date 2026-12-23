@@ -45,5 +45,4 @@ Pretest-posttest comparisons within the same quasi-experimental study (n = 105).
 
 
 ## Related Claims
-- No significant pretest differences between the S-PBL and demonstration groups in self-confidence, learner satisfaction, critical thinking, or Pap smear knowledge — related
 - [Simulation problem-based learning produced significantly greater post-intervention gains in self-confidence, learner satisfaction, and critical thinking than demonstration among nursing students](spbl-greater-gains-than-demonstration-pap-smear.md) — related

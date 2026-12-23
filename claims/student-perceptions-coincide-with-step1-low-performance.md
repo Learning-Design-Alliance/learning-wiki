@@ -46,7 +46,5 @@ Survey-plus-score-plot comparison at one medical school: 99 students' closed- an
 
 ## Related Claims
 - [Perception–performance correspondence was incomplete: pathology scored ≤ −0.2 SD below the national mean yet was rated as sufficiently covered](pathology-discrepancy-perception-performance.md) — related
-- Students most frequently rated biochemistry, biostatistics-epidemiology, aging, embryology, cell biology, genetics and pharmacology as insufficiently covered disciplines — related
-- Students most frequently rated pregnancy-childbirth-puerperium, behavioral health, cardiovascular and immune systems as insufficiently covered organ systems — related
 - [Open-ended student feedback confirmed the same curricular deficiency areas as the closed-ended ratings](open-ended-feedback-confirms-closed-ended-gaps.md) — related
 - [USMLE scores, including the Musculoskeletal, Skin and Connective Tissue Diseases subtest, showed no improvement after the curricular changes](usmle-msk-subtest-no-improvement.md) — related

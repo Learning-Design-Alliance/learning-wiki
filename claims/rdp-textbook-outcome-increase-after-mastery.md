@@ -47,4 +47,3 @@ Comparison of textbook outcome before (n = 952) and after (n = 157) the mastery 
 ## Related Claims
 - [Competency, proficiency, and mastery in robotic distal pancreatectomy are reached after 46, 63, and 73 procedures respectively at international expert centers](rdp-learning-curve-competency-proficiency-mastery-46-63-73.md) — a broader claim this one bears on
 - [Major complications decrease after reaching proficiency at 63 RDP procedures](rdp-major-complications-decrease-after-proficiency.md) — related
-- Postoperative pancreatic fistula rates remain stable along the RDP learning curve — related

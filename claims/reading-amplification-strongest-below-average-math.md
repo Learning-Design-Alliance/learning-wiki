@@ -66,5 +66,5 @@ Same vector field analysis: on the left side of the plot (reading z < −1), arr
 - [Communication Skills](../learner-variables/communication-skills.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- [Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students](baseline-performance-contact-interaction-math.md) — related
+- [Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures](baseline-performance-contact-interaction-math.md) — related
 - [Person × Situation interactions: prior achievement amplifies performance effects on motivation, gender moderates the performance–self-concept link, and difficulty effects depend on prior math exposure](person-situation-interactions-situated-motivation-math.md) — related

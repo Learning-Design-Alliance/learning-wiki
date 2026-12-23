@@ -42,7 +42,7 @@ The review reports this finding in its literature review section, attributing it
 > "Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement (Ackermann et al., 2024)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The headline figures (retention up to 21%, grading time more than 30%) appear only in the abstract; no study or citation in the body supports them.
 
 ## Related Claims
 - [Manipulating anthropomorphism shows no clear causal effect on trust in controlled post-generative-AI studies, though long-term use and cue type condition its effects](anthropomorphism-no-clear-causal-effect-on-trust.md) — reports the opposite

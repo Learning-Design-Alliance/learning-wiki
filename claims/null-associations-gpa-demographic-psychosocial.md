@@ -45,7 +45,6 @@ Null correlational results from the cross-sectional analysis of 256 physiotherap
 
 
 ## Related Claims
-- Partnered student parents report higher school and family satisfaction, and part-time enrolment is associated with higher family satisfaction — related
 - [School-family balance is predicted by both academic and parental self-efficacy and in turn predicts school and family satisfaction](school-family-balance-predicted-by-efficacy-predicts-satisfaction.md) — related
 - [Academic self-efficacy is positively associated with school satisfaction among student parents, both directly and indirectly through school-family balance](academic-self-efficacy-predicts-school-satisfaction-student-parents.md) — related
 - [Parental self-efficacy is positively associated with family satisfaction among student parents, both directly and indirectly through school-family balance](parental-self-efficacy-predicts-family-satisfaction-student-parents.md) — related
@@ -53,5 +52,4 @@ Null correlational results from the cross-sectional analysis of 256 physiotherap
 - [Excessive study behaviour mediates the relationship between academic self-esteem contingency and exhaustion in university students](excessive-study-behaviour-mediates-self-esteem-contingency-exhaustion.md) — related
 - [Students' GPA is negatively associated with their psychosocial needs, except financial needs](gpa-negatively-associated-psychosocial-needs.md) — related
 - [A one-SD increase in RSES self-esteem score is associated with a 0.12 SD higher standardized math score among rural Chinese students](rses-one-sd-increase-0-12-sd-math-rural-china.md) — related
-- Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not — reports the opposite
 - [Students' individual school performance is positively associated with life satisfaction](individual-performance-life-satisfaction-positive.md) — reports the opposite

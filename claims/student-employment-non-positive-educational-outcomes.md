@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2018
 sources:
-  - id: brecht-2018
-    resource: "https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    title: "Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    author: "Brecht, N., Omey, E., Verhaest, D., & Baert, S."
+  - id: neyt-et-al-2018
+    resource: "https://doi.org/10.1111/joes.12301"
+    title: "Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)"
+    author: "Neyt, B., Omey, E., Verhaest, D., & Baert, S."
     q: 3
     i: "?"
     kind: review
     rigour: 3
-  - id: brecht-2018-2
-    resource: "https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    title: "Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature"
-    author: "Brecht, N., Omey, E., Verhaest, D., & Baert, S."
+  - id: neyt-et-al-2018-2
+    resource: "https://doi.org/10.1111/joes.12301"
+    title: "Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)"
+    author: "Neyt, B., Omey, E., Verhaest, D., & Baert, S."
     q: 3
     i: "?"
     kind: review
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A majority of reviewed studies report a negative effect of student employment on educational outcomes. [→ Brecht 2018](#brecht-2018)
-`q3 i?` The large majority of reviewed studies provide evidence of at least some negative association. [→ Brecht 2018 (2)](#brecht-2018-2)
+`q3 i?` A majority of reviewed studies report a negative effect of student employment on educational outcomes. [→ Neyt et al. 2018](#neyt-et-al-2018)
+`q3 i?` The large majority of reviewed studies provide evidence of at least some negative association. [→ Neyt et al. 2018 (2)](#neyt-et-al-2018-2)
 
 ## Evidence
 
-### Brecht 2018
+### Neyt et al. 2018
 
-Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature
+Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)
 
 `q3 · i?` · `review · r3`
 
@@ -50,9 +50,9 @@ Systematic review synthesis in Section 4.1 tallying 50 studies published 1997-20
 
 > "More specifically, 31 of the 50 studies (i.e. 62.00%) included in our review report a negative effect of student employment on educational outcomes."
 
-### Brecht 2018 (2)
+### Neyt et al. 2018 (2)
 
-Brecht, N., Omey, E., Verhaest, D., & Baert, S. (2018). Does Student Work Really Affect Educational Outcomes? A Review of the Literature. Journal of Economic Surveys, forthcoming. https://scholar.google.com/scholar?q=Does+Student+Work+Really+Affect+Educational+Outcomes+A+Review+of+the+Literature
+Neyt, B., Omey, E., Verhaest, D., & Baert, S. (2018). Does student work really affect educational outcomes? a review of the literature. *Journal of Economic Surveys, 33*(3), 896-921. [doi:10.1111/joes.12301](https://doi.org/10.1111/joes.12301)
 
 `q3 · i?` · `review · r3`
 

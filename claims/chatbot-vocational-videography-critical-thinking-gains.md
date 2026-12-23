@@ -52,4 +52,3 @@ Problems in the article itself, found on checking this page against it: The prob
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
 - [GenAI-assisted education produces significantly higher higher-order thinking abilities than non-GenAI approaches (g = 0.72)](genai-higher-order-thinking-g072.md) — a broader claim this one bears on
 - [The chatbot class's average normalized gain in critical thinking was 37.8%, against 29.6% in the conventionally taught class, over four sessions](chatbot-group-moderate-n-gain-critical-thinking.md) — related
-- Critical thinking and problem-solving skills in DKV videography still need further improvement in practice — related

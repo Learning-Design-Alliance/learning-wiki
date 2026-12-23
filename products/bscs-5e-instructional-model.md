@@ -13,7 +13,7 @@ generated:
 # BSCS 5E Instructional Model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 16 claims (15 for, 1 mixed) · 13 studies (9 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 4 of 13 report an effect size · 16 claims rest on one study
+> **Evidence** · 16 claims (15 for, 1 mixed) · 13 studies (9 causal, 3 quant-synthesis, 1 review), `q2`–`q3` · 5 of 13 report an effect size · 16 claims rest on one study
 
 ## Description
 A Biological Science Curriculum Study framework for sequencing instruction through engagement, exploration, explanation, elaboration, and evaluation.
@@ -55,7 +55,7 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - [Best-evidence syntheses find inquiry-oriented approaches with teacher professional development most effective in primary science, and professional development, technology and support most effective in secondary science](../claims/best-evidence-synthesis-effective-school-science-programs.md) [+W]
 - [Direct instruction decreases topic interest in high school ELA students, while authentic 5E instruction maintains interest](../claims/direct-instruction-decreases-topic-interest-ela.md) [+M]
 - [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](../claims/5e-cycle-spatial-textbook-higher-gain-score.md) [+M]
-- [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](../claims/wilcoxon-p008-5e-meaningful-learning-pasco.md) [+W]
+- [The 5E instructional model was followed by significantly higher scores on a six-item Likert instrument for meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](../claims/wilcoxon-p008-5e-meaningful-learning-pasco.md) [+W]
 - [Inquiry-based teaching increased first-year grammar school students' affective relationship to science subjects, with the largest gain of the five subscales (strong effect)](../claims/ibse-increased-affective-relationship-science-subjects.md) [+M]
 
 ## Related Products and Programmes
@@ -76,7 +76,7 @@ A Biological Science Curriculum Study framework for sequencing instruction throu
 - Mehmet Fatih Özcan, Latife Kirbaşoğlu Kiliç. (2017). The Effects of Animation Supported 5E Model on Teaching 'Indicative and Subjunctive Moods' in 7th Grade Turkish Lesson. Universal Journal of Educational Research. https://doi.org/10.13189/ujer.2017.051407
 - Jensen Jamie L., Kummer Tyler A., Godoy Patricia D. d. M. (2015). Improvements from a Flipped Classroom May Simply Be the Fruits of Active Learning. CBE—Life Sciences Education. https://doi.org/10.1187/cbe.14-08-0129
 - Loo Kang WEE, Giam Hwee GOH, Ee-Peow LIM. (2013). Easy Java Simulation, Innovative Tool for Teachers as Designers of Gravity-Physics Computer Models. MPTL18, Madrid. http://weelookang.blogspot.sg/2013/04/mptl18-easy-java-simulation-innovative.html
-- Stephen M. Pompea and Pedro Russo (2019). The Roles of Astronomers in the Astronomy Education Ecosystem: A Research-Based Perspective. https://scholar.google.com/scholar?q=The+Roles+of+Astronomers+in+the+Astronomy+Education+Ecosystem
+- Stephen M. Pompea and Pedro Russo (2019). The Roles of Astronomers in the Astronomy Education Ecosystem: A Research-Based Perspective. [doi:10.48550/arxiv.2011.11350](https://doi.org/10.48550/arxiv.2011.11350)
 - Jeter G, Baber J, Heddy B, Wilson S, Williams L, Atkinson L, Dean S and Gam G (2019) Students at the Center: Insights and Implications of Authentic, 5E Instruction in High School English Language Arts. Front. Educ. 4:91. https://doi.org/10.3389/feduc.2019.00091
 - Suwito, Budijanto, Handoyo, B., & Susilo, S. (2020). The Effects of 5E Learning Cycle Assisted with Spatial Based Population Geography Textbook on Students' Achievement. International Journal of Instruction, 13(1), 315-324. https://doi.org/10.29333/iji.2020.13121a
 - Melgarejo TFV, Atanacio LMM, Leandro AIC, Faustino LKB, Rivarola MMC, López JRA and Chavez JTG (2024) The 5E instructional model in the meaningful learning of science and technology. Front. Educ. 9:1435530. https://doi.org/10.3389/feduc.2024.1435530

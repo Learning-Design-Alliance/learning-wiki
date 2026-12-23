@@ -56,4 +56,3 @@ First-phase heuristic evaluation with 8 health professionals recruited for nutri
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](pemt-revision-feedback-exit-help.md) — related
 - [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
-- [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](heuristic-evaluation-cost-effective-educational-websites.md) — related

@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Abylkassymova A 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` The experimental STEM–PBL group achieved significantly higher mathematical literacy outcomes than the control group (82% vs. 70%, p < 0.001, d = 0.825). [→ Abylkassymova A 2026](#abylkassymova-a-2026)
+`q2 i3` The experimental STEM–PBL group achieved significantly higher mathematical literacy outcomes than the control group (82% vs. 70%, t(41) = 2.70, p = 0.010, d = 0.825). [→ Abylkassymova A 2026](#abylkassymova-a-2026)
 
 ## Evidence
 
@@ -36,12 +36,12 @@ Abylkassymova A, Zhumabay N and Yeskhozhayeva S (2026) Developing students' math
 
 `q2 · i3` · `causal · r1`
 
-Quasi-experimental pretest–posttest study of Grade 11 geometry students (experimental n = 22, control n = 21), with the article reporting that the "experimental group achieved significantly higher mathematical literacy outcomes than the control group (82% vs. 70%, p < 0.001, d = 0.825)". A large effect size is printed.
+Quasi-experimental pretest–posttest study of Grade 11 geometry students (experimental n = 22, control n = 21), with the article reporting that the "experimental group achieved significantly higher mathematical literacy outcomes than the control group (82% vs. 70%, p < 0.001, d = 0.825)". The Results section gives t(41) = 2.70, p = 0.010 for this contrast, not the abstract's p < 0.001. The two groups were intact classes, one per condition.
 
 > "The experimental group achieved significantly higher mathematical literacy outcomes than the control group (82% vs. 70%, p <  0.001, d = 0.825)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: the abstract gives p < 0.001 for the main posttest contrast but the Results give t(41) = 2.70, p = 0.010; r = 0.73 with n = 60 cannot have p = 0.003; and the four equally weighted posttest process scores average 87.4% and 73.2%, not the reported totals of 82.0% and 70.0%.
 
 ## Related Claims
 - [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL showed significantly higher post-test achievement than students receiving conventional instruction, with a large effect size](stem-pjbl-optics-higher-posttest-achievement.md) — related

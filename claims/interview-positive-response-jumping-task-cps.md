@@ -45,7 +45,6 @@ Qualitative in-depth interviews with two purposively sampled students from exper
 
 
 ## Related Claims
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [During jumping task based on CPS lessons, 44% of experimental-class students were rated strongly active and 29% active by observers](observation-student-activity-jumping-task-cps.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Jumping task based on CPS produces higher problem-solving ability than sharing task based on CPS, which in turn outperforms conventional instruction, in eighth-grade mathematics](jumping-task-cps-beats-sharing-task-cps-and-conventional.md) — related

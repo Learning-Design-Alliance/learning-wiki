@@ -17,7 +17,7 @@ sources:
 # Begin XR design with learning outcomes, learner profiles, and accessibility requirements rather than technology-first decisions
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 against) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Guideline 1 states design "should begin with learning outcomes, learner profiles, accessibility requirements, and institutional constraints," specifying the type of knowledge targeted (factual, conceptual, procedural, or transfer) and the XR affordances needed. Guideline 2 adds that XR should be used only when immersion, spatial interaction, or embodied manipulation enable learning processes conventional media cannot support as effectively, grounded in discovery, experiential, and situated learning while remaining explicit enough to avoid unguided cognitive overload.
@@ -38,7 +38,6 @@ Guideline 1 states design "should begin with learning outcomes, learner profiles
 
 ## Claims
 
-- [The proposed XR design guidelines are theoretically motivated design propositions not yet empirically validated](../claims/xr-guidelines-not-yet-empirically-validated.md) [+W]
 - [Integrating pedagogy, accessibility, and analytics in one XR design artifact increases conceptual and organizational adoption overhead](../claims/framework-breadth-adoption-overhead-tradeoff.md) [-W]
 
 ## Related Strategies

@@ -48,7 +48,6 @@ The article asserts, citing Zhai et al. (2024), that "students often adopt AI-ge
 ## Related Claims
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — possibly the same claim (merge candidate)
 - [GenAI use collapses SRL cycle transitions, with metacognitive activity restructuring around the tool](genai-collapses-srl-cycle-transitions.md) — related
-- Generative AI can help people finish tasks more quickly but does not accelerate learning itself — related
 - [Students' generative AI use may function either as a scaffold supporting thinking or as a shortcut bypassing essential cognitive processes](ai-scaffold-or-shortcut-pathways.md) — a broader claim this one bears on
 - [Immediate LLM explanations risk bypassing the generative processes required for durable understanding](genai-offloading-bypasses-desirable-difficulties.md) — possibly the same claim (merge candidate)
 - [Struggling to encode, retrieve, and reorganize information produces deeper comprehension and retention, and AI-supplied ready-made solutions short-circuit these processes](ai-removing-struggle-short-circuits-desirable-difficulties.md) — possibly the same claim (merge candidate)
@@ -56,4 +55,3 @@ The article asserts, citing Zhai et al. (2024), that "students often adopt AI-ge
 - [High school students used Google page rank as a first-order heuristic for relevance](google-page-rank-first-order-relevance-heuristic.md) — a narrower finding that bears on this claim
 - [Students often bypass articulating assumptions when a ready-made mathematical model is available](assumptions-bypassed-with-ready-mathematical-model.md) — a narrower finding that bears on this claim
 - [Without scaffolding, students risk becoming overly reliant on AI explanations in ways that bypass deeper physics engagement](overreliance-risk-without-scaffolding.md) — a narrower finding that bears on this claim
-- Without structured inquiry scaffolds, some students accepted AI-generated answers uncritically, short-circuiting analytical reasoning — a narrower finding that bears on this claim

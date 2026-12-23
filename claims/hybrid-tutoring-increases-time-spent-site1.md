@@ -44,4 +44,4 @@ Site 1 mixed-effects linear regression (REML, lme4) predicting normalized weekly
 ## Related Claims
 - [The benefits of hybrid human-AI tutoring are larger for lower pretest students than higher pretest students across all Site 1 measures](hybrid-tutoring-benefits-lower-pretest.md) — related
 - [Adding a math teacher during EdTech use raises engagement more for higher-pretest students, an effect the authors flag as potentially inequitable](math-teacher-effect-favors-higher-pretest.md) — related
-- [Human-AI tutoring increases IXL time on task by 25% with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
+- [IXL time on task was 25% higher in the human-AI tutoring period than in the earlier AI-only period, with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related

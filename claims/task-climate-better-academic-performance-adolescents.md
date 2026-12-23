@@ -65,7 +65,6 @@ The female structural model shows a positive direct task climate to academic per
 
 ## Related Claims
 - [Ego-involving motivational climate is negatively associated with adolescent academic performance](ego-climate-worse-academic-performance-adolescents.md) — related
-- Life stress shows a weak positive association with academic performance, which the authors urge be interpreted with caution — related
 - [Ego-involving motivational climate is positively associated with adolescent life stress](ego-climate-higher-life-stress-adolescents.md) — related
 - [Task-involving motivational climate is negatively associated with adolescent life stress](task-climate-lower-life-stress-adolescents.md) — related
 - [Motivational climate towards sport is positively associated with engagement in physical activity, more strongly for task climate](motivational-climate-physical-activity-engagement.md) — related

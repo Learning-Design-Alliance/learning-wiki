@@ -47,4 +47,4 @@ Grade-distribution comparison across five categories (Fail to Excellent) in Tabl
 ## Related Claims
 - [Post-training success rates in observed procedural skills rose markedly, reaching 100% in oxygen administration and fracture stabilization and 90% in endotracheal intubation](post-training-skill-success-rates-gains.md) — related
 - [Mean intubation time fell from 149.81±108 sec before to 51±96 sec after the simulation session in one uncontrolled pre-post study (p<0.001)](simulation-reduces-vl-intubation-time.md) — related
-- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — related
+- [The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported](three-step-clinical-skills-improved.md) — related

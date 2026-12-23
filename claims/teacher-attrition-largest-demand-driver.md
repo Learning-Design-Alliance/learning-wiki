@@ -67,20 +67,10 @@ International comparison reported in the report: U.S. attrition "hovering near 8
 ## Related Claims
 
 - [Teacher attrition and turnover are primary drivers of California teacher shortages, with 12% turnover between 2016–17 and 2017–18](attrition-turnover-primary-shortage-drivers.md) — related
-- Teacher attrition rose from 5.1% in 1992 to 8.4% in 2005 and has hovered around 8% since — related
-- U.S. teacher attrition averages 8–9% annually, about twice the rate of Canada, Finland, and Singapore, and drives roughly 9 in 10 annual hires — possibly the same claim (merge candidate)
 - [Fully prepared novice teachers are less than half as likely to leave teaching after their first year than those lacking key training elements](full-preparation-retention-first-year.md) — related
-- The United States faced an estimated teacher shortage of approximately 64,000 teachers in 2015–16, projected to grow to as many as 112,000 by 2018 — related
-- Teacher turnover costs districts billions annually and harms student achievement — related
 - [Teachers without full comprehensive preparation leave at two to three times the rate of comprehensively prepared teachers](underprepared-teachers-leave-at-2-3-times-rate.md) — related
-- Sierra Middle School staff attrition was cut nearly in half after the 2023–24 school year — a narrower finding that bears on this claim
-- Fresno’s Skillful Leader Project improved teacher retention and hiring — a narrower finding that bears on this claim
-- District leaders report pandemic-era teacher workloads have at least doubled, contributing to burnout concerns and earlier-than-planned retirements — related
-- Texas teacher attrition has exceeded the national average by about 25% over the past decade, reaching nearly 12% in 2021–22 — related
-- In 2021–22, 99.7% of Texas teacher hires replaced teachers who had left the prior year, making attrition the dominant driver of demand — a narrower finding that bears on this claim
 - [Retirement accounts for only a small portion of total teacher turnover](retirement-small-portion-of-teacher-turnover.md) — related
 - [California's teacher workforce is aging, with about 40% age 50 or older and 14% age 60 or older](aging-teacher-workforce-retirement-wave.md) — related
 - [California's CalSAAS dashboards exclude teacher turnover and retention data needed for workforce planning](calsaas-excludes-turnover-retention.md) — related
-- A statewide cohort analysis found 8% of new Texas teachers left after year 1, 26% by year 5, and 46% by year 8 — related
 - [Principal turnover is associated with lower student achievement, worse climate, and higher teacher attrition, with effects lasting up to 5 years](principal-turnover-harms-achievement-climate-retention.md) — related
 - [Teachers reporting higher leadership effectiveness and supports have lower predicted turnover (9.0% vs. 18.7% for low-leadership teachers)](school-leadership-associated-with-lower-turnover.md) — related

@@ -45,12 +45,10 @@ Multivariable logistic regression within the cross-sectional survey of 252 acute
 
 
 ## Related Claims
-- Nurses with a master's degree had almost four times higher odds of good practice regarding ACS care than nurses with a bachelor degree (AOR=4.258) — related
 - [Educational level was significantly associated with total BLS knowledge score, with bachelor's and master's degree holders scoring higher.](education-level-associated-bls-knowledge-score.md) — related
 - [B.S.-degree nurses show significantly higher odds of palliative care knowledge than diploma nurses (AOR = 3.01)](bs-degree-nurses-higher-palliative-knowledge-odds-aor-3-01.md) — related
 - [The study found no statistically significant association between work experience and nursing practice in the care of patients with ACS](no-association-work-experience-acs-practice.md) — related
 - [Among acute care nurses in three Addis Ababa tertiary hospitals, 131 (52%) had good knowledge and 121 (48%) had poor knowledge regarding the care of ACS](nurses-acs-knowledge-suboptimal-addis-ababa.md) — related
-- Only 112 (44.4%) of acute care nurses had good practice regarding care of patients with ACS, while 140 (55.6%) had poor practice — related
 - [Holding a BSc degree or above was associated with over four times higher odds of neonatal resuscitation skill retention](bsc-degree-associated-nr-skill-retention.md) — related
 - [Advanced degree holders are retained at nearly a 20% higher rate than participants with Bachelor's degrees or lower, and males show higher retention than females](802x-retention-education-and-gender-gaps.md) — related
 - [Socio-demographic characteristics show no significant association with post-intervention learning except that BSc-degree nurses improved more than Diploma holders in leadership and communication](bsc-nurses-greater-leadership-learning-gains.md) — related

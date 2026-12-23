@@ -42,7 +42,7 @@ Independent t-test of self-reported preparation hours in the randomized clerkshi
 > "students in the flipped classroom group spent significantly more time preparing for class than those from the lecture-based classroom group (3.52 ± 1.42 hours vs. 2.24 ± 1.41 hours, P < 0.001, Effect size = 0.91, Figure 2(a))."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Ocular trauma post-test statistics disagree with each other: means and SDs 16.91 ± 1.67 vs 14.92 ± 1.01 give t of about 6 and d = 1.44, but the printed t = 2.64 (df = 74), P = 0.01 implies d of about 0.6. The i3 code rests on the printed 1.44. The article also has a published erratum (Med Educ Online 2017, 22(1), 1406198).
 
 ## Related Claims
 - [ChatGPT-guided PBL shifted study time toward pre-class preparation without increasing total learning time](chatgpt-pbl-shifts-study-time-total-unchanged.md) — related
@@ -52,4 +52,4 @@ Independent t-test of self-reported preparation hours in the randomized clerkshi
 - [Flipped classroom students spent more time preparing before class but less time reviewing after class than lecture students](flipped-classroom-shifts-study-time-pre-post.md) — related
 - [Time spent preparing for the exam did not differ significantly between flipped classroom and lecture-based students](flipped-classroom-no-study-hours-difference.md) — related
 - [Flipped classroom shifted learning time to before class without increasing post-class time](flipped-preclass-time-more-postclass-similar.md) — related
-- [Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students](inverted-classroom-increased-learning-burden.md) — related
+- [A substantial minority of inverted-classroom students (39 of 98) reported that self-study before class increased their learning burden](inverted-classroom-increased-learning-burden.md) — related

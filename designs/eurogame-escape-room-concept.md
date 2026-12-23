@@ -17,7 +17,7 @@ sources:
 # Eurogame escape room concept: mandatory sequential physics puzzles combined with optional, arbitrary Eurogame puzzles scored by a victory point system
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article combines a sequential escape-room structure, in which mandatory physics puzzles (PPs) must be solved in order, with a European board game layer: optional Eurogame puzzles (EPs) earn victory points (VP) in any arbitrary and independent sequence, allowing self-adjusted challenge levels by student choice. The authors write that "EPs are optional and arbitrary puzzles" and that the VP system lets them "introduce puzzles without a strong topical connection to the subject of interest". A semester-long score list compares groups' VP per run, and PP points also serve as a fallback so players do not end with 0 VP and as a support mechanism by halving points to sell ideas.
@@ -44,7 +44,6 @@ The article combines a sequential escape-room structure, in which mandatory phys
 
 ### Claims
 - [Eerp Significant Knowledge Increase](../claims/eerp-significant-knowledge-increase.md) [+M]
-- [Eerp Acceptance Ratings](../claims/eerp-acceptance-ratings.md) [+M]
 
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): The design's core sequence is a time-boxed, team-based escape room in which a narrative-framed chain of mandatory physics puzzles must be solved in order, with knowledge-transfer documents supporting the content puzzles and assessment of physics learning

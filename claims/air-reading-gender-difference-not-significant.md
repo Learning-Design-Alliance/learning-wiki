@@ -49,12 +49,9 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [Gender disparities in CT education show a very small but statistically significant overall effect favoring males (g = 0.106)](small-significant-gender-gap-ct-overall.md) — related
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
 - [Basic conclusions about male-female achievement gaps and changes in gaps as students progress through school may change when models account for test effort](male-female-gap-conclusions-sensitive-to-test-effort.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
-- The ASSISTments intervention raised TerraNova scores by 10.26 points and girls outscored boys by 5.21 points overall, both statistically significant — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Among top-performing math students, male students show strongly math-oriented math–reading achievement profiles whereas female students' profiles are more balanced](math-reading-profile-gender-tilt-top5.md) — related
-- Accelerated Reader appears more effective for girls than boys, though results are positive for both — reports the opposite
 - [Book desert severity does not significantly moderate the book distribution treatment effect, though marginal effects differ descriptively](book-desert-moderator-null.md) — related
-- Male students report slightly higher classroom engagement than female students in the sample — related
 - [Quizzical participation showed no gender difference even though males outperformed females on course exams in both cohorts](no-gender-difference-quizzical-participation.md) — related
 - [Treatment effects on evaluations of female instructors appear concentrated among male students, though the male-versus-female difference is not statistically significant](student-sex-moderation-female-instructor-ratings.md) — related
 - [Normalized gain g overestimates gender inequities in student learning compared to Cohen's d](normalized-gain-overestimates-gender-inequities.md) — related
@@ -64,8 +61,8 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — related
 - [No gender difference in social skill development except a marginal one in hyperactivity favoring girls](no-gender-difference-social-skill-development-except-hyperactivity.md) — related
 - [Male students scored on average 2.6 points higher than female students on the SEPA-math post-test, a difference that was not statistically significant](sex-difference-posttest-not-significant.md) — related
-- [Gender moderated the effect of discussion group size on learning gain: the benefit of four-member groups appeared among female students only](gender-moderates-group-size-learning-gain.md) — related
+- [The larger learning gain in four-member discussion groups than in other group sizes appeared among female students only, in a comparison of four classes](gender-moderates-group-size-learning-gain.md) — related
 - [Post-test Y Balance Test reach distances did not differ significantly between boys and girls, although all descriptive averages favored girls](no-significant-gender-difference-ybt-girls-descriptively-higher.md) — related
-- [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related
+- [Within the reconstruction-based intervention boys reported significantly higher intrinsic motivation than girls; no significant gender differences appeared in the other interventions](reconstruction-group-gender-gap-favoring-boys.md) — related
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — related
 - [The authors report different pathways from social skills training to concentration for boys and girls, but no between-gender difference in paths reached p < .05](gender-differences-sip-mediation.md) — related

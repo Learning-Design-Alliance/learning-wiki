@@ -50,4 +50,3 @@ Correlational analysis of frequency percentages of teacher-quality votes across 
 
 ## Related Claims
 - [Teacher-quality preferences differ by group: kindness ranks first with girls, fairness with boys, and sociability is more appreciated by normal school students than by high school students.](group-differences-teacher-quality-preferences.md) — related
-- Average elementary school standing correlates strongly with average high school standing (r = +.71) — related

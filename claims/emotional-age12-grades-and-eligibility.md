@@ -48,5 +48,4 @@ Multivariate logistic regressions (Models 2 and 3) in the SESBiC cohort; for inc
 - [Conduct problems at age 12 increase the risk of non-eligibility to higher education at age 18–19](conduct-age12-non-eligibility-higher-education.md) — related
 - [Conduct problems at age 12 increase the risk of incomplete final grades from compulsory school](conduct-age12-incomplete-compulsory-grades.md) — related
 - [No support for social causation: incomplete compulsory-school grades, non-eligibility, and age-12 performance were not associated with mental health at age 20 after adjustment](no-social-causation-grades-to-mental-health.md) — related
-- Gender differences: boys more often below grade in reading and non-eligible for higher education; girls show higher internalizing problems at age 20 — related
 - [Internalizing problems at age 3 predict performing below grade in English and mathematics at age 12, after controlling for parental education and gender](internalizing-age3-predict-below-grade-english-math.md) — related

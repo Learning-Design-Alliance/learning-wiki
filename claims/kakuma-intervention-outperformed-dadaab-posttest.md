@@ -65,7 +65,4 @@ Total-score comparison between the Dadaab and Kakuma cohorts, combining written 
 
 
 ## Related Claims
-- Critical thinking performance in the Kakuma intervention cohort showed a bimodal distribution on the oral exam's clinical application question — related
-- On 25 reused identical quiz questions, the Dadaab control cohort outperformed the Kakuma intervention cohort on more items than the reverse — reports the opposite
 - [Quiz averages correlated strongly with final scores in the Kakuma intervention cohort (ρ = 0.94)](quiz-final-score-correlation-rho-094.md) — related
-- Final score in the Kakuma intervention group was predicted by written exam time, previous medical experience, and gender (adjusted R² = 0.87) — related

@@ -66,7 +66,7 @@ The review cites a post-hoc analysis of a multicentre cluster randomised trial (
 ## Related Claims
 - [Among shoulder dystocia cases, the risk of permanent brachial plexus birth injury was significantly lower after simulation training (43.5% vs 6.0%)](sd-cases-bpbi-risk-lower-post-training.md) — related
 - [Annual obstetric emergency team training may reduce brachial plexus injury at birth, with low certainty evidence from cohort studies and a non-significant RCT result](obstetric-team-training-reduces-brachial-plexus-injury.md) — related
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [Permanent brachial plexus birth injury incidence decreased after implementation of systematic simulation training despite rising shoulder dystocia incidence](simulation-training-reduced-permanent-bpbi-incidence.md) — related
 - [Shoulder dystocia incidence and its risk factors (gestational diabetes, induction, vacuum extraction) rose significantly across the study period](sd-incidence-and-risk-factors-rose.md) — related
 - [Successful posterior arm delivery was documented significantly more often after simulation training (11.3% vs 23.4%), the most significant change in SD management](posterior-arm-delivery-increased-post-training.md) — related

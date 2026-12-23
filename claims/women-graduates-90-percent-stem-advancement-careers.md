@@ -51,5 +51,4 @@ Post-graduation trajectory categorization of 22 women degree recipients one year
 ## Related Claims
 - [After programmatic innovations, average annual physics graduates more than doubled from 3.9 to 9.8 in a liberal arts physics program](physics-program-graduates-doubled-after-innovations.md) — related
 - [Women were retained in the physics major at a higher percentage than men in all years except 2015](women-retained-higher-than-men-physics-major.md) — related
-- Diversity decreases with career progression: proportions of women and black+parda people are higher among undergraduates than at the PhD level — related
 - [Women physics degree recipients increased 200%, from a yearly average of 0.75 to 2.4, reaching about 30% of graduates](women-physics-graduates-200-percent-increase.md) — related

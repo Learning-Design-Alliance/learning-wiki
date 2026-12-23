@@ -50,4 +50,4 @@ The agreement defines De-identified Data as data where any and all Personally Id
 - [Use an operationally separate honest broker to perform linkage and de-identification](../strategies/honest-broker-role-separation-workflow.md)
 
 ## Key Sources
-- Lastinger Center for Learning, University of Florida. (2024). Guidance and Agreement for Data harmony, Responsibility, Retention, and Sharing (GADRRS). https://creativecommons.org/licenses/by-nd/4.0/
+- Lastinger Center for Learning, University of Florida. (2024). Guidance and Agreement for Data harmony, Responsibility, Retention, and Sharing (GADRRS). https://lastinger.ufl.edu/data-learning-technology/gadrrs-data-sharing-agreement/

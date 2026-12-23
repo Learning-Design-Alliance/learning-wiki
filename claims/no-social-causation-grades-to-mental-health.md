@@ -48,7 +48,6 @@ Multivariate linear regressions (Models 4–5) in the SESBiC cohort predicting A
 - [Conduct problems at age 12 increase the risk of incomplete final grades from compulsory school](conduct-age12-incomplete-compulsory-grades.md) — related
 - [Conduct problems at age 12 increase the risk of non-eligibility to higher education at age 18–19](conduct-age12-non-eligibility-higher-education.md) — related
 - [Emotional problems at age 12 increase the risk of incomplete compulsory-school grades and non-eligibility to higher education](emotional-age12-grades-and-eligibility.md) — related
-- Gender differences: boys more often below grade in reading and non-eligible for higher education; girls show higher internalizing problems at age 20 — related
 - [Internalizing problems at age 3 predict performing below grade in English and mathematics at age 12, after controlling for parental education and gender](internalizing-age3-predict-below-grade-english-math.md) — related
 - [Externalizing problems at age 3 predict below-grade English language performance at age 12, but not reading or mathematics after adjustment](externalizing-age3-predict-english-below-grade.md) — related
 - [Exposure to parental depressive or anxiety disorders during compulsory school years was associated with lower ninth-grade school performance](parental-mental-disorders-lower-school-grades.md) — related

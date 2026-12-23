@@ -60,7 +60,7 @@ Participant S6's FGD report on cognitive disequilibrium during the transition to
 > "The assignments feel heavier because we have to ﬁnd and understand the context ourselves."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The descriptive tables disagree: Table 3 gives the experimental group a post-test mean of 26.69 with subscores that fit 13 students, not 15, while Table 4 gives 26.80 for n = 15.
 
 ## Related Claims
 - [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related

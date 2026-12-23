@@ -46,7 +46,6 @@ Pre-post quasi-experimental study without a control group of 55 third-year stude
 
 ## Related Claims
 - [Student nurse-midwives' skills scores in postpartum hemorrhage prevention and management rose from baseline to endline after simulation-based education, in one uncontrolled pre-post study](simulation-education-improves-pph-skills-tanzanian-nurse-midwives.md) — related
-- All participating student nurse-midwives reported high post-intervention satisfaction and self-confidence with simulation-based education on postpartum hemorrhage — related
 - [After adjusting for age, endline knowledge and skills scores exceed baseline by large adjusted mean differences (AβC = 11.7 and 13.9 of 22)](adjusted-regression-pph-knowledge-skills-gains.md) — possibly the same claim (merge candidate)
 - [At baseline, about 30% of the nurses did not feel prepared to manage postpartum hemorrhage despite most having prior PPH training and about 91% having previously managed a case](nurses-unprepared-baseline-pph.md) — related
 - [Knowledge scores of nurses improved significantly from pre-test to post-test after the PPH training, with average correct answers rising from 3.8 of 15 to 13.24 of 15](pph-simulation-pre-post-knowledge-gain.md) — related

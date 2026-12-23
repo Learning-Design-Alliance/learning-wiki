@@ -43,7 +43,7 @@ T-tests on cognitive load measures collected via scenario-embedded experience sa
 > "The PS-DI rated the task during the PS scenario itself as more difficult and, hence, showed significantly higher IICL than DI-PS. A moderate effect size for IICL can be reported (d = .53)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: Table 6 gives the conceptual-knowledge interaction F = .73 with p = .04 (F that small gives p of about .4), and the DI-PS total scores (5.38 to 5.70) do not match the stated gain of 1.74.
 
 ## Related Claims
 - [Intrinsic cognitive load during the scenario negatively predicted problem-solving performance (ANCOVA, p = .01)](cognitive-load-negatively-predicts-problem-solving.md) — related

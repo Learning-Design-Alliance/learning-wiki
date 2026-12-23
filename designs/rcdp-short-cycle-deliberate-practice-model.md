@@ -17,7 +17,7 @@ sources:
 # Rapid cycle deliberate practice (RCDP): short practice–feedback–rewind cycles with immediate correction of performance gaps
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 RCDP is a simulation technique aligned with the principles of deliberate practice but characterized by shorter cycles of practice—feedback—"scenario rewind"—practice again. Unlike traditional manikin-based simulation, it immediately addresses performance gaps instead of waiting until the end of the scenario, interrupting scenarios with multiple pauses for brief, task-oriented feedback and repeated practice of the same scenario section until performance is adequate. In this article it was implemented as fellow-facilitated, low-fidelity small-group sessions during ICU rotations.
@@ -39,7 +39,6 @@ RCDP is a simulation technique aligned with the principles of deliberate practic
 
 ### Claims
 - [Rcdp Psychological Safety High](../claims/rcdp-psychological-safety-high.md) [+M]
-- [Rcdp High Acceptability Perceived Impact](../claims/rcdp-high-acceptability-perceived-impact.md) [+M]
 
 ## Patterns Used
 - [Rapid-Cycle Deliberate Practice](../patterns/rapid-cycle-deliberate-practice.md): running ICU simulation sessions as short practice–feedback–rewind cycles in which facilitators interrupt at performance gaps, give immediate directive correction, and have residents repeat the scenario segment until adequate

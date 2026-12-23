@@ -46,7 +46,6 @@ Cross-sectional survey of 46 staff in L&D, ED, and Maternity (83.64% valid respo
 
 
 ## Related Claims
-- A retrospective chart review identified 1,096 perinatal-loss diagnoses at the hospital over roughly three years — related
 - [Emergency Department staff report lower bereavement self-awareness than Labor and Delivery staff](ed-lower-self-awareness-than-ld.md) — related
 - [Staff who received formal perinatal bereavement education report greater self-awareness than those who did not](formal-bereavement-education-higher-self-awareness.md) — related
 - [Staff bereavement support confidence is inadequate: total PBCCS mean 116 (72%) falls below the 128-point sufficiency threshold](staff-pbccs-total-below-sufficiency.md) — related

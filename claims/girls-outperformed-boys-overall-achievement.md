@@ -47,5 +47,4 @@ Multivariate MRM results from the classroom-randomized trial; the student-gender
 
 ## Related Claims
 - [Girls outperform boys on effortful control, teacher-rated social competence, and achievement in this sample](sex-differences-ec-social-achievement.md) — related
-- Gender significantly predicts academic performance: boys score higher on cognitive aptitudes, girls higher on emotional aptitudes and GPA at all three timepoints, and gender explains 8.85% of T3 GPA variance — related
 - [Teacher gender and class size were significantly related to student performance, with class-level effects differing by treatment condition](teacher-gender-and-class-size-related-to-performance.md) — related

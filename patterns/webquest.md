@@ -14,7 +14,7 @@ grain_size: unit
 # WebQuest
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 26 claims (11 for, 13 mixed, 2 against) · 17 studies (8 causal, 3 review, 3 qualitative, 3 design), `q1`–`q3` · 0 of 17 report an effect size · 26 claims rest on one study
+> **Evidence** · 25 claims (11 for, 12 mixed, 2 against) · 16 studies (7 causal, 3 review, 3 qualitative, 3 design), `q1`–`q3` · 0 of 16 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 
@@ -108,9 +108,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The negotiated open-inquiry definition supports two fundamentally different learning goals, scientific open inquiry and design open inquiry, and covers the elements of the curricular spiderweb](../claims/open-inquiry-definition-two-learning-goals.md) [~W]
 - [No existing framework in the reviewed literature combined all identified inquiry phases and sub-phases, prompting development of a synthesized framework](../claims/no-existing-framework-combining-all-inquiry-phases.md) [~M]
 - [ChatGPT applications in STEAM IBL cluster in the investigation, conceptualization and discussion phases, leaving orientation and conclusion largely unexplored](../claims/chatgpt-ibl-phase-coverage-imbalance.md) [~M]
-- [Networked-based Inquiry groups achieved average cognitive learning outcomes of 79 with 93% learning completeness](../claims/networked-inquiry-cognitive-outcomes-79-completeness-93.md) [~M]
 - [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [~M]
-- [A computer-supported collaborative inquiry lesson series improved secondary students' climate-change conceptual knowledge and inquiry skills across design iterations](../claims/cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) [+M]
+- [Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series](../claims/cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) [+M]
 - [Students learning with SCY missions made considerable pre-to-post-test progress in inquiry skills and domain knowledge](../claims/scy-missions-prepost-gains.md) [+M]
 - [Teachers negotiating the meaning of \"inquiry\" through lesson-sharing moved through four phases to a shared definition: socially constructing evidence-based meaning of phenomena through intentionally sequenced events](../claims/four-phases-inquiry-meaning-negotiation.md) [~M]
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement
-description: The comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement
+title: "In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement"
+description: "In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement"
 id: comparison-step-least-documented-unsophisticated-criteria
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# The comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement
+# In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across activities, the initial comparison (and new comparison where applicable) was the least commonly documented modeling step. [→ Jacob T. Stanley 2017](#jacob-t-stanley-2017)
+`q2 i?` In the voltage divider and photometer activities, comparison was the least commonly documented modeling step; in the electromagnet activity it was revision. [→ Jacob T. Stanley 2017](#jacob-t-stanley-2017)
 `q2 i?` Students' quantitative comparisons generally lacked a threshold distinguishing good from poor agreement, so it was unclear how comparisons justified subsequent revisions. [→ Jacob T. Stanley 2017 (2)](#jacob-t-stanley-2017-2)
 
 ## Evidence
@@ -65,4 +65,4 @@ Qualitative analysis of documented comparisons in the photometer activity, where
 
 ## Related Claims
 - [In the least scaffolded electromagnet activity, no student iterated on their model despite the opportunity, and most students judged their comparison to show sufficient agreement](electromagnet-no-iteration-most-agreement.md) — related
-- [Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process](scaffolding-levels-affect-documented-modeling-completeness.md) — a broader claim this one bears on
+- [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — a broader claim this one bears on

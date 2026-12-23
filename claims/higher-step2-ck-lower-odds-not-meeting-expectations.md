@@ -48,6 +48,5 @@ Multilevel, multivariable logistic regression found odds 'were lower for graduat
 - [ACC-MD graduates had a lower mean USMLE Step 2 CK score than TRAD-MD graduates (2 points)](acc-md-lower-mean-step2-ck-score.md) — related
 - [Odds of not meeting program director overall performance expectations in the first 6 months of residency were not significantly different for ACC-MD versus TRAD-MD graduates](acc-md-trad-md-overall-readiness-odds-not-significantly-different.md) — related
 - [If core clerkships adopted pass/fail scoring, program directors would increase emphasis on Step 2 CK, narrative assessment and sub-internship evaluation](pds-increase-emphasis-narrative-step2ck-if-pf.md) — related
-- After USMLE Step 1 became pass/fail and Step 2 CS was discontinued, most program directors will implement a Step 2 CK cutoff score — related
 - [Odds of not meeting overall performance expectations were higher for graduates in obstetrics and gynecology and general surgery and lower in all other nonsurgical specialties compared with internal medicine](ob-gyn-general-surgery-higher-odds-not-meeting.md) — related
 - [Graduates retained at their home institution for GME had lower odds of not meeting program director overall performance expectations](home-institution-retention-lower-odds-not-meeting.md) — related

@@ -73,13 +73,11 @@ Simple slope analysis of PSS in the same GLMM framework; both groups' declines w
 - [PHQ-8 depression scores showed no significant change over time or between groups](phq8-no-significant-depression-change.md) — related
 - [Over an 8-week pilot, students using the agent showed statistically significant pre-post reductions in stress and anxiety and gains in motivation with large effect sizes (Cohen's d 0.87–1.20)](pilot-psychometric-gains-stress-anxiety-motivation.md) — related
 - [The AI-personalized group was associated with larger stress reduction than standardized and control groups (PSS d = 1.42)](ai-personalized-stress-reduction-pss.md) — related
-- In a 14-day randomized pilot, the 'Reverie' intervention group showed significantly lower post-intervention perceived stress than the non-intervention group after controlling for baseline (ANCOVA p=.016) — reports the opposite
 - [A 14-week teacher training program reduces primary school teachers' perceived stress relative to a no-training control group](teacher-training-reduces-teacher-perceived-stress.md) — related
 - [No significant group-by-time interaction for perceived learning, knowledge, academic stress, or learning flow in the AR versus textbook pilot RCT](no-group-time-interaction-pl-knowledge-stress-flow.md) — related
 - [An IMB-based health education module significantly reduced stress scores among boarding-school adolescents compared with standard care](imb-module-reduces-adolescent-stress-boarding-schools.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — reports the opposite
-- [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
 - [Peer mentoring reduced stress levels of operating room students compared with traditional clinical training](peer-mentoring-reduces-stress-or-students.md) — related
 - [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](mentoring-protective-against-depression-worsening.md) — related
-- [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
+- [Middle school athletes who received IA in team practice reported larger reductions in anxiety symptoms (GAD-2) than peers not selected for the team](ia-reduces-middle-school-anxiety-gad2.md) — related

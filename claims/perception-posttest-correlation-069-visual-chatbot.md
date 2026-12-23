@@ -46,6 +46,5 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 - [Grade XI students given a chatbot with visual features scored higher on a post-test than students taught conventionally (82.5 vs. 74.2) in a two-week quasi-experiment](ai-chatbot-visual-learners-posttest-outperformed-control.md) — related
-- A case study of one student (RZ) showed a pretest-to-posttest gain from 60 to 85 attributed to chatbot visual features — related
 - [Ratings of user-friendliness, input identification, and interaction correlate strongly and positively with overall learning efficacy and experience ratings](usability-aspects-correlate-with-efficacy-experience.md) — related
 - [Students' perception that visual strategies are better than traditional methods strongly predicts their preference for using them.](perceived-usefulness-predicts-preference-for-visual-strategies.md) — related

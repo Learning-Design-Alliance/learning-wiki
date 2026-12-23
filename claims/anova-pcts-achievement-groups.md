@@ -66,9 +66,8 @@ Same ANOVA analysis for the Computational Practices dimension. The article repor
 ## Related Claims
 - [Achievement groups differ significantly in ASCOPL attitude dimensions of Willingness, Negativity, and Necessity](anova-ascopl-achievement-groups.md) — related
 - [Achievement groups differ significantly in Attention, Relevance, and Confidence but not Satisfaction on the IMMS](anova-imms-achievement-groups.md) — related
-- [Multimedia treatment, prior science level, and unit pre-test level each independently influence electricity achievement, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — related
+- [Multimedia treatment, prior science level and unit pre-test level were each related to electricity achievement gains, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — related
 - [Attitude toward programming shows the strongest correlation with Code.org achievement, followed by motivation and then computational thinking](attitude-strongest-achievement-correlation.md) — related
 - [Primary students' self-reported computational thinking (PCTS) scores rose significantly on every dimension after an 18-lesson Code.org course, in one uncontrolled pre-post group](codeorg-pcts-gains-primary.md) — related
 - [Achievement level significantly influenced performance within computer-assisted Jigsaw II, with high achievers outperforming medium and low achievers.](caj2-achievement-level-moderation.md) — related
 - [Achievement level significantly moderated outcomes under IWB instruction, with high achievers outperforming medium and low achievers](iwb-achievement-level-moderation.md) — related
-- Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers — related

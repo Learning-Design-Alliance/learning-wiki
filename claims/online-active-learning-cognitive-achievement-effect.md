@@ -49,4 +49,4 @@ Repeated-measures ANOVA in the single-group quasi-experiment on the 'Methods of 
 - [Cognitive Gains Retained One Month Online](cognitive-gains-retained-one-month-online.md)
 - [Instructional strategy has a statistically significant main effect on senior secondary students' achievement in algebra, with a large partial eta squared of .136](treatment-main-effect-algebra-achievement.md) — a broader claim this one bears on
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — related
-- [QR-code-supported cooperative learning significantly improved cognitive achievement from pre- to post-test, with a large repeated-measures effect, in a higher-education sport-technology course](qr-cooperative-learning-cognitive-gains.md) — related
+- [Students scored higher on a cognitive test after a semester course taught with QR-code-supported cooperative learning than before it, with no comparison group](qr-cooperative-learning-cognitive-gains.md) — related

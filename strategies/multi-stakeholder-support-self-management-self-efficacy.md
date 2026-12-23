@@ -53,4 +53,4 @@ Based on its findings, the article recommends coordinated measures: students sho
 -
 
 ## Key Sources
-- Zhiqiang Zhao, Ping Ren, Qian Yang. (2023). Student self-management, academic achievement: Exploring the mediating role of self-efficacy and the moderating influence of gender—insights from a survey conducted in 3 universities in America. https://scholar.google.com/scholar?q=Student+self-management+academic+achievement+mediating+role+of+self-efficacy+moderating+influence+of+gender
+- Zhiqiang Zhao, Ping Ren, Qian Yang. (2023). Student self-management, academic achievement: Exploring the mediating role of self-efficacy and the moderating influence of gender—insights from a survey conducted in 3 universities in America. [doi:10.62836/jissh.v1i1.159](https://doi.org/10.62836/jissh.v1i1.159)

@@ -46,4 +46,3 @@ Authors' interpretation offered in the Discussion comparing their feature import
 
 
 ## Related Claims
-- Faculty rating correlated with undergraduate country (US/Canada rated higher) but not with other performance metrics; domestic students scored higher on GRE analytical writing while nondomestic students scored higher on quantitative — related

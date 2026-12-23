@@ -47,7 +47,6 @@ Self-reported confidence on a 5-point Likert scale from 454 trainees in a multic
 ## Related Claims
 - [Anesthesia trainees who first learned vascular access using ultrasound are more likely to prefer ultrasound guidance than those who first learned landmark-based techniques](initial-ultrasound-training-associated-with-ultrasound-preference.md) — related
 - [Landmark-based confidence was highest in routine cases, lower in emergency cases, and lowest in patients with obesity for both IJV and RA cannulation](landmark-confidence-lowest-in-obesity-scenarios.md) — related
-- A majority of trainees reported anxiety about performing vascular access without ultrasound, and most acknowledged the importance of landmark-based skills — related
 - [Ultrasound-guided cannulation was associated with fewer required attempts and less frequent supervisor assistance than landmark-based technique](ultrasound-guided-fewer-attempts-less-assistance.md) — related
 - [Both EM residents and PGY trainees reported significantly lower procedural stress with ultrasound guidance](lower-stress-with-us-guidance-both-groups.md) — related
 - [PGY trainees also reported significantly lower stress with ultrasound guidance and a non-significant confidence increase](pgy-trainees-lower-stress-us-guidance.md) — related

@@ -47,5 +47,4 @@ Problems in the article itself, found on checking this page against it: The "t" 
 ## Related Claims
 - [A flipped IEP course raises pre-service special education teachers' IEP academic achievement more than traditional instruction over a 10-week course](flipped-iep-course-academic-achievement-gain.md) — related
 - [The flipped IEP course did not produce a statistically significant improvement in pre-service teachers' IEP competency perceptions compared with traditional instruction](flipped-iep-course-no-competency-gain.md) — related
-- Expert scorers rated students' IEPs consistently, with no significant differences across scorers on the IEP Quality Evaluation Scale — related
 - [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related

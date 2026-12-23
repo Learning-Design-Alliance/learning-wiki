@@ -45,7 +45,6 @@ Cross-sectional logistic regression of smoking and snuffing (occasional or daily
 
 
 ## Related Claims
-- The study's cross-sectional self-report design does not allow causal inference about lifestyle habits and academic achievement — related
 - [High intake of fruit and berries is associated with increased odds of high academic achievement in girls and boys, and high vegetable intake in girls](fruit-berries-vegetable-intake-associated-academic-achievement.md) — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [High leisure time physical activity and active commuting to school are each associated with increased odds of high academic achievement in both girls and boys](physical-activity-active-commuting-associated-achievement-adolescents.md) — related
@@ -59,6 +58,4 @@ Cross-sectional logistic regression of smoking and snuffing (occasional or daily
 - [Boys show slightly better cognitive performance than girls, with girls less likely to achieve high cognitive performance after adjustment](gender-gap-cognitive-performance-taabo-children.md) — related
 - [Moderate and low alcohol consumption are associated with lower perceived-competency, while smoking shows no significant association with competency](alcohol-smoking-competency-radiology-residents.md) — related
 - [Exceeding single-occasion alcohol consumption risk and current smoking are each associated with lower GPA among university students](alcohol-smoking-lower-gpa-university-students.md) — related
-- School-based educational curricula targeting secondhand smoke avoidance among children aged 4 to 6 are scarce, with one Chinese exception reporting a 40.6% decrease in indoor exposure — related
-- Smokers had lower GPA than non-smokers, with the association attenuated in a sensitivity analysis — related
-- [Higher academic GPA, good computer skills, and prior information about the pre-licensure examination predicted lower post-intervention perceived stress, while smoking predicted higher stress, in a regression explaining 54% of variance](regression-predictors-post-intervention-stress-nursing.md) — related
+- [Among final-year nursing students, higher GPA, good computer skills and knowing about the licensure exam were associated with lower perceived stress before that exam, and smoking with higher stress](regression-predictors-post-intervention-stress-nursing.md) — related

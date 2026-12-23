@@ -42,7 +42,7 @@ Experiment 1: subjects learned Eskimo–English word pairs across six lag condit
 > "As the lag between Test 1 and Test 2 increased, performance in Test 2 fell (a forgetting function). Accuracy was 85% for the short lags and 55% for the long lags, a significant difference, F(1, 40) ⫽ 147.32, p ⬍ .001."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: For Experiment 2 errors of omission the article prints F(1, 34) = 2.93, p < .05, but that F gives about p = .10; the lag benefit after errors of commission (F = 18.83) is not affected.
 
 ## Related Claims
 - [Longer Lags Improve Delayed Final Test Recall](longer-lags-improve-delayed-final-test-recall.md)

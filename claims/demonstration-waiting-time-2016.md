@@ -46,4 +46,4 @@ Descriptive statistic from the 2016 course self-evaluation section. The authors 
 
 ## Related Claims
 - [Students report improved ability to explain and communicate through oral checks, with a strong preference for immediate oral feedback over delayed written feedback](oral-checks-communication-feedback-2016.md) — related
-- [Choice of scheduling strategy does not significantly affect the number of resolved requests or students' overall wait time](scheduling-strategy-no-effect-resolved-requests-wait-time.md) — related
+- [In a simulated office-hours queue, the choice of scheduling strategy does not significantly affect the number of resolved requests or students' overall wait time](scheduling-strategy-no-effect-resolved-requests-wait-time.md) — related

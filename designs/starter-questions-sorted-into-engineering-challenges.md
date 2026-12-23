@@ -17,7 +17,7 @@ sources:
 # Engineering inquiry pattern: student-generated starter questions sorted into engineering design-goal challenges
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 In this inquiry pattern, learners first explore phenomena during Starters and write observations and questions on sentence strips, as in science inquiry. Facilitators then sort those questions into engineering challenge categories that serve as design goals, and student teams choose one challenge to pursue in a focused investigation. The authors present this as an adaptation of the Light and Shadows inquiry format, arguing that "our modification of the use of questions generated during the starters is an authentic adjustment for an engineering inquiry." In this implementation the questions were sorted into four challenges (balanced bridge, linear regime, thermometer, unknown resistance).
@@ -39,7 +39,6 @@ In this inquiry pattern, learners first explore phenomena during Starters and wr
 - content understanding of voltage dividers, Kirchhoff's voltage law, and resistive network analysis
 
 ### Claims
-- [Circuit Design Inquiry Accomplished Learning Goals](../claims/circuit-design-inquiry-accomplished-learning-goals.md) [+W]
 
 ## Patterns Used
 - [Learner-Question-Driven Instruction](../patterns/learner-question-driven-instruction.md): the design elicits students' own questions during starters, has the facilitator curate/sort them into aligned engineering challenge categories, and has teams run investigations that resolve the chosen learner-posed question

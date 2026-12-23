@@ -88,4 +88,3 @@ Qualitative case-study findings from interviews and focus groups: participants "
 - [In one survey, coached teachers more often report sustained, followed-up professional development than non-coached peers, and more than 81% received at least 30 minutes of one-on-one coaching a week](sustained-coaching-contact-hours.md) — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [Frequency of coaching field support varies across California induction programs and is positively related to administrators' ratings of program effectiveness](coaching-frequency-related-to-induction-effectiveness.md) — related
-- [Teachers and coaches implemented the MQI Coaching routines with high fidelity and dosage](mqi-coaching-implementation-fidelity.md) — related

@@ -58,7 +58,7 @@ Exploratory Spearman correlations between objective score and motivation ratings
 > "a strong negative relation was found between desire to improve, r = −0.65, p < 0.01, and objective performance"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: r = -1.12 for the instruction comparison, and F(1,12) = 0.13 with p = 0.27 and partial eta squared = 0.10 for feedback timing (that p and eta squared fit F of about 1.3).
 
 ## Related Claims
 - [Acquired brain injury patients rate mouse control as easier, more enjoyable and more presence-inducing than keyboard control, and 90% prefer it](mouse-control-preferred-abi-usability.md) — related

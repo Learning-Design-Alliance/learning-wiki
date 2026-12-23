@@ -59,7 +59,6 @@ Synthesis of tutor-side outcomes from the main-findings section of the review; t
 - [Supporting the learning process includes supporting student teamwork, shared learning, and student self-efficacy through standing back and enabling student-led learning](supporting-learning-process-competencies.md) — related
 - [SBL is associated with wider clinical performance benefits including self-confidence, self-efficacy, clinical reasoning and teamwork](sbl-wider-clinical-performance-benefits.md) — related
 - [The authors report the robotics methodology also supported social skills such as communication, collaborative work, creativity, autonomy and leadership](robotics-social-skills-interpretation.md) — related
-- Students perceived PBL as providing significant benefits to presentation skills, teamwork, leadership and ability to use IT — related
 - [Students perceive personalised simulation with adaptive scenario complexity and targeted role allocation as supporting professional confidence and role development](personalised-simulation-confidence-role-development.md) — related
 - [Academic empowerment shows no statistically significant association with academic performance after adjustment](empowerment-no-significant-association-academic-performance.md) — related
 - [Response competency is a multidimensional construct combining technical skills with psychological resilience, collaboration, leadership, communication, and professional identity](response-competency-multidimensional-construct.md) — related
@@ -68,6 +67,4 @@ Synthesis of tutor-side outcomes from the main-findings section of the review; t
 - [Open-project students more often cited teamwork and work organization, but less often cited autonomy, as personal impact](open-project-teamwork-cited-autonomy-underacknowledged.md) — related
 - [Anonymous peer review supports students' perceived autonomy, including empowerment, own decision-making and reflection on their work](anonymous-peer-review-perceived-autonomy.md) — a narrower finding that bears on this claim
 - [PAL is reported to yield benefits beyond academic performance, including student confidence, motivation, and reduced faculty teaching load](pal-benefits-beyond-performance.md) — a broader claim this one bears on
-- Experimental-group students reported positive experiences with the design experiment on clinical specimens, including motivation and teamwork benefits — related
 - [All four included studies demonstrated reciprocal learning for both mentors and mentees, extending beyond knowledge acquisition to leadership and professional identity development](reverse-mentoring-reciprocal-learning-both-parties.md) — related
-- Volunteer postgraduate Peer Academic Leaders self-reported growth in knowledge integration (93.3%) and academic communication and mentoring competence, as preliminary exploratory findings — a narrower finding that bears on this claim

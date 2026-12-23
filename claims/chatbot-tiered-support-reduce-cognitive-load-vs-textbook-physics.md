@@ -44,11 +44,11 @@ Post-hoc Tukey-Kramer comparisons in the quasi-experimental field study (273 nin
 > "However, significant differences appeared for all cognitive load measures with the tiered support group consistently exhibiting lower loads than the textbook group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Small printing inconsistencies: condition sizes sum to 268 against N = 273, ANOVA within-df is 271 (too many for 273 students in three groups), and the self-efficacy effect is printed as both 0.004 and 0.04. The conclusions do not turn on these.
 
 ## Related Claims
 - [Tiered support did not produce statistically significant affective gains over textbook-style support in individual problem solving, though cognitive load was significantly lower](tiered-vs-textbook-affective-null-individual-problem-solving.md) — a narrower finding that bears on this claim
 - [Learning with AI-generated explanations lowers both intrinsic and extrinsic cognitive load compared with textbook materials](ai-explanations-lower-cognitive-load.md) — related
-- [The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
+- [Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects](chatbot-affective-gains-over-textbook-physics.md) — related
 - [ADA use shows a modest non-significant tendency toward increased intrinsic and extrinsic cognitive load, contrary to prior chatbot research](ada-cognitive-load-slightly-increased-non-significant.md) — reports the opposite
 - [Combined verbal+visual AI scaffolding lowers intrinsic cognitive load relative to verbal-only scaffolding, but not relative to no scaffolding](qookies-visual-scaffolding-lower-intrinsic-cognitive-load.md) — a narrower finding that bears on this claim

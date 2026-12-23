@@ -31,7 +31,7 @@ sources:
     title: "Martina A. Rau, Vincent Aleven, Nikol Rummel. (2013). Interleaved practice in multi-dimensional learning tasks: Which dimension should we interleave? Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2012.07.003"
     author: Martina A. Rau, Vincent Aleven, Nikol Rummel
     q: 3
-    i: 0
+    i: "?"
     kind: causal
     rigour: 2
   - id: rau-et-al-2013-4
@@ -39,7 +39,7 @@ sources:
     title: "Martina A. Rau, Vincent Aleven, Nikol Rummel. (2013). Interleaved practice in multi-dimensional learning tasks: Which dimension should we interleave? Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2012.07.003"
     author: Martina A. Rau, Vincent Aleven, Nikol Rummel
     q: 3
-    i: 1
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -47,14 +47,14 @@ sources:
 # Interleaving task types while blocking representations outperforms interleaving representations on representational knowledge effectiveness
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (4 entries) · causal `r2` · `q3` · `i0`–`i2`
+> **Evidence** · 1 study (4 entries) · causal `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` A hierarchical linear model showed a significant main effect of practice-schedule condition on representational effectiveness (partial η² = .07). [→ Rau et al. 2013](#rau-et-al-2013)
 `q3 i1` The condition effect was qualified by a significant condition × test-time interaction on representational effectiveness (partial η² = .03). [→ Rau et al. 2013 (2)](#rau-et-al-2013-2)
-`q3 i0` At the immediate posttest, int-types outperformed int-reps on representational effectiveness with a negligible printed effect size (d = .09). [→ Rau et al. 2013 (3)](#rau-et-al-2013-3)
-`q3 i1` At the delayed posttest, int-types outperformed int-reps on representational effectiveness with a small effect size (d = .21). [→ Rau et al. 2013 (4)](#rau-et-al-2013-4)
+`q3 i?` At the immediate posttest, int-types significantly outperformed int-reps on representational effectiveness (d = .09 in the text, .37 in Table 4). [→ Rau et al. 2013 (3)](#rau-et-al-2013-3)
+`q3 i?` At the delayed posttest, int-types significantly outperformed int-reps on representational effectiveness (d = .21 in the text, .88 in Table 4). [→ Rau et al. 2013 (4)](#rau-et-al-2013-4)
 
 ## Evidence
 
@@ -82,9 +82,9 @@ Same HLM analysis of representational effectiveness. The condition main effect w
 
 Martina A. Rau, Vincent Aleven, Nikol Rummel. (2013). Interleaved practice in multi-dimensional learning tasks: Which dimension should we interleave? Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2012.07.003
 
-`q3 · i0` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Bonferroni-adjusted post-hoc comparison of the two conditions on representational effectiveness at the immediate posttest. The printed effect size is d = .09, below the article's small-effect threshold of d = .20.
+Bonferroni-adjusted post-hoc comparison of the two conditions on representational effectiveness at the immediate posttest. The text prints d = .09, but Table 4 prints d = .37 for this outcome, with the effectiveness and efficiency rows swapped, so impact is coded i?.
 
 > "On representational effectiveness, we found an advantage for int-types over int-reps on the immediate posttest, t(100) ¼ 2.03, p < .05, d ¼ .09, and the delayed posttest, t(100) ¼ 4.74, p < .01, d ¼ .21."
 
@@ -92,14 +92,14 @@ Bonferroni-adjusted post-hoc comparison of the two conditions on representationa
 
 Martina A. Rau, Vincent Aleven, Nikol Rummel. (2013). Interleaved practice in multi-dimensional learning tasks: Which dimension should we interleave? Learning and Instruction. https://doi.org/10.1016/j.learninstruc.2012.07.003
 
-`q3 · i1` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Post-hoc comparison at the delayed posttest on representational effectiveness. The printed effect size is d = .21, a small effect by the article's printed Cohen conventions.
+Post-hoc comparison at the delayed posttest on representational effectiveness. The text prints d = .21, but Table 4 prints d = .88 for this outcome, with the effectiveness and efficiency rows swapped, so impact is coded i?.
 
 > "On representational effectiveness, we found an advantage for int-types over int-reps on the immediate posttest, t(100) ¼ 2.03, p < .05, d ¼ .09, and the delayed posttest, t(100) ¼ 4.74, p < .01, d ¼ .21."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text and Table 4 swap the statistics for representational effectiveness and efficiency (F, partial eta squared and d), and Table 5 shows almost no delayed efficiency difference (0.45 vs 0.43) although the text prints d = .88 for it.
 
 ## Related Claims
 - [Interleaving task types yields more efficient representational knowledge than interleaving representations](int-types-representational-efficiency-advantage.md) — related

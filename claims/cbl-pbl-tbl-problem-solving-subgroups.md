@@ -52,8 +52,8 @@ Subgroup meta-analysis by teaching method for problem-solving abilities, reporte
 - [Modern teaching methods significantly improve nursing students' problem-solving abilities (SMD = 1.05)](modern-methods-improve-nursing-problem-solving-meta.md) — a broader claim this one bears on
 - [Student satisfaction with CBL, PBL and TBL in public health education was high, reported in 21 of 22 studies (95.4%)](high-satisfaction-21-of-22-public-health-active-learning.md) — related
 - [PBL and TBL significantly improve nursing students' self-directed learning](pbl-tbl-self-directed-learning-subgroups.md) — related
-- [TBL improves ethical reasoning and moral sensitivity](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related
+- [Studies of TBL in ethics education report sound ethical reasoning and moral sensitivity after TBL, mostly from pre-post designs without a comparison group](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related
 - [Cluster analysis identifies PBL + WeChat, TBL and CBL + WeChat as most promising for theoretical and practical performance with low dissatisfaction](cluster-analysis-pbl-wechat-tbl-cbl-wechat-most-promising.md) — related
 - [TBL produces significantly higher theoretical test scores than PBL in medical education (SMD = 0.37)](tbl-higher-theoretical-test-scores-than-pbl.md) — related
 - [CBL benefits are larger for nursing interns than for on-campus nursing students](cbl-larger-effect-nursing-interns.md) — related
-- [Discipline subgroups show PBL more appropriate in other health disciplines and acceptable in medicine compared to nursing and dentistry](pbl-discipline-subgroup-pattern.md) — related
+- [The advantage of PBL over lectures is largest in other health disciplines and nursing, and smaller in medicine and dentistry](pbl-discipline-subgroup-pattern.md) — related

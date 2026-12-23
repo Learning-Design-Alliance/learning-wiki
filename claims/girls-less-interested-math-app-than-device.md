@@ -46,4 +46,3 @@ Observation, sticky notes and focus groups with 53 third-graders (27 boys, 26 gi
 
 
 ## Related Claims
-- Children aged 8–10 in Palestinian schools showed more excitement and interest using a math app than a science app — related

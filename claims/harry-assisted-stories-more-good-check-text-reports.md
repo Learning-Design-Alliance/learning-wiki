@@ -9,19 +9,18 @@ generated:
   at: 2026-10-29
 evidence_strength: weak
 newest_evidence: 2004
-source_checked: 2026-10-29
 sources:
   - id: ce-holdich-2004
     resource: "https://doi.org/10.1016/s0360-1315(03)00052-6"
-    title: "C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)"
+    title: "C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)"
     author: C.E. Holdich, P.W.H. Chung and R.G. Holdich
     q: 1
     i: "?"
     kind: causal
     rigour: 1
   - id: ce-holdich-2004-2
-    resource: "https://creativecommons.org/licenses/by-nc-nd/2.5/"
-    title: "C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/"
+    resource: "https://doi.org/10.1016/s0360-1315(03)00052-6"
+    title: "C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)"
     author: C.E. Holdich, P.W.H. Chung and R.G. Holdich
     q: 1
     i: "?"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q1`
-> **Currency** · newest study 2004 · checked against its sources 2026-10-29 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` James' HARRY-assisted final draft earned two more 'good' CHECK TEXT reports than his control story. [→ C.E. Holdich 2004](#ce-holdich-2004)
@@ -43,7 +42,7 @@ sources:
 
 ### C.E. Holdich 2004
 
-C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/ [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)
+C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)
 
 `q1 · i?` · `causal · r1`
 
@@ -53,7 +52,7 @@ Case study of James, one of four randomly selected 8/9-year-olds who each wrote 
 
 ### C.E. Holdich 2004 (2)
 
-C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. https://creativecommons.org/licenses/by-nc-nd/2.5/
+C.E. Holdich, P.W.H. Chung and R.G. Holdich. (2004). Improving children's written grammar and style: revising and editing with HARRY. Computers & Education, Vol 42, pp1-23. [doi:10.1016/s0360-1315(03)00052-6](<https://doi.org/10.1016/s0360-1315(03)00052-6>)
 
 `q1 · i?` · `causal · r1`
 

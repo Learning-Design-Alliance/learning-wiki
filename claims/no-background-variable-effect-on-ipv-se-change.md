@@ -42,12 +42,8 @@ ANOVA on difference scores (post-test minus pre-test) with background variables 
 > "None of the background variables appear to play a role. The related analysis of variance results is presented in Table 3."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The paired t-tests print impossible degrees of freedom for n = 34 (31.28, 19.46, 30.28); they look like mean differences (47.38 to 78.66 is 31.28) printed in the df slot. The Discussion also says older students differed, which Table 3 does not show.
 
 ## Related Claims
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related
-- Improvement factor showed no correlation with sex, age, non-traditional status, accelerated degree participation, or undergraduate GPA — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — related
-- No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
-- No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores — related
 - [Exploratory subgroup analyses find no statistically significant differences in SPICES improvement by field of study, gender, marital status, age group, or GPA](no-subgroup-differences-spices-improvement.md) — related

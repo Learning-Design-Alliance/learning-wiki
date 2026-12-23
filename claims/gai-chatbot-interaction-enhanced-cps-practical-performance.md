@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot
-description: Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot
+title: "PhD students who developed a research proposal in dialogue with a generative AI chatbot wrote higher-rated proposals than those who discussed it with a peer"
+description: "PhD students who developed a research proposal in dialogue with a generative AI chatbot wrote higher-rated proposals than those who discussed it with a peer"
 id: gai-chatbot-interaction-enhanced-cps-practical-performance
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Yu Song, Longchao Huang, Lanqin Zheng, Mengya Fan and Zehao Liu. (2025). Interactions with generative AI chatbots: unveiling dialogic dynamics, students’ perceptions, and practical competencies in creative problem-solving. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-025-00508-2"
     author: Yu Song, Longchao Huang, Lanqin Zheng, Mengya Fan and Zehao Liu
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
 
-# Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot
+# PhD students who developed a research proposal in dialogue with a generative AI chatbot wrote higher-rated proposals than those who discussed it with a peer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Practical performance in the CPS task was significantly enhanced through interactions with the GAI chatbot compared with peer interaction. [→ Yu Song 2025](#yu-song-2025)
+`q2 i3` Proposal scores, adjusted for pre-test, were significantly higher after five weekly dialogues with the GAI chatbot than after peer dialogues (57.77 vs. 46.38 of 100; partial η² = 0.179). [→ Yu Song 2025](#yu-song-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Yu Song, Longchao Huang, Lanqin Zheng, Mengya Fan and Zehao Liu. (2025). Interactions with generative AI chatbots: unveiling dialogic dynamics, students’ perceptions, and practical competencies in creative problem-solving. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-025-00508-2
 
-`q2 · i?` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-The article reports that in its quasi-experiment practical performance on the research-proposal CPS task 'was significantly enhanced through interactions with a GAI chatbot'. The ANCOVA results section lies beyond the provided excerpt, so no test statistic is reported here.
+The article reports that in its quasi-experiment practical performance on the research-proposal CPS task 'was significantly enhanced through interactions with a GAI chatbot'. The ANCOVA with pre-test as covariate gave F = 15.058, p < 0.001, partial η² = 0.179, a large effect, with 40 students per group.
 
 > "Ultimately, practical performance was significantly enhanced through interactions with a GAI chatbot. This study implies that the prudent use of GAI-based techniques can facilitate university students’ learning achievement."
 

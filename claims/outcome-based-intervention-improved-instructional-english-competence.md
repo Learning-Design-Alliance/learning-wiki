@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 30-hour outcome-based pedagogical intervention significantly improved instructional English competence scores of pre-service physical education teachers from pretest to posttest
-description: A 30-hour outcome-based pedagogical intervention significantly improved instructional English competence scores of pre-service physical education teachers from pretest to posttest
+title: "Pre-service physical education teachers scored higher on an instructional English test after a 30-hour outcome-based course than before it, in one group without a comparison"
+description: "Pre-service physical education teachers scored higher on an instructional English test after a 30-hour outcome-based course than before it, in one group without a comparison"
 id: outcome-based-intervention-improved-instructional-english-competence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A 30-hour outcome-based pedagogical intervention significantly improved instructional English competence scores of pre-service physical education teachers from pretest to posttest
+# Pre-service physical education teachers scored higher on an instructional English test after a 30-hour outcome-based course than before it, in one group without a comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`

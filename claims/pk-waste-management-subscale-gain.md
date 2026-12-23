@@ -46,7 +46,7 @@ Subscale analysis in the three-arm RCT: paired-samples t-tests plus mixed-design
 
 ## Related Claims
 - [Both Pecha Kucha and conventional presentation groups achieved significantly higher post-test carbon footprint awareness than the no-intervention control in a three-arm RCT](pk-both-groups-vs-control-cfs.md) — related
-- [Electricity utilization awareness showed a significant Group × Time interaction (η2p = 0.055) but no significant main effects](pk-electricity-gxtime.md) — related
+- [The Group × Time interaction for electricity utilization awareness (p = 0.036, η2p = 0.055) did not meet the study's corrected significance threshold for subscales](pk-electricity-gxtime.md) — related
 - [A significant Group × Time interaction (η2p = 0.062) indicated that carbon footprint awareness changed differently across the three groups over time](pk-gxtime-total-cfs.md) — related
 - [The interaction for introjected regulation was small and did not survive Bonferroni correction](pmr-imagery-introjected-not-significant.md) — related
 - [The interaction for intrinsic motivation to know did not remain robust after Bonferroni correction](pmr-imagery-intrinsic-to-know-not-robust.md) — related

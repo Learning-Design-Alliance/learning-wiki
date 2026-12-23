@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry
-description: PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry
+title: "Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs"
+description: "Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs"
 id: pbl-virtual-simulation-improves-theory-and-skills
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# PBL combined with virtual simulation improved theoretical knowledge and practical skills in clinical biochemistry
+# Students taught with PBL plus virtual simulation scored higher in clinical biochemistry theory and practical skills than a non-randomised group taught by lectures and traditional labs
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Integrating PBL with virtual simulation improved examination scores in theoretical knowledge and experimental operational skills (p=0.0095) relative to LBL and traditional SIM lab. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
+`q2 i?` In one included quasi-experimental study, students taught with PBL and a virtual simulation lab had higher examination scores in theoretical knowledge and experimental operational skills (p=0.0095) than students taught with LBL and a traditional SIM lab. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
 
 ## Evidence
 
@@ -49,7 +49,7 @@ Quasi-experimental study of pre-clerkship medical students in a Chinese clinical
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
 - [Adding simulation to online patient-safety training improved nursing students' patient safety competency, but adding classroom teaching to clinical simulation did not further improve teamwork attitudes](blended-simulation-versus-simulation-alone-mixed.md) — related
 - [Problem-based learning shows null or negative effects on basic knowledge acquisition but positive effects on conceptual understanding and transfer relative to direct instruction](pbl-null-basic-knowledge-positive-transfer.md) — reports the opposite
-- [Simulation-based education improves medical students' biomedical science skills and shortens the learning curve](simulation-improves-biomedical-skills-learning-curve.md) — related
+- [Simulation-based education is reported to improve medical students' skills and shorten the learning curve](simulation-improves-biomedical-skills-learning-curve.md) — related
 - [Students' practical skill scores in biochemistry rose from an average of 49.5 before to 74 after OD3R implementation, in a one-group pre-post study with no comparison group](od3r-increases-practical-skills.md) — related
 - [Simulation-based biochemistry teaching yields significantly greater theoretical knowledge gains than traditional practical instruction](simulation-greater-theoretical-knowledge-gains-biochemistry.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related

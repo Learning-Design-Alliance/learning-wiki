@@ -13,7 +13,7 @@ generated:
 # VRADA (VR Exercise App for Dementia and Alzheimer's Patients)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 VRADA is an immersive virtual-reality application developed on the ORamaVR MAGES platform for combining stationary cycling with simultaneous arithmetic and memory training, developed for older people with mild cognitive impairment and other users.
@@ -25,8 +25,7 @@ VRADA is an immersive virtual-reality application developed on the ORamaVR MAGES
 ### Claims
 
 - [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](../claims/vrada-vr-condition-preferred-over-lab.md) [+M]
-- [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](../claims/vrada-high-usability-acceptability.md) [+M]
-- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](../claims/vrada-tolerability-minimal-adverse-effects.md) [+W]
+- [Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students](../claims/vrada-tolerability-minimal-adverse-effects.md) [+W]
 
 ## Related Products and Programmes
 -

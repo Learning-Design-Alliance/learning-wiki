@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments"
-description: "Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments"
+title: "Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study"
+description: "Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study"
 id: cabg-puzzle-game-improved-knowledge
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: khorammakan-2023
     resource: "https://doi.org/10.1186/s12909-023-04156-w"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments
+# Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After playing the CABG surgery puzzle game for 14 days, students' knowledge scores were significantly higher than before the intervention. [→ Khorammakan 2023](#khorammakan-2023)

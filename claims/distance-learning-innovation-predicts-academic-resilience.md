@@ -47,5 +47,4 @@ Regression analysis in a self-report questionnaire study of 906 Chinese middle a
 ## Related Claims
 - [Academic resilience is the strongest predictor of adolescents' distance learning innovation in the reverse regression model](academic-resilience-strongest-predictor-innovation.md) — related
 - [Adolescents' distance learning innovation is strongly positively associated with academic performance](distance-learning-innovation-predicts-academic-performance.md) — related
-- Adolescents' distance learning innovation is only weakly associated with distance learning self-efficacy — related
 - [High school students report higher innovativeness, academic resilience, and academic performance than middle school students, with only a small grade gap in DL self-efficacy](grade-level-differences-innovation-resilience-performance.md) — related

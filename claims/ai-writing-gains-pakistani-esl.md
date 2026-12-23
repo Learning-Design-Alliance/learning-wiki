@@ -47,7 +47,7 @@ Writing pre/post testing in the same two-group experiment: the experimental grou
 ## Related Claims
 - [AWE tools such as Grammarly, Quillbot and DeepL Write significantly improve writing precision, fluency and grammatical proficiency through immediate and customized feedback](awe-improve-precision-fluency-grammatical-proficiency.md) — a broader claim this one bears on
 - [Pakistani ESL teachers integrated AI writing aids such as Grammarly and QuillBot into structured classroom activities](teachers-structured-ai-integration-practices-esl.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related

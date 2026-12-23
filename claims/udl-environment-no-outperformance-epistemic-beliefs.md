@@ -48,7 +48,7 @@ Multi-group panel model of the 2×2 between-subjects main study (348 learners fr
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The UDA-adapted questionnaire detected learning gains in epistemic beliefs that the original questionnaire did not show](uda-questionnaire-detects-learning-gains-better.md) — related
+- [The UDA-adapted questionnaire showed larger learning gains in epistemic beliefs than the original questionnaire](uda-questionnaire-detects-learning-gains-better.md) — related
 - [Justification-dimension epistemic beliefs increased on average from pre- to post-test in both assessment versions](justification-eb-mean-increase-inclusive-science.md) — related
 - [A 10-week inquiry-based science intervention improved elementary school children's certainty, development, and justification of knowledge beliefs versus a treated control group](science-intervention-improves-three-eb-dimensions.md) — related
 - [Teaching method is the strongest predictor of CLASS/MPEX belief shifts, with modeling and explicit-focus methods significantly outperforming ordinary methods](teaching-method-strongest-predictor-belief-shifts.md) — related

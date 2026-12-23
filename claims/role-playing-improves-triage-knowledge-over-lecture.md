@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "KTAS education using role-playing improves nursing students' triage knowledge more than lecture-based triage education"
-description: "KTAS education using role-playing improves nursing students' triage knowledge more than lecture-based triage education"
+title: "Nursing students taught triage (KTAS) through role-playing gained more on a triage knowledge test than a non-equivalent control group taught by lecture"
+description: "Nursing students taught triage (KTAS) through role-playing gained more on a triage knowledge test than a non-equivalent control group taught by lecture"
 id: role-playing-improves-triage-knowledge-over-lecture
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# KTAS education using role-playing improves nursing students' triage knowledge more than lecture-based triage education
+# Nursing students taught triage (KTAS) through role-playing gained more on a triage knowledge test than a non-equivalent control group taught by lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -42,11 +42,11 @@ Quasi-experimental non-equivalent control group pre–post-test study with 39 ex
 > "The experimental group’s pre-post triage knowledge score showed significant improvement compared with that of the control group (t = 2.944, p = .004)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The triage record result is printed as t = 0.561 with p < .001 for a mean gain of 2.17 (SD 2.16, n = 39), which would give a t of about 6.3; the printed t cannot be right. No claim here rests on it.
 
 ## Related Claims
 - [The performance advantage of role-playing KTAS education is significant only for KTAS Level 2 'emergency' classification, not other levels](role-playing-advantage-limited-to-ktas-level-2.md) — related
-- [KTAS education using role-playing improves nursing students' triage performance ability more than lecture-based education](role-playing-improves-triage-performance-ability.md) — related
-- [Role-playing KTAS education does not improve overall triage competency more than lectures, but improves its expert assessment and communication sub-factors](role-playing-no-overall-triage-competency-gain.md) — reports the opposite
+- [Nursing students taught triage (KTAS) through role-playing gained more on a written case-based test of triage level decisions than a non-equivalent control group taught by lecture](role-playing-improves-triage-performance-ability.md) — related
+- [Nursing students taught triage through role-playing did not differ significantly from a lecture group in questionnaire-rated overall triage competency, but their expert assessment and communication ratings rose more](role-playing-no-overall-triage-competency-gain.md) — reports the opposite
 - [Role playing produced significantly larger pre‐hospital triage performance gains than lecture in nursing students](role-playing-larger-triage-performance-gains-than-lecture.md) — related
 - [Role playing outperformed lecture on START triage priority, positioning and consciousness level components](role-playing-start-component-gains-significant.md) — related

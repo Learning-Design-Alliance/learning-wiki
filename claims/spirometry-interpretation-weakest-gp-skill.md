@@ -46,8 +46,6 @@ Baseline questionnaire results (Table 3, group 3): spirometry interpretation was
 
 
 ## Related Claims
-- GP COPD scores differ by PHCC, tending to be low in socially deprived areas and at privately owned PHCCs — related
 - [GPs frequently choose incorrect corticosteroid treatment for COPD, omitting oral steroids in exacerbations and over-selecting ICS in maintenance therapy](gp-incorrect-corticosteroid-choices-copd.md) — related
 - [Swedish GPs' baseline COPD knowledge and management skills are insufficient, with a mean score of 9.9 of a maximum 26 points](gps-insufficient-copd-knowledge-baseline.md) — a broader claim this one bears on
 - [Among smoker COPD patients, lifetime spirometry registration rose from 70.5% to 81.0% over two years after an educational program, in a single-group pre-post study](spirometry-registration-smokers-increased.md) — related
-- Presence of a nurse-led asthma/COPD clinic at the PHCC does not correlate with better GP COPD scores, and is associated with worse exacerbation follow-up scores — related

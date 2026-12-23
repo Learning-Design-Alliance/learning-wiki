@@ -65,8 +65,8 @@ Two-sided paired t-tests and Wilcoxon signed-rank tests within the experimental 
 
 ## Related Claims
 - [No significant pre-to-post differences between VIST and control on laboratory eye-tracking measures of smooth pursuit or saccades](vist-no-eye-tracking-changes.md) — related
-- [Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control](vist-training-effects-seven-of-nine-exercises.md) — related
+- [Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises](vist-training-effects-seven-of-nine-exercises.md) — related
 - [Higher smooth pursuit VR scores were associated with higher on-field game performance (InStat Index), but VIST did not reduce injury rate or improve overall on-field performance versus control](vist-smooth-pursuit-associated-with-instat-index.md) — related
-- [VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control](vist-transfer-to-clinical-sensorimotor-measures.md) — related
+- [Collegiate soccer athletes given VIST gained more than a non-randomised control group in cervical neuromotor control, endurance, isometric strength, standing balance and inspection time](vist-transfer-to-clinical-sensorimotor-measures.md) — related
 - [Adding VR balance-perception training to standard training cut pilots' response time on a balance-perception test more than simulator training alone (p = 0.024)](vr-training-reaction-time-improvement-pilots.md) — related
 - [Adding VR balance-perception training to standard training raised pilots' correct answers per second more than simulator training alone (p = 0.019)](vr-training-correct-rate-per-second-improvement.md) — related

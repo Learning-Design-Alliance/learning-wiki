@@ -46,6 +46,5 @@ Instructor survey item on estimated proportion of assignments changed (Figure 2)
 
 
 ## Related Claims
-- Computing educators' interest in AI-era assessment adaptation was spread roughly evenly across seven strategies, dividing between redesigning what is assigned and redesigning how work is verified — related
 - [A large majority of surveyed instructors (86.7%) modified elements of their courses in response to student access to generative AI tools](most-instructors-modified-courses-post-llm.md) — a broader claim this one bears on
 - [Courses taught by the two instructors who did not change course design showed a larger post-LLM GPA increase (+0.25) than courses of instructors who redesigned (+0.01)](non-redesigning-instructors-larger-gpa-increase.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)
-description: Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)
+title: "Quiz modules with competition widgets gave more improvement per hour of total study time, but less improvement per practice test taken"
+description: "Quiz modules with competition widgets gave more improvement per hour of total study time, but less improvement per practice test taken"
 id: competition-better-total-learning-efficiency
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Competition-widget users show better overall learning efficiency (improvement per hour and per test across total study time)
+# Quiz modules with competition widgets gave more improvement per hour of total study time, but less improvement per practice test taken
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -36,7 +36,7 @@ Worm BS, Buch SV (2014) Does Competition Work as a Motivating Factor in E-Learni
 
 `q3 · i3` · `causal · r2`
 
-RCT efficiency analysis (Table 2): mean improvement/hour total 0.24 vs 0.20 at post-test (p<0.001, Cohen's d = 1.6) and 0.21 vs 0.18 at follow-up (p<0.001, Cohen's d = 1.44); per-module-hour ratios showed no significant difference.
+RCT efficiency analysis (Table 2): mean improvement/hour total 0.24 vs 0.20 at post-test (p<0.001, Cohen's d = 1.6) and 0.21 vs 0.18 at follow-up (p<0.001, Cohen's d = 1.44); per-module-hour ratios showed no significant difference, and improvement per test taken was lower with competition (0.9 vs 1.5 at post-test, p<0.001). Total study time includes self-reported hours outside the module.
 
 > "Students from the competing group were significantly better at both post-and follow-up-test and had a significantly better overall learning efficiency than those from the non-competing group."
 

@@ -45,14 +45,11 @@ Pre- and post-simulation TAM surveys with 7 attending physicians (emergency medi
 
 
 ## Related Claims
-- Practitioners rated MEYA as acceptable, understandable, and feasible on the URP-I — related
 - [The VR-based airway training system achieves positional calibration error within the accepted 0.1 cm threshold](vr-airway-positional-calibration-0-1cm.md) — related
 - [Students highly accepted the VR anatomy software 3D Organon for learning anatomy, with enjoyment the highest-rated GETAMEL variable (μ = 1.9)](high-acceptance-3d-organon-enjoyment-highest.md) — related
 - [Participants rated NCPR-VR highly useful and were willing to recommend it (median 5 of 5 on both)](ncpr-vr-usefulness-recommend-medians.md) — related
-- Gamification-group students reported positive technology acceptance, with Perceived Usefulness, Concentration, and Attitude towards Using the highest-rated TAM domains — related
 - [Learners rated the combined simulation experience positively and supported future sessions despite non-significant knowledge gains](combined-simulation-positive-learner-perceptions.md) — related
 - [Students rated VR pediatric emergency training as highly useful (median 91.7/100) but ease-of-use was lower (median 77.8/100)](vr-pem-high-usefulness-lower-ease-of-use.md) — related
 - [Expert clinicians evaluate the VR interprofessional team training prototype as feasible and useful for medical training](expert-endorsement-vr-interprofessional-training-feasible.md) — related
 - [The VR group performed better on the critical OSCE A step of positioning the head and clearing the airway](vr-group-better-airway-positioning-step.md) — related
 - [Technology acceptance was high for both VR variants, with the simpler controller-based VRlow rated significantly easier and more enjoyable than the hand-tracking VRhigh](vrlow-higher-technology-acceptance-than-vrhigh.md) — related
-- [Intervention-group students rated the 3D body anatomy software favorably on both technology acceptance model dimensions of perceived usefulness and perceived ease of use](3d-body-software-tam-perceived-usefulness-ease-of-use.md) — related

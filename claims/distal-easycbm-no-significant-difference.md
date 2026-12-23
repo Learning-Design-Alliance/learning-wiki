@@ -48,4 +48,4 @@ Quasi-experimental pilot ANCOVA on the distal 16-item easyCBM Grade 6 Numbers an
 ## Related Claims
 - [NS1 intervention effects were not statistically significant for distal outcome measures](nsl1-distal-effects-not-significant.md) — related
 - [Fusion effects on distal measures were non-significant, positive on EN-CBM and SAT-10 procedures and negative on easyCBM and SAT-10 problem solving](fusion-distal-measures-non-significant-mixed-direction.md) — related
-- [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related
+- [Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related

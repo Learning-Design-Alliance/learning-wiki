@@ -131,8 +131,6 @@ Reviewed studies of "wait time" — the duration of pauses separating utterances
 - [Assessment for learning improves achievement.](../claims/assessment-for-learning-improves-achievement.md) — questions function as low-stakes formative assessment when paired with feedback
 - [A 1970 teacher self-analysis programme asserts, without reporting data, that questions referring to direct, concrete experiences are the most effective stimulators of pupil thinking](direct-experience-questions-stimulate-thinking.md) — related
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
-- Embedded aids address the content-area reading problem by helping weak readers read textual material and helping effective readers transfer training across disciplines, via a running commentary explaining key concepts, terminology, and questions. — a narrower finding that bears on this claim
-- Higher-order questions (synthesis and evaluation) were rarely present in the examined question papers — related
 - [Reviews of classroom studies, read from their abstracts, associate longer teacher wait time with longer, higher-cognitive-level student responses, with no effect size recorded](increasing-wait-time-improves-response-quality.md) — the narrower wait-time claim, resting on the same Tobin (1987) review plus Rowe (1986)
 - [Question prompts improve learning](question-prompts-improve-learning.md) — related
 - [Reflective Practice Improves Outcomes When Structured](reflective-practice-improves-outcomes-when-structured.md) — related
@@ -140,7 +138,6 @@ Reviewed studies of "wait time" — the duration of pauses separating utterances
 - [Subjects with a more developed schema for a body of knowledge show higher recall for materials related to that knowledge](developed-schema-higher-recall.md) — related
 - [Teachers reported that trusting students to generate and pursue their own questions worked better than expected and revealed new student capabilities and gaps](teachers-surprised-by-student-questioning-capability.md) — related
 - [Performance assessments are associated with positive instructional changes, student skill development, engagement, and complex conceptual understanding](performance-assessments-positive-outcomes.md) — related
-- Critical questions support competency-based science assessment by evaluating higher-order thinking, knowledge transfer and reasoning patterns beyond fact memorization — related
 - [Survey scores show directional consistency with dialogue behavior: students with higher knowledge-based survey scores tended to have above-average question specificity and higher expected grades](survey-dialogue-directional-consistency-chatbot.md) — related
 - [Trained students use more diverse higher-order prompting strategies, including generating new questions absent among controls](trained-students-higher-order-prompting-strategies.md) — a narrower finding that bears on this claim
 - [Effects of implicit strategies (higher-order questioning, concept mapping, discussion) on CT are inconclusive, with domain-specific gains that fail to transfer](implicit-strategies-inconclusive-domain-specific-only.md) — related
@@ -159,7 +156,6 @@ Reviewed studies of "wait time" — the duration of pauses separating utterances
 - [Integrating external knowledge improves the quality and complexity of generated questions](external-knowledge-improves-question-quality.md) — related
 - [Treatment teachers more often evaluated student understanding via leveled questions, while control teachers more often monitored student performance](treatment-leveled-questions-vs-control-monitoring.md) — related
 - [The experiment group teacher credited small-group work, interaction, modelling and student question-writing for improved comprehension and recall](teacher-opinions-reciprocal-teaching-benefits.md) — related
-- Only the L1 discussion group showed higher-order processing such as comprehension monitoring, autobiographical connections, and questioning textual reliability — a narrower finding that bears on this claim
 - [Knowledge of creating opportunities for generative work alone was insufficient to produce generative instruction when lesson questions required only lower-order cognitive skills](generative-work-knowledge-insufficient-without-challenging-questions.md) — related
 - [Higher-level formative assessment questions lead to greater learning gains than lower-order questions](higher-level-questions-greater-gains-than-lower-order.md) — possibly the same claim (merge candidate)
 - [The evidence type produced by formative assessment prompts shapes what can be diagnosed: closed-ended prompts reveal pervasiveness of ideas, while open-ended prompts reveal diversity of student thinking](prompt-evidence-type-shapes-diagnosis.md) — related

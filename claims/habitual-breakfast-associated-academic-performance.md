@@ -47,12 +47,9 @@ Multivariable logistic regression in the cross-sectional study (n = 630) found h
 ## Related Claims
 - [Adolescents from food-insecure households in Hargeisa had significantly higher rates of poor academic performance than adolescents from food-secure households](food-insecurity-associated-poor-academic-performance-hargeisa.md) — related
 - [Breakfast skipping is associated with higher odds of poor Mathematics performance](breakfast-skipping-poor-mathematics-performance.md) — related
-- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — related
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related
 - [Regular breakfast consumption is consistently associated with good academic performance across clusters](breakfast-consumption-academic-performance-association.md) — related
-- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related
 - [Breakfast skipping is associated with poor academic performance among Ethiopian students (pooled effect size 3.47)](breakfast-skipping-poor-academic-performance-ethiopia.md) — related
 - [School absenteeism was significantly associated with poor academic performance among Hargeisa adolescents](school-absenteeism-associated-poor-academic-performance.md) — related
 - [Increased frequency of habitual breakfast is consistently positively associated with academic performance in children and adolescents](habitual-breakfast-frequency-academic-performance.md) — a broader claim this one bears on
-- Spending more than 2 hours per day on screen media was significantly associated with poor academic performance among Hargeisa adolescents — related
 - [Vitamin D deficiency is associated with increased odds of poor academic performance among adolescents](vitamin-d-deficiency-poor-academic-performance-odds.md) — related

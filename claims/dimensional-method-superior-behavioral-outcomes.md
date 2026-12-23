@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dimensional classification was superior for predicting Opportunity Room visits and suspensions
-description: Dimensional classification was superior for predicting Opportunity Room visits and suspensions
+title: "Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only"
+description: "Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only"
 id: dimensional-method-superior-behavioral-outcomes
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Dimensional classification was superior for predicting Opportunity Room visits and suspensions
+# Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q3`
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2010**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i?` The dimensional method was superior to both the categorical and person-oriented methods for predicting Opportunity Room visits, and superior to the person-oriented method for predicting suspensions. [→ Dowdy 2007](#dowdy-2007)
+`q3 i?` The dimensional method was superior to both the categorical and person-oriented methods for predicting Opportunity Room visits, and superior to the person-oriented method, but not significantly to the categorical method, for predicting suspensions. [→ Dowdy 2007](#dowdy-2007)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Regression comparison of the three systems for behavioral outcomes in the 558-ch
 > "findings suggest that the dimensional method is superior to the categorical and person-oriented method for predicting the number of OR visits."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The person-oriented reading correlation in Table 3 (.232) does not match its R squared in Table 1 (.110, which implies about .33), while the other two methods match; .232 is probably a misprint for .332, so the reading claim's quoted .232 against .217 understates the difference the article tested.
 
 ## Related Claims
 - [Person-oriented classification predicts later GPA significantly better than dimensional or categorical methods](person-oriented-classification-best-predicts-gpa.md) — related

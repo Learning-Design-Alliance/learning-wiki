@@ -56,4 +56,4 @@ The article implemented targeted improvements based on student feedback, which "
 -
 
 ## Key Sources
-- Hongbin Song. (2025). Evaluation of a Virtual Laboratory Platform in General Education on Quantum Information Science. General Education Division, The Chinese University of Hong Kong, Shenzhen. https://creativecommons.org/licenses/by/4.0/
+- Hongbin Song. (2025). Evaluation of a Virtual Laboratory Platform in General Education on Quantum Information Science. General Education Division, The Chinese University of Hong Kong, Shenzhen. [doi:10.48550/arXiv.2503.23813](https://doi.org/10.48550/arXiv.2503.23813)

@@ -43,13 +43,12 @@ Stage 1 within-subjects usability study with five participants at Ontario Tech U
 > "Figure 4 presents the SUS scores distribution for Stage 1, HTC Vive controller (M = 86.25/100, sd = 7.20), Valve Index controller (M = 77.50/100, sd = 3.95), and Microsoft HoloLens 1 hand gesticulation (M = 40/100, sd = 13.57)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The earlier 10-participant pilot is reported two ways: section 2 gives Valve Index 92.5 and HTC Vive 88.5, section 5.1 gives HTC Vive 92.50 and Valve Index 84.50; section 2 also gives higher TLX workload scores to the controllers (92.5, 89.16) than to the HoloLens (60.83) while calling them lower load.
 
 ## Related Claims
 - [Physical VR controllers required lower task workload than Microsoft HoloLens 1 hand gesticulation in the virtual DO examination (Stage 1)](controllers-lower-rtlx-workload-than-gesticulation.md) — related
 - [Locating virtual eye fundus landmarks was perceived as least difficult with the HTC Vive controller and most difficult with Microsoft HoloLens 1 hand gesticulation (Stage 1)](landmark-localization-difficulty-controller-ordering.md) — related
-- [No statistically significant difference in usability between the Oculus Quest controller and Oculus Quest hand tracking, despite a large printed effect size (Stage 2, n=13)](quest-controller-vs-hand-tracking-sus-null.md) — related
-- [Stage 1 controller-versus-gesticulation findings replicate the authors' prior 10-participant preliminary study](stage1-replicates-preliminary-usability-study.md) — possibly the same claim (merge candidate)
+- [No statistically significant difference in usability ratings between the Oculus Quest controller and Oculus Quest hand tracking in a 13-participant study with 51% statistical power](quest-controller-vs-hand-tracking-sus-null.md) — related
 - [SUS usability scores do not differ significantly between VR controller and hand-tracking input in VR intubation training](sus-no-difference-controllers-hand-tracking-vr-intubation.md) — related
 - [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) — a broader claim this one bears on
 - [Interaction time per procedure does not differ significantly between controller and hand-tracking input across all seven VR intubation procedures](interaction-time-no-difference-vr-procedures.md) — related

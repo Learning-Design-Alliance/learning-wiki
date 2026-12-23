@@ -47,5 +47,3 @@ The Facebook Use Questionnaire was administered to 134 students after the nine-w
 ## Related Claims
 - [Assimilating and Diverging learners report significantly higher observational modelling through mobile Facebook than Converging and Accommodating learners](assimilating-diverging-higher-observational-modelling-mobile-facebook.md) — related
 - [Assimilating and Diverging learners significantly outperform Converging and Accommodating learners on course achievement when learning via mobile Facebook](assimilating-diverging-outperform-converging-accommodating-mobile-facebook-achievement.md) — related
-- No significant pre-test score differences existed among learning style groups before the mobile Facebook treatment — related
-- Students across all learning styles found mobile Facebook convenient and easy to use for uploading, editing, and viewing ideas — related

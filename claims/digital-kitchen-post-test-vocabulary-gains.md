@@ -46,10 +46,7 @@ Between-group comparison of post-minus-pre-test scores in the comparative experi
 
 ## Related Claims
 - [Both groups improved significantly from pre-test to immediate post-test after the one-hour cooking session, including the control group not exposed to the Digital Kitchen](cooking-task-within-group-vocabulary-gains.md) — related
-- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for intermediate Iranian EFL learners — a broader claim this one bears on
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — a broader claim this one bears on
-- CAVI using Vocaboly produced significantly higher post-test vocabulary scores than teacher-led instruction for pre-intermediate Iranian EFL learners — a broader claim this one bears on
-- Iranian intermediate EFL learners taught reading with CALL software scored significantly higher on reading comprehension than learners taught the same texts from printed pages — related
 - [On the delayed test ten days later, the control group's actual delayed score exceeded the experimental group's, although the authors conclude the experimental group acquired more lexical items](digital-kitchen-delayed-test-inconsistency.md) — related
 - [Dynamic task-type vocabulary instruction produces significantly better vocabulary gains than static task-type instruction among intermediate EFL learners](dynamic-task-type-better-vocabulary-gains.md) — related
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related

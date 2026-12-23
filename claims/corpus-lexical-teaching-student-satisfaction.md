@@ -47,8 +47,6 @@ Qualitative open-ended interviews conducted by the researcher after the posttest
 ## Related Claims
 - [Students reported satisfaction with the detailed analyses, personalized multi-dimensional recommendations and motivational guidance provided by the AI systems](students-satisfied-with-genai-feedback-quality.md) — related
 - [Teachers and principals reported satisfaction with READ 180 implementation and positive perceptions of its impacts, while recommending additional professional development](read-180-implementation-satisfaction-and-pd-recommendations.md) — related
-- [Educators reported high satisfaction with Story Friends, but some found repeated listens and scheduling challenging](story-friends-social-validity-teachers.md) — related
-- Both video and text/image groups reported satisfaction with the materials and activities in class — related
 - [95% of experimental-learning participants showed sufficient or high levels of lexical skills and speech abilities at course end in a one-group pre-test-to-post-test study with no comparison group](95-percent-sufficient-high-lexical-levels.md) — related
 - [Experimental-group students were more satisfied with teaching scene, individual participation, and teaching content, but not with course discussion, group cooperation, or teacher style](ai-scenario-simulation-selective-satisfaction-gains.md) — related
 - [Students perceived the online HOTS reading-response task as innovative and interesting, though poor internet dampened some enthusiasm](hots-task1-online-response-positive-perceptions.md) — related

@@ -47,7 +47,6 @@ Effectiveness analysis of the within-subjects VR barrier game study (38 particip
 
 
 ## Related Claims
-- The evaluated VR barrier game is potentially suitable for creating additional practice opportunities for exchange of information in special schools — related
 - [Immersive and non-immersive VR barrier game conditions did not differ significantly in perceived efficiency among special education students aged 9 to 13](vr-barrier-game-immersion-no-efficiency-difference.md) — related
 - [Immersive and non-immersive VR barrier game conditions did not differ significantly in user satisfaction among special education students aged 9 to 13](vr-barrier-game-immersion-no-satisfaction-difference.md) — related
 - [Playing a VR barrier game on a headset rather than a laptop did not significantly change special education students' self-rated enjoyment, so the authors do not see immersion as key to engagement](immersion-not-key-factor-engagement-vr-barrier-game.md) — related

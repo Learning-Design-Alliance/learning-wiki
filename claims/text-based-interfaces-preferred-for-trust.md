@@ -46,10 +46,8 @@ The review reports two interface-design studies in healthcare contexts (average 
 
 ## Related Claims
 - [Explainability's effect on trust in AI-enabled systems is mixed: it can increase trust and reliance but also raises cognitive load, slows performance, and sometimes does not improve trust](explainability-mixed-effect-on-trust.md) — related
-- Nine interaction design factors recur in post-2023 research on trust in AI-enabled systems, with explainability the most studied — a broader claim this one bears on
 - [Manipulating anthropomorphism shows no clear causal effect on trust in controlled post-generative-AI studies, though long-term use and cue type condition its effects](anthropomorphism-no-clear-causal-effect-on-trust.md) — related
 - [Embodied teaching actions are spatially accurate across models, but temporal action–speech alignment remains more variable](lecturaagents-taq-spatial-strong-temporal-variable.md) — related
 - [The talking head contributes little to AutoTutor's learning gains; the content of the conversation matters](autotutor-content-matters-not-talking-head.md) — related
-- LLM capabilities enabled family education systems across conversational, embodied, and spatial interface forms to generate support from the context of an unfolding interaction — related
 - [Teacher reports on embodying mindfulness online are mixed, with most reporting similar or greater embodiment](online-mbp-embodiment-mixed.md) — related
-- [A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
+- [Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related

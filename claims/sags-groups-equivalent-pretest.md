@@ -46,12 +46,9 @@ Equivalence test on pretest writing scores of the 163 participating sixth-grader
 
 
 ## Related Claims
-- No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence — related
-- The experimental and control groups were homogeneous in teaching methods achievement at the start of the experiment — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
 - [Before instruction, the experimental and control groups showed no statistically significant differences in mathematics report grades or parabola pretest scores](no-pretest-or-report-grade-group-differences.md) — related
 - [No significant difference existed between the graphic-novel and control groups on the pre-test](no-pretest-difference-graphic-novel-control.md) — related
-- Experimental and control 7th-grade students did not differ significantly on achievement pre-test scores before the particulate nature of matter unit — related
 - [Implementing SAGS through the SDL method improved sixth-grade students' writing achievement over a six-week intervention](sags-sdl-improves-sixth-grade-writing-achievement.md) — related

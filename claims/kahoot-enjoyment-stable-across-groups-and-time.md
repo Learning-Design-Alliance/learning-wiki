@@ -56,7 +56,6 @@ A 2x8 mixed ANOVA on post-Kahoot enjoyment ratings (LC n = 18, HC n = 27) found 
 - [Most motivational and self-regulation measures did not differ by competitive preference, though overall interest in educational psychology declined over the semester](no-competitiveness-differences-motivation-measures.md) — related
 - [Competition was a constant source of enjoyment for math circle participants, with evaluation focused on the task rather than the individual](competition-enjoyment-task-focused-evaluation.md) — related
 - [Students exposed to robot storytelling report significantly higher enjoyment than students exposed to robot explanation in a 1-week classroom study](robot-storytelling-higher-enjoyment-than-explanation.md) — related
-- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — reports the opposite
 - [Cooperative team-based competition in a gamified course was associated with high reported enjoyment of group work, in contrast to studies using solely competitive elements](cooperative-team-competition-group-work-enjoyment.md) — reports the opposite
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related
 - [83% of students preferred simulation-driven classroom teaching over non-simulation-driven teaching](students-prefer-simulation-driven-teaching.md) — related
@@ -65,4 +64,4 @@ A 2x8 mixed ANOVA on post-Kahoot enjoyment ratings (LC n = 18, HC n = 27) found 
 - [Individual interest remained stable from pretest to posttest across the semester](individual-interest-stable-pre-to-post.md) — related
 - [Kahoot! use raised post-intervention general motivation, self-efficacy, and interest and enjoyment, but not connection to daily life or importance to the student](kahoot-post-motivation-self-efficacy-interest-gains.md) — related
 - [Integrating weekly Kahoot! activities improved elementary students' post-test science knowledge compared with textbook-only instruction](kahoot-post-science-knowledge-gains.md) — related
-- [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — reports the opposite
+- [Leaderboard gains in completion taper over time, and over-repeated quiz cycles can lead to small wear-out patterns and guessing under strict timers](leaderboard-gains-taper-repeated-use-wear-out.md) — reports the opposite

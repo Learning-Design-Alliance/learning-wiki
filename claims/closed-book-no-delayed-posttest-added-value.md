@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2020
-source_checked: 2026-12-05
 sources:
   - id: sara-hiller-stefan-rumann-kirsten-berthold-julian-roelle-2020
     resource: "https://doi.org/10.1007/s11251-020-09523-4"
@@ -33,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Contrary to hypothesis 3b, Experiment 2 did not find closed-book prompts superior on a delayed posttest when learners had received active processing prompts beforehand. [→ Sara Hiller · Stefan Rumann · Kirsten Berthold · Julian Roelle 2020](#sara-hiller-stefan-rumann-kirsten-berthold-julian-roelle-2020)
@@ -47,7 +46,7 @@ Sara Hiller · Stefan Rumann · Kirsten Berthold · Julian Roelle. (2020). Examp
 
 `q3 · i?` · `causal · r2`
 
-Experiment 2 (N = 124) removed the immediate posttest to avoid confounding the delayed posttest; despite hypothesis 3b, the authors report "not superior to the open-book prompts" in the active-processing groups. Delayed posttest was one week later.
+Experiment 2 (N = 124) removed the immediate posttest to avoid confounding the delayed posttest; in the active-processing groups the prompt format made no significant difference, F(1, 53) = 1.45, p = .232, ηp2 = .02, while without active-processing prompts closed-book prompts lowered delayed scores, ηp2 = .18. The quotation below is the authors' summary of the same null result in Experiment 1. Delayed posttest was one week later.
 
 > "contrary to our expectation, the closed-book self-explanations prompts were not superior to the open-book prompts when the learners received active processing of instructional explanation prompts beforehand"
 

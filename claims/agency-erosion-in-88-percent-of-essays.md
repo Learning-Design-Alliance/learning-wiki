@@ -46,8 +46,6 @@ Thematic coding of the 49-essay corpus: "Agency surfaced in 43 of 49 essays (88%
 
 
 ## Related Claims
-- An independent human second coder reached moderate agreement (kappa = 0.395) with the AI-assisted primary coding on the five-category outcome — related
-- Emotion was the rarest essay theme, raised ambivalently by a minority of students — related
 - [80% of IB student essays explicitly link reliance on AI to reduced thinking](essays-link-ai-reliance-to-reduced-thinking.md) — related
 - [Pseudo-agency: students may appear engaged without understanding the epistemic purpose of their actions](pseudo-agency-surface-engagement-without-purpose.md) — related
 - [Most student essays remained at a descriptive reflection level despite repeated AI feedback](essays-remain-descriptive-despite-ai-feedback.md) — related

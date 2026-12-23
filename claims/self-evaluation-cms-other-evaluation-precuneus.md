@@ -48,6 +48,5 @@ Whole-brain fMRI of 39 adolescents at two timepoints (FWE-corrected, cluster-def
 - [Neural activity during self- and other-evaluations did not significantly change over 1.5 years, and no vmPFC-ASC association emerged](no-longitudinal-change-self-other-neural-activity.md) — related
 - [Reduced precuneus activity during friends-evaluations combined with better academic achievement predicts higher ASC at T2](precuneus-friends-activity-grade-interaction-asc.md) — related
 - [Teachers- vs friends-evaluations differentially activate ventral and dorsal precuneus, partially replicating Romund et al. (2017)](precuneus-subdivision-teachers-friends-evaluations.md) — related
-- During the overt spelling phase, all three assessment methods activated a common brain pattern — related
 - [Neural contrasts: confident trials recruit widespread fronto-parietal activation; confident-error trials recruit medial frontal and bilateral inferior prefrontal/insular regions; overconfidence differences are confined to the lingual gyrus](neural-contrasts-confidence-error-lingual-gyrus.md) — related
 - [Better academic achievement together with more positive teacher evaluations predicts higher ASC at T2 but not T1](grade-teacher-evaluation-interaction-asc-t2.md) — related

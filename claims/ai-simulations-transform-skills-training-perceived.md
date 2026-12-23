@@ -46,7 +46,7 @@ Quote from participant P6 in Table 2, under Transformation of Clinical Skills Tr
 
 ## Related Claims
 - [AI-supported tutoring and simulation environments develop nursing students' clinical self-efficacy by providing psychologically safe, risk-free practice settings](ai-learning-environments-build-self-efficacy.md) — possibly the same claim (merge candidate)
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — possibly the same claim (merge candidate)
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — possibly the same claim (merge candidate)
 - [Students perceive virtual simulation as creating equitable, low-pressure, psychologically safe environments that enable autonomy and confidence](virtual-simulation-low-pressure-psychological-safety.md) — related
 - [Simulation-based BLS training evokes strong emotional engagement and builds nursing students' confidence through repeated practice in a safe, mistake-tolerant environment](simulation-bls-emotional-engagement-confidence.md) — related
 - [Rwandan medical students perceive simulation as critical for acquiring procedural skills in a relaxed, no-stakes environment and for practicing rare procedures](simulation-procedural-skills-relaxed-no-stakes.md) — related

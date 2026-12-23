@@ -49,4 +49,3 @@ Secondary survival analysis of gaze data from the same twelve-participant eye tr
 - [Per-question time to answer differs across cognitive aids, with SPA fastest for the hotline number in every pairwise comparison](per-question-time-to-answer-differences.md) — related
 - [The SPA malignant hyperthermia cognitive aid yields the shortest cumulative time to answer compared with four other publicly available aids](spa-aid-shortest-cumulative-time-to-answer.md) — related
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
-- Time to first fixation relates to success in some cases, with a different predictive area of interest in each case — related

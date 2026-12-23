@@ -71,4 +71,4 @@ The article's practice recommendation is structured training programs that exten
 -
 
 ## Key Sources
-- Ning Yulin and Danso Solomon Danquah (2023). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. https://scholar.google.com/scholar?q=Assessing+Pedagogical+Readiness+for+Digital+Innovation
+- Ning Yulin and Danso Solomon Danquah (2023). Assessing Pedagogical Readiness for Digital Innovation: A Mixed-Methods Study. [doi:10.48550/arXiv.2502.15781](https://doi.org/10.48550/arXiv.2502.15781)

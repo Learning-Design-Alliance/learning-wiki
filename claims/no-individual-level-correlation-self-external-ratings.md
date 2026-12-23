@@ -48,4 +48,3 @@ Individual-level matching of anonymised self- and external-evaluation questionna
 ## Related Claims
 - [Across seven semester cohorts, medical students' self-rated communication skills improved while standardized patients' external ratings worsened, widening the self–external gap](self-external-perception-divergence-osce-cohorts.md) — related
 - [Standardized patients' global evaluation correlates moderately with expert global ratings of the same consultations (Spearman's rho = 0.40)](comon-check-moderate-sp-expert-correlation.md) — related
-- Externally rated empathy of medical students declined significantly between the first (2011) and last (2014) semester cohorts — related

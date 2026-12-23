@@ -53,7 +53,7 @@ Anchored instruction situates learning around a shared, meaningful scenario or "
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+M]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+M]
 - [Abrupt location or character changes mid-scenario co-occur with the lowest story-content coherence ratings](../claims/abrupt-setting-changes-lowest-coherence.md) [~W]
 
 ## Related Elements

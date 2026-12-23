@@ -75,5 +75,5 @@ A second ANOVA compared declarative knowledge after scaffolded guidance was intr
 - [VR improves motivation and performance of civil engineering students in a concrete structures course compared with traditional 2D drawings](vr-improves-motivation-performance-concrete-structures.md) — reports the opposite
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Fellows reported high acceptance of the VR curriculum and both groups rated it as meeting their needs](high-acceptance-vr-curriculum.md) — related
-- [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
+- [Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups](vr-lecture-declarative-no-difference.md) — related
 - [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — related

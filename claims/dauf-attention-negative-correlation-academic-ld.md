@@ -52,4 +52,3 @@ Bivariate correlation analysis in the same cross-sectional sample of 71 children
 - [Longer target P3 latencies are associated with poorer sustained attention in toddlers](longer-p3-latency-poorer-toddler-sustained-attention.md) — related
 - [Sustained attention significantly moderates the physical fitness–Chinese language relationship, with stronger fitness–achievement association at low (better) sustained attention](dauf-moderates-fitness-chinese-language.md) — related
 - [Sustained attention significantly moderates the physical fitness–mathematics relationship, with stronger fitness–achievement association at low (better) sustained attention](dauf-moderates-fitness-mathematics.md) — related
-- Children with language-type and mathematics-type LD showed no significant differences in age, BMI, IQ, physical activity, fitness, or sustained attention — related

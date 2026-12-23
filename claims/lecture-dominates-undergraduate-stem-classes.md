@@ -51,4 +51,3 @@ Observational analysis of COPUS data from 2,008 STEM classes taught by 548 facul
 - [Individual Thinking clicker class sessions devote significantly more time to instructor lecturing and student listening than the other two clicker-use modes.](individual-thinking-mode-more-lecture.md) — related
 - [Most STEM faculty still rely primarily on lecture despite evidence favoring active learning](faculty-still-primarily-lecture-stem.md) — a broader claim this one bears on
 - [Class structure shapes LA behavior: an LA in an interactive lecture spent most time listening to the instructor, while an LA in an extended small-group activity did more explaining](class-structure-shapes-la-behavior-riot2.md) — related
-- [Class time in the flipped model was devoted to active learning activities rather than lecturing](flipped-class-time-active-learning-activities.md) — related

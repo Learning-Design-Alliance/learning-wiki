@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Uneven team ratios and late integration of physiotherapy students into established medical teams hindered interprofessional contributions
-description: Uneven team ratios and late integration of physiotherapy students into established medical teams hindered interprofessional contributions
+title: "Students in an interprofessional TBL session said uneven team ratios and adding physiotherapy students to established medical teams made it harder for the physiotherapy students to contribute"
+description: "Students in an interprofessional TBL session said uneven team ratios and adding physiotherapy students to established medical teams made it harder for the physiotherapy students to contribute"
 id: uneven-team-ratio-hindered-physio-contribution
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Uneven team ratios and late integration of physiotherapy students into established medical teams hindered interprofessional contributions
+# Students in an interprofessional TBL session said uneven team ratios and adding physiotherapy students to established medical teams made it harder for the physiotherapy students to contribute
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students identified the uneven medical-to-physiotherapy ratio and physiotherapy students' first TBL experience as hindering contributions. [→ Burgess A 2020](#burgess-a-2020)
+`q2 i?` Students said the uneven medical-to-physiotherapy ratio and it being the physiotherapy students' first TBL may have hindered the physiotherapy students' contributions. [→ Burgess A 2020](#burgess-a-2020)
 
 ## Evidence
 

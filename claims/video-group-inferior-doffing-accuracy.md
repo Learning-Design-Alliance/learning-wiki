@@ -61,7 +61,7 @@ The same secondary analysis showed the video group inferior in "gown removal (9 
 > "gown removal (9 [30.0%] vs 19 [63.3%] and 20 [66.7%]; P = .009), and gown roll up (6 [20.0%] vs 18 [60.0%] and 19 [63.3%]; P = .001) compared with the VR and face-to-face groups"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
 - [ANOVA showed a significant difference in learning effectiveness among the VR, face-to-face, and video training methods](anova-ppe-training-effectiveness-difference.md) — a broader claim this one bears on

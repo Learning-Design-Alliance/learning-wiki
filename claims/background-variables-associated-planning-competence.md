@@ -85,5 +85,4 @@ Mann–Whitney U test on survey data (N=116): number of direct staff was signifi
 ## Related Claims
 - [Healthcare professionals in tertiary hospitals had significantly higher odds of high knowledge-based BLS competency than those in primary hospitals.](tertiary-hospital-higher-bls-competency-than-primary.md) — related
 - [Hospital grade, job position, work experience, and teaching experience distinguish core competence levels](demographic-factors-core-competence-nurses.md) — related
-- Health and social care managers rate their total self‐assessed competence in knowledge management as good — related
 - [Planning competence development and cooperation is the weakest self‐assessed KM competence dimension](planning-competence-development-weakest-dimension.md) — related

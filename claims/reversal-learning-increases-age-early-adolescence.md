@@ -65,6 +65,5 @@ A regression spline model with knots at 14 and 18 years fitted the age-RL relati
 
 ## Related Claims
 - [Flexible reactions to negative instrumental feedback are positively associated with reversal learning performance across ages 10 to 22](flexible-reactions-positive-association-rl.md) — related
-- Pubertal development and female sex are each positively associated with reversal learning performance — related
 - [Achievement progress is steeper for students tested at younger ages, especially in math](younger-students-steeper-achievement-gains.md) — a broader claim this one bears on
 - [Average pointing error increases linearly with age across younger and older adults in a real-world low-vision navigation task](spatial-learning-worsens-with-age-low-vision-navigation.md) — related

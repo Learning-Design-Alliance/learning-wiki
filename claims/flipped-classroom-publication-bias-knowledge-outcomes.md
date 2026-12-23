@@ -48,9 +48,6 @@ Funnel plot analysis of the 127-study knowledge meta-analysis showed high asymme
 
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
 - [Smaller, underpowered studies report larger flipped classroom effect sizes, indicating small-study and publication bias](small-study-bias-inflates-flipped-classroom-effects.md) — related
-- Publication bias is present in the Turkish flipped learning literature, and correcting it lowers the pooled effect from 0.895 to 0.713 — related
-- [Publication-bias checks indicate the pooled effect is unlikely to result from publication bias](srl-meta-analysis-publication-bias-absent.md) — reports the opposite
-- Baseline knowledge differences between flipped classroom and control groups are small and may inflate final knowledge effect estimates. — related
 - [A second-order meta-analysis of flipped classroom studies reports an effect size of .45 on student learning outcomes, remaining .37 after publication-bias correction](hew-second-order-fc-es-45.md) — related
 - [Publication bias inflates the blended learning effect estimate: trim-and-fill adjusted SMD is 0.41](publication-bias-trim-fill-adjustment.md) — related
 - [Excluding pre-test information inflates the estimated effect of AWE feedback (g = 0.77 vs. g = 0.55)](pretest-adjustment-reduces-awe-effect-estimate.md) — related

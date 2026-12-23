@@ -43,7 +43,7 @@ Across all four arms of the RCT, checklist performance at the 3- or 6-month foll
 > "Only 7 students out of the 91 (3 BPSL, 4 TRAD) showed an improvement from t0 to their respective long-term follow-up."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the d values 1.32/1.36 and 1.57/1.64 hold 'after 3 and 6 months', but Table 2 gives them for the assessment immediately after teaching; the follow-up values are 1.59/2.87 and 2.64/2.07.
 
 ## Related Claims
 - [BPSL-trained students show significantly better skill retention than TRAD students at 6-month follow-up](bpsl-better-retention-6-months.md) — related

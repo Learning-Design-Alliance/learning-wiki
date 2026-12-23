@@ -27,4 +27,4 @@ A 2011 administrative dataset from Brazil's Ministry of Education recording Alag
 -
 
 ## Key Sources
-- Robert Fischer, Elton Fireman, José Renan Gomes. (2013). Who teaches science in Alagoas? A quantitative analysis of non-specialist teaching at primary and secondary schools in Brazil. https://www.google.com/search?q=%22Who+teaches+science+in+Alagoas%22
+- Robert Fischer, Elton Fireman, José Renan Gomes. (2013). Who teaches science in Alagoas? A quantitative analysis of non-specialist teaching at primary and secondary schools in Brazil. [doi:10.48550/arXiv.1304.8055](https://doi.org/10.48550/arXiv.1304.8055)

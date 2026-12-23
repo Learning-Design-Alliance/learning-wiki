@@ -46,7 +46,7 @@ Postworkshop effectiveness ratings from the 23 intervention-group participants w
 
 
 ## Related Claims
-- [Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations](virtual-patients-equivalent-to-standardized-patients.md) — possibly the same claim (merge candidate)
+- [Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers](virtual-patients-equivalent-to-standardized-patients.md) — possibly the same claim (merge candidate)
 - [Cognitive load is equivalent for standardized patients and virtual patients when assessment cases are of equal complexity](cognitive-load-equivalent-sps-vps.md) — related
 - [Diagnostic accuracy did not differ between the VR and standardized patient units despite lower subjective ratings for VR](diagnostic-accuracy-similar-vr-and-sp-units.md) — related
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related

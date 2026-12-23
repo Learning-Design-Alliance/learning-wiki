@@ -47,7 +47,6 @@ Same classroom regression analysis of problem-solving log data: "The groups did 
 ## Related Claims
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related
 - [Users alter expectations and behavior based on perceived AI capabilities even when actual AI performance is unchanged (the placebo effect of AI)](placebo-effect-of-ai-perceived-capabilities.md) — a broader claim this one bears on
-- Adaptive students request significantly fewer on-demand hints and spend longer on a step before requesting help than Control students — related
 - [Warning labels alone did not improve performance or reduce reliance on GenAI advice, and students sometimes adopted incorrect AI answers](genai-warning-labels-insufficient-reliance.md) — possibly the same claim (merge candidate)
 - [Error rates per completed problem-solving step did not significantly differ between conditions](no-difference-error-rate-log.md) — possibly the same claim (merge candidate)
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related

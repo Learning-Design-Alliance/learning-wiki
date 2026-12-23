@@ -57,4 +57,4 @@ The article found that asking students to plot the electric field in each region
 -
 
 ## Key Sources
-- Shih-Yin Lin, Alexandru Maries and Chandralekha Singh. (1997). Student Difficulties in Translating between Mathematical and Graphical Representations in Introductory Physics. https://scholar.google.com/scholar?q=Student+Difficulties+in+Translating+between+Mathematical+and+Graphical+Representations+in+Introductory+Physics
+- Shih-Yin Lin, Alexandru Maries and Chandralekha Singh. (1997). Student Difficulties in Translating between Mathematical and Graphical Representations in Introductory Physics. [doi:10.48550/arXiv.1601.05466](https://doi.org/10.48550/arXiv.1601.05466)

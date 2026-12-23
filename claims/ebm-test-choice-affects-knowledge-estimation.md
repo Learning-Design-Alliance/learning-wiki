@@ -51,7 +51,7 @@ Within-group comparison of the three tests in the EBM group (n = 39) after the c
 - [Tests disagree about which EBM topics are hardest, and closed-format tests mask pre-course knowledge of application skills](ebm-topic-difficulty-inconsistent-across-tests.md) — related
 - [Internal consistency of the three EBM tests differs widely, with very low reliability for the ACE test](ebm-test-reliability-differs.md) — related
 - [A 1-week EBM course raised scores on all three EBM knowledge tests, while control-group scores did not change](ebm-course-raises-all-three-test-scores.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
 - [The EBP course significantly improved Fresno Test scores in the intervention group, with a 24.2% gain](ebp-course-improves-fresno-scores.md) — related
 - [All but seven of the 20 included studies reported using valid and reliable instruments, including the Fresno test, Berlin questionnaire, and EBP competence questionnaire](validated-instruments-used-in-most-studies.md) — related
 - [EBM competency does not differ significantly between medical students taught via blended learning versus face-to-face delivery](bl-f2f-no-significant-ebm-competency-difference.md) — related

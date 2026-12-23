@@ -38,7 +38,7 @@ A teaching plan built by analysing 'the two units of matter and their changes an
 
 ### Claims
 
-- [Technology-oriented differentiated instruction raises third-graders' motivation to learn science more than regular instruction](../claims/technology-oriented-di-raises-third-grade-science-motivation.md) [+M]
+- [Third-graders taught science with technology-oriented differentiated instruction were rated higher on motivation to learn science than a regularly taught group](../claims/technology-oriented-di-raises-third-grade-science-motivation.md) [+M]
 
 ## Related Designs
 

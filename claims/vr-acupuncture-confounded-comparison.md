@@ -48,7 +48,6 @@ In the limitations section, the authors state the comparison "compared two compr
 ## Related Claims
 - [The instructor-led-first cohort showed greater first-phase changes than the VR-first cohort in self-perceived spill-kit knowledge and PPE donning ability, but modality was confounded with cohort](instructor-led-first-greater-first-phase-changes-q1-q3.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [VR-based acupuncture training was associated with higher practical skills assessment scores than conventional instruction](vr-acupuncture-higher-practical-skills.md) — related
 - [VR-based acupuncture training was associated with higher theoretical knowledge posttest scores than conventional instruction](vr-acupuncture-higher-theoretical-knowledge.md) — related
 - [Simulation leaders perceive IVR as a supplement rather than a replacement for other simulation modalities, best suited to familiarising junior learners with algorithms, clinical findings and verbal communication](ivr-perceived-as-supplement-not-replacement.md) — related
@@ -57,4 +56,3 @@ In the limitations section, the authors state the comparison "compared two compr
 - [General modality comparisons confound multiple technological features, making it difficult to isolate what drives social presence](modality-comparisons-confound-social-presence-predictors.md) — possibly the same claim (merge candidate)
 - [The observed effects reflect the combined educational package, not the BOPPPS-CBL model itself, because instructor identity was confounded with group and dosage was unequal](instructor-confounding-unequal-dosage-limit-package-interpretation.md) — a narrower finding that bears on this claim
 - [The authors attribute the observed learning gains to the integrated teaching package and acknowledge the intervention group's structured study and mandatory peer-discussion time as a confounding factor](integrated-package-attribution-and-engagement-time-confound.md) — related
-- Because the experimental group also received additional practice time, results reflect chatbot-supported supplementary practice rather than the chatbot alone — related

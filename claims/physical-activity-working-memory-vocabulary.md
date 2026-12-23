@@ -74,4 +74,3 @@ The review attributes to two intervention studies that combining "integrated phy
 - [Preschoolers using gesture recognition with the memory strategy achieved significantly better English learning performance than those using traditional activity learning with the memory strategy](gesture-recognition-memory-strategy-better-english-learning-performance.md) — related
 - [Preschoolers using gesture recognition with the memory strategy achieved significantly better stability scores than the control group](gesture-recognition-memory-strategy-better-stability.md) — related
 - [Preschoolers using gesture recognition with the memory strategy achieved significantly better working memory scores than the control group](gesture-recognition-memory-strategy-better-working-memory.md) — related
-- Physical fitness correlates positively with working memory, while motor cognition shows a negative association with it — related

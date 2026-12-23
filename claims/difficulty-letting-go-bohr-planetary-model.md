@@ -49,7 +49,6 @@ The review's synthesis of articles on atomic structure reports that despite diff
 - [Comparing and contrasting different atomic models is a key curriculum feature for helping students move beyond the Bohr model](comparing-contrasting-models-key-feature.md) — related
 - [Students found understanding the reasons for the development of atomic models much more difficult than understanding the models' features](model-building-reasoning-harder-than-model-features.md) — related
 - [Teaching the Bohr model does not prevent students from learning the Schrödinger model of the atom](bohr-model-not-obstacle-to-schrodinger-learning.md) — reports the opposite
-- Instructors were divided on the Bohr model, with two-thirds viewing it as misleading for students learning QM — related
 - [Students frequently use multiple models of the atom rather than a single model](students-use-multiple-atomic-models.md) — related
 - [Interactive simulations with associated homework increased students' explicit discussion and multiple-model use, but not Schrödinger-model use](simulations-increase-explicit-model-discussion.md) — related
 - [Most students retain the classical Rutherford or Bohr model of the atom despite later instruction in the quantum-mechanical model](students-retain-bohr-model-despite-quantum-instruction.md) — a narrower finding that bears on this claim

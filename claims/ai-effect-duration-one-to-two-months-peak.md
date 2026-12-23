@@ -68,7 +68,7 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](ai-instruction-stem-moderate-positive-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — related
 - [Interventions longer than one month showed the largest effect size for robot-assisted STEM learning, though duration was not a significant moderator overall](duration-over-one-month-largest-robotics-effect.md) — related
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](treatment-duration-moderates-scaffold-effects.md) — related
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [Longer simulation duration is associated with higher effects, but evidence for simulations over one month is inconclusive](longer-simulation-duration-higher-effects.md) — related
 - [Educational level, instructor support, instructional strategy, interactive type, intervention duration, robotic type, and control group condition were not significant moderators of robotics effects](non-significant-moderators-robotics-stem.md) — related
 - [Programme characteristics — longer duration, higher frequency, teacher delivery and older students — were tentatively associated with more significant well-being effects](meditation-programme-characteristics-moderators.md) — related
@@ -84,7 +84,7 @@ In the same duration moderator analysis, the 1–7 day group showed a small, non
 - [Training durations varied widely, most commonly 1–5 days/sessions (22%), ranging from one-off lectures to content embedded across four-year degrees](cst-duration-variation-one-to-five-days-common.md) — related
 - [ITS effect sizes decrease as intervention duration increases](its-effects-decrease-longer-duration.md) — related
 - [Repeated use of picture story books in a short time reduced student enthusiasm by the fifth meeting](picture-story-book-frequency-boredom-effect.md) — related
-- [Short improv exposure (under 10 hours) produced gains consistent with meta-analytic findings that moderate drama instruction durations are most effective](short-exposure-sufficient-gains.md) — related
+- [Gains in writing length were seen with short improv exposure (under 10 hours), which the author finds consistent with meta-analytic findings on moderate drama instruction durations](short-exposure-sufficient-gains.md) — related
 - [The longer the proctoring duration, the less adequate surgeons rated it for their learning needs (p = 0.009)](longer-proctoring-rated-less-adequate-learning-needs.md) — related
 - [One-off STEM engagement experiences are unlikely to have a lasting measurable effect on young people's aspirations](one-off-stem-engagement-limited-aspiration-impact.md) — reports the opposite
 - [A single-day workshop increases STEM career interest only with small effect sizes, suggesting one-off interventions are insufficient to shift long-term career trajectories](one-day-workshop-small-career-interest-effects.md) — related

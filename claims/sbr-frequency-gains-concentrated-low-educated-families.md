@@ -69,4 +69,3 @@ Treatment effects on daily SBR frequency estimated separately for tertiles of ch
 - [Effects of family income on achievement are greater for more disadvantaged children, but the subgroup difference is statistically significant only by maternal education](income-effects-larger-for-disadvantaged-children.md) — related
 - [Vocabulary gains were similar for children from low-educated and high-educated families and for immigrant-origin and native children](vocabulary-gains-similar-across-social-groups.md) — reports the opposite
 - [Treatment impacts on SBR frequency and vocabulary were significant for boys but not for girls](vocabulary-sbr-gains-larger-boys.md) — related
-- Income change patterns vary by initial income level: increases are most prevalent among lower-income households and stability among higher-income households — related

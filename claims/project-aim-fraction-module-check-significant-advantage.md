@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62"
-description: "The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62"
+title: "Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62"
+description: "Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62"
 id: project-aim-fraction-module-check-significant-advantage
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     title: "Jihyun Lee, Lina Shanley, and Bolaji Aderibigbe Akorede. (2026). A Multicomponent Tier 2 Fraction Intervention Targeting Misconceptions for Sixth-Grade Students with Mathematics Difficulties: A Quasi-Experimental Pilot Study. Educ. Sci. 2026, 16(11), 1916. https://doi.org/10.3390/educsci16111916"
     author: Jihyun Lee, Lina Shanley, and Bolaji Aderibigbe Akorede
     q: 2
-    i: 1
+    i: 2
     kind: causal
     rigour: 1
 ---
 
-# The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62
+# Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2` · `i1` small
+> **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Jihyun Lee 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i1` After controlling for pretest scores, treatment students had significantly higher adjusted posttest Fraction Module Check scores than comparison students (p = 0.007), with a difference-in-differences Hedges' g of 0.62. [→ Jihyun Lee 2026](#jihyun-lee-2026)
+`q2 i2` After controlling for pretest scores, treatment students had significantly higher adjusted posttest Fraction Module Check scores than comparison students (p = 0.007), with a difference-in-differences Hedges' g of 0.62. [→ Jihyun Lee 2026](#jihyun-lee-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Jihyun Lee, Lina Shanley, and Bolaji Aderibigbe Akorede. (2026). A Multicomponent Tier 2 Fraction Intervention Targeting Misconceptions for Sixth-Grade Students with Mathematics Difficulties: A Quasi-Experimental Pilot Study. Educ. Sci. 2026, 16(11), 1916. https://doi.org/10.3390/educsci16111916
 
-`q2 · i1` · `causal · r1`
+`q2 · i2` · `causal · r1`
 
 Quasi-experimental pilot ANCOVA on the Fraction Module Check with pretest as covariate; treatment students averaged gains of 1.68 while comparison students declined 1.18 points, "This corresponded to a Hedges' g difference-in-differences effect size of 0.62."
 

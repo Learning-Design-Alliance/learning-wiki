@@ -90,9 +90,7 @@ Follow-up comparison within the male-model condition: female students (M = 3.11)
 - [Observing a male model enhances perceived competence more from pretest to posttest than observing a female model, for both male and female observers](male-model-boosts-perceived-competence.md) — related
 - [Male secondary students report higher self-efficacy than female students after learning from video modeling examples, without higher performance](male-students-higher-self-efficacy-video-modeling.md) — related
 - [Emotion affects motivation, which in turn affects mental effort investment during learning](emotion-affects-motivation-mental-effort.md) — related
-- Learners invest more mental effort in media they perceive as difficult, so multimedia should raise perceived demand characteristics — related
 - [Students across all genders perceive scientific citizenship positively](scientific-citizenship-positive-across-genders.md) — related
 - [Male and female students show different tendencies in which media scaffolding they use](gender-tendencies-media-scaffolding-choice.md) — related
 - [Male and female students differ in reported technical difficulties with eduVote and in tendency to join the majority when a teacher asks a question](ars-gender-differences-technical-difficulties.md) — related
 - [The effect of raising the Year-1 standard on pass rates was greater for male than for female students](standard-raising-effect-stronger-male-students.md) — related
-- Gender differences appear in gaze-based reading and preference studies — related

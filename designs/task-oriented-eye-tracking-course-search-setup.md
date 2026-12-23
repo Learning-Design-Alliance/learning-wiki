@@ -17,7 +17,7 @@ sources:
 # Task-oriented eye-tracking study with course-search tasks plus questionnaire as a usability evaluation setup for an educational institute website
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This element is the concrete evaluation setup the article used: an eye-tracking study implemented task-oriented, in which test persons were asked to search for particular courses within an educational institute, combined with a subsequent questionnaire capturing perception and appraisal of usability and web design. The article states that "The eye-tracking study was implemented task-oriented. Test persons were asked to search for particular courses within this institute." The setup served the aim of improving the website's usability for trainees as target group.
@@ -40,7 +40,6 @@ This element is the concrete evaluation setup the article used: an eye-tracking 
 
 ### Claims
 
-- [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](../claims/eye-tracking-survey-yields-search-pattern-indications.md) [+W]
 - [On the educational institute website, most course-search tasks were accomplished effectively and efficiently with positive user feedback, yet improvement potential was detected in the images and the location of the search field](../claims/website-tasks-effective-but-images-search-field-improvable.md) [+W]
 
 ## Related Designs

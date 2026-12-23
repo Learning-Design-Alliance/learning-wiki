@@ -17,7 +17,7 @@ sources:
 # Combine learner-reported simulation feedback with objective performance tests and controlled designs before judging effectiveness
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 4 studies (4 causal), `q2` · 1 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 4 studies (4 causal), `q2` · 1 of 4 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends that nursing educators use post-simulation satisfaction and design ratings as prompts for review rather than as evidence that instruction works. It advises that "Teachers should mix what students say about support, feedback and thinking skills with tests and follow‐up; studies with control groups are needed to see how well the teaching works." Future evaluations should document instrument provenance, use baseline tools with established meaning, and check whether they work the same over time before treating score changes as increased confidence.
@@ -40,7 +40,6 @@ The article recommends that nursing educators use post-simulation satisfaction a
 
 ## Claims
 
-- [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](../claims/post-simulation-satisfaction-design-ratings-high-agreement.md) [+W]
 - [Post-simulation satisfaction, self-confidence and simulation design agreement scores were positively associated](../claims/post-simulation-scores-positively-associated-spearman.md) [+W]
 - [Self-confidence questionnaire totals were higher after high-fidelity simulation than before it among 177 complete pairs](../claims/post-simulation-confidence-endorsement-increase-nursing-simulation.md) [+W]
 - [Among nonzero questionnaire-score differences, increases outnumbered decreases from pre-test to post-test in one group with no comparison group](../claims/sign-test-sensitivity-confidence-increases.md) [+W]

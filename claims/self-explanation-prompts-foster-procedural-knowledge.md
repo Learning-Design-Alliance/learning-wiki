@@ -42,7 +42,7 @@ Experiment with N = 62 learners studying probability theory from multi-represent
 > "Both types of self-explanation prompts fostered procedural knowledge. This effect was mediated by self-explanations directed to domain principles."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle](assisting-prompts-foster-conceptual-knowledge.md) — related
@@ -50,4 +50,4 @@ Experiment with N = 62 learners studying probability theory from multi-represent
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on
 - [The assisting self-explanation prompt effect: assisting prompts elicit high-quality self-explanations and deep understanding](assisting-self-explanation-prompt-effect.md) — related
 - [Generated self-explanations mediate the immediate posttest advantage of open-book over closed-book prompts](self-explanations-mediate-open-book-immediate-advantage.md) — related
-- [Content-free prompting increased typed self-explanations and both prompted groups improved their vocabularies](prompting-increases-typed-self-explanation-and-learning.md) — related
+- [Prompted students typed more self-explanations than unprompted students in a separate experiment, and both prompted groups scored higher on vocabulary after the session than before](prompting-increases-typed-self-explanation-and-learning.md) — related

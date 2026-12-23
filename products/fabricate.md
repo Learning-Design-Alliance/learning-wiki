@@ -22,7 +22,7 @@ FABRICATE is a bilingual immersive virtual-reality platform developed in Unity 3
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](../claims/vr-procedural-skills-pbf-quasi-experiment.md) [+M]
+- [Undergraduates taught powder bed fusion in VR scored higher on procedural skills than those taught by lecture, in groups that were not randomised and took different test formats](../claims/vr-procedural-skills-pbf-quasi-experiment.md) [+M]
 
 ## Related Products and Programmes
 -

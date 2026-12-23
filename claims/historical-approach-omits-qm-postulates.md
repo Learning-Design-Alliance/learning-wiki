@@ -50,4 +50,3 @@ Theoretical and historiographical argument in the section on teaching QM at high
 - [Introductory physics textbooks typically omit quantum entanglement despite its centrality to quantum information science](intro-textbooks-omit-entanglement.md) — related
 - [High-school physics curricula emphasize 17th- and 18th-century concepts with minimal modern physics, limiting quantum integration](physics-curricula-minimal-modern-physics.md) — a broader claim this one bears on
 - [QTris game mechanics put key quantum concepts in clear light: probabilistic measurement, deterministic unitary transformation, and incompatibility](qtris-mechanics-convey-key-quantum-concepts.md) — related
-- Instructors agree that the primary goals of an upper-division QM course are learning the postulates and formalism and applying the formalism to solve diverse problems — related

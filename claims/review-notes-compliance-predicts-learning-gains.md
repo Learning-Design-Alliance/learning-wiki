@@ -44,6 +44,7 @@ Same multiple linear regression over explicit compliance rates in the 28-student
 > "Review notes (F1,20 = 7.43, p=.013, ηp2 =.16), shown Fig. 2b."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The printed partial eta squared values do not fit their F values and df: F(1,20)=11.4 gives .36 (printed .27), F(1,20)=7.43 gives .27 (printed .16), F(1,20)=6.17 gives .24 (printed .15), F(1,3)=13 gives .81 (printed .29); they may be plain eta squared, so the effect-size codes resting on them are uncertain.
 
 ## Related Claims
 

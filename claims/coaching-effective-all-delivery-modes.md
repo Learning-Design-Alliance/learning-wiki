@@ -53,7 +53,6 @@ The report's review of the features-of-effective-coaching literature states ther
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — related
 - [Frailty education is most effective when it combines practical strategies with online and face-to-face demonstrations or mentoring](blended-practical-frailty-education-effective.md) — a narrower finding that bears on this claim
 - [Face-to-face and non-face-to-face formats both improve attitudes, but virtual formats show inconsistent outcomes](virtual-dementia-learning-inconsistent-outcomes.md) — related
-- Most included studies used quasi-experimental pretest/posttest designs, and online delivery was the predominant mode of instruction — related
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](nurses-frailty-training-preferences.md) — related
 - [The in-person RCDP session with an ophthalmologist was the most valued curriculum component, while asynchronous materials were least valued](sbml-slitalmp-in-person-session-most-valued.md) — related
 - [Blended learning combining e-learning with face-to-face methods is suggested to support self-management support skills development](blended-learning-suggested-for-sms-skills.md) — related

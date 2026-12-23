@@ -42,7 +42,7 @@ The article uses the UCD method as an organizing framework for developing a syst
 ### Claims
 
 - [Ucd Redesign Significant Sus Improvement Ais](../claims/ucd-redesign-significant-sus-improvement-ais.md) [+M]
-- [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+W]
+- [A User Centered Design redesign of the MTsN 33 Jakarta e-learning website averaged 82.00 on the SUS, against 48.71 for the old site](../claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

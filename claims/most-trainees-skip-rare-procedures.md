@@ -49,7 +49,6 @@ Per-procedure analysis of the 52-trainee cohort (Table 2); the article reports "
 - [Female trainees report fewer operative cases and less operative experience than male trainees in several surgical specialties](gender-surgical-case-volume-gaps.md) — related
 - [Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
 - [AccuTouch VR simulator training improved live fibreoptic intubation performance in inexperienced paediatric residents, reducing time to intubation from 5.15 to 0.88 minutes](accutouch-training-improves-live-intubation-time.md) — related
-- Invasive interventions such as intubation, cardiopulmonary resuscitation, or intraosseous access were rarely needed in prehospital pediatric emergencies — related
 - [Most EM residency programs use simulation to fulfill rare ACGME-mandated procedure requirements while routine procedures are simulated in fewer than 20% of cases](simulation-rare-procedure-requirements-em.md) — related
 - [Residents rated the paracentesis curriculum highly, ranking it fourth of 14 core curricular activities with an average quality rating of 3.88 of 5](paracentesis-curriculum-positive-feedback-ratings.md) — related
 - [Students with above-median practice exposure had significantly higher competence scores for several procedures](above-median-practice-exposure-higher-competence.md) — related

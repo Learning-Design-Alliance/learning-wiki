@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash
-description: No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash
+title: "No character spacing was fastest for children as a group; each child's fastest and slowest spacing passages differed by 82 words per minute, but no spacing was more likely to be fastest or slowest"
+description: "No character spacing was fastest for children as a group; each child's fastest and slowest spacing passages differed by 82 words per minute, but no spacing was more likely to be fastest or slowest"
 id: no-universal-spacing-individual-spacing-gains
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash
+# No character spacing was fastest for children as a group; each child's fastest and slowest spacing passages differed by 82 words per minute, but no spacing was more likely to be fastest or slowest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q3 i?` A linear mixed model found no universally optimal spacing setting for group-level reading speed, and no significant font or passage effects on the spacing passages. [→ Day 2024](#day-2024)
-`q3 i?` Students' WPM differed significantly between their spacing fit and clash, with a mean difference of 82 words per minute. [→ Day 2024 (2)](#day-2024-2)
+`q3 i?` Students' WPM differed significantly between their spacing fit and clash, with a mean difference of 82 words per minute; these were defined as the fastest and slowest of three single passages. [→ Day 2024 (2)](#day-2024-2)
 `q3 i?` Chi-square goodness of fit tests found no spacing variation was more likely to be students' spacing fit or clash. [→ Day 2024 (3)](#day-2024-3)
 
 ## Evidence
@@ -65,7 +65,7 @@ Day, S. L.; Atilgan, N.; Giroux, A. E.; Sawyer, B. D. (2024). The Influence of F
 
 `q3 · i?` · `causal · r2`
 
-Paired samples t-test comparing each student's fastest and slowest spacing variation on the ARF-C spacing passages: "t(38) = 7.017, p ≤ 0.001", with a mean difference of "82 words per minute" between highest and lowest spacing variations.
+Paired samples t-test comparing each student's fastest and slowest spacing variation on the ARF-C spacing passages: "t(38) = 7.017, p ≤ 0.001", with a mean difference of "82 words per minute" between highest and lowest spacing variations. The authors interpret the spacing results with caution, since students sped up toward the end of the test.
 
 > "as revealed by a paired samples t-test (t(38) = 7.017, p ≤ 0.001). The mean WPM difference between students’ highest and lowest spacing variations was 82 words per minute."
 
@@ -80,8 +80,8 @@ Chi-square goodness of fit tests for students' spacing fits and clashes found "n
 > "No spacing variation was found to be more likely to be associated with being students’ spacing fit (p = 0.472) or spacing clash (p = 0.338) variation for reading speed."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Sample size is inconsistent for the spacing results: the text says 36 participants, but the paired t test is reported with 38 degrees of freedom (39 children).
 
 ## Related Claims
-- [Individual students read significantly faster in their best fitting font than their font clash (101 WPM difference), and no font was more likely to be an individual fit or clash](individual-font-fit-clash-speed-gains.md) — related
-- [Students' fastest passages fell disproportionately in the second half of the assessment, and mean WPMs were higher on the later spacing passages than the font passages](reading-speed-increased-across-arf-c-test.md) — related
+- [Children's fastest and slowest font passages differed by 101 words per minute on average, but no font was more likely to be a child's fastest or slowest](individual-font-fit-clash-speed-gains.md) — related
+- [Children read the last three passages of a digital reading test faster than the first eight, and the highest-speed readers' fastest font passage tended to fall in the second half](reading-speed-increased-across-arf-c-test.md) — related

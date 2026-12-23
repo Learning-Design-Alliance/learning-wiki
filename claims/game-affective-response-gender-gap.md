@@ -49,7 +49,6 @@ Paper-based self-report questionnaire given after play, 21 items on a 1-5 scale,
 - [Participants rated GBL positively: most would recommend it, found it enjoyable, and believed it improves test interpretation](gbl-positive-perceptions.md) — related
 - [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
-- A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms — related
 - [A large majority of students perceived the gamified review activities as useful, motivating, and enjoyable](students-perceive-gamification-useful-motivating-enjoyable.md) — related
 - [Teachers of the involved classes reported student enjoyment and stated they would reuse the course materials and Kahoot! with their pupils](teachers-reuse-intent-kahoot-materials.md) — related
 - [Students agreed they could do well on the English test using the game (item mean 4.17)](gbl-english-test-self-efficacy-item-mean.md) — related

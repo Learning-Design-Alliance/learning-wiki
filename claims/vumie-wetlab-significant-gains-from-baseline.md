@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both VUMIE™ and wetlab interventions produced statistically significant improvements from baseline in knowledge, skills and confidence
-description: Both VUMIE™ and wetlab interventions produced statistically significant improvements from baseline in knowledge, skills and confidence
+title: "Students' self-rated knowledge, skills and confidence were significantly higher after VUMIE™ and after the wetlab than at baseline, except Gram stain skills after the wetlab"
+description: "Students' self-rated knowledge, skills and confidence were significantly higher after VUMIE™ and after the wetlab than at baseline, except Gram stain skills after the wetlab"
 id: vumie-wetlab-significant-gains-from-baseline
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Both VUMIE™ and wetlab interventions produced statistically significant improvements from baseline in knowledge, skills and confidence
+# Students' self-rated knowledge, skills and confidence were significantly higher after VUMIE™ and after the wetlab than at baseline, except Gram stain skills after the wetlab
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Both the virtual simulation and the wetlab produced statistically significant differences in mean self-reported scores compared to baseline across knowledge, skills and confidence. [→ Baumann-Birkbeck L 2021](#baumann-birkbeck-l-2021)
+`q3 i?` Mean self-reported scores were significantly higher than baseline after both the virtual simulation and the wetlab across knowledge, skills and confidence, except overall Gram stain skills after the wetlab. [→ Baumann-Birkbeck L 2021](#baumann-birkbeck-l-2021)
 
 ## Evidence
 
@@ -45,8 +45,7 @@ Randomised crossover study in a second-year integrated pharmacotherapeutics cour
 
 
 ## Related Claims
-- [Endpoint scores after completing both interventions were significantly higher than post-wetlab scores for knowledge, skills and confidence](endpoint-combined-interventions-outperform-post-wetlab.md) — related
-- [Overall Gram stain skills improved significantly from baseline after VUMIE™ but not after the wetlab alone](gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) — reports the opposite
-- [VUMIE™ produced higher multiple-choice knowledge scores than the wetlab, with the highest scores at endpoint](vumie-higher-mcq-post-intervention-scores-endpoint-highest.md) — related
-- [VUMIE™ produced learning outcomes statistically comparable to the wetlab, with no significant difference between the two interventions](vumie-wetlab-comparable-outcomes-no-significant-difference.md) — related
-- [Students' baseline technology acceptance toward the virtual microbiology tool was overwhelmingly positive](positive-technology-acceptance-vumie-baseline.md) — related
+- [Pharmacy students rated their knowledge, skills and confidence higher after completing both a wetlab and a virtual microbiology simulation than students did after the wetlab alone](endpoint-combined-interventions-outperform-post-wetlab.md) — related
+- [Students' self-rated Gram stain skills were significantly above baseline after VUMIE™ but not after the wetlab, though both groups' mean rating was the same (3.9 of 5)](gram-stain-skills-wetlab-nonsignificant-vumie-significant.md) — reports the opposite
+- [Students scored higher on four multiple-choice knowledge questions after VUMIE™ than after the wetlab, and highest after both, with no significance test reported](vumie-higher-mcq-post-intervention-scores-endpoint-highest.md) — related
+- [Students' self-rated knowledge, skills and confidence did not differ significantly after a virtual microbiology simulation (VUMIE™) and after a wetlab](vumie-wetlab-comparable-outcomes-no-significant-difference.md) — related

@@ -48,4 +48,3 @@ One-way ANOVA of post-test scores on the 13-item BLS skill checklist across the 
 - [Sg Posttest Bls Knowledge Exceeds Vg Cg](sg-posttest-bls-knowledge-exceeds-vg-cg.md)
 - [ANCOVA controlling for pre-test scores found the intervention significantly affected BLS knowledge (effect size 0.54) and skill (effect size 0.79) between the scenario and video groups](ancova-bls-intervention-effect-sizes-054-079.md) — related
 - [The control group showed no statistically significant change in BLS knowledge or skill from pre-test to post-test](control-group-no-bls-knowledge-skill-change.md) — related
-- [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related

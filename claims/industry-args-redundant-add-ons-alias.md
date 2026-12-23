@@ -47,4 +47,3 @@ Qualitative archival case study reconstructing the two ABC-produced Alias ARGs f
 ## Related Claims
 
 - [Intellectual-property concerns and fan attraction to the backstory jointly shaped the fan ARG's focus on the Rambaldi mythology](omnifam-ip-self-censorship-design.md)
-- Fan-produced and industry-produced ARGs based on existing media properties perform the same cultural function of extending the narrative within a shared consumption framework — related

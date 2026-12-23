@@ -17,7 +17,7 @@ sources:
 # Organize PPOL teams of 3–4 students per solution method with staged data collection
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An implementable recipe for running the CDIO-CT strategy: "It is feasible to organize a team or group with 3∼4 students to work on a project for solving the period of MP with one specific method". Teams collect data at each project stage — conceiving (recorded period derivations and block diagrams), problem description, decomposition, design (module outlines and interfaces), implementation (code with Git version control), and a final project report in LaTeX or Word — which the instructor uses to check teamwork and give feedback.
@@ -46,7 +46,6 @@ An implementable recipe for running the CDIO-CT strategy: "It is feasible to org
 
 ## Claims
 
-- [Sheridan implemented a first-year CDIO-ILB integrating a design course with programming and physics courses, run as twelve three-student design teams choosing among three projects](../claims/first-year-cdio-ilb-twelve-teams-three-projects.md) [+W]
 
 ## Related Patterns
 - [Project-Based Learning](../patterns/project-based-learning.md): carries out the whole pattern

@@ -37,12 +37,12 @@ Prtljaga, S. & Veselinov, D. (2017). The influence of the project method on the 
 
 `q2 · i?` · `causal · r2`
 
-Covariance analysis of the final test's understanding section (Table 4: group F= 31.829, p .000), with parents' education controlled. The article reports a significant group effect with no effect size printed.
+Covariance analysis of the final test's understanding section (Table 4: group F= 31.829, p .000), with parents' education controlled. The article reports a significant group effect with no effect size printed. The experimental group had already scored significantly higher on the initial test's understanding section (Table 3: F= 6.462, p .012), and Table 4 does not list that score as a control.
 
 > "the experimental group achieved  significantly better results in comparison to the control group, under the influence of the experimental program."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The sample counts do not add up: 150 learners at the start, 120 analysed, but only twenty described as excluded.
 
 ## Related Claims
 - [Project-method learners significantly outperformed control learners on the final test's application-level questions](project-method-application-level-final-test.md) — related

@@ -46,6 +46,4 @@ Subscale analysis of the knowledge and practice scores from the 201-physician cr
 
 
 ## Related Claims
-- 88.1% of surveyed physicians would recommend a low-purine diet and lifestyle changes for asymptomatic hyperuricemia, while 27.4% and 21.9% would prescribe short-term and long-term ULT respectively — related
-- Lack of knowledge about the guidelines was the most frequently self-reported barrier to adequate practice in asymptomatic hyperuricemia — related
 - [Only 32.8% of surveyed primary health care physicians had adequate knowledge about asymptomatic hyperuricemia, with a mean knowledge score of 18.1 out of 40](only-third-phc-physicians-adequate-knowledge-asymptomatic-hyperuricemia.md) — a broader claim this one bears on

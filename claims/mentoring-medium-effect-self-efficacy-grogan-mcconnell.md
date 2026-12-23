@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "One reviewed study reported a medium effect of mentoring on students' self-efficacy post-scores; most studies reported no effect sizes"
-description: "One reviewed study reported a medium effect of mentoring on students' self-efficacy post-scores; most studies reported no effect sizes"
+title: "One reviewed mentoring study reported a medium effect on students' self-efficacy post-scores; many of the others reported no effect sizes"
+description: "One reviewed mentoring study reported a medium effect on students' self-efficacy post-scores; many of the others reported no effect sizes"
 id: mentoring-medium-effect-self-efficacy-grogan-mcconnell
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# One reviewed study reported a medium effect of mentoring on students' self-efficacy post-scores; most studies reported no effect sizes
+# One reviewed mentoring study reported a medium effect on students' self-efficacy post-scores; many of the others reported no effect sizes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Grogan and McConnell reported a medium effect on students' self-efficacy post-scores, the only printed effect size across the reviewed studies. [→ Adriana Cardinot and Paul Flynn 2022](#adriana-cardinot-and-paul-flynn-2022)
+`q2 i?` Grogan and McConnell reported a medium effect on students' self-efficacy post-scores, the one exception the review names among many studies that reported no effect sizes (it gives no value). [→ Adriana Cardinot and Paul Flynn 2022](#adriana-cardinot-and-paul-flynn-2022)
 
 ## Evidence
 

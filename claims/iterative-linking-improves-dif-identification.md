@@ -47,4 +47,4 @@ Methodological claim attributed by the article to prior researchers (Lord; Drasg
 
 
 ## Related Claims
-- [Item purification made both DIF methods more sensitive, flagging more items](item-purification-increases-dif-detection-sensitivity.md) — related
+- [Item purification tended to flag more items as DIF with both methods, though not in every booklet comparison](item-purification-increases-dif-detection-sensitivity.md) — related

@@ -48,6 +48,6 @@ Descriptive group comparison of the Intervention Rating Profile in the pilot CRC
 - [Parents rated FSS as more acceptable than CARE at post treatment (ES = 0.42), while teacher and child acceptability ratings did not differ](fss-parent-acceptability-superior.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
-- [Video-anchored parent and teacher ratings showed significant perceived skill gains pre to post, driven by parents in the ASAP-PD group](vars-perceived-gains-asap-pd.md) — related
+- [Parents' and teachers' video-anchored ratings of autistic preschoolers' skills rose from pre-test to post-test across the full sample, with no significant difference between ASAP-PD and materials-only groups](vars-perceived-gains-asap-pd.md) — related
 - [Mobile VR and video refresher training were highly acceptable, with about 95–98% of respondents willing to use their assigned intervention again](ehbb-high-acceptability-vr-video.md) — related
 - [ASAP-PD produced no treatment differences on any of five student engagement and social-communication outcomes compared with ASAP-MO](asap-pd-no-student-outcome-differences.md) — related

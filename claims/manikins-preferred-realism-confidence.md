@@ -53,7 +53,6 @@ Descriptive survey results from the 229-student comparison section: 79.9% (n=183
 - [Most dental students judge VR and manikin training equally helpful for consolidating theoretical knowledge](both-methods-equal-knowledge-consolidation.md) — related
 - [VR simulation is rated highly effective for distinguishing tooth textures and more engaging than manikin training](vr-engagement-tactile-tooth-texture.md) — reports the opposite
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
-- Most students reported that the system's realistic simulation and unlimited practice helped them, and most preferred the offline haptic section for three-dimensional adjustment and real-time feedback — related
 - [Students preferred continuing the course in VR over the manikin format](students-prefer-vr-over-manikin-format.md) — reports the opposite
 - [Stakeholders desire open-skills simulators with high fidelity, haptic feedback, realistic tissue behaviour and complex inbuilt scenarios](desired-open-skills-simulator-features-fidelity-haptics.md) — related
 - [The authors conclude that clinical simulation helps nursing students increase their confidence and satisfaction for facing real clinical scenarios](simulation-increases-confidence-satisfaction-authors-conclusion.md) — related

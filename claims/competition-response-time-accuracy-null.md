@@ -23,7 +23,7 @@ sources:
     title: "Nergiz Ercil Cagiltay, Erol Ozcelik, Nese Sahin Ozcelik. (2015). The effect of competition on learning in games. Computers & Education. https://doi.org/10.1016/j.compedu.2015.04.001"
     author: Nergiz Ercil Cagiltay, Erol Ozcelik, Nese Sahin Ozcelik
     q: 3
-    i: 0
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -31,12 +31,12 @@ sources:
 # Competition increases time spent answering questions but not reading time or in-game accuracy
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0` negligible
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The competition group spent more time responding to questions in the game than the control group. [→ Nergiz Ercil Cagiltay 2015](#nergiz-ercil-cagiltay-2015)
-`q3 i0` There was no significant difference between groups in total reading time of explanations or in accuracy in the game. [→ Nergiz Ercil Cagiltay 2015 (2)](#nergiz-ercil-cagiltay-2015-2)
+`q3 i?` There was no significant difference between groups in total reading time of explanations or in accuracy in the game. [→ Nergiz Ercil Cagiltay 2015 (2)](#nergiz-ercil-cagiltay-2015-2)
 
 ## Evidence
 
@@ -54,7 +54,7 @@ Independent-samples t-test on response time recorded by the game itself; the com
 
 Nergiz Ercil Cagiltay, Erol Ozcelik, Nese Sahin Ozcelik. (2015). The effect of competition on learning in games. Computers & Education. https://doi.org/10.1016/j.compedu.2015.04.001
 
-`q3 · i0` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 Two independent-samples t-tests on game-recorded measures found "no signi ﬁcant difference between the groups in total reading time of explanations" (p = .49) or accuracy (p = .46); equivalence was not tested.
 
@@ -67,4 +67,3 @@ Two independent-samples t-tests on game-recorded measures found "no signi ﬁcan
 - [Post-test scores correlate with motivation, response time, reading time and in-game accuracy](correlations-post-test-game-measures.md) — related
 - [Path analysis supports an indirect path from competition through motivation and in-game accuracy to post-test scores](path-analysis-competition-motivation-accuracy.md) — related
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related
-- Model-based training produced positive dynamics of technical and tactical actions in competition compared with the control group — related

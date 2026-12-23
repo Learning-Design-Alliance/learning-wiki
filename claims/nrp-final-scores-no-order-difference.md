@@ -45,10 +45,10 @@ Prospective cohort study comparing training orders; the article reports "Group B
 
 
 ## Related Claims
-- [Among trainees with under 24 months of experience, lecture-then-simulation produced larger early gains while simulation-then-lecture produced larger gains after the lecture turn](nrp-junior-trainees-sequence-dependent-gains.md) — related
+- [Among trainees with under 24 months of experience, those taught lecture-first gained more by the interim test and those taught simulation-first gained more after their lecture, with no difference in final scores](nrp-junior-trainees-sequence-dependent-gains.md) — related
 - [Simulation-then-lecture trainees showed a significantly larger score increase after the second (lecture) turn than lecture-then-simulation trainees](nrp-simulation-first-larger-second-turn-gain.md) — related
-- [Among trainees with 24 or more months of experience, simulation-then-lecture produced a significantly larger score increase after the second turn](nrp-senior-trainees-simulation-first-gain.md) — related
+- [Among 11 trainees with 24 or more months of experience, those taught simulation-first gained more in the second turn (the lecture) than those taught lecture-first, but final scores and total gains did not differ significantly](nrp-senior-trainees-simulation-first-gain.md) — related
 - [In high-fidelity simulation NRP training, lecture-then-simulation trainees showed significantly larger score gains after the first training turn than simulation-then-lecture trainees](nrp-lecture-first-larger-interim-gains.md) — related
-- [The direction of the training-order advantage differed by career length: under 24 months favoured lecture-then-simulation, 24 months or more favoured simulation-then-lecture](nrp-training-order-advantage-moderated-by-career.md) — related
+- [The authors suggest lecture-first suits neonatal resuscitation trainees under 24 months and simulation-first those with more experience, but total score gains did not differ significantly by order in either group](nrp-training-order-advantage-moderated-by-career.md) — related
 - [In the same RCT, no significant between-group differences were observed in baseline theoretical knowledge or clinical skills scores before teaching](pbl-virtual-simulation-no-baseline-differences-trauma-orthopedics.md) — related
 - [Students trained with simulated patients before bedside teaching scored significantly better on the final practical examination than students trained in reverse order](simulation-first-better-final-exam-pain-medicine.md) — related

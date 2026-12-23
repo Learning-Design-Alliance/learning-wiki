@@ -64,8 +64,7 @@ Paired-sample comparison in the control group, which continued traditional learn
 
 
 ## Related Claims
-- [Control Group D2 No Prepost Gain](control-group-d2-no-prepost-gain.md)
 - [The experimental group's average achievement enhancement (28.14 points) exceeded the control group's (19.27 points) despite a lower pre-test mean](cta-module-greater-score-enhancement.md) — related
-- [A two-stage project-based STEAM-based curriculum significantly improves elementary students' overall scientific creativity scores from pretest to posttest](steam-curriculum-improves-scientific-creativity-elementary.md) — related
+- [Elementary students’ scientific creativity scores rose significantly from before to after a two-stage project-based STEAM curriculum](steam-curriculum-improves-scientific-creativity-elementary.md) — related
 - [Educational games raise posttest averages across all four competency domains of the pharmacy practice experience course](gbl-higher-competency-domain-averages.md) — related
-- [Pharmacy students who participated in instructional educational games achieved significantly higher total posttest course averages than control students (Beta = 7.695)](gamification-higher-posttest-total-average-ppe.md) — related
+- [Pharmacy students who volunteered for instructional educational games had significantly higher total posttest course averages than students who opted out (Beta = 7.695)](gamification-higher-posttest-total-average-ppe.md) — related

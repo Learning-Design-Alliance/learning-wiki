@@ -58,9 +58,7 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — a broader claim this one bears on
 - [Positive academic mindsets increase perseverance and academic behaviors, yielding higher grades; negative mindsets produce a self-defeating cycle](mindsets-increase-perseverance-behaviors-grades.md) — related
 - [Intrinsically motivated students form reflective-iterative metacognitive co-occurrence networks, but overall ENA centroid positions do not differ significantly between motivational groups](ena-networks-motivational-groups.md) — related
-- Adaptive motivation predicts greater behavioral, cognitive and emotional engagement in master's thesis students — related
 - [Emotion affects motivation, which in turn affects mental effort investment during learning](emotion-affects-motivation-mental-effort.md) — related
-- The SRL and SAL perspectives on student motivation and learning differ, and the article discusses those differences — related
 - [University students and teachers perceive anger, boredom and fear as the most salient negative emotions in learning, with students mentioning sadness and self-conscious emotions more than faculty](anger-boredom-fear-salient-negative-emotions-learning.md) — related
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
 - [Children showing high levels of negative externalizing emotions during the challenge task are rated as less socially competent, more hyperactive, and with poorer interpersonal and self-regulatory skills](negative-externalizing-emotions-predict-poorer-readiness.md) — related
@@ -92,7 +90,6 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Intrinsic motivation, resilience, emotional intelligence, and perceived social support show mostly positive associations with academic performance in medical students](protective-psychosocial-factors-positive-association-medical-students.md) — related
 - [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — reports the opposite
 - [Experimental-group students rated their performance positively on self-evaluation forms but found the presentation phase most challenging due to anxiety](pbl-game-self-evaluation-presentation-anxiety.md) — related
-- EDA learners showed enthusiasm for reading tasks and reported that emotional support reduced anxiety about performance — related
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
 - [Students describe EI as a mechanism for managing academic stress through time management and mastery-oriented cognitive reframing](ei-stress-management-time-mastery-reframing.md) — related
 - [Self-efficacy was most strongly associated with monitoring strategy use, while learning anxiety was most strongly inversely associated with planning.](dimension-specific-psychological-correlates-metacognition.md) — related
@@ -126,5 +123,4 @@ Longitudinal multilevel analysis (HLM) of weekly self-reports from 194 universit
 - [Perceived control and value appraisals shape achievement emotions, which in turn affect learning and achievement](control-value-appraisals-shape-achievement-emotions.md) — related
 - [Induced positive emotions broaden thought-action repertoires while induced negative emotions narrow them](positive-emotions-broaden-thought-action-repertoires.md) — related
 - [Academic self-efficacy increased over time for both groups and correlated inversely with peak state anxiety](self-efficacy-increases-inversely-related-to-peak-anxiety.md) — related
-- [At baseline, motivational engagement was the strongest behavioral component while attention, persistence, and learning strategies were weaker; individual interest, persistence, and learning strategies were the most vulnerable components](baseline-engagement-motivation-strong-persistence-strategies-weak.md) — related
 - [Descriptive engagement differences favored the experimental group on all three perception-scale dimensions](engagement-dimension-differences-descriptive.md) — related

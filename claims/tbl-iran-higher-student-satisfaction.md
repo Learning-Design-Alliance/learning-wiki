@@ -66,5 +66,5 @@ Cross-sectional study of public health students reported in the review: attitude
 ## Related Claims
 - [TBL is associated with higher satisfaction, positive attitudes and motivation versus lecture, but preferences are mixed](tbl-feeling-of-learning-satisfaction-mixed.md) — a broader claim this one bears on
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related
-- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related
+- [Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study](tbl-improves-engagement.md) — related
 - [TBL's effect on student motivation is context-dependent: high motivation in one study, no significant change in motivation toward science learning in another](tbl-iran-motivation-effects-context-dependent.md) — related

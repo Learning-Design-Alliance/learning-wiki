@@ -50,7 +50,5 @@ Multivariable ordered logistic regression from the national GP survey. The artic
 - [Australian GPs surveyed showed predominantly moderate to high knowledge of WAD and PTSD](gps-moderate-high-knowledge-wad-ptsd.md) — related
 - [Age, gender, job position, and hospital type did not significantly predict nurses' warfarin-related knowledge scores](demographics-not-significant-warfarin-knowledge-predictors.md) — related
 - [Higher educational qualification and longer nursing experience predict self‐reported skills, but demographic factors do not predict perceived knowledge](qualification-experience-predict-skills-not-knowledge.md) — related
-- Work experience, but not gender, education, or job category, significantly predicts organizational maturity — related
-- Discipline-level predictors differed: gender predicted anatomy scores, graduate type predicted physiology, social sciences and biochemistry scores — related
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — related
 - [Facilitators of nurses' diabetes knowledge acquisition include experience, refresher nutrition courses and NCD training](facilitators-nurse-diabetes-knowledge-ssa.md) — related

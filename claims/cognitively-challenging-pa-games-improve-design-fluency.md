@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education"
-description: "A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education"
+title: "Children who played cognitively challenging physical activity games for four weeks gained more in design fluency than children in regular physical education"
+description: "Children who played cognitively challenging physical activity games for four weeks gained more in design fluency than children in regular physical education"
 id: cognitively-challenging-pa-games-improve-design-fluency
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education
+# Children who played cognitively challenging physical activity games for four weeks gained more in design fluency than children in regular physical education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -66,4 +66,4 @@ Univariate ANOVA on the design fluency total score in the same quasi-experiment 
 
 ## Related Claims
 - [The waiting-list control group improved most executive function measures after receiving the intervention, except Stroop accuracy and flanker speed](waitlist-control-improved-after-intervention.md) — related
-- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
+- [Children in the game sessions gained more Stroop accuracy than children in regular physical education, but not more speed; the flanker accuracy difference fell just short of significance (p = 0.056)](stroop-flanker-accuracy-improved-speed-did-not.md) — related

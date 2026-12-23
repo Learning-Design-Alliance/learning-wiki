@@ -49,7 +49,7 @@ Focus-group perceptions from the same 10-participant qualitative pilot. Students
 - [Graduate SLP students perceive the learning mode of computer-based simulation as highly beneficial because it allows unlimited attempts without grade penalty](simucase-learning-mode-perceived-beneficial.md) — related
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
 - [Students find computer-based simulation feedback insufficient because incorrect responses are marked without explanation](simucase-feedback-insufficient.md) — related
-- [Clinical simulation improved pathophysiology learning with a significant grade shift toward higher marks](clinical-simulation-improves-pathophysiology-grades.md) — related
+- [Pathophysiology grades were higher in cohorts taught case studies through clinical simulation than in an earlier cohort](clinical-simulation-improves-pathophysiology-grades.md) — related
 - [Participants reported perceived increases in confidence when approaching early clinical tasks after completing the integrated module.](integrated-module-increases-confidence-early-clinical-tasks.md) — related
 - [Students perceive SFH simulation as beneficial for understanding landmarks and building confidence in performing measurements](simulation-perceived-beneficial-sfh.md) — a narrower finding that bears on this claim
 - [Successful test equating involves test development, administration, scoring, and score interpretation procedures in addition to statistical procedures.](equating-involves-full-testing-process.md) — related

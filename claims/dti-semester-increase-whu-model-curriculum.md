@@ -46,4 +46,3 @@ Quasi-experimental cross-sectional survey of model-curriculum students at Witten
 
 ## Related Claims
 - [The DTI measures self-assessment of clinical reasoning, not actual diagnostic ability, limiting cross-faculty calibration](dti-measures-self-assessment-not-actual-ability.md) — related
-- Most-advanced-semester students differ across schools: W/HU scores highest, RUB intermediate, UoC lowest — related

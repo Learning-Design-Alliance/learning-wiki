@@ -45,5 +45,4 @@ Exploratory paired comparisons of desired support through technology (N = 40) sh
 
 
 ## Related Claims
-- Middle-aged to young-old adults who performed worse in geriatric tests while wearing the age simulation suit reported higher technology acceptance afterwards — related
 - [Wearing an age simulation suit shifted middle-aged to young-old adults' aging-related cognitions toward more negative social-loss expectations and lower continuous-growth expectations](ass-negative-shift-aging-cognitions.md) — related

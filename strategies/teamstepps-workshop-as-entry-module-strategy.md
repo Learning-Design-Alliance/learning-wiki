@@ -42,7 +42,7 @@ The article recommends treating the 4-h workshop as a feasible starting point ra
 ## Claims
 
 - [All five self-rated T-TPQ domain scores rose from pre-test to post-test after the workshop in a single-group pre-post study, with the largest gains in mutual support, communication and situation monitoring and the smallest in team structure](../claims/t-tpq-domain-pattern-after-workshop.md) [+W]
-- [Communication-related knowledge test scores improved after the workshop (Cohen's d_z = 0.39)](../claims/teamstepps-workshop-improved-knowledge-scores.md) [+W]
+- [Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)](../claims/teamstepps-workshop-improved-knowledge-scores.md) [+W]
 - [Undergraduate nursing students' overall teamwork perceptions rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.66)](../claims/teamstepps-workshop-improved-t-tpq-total.md) [+W]
 
 ## Related Strategies

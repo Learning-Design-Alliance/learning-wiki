@@ -51,4 +51,3 @@ Randomized single-blind trial by Han et al. (2021) with 95 medical students divi
 - [AI-VSP teaching of history-taking skills achieves learning outcomes not significantly different from conventional SP in a randomized controlled trial](ai-vsp-non-inferior-to-sp-history-taking.md) — related
 - [Medical students taught neurological examination with VRNET alongside a standardized patient achieved higher Neurologic Physical Exam scores than students taught with conventional SP methods](vrnet-higher-npe-score-vs-conventional-sp.md) — possibly the same claim (merge candidate)
 - [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](vrnet-realness-satisfaction-no-difference.md) — related
-- [The VRNET study did not evaluate whether students recognized abnormal neurological findings, and its results may not transfer to actual clinical situations](vrnet-study-limitations-recognition-and-transfer.md) — related

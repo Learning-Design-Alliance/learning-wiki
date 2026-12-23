@@ -60,7 +60,7 @@ The review reports that Moreno and colleagues found transfer, not recall, enhanc
 > "In a series of studies, Roxana Moreno and her colleagues showed that it is not recall that is enhanced by pedagogical agents, but rather transfer performance. In line with the studies cited above, they demonstrated that the agent ’s voice is responsible"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Agent appearance (iconic vs realistic) shows no significant difference in retention, transfer, or interest](apa-appearance-null-effect.md) — related

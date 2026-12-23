@@ -45,7 +45,6 @@ Narrative review content: the authors state they review "innovative applications
 
 
 ## Related Claims
-- The review reports that eye tracking has been used independently in serious games — related
 - [The review reports that haptic feedback has been used independently in serious games](haptic-feedback-used-independently-serious-games.md) — related
 - [Certain multimodal data combinations improve predictive model performance, with audio plus eye-tracking data most effective in one K–8 study](mmla-k8-modality-combinations-prediction.md) — related
 - [AI-powered multimodal approaches tracking emotional and physiological responses increase student engagement and motivation in collaborative learning](ai-multimodal-monitoring-increases-engagement.md) — related

@@ -69,5 +69,3 @@ Second SEM in ALSPAC children using parent-completed DAWBA ADHD symptoms at age 
 ## Related Claims
 - [Genetic liability for ADHD predicts lower GCSE attainment but not greater school absence (ALSPAC cohort)](adhd-genetic-liability-attainment-not-absence.md) — related
 - [Attention problems mediate the association between genetic predisposition to neurodevelopmental problems and lower academic achievement in both childhood and adolescence](attention-problems-mediate-pgs-ndd-academic-achievement.md) — related
-- Higher ADHD polygenic risk scores are associated with lower IQ at age 15.5 years in the general population — related
-- Higher ADHD polygenic risk scores in ALSPAC adolescents are associated with worse scores on Key Stage 3 national tests and GCSE examinations — related

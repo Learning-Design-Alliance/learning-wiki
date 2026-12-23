@@ -46,7 +46,7 @@ Authors' observational interpretation from the Discussion, not a tested result: 
 
 ## Related Claims
 - [Both SDL and SCL significantly improve biomedical waste management knowledge, with no significant between-group difference](bmwm-improves-both-methods-no-group-difference.md) — related
-- [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
+- [Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
 - [Time constraints are the most frequently cited physician barrier to SDL engagement, within the environmental context and resources domain](time-constraints-top-physician-sdl-barrier.md) — related
 - [Student disengagement in adaptive learning platforms is linked to technical problems, boredom with long or irrelevant content, insufficient challenge and feedback, and declining engagement over time](disengagement-factors-adaptive-platforms.md) — related
 - [The authors interpret the null result as partly reflecting a tension between adaptive mastery learning and curricular coverage: students who master early topics slowly may not reach later topics tested by the state assessment](adaptive-mastery-versus-coverage-tension-null-result.md) — related

@@ -47,9 +47,7 @@ A one-shot case study evaluated satisfaction of 60 undergraduates recruited by s
 ## Related Claims
 - [Students in the cloud-based constructivism and connectivism model created 21 educational innovations, four accepted for academic publication](students-create-21-educational-innovations.md) — related
 - [Experts rate the model's individual elements as appropriate at the highest level overall (Mean = 4.65, S.D. = 0.27), with learning achievement output rated High](cilm-individual-elements-assessment.md) — related
-- Participants reported a strong level of agreement and high satisfaction with ideation discussion activities in Design Thinking — related
-- Students with learning disabilities reported high satisfaction with learning vocabulary through concept diagrams — related
 - [Learning and innovation skills outcomes: 15 innovations from the game design program and six from the mathematics CAI program, with all students working creatively with others](innovation-skills-by-program-outcomes.md) — related
-- [Autonomy, diversity, interactivity, openness and Web 2.0 showed a positive significant effect on students' achievement in a structural model](connectivist-principles-positive-effect-achievement.md) — related
+- [Autonomy, diversity, interactivity, openness and Web 2.0 were significant positive predictors of students' achievement in one structural model](connectivist-principles-positive-effect-achievement.md) — related
 - [Participants rated the BOPPPS-PBL teaching model highly, with a mean teaching-effectiveness score of 56.43 ± 5.17 out of 60](boppps-pbl-high-teaching-effectiveness-ratings.md) — related
 - [Participants in the connectivist activity predominantly agreed that connectivism is suitable for collaborative digital learning and that WhatsApp discussions helped them understand physics concepts](student-perceptions-connectivist-activity-favourable.md) — related

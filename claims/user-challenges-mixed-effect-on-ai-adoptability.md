@@ -61,8 +61,8 @@ Regression analysis of predictors of adoptability (Table 9); the printed row "Us
 > "User Challenges −0.100 0.046 −0.106 0.031** −0.190– −0.009"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
-- [Ethical concerns about AI did not reduce students' willingness to adopt AI-based learning despite students reporting strong ethical concerns](ethical-dissonance-ai-adoptability.md) — related
+- [Medical students' ethical concerns about AI were not associated with their willingness to adopt AI-based learning](ethical-dissonance-ai-adoptability.md) — related
 - [Distrust in AI was negatively correlated with system usage, while comfort and perceived homework helpfulness were positively correlated with engagement](distrust-comfort-correlate-ai-usage.md) — related

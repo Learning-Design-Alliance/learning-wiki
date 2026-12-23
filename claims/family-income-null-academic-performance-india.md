@@ -50,6 +50,5 @@ Covariate estimates from the multilevel model adjusted for governmental classes 
 ## Related Claims
 - [Among Indian adolescents in the same schools, higher governmental class predicts better academic performance after controlling for income, gender, age, self-esteem and life satisfaction](govt-class-predicts-academic-performance-indian-adolescents.md) — related
 - [The class–performance association holds significantly in only one of the six schools, with inconsistent patterns across school clusters](school-level-inconsistency-class-performance.md) — related
-- Self-esteem is positively associated with academic performance in Indian adolescents, while life satisfaction is not — related
 - [Child IQ, sex, and parental income do not predict initial levels or growth of task-based inhibitory control](covariates-null-task-inhibitory-control-growth.md) — related
 - [Female students show higher academic performance than male students in this sample](female-higher-academic-performance-indian-adolescents.md) — related

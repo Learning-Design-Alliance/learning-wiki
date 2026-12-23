@@ -45,5 +45,3 @@ The author's retrospective assessment, published in a peer-reviewed journal, tha
 
 
 ## Related Claims
-- Final-section papers present bold futures: ecosystem of adaptive tools, grand challenges, collaboration models, and 2041 visions — related
-- Basic evaluation techniques from the 1993 ITS evaluation-methods paper remain in use and apply to today's adaptive learning environments — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction
-description: The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction
+title: "Pre-service language teachers taught with an AI-integrated LMS model showed greater pre-post gains in communicative performance, assessed without AI help, than groups given conventional LMS-supported instruction"
+description: "Pre-service language teachers taught with an AI-integrated LMS model showed greater pre-post gains in communicative performance, assessed without AI help, than groups given conventional LMS-supported instruction"
 id: ai-lms-model-greater-overall-communicative-gains
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# The AI-integrated LMS pedagogical model produced greater pre-post improvement in overall independently assessed communicative performance than conventional LMS-supported instruction
+# Pre-service language teachers taught with an AI-integrated LMS model showed greater pre-post gains in communicative performance, assessed without AI help, than groups given conventional LMS-supported instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -46,4 +46,4 @@ A quasi-experimental pre-test-post-test control-group study of 160 pre-service f
 ## Related Claims
 - [The experimental advantage in communicative effectiveness remained significant after adjustment for baseline performance](ai-lms-model-communicative-effectiveness-ancova.md) — possibly the same claim (merge candidate)
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related

@@ -46,6 +46,5 @@ Robustness analysis using the same North Carolina student-teacher linked adminis
 
 
 ## Related Claims
-- Estimated teacher performance is decomposed into persistent performance, transitory performance, match quality, and value-added error — related
 - [Educator evaluation systems combine student growth measures with other performance measures such as classroom observation scores to identify highest- and lowest-performing teachers](growth-measures-combined-with-observations-in-evaluation.md) — related
 - [Teacher value-added estimates are highly correlated across model specifications that differ in student and peer control variables](vam-estimates-highly-correlated-across-specifications.md) — related

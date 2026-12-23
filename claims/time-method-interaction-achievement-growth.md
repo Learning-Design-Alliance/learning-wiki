@@ -46,4 +46,3 @@ Mixed between-within ANOVA on 184 students' pretest-posttest scores, with group 
 
 ## Related Claims
 - [Authentic learning activities produce higher 5th-grade social studies achievement than the available program](authentic-learning-higher-achievement-than-available-program.md) — possibly the same claim (merge candidate)
-- MANOVA with repeated measures showed significant main effects of test-time and a significant group-learning-by-test-time interaction on mathematics achievement — possibly the same claim (merge candidate)

@@ -46,7 +46,7 @@ The article presents a table (adapted from the SAMR model) to "help teachers ana
 - [Practices P10–P14 received the highest percentages at the Substitution level, indicating ICTs did not contribute significantly to their development](../claims/p10-p14-highest-substitution-percentages.md) [+W]
 - [Teachers in a Brazilian public institution reported ICT integration concentrated at the Augmentation and Modification levels of the SAMR model during emergency remote teaching](../claims/teachers-report-ict-integration-at-augmentation-modification-samr.md) [+W]
 - [Reports of transformation in teaching practices are associated with changes in the roles of teachers and students, with transforming uses focused on active methodologies](../claims/transformation-associated-with-role-shifts-active-methodologies.md) [+W]
-- [Most ITS applications augment existing mathematics teaching practices rather than transform instruction, indicating technological sophistication does not independently determine pedagogical value](../claims/its-applications-augment-not-transform.md) [+W]
+- [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](../claims/its-applications-augment-not-transform.md) [+W]
 
 ## Related Strategies
 - 

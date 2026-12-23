@@ -46,4 +46,3 @@ Observational data from the discussion forum available to the two online centres
 
 ## Related Claims
 - [Online learners' chat engagement and question quality improved over the five days of the online module](chat-engagement-improved-over-five-days.md) — related
-- [Talk-time analysis showed the mentor spoke more than the mentee in video-recorded dialogues, with classroom management talk ranging from 3% to 39% of total talk time](mentor-mentee-talk-time-classroom-management-dialogues.md) — related

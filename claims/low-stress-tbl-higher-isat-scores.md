@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-05
 sources:
   - id: cynthia-j-miller-2015
     resource: "http://dx.doi.org/10.5430/wje.v5n4p1"
@@ -25,12 +24,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Cynthia J. Miller 2015: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 <!-- deprecated title (2026-10-05, overstated its evidence): A revised low-stress TBL format produces significantly higher individual summative assessment (iSAT) scores than the original high-stakes format -->
 
 ## Subclaims
-`q2 i?` Dental students in the revised low-stress TBL format scored significantly higher on the iSAT than medical students in the original format (5.2% increase, p < .05). [→ Cynthia J. Miller 2015](#cynthia-j-miller-2015)
+`q2 i?` Dental students in the revised low-stress TBL format scored significantly higher on the iSAT than medical students in the original format (5.2% higher, p < .05), on different questions set at a lower cognitive level. [→ Cynthia J. Miller 2015](#cynthia-j-miller-2015)
 
 ## Evidence
 
@@ -40,7 +39,7 @@ Cynthia J. Miller, Jeff C. Falcone & Michael J. Metz. (2015). A Comparison of Te
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental comparison of two cohorts: 161 medical students (6 TBLs, 966 scores) vs 119 dental students (2 pilot TBLs, 238 scores), analyzed by one-way ANOVA with Tukey post-hoc test. The "revised, low-stress format had significantly higher scores on the iSAT"; the discussion reports a 5.2% increase.
+Quasi-experimental comparison of two cohorts: 161 medical students (6 TBLs, 966 scores) vs 119 dental students (2 pilot TBLs, 238 scores), analyzed by one-way ANOVA with Tukey post-hoc test. The "revised, low-stress format had significantly higher scores on the iSAT"; the discussion reports a 5.2% increase. The two cohorts answered different questions, and the dental ones were set at a lower cognitive level, so the scores are not on one test.
 
 > "However, the revised, low-stress format had significantly higher scores on the iSAT (n=119-161, p <.05)."
 
@@ -76,4 +75,4 @@ The comparison is between two non-randomised cohorts, medical students in the or
 - [Two-part collaborative assessment, individual then group answering, transforms summative testing into a learning experience and may reduce test anxiety](two-part-collaborative-assessment-learning-experience.md) — related
 - [TBL effects on scores differ by academic standing: in one study high achievers outperformed LBL peers in problem-solving while low achievers scored lower, and in another weaker students gained more](tbl-benefits-vary-by-academic-standing.md) — related
 - [Analytics-informed bespoke interventions among the bottom 50 students increased semester performance by 20%, improved summative exam marks by 5%, and reduced exam failure rate by 41% without inflating whole-cohort attainment.](tbl-analytics-bespoke-intervention-improves-performance.md) — related
-- [The TBL cohort performed significantly worse than PBL cohorts on semester tests, with mixed results by assessment type.](tbl-cohort-worse-semester-tests-than-pbl.md) — related
+- [The TBL cohort scored significantly lower than both previous PBL cohorts on the Semester 2 test, while on the Semester 1 test it scored higher than one PBL cohort and lower than the other](tbl-cohort-worse-semester-tests-than-pbl.md) — related

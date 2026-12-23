@@ -45,16 +45,15 @@ Self-report questionnaire (10 items, 5-point Likert; Cronbach's α = 0.924, S-CV
 
 
 ## Related Claims
-- [The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
-- [The 5E+AI teaching model significantly improved medical students' classroom participation scores compared with lecture-based instruction](5e-ai-model-improved-participation-scores-medical-students.md) — related
-- [The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction](5e-ai-model-improved-science-communication-project-scores.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
+- [Medical students taught with the 5E+AI model had significantly higher classroom participation scores than the previous semester's lecture-taught cohort](5e-ai-model-improved-participation-scores-medical-students.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort](5e-ai-model-improved-science-communication-project-scores.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — reports the opposite
 - [PBL students reported significantly higher satisfaction and interest in the course than LBL students](pbl-higher-satisfaction-interest.md) — related
 - [PBL-CBL teaching increases residents' learning interest, initiative, and critical thinking compared with traditional teaching](pbl-cbl-increases-interest-initiative-thinking.md) — related
 - [In the RCT, PBL students rated their own communication skills and critical thinking significantly higher on a questionnaire than LBL students did](pbl-rct-higher-communication-critical-thinking.md) — related
 - [In an RCT, pharmacy students taught with PBL rated their own problem-solving and self-directed learning significantly higher on a questionnaire than LBL students did](pbl-rct-higher-problem-solving-self-directed-learning.md) — related
 - [Students rated the 2-day mCLEIMS course very highly, with global satisfaction of 4.93 on a 5-point scale and item scores from 4.79 to 4.96](mcleims-high-satisfaction-ratings.md) — related
-- Students reported high perceived usefulness of AI for teaching preparation and classroom performance. — related
 - [Experimental-group students rated the IAVSE course significantly higher than the control group rated traditional instruction across seven Likert-scale pedagogical dimensions](iavse-higher-likert-feedback.md) — related
 - [PA-PBL and control students reported comparable course satisfaction and self-evaluated competencies](pa-pbl-control-comparable-subjective-evaluations.md) — reports the opposite
 - [DwGJ residents reported higher course satisfaction and perceived learning outcomes, while ratings of instructors' teaching attitudes did not differ between groups](dwgj-higher-satisfaction-instructor-ratings-null.md) — related

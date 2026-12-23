@@ -43,4 +43,3 @@ The authors' interpretive analysis of educational-sector LE programs argues that
 
 ## Related Claims
 - [Administrators' dual role as evaluator and coach can undermine the observation process's professional learning benefits](dual-evaluator-coach-role-undermines-learning.md) — related
-- The five most methodologically rigorous SBP studies show diverse effectiveness across implementations — related

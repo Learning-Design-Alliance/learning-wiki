@@ -44,5 +44,5 @@ The review reports, citing Abdollahipour et al. (2015), a counterbalanced within
 
 ## Related Claims
 - [Across the mapped evidence base, external-focus cueing was not associated with a uniform performance or learning advantage in gymnastics skill execution](external-focus-not-uniform-advantage-gymnastics.md) — a broader claim this one bears on
-- [No instruction-group differences across nine outcomes, with performance deteriorating from the uninstructed baseline, in a study of 29 skilled artistic gymnasts performing stretching jumps with a 450-degree turn](no-group-differences-stretch-jump-skilled-gymnasts.md) — reports the opposite
+- [No differences between imagery-match, no-match, and neutral focus groups across nine outcomes, with performance deteriorating from the uninstructed baseline, in a study of 29 skilled artistic gymnasts performing stretching jumps with a 450-degree turn](no-group-differences-stretch-jump-skilled-gymnasts.md) — reports the opposite
 - [An external focus on a chest-mounted tape marker improved immediate judged movement form relative to internal focus and no-focus control in the same counterbalanced turning-jump study](visual-marker-external-focus-judged-execution-turning-jump.md) — related

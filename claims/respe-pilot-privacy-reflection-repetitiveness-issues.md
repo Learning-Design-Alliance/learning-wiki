@@ -42,7 +42,7 @@ Ten-week pilot study of the RESPE prototype with ten students in an online cours
 > "For example, one student reported privacy issues, not knowing if their data would be shared with their peers. Students also stressed their difficulties in reflecting on the learning process"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Described as a randomised controlled trial of students, but the method says each whole course was one condition; the sample is given as 71 while Table 3's group sizes sum to 72.
 
 ## Related Claims
 - [Students supported tiered data access: broad access for self-reflection, educator access for teaching, and restricted access to raw video and audio](mmla-tiered-data-access-preferences.md) — related

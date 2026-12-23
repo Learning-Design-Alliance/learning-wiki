@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation"
-description: "Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation"
+title: "No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training"
+description: "No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training"
 id: stai6-change-no-difference-btsf-em-residents
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation
+# No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Aronson Matthew, Henderson Timothy, Dodd Kenneth W., Cirone Michael, Putman Marg
 
 `q3 · i?` · `causal · r2`
 
-Multicenter prospective randomized educational trial at seven Chicago-area EM residency programs; 61 PGY-2 residents (25 intervention, 36 control) completed a standardized case-based simulation. Pre-/post-case STAI-6 change "was not different between groups (−1.7 intervention, 0.4 control; p = 0.38)".
+Multicenter prospective educational trial at seven Chicago-area EM residency programs; 61 PGY-2 residents (25 intervention; 36 control, of whom 23 were added without randomisation on the simulation day) completed a standardized case-based simulation. Pre-/post-case STAI-6 change "was not different between groups (−1.7 intervention, 0.4 control; p = 0.38)".
 
 > "The change in the pre- and post-resuscitation STAI-6 scores was not different between groups (−1.7 intervention, 0.4 control; p = 0.38), and there were no significant differences in mean pre- and post-resuscitation STAI-6 scores between groups (Table 2)."
 
@@ -45,7 +45,7 @@ Multicenter prospective randomized educational trial at seven Chicago-area EM re
 
 
 ## Related Claims
-- [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
+- [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [After exposure, intervention residents rated stress-inoculation training as more relevant and important than control residents did](post-survey-relevance-importance-btsf.md) — related
 - [In one pre-post study, STAI-6 anxiety scores fell from pre-test to post-test in the medical sector but did not significantly change in the nursing sector; self-reported readiness to identify and manage neurological emergencies rose from pre-test to post-test in both sectors](sbme-anxiety-reduction-medical-not-nursing-sector.md) — related
 - [Post-intervention self-reported state anxiety (STAI) did not significantly differ between the simulation-intervention and control groups](stai-no-difference-post-simulation.md) — related

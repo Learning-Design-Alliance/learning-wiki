@@ -135,7 +135,6 @@ Program of controlled experiments in the author's lab comparing concise versus e
 - [Signaling improves learning by guiding attention](signaling-improves-learning.md) — the constructive counterpart: cue what matters instead of adding what doesn't
 - [Multimedia learning improves outcomes when aligned with cognitive theory](multimedia-principle-improves-learning.md) — the broader Mayer framework in which coherence is one principle
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — a broader claim this one bears on
-- Coherent instruction is theorized to promote achievement by supporting connected learning experiences and student motivation — related
 - [An IES practice-guide presentation recommends personalized problem contexts, asserting without cited studies that students engage more actively and perform better in them](personalized-problem-contexts-boost-engagement-grades-4-8.md) — reports the opposite
 - [Irrelevant changing-state sounds impair children's serial recall of visually presented items, with developmental evidence pointing to two mechanisms](irrelevant-sound-effect-children-serial-recall.md) — related
 - [Weeding extraneous information such as music and complex backgrounds improves retention and transfer from video](weeding-extraneous-content-improves-video-learning.md) — possibly the same claim (merge candidate)
@@ -150,7 +149,6 @@ Program of controlled experiments in the author's lab comparing concise versus e
 - [Adding seductive details to multimedia instruction significantly worsens recall of pertinent content compared with instruction without seductive details](seductive-details-worsen-recall-versus-control.md) — related
 - [The relevance and level of students' knowledge moderates activation effectiveness: mobilizing irrelevant information impaired comprehension, while open-ended mobilization benefited students with lower topic knowledge more](knowledge-relevance-and-level-moderate-activation-effects.md) — related
 - [Coherence principle: people learn better when extraneous material is excluded rather than included (d = 0.86 across 19 tests)](coherence-principle-extraneous-material-effect.md) — possibly the same claim (merge candidate)
-- The CTML research base grew from 45 experimental comparisons and 7 principles (2001) to 201 comparisons and 15 principles (2021) — related
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — reports the opposite
 - [Weeding seductive details fostered learning only in a mandatory (high-reward) learning situation, not a voluntary one](weeding-effective-only-mandatory-learning.md) — related
 - [Embodied action can harm learning when it adds motor demands, redundant cues, or irrelevant activity without improving understanding](action-hurts-when-adding-motor-demands.md) — a narrower finding that bears on this claim
@@ -167,4 +165,3 @@ Program of controlled experiments in the author's lab comparing concise versus e
 - [Situated 360° scenes increased enjoyment and drew attention to environmental features but did not improve learning and impaired it when content was coherent](situated-scenes-enjoyment-not-learning.md) — a narrower finding that bears on this claim
 - [Inclusion of seductive details mediates the effect of prior knowledge on flipped classroom effectiveness](seductive-details-mediate-prior-knowledge-effect.md) — a narrower finding that bears on this claim
 - [Decorated classroom environments consume children's working memory resources and lower test scores](decorated-classroom-consumes-wm-lowers-scores.md) — a narrower finding that bears on this claim
-- The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition — a narrower finding that bears on this claim

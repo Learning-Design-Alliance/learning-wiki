@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform
-description: No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform
+title: "A virtual workshop used on a Meta Quest headset and on a PC gave post-test scores that did not differ significantly"
+description: "A virtual workshop used on a Meta Quest headset and on a PC gave post-test scores that did not differ significantly"
 id: vr-mq-vs-vr-pc-no-significant-difference
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform
+# A virtual workshop used on a Meta Quest headset and on a PC gave post-test scores that did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

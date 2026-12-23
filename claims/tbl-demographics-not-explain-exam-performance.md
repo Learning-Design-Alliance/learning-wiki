@@ -49,7 +49,6 @@ Regression analysis of three semesters of TBL course data (N = 134 per printed t
 - [No evidence of cumulative or over-time demographic performance effects emerged across the semester of TBL.](no-cumulative-performance-effects-over-semester.md) — related
 - [Preclass preparation, measured as average iRAT performance, was the only significant predictor of exam performance in each course unit.](irat-preparation-predicts-exam-performance.md) — related
 - [The exam playbook intervention showed no statistically significant treatment-effect differences by gender, race, class standing, or prior performance](exam-playbook-no-subgroup-treatment-differences.md) — related
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
 - [Natural uptake of the freely available Exam Playbook differed by gender and race but not academic ability or first-generation status](exam-playbook-natural-uptake-demographics.md) — related
 - [Exam Playbook benefits were larger for female users and for first-generation students, reducing achievement gaps](exam-playbook-moderation-demographic-benefits.md) — related
 - [Gender and other PGY levels showed no significant effect on predicted exam score difference](gender-and-other-pgy-no-effect-exam-score-difference.md) — related

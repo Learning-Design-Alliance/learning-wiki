@@ -15,7 +15,7 @@ sources:
     title: "Guobin Huang and Lu Hai. (2026). A Synergistic Social Work–Ethnic Education Intervention for Reducing Dropout Risk Among Male Students in Central Guangxi Zhuang Vocational High Schools: A Mixed-Methods and Quasi-Experimental Study. Behav. Sci. 16(6), 1023. https://doi.org/10.3390/bs16061023"
     author: Guobin Huang and Lu Hai
     q: 2
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
   - id: guobin-huang-and-lu-hai-2026-2
@@ -23,7 +23,7 @@ sources:
     title: "Guobin Huang and Lu Hai. (2026). A Synergistic Social Work–Ethnic Education Intervention for Reducing Dropout Risk Among Male Students in Central Guangxi Zhuang Vocational High Schools: A Mixed-Methods and Quasi-Experimental Study. Behav. Sci. 16(6), 1023. https://doi.org/10.3390/bs16061023"
     author: Guobin Huang and Lu Hai
     q: 2
-    i: "?"
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -31,12 +31,12 @@ sources:
 # The intervention is associated with higher school belonging and higher academic self-efficacy than usual support
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Intervention students reported higher school belonging than comparison students (β = 0.33, p < 0.001). [→ Guobin Huang and Lu Hai 2026](#guobin-huang-and-lu-hai-2026)
-`q2 i?` Intervention students reported higher academic self-efficacy than comparison students (β = 0.30, p < 0.001). [→ Guobin Huang and Lu Hai 2026 (2)](#guobin-huang-and-lu-hai-2026-2)
+`q2 i2` Intervention students reported higher school belonging than comparison students (β = 0.33, p < 0.001). [→ Guobin Huang and Lu Hai 2026](#guobin-huang-and-lu-hai-2026)
+`q2 i2` Intervention students reported higher academic self-efficacy than comparison students (β = 0.30, p < 0.001). [→ Guobin Huang and Lu Hai 2026 (2)](#guobin-huang-and-lu-hai-2026-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Guobin Huang and Lu Hai. (2026). A Synergistic Social Work–Ethnic Education Intervention for Reducing Dropout Risk Among Male Students in Central Guangxi Zhuang Vocational High Schools: A Mixed-Methods and Quasi-Experimental Study. Behav. Sci. 16(6), 1023. https://doi.org/10.3390/bs16061023
 
-`q2 · i?` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
-Student-reported survey outcome in the three-wave quasi-experimental study of male vocational students: "higher school belonging" (β = 0.33, SE = 0.06, p < 0.001) in the intervention group relative to usual support, on a five-point Likert-type mean-score scale.
+Student-reported survey outcome in the three-wave quasi-experimental study of male vocational students: "higher school belonging" (β = 0.33, SE = 0.06, p < 0.001; d = 0.64 at follow-up) in the intervention group relative to usual support, on a five-point Likert-type mean-score scale.
 
 > "The intervention group also reported higher school belonging, β = 0.33, SE = 0.06, p < 0.001, and academic self-efficacy, β = 0.30, SE = 0.06, p < 0.001."
 
@@ -54,9 +54,9 @@ Student-reported survey outcome in the three-wave quasi-experimental study of ma
 
 Guobin Huang and Lu Hai. (2026). A Synergistic Social Work–Ethnic Education Intervention for Reducing Dropout Risk Among Male Students in Central Guangxi Zhuang Vocational High Schools: A Mixed-Methods and Quasi-Experimental Study. Behav. Sci. 16(6), 1023. https://doi.org/10.3390/bs16061023
 
-`q2 · i?` · `causal · r2`
+`q2 · i2` · `causal · r2`
 
-Student-reported survey outcome in the same quasi-experimental study: higher "academic self-efficacy" (β = 0.30, SE = 0.06, p < 0.001) in the intervention group relative to usual support, on a five-point Likert-type mean-score scale.
+Student-reported survey outcome in the same quasi-experimental study: higher "academic self-efficacy" (β = 0.30, SE = 0.06, p < 0.001; d = 0.56 at follow-up) in the intervention group relative to usual support, on a five-point Likert-type mean-score scale.
 
 > "The intervention group also reported higher school belonging, β = 0.33, SE = 0.06, p < 0.001, and academic self-efficacy, β = 0.30, SE = 0.06, p < 0.001."
 

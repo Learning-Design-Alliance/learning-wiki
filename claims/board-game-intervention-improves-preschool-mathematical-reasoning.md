@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest"
-description: "A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest"
+title: "Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest"
+description: "Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest"
 id: board-game-intervention-improves-preschool-mathematical-reasoning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest
+# Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -46,14 +46,14 @@ Quasi-experimental pretest-posttest control group study, 24 children aged 60–7
 
 
 ## Related Claims
-- [Change-score analysis corroborates the board-game intervention effect on mathematical reasoning](board-game-change-score-analysis-corroborates-effect.md) — related
-- [Board-game intervention effects are stronger for children with medium and high initial skill levels, becoming significant above a pretest score of about 73](board-game-effects-stronger-medium-high-initial-skill.md) — related
+- [Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores](board-game-change-score-analysis-corroborates-effect.md) — related
+- [The board-game classroom's advantage over the comparison classroom was larger for children with medium and high initial skill, becoming significant above a pretest score of about 73](board-game-effects-stronger-medium-high-initial-skill.md) — related
 - [A six-week Snakes and Ladders board-game intervention significantly improved overall hydration knowledge in 6–7-year-old children compared with a no-intervention control group](board-game-hydration-knowledge-gains-children.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related
 - [Board-game intervention gains are larger in the data analysis-probability subdimension than in the measurement subdimension](board-games-gains-larger-data-analysis-probability-than-measurement.md) — a narrower finding that bears on this claim
-- [The HBMR program improved preschool children's measurement, data analysis, and overall mathematical reasoning scores from pre-test to post-test](hbmr-improves-preschool-mathematical-reasoning.md) — related
+- [Ten preschoolers in the home-based HBMR program scored higher in measurement, data analysis, and overall mathematical reasoning at post-test than at pre-test](hbmr-improves-preschool-mathematical-reasoning.md) — related
 - [A 2-week iPad mathematical-apps intervention produced small, non-significant differences in kindergarten number-sense scores compared with traditional play-based activities](ipad-apps-small-nonsignificant-numeracy-gains-kindergarten.md) — related
 - [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related
-- [A 4-week computer game intervention produces significantly greater total gross motor development gains in preschool children than the standard curriculum](computer-games-gross-motor-gains-preschool.md) — related
+- [Preschool classes given a 4-week computer game intervention had higher teacher-rated gross motor scores, adjusted for pretest, than a class following the standard curriculum](computer-games-gross-motor-gains-preschool.md) — related
 - [A basic mathematical skills training program improves mathematical performance of preschool children at risk of mathematical disorder](basic-skills-program-improves-mathematical-performance-preschool.md) — related
 - [A basic mathematical skills training program improves quantitative reasoning of preschool children at risk of mathematical disorder](basic-skills-program-improves-quantitative-reasoning-preschool.md) — related

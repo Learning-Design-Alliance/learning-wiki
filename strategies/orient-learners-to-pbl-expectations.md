@@ -17,7 +17,7 @@ sources:
 # Orient learners to the expectations and active nature of PBL to prevent lower satisfaction
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The review attributes the single study reporting lower satisfaction with PBL to learner unfamiliarity with active formats, stating that this "highlights the importance of orienting learners to the expectations and active nature of PBL." Programs adopting PBL should therefore include an explicit orientation to the active, self-directed expectations of the format.
@@ -38,7 +38,6 @@ The review attributes the single study reporting lower satisfaction with PBL to 
 
 ## Claims
 
-- [PBL is associated with improved trainee satisfaction in PGME (8 of 12 reaction studies reported high satisfaction)](../claims/pbl-improves-resident-satisfaction.md) [+W]
 
 ## Related Strategies
 

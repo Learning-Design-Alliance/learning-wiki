@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups
-description: In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups
+title: "The author's impression was that students in the creative drama group interacted, listened and cooperated more, and with more enthusiasm, than the comparison groups; none of this was measured"
+description: "The author's impression was that students in the creative drama group interacted, listened and cooperated more, and with more enthusiasm, than the comparison groups; none of this was measured"
 id: creative-drama-group-more-interaction-enthusiasm
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# In the creative drama group, students interacted more intensely, listened more diligently, and showed more harmonious and enthusiastic behavior than in the comparison groups
+# The author's impression was that students in the creative drama group interacted, listened and cooperated more, and with more enthusiasm, than the comparison groups; none of this was measured
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -50,4 +50,3 @@ Authors' observational interpretation from the discussion section, not a tested 
 - [Creative drama instruction shows no statistically significant effect on retention of social studies knowledge five weeks after instruction](creative-drama-no-significant-retention-effect.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related
 - [The authors observed that CIRC students gained vocabulary, became more able to identify main ideas and references, and worked in an enjoyable, enthusiastic group climate](circ-observed-vocabulary-and-climate-gains.md) — related
-- The author attributes the speaking gains to increased enthusiasm, openness and reduced boredom under integrative teaching — related

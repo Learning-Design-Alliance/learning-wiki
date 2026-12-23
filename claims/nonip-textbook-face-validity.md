@@ -46,5 +46,4 @@ Face-validity assessment in which the authors surveyed introductory physics text
 
 
 ## Related Claims
-- NoNIP underwent expert validation through semi-structured interviews with two experts each in mathematics and physics — related
 - [Re-analysis of published studies through NoNIP reveals shared natures of negativity across different physics contexts](nonip-lens-on-published-studies.md) — related

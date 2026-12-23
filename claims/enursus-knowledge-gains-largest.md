@@ -47,4 +47,3 @@ Pre-post improvement percentages computed for the pooled sample of 267 nursing s
 ## Related Claims
 - [Nursing students' attitudes, knowledge, and skills regarding children's environmental health rose from pre-test to post-test after the e-NurSus Children intervention, in one uncontrolled pre-post study](enursus-children-improves-attitudes-knowledge-skills.md) — a broader claim this one bears on
 - [Pre-post gains differ by country: British students led on attitudes and skills before the intervention, Spanish students after](enursus-country-differences-gains.md) — related
-- Skills improved more in Spain while knowledge improved most in the United Kingdom — reports the opposite

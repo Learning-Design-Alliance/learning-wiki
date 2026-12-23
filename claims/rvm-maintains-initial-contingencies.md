@@ -67,4 +67,3 @@ Trial-level response extraction from Path a regions (Figure 6 supplements); the 
 - [Heat-intensity effects on pain, skin conductance, and pain-related brain signatures are similar whether participants are instructed about cue-outcome contingencies or not](heat-intensity-effects-pain-similar-across-groups.md) — related
 - [Prefrontal regions (VMPFC/OFC, DLPFC, DMPFC, sgACC) negatively mediate current cue effects on subjective pain, with no group moderation of mediation paths](prefrontal-negative-mediation-of-cue-effects-on-pain.md) — related
 - [Cue effects on pain reverse as contingencies change in both groups, with reversals larger in the Instructed Group but group differences not practically meaningful](cue-pain-effects-reverse-both-groups.md) — related
-- Heat-evoked skin conductance responses to medium heat track current cue contingencies and reverse without differing by group, but the analysis is limited by a small usable subsample — related

@@ -42,7 +42,7 @@ The review reports, citing Graesser et al. (2007), that "AutoTutor improves lear
 > "Based on more systematic research in at least a dozen experiments, Graesser et al. (2007) concluded that AutoTutor improves learning by nearly one letter grade compared with reading a textbook for an equivalent amount of time or in comparison with a pretest."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [AutoTutor yields average learning gains of 0.3 to 0.8 sigma compared to reading text for an equivalent amount of time](autotutor-learning-gains-0-3-to-0-8-sigma-vs-reading.md) — related

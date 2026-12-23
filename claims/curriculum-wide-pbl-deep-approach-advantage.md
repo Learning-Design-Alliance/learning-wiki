@@ -48,4 +48,3 @@ Vote-count comparison across implementation context in the review: for curriculu
 - [In an integrated curriculum, the PBL format produced no additional effect on deep approaches (total −0.03) compared with lectures, combining a direct negative effect (−0.18) with an indirect positive effect (0.15)](pbl-opposite-direct-indirect-effects-deep-approach.md) — related
 - [Problem-based learning has little effect on surface approaches to learning (average ES = .08), with eleven of 21 studies showing no effect](pbl-little-effect-surface-approach.md) — related
 - [Problem-based learning enhances deep approaches to learning with a small positive average effect size of .11, though the vote-count difference is not statistically significant](pbl-small-positive-effect-deep-approach.md) — related
-- Differences in PBL effects on deep and surface approaches cannot be explained by study quality — related

@@ -53,7 +53,6 @@ The report's headline experimental finding compares lottery-based charter middle
 - [A lottery-based randomized controlled trial of KIPP middle schools found statistically significant positive effects on state math and reading tests](kipp-rct-lottery-positive-effects.md) — reports the opposite
 - [Oversubscription is prevalent among charter middle schools, enabling lottery-based evaluation](oversubscribed-charter-middle-schools-prevalence.md) — related
 - [Charter schools, on average, show test-score impacts that are not substantially better or worse than conventional public schools](charter-schools-test-score-impacts-comparable-to-traditional-public-schools.md) — a broader claim this one bears on
-- Neither the hopes of voucher and charter supporters nor the fears of skeptics have been realized, per the authors' synthesis — a broader claim this one bears on
 - [More than 1,000 charter schools show gap-busting progress with achievement exceeding state averages](gap-busting-charter-schools-exceed-state-averages.md) — reports the opposite
 - [Charter middle schools' success in improving college outcomes was not related to their success in improving middle school achievement](charter-college-outcomes-unrelated-to-middle-school-achievement-gains.md) — related
 - [A national randomized study of the impacts of charter schools on student achievement was conducted (2003-2010), prepared for the U.S. Department of Education](first-national-randomized-study-charter-achievement.md) — a broader claim this one bears on

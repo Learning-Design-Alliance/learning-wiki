@@ -47,19 +47,14 @@ Harvest plot synthesis (Fig. 5) of 211 estimates of over-time change in inequali
 
 ## Related Claims
 - [No evidence that COVID-19 learning deficits differ between primary and secondary students](covid-deficits-no-grade-level-variation.md) — related
-- Inequality within schools increased after the 2020 school closures, with the Gini coefficient rising by 17% for mathematics and 20% for Dutch — a narrower finding that bears on this claim
 - [Remote learning exacerbated pre-pandemic disparities in no-credit grades for low-income students and students of color in grades 4-8, but within-school differences were small](cps-nocredit-disparities-exacerbated-remote-learning.md) — possibly the same claim (merge candidate)
 - [On average, students across most grades made reading and math gains during the 2020-21 pandemic-affected school year](covid-2020-21-average-gains-most-grades.md) — related
 - [Within-family fixed-effects analysis estimates the learning-loss gap between educational backgrounds at 60%](within-family-learning-loss-gap-60-percent.md) — a narrower finding that bears on this claim
-- Pandemic-era findings support the theory that COVID-19 left students behind academically across the board while worsening existing educational inequities — a broader claim this one bears on
-- Little attention has been paid to the undesirable consequences of indiscriminate AI application, including automation-driven socio-economic inequality — related
 - [Children from low-SES families were more negatively affected by COVID-19 school closures than children from high-SES families](covid-closures-low-ses-students-more-affected.md) — a narrower finding that bears on this claim
-- Estimated Covid-19 learning deficits are more pronounced in studies using experimental/quasi-experimental designs than in descriptive or correlational studies — related
 - [Teaching and learning conditions did not statistically significantly explain cross-national differences in the pandemic-related widening of the socio-economic performance gap](conditions-did-not-explain-socio-economic-gap-change.md) — related
 - [COVID-19 widened the socio-economic performance gap on average, deteriorating more among disadvantaged students, significantly in mathematics and science](covid-widened-socio-economic-performance-gap.md) — related
 - [The COVID-19 pandemic had small but statistically significant negative average effects on Dutch students' track recommendation (-0.068 levels) and seventh-grade track enrollment (-0.039 levels)](pandemic-small-negative-effects-track-recommendation-enrollment.md) — related
 - [The association between family SES and children's primary school performance remained stable over 95 years, with no systematic increasing or decreasing trend](ses-performance-association-stable-95-years.md) — related
 - [Pandemic-era emergency online learning produced mixed educational results that exacerbated existing inequities](pandemic-online-learning-exacerbated-inequities.md) — a broader claim this one bears on
 - [SES is negatively associated with children's cognitive and academic performance, leading to long-term educational and economic disparities](ses-negative-association-cognitive-academic.md) — related
-- Sweden's inclusive education practice shows negative trends toward increased segmentation of students with special educational needs based on socio-economic characteristics, especially migrants — related
 - [The track effect on math competence is more pronounced for low‐SES students (ATT = 0.269), who lag further behind their academic‐track peers](low-ses-track-effect-att-0269.md) — related

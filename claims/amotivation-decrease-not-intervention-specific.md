@@ -41,11 +41,11 @@ Mixed ANOVA on the SMS-28 amotivation subscale in the two-group study (N = 36). 
 > "Amotivation decreased signiﬁcantly over time (p < 0.001, η2 p = 0.65, 95% CI [0.40, 0.78]), indicating a general reduction across both groups. However, neither the group eﬀect (p = 0.42, η2 p = 0.019, 95% CI [0.00, 0.20]) nor the Time × Group interaction (p = 0.097, η2 p = 0.079, 95% CI [0.00, 0.25]) reached statistical signiﬁcance,"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed statistics cannot be right. Y-Balance control post-test is 104.32 in Table 2 (a bigger gain than the experimental group's) but 101.49 in the text. For intrinsic motivation to experience stimulation, both groups' means rise, yet time is reported as non-significant (partial eta squared 0.06) beside a large interaction (0.35), which those means rule out. For introjected regulation, partial eta squared 0.02 with 36 players gives p near 0.4, not 0.02 (text) or < 0.001 (Table 2).
 
 ## Related Claims
 - [Among high-GPA students, the short-term amotivation reduction was driven by low-Grit students, whose amotivation dropped by almost 40% at the first post-test](low-grit-students-drove-short-term-amotivation-drop.md) — related
 - [The growth mindset intervention reduced academic amotivation at 3 weeks post-test, but the reduction disappeared by the end of the semester](mindset-intervention-reduced-amotivation-short-term.md) — related
 - [The hybrid TPSR–gamification program did not significantly improve intrinsic motivation or reduce amotivation, and among extrinsic-motivation subscales only identified regulation showed a significant time × group interaction](no-motivation-change-hybrid-tpsr-gamification.md) — related
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
-- [An 8-week PMR plus mental imagery program produced greater improvements in Y-Balance dynamic postural control than regular handball training alone in cadet female players](pmr-imagery-improves-ybt-lq-handball.md) — related
+- [Cadet female handball players in a club given an 8-week PMR plus mental imagery program improved more on Y-Balance dynamic postural control than players in a comparison club doing regular training only](pmr-imagery-improves-ybt-lq-handball.md) — related

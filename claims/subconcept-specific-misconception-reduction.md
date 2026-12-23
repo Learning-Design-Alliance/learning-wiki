@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Misconception reduction varied by free-fall sub-concept: narrative feedback worked best for size, shape and acceleration; realistic video for acceleration and drag; modules for weight and acceleration"
-description: "Misconception reduction varied by free-fall sub-concept: narrative feedback worked best for size, shape and acceleration; realistic video for acceleration and drag; modules for weight and acceleration"
+title: "The largest drops in free-fall misconceptions differed by sub-concept: size, shape and acceleration in narrative feedback classes, acceleration and drag in video classes, weight and acceleration in module classes"
+description: "The largest drops in free-fall misconceptions differed by sub-concept: size, shape and acceleration in narrative feedback classes, acceleration and drag in video classes, weight and acceleration in module classes"
 id: subconcept-specific-misconception-reduction
 status: review
 generated:
@@ -44,17 +44,17 @@ sources:
     rigour: 1
 ---
 
-# Misconception reduction varied by free-fall sub-concept: narrative feedback worked best for size, shape and acceleration; realistic video for acceleration and drag; modules for weight and acceleration
+# The largest drops in free-fall misconceptions differed by sub-concept: size, shape and acceleration in narrative feedback classes, acceleration and drag in video classes, weight and acceleration in module classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Narrative feedback was more effective for the size, shape, and acceleration sub-concepts of free-falling objects. [→ Abdul Halim 2021](#abdul-halim-2021)
-`q2 i?` Realistic video was effective for the acceleration and drag force sub-concepts. [→ Abdul Halim 2021 (2)](#abdul-halim-2021-2)
-`q2 i?` The e-learning module was effective for the weight and acceleration sub-concepts. [→ Abdul Halim 2021 (3)](#abdul-halim-2021-3)
-`q2 i?` Misconception percentage reduction in the free-fall acceleration sub-concept was suitable for all treatment types. [→ Abdul Halim 2021 (4)](#abdul-halim-2021-4)
+`q2 i?` In narrative feedback classes, misconceptions fell most on the size, shape, and acceleration sub-concepts of free-falling objects. [→ Abdul Halim 2021](#abdul-halim-2021)
+`q2 i?` In realistic video classes, misconceptions fell on the acceleration and drag force sub-concepts. [→ Abdul Halim 2021 (2)](#abdul-halim-2021-2)
+`q2 i?` In e-learning module classes, misconceptions fell on the weight and acceleration sub-concepts. [→ Abdul Halim 2021 (3)](#abdul-halim-2021-3)
+`q2 i?` Misconceptions about free-fall acceleration fell under all three treatments. [→ Abdul Halim 2021 (4)](#abdul-halim-2021-4)
 
 ## Evidence
 
@@ -64,7 +64,7 @@ Abdul Halim, Elmi Mahzum, Muhammad Yacob, Irwandi Irwandi, Lilia Halim. (2021). 
 
 `q2 · i?` · `causal · r1`
 
-Item analysis of the three-tier diagnostic test (N = 281) by free-fall sub-concept; narrative feedback was "more effective in reducing the percentage of misconception in the sub-concept of size, shape, and acceleration".
+Descriptive item analysis of the three-tier diagnostic test (N = 281) by free-fall sub-concept, comparing non-randomised classes from different majors without a statistical test; narrative feedback was "more effective in reducing the percentage of misconception in the sub-concept of size, shape, and acceleration".
 
 > "the type of narrative feedback treatment was more effective in reducing the percentage of misconception in the sub-concept of size, shape, and acceleration of free-falling objects."
 
@@ -99,9 +99,8 @@ Across the item analysis, "the misconception percentage reduction in the free-fa
 > "The data in Table 4 also showed that the misconception percentage reduction in the free-fall acceleration sub-concept was suitable for all treatment types."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The "contribution of treatment" figures (85.5%, 69.23%, 69.47%) are squared correlations of normalised gain with posttest score, which cannot show causation; the abstract ranks modules second and video third while the discussion and conclusion rank video second; class allocations are described inconsistently (narrative feedback in Phys. 4-6, yet Phys. 6 belongs to the chemistry group and Phys. 9 receives no stated treatment).
 
 ## Related Claims
-- [Narrative feedback reduced misconception percentage in free-fall motion more effectively than realistic video and e-learning modules](narrative-feedback-most-effective-misconception-reduction.md) — a broader claim this one bears on
-- [Realistic video of free fall in a vacuum reduced misconception, raising understanding by around 33% from pretest scores](realistic-video-vacuum-misconception-reduction.md) — related
-- [Treatment contributed most to posttest scores under narrative feedback (about 85.5%), with similar contributions for realistic video (69.47%) and e-learning modules (69.23%)](treatment-contribution-to-posttest-scores.md) — related
+- [Classes given narrative feedback on a free-fall pretest showed a larger drop in misconceptions than classes given a realistic video or an e-learning module, in descriptive results](narrative-feedback-most-effective-misconception-reduction.md) — a broader claim this one bears on
+- [After students watched a realistic video of free fall in a vacuum, their understanding of free fall was about 33% higher than at pretest](realistic-video-vacuum-misconception-reduction.md) — related

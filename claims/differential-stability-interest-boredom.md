@@ -46,10 +46,8 @@ Stability paths from the 2-variable latent cross-lagged models. In the combined 
 
 ## Related Claims
 - [Latent boredom means increased and latent interest means declined from grade 5 to grade 8 in both domains](boredom-increases-interest-declines-grades-5-8.md) — related
-- Epistemic emotions showed no significant carry-over (autoregressive) stability from one course session to the next, except boredom after session type was included. — reports the opposite
 - [Higher earlier interest is associated with later decreases in boredom across grades 5–8, at every wave in mathematics and all but the last in German](earlier-interest-predicts-lower-later-boredom.md) — related
 - [Achievement rank-order stability is high across primary school, with written-language stability (β = 0.62–0.75) exceeding mathematics stability (β = 0.38–0.45)](high-achievement-stability-primary-school.md) — related
 - [Mathematics enjoyment decreases and boredom increases from first to third grade, while mean enjoyment stays fairly high and boredom low](enjoyment-decreases-boredom-increases-grades-1-3.md) — related
 - [TSE and burnout levels are autoregressively stable: current levels predict future levels of the same construct](tse-burnout-autoregressive-stability.md) — related
-- Negative emotions, particularly anxiety and boredom, show greater day-to-day stability than positive emotions and anger during exam preparation — related
 - [Achievement goal endorsement shows high rank-order stability (differential continuity) across a sequence of course exams](achievement-goals-high-differential-continuity.md) — related

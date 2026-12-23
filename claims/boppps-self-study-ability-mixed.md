@@ -64,5 +64,5 @@ Random-effects pooling of three studies (607 participants) with dichotomous self
 
 
 ## Related Claims
-- [BOPPPS teaching improves learning initiative compared with traditional teaching](boppps-improves-learning-initiative.md) — related
-- [BOPPPS teaching improves learning retention skills compared with traditional teaching](boppps-improves-learning-retention.md) — related
+- [Learning initiative was higher with BOPPPS than with traditional teaching in a review of mostly non-randomised studies](boppps-improves-learning-initiative.md) — related
+- [Learning retention skills were higher with BOPPPS than with traditional teaching in two pooled studies, in a review of mostly non-randomised studies](boppps-improves-learning-retention.md) — related

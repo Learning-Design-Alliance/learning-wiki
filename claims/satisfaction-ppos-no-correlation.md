@@ -47,4 +47,3 @@ Spearman rank-order correlations between satisfaction and PPOS scores among 106 
 ## Related Claims
 - [Linear virtual patients and student role-plays produce equivalent patient-centered attitudes (PPOS) in third-year medical students](linear-vps-roleplay-equivalent-ppos-attitudes.md) — related
 - [Students report higher satisfaction with role-play than with linear virtual patients](roleplay-higher-satisfaction-than-virtual-patients.md) — related
-- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related

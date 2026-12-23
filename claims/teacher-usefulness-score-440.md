@@ -47,4 +47,3 @@ Product usefulness questionnaire completed by 30 teacher respondents, scored str
 ## Related Claims
 - [The learning-style database classroom-management application is rated very feasible on technical and content aspects in beta testing.](learning-style-dbms-app-very-feasible.md) — related
 - [Teachers rate the INSIGHT training as highly helpful and relevant for lesson planning and instructional design across disciplines, school types, and grade levels](insight-rated-helpful-relevant-lesson-planning.md) — related
-- Teachers rated ChatGPT as improving lesson-planning efficiency, especially reducing planning time (average 4.2 on a 5-point scale) — related

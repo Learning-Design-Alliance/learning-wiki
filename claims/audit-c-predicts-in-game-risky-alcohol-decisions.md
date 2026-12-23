@@ -47,5 +47,5 @@ Structural equation model analysis of a one-group pretest-posttest quasi-experim
 ## Related Claims
 - [AUDIT-C did not significantly predict time spent playing the serious game](audit-c-no-effect-on-game-time.md) — related
 - [In a serious game, longer game time was associated with greater self-reported enjoyment while risky alcohol decisions were associated with lower self-reported enjoyment in a one-group pre-post study](game-time-and-risky-decisions-predict-enjoyment.md) — related
-- [Game enjoyment mediates the effects of game time and risky alcohol decisions on intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — related
+- [In a one-group study, game enjoyment statistically mediated the associations of game time and risky alcohol decisions with intention to drink less and drinking refusal self-efficacy](enjoyment-medies-in-game-factors.md) — related
 - [Game enjoyment predicts increases from pregame to postgame in intention to drink less and drinking refusal self-efficacy](enjoyment-predicts-postgame-alcohol-outcomes.md) — related

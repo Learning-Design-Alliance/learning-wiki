@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management"
-description: "Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management"
+title: "Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills"
+description: "Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills"
 id: self-discipline-and-delivery-moderate-flipped-efficacy
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management
+# Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q1`
@@ -57,7 +57,7 @@ Authors' synthesis of opposing studies on video pre-reading, concluding that eff
 > "We conclude that these opposing views suggest that the effectiveness of pre-reading activities may depend on the mode of delivery and the specific instructional strategies used."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 4 and 5 give N = 58 for Format A and N = 58 for Format B (20, 29 and 9 per level in each), but only 58 students took part, 30 in one format and 28 in the other; and p = .013 is called non-significant.
 
 ## Related Claims
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](large-virtual-class-instructional-content-control.md) — related

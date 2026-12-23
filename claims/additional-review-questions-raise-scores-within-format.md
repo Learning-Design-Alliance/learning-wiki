@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Additional review questions raised exam scores within the same class format
-description: Additional review questions raised exam scores within the same class format
+title: "Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format"
+description: "Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format"
 id: additional-review-questions-raise-scores-within-format
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Additional review questions raised exam scores within the same class format
+# Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
@@ -83,7 +83,7 @@ Chi-squared comparison of review coverage across the two flipped offerings: "onl
 
 
 ## Related Claims
-- [Repeated review raised exam scores by about a letter grade, with an exception on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — a broader claim this one bears on
+- [Students scored about a letter grade higher on exam questions linked to review or quiz questions than on unreviewed questions, except on the first exam](repeated-review-raises-exam-scores-letter-grade.md) — a broader claim this one bears on
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — a broader claim this one bears on
 - [Flipped and lecture sections with equivalent review questions had similar exam averages in a randomized trial](rct-equivalent-review-flipped-lecture-similar-exam-averages.md) — related
 - [No significant interaction between class format and repeated review on exam scores](no-format-review-interaction-exam-scores.md) — related

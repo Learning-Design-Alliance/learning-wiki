@@ -42,7 +42,7 @@ Formal subgroup-difference test across the two construct-specific random-effects
 > "The test for subgroup differences indicated a statistically significant difference between the two outcome domains (Q = 7.78, df = 1; p = 0.005), with a larger pooled effect observed for procedural/technical outcomes"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The domain-difference test is printed as Q = 7.78, p = 0.005, but the two printed estimates (0.43, 95% CI 0.20 to 0.66; 0.90, 95% CI 0.43 to 1.37) give Q of about 3.1, p of about 0.08. Whether the procedural effect is significantly larger is therefore doubtful.
 
 ## Related Claims
 - [Exploratory subgroup analyses suggest larger pooled VR effects for residents (SMD = 1.06) than students (SMD = 0.37), but this is confounded by outcome-domain distribution](vr-subgroup-residents-students-exploratory.md) — related

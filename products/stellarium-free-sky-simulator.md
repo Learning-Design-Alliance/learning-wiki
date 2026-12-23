@@ -32,7 +32,7 @@ Stellarium is free, open-source planetarium software developed by the Stellarium
 -
 
 ## Key Sources
-- Alejandro Gangui; Esteban Dicovskiy; Maria C. Iglesias. (2013). A dimensão espacial das fases da Lua: contribuições para uma proposta de ensino. https://scholar.google.com
+- Alejandro Gangui; Esteban Dicovskiy; Maria C. Iglesias. (2013). A dimensão espacial das fases da Lua: contribuições para uma proposta de ensino. [doi:10.48550/arXiv.1505.03186](https://doi.org/10.48550/arXiv.1505.03186)
 - Oliveira, A.M., Kemeicik, C., Monteiro, A.C.T., Benincá, T.S., Mattos, C.D.S., Schmidt, G.L. (2020). Sequências didáticas para o ensino de Astronomia utilizando o Stellarium. Cadernos de Astronomia. https://arxiv.org/abs/2008.01157v1. [doi:10.48550/arxiv.2008.01157](https://doi.org/10.48550/arxiv.2008.01157)
 - Lee, Annette S., Maryboy, Nancy, Begay, David, Buck, Wilfred, Catricheo, Yasmin, Hamacher, Duane, Holbrook, Jarita, Kimura, Ka'iu, Knockwood, Carola, Painting, Te Kahuratai, Varguez, Milagros. (2020). Indigenous Astronomy – Best Practices and Protocols for Including Indigenous Astronomy in the Planetarium Setting. IPS Conference Publication – August 3, 5, 7, 2020 – Indigenous Astronomy Working Group. https://www.ips-planetarium.org/
 - Jarita Holbrook, University of the Western Cape. (2020). Teaching Cultural Astronomy to Undergraduates with an Interdisciplinary Frame. Submitted to Proceedings of SEAC2019, BAR International Series.

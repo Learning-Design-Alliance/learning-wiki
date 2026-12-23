@@ -46,12 +46,5 @@ Latent class analysis of all 2017 roadblock item responses across administrators
 
 
 ## Related Claims
-- Managing resources under student-based budgeting was the single most challenging roadblock CPS administrators reported since 1992, with 66 percent rating it a significant or complete roadblock in 2017 — related
-- Principals most commonly cited time for teacher planning, difficulty removing poor teachers, community social problems, apathetic parents, test-score pressure, and problem students as roadblocks — related
-- The same four roadblocks to school improvement topped principals' rankings across ten years of surveys, with subgroup contrasts in emphasis — related
 - [Dot voting produced no single dominant category; teachers collectively prioritized motivation and buy-in, removing roadblocks, and building resilience](dot-voting-three-priorities-persistence.md) — related
-- Human-resource roadblocks rose sharply from 2009 to 2017: difficulty removing poor teachers increased from 39 to 48 percent, and concern over recruiting and hiring the right teachers nearly quadrupled from 12 to 44 percent — related
-- Charter administrators reported greater difficulty recruiting and hiring teachers and much higher teacher turnover, but far less difficulty removing poor teachers, than non-charter administrators in 2017 — related
 - [Mistrust between teachers and parents remained a low-level roadblock in 2017, while lack of parental support had grown as a top roadblock for almost one-third of administrators](parent-support-roadblock-grew-trust-low.md) — related
-- Administrators reporting social problems in the school's community as a top roadblock grew from 31 percent in 2009 to 43 percent in 2017 — related
-- Latent class analysis of 641 higher education students' survey responses identifies four distinct classes of feedback experience — related

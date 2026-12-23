@@ -56,8 +56,5 @@ Post-workshop satisfaction survey of the 109 participants using a 5-point Likert
 - [Students reported satisfaction with workshop content and facilitation and planned to use session materials to study for Step 1](workshop-satisfaction-and-step1-study-intent.md) — related
 - [Participants rated the training highly relevant and reported clear objectives and applicability to practice](training-rated-relevant-and-applicable.md) — related
 - [Participating veterinarians rated MI skills as highly relevant to their work and reported high satisfaction with the training programme](veterinarians-rate-mi-training-relevant-satisfying.md) — related
-- Learners reported high satisfaction, rating the simulation 97% relevant, 97% effective, and 90% high quality — related
 - [Intervention students reported very high satisfaction with the gamified program](high-satisfaction-gamified-program.md) — related
 - [Students rated educational workshops the most desired program development, above higher stipends](konkoly-survey-workshops-most-wanted.md) — related
-- Participants rated the Difficult Conversations Workshop very positively, between 5.8 and 6.0 on a 6.0 scale — related
-- All 14 tested clinicians were very or extremely satisfied with StrokEngine's layout/organization, content quality and clinical relevance, and stated they were likely to use it in the future — a narrower finding that bears on this claim

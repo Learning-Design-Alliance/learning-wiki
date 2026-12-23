@@ -22,7 +22,7 @@ An eight-week, 24-session preschool mindfulness programme developed for delivery
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)](../claims/sbmp-improves-school-readiness-interaction.md) [+M]
+- [Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)](../claims/sbmp-improves-school-readiness-interaction.md) [+M]
 - [A trained classroom teacher delivering the mindfulness program achieved outcomes comparable to researcher-led implementation, with no significant difference between the two conditions](../claims/teacher-led-comparable-to-researcher-led.md) [+M]
 
 ## Related Products and Programmes

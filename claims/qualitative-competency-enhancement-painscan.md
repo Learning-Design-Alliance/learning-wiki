@@ -50,5 +50,5 @@ In the embedded descriptive qualitative study using semi-structured interviews w
 - [Nurses identify supervision, engagement, and content-coverage limitations of PainScan training](painscan-limitations-supervision-engagement-content.md) — related
 - [PainScan training produces superior pain assessment skill development compared to on-site training](painscan-superior-skill-development-vs-onsite.md) — related
 - [Both PainScan and on-site training significantly improve pain assessment skill within groups](both-training-modes-improve-pain-assessment-skill.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Educational programs and workshops improve the professional competences of Mental Health Nurses](educational-programs-improve-mhn-competences.md) — a broader claim this one bears on

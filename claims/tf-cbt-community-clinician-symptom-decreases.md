@@ -46,6 +46,5 @@ Pre-post repeated-measures analysis of 156 clients completing fidelity-monitored
 
 ## Related Claims
 - [Treatment fidelity moderates child-reported PTSD outcomes in TF-CBT, with higher fidelity associated with greater PTSD symptom decrease](fidelity-moderates-child-ptsd-outcomes.md) — related
-- Greater depression improvements occur among older youth, and most other clinician and child characteristics are unrelated to TF-CBT outcomes — related
 - [Most community clinicians in an underserved rural region complete LC training, and about half meet rigorous fidelity-based rostering criteria within the study period](lc-training-roster-completion-rates.md) — related
 - [Demonstrated clinician performance and client outcomes from the pilot and subsequent cohorts led to recurring state legislative funding for statewide dissemination of evidence-based treatments](outcomes-evidence-led-legislative-funding.md) — related

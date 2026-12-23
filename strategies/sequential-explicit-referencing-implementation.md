@@ -43,7 +43,7 @@ Two of the article's hypotheses double as implementable design recommendations: 
 ## Claims
 
 - [A concreteness fading progression that becomes more idealized produced more correct transfer problems than the reverse order in Fyfe et al. (2015), per the review](../claims/fading-order-more-idealized-better-transfer.md) [+W]
-- [Multi-stage concreteness fading progressions produce better transfer than instruction with a single representation, per studies the review reports](../claims/fading-progression-beats-single-representation.md) [+W]
+- [A two-stage concreteness fading progression produced better transfer than a single representation in one study the review reports, while generic-only instruction did better in another](../claims/fading-progression-beats-single-representation.md) [+W]
 
 ## Related Strategies
 

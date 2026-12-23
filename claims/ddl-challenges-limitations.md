@@ -46,5 +46,4 @@ The article synthesizes challenges reported across studies (Liu & Lei 2017; Boul
 
 ## Related Claims
 - [Sufficient training time led to better vocabulary acquisition results in DDL programs for secondary students](ddl-secondary-training-time.md) — a narrower finding that bears on this claim
-- Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related

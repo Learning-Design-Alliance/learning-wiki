@@ -83,5 +83,5 @@ The same Tukey post hoc comparisons "reveals no significant difference between t
 
 
 ## Related Claims
-- [A computer-supported collaborative inquiry lesson series improved secondary students' climate-change conceptual knowledge and inquiry skills across design iterations](cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) — a broader claim this one bears on
+- [Secondary students' climate-change knowledge and inquiry skills rose from before to after a computer-supported collaborative inquiry lesson series](cscl-lesson-series-improves-climate-knowledge-inquiry-skills.md) — a broader claim this one bears on
 - [In iteration 2, when students adjusted their inquiry output after formative peer assessment, the quality of all output types improved significantly, most substantially for research conclusions](peer-assessment-adjustments-improve-inquiry-output-quality.md) — related

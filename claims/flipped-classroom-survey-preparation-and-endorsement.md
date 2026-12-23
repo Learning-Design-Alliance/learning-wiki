@@ -45,7 +45,6 @@ Post-flipped-classroom survey completed by 127 of 158 students (80.4%); 98.4% at
 
 
 ## Related Claims
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
 - [About two thirds of surveyed students preferred the flipped classroom approach over conventional teaching](flipped-classroom-two-thirds-preference-physiotherapy.md) — reports the opposite
 - [Majorities of flipped-classroom students reported increased workload and fragmented knowledge delivery](flipped-workload-fragmented-concerns.md) — related

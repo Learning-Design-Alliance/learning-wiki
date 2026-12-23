@@ -101,7 +101,7 @@ The three facts that most change the decision:
 | Scarce facilitator time (volunteers, a busy shift, a tutor who checks in briefly) | For fact learning, skip marking individual answers; give a reference answer for self-checking and use the check-in to model one answer | [The quality of elaborative-interrogation answers had little effect on retention; even failed or inadequate why-answers facilitated learning relative to reading](../claims/response-quality-little-effect-on-elaborative-interrogation-retention.md) [~M] (science facts; not shown for procedures) |
 | A fixed short time budget, or a single session only | Elaborate only the five to ten statements that matter most; plan about 20 minutes for 10 prompts with one modelled answer; do not claim retention from one session | [Elaborative interrogation increased perceived difficulty and time spent with the lesson](../claims/elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) [~M]; minutes are an untested proposal |
 | High stakes, with an unaided test of the same content soon | Pair elaboration with retrieval: answer the why-prompt, then later recall the statement without the text; prefer retrieval over map-building when time is matched | [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](../claims/concept-mapping-improves-learning.md) [~M]; [Whether prompting students to construct explanations during retrieval adds benefit beyond initial free recall is mixed across studies](../claims/adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) [~M] |
-| Learners with low confidence or low literacy | Choose familiar passages; let answers be spoken; give a sentence frame ("This is true because…"); tell them a partial answer still helps | [Elaborative processing of prose enhances later retrievability, accounting for roughly 30% of variance in one-month recall when original learning is controlled](../claims/elaborative-processing-enhances-retrieval.md) [+M] (replicated with less able middle-school students); frames are an untested proposal |
+| Learners with low confidence or low literacy | Choose familiar passages; let answers be spoken; give a sentence frame ("This is true because…"); tell them a partial answer still helps | [With original learning equated, students better recalled passages that drew on more prior knowledge a month later, which the author attributes to elaborative processing](../claims/elaborative-processing-enhances-retrieval.md) [+M] (replicated with less able middle-school students); frames are an untested proposal |
 | Whole-class mathematics discussion | When a student offers a formula, ask them to show the structure it stands for, then reconnect it to the formula | [Explicitly unfolding higher-order contributions into lower-order concept elements produces deeper conceptual learning opportunities than jumping directly to procedure](../claims/unfolding-knowledge-elements-produces-deeper-conceptual-learning-opportunities.md) [+M] (qualitative; learning opportunity, not measured learning) |
 | The brief names its own routine, prompt, rubric or categories (its own question stems, a reading log, a check-in) | Keep the named routine and its categories; change only what the evidence says matters: attach one why-prompt to specific statements, and add one modelled answer | untested proposal (wave lessons) |
 | The brief reports an error learners actually made | Use the wrong answer as a contrast: put a why-prompt on the correct statement beside the common wrong one | untested proposal |
@@ -173,7 +173,7 @@ Immediate recall, delayed recall, explanation and transfer are separate claims; 
 
 - [Elaborating with relevant prior knowledge yielded significantly higher immediate recall than elaborating without relevant prior knowledge](../claims/elaboration-with-prior-knowledge-beats-elaboration-without.md) [+W]
 - [Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations](../claims/closed-book-no-delayed-posttest-added-value.md) [-W]
-- [Anticipatory self-explanation prompts benefited higher-prior-knowledge apprentices on diagnostic strategy description scores, whereas retrospective prompts benefited lower-prior-knowledge apprentices](../claims/prior-knowledge-moderates-prompt-direction-strategy-description.md) [~W]
+- [Anticipatory self-explanation prompts led to larger gains in diagnostic strategy description scores than retrospective prompts for apprentices with higher prior knowledge](../claims/prior-knowledge-moderates-prompt-direction-strategy-description.md) [~W]
 - [Elaboration during the problem-based discussion had no significant main effect on immediate or delayed recall](../claims/no-main-effect-of-elaboration-on-recall.md) [-W]
 - [Prompted and control groups show no significant differences in separative elaborations within domains or in additions](../claims/no-prompt-effect-within-domain-elaborations-additions.md) [-W]
 - [Quality of self-generated examples correlated with knowledge transfer and perceived learning control but not with knowledge retention](../claims/example-quality-correlates-transfer-control.md) [~W]
@@ -334,7 +334,7 @@ Elaboration works because it changes how information is encoded and organized. A
 - [Explicitly unfolding higher-order contributions into lower-order concept elements produces deeper conceptual learning opportunities than jumping directly to procedure](../claims/unfolding-knowledge-elements-produces-deeper-conceptual-learning-opportunities.md) [+M]
 - [Passage Familiarity Correlates With Recall](../claims/passage-familiarity-correlates-with-recall.md) [+M]
 - [Cohesion No Effect Delayed Recall](../claims/cohesion-no-effect-delayed-recall.md) [~M]
-- [Elaborative processing of prose enhances later retrievability, accounting for roughly 30% of variance in one-month recall when original learning is controlled](../claims/elaborative-processing-enhances-retrieval.md) [+W]
+- [With original learning equated, students better recalled passages that drew on more prior knowledge a month later, which the author attributes to elaborative processing](../claims/elaborative-processing-enhances-retrieval.md) [+W]
 
 ## Related Principles
 
@@ -617,7 +617,7 @@ This principle holds that presenting information students already have some know
 
 - [Passage Familiarity Correlates With Recall](../claims/passage-familiarity-correlates-with-recall.md) [+M]
 - [Cohesion No Effect Delayed Recall](../claims/cohesion-no-effect-delayed-recall.md) [~M]
-- [Elaborative processing of prose enhances later retrievability, accounting for roughly 30% of variance in one-month recall when original learning is controlled](../claims/elaborative-processing-enhances-retrieval.md) [+W]
+- [With original learning equated, students better recalled passages that drew on more prior knowledge a month later, which the author attributes to elaborative processing](../claims/elaborative-processing-enhances-retrieval.md) [+W]
 
 ## Related Principles
 - 

@@ -43,13 +43,13 @@ Experiment 1's second finding: rather than position mattering, "individuals lear
 > "The first experiment showed thatthe position of the faded steps did notinfluence learning outcomes; instead,individuals learned most about those principlesthat were faded."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 
 - [Fading support promotes the transfer of responsibility from instructor to learner.](fading-support-promotes-transfer-of-responsibility.md) — the general claim this finding bears on, with the studies behind it
 
 - [Successively fading out worked solution steps is effective for facilitating the transition from learning from worked examples to problem solving, compared to example-problem pairs](fading-worked-steps-facilitates-example-to-problem-transition.md) — the general claim this finding bears on, with the studies behind it
-- [Faded steps were hypothesized to trigger specific self-explanation activities, tested via think-aloud protocols in Experiment 2](faded-steps-hypothesized-trigger-self-explanations.md) — related
 - [The position of faded worked solution steps did not influence learning outcomes in Experiment 1](faded-step-position-no-learning-outcome-effect.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [A conference paper reports that, in McNeil and Fyfe (2012), undergraduates taught with concreteness fading outperformed those taught in generic or concrete conditions](fading-condition-outperformed-generic-and-concrete.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores
-description: Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores
+title: "Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions"
+description: "Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions"
 id: fc-higher-final-exam-score-physiology
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores
+# Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q3 i?` Total final exam scores were significantly higher in the flipped classroom group than in the traditional teaching group. [→ Lu C 2023](#lu-c-2023)
 `q3 i?` Objective-question scores were significantly higher in the flipped classroom group than in the traditional teaching group. [→ Lu C 2023 (2)](#lu-c-2023-2)
-`q3 i?` Subjective-question scores were significantly higher in the flipped classroom group than in the traditional teaching group. [→ Lu C 2023 (3)](#lu-c-2023-3)
+`q3 i?` Subjective-question scores were higher in the flipped classroom group than in the traditional teaching group; the article reports P < 0.05, but its printed means and standard errors give p of about 0.08. [→ Lu C 2023 (3)](#lu-c-2023-3)
 
 ## Evidence
 
@@ -75,12 +75,12 @@ Lu C, Xu J, Cao Y, Zhang Y, Liu X, Wen H, Yan Y, Wang J, Cai M, Zhu H. (2023). E
 
 `q3 · i?` · `causal · r2`
 
-Subjective-question sub-score from the same randomized comparison: "the stu- dents of flipped classroom also had higher subjective question scores than that of traditional teaching group. (42.67 ± 0.75 vs. 40.74 ± 0.78, P < 0.05".
+Subjective-question sub-score from the same randomized comparison: "the stu- dents of flipped classroom also had higher subjective question scores than that of traditional teaching group. (42.67 ± 0.75 vs. 40.74 ± 0.78, P < 0.05". The values are means ± SEM, which give t = 1.78 and p of about 0.08.
 
 > "the stu- dents of flipped classroom also had higher subjective question scores than that of traditional teaching group. (42.67 ± 0.75 vs. 40.74 ± 0.78, P < 0.05)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 significance marks do not fit its means and SEMs: subjective score 42.67 (0.75) vs 40.74 (0.78) gives t = 1.78, p of about 0.08 (printed P < 0.05); objective score gives p of about 0.014 (printed P < 0.01).
 
 ## Related Claims
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — possibly the same claim (merge candidate)

@@ -46,5 +46,3 @@ Data were collected from 80 high-school students from three different classes, e
 
 
 ## Related Claims
-- Student ball speed showed only very weak (if any) correlation with personal characteristics such as height (r² = 0.09) — related
-- Back-hand shows the largest average deviation from the median, indicating the least stable speed, while medium slant shows the least deviation in the one-minute test — related

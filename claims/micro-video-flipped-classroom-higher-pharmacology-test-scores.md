@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching
-description: Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching
+title: "Pharmacology students in a micro-video flipped class scored higher on theory tests than a parallel class taught traditionally"
+description: "Pharmacology students in a micro-video flipped class scored higher on theory tests than a parallel class taught traditionally"
 id: micro-video-flipped-classroom-higher-pharmacology-test-scores
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Flipped classroom based on micro-video class produced significantly higher pharmacology theory test scores than traditional teaching
+# Pharmacology students in a micro-video flipped class scored higher on theory tests than a parallel class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -35,7 +35,7 @@ Wu Y-Y, Liu S, Man Q, Luo F-L, Zheng Y-X, Yang S, Ming X and Zhang F-Y (2022) Ap
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental comparison of two parallel classes (73 experimental, 85 control) taught by the same teacher with the same content; independent sample T-test on theory test scores. The experimental group mean was "signiﬁcantly higher than those of the control group". No effect size printed.
+Quasi-experimental comparison of two parallel classes (73 experimental, 85 control) taught by the same teacher with the same content; independent sample T-test on theory test scores from in-class quizzes of about 10 choice questions per content unit. The experimental group mean was "signiﬁcantly higher than those of the control group". No effect size printed.
 
 > "the average test score of experimental group (88.62 ± 2.65) was signiﬁcantly higher than those of the control group (81.29 ± 2.79) (P < 0.05)"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Year-averaged classroom observation scores provided only modest reliability for identifying teachers needing support, and dimension-level differences were too unreliable to signal specific areas for improvement
-description: Year-averaged classroom observation scores provided only modest reliability for identifying teachers needing support, and dimension-level differences were too unreliable to signal specific areas for improvement
+title: "Year-averaged classroom observation scores gave some reliable information on which teachers needed support, but single observations and dimension-level differences were too unreliable to guide improvement"
+description: "Year-averaged classroom observation scores gave some reliable information on which teachers needed support, but single observations and dimension-level differences were too unreliable to guide improvement"
 id: observation-scores-limited-reliability-dimensions
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Year-averaged classroom observation scores provided only modest reliability for identifying teachers needing support, and dimension-level differences were too unreliable to signal specific areas for improvement
+# Year-averaged classroom observation scores gave some reliable information on which teachers needed support, but single observations and dimension-level differences were too unreliable to guide improvement
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`

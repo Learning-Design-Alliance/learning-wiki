@@ -45,13 +45,12 @@ Wilcoxon Signed Rank test on the experimental group's (n = 17) pre- and post-adm
 
 
 ## Related Claims
-- Weekly journal writing as a self-assessment technique significantly increased Iranian EFL learners' intrinsic motivation over a semester — related
 - [The podcast group significantly outperformed the control group on the listening comprehension post-test](podcast-group-outperformed-control-listening-posttest.md) — related
 - [Participants held predominantly positive perceptions of podcasts as learning tools](positive-learner-perceptions-podcasts.md) — related
 - [Listening to podcasts improved EFL students' self-regulation more than listening to radio programs](podcasts-improved-efl-self-regulation.md) — related
 - [Interviewed learners unanimously perceived improvement in their listening comprehension and valued podcasts as a supplementary tool](interview-themes-listening-achievement-supplementary.md) — related
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
-- [Higher episode completion (>50%) is independently associated with greater learning gain, and the centre effect on gain is mediated by engagement](podcast-dose-response-learning-gain.md) — related
+- [Medical students who reported listening to more than half of six AI revision podcasts gained more from pre-test to post-test, after adjusting for baseline score and centre](podcast-dose-response-learning-gain.md) — related
 - [Content Acquisition Podcasts produced significantly higher posttest scores than textbook-based instruction for preservice teachers](caps-experiment-higher-posttest-preservice-teachers.md) — related
 - [Mobile podcast-based listening practice reduces EFL learners' listening anxiety more than desktop computer-based practice](mobile-podcasts-reduce-listening-anxiety.md) — related
 - [A substantial minority of students report podcasts are less engaging and reduce motivation to complete teaching](podcasts-less-engaging-than-lectures.md) — reports the opposite

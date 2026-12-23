@@ -48,5 +48,4 @@ One-way ANOVAs across the four occupied representational levels (E1A-E3) in the 
 - [Children recognize correct spellings better than they can produce them, supporting multiple representations in spelling](recognition-exceeds-spelling-production.md) — related
 - [Spelling accuracy increases across Nunes et al. stages, with main steps from stage 1 to 2 and stage 3 to 5](spelling-accuracy-increases-across-stages.md) — related
 - [Some children show multiple co-existing representational levels and within-domain inconsistency in applying the -ed rule](multiple-representations-within-domain-inconsistency.md) — related
-- Children's spelling justifications can be coded into RR-model representational levels, with E1 splitting into phonological (E1A) and morphological (E1B) sub-levels — related
 - [Nunes et al. spelling stages map onto RR representational levels: stage 2 with E1A, stage 3 with E1B, and stages 4-5 with E2 and E3](spelling-stages-map-onto-rr-levels.md) — related

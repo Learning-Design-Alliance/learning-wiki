@@ -58,7 +58,6 @@ Reliability analysis of the 16-item survey using pooled responses from 102 teach
 - [FFT scores showed acceptable-to-good internal consistency, with the overall PPR score more internally consistent than any single domain score](fft-internal-consistency-acceptable-to-good.md) — related
 - [AI literacy scales show good structural validity and internal consistency but are rarely tested for other measurement properties](ai-scales-structural-validity-strong-other-properties-untested.md) — related
 - [The abbreviated 21-item German CTt shows adequate reliability and a unidimensional factor structure for primary school children](abbreviated-ctt-reliability-primary-school.md) — related
-- The 20-item attitude towards statistics scale showed acceptable Rasch fit and reliability, supporting a unidimensional construct — related
 - [The Chemistry Achievement Test used showed a KR-20 reliability of 0.78](cat-instrument-kr20-0-78.md) — related
 - [The 60-item grammar post-test showed KR-21 reliability of 0.94 and a moderate criterion-related validity correlation of 0.41 with the Nelson grammar total](posttest-reliability-validity-kr21-nelson-correlation.md) — related
 - [The Basic Technology Achievement Test (BTAT) showed reliability coefficients of 0.84 (KR-21) and 0.88 (KR-20)](btat-reliability-coefficients.md) — related
@@ -70,5 +69,3 @@ Reliability analysis of the 16-item survey using pooled responses from 102 teach
 - [The ACI's KR-20 fell below the desired range, indicating the concepts tested are highly independent, so the inventory does not meet the internal validity criterion for measuring a single construct](aci-kr20-below-range-single-construct.md) — related
 - [Both versions of DIRECT are reliable and valid for assessing DC circuit conceptual understanding](direct-reliable-and-valid.md) — related
 - [Pre- and post-test scores correlated strongly (r = 0.791), and the instruments showed adequate internal consistency and content validity](pre-post-instrument-reliability-validity-stem-pbl-study.md) — related
-- Instrument reliability was adequate under McDonald's omega (ω = 0.725) but Cronbach's alpha (α = 0.653) fell slightly below the conventional 0.70 threshold — related
-- The 20-item science test used with the SSB achieved KR-20 = 0.746 in an independent pilot (n = 80) — related

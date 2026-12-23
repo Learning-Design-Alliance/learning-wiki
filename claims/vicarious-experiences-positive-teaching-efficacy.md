@@ -49,9 +49,9 @@ The review reports Wolf et al. (2010) found observing a first year teacher, anot
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | this claim; [The effect of social persuasion on student teacher efficacy depends on its form: verbal fe](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
+| [McKim 2016](https://doi.org/10.5032/jae.2016.01073) | q2 · review · r2 | i? | this claim; [How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference](social-persuasion-form-moderates-efficacy-effect.md) (qualifies) |
 | White 2015 | q2 · qualitative · r2 | i? | [Video-based self-observation of teaching was among the most powerful parts of the coaching](video-self-observation-powerful-coaching-component.md) (qualifies) |
-| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [Knowledge gained by self-analysis is more likely to produce constructive change in teachin](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
+| Guided Self-Analyses Early Childhood Education Program: Teaching Young Children. Overview 1970 | q1 · design · r1 | i? | [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -61,7 +61,7 @@ The review reports Wolf et al. (2010) found observing a first year teacher, anot
 - [Proximal goals and ability attributional feedback for early learning raise self-efficacy more than distant goals and effort feedback, by a review's report of earlier studies](proximal-goals-feedback-peer-models-build-learning-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Student teachers' teaching efficacy follows a dip trajectory: it rises during on-campus preparation, falls to its lowest point at the midpoint of student teaching, and rebounds by the end](efficacy-dips-midpoint-student-teaching.md) — related
 - [Mastery experiences may not be the optimal method for initially increasing preservice agriculture teachers' self-efficacy](mastery-experiences-not-optimal-initially-preservice-efficacy.md) — related
-- [The effect of social persuasion on student teacher efficacy depends on its form: verbal feedback from cooperating teachers is positive while structured communication tools and peer pairing show no benefit](social-persuasion-form-moderates-efficacy-effect.md) — related
+- [How social persuasion relates to student teacher efficacy depends on its form: verbal feedback from cooperating teachers goes with higher efficacy, a structured communication tool went with lower efficacy, and pairing with a peer made no difference](social-persuasion-form-moderates-efficacy-effect.md) — related
 - [Descriptive patterns link infrequently reported experiences to initial self-efficacy: teaching others and no impact were reported by higher self-efficacy students, consulting a teacher by lower](infrequent-experiences-descriptive-self-efficacy-patterns.md) — related
 - [Agriculture teachers' self-efficacy is positively related to career persistence indicators such as career commitment and job satisfaction](self-efficacy-positive-career-persistence-agriculture-teachers.md) — related
 - [The MTIS treatment did not significantly change preservice agricultural teachers' personal teaching efficacy](mtis-no-effect-personal-teaching-efficacy.md) — related

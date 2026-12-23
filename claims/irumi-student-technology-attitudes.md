@@ -48,9 +48,7 @@ ITT estimate (Table 7) from the cluster RCT, using an index adapted from the CAQ
 - [The Irûmi robot-based program improved second-graders' computational thinking scores by 0.089 standard deviations in Paraguay](irumi-ct-score-effect-0-089-sd.md) — related
 - [Irûmi improved teachers' attitudes toward new technologies in education by 0.293 SD](irumi-teacher-technology-attitudes.md) — related
 - [Students in the generative AI-supported condition reported favorable attitudes toward AI-supported geometry learning, with moderate confidence in technology use](genai-geometry-favorable-attitudes.md) — related
-- Participants held generally positive attitudes toward VISIGARP but rated diagram layout clarity low while finding layout easy to adjust — related
 - [Students in secondary mathematics report high acceptance of the domain-specific AI chatbot ADA across all Technology Acceptance Model dimensions](ada-high-tam-acceptance-secondary-math.md) — related
-- Teachers report strongly positive attitudes toward AI, low concern, high confidence in using AI tools, and strong but uneven institutional support — related
 - [University students held positive attitudes toward GAI in DST creation but expressed moderate concern about over-reliance and low concern about reduced social interaction](student-perceptions-gai-dst-mixed-attitudes.md) — related
 - [Computer-assisted instruction improved attitudes toward mathematics and toward computer-assisted learning](frizbi-improved-attitudes.md) — related
 - [The Cognitive Tutor Geometry curriculum showed no statistically significant effects on students' confidence in mathematics, perceived utility of mathematics, or attitudes toward technology](cognitive-tutor-geometry-no-attitude-effects.md) — related

@@ -50,4 +50,3 @@ Non-parametric comparison of item ratings by gender in the 477-student sample: "
 ## Related Claims
 - [Understanding of global citizenship, climate change, Agenda 2030, sustainable development, and the SDGs differed significantly across degree programs, while gender equality, human rights, social justice, and diversity did not](degree-program-differences-sdg-concepts.md) — related
 - [Gender differences in skill scores were not statistically significant overall, though female participants in one group scored lower at retention](gender-score-differences-null-with-one-retention-exception.md) — related
-- Gender-stratified analyses showed only marginal differences: women reported slightly higher significant learning progress only on confidence in approaching new patients (0.8 vs 0.5, p=.032) — related

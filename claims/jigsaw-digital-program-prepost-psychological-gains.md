@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables
-description: A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables
+title: "After a jigsaw and digitally supported task program, one group of university students rated task climate, psychological need satisfaction, intrinsic motivation and academic self-concept higher than before, but not ego climate"
+description: "After a jigsaw and digitally supported task program, one group of university students rated task climate, psychological need satisfaction, intrinsic motivation and academic self-concept higher than before, but not ego climate"
 id: jigsaw-digital-program-prepost-psychological-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables
+# After a jigsaw and digitally supported task program, one group of university students rated task climate, psychological need satisfaction, intrinsic motivation and academic self-concept higher than before, but not ego climate
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -37,7 +37,7 @@ Vaquero-Cristóbal, R.; Abenza-Cano, L.; Albaladejo-Saura, M.; Meroño, L.; Marc
 
 `q2 · i?` · `causal · r1`
 
-Pretest–post-test comparison with a t-test for related samples in a quasi-experimental study of 100 university students. All measured variables showed "higher values after the intervention (t = −2.81 to −4.22; p < 0.006 to 0.001)"; no effect sizes were printed.
+Pretest–post-test comparison with a t-test for related samples in a quasi-experimental study of 100 university students. All variables except ego-motivational climate showed "higher values after the intervention (t = −2.81 to −4.22; p < 0.006 to 0.001)"; no effect sizes were printed.
 
 > "The t-test for related samples showed significant differences in all the variables, with higher values after the intervention (t = −2.81 to −4.22; p < 0.006 to 0.001), except for the ego-motivation climate, which did not show a significant change."
 

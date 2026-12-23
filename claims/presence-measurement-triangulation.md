@@ -45,7 +45,6 @@ An expert-informed design conclusion in the experimental design section. The art
 
 
 ## Related Claims
-- VR presence and captured physiological and behavioral data offer two routes to behavior-level (Level 3) training evaluation — related
 - [Integrating behavioral trace data with outcomes and self-report reveals feedback effects that perception and performance measures alone miss](behavioral-data-essential-for-feedback-evaluation.md) — related
 - [Questionnaire data may capture learners' perceptions rather than the strategies they actually performed](questionnaires-measure-perception-not-performed-strategies.md) — related
 - [Students' impressions of what improves their learning may not align with actual learning outcomes](student-perceptions-misalign-with-actual-learning.md) — related

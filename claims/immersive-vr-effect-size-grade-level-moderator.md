@@ -61,9 +61,9 @@ Heterogeneity test for the grade-level comparison: the printed Qbetween (9.699) 
 > "the value in X2 table (7.815) corresponding to the p (0.02 <0.05) and the degree of freedom (df = 3) was found to be lower than the value of Q between (9.699)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 
 ## Related Claims
-- [The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas](immersive-vr-effect-size-subject-area-moderator.md) — related
+- [Among subject areas, immersive virtual reality had its largest point estimates on academic achievement in occupational safety (d = 2.124, not distinguishable from zero) and STEM (d = 0.700), each from two studies](immersive-vr-effect-size-subject-area-moderator.md) — related
 - [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](immersive-vr-medium-positive-effect-academic-achievement.md) — a broader claim this one bears on
 - [The effect of computer-based teaching on academic success differs significantly by grade level, with the largest effect in secondary schools (ES = 1.31) and the smallest in primary schools (ES = .66)](cbt-effect-differs-by-grade-level-secondary-largest.md) — related

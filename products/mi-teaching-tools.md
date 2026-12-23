@@ -30,4 +30,4 @@ A collection of online template-based authoring tools developed by Sazilah Salam
 -
 
 ## Key Sources
-- Sazilah Salam, Siti Nurul Mahfuzah Mohamad, Norasiken Bakar, Linda Khoo Mei Sui. (2012). The Designing of Online Multiple Intelligence Tools for Lecturers at Polytechnic. https://scholar.google.com/scholar?q=The+Designing+of+Online+Multiple+Intelligence+Tools+for+Lecturers+at+Polytechnic
+- Sazilah Salam, Siti Nurul Mahfuzah Mohamad, Norasiken Bakar, Linda Khoo Mei Sui. (2012). The Designing of Online Multiple Intelligence Tools for Lecturers at Polytechnic. [doi:10.48550/arxiv.1402.0273](https://doi.org/10.48550/arxiv.1402.0273)

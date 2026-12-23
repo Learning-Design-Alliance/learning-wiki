@@ -46,4 +46,3 @@ Theoretical argument from the article's generalisation section: overlap in timin
 
 ## Related Claims
 - [Comparing novice and expert activation signatures can guide optimisation of an intervention](novice-expert-signature-optimisation.md) — related
-- Comparing how activation signatures develop can identify harmonious interventions for integration — a broader claim this one bears on

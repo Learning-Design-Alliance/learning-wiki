@@ -42,11 +42,11 @@ Meta-thematic content analysis with ATLAS.ti of participant views in 8 of the 31
 > "Regarding the general features of immersive virtual reality environments obtained from the meta-thematic analysis, codes of creating a perception of reality, safe learning environment, removing time-space limitation, providing an interactive learning environment, and learning by doing were created."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 
 ## Related Claims
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
 - [Participants experienced technical problems, limited time, and health problems during immersive virtual reality environments](immersive-vr-problems-technical-time-health.md) — related
 - [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
-- [Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness](immersive-vr-meta-thematic-psychomotor-effects.md) — related
+- [Participants in immersive VR studies reported psychomotor benefits: improving technical skills, increasing mind-muscle coordination, and improving fitness](immersive-vr-meta-thematic-psychomotor-effects.md) — related
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related

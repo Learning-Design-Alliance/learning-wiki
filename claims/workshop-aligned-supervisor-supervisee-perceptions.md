@@ -66,4 +66,3 @@ Mann-Whitney U comparison of overall post-workshop perception questionnaire scor
 ## Related Claims
 - [A micro-feedback skills workshop produced significant OSTE learning gains in doctoral supervisors' observed feedback skills, with a checklist effect size of r = .51 and a global rating scale effect size of r = .60](micro-feedback-workshop-oste-skill-gains.md) — related
 - [Supervisees' perceptions of their supervisors' feedback practices changed little: only items 6 and 26 shifted significantly, and supervisees of only one supervisor showed significant overall change](supervisee-perceptions-largely-unchanged.md) — related
-- Supervisors' self-rated feedback perceptions shifted significantly after the workshop, with 5 of 33 questionnaire items reaching the Bonferroni-corrected threshold and more than half of supervisors showing significant overall change — related

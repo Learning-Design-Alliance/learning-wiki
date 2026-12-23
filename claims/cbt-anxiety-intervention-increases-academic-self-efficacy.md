@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups"
-description: "A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups"
+title: "Self-reported academic self-efficacy rose among students who chose a cognitive-behavioral pre-exam anxiety programme, but not in two non-randomised comparison groups"
+description: "Self-reported academic self-efficacy rose among students who chose a cognitive-behavioral pre-exam anxiety programme, but not in two non-randomised comparison groups"
 id: cbt-anxiety-intervention-increases-academic-self-efficacy
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups
+# Self-reported academic self-efficacy rose among students who chose a cognitive-behavioral pre-exam anxiety programme, but not in two non-randomised comparison groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The intervened group showed a significant time × group interaction effect for self-efficacy (F = 21.61; df = 2; p < .001), with self-efficacy increasing significantly only in the intervened group. [→ Bresó et al. 2011](#breso-et-al-2011)
+`q3 i3` There was a significant time × group interaction for self-efficacy (F = 21.61; df = 2; p < .001), with self-efficacy increasing significantly only in the intervened group. [→ Bresó et al. 2011](#breso-et-al-2011)
 
 ## Evidence
 
@@ -45,8 +45,7 @@ Quasi-experimental pre-test/post-test study with 71 university students in three
 
 
 ## Related Claims
-- [At baseline the intervened and stressed control groups were comparable on all outcome variables, while the healthy control group scored more favorably](baseline-comparability-intervened-stressed-groups.md) — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [Encouragement messages do not reduce students’ test anxiety before exams](encouragement-no-test-anxiety-effect.md) — related
 - [Open-label placebos reduce test anxiety in university students more than a no-treatment control group over two weeks before an exam](olp-reduce-test-anxiety-rct.md) — related
-- [Both feedback types increased self-efficacy, test anxiety and cognitive/metacognitive strategy scores; extrinsic motivation rose only in the VDO-feedback group](feedback-improves-motivation-and-learning-strategies.md) — related
+- [Self-efficacy, test anxiety and cognitive/metacognitive strategy ratings rose in both feedback groups from before the course to after the OSCE; extrinsic motivation rose only with video feedback](feedback-improves-motivation-and-learning-strategies.md) — related

@@ -78,7 +78,7 @@ Exploratory visual analysis of albatross plots (Figures 6 and 7) after planned s
 ## Related Claims
 
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — a broader claim this one bears on
-- [Virtual patients are as effective as traditional education for knowledge outcomes (pooled SMD=0.11)](vp-traditional-knowledge-no-difference.md) — related
+- [Virtual patients and traditional education show no significant difference in knowledge outcomes (pooled SMD=0.11, 95% CI −0.17 to 0.39)](vp-traditional-knowledge-no-difference.md) — related
 - [Virtual patients are more effective than traditional education for skills outcomes (pooled SMD=0.90)](vp-traditional-skills-advantage.md) — related
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](discussion-promotes-more-active-thought-than-lecture.md) — related
 - [In the few trials comparing them, virtual patients showed no significant knowledge differences versus other digital education, and skills differences in only one of three studies](vp-vs-other-digital-no-difference.md) — related

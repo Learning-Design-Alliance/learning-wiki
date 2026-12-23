@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A contrasting cases activity shifted the focus of preservice teachers' video noticing from teacher-focused to student-focused codes (significant time × subject-focus interaction)"
-description: "A contrasting cases activity shifted the focus of preservice teachers' video noticing from teacher-focused to student-focused codes (significant time × subject-focus interaction)"
+title: "After a contrasting cases activity, preservice teachers' student-focused and teacher-focused video noticing changed differently, in one group with no comparison"
+description: "After a contrasting cases activity, preservice teachers' student-focused and teacher-focused video noticing changed differently, in one group with no comparison"
 id: blair2024-noticing-time-subject-focus-interaction
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A contrasting cases activity shifted the focus of preservice teachers' video noticing from teacher-focused to student-focused codes (significant time × subject-focus interaction)
+# After a contrasting cases activity, preservice teachers' student-focused and teacher-focused video noticing changed differently, in one group with no comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -37,7 +37,7 @@ Blair, K. P., Banes, L. C., & Martin, L. (2024). Fostering noticing of classroom
 
 `q2 · i3` · `causal · r1`
 
-Study 1 repeated measures ANCOVA with within-subject factors time, subject-focus, and valence, on 18 preservice teachers' pre/post video noticing reflections. The article reports "a significant interaction of time by subject-focus" with ηp² = 0.48; video clip order was a covariate.
+Study 1 repeated measures ANCOVA with within-subject factors time, subject-focus, and valence, on 18 preservice teachers' pre/post video noticing reflections. The study had no comparison group. The article reports "a significant interaction of time by subject-focus" with ηp² = 0.48; video clip order was a covariate.
 
 > "There was no significant main effect of time (F(1,15) = 0.37, p > .5), but there was a significant interaction of time by subject-focus ( F(1,15) = 14.01, p < .01"
 
@@ -49,5 +49,4 @@ Study 1 repeated measures ANCOVA with within-subject factors time, subject-focus
 - [After a dialogic-focused professional development intervention, mathematics teachers noticed student dialogue significantly more, in both attending (83 to 170 cases) and responding (24 to 71 cases)](pd-intervention-increases-teacher-dialogue-noticing.md)
 - [Preservice teachers became more likely to notice the absence of students building on each other's ideas and marginally more likely to notice open-ended questions](blair2024-noticing-absences-increase.md) — related
 - [Student-focused noticing marginally increased (Cohen's d = 0.43) while teacher-focused codes showed no change (d = 0.06)](blair2024-student-focused-increase-teacher-flat.md) — related
-- Teacher valence codes showed a nominal non-significant interaction: presence codes decreased while absence/missed-opportunity codes increased — related
 - [Students in all focus groups noticed changed teaching practices after their teachers attended a writing residential, and the majority found the changed practices supportive](students-perceive-changed-writing-teaching-supportive.md) — related

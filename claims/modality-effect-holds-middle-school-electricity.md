@@ -63,16 +63,16 @@ Independent-sample t-test comparing Sp-C and W-C groups in the same quasi-experi
 > "between the mean achievement scores of the Sp-C group and of the W-C group; t (148) = 2.49, p = .014; d = .35"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics disagree with each other: t(178) = .47 is given with p = .967 (it implies about .64), and t(148) = 2.49 with d = .35 (it implies about .41); no claim's direction or significance changes.
 
 ## Related Claims
 - [Abstract and concrete animation representations do not differ significantly in middle school students' electricity achievement under any of the five text-representation conditions](abstract-concrete-representation-no-difference.md) — related
 - [Presenting words as spoken narration rather than on-screen text alongside graphics improves learning](modality-effect-narration-over-text.md) — a broader claim this one bears on
 - [Spoken text modality does not significantly differ from signaled written text modality, or from signaled written plus spoken text, for either abstract or concrete animation](spoken-versus-signaled-written-null.md) — related
 - [In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation](redundancy-effect-not-significant-middle-school.md) — related
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — related
-- [The signaling effect holds only for abstract animation representations: signaling significantly improved achievement over written text with abstract animation but not with concrete animation](signaling-effect-abstract-only.md) — related
-- [Multimedia treatment, prior science level, and unit pre-test level each independently influence electricity achievement, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — related
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related
+- [In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference with concrete animation did not reach significance (p = .074)](signaling-effect-abstract-only.md) — related
+- [Multimedia treatment, prior science level and unit pre-test level were each related to electricity achievement gains, with no significant two-way or three-way interactions](treatment-science-pretest-independent-effects.md) — related
 - [Modality principle: graphics with spoken text beat graphics with printed text for transfer](modality-principle-mayer-2008.md) — a broader claim this one bears on
 - [Spoken–written presentations do not outperform written-only presentations but do outperform spoken-only presentations](spoken-written-beats-spoken-only-not-written-only.md) — related
 - [Verbal redundancy (spoken–written presentation) yields a small overall learning benefit with large between-study heterogeneity](verbal-redundancy-small-overall-effect.md) — related

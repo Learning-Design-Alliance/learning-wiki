@@ -1,7 +1,7 @@
 ---
 type: claim
-title: TBL in medical ethics education improves knowledge retention compared to lectures
-description: TBL in medical ethics education improves knowledge retention compared to lectures
+title: "In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly"
+description: "In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly"
 id: tbl-improves-ethics-knowledge-retention
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-05
 sources:
   - id: alizadeh-maryam-2025
     resource: "https://doi.org/10.1186/s12910-025-01329-8"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# TBL in medical ethics education improves knowledge retention compared to lectures
+# In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` TBL groups outperformed lecture groups in long-term knowledge retention of medical ethics content. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)
+`q3 i?` In one study, TBL groups outperformed lecture groups on medical ethics exams at 1 and 2 years, but not significantly on the end-of-clerkship exam. [→ Alizadeh Maryam 2025](#alizadeh-maryam-2025)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Alizadeh Maryam, Bahrami Shirin, Saeedi Zeinabe, Khaninezhad Loghman. (2025). Ou
 
 `q3 · i?` · `review · r2`
 
-Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics clerkship and reported that "TBL groups outperformed lecture groups in follow-up exams at 1 year (8.38/10 vs. 7.13/10) and 2 years (8.16/10 vs. 6.62/10, p < 0.001), indicating superior retention". No standardized effect size was printed for this finding.
+Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics clerkship, found no significant difference on the end-of-clerkship exam (7.48/8 vs. 7.11/8, p = 0.257), and reported that "TBL groups outperformed lecture groups in follow-up exams at 1 year (8.38/10 vs. 7.13/10) and 2 years (8.16/10 vs. 6.62/10, p < 0.001), indicating superior retention". No standardized effect size was printed for this finding.
 
 > "TBL groups outperformed lecture groups in follow-up exams at 1 year (8.38/10 vs. 7.13/10) and 2 years (8.16/10 vs. 6.62/10, p < 0.001), indicating superior retention"
 
@@ -46,9 +45,9 @@ Ozgonul (2017) compared TBL and lecture-based instruction in a medical ethics cl
 
 
 ## Related Claims
-- [TBL improves ethical reasoning and moral sensitivity](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related
-- [TBL increases student satisfaction and engagement in ethics education](tbl-increases-ethics-satisfaction-engagement.md) — related
-- [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — related
+- [Studies of TBL in ethics education report sound ethical reasoning and moral sensitivity after TBL, mostly from pre-post designs without a comparison group](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related
+- [Students rate TBL in ethics education favorably, and one study found higher satisfaction and engagement than with lectures](tbl-increases-ethics-satisfaction-engagement.md) — related
+- [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — related
 - [Students in TBL groups report higher satisfaction than students in LBL groups](tbl-higher-student-satisfaction-neurology.md) — related
 - [Two controlled studies found significantly higher examination scores and satisfaction in TBL groups compared with traditional lecture-based instruction](tbl-exam-scores-higher-than-lecture-two-studies.md) — related
 - [In a randomised trial of 80 first-year postgraduate oncology trainees, a CBL group that also had PowerPoint teaching reported significantly higher examination scores and satisfaction than lecture-based teaching, though confidence intervals crossed the null for examination results](bi-rct-cbl-higher-posttest-scores-satisfaction.md) — related

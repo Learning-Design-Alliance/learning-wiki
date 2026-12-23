@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university
-description: Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university
+title: "Across reviewed studies, students who mentored peers with disabilities most often reported building relationships, seeing academic challenges as normal, better communication skills and more commitment to university"
+description: "Across reviewed studies, students who mentored peers with disabilities most often reported building relationships, seeing academic challenges as normal, better communication skills and more commitment to university"
 id: mentoring-benefits-mentors-normalising-challenges
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Serving as mentors benefits students, including normalising academic challenges and building relationships, communication skills, and commitment to university
+# Across reviewed studies, students who mentored peers with disabilities most often reported building relationships, seeing academic challenges as normal, better communication skills and more commitment to university
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The most common effects on mentors were building relationships, normalising the challenges of university life, enhancing communication and social skills, and feeling more committed to university. [→ Adriana Cardinot and Paul Flynn 2022](#adriana-cardinot-and-paul-flynn-2022)
+`q2 i?` The effects most often noted for mentors after the mentoring were building relationships, normalising the challenges of university life, enhancing communication and social skills, and feeling more committed to university. [→ Adriana Cardinot and Paul Flynn 2022](#adriana-cardinot-and-paul-flynn-2022)
 
 ## Evidence
 

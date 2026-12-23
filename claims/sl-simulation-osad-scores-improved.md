@@ -49,5 +49,4 @@ Mixed linear model of OSAD ratings (session as fixed effect; random effects for 
 ## Related Claims
 - [The authors argue SL simulation via video conference is a flexible debriefer-training model adaptable across expertise levels and professions, enabling deliberate hands-on practice regardless of distance or time](sl-simulation-flexible-distance-independent-training.md) — related
 - [Trainees' self-confidence in managing simulation-based medical education rose from pre-test to post-test across standardized-learner simulation sessions in one group with no comparison group](sl-simulation-self-confidence-increase-per-session.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Beta testing of the course led to design changes: dropping pre-briefing, focusing each session on one PEARLS element, and adding breakout-room individual feedback](beta-tests-shaped-sl-simulation-course-design.md) — related

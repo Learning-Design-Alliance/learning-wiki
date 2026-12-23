@@ -46,5 +46,4 @@ Analysis of variance on instructor e-readiness scale responses (Fig 4), covering
 
 
 ## Related Claims
-- Instructor e-readiness for online EFL class averaged 3.708, slightly below the ready level but higher than students' level — related
 - [Professional well-being and pedagogical competence differ by age and teaching experience, but not by gender or training participation](demographic-differences-teacher-wellbeing-competence.md) — related

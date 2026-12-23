@@ -51,7 +51,5 @@ Randomized controlled trial of a 36-session multi-component intervention (caregi
 - [Caregivers trained via workshops and coaching acquire language facilitation strategies and maintain most of them at follow-up](caregivers-acquire-maintain-strategies.md) — related
 - [The joint attention advantage of the intervention group does not maintain at 4-month follow-up](joint-attention-effect-not-maintained-follow-up.md) — related
 - [The intervention does not produce significant immediate or follow-up gains on generalized social communication or standardized language measures](no-significant-gains-nls-pls.md) — related
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — related
-- Word recognition gains from phonological awareness training were maintained at one-month follow-up with no significant decline from post-test — related
 - [Onsite training skill effects are larger at immediate post‐intervention than at follow‐up, while hybrid skill effects do not differ by assessment point](onsite-skill-effects-larger-immediate-post-intervention.md) — related
 - [Caregiver-report outcomes in autism intervention studies are subject to a placebo-by-proxy effect that can positively bias results in favor of the treatment group](caregiver-report-placebo-by-proxy-bias.md) — related

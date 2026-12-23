@@ -66,16 +66,12 @@ The article attributes, citing Reeve, the research finding that controlled stude
 
 
 ## Related Claims
-- In SDT, autonomy is not synonymous with independence nor the opposite of dependence — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — possibly the same claim (merge candidate)
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — related
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — related
-- The article argues learning is a natural, enjoyable human process rather than one driven by pressure and anxiety — related
 - [Not all students in connectivist courses could autonomously direct their own learning, and some felt disconnected and demotivated](connectivist-courses-student-agency-problems.md) — related
-- IE's doing-with stance and democratic ethos map onto SDT autonomy support — related
 - [Dependent versus autonomous cognitive offloading to GenAI shows opposite motivational and cognitive outcome patterns](dependent-autonomous-offloading-genai.md) — a narrower finding that bears on this claim
 - [Expected tangible rewards reduce later free-choice engagement with a rewarded task, while verbal praise does not](rewards-undermine-intrinsic-motivation.md) — related
 - [Teachers who facilitate both autonomy and structure report motivation to teach and felt teaching effectiveness](teacher-outcomes-autonomy-structure.md) — related
-- Design for learning works indirectly: designed tasks are resources for activity, not determinants of it — related
 - [Educator pressure from above and below predicts more controlling teaching behaviours](educator-pressure-predicts-controlling-teaching.md) — related
 - [The article attributes Sim + LBL's effectiveness to cognitive and motivational processes consistent with Self-Determination Theory](sdt-explanation-sim-lbl-effectiveness.md) — a narrower finding that bears on this claim

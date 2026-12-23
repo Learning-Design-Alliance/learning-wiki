@@ -46,7 +46,6 @@ Within-individual versus between-individual correlation matrices compared agains
 
 ## Related Claims
 - [Practice testing yields transferrable learning relative to a nontesting reexposure control condition (d = 0.40)](testing-yields-transfer-versus-reexposure-control-d-040.md) — related
-- All ten participants perceived multi-platform access as beneficial and console skills as transferrable across platforms — related
 - [Basic robotic console operating skills show no significant time-to-pass or time-to-proficiency differences across two different robotic platforms in a crossover simulation trial](console-skills-transferable-no-time-difference.md) — related
 - [Console design variations influence skill transferability between robotic platforms](console-design-influences-transferability.md) — related
 - [Skill transferability is demonstrated in cross-platform simulated training amongst experts and novices](cross-platform-skill-transfer-novices-experts.md) — related

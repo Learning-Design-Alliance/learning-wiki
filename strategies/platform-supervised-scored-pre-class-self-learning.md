@@ -17,7 +17,7 @@ sources:
 # Supervise and score pre-class self-learning through the learning management system to support students who struggle with autonomy
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Because some students prefer passive learning or have difficulties in self-learning, the authors recommend appropriate self-learning supervision and management alongside efforts to increase interest. In their reform, "teachers track students' pre-paration before class through the learning management system of the online platform", and "scoring is also incorporated into pre-paration to encourage students self-learning". The platform also lets teachers check progress at any time and guide students.
@@ -41,7 +41,6 @@ Because some students prefer passive learning or have difficulties in self-learn
 ## Claims
 
 - [Students in the micro-video flipped classroom reported significantly higher satisfaction, learning interest, efficiency, and autonomous learning and problem-solving abilities than traditional-class students](../claims/micro-video-flipped-classroom-higher-student-satisfaction.md) [~W]
-- [Most students in the flipped micro-video group agreed the model stimulated learning interest and developed autonomous learning, analyzing and problem-solving abilities](../claims/micro-video-flipped-classroom-perceived-ability-gains.md) [~W]
 
 ## Related Strategies
 

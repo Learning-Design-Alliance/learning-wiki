@@ -42,7 +42,7 @@ Authors' interpretation (not a separately tested result) offered in the DISCUSSI
 > "In this case, the students’ speaking skills could be developed through opportunities to practice speaking directly with their pairs so that they could practice a lot and found their own pronunciation errors."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The t value is 6.812 in the findings and Table 6 but 4.313 in the discussion (the printed means and variances give about 6.8), and the article swaps which class (1A or 1B) was the experimental group between the abstract and the method.
 
 ## Related Claims
 - [Tps Higher Speaking Skill Than Conventional](tps-higher-speaking-skill-than-conventional.md)

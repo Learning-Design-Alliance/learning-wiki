@@ -45,9 +45,6 @@ A non-randomised pretest–posttest comparison across six schools with 30 studen
 
 
 ## Related Claims
-- Expert appraisal yielded a mean Aiken's V of 0.924 for the Smart Science Box — related
-- The 20-item science test used with the SSB achieved KR-20 = 0.746 in an independent pilot (n = 80) — related
 - [Interviews highlighted the value of tangible materials, repeatable instructions, and teacher guidance in the SSB](ssb-interviews-tangible-repeatable-guidance.md) — related
-- [Laboratory-based pedagogy significantly improves junior secondary students' adjusted posttest Basic Science achievement over conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — a broader claim this one bears on
-- Teacher- and student-rated practicality reached 91.8% and 89.1%, and implementation fidelity reached 91.7% — related
+- [In a 30-student pilot trial, junior secondary students taught Basic Science with laboratory-based pedagogy had higher adjusted posttest scores than those taught with conventional teacher-centred instruction](lbp-improves-basic-science-achievement.md) — a broader claim this one bears on
 - [The posttest advantage of the e-book condition remained after pretest adjustment (ANCOVA: 13.07 points, partial η² = 0.76) and in a mixed model with class as a random effect](ancova-mixed-model-proposal-writing-adjusted-difference.md) — related

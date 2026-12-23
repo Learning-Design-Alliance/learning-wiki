@@ -67,7 +67,7 @@ Same RM MANOVA, interaction test: "Wilks' λ =0.75, F(30,172) = 0.88, p = 0.657,
 - [Ef Gains All Conditions No Exefun Mat Advantage](ef-gains-all-conditions-no-exefun-mat-advantage.md)
 - [Several math ability measures showed no significant pretest-to-posttest change in the ExeFun-Mat trial](several-math-measures-no-significant-gains-exefun-mat-trial.md) — reports the opposite
 - [The omnibus pretest–posttest MANCOVA across all study variables did not reveal statistically significant differences between the SEM and TM-DI conditions](posttest-mancova-omnibus-non-significant.md) — related
-- [Working memory moderates feedback effects: higher working memory children gain more from tutoring feedback and no feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
+- [Working memory moderates feedback effects: children with higher working memory gain more with no feedback and, marginally, with tutoring feedback, but gains in the multiple-try condition are unrelated to working memory](wm-moderates-feedback-effects-analogy.md) — related
 - [Post-baseline practice condition has a significant multivariate effect on combined posttest performance and observed practice effort after adaptive AI-assisted pretesting](condition-multivariate-effect-posttest-effort.md) — reports the opposite
 - [Overconfidence (bias) decreased from pretest to posttest across all groups including control, with no group differences](bias-decreased-across-groups-no-feedback-effect.md) — related
 - [All children improved significantly in working memory and metacognition from pre-test to post-test regardless of condition](all-children-improved-wm-metacognition-over-time.md) — related

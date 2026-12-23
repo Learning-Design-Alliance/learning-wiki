@@ -17,7 +17,7 @@ sources:
 # Design flipped classroom courses to include pedagogical agent-assisted metacognitive support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 2 studies (1 causal, 1 review), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (1 causal, 1 review), `q2`–`q3` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend that designers of flipped classroom courses build in metacognitive support delivered through a pedagogical agent during the online learning phase. The article states that "Several suggestions have been made for the use of pedagogical agent-assisted MS in the design of FC courses," grounded in the experimental finding that supported students showed higher self-regulation.
@@ -39,7 +39,6 @@ The authors recommend that designers of flipped classroom courses build in metac
 ## Claims
 
 - [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+W]
-- [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](../claims/self-regulation-needed-for-flipped-classroom-online-success.md) [~W]
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](../claims/pa-communication-intrapersonal-processes.md) [+M]
 
 ## Related Strategies

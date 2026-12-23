@@ -47,6 +47,5 @@ Quasi-experimental ATT estimation on a propensity-score-matched sample (23 MTW p
 
 ## Related Claims
 - [MTW effects fade on later assessments: later ATTs are small, imprecise, and do not survive Holm correction](mtw-fading-effects-later-outcomes.md) — related
-- [MTW participants outperformed matched controls on higher-order items on Test 2F, the assessment with the highest density of higher-order questions](mtw-higher-order-item-gains-test-2f.md) — related
-- [Early MTW benefits appear in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands](mtw-benefits-both-achievement-bands.md) — a narrower finding that bears on this claim
-- [Early MTW gains withstand Rosenbaum sensitivity analysis up to Γ ≈ 4.2, while later outcomes are sensitive to hidden bias near Γ ≈ 1](mtw-rosenbaum-sensitivity-early-gains.md) — related
+- [Mathematical Thinking Workshop attendees scored higher than matched controls on higher-order items on Test 2F, but the difference was not significant after correction for multiple tests](mtw-higher-order-item-gains-test-2f.md) — related
+- [Mathematical Thinking Workshop attendees outscored comparable non-attendees on early tests in both school-leaving mathematics bands (70–84% and 85–100%), with no statistically distinguishable difference between bands](mtw-benefits-both-achievement-bands.md) — a narrower finding that bears on this claim

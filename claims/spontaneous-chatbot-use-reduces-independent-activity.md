@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers
-description: Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers
+title: "One author argues that spontaneous, unguided student use of generative chatbots often reduces independent cognitive activity and leads to uncritical copying of ready-made answers"
+description: "One author argues that spontaneous, unguided student use of generative chatbots often reduces independent cognitive activity and leads to uncritical copying of ready-made answers"
 id: spontaneous-chatbot-use-reduces-independent-activity
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: hamroyev-2026
     resource: "https://doi.org/10.67780/buxoro-xalqaro-universiteti-ilmiy-axborotnomasi.2026.9f1c46c6"
@@ -21,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers
+# One author argues that spontaneous, unguided student use of generative chatbots often reduces independent cognitive activity and leads to uncritical copying of ready-made answers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Chatbot use without clear rules and teacher guidance turns students from active participants of cognition into consumers of ready-made solutions, and submitted work no longer reliably reflects their real level of preparation. [→ Hamroyev 2026](#hamroyev-2026)
+`q1 i?` The author argues that chatbot use without clear rules and teacher guidance easily turns students from active participants of cognition into consumers of ready-made solutions, and submitted work no longer reliably reflects their real level of preparation. [→ Hamroyev 2026](#hamroyev-2026)
 
 ## Evidence
 
@@ -54,4 +53,3 @@ Theoretical analysis and the author's generalization of teaching experience, pre
 - [In unguided GenAI collaboration, ethnic minority preparatory students’ strategy talk co-occurred with passive sharing and uncritical acceptance, forming a plan-and-paste loop](unguided-strategy-talk-plan-and-paste-loop.md) — a narrower finding that bears on this claim
 - [Adult learners perceive conversational AI as thinking partners that support problem exploration without direct instruction](ai-thinking-partners-support-problem-exploration.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
-- Without structured inquiry scaffolds, some students accepted AI-generated answers uncritically, short-circuiting analytical reasoning — possibly the same claim (merge candidate)

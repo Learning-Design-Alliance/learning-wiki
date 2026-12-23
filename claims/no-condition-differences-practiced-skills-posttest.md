@@ -8,11 +8,11 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-12-12
 evidence_strength: moderate
-newest_evidence: 2004
+newest_evidence: 2008
 sources:
   - id: butcher-2004
-    resource: "https://scholar.google.com/scholar?q=Diagram+Interaction+during+Intelligent+Tutoring+in+Geometry"
-    title: "Butcher, K. R., & Aleven, V. (2004). Diagram Interaction during Intelligent Tutoring in Geometry: Support for Knowledge Retention and Deep Transfer. https://scholar.google.com/scholar?q=Diagram+Interaction+during+Intelligent+Tutoring+in+Geometry"
+    resource: "https://philpapers.org/rec/BUTDID"
+    title: "Butcher, K. R., & Aleven, V. (2008). Diagram Interaction during Intelligent Tutoring in Geometry: Support for Knowledge Retention and Deep Transfer. https://philpapers.org/rec/BUTDID"
     author: "Butcher, K. R., & Aleven, V."
     q: 3
     i: "?"
@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Success with practiced skills (finding numerical answers and stating geometry rules) did not differ across the four experimental conditions at posttest. [→ Butcher 2004](#butcher-2004)
@@ -33,7 +33,7 @@ sources:
 
 ### Butcher 2004
 
-Butcher, K. R., & Aleven, V. (2004). Diagram Interaction during Intelligent Tutoring in Geometry: Support for Knowledge Retention and Deep Transfer. https://scholar.google.com/scholar?q=Diagram+Interaction+during+Intelligent+Tutoring+in+Geometry
+Butcher, K. R., & Aleven, V. (2008). Diagram Interaction during Intelligent Tutoring in Geometry: Support for Knowledge Retention and Deep Transfer. https://philpapers.org/rec/BUTDID
 
 `q3 · i?` · `causal · r2`
 

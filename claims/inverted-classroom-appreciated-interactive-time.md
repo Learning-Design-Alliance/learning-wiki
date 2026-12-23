@@ -45,7 +45,6 @@ Qualitative thematic analysis of a focus group discussion and free-text question
 
 
 ## Related Claims
-- The seminar's inverted classroom concept received the highest possible marks in the standardized university evaluation — related
 - [Students in an inverted-classroom differential diagnosis seminar showed a significant overall absolute gain in skills and knowledge of 33% (p < 0.01)](inverted-classroom-33-percent-gain-differential-diagnosis.md) — related
 - [The online ICM version of the seminar produced evaluation results at least as good as the previous face-to-face course, with students especially emphasizing Kahoot!](online-icm-evaluation-not-worse-than-face-to-face.md) — related
 - [Participants reported that the symptom-oriented approach and integration of epidemiological knowledge improved their understanding of diagnostic reasoning](symptom-oriented-approach-epidemiology-themes.md) — related

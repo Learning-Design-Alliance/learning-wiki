@@ -43,9 +43,9 @@ Exploratory contextual comparison in which two experienced university instructor
 > "the average accuracy rates of all three LLMs were higher than those of the two teachers (72.1% and 67.3%, respectively), with higher accuracy across all categories."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 cannot both be right: accuracy on the two halves of the question set (DeepSeek-V3 94.2% and 88.5%; ChatGPT-4o 84.6% and 80.8%) averages well below the whole-set figures (96.2% and 92.6%).
 
 ## Related Claims
 - [DeepSeek-V3 assistance significantly improved undergraduates' art history question-answering accuracy in a randomized crossover pilot](llm-assistance-improves-art-history-accuracy-pilot.md) — related
-- [DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
+- [DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)](deepseek-v3-highest-stable-ahtqs-accuracy.md) — related
 - [On average, four LLM chatbots answered 81.1% of medical biochemistry MCQs correctly, 8.3% above the medical students' average (P=.02)](chatbots-8-3-percent-above-students-biochemistry-mcqs.md) — a broader claim this one bears on

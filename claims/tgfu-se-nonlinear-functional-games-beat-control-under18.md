@@ -71,14 +71,12 @@ Same under-18 primary NMA: "Nonlinear ranked second (P-score = 0.812; SMD = 1.24
 
 - [In the adolescent subgroup network, Functional games had the highest P-score (0.830; SMD 2.568), but rankings differed by age stratum and inconsistency remained significant](adolescent-subgroup-functional-games-highest.md) — related
 - [Cooperative learning's top rank in the broad network rests entirely on a single visual-motor integration study and disappears when that study is removed](cooperative-rank-single-study-artifact.md) — related
-- The primary network retains substantial heterogeneity and significant local inconsistency, with four linked node splits significant at p = 0.039 — related
 - [Standalone serious games show large, relatively consistent effects on knowledge acquisition compared with other gamification categories](serious-games-consistent-knowledge-effects.md) — related
 - [Traditional instruction is approximately null versus Control in the primary network, and the analysis does not support claims that every active or structured node outperforms Control](traditional-null-versus-control-no-universal-superiority.md) — related
 - [The treatment ordering is sensitive to outcome definition, participant age, and individual studies, including the reconstructed Orangi effect](ranking-sensitive-to-outcome-age-and-studies.md) — related
 - [Teaching Games for Understanding improves tactical decision-making more than traditional physical education instruction.](teaching-games-for-understanding-improves-tactical-decision-making.md) — related
 - [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md)
-- The game-like method is more favourable than the traditional method for developing strength (pull-ups) — a narrower finding that bears on this claim
-- [Hybrid TGfU-SE improved learning motivation more than TGfU alone in junior high physical education](tgfu-se-better-learning-motivation-tgfu.md) — a narrower finding that bears on this claim
-- [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
-- [Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher learning motivation after 10 weeks of physical education than classes taught with TGfU alone](tgfu-se-better-learning-motivation-tgfu.md) — a narrower finding that bears on this claim
+- [Junior high classes taught with TGfU-SE made better decisions in games than classes taught with TGfU alone, but did not differ significantly in skill execution or support](tgfu-se-game-performance-decision-making-only.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components](tgfu-se-better-sport-enjoyment-tgfu.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — related

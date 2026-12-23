@@ -47,10 +47,8 @@ Problems in the article itself, found on checking this page against it: Table 1 
 ## Related Claims
 - [Team leader CRM performance (ANTS) does not differ significantly by time since ALS training, with key leader behaviours infrequently demonstrated in both groups](ants-team-leader-null-als-recency.md) — related
 - [Key CRM behaviours (closed-loop communication, checklist use, role assignment, introductions) are inconsistently demonstrated by ALS-certified providers in simulated pediatric resuscitation](suboptimal-crm-despite-als-certification.md) — related
-- ANTS and MHPTS show high inter-rater reliability for video-based CRM assessment of pediatric resuscitation simulations (ICC 0.83 and 0.79) — related
 - [77% of healthcare providers retained simulated neonatal resuscitation skills one year after in situ low-dose high-frequency simulation training](ldhf-simulation-one-year-skills-retention-77-percent.md) — related
 - [Low-dose, high-frequency ALS training yields higher overall simulation-based resuscitation performance scores at 12 months than annual full-day training](ldhf-als-higher-overall-performance-12-months.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — related
-- Group B participants (ALS >12 months) were older and had greater prior resuscitation experience than Group A at baseline — related
 - [Mean simulated resuscitation skills scores dropped 10.2 percentage points from baseline to one year despite frequent in situ simulation training](mean-skills-score-drop-10-points-one-year.md) — related
 - [Team members with ALS training within 6 months show slightly better role clarity and clear communication than those trained >12 months earlier (MHPTS)](mhpts-role-clarity-recent-als-better.md) — reports the opposite

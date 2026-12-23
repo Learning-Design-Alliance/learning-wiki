@@ -17,7 +17,7 @@ sources:
 # Unity-based interactive digital totem with real-time gesture recognition for learning Italian hand gestures
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 design), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A non-immersive VR application built in Unity3D simulating an airport-terminal information totem where foreign visitors learn iconic Italian hand gestures. It combines a Unity front-end, an RGB-D sensing module, and a Python machine-learning recognition module communicating over TCP sockets, in a three-phase interaction: "an instructional phase, a gesture reproduction phase, and a recognition feedback phase". Users watch tutorial videos, perform gestures in front of an Intel RealSense SR305 camera, and receive immediate recognition feedback on the totem interface. The modular design allows the recognition module to be reused in other cultural installations.
@@ -38,8 +38,6 @@ A non-immersive VR application built in Unity3D simulating an airport-terminal i
 
 ### Claims
 - [Significant Learning Gain Gesture Meaning Recognition](../claims/significant-learning-gain-gesture-meaning-recognition.md) [+M]
-- [Sus Median 82 5 Gesture Totem](../claims/sus-median-82-5-gesture-totem.md) [+M]
-- [Ues Engagement Profile Gesture Totem](../claims/ues-engagement-profile-gesture-totem.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

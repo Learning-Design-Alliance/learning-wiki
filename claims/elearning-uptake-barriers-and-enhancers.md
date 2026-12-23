@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms
-description: Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms
+title: "Low uptake and brief use of e-learning may explain its lack of measured benefit; prior studies suggest reminders, protected study time and faculty support raise use"
+description: "Low uptake and brief use of e-learning may explain its lack of measured benefit; prior studies suggest reminders, protected study time and faculty support raise use"
 id: elearning-uptake-barriers-and-enhancers
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Low uptake and brief use of e-learning materials limit their measured impact, and can be enhanced by reminders, protected study time and support mechanisms
+# Low uptake and brief use of e-learning may explain its lack of measured benefit; prior studies suggest reminders, protected study time and faculty support raise use
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

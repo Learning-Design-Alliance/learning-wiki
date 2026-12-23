@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An entirely online flipped classroom model produces higher adjusted post-test infection control knowledge scores than traditional online teacher-centered instruction in first-year nursing students
-description: An entirely online flipped classroom model produces higher adjusted post-test infection control knowledge scores than traditional online teacher-centered instruction in first-year nursing students
+title: "First-year nursing students in an entirely online flipped classroom had higher adjusted post-test infection control knowledge scores than a matched, non-randomised group taught by traditional online teacher-centered instruction"
+description: "First-year nursing students in an entirely online flipped classroom had higher adjusted post-test infection control knowledge scores than a matched, non-randomised group taught by traditional online teacher-centered instruction"
 id: online-fcm-higher-infection-control-knowledge
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# An entirely online flipped classroom model produces higher adjusted post-test infection control knowledge scores than traditional online teacher-centered instruction in first-year nursing students
+# First-year nursing students in an entirely online flipped classroom had higher adjusted post-test infection control knowledge scores than a matched, non-randomised group taught by traditional online teacher-centered instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium

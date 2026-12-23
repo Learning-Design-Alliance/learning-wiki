@@ -43,9 +43,9 @@ Children's perceptions collected with the self-developed SFQCC (Cronbach's α = 
 > "Compared with thecontrol group, childrenin the intervention group reported signiﬁcantly higher scores in classroom comfort, teacher language warmth, emotional support, and willingness to participate(all P < 0.001)(Figure3)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's t values cannot be right: the printed means, SDs and n = 60 per group give about 13.9, 16.1, 14.6 and 18.9, not 18.260, 23.052, 20.415 and 27.183. Table 2's baseline t values fit n = 240 per group even for the preservice teachers, although the text says teachers (n = 60 per group) were the unit of analysis.
 
 ## Related Claims
-- [Children taught by preservice teachers receiving integrated training showed higher social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — possibly the same claim (merge candidate)
+- [Children taught by preservice teachers receiving integrated training scored higher on questionnaire scales of social-emotional competence, classroom emotional experience, and teacher–student relationship quality than children taught by control-group teachers after 16 weeks](integrated-teacher-training-children-positive-classroom-outcomes.md) — possibly the same claim (merge candidate)
 - [Qualitative studies depict teachers as emotional socialisers whose modelling, warmth, and structure are perceived to foster students' SEC and classroom engagement](qualitative-teacher-emotional-socialiser-perceptions.md) — related
 - [Learn Your Way students reported more positive learning experiences than textbook students, especially on perceived usefulness, test-taking comfort, and perceived effectiveness](learn-your-way-positive-learning-experience.md) — related

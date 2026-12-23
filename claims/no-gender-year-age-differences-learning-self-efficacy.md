@@ -61,7 +61,7 @@ Independent t-test comparison by academic year reported in Results: "no signific
 > "Also, there was no significant difference between students’ learning scores (p = 0.08) and self-efficacy scores (p = 0.20) by academic year."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The total self-efficacy SDs (2.59 before, 2.04 after) are smaller than those of single domains that add up to the total (up to 4.50 before, 3.15 after), which is implausible unless the domains are strongly negatively related.
 
 ## Related Claims
 - [Age and gender did not significantly predict academic self-efficacy in the structural model](age-gender-null-predictors-ase.md) — related

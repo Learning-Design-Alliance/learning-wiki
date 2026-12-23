@@ -46,7 +46,7 @@ ANCOVA on ATSLS post-test in the same quasi-experiment, covarying pre-ATSLS. Exp
 
 ## Related Claims
 - [The effect of drama-based teaching on attitudes towards science learning did not interact with achievement level](drama-attitude-gains-no-achievement-interaction.md) — related
-- [Creative drama instruction produces significantly more positive attitudes towards social studies than traditional instruction when pre-test attitudes are controlled](creative-drama-improves-attitude-towards-social-studies.md) — related
+- [Fourth graders taught with creative drama reported more positive attitudes towards social studies than traditionally taught classes, after adjusting for pre-test attitudes](creative-drama-improves-attitude-towards-social-studies.md) — related
 - [iPod inquiry teaching produced significantly more positive scientific attitudes than regular teaching for third graders](ipod-inquiry-improves-scientific-attitudes.md) — related
 - [The effect of drama-based teaching on concept understanding did not interact with students' achievement level, benefiting high, average, and low achievers alike](drama-concept-gains-no-achievement-interaction.md) — related
 - [Drama-based science teaching improved seventh-grade students' understanding of scientific concepts compared with traditional teaching](drama-teaching-improved-scientific-concept-understanding.md) — related

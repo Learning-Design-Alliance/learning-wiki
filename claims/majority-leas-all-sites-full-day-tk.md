@@ -45,9 +45,4 @@ Survey analysis of 1,108 LEAs (N = 1,108; response rate = 100% for this item). O
 
 
 ## Related Claims
-- California's four largest districts planned rapid, comprehensive TK rollout including early admittance, full-day TK, dual language programs, and established assessments — related
-- Most California LEAs offered full-day TK, but large LEAs were less likely to offer only full-day options while more likely to combine TK with on-site expanded learning programs — related
-- Most LEAs offered full-day TK (84% in 2023–24) and 87% provided an expanded learning option to extend the day — related
-- Nearly all California LEAs offered TK in 2023–24, with 85% offering it at all elementary sites, up from 81% the prior year — related
-- LEAs steadily expanded TK access, with 94% offering TK and 70% of multi-site LEAs offering TK at all elementary sites in 2024–25 — related
 - [In 2022–23, 81% of California LEAs offered TK at all elementary sites and half offered early-admittance TK ahead of the legislated eligibility schedule](california-leas-tk-all-sites-early-admittance.md) — related

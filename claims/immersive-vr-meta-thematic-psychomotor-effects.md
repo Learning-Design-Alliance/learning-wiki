@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness"
-description: "Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness"
+title: "Participants in immersive VR studies reported psychomotor benefits: improving technical skills, increasing mind-muscle coordination, and improving fitness"
+description: "Participants in immersive VR studies reported psychomotor benefits: improving technical skills, increasing mind-muscle coordination, and improving fitness"
 id: immersive-vr-meta-thematic-psychomotor-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Meta-thematic analysis identified psychomotor effects of immersive VR: improving technical skills, increasing mind-muscle coordination, and improving fitness
+# Participants in immersive VR studies reported psychomotor benefits: improving technical skills, increasing mind-muscle coordination, and improving fitness
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Psychomotor-effect codes included improving technical skills, increasing mind-muscle coordination, and improving fitness. [→ Akgün and & Atıcı 2022](#akgun-and-atc-2022)
+`q2 i?` Psychomotor-effect codes drawn from participants' views, not from tested performance, included improving technical skills, increasing mind-muscle coordination, and improving fitness. [→ Akgün and & Atıcı 2022](#akgun-and-atc-2022)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Meta-thematic content analysis of participant views in 8 studies; psychomotor co
 > "In the meta-thematic analysis, it was seen that regarding the effects of immersive virtual reality environments on psycho-motor skills, codes of improving technical skills, increasing mind-muscle coordination, and improving fitness were created."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 
 ## Related Claims
 - [Meta-thematic analysis identified general features of immersive VR environments: perception of reality, safe learning environment, removal of time-space limitation, interactivity, and learning by doing](immersive-vr-meta-thematic-general-features.md) — related

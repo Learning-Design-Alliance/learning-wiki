@@ -48,5 +48,3 @@ Seed-based whole-brain resting-state fMRI analysis with S1M1_L, SMA_L, S1M1_R, S
 - [BCI-SRF training increased causal effects along the SM_cortex–cerebellar–thalamus loop and enhanced bidirectional frontal-parietal causal interaction relative to finger training](gca-cortical-subcortical-causal-loops.md) — related
 - [Four specific sensorimotor connections showed significant TIME × GROUP interaction effects, with post-training increases only in the BCI-SRF group](pairwise-fc-interactions-sensorimotor-connections.md) — related
 - [BCI-SRF training produces a substantially larger improvement in novel control-sequence accuracy than inborn finger training, with the BCI-SRF group's improvement 350% of the Finger group's](bci-srf-novel-sequence-accuracy-improvement.md) — related
-- Observational learning is associated with changed functional connectivity between V5/MT and sensorimotor areas, and pre-learning sensorimotor connectivity predicts subsequent learning gains — related
-- A single VR session produced no change in finger tapping in either hand, and no significant right-left difference before or after training — related

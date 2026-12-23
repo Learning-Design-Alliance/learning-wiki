@@ -52,7 +52,7 @@ Need for cognition is a stable disposition to seek out and enjoy cognitively dem
 - [Six of nine interviewed students reported that collaborative activities enhanced their disposition toward critical thinking](../claims/constructivist-disposition-critical-thinking-interviews.md) [+M] — measured as an outcome of the instruction studied
 - [Cognitive forcing interventions benefited participants high in Need for Cognition more than those low in Need for Cognition, creating intervention-generated inequalities](../claims/nfc-moderates-cognitive-forcing-effectiveness.md) [+M] — an instructional effect differs with it
 - [After adjusting for pretest scores, no statistically significant between-group difference was found in posttest need for cognition](../claims/no-between-group-nfc-difference.md) [-M] — measured as an outcome of the instruction studied
-- [Within the experimental group, teachers' need for cognition increased significantly from pretest to posttest after the P4TEduP, with a large effect size](../claims/p4tedup-within-group-nfc-increase.md) [+M] — measured as an outcome of the instruction studied
+- [Teachers' self-rated need for cognition rose from pretest to posttest in the group that took the P4TEduP (d = −1.21 as printed), but did not differ from the control group after adjusting for pretest scores](../claims/p4tedup-within-group-nfc-increase.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

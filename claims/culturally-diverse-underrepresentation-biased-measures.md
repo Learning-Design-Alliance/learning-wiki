@@ -52,7 +52,7 @@ A theoretical essay, which the author describes as extending sociocultural theor
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [McGlonn-Nelson 2005](https://doi.org/10.4219/jsge-2005-391) | q1 / q2 · review · r1 | i? | this claim; [Traditional gifted identification tests cannot fully determine learning potential and omit](traditional-identification-tests-fail-learning-potential.md) (supports) |
-| Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Culturally and linguistically diverse students are underrepresented in gifted identificati](gifted-underrepresentation-diverse-students.md) (supports); [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (qualifies) |
+| Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) (supports); [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (qualifies) |
 | Sex and Race Differences on Standardized Tests: Oversight Hearings before the Subcommittee on Civil and Constitutional Rights of the Committee on the Judiciary 1989 | q2 · review · r1 | i? | [Testimony at a 1987 congressional hearing reported that the Johns Hopkins talent search, w](test-scores-gate-gifted-program-entry.md) (supports); [PSAT-based National Merit scholarship selection distributes awards disproportionately to b](psat-national-merit-awards-skew-male.md) (supports) |
 <!-- synthesis:end -->
 
@@ -65,12 +65,12 @@ The one entry is a narrative review that reports the underrepresentation and its
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
 - [Teachers underrefer culturally and linguistically diverse students for gifted identification](teacher-underreferral-diverse-gifted.md) — related
 - [Research on minority group testing has focused on test bias, linguistic minorities, and culture-fair tests, rarely on alternative symbolic forms](minority-testing-research-neglects-alternative-symbolic-forms.md) — related
 - [Cultural processes and forms of epistemic injustice should be taken into account in understanding how inequalities in education are produced and maintained](cultural-processes-and-epistemic-injustice-explain-educational-inequality.md) — a broader claim this one bears on
 - [Traditional gifted identification tests cannot fully determine learning potential and omit classroom-learning components](traditional-identification-tests-fail-learning-potential.md) — related
-- [Cultural and linguistic background influences measured learning and cognitive styles, and should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
+- [Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
 - [Sociocultural classroom diversity can produce inequality when school-home discontinuities make children perform below their abilities](school-home-discontinuities-inequality-superdiverse-classrooms.md) — related
 - [Student outcomes are higher when principals share students' race/ethnicity, though principals with different backgrounds can also improve outcomes through intentional antiracist approaches](principal-student-race-match-outcomes.md) — related
 - [Implicit dominant-culture bias in teacher-generated assessments produced inequities in the reporting of learning skills for cultural minority students](implicit-bias-teacher-generated-learning-skills-reporting.md) — related

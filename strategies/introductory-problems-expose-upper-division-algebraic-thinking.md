@@ -48,4 +48,4 @@ The authors recommend problems that look introductory but demand sign consistenc
 -
 
 ## Key Sources
-- Tra Huynh, Eleanor C. Sayre (Kansas State University). (2014). Blending Mathematical and Physical Negative-ness. https://www.google.com/search?q=%22Blending+Mathematical+and+Physical+Negative-ness%22
+- Tra Huynh, Eleanor C. Sayre (Kansas State University). (2014). Blending Mathematical and Physical Negative-ness. [doi:10.48550/arXiv.1803.01447](https://doi.org/10.48550/arXiv.1803.01447)

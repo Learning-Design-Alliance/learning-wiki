@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An eight-week MLP-SRL intervention significantly increases high school students’ attitudes toward mathematics relative to a control group
-description: An eight-week MLP-SRL intervention significantly increases high school students’ attitudes toward mathematics relative to a control group
+title: "High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in attitudes toward mathematics than a comparison class"
+description: "High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in attitudes toward mathematics than a comparison class"
 id: mlp-srl-increases-math-attitude
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# An eight-week MLP-SRL intervention significantly increases high school students’ attitudes toward mathematics relative to a control group
+# High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in attitudes toward mathematics than a comparison class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2` · `i3` large
@@ -47,7 +47,7 @@ Rukiye Aydoğan. (2026). The Effects of Self-Regulated Mathematics Instruction w
 
 `q2 · i3` · `causal · r1`
 
-Mixed ANOVA on the Attitude Toward Mathematics Scale in the two-intact-classroom quasi-experiment. The interaction was significant with "ηp2 = 0.533"; pre-tests were equivalent and the post-test difference favored the experimental group (p = 0.046).
+Mixed ANOVA on the Attitude Toward Mathematics Scale in the two-intact-classroom quasi-experiment. The interaction was significant with "ηp2 = 0.533"; pre-test scores did not differ significantly and the post-test difference favored the experimental group (p = 0.046).
 
 > "A significant time × group interaction effect was also found in mathematics attitude scores (F(1, 36) = 41.049, p < 0.001, ηp2 = 0.533)"
 
@@ -66,5 +66,5 @@ Because attitude scores were not normally distributed, the article also ran a Ma
 
 ## Related Claims
 - [Mlp Srl Reduced Math Anxiety Reports](mlp-srl-reduced-math-anxiety-reports.md)
-- [An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group](mlp-srl-increases-math-motivation.md) — related
-- [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class](mlp-srl-increases-math-motivation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum](mlp-srl-increases-self-regulation.md) — related

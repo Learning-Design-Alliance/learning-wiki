@@ -61,9 +61,8 @@ The same day-of-week analysis of case-completion distribution found control part
 > "Conversely, participants in the control group were 4.3% more likely to complete cases in the app on Sunday."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The adjusted difference is printed as +0.6 (95% CI -0.2 to +2.4), which is not symmetric about the estimate; the lower limit is probably a misprint of -1.2.
 
 ## Related Claims
 - [Weekly 'status of competition' notification emails were associated with significant increases in questions answered and player participation on notification days.](weekly-notification-emails-boost-participation.md) — possibly the same claim (merge candidate)
 - [Alerts encouraging spaced education produced no significant improvement in clinical knowledge among Family Medicine residents](spaced-education-alerts-no-significant-clinical-knowledge-gain.md) — related
-- [Most physicians who completed at least 2 weekly cases went on to complete at least 6 of the 8 weekly cases](voluntary-gamified-case-engagement-high-completion.md) — related

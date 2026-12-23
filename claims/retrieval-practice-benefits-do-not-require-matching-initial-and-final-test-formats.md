@@ -80,6 +80,7 @@ The chapter reports Rohrer et al. (2010), where "this retrieval practice activit
 > "The students practiced retrieval by matching the city names to locations on the maps, and this retrieval practice activity enhanced performance on a transfer test where students recalled spatial locations of cities that lay along routes connecting other cities."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 
@@ -98,7 +99,6 @@ The chapter reports Rohrer et al. (2010), where "this retrieval practice activit
 - [Competitive true-false questions can produce benefits similar to competitive multiple-choice questions for previously asked and related questions](competitive-true-false-similar-benefits.md) — a narrower finding that bears on this claim
 - [Practice test format moderates the testing effect: mixed-format (g = 0.80) and multiple-choice (g = 0.70) practice tests produced larger effects than short-answer tests (g = 0.48)](practice-test-format-moderates-effect.md) — reports the opposite
 - [Testing effects are stronger when practice and final test formats are identical (g = 0.63) than dissimilar (g = 0.53), supporting transfer-appropriate processing](tap-identical-formats-stronger-effect.md) — reports the opposite
-- [Retrieval-based learning research emphasizes both direct and indirect effects of retrieval on learning](retrieval-based-learning-direct-indirect-effects.md) — related
 - [No intervention benefits on source references in students' written conclusions (far transfer question)](sourcing-intervention-no-far-transfer-benefit.md) — related
 - [Practice testing outperforms no-activity controls and restudy, with format and feedback moderators](practice-testing-superior-to-restudy.md) — related
 - [No interaction between practice and final test question format: matching formats does not enhance the retrieval effect, challenging transfer-appropriate processing](no-format-interaction-challenges-tap.md) — a narrower finding that bears on this claim

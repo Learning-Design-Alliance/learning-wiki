@@ -48,6 +48,5 @@ Problems in the article itself, found on checking this page against it: The achi
 - [Grade 6 classes taught science with IVR-supported lessons scored higher on the post-test than matched classes with conventional instruction, in a non-randomised comparison](ivr-post-test-achievement-advantage.md) — related
 - [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](ivr-delayed-recall-transfer-advantage.md) — related
 - [IVR-based social studies lessons lowered both Mental Load and Mental Effort dimensions of cognitive load relative to conventional teaching](ivr-lower-mental-load-and-effort.md) — reports the opposite
-- [The VR tool reduced self-reported mental load compared with the multimedia lecture (d = 1.78)](vr-mpcp-reduced-mental-load.md) — reports the opposite
 - [Students learning social studies via IVR experienced significantly lower overall cognitive load than students in conventional classrooms](ivr-lower-cognitive-load-social-studies.md) — reports the opposite
 - [Students rated the iVR experience higher than the video on heuristic evaluation overall (p = 0.01), except for perceived ease of use, which did not differ.](ivr-heuristic-evaluation-favors-ivr-except-ease-of-use.md) — reports the opposite

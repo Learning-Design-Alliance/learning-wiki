@@ -64,6 +64,5 @@ Delivery-platform synthesis across the included studies: 'Web conferencing softw
 
 
 ## Related Claims
-- Educators delivered online teaching via multi-device video conferencing tools, educational portals and social media apps, modifying learning objectives for online sessions — related
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [Rigorous studies emerging after the review's search cutoff show hybrid OSCE reliability comparable to pre-pandemic OSCEs and beneficial digital-learning effects on assessment outcomes](covid19-emerging-rigorous-validation-studies.md) — related

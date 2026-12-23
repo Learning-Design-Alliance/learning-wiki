@@ -45,8 +45,5 @@ This finding comes from the scoping review's synthesis of included studies in th
 
 
 ## Related Claims
-- Scoping review identified 24 eligible studies from 3,422 retrieved records — related
 - [Clinical Assessment and Clinical Management were the most frequently reported competency domains](clinical-assessment-management-most-frequent-obesity-competencies.md) — related
-- Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy — related
-- A systematic review of 13 articles found nurses achieved higher satisfaction in patient self-care and adherence than physicians — related
 - [Twenty-two studies support health education as a key nursing competency in biologics therapy](twenty-two-studies-health-education-competency.md) — related

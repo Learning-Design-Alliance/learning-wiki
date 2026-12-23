@@ -1,7 +1,7 @@
 ---
 type: claim
-title: After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds
-description: After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds
+title: "In the flipped-classroom year, 20-year-old but not older students scored significantly higher in respiratory pathophysiology than the previous year's lecture cohort, with the largest difference in male below-median 20-year-olds"
+description: "In the flipped-classroom year, 20-year-old but not older students scored significantly higher in respiratory pathophysiology than the previous year's lecture cohort, with the largest difference in male below-median 20-year-olds"
 id: fc-age-academic-delay-moderation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds
+# In the flipped-classroom year, 20-year-old but not older students scored significantly higher in respiratory pathophysiology than the previous year's lecture cohort, with the largest difference in male below-median 20-year-olds
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Herrero 2019: groups were assigned but students were analysed as independent · Herrero 2019 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-13)
 
 ## Subclaims
-`q2 i?` Twenty-year-old students improved their respiratory pathophysiology results significantly after the flipped classroom; older students did not. [→ Herrero 2019](#herrero-2019)
-`q2 i?` The maximum improvement occurred in male, 20-year-old students below the median in general pathology, whose scores rose from 36.8 to 50.6 out of 100 (P=0.001). [→ Herrero 2019 (2)](#herrero-2019-2)
+`q2 i?` Twenty-year-old students in the 2018 flipped-classroom cohort scored significantly higher in respiratory pathophysiology than those in the 2017 lecture cohort; older students did not. [→ Herrero 2019](#herrero-2019)
+`q2 i?` The largest difference was in male, 20-year-old students below the median in general pathology, who averaged 36.8 out of 100 in the 2017 cohort and 50.6 in the 2018 cohort (P=0.001). [→ Herrero 2019 (2)](#herrero-2019-2)
 
 ## Evidence
 
@@ -62,9 +62,9 @@ Post-hoc intersection analysis: "The maximum improvement in RP results was obtai
 > "The maximum improvement in RP results was obtained in male, 20-year-old students who scored below the median. Their score improved from 36.8 (2.6) in 2017 to 50.6 (2.9) in 2018 (P=0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 prints the group sizes under the wrong ages (20-year-olds N=39 and 51, older students N=179 and 150), contradicting Table 2 (20-year-olds 190 and 150, older 39 and 51).
 
 ## Related Claims
-- [The flipped classroom benefit in respiratory pathophysiology was significant only for students scoring below the median in general pathology](fc-benefit-below-median-students.md) — a narrower finding that bears on this claim
-- [The flipped classroom improvement in respiratory pathophysiology was significant in male students but not in female students, and males outperformed females in 2018](fc-gender-difference-improvement.md) — a narrower finding that bears on this claim
-- [Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change](fc-pathophysiology-exam-gain.md) — related
+- [Only students below the median in general pathology scored significantly higher in respiratory pathophysiology in the flipped-classroom year than the previous year's lecture cohort](fc-benefit-below-median-students.md) — a narrower finding that bears on this claim
+- [Male but not female students scored significantly higher in respiratory pathophysiology in the flipped-classroom year than the previous year's lecture cohort, and males outscored females that year](fc-gender-difference-improvement.md) — a narrower finding that bears on this claim
+- [Respiratory pathophysiology exam scores were higher in a flipped-classroom cohort than in the previous year's lecture cohort, while traditionally taught blood pathophysiology scores did not differ](fc-pathophysiology-exam-gain.md) — related

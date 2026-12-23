@@ -54,6 +54,5 @@ The paper reports, citing Rupp et al. (2009b), initial research on process-data 
 - [In pairwise WD analyses, learner trajectory similarity dominates variation in percentage-overlap values (57.90% of variation) while remaining design factors are essentially zero](trajectory-similarity-dominates-wd-pair-overlap.md) — related
 - [In the simulation, task complexity and task difficulty explain the majority of variance in the individual-learner WD statistic, with some effect of task specificity](task-complexity-and-difficulty-dominate-wd-variance.md) — related
 - [A sensitivity analysis indicates the content-derived information density metrics are robust to reasonable operationalizations](sensitivity-analysis-content-metrics-robust.md) — related
-- In case examples, leaders and team members showed markedly different average peaks-per-segment EDA values during the same simulation segments — related
 - [No published research describes colleges using segmentation to improve student success, though authors and experts see promise in the approach](no-published-segmentation-application-example.md) — related
 - [The sensitivity of the simulator's performance metrics to some of its parameters is analyzed using Design of Experiments](sensitivity-analysis-design-of-experiments.md) — related

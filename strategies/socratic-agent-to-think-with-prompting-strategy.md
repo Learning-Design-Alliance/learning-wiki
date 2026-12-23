@@ -62,4 +62,4 @@ The article's third session opened with a detailed prompt instructing the chatbo
 -
 
 ## Key Sources
-- dos Santos, R. P. (2023). Enhancing Physics Learning with ChatGPT, Bing Chat, and Bard as Agents-to-Think-With: A Comparative Case Study. https://scholar.google.com/scholar?q=Enhancing+Physics+Learning+with+ChatGPT+Bing+Chat+and+Bard+as+Agents-to-Think-With
+- dos Santos, R. P. (2023). Enhancing Physics Learning with ChatGPT, Bing Chat, and Bard as Agents-to-Think-With: A Comparative Case Study. [doi:10.2139/ssrn.4478305](https://doi.org/10.2139/ssrn.4478305)

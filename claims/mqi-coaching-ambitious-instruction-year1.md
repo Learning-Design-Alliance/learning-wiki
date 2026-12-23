@@ -66,7 +66,6 @@ Follow-up-year intent-to-treat estimate from the same randomized field trial (an
 ## Related Claims
 - [MQI Coaching produced large follow-up-year effects on observed instruction across three MQI dimensions](mqi-coaching-mqi-dimension-effects-followup.md) — related
 - [MQI Coaching increased teachers' use of MQI-related language in analyzing stock clips but did not change critiques or planned changes for their own lessons](mqi-coaching-mqi-language-calibration.md) — related
-- [Teachers and coaches implemented the MQI Coaching routines with high fidelity and dosage](mqi-coaching-implementation-fidelity.md) — related
 - [MQI Coaching increased the probability that lesson segments scored Mid or High on MQI items](mqi-coaching-mid-or-high-segment-probability.md) — related
 - [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQI domains relative to control](mqi-coaching-randomized-trial-improved-instruction.md) — related
-- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year](mqi-coaching-increased-math-teaching-retention.md) — related
+- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding](mqi-coaching-increased-math-teaching-retention.md) — related

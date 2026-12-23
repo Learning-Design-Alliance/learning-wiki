@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2015
-source_checked: 2026-12-23
 sources:
   - id: peterson-2015
     resource: "https://visionandchange.org/files/2011/03/Revised-Vision-and-Change-Final-Report.pdf"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students scored 24.9% higher on the team RAT than on the individual RAT, a statistically significant difference (p < 0.0001). [→ Peterson 2015](#peterson-2015)
@@ -38,7 +37,7 @@ Peterson, E.K. and Carrico, P. (2015). Laboratory Exercise in Behavioral Genetic
 
 `q2 · i?` · `design · r2`
 
-Quasi-experimental comparison within two sections of a junior/senior-level Behavioral Genetics laboratory (approximately 21-24 students per section). Paired-Samples T-Test compared individual RAT averages to team RAT averages; the article reports students "performed significantly higher (p < 0.0001)" on the team portion, scoring 24.9% higher.
+Within-student comparison, with no control group, in two sections of a junior/senior-level Behavioral Genetics laboratory (approximately 21-24 students per section); teams retook the same test straight after the individual attempt, using scratch cards that allowed further attempts for a diminishing score. Paired-Samples T-Test compared individual RAT averages to team RAT averages; the article reports students "performed significantly higher (p < 0.0001)" on the team portion, scoring 24.9% higher.
 
 > "We found that students performed significantly higher (p < 0.0001, see Figure 4A) on the team RAT, in comparison to the individual portion; students scored 24.9% higher on the team portion."
 
@@ -49,7 +48,7 @@ Quasi-experimental comparison within two sections of a junior/senior-level Behav
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Peterson 2015 | q2 · design · r2 | i? | this claim; [Both course sections show the same team-over-individual RAT trend despite a significant di](rat-section-difference-same-trend.md) (supports); [After the TBL module, students were better prepared to design and implement independent fi](tbl-module-prepares-independent-projects.md) (qualifies) |
+| Peterson 2015 | q2 · design · r2 | i? | this claim; Both course sections show the same team-over-individual RAT trend despite a significant di (supports); [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](tbl-module-prepares-independent-projects.md) (qualifies) |
 | [Cynthia J. Miller 2015](https://doi.org/10.5430/wje.v5n4p1) | q2 · causal · r1 | i? | [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) (supports) |
 | [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q1 · associational · r1 | i? | [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team col](trat-scores-exceed-irat-scores.md) (supports) |
 | [Ngoc Lan Duong Thi 2025](https://doi.org/10.1371/journal.pone.0323656) | q2 · causal · r1 | i? | [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team col](trat-scores-exceed-irat-scores.md) (supports) |
@@ -59,17 +58,14 @@ Quasi-experimental comparison within two sections of a junior/senior-level Behav
 
 
 ## Related Claims
-- [Both course sections show the same team-over-individual RAT trend despite a significant difference in scores between the sections](rat-section-difference-same-trend.md) — related
-- [After the TBL module, students were better prepared to design and implement independent final research projects](tbl-module-prepares-independent-projects.md) — related
-- Students report significantly higher accountability, preference for TBL, satisfaction, and total scores than neutral after the TBL module — related
+- [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](tbl-module-prepares-independent-projects.md) — related
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [Dental students in a revised TBL format and medical students in the original format performed similarly on iRAT and tRAT sessions, in a non-randomised comparison of two cohorts](tbl-formats-similar-irat-trat-performance.md) — related
 - [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team collaboration benefits team test performance](trat-scores-exceed-irat-scores.md) — a broader claim this one bears on
 - [Individual readiness assurance tests (i-RATs) in pre-clinical TBL are almost universally MCQ-based, mostly closed-book, typically 5 to 30 items lasting 10 to 30 minutes](irat-mcq-closed-book-5-30-items.md) — related
 - [Included studies report positive correlations between TBL participation and assessment performance, with i-RAT scores predicting final examination performance](tbl-participation-correlates-assessment-performance.md) — related
-- [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on
+- [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — a broader claim this one bears on
 - [Students consistently scored higher on the tRAT than on the iRAT across all themes, reflecting the benefits of peer explanation and collaborative reasoning.](tbl-trat-exceeds-irat-across-themes.md) — a narrower finding that bears on this claim
-- [Seven of nine readiness assurance questions achieved the maximum score during the t-RAT](seven-of-nine-max-t-rat.md) — related
 - [Team-based readiness assurance test scores significantly exceeded individual readiness assurance test scores in an interdisciplinary TBL session](t-rat-exceeds-i-rat-interdisciplinary-tbl.md) — possibly the same claim (merge candidate)
 - [TBL sessions improved knowledge acquisition: tRAT and end-of-session test scores were significantly higher than iRAT scores (p < 0.0001).](tbl-improved-knowledge-acquisition-irat-comparison.md) — possibly the same claim (merge candidate)
 - [The voluntary survey subgroup (n = 25) also showed a significant knowledge gain from IRAT to TRAT (r = .85)](tbl-sbl-clinic-knowledge-gain-subgroup.md) — a narrower finding that bears on this claim

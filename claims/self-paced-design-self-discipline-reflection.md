@@ -47,6 +47,6 @@ Interview coding analysis of 11 CP1 transcripts: co-occurrence of the design-fea
 ## Related Claims
 - [Most students in the game-inspired computational physics courses reacted positively to the course design overall](game-inspired-cp-positive-overall-reactions.md) — related
 - [Students credited infinite retries under a mastery standard with increased content learning](infinite-retries-increased-content-learning.md) — related
-- [The points-and-rank system motivated students to complete course work](points-rank-system-increased-motivation.md) — related
+- [Five of eleven interviewed students said the points-and-rank system motivated them](points-rank-system-increased-motivation.md) — related
 - [Students perceived AIvaluate assessments as reducing social pressure and offering flexible pacing and ease of use, but noted technical challenges and lack of dynamic human interaction](aivaluate-thematic-advantages-and-limitations.md) — related
 - [Nursing students raised concerns about group formation, teaching pace, evaluation methods, and off-task risk during self-directed study](concerns-grouping-pace-evaluation-self-discipline.md) — related

@@ -47,7 +47,6 @@ Byrne David, Hickey Anne, Harkin Denis, Ryan Aine, Moran Catherine, Boland Fiona
 
 ## Related Claims
 - [Coping self-efficacy scores increased significantly within groups after the first tutorial (survey 2) and remained elevated at survey 3, with no carryover effect](single-tutorials-within-group-ceses-increase.md) — related
-- Attrition differed sharply by group, with much larger survey non-completion among 'resilience first' participants — related
 - [The increase in ALS self-efficacy perception does not differ significantly between women and men](no-gender-difference-als-self-efficacy-change.md) — related
 - [Focus group students said back-to-back tutorials close to exams left them mentally exhausted and less able to take part](back-to-back-tutorials-fatigue-reduced-efficacy.md) — related
 - [Clinical virtual simulation does not change nursing students' general self-efficacy perceptions after a single lesson](cvs-no-self-efficacy-effect.md) — related

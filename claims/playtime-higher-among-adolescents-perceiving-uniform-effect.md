@@ -45,6 +45,4 @@ Mixed-model comparison of self-reported playtime (validated Chilean physical act
 
 
 ## Related Claims
-- Most adolescents (64.1%) believe wearing a traditional uniform affects their physical activity — related
 - [Adolescents wearing traditional uniforms show no significant difference in academic achievement compared with those wearing sports uniforms](no-academic-achievement-difference-traditional-vs-sports-uniforms.md) — related
-- Differences between uniform groups in educational and psychosocial outcomes were not affected by the school vulnerability index, contrary to the study hypothesis — related

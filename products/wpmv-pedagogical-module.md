@@ -13,7 +13,7 @@ generated:
 # WPMV pedagogical module
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A hardcopy instructor-and-student curriculum package for teaching mechanical-ventilation weaning to cardiothoracic intensive-care nurses, developed by Awangharun S.
@@ -22,8 +22,7 @@ A hardcopy instructor-and-student curriculum package for teaching mechanical-ven
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)](../claims/wpmv-module-large-within-group-knowledge-gain.md) [+M]
-- [Instructors and participating nurses strongly agreed the WPMV module (instructor and student versions) was useful and effective for teaching and learning](../claims/wpmv-module-perceived-usefulness-interviews.md) [+W]
+- [Theoretical knowledge scores among 19 CICU nurses who had scored below 70% rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)](../claims/wpmv-module-large-within-group-knowledge-gain.md) [+M]
 
 ## Related Products and Programmes
 -

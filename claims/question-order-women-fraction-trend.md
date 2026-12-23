@@ -46,4 +46,3 @@ Combined CS18 and CS19 data on question order (Figure 6), pooled to reduce small
 
 ## Related Claims
 - [The fraction of student questions asked by women rose from 38.8% in spring 2019 to 67.3% in spring 2020](invitational-solicitation-increased-womens-question-fraction.md) — related
-- Women asked 21% of questions at CS18 and 25% at CS19, an increase that was not statistically significant — related

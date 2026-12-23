@@ -46,6 +46,5 @@ Independent t-test comparing usage categories within the same 1,950-learner scho
 
 ## Related Claims
 - [21% of targeted Grade 10 Mathematics learners voluntarily used the mobile mathematics service regularly, with little teacher involvement](21-percent-voluntary-regular-use-mobile-maths.md) — related
-- All but one of nine exceptional users (10,000+ questions) showed attainment shifts better than the group average of -15 percentage points — related
 - [Non-users of the service declined 19 percentage points in Mathematics attainment from Grade 9 to Grade 10 versus 11.5 points for regular/extensive users (d = 0.45)](non-users-decline-more-than-regular-users-mobile-maths.md) — related
 - [Non-users declined significantly more than super users (600+ questions), d = 0.56](non-users-versus-super-users-attainment-shift.md) — related

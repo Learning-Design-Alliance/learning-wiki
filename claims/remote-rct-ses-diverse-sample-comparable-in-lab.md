@@ -44,5 +44,4 @@ Chi-square comparison of caregiver-education frequencies between the remote RCT 
 
 ## Related Claims
 - [Pairwise correlations among standardized measures in the remote study showed patterns similar to a pre-pandemic in-person study, suggesting the same constructs were measured](remote-in-person-correlation-patterns-similar.md) — related
-- The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census — related
 - [A remote, fully online pilot RCT design for e-learning evaluation is feasible, with 61.4% of randomised participants completing the trial](remote-pilot-rct-feasible-elearning.md) — related

@@ -45,7 +45,7 @@ The review reports, citing its referenced literature, that case studies linking 
 
 
 ## Related Claims
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [In a survey of the reformed course, 94.92% of students agreed with a statement about real-world biochemistry cases (e.g., COVID-19 research ethics) and reflection on public health and ethics](biochem-ethics-cases-stimulate-ethical-reflection.md) — related
 - [Disciplinary identity shapes the nature of students' real-world physics connections, with concurrent life-science coursework enabling cross-disciplinary connections](disciplinary-identity-shapes-physics-connections.md) — related
 - [CLASS Personal Interest and Real World Connection clusters typically show negative shifts, though some instructional approaches produce positive shifts](class-relevance-clusters-typically-negative-shifts.md) — related

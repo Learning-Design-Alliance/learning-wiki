@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: Enjoymen
 
 ## Related Claims
 - [Constraining cross-loadings to zero under CFA inflates latent factor correlations, making anger and boredom appear almost redundant in the CAEQ-M](cfa-inflates-anger-boredom-correlation.md) — related
-- The CAEQ-M's cross-loading pattern is congruent with a bipolar valence dimension of achievement emotions — related

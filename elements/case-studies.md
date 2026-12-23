@@ -36,7 +36,7 @@ Case studies are the element in which learners analyze a concrete scenario, inci
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](../claims/simucase-lacks-behavioral-authenticity.md) [~W]
 - [PBL combined with CBL yielded higher ICD encoding examination scores than traditional lecture-based teaching](../claims/pbl-cbl-higher-icd-encoding-exam-scores.md) [+W] — attached 2026-12-11 from Wanjun Yang et al. (2023), which proposed "Standardized ICD-10 teaching case base with act-divided clinical cases".
 

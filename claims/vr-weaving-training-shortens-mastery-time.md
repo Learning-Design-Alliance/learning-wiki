@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction"
-description: "VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction"
+title: "VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master"
+description: "VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master"
 id: vr-weaving-training-shortens-mastery-time
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# VR-based training reduces Nanjing brocade weaving skill mastery time by 64.9% compared with oral master-apprentice instruction
+# VR-taught learners mastered basic Nanjing brocade weaving skills in 64.9% less time than learners taught orally by a master
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -42,10 +42,10 @@ Comparative study of 60 volunteers (40 complete beginners, 20 semi-skilled appre
 > "Table 2 shows that the experimental group took only 18.3 hours to master the skills, a 64.9% reduction compared to the control groups 52.1 hours."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not reproduce the printed totals: 1,103 of 1,200 is 91.9%, not 91.5%, and the five units' recommendation rates average about 94%, not 96.2%.
 
 ## Related Claims
-- [VR instruction raises cultural cognition scores about Nanjing brocade to 87.4 points, 1.84 times the control group's 47.6](vr-weaving-cultural-cognition-gain.md) — related
+- [Learners taught weaving in VR scored 87.4 of 100 on a questionnaire about Nanjing brocade culture and technique, against 47.6 for orally taught learners](vr-weaving-cultural-cognition-gain.md) — related
 - [VR-trained learners make 12.7 erroneous operations versus 34.8 in the orally taught control group](vr-weaving-fewer-operational-errors.md) — related
 - [VR-trained learners reach a 92.3% operational accuracy rate in weaving tasks, 13.7 percentage points above orally taught controls](vr-weaving-higher-operational-accuracy.md) — related
-- [The flipped classroom approach significantly enhanced students' self-efficacy for weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-self-efficacy.md) — related
+- [Students in a flipped-classroom weaving class rated their self-efficacy higher after the course than a class taught in the traditional teacher-centred way](fc-enhances-weaving-self-efficacy.md) — related

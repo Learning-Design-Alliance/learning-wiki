@@ -50,4 +50,3 @@ GEE analysis in the same quasi-experimental sample of 326 students, controlling 
 - [Intervention-group students improved significantly from baseline to follow-up on conceptual and critical media literacy and persuasion resistance efficacy, while the comparison group did not change](intervention-group-significant-prepost-gains-comparison-unchanged.md) — a broader claim this one bears on
 - [A four-session media literacy intervention improved eleventh-graders’ conceptual, attitudinal, and critical media literacy about weight-control product digital marketing](media-literacy-intervention-improves-adolescent-advertising-literacy.md) — related
 - [The media literacy intervention showed no significant effect on adolescents’ purchase intentions for weight-control products](media-literacy-intervention-no-effect-on-purchase-intention.md) — related
-- Among eleventh graders with normal BMI, 37.5% perceived themselves as overweight and 6.8% as underweight — related

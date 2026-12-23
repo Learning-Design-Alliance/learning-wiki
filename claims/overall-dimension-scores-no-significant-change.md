@@ -42,7 +42,7 @@ Wilcoxon signed-rank comparisons of dimension overall scores within both groups 
 > "Finally, the overall score for the affective-motivational dimension did not show any statistically significant differences between the pre-test and post-test in either group. In the experimental group, p = .865 and a biserial rank correlation of −.031 (95% CI [−.381, .326]) were obtained, whilst in the control group, p = .766 and rb = .200 (95% CI [−.645, .825]) were obtained."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 print rank-biserial signs that contradict the means for some items (the article says negative means an increase, yet P43 falls from 3.73 to 3.48 with rb = -.271 and P42 rises from 3.82 to 3.91 with rb = .186), and the experimental group's overall metacognitive means (3.75, 3.91) are not the averages of its 12 items (about 3.59, 3.71).
 
 ## Related Claims
 - [Within the experimental group, seven of thirteen affective-motivational indicators changed significantly from pre-test to post-test, including increases in frustration tolerance and resilience items](affective-motivational-indicators-changed-experimental-group.md) — reports the opposite

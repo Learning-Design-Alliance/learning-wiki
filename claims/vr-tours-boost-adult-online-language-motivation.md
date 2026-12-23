@@ -51,7 +51,6 @@ Reflexive thematic analysis of nine surveys, observation notes and three intervi
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — related
 - [Spatial presence trended upward across VR lessons for most learners, but the variation across lessons was not statistically significant](spatial-presence-uptrend-nonsignificant-across-lessons.md) — related
 - [Learners rarely used the provided low-cost VR head-mounted displays, with discomfort and dizziness limiting immersive capability's role](low-cost-hmds-rarely-used-discomfort.md) — related
-- Spatial presence differed by cultural background but not by age group or learning environment, with no significant post-hoc group differences — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
 - [VR is enjoyable and motivating for language learners, especially those initially uninterested or unconfident, though novelty effects are a caveat](vr-enjoyable-motivating-language-learners.md) — related
 - [Narrative presence, but not spatial presence, increases historical interest in both modalities](narrative-presence-increases-historical-interest.md) — related

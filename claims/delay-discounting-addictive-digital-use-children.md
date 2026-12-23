@@ -46,6 +46,4 @@ Correlational analysis of questionnaire data from 75 children aged 10–13 recru
 
 ## Related Claims
 - [Self-control confounds the relationship between delay discounting and children's addictive use of digital devices and is the strongest predictor of addictive use](self-control-confounds-discounting-addictive-use.md) — reports the opposite
-- Delay discounting correlates specifically with the Withdrawal, Deception and Mood Modification subscales of the DASC — related
-- Self-reported usage relates to addictive use but not to delay discounting in children — related
 - [Children with ADHD show both steeper discounting of future rewards and a riskier style on gambling tasks compared to typically developing children](adhd-steeper-discounting-riskier-gambling.md) — related

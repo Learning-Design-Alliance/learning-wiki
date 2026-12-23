@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mediation gains transfer to seriation items with novel, unmediated dimensions (Cylinders and Cones problems)
-description: Mediation gains transfer to seriation items with novel, unmediated dimensions (Cylinders and Cones problems)
+title: "Mediation gains extend to seriation items whose dimensions were not introduced in the preliminary stage (Cylinders and Cones problems)"
+description: "Mediation gains extend to seriation items whose dimensions were not introduced in the preliminary stage (Cylinders and Cones problems)"
 id: mediation-transfers-to-novel-dimension-items
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Mediation gains transfer to seriation items with novel, unmediated dimensions (Cylinders and Cones problems)
+# Mediation gains extend to seriation items whose dimensions were not introduced in the preliminary stage (Cylinders and Cones problems)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

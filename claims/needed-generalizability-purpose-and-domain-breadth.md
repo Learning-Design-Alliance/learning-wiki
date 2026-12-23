@@ -70,5 +70,5 @@ The authors' stated expectation that generalizability is higher for narrow subje
 - [Task-sampling variability is the major source of measurement error in performance assessments across subject matters and levels of analysis](task-sampling-major-source-of-error.md) — related
 - [Compound decision rules combining an average-score hurdle with a no-low-score rule make pass/fail decisions highly fallible under measurement error](compound-decision-rules-highly-fallible.md) — related
 - [Generalizability decision study: one occasion of ISF-VSAQ requires about 25 items for acceptable reliability (Phi = 0.72), while two occasions with ten items suffice (Phi = 0.71)](gtheory-vsaq-items-occasions-dstudy.md) — related
-- [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related
-- [Annual school percent-passing estimates are expected to vary by one or more standard errors around the school's universe score mean](school-pass-rate-fluctuation-few-tasks.md) — related
+- [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](cohens-kappa-paradox-decision-consistency.md) — related
+- [With few tasks, a school's average performance score is expected to fall one or more standard errors from its true mean in about a third of years, so its annual percent passing fluctuates](school-pass-rate-fluctuation-few-tasks.md) — related

@@ -13,7 +13,7 @@ generated:
 # Spaced Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 28 claims (16 for, 11 mixed, 1 against) · 26 studies (15 causal, 6 review, 4 quant-synthesis, 1 design), `q2`–`q4` · 4 of 26 report an effect size · 26 claims rest on one study
+> **Evidence** · 27 claims (15 for, 11 mixed, 1 against) · 25 studies (15 causal, 5 review, 4 quant-synthesis, 1 design), `q2`–`q4` · 4 of 25 report an effect size · 25 claims rest on one study
 
 ## Description
 Spaced learning is the element in which practice or review is distributed over time rather than massed together.
@@ -32,13 +32,12 @@ Spaced learning is the element in which practice or review is distributed over t
 - [Learners underuse effective learning strategies such as spacing and retrieval practice](../claims/learners-underuse-effective-learning-strategies.md) [+W]
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](../claims/contextual-spacing-effect-survives-orienting-tasks.md) [+W]
 - [Eliminating differential storage of structural components reduces the free-recall spacing effect at moderate to long lags](../claims/free-recall-lag-effect-structural-components.md) [~W]
-- [When the orienting task prevented interitem associations, the within-list lag effect was attenuated after long retention intervals and this attenuation was not a floor effect](../claims/lag-effect-eliminated-long-retention-no-associations.md) [~W]
+- [When the orienting task prevented interitem associations, the within-list lag effect was significant in immediate recall of the latest list and absent after a 1-day interval, though the interaction only approached significance; the absence was not a floor effect](../claims/lag-effect-eliminated-long-retention-no-associations.md) [~W]
 - [Recall of words repeated across lists spaced up to 1 week follows a proportionality rule: recall is better after short spacing at short retention intervals but better after long spacing at long retention intervals](../claims/proportionality-rule-long-spacing-weeks.md) [~M]
 - [With constant judgment standards, the same-different orienting task at repetitions did not affect the within-list lag effect, arguing against inattention and encoding-variability explanations](../claims/same-different-task-no-lag-interaction.md) [~W]
 - [Distributed presentations are recalled better than massed presentations in free recall (the spacing effect), and requiring likelihood ratings did not significantly alter this effect](../claims/spacing-effect-free-recall-dp-beats-mp.md) [+W]
 - [A within-list lag effect appeared in almost every list, at retention intervals up to 7 days, when the orienting task allowed interitem associations, contrary to what a context-only retrieval account predicts for that condition](../claims/within-list-lag-persists-with-interitem-associations.md) [~W]
 - [Expanding and uniform spaced practice better for long retention intervals; contracting better for short intervals](../claims/expanding-uniform-spacing-retention-interval-moderator.md) [~W]
-- [Spaced practice research addresses the potential for optimal gaps or delays between presentations of the same concept](../claims/spaced-practice-optimal-gaps-between-presentations.md) [+W]
 - [Short maze units learned under massed conditions connect into a serial whole with great economy, whereas units learned under distributed conditions connect only with extreme difficulty](../claims/massed-unit-learning-eases-connection.md) [-W]
 - [The motor habit for a maze section shows practically no disintegration over the intervals between part-learning trials](../claims/negligible-motor-disintegration-over-interval.md) [~W]
 - [Distributed practice aids digit memorization, but massed practice is preferred for new and short mazes, indicating a boundary condition on the spacing effect](../claims/distributed-vs-massed-practice-boundary-1921.md) [~W]

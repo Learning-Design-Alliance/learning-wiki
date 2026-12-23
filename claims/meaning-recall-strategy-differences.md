@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition
-description: Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition
+title: "Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest"
+description: "Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest"
 id: meaning-recall-strategy-differences
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Repetition strategy type significantly affects meaning recall at one-week and six-week delays, with the oral group showing meaning attrition
+# Meaning recall differed significantly between oral, written and oral+written repetition groups at one-week and six-week delays, with the oral group lowest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -37,7 +37,7 @@ Altalhab, S. (2018). Short- and Long-term Effects of Repetition Strategies on Vo
 
 `q3 · i?` · `causal · r1`
 
-Meaning recall (translation) analysis in the same three-group experiment. Table 2 shows the oral group at about 46% meaning recall at one day, dropping to "about %11" at six weeks, while written and oral+written groups remained relatively similar across the delayed tests. No effect size is printed.
+Meaning recall (translation) analysis in the same three-group experiment; the article does not say how students were divided into groups, and the oral+written group spent more time practising. Table 2 shows the oral group at about 46% meaning recall at one day, dropping to "about %11" at six weeks, while written and oral+written groups remained relatively similar across the delayed tests. No effect size is printed.
 
 > "There were significant differences between these groups in the delayed post-tests, with (f (2.84) =6.71, p = 0.000) in the one week test, and for the six week test (f (2.84) =4.48, p = 0.000)."
 
@@ -48,6 +48,6 @@ Meaning recall (translation) analysis in the same three-group experiment. Table 
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Repetition strategy type significantly affects form recall (spelling), with the oral+written group showing less attrition than the written group](form-recall-spelling-strategy-differences.md) — related
-- [Oral, written, and oral+written repetition strategies each produce significant vocabulary retention at one-week and six-week delayed post-tests](repetition-strategies-significant-delayed-retention.md) — related
+- [Form recall (spelling) differed significantly between oral, written and oral+written repetition groups, with the oral+written group showing less attrition than the written group](form-recall-spelling-strategy-differences.md) — related
+- [Vocabulary retention at one week and six weeks differed significantly between groups using oral, written and oral+written repetition](repetition-strategies-significant-delayed-retention.md) — related
 - [The oral+written repetition group achieved the highest delayed post-test scores while the oral group was least effective at six weeks](oral-written-superior-oral-least-effective.md) — related

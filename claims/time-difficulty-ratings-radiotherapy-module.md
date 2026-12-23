@@ -65,13 +65,9 @@ Technical-level item from the same evaluation: median 4 with IQR 0 on the six-po
 
 ## Related Claims
 - [Students rated the redesigned blended learning radiotherapy module positively across design, skills acquisition, seminar, and internship items](positive-student-evaluation-blended-radiotherapy-module.md) — related
-- [93.1% of students rated pre-class test difficulty as appropriate](pre-class-tests-appropriate-difficulty-rating.md) — related
-- [Pre-class preparation (93.5%) and instructor debriefings (93.6%) were rated highly effective](preclass-and-debrief-ratings-pilot.md) — related
 - [Participants found the true/false quizzes relatively easy but the detailed descriptions difficult because they contained many technical words, and sentences were too long](ebm-elearning-quizzes-easy-explanations-technical-words-difficult.md) — related
 - [Most learners found the lesson duration 'just right', supporting microlearning as an appropriate educational strategy](lesson-duration-just-right-supports-microlearning.md) — related
 - [Extracurricular fluorescence modules left students enthusiastic but were experienced as difficult to follow](fluorescence-module-engaging-but-difficult.md) — related
-- Most PHYS 170 students judge the course's mathematics and calculus level appropriate for their ability — related
-- Students evaluated the CPS experience positively, most appreciating group discussion and knowledge sharing — related
 - [Students judged activity difficulty as balanced overall, but a minority found the topics hard and interest gains were higher for high-energy astrophysics than for solar system work](ssdc-outreach-difficulty-and-interest-patterns.md) — related
 - [The vast majority of module participants consider the module effective, especially for digital skills](educator-satisfaction-competency-module.md) — related
 - [Focus group participants found the game useful in education and everyday life but judged its academic level slightly too low](focus-group-found-game-useful-but-academic-level-too-low.md) — related

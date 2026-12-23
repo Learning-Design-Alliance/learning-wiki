@@ -61,7 +61,7 @@ Technical-challenge theme from the same thematic analysis of open-ended feedback
 > "A small fraction (about 5%) reported an occasional “lag” during quiz submissions or the delayed awarding of badges."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: 185 ± 40 vs. 145 ± 30 minutes with 125 per group gives t of about 8.9, not 6.02; a rise from 62.3 (SD 7.1) to 84.5 (SD 6.5) is about three SDs, not d = 1.23; post-test means are given as 84.5/78.8 and later as 85.2/78.5.
 
 ## Related Claims
 - [Open-ended survey feedback praised real-time stepwise feedback and reduced instructor reliance while flagging handwriting input, interface lag, and unreliable AI responses](open-ended-feedback-strengths-usability-issues.md) — related

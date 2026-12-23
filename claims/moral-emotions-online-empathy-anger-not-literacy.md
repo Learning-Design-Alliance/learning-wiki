@@ -87,7 +87,6 @@ Same analysis: "Moral emotions, online empathy, and anger management did not sig
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- In the descriptive study, anger management correlated negatively with age while moral emotions and online empathy showed no significant age or sex differences — related
 - [Experimental-group membership predicted literacy competence one year later, while moral emotions, online empathy, and anger management did not](intervention-group-predicts-literacy-longitudinal.md) — related
 - [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — related
 - [A year-long Cooperative Project-Based Learning intervention significantly increased moral emotions in Primary Education students compared to a control group](cpbl-intervention-increased-moral-emotions.md) — related

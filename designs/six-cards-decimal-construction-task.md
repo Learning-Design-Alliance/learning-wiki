@@ -49,4 +49,4 @@ The six-cards task presents "Six cards containing the digits 0, 0, 5, 8, 4, and 
 -
 
 ## Key Sources
-- Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22
+- Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! [doi:10.1207/s1532690xci1804_2](https://doi.org/10.1207/s1532690xci1804_2)

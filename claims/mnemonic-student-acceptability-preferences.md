@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2016
 sources:
   - id: lubin-2016
-    resource: "https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems"
-    title: "Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems"
+    resource: "https://eric.ed.gov/?id=EJ1118431"
+    title: "Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://eric.ed.gov/?id=EJ1118431"
     author: "Lubin, J., & Polloway, E. A."
     q: 2
     i: "?"
     kind: review
     rigour: 1
   - id: lubin-2016-2
-    resource: "https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems"
-    title: "Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems"
+    resource: "https://eric.ed.gov/?id=EJ1118431"
+    title: "Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://eric.ed.gov/?id=EJ1118431"
     author: "Lubin, J., & Polloway, E. A."
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Lubin 2016
 
-Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems
+Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://eric.ed.gov/?id=EJ1118431
 
 `q2 · i?` · `review · r1`
 
@@ -52,7 +52,7 @@ Student acceptability ratings from experiment one of Mastropieri, Scruggs, and L
 
 ### Lubin 2016 (2)
 
-Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://scholar.google.com/scholar?q=Mnemonic+Instruction+in+Science+and+Social+Studies+for+Students+with+Learning+Problems
+Lubin, J., & Polloway, E. A. (2016). Mnemonic instruction in science and social studies for students with learning problems: A review. Learning Disabilities: A Contemporary Journal, 14(2), 207-224. https://eric.ed.gov/?id=EJ1118431
 
 `q2 · i?` · `review · r1`
 
@@ -64,7 +64,7 @@ Student willingness ratings from Scruggs, Mastropieri, McLoone, Levin, and Morri
 
 
 ## Related Claims
-- [Mnemonic instruction increases recall of science and social studies facts in students with mild intellectual disability](mnemonic-instruction-mid-recall.md) — related
+- [Small groups of students with mild intellectual disability recalled more science and social studies facts after keyword mnemonic instruction](mnemonic-instruction-mid-recall.md) — related
 - [Students using mnemonic strategies took longer to respond on science recall tasks than students in comparison groups](mnemonic-response-latency-delay.md) — related
 - [Mnemonic instruction improves recall of science facts in students with learning disabilities compared with questioning, free-study, and non-mnemonic instruction](mnemonic-instruction-science-facts-recall-ld.md) — related
 - [Mnemonic instruction improves recall of social studies content in students with learning disabilities compared with traditional instruction](mnemonic-instruction-social-studies-recall-ld.md) — related

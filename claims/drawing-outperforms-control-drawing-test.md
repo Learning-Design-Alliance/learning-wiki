@@ -45,7 +45,7 @@ ANCOVA on drawing test performance (visuo-spatial knowledge) with prior knowledg
 
 
 ## Related Claims
-- [Drawing conditions that were compared to control outperformed the read-only control condition on transfer performance](drawing-outperforms-control-transfer.md) — related
+- [Unsupported drawing and drawing with local support outperformed reading only on a transfer test, while drawing with global support did not differ from reading only](drawing-outperforms-control-transfer.md) — related
 - [Neither global nor local drawing support increased drawing quality, and local support significantly decreased it relative to unsupported drawing](drawing-support-did-not-increase-quality.md) — reports the opposite
 - [Drawing provided no benefit for lower-order recognition knowledge, and the local support condition scored significantly lower than control](drawing-no-recognition-benefit-local-worse.md) — related
 - [Drawing support increased rather than decreased perceived difficulty, which the authors read as a hint of cognitive overload](drawing-support-increased-perceived-difficulty.md) — related

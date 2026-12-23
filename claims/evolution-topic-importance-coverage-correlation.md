@@ -46,6 +46,5 @@ Survey of 51 responding curriculum deans rating importance and coverage of 12 ev
 
 ## Related Claims
 - [Nearly half of responding curriculum deans anticipated controversy if evolution content were added to their medical school curriculum](anticipated-controversy-adding-evolution.md) — related
-- Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain — related
 - [Curricular coverage of evolution is associated with curriculum hours, application-teaching hours, evolution-research faculty, and having a student interest group](factors-associated-evolution-coverage.md) — related
 - [Documentation of procedural competency correlates with perceived importance (r = 0.7) and moderately with perceived preparedness (r = 0.5)](documentation-correlates-importance-preparedness.md) — related

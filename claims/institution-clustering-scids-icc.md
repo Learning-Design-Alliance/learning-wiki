@@ -52,5 +52,4 @@ Unconditional random-intercept model assessing within-institution clustering of 
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
 - [Classroom and institutional differences account for little variance in engagement; nearly all variance is between students](engagement-variance-mostly-student-level.md) — related
 - [Across Grades K-12 in nationally representative samples, the average unconditional intraclass correlation is about .22 in all schools, with reading and mathematics values generally quite similar.](national-average-unconditional-icc-about-22.md) — related
-- About 21.5% of the variance in eighth-grade mathematics achievement in Taiwan lies between schools — related
 - [Certification level and dementia knowledge scores show no significant association with self-assessed competence after adjustment](certification-level-null-association-competence.md) — related

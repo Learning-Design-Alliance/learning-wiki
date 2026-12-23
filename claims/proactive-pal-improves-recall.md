@@ -42,7 +42,7 @@ Univariate ANOVA (F(1, 68) = 9.67, p < .01) from the 2x2 experiment; recall was 
 > "Students in the proactive condition (M = 2.18, SD = 2.17) scored significantly higher than students in the responsive condition (M = 1.61, SD = 2.3). The standardized effect size for this difference was Cohen 's d = 0.78"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A responsive PAL does not improve learner attitudes toward the agent, and competency and interaction type show no significant interaction](responsive-pal-no-attitude-benefit-no-interaction.md) — related

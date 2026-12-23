@@ -47,4 +47,3 @@ Within-institution comparison of eight business-school policies against their un
 
 ## Related Claims
 - [Only eight of 130 sampled universities had a business-school-specific AI policy, limiting discipline-specific alignment](few-business-schools-own-ai-policies.md) — related
-- University AI policy themes fall into three main categories: usage and education, technology and tools, and governance and potential risks — related

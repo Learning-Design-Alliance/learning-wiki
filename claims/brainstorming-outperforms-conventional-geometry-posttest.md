@@ -61,7 +61,7 @@ Same ANCOVA in the quasi-experiment: "the Pretest variable did not signiﬁcantl
 > "Conversely, the Pretest variable did not signiﬁcantly predict post-test scores, F(1,137) = 0.135, p = 0.714, which suggests that pretest scores did not make a meaningful contribution to explaining the variance in post-test scores once group assignment was taken into consideration."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: Table 1 sums of squares give a partial eta squared of 0.62 for group, not the printed 0.514; box-plot medians rise 8 points (60 to 68) in the brainstorming class while the discussion reports mean gains of 40.18 and 37.66; the gender ANCOVA has 37 students although the class had 73.
 
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: measured as an outcome of the instruction studied

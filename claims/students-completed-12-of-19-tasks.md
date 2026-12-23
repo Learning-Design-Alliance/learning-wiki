@@ -46,6 +46,5 @@ Observational results from the 19-task student scenario (Şekil 11); the article
 
 
 ## Related Claims
-- [Academic participants failed to complete 5 of 20 scenario tasks, with difficulties concentrated in creating a Web Macerası, adding tasks and steps, and writing feedback with scores.](instructors-failed-5-of-20-tasks.md) — related
+- [Some academics could not complete 5 of 20 scenario tasks: creating and updating a Web Macerası, adding tasks and steps, and writing feedback with scores](instructors-failed-5-of-20-tasks.md) — related
 - [The file upload/download task via the assignment page was the most difficult task, with a 74% success rate](file-upload-task-lowest-success-74-percent.md) — related
-- [Most students found all four Moodle tasks easy to perform in lab-based usability testing](students-found-moodle-tasks-easy.md) — related

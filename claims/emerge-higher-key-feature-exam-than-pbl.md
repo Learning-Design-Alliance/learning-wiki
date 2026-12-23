@@ -50,4 +50,4 @@ Prospective monocentric study in which 112 fifth-year medical students self-sele
 - [In a final session with four unknown cases, the EMERGE group achieved significantly higher aggregate scores than the PBL group in all four cases](emerge-group-better-unknown-cases-final-session.md) — related
 - [EMERGE-group students outperformed PBL-group students in four of seven performance categories in the final session, including correct diagnosis in three of four cases](emerge-better-diagnosis-and-therapy-subscores.md) — related
 - [No significant performance difference between EMERGE and PBL groups on key feature cases discussed in both instructional formats](no-difference-shared-content-cases.md) — related
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — related
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related

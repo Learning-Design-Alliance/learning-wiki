@@ -47,7 +47,7 @@ Based on their findings, the authors conclude that the BOPPPS model integrated w
 - [The BOPPPS-Rain Classroom group showed markedly higher classroom participation than the traditional lecture group](../claims/boppps-rain-classroom-higher-class-participation.md) [+W]
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](../claims/boppps-rain-classroom-higher-nephrology-exam-scores.md) [+W]
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](../claims/boppps-rain-classroom-supplementary-questionnaire-perceptions.md) [+W]
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+W]
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](../claims/boppps-higher-overall-course-scores.md) [+W]
 
 ## Related Patterns
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): carries out the whole pattern

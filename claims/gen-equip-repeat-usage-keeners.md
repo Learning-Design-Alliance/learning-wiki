@@ -66,4 +66,3 @@ Website tracking data on module revisit behavior, supporting just-in-time use of
 ## Related Claims
 - [Gen-Equip e-learning modules significantly improve primary care professionals' pre/post knowledge and skills test scores (overall 66.7% to 89.9%, p < 0.001)](gen-equip-prepost-knowledge-skills-gain.md) — related
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
-- [All experimental-group participants completed the full 11-module microlearning series, viewing each module at least twice](full-completion-and-repeat-viewing-microlearning-modules.md) — related

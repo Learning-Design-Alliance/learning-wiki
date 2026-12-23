@@ -45,11 +45,7 @@ Model comparison of 15 predictive models (single-domain, three-facets, bifactor-
 ## Related Claims
 - [In an empirical comparison on a testlet-based English assessment test, the bifactor model is preferred over the second-order and unidimensional 2PL models by both AIC and BIC](bifactor-model-preferred-aic-bic-testlet-test.md) — related
 - [A multidimensional IRT model with simple structure fits testlet-based reading data better than both the general polytomous testlet model and the standard 2PL/GPCM](mirt-ss-fits-testlet-data-better.md) — related
-- Open-mindedness facets show no significant unique associations with student-rated teaching quality or teacher enthusiasm in bifactor-(S-1) models — related
 - [Ignoring testlet effects by fitting a unidimensional 2PL model produced mild shrinkage of item intercept and loading estimates toward zero relative to the bifactor model](ignoring-testlet-effects-shrinks-parameter-estimates.md) — related
 - [The second-order multidimensional IRT model for testlets is formally equivalent to the testlet model, and both are restricted bifactor models](second-order-model-equivalent-to-testlet-model.md) — related
 - [The proportionality restrictions that the testlet model imposes on the bifactor model were implausible in the applied dataset, as specific-to-general loading quotients varied far from constant within testlets](testlet-proportionality-restrictions-implausible.md) — related
-- The general sociability reference factor uniquely and positively predicts student-rated classroom management, student support, and teacher enthusiasm, while assertiveness and energy level add no unique prediction — related
-- The general compassion reference factor uniquely predicts only student support, while the trust facet incrementally predicts teacher enthusiasm — related
-- The general organization reference factor is weakly negatively related to cognitive activation, student support, and teacher enthusiasm, but these associations become non-significant after controlling for covariates — a narrower finding that bears on this claim
 - [Higher order cognitive skills (inference, perspective taking, comprehension monitoring) fit a bifactor structure with a general cross-language factor and language-specific factors in English and Spanish](hocs-bifactor-general-and-language-specific-factors.md) — related

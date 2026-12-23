@@ -50,4 +50,3 @@ One-sample Wilcoxon signed-rank tests against the neutral midpoint in a post-pro
 - [The three mediator constructs jointly explained roughly half of variance in learning and skill development, perceived value, and global readiness, though no individual predictor reached significance in the LSD or PV models](vgc-mediators-jointly-predict-outcomes.md) — related
 - [U.S. and Pakistan cohorts did not differ significantly on any survey construct, indicating the positive VGC findings held across both institutional contexts](vgc-no-cohort-differences-us-pakistan.md) — related
 - [Students rated opportunities and personal growth as significantly outweighing the challenges of the VGC project, with a medium effect](vgc-opportunities-outweigh-challenges.md) — related
-- [Manipulation check: dynamic path participants reported perceived autonomy significantly above scale midpoint (Cohen's d = 1.502)](perceived-autonomy-manipulation-check-dynamic-path.md) — related

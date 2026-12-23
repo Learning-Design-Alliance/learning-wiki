@@ -46,7 +46,6 @@ ROI mixed ANOVA on contrast estimates for AU and OC conditions relative to basel
 
 
 ## Related Claims
-- Divergent thinking performance (AU-score) positively correlates with left IFG/MFG activation for AU relative to OC trials — related
 - [Generating multiple alternative uses (AU2+ > OC2+) additionally recruits left inferior frontal gyrus and middle frontal gyrus beyond the temporo-parietal network](multiple-solutions-additional-left-lateral-pfc-activation.md) — related
 - [Generating alternative uses relative to ordinary characteristics recruits mainly left temporo-parietal regions (left SMG, left AG, bilateral MTG) in both adolescents and adults](creative-idea-generation-left-temporo-parietal-recruitment.md) — related
 - [Adults show greater left inferior lateral PFC activation than adolescents during relational integration](adults-greater-left-inferior-pfc-relational-activation.md) — related

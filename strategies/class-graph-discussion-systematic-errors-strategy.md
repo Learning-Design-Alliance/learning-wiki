@@ -54,4 +54,4 @@ During the lab the instructor introduces the standard deviation and standard dev
 -
 
 ## Key Sources
-- Chad Orzel, Gary Reich, and Jonathan Marr (2009). Investigating Systematic Uncertainty and Experimental Design with Projectile Launchers. https://www.google.com/search?q=Investigating+Systematic+Uncertainty+and+Experimental+Design+with+Projectile+Launchers
+- Chad Orzel, Gary Reich, and Jonathan Marr (2009). Investigating Systematic Uncertainty and Experimental Design with Projectile Launchers. [doi:10.48550/arXiv.1108.4944](https://doi.org/10.48550/arXiv.1108.4944)

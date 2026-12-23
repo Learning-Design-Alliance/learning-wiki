@@ -45,6 +45,6 @@ Synthesis in the review's Text Comprehension results section of four studies (tw
 ## Related Claims
 - [A multisensory phonics program significantly improved overall EFL phonemic awareness of kindergarten pre-service teachers from pre-test to post-test](multisensory-phonics-overall-phonemic-awareness-gain.md) — related
 - [Explicit phonological awareness instruction significantly improved adult Saudi EFL learners' oral reading literacy from pretest to posttest](pa-instruction-improves-adult-arab-efl-literacy-prepost.md) — related
-- [Talking story books significantly improved Saudi young EFL learners' reading-based phonics skills relative to the control group](talking-story-books-phonics-skills.md) — related
+- [Saudi young EFL learners taught with talking story books scored higher on reading-based phonics skills than a control group taught traditionally](talking-story-books-phonics-skills.md) — related
 - [Quantile regression revealed larger intervention effects on GMRT reading comprehension at the .25–.30 quantiles (g = .35, ~9 points) and the .50 quantile (g = 0.22, ~5 points), but not at other quantiles or on WJ-III Passage Comprehension](quantile-regression-larger-effects-25-50-quantiles.md) — related
 - [Phonological-based instruction yields a moderate median effect size (Hedge's g = 0.62) on phonemic awareness in primary-school EFL students](pa-instruction-moderate-phonemic-awareness-efl.md) — related

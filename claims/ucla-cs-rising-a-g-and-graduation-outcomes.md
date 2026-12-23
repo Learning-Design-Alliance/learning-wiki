@@ -48,9 +48,3 @@ Longitudinal outcome reporting in this case-study report of UCLA-CS, a TK-12 com
 
 ## Related Claims
 
-- CPS's four-year high school graduation rate declined for the first time in recent history in 2021, from 83.3% to 81.8% — related
-- CPS four-year high school graduation rose to 84.0% in 2022, the highest rate in recent history, after a slight pandemic-related decline in 2021 — related
-- CPS's four-year high school graduation rate reached a record 85.0% in 2023, up about one percentage point from 84.1% in 2022 — related
-- The four-year CPS high school graduation rate rose from 62.3 percent for the 2008 cohort to an all-time high of 83.2 percent for the 2020 cohort — related
-- Graduates' academic qualifications improved alongside graduation rates, with ACT scores rising from 16.7 to 18.6 between 2003 and 2014 — related
-- UCLA-CS reports high teacher retention and above-district student and parent satisfaction alongside its academic outcomes — related

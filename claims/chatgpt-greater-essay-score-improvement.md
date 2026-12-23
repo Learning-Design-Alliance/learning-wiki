@@ -15,7 +15,7 @@ sources:
     title: "Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gasevic, D. (2025). Beware of Metacognitive Laziness: Effects of Generative Artificial Intelligence on Learning Motivation, Processes, and Performance. British Journal of Educational Technology. https://doi.org/10.1111/bjet.13544"
     author: "Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gasevic, D."
     q: 3
-    i: 1
+    i: "?"
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # The ChatGPT group achieves significantly greater essay score improvement than the other three groups
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Essay score improvement after revision differed significantly across groups, with the AI group improving significantly more than CN, HE and CL groups. [→ Fan 2025](#fan-2025)
+`q3 i?` Essay score improvement after revision differed significantly across groups, with the AI group improving significantly more than CN, HE and CL groups. [→ Fan 2025](#fan-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., & Gasevic, D. (2025). Beware of Metacognitive Laziness: Effects of Generative Artificial Intelligence on Learning Motivation, Processes, and Performance. British Journal of Educational Technology. https://doi.org/10.1111/bjet.13544
 
-`q3 · i1` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
 ANOVA on researcher-scored essays (inter-rater ICCs all above 0.85) in the randomised four-group experiment. Pairwise Tukey comparisons showed the AI group's improvement exceeded CN (mean difference = 1.970, p-adjusted = 0.037), HE (2.120, 0.025) and CL (2.200, 0.012).
 

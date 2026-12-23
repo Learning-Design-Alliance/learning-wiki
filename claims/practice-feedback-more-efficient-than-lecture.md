@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Practice with feedback is more efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2–3 times higher learning rates in Study 2"
-description: "Practice with feedback is more efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2–3 times higher learning rates in Study 2"
+title: "Practice with explanatory feedback is more time-efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2.1 to 3.4 times higher learning rates in Study 2; correct-answer feedback was more efficient only for memory"
+description: "Practice with explanatory feedback is more time-efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2.1 to 3.4 times higher learning rates in Study 2; correct-answer feedback was more efficient only for memory"
 id: practice-feedback-more-efficient-than-lecture
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Practice with feedback is more efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2–3 times higher learning rates in Study 2
+# Practice with explanatory feedback is more time-efficient than lecture, saving about 24% of instructional time in Study 1 and yielding 2.1 to 3.4 times higher learning rates in Study 2; correct-answer feedback was more efficient only for memory
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q3`
@@ -56,7 +56,7 @@ Michael W. Asher & Paulo F. Carvalho. (2026). Conditions for Effective Learning 
 
 `q3 · i?` · `causal · r3`
 
-Study 2 estimated efficiency via an imputation procedure (1000 resampled datasets for lecture baseline knowledge). Elaborated feedback reached "6.93 points per minute, 3.4 times as efficiently as those in the lecture condition (2.05 points per minute)"; correct-response feedback was 2.6 times as efficient (p =.006), and elaborated feedback was 2.1 times as efficient as lecture for generalization (p =.041).
+Study 2 estimated efficiency via an imputation procedure (1000 resampled datasets for lecture baseline knowledge). Elaborated feedback reached "6.93 points per minute, 3.4 times as efficiently as those in the lecture condition (2.05 points per minute)"; correct-response feedback was 2.6 times as efficient (p =.006), and elaborated feedback was 2.1 times as efficient as lecture for generalization (p =.041), where correct-response feedback did not differ from lecture (p =.942).
 
 > "For memory scores, participants in the prac- tice with elaborated feedback condition learned at an estimated rate of 6.93 points per minute, 3.4 times as efficiently as those in the lecture condition (2.05 points per minute), t(265.8) = −4.22, p <.001."
 

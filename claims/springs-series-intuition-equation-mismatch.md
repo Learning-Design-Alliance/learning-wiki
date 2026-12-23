@@ -47,7 +47,6 @@ In the springs-in-series problem, students Lizzie, Lelia, and Myra correctly con
 ## Related Claims
 - [Students showed strong and accurate physical intuitions for extreme or special cases across multiple physics problems](strong-accurate-intuitions-extreme-cases.md) — a broader claim this one bears on
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — a broader claim this one bears on
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [Students believe a physical quantity should have only one formula and treat intrinsic properties as depending on the variables in definitional equations](one-formula-belief-intrinsic-property-confusion.md) — related
 - [Students spontaneously used special case reasoning on the ellipse problem but needed prompting for extreme cases](ellipse-special-case-spontaneous-extreme-prompted.md) — related
 - [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related

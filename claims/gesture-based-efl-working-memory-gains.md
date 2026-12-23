@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks."
-description: "Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks."
+title: "Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)"
+description: "Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)"
 id: gesture-based-efl-working-memory-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Gesture-based Leap Motion instruction improved Grade 12 EFL learners' working memory capacity more than traditional instruction over six weeks.
+# Grade 12 EFL learners in classes taught with gesture-based Leap Motion activities scored higher on working memory after six weeks than those in traditionally taught classes, in a non-randomised comparison (d = 0.99)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -49,8 +49,8 @@ Independent-samples t-test comparison at posttest (Table 3) in a quasi-experimen
 - [Working Memory](../learner-variables/working-memory.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Gesture-based instruction produced higher posttest engagement among EFL learners than traditional instruction.](gesture-based-efl-engagement-gains.md) — related
-- [Gesture-based instruction produced a significant posttest advantage in spatial reasoning for EFL learners over traditional instruction.](gesture-based-efl-spatial-reasoning-gains.md) — related
+- [EFL learners in classes taught with gesture-based technology reported higher engagement at post-test than those in traditionally taught classes, in a non-randomised comparison (d = 1.49)](gesture-based-efl-engagement-gains.md) — related
+- [EFL learners in classes taught with gesture-based technology scored higher on a spatial reasoning post-test than those in traditionally taught classes, in a non-randomised comparison (d = 1.34)](gesture-based-efl-spatial-reasoning-gains.md) — related
 - [Dual n-back task training has a positive and significant effect on the expansion of phonological memory capacity in adult beginner-level EFL learners](dual-n-back-training-expands-pmc-adult-efl-beginners.md) — related
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related
 - [EFL learners' open-ended responses described perceived effectiveness, increased motivation, engagement, growing confidence, and challenges after gesture-based instruction.](gesture-based-efl-qualitative-perceptions.md) — related

@@ -12,7 +12,7 @@ newest_evidence: 1914
 sources:
   - id: kohs-1914
     resource: "https://doi.org/10.1037/h0071799"
-    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
+    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
     author: Kohs, S. C.
     q: 2
     i: "?"
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
   - id: kohs-1914-2
     resource: "https://doi.org/10.1037/h0071799"
-    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
+    title: "Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)"
     author: Kohs, S. C.
     q: 2
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Kohs 1914
 
-Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
+Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
 
 `q2 · i?` · `review · r?`
 
@@ -52,7 +52,7 @@ The review attributes to Goddard and Hill's 1911 Training School article the fin
 
 ### Kohs 1914 (2)
 
-Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. https://www.google.com/search?q=%22Binet-Simon+Measuring+Scale+for+Intelligence%22+Kohs+annotated+bibliography. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
+Kohs, S. C. (1914). The Binet-Simon Measuring Scale for Intelligence: An Annotated Bibliography. Part II. The Journal of Educational Psychology. [doi:10.1037/h0071799](https://doi.org/10.1037/h0071799)
 
 `q2 · i?` · `review · r?`
 
@@ -65,7 +65,5 @@ The review attributes to Morrow and Bridgman's 1912 Training School article the 
 
 ## Related Claims
 - [Binet testing of one hundred juvenile court cases classified sixty-six per cent as feeble-minded](juvenile-court-binet-sixty-six-percent-feeble-minded.md) — related
-- Goddard's Binet results indicated fifteen thousand feeble-minded children in the New York City public schools — related
-- In Wallin's St. Louis psycho-educational clinic, of 430 referred cases, 25.9% of 320 boys and 40% of 110 girls were found feeble-minded, with almost twice as many backward and retarded as feeble-minded. — related
 - [The year scale and the point scale yield disparate results and differ in diagnostic accuracy for delinquent populations, per Haines's studies](haines-point-versus-year-scale-disparity.md) — related
 - [Low intelligence test scores alone cannot account for delinquency, since many non-delinquent adolescents show no more intelligence, per Haines](low-intelligence-insufficient-explanation-delinquency.md) — related

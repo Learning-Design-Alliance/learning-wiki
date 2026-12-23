@@ -48,5 +48,4 @@ Level 2 (Learning) evaluation of the six-week SLLE preparation program with all 
 - [Gains differed by subject: Histo and Cyto Techniques rose 10.7 points while Urine Analysis and Other Body Fluids rose only 4.5 points](slle-gains-vary-by-subject-histo-highest-urine-lowest.md) — a narrower finding that bears on this claim
 - [All 18 interns who completed the program passed the SLLE on the first attempt, exceeding the prior cohort's rate by 18 percentage points](slle-100-percent-first-attempt-pass-rate.md) — related
 - [Interns' qualitative feedback recommended adding practice questions in SLLE format, an online platform, blended learning, and extended time for complex topics](intern-feedback-recommends-more-practice-questions-and-blended-learning.md) — related
-- Interns reported high satisfaction with all program sessions, with overall ratings between 94% and 100% — related
 - [Total core competence scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](jeffries-simulation-improves-core-competence-new-graduate-paediatric-nurses.md) — related

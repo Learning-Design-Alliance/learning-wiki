@@ -46,4 +46,3 @@ Mann–Whitney/Kruskal comparisons across factor groups in the 441-student surve
 
 ## Related Claims
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — a broader claim this one bears on
-- Core competencies differ by place of birth, reason for choosing nursing, and employment intention, with effect sizes near moderate — reports the opposite

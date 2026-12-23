@@ -48,8 +48,6 @@ Prospective observational analysis of 845 adolescents from the ROOTS cohort usin
 - [Each additional hour of objectively measured sedentary time at 14.5y is associated with 6.9 more GCSE points at 16y](objective-sedentary-time-positive-gcse.md) — related
 - [Each additional hour of self-reported screen time at 14.5y is associated with 9.3 fewer GCSE points at 16y](screen-time-negative-gcse-points.md) — related
 - [Each additional hour of non-screen sedentary time (reading/homework) at 14.5y is associated with 23.1 more GCSE points at 16y](non-screen-sedentary-positive-gcse.md) — related
-- Screen and non-screen sedentary behaviours have independent associations with GCSE performance when mutually adjusted — related
 - [Objectively measured physical activity shows no significant association with academic achievement in children with overweight/obesity](physical-activity-no-association-academic-achievement.md) — related
-- The MVPA–academic performance association is modified by BMI z-score, though neither stratified association reaches significance — related
 - [Minutes of moderate-to-vigorous physical activity show a negative but trivial prospective association with adolescent English and Math grades](mvpa-trivial-negative-association-grades.md) — related
 - [Physical activity is positively associated with academic performance in adolescents, with eleven studies positive, four null, and one negative](pa-academic-performance-adolescents-majority-positive.md) — reports the opposite

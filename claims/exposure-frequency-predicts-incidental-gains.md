@@ -87,7 +87,6 @@ This meta-analysis synthesised 45 correlations from 26 second-language studies (
 Uchihara et al. (2019) support the direction of this claim for second-language learners, with a medium mean correlation (r = .34) between encounters and incidental learning across 26 studies, but do not test the claim's "strongest predictor": the meta-analysis pooled frequency–learning correlations only. The title overstates what either entry on this page shows.
 
 ## Related Claims
-- The 5000-word frequency level is the strongest single predictor of advanced listening comprehension variance — related
 - [Marginal glosses, dictionary use, and repeated occurrence of unknown words each positively affect incidental vocabulary learning](marginal-glosses-dictionary-recurrence-improve-incidental-learning.md) — possibly the same claim (merge candidate)
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — a broader claim this one bears on
 - [Vocabulary Knowledge Grows Incrementally With Repeated Encounters In Varied Contexts](vocabulary-knowledge-grows-incrementally-with-repeated-encounters-in-varied-contexts.md) — a broader claim this one bears on
@@ -109,14 +108,11 @@ Uchihara et al. (2019) support the direction of this claim for second-language l
 - [No significant overall linear trend of exposure number on the incidental learning effect, though two exposures yield a significantly smaller effect than eight in block 1](no-linear-trend-two-versus-eight-exposures.md) — reports the opposite
 - [Per-exposure learning gains decrease as the number of exposures increases: a small but significant negative linear trend in the normalized incidental learning effect](per-exposure-gains-decrease.md) — related
 - [The probability of learning an unknown word from a single natural-context exposure is roughly .05 to .11, supporting an extrapolated 750 to 5,500 words learned per year from reading](one-exposure-context-learning-probability-extrapolation.md) — related
-- Reported prior exposure to machine-read instructional material rose from 44.5% to 69.9% between sessions, an effect of the study itself rather than a baseline difference — a narrower finding that bears on this claim
 - [L2 proficiency positively predicts L2 incidental vocabulary acquisition through reading](l2-proficiency-predicts-incidental-vocabulary-acquisition.md) — related
-- Students learned more from context about words not previously known, but this prior-knowledge interaction appeared only in the multiple-choice data — related
 - [Number of exposures was the strongest predictor of incidental vocabulary learning of both word form and meaning](exposure-frequency-strongest-predictor-vocabulary-learning.md) — a narrower finding that bears on this claim
 - [Participants respond increasingly faster to stimuli presented more often during the incidental letter-search task](faster-rt-more-exposures.md) — a narrower finding that bears on this claim
 - [Explicit instruction in individual English word meanings, rich in-depth vocabulary instruction, visuals, L1 use, and word-learning strategies improved MLs' English vocabulary](vocabulary-instruction-practices-improve-ml-english-vocabulary.md) — related
 - [Incidental multimodal exposure produces better explicit translation-recognition performance on previously exposed words than on new words in beginner FL learners](incidental-multimodal-exposure-benefits-explicit-learning.md) — related
-- A second showing of an educational film produced substantial learning increments, but a third showing failed to add materially or significantly — related
 - [Three repetitions of dictionary word meanings produced significant progress in word explanation, and three more repetitions (six total) brought further progress](six-word-meaning-exposures-beat-three-for-explanation.md) — a narrower finding that bears on this claim
 - [In a one-month case study of one learner of French, extensive reading enhanced knowledge of about two-thirds of 133 target words, with gains varying by how often a word was encountered](er-incidental-vocabulary-encounter-frequency.md) — a narrower finding that bears on this claim
 - [A teacher's word choices in demonstrations affect students' word-specific learning efficiency: masking words from demonstrations slows their acquisition](teacher-word-choices-affect-student-acquisition.md) — a narrower finding that bears on this claim

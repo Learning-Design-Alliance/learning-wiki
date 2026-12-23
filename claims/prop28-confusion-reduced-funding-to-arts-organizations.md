@@ -45,10 +45,5 @@ Preliminary analysis of open-ended survey responses from 78 arts organization re
 
 
 ## Related Claims
-- Thirty-two states and DC guarantee base per-pupil funding, and state legislation can add year-to-year funding guarantees such as California's Proposition 98 — related
-- The Prop 28 AMS requirement to spend 80% of funds on staffing has negatively impacted community arts organizations, including two preparing to close — related
 - [Community arts organizations have altered their services and experienced loss of funding and contracts under Prop 28 AMS](prop28-arts-organizations-altered-services-lost-funding.md) — related
-- Many community arts organizations anticipate losing work because Prop 28 AMS spending parameters keep funding within schools and districts — related
 - [Community arts organizations expect to expand or shift services, including moving programming outside the school day and supporting fund use](prop28-organizations-expect-to-expand-or-shift-services.md) — related
-- Prop 28 AMS had not yet impacted most community arts organizations at the time of the study — related
-- The majority of surveyed arts organizations foresee Prop 28 AMS expanding student access to the arts — related

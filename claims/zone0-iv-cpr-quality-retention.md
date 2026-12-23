@@ -53,4 +53,4 @@ Mann-Whitney U comparisons of total CPR quality scores in the pilot randomized t
 - [CPR self-efficacy significantly improved 3 months after simulation-based training among professional caregivers](cpr-self-efficacy-improved-3-months-after-simulation-training.md) — related
 - [No significant difference in BCLS skills scores exists between groups immediately after training, before personalized video feedback is provided](no-immediate-skills-difference-before-pvf.md) — related
 - [Personalized video feedback produces higher BCLS skills scores one week and one month after training than in-person feedback alone](pvf-higher-bcls-skills-one-week-one-month.md) — related
-- [Immediately after training, real-time feedback produced a significantly better total compression score than training without monitoring (p = 0.001)](realtime-feedback-total-score-post-training.md) — reports the opposite
+- [While they could still see the feedback monitor, CPR trainees had a better total compression score than trainees without it (93 vs 74, p = 0.001)](realtime-feedback-total-score-post-training.md) — reports the opposite

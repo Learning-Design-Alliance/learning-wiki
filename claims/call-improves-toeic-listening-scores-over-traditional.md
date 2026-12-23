@@ -65,12 +65,9 @@ Same quasi-experimental ANOVA analysis. The interaction between test type and gr
 
 ## Related Claims
 - [84% of treatment-group students reported their TOEIC listening skills were enhanced through the CALL course with authentic materials](call-course-perceived-listening-improvement.md) — related
-- TOEIC listening scores improved significantly from pre-test to post-test regardless of group (test-type effect, partial eta-squared = .231) — related
 - [Treatment students preferred communicative CALL tasks or a combination of methods over traditional teacher/CD-player listening (48% preferred both, 36% preferred CALL)](students-prefer-communicative-call-tasks.md) — related
 - [Interactive multimedia materials using Wondershare Quizcreator produced significantly higher posttest listening scores than audio materials in a quasi-experiment with 72 undergraduates](wondershare-quizcreator-multimedia-higher-posttest-listening.md) — related
-- Learners taught 40 figurative idioms via WhatsApp MMS messages scored significantly higher on the posttest than learners taught with traditional paper-based activities — related
 - [Before the course, 72% of surveyed students held no English certificate and Part IV (Short Talks) was the most commonly reported weak TOEIC listening part (46%)](toeic-students-weak-part-iv-no-certificate.md) — related
-- Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching — related
 - [Interactive learning technologies produced greater gains in foreign language communicative competence than traditional instruction in a 54-student quasi-experiment](interactive-technologies-greater-flcc-gains-kfu.md) — related
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
 - [Prior studies report computer groups outperforming textbook or lecture groups on test scores, contrasting with this study's null between-group findings](prior-studies-computer-learning-outperformed-traditional.md) — a broader claim this one bears on

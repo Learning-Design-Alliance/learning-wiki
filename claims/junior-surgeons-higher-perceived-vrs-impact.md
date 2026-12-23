@@ -46,4 +46,3 @@ Comparison of residents/fellows (group B, n = 128) versus senior surgeons (group
 
 ## Related Claims
 - [Younger surgeons report significantly more VR simulation training than senior counterparts, while cadaveric training remains the most commonly received](younger-surgeons-more-vr-simulation-exposure.md) — related
-- A quarter of surveyed surgeons trained at centers where VRS is a mandatory prerequisite for patient access, and a majority favor a surgical license — related

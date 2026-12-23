@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Instructed participants spontaneously verbalized self-monitoring in about 21.2% of their think-aloud protocols"
-description: "Instructed participants spontaneously verbalized self-monitoring in about 21.2% of their think-aloud protocols"
+title: "Self-monitoring made up about 21% of coded verbalizations when students were asked to think aloud while solving problems (eight transcripts)"
+description: "Self-monitoring made up about 21% of coded verbalizations when students were asked to think aloud while solving problems (eight transcripts)"
 id: spontaneous-monitoring-21-percent-think-aloud
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Instructed participants spontaneously verbalized self-monitoring in about 21.2% of their think-aloud protocols
+# Self-monitoring made up about 21% of coded verbalizations when students were asked to think aloud while solving problems (eight transcripts)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants instructed to monitor aloud engaged in spontaneous self-monitoring during on average 21.2 percent of coded think-aloud verbalizations. [→ Graham 2024](#graham-2024)
+`q2 i?` In eight transcripts of participants instructed to think aloud, spontaneous self-monitoring made up on average 21.2 percent of coded verbalizations. [→ Graham 2024](#graham-2024)
 
 ## Evidence
 

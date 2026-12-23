@@ -50,7 +50,6 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: instruction changes it
 
 ## Related Claims
-- Publication bias affects several blended BOPPPS outcome syntheses but trim-and-fill does not change significance — related
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related
 - [BOPPPS shows no significant improvement in problem-solving or critical thinking skills compared with traditional teaching](boppps-no-gain-problem-solving-critical-thinking.md) — reports the opposite
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — related
@@ -99,10 +98,7 @@ Meta-analysis pooling questionnaire surveys from 16 studies (2169 students) for 
 - [Blended-group students reported that the model improved their autonomous learning](wechat-tbl-flipped-autonomous-learning.md) — a narrower finding that bears on this claim
 - [DDBOO students rated learning interest, motivation, self-learning skill, knowledge mastery, teamwork, problem-solving and innovation higher than LBL students](ddboo-higher-self-perceived-competence.md) — related
 - [Blended learning students reported significantly greater development of problem-solving skills and ability to work as a team member than online flipped classroom students, both surviving Bonferroni correction](generic-skills-problem-solving-teamwork-higher-blended.md) — related
-- 71% of surveyed students expressed a favorable perception of the CBL model in terms of competency development and problem-solving ability — related
 - [The review asserts PBL in legal education cultivates problem-solving, self-directed learning, teamwork, interest, and critical thinking](pbl-cultivates-legal-practice-competencies.md) — related
-- [Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study](tbl-improves-engagement.md) — related
-- Teachers express support for improved PBL, with over 83.3% reporting improved clinical teaching quality and student autonomous learning — related
+- [Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study](tbl-improves-engagement.md) — related
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) — a narrower finding that bears on this claim
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — a narrower finding that bears on this claim
-- Undergraduates in the intervention group self-reported prominent improvements in literature retrieval (88.1%) and problem-solving (85.7%), as single-group descriptive outcomes — related

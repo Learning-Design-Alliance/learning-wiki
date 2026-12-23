@@ -50,5 +50,5 @@ Correlational analysis against GPA of the college entrance diploma in 70 college
 - [The only significant cross-method correlation within one SRL component is motivation assessed by questionnaire and closed-ended microanalytic questions](motivation-questionnaire-microanalysis-only-cross-method-link.md) — related
 - [The SKT-SRL shows low, mostly non-significant correlations with SRL microanalysis (online measure)](skt-srl-microanalysis-low-correlation.md) — related
 - [A multimethod approach provides a richer portrayal of young children's performance than any single measure.](multimethod-approach-richer-portrayal-child-performance.md) — related
-- [SKT-SRL scores did not correlate significantly with high school GPA in the pilot and validation studies](skt-srl-no-gpa-correlation.md) — reports the opposite
+- [SKT-SRL scores did not correlate significantly with high school GPA in the pilot and first validation study, and correlated only weakly in the larger second one (r = -.19, higher scores with better grades)](skt-srl-no-gpa-correlation.md) — reports the opposite
 - [Metacognitive self-regulation is positively associated with college course grades and GPA](metacognitive-self-regulation-grades-gpa-association.md) — related

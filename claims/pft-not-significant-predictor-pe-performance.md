@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition
-description: Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition
+title: "Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance across 19 students trained by video"
+description: "Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance across 19 students trained by video"
 id: pft-not-significant-predictor-pe-performance
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition
+# Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance across 19 students trained by video
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

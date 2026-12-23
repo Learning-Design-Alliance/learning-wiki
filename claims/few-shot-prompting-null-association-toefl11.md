@@ -51,4 +51,3 @@ Full three-level meta-regression over 89 QWK estimates from 12 studies; 70 zero-
 - [Prompting with category information or few-shot examples yields limited improvement in distribution alignment, with zero-shot closest for most models](prompting-strategies-limited-alignment-gain.md) — related
 - [Closed-source versus open-source model accessibility is not significantly associated with LLM–human agreement on TOEFL11](model-accessibility-null-association-toefl11.md) — related
 - [Newer-generation LLMs show significantly higher agreement with human raters than older-generation models on TOEFL11 (β = 0.102)](newer-llms-higher-agreement-than-older-toefl11.md) — related
-- [Heterogeneity in LLM–human agreement on TOEFL11 is distributed between studies (47.1%) and within studies (52.9%)](toefl11-qwk-heterogeneity-between-within.md) — related

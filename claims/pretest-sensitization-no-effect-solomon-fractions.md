@@ -69,4 +69,3 @@ Comparison of the two control groups, which differed only in pretesting: "By com
 - [The graphic-organizer treatment group improved significantly from pretest to posttest while the traditional-method control group did not](go-treatment-significant-prepost-gain-fractions.md) — related
 - [No significant pretest effects were observed on pre-service teachers' concept images of curriculum elements in the Solomon four-group design](no-significant-pretest-effects-solomon-gamification.md) — related
 - [Pre-testing produced no significant sensitization effect in either intervention or control groups (Solomon design)](solomon-no-pretest-sensitization.md) — related
-- No significant differences between the two control groups or between the two experimental groups on mathematics performance — related

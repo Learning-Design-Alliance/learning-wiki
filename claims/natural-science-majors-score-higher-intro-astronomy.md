@@ -48,7 +48,6 @@ Comparative analysis of ASTR122 total scores by major category across the four-t
 - [Identity](../learner-variables/identity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Total ASTR122 scores were uniform across four terms, with means of 56.5, 54.1, 56.7 and 56.3 and standard deviations of 12 — related
 - [Non-STEM majors in conceptual physics and astronomy courses score significantly lower pre-instruction on the LCTSR than STEM majors](non-stem-lower-lctsr-pre-scores-than-stem.md) — related
 - [In Physical Science, elementary education majors earned lower grades than business and STEM majors but higher grades than all other major types](eled-physical-science-grades-lower-than-stem.md) — related
 - [Elementary education majors entered with lower ACT scores but higher high school GPAs than students in other major types](eled-lower-act-higher-hs-gpa-than-other-majors.md) — related

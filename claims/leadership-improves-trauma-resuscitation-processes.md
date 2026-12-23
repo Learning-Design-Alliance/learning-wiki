@@ -65,7 +65,7 @@ Review's synthesis of medical resuscitation studies: "Five of the studies focusi
 
 ## Related Claims
 - [In one included study, simulation-based team training in a trauma bay was followed by a 16 percent reduction in total resuscitation time and faster completion of primary surveys.](steinemann-resuscitation-time-reduction.md) — related
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [Leadership is the only TEAM subdimension significantly associated with cumulative no-flow time during MCPR deployment](leadership-only-team-subdimension-associated-no-flow.md) — related
 - [A relatively brief four-hour simulation-based curriculum improved clinical performance of multidisciplinary trauma teams, including a 16% reduction in mean overall ED resuscitation time](brief-simulation-curriculum-improves-trauma-team-performance.md) — related
 - [Evidence that NTS training improves clinical or process outcomes in EDs is limited but generally favourable in single-centre studies, including shorter resuscitation times and improved protocol adherence (low to very low certainty).](nts-training-clinical-outcomes-limited-evidence.md) — related

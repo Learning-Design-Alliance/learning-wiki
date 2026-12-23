@@ -65,4 +65,3 @@ Problems in the article itself, found on checking this page against it: Table 2'
 
 ## Related Claims
 - [Eight-year medical program students taught with RTCi had a significantly higher on-schedule graduation rate than those taught with OSBC](rtci-higher-on-schedule-graduation-than-osbc.md) — related
-- Limitations of the RTCi-OSBC trial: sample size, participant homogeneity, and short research duration may limit findings — related

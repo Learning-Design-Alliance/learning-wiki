@@ -85,4 +85,4 @@ Null Mini-CEX domains in the same RCT: the trial reports "No statistically signi
 - [Peer role-playing simulation improves mini-CEX-rated physical examination and clinical reasoning performance in real MSK outpatient encounters](peer-roleplay-improves-msk-mini-cex-scores.md) — related
 - [The segmented and traditional teaching groups did not differ significantly in Mini-CEX clinical judgment scores](segmented-teaching-no-mini-cex-clinical-judgment-difference.md) — related
 - [Two further trials' skill outcomes, which could not be pooled, both favoured AI assistance](unpooled-skill-outcomes-favour-ai.md) — related
-- [Mini-CEX dimensional scores improve across most competencies from first to final encounter, except humanistic qualities and professionalism](mini-cex-dimension-gains-humanistic-null.md) — related
+- [In the group taught with the flipped classroom and Mini-CEX, Mini-CEX ratings rose from first to final encounter on every dimension except humanistic qualities and professionalism, where the rise was not significant](mini-cex-dimension-gains-humanistic-null.md) — related

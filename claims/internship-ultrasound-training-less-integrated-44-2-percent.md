@@ -48,6 +48,5 @@ Results of the national intern survey report internship-stage exposure: 44.2% re
 
 ## Related Claims
 - [95.7% of Danish medical interns received formal ultrasound education during medical school, with extent and type varying significantly across universities](danish-interns-medical-school-ultrasound-training-95-7-percent.md) — related
-- Most interns desired more ultrasound training (93.8% in medical school), expected to use ultrasound in future work (71.0%) and considered it a core intern competence (73.0%) — related
 - [Perceived ultrasound competence was significantly associated with practical (RR: 4.08) or combined theoretical-and-practical education (RR: 4.34) in medical school and with being tested in ultrasound (adjusted RR: 1.55)](perceived-ultrasound-competence-associated-with-practical-education-and-tests.md) — related
 - [Pediatric residents report poor comfort and confidence with POCUS practice and image interpretation](pediatric-residents-poor-pocus-comfort-confidence.md) — related

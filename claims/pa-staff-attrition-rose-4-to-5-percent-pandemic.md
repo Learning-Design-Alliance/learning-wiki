@@ -51,7 +51,5 @@ Statewide observational analysis of Pennsylvania public school staff attrition c
 - [Remote learning was not associated with increased attrition among Pennsylvania elementary school teachers](remote-learning-not-associated-elementary-teacher-attrition.md) — related
 - [Many students and staff will return to school with trauma that can adversely affect teaching and learning](covid-trauma-adversely-affects-teaching-and-learning.md) — related
 - [Teacher attrition patterns do not contribute to inequitable access to effective teachers](attrition-does-not-contribute-inequitable-access.md) — related
-- One-year principal retention rates were stable from fall 2016 to fall 2020 and did not decline during the COVID-19 pandemic year — related
-- LEA Design Teams came to believe that focusing first on teacher-of-color retention builds conditions that later support recruitment — related
 - [In-person learning in Pennsylvania LEAs expanded as the 2020–2021 school year progressed](pa-leas-in-person-learning-expanded-2020-21.md) — related
 - [Local-team CABG output rose sharply from 2020 during the COVID-19 pandemic, and by 2021 the local team had gained adequate skills to perform CABG on their own](local-team-independent-cabg-by-2021.md) — related

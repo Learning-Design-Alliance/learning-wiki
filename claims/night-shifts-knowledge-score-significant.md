@@ -50,7 +50,6 @@ Univariate analysis (t-tests/ANOVA) across sociodemographic variables in the 627
 - [Univariable differences across competency profiles concentrate in career-stage and psychological variables, while sex, education and specialist nurse status show no significant differences](profile-differences-career-stage-psychological-variables.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related
 - [No statistically significant differences in PI staging accuracy were observed by sex, age, work experience or educational level](no-demographic-differences-pi-staging-accuracy.md) — related
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — related
 - [Student leadership experience and number of communication skills training sessions, but not other demographics, associate with communication competence subscales](leadership-and-training-associated-communication-competence.md) — related
 - [No statistically significant associations between overall VHV competency classification and any demographic or occupational variable examined](vhv-competency-not-differentiated-by-demographics.md) — related
 - [Demographic characteristics (age, gender, education, institution type, tenure) show no statistically significant difference in new nurse managers' competence scores](demographics-no-competence-difference-nurse-managers.md) — related
@@ -59,4 +58,3 @@ Univariate analysis (t-tests/ANOVA) across sociodemographic variables in the 627
 - [The session's effectiveness in knowledge and attitude does not vary by socio-demographic characteristics, though baseline knowledge differs by education, occupation, income and household-head status](effectiveness-uniform-across-socio-demographics.md) — related
 - [ICU nurses who participated in eye care-related training scored higher on eye care competence across knowledge, attitude, practice and total ECCI dimensions](eye-care-training-higher-competence-icu-nurses.md) — related
 - [No statistically significant differences in eye care knowledge, attitudes, or practices across ICU unit types and levels](no-icu-type-differences-eye-care-competence.md) — related
-- No other background variables show statistically significant associations with KM competence dimensions — related

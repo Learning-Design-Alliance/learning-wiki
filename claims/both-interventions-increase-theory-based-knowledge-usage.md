@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both case-based and model-based interventions increase pre-service teachers' self-reported use of theory-based knowledge when analysing classroom situations"
-description: "Both case-based and model-based interventions increase pre-service teachers' self-reported use of theory-based knowledge when analysing classroom situations"
+title: "Pre-service teachers reported drawing more on theoretical knowledge when analysing classroom situations after either a case-based or a model-based intervention"
+description: "Pre-service teachers reported drawing more on theoretical knowledge when analysing classroom situations after either a case-based or a model-based intervention"
 id: both-interventions-increase-theory-based-knowledge-usage
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Both case-based and model-based interventions increase pre-service teachers' self-reported use of theory-based knowledge when analysing classroom situations
+# Pre-service teachers reported drawing more on theoretical knowledge when analysing classroom situations after either a case-based or a model-based intervention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -47,7 +47,7 @@ Repeated-measures ANOVA on self-reported theory-based knowledge usage (Omega 0.8
 
 ## Related Claims
 - [Neither intervention changes pre-service teachers' self-reported reliance on experience-based knowledge when analysing classroom situations](experience-based-knowledge-usage-unchanged.md) — related
-- [Case-based learning does not produce a larger increase in self-reported theory-based knowledge usage than studying with theoretical models](no-group-difference-theory-usage-increase.md) — related
-- [Studying theoretical content with text-based cases yields a small advantage in productive scientific knowledge application over studying the same content with theoretical models](text-based-cases-small-advantage-knowledge-application.md) — related
+- [Pre-service teachers who studied with cases did not report a larger increase in theory-based knowledge usage than those who studied with theoretical models](no-group-difference-theory-usage-increase.md) — related
+- [Pre-service teachers who studied theory with text-based cases scored slightly higher on applying scientific knowledge than a non-randomised group who studied it with theoretical models](text-based-cases-small-advantage-knowledge-application.md) — related
 - [The authors argue that analysing interpretations of video situations gives a more reliable view of teachers’ conceptions than self-report Likert questionnaires](video-interpretation-more-reliable-than-self-report-conceptions.md) — related
 - [Pre-service teachers studying with text-based cases report higher situational interest than those studying the same content with theoretical models](text-based-cases-higher-situational-interest.md) — related

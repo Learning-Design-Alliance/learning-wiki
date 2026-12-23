@@ -43,7 +43,7 @@ Qualitative in-depth interviews with control group students after the teaching e
 > "An in -depth interview of the control group revealed that some participants did not know how to find a poster topic, convert visual symbols, or arrange colors, and they therefore tried to solve thi s problem by imitating famous designers or internationally awarded works."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot all be right: the ANOVA has 88 error df for 30 students (mean squares and p values fit 28), and its within-group sums of squares do not match the printed SDs (thematic concept 36.93 printed, about 58 from the SDs; visual aesthetic 30.67 printed, about 70 from the SDs). From the printed means and SDs, visual aesthetic would not be significant and thematic concept would be borderline.
 
 ## Related Claims
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](choice-rich-infrastructure-supports-productive-deviation-and-learning.md) — related

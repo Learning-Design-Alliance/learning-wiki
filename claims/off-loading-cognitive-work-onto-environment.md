@@ -66,4 +66,3 @@ The review reports, citing Ballard, Hayhoe, Pook, and Rao (1997), a block-copyin
 ## Related Claims
 - [Tetris cognitive gains mostly appear on tests resembling the game itself, with training studies finding no gains on general cognitive tasks](tetris-gains-test-resemblance-only.md) — related
 - [Five hours of Tetris play improved some mental rotation measures but not most spatial skill measures](tetris-play-selective-mental-rotation-gains.md) — related
-- Wilson evaluates the six embodied cognition claims: four partially true, one deeply problematic, one best documented — related

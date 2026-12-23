@@ -45,8 +45,5 @@ Pre-test/post-test comparison (Table 3) of the experimental group and a control 
 
 
 ## Related Claims
-- Chinese EFL students learning vocabulary via daily SMS messages outperformed a paper-based self-regulated group on the immediate posttest after a three-week intervention — related
 - [University freshmen learning academic vocabulary via SMS show no significant short-term advantage over freshmen learning the same words with a dictionary](sms-vs-dictionary-no-posttest-difference.md) — reports the opposite
-- No significant difference in prior vocabulary knowledge between the SMS and paper groups at pretest — related
-- First-year EFL students who did vocabulary exercises via SMS outperformed those doing paper-based exercises on a post-test — related
 - [Students receiving SMS learning support scored significantly higher on the programming posttest than control students](sms-support-higher-posttest-programming.md) — related

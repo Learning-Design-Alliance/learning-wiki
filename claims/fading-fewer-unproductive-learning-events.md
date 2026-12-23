@@ -42,6 +42,7 @@ Experiment 2's think-aloud protocol analysis showed that "fading is associated w
 > "It could, however, be shownthat fading is associated with fewerunproductive learning events and, thereby,lends itself to better learning outcomes."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

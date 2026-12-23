@@ -46,5 +46,3 @@ Non-randomized before-after registry study (diaVAX) of 5,682 adults with diabete
 
 ## Related Claims
 - [Despite high physician recommendation rates over five years, actual vaccination uptake among diabetic patients remained very low](high-recommendation-low-uptake-gap.md) — related
-- In the five years before training, longer diabetes duration, more concomitant medications and hyperlipidemia decreased the odds of influenza vaccination, while more anti-diabetic medications increased them — related
-- In the five years before training, older age, longer diabetes duration and cardiovascular disease each decreased the odds of pneumococcal vaccination — related

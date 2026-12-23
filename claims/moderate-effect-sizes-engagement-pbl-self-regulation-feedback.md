@@ -50,5 +50,5 @@ The commentary reports, citing Hattie's syntheses and Lee & Hannafin (2016), tha
 ## Related Claims
 - [SRL strategies in continuing education are significantly and positively related to learning performance and learner engagement, and negatively to avoidance behavior](srl-strategies-ce-learning-process-outcomes.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — related
-- [Self-regulated learning strategies have a large pooled effect (d = 0.859) on academic achievement across 21 Turkish studies](srl-strategies-large-effect-academic-achievement.md) — related
+- [Self-regulated learning strategies show a large pooled association (d = 0.859) with academic achievement across 21 Turkish studies, 12 of them correlational](srl-strategies-large-effect-academic-achievement.md) — related
 - [Transformative feedback attenuated the positive association between joy and regulatory behavior, and adaptive feedback moderation was otherwise limited, not supporting H2](transformative-feedback-attenuates-joy-regulation-link.md) — related

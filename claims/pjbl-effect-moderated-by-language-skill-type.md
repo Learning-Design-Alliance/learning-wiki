@@ -49,7 +49,7 @@ Moderator analysis within the meta-analysis compared effect sizes across reading
 
 ## Related Claims
 - [The effect of project-based learning on English proficiency is moderated by developmental stage](pjbl-effect-moderated-by-developmental-stage.md) — related
-- [The effect of project-based learning on English proficiency differs significantly by level of education](pjbl-effect-moderated-by-education-level.md) — related
+- [The effect of project-based learning on English proficiency was larger in secondary school studies (d = 1.29) than in college studies (d = 0.37)](pjbl-effect-moderated-by-education-level.md) — related
 - [The effect of project-based learning on English proficiency is moderated by geographic region](pjbl-effect-moderated-by-geographic-region.md) — related
 - [The effect of CMC on L2 learning was not equal across the four language skills (listening, speaking, reading, writing)](cmc-effect-unequal-across-language-skills.md) — related
 - [Project-based learning has a moderate positive overall effect on English language proficiency (d = 0.75)](pjbl-moderate-overall-effect-english-proficiency.md) — a broader claim this one bears on

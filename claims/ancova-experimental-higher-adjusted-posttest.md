@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ANCOVA showed higher adjusted post-test scores for the MP-AILOF experimental group than the conventional-instruction control group
-description: ANCOVA showed higher adjusted post-test scores for the MP-AILOF experimental group than the conventional-instruction control group
+title: "Undergraduates given MP-AILOF-supported AI literacy instruction had higher baseline-adjusted self-reported self-efficacy and motivation, and higher GPA, than a conventional-instruction control group"
+description: "Undergraduates given MP-AILOF-supported AI literacy instruction had higher baseline-adjusted self-reported self-efficacy and motivation, and higher GPA, than a conventional-instruction control group"
 id: ancova-experimental-higher-adjusted-posttest
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1038/s41598-026-79820-4"
     title: "Yuting Wang, Guandong Song, Hongfang Zhen. (2026). An experimental study on enhancing learning motivation and academic performance through AI literacy training. Scientific Reports. https://doi.org/10.1038/s41598-026-79820-4"
     author: Yuting Wang, Guandong Song, Hongfang Zhen
-    q: 3
-    i: "?"
+    q: 2
+    i: 3
     kind: causal
     rigour: 1
 ---
 
-# ANCOVA showed higher adjusted post-test scores for the MP-AILOF experimental group than the conventional-instruction control group
+# Undergraduates given MP-AILOF-supported AI literacy instruction had higher baseline-adjusted self-reported self-efficacy and motivation, and higher GPA, than a conventional-instruction control group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` After adjusting for baseline scores, the experimental group had higher adjusted post-test scores than the control group on the assessed outcomes. [→ Yuting Wang 2026](#yuting-wang-2026)
+`q2 i3` After adjusting for baseline scores, the experimental group was higher than the control group on self-reported academic self-efficacy (partial η² = 0.431), self-reported learning motivation (partial η² = 0.566) and GPA (partial η² = 0.212). [→ Yuting Wang 2026](#yuting-wang-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Yuting Wang, Guandong Song, Hongfang Zhen. (2026). An experimental study on enhancing learning motivation and academic performance through AI literacy training. Scientific Reports. https://doi.org/10.1038/s41598-026-79820-4
 
-`q3 · i?` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
 ANCOVA comparison of post-test outcomes adjusting for baseline scores in the two-group pre-test–post-test study (40 experimental vs. 40 control undergraduates). The experimental group received MP-AILOF-supported AI literacy instruction; the control group received conventional classroom instruction. 'The ANCOVA analyses also indicated higher adjusted post-test scores for the experimental group than for the control group.'
 

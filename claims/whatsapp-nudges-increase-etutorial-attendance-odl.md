@@ -65,7 +65,6 @@ Chi-square test in the same quasi-experiment evaluated the association between d
 
 ## Related Claims
 - [The attendance gap between WhatsApp-reminded and non-reminded distance learners was largest in the first two of eight sessions and not significant in three later ones](nudge-attendance-effects-strongest-early-sessions.md) — related
-- Positive attendance correlations within the nudged group suggest a habit-forming effect of consistent reminders — related
 - [Personalised nudge emails after missed tutorials produced a large and significant attendance increase, per the quasi-natural experiment the article cites](nudge-emails-increase-attendance.md) — related
 - [Weekly behaviorally informed email nudges to elementary school teachers slightly improve students' math progress (1.89% increase) over a 4-week intervention](email-nudges-teachers-boost-math-progress.md) — related
 - [Weekly 'status of competition' notification emails were associated with significant increases in questions answered and player participation on notification days.](weekly-notification-emails-boost-participation.md) — related

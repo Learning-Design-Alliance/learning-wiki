@@ -45,5 +45,4 @@ Stepwise multivariate ordinal logistic regression on knowledge-change category (
 ## Related Claims
 - [QualityIQ scores differed by sex, specialty, practice type, region, and number of participation rounds](qualityiq-score-subgroup-and-dose-differences.md) — related
 - [Male medical students report higher confidence in anatomy knowledge than female students](male-gender-anatomy-confidence.md) — related
-- Female sex is associated with higher academic scores in linear regression but not with poor performance in multivariable analysis — related
 - [Self-reported anxiety was associated with lower odds of successful overall attitude change](self-reported-anxiety-lower-odds-attitude-change.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The program increased intrinsic motivation to experience stimulation relative to regular training despite no overall time effect
-description: The program increased intrinsic motivation to experience stimulation relative to regular training despite no overall time effect
+title: "Self-reported intrinsic motivation to experience stimulation rose more in a handball club given PMR plus mental imagery than in a comparison club"
+description: "Self-reported intrinsic motivation to experience stimulation rose more in a handball club given PMR plus mental imagery than in a comparison club"
 id: pmr-imagery-intrinsic-stimulation
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# The program increased intrinsic motivation to experience stimulation relative to regular training despite no overall time effect
+# Self-reported intrinsic motivation to experience stimulation rose more in a handball club given PMR plus mental imagery than in a comparison club
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -36,15 +36,15 @@ Saket I, Goumni C, Hammami A, Driss A, Hammami R and Amar IB (2026) Effects of a
 
 `q2 · i3` · `causal · r1`
 
-Mixed ANOVA on the SMS-28 stimulation subscale in the two-group pretest–posttest study (N = 36). The interaction effect size was η2 p = 0.35 and the group effect η2 p = 0.38; the article states the overall time effect was not significant.
+Mixed ANOVA on the SMS-28 stimulation subscale in the two-group pretest–posttest study (N = 36). The interaction effect size was η2 p = 0.35 and the group effect η2 p = 0.38; the article states the overall time effect was not significant, although the printed means rise in both groups (17.56 to 20.94 and 17.22 to 18.25).
 
 > "However, significant group (p < 0.001, η2 p = 0.38, 95% CI [0.13, 0.57]) and Time × Group interaction effects (p < 0.001, η2 p = 0.35, 95% CI [0.11, 0.55]) were found, indicating intervention-related changes despite the non-significant overall time eﬀect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed statistics cannot be right. Y-Balance control post-test is 104.32 in Table 2 (a bigger gain than the experimental group's) but 101.49 in the text. For intrinsic motivation to experience stimulation, both groups' means rise, yet time is reported as non-significant (partial eta squared 0.06) beside a large interaction (0.35), which those means rule out. For introjected regulation, partial eta squared 0.02 with 36 players gives p near 0.4, not 0.02 (text) or < 0.001 (Table 2).
 
 ## Related Claims
-- [An 8-week PMR plus mental imagery program produced greater improvements in Y-Balance dynamic postural control than regular handball training alone in cadet female players](pmr-imagery-improves-ybt-lq-handball.md) — related
+- [Cadet female handball players in a club given an 8-week PMR plus mental imagery program improved more on Y-Balance dynamic postural control than players in a comparison club doing regular training only](pmr-imagery-improves-ybt-lq-handball.md) — related
 - [The ACTIVE VALUES program significantly increased intrinsic motivation and the self-determination index in the experimental group relative to the control group](active-values-increased-intrinsic-motivation-sdi.md) — related
 - [Intrinsic motivation declines over the dissection course in all groups but stays higher under Friendly Feedback than under weekly testing at t3, t4 and t8](friendly-feedback-sustains-intrinsic-motivation.md) — related
 - [Interactive learning raised extrinsic and general motivation but left intrinsic motivation unaffected](interactive-motivation-extrinsic-up-intrinsic-null.md) — related

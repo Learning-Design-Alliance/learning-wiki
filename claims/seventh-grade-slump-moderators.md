@@ -12,15 +12,15 @@ newest_evidence: 2021
 sources:
   - id: said-metwaly-2019
     resource: "https://doi.org/10.1007/s10648-020-09547-9"
-    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
+    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
     author: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B."
     q: 3
     i: "?"
     kind: quant-synthesis
     rigour: 2
   - id: said-metwaly-2019-2
-    resource: "https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist"
-    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist"
+    resource: "https://doi.org/10.1007/s10648-020-09547-9"
+    title: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)"
     author: "Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B."
     q: 3
     i: "?"
@@ -31,7 +31,7 @@ sources:
 # The seventh-grade slump is moderated by DT test, task content domain, and gender, with larger drops for WKCT, figural tasks, and a higher proportion of males
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 quant-synthesis `r2`–`r3` · `q3`
+> **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -42,7 +42,7 @@ sources:
 
 ### Said-Metwaly 2019
 
-Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
+Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2021). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
 
 `q3 · i?` · `quant-synthesis · r2`
 
@@ -52,7 +52,7 @@ Post-hoc moderator analysis in Results of the Grade 6–7 overall DT difference 
 
 ### Said-Metwaly 2019 (2)
 
-Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. https://scholar.google.com/scholar?q=Does+the+Fourth-Grade+Slump+in+Creativity+Actually+Exist
+Said-Metwaly, S., Fernández-Castilla, B., Kyndt, E., Van den Noortgate, W., & Barbot, B. (2019). Does the Fourth-Grade Slump in Creativity Actually Exist? A Meta-Analysis of the Development of Divergent Thinking in School-Age Children and Adolescents. [doi:10.1007/s10648-020-09547-9](https://doi.org/10.1007/s10648-020-09547-9)
 
 `q3 · i?` · `quant-synthesis · r3`
 

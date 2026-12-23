@@ -71,8 +71,6 @@ The Watts, Duncan, and Quan (2018) replication is an important corrective to the
 - [Children's executive function at the beginning of pre-kindergarten predicts growth in mathematics achievement across the pre-kindergarten year](ef-predicts-preschool-math-growth.md) — the general claim this finding bears on, with the studies behind it
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md)
 - [During early and mid-adolescence, brain reward and emotion systems are more developed than cognitive control systems, leaving self-regulation developmentally out of balance](adolescent-brain-imbalance-reward-versus-control.md) — related
-- Baseline performance differed by later treatment group for two tasks, with the delayed-reward group giving fewer baseline responses, while no sex or order effects emerged — related
-- Synthesis and Evaluation subtests measure general mental ability rather than knowledge for lower grades or unfamiliar content — related
 - [The study used two sets of analyses—rating stability and the stable component's link to future contributions—to simulate each measure's predictive accuracy](two-analysis-approach-principal-measure-accuracy.md) — related
 - [The rank ordering of math and reading skills is highly stable over time, while four SEL domains are more strongly influenced by contextual factors](sel-domains-less-stable-than-achievement.md) — related
 - [Academic and nonacademic skills developed in preschool and early elementary years are foundational to important longer-term outcomes](early-years-skills-foundational-longer-term-outcomes.md) — a broader claim this one bears on
@@ -88,6 +86,5 @@ The Watts, Duncan, and Quan (2018) replication is an important corrective to the
 - [Actively withholding the hands from the reward predicts success on delay-of-gratification tasks in two- and three-year-olds](hands-withholding-predicts-toddler-delay-success.md) — related
 - [Children's self-regulation and intrapersonal skills such as emotional control, adaptability and optimism are linked to more successful transitions, and negative pre-transfer expectations tend to be self-fulfilling](intrapersonal-skills-linked-transition-success.md) — related
 - [Indirect effects via executive functions hold for CPT inhibition, sustained attention, and delay of gratification indicators but not the Day-Night Stroop](stroop-indicator-mediation-nonsignificant.md) — related
-- Delayed reactions reach different maxima across species, with raccoons requiring an ideational function stated in terms of habit for cats and dogs (Hunter) — related
 - [Environmental factors such as social support modulate classic individual-difference findings, including delay of gratification and heritability estimates](environmental-factors-modulate-individual-difference-findings.md) — a narrower finding that bears on this claim
 - [Preschool delay-of-gratification wait time predicts self-control ratings and outcomes more than a decade later](delay-of-gratification-wait-time-predicts-later-outcomes.md) — related

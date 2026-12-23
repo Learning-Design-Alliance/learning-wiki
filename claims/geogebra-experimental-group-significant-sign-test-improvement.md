@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among senior high school students taught with GeoGebra®, circle theorem performance scores rose significantly from pre-test to post-test in one uncontrolled pre-post study
-description: Among senior high school students taught with GeoGebra®, circle theorem performance scores rose significantly from pre-test to post-test in one uncontrolled pre-post study
+title: "Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study"
+description: "Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study"
 id: geogebra-experimental-group-significant-sign-test-improvement
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Among senior high school students taught with GeoGebra®, circle theorem performance scores rose significantly from pre-test to post-test in one uncontrolled pre-post study
+# Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group's scores rose significantly from pre-test to post-test in one group with no comparison group (Exact Sig. 2-tailed = .001), with 18 positive differences, 3 negative differences and 1 tie. [→ Innocent Akpage 2026](#innocent-akpage-2026)
+`q2 i?` The experimental group's scores rose significantly from pre-test to post-test in a within-group test that does not use the control group (Exact Sig. 2-tailed = .001), with 18 positive differences, 3 negative differences and 1 tie. [→ Innocent Akpage 2026](#innocent-akpage-2026)
 
 ## Evidence
 

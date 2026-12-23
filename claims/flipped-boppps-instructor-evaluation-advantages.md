@@ -47,7 +47,7 @@ Instructor comprehensive evaluation using a 10-item questionnaire scored on a 5-
 ## Related Claims
 - [At one-month follow-up the experimental group outperformed controls on six specific checklist tasks](modified-peyton-six-checklist-tasks-retention.md) — related
 - [SOM-PBL improves monitoring technology application and adverse-event management subdomains but not clinical decision-making or aseptic technique](som-pbl-subdomain-mixed-results.md) — related
-- [PBL-CBL improves procedural skills: plaster immobilization, debridement proficiency, and aseptic awareness](pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) — related
+- [PBL-CBL improves plaster immobilization skills, and subjective ratings of debridement proficiency and aseptic awareness, relative to LBL in orthopedic education](pbl-cbl-procedural-skills-plaster-debridement-aseptic.md) — related
 - [The BOPPPS-based micro-lecture group outperformed controls on eight of eleven DOPS clinical skills indicators (p < 0.005), with preoperative preparation at the significance threshold and no differences on informed consent or patient communication](boppps-microlecture-dops-clinical-skills.md) — related
 - [Instructors rated the stamp-game group as more proactive across both clinical courses during the rotation](instructor-rated-proactivity-higher-both-courses.md) — related
 - [Flipped classroom training produced significantly better clinical skills only on some hemodialysis procedures (aseptic technique, fistula puncture and management, catheter management), with no significant difference on pre-dialysis preparation or machine maintenance](fc-clinical-skills-mixed-across-procedures.md) — related

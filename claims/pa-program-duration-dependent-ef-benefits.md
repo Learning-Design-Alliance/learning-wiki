@@ -67,7 +67,6 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Chronic physical activity shows a medium positive effect on academic achievement while acute physical activity shows a null effect](chronic-pa-medium-acute-pa-null-effect.md) — related
 - [Neither age nor acute-versus-chronic study design moderates the effect of resistance training on academic outcomes](age-and-design-do-not-moderate-resistance-training-effect.md) — related
 - [Higher muscular fitness is associated with better cognition and academic achievement in school-aged youth](muscular-fitness-associated-cognition-academic-achievement.md) — related
-- The article hypothesizes cognitive mechanisms linking physical activity to academic achievement but offers no direct test of them — related
 - [Participation in organized PA/sports at ages 5.5 and 8 years is associated with higher executive function, and at age 8 years with higher academic achievement](organized-sports-favorable-executive-function-academic.md) — a narrower finding that bears on this claim
 - [Higher outdoor active play at age 8 years is favorably associated with executive function and academic achievement, whereas high indoor active play is unfavorably associated](outdoor-play-favorable-indoor-play-unfavorable.md) — related
 - [A 2-hour after-school outdoor physical activity program significantly improves overall physical fitness scores compared with free after-school time](after-school-physical-activity-improves-physical-fitness.md) — related
@@ -84,4 +83,4 @@ Narrative attribution in the discussion: the article reports, citing reference 2
 - [Non-linguistic cognitive training could be expected to boost language learning and linguistic skills](cognitive-training-could-boost-language-learning.md) — related
 - [Intervention duration of at least 24 academic hours had negligible impact on reported positive outcomes, except a low-medium association with social-domain outcomes](intervention-duration-negligible-impact-except-social.md) — a narrower finding that bears on this claim
 - [Training-group gains extended to higher-order planning as measured by the Tower of Hanoi, beyond core EF components typically examined in football-based PA research](tower-of-hanoi-planning-gains-football-program.md) — related
-- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related
+- [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related

@@ -38,10 +38,10 @@ For approaches promoting girls' interest in STEM education, the article recommen
 
 ## Claims
 
-- [Design-based cross-domain STEM lessons produce significantly higher intrinsic motivation than reconstruction-based and biology-only lessons in lower secondary pupils](../claims/design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) [+M]
+- [Lower secondary pupils in design-based cross-domain STEM lessons reported higher intrinsic motivation than pupils in reconstruction-based or biology-only lessons](../claims/design-group-higher-intrinsic-motivation-than-reconstruction-biology.md) [+M]
 - [The motivational advantage of design-based lessons is carried by the girls, with no significant differences among the boys](../claims/design-motivation-advantage-carried-by-girls.md) [+M]
-- [Within the reconstruction-based intervention boys show significantly higher intrinsic motivation than girls, with a very small effect; no gender differences appear in the other interventions](../claims/reconstruction-group-gender-gap-favoring-boys.md) [+W]
-- [All three hands-on STEM interventions significantly increase intrinsic motivation relative to standard science/biology lessons](../claims/all-three-stem-interventions-raise-intrinsic-motivation.md) [+W]
+- [Within the reconstruction-based intervention boys reported significantly higher intrinsic motivation than girls; no significant gender differences appeared in the other interventions](../claims/reconstruction-group-gender-gap-favoring-boys.md) [+W]
+- [Pupils reported higher intrinsic motivation for each of three hands-on STEM units than for their standard science/biology lessons](../claims/all-three-stem-interventions-raise-intrinsic-motivation.md) [+W]
 
 ## Related Strategies
 - 

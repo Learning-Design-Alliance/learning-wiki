@@ -48,6 +48,4 @@ Secondary outcome assessed through five sentences on a 5-point Likert scale. The
 - [Adding remote simulation-based lessons with VentSim to standard teaching did not significantly improve trainees' mechanical ventilation knowledge compared with standard teaching alone](ventsim-remote-simulation-no-knowledge-gain.md) — related
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [All learner groups rate simulator-based training highly for improving practical skills and transferring theory into practice, with practical-year students rating practical-skill gains highest](sbt-rated-improving-practical-skills.md) — related
-- Residents rated the simulation session highly (4.29 presentation, 4.41 content) and gave positive qualitative feedback — related
 - [Residents reported high satisfaction with the simulation-based ventilation training course](high-resident-satisfaction-ventilation-simulation-course.md) — related
-- Simulated virtual consultation training received high learner satisfaction ratings, with items such as practical utility rated 100% — related

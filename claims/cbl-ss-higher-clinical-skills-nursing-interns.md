@@ -46,7 +46,6 @@ Non-randomized two-group quasi-experiment with 72 complete cases (37 interventio
 
 ## Related Claims
 - [Clinical theory scores did not differ significantly between CBL-SS and conventional teaching groups after FDR correction](cbl-ss-clinical-theory-no-difference.md) — related
-- CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
 - [After teaching, medical interns taught with practical training scenario simulation score significantly higher on all Mini-CEX clinical-skill dimensions than interns taught with bedside teaching](simulation-teaching-higher-minicex-post-teaching.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related

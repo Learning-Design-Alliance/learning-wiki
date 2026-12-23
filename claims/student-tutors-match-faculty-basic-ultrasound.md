@@ -54,5 +54,4 @@ The article attributes this to four prior studies cited as background; the revie
 - [All three tutor-training concepts produced significant and comparable gains in the student-tutors' own theoretical knowledge and scanning skills](tutor-training-gains-comparable-all-concepts.md) — related
 - [Peer-student ultrasound tutors trained by a course only, an internship only, or course plus internship all show significant, comparable gains in theoretical knowledge](ultrasound-tutor-training-comparable-theoretical-knowledge-gains.md) — related
 - [Prior comparative studies find peer tutors achieve outcomes comparable to expert or faculty tutors, though evidence is limited](prior-studies-peer-tutors-comparable-to-experts.md) — a narrower finding that bears on this claim
-- Thirteen subordinate concepts in three categories describe the interactions among tutees, tutors and faculty in CYPT — related
 - [Aggregated criterion- and organ-level difficulty results from a brief peer-assessed OSCE are highly concordant across three cohorts and can inform iterative review of a student-led course](aggregated-osce-results-reproducible-across-cohorts.md) — related

@@ -45,6 +45,5 @@ Table 3 analysis (n = 190; Mann-Whitney Z = 2.309, p = 0.021 for gender at two m
 
 
 ## Related Claims
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — reports the opposite
 - [No significant univariate relationship existed between nurses' demographic characteristics and total QR-code acceptance score](no-univariate-demographic-acceptance-relationship.md) — related
 - [No consistent significant differences in competency or caring scores across socio-demographic characteristics in univariate analyses](no-consistent-univariate-demographic-differences.md) — related

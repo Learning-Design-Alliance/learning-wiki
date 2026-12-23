@@ -17,7 +17,7 @@ sources:
 # Educators can adopt MITE incrementally, starting with an independent TPACK-informed Phase 1 investigation before any technical development
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 review), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article recommends that educators begin applying the MITE framework by conducting Phase 1 alone: a TPACK-informed investigation of their current teaching context, surveying students and colleagues to identify where immersive technologies could address pedagogical limitations. As the article states, "As an immediate first step, educators can apply Phase 1 independently", producing a structured set of requirements that can inform future decisions before any technical work. Institutions can then expand from a single task in one module to additional tasks and disciplines.
@@ -43,7 +43,6 @@ The article recommends that educators begin applying the MITE framework by condu
 
 ## Claims
 
-- [A seven-participant pilot evaluation of a MITE-designed metaverse environment reports positive usability, educational effectiveness and multi-user experience](../claims/mite-pilot-seven-participants-positive-feedback.md) [+W]
 - [The systematic review identifies the absence of a structured, replicable framework providing end-to-end, pedagogically grounded design guidance for metaverse-based educational environments](../claims/review-gap-no-end-to-end-metaverse-design-framework.md) [+M]
 
 ## Related Strategies

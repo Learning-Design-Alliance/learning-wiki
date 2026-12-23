@@ -46,8 +46,8 @@ Linear regression in the IVR group subsample (n = 34) predicting posttest score 
 
 
 ## Related Claims
-- [IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship](ivr-larger-knowledge-gain-retail-vet.md) — related
-- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Retail apprentices in classes taught with IVR gained more domain-specific knowledge than those in classes taught with paper-based tasks](ivr-larger-knowledge-gain-retail-vet.md) — related
+- [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related

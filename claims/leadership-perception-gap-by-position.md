@@ -45,9 +45,6 @@ ANOVA across positional groups in the 455-respondent survey, reported for Figure
 
 
 ## Related Claims
-- Higher educational attainment is associated with more positive evaluations of international cooperation efforts — related
-- Satisfaction with facilities and infrastructure rises with student enrollment size — related
 - [The original global citizenship scale is employable in a developing-country university context after adjustments to social responsibility and global competence](global-citizenship-scale-employable-developing-context.md) — related
 - [Leadership competence is the strongest predictor of governance effectiveness in Vietnamese universities](leadership-strongest-predictor-vietnamese-governance.md) — related
 - [Staff feedback from teacher surveys can serve as evidence in evaluating school leaders' performance](staff-feedback-teacher-surveys-principal-evaluation.md) — related
-- Frequent participation in governance is associated with more favorable perceptions of organizational culture — related

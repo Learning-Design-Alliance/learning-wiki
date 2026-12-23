@@ -47,4 +47,4 @@ Pre-test/post-test experimental design with 89 sixth-grade students randomly ass
 
 ## Related Claims
 - [All three instruction groups (creative drama, computer-based, standard curriculum) showed statistically significant pre-test to post-test achievement gains](all-three-it-methods-improved-pre-post-scores.md) — related
-- [Creative drama instruction produces significantly higher social studies achievement than traditional instruction when pre-test scores are controlled](creative-drama-improves-social-studies-achievement.md) — related
+- [Fourth graders taught with creative drama scored higher on a social studies post-test than traditionally taught classes, after adjusting for pre-test scores](creative-drama-improves-social-studies-achievement.md) — related

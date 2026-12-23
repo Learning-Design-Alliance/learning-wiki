@@ -17,7 +17,7 @@ sources:
 # Use Camtasia Studio to produce pre-class interactive videos that free class time for active learning
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends employing Camtasia Studio in flipped learning by producing pre-videos so class time is allocated to practical activities, preparing "interactive videos supported by questions and stopping points", and enabling teachers and students to produce quality content without advanced expertise. It also recommends integrating the program into teacher preparation, especially educational technology courses, and training faculty through specialized workshops in educational video design.
@@ -43,9 +43,8 @@ The article recommends employing Camtasia Studio in flipped learning by producin
 
 ## Claims
 
-- [The reported effect of the Camtasia-supported flipped program on self-achievement was very large (η² = 0.9795, d = 13.62)](../claims/camtasia-flipped-eta-squared-effect-size.md) [+W]
 - [Female Educational Technology students taught with Camtasia-supported flipped learning reported stronger self-learning habits and motivation at post-test than traditionally taught students](../claims/camtasia-flipped-learning-beats-traditional-self-achievement.md) [+W]
-- [Within the experimental group, self-achievement rose significantly from pre- to post-measurement under Camtasia-supported flipped learning](../claims/experimental-group-pre-post-self-achievement-gain.md) [+W]
+- [Within the experimental group, self-rated self-learning achievement rose from pre- to post-measurement under Camtasia-supported flipped learning](../claims/experimental-group-pre-post-self-achievement-gain.md) [+W]
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](../claims/self-achievement-sustained-two-week-follow-up.md) [+W]
 
 ## Related Strategies

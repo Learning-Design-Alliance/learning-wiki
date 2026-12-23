@@ -50,7 +50,7 @@ sources:
 # Segmenting Principle
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 29 claims (15 for, 14 mixed) · 26 studies (8 causal, 8 review, 6 quant-synthesis, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 24 claims rest on one study
+> **Evidence** · 28 claims (15 for, 13 mixed) · 26 studies (8 causal, 8 review, 6 quant-synthesis, 1 associational, 1 qualitative, 1 design, 1 theoretical), `q1`–`q4` · 6 of 26 report an effect size · 23 claims rest on one study
 
 ## Conditional relationship
 
@@ -87,7 +87,7 @@ Three facts change the decision most. Ask for them when the brief omits them: **
 | A narrated animation or explanatory video of a process, for learners new to it (`novice`) | Cut it at each step into segments with a continue control | [Segmenting improves multimedia learning](../claims/segmenting-improves-multimedia-learning.md) [+M]; [segmenting principle](../claims/segmenting-principle-mayer-2008.md) [+M] (3 of 3 experiments, median d = 0.98) |
 | Learners already know much of the content, and the goal is retention | Keep the segments; prior knowledge did not remove the retention benefit | [High prior knowledge learners benefited more on retention](../claims/prior-knowledge-moderates-segmenting-retention.md) [~M] |
 | Learners already know much of the content and want to move fast; the goal is efficient transfer | Offer longer segments or the continuous version with chapter markers, and check with a changed-condition question | [Segmentation benefits shrink with expertise](../claims/segmentation-benefits-shrink-with-expertise.md) [~M] (efficiency only, one study) |
-| The content is simple, with few interacting steps, or the task is easy | Do not segment for its own sake; spend the time elsewhere | [Design principles matter more for complex media](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [~M] (g = 0.70 vs 0.20, multimedia principles as a family); [easy tasks showed a floor](../claims/easy-task-floor-effect-excluded.md) [~M] |
+| The content is simple, with few interacting steps, or the task is easy | Do not segment for its own sake; spend the time elsewhere | [Design principles matter more for complex media](../claims/design-principle-effects-moderated-by-pacing-and-complexity.md) [~M] (g = 0.70 vs 0.20, multimedia principles as a family); for easy tasks, a design default (no claim in the wiki tests this) |
 | System-paced delivery: a live lecture, a video played to the class, a broadcast | Build the pauses in: stop at each conceptual break for a few seconds or a short transition | [Effects confirmed for system-paced segmentation](../claims/segmenting-effects-confirmed-system-paced.md) [+M] |
 | Self-paced online, learners have pause and replay controls | Still cut into designed segments with continue points; do not rely on learners pausing at the right places | [Flow control was rarely used and did not track learning](../claims/flow-control-unused-no-learning-correlation.md) [~M]; [learner pacing helped on complex material, learner control in general near zero](../claims/learner-paced-beats-system-paced-complex-material.md) [~M] |
 | Children (primary school) | Segment the animation and keep the pacing control simple (one continue button) | [Learner pacing helped primary pupils on difficult questions](../claims/learner-paced-beats-system-paced-complex-material.md) [~M] (one experiment) |

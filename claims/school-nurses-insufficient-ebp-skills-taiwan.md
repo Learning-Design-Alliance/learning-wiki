@@ -47,5 +47,3 @@ Self-report skills subscale (10 items, 5-point Likert) in the same 1200-nurse su
 
 ## Related Claims
 - [Taiwanese elementary school nurses have insufficient EBP knowledge, scoring lowest on meta-analysis and levels of evidence](school-nurses-insufficient-ebp-knowledge-taiwan.md) — related
-- School nurses perceive multiple factors influencing EBP implementation in schools, including English-language barriers and lack of skills, support, and resources — related
-- Only 5.3% of Taiwanese school nurses attended EBP training in the previous year, though 84% cited job requirements as motivation — related

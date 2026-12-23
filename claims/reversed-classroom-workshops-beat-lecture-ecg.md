@@ -75,4 +75,4 @@ Within-group paired t-tests on the 30-minute 10-tracing ECG test at baseline and
 - [A majority of SAFMEDS participants (7 of 13) achieved a pre-specified behavioural fluency criterion in ECG interpretation within eight weeks](safmeds-fluency-criterion-attainment.md) — related
 - [Peer teaching and lectures increase learning effort: peer teaching more than quadruples the odds of over two hours weekly ECG self-study versus self-directed learning](teaching-intensity-increases-learning-effort.md) — related
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — related
-- [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
+- [Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related

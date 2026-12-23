@@ -46,5 +46,5 @@ Binomial GLMM analysis of FCT steps correct in the 23-participant randomized tri
 
 ## Related Claims
 - [At posttest, chatbot-trained participants significantly outperformed VR-trained participants on the text-based probe of FCT implementation](chatbot-outperformed-vr-on-tbp.md) — a narrower finding that bears on this claim
-- [Multicomponent FCT training in either VR or chatbot modality significantly improves trainees' FCT implementation performance from pretest to posttest](fct-training-gains-both-modalities.md) — related
+- [Trainees' FCT implementation performance rose significantly from pretest to posttest after multicomponent training in either VR or chatbot modality, with no untrained comparison group](fct-training-gains-both-modalities.md) — related
 - [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related

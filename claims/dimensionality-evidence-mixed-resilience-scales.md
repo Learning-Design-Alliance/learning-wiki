@@ -67,12 +67,7 @@ Exploratory Welch tests comparing reported global fit indices by dimensionality 
 - [A one-factor unidimensional model is the most reasonable fit for MAP computerized adaptive Reading and Mathematics tests across grades, terms, and ten states, though Michigan Mathematics misses the RMSEA criterion](map-cat-unidimensional-factor-structure.md) — related
 - [The ACE-HE measurement model of affective, behavioral, and cognitive engagement fits online/blended survey data well](ace-he-engagement-three-dimension-model-good-fit.md) — related
 - [A confirmatory factor analysis supports a four-factor structure of collaborative group engagement (behavioural, social, cognitive, conceptual-to-consequential) for the QCGE self-assessment scale](qcge-sas-four-factor-structure-cfa-supported.md) — related
-- Most adolescent motivation studies measure teacher–student relationships unidimensionally rather than multidimensionally — related
-- A confirmatory factor analysis on a new sample confirms the three-factor structure with acceptable model fit and moderate convergent validity — related
-- The ANCOVA and CHANGE models can be transformed into one another, so empirical model fit is no criterion for choosing between them — related
 - [Early numeracy shows a two-factor structure (NRS and CS) on the Dutch ENT-3, with the two-factor model outperforming a one-factor model at several time points](two-factor-structure-ent3-nrs-cs.md) — related
-- The Benefit scale's two factors (Effectiveness and Empowerment) fit satisfactorily for both groups, but their near-1.00 correlation suggests a potential unidimensional structure — related
-- The hypothesised three-variable structural model fits the survey data well across printed fit indices — related
 - [The MID competency scale showed acceptable model fit except for a mediocre RMSEA](mid-competency-instrument-model-fit.md) — a narrower finding that bears on this claim
 - [Unidimensionality of the MID competency scale was rejected](mid-competency-instrument-unidimensionality-rejected.md) — related
 - [The two-parameter logistic model showed acceptable to excellent fit for all three course assessments](2pl-model-fit-preclinical-exams.md) — related
@@ -83,4 +78,3 @@ Exploratory Welch tests comparing reported global fit indices by dimensionality 
 - [Quality of self-explanations is a multidimensional construct rather than a unidimensional one](self-explanation-quality-multidimensional.md) — related
 - [Existing belonging instruments lack a gold standard and focus on social belonging and state-like snapshots](belonging-measurement-no-gold-standard.md) — related
 - [Cognitive dispositions of adaptive intervention competence for teaching simulations and mathematical modelling with digital tools are described better by a two-dimensional than a one-dimensional Rasch model.](two-dimensional-rasch-model-adaptive-intervention-competence.md) — related
-- A one-factor 'fraud' model fitted via SAM and MASEM on WVS correlation matrices fits reasonably well (RMSEA = 0.0230, SRMR = 0.0472) — related

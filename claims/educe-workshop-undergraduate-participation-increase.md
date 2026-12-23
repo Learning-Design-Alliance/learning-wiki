@@ -45,5 +45,4 @@ Observational enrollment analysis of cocurricular workshops, not a controlled co
 
 
 ## Related Claims
-- YOUmedia registration increased steadily across Year 1, reaching 1,593 registered teens by August 2010 — related
 - [Non-participation in intensive professional development reflected enjoyment, preparation, and conceptions of professional development, not experience or science background](nonparticipant-barriers-professional-development.md) — related

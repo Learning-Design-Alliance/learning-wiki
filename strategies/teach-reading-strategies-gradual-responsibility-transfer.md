@@ -41,7 +41,7 @@ The article recommends that reading instruction convey strategy use through stru
 
 - [Self-regulation based strategic reading education produces significantly higher reading comprehension post-test scores than the current program in 5th grade students](../claims/srl-reading-education-improves-comprehension.md) [+W]
 - [Self-regulation based reading education significantly raises 5th graders' reading motivation relative to the current program](../claims/srl-reading-education-improves-reading-motivation.md) [+W]
-- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](../claims/srl-reading-education-improves-reading-strategies.md) [+W]
+- [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](../claims/srl-reading-education-improves-reading-strategies.md) [+W]
 - [Self-regulation based reading education significantly improves 5th graders' motivation and learning strategies (self-regulation skills) relative to the current program](../claims/srl-reading-education-improves-self-regulation-skills.md) [+W]
 
 ## Related Strategies

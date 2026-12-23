@@ -47,4 +47,4 @@ Interview coding analysis of CP1 transcripts found six interviews where the infi
 ## Related Claims
 - [Most students in the game-inspired computational physics courses reacted positively to the course design overall](game-inspired-cp-positive-overall-reactions.md) — related
 - [The self-paced design prompted students to reflect on their self-discipline](self-paced-design-self-discipline-reflection.md) — related
-- [The points-and-rank system motivated students to complete course work](points-rank-system-increased-motivation.md) — related
+- [Five of eleven interviewed students said the points-and-rank system motivated them](points-rank-system-increased-motivation.md) — related

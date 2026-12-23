@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment"
-description: "Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment"
+title: "Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)"
+description: "Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)"
 id: escape-room-knowledge-gain-medical
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Escape room-based teaching produces significant knowledge gain (Cohen's d = 1.29) among undergraduate medical students on a pre-post assessment
+# Undergraduate medical students scored higher on a knowledge test after an interdisciplinary escape room than before it (Cohen's d = 1.29, one group, no comparison group)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3` · `i3` large
@@ -50,7 +50,7 @@ Cross-sectional pre-post evaluation of an interdisciplinary medical escape room 
 - [Peer-assisted simulation workshops significantly improve immediate workshop-specific knowledge test scores in undergraduate medical students](peer-simulation-workshops-immediate-knowledge-gain.md) — related
 - [Students' self-assessment accuracy improved after the escape room, with about one-third accurately evaluating their knowledge beforehand rising to nearly half afterwards](escape-room-improved-self-assessment.md) — related
 - [The oral hygiene screening module showed a large pre-to-post knowledge gain (Cohen's d = 1.37)](oral-hygiene-screening-module-knowledge-gain.md) — related
-- [A sepsis-themed educational escape room improved residents' knowledge scores with retention at three months](sepsis-escape-room-resident-knowledge-retention.md) — related
+- [Pediatric nursing and medical residents' knowledge scores were higher after a sepsis-themed escape room than before it, and stayed higher three months later, in one group with no comparison group reported](sepsis-escape-room-resident-knowledge-retention.md) — related
 - [Scores rose from first to second session and from second to third session in one uncontrolled pre-post study; first-to-second d = 0.89 and second-to-third d = 1.07](5cardsgame-score-effect-sizes.md) — related
 - [Statistically significant pre-to-post knowledge score gains were observed in both the escape room and traditional lecture groups](both-interventions-significant-learning-gains.md) — a broader claim this one bears on
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related

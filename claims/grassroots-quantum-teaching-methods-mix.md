@@ -46,9 +46,6 @@ Interview and survey findings on teaching and learning methods, summarized from 
 
 
 ## Related Claims
-- Most grassroots quantum organizations were founded in and after 2019, with a peak in 2021 coinciding with quantum computing hype and the COVID-19 shift to online education — related
-- Quantum education and creating opportunities are the most frequently stated goals of grassroots quantum organizations — related
-- Nine of the 14 hackathon winners participated in further quantum-related events within six months of the hackathon — a narrower finding that bears on this claim
 - [220 Spanish speakers registered for the beginner-friendly online quantum computing workshop series and hackathon, 66% of whom self-identified as introductory level](spanish-quantum-hackathon-220-registrants-66-percent-beginners.md) — a narrower finding that bears on this claim
 - [Grassroots quantum organizations from the Global South shift target groups toward decision-makers due to lower investment and awareness of quantum technologies](grassroots-quantum-regional-target-shift.md) — related
 - [Hackathon participants reported increases in understanding, interest, skills, and confidence, and most expected to apply what they learned within the following year](hackathon-self-reported-gains-and-adoption.md) — a narrower finding that bears on this claim

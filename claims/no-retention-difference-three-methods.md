@@ -42,12 +42,12 @@ The same quasi-experimental study re-administered the 20-item MCQ unexpectedly s
 > "Table 2 shows that although the mean scores of FC group were higher than Jigsaw and LBT, there was no significant difference between the groups regarding retention of course content. (p = 0.33)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: Levene F = 4.02 with p = 0.21 is not possible for three groups of this size, group sizes sum to 112 against a stated 111, and the flipped-lecture mean difference is printed as 0.63 where the means give 0.50. The conclusions do not turn on these.
 
 ## Related Claims
-- [The jigsaw method produced significantly higher learning scores than both flipped classroom and lecture-based teaching in nursing students](jigsaw-higher-learning-scores-than-fc-and-lbt.md) — related
+- [Nursing students in a jigsaw cohort scored significantly higher on a learning posttest than cohorts taught by flipped classroom or lecture](jigsaw-higher-learning-scores-than-fc-and-lbt.md) — related
 - [Flipped classroom and lecture-based teaching showed no significant difference in learning scores](fc-vs-lbt-no-learning-difference.md) — related
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — reports the opposite
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — reports the opposite
 - [Skill retention one week after training did not differ significantly between remote, face-to-face, and control groups](no-retention-difference-three-groups.md) — related
 - [Long-term learning at eight months did not differ significantly between flipped classroom and lecture-based groups](flipped-classroom-no-long-term-learning-difference.md) — related
 - [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](flipped-retention-internal-outperforms-external.md) — related

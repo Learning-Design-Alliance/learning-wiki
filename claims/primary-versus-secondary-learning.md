@@ -46,4 +46,3 @@ The review distinguishes primary learning (instinctive, automatic, effortless, e
 
 ## Related Claims
 - [General problem-solving heuristics used in controlled conscious problem solving are biologically secondary skills requiring explicit learning](secondary-heuristics-require-explicit-learning.md) — a narrower finding that bears on this claim
-- Human relationships are primary means of education, and knowledge of humans' unlearned tendencies is necessary to efficient planning for education in general. — a broader claim this one bears on

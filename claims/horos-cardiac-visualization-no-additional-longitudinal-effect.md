@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence"
-description: "Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core com..."
+title: "Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence"
+description: "Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence"
 id: horos-cardiac-visualization-no-additional-longitudinal-effect
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence
+# Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -65,7 +65,7 @@ Omnibus Type III tests from the theoretical-knowledge mixed-effects model (Table
 
 
 ## Related Claims
-- [Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — possibly the same claim (merge candidate)
+- [Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — possibly the same claim (merge candidate)
 - [CTDI-CV critical-thinking disposition was the only outcome whose fourth-quarter Horos-group advantage survived multiplicity adjustment, with a medium exploratory effect size](ctdi-cv-contrast-robust-after-bonferroni.md) — reports the opposite
 - [Scenario-based simulation ward rounds combined with video feedback improve critical thinking disposition in gastroenterology residents](simulation-ward-rounds-video-feedback-improve-critical-thinking.md) — related
 - [Structured PEARLS debriefing is associated with higher critical thinking disposition across all seven CTDI-CV dimensions](debriefing-higher-critical-thinking-disposition.md) — related

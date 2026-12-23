@@ -42,7 +42,7 @@ Secondary analysis reported in the Results section of the four-condition experim
 > "These changes were unrelated to fitness, BMI or sex categories, all P > .10."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table and text are consistent, but the time main effect is printed as a negative F (F3,316 = −8.97), which is impossible; no claim rests on it.
 
 ## Related Claims
 - [Adding physical activity to competitive academic lessons yields a further benefit for time on task beyond the sedentary competitive game](physical-activity-benefit-beyond-enjoyable-break.md) — related

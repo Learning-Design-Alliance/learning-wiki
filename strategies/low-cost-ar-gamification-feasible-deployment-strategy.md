@@ -38,10 +38,10 @@ The authors recommend the program as a practical, low-cost route for kindergarte
 
 ## Claims
 
-- [A 10-week gamified AR mobile app produces larger fundamental motor skill gains than standard kindergarten activities in 4–6-year-olds](../claims/gamified-ar-app-larger-fms-gains-than-standard-activities.md) [+W]
-- [The gamified app raises physical activity self-efficacy more than standard activities, with comparable gains across regions](../claims/gamified-app-raises-pa-self-efficacy.md) [+W]
-- [Motor skill gains from the gamified app are stronger in Chinese mainland than in China's Taiwan region](../claims/fms-gains-stronger-mainland-than-taiwan.md) [+W]
-- [App-recorded mastery experiences mediate the intervention's effect on self-efficacy and motor skill change](../claims/mastery-experiences-mediate-app-effects.md) [+W]
+- [Children aged 4–6 in classes using a 10-week gamified AR mobile app made larger fundamental motor skill gains than children in standard kindergarten activities](../claims/gamified-ar-app-larger-fms-gains-than-standard-activities.md) [+W]
+- [Children in classes using the gamified app reported larger gains in physical activity self-efficacy than children in standard activities, with comparable gains across regions](../claims/gamified-app-raises-pa-self-efficacy.md) [+W]
+- [Motor skill gains with the gamified app, relative to standard activities, were larger in Chinese mainland than in China's Taiwan region](../claims/fms-gains-stronger-mainland-than-taiwan.md) [+W]
+- [App-recorded mastery experiences statistically mediated the association between the app programme and children's self-efficacy and motor skill change](../claims/mastery-experiences-mediate-app-effects.md) [+W]
 - [Experimental post-test scores exceed regional normative data with large effect sizes](../claims/post-test-exceeds-regional-norms-large-effects.md) [+W]
 
 ## Related Strategies

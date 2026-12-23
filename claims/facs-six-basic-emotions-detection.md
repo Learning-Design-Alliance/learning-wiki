@@ -51,7 +51,5 @@ Narrative review reporting the Face Reader software's stated 89% accuracy for si
 - [In a within-subject user study, participants showed longer positive facial expressions under the emotion-aware (Emotion ON) tutoring condition](emotion-on-longer-positive-facial-expressions.md) — related
 - [Recurrence indicators (gaze, lexical, emotional) predicted collaborative learning process measures but not learning performance](recurrence-indicators-predict-process-not-performance.md) — related
 - [EATS detected disgust with lower agreement (90%) than other basic emotions, highlighting a limitation of facial-expression-only measurement](eats-disgust-lower-agreement-limitation.md) — related
-- Empathy was assessed primarily through questionnaires and semi-structured interviews; only two studies used objective indicators such as facial emotion recognition — related
 - [Prior reviews conclude emotion and affect detection was not yet mature enough for full automated integration, with most studies using unimodal facial methods](prior-reviews-affect-detection-immaturity.md) — related
-- The system integrates VRET with biofeedback therapy to externalize shy users' emotional states into visible multimodal feedback — related
 - [Rule-based FACS emotion detection matched expected emotions for only some testers, because the predefined emotion list diverged from testers' actual reactions](facs-emotion-detection-accuracy-limited-by-predefined-list.md) — related

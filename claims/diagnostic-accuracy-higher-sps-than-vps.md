@@ -68,5 +68,5 @@ Follow-up three-way mixed design ANOVA on diagnostic accuracy; the main effect o
 - [Quantity of evidence generation is higher for standardized patients than for virtual patients but is unrelated to diagnostic accuracy](evidence-quantity-higher-sps-unrelated-to-accuracy.md) — related
 - [Cognitive load is equivalent for standardized patients and virtual patients when assessment cases are of equal complexity](cognitive-load-equivalent-sps-vps.md) — related
 - [Student performance with virtual patients correlates only weakly and non-significantly with performance with human standardized patients](vp-concurrent-validity-weak-correlation.md) — related
-- [Virtual patient simulations produced educational improvements equivalent to live standardized patient simulations](virtual-patients-equivalent-to-standardized-patients.md) — reports the opposite
+- [Replacing half of the live standardized patient cases with virtual patients gave improvements not significantly different from live cases alone, in a randomized trial of 55 health care providers](virtual-patients-equivalent-to-standardized-patients.md) — reports the opposite
 - [Quality of evidence generation relates positively to diagnostic accuracy for virtual patients but not for standardized patients](evidence-quality-accuracy-vps-only.md) — related

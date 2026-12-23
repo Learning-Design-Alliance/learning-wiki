@@ -63,5 +63,5 @@ Mann-Whitney U comparison of workflow ratings (A2) between VR Forge and IN Tiles
 - [IN-Tiles and the non-immersive VR Forge toolkit received statistically indistinguishable AttrakDiff ratings](in-tiles-attrakdiff-similar-to-vr-forge.md) — related
 - [User studies of CoNMoD and ViNS Tiles indicate acceptance of both toolkits regarding their hedonic and pragmatic qualities, compared to existing VR nugget authoring tools](user-studies-toolkit-acceptance-hedonic-pragmatic.md) — related
 - [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](vr-forge-spatial-tasks-counter-intuitive.md) — related
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](vr-forge-study-positive-ratings.md) — related
 - [Laymen authors rate the IN-Tiles immersive authoring toolkit significantly above neutral on all evaluation aspects, with a short familiarization time](in-tiles-laymen-ratings-above-neutral.md) — related

@@ -46,7 +46,7 @@ Repeated measures ANOVA with between-subjects factors on 172 accounting majors m
 
 ## Related Claims
 - [Ethical sensitivity increases as progressively more information about the developing dilemma is disclosed across scenario phases](sensitivity-increases-across-scenario-phases.md) — related
-- [TBL improves ethical reasoning and moral sensitivity](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related
+- [Studies of TBL in ethics education report sound ethical reasoning and moral sensitivity after TBL, mostly from pre-post designs without a comparison group](tbl-improves-ethical-reasoning-moral-sensitivity.md) — related
 - [Group ethical discussion with multiple LLM agents significantly increases ethical sensitivity in STEM undergraduates](llm-ethics-discussion-ethical-sensitivity-gains.md) — related
 - [Female students were more ethically sensitive than male students regardless of educational context group](females-more-ethically-sensitive.md) — related
 - [When the untrained comparison group is omitted, the ethical context group exhibits higher moral reasoning than the accounting context group](ethical-context-higher-moral-reasoning-two-group.md) — related

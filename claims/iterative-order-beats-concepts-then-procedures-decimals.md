@@ -45,9 +45,9 @@ The review reports, citing Rittle-Johnson and Koedinger (2009), two classroom ex
 
 
 ## Related Claims
-- [During the intervention the conceptual task was novel and very challenging, and iterative-condition students outperformed concepts-first students on the later conceptual lessons](iterative-advantage-later-conceptual-lessons.md) — related
+- [Students taught in iterative order did somewhat better on the later conceptual lessons than concepts-first students, but the difference was not statistically reliable](iterative-advantage-later-conceptual-lessons.md) — related
 - [The advantage of iterative lesson ordering was mostly on procedural knowledge items (condition by knowledge type interaction)](condition-by-knowledge-type-interaction-procedural.md) — a narrower finding that bears on this claim
-- [Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals](money-context-and-iterative-ordering-reduce-alignment-errors.md) — related
+- [Students made fewer digit alignment errors on decimal problems set in money contexts, and classes taught in iterative order made fewer at posttest than concepts-first classes](money-context-and-iterative-ordering-reduce-alignment-errors.md) — related
 - [Brief lessons on procedures improve conceptual knowledge and brief lessons on concepts improve procedural knowledge relative to control](causal-bidirectional-lesson-effects-equivalence.md) — a broader claim this one bears on
 - [Two iterations of conceptual instruction produced better retention of procedural knowledge than combined instruction](conceptual-instruction-better-retention-procedural-knowledge.md) — related
 - [Improving procedural knowledge through practice can improve conceptual knowledge, but not all types of procedural practice do](practice-sequencing-supports-both-knowledge-types.md) — related

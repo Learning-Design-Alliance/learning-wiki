@@ -49,6 +49,6 @@ Analysis of English learners taking Star screening assessments in both English a
 
 ## Related Claims
 - [English-only screening is the norm for English learners in Massachusetts: 90 percent were assessed only in English across all three screening periods in 2023/24](english-only-screening-norm-massachusetts-els.md) — related
-- [Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds](massachusetts-early-benchmark-status-predicts-later-mcas.md) — a broader claim this one bears on
+- [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](massachusetts-early-benchmark-status-predicts-later-mcas.md) — a broader claim this one bears on
 - [Screening language practices are related to English language education program type: SEI students were mostly screened in English while DLBE students were more often screened in Spanish or alternately](screening-language-tied-to-ele-program-type.md) — related
 - [The percentage of students who stay at risk across time periods increases across grade levels K–3](staying-at-risk-increases-with-grade-level.md) — related

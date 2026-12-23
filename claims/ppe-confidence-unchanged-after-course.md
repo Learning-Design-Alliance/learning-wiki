@@ -50,4 +50,4 @@ Secondary outcome in the randomized trial: self-reported confidence in PPE use m
 ## Related Claims
 - [Confidence in the ability to use PPE was maintained in the e-learning group but significantly decreased in the control group](e-learning-preserved-ppe-confidence.md) — reports the opposite
 - [Blended and pure e-learning groups do not differ on perceived knowledge improvement, confidence, relevance, or willingness to repeat the training](no-group-differences-other-satisfaction-items.md) — related
-- [Satisfaction and confidence in using PPE were significantly higher after blended learning](blended-higher-satisfaction-confidence-ppe.md) — related
+- [Satisfaction and confidence in using PPE differed significantly between blended and e-learning-only groups, with more blended-learning students feeling "very confident"](blended-higher-satisfaction-confidence-ppe.md) — related

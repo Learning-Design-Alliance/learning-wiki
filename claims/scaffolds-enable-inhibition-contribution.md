@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Scaffolding enabled students' inhibition ability to contribute to learning reasoning from irrelevant events: inhibition predicted posttest scores only under the experimental condition"
-description: "Scaffolding enabled students' inhibition ability to contribute to learning reasoning from irrelevant events: inhibition predicted posttest scores only under the experimental condition"
+title: "Inhibition ability predicted third-graders' posttest reasoning from irrelevant events in classes given extra scaffolds, but not in classes without them"
+description: "Inhibition ability predicted third-graders' posttest reasoning from irrelevant events in classes given extra scaffolds, but not in classes without them"
 id: scaffolds-enable-inhibition-contribution
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Scaffolding enabled students' inhibition ability to contribute to learning reasoning from irrelevant events: inhibition predicted posttest scores only under the experimental condition
+# Inhibition ability predicted third-graders' posttest reasoning from irrelevant events in classes given extra scaffolds, but not in classes without them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -50,6 +50,6 @@ General additive model results (Table 4) for the inhibition smooth term; the pai
 
 ## Related Claims
 - [The general additive model estimated a main effect of intervention condition on posttest reasoning from irrelevant events](scaffolds-improve-irrelevant-evidence-reasoning-third-graders.md) — related
-- [Teacher-judged logical reasoning combined with prior knowledge to predict learning only under the control condition; scaffolding almost fully diminished the disadvantage of lower logical reasoning](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
-- [Scaffolding mitigated the limiting effect of low prior knowledge: prior knowledge predicted posttest irrelevant-evidence reasoning only under the control condition](scaffolds-mitigate-prior-knowledge-limit.md) — related
+- [Teacher-judged logical reasoning combined with prior knowledge to predict third-graders' learning from irrelevant evidence only in classes taught without the extra scaffolds, not in scaffolded classes](scaffolds-diminish-logical-reasoning-disadvantage.md) — related
+- [Prior knowledge predicted third-graders' posttest reasoning from irrelevant evidence in classes without extra scaffolds, but not significantly in scaffolded classes](scaffolds-mitigate-prior-knowledge-limit.md) — related
 - [Updating ability strongly predicts fluid intelligence, while shifting and inhibition do not significantly predict it.](updating-predicts-fluid-intelligence-not-shifting-inhibition.md) — related

@@ -46,4 +46,3 @@ Sixteen native-speaker undergraduate judges rated pre- and posttest excerpts on 
 
 ## Related Claims
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
-- The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes — related

@@ -53,7 +53,3 @@ Anonymous voluntary survey distributed at the conclusion of each of the three ed
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Participants rated the NoTSUS course and full immersion simulation highly, with a mean Likert score of 4.5 out of 5 across survey parameters](notsus-course-positive-educational-value.md) — related
 - [Participants rated the educational board game extremely positively on satisfaction, enjoyment, usefulness and willingness to recommend it.](board-game-high-satisfaction-ratings.md) — related
-- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
-- Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement — related
-- [Teachers rated the DilDav program highly on a 13-item satisfaction survey, with an overall mean of 4.33 on a five-point scale](dildav-pilot-satisfaction-survey-4-33.md) — related
-- Nanshan class students reported consistently high satisfaction with the curriculum, with the lowest average score reaching 4.24 on a 0-5 scale — related

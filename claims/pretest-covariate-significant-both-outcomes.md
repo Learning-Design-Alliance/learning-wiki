@@ -51,8 +51,5 @@ ANCOVA covariate result from the same quasi-experiment: the pretest covariate fo
 ## Related Claims
 - [SCC-IBL significantly strengthens students' religious character compared to conventional cooperative learning in Indonesian high-school biology](scc-ibl-strengthens-religious-character.md) — related
 - [SCC-IBL significantly improves students' cognitive learning outcomes compared to conventional cooperative learning, with a posttest margin of 17 points](scc-ibl-improves-learning-outcomes.md) — related
-- Experimental and control groups were statistically equivalent on religious-concepts pretest before the intervention — related
 - [Pretest scores strongly predict posttest essay performance in the planning experiment](pretest-covariate-strong-effect-essay-posttest.md) — a broader claim this one bears on
 - [Pretest scores significantly predicted posttest scores, supporting the pretest as an ANCOVA covariate in this study](pretest-covariate-significant-ancova-games-study.md) — a broader claim this one bears on
-- Pretest (initial achievement) covariate significantly predicted posttest physics achievement — a broader claim this one bears on
-- [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related

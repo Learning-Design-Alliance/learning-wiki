@@ -97,7 +97,7 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 - [Active learning improves exam performance](active-learning-improves-exam-performance.md) — peer feedback replaces passive receipt of comments with active evaluative work
 - [Argumentation improves reasoning](argumentation-improves-reasoning.md) — giving feedback requires justified evaluative arguments about a text
 - [Acting on the collaborative writing recommendations is argued to produce active student writers who attend to what their peers say](collaborative-writing-recommendations-argued-to-produce-active-student-writers.md) — related
-- [Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
+- [A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment](online-peer-assessment-shifts-assessment-control-to-students.md) — related
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — a broader claim this one bears on
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related
 - [Personalized Normative Feedback Corrects Misperceived Norms](personalized-normative-feedback-corrects-misperceived-norms.md) — related
@@ -114,17 +114,16 @@ This meta-analysis synthesized 24 quantitative studies of higher-education stude
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](peer-assessment-benefits-assessor.md) — a broader claim this one bears on
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review](peer-assessment-structured-criteria-improve-learning.md) — related
-- [Cognitive feedback benefits assessors rather than assessees, and weak students do not benefit from receiving more feedback](cognitive-feedback-benefits-assessors-not-assessees.md) — reports the opposite
+- [Giving cognitive feedback to peers was associated with assessors' own project scores, while receiving it was not associated with assessees' scores](cognitive-feedback-benefits-assessors-not-assessees.md) — reports the opposite
 - [Process-based and product-based feedback produce larger performance gains than no feedback, with rubric-based feedback only marginal](process-product-feedback-strongest-performance-gains.md) — related
 - [Instructor feedback using a structured HAPA form outperformed unstructured feedback on write-up scores](structured-hapa-feedback-form-outperforms-unstructured.md) — related
 - [Facebook-based peer comment activities significantly improve students' writing quality over a semester](facebook-peer-comments-improve-writing-quality.md) — a narrower finding that bears on this claim
 - [Paper-and-pen peer comment activities significantly improve students' writing quality over a semester](paper-pen-peer-comments-improve-writing-quality.md) — a narrower finding that bears on this claim
 - [Facebook-based peer comments outperform paper-and-pen peer comments on post-test writing quality](facebook-peer-comments-outperform-paper-pen.md) — a narrower finding that bears on this claim
 - [Unstructured peer observation without guidance produces vague, negative feedback that is unhelpful to presenters](unstructured-peer-feedback-vague-negative.md) — related
-- The literature review found strong meta-analytic support for three programme components (audience/purpose emphasis, formative assessment, shared writing) but no evidence for imitation of oral scripts, gestures or visual displays — related
 - [Peer assessment functions as a learning activity: evaluating peers helps students review their own knowledge and clinical skills](peer-assessment-as-learning-activity.md) — related
 - [Students regarded feedback as an important component of peer assessment, valuing corrective and suggestive comments beyond bare marking](peer-feedback-importance-corrective-suggestive.md) — related
 - [Peer feedback training improves writing outcomes but not always assessment knowledge](peer-feedback-training-improves-writing.md) — a narrower finding that bears on this claim
 - [Formative self-assessment is positively associated with student achievement, including self-grading effects on test performance and writing quality](formative-self-assessment-achievement-association.md) — related
-- [Online peer feedback intervention significantly improved argumentative essay quality from the draft phase to the revision phase](online-peer-feedback-improves-argumentative-essay-quality.md) — a narrower finding that bears on this claim
+- [Argumentative essay scores rose from draft to revision after online peer feedback, in a study where every condition received peer feedback](online-peer-feedback-improves-argumentative-essay-quality.md) — a narrower finding that bears on this claim
 - [Grade improvement after peer assessment did not differ between groups, while the control group received higher draft and final grades and improved more on 'relevance of the situation'](no-group-difference-grade-improvement-control-higher-grades.md) — related

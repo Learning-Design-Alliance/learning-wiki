@@ -65,7 +65,6 @@ Same diagnostic-stage testing for the CG, shown in Fig. 4. The text states high 
 Problems in the article itself, found on checking this page against it: The motivation results contradict each other: the high level is said to have reached 67% with average and sufficient falling to 22%, and also to have risen by 12.1% with sufficient rising by 9.7%. The experimental group's knowledge levels sum to 101%.
 
 ## Related Claims
-- At baseline, students showed high motivation for digital culture formation but low knowledge: over 70% (73.6% EG, 72.5% CG) revealed low and average levels on the knowledge criterion — related
 - [Students taught with a chatbot-supported system that included a new distance course showed larger gains in digital-culture levels than a traditionally taught control group](chatbot-system-effective-digital-culture.md) — a broader claim this one bears on
 - [The experimental group's distribution across motivational levels shifted toward higher levels from pre-test to post-test while the control group's did not](experimental-group-level-shift-motivational-component.md) — related
 - [Experimental-group students show significant changes in the high level of digital competence formation after a chatbot-integrated formative stage in higher education](chatbot-integration-significant-digital-competence-gains.md) — related

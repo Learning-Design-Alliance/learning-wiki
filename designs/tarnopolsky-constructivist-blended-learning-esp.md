@@ -39,7 +39,7 @@ Tarnopolsky's constructivist blended learning approach combines traditional meth
 
 ### Claims
 
-- [Blended learning or flipped classroom models may combine e-learning and traditional modalities](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
+- [A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education](../claims/blended-flipped-classroom-anaesthesia.md) [+W]
 
 ## Patterns Used
 - [Blended Learning](../patterns/blended-learning.md): structuring the ESP course as a blend that assigns online work (regular Internet research on professional sites in English) and in-person work (role-plays, case studies, simulations) to the mode each suits

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change"
-description: "Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change"
+title: "CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)"
+description: "CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)"
 id: simulation-mi-training-increases-chw-confidence-applying-mi-skills
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Simulation-based MI training significantly improves CHW trainees' confidence in applying MI skills to promote health behavior change
+# CHW trainees rated their confidence in applying MI skills higher after a one-day MI lecture and simulation training than before it (single group, no comparison)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2` · `i1` small
@@ -42,11 +42,11 @@ A paired-samples t-test on pre- and post-training confidence surveys of 277 CHW 
 > "Confidence in the ability to apply motivational interviewing (MI) skills also increased significantly, t(276) = 5.52, p <.001, d = 0.33, 95% CI [0.21, 0.45], suggesting a modest positive change in trainees' perceived competence to address health behavior change."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interval printed for d = 0.50 is [0.47, 0.62], which is not centred on 0.50; with n = 277 the lower limit should be about 0.37, so it is probably a misprint.
 
 ## Related Claims
-- [Simulation-based MI training significantly improves CHW trainees' confidence in using culturally appropriate resources to combat health misinformation](simulation-mi-training-increases-chw-confidence-combatting-misinformation.md) — related
-- [Simulation-based MI training significantly improves CHW trainees' confidence in engaging in conversations with individuals holding differing opinions](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — related
+- [CHW trainees rated their confidence in using culturally appropriate resources against health misinformation higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-combatting-misinformation.md) — related
+- [CHW trainees rated their confidence in talking with people who hold differing opinions higher after a one-day MI lecture and simulation training than before it (single group, no comparison)](simulation-mi-training-increases-chw-confidence-engaging-differing-opinions.md) — related
 - [CHW trainees value realistic standardized patient scenarios as a key benefit of simulation-based MI training](chws-value-realistic-sp-scenarios-in-mi-simulation-training.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) — related

@@ -46,10 +46,8 @@ Analysis of skill patterns across students and cases, illustrated in Fig. 3 with
 
 ## Related Claims
 - [4th-year medical students exhibited four diagnostic reasoning skills—interpreting, framing, generating, and justifying—during think-aloud chart-based assessment](four-skills-interpreting-framing-generating-justifying-exhibited.md) — a broader claim this one bears on
-- Within framing, students classified clinical issues using broad categories and summarized cases; semantic qualifiers appeared here — related
 - [Under TAIA the teacher enacted an inquiry-centered instructional loop with repeated within-phase support sequences, identified through lag sequential analysis](taia-inquiry-centered-loop-lsa.md) — related
 - [Process mining of WBA logs shows students typically start with Handwashing, then Pulse and History, with frequent looping back to basic clinical skills](process-mining-wba-learning-paths.md) — related
 - [Regulatory sequencing in synchronous CSCL: cognitive interactions initiate cycles, co-regulation iterates with task execution, and SSRL follows socio-emotional interactions](regulation-sequencing-pattern-synchronous-cscl.md) — related
-- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — related
 - [Expert problem-solving follows no consistent order of decisions: sequences vary, with flexible connections and repeated iterations between decisions](no-consistent-order-expert-decisions.md) — related
 - [Student teams need increased guidance for iterative problem framing in student-generated engineering design tasks](increased-guidance-iterative-problem-framing.md) — related

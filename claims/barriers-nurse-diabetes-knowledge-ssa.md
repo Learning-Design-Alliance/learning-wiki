@@ -59,8 +59,6 @@ The review reports barriers identified in included studies, quoting that "Barrie
 - [Manager development training courses face challenges including theory-orientation, unknown effectiveness, and inadequate content](development-course-effectiveness-unknown-challenges.md) — related
 - [National audit data reveal large adherence gaps in fundamental stroke nursing practices such as fever treatment, insulin timing, and swallow screening](stroke-nursing-adherence-gaps-audit.md) — related
 - [Nurse mentors identified knowledge gaps, resource shortages, staff hierarchy, and poor patient relationships as barriers to high-quality PE/E care in Bihar](mentor-identified-barriers-pe-e-care-bihar.md) — related
-- Lack of knowledge about the guidelines was the most frequently self-reported barrier to adequate practice in asymptomatic hyperuricemia — related
-- Most clinicians caring for febrile children lack paediatric-specific training, and resource gaps including diagnostics, equipment, staffing, and medications impede assessment and treatment — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related
 - [High workload, inadequate staffing, and insufficient practical refresher training were the most frequently reported major barriers to ARDS care delivery](ards-implementation-barriers-workload-staffing-refresher-training.md) — related
 - [Registered nurses in a Finnish wound care specialization program report that workload and resource limitations impede their advancement as wound care nurse specialists](wcns-workload-resource-limitations-challenge.md) — related

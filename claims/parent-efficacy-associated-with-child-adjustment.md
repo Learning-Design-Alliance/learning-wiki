@@ -45,5 +45,4 @@ The article cites its authors' prior correlational study of 763 parents and chil
 
 
 ## Related Claims
-- Greater parent worry about managing transition is associated with poorer child academic and social adjustment and school resistance — related
 - [A parent-focused transition program increases parental self-efficacy to manage the transition to primary school](parent-transition-program-increases-transition-self-efficacy.md) — related

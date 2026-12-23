@@ -14,7 +14,7 @@ grain_size: course
 # Integrated Spiral Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (10 for, 13 mixed, 7 against) · 27 studies (7 causal, 7 design, 6 associational, 5 qualitative, 1 quant-synthesis, 1 review), `q1`–`q3` · 2 of 27 report an effect size · 30 claims rest on one study
+> **Evidence** · 29 claims (10 for, 12 mixed, 7 against) · 26 studies (7 causal, 7 design, 6 associational, 5 qualitative, 1 review), `q1`–`q3` · 2 of 26 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -102,7 +102,6 @@ This pattern is scoped to restructuring content across disciplines. It is not a 
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Section-count distributions show (S) and (P) checkpoints interleaved throughout the application-heavy phase and across course parts](../claims/section-counts-show-interleaved-checkpoints.md) [~W]
 - [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [~W]
-- [Most included ILS&T interventions were multidisciplinary, used guided inquiry or design, and lasted 20-50 hours](../claims/ilst-intervention-characteristics-descriptives.md) [~M]
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](../claims/gcc-teaching-themes-program-director-survey.md) [~M]
 - [Student satisfaction with pharmacology content on the AAMC Graduate Questionnaire showed an upward trend from 2015 that continued to increase after the 2017 curriculum redesign](../claims/gq-pharmacology-satisfaction-upward-trend.md) [+M]
 - [First-year students exposed to a new curriculum outperformed old-curriculum counterparts in basic sciences on pooled pretested Progress Test items](../claims/new-curriculum-basic-sciences-pooled-superiority.md) [~M]

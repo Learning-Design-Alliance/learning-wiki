@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching
-description: A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching
+title: "EFL undergraduates given a 10-week intracurricular program on self-regulated learning (SRL) during emergency remote teaching reported higher SRL afterwards than a non-randomised group from another degree program"
+description: "EFL undergraduates given a 10-week intracurricular program on self-regulated learning (SRL) during emergency remote teaching reported higher SRL afterwards than a non-randomised group from another degree program"
 id: srl-intervention-increased-srl-efl-undergraduates
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# A 10-week intracurricular intervention increased SRL in EFL undergraduates during emergency remote teaching
+# EFL undergraduates given a 10-week intracurricular program on self-regulated learning (SRL) during emergency remote teaching reported higher SRL afterwards than a non-randomised group from another degree program
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -33,7 +33,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Intra- and inter-subject effects for SRL showed statistically significant differences in measurements before and after the intervention, and between groups. [→ Oportus-Torres R 2024](#oportus-torres-r-2024)
-`q2 i?` Post-hoc comparisons showed a significantly higher SRL post-test score for the intervention group than for the control group. [→ Oportus-Torres R 2024 (2)](#oportus-torres-r-2024-2)
+`q2 i?` Post-hoc comparisons showed a significantly higher self-reported SRL score at post-test for the intervention group (n = 54) than for the control group (n = 16). [→ Oportus-Torres R 2024 (2)](#oportus-torres-r-2024-2)
 
 ## Evidence
 

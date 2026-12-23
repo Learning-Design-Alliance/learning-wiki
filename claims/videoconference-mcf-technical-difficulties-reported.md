@@ -50,5 +50,4 @@ Thematic review of free-text answers to the survey's additional-suggestions ques
 - [Students meeting in person rated effectiveness of communication higher than students meeting via videoconference for mid-clerkship feedback](in-person-mcf-communication-higher-than-videoconference.md) — related
 - [Videoconference and in-person mid-clerkship feedback sessions did not differ significantly in overall experience, helpfulness, or stress ratings](mcf-videoconference-no-difference-experience-helpfulness-stress.md) — related
 - [Students meeting via videoconference rated convenience of the meeting location higher than students meeting in person](videoconference-mcf-convenience-higher-than-in-person.md) — related
-- Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues — related
 - [A non-negligible proportion of students experienced technical difficulties with online access to the virtual reality platform](technical-difficulties-online-vr-access.md) — related

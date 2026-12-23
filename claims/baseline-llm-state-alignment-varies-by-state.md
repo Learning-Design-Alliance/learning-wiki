@@ -47,4 +47,3 @@ Evaluation of baseline (unsteered) responses from Grok, GPT, and Gemini chatbots
 
 ## Related Claims
 - [Models appear to infer state curriculum expectations from perceived political leanings rather than actual standards content, which can worsen misalignment (e.g., GPT-4's decreased Florida alignment)](models-infer-curriculum-from-political-leanings.md) — related
-- State curriculum standards are not strongly associated with state political orientation; model alignment does not systematically favor left- or right-leaning states — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice"
-description: "In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice"
+title: "In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice"
+description: "In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice"
 id: practice-presence-raises-cbi-posttest-achievement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2003
-source_checked: 2026-12-23
 sources:
   - id: martin-2003
     resource: "https://eric.ed.gov/?id=ED484984"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice
+# In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2003 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Including practice with feedback in computer-based instruction significantly raises posttest achievement -->
 
 ## Subclaims
@@ -40,7 +39,7 @@ Martin, F., Klein, J., & Sullivan, H. (2003). Effects of Instructional Events in
 
 `q3 · i?` · `causal · r2`
 
-Experiment with 256 undergraduate computer literacy students randomly assigned within pretest blocks to six lesson versions. The ANOVA yielded "F (5, 250) = 11.689, p <.01"; Scheffe tests showed the four practice-including groups (means above 17) significantly outperformed the two without practice (below 15).
+Experiment with 256 undergraduate computer literacy students in 18 class sections; whole classes were blocked by mean pretest score and randomly assigned to six lesson versions, and scores were analysed by student. The ANOVA yielded "F (5, 250) = 11.689, p <.01"; Scheffe tests showed the four practice-including groups (means above 17) significantly outperformed the two without practice (below 15).
 
 > "A one -way ANOVA conducted on the po sttest data yielded a significant difference between the treatment groups on the posttest, F (5, 250) = 11.689, p <.01. Follow -up Scheffe tests revealed that each of the four groups with means scores above 17, as listed above and shown in the table, scored  significantly higher than the two groups identified above that scored below 15."
 
@@ -95,7 +94,6 @@ The one study recorded here varied which instructional events a computer-based l
 - [Media comparison studies produce uninterpretable "no significant difference" findings.](media-comparison-studies-produce-uninterpretable-results.md) — the general claim this finding bears on, with the studies behind it
 - [AI-mediated feedback in hands-on exhibits improves learning and engagement](ai-mediated-feedback-in-hands-on-exhibits-improves-learning-and-engagement.md) — a narrower finding that bears on this claim
 - [Treatment version significantly affects student attitudes, with the lean program most negative and no-practice next](cbi-version-affects-attitudes-lean-most-negative.md) — related
-- Ninth graders using the computer as a translation tool (utilities group) outperformed a computation group on applications problems — related
 - [Students notice the absence of practice and examples: attitude items about those events are rated lower when the events are missing](students-notice-missing-practice-and-examples.md) — related
 - [Short chunking study outlines produce higher test performance than long chunking study outlines](short-cso-improves-test-performance.md) — related
 - [Individually removing objectives, examples, or review from a well-designed computer-based lesson did not significantly reduce achievement](single-event-removal-no-achievement-effect.md) — related

@@ -46,4 +46,3 @@ Preliminary results of the internal exhibition survey (Fig. 4), analysing a subs
 
 ## Related Claims
 - [Negative accessibility ratings increase with educational level, peaking in the PhD category at 3.5%](negative-ratings-increase-with-education-phd-peak.md) — related
-- Over 80% of surveyed visitors rate the Science Gateway exhibition content as very well or well adapted — related

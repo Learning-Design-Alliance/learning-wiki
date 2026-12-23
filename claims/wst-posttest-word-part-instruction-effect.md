@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners
-description: Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners
+title: "In a quasi-experiment with one class per condition, Thai sixth graders given 16 hours of word part strategy instruction scored higher on the Word Segmentation Test posttest than a class at another school that was not"
+description: "In a quasi-experiment with one class per condition, Thai sixth graders given 16 hours of word part strategy instruction scored higher on the Word Segmentation Test posttest than a class at another school that was not"
 id: wst-posttest-word-part-instruction-effect
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-11
 sources:
   - id: bubchaiya-2022
     resource: "https://doi.org/10.5539/jel.v11n5p70"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners
+# In a quasi-experiment with one class per condition, Thai sixth graders given 16 hours of word part strategy instruction scored higher on the Word Segmentation Test posttest than a class at another school that was not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bubchaiya 2022 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -69,7 +68,6 @@ Independent-samples t-test comparing the two intact classes on the Word Segmenta
 - [Morphological Awareness](../learner-variables/morphological-awareness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Word part strategy instruction produced higher posttest L1 Translation Test scores than control instruction among Thai primary school learners](l1tt-posttest-word-part-instruction-effect.md) — related
-- [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](twp-posttest-word-part-instruction-effect.md) — related
+- [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the L1 Translation Test posttest than a class at another school that was not](l1tt-posttest-word-part-instruction-effect.md) — related
+- [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the Test of Word Part use posttest than a class at another school that was not](twp-posttest-word-part-instruction-effect.md) — related
 - [Thai primary school students scored highest on the word segmentation test, followed by the L1 translation test and the test of word part use](vocabulary-aspect-ordering-wst-l1tt-twp.md) — related
-- [Thai primary school students expressed high agreement about word part strategy instruction, with an overall attitude mean of 4.10 (S.D. = 0.79)](thai-primary-student-attitudes-word-part-instruction.md) — related

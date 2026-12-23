@@ -49,4 +49,3 @@ Repeated-trial analysis of the 31 subjects who completed two trials in the custo
 - [All three experience groups complete the robotic suturing task faster by the sixth trial](robotic-suturing-completion-time-learning-curve.md) — related
 - [Force-based parameters distinguish novices, intermediates and experts on a robotic suturing task, establishing construct validity](force-parameters-distinguish-robotic-surgery-experience-groups.md) — related
 - [A regression model using all four sensor streams (time, tip motion, visibility, grip) best predicted summed OSATS scores of unseen trials, within 4 points 89% of the time with correlation 0.85](tmvg-model-best-unseen-trial-osats-prediction.md) — related
-- [Task completion time on the line-following task decreases across repeated trials regardless of avatar condition](line-following-duration-decreases-over-trials.md) — related

@@ -61,5 +61,5 @@ Cross-lagged SEM comparison of four nested models (auto-regressive only, parent-
 - [The bidirectional cross-lagged model fits better than unidirectional and autoregressive-only models, supporting reciprocal effects only for girls](bidirectional-model-best-fit.md) — related
 - [Parental academic support and involvement predict child academic achievement](parental-academic-support-predicts-child-achievement.md) — related
 - [Autonomy-supportive involvement enhances children's school performance whereas controlling involvement inhibits it](autonomy-supportive-involvement-enhances-school-performance.md) — related
-- [Home related science activities enhanced junior secondary students' basic science performance better than utilizing only school science or classroom activities](home-related-science-activities-improve-basic-science-performance.md) — related
+- [Junior secondary students taught science with examples and analogies from home scored higher in basic science than students taught with school science activities only](home-related-science-activities-improve-basic-science-performance.md) — related
 - [Students' prior outcomes predict later parental homework involvement, indicating reciprocal effects](reciprocal-effects-homework-involvement-outcomes.md) — possibly the same claim (merge candidate)

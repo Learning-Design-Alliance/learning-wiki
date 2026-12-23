@@ -49,4 +49,3 @@ Between-subjects VR experiment with 33 participants (17 dynamic, 16 static) test
 - [Dynamic narrative path group recalled significantly more structured memory units than the static group (Cohen's d = 0.870)](dynamic-path-more-structured-memory-units-vr-exhibition.md) — related
 - [Free recall total memory unit count does not differ significantly between dynamic and static narrative path groups (Cohen's d = 0.339)](free-recall-total-units-nonsignificant-dynamic-static.md) — related
 - [Dynamic path participants' backtracking and route-choice strategies show active structural organization of exhibition information](dynamic-path-backtracking-structural-organization.md) — related
-- [Manipulation check: dynamic path participants reported perceived autonomy significantly above scale midpoint (Cohen's d = 1.502)](perceived-autonomy-manipulation-check-dynamic-path.md) — related

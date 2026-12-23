@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 2017
 sources:
   - id: potvin-et-al-2017
-    resource: "https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology"
-    title: "Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology"
+    resource: "https://doi.org/10.30935/scimath/9510"
+    title: "Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)"
     author: Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Potvin et al. 2017
 
-Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology
+Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)
 
 `q2 · i?` · `causal · r1`
 

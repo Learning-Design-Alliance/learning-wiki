@@ -46,7 +46,7 @@ Descriptive results from the cross-sectional survey (N = 701). The article repor
 
 ## Related Claims
 - [PBL outperformed LBL on all five DREEM subscales, including perceptions of teachers and social self-perceptions](pbl-favors-all-dreem-subscales.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related
 - [Evidence for PBL's DREEM advantage comes from six small Chinese RCTs with randomization and blinding weaknesses](pbl-dreem-evidence-limited-chinese-rcts.md) — related
 - [In univariate analysis, performance was associated with age, gender, nationality, substance and tobacco use, stress, academic year, prior failure, revision hours, satisfaction and motivation; only the DREEM atmosphere subscale was significant among DREEM domains](univariate-associations-performance-factors.md) — related
 - [Four educational environment subscales directly and positively affect emotional engagement, explaining 48% of its variance in HPE students](environment-subscales-predict-emotional-engagement.md) — related

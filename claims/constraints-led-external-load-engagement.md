@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Constraints-led training produced greater external-load engagement gains (distance, PlayerLoad, accelerations, jumps) than technique-then-scrimmage training at matched internal load
-description: Constraints-led training produced greater external-load engagement gains (distance, PlayerLoad, accelerations, jumps) than technique-then-scrimmage training at matched internal load
+title: "Players in constraints-led training showed greater external-load gains (distance, PlayerLoad, accelerations, jumps) than players in technique-then-scrimmage training at matched internal load"
+description: "Players in constraints-led training showed greater external-load gains (distance, PlayerLoad, accelerations, jumps) than players in technique-then-scrimmage training at matched internal load"
 id: constraints-led-external-load-engagement
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Constraints-led training produced greater external-load engagement gains (distance, PlayerLoad, accelerations, jumps) than technique-then-scrimmage training at matched internal load
+# Players in constraints-led training showed greater external-load gains (distance, PlayerLoad, accelerations, jumps) than players in technique-then-scrimmage training at matched internal load
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -41,9 +41,9 @@ Quasi-experimental between-group comparison of two intact collegiate squads (n =
 > "After 8 weeks of differential training exposure, the EXP group achieved substantially greater adaptive gains than the CTRL group across both external-load and performance outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics contradict each other: the abstract gives d = 0.62 (FG%, +3.3) and 0.55 (AST/TO, +0.19), Table 2 gives g = 1.95 (+2.59) and 1.68 (+0.111); the abstract gives a distance gain of +11.4%, while the Table 1 and 2 means give about +24%; and the FG% g of 1.95 does not follow from its own means and SDs (about 1.2).
 
 ## Related Claims
-- [A constraints-led, game-based basketball program produced larger gains in field-goal percentage and assist-to-turnover ratio than technique-then-scrimmage training over 8 weeks](constraints-led-basketball-performance-transfer.md) — related
+- [Collegiate players in a constraints-led, game-based basketball program gained more in field-goal percentage and assist-to-turnover ratio over 8 weeks than players in technique-then-scrimmage training](constraints-led-basketball-performance-transfer.md) — related
 - [External-load increases were dose–response associated with improved shooting/decision outcomes and with heightened psychological readiness (self-efficacy, cohesion)](external-load-dose-response-correlations.md) — related
 - [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related

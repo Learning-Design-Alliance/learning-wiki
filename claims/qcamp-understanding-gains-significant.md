@@ -46,5 +46,4 @@ Pre/post attitudes assessment on 5-point Likert scales analyzed via T-Test for t
 
 ## Related Claims
 - [QCaMP 2024 participants' average knowledge assessment score rose from 19% correct before camp to 84% correct after camp](qcamp-knowledge-gains-19-to-84-percent.md) — related
-- Student camp participants reported a positive experience, particularly greater understanding of quantum computing, recognition that mistakes are part of the scientific process, and increased likelihood of taking related classes — related
 - [After the PSC Summer Camp, 85% of participants reported increased understanding and competency, with 80% feeling part of a team](psc-summer-camp-understanding-gains.md) — related

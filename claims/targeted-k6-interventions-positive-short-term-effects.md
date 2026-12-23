@@ -48,7 +48,6 @@ Random-effects meta-analysis with robust-variance estimation of 205 included stu
 - [Peer-assisted instruction and small-group instruction by adults have large, robust short-term effect sizes for K-6 struggling students](peer-assisted-and-small-group-instruction-most-effective.md) — a narrower finding that bears on this claim
 - [Follow-up effects of targeted K-6 interventions remain positive up to 2 years after intervention ends, with evidence of fadeout](targeted-k6-interventions-followup-fadeout.md) — related
 - [Targeted school-based interventions for Grades 7–12 students with or at risk of academic difficulties have positive, statistically significant short-run effects on standardised reading and maths tests (ES = 0.22)](targeted-secondary-interventions-positive-short-run-effects.md) — related
-- Effect sizes across the included studies were highly heterogeneous (I2 = 97.30%), requiring a random effects model — related
 - [Effect sizes based on mathematics tests are significantly larger than effect sizes based on reading tests in targeted secondary interventions](math-test-effects-larger-than-reading.md) — related
 - [Interventions in higher Grades tend to have somewhat lower effect sizes; other study characteristics show few significant moderator effects](grade-level-moderates-effect-size.md) — related
 - [Substantial unexplained heterogeneity characterises short-term effects of targeted K-6 interventions](substantial-heterogeneity-short-term-effects.md) — a narrower finding that bears on this claim
@@ -57,7 +56,5 @@ Random-effects meta-analysis with robust-variance estimation of 205 included stu
 - [Intensive mathematics interventions for K-3 students with or at risk for MD yield an overall pooled mean effect size of β = 0.61 with substantial heterogeneity](pooled-effect-early-math-interventions.md) — a narrower finding that bears on this claim
 - [Tailored small-group mathematics instruction significantly improves math outcomes for low achievers in grades 2 and 8](tailored-small-group-math-instruction-improves-low-achievers.md) — a narrower finding that bears on this claim
 - [Mathematics interventions for students with mathematics difficulty in grades 4–12 show a statistically significant pooled treatment effect of 0.85 under a random-effects model](math-interventions-grades-4-12-rve-effect-085.md) — a narrower finding that bears on this claim
-- Summer math programs have a small significant positive overall effect on students' math scores (d=0.08). — related
 - [School feeding programs show mixed, statistically nonsignificant pooled effects on academic performance (1.314, CI crossing null)](school-feeding-programs-nonsignificant-pooled-effect.md) — related
-- The pilot detected a positive but insecure effect of PLC on Maths attainment (ES=0.49) — a narrower finding that bears on this claim
 - [The Family–School Partnership first-grade intervention shows few significant long-term academic effects, with only overall math performance reaching significance.](fsp-intervention-few-significant-academic-effects.md) — related

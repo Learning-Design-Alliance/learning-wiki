@@ -49,5 +49,4 @@ Interaction contrasts from the repeated-measures ANOVA (Table 1): overall intera
 
 ## Related Claims
 - [Blinded evaluators rated intoxicated performance competent more often than rested/postcall on easy tasks, and correctly recognized incompetence only on the difficult task](evaluators-recognize-incompetence-only-difficult-task.md) — related
-- Sleep-deprived versus intoxicated state did not significantly affect any laparoscopic outcome variable, and participants were faster when intoxicated — reports the opposite
 - [Technical dexterity of unconsciously competent surgeons did not differ from rested to postcall measurements on basic laparoscopic tasks in a single-group pre-post study](sleep-deprivation-spares-autonomous-surgeon-dexterity.md) — related

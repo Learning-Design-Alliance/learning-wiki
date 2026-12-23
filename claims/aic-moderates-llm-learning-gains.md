@@ -75,7 +75,6 @@ Three-way interaction analysis including Treatment, pre-intervention exam score,
 - [Accounting for learning behavior attenuates profile-related exam score differences, eliminating significance in Python](learning-behavior-attenuates-profile-score-differences.md) — related
 - [Learning gains were uncorrelated with prior self-reported AI literacy and database literacy, suggesting AI integration benefited students irrespective of prior perceptions](gains-uncorrelated-with-prior-literacy.md) — reports the opposite
 - [Prior physics knowledge moderated the correlation between feeling of learning and actual test performance (positive interaction, P < 0.05)](prior-knowledge-moderates-feeling-of-learning-accuracy.md) — related
-- Self-questioning during study benefits low verbal ability high school students more than high verbal ability students (Experiment 1) — related
 - [Denial of LLM access increases attrition and LLMs are the most preferred study resource, acting as revealed preference](llm-denial-increases-attrition-revealed-preference.md) — related
 - [No reliable moderation of depth effects by baseline knowledge, though simple slopes suggest an exploratory pattern](no-reliable-moderation-baseline-knowledge.md) — related
 - [Teachers' initial SRL competence profiles moderate training effectiveness: initially high-competence teachers benefit more from training](competence-profiles-moderate-srl-training-effect.md) — related
@@ -94,5 +93,4 @@ Three-way interaction analysis including Treatment, pre-intervention exam score,
 - [More experienced employees derive greater benefits from adaptive training, contrary to a compensatory pattern](experience-moderates-adaptive-training-benefit.md) — related
 - [Post-task motivation and self-efficacy differences between DeepSeek-assisted and traditional-support conditions were larger among low-achieving than high-achieving students](ai-writing-support-benefits-larger-for-low-achievers.md) — related
 - [Exploratory post hoc analysis suggests larger GPT-associated retention benefits for lower-performing students](custom-gpt-lower-tier-retention-benefit.md) — related
-- Whether AI literacy training effects differ by baseline self-efficacy remains an open empirical question not tested by this study — related
 - [Gains associated with digital scaffolding showed no statistically detectable moderation by prior GPA, interpreted strictly as absence of detectable moderation, not equivalence](no-detectable-gpa-moderation-competency-gains.md) — related

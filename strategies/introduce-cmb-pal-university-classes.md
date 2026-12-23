@@ -43,10 +43,10 @@ The review recommends that tertiary educators incorporate CMB (brief 4–10 min 
 
 ## Claims
 
-- [Classroom movement breaks increase physical activity and reduce sedentary behaviour during university classes](../claims/cmb-increases-class-physical-activity.md) [+W]
+- [University students walk or stand more in classes with movement breaks or sit-stand desks than in classes without them](../claims/cmb-increases-class-physical-activity.md) [+W]
 - [PAL and CMB interventions are feasible and acceptable to university students and staff](../claims/cmb-pal-feasible-acceptable-tertiary.md) [+W]
 - [A 10-minute run break midway through a lecture improves objectively measured visual attention in university students](../claims/cmb-run-improves-visual-attention.md) [+W]
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](../claims/cmb-vigour-concentration-fatigue.md) [+W]
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](../claims/cmb-vigour-concentration-fatigue.md) [+W]
 - [Studying on a stationary bike (PAL) has no significant effect on university students' final course grades compared to a standard desk](../claims/pal-no-effect-final-course-grades-university.md) [+W]
 - [PAL reduces self-reported mental fatigue and anxiety and improves wellbeing in university students](../claims/pal-reduces-fatigue-improves-wellbeing.md) [+W]
 - [Low-intensity exercise during university class significantly increases students' vigour during the lesson](../claims/classroom-exercise-increases-vigour.md) [+W]

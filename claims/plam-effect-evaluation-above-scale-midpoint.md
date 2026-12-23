@@ -66,4 +66,3 @@ The same one-sample t-test's stated interpretation: "in students’ subjective p
 ## Related Claims
 - [After reducing group size to 5–7, all four PLAM dimensions were significantly correlated and explained 56.4% of model effect evaluation](adjusted-group-size-plam-follow-up.md) — related
 - [Student satisfaction with the online flipped classroom course was significantly above the neutral point](ofc-student-satisfaction-above-neutral.md) — related
-- [Manipulation check: dynamic path participants reported perceived autonomy significantly above scale midpoint (Cohen's d = 1.502)](perceived-autonomy-manipulation-check-dynamic-path.md) — related

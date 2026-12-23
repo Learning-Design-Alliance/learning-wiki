@@ -45,6 +45,6 @@ Notebook coding of the electromagnet activity, where a complete cycle required p
 
 
 ## Related Claims
-- [The comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](comparison-step-least-documented-unsophisticated-criteria.md) — related
-- [Students' documented modeling completeness varied across three lab activities with differing degrees of scaffolding, with more scaffolded activities resulting in more thorough engagement with the modeling process](scaffolding-levels-affect-documented-modeling-completeness.md) — related
+- [In two of three lab activities the comparison step was the least documented component of the modeling process, and students used unsophisticated criteria that did not distinguish good from poor agreement](comparison-step-least-documented-unsophisticated-criteria.md) — related
+- [Documented completion of a modeling cycle varied across three lab activities with differing scaffolding (74%, 53% and 68%), and in the least scaffolded one no student iterated on their model](scaffolding-levels-affect-documented-modeling-completeness.md) — related
 - [Expansive learning actions in the meeting followed by and large the theory-predicted order, forming a mini-cycle of two main parts with iterations](learning-actions-follow-predicted-order-two-parts.md) — related

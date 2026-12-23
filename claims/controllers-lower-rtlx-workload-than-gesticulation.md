@@ -42,14 +42,13 @@ Stage 1 five-participant within-subjects study collecting Raw NASA TLX scores af
 > "the physical controllers required less workload than the hand gesticulation, HTC Vive controller (M = 30.66, sd = 4.42), Valve Index controller (M = 43.33, sd = 11.73), and Microsoft HoloLens 1 hand gesticulation (M = 47.5, sd = 15.04)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The earlier 10-participant pilot is reported two ways: section 2 gives Valve Index 92.5 and HTC Vive 88.5, section 5.1 gives HTC Vive 92.50 and Valve Index 84.50; section 2 also gives higher TLX workload scores to the controllers (92.5, 89.16) than to the HoloLens (60.83) while calling them lower load.
 
 ## Related Claims
 - [Physical VR controllers (HTC Vive, Valve Index) received higher usability scores than Microsoft HoloLens 1 hand gesticulation in a virtual direct ophthalmoscopy examination (Stage 1, n=5)](vr-controllers-higher-sus-than-hololens-gesticulation-do.md) — related
 - [Locating virtual eye fundus landmarks was perceived as least difficult with the HTC Vive controller and most difficult with Microsoft HoloLens 1 hand gesticulation (Stage 1)](landmark-localization-difficulty-controller-ordering.md) — related
-- [Stage 1 controller-versus-gesticulation findings replicate the authors' prior 10-participant preliminary study](stage1-replicates-preliminary-usability-study.md) — related
 - [Chan et al. found physical-controller VR examination has higher ease of use and lower cognitive load than hand-tracking gestures](physical-controller-vr-higher-ease-of-use-lower-cognitive-load.md) — related
 - [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — a broader claim this one bears on
 - [SUS usability scores do not differ significantly between VR controller and hand-tracking input in VR intubation training](sus-no-difference-controllers-hand-tracking-vr-intubation.md) — related
-- [No statistically significant difference in usability between the Oculus Quest controller and Oculus Quest hand tracking, despite a large printed effect size (Stage 2, n=13)](quest-controller-vs-hand-tracking-sus-null.md) — related
+- [No statistically significant difference in usability ratings between the Oculus Quest controller and Oculus Quest hand tracking in a 13-participant study with 51% statistical power](quest-controller-vs-hand-tracking-sus-null.md) — related
 - [On the time-to-movement ratio, tablet support is less demanding than all other supports in a Tower of London EF task](tablet-lowest-time-to-movement-ratio-tower-of-london.md) — related

@@ -47,4 +47,3 @@ Wilcoxon signed-rank comparisons (with Bonferroni-Holm correction) of curve norm
 ## Related Claims
 - [Rhythmical density correlates negatively with knee movement amplitude and positively with flexion frequency](rhythmical-density-knee-movement-correlation.md) — a broader claim this one bears on
 - [Micro-flexions (>1 Hz) occur more frequently in the immobile condition than the expressive condition](microflexion-more-frequent-immobile-condition.md) — related
-- Knee flexion causally predicts pitch expectation in expressive playing (Granger causality) — related

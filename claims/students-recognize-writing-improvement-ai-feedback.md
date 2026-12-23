@@ -66,10 +66,7 @@ Classroom observation at School A during implementation; one student's rubric "C
 ## Related Claims
 
 - [Process Writing Improves Writing Quality](process-writing-improves-writing-quality.md) — the general claim this finding bears on, with the studies behind it
-- EFL students perceive AI-generated writing feedback as a competent source that improves vocabulary, grammar, structure, coherence, and values its immediacy — related
-- Students in initial deployment perceived AI-assisted feedback as highly coherent and useful, with excellent usability acceptance — related
-- Empirical gains from AI tools in Arab EL2 classrooms are most consistent for surface-level outcomes, while higher-order writing quality and speaking proficiency show mixed results contingent on teacher mediation — related
-- [AI-peer integrated feedback yields significant gains on all four writing dimensions, with the group × dimension interaction showing differential improvement favoring task achievement and lexical resource over coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
+- [In one quasi-experiment with intact EFL classes, students given AI-peer integrated feedback scored higher on all four writing dimensions than students given peer feedback alone, with larger gains in task achievement and lexical resource than in coherence and cohesion](ai-peer-feedback-writing-gains-differential.md) — related
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [Teachers reported that rubric-aligned AI feedback saved time on repetitive comments, enabling focus on higher-order instruction](teachers-report-time-savings-higher-order-instruction.md) — related
 - [Performance during the AI-supported task consistently predicted performance on the subsequent AI-removal task across all writing dimensions](ai-support-performance-continuity-to-independent-performance.md) — related
@@ -78,5 +75,4 @@ Classroom observation at School A during implementation; one student's rubric "C
 - [GenAI assistance shows a leveling effect on writing quality for non-native English speaking students](genai-quality-leveling-nnes.md) — related
 - [AWE is more effective for surface-level writing skills than for higher-order skills such as argumentation and coherence](awe-surface-level-stronger-than-higher-order.md) — reports the opposite
 - [Automated support for micro-level revision targeting factual knowledge is well represented, whereas tools supporting writing strategies and self-monitoring for macro-level text quality are infrequent](strobl-2019-micro-macro-pedagogical-imbalance.md) — related
-- Korean EFL middle school students desire extra help with writing to achieve balanced English competence — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — related

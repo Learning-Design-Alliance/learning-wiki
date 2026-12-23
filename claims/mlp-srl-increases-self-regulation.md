@@ -1,7 +1,7 @@
 ---
 type: claim
-title: An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum
-description: An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum
+title: "High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum"
+description: "High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum"
 id: mlp-srl-increases-self-regulation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum
+# High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in self-regulation than a comparison class following the existing curriculum
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
@@ -65,8 +65,8 @@ Simple main effects breaking down the self-regulation interaction in the same mi
 
 
 ## Related Claims
-- [An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group](mlp-srl-increases-math-motivation.md) — related
-- [An eight-week MLP-SRL intervention significantly increases high school students’ attitudes toward mathematics relative to a control group](mlp-srl-increases-math-attitude.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in mathematics motivation than a comparison class](mlp-srl-increases-math-motivation.md) — related
+- [High school students in a class taught with the eight-week MLP-SRL programme reported larger gains in attitudes toward mathematics than a comparison class](mlp-srl-increases-math-attitude.md) — related
 - [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related

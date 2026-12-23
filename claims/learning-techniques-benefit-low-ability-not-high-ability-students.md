@@ -66,6 +66,7 @@ Only 6 of the 242 studies examined high-ability students and 13 low-ability stud
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printing errors in the transfer result: the far-transfer standard error is printed as -0.002, which is impossible, and the counts (near N = 197, far N = 1,385) contradict the statement that there were few far-transfer effects, so they look swapped. The claims quote neither figure.
 
 This rests on 19 studies and is consistent with expertise-reversal accounts, where support that helps novices is redundant or harmful for more knowledgeable learners. It is a reason to adapt technique prompts to prior knowledge rather than a verdict on any one technique.
 
@@ -91,7 +92,6 @@ This rests on 19 studies and is consistent with expertise-reversal accounts, whe
 - [Prior mathematical ability moderates tablet-DGBL gains, with mixed direction across studies](prior-math-ability-mixed-moderator.md) — related
 - [Students still want teachers' help and do not want all control handed over to them](students-still-want-teacher-support-under-autonomy.md) — related
 - [An early aptitude-by-treatment interaction favoring lower-scoring treatment students was no longer statistically significant after updated analyses](aptitude-treatment-interaction-nonsignificant-after-cleaning.md) — related
-- Prior laboratory research shows interleaving worked examples with problems improves learning for novices — related
 - [Initial reading fluency was not a consistent predictor of response to the comprehension intervention](initial-fluency-not-consistent-response-predictor.md) — a narrower finding that bears on this claim
 - [The intervention was more beneficial for students with low reading comprehension than for students with high reading comprehension](srl-intervention-moderated-by-reading-comprehension.md) — a narrower finding that bears on this claim
 - [Instructional effectiveness is contingent on student population, prior achievement, and content, so techniques are not universally effective](instructional-effectiveness-contingent-population-content.md) — a broader claim this one bears on

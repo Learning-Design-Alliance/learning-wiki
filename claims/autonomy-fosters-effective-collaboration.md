@@ -46,6 +46,6 @@ Qualitative analysis of nine focus group interviews with second- and third-year 
 
 ## Related Claims
 - [Team and task regulation, including self-set deadlines, task division, and frequent face-to-face meetings, was the most frequently mentioned process factor](team-task-regulation-self-regulation.md) — related
-- [Positive interdependence experienced as responsibility toward group members was present in all groups, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related
+- [All nine groups experienced positive interdependence as needing one another, six discussed responsibility, and uneven contribution was not perceived as free riding](positive-interdependence-responsibility-no-free-riding.md) — related
 - [Focus groups identified ten codes, with increased preparation effort and learner autonomy capturing the flipped classroom learning process](flipped-classroom-ten-codes-effort-autonomy.md) — related
 - [Open-project students more often cited teamwork and work organization, but less often cited autonomy, as personal impact](open-project-teamwork-cited-autonomy-underacknowledged.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status"
-description: "Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status"
+title: "In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status"
+description: "In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status"
 id: pbl-thesis-skills-autonomy-dignity-interviews
 status: review
 generated:
@@ -14,22 +14,23 @@ sources:
     resource: "https://doi.org/10.53761/1.20.5.07"
     title: "Kaeedi, A., Nasr Esfahani, A. R., Sharifian, F., & Moosavipour, S. (2023). The Quantitative and Qualitative Study of the Effectiveness of the Problem-based Learning Approach in Teaching Research Methods. https://doi.org/10.53761/1.20.5.07"
     author: "Kaeedi, A., Nasr Esfahani, A. R., Sharifian, F., & Moosavipour, S."
-    q: 2
+    q: 1
     i: "?"
+    n: 10
     kind: qualitative
     rigour: 1
 ---
 
-# Interview themes indicated PBL increased students' thesis-project skills, enhanced their autonomy and independence, and promoted their dignity and status
+# In interviews, students said PBL gave them skills for their thesis projects, more autonomy and independence, and more respect and status
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · qualitative `r1` · `q2`
+> **Evidence** · 1 study · qualitative `r1` · `q1` · n=10
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thematic analysis of the interviews showed that PBL increased the students' skills in doing their thesis projects. [→ Kaeedi 2023](#kaeedi-2023)
-`q2 i?` Thematic analysis of the interviews showed that PBL enhanced students' autonomy and independence. [→ Kaeedi 2023](#kaeedi-2023)
-`q2 i?` Thematic analysis of the interviews showed that PBL promoted students' dignity and status. [→ Kaeedi 2023](#kaeedi-2023)
+`q1 i?` In interviews, students from the PBL class said it prepared them with skills for doing their theses. [→ Kaeedi 2023](#kaeedi-2023)
+`q1 i?` In interviews, students from the PBL class said it fostered their autonomy and independence in learning. [→ Kaeedi 2023](#kaeedi-2023)
+`q1 i?` In interviews, students from the PBL class said they were shown more respect and that their status was appreciated. [→ Kaeedi 2023](#kaeedi-2023)
 
 ## Evidence
 
@@ -37,14 +38,14 @@ sources:
 
 Kaeedi, A., Nasr Esfahani, A. R., Sharifian, F., & Moosavipour, S. (2023). The Quantitative and Qualitative Study of the Effectiveness of the Problem-based Learning Approach in Teaching Research Methods. https://doi.org/10.53761/1.20.5.07
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `n=10` · `qualitative · r1`
 
-The same semi-structured interview study with thematic analysis of postgraduate students' experience of the PBL class. Themes included that PBL "increased the students' skills in doing their thesis projects" and "promoted their dignity and status".
+The same semi-structured interview study, with thematic analysis of ten postgraduate students' experience of the PBL class; the students reported these gains and none was measured. Themes included that PBL "increased the students' skills in doing their thesis projects" and "promoted their dignity and status".
 
 > "increased the students' skills in doing their thesis projects, enhanced their autonomy and independence, and also promoted their dignity and status"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's own ANCOVA figures disagree: the text prints F(1,37)=10.853, p=.002, η²=.227 and Table 3 prints F=21.385 for the group effect (the table is the one consistent with the group means and SDs; it implies η² of about .37). Also, the article's front matter gives its DOI as 10.53761/1.20.5.06, while the claims cite 10.53761/1.20.5.07; not edited, needs a check.
 
 ## Related Claims
 - [In interviews, students said PBL gave them deeper and more meaningful learning, more specialty knowledge, and more enjoyable and active learning](pbl-deeper-meaningful-enjoyable-learning-interviews.md) — related

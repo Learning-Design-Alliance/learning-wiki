@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding
-description: AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding
+title: "AI-GBP produced a strong multivariate effect on teachers' self-ratings of three AI literacy subconstructs, largest for critical appraisal and modest for technical understanding"
+description: "AI-GBP produced a strong multivariate effect on teachers' self-ratings of three AI literacy subconstructs, largest for critical appraisal and modest for technical understanding"
 id: aigbp-subconstruct-mancova-critical-appraisal-largest
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-12
 sources:
   - id: yuan-zhang-and-mohd-ali-samsudin-2026
     resource: "https://doi.org/10.3390/educsci16010150"
@@ -29,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding
+# AI-GBP produced a strong multivariate effect on teachers' self-ratings of three AI literacy subconstructs, largest for critical appraisal and modest for technical understanding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-12 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` MANCOVA indicated a strong multivariate group effect on the AI literacy subconstructs (technical understanding, practical application, critical appraisal) with corresponding pre-tests as covariates. [→ Yuan Zhang and Mohd Ali Samsudin 2026](#yuan-zhang-and-mohd-ali-samsudin-2026)
+`q3 i3` MANCOVA indicated a strong multivariate group effect on the self-rated AI literacy subconstructs (technical understanding, practical application, critical appraisal) with corresponding pre-tests as covariates. [→ Yuan Zhang and Mohd Ali Samsudin 2026](#yuan-zhang-and-mohd-ali-samsudin-2026)
 `q3 i3` Follow-up ANCOVAs showed the largest improvement in critical appraisal (η² = 0.663), a large gain in practical application (η² = 0.607), and a modest but significant gain in technical understanding (η² = 0.073), with Bonferroni contrasts favoring the experimental group. [→ Yuan Zhang and Mohd Ali Samsudin 2026 (2)](#yuan-zhang-and-mohd-ali-samsudin-2026-2)
 
 ## Evidence
@@ -68,7 +67,7 @@ Follow-up univariate ANCOVAs in the same quasi-experiment, with Bonferroni contr
 - [Academic and Critical Literacy](../learner-variables/academic-and-critical-literacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Chinese EFL teachers who completed the AI-GBP module showed significantly higher overall AI literacy than a generic AI literacy control group after pre-test scores were controlled](aigbp-larger-overall-ai-literacy-gains-ancova.md) — related
+- [Chinese EFL teachers who completed the AI-GBP module rated their overall AI literacy significantly higher than a generic AI literacy control group after pre-test scores were controlled](aigbp-larger-overall-ai-literacy-gains-ancova.md) — related
 - [Largest professional development gains occur in practical application (+27%) and critical evaluation (+26%), with ethical awareness showing the smallest gain (+18%)](pd-gains-largest-application-evaluation-smallest-ethics.md) — related
 - [Searching and appraisal skills show only modest gains compared with calculation skills after the course](modest-search-appraisal-gains.md) — related
 - [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](ai-apps-multivariate-engagement-effect.md) — related

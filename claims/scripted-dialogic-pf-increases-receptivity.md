@@ -46,4 +46,4 @@ Quasi-experimental comparison of a scripted PF dialogue condition (Role Assignme
 
 ## Related Claims
 - [AI-GFCA students report better peer interaction, collaboration, form of interaction and provision of peer feedback, but reception of peer feedback does not differ](ai-gfca-interaction-mindset.md) — related
-- [In iteration 3, the scripted and non-scripted conditions differed significantly on three items of the Thinq Tank perceived ease-of-use questionnaire](scripting-ease-of-use-differences-thinq-tank.md) — related
+- [In iteration 3, students in the scripted condition rated Thinq Tank easier to use, more helpful for giving feedback and easier to recover from errors in than students in the non-scripted condition](scripting-ease-of-use-differences-thinq-tank.md) — related

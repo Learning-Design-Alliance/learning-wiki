@@ -85,6 +85,5 @@ Table 1 shows children in the top preschool-outcome quartile were least represen
 
 ## Related Claims
 - [When kindergarten placement is treated as an independent variable, CARS-matched pairs show large, statistically significant outcome differences favoring children in inclusive settings (d = .66–.81)](inclusive-placement-matched-pair-large-effects.md) — related
-- Classroom placement was absolutely stable across kindergarten through third grade, with no children moving into or out of inclusive settings — possibly the same claim (merge candidate)
 - [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](placement-driven-by-district-policy-not-child-progress.md) — possibly the same claim (merge candidate)
 - [Qualitative interviews with data collectors attributed outcome differences between placements to curriculum content and dosage, paraeducator support styles, and teacher expectations](placement-outcome-differences-qualitative-themes.md) — related

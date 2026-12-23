@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Medical students trained with 360° video in an HMD did not score significantly higher on physical exam performance than students trained with 2D computer video (p = 0.267). [→ Sullivan R 2026](#sullivan-r-2026)
+`q2 i?` Pre-health undergraduates and first-year medical students trained with 360° video in an HMD did not score significantly higher on physical exam performance than students trained with 2D computer video (p = 0.267). [→ Sullivan R 2026](#sullivan-r-2026)
 
 ## Evidence
 
@@ -43,7 +43,7 @@ Randomized pilot experiment with 19 students (10 in the 360° HMD group, 9 in th
 
 
 ## Related Claims
-- [Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance in either training condition](pft-not-significant-predictor-pe-performance.md) — related
+- [Spatial ability measured by the paper folding test was not a significant predictor of physical exam performance across 19 students trained by video](pft-not-significant-predictor-pe-performance.md) — related
 - [System Usability Scale ratings did not differ meaningfully between the 360° video and 2D conditions (p = 0.25), and both exceeded the SUS = 68 benchmark](sus-usability-comparable-360-vs-2d.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on

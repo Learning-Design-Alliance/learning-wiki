@@ -46,10 +46,9 @@ Explorative analysis of student attitude outcomes across the studies found 16 ef
 
 ## Related Claims
 - [Lesson subject significantly moderates the effect of constructivism on attitudes: positive for science and technology and other subjects, not significant for mathematics](lesson-subject-moderates-constructivism-attitude-effect.md) — related
-- [The multimedia tool was reported to motivate students and support positive attitudes toward the course](mbio-motivates-and-positive-attitudes.md) — a narrower finding that bears on this claim
 - [Students hold positive attitudes towards e-learning that do not change over the course, yet continue to regard face-to-face lectures as the basis of their education](positive-e-learning-attitudes-lectures-still-basis.md) — a narrower finding that bears on this claim
 - [AI applications in STEM education foster positive affective perception, including attitude, interest, and motivation](ai-stem-positive-affective-perception-effects.md) — a narrower finding that bears on this claim
-- [Cooperative learning has a small, positive, significant effect on attitudes towards mathematics (d++ = 0.16)](cooperative-learning-small-effect-attitude-math.md) — related
+- [Cooperative learning's pooled effect on attitudes towards mathematics is small and uncertain (d++ = 0.16, 95% CI includes zero)](cooperative-learning-small-effect-attitude-math.md) — related
 - [Mastery learning improves students' attitudes toward the instruction and toward the subject](mastery-learning-improves-attitudes-toward-instruction.md) — related
 - [Experimental-group students report predominantly positive attitudes toward assessment for learning, including immediate feedback and reduced exam anxiety](afl-positive-student-attitudes-esp.md) — related
 - [Effect of PBL on attitude does not vary significantly by scientific field (science, mathematics, social sciences)](pbl-attitude-scientific-field-moderator-null.md) — related

@@ -42,7 +42,7 @@ Self-assessed 4-point confidence questionnaire completed by all 31 residents who
 > "Residents reported significantly greater confidence in performing the surgical technique at both S1 (padjusted = 0.043) and S2 (padjusted = 0.008)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 prints an effect size r = 0.79 (CI 0.61-0.88) for the Session 2 step-score contrast with adjusted p = 0.037 and n = 31; an r that large would give p < 0.001, so one of the two is wrong. The abstract also gives p < 0.001 for the Session 2 performance-time contrast where the Results give 0.008.
 
 ## Related Claims
 - [Residents retained surgical cricothyroidotomy procedural steps better than percutaneous steps at six months, with significant decline in both techniques](surgical-step-retention-superior-at-session-2.md) — related

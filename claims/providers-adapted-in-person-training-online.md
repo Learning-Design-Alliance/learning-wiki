@@ -48,13 +48,10 @@ Reported in the brief's key takeaways from the eight-state discussion groups. Ma
 
 - [Apprenticeship expansion into nontraditional industries such as healthcare and education accelerated during the pandemic](nontraditional-industry-expansion-accelerated.md) — related
 - [Online apprenticeship learning offers greater flexibility than in-person learning despite implementation challenges for hybrid or remote options](online-apprenticeship-learning-flexibility-tradeoffs.md) — related
-- State apprenticeship administrators leveraged technology to pivot work online, streamline processes, and expand reach and responsiveness during the pandemic — related
-- Prior use of adaptive courseware in blended STEM courses eased the transition to fully remote instruction for instructors and students — related
 - [Virtual pre-K observations posed substantial logistical challenges despite being practical](virtual-pre-k-observations-logistical-challenges.md)
 - [Teachers valued interactive discussion-based training but identified unfamiliarity with online resources as a challenge when transitioning to distance learning.](hero-elementary-training-discussion-facilitation-online-resources-challenge.md) — related
 - [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
 - [Schools that had previously invested in technology and professional development for digital learning responded more quickly to the shift to online teaching during COVID-19 closures](prior-digital-investment-greater-ert-capacity.md) — related
-- The Covid-19 pandemic increased the design workload of university teachers as they migrated teaching online — related
 - [The COVID-19 shift to online learning in higher education caused panic and discomfort because many instructors lacked skills, resources, and didactic aptitude](pandemic-remote-shift-instructor-unpreparedness.md) — related
 - [Wikipedia assignments required minimal adaptation during the COVID-19 transition to distance learning](wikipedia-assignments-covid-distance-learning.md) — related
 - [The shift to e-learning substantially increased instructors' workload and caused psychological stress for a minority of teachers](e-learning-increased-instructor-workload-stress.md) — related

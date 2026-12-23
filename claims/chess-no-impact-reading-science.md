@@ -90,11 +90,6 @@ Same trial, science outcome: "-0.03 in science (95 percent confidence interval f
 ## Related Claims
 
 - [The Chess in Primary Schools programme showed no evidence of a positive impact on Key Stage 2 mathematics attainment one year after the intervention ended](chess-primary-schools-no-impact-ks2-maths.md) — related
-- The chess intervention showed no evidence of a positive impact on Key Stage 2 scores for children eligible for free school meals — related
-- An additional analysis using Key Stage 2 administrative test scores also found indeterminate, close-to-zero effects for Year 6 pupils. — related
-- The null English trial result contrasts with positive chess effects reported in Italy and Denmark — related
-- The intervention showed no evidence of impact on the Key Stage 2 reading test, a secondary outcome — possibly the same claim (merge candidate)
-- The intervention showed no statistically significant impact on other (non-disadvantaged) pupils in the same classes (effect size -0.02). — related
 - [Pupils reported high enjoyment of the chess lessons and many continued playing months after the intervention ended](chess-lessons-high-pupil-enjoyment.md) — related
 - [Prior large-scale studies of chess in schools reported positive attainment effects, in contrast to this trial's null result](chess-attainment-prior-positive-studies-contrast.md) — related
 - [One year of chess lessons had no positive impact on Key Stage 2 maths, reading or science attainment in a large English clustered RCT](chess-primary-schools-null-ks2-attainment.md) — a broader claim this one bears on

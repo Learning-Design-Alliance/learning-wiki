@@ -66,4 +66,4 @@ Mixed effects Poisson models with random intercepts for individual players and o
 ## Related Claims
 - [No significant pre-to-post differences between VIST and control on laboratory eye-tracking measures of smooth pursuit or saccades](vist-no-eye-tracking-changes.md) — related
 - [VIST gains partially persisted after training ceased: experimental group outperformed control on saccades, visual figure, DNFT, and balance after a period of non-training, while smooth pursuit VR scores degraded](vist-retention-after-non-training.md) — related
-- [Six weeks of VIST produced significant pre-to-post training effects on seven of nine VR exercises in collegiate soccer athletes versus control](vist-training-effects-seven-of-nine-exercises.md) — related
+- [Collegiate soccer athletes given six weeks of VIST gained more than a non-randomised control group on seven of nine VR exercises](vist-training-effects-seven-of-nine-exercises.md) — related

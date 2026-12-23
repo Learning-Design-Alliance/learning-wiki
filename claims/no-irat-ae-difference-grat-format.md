@@ -67,11 +67,9 @@ Primary outcome analysis of individually administered Application Exercises (15 
 ## Related Claims
 - [In Endocrinology, the traditional GRAT format showed a small but significant IRAT-to-AE decline while the gamified format's decline was non-significant; both formats showed significant gains in CNS](endo-irat-ae-decline-buffered-gamified.md) — related
 - [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related
-- [Mixed-model ANOVA showed a significant main effect of Session on performance, no main effect of Format/Order, and no Session × Format/Order interaction](mixed-anova-session-main-effect.md) — possibly the same claim (merge candidate)
-- [TBL improves team readiness assurance test scores compared to individual tests](tbl-grat-outperforms-irat.md) — related
+- [In TBL ethics courses, teams scored higher on group readiness assurance tests than individuals did on individual readiness assurance tests](tbl-grat-outperforms-irat.md) — related
 - [Flipped classroom produced higher individual readiness assurance test (IRAT) scores than the lecture format in dental education](flipped-classroom-higher-irat-scores-dental-rct.md) — related
 - [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) — related
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](team-rat-scores-higher-than-individual-rat.md) — related
-- [Both course sections show the same team-over-individual RAT trend despite a significant difference in scores between the sections](rat-section-difference-same-trend.md) — related
 - [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team collaboration benefits team test performance](trat-scores-exceed-irat-scores.md) — related
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — related

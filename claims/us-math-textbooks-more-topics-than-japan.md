@@ -49,4 +49,3 @@ TIMSS curriculum analysis of intended content across 37 countries, examining sta
 - [What a nation's curriculum asks teachers to teach predicts what students learn, even controlling for socioeconomic status](curriculum-content-predicts-achievement-timss.md) — related
 - [Japanese and Hong Kong SAR eighth-graders were among the highest achieving on the TIMSS 1995 mathematics assessment and not significantly different from each other](japan-hong-kong-highest-1995-not-different.md) — related
 - [Actual counts show arithmetic textbooks give far less practice on some elementary facts than teachers suppose and distribute practice unevenly toward easier facts](counts-textbooks-uneven-practice-facts.md) — related
-- U.S. eighth graders averaged below the 23-country average on the 1999 TIMSS-R mathematics and science assessment — related

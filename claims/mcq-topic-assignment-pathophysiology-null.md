@@ -49,4 +49,4 @@ Null randomized comparison in the third-year Pathophysiology cohort (Table 4 rep
 - [Students who wrote MCQ obtained better exam results than students who did not, but participants also outperformed non-participants on other topics, suggesting self-selection](mcq-writers-outperform-non-writers.md) — related
 - [Second-year medical students who wrote MCQ on Immunopathology scored significantly better on that exam section than students who wrote MCQ on the other section](mcq-writing-immunopathology-exam-gain.md) — related
 - [Randomized and comparison studies show null or module-specific effects of MCQ writing on exam performance](mcq-writing-null-rct-results.md) — related
-- [Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change](fc-pathophysiology-exam-gain.md) — related
+- [Respiratory pathophysiology exam scores were higher in a flipped-classroom cohort than in the previous year's lecture cohort, while traditionally taught blood pathophysiology scores did not differ](fc-pathophysiology-exam-gain.md) — related

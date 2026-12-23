@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners
-description: Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners
+title: "Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners"
+description: "Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners"
 id: peer-feedback-soft-evaluative-judgement-statistics
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-23
 sources:
   - id: xie-2025
     resource: "https://doi.org/10.3390/bs15070884"
@@ -29,14 +28,14 @@ sources:
     rigour: "?"
 ---
 
-# Peer feedback promoted critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners
+# Doctoral students described peer feedback as prompting critical reflection, collaboration and engagement, but one interviewed student doubted its reliability because peers were statistics beginners
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Peer feedback encouraged critical reflection, alternative explanations and co-regulated engagement in statistical analysis. [→ Xie 2025](#xie-2025)
+`q2 i?` Students in the peer-feedback group said it encouraged critical reflection, alternative explanations and co-regulated engagement in statistical analysis. [→ Xie 2025](#xie-2025)
 `q2 i?` One of the six purposively selected interviewees (Viki, in the peer-feedback group) limited her trust in peer feedback for final application because peers were beginners in statistics. [→ Xie 2025 (2)](#xie-2025-2)
 
 ## Evidence
@@ -73,8 +72,8 @@ Interview response from Viki, a peer feedback participant, coded under limited c
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
 - [Both ChatGPT feedback and peer feedback prompted doctoral students to actively exercise hard evaluative judgement in statistical analysis, through different challenges](both-feedback-modalities-prompt-hard-evaluative-judgement.md) — a broader claim this one bears on
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
-- [With peer feedback groups added to web-based SRL training (Group TDP), students showed statistically significant gains in self-motivation, volition and reflection, beyond the planning and metacognition gains also seen in Group TD; goal-setting and elaboration gains stayed non-significant](peer-feedback-groups-add-self-motivation-volition-reflection-gains-to-web-based-srl-training.md) — related
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In Group TDP (web-based SRL training, diary and peer feedback groups), students reported statistically significant gains in self-motivation, volition and reflection, beyond the planning and metacognition gains also seen in Group TD; self-reported goal-setting and elaboration gains stayed non-significant](peer-feedback-groups-add-self-motivation-volition-reflection-gains-to-web-based-srl-training.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Active and collaborative approaches promote higher-order thinking and complex reasoning (attributed to earlier studies in a framework paper)](active-collaborative-approaches-higher-order-thinking.md) — a broader claim this one bears on
 - [Structural relations exist between students' conceptions of constructivist learning and their regulation and processing strategies, and doubting students risk inadequate regulation](loyens-conceptions-relate-strategies.md) — related
 - [Trusting teacher-evaluator relationships lessened evaluation anxiety and encouraged teachers to welcome and use REACH feedback](trusting-teacher-evaluator-relationships-reduce-anxiety.md) — related
@@ -88,7 +87,6 @@ Interview response from Viki, a peer feedback participant, coded under limited c
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](sbl-collaborative-learning-reflection-questioning.md) — related
 - [Group-size format shapes PAL dynamics: mentoring offers an intimate setting while didactic teaching limits feedback and interaction](pal-group-size-format-dynamics.md) — related
 - [Peer leaders attribute critical thinking change to interacting with others, utilizing different approaches to learning, and problem solving](peer-leaders-attributed-ct-factors-three-themes.md) — related
-- Semester-extension interns were selected by scored factors of mentor input, peer and expert feedback on final presentations, and lecture attendance — related
 - [Students perceived the knowledge graph-based assessment and feedback approach as improving group performance, promoting knowledge elaboration, and facilitating socially shared regulation](kg-feedback-student-perceptions.md) — related
 - [Students and teachers identified reflective critical thinking as one of the most significant contributions of the peer feedback model](peer-feedback-critical-reflective-thinking-contribution-nursing.md) — related
 - [The intervention fostered reflective skills in students and prompted self-reflection by their teachers](sel-pe-reflection-students-teachers.md) — related

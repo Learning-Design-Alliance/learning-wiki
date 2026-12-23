@@ -51,6 +51,6 @@ A pre-test/post-test control group experiment in two Aksaray middle schools comp
 ## Related Claims
 - [Self-regulation based reading education significantly raises 5th graders' reading motivation relative to the current program](srl-reading-education-improves-reading-motivation.md) — related
 - [Self-regulation based reading education significantly improves 5th graders' motivation and learning strategies (self-regulation skills) relative to the current program](srl-reading-education-improves-self-regulation-skills.md) — related
-- [Self-regulation based reading education significantly increases 5th graders' use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
+- [Self-regulation based reading education significantly increases 5th graders' self-reported awareness and use of reading strategies relative to the current program](srl-reading-education-improves-reading-strategies.md) — related
 - [Fifth-grade students using metacognitive strategy with books of literary quality scored significantly higher in post-test reading comprehension than a control group reading the 100 Basic Works conventionally](metacognitive-strategy-literary-books-posttest-reading-comprehension.md) — related
 - [Strategic instruction in four learning strategies produced no significantly different reading comprehension gains than typical adult education instruction](learning-strategies-instruction-no-comprehension-gains-ae.md) — reports the opposite

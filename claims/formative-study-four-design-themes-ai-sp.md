@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice
-description: A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice
+title: "Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review"
+description: "Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review"
 id: formative-study-four-design-themes-ai-sp
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# A formative study with 12 clinical-year medical students produced four design-oriented themes for AI-SP consultation practice
+# Medical students in a formative study wanted AI standardized-patient practice to extend beyond dialogue, connect activities across the encounter and support post-session review
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -46,7 +46,7 @@ Qualitative design study: 12 clinical-year medical students in Years 4–6 compl
 
 
 ## Related Claims
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](feedback-timing-post-session-debrief-preference.md) — related
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](feedback-timing-post-session-debrief-preference.md) — related
 - [Formative participants found human SP practice valuable for embodied cues but episodic and unevenly connected to individualized feedback](human-sp-practice-episodic-uneven-feedback.md) — related
 - [In an evaluative study, medical learners interpreted MedEasy as a connected consultation environment and used its components together to judge case coherence](learners-interpret-medeasy-connected-environment.md) — related
 - [Learners valued repeatable practice and recorded review in MedEasy while questioning missing actions and feedback criteria](learners-value-repeatable-practice-question-gaps.md) — related

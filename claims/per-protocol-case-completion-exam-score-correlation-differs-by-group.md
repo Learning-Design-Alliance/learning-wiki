@@ -80,7 +80,7 @@ Comparing the two per-protocol regression lines, the article reports 'a signific
 > "There is a significant difference in the slope of these two regression lines, comparing intervention and control groups (p = 0.03)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The adjusted difference is printed as +0.6 (95% CI -0.2 to +2.4), which is not symmetric about the estimate; the lower limit is probably a misprint of -1.2.
 
 ## Related Claims
 - [First-year medical students voluntarily completed a mean of 59 ECG rhythm strip practice cases when a mandatory module and summative exam were in place, yielding 18,466 feedback instances across 314 students](mean-59-ecg-rhythm-strips-practiced-18466-feedback-instances.md) — related

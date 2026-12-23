@@ -64,7 +64,7 @@ Table 5 t-tests on reaction times for answers accurate at both pretest and retes
 
 
 ## Related Claims
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — related
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — related
 - [Brief passive reactivations induce significant learning gains in numeric fact recall at retest 8 days after encoding](reactivations-induce-numeric-fact-learning-gains.md) — related
 - [In a quasiexperiment, the interactive simulation produced a large pretest-to-posttest improvement (Cohen's d = 1.06) while the paper-based exercise produced a small-to-moderate one (d = 0.40)](simulation-large-improvement-effect-wilsim-gc.md) — related
 - [Without reactivations, numeric fact memory deteriorates significantly between test and retest](control-group-numeric-memory-deterioration.md) — related

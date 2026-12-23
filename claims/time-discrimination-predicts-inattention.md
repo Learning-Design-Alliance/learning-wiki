@@ -45,5 +45,4 @@ Hierarchical regression analysis predicting ADHD symptoms from Time 1 neuropsych
 
 
 ## Related Claims
-- Delay aversion is only marginally associated with hyperactivity/impulsivity and does not predict inattention in preschoolers — related
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related

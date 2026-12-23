@@ -46,4 +46,3 @@ Authors' interpretive discussion (type e) relating the category descriptions to 
 
 ## Related Claims
 - [The form of exposition employed by one discussion party can encourage the form of the response](exposition-form-encourages-response-form.md) — related
-- Affordances are opportunities for action emerging from the learner-environment relationship — a broader claim this one bears on

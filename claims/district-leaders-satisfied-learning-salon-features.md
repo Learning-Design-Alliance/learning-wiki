@@ -47,10 +47,7 @@ Descriptive post-engagement survey (15 Likert and open-ended items via Qualtrics
 ## Related Claims
 - [90% of surveyed district leaders and solution providers would participate in another Learning Salon even if no changes were made](ninety-percent-would-repeat-salon.md) — related
 - [Solution providers reported high satisfaction with facilitator preparedness, networking, and solution mapping, with some dissatisfaction on other components](providers-satisfied-salon-components.md) — related
-- Teachers and school directors were uniformly satisfied with digital content training, and coaches observed 96% fidelity in blended-learning implementation — related
-- Charlotte-Mecklenburg’s Strategic Staffing Initiative improved leadership satisfaction and student achievement in struggling schools — related
 - [In the first Learning Salon, half of providers felt unable to showcase their solution's impact and a quarter felt unable to collaborate on co-design](first-salon-showcase-codesign-limits.md) — related
-- [Students were highly satisfied with the paired course model and its components, with 100% willing to advise a new student to take the paired courses](paired-course-high-student-satisfaction.md) — related
 - [Participants report high satisfaction with both training modalities with no difference between groups](high-satisfaction-both-modalities-no-difference.md) — related
 - [92.60% of students were satisfied with the A-SPIRE model and 96.3% believed their science communication ability improved](a-spire-high-satisfaction-self-assessed-improvement.md) — related
 - [High-school students report being generally very satisfied after participating in the thermodynamics focus group](focus-group-thermodynamics-high-satisfaction.md) — related

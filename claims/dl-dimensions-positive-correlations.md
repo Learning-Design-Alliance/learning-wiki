@@ -49,10 +49,8 @@ Pearson correlation analysis among the four main dimensions (Table 3, 200 teache
 
 ## Related Claims
 - [Work experience positively affects teachers' self-innovativeness but negatively affects their DL self-efficacy, with DL teaching practices not differing by experience](experience-raises-self-innovativeness-lowers-dl-efficacy.md) — related
-- Teachers' self-innovativeness has a significant positive effect on their accountability among Israeli teachers during COVID-19 distance teaching — related
 - [Teachers' self-innovativeness significantly affects DL self-efficacy and DL teaching practices both directly and indirectly via accountability and self-efficacy](self-innovativeness-drives-dl-efficacy-and-practices.md) — related
 - [Teachers' DL self-efficacy shows the strongest direct effect on their DL teaching practices](dl-self-efficacy-predicts-dl-teaching-practices.md) — related
 - [A DL professional development course improved teachers' DL teaching practices and DL self-efficacy but had no effect on their self-innovativeness](pd-course-improves-practices-not-innovativeness.md) — related
 - [Teachers rated fostering student engagement as the most difficult DL teaching practice, below class management and teaching strategies](student-engagement-hardest-dl-practice.md) — related
-- Post-test measures of teacher knowledge, self-efficacy, self-reported use, and application were significantly and positively intercorrelated, with the strongest link between self-efficacy and self-reported use — related
 - [Teacher self-efficacy positively predicts innovative teaching practices among Chinese faculty](self-efficacy-predicts-innovative-teaching-chinese-faculty.md) — related

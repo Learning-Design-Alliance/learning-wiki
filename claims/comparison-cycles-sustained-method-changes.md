@@ -67,5 +67,5 @@ Analysis of the measurement-change outcome using generalized linear mixed-effect
 
 ## Related Claims
 - [After comparison-cycle instruction, students were far more likely to identify and correctly interpret disagreements between their data and a physical model, sustained into a sophomore lab course](comparison-cycles-model-critique.md) — related
-- [Comparison-cycle instruction raised the sophistication of students' written reasoning about data, with the group gap becoming most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
+- [Students taught with comparison cycles wrote more sophisticated reasoning about data than the previous year's cohort, with the gap most dramatic when the model was inadequate, though the sophomore-lab difference was not statistically significant](comparison-cycles-reflection-sophistication.md) — related
 - [Introducing an end-of-session Performance Grade has been positively experienced as guiding a larger percentage of students towards a positive working attitude in experimental physics](performance-grade-positive-experience.md) — related

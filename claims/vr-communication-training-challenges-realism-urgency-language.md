@@ -48,7 +48,7 @@ The review's thematic synthesis of challenges across the included studies identi
 ## Related Claims
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](vs-challenges-realism-and-usability.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — related
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [The review reports that real-world experiential simulations offer affordances beyond virtual-only formats, including heightened presence through embodiment, place, and face-to-face social immersion](real-world-simulations-embodiment-affordances.md) — related
@@ -86,7 +86,6 @@ The review's thematic synthesis of challenges across the included studies identi
 - [Students' perceptions of the simulated learning environment cluster into three positive themes (preparation for professional practice, exposure to different body types, positive challenge) and two negative themes (lack of feedback, stressful situation)](sp-perceptions-five-themes.md) — related
 - [An immersive first-person simulated MCI experience differs from abstract learning methods such as didactics and tabletop exercises](immersive-first-person-mci-simulation.md) — related
 - [The written format of the AI simulation is perceived as facilitating reflection while simultaneously reducing realism](written-format-reflection-realism-tradeoff.md) — related
-- [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — related
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — related
 - [Realistic avatars and restricted movement in Metaverse classrooms were linked to greater immersion and a better class experience, but not to better learning results](metaverse-design-immersion-learning-experience.md) — related
 - [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related

@@ -54,7 +54,7 @@ This meta-analysis pooled 159 effect sizes from 61 published and unpublished stu
 | [Steven C. Pan and Timothy C. Rickard 2018](https://doi.org/10.1037/bul0000151) | q4 · quant-synthesis · r3 | i? | [Response congruency, elaborated retrieval practice, and initial test performance strongly ](moderators-congruency-elaborated-retrieval-initial-test-performance.md) (supports) |
 | [Ariel 2018](https://doi.org/10.1037/xap0000133) | q3 · causal · r2 | i2; i1 | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (supports) |
 | [Ludwig Sascha 2018](https://doi.org/10.1186/s12916-018-1090-y) | q3 · causal · r2 | i? | [Items retrieved successfully more often during learning were more likely to be recalled on](repeated-retrieval-success-predicts-final-recall.md) (supports) |
-| Maass 2016 | q3 · causal · r2 | i? | [Unsuccessful retrieval attempts confer a smaller benefit to future performance than succes](unsuccessful-retrieval-smaller-benefit-than-successful.md) (supports) |
+| Maass 2016 | q3 · causal · r2 | i? | [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -81,11 +81,11 @@ This meta-analysis pooled 159 effect sizes from 61 published and unpublished stu
 - [Items retrieved successfully more often during learning were more likely to be recalled on a final test, in two experiments and in a medical-student cross-over study](repeated-retrieval-success-predicts-final-recall.md) — related
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
 - [A review reports that retrieval practice effects grow more robust as initial retrieval success rises, especially above 75%, and separately that giving more retrieval cues yields smaller effects](retrieval-practice-effects-more-robust-when-initial-retrieval-success-exceeds-75-percent.md) — possibly the same claim (merge candidate)
-- [Unsuccessful retrieval attempts confer a smaller benefit to future performance than successful retrievals, whose advantage grows with item difficulty](unsuccessful-retrieval-smaller-benefit-than-successful.md) — a narrower finding that bears on this claim
+- [In a model of retrieval practice, earlier unsuccessful attempts predicted later success less strongly than earlier successful ones, and the gap was wider for short-answer and applied questions](unsuccessful-retrieval-smaller-benefit-than-successful.md) — a narrower finding that bears on this claim
 - [In eSpark quests requiring three post-quiz attempts, students reached the 80 percent mastery criterion only 14 percent of the time](espark-post-quiz-mastery-failure-rate.md) — related
 - [Evidence tracing links 96 of 114 generated claims to source chunks, but three claims with retrieval scores of 0.50 or below show retrieval similarity alone is insufficient](evidence-tracing-114-claims-retrieval-limit.md) — related
 - [Recorded natural-language feedback was associated with lower odds of subsequent persistent failure than no feedback in the randomized course subset](natural-language-feedback-lower-persistent-failure-odds.md) — related
-- [Error correction supports learning when it requires substantive cognitive work such as explanation and reconstruction](error-correction-effort-supports-learning.md) — related
+- [Error correction may support learning when it requires substantive cognitive work such as explanation and reconstruction](error-correction-effort-supports-learning.md) — related
 - [Quizzing outperforms no/filler activity, fewer-question testing and restudying, with a larger advantage over no/filler activity (low reexposure) than over restudying (high reexposure); against other elaborative strategies its advantage is small and not significant.](quizzing-beats-restudying-and-elaborative-controls.md) — related
 - [The meta-analysis supports retrieval effort as a contributor to the testing effect](retrieval-effort-support-testing-effect.md) — related
 - [Taking a practice test before a final test produces a moderately large, statistically significant benefit for learning overall (g = 0.61 fixed-effects; g = 0.70 random-effects)](practice-testing-overall-meta-analytic-benefit.md) — related
@@ -104,10 +104,8 @@ This meta-analysis pooled 159 effect sizes from 61 published and unpublished stu
 - [Feedback played little, if any, role in brain-activity modulation after the first successful retrieval](feedback-little-role-after-first-successful-retrieval.md) — related
 - [Theoretical mechanisms of the testing effect — semantic elaboration via spreading activation and effortful retrieval within an inverse-U difficulty relationship — may be compromised in learners with dyslexia, whose optimal difficulty levels appear to differ from typical learners](dyslexia-testing-effect-mechanisms-compromised.md) — related
 - [Repeated exposure to the same question shows clear evidence of learning, while many attempts predict lower grades consistent with guessing](repeated-exposure-learning-guessing-at-high-attempts.md) — related
-- Students initially struggled with game questions but acquired the concepts through repeated play — related
 - [Elaborate feedback produces larger achievement effects than corrective feedback in computer-based assessment](elaborate-feedback-larger-effects-than-corrective-cba.md) — related
 - [Conditionalized on initial retrieval success, testing beats restudy at 24 hours, but a second test adds no reliable benefit](testing-effect-conditional-on-retrieval-success.md) — related
-- Unsuccessful retrieval attempts accompanied by feedback enhance subsequent learning as much as studying the answer directly with more than double the time — related
 - [High- and low-achieving students differ in initial-attempt success but make similar use of later tries, suggesting self-regulation plays a minor role](high-low-achievers-similar-later-try-use.md) — related
 - [Adaptive assessment services adjust task difficulty based on the learner's response to the previous task](adaptive-assessment-adjusts-difficulty-to-previous-response.md) — related
 - [Attempting to answer pretest questions produces better retention than memorizing the same questions without attempting answers](attempting-answers-beats-memorizing-questions.md) — a narrower finding that bears on this claim

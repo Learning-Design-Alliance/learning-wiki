@@ -45,4 +45,4 @@ Per-gesture McNemar exact tests in the same 25-participant pre–post study. The
 
 
 ## Related Claims
-- [Interaction with the VR gesture-learning totem produced a statistically significant short-term learning gain in gesture-meaning recognition (r = 0.81)](significant-learning-gain-gesture-meaning-recognition.md) — a broader claim this one bears on
+- [Non-native speakers recognized the meaning of more Italian gestures right after using a desktop VR gesture-learning totem than before, in one group with no comparison (r = 0.81)](significant-learning-gain-gesture-meaning-recognition.md) — a broader claim this one bears on

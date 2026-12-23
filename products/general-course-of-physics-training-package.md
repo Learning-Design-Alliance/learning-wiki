@@ -28,4 +28,4 @@ A set of general-physics laboratory workshop manuals and instructor guidelines d
 -
 
 ## Key Sources
-- Bakytzhan A. Kurbanbekova, Torebai A. Turmambekova, Usen A. Baizaka, Pulat A. Saidakhmetova, Rakhymzhan T. Abdraimova, Aigerim E. Bekayevaa, and Kuldarkhan O. Orazbayevab. (2016). Students’ Experimental Research Competences in the Study of Physics. INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 2016, VOL. 11, NO. 18, 13069-13078. http://creativecommons.org/licenses/by/4.0/
+- Bakytzhan A. Kurbanbekova, Torebai A. Turmambekova, Usen A. Baizaka, Pulat A. Saidakhmetova, Rakhymzhan T. Abdraimova, Aigerim E. Bekayevaa, and Kuldarkhan O. Orazbayevab. (2016). Students’ Experimental Research Competences in the Study of Physics. INTERNATIONAL JOURNAL OF ENVIRONMENTAL & SCIENCE EDUCATION, 2016, VOL. 11, NO. 18, 13069-13078. https://eric.ed.gov/?id=EJ1137374

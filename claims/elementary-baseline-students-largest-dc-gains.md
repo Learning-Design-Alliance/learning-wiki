@@ -48,5 +48,4 @@ Subgroup analysis exploring moderating demographic factors in the quasi-experime
 ## Related Claims
 - [Quasi Experimental Dc Gains Eta2 046](quasi-experimental-dc-gains-eta2-046.md)
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — related
-- SAIL is designed to address second- and third-level digital divides through scaffolded skills and explicitly embedded equity competencies — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related

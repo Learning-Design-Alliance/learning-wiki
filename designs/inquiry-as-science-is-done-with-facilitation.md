@@ -17,7 +17,7 @@ sources:
 # Inquiry as teaching science as science is done, with facilitator-guided student investigation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article defines inquiry as "teaching science as science is done": students learn scientific concepts by figuring them out rather than being given answers from a textbook or lecture. Inquiry activities are not completely open-ended; teachers monitor progress and guide students toward desired conclusions through facilitation, which the authors say helps students internalize content as activities they did and conclusions they figured out. Activities are backward-designed: goals and student needs are considered first and elements prioritized accordingly.
@@ -38,7 +38,6 @@ The article defines inquiry as "teaching science as science is done": students l
 
 ### Claims
 
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
 
 ## Related Designs
 

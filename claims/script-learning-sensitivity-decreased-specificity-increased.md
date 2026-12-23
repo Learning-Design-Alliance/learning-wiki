@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Script-based self-study decreased sensitivity while increasing specificity, with no significant accuracy change
-description: Script-based self-study decreased sensitivity while increasing specificity, with no significant accuracy change
+title: "After script-based self-study, medical students' pneumothorax detection sensitivity was lower and specificity higher than before, on a post-test the authors found to be harder, with no significant accuracy change"
+description: "After script-based self-study, medical students' pneumothorax detection sensitivity was lower and specificity higher than before, on a post-test the authors found to be harder, with no significant accuracy change"
 id: script-learning-sensitivity-decreased-specificity-increased
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Script-based self-study decreased sensitivity while increasing specificity, with no significant accuracy change
+# After script-based self-study, medical students' pneumothorax detection sensitivity was lower and specificity higher than before, on a post-test the authors found to be harder, with no significant accuracy change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Jacob Jalil Hassan, Christian Boschenriedter, Arian Taheri Amin, Silvio Wermelsk
 
 `q3 · i3` · `causal · r2`
 
-Within-group pre/post Wilcoxon comparisons in the script group (n = 66); Table 2 reports r = -0.51 for the sensitivity decrease, r = 0.34 for the specificity increase, and r = -0.19 for the non-significant accuracy change.
+Within-group pre/post Wilcoxon comparisons in the script group (n = 66); Table 2 reports r = -0.51 for the sensitivity decrease, r = 0.34 for the specificity increase, and r = -0.19 for the non-significant accuracy change. The authors attribute the decline at least partly to the post-test set being harder, not to a true deterioration after the script.
 
 > "Accuracy did not change significantly (p = 0.132). Sensitivity decreased from 64.1% to 41.9% (p < 0.001). Specificity increased from 39.4% to 51.0% (p = 0.006)."
 
@@ -46,5 +46,5 @@ Within-group pre/post Wilcoxon comparisons in the script group (n = 66); Table 2
 
 ## Related Claims
 - [App-based learning produced significantly greater pre/post gains in accuracy and sensitivity than script-based learning](app-versus-script-change-accuracy-sensitivity.md) — related
-- [App-based gamified training increased medical students' pneumothorax detection accuracy and sensitivity from pre- to post-test](lulurad-app-improves-accuracy-sensitivity-within-group.md) — related
+- [Medical students' pneumothorax detection accuracy and sensitivity were higher after brief training with a gamified app than before it](lulurad-app-improves-accuracy-sensitivity-within-group.md) — related
 - [Specificity change did not differ significantly between the app and script groups](specificity-change-no-between-group-difference.md) — related

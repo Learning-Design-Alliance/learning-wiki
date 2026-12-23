@@ -50,8 +50,6 @@ The review's framing statement, citing Tu and McIsaac (2002) and Zhao et al. (20
 - [A 2025 systematic review reports that AI tools raising social presence and emotional engagement may improve AI-supported collaborative learning outcomes](emotional-engagement-social-presence-ai-collaborative-learning.md) — related
 - [Learner engagement is positively associated with perceived learner performance in agentic AI-supported online learning](engagement-positive-perceived-performance-agentic-ai.md) — related
 - [Interactivity, information sharing, and collaborative environment are each positively associated with perceived social presence in agentic AI-supported online learning](affordances-positive-social-presence-agentic-ai.md) — related
-- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — related
-- Investigating factors that influence learners' online interaction and engagement is framed as crucial for e-learning success — related
 - [Online collaborative tools positively and significantly influence student interaction in work groups.](collaborative-tools-boost-group-interaction.md) — related
 - [Teacher-student interaction has a positive and significant influence on student interaction in work groups during online collaborative learning.](teacher-student-interaction-boosts-group-interaction.md) — a narrower finding that bears on this claim
 - [Social presence positively influences active learning in social web-based collaborative learning](social-presence-positive-influence-active-learning-swbcl.md) — related

@@ -42,7 +42,7 @@ Experiment 1 transfer test (four open-ended lightning questions): students "gene
 > "students generated significantly fewer solutions when music had been presented (M = 1.54, SD = 1.19) than when no music"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: In Experiment 2 the printed music means run opposite to the stated results: retention 3.57 with music against 2.76 without, and transfer 4.40 against 3.37, while the text says music lowered both. The labels look swapped; the follow-up tests support the text.
 
 ## Related Claims
 - [Groups did not differ significantly on the matching test in either experiment, which the authors attribute to a ceiling effect](matching-test-no-group-differences-ceiling.md) — related

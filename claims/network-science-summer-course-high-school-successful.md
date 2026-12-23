@@ -45,7 +45,3 @@ Instructor self-evaluation in the conclusions of a single-cohort course report w
 
 
 ## Related Claims
-- The four-week summer school was associated with a small positive effect on English outcomes (effect size +0.17, about two additional months' progress) — related
-- Any English benefit of the summer school extended to FSM-eligible pupils and boys, with no apparent benefit in maths for these groups — related
-- The summer school showed no beneficial effect on maths outcomes (effect size approximately zero) — related
-- The Summer Active Reading Programme produced a small positive but statistically non-significant effect on reading comprehension at the primary-secondary transition — related

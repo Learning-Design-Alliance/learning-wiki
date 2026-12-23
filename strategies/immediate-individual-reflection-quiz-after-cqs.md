@@ -54,4 +54,4 @@ The authors plan, in future implementations, to have students respond to the two
 -
 
 ## Key Sources
-- Paul Justice, Emily Marshman, and Chandralekha Singh. (2019). Student understanding of Fermi energy, the Fermi-Dirac distribution and total electronic energy of a free electron gas. https://www.google.com/search?q=%22Student+understanding+of+Fermi+energy%2C+the+Fermi-Dirac+distribution+and+total+electronic+energy%22+Justice+Marshman+Singh
+- Paul Justice, Emily Marshman, and Chandralekha Singh. (2019). Student understanding of Fermi energy, the Fermi-Dirac distribution and total electronic energy of a free electron gas. [doi:10.1088/1361-6404/ab537c](https://doi.org/10.1088/1361-6404/ab537c)

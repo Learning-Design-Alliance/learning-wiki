@@ -67,5 +67,5 @@ The same factorial analysis "did not reveal any interaction effect between time 
 - [Belonging](../learner-variables/belonging.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A gamified ORDER anatomy program produced higher overall basic psychological needs satisfaction than a non-ORDER, non-gamified program among first-year sport sciences students](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on
+- [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on
 - [Medical trainee interns given continued video iPod access to catheterization videos maintain skill competency over 3 months, while control-group competency declines](video-ipod-access-maintains-catheterization-competency.md) — related

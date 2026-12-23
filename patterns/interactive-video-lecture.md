@@ -14,7 +14,7 @@ grain_size: lesson
 # Interactive Video Lecture
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (19 for, 10 mixed) · 25 studies (13 causal, 4 design, 3 review, 2 associational, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 3 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (17 for, 10 mixed) · 24 studies (13 causal, 3 review, 3 design, 2 associational, 2 qualitative, 1 quant-synthesis), `q1`–`q3` · 3 of 24 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 
@@ -100,7 +100,7 @@ This pattern is scoped to delivering a body of new content in recorded segments 
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [The video lectures were effective overall, producing significant knowledge gains](../claims/video-lecture-overall-effectiveness.md) [+M]
+- [Preservice teachers who took the video lectures gained more knowledge on all three topics than a non-randomised control group that only took the tests](../claims/video-lecture-overall-effectiveness.md) [+M]
 - [All three learning groups' knowledge scores rose significantly from pre-test to post-test after watching the online video, with change measured within each group](../claims/significant-within-group-knowledge-gain-all-three-video-groups.md) [~M]
 - [Live and video lectures produce statistically indistinguishable exam performance across the complete clinical medical-exam content](../claims/video-live-lectures-equal-exam-performance.md) [~M]
 - [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](../claims/live-lectures-videos-similar-ergonomics-outcomes.md) [~M]
@@ -108,10 +108,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Time-on-task rose from 31.8 minutes under traditional video to 54.5 minutes with the AI tutor (71.1%), measured sequentially within the same group](../claims/ai-tutor-increased-engagement-duration-71-percent.md) [+M]
 - [Approximately 93% of surveyed students reported that LPQs helped them better understand the lecture](../claims/lpq-aided-lecture-comprehension.md) [+M]
 - [Students identify mirrored advantages and disadvantages of instructor-only and instructor–tutee videos](../claims/video-type-advantages-disadvantages-mirror.md) [~M]
-- [The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective](../claims/modeling-example-design-affects-training-success.md) [~M]
+- [Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective](../claims/modeling-example-design-affects-training-success.md) [~M]
 - [In a Web-based teacher education course, screen-capture videos and Flash animations modeling the instructor's internal problem-solving processes were the elements students most strongly associated with cognitive apprenticeship modeling](../claims/oms-videos-animations-most-impactful-modeling.md) [+M]
-- [Students and teachers responded positively to automatically generated textbook videos, finding explanations easier to follow than plain text](../claims/generated-textbook-videos-easier-to-follow-than-plain-text.md) [+W]
-- [The pipeline feasibly produces coherent, synchronized educational videos from textbook queries, integrating retrieval, image generation, animation, and speech](../claims/feasible-synchronized-video-generation-from-textbook-queries.md) [+W]
 - [Domain-matched experts judged 87% of Bespoke-generated lecture videos at or above the rubric midpoint corresponding to a standard MOOC lecture's quality (mean G = 3.42 of 5)](../claims/bespoke-87-percent-mooc-comparable-quality.md) [+M]
 - [Exposure to a video model improves trainee teachers’ skill in using questioning for retrieval by 0.80 SD relative to restudying the evidence summary](../claims/video-model-improves-retrieval-questioning-skill.md) [+M]
 

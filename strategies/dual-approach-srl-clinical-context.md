@@ -46,7 +46,7 @@ Based on the review's finding that SRL in the clinical context is not used to it
 
 - [Clinical students' SRL behaviour falls into five distinct patterns, all showing little-planned SRL behaviour and limited goal setting](../claims/five-patterns-clinical-srl-behavior.md) [+W]
 - [Learning plans helped students as a framework and focus for learning, but effects were limited to setting a wide range of learning objectives and increased focus](../claims/learning-plans-effects-limited-goal-setting.md) [+W]
-- [Mentor-guided SRL approaches positively affected residents' practice, including progressive independence in goal setting and improved practice habits](../claims/mentor-guided-srl-positive-resident-practice.md) [+W]
+- [Residents in mentor-guided SRL approaches became progressively more independent in goal setting and improved in the tasks they practised, in two studies (review-reported)](../claims/mentor-guided-srl-positive-resident-practice.md) [+W]
 - [Identified SRL interventions all focused on goal setting and monitoring and none on supporting self-evaluation](../claims/srl-interventions-neglect-self-evaluation.md) [~W]
 - [Medical students and residents use diverse SRL strategies in the clinical environment, shaped by individual, contextual and social factors](../claims/srl-clinical-strategies-diverse-multifactor.md) [+W]
 

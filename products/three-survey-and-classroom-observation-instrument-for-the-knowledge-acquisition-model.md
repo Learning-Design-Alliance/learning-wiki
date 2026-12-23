@@ -28,4 +28,4 @@ A researcher-developed assessment instrument combining three closed-ended studen
 -
 
 ## Key Sources
-- Velásquez-Rojas, F., & Laguna, M. F. (2019). The knowledge acquisition process from a complex system perspective: observations and models. https://scholar.google.com/scholar?q=%22The+knowledge+acquisition+process+from+a+complex+system+perspective%22
+- Velásquez-Rojas, F., & Laguna, M. F. (2019). The knowledge acquisition process from a complex system perspective: observations and models. [doi:10.48550/arXiv.2103.06926](https://doi.org/10.48550/arXiv.2103.06926)

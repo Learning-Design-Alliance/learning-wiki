@@ -161,7 +161,7 @@ This narrative review builds its case on human cognitive architecture, expert–
 | [van Gog et al. 2011](https://doi.org/10.1016/j.cedpsych.2010.10.004) | q3 · causal · r? | i? | [Example-based sequences outperform problem-only practice for novices, and fading support i](worked-examples-with-practice-improve-transfer.md) (supports); [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
 | [Renkl & Atkinson 2003](https://doi.org/10.1207/s15326985ep3801_3) | q3 · theoretical · r? | i? | [Example-based sequences outperform problem-only practice for novices, and fading support i](worked-examples-with-practice-improve-transfer.md) (supports); [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (qualifies) |
 | [Yu S 2026](https://doi.org/10.3389/fpsyg.2026.1937845) | q3 · causal · r3 | i2 | [Open-ended tasks produce higher AI literacy performance than structured tasks](oet-outperforms-stt-ai-literacy-performance.md) (qualifies) |
-| [Tanmay Sinha and Manu Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r2 | i? | [PS-I effects vary by grade level: negative for 2nd–5th graders and increasing with age](psi-effect-increases-with-grade-level.md) (qualifies) |
+| [Tanmay Sinha and Manu Kapur 2021](https://doi.org/10.3102/00346543211019105) | q4 · quant-synthesis · r2 | i? | [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) (qualifies) |
 | [Reisslein et al. 2006](https://doi.org/10.1016/j.learninstruc.2006.02.008) | q3 · causal · r2 | i? | [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
 | [Howard Ziyu Han 2026](https://doi.org/10.48550/arxiv.2608.04166) | q3 · causal · r2 | i3 | [Only the interactive antagonistic agent, not stepwise guidance, significantly shifted novi](agent-enacted-conflict-shifts-design-thinking.md) (counts against) |
 <!-- synthesis:end -->
@@ -256,16 +256,13 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Advance organizers improve learning.](advance-organizers-improve-learning.md) — a form of upfront guidance that structures new material for novices
 - [Clear structure improves learning.](clear-structure-improves-learning.md) — explicit structure is a low-cost form of the guidance novices need
 - [Ambiguous tasks with a revision step help students recognize the role of assumptions in mathematical activity](ambiguous-tasks-with-revision-help-students-recognize-role-of-assumptions.md) — related
-- The HPM learning simulation's directed activation mechanism, developed to minimize working memory load, yields a new account of the Zeigarnik effect — related
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - [Guided Play Improves Academic Outcomes](play-based-learning-improves-outcomes.md) — related
 - [Kindergartners struggle to give verbal causal explanations, but model-based tasks let most of them express causal ideas](model-tasks-overcome-verbal-explanation-limits.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related
-- Rapid prototyping methods can amplify novice designers' tendency to commit to a solution too early. — related
-- [Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
+- [In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome](students-criticize-inquiry-worksheets-low-thinking.md) — related
 - [Taiwan's constructivist mathematics reform, introduced in 1993, was stopped in 2003 after students taught under it underperformed traditionally educated peers in high school](taiwan-constructivist-math-reform-stopped-2003.md) — a narrower finding that bears on this claim
-- Verbal and pictorial tools-mediators fail to evoke contradiction discovery without mediation of meaning — related
 - [A 1966 conceptual paper reports, citing earlier programmed-instruction work, that a rule-example-incomplete-example sequence appeared efficient for introducing a new rule](rule-example-sequence-efficient-rule-introduction.md) — a narrower finding that bears on this claim
 - [Self-discovery through errorful exploration is basically incompatible with error minimization in instruction](self-discovery-incompatible-with-error-minimization.md) — reports the opposite
 - [Review synthesis: explicit teaching matters, but its advantage over other approaches varies by context and structure](explicit-instruction-context-dependent-synthesis.md) — related
@@ -289,7 +286,6 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Worked examples confer a larger advantage over unassisted discovery than direct teaching does](worked-examples-largest-advantage-over-unassisted-discovery.md) — related
 - [Constructivism](../theories/constructivism.md) — the learning theory tradition from which discovery learning derives, and which this claim qualifies rather than rejects
 - [Scaffolding](../elements/scaffolding.md) — the most common structural form guidance takes inside discovery activities
-- Discovery method in motor skill learning was superior to teacher-directed approach in children's attitudes and social interaction — related
 - [Case-based learning improves exam performance](case-based-learning-improves-exam-performance.md) — a structured, guided case format as an example of scaffolded inquiry
 - [Collaborative learning improves outcomes](collaborative-learning-improves-outcomes.md) — collaboration is another form of support that can structure inquiry
 - [Conflict-based instruction improves science conceptual learning, though staged contradictions helped only learners who reported being confused, and no study isolates disequilibrium as the mechanism](cognitive-disequilibrium-motivates-conceptual-change.md) — the motivational rationale for inquiry, which guidance must balance against load
@@ -340,7 +336,6 @@ This claim does not imply that pure discovery is useless or that direct telling 
 - [Student-focused didactic architectures were used less frequently on average than teacher-focused architectures](student-focused-architectures-less-used.md) — related
 - [Students and teachers reported a need to balance student-directed inquiry with teacher-directed instruction when using the simulation](fgd-balance-student-inquiry-teacher-instruction.md) — related
 - [Solve-then-refine guidance (G4) may not have helped homework performance as much as other guidance forms in the classroom study](solve-then-refine-lower-homework-performance.md) — a narrower finding that bears on this claim
-- Approximately 30% of lab reports showed no 'above and beyond' work — a narrower finding that bears on this claim
 - [Unguided, open-ended GAI exploration of broad topics was viewed unfavorably by students relative to narrower, guided uses](unguided-gai-exploration-viewed-unfavorably.md) — a narrower finding that bears on this claim
 - [With minimal instruction, icebreaker participants discover signal-matching criteria such as amplitude, period and initial phase on their own](icebreaker-discovery-of-signal-features.md) — reports the opposite
 - [Demonstrations work best early in teaching and instructions best later, matching developmental psychology findings](demonstrations-first-instructions-later.md) — related

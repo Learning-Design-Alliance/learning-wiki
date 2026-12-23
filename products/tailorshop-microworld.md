@@ -26,7 +26,7 @@ Tailorshop is a semantically rich factory-management computer simulation develop
 ### Claims
 
 - [Nasty task environments increased negative affect and improved complex problem solving performance relative to nice environments](../claims/nasty-environments-improve-cps-performance.md) [+W]
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 
 ## Related Products and Programmes
 

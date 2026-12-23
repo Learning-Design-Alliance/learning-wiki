@@ -46,5 +46,5 @@ Multilevel model 3 of the F&V within-subject study tested whether the interventi
 
 ## Related Claims
 - [Grade, BMI, SDC status and observation moment significantly predicted time-on-task, while Shuttle Run fitness did not](timeontask-covariates-grade-bmi-sdc.md) — related
-- [Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments](sdc-lower-time-on-task-than-nonsdc.md) — related
+- [Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme](sdc-lower-time-on-task-than-nonsdc.md) — related
 - [No significant relationship between the percentage of MVPA during F&V lessons and time-on-task in the immediately following lessons](no-mvpa-timeontask-relationship.md) — related

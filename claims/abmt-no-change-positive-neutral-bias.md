@@ -45,5 +45,4 @@ Problems in the article itself, found on checking this page against it: Abstract
 ## Related Claims
 - [Attentional bias correction training reverses athletes' attentional bias toward negative emotional faces, shifting them toward avoidance of negative information](abmt-reverses-negative-face-attentional-bias.md) — related
 - [Attentional bias correction training reduces self-rated pre-competition anxiety in high-level basketball athletes, whereas a neutral star-search control does not](abmt-reduces-pre-competition-anxiety-basketball.md) — related
-- Athletes' pre-training attentional bias toward negative emotional faces is interpreted as arising from an evolved threat-warning system that prioritizes negative signals — related
 - [A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes](mindfulness-training-no-scat-anxiety-reduction-college-basketball.md) — related

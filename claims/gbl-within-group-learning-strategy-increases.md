@@ -44,10 +44,10 @@ Within-group paired samples t-tests (Table 2) in the intervention group of the r
 > "Compared with pretest measurements, significant increases were observed in all learning strategies in the intervention group following the game-based learning program. A significant increase was found in visual learning strategy scores (p < 0.001), and a similar statistically significant increase was observed in tactile learning style scores (p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 cannot be right against Tables 2 and 3: auditory scores rose by about 0.06 in both groups and ended at 3.29 vs 3.28 (p = 1.000), yet the auditory interaction is F = 32.852, partial eta squared 0.230; kinesthetic scores rose 0.16 vs about 0.02, yet that interaction is F = 0.000. The partial eta squared values also imply about 110 error degrees of freedom, not the 92 that 94 students give.
 
 ## Related Claims
 - [Dominant learning strategy distribution is unchanged by the intervention in either group](gbl-dominant-strategy-distribution-unchanged.md) — reports the opposite
-- [Significant group × time interactions favor the GBL intervention for visual, tactile, and auditory learning strategy domains](gbl-group-time-interactions-visual-tactile-auditory.md) — related
-- [Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students](gbl-higher-visual-kinesthetic-posttest-scores.md) — related
+- [Self-reported visual and tactile learning strategy scores rose more with added game-based learning than with the standard curriculum alone; the auditory interaction the article reports does not match its group means](gbl-group-time-interactions-visual-tactile-auditory.md) — related
+- [Adding game-based learning sessions to the standard curriculum produces higher self-reported visual and kinesthetic learning strategy scores than the standard curriculum alone in physiotherapy students](gbl-higher-visual-kinesthetic-posttest-scores.md) — related
 - [No significant group × time interaction for kinesthetic learning strategies despite within-group improvement](gbl-no-kinesthetic-interaction.md) — related

@@ -85,4 +85,3 @@ Table 7 row for the expertise question in the analysis and interpretation phase:
 ## Related Claims
 - [Control-year students showed little consistent change in ethical reasoning from pre-test to post-test](cl-control-year-reasoning-stable-without-curriculum.md) — reports the opposite
 - [Implementation-year students scored higher than control students at post-test on four measures of ethical reasoning about values and policy](cl-post-test-reasoning-gains-dialogue-curriculum.md) — related
-- Control and implementation groups were largely equivalent at pre-test on ethical reasoning, with one exception — related

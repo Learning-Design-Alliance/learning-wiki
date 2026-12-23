@@ -45,7 +45,7 @@ Exploratory ANOVAs (RQ3, Table 3) on six subjective-appraisal measures showed no
 
 
 ## Related Claims
-- [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
+- [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [Seventh-graders in remote inquiry learning accurately monitor their own learning, with no differences between experimentation conditions](accurate-metacognitive-monitoring-remote-inquiry.md) — related
 - [Effort appraisals correlate negatively with monitoring judgments: high mental effort is associated with poorer performance judgments](effort-appraisals-negative-correlation-monitoring.md) — related
 - [The order of video and virtual experiments (video-virtual vs. virtual-video) does not affect conceptual understanding in remote inquiry learning](experiment-sequence-no-effect-remote-inquiry.md) — related

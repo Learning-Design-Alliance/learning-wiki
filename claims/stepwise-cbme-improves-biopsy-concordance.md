@@ -44,7 +44,7 @@ Randomized controlled trial comparing 10 residents receiving stepwise CBME train
 > "The experimental group demonstrated significantly higher histopathological concordance rate under ultrasound-guided biopsy (98.0% [49/50 cases]) compared to the control group (86.0% [43/50 cases]; χ²=6.742, P = 0.009)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several chi-square values do not follow from the printed counts: 49/50 vs 43/50 gives about 4.9 (P = .027), not 6.742 (P = .009); 47/50 vs 41/50 gives about 3.4 (P = .065), not 4.769 (P = .029).
 
 ## Related Claims
 - [Stepwise CBME training significantly improves catheterization success rate for venous access port implantation compared to conventional training](stepwise-cbme-improves-port-catheterization-success.md) — related

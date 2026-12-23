@@ -45,5 +45,5 @@ Quasi-experiment in which 41 second-year Dutch pre-service teachers were randoml
 
 
 ## Related Claims
-- [Video cases increase the number of design patterns from the pattern language 'Teaching' that pre-service teachers mention in written advice.](video-cases-increase-pattern-language-teaching.md) — reports the opposite
-- [Video cases yield a meaningful difference in design patterns mentioned in the oral observation report, favoring the experimental group.](video-cases-meaningful-difference-oral-observation-report.md) — related
+- [Pre-service teachers in a course with video cases mentioned more design patterns in written advice after it than before, while those without video cases did not, in a small trial with heavy dropout](video-cases-increase-pattern-language-teaching.md) — reports the opposite
+- [The number of design patterns in oral observation reports rose slightly with video cases and fell without them, leaving the two small groups level at post-test](video-cases-meaningful-difference-oral-observation-report.md) — related

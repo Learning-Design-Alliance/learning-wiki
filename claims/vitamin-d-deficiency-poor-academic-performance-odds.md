@@ -65,5 +65,4 @@ Bivariate comparison (Mann–Whitney U test) of median 25(OH)D between the poor 
 
 ## Related Claims
 - [Serum 25(OH)D level is positively associated with academic performance scores among Sudanese adolescent schoolchildren](25ohd-positive-academic-performance-sudan-adolescents.md) — related
-- Higher intakes of thiamin and riboflavin are associated with greater odds of better cognitive performance in school-aged children — related
 - [Frequent habitual breakfast consumption was significantly associated with good academic performance among Hargeisa adolescents](habitual-breakfast-associated-academic-performance.md) — related

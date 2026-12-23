@@ -45,8 +45,6 @@ Concluding synthesis of the systematic review of PBL–CDIO program evaluation. 
 
 
 ## Related Claims
-- [Sheridan implemented a first-year CDIO-ILB integrating a design course with programming and physics courses, run as twelve three-student design teams choosing among three projects](first-year-cdio-ilb-twelve-teams-three-projects.md) — related
 - [The authors report that first-year students in the CDIO-ILB showed professional skills such as project and time management, critical thinking, creativity, and innovation](cdio-ilb-first-year-professional-skills-observation.md) — related
 - [PBL improves technical competencies and engineer-essential skills such as teamwork and communication in engineering students (review-reported)](review-pbl-improves-engineering-competencies.md) — related
 - [Most students report that the MDT-CDIO model enhances interdisciplinary collaboration and clinical reasoning skills](mdt-cdio-students-report-enhanced-collaboration-reasoning.md) — related
-- [Weekly faculty meetings throughout fall 2019 were used to prepare the first CDIO-ILB, refining curriculum mapping, evaluation plans, rubrics, group-size schemes, and project scope](weekly-faculty-meetings-ilb-preparation.md) — related

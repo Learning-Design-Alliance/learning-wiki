@@ -46,7 +46,6 @@ Figure-reported data from the MLH "Hackathon Data" talk at Hackcon IV, presented
 
 
 ## Related Claims
-- Collegiate hackathons alone attract over 65,000 participants across 200 events each year, indicating rapid growth of time-bounded collaborative events. — related
 - [A two-day quantum hackathon recruited a majority of participants from underrepresented groups, with 80% of participants identifying as woman/nonbinary and 40% as African Nova Scotian, but failed to recruit indigenous and rural students](quantum-hackathon-underrepresented-recruitment-outcomes.md) — related
 - [Women and minority students are underrepresented in quantum-related Bachelor's disciplines, motivating early introductory QISE courses as gateways](qise-underrepresentation-early-gateway-courses.md) — related
 - [The workshop proposed center outcomes targeting diversity because QISE fields currently have among the lowest percentages of women and of people who are African-American, Black, and/or Latine](qise-diversity-gap-motivates-center.md) — related

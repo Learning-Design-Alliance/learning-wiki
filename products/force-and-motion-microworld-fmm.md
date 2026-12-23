@@ -28,9 +28,9 @@ A suite of three computer simulation programs developed by Tao et al. for explor
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 - [Alternative conceptions in force and motion were very difficult to change: of 14 students, 6 showed substantial conceptual change, 1 some change, and 7 no change](../claims/force-motion-conceptions-difficult-to-change.md) [~W]
-- [In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none](../claims/high-equality-mutuality-not-sufficient-conceptual-change.md) [~W]
+- [In one single-group pre-post study, two of the three dyads with high joint on-task engagement and high equality and mutuality of engagement had one student who showed substantial conceptual change and one who showed none](../claims/high-equality-mutuality-not-sufficient-conceptual-change.md) [~W]
 - [Peer conflicts did not always produce conceptual change; they appeared to work only for students prepared to reflect on and reconstruct their conceptions](../claims/peer-conflicts-conditional-on-reflection.md) [~W]
 - [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](../claims/personal-construction-required-stable-conceptual-change.md) [~W]
 
@@ -70,9 +70,9 @@ The Force and Motion Microworld was "a suite of computer simulation programs" de
 
 ## Claims
 
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 - [Alternative conceptions in force and motion were very difficult to change: of 14 students, 6 showed substantial conceptual change, 1 some change, and 7 no change](../claims/force-motion-conceptions-difficult-to-change.md) [~W]
-- [In one single-group pre-post study, dyads with high joint on-task engagement and high equality and mutuality of engagement included one student who showed substantial conceptual change and another who showed none](../claims/high-equality-mutuality-not-sufficient-conceptual-change.md) [~W]
+- [In one single-group pre-post study, two of the three dyads with high joint on-task engagement and high equality and mutuality of engagement had one student who showed substantial conceptual change and one who showed none](../claims/high-equality-mutuality-not-sufficient-conceptual-change.md) [~W]
 - [Peer conflicts did not always produce conceptual change; they appeared to work only for students prepared to reflect on and reconstruct their conceptions](../claims/peer-conflicts-conditional-on-reflection.md) [~W]
 - [Co-construction of shared understanding needed to be accompanied by students' personal construction and sense making for conceptual change to be stable over time](../claims/personal-construction-required-stable-conceptual-change.md) [~W]
 

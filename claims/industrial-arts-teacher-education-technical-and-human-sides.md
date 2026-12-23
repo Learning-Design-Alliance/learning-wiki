@@ -47,13 +47,5 @@ Position argument in the monograph's abstract, not an empirical test. The author
 
 ## Related Claims
 - [Interviews identify IEI implementation gaps — curriculum-industry misalignment, limited project diversity, and weak enterprise engagement — as boundary conditions on the psychological pathways](iei-implementation-gaps-boundary-conditions.md) — related
-- The Man-Technology model replaces traditional industrial arts content areas with production, transportation, and communication — related
-- Industrial arts curricular change must be so extensive the field becomes unrecognizable as either industrial in scope or arts in substance — related
-- The fellowship team argued industrial arts education exemplifies a craft era and has failed to keep pace with technological change — related
-- The fellowship team concluded that the study of man and technology is the most valid discipline base for industrial arts education — a broader claim this one bears on
-- Schools must foster education that aids occupational and geographical mobility as job-changing becomes the norm — related
-- Information processing now consumes more societal effort than making goods and rendering services — related
-- By 1973, 70% of the US population lived in the nation's 247 Standard Metropolitan Statistical Areas — related
 - [Changing job requirements mean students must be prepared to change throughout their entire work lives](changing-job-requirements-students-prepared-for-change.md) — related
 - [Expert-led curriculum mapping of two programs shows discipline-specific AIL emphasis: technical programs stress TKS and AP, humanities-oriented programs stress EAR and SIU](curriculum-mapping-discipline-specific-ail-profiles.md) — related
-- K-12 students need competencies for effective human-AI teaming in future workplaces — related

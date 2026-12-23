@@ -38,7 +38,7 @@ Jung, A., Murayama, K., Jaekel, A.-K., & Göllner, R. (2026). Effects of Student
 
 `q2 · i?` · `causal · r2`
 
-Follow-up analyses explored student group composition (average SES via a proxy of parents' education, occupation, and cultural practices, migration background, gender ratio, grade level) as predictors of rating differences within teachers. The article reports that "Especially student groups’ average socio-economic status and grade level predicted differences in teaching quality ratings between student groups taught by the same teachers". The provided text is truncated before these results, so no effect size or test statistic is available.
+Follow-up analyses explored student group composition (average SES via a proxy of parents' education, occupation, and cultural practices, migration background, gender ratio, grade level) as predictors of rating differences within teachers. The article reports that "Especially student groups’ average socio-economic status and grade level predicted differences in teaching quality ratings between student groups taught by the same teachers". In higher-SES groups, students rated six of eight facets higher (standardized β = .18 to .33) and teachers reported fewer disturbances (β = -.28); in higher grades, students reported less monitoring (β = -.24), less rule clarity (β = -.25) and less motivating behavior (β = -.41). These analyses were exploratory.
 
 > "Especially student groups’ average socio-economic status and grade level predicted differences in teaching quality ratings between student groups taught by the same teachers."
 

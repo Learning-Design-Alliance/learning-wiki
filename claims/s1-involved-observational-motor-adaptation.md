@@ -67,6 +67,5 @@ Review narrative of the second McGregor et al. experiment using EEG-recorded som
 - [Sensory Integration](../learner-variables/sensory-integration.md) — outcome: instruction changes it
 
 ## Related Claims
-- Observational learning is associated with changed functional connectivity between V5/MT and sensorimotor areas, and pre-learning sensorimotor connectivity predicts subsequent learning gains — related
 - [Primary motor cortex (M1) is involved in observational motor adaptation: inhibiting M1 disrupts learning and observing adaptation sequences increases M1 excitability](m1-involved-observational-motor-adaptation.md) — related
 - [Observational practice leads to adaptation of reaching in visuomotor rotation and force-field paradigms (d = -2.16 vs no practice)](observational-practice-adaptation-reaching.md) — related

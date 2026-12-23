@@ -42,7 +42,7 @@ ANOVA on conceptual help activations in the 120-learner four-condition experimen
 > "None of the variables under consideration has an eﬀect on the use of the conceptual tool as conﬁrmed by the analysis of variance (Table 12)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Learners use navigational help less when a human tutor is accessible, contradicting the expected direction](human-tutor-presence-reduces-navigational-help-use.md) — related

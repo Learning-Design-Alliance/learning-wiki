@@ -49,4 +49,4 @@ Pearson correlation analysis on VR-condition data (immersive presence adapted fr
 - [Presence correlates significantly with several TEI subscales (subjective enjoyment, perceived usefulness, attitude towards training) but not perceived difficulty](presence-tei-subscales-correlations.md) — related
 - [Emergency physicians' experience of presence in immersive VR correlates strongly with their perceived training effectiveness (r=.53)](presence-correlates-perceived-training-effectiveness-vr.md) — related
 - [Perceived usefulness of VR correlated with perceived knowledge impact, with the strongest association between immersion and understanding (R = 0.73)](vr-perception-correlations-immersion-understanding.md) — related
-- [Most participants named new intangible cultural heritage items after the VR experience compared with before, in one single-group pre-post study (84% naming new items)](vr-knowledge-acquisition-ich-items.md) — related
+- [Most participants named more intangible cultural heritage items after a VR experience than before, in one single-group pre-post study that reports the share as both 84% and 64%](vr-knowledge-acquisition-ich-items.md) — related

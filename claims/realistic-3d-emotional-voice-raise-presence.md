@@ -83,7 +83,6 @@ Repeated-measures ANOVA of IPQ presence (N = 72) found a significant background-
 Problems in the article itself, found on checking this page against it: The article says participants were recruited between September and October 2026, but it was received on 3 July 2026 and revised on 21 October 2026, so the recruitment dates cannot be right as printed.
 
 ## Related Claims
-- Manipulation checks confirm the visual-style, voice-type, and soundscape manipulations operated as intended without altering intelligibility or naturalness — related
 - [Visual style and voice type show no significant main effects or interactions on user engagement](no-engagement-effects-visual-style-voice-type.md) — related
 - [In VR cultural heritage, stylized 3D raised self-rated pleasure, an emotional voice raised pleasure and arousal, and a soundscape raised arousal but slightly lowered pleasure](outcome-specific-emotional-responses-vr-heritage.md) — related
 - [In VR cultural heritage, a background soundscape lowered immediate knowledge scores, and an emotional voice raised them with stylized 3D but lowered them with realistic 3D plus soundscape](outcome-specific-immediate-learning-vr-heritage.md) — related

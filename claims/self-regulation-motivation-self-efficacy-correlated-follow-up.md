@@ -40,7 +40,7 @@ Pearson correlation analysis of follow-up questionnaire data (ILS and STPQ, 580 
 > "It was discovered that the variables of self-regulation, intrinsic motivation, and self-efﬁcacy were signiﬁcantly positively correlated at the last measurement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 6 marks F = 0.65 (time, self-regulation) as p < 0.05, which is impossible, and the text contradicts the table on time effects for external regulation and extrinsic motivation. The condition and condition × time results the claims rest on are consistent.
 
 ## Related Claims
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related

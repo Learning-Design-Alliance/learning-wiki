@@ -13,7 +13,7 @@ sources:
   - id: yan-d-2026
     title: Yan D 2026
     q: 3
-    i: 2
+    i: 1
     kind: causal
     rigour: 2
 ---
@@ -21,11 +21,11 @@ sources:
 # Under misleading AI recommendations, an independent-judgment-first sequence yields higher expert-keyed joint accuracy than a recommendation-first sequence among preservice teachers
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Preservice teachers who recorded an independent judgment before viewing the AI recommendation had higher odds of expert-keyed joint accuracy under misleading recommendations (OR = 1.912, p < 0.001). [→ Yan D 2026](#yan-d-2026)
+`q3 i1` Preservice teachers who recorded an independent judgment before viewing the AI recommendation had higher odds of expert-keyed joint accuracy under misleading recommendations (OR = 1.912, p < 0.001). [→ Yan D 2026](#yan-d-2026)
 
 ## Evidence
 
@@ -33,7 +33,7 @@ sources:
 
 Yan D (2026) Independent judgment before viewing generative AI recommendations reduces susceptibility to misleading advice: a randomized scenario-based experiment with preservice teachers. Front. Psychol. 17:1936522. https://doi.org/10.3389/fpsyg.2026.1936522
 
-`q3 · i2` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Three-arm randomized scenario-based experiment with 240 preservice teachers (218 analyzed); participant-clustered logistic GEE on 12 fixed-order items. The observed difference was 16.2 percentage points; the focal contrast held with version adjustment, in the all-randomized analysis (OR = 1.814), and in the item-fixed-effect model (OR = 1.935).
 

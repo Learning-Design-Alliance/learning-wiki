@@ -60,7 +60,7 @@ Three robustness checks of the attainment-value ANCOVA result: a rank-based ANCO
 
 
 ## Related Claims
-- [Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment](ai-vr-flipped-preliminary-motivation-msr-effects.md) — related
+- [Effects of the AI–VR enhanced flipped classroom on self-reported learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment](ai-vr-flipped-preliminary-motivation-msr-effects.md) — related
 - [Before multiplicity correction, 10 of 13 Medium effects favored embodied interactive VR, including nature connectedness, perceived environmental awareness, and several curiosity and inquisitiveness measures, but only four survived Holm adjustment](ten-of-thirteen-medium-effects-attenuated.md) — related
 - [Subjective learning gains were descriptively higher in the intervention group for 13 of 14 comparative self-assessment items, with four nominally significant item-level differences that did not survive Holm correction](subjective-learning-gains-higher-ig-13-of-14-items-null-after-holm.md) — related
 - [Students who returned to the chatbot did not differ from one-time users in prior AI use or pre-test scores on any of the 15 scales](returners-resemble-one-time-users.md) — related

@@ -64,5 +64,4 @@ Same pretest repeated-measures ANOVA; the context-by-knowledge-type interaction 
 
 
 ## Related Claims
-- [Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals](money-context-and-iterative-ordering-reduce-alignment-errors.md) — related
-- [At pretest students performed better on procedural than conceptual items and on transfer than learning items, though other factors were not controlled](pretest-procedural-and-transfer-advantages.md) — related
+- [Students made fewer digit alignment errors on decimal problems set in money contexts, and classes taught in iterative order made fewer at posttest than concepts-first classes](money-context-and-iterative-ordering-reduce-alignment-errors.md) — related

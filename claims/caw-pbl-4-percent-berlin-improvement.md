@@ -46,7 +46,7 @@ Pre/post questionnaire study of first-year medical students in the class of 2020
 
 ## Related Claims
 - [Among students scoring at or below the 50th percentile on the pretest, number of correct answers rose by an average of 12% from pre-test to post-test in one uncontrolled pre-post study, with greatest gains among those most deficient in critical appraisal](caw-lowest-half-12-percent-gain.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
 - [Worksheet scaffolds in PBL produced no significant learning benefit after correcting for initial knowledge differences](worksheet-scaffold-no-significant-learning-effect-pbl.md) — related
 - [Students' pooled grade average at the end of first year, not teaching method, was the sole significant predictor of critical appraisal performance](grade-average-sole-predictor-berlin-score.md) — related
-- [Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats](tbl-equivalent-to-group-discussions-critical-appraisal.md) — related
+- [Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested](tbl-equivalent-to-group-discussions-critical-appraisal.md) — related

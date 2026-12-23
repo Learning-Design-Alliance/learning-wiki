@@ -43,7 +43,7 @@ Network meta-analysis of 13 studies encompassing 849 students reporting satisfac
 > "the students’ satisfaction scores were significantly higher in students learning with SBL strategy than in those students learning with PBL (1.62, 95% CI (0.01 to 3.22)) and TBL (2.77, 95% CI (0.43 to 5.11))."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The practical-test paragraph prints PBL SMD 3.37 with a 95% CI of 0.18 to 1.25, which cannot contain the estimate (the abstract gives 1.23 to 5.51); the interval repeats one from the theory-test results. No claim here uses it.
 
 ## Related Claims
 - [Differences among the six novel teaching strategies are minor, and in pairwise meta-analysis only BOPPPS and SBL significantly beat LBL on all three outcomes](minor-differences-among-novel-strategies-pairwise.md) — related

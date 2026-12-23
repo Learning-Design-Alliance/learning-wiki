@@ -67,5 +67,4 @@ Within the low group, the FT subscale increased significantly with d = 0.76; in 
 - [An eight-week illness script worksheet approach in flipped learning significantly improved preclinical students' total diagnostic thinking inventory scores](illness-script-worksheet-flipped-learning-improved-total-dti.md) — a broader claim this one bears on
 - [A contextual teaching and learning curriculum produced no statistically significant difference in pre/posttest gain versus a scientific-basis curriculum in a postsecondary agricultural biotechnology course](ctl-no-significant-gain-difference-ag-biotech.md) — related
 - [The CRI-HT gain difference between baseline subgroups is not statistically significant](aisp-cri-ht-subgroup-gain-not-significant.md) — related
-- Students rated the flipped illness script worksheet course positively overall (3.11 of 4), valuing peer learning and reasoning gains but citing time constraints — related
 - [A 12-week structured illness script-based program was associated with higher adjusted post-intervention DTI total scores than lecture-based teaching among medical clerks and interns](illness-script-program-higher-dti-total.md) — related

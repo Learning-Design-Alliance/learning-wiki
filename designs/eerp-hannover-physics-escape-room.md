@@ -17,7 +17,7 @@ sources:
 # The educational Eurogame escape room in physics (eEERP) at the University of Veterinary Medicine Hannover
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A spectral educational escape room in physics covering mechanics, optics, electromagnetism (dc/ac), atomic physics, solid states, thermodynamics and X-ray, built for veterinary medicine students. It contains 10 mandatory sequential physics puzzles (e.g. Stirling engine, train experiment, magnetic dog puzzle) and 16 optional Eurogame puzzles (e.g. dexterity cubes, wood puzzles, knots), scored by a victory point system with a maximum of 166 VP. The article reports that "Statistically, the students earned ≈ 20.1 VP per player visited the eEERP", and that approximately 85% of the participating students were female.
@@ -41,7 +41,6 @@ A spectral educational escape room in physics covering mechanics, optics, electr
 
 ### Claims
 - [Eerp Normalized Knowledge Increase Means](../claims/eerp-normalized-knowledge-increase-means.md) [+M]
-- [Eerp Vp Earned Per Player](../claims/eerp-vp-earned-per-player.md) [+M]
 
 ## Patterns Used
 - [Educational Escape Room](../patterns/educational-escape-room.md): running the physics review as a time-boxed, story-framed escape room in which vet students solve a sequential chain of mandatory and optional physics puzzles whose answers are checked and scored by victory points

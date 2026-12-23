@@ -66,8 +66,8 @@ Exploratory multiple mediation analysis (PROCESS macro, 5000 bootstrap samples) 
 
 ## Related Claims
 - [Pre-service teachers preparing with a worked example outperform inventing peers on transfer of learning-strategy assessment skills](worked-example-preparation-higher-transfer-than-inventing.md) — related
-- [Worked-example preparation deepens subsequent learning via more elaboration during the future-learning phase](worked-example-preparation-more-elaboration-future-learning.md) — related
-- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, and fewer suboptimal applications mediated inventing's transfer](suboptimal-criteria-application-worked-example-contrary-hypothesis.md) — related
+- [Preparing with a worked example led to more elaboration during the following learning phase than inventing did](worked-example-preparation-more-elaboration-future-learning.md) — related
+- [Contrary to expectation, the worked-example group applied suboptimal criteria more often, which offset part of its transfer advantage over inventing](suboptimal-criteria-application-worked-example-contrary-hypothesis.md) — related
 - [The inventing group showed more metacognitive regulation during future learning, contrary to hypothesis, without benefiting transfer](inventing-group-more-metacognitive-regulation.md) — related
 - [Invention Tasks Prepare Future Learning](invention-tasks-prepare-future-learning.md) — a broader claim this one bears on
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related

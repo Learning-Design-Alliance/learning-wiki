@@ -39,7 +39,7 @@ The authors propose that future work emulate the full utility of recorded lectur
 ## Claims
 
 - [Learner control over video playback (pause and rewind) allows students to manage the intrinsic cognitive load of a task](../claims/video-playback-control-manages-intrinsic-load.md) [+W]
-- [Guiding questions and student control over video movement improve learning outcomes and satisfaction](../claims/guiding-questions-and-video-control-improve-learning.md) [+W]
+- [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](../claims/guiding-questions-and-video-control-improve-learning.md) [+W]
 - [Watching a novel lecture at 1.5× speed showed no significant difference in immediate quiz performance compared with 1.0× speed for the transducers video](../claims/one-point-five-speed-no-significant-difference-transducers-quiz.md) [+W]
 - [Watching a novel lecture at 1.5× speed significantly reduced immediate quiz performance compared with 1.0× speed for the artifacts video](../claims/one-point-five-speed-significant-detriment-artifacts-quiz.md) [+W]
 

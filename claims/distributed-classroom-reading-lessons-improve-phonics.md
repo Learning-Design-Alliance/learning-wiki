@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms
-description: Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms
+title: "Year 1 children taught phonics in three 2-minute daily sessions gained more over two weeks than children in another class taught in one 6-minute daily session"
+description: "Year 1 children taught phonics in three 2-minute daily sessions gained more over two weeks than children in another class taught in one 6-minute daily session"
 id: distributed-classroom-reading-lessons-improve-phonics
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Distributing everyday reading lessons into three 2-minute daily sessions produces larger phonics gains than one 6-minute clustered session in Year 1 classrooms
+# Year 1 children taught phonics in three 2-minute daily sessions gained more over two weeks than children in another class taught in one 6-minute daily session
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -37,7 +37,7 @@ Rachel Seabrook, Jonathan Brown, Gordon D. Solity. (2005). Distributed and Masse
 
 `q3 · i?` · `causal · r1`
 
-Experiment 3, a classroom study with 34 Year 1 children from two ERR schools, reduced to 12 matched children per group after baseline screening. "significantly more improvement" was found for the distributed schedule on a combined phonics measure (t(22)=3.05, p<0.01).
+Experiment 3, a classroom study with 34 Year 1 children in two classes from two ERR schools, one class and teacher per schedule and not randomised, reduced to 12 matched children per group after baseline screening. "significantly more improvement" was found for the distributed schedule on a combined phonics measure (t(22)=3.05, p<0.01).
 
 > "Children who had received distributed teaching sessions showed significantly more improvement than those who had received clustered teaching sessions (8.3 vs. 1.3 points improvement; t(22)=3.05, p<0.01)"
 

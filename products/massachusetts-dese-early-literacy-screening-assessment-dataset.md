@@ -25,7 +25,7 @@ A multi-year dataset of K–3 early literacy screener results collected and main
 
 ### Claims
 
-- [Early screening benchmark status predicts later performance: most beginning-of-year at-risk students stay at risk, and meeting benchmarks by end of grade 1 is associated with much higher grade 3 MCAS odds](../claims/massachusetts-early-benchmark-status-predicts-later-mcas.md) [+W]
+- [Early screening status predicts later performance: more than half of students at risk at the beginning of the year stay at risk, and among students at risk at the start of grade 1, those who meet benchmarks by the end of grade 1 are at least 1.3 times as likely to meet grade 3 MCAS expectations as those who meet them later](../claims/massachusetts-early-benchmark-status-predicts-later-mcas.md) [+W]
 - [Early literacy screening assessments provide multiple benchmarks or performance levels defined in different ways, with no common definition of 'at risk'](../claims/no-common-definition-at-risk-literacy-screeners.md) [+M]
 
 ## Related Products and Programmes

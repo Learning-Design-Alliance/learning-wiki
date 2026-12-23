@@ -46,10 +46,8 @@ Attitude items in the questionnaire survey of 502 students (Table 4). Large majo
 
 
 ## Related Claims
-- Only 36.3% of residents feel confident treating traumatized immature teeth while 96.9% want more training — related
 - [94.5% of residents affirm the importance of vital pulp preservation, with significant specialty differences](residents-affirm-pulp-preservation-importance.md) — related
 - [Before using the tool, undergraduate dental students mainly did not feel confident performing endodontic diagnostics independently and wanted more diagnostic training opportunities](baseline-low-endodontic-diagnostic-confidence.md) — related
 - [Dental students demonstrate average knowledge of TDI management with significant deficiencies in avulsion of permanent teeth.](dental-students-average-tadi-knowledge-avulsion-deficiency.md) — related
 - [Most fourth-year dental students at one Australian university report low confidence in managing TDI cases despite having average knowledge.](dental-students-low-confidence-tadi-management.md) — related
 - [Traditional classroom is the dominant source of TDI learning, and half of students are dissatisfied with it for clinical preparation](traditional-classroom-dominant-tdi-learning-source.md) — related
-- Baseline survey of course completers confirmed deficiencies in undergraduate trauma teaching exposure — related

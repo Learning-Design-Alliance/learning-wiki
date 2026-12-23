@@ -46,4 +46,3 @@ eDelphi study of 16 learning experience designers; consensus defined as IQR ≤ 
 
 ## Related Claims
 - [Experts agreed LXD draws methods and theories from HCI and user experience design rather than solely from learning design and technology](lxd-draws-methods-theories-hci-ux.md) — related
-- Experts did not agree that LXD prescribes specific methods or constitutes a discrete field of study — related

@@ -48,7 +48,6 @@ Figure 13 illustrates the temporal dynamics of engagement over the 4-week interv
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — a broader claim this one bears on
 - [Participants found the leaderboard competitive, enjoyed gaining positions, and wanted it in other platforms' user interfaces](participants-found-leaderboard-competitive-enjoyable.md) — related
 - [Internal medicine residents identified the leaderboard as the single most important motivator of participation in a gamified knowledge competition.](leaderboard-top-motivator-residents-kaizen-im.md) — related
-- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
 - [In one uncontrolled pre-post study, performance among previously top-performing students fell by 1.93 from before to after the leaderboard introduction date, and no placebo date showed as large a change](placebo-tests-leaderboard-date-unique.md) — related
-- [Leaderboard gains in completion taper over time, and repeated identical quiz formats produce wear-out and speeded guessing](leaderboard-gains-taper-repeated-use-wear-out.md) — related
+- [Leaderboard gains in completion taper over time, and over-repeated quiz cycles can lead to small wear-out patterns and guessing under strict timers](leaderboard-gains-taper-repeated-use-wear-out.md) — related

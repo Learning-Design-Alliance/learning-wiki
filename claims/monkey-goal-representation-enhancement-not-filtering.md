@@ -46,7 +46,6 @@ The review reports single-neuron recordings in monkeys performing the antisaccad
 
 
 ## Related Claims
-- Preparatory-period baseline activity before the antisaccade stimulus is higher and ramps faster in adult monkeys and predicts correct trials — related
 - [Adolescents show adult-level dlPFC beta-band power but lower FEF alpha-band power and weaker dlPFC/FEF beta-alpha cross-frequency coupling during antisaccade preparation](adolescent-meg-feb-alpha-coupling-deficit.md) — related
 - [In the one longitudinal fMRI study, dorsolateral prefrontal engagement reached adult levels by adolescence while dorsal anterior cingulate engagement continued increasing and mediated behavioral improvement](dlpfc-adult-by-adolescence-dacc-mediation.md) — related
 - [Antisaccade performance follows a curvilinear developmental trajectory best fit by an inverse function, with intra-subject latency variability decreasing with age](antisaccade-curvilinear-inverse-trajectory.md) — related

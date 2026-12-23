@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Items flagged as DIF in booklet comparisons displayed non-uniform DIF in their item characteristic curves
-description: Items flagged as DIF in booklet comparisons displayed non-uniform DIF in their item characteristic curves
+title: "The four items flagged as DIF under every method and purification condition displayed non-uniform DIF in their item characteristic curves"
+description: "The four items flagged as DIF under every method and purification condition displayed non-uniform DIF in their item characteristic curves"
 id: flagged-dif-items-displayed-non-uniform-dif
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Items flagged as DIF in booklet comparisons displayed non-uniform DIF in their item characteristic curves
+# The four items flagged as DIF under every method and purification condition displayed non-uniform DIF in their item characteristic curves
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` ICCs of items flagged as DIF by both methods showed non-uniform DIF, with the advantage between booklets changing across the ability continuum. [→ Soysal 2021](#soysal-2021)
+`q2 i?` ICCs of the four items flagged as DIF by both methods, with and without purification, showed non-uniform DIF, with the advantage between booklets changing across the ability continuum. [→ Soysal 2021](#soysal-2021)
 
 ## Evidence
 
@@ -46,8 +46,6 @@ ICCs were examined for items flagged as DIF in all method-by-purification condit
 
 
 ## Related Claims
-- ICC method flags seven items with the largest DIF indices, two of which show slight nonuniform DIF that the unsigned-area measure understates — reports the opposite
 - [The ICC and LDF methods identify substantially different sets of items as exhibiting DIF on a state science performance assessment](icc-and-ldf-methods-identify-different-dif-items.md) — related
-- Given assumption violations and the uniformity factor, the authors judge the LDF method more likely accurate and superior to ICC for this performance assessment — related
 - [Lord's chi-square identified more DIF items than Raju's unsigned area in the without-purification condition](lords-chi-square-flags-more-dif-items-than-raju-ua.md) — related
 - [Three AIMS items showed differential item functioning across time and two items misfit the Rasch model, pointing to problematic wording](aims-dif-and-misfit-items-s5-h2.md) — related

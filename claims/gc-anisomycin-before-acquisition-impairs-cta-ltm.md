@@ -50,5 +50,4 @@ Controlled rat experiment: anisomycin or vehicle was infused into the GC 20 min 
 ## Related Claims
 - [Anisomycin infusion into the GC does not affect taste recognition in naive rats tested 14 days later](anisomycin-no-effect-taste-recognition-naive-rats.md) — reports the opposite
 - [Anisomycin infusion into the GC 3 days after CTA acquisition does not impair memory when tested 4 days later, under both standard and weak protocols](gc-anisomycin-3-days-no-effect-4-day-test.md) — related
-- Anisomycin infusion into the GC reduces dendritic spine density and length in the gustatory cortex — related
 - [Weak CTA memory is stable and non-declining between 1 and 21 days after acquisition](weak-cta-memory-stable-one-to-21-days.md) — related

@@ -65,7 +65,6 @@ Comparative survey evidence reported within the review (Takeuchi et al., 2016): 
 
 ## Related Claims
 - [Health care professionals show substantial knowledge gaps about clozapine side effects, especially myocarditis and seizures](clozapine-side-effect-knowledge-gaps-professionals.md) — related
-- Publication of UK guidelines reduced variation in clozapine prescribing from 34-fold to 5-fold — related
 - [Misconceptions and overestimation of clozapine side effects contribute to underprescribing and prescribing variation](clozapine-side-effect-misconceptions-underprescribing.md) — related
 - [Training improves competence in clozapine management, especially when integrated with clinical experience](clozapine-training-improves-competence.md) — related
 - [Professionals self-report competence with clozapine guidelines but express less confidence in adhering to them](hcp-self-reported-competence-exceeds-confidence-clozapine.md) — related

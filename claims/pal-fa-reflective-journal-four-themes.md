@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reflective teaching journals revealed four recurring challenge themes, with most tutors self-rating their teaching as acceptable and reporting progressive improvement
-description: Reflective teaching journals revealed four recurring challenge themes, with most tutors self-rating their teaching as acceptable and reporting progressive improvement
+title: "Peer tutors' reflective journals raised four recurring challenges: communication barriers, managing group discussion, uncertainty about content and low early confidence"
+description: "Peer tutors' reflective journals raised four recurring challenges: communication barriers, managing group discussion, uncertainty about content and low early confidence"
 id: pal-fa-reflective-journal-four-themes
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# Reflective teaching journals revealed four recurring challenge themes, with most tutors self-rating their teaching as acceptable and reporting progressive improvement
+# Peer tutors' reflective journals raised four recurring challenges: communication barriers, managing group discussion, uncertainty about content and low early confidence
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`
@@ -57,7 +57,7 @@ Tutors rated their own performance in each journal on a 3-point scale; faculty r
 > "Based on tutors' self-ratings, 56.5% of reflections were classified as acceptable, 21.2% as excellent, and 22.3% as requiring major improvement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed Cohen's d values for PES-TBL, Mini-CEX and DOPS (0.47, 0.42, 0.82) cannot come from the printed means, SDs and t(120) values, which give about 1.3, 1.7 and 2.0.
 
 ## Related Claims
 - [Focus groups revealed four themes: greater instructional confidence, professional identity and commitment, real-world teaching challenges, and collaborative reflection](cop-ls-qualitative-confidence-themes.md) — related

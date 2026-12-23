@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Transfer of mathematics knowledge-model instruction improved eleventh-grade students' physics problem-solving competency compared with conventional instruction"
-description: "Transfer of mathematics knowledge-model instruction improved eleventh-grade students' physics problem-solving competency compared with conventional instruction"
+title: "Eleventh-grade classes taught with the mathematics-transfer model scored higher on a physics problem-solving post-test than conventionally taught classes"
+description: "Eleventh-grade classes taught with the mathematics-transfer model scored higher on a physics problem-solving post-test than conventionally taught classes"
 id: transfer-math-model-improves-physics-problem-solving
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: djudin-2023
     resource: "https://doi.org/10.29333/iji.2023.16414a"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Transfer of mathematics knowledge-model instruction improved eleventh-grade students' physics problem-solving competency compared with conventional instruction
+# Eleventh-grade classes taught with the mathematics-transfer model scored higher on a physics problem-solving post-test than conventionally taught classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Djudin 2023: groups were assigned but students were analysed as independent · Djudin 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -63,8 +62,8 @@ Baseline analysis in the same quasi-experiment: the two groups "were significant
 > "Results showed that the groups were significantly undifferent prior to the intervention [t(266) = 0.25, sig (p) = 0.801"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values do not follow from the printed means, SDs and group sizes (125 and 123): the physics post-test should give t of about 8, not 4.19; the mathematics test about 6, not 3.34; level of sound intensity about 15, not 3.07; and Doppler effect about 28, not 4.12.
 
 ## Related Claims
-- [The metacognitive strategy-transfer of learning model's effectiveness was in the high category for mathematics knowledge understanding (ES= 0.86) and physics problem-solving competency (ES= 0.83)](high-effect-sizes-transfer-math-model.md) — possibly the same claim (merge candidate)
-- [Transfer of mathematics knowledge-model instruction increased students' mathematics prior-knowledge transfer on the MPT post-test](transfer-model-improves-math-prior-knowledge-transfer.md) — related
+- [Classes taught with a metacognitive transfer-of-mathematics model scored higher than conventionally taught classes by effect sizes the author puts in the high category, in mathematics knowledge (ES = 0.86) and physics problem solving (ES = 0.83)](high-effect-sizes-transfer-math-model.md) — possibly the same claim (merge candidate)
+- [Eleventh-grade classes taught with the mathematics-transfer model scored higher on the Mathematics Prior Knowledge Test post-test than conventionally taught classes](transfer-model-improves-math-prior-knowledge-transfer.md) — related

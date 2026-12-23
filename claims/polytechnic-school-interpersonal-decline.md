@@ -40,7 +40,7 @@ Faculty-level paired comparison of interpersonal dimension scores (Figure 2). Th
 > "The only faculty that shows significantly lower self-perception scores after the intervention (Mean = 87.7, SD = 11.5) compared to the pre-test moment (Mean = 90.4, SD = 7.8) for the interpersonal dimension is the Advanced Polytechnic School (p = 0.030)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed faculty scores cannot be right: Law, Business and Government pre-test means of 47.3 and 43.7 against post-test means of 89.8 and 91.3 with a printed progress of only 2.2 and 0.3; the power section prints d = 4.05 for Experimental Sciences.
 
 ## Related Claims
 - [Polytechnic students' self-perceived intelligence strengths lie in Interpersonal, Visual-Spatial and Verbal-Linguistic intelligences](polytechnic-students-strengths-interpersonal-visual-verbal.md) — related

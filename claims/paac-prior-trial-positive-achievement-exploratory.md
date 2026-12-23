@@ -45,7 +45,6 @@ The article describes its authors' earlier 3-year cluster-randomized PAAC trial 
 
 
 ## Related Claims
-- [Baseline WIAT-III scores in math, reading, and spelling were significantly higher in A+PAAC schools than control schools](apaac-baseline-achievement-higher-intervention.md) — related
 - [A+PAAC physically active academic lessons produced no significant improvement in academic achievement over 3 years compared with control](apaac-no-academic-achievement-effect-3-year-trial.md) — related
 - [PAAC schools showed significantly greater academic achievement improvements than control schools in reading, math, spelling, and composite WIAT-II scores](paac-improves-academic-achievement.md) — related
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — possibly the same claim (merge candidate)

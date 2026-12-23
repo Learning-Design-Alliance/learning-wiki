@@ -46,4 +46,4 @@ The abstract contrasts the two courses: while design patterns students significa
 
 ## Related Claims
 - [Students taught design patterns with the Aronson Jigsaw method significantly outperformed earlier cohorts on final exams](jigsaw-design-patterns-outperform-earlier-cohorts.md) — related
-- [DPBL students scored higher than direct instruction students on knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related
+- [DPBL students scored higher than direct instruction students on questionnaire measures of knowledge, creative thinking, and teamwork in a Computer Networks course](dpbl-outperformed-direct-instruction-outcomes.md) — related

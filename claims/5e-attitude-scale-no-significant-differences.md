@@ -45,9 +45,6 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 
 
 ## Related Claims
-- ANCOVA controlling for pre-test scores showed a significant post-test attitude difference favoring the project-based group — related
-- The 5E and traditional groups were statistically equivalent in achievement and interest before treatment — related
-- The 5E instructional model produced significantly higher posttest interest in mathematics than traditional instruction — reports the opposite
 - [5E inquiry learning activities did not change cognitive attitude toward chemistry relative to lecture-based teaching](5e-inquiry-no-cognitive-attitude-gain-difference.md) — related
 - [Neither the VR application nor the traditional lesson produced a significant positive change in pro-environmental attitudes](no-attitude-change-either-condition.md) — related
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — related
@@ -57,12 +54,12 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 - [Learning cycle approach-based teaching did not significantly change attitudes towards science course compared with teacher-centered teaching](learning-cycle-no-attitude-difference.md) — related
 - [Inquiry-based teaching interventions produce a statistically significant, medium-sized increase in secondary students' interest in school science and technology compared with control classes](inquiry-interventions-increase-school-science-interest.md) — reports the opposite
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related
-- [The 5E+AI teaching model significantly improved medical students' science communication project scores compared with lecture-based instruction](5e-ai-model-improved-science-communication-project-scores.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on science communication projects than the previous semester's lecture-taught cohort](5e-ai-model-improved-science-communication-project-scores.md) — related
 - [Students taught with the 5E+AI model reported significantly higher learning interest, self-perceived communication competence, and course satisfaction](5e-ai-model-improved-self-report-questionnaire-dimensions.md) — reports the opposite
 - [PBL instruction produced no significant difference in students' motivation or attitudes towards chemistry compared with the control group](pbl-no-motivation-attitude-difference.md) — related
 - [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
 - [Students taught with Inquiry Collaboration Project Based Learning achieved higher post-test scores in the Indonesian language course than students taught by lecturing](icpbl-posttest-achievement-higher-than-lecture.md) — related
-- [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
+- [The 5E instructional model was followed by significantly higher scores on a six-item Likert instrument for meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [Using the low-cost STEM tool significantly increased rural high school students’ interest in physics, while traditional instruction did not](low-cost-stem-tool-interest-gain-rural.md) — reports the opposite
 - [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related

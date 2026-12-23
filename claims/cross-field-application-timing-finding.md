@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees
-description: Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees
+title: "In one South African physicist's assessments, cross-field application of disciplinary knowledge was explicitly emphasised only from second year and foregrounded only in higher degrees"
+description: "In one South African physicist's assessments, cross-field application of disciplinary knowledge was explicitly emphasised only from second year and foregrounded only in higher degrees"
 id: cross-field-application-timing-finding
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-19
 evidence_strength: weak
 newest_evidence: 2021
-source_checked: 2026-12-22
 sources:
   - id: alan-s-cornell-and-kershree-padayachee-2021
     resource: "https://doi.org/10.17159/2520-9868/i83a06"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees
+# In one South African physicist's assessments, cross-field application of disciplinary knowledge was explicitly emphasised only from second year and foregrounded only in higher degrees
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The analysis found that application and cross-field integration of disciplinary knowledge is explicitly emphasised and addressed only from the second year of study, and foregrounded only in the higher degrees. [→ Alan S. Cornell and Kershree Padayachee 2021](#alan-s-cornell-and-kershree-padayachee-2021)
+`q2 i?` The analysis of assessments set by one theoretical physicist found that application and cross-field integration of disciplinary knowledge is explicitly emphasised and addressed only from the second year of study, and foregrounded only in the higher degrees. [→ Alan S. Cornell and Kershree Padayachee 2021](#alan-s-cornell-and-kershree-padayachee-2021)
 
 ## Evidence
 
@@ -48,5 +47,5 @@ The case-study analysis of assessments using the epistemic plane confirmed that 
 ## Related Claims
 - [Purist insights dominate physics assessments at all levels except PhD, where a situational shift appears](purist-dominance-shift-situational-phd.md) — related
 - [The cross-disciplinary learning model foregrounds transformation and integration of knowledge elements, drawn from the IRC framework](transformation-integration-central-to-cross-disciplinary-learning.md) — related
-- [Direct transfer often fails across distant contexts, so cross-disciplinary learning foregrounds transformative and integrative processes](far-transfer-failure-motivates-transformation-focus.md) — related
+- [Assessments often fail to detect direct transfer across distant contexts, so the cross-disciplinary learning construct foregrounds transformative and integrative processes](far-transfer-failure-motivates-transformation-focus.md) — related
 - [Epistemic games reveal unacknowledged disciplinary differences in interdisciplinary teams](epistemic-games-reveal-unacknowledged-disciplinary-differences-in-teams.md) — related

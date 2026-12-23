@@ -47,4 +47,4 @@ Supplemental nonoverlap-of-all-pairs (NAP) effect size analysis of A-PM probe da
 ## Related Claims
 - [AMPPS-1:1 did not produce robust visual-analysis improvements in complex computation fluency for most of five students with math difficulties](ampps-11-computation-no-functional-relationship.md) — reports the opposite
 - [AMPPS-1:1 participants showed minimal change in math self-concept from pre-baseline to post-intervention](ampps-11-math-self-concept-unchanged.md) — related
-- [AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect](ampps-11-word-problem-improvements.md) — related
+- [Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect](ampps-11-word-problem-improvements.md) — related

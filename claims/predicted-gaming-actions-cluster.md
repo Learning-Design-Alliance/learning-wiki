@@ -12,16 +12,16 @@ newest_evidence: 2004
 recheck_by: 2007
 sources:
   - id: baker-et-al-2004
-    resource: "https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems"
-    title: "Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems"
+    resource: "https://doi.org/10.1007/978-3-540-30139-4_50"
+    title: "Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. [doi:10.1007/978-3-540-30139-4_50](https://doi.org/10.1007/978-3-540-30139-4_50)"
     author: Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger
     q: 2
     i: "?"
     kind: associational
     rigour: 1
   - id: baker-et-al-2004-2
-    resource: "https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems"
-    title: "Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems"
+    resource: "https://doi.org/10.1007/978-3-540-30139-4_50"
+    title: "Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. [doi:10.1007/978-3-540-30139-4_50](https://doi.org/10.1007/978-3-540-30139-4_50)"
     author: Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger
     q: 2
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Baker et al. 2004
 
-Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems
+Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. [doi:10.1007/978-3-540-30139-4_50](https://doi.org/10.1007/978-3-540-30139-4_50)
 
 `q2 · i?` · `associational · r1`
 
@@ -53,7 +53,7 @@ Numerical analysis of the model's predictions across students' tutor actions: "4
 
 ### Baker et al. 2004 (2)
 
-Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems
+Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. [doi:10.1007/978-3-540-30139-4_50](https://doi.org/10.1007/978-3-540-30139-4_50)
 
 `q2 · i?` · `design · r2`
 

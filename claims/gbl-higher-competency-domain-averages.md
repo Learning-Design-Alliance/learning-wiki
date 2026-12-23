@@ -85,14 +85,11 @@ Regression models 2 and 3 on posttest domain averages, adjusted for age, gender,
 > "The experimental group had significantly higher averages of D1 (Beta = 1.471, 95% CI = 0.723–2.219, P < 0.001), D2 (Beta = 1.650, 95% CI = 0.673–2.627, P < 0.001)"
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The questionnaire was given only to the game-based group, yet the ROC curve is described as comparing that group with traditional learners; the article does not explain where the comparison scores came from.
 
 ## Related Claims
 
 - [Game-based learners attained a significantly higher total exam average than traditional learners in a pharmacy practice experience course](gbl-higher-total-exam-average-ppe.md) — related
-- [Control group showed no significant pre-to-post gain on the Pharmaceutical Care domain](control-group-d2-no-prepost-gain.md) — related
 - [Gamification Higher Posttest Total Average Ppe](gamification-higher-posttest-total-average-ppe.md)
 - [Both the experimental and control groups improved significantly from pretest to posttest on total course average](course-prepost-gains-both-groups-ppe.md) — related
 - [Higher motivation to engage in GBL, measured by the ALMAS, is associated with and prognostic of higher attainment of learning outcomes among game-based learners](almas-motivation-predicts-attainment.md) — related
-- [Higher GPA is associated with higher total posttest course average (Beta = 10.949)](gpa-associated-posttest-average-ppe.md) — related

@@ -54,6 +54,6 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
 - [In vocational videography (DKV), students using a learning chatbot showed significantly higher critical-thinking and problem-solving improvement than students using interactive media](chatbot-vocational-videography-critical-thinking-gains.md) — related
 - [Students taught with the ILSC model show greater enhancement of mathematical critical thinking ability than students taught conventionally](ilsc-model-enhances-mathematical-critical-thinking.md) — related
-- [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Normalized gain for the VR class was 0.5 (medium category) and was low for the conventional class, printed as 0.2 in the text and 0.02 in the table](vr-medium-n-gain-medium-vs-control-low.md) — related
 - [Secondary students in Lima who took the ten-session PIBIAC chatbot programme scored higher on recognising assumptions than a non-randomised comparison class](pibiac-significant-assumption-improvement.md) — related
 - [A class using the SIMBBIOSIS WhatsApp chatbot gained more on a virus critical-thinking test than a conventionally taught class (N-Gain 82.35% vs 23.02%)](simbbiosis-critical-thinking-ngain-82-35.md) — related

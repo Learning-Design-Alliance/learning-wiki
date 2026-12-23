@@ -45,6 +45,6 @@ FDR-adjusted Welch t tests on the 9-item UWES-S in the randomized comparison (Vi
 
 
 ## Related Claims
-- [The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group](cbt-intervention-increases-engagement-vigor-dedication.md) — related
-- [Online PBL tutoring with academic supervision raised absorption among master's students relative to standard online courses (EC M = 24.83 vs CC M = 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
+- [Self-reported engagement (vigor and dedication) rose only among students who chose a cognitive-behavioral pre-exam anxiety programme, not in two non-randomised comparison groups](cbt-intervention-increases-engagement-vigor-dedication.md) — related
+- [Master's students who volunteered for online PBL tutoring with academic supervision reported higher absorption in their studies than students on standard online courses (M = 24.83 vs 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
 - [Immersive VR did not produce higher short-term Tai Chi movement-encoding knowledge than content-matched video instruction in older adults after adjusting for pretest and age](vr-no-advantage-tai-chi-movement-encoding-older-adults.md) — related

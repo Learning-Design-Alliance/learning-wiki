@@ -47,6 +47,5 @@ Topic-frequency results from the national program director survey, reported in t
 ## Related Claims
 - [Nearly all responding US neurocritical care fellowship programs use simulation-based medical education in fellow training](ncc-fellowships-mostly-use-sbme.md) — related
 - [Most neurocritical care fellowship programs create their own simulation cases and few collaborate across institutions, yet most want a shared case library](ncc-sbme-case-development-and-repository-interest.md) — related
-- A large majority of neurocritical care fellowship programs want to increase simulation training in their curricula — related
 - [Faculty protected time, funding, and mentorship are the leading reported barriers to expanding simulation in neurocritical care fellowships](sbme-barriers-time-funding-mentorship.md) — related
 - [Neurocritical care fellowship SBME is used overwhelmingly for trainee education and rarely for quality improvement](sbme-purpose-education-dominates-ncc.md) — related

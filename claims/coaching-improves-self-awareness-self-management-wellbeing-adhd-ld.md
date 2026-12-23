@@ -65,12 +65,7 @@ Pre/post survey analysis (S-DSS, BRIEF-A, LASSI) in a self-selected quasi-experi
 
 
 ## Related Claims
-- Students reported coaching improved six executive functioning skills, including self-talk, emotion regulation, problem solving, planning, life balance, and task initiation — a narrower finding that bears on this claim
-- Coaching helped students manage daily stress and enhanced their sense of well-being and self-control — related
 - [ADHD coaching helped college students with ADHD set more specific goals broken into component steps with incremental deadlines](adhd-coaching-improved-goal-attainment-process.md) — related
-- Students most valued the caring, accountable relationship with their coach, reporting motivation, confidence, and accountability gains — related
-- Students identified coaching benefits in three broad themes (improved cognitions, behaviors, subjective well-being) and limitations including 30-minute session length and desire for more accountability — related
 - [ACCESS produces a small improvement in self-reported well-being relative to delayed treatment among college students with ADHD](access-improves-well-being.md) — related
 - [ACCESS does not improve self-reported interpersonal functioning relative to delayed treatment among college students with ADHD](access-no-interpersonal-gains.md) — related
-- The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses — related
-- [Executive/life coaching improved stress management self-efficacy and resilience in first-year medical students with high adherence and no adverse events](executive-life-coaching-stress-resilience.md) — related
+- [First-year medical students reported higher self-efficacy for managing stress after executive/life coaching in a single-group study, while the single-item stress measure and most resilience factors did not change significantly](executive-life-coaching-stress-resilience.md) — related

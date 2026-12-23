@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs
-description: DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs
+title: "DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)"
+description: "DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)"
 id: deepseek-v3-highest-stable-ahtqs-accuracy
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# DeepSeek-V3 achieved the highest and most stable AHTQS accuracy among the three benchmarked LLMs
+# DeepSeek-V3 answered 96.2% of 104 undergraduate art history questions correctly, just ahead of Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` DeepSeek-V3 averaged 96.2% accuracy with no variability, outperforming Qwen2.5-Plus (95.2%) and ChatGPT-4o (92.6%; SD = 0.6%). [→ Zhang Y 2026](#zhang-y-2026)
+`q2 i?` DeepSeek-V3 averaged 96.2% accuracy over three runs, against 95.2% for Qwen2.5-Plus and 92.6% for ChatGPT-4o (SD = 0.6%); DeepSeek-V3 and Qwen2.5-Plus both gave the same score every run. [→ Zhang Y 2026](#zhang-y-2026)
 
 ## Evidence
 
@@ -38,12 +38,12 @@ Zhang Y, Zhang F and Zhang Z (2026). Effect of large language model assistance o
 
 `q2 · i?` · `causal · r1`
 
-API-based benchmarking of three LLMs on the 104-item AHTQS, each tested three times under default settings. The article describes the comparison as a pragmatic selection step rather than an exhaustive ranking of all available LLMs.
+API-based benchmarking of three LLMs on the 104-item AHTQS, each tested three times under default settings. The article describes the comparison as a pragmatic selection step rather than an exhaustive ranking of all available LLMs. A second table gives lower accuracies on the two halves of the same question set (DeepSeek-V3 94.2% and 88.5%), which the article does not explain.
 
 > "DeepSeek-V3 achieved the best overall performance among the three LLMs, with an average accuracy rate of 96.2%, outperforming Qwen2.5-Plus (95.2%) and ChatGPT-4o(92.6%).Moreover,DeepSeek-V3attainedthehighest or joint-highest accuracy across all four question categories."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 cannot both be right: accuracy on the two halves of the question set (DeepSeek-V3 94.2% and 88.5%; ChatGPT-4o 84.6% and 80.8%) averages well below the whole-set figures (96.2% and 92.6%).
 
 ## Related Claims
 - [Across all question types and languages, Doubao-1.5-pro achieved the highest accuracy (92.0% ± 1.3%) and ChatGPT-4o the lowest (82.8% ± 3.7%) among six LLMs benchmarked](doubao-highest-chatgpt4o-lowest-accuracy.md) — related

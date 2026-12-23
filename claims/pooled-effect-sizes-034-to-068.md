@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong
-description: Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong
+title: "Reported effect sizes for students in a cognitive-behavioral anxiety programme were medium for self-efficacy, burnout, vigor and performance and small for dedication, in a non-randomised study"
+description: "Reported effect sizes for students in a cognitive-behavioral anxiety programme were medium for self-efficacy, burnout, vigor and performance and small for dedication, in a non-randomised study"
 id: pooled-effect-sizes-034-to-068
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Pooled effect sizes for all outcome variables ranged between .34 and .68, described as relatively strong
+# Reported effect sizes for students in a cognitive-behavioral anxiety programme were medium for self-efficacy, burnout, vigor and performance and small for dedication, in a non-randomised study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
@@ -37,7 +37,7 @@ Edgar Bresó, Wilmar B. Schaufeli, Marisa Salanova. (2011). Can a self-efficacy-
 
 `q3 · i3` · `causal · r1`
 
-Effect sizes estimated with Cohen's d coefficient (pooled effect size) for all outcome variables in the quasi-experiment; the article states values ranged between .34 and .68 and lie in the expected range. Five of the six printed correlations (r = -.59, .65, .68, -.61, -.52) exceed the r = .37 threshold for a large effect.
+Effect sizes estimated with Cohen's d coefficient (pooled effect size) for all outcome variables in the quasi-experiment; the article states values ranged between .34 and .68 and lie in the expected range, but does not say which contrast they describe. Five of the six printed correlations (r = -.59, .65, .68, -.61, -.52) exceed the r = .37 threshold for a large effect.
 
 > "The results showed ‘‘medium’’ effect sizes for self-efﬁcacy (r =-.59), exhaustion (r = .65), cynicism (r = .68), vigor (r = -.61); and performance (r =-.52), and a ‘‘small’’ effect size for dedication (r =-.34)"
 

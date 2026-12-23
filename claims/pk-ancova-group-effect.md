@@ -50,7 +50,7 @@ ANCOVA on post-test total CFS in the three-arm RCT with baseline CFS, department
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
 - [The BOPPPS-CBL effect on Section D and total Pt-test scores persists after adjusting for age, gender, and baseline academic scores](boppps-cbl-pt-test-regression-adjusted.md) — related
 - [Pretest scores significantly predicted posttest scores, supporting the pretest as an ANCOVA covariate in this study](pretest-covariate-significant-ancova-games-study.md) — related
-- [Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA](pst-effects-robust-to-baseline-adjustment.md) — related
+- [Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers](pst-effects-robust-to-baseline-adjustment.md) — related
 - [Both Pecha Kucha and conventional presentation groups achieved significantly higher post-test carbon footprint awareness than the no-intervention control in a three-arm RCT](pk-both-groups-vs-control-cfs.md) — related
 - [A significant Group × Time interaction (η2p = 0.062) indicated that carbon footprint awareness changed differently across the three groups over time](pk-gxtime-total-cfs.md) — related
 - [Within-group improvement in total CFS was statistically significant only in the conventional presentation group, with a positive but non-significant trend in the Pecha Kucha group](pk-within-group-only-conventional.md) — related

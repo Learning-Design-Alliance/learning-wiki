@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Post-session subjective ratings favored the adaptive system for the expressive persona but showed a reversed adaptivity disadvantage for the guarded persona
-description: Post-session subjective ratings favored the adaptive system for the expressive persona but showed a reversed adaptivity disadvantage for the guarded persona
+title: "For the expressive persona the adaptive system was rated significantly higher on character consistency; for the guarded persona its lower perceived-adaptivity rating was not statistically significant"
+description: "For the expressive persona the adaptive system was rated significantly higher on character consistency; for the guarded persona its lower perceived-adaptivity rating was not statistically significant"
 id: avp-subjective-ratings-persona-divergence
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Post-session subjective ratings favored the adaptive system for the expressive persona but showed a reversed adaptivity disadvantage for the guarded persona
+# For the expressive persona the adaptive system was rated significantly higher on character consistency; for the guarded persona its lower perceived-adaptivity rating was not statistically significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
@@ -56,12 +56,12 @@ Angela Chen, Siwei Jin, Catherine Bao, Canwen Wang, Yi-Chia Wang, Robert E. Krau
 
 `q2 · i2` · `design · r2`
 
-Same survey, Sam persona: participants rated perceived adaptivity lower for adaptive (M= 2.70) than static (M= 3.20), p=.077, d=−0.50. The article interprets this as participants reading calibrated restraint as unresponsiveness within a ≈10-turn window.
+Same survey, Sam persona: participants rated perceived adaptivity lower for adaptive (M= 2.70) than static (M= 3.20), p=.077, d=−0.50, not statistically significant. The article interprets this as participants reading calibrated restraint as unresponsiveness within a ≈10-turn window.
 
 > "a reversed medium-sized disadvantage in perceived adaptivity (M= 2.70 adaptive vs.M= 3.20 static;W= 36 , p=.077 , d=−0.50 )"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The supplied text prints the consistency result as "p = baseline"; the wiki quotes p=.046, which could not be confirmed from it.
 
 ## Related Claims
 - [The adaptive virtual patient produces a steadily climbing disclosure trajectory across a session while a prompt-only baseline with the same LLM and persona stays flat](avp-climbing-disclosure-vs-static-flat.md) — related

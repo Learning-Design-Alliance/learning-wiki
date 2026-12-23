@@ -46,6 +46,6 @@ Item-level Wilcoxon tests with Bonferroni-adjusted α=.005 on the same students'
 
 ## Related Claims
 - [Interactive video simulation yielded higher overall technology acceptance than noninteractive video simulation in undergraduate nursing students](cl-tam-higher-interactive-than-video.md) — a broader claim this one bears on
-- [Local interactive simulation may yield higher technology acceptance and authenticity than remote delivery (exploratory)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
+- [Nursing students rated an interactive simulation higher on acceptance and authenticity when it was run locally than an earlier group did remotely (exploratory, procedures differed)](cl-local-int-simulation-higher-acceptance-authenticity.md) — related
 - [Interactive simulation scored higher on five of six authenticity items covering decisions, nursing care, information gathering, and priorities](cl-vpe-items-decisions-care-info-priorities.md) — related
 - [Technology acceptance differed significantly across the six training formats on all three TAM scales, with iVR classroom the only condition significantly different from training-as-usual on every scale after Bonferroni correction](tam-scales-differ-across-formats-ivr-classroom-consistent.md) — related

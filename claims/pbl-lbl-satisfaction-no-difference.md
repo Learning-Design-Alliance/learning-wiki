@@ -42,7 +42,7 @@ Pooling of the 2 included studies that measured student satisfaction; the pooled
 > "The RRs were risk rate between PBL and LBL curriculum and calculated to be 1.18 (0.96, 1.46) (Fig. 4). However, the low CI was less than 1, which indicated there was no significance for the pooled RRs. Therefore, the result indicated that there was no difference between the satisfaction of students to PBL and LBL curriculum."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints identical means and spreads for Li 2007 and Yu 2006 (78.24, 8.36 against 69.42, 7.95) and the same lecture-group values for Tang 2014 and Lan 2018 (80.32, 4.14), so the pooled SMDs may rest on duplicated or miscopied data; the column headed SEM also holds values the size of SDs.
 
 ## Related Claims
 - [PBL-CBL outperforms LBL on subjective comprehensive competencies including self-learning, interest, efficiency, clinical thinking, teamwork, and communication](pbl-cbl-subjective-competencies-orthopedics.md) — related

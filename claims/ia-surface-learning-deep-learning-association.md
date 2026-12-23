@@ -48,7 +48,6 @@ The review reports, citing Loredo Silva (2018), a cross-sectional study of 710 B
 - [The direct association between internet addiction and GPA-based academic performance is inconsistent across studies of health sciences students](ia-gpa-association-inconsistent.md) — related
 - [Type D personality with self-defeating humor style and problematic mobile phone multitasking during study are risk factors for internet addiction](ia-personality-multitasking-risk-factors.md) — related
 - [Internet use is a significant predictor of increased academic burnout among medical students](ia-predicts-academic-burnout.md) — related
-- Reported prevalence of internet addiction among health sciences students varies widely across studies, from 6% to 84% — related
 - [Internet addiction shows strong comorbidity with depression, anxiety, and stress among health sciences students](ia-mental-health-comorbidity-strong.md) — related
 - [Frequent and longer screen-based media use, including Internet-related addictive behaviors, is related to a less efficient cognitive control system in adolescence](screen-time-less-efficient-cognitive-control-adolescence.md) — related
 - [Social networking use relates to GPA differently by user profile: engaged users show higher GPA, addicted users lower](sns-user-profile-gpa-moderation-qatar.md) — related

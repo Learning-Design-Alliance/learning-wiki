@@ -32,8 +32,8 @@ A teacher professional-development system that guides educators in videotaping, 
 - **Global School Adaptation (GSA) questionnaire: a 20-item teacher-rated measure of school abilities and behavior at age five**: The Global School Adaptation (GSA) score is a questionnaire completed by kindergarten teachers to assess children's abilities and behaviors in the classroom. As the article states, it "allows for assessment of the children's abilities and behaviors in the classroom" and was previously used by the French ministry of education. It comprises 20 items exploring five areas: language, transferable skills, socialization, motor skills, and number processing, each scored 1 to 3, giving a total from 20 to 60 with higher scores indicating higher school performance. In this study it was completed at age five plus or minus two months and validated as a screening tool for adverse neurodevelopmental outcomes in preterm children. (Nusinovici Simon et al. (2018))
 
 ### Claims
-- [Perceived discrepancy between actual teaching performance and goals motivates teachers to change their teaching](../claims/performance-goal-discrepancy-motivates-teacher-change.md) [+W]
-- [Knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
+- [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](../claims/performance-goal-discrepancy-motivates-teacher-change.md) [+W]
+- [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
 - [Parental separation is associated with lower teacher-rated school performance at age five in preterm children, but only among children with low GSA scores](../claims/parental-separation-lowers-school-performance-low-gsa-preterm.md) [+M]
 
 ## Related Products and Programmes
@@ -70,8 +70,8 @@ The Guided Self-Analysis System for Professional Development is a set of materia
 
 ### Claims
 
-- [Perceived discrepancy between actual teaching performance and goals motivates teachers to change their teaching](../claims/performance-goal-discrepancy-motivates-teacher-change.md) [+W]
-- [Knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
+- [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](../claims/performance-goal-discrepancy-motivates-teacher-change.md) [+W]
+- [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
 
 ## Related Theories
 - 

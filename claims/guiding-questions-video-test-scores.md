@@ -45,5 +45,5 @@ The essay reports Lawson et al.'s (2006) classroom study in an introductory psyc
 
 
 ## Related Claims
-- [Guiding questions and student control over video movement improve learning outcomes and satisfaction](guiding-questions-and-video-control-improve-learning.md) — possibly the same claim (merge candidate)
+- [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](guiding-questions-and-video-control-improve-learning.md) — possibly the same claim (merge candidate)
 - [Children who watched AI-powered interactive videos with contingent feedback scored 0.32 standard deviations higher on a science post-test than children who watched the non-interactive broadcast version](ai-interactive-video-science-learning-gain.md) — related

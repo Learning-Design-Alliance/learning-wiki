@@ -62,8 +62,6 @@ Theoretical argument from a mental-testing illustration: a Grade XII pupil scori
 
 ## Related Claims
 
-- The regression equation is a special case of the relation line when one variable is measured without error, and the relation formula is not to be used for prediction — related
-- For two tests of the same trait with unequal reliabilities, the line of true correspondence is y = (σY/σX)√(rYY/rXX)·x, measured from the respective means — related
 - [Pupils whose true scores lie just above a classification boundary are misclassified downward almost half the time, and one-step errors remain frequent for midcategory pupils even as the standard error shrinks](misclassification-frequent-near-cut-scores.md) — related
 - [When the selector variables are fallible, the optimum selection contour may appropriately be shifted to obtain more or fewer selectees.](fallible-selectors-contour-shifting-appropriate.md) — related
 - [Arguments for using multiple cutting scores are theoretically inapplicable when the selection measures are fallible](multiple-cutting-scores-inapplicable-fallible-measures.md) — related

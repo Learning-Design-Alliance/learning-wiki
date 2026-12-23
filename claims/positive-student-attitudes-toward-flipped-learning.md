@@ -51,5 +51,3 @@ Online 13-item Likert survey plus two open-ended questions administered via D2L 
 - [Students in the active-learning flipped course reported strongly positive attitudes, and course retention was higher than in the control group](active-learning-positive-attitudes-and-retention-ap.md) — a broader claim this one bears on
 - [Pre-service teachers in the flipped-learning group reported high satisfaction with the flipped learning activity's usefulness for video-production skills](positive-questionnaire-feedback-flipped-activity.md) — related
 - [Female students reported positive attitudes toward online active learning strategies across cognitive, emotional, and behavioral dimensions](positive-attitudes-online-active-strategies-pe.md) — related
-- [Students in both flipped classroom groups gave statistically similar positive perceptions, with small effect sizes (r <0.3)](flipped-perception-similar-small-effects.md) — related
-- [Students evaluated the TBL teaching model positively in a post-class feedback survey](tbl-positive-student-feedback.md) — related

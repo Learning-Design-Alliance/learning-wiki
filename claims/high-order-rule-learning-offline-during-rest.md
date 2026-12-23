@@ -61,7 +61,7 @@ Across-experiment comparison in Results: the block × triplet interaction for pa
 > "High-order rule learning, deﬁned as the increase of the difference in RT between pattern and random-high trials, was present only in Experiment 3 (long ASRT)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics, none used by the claims, cannot be right: in Experiment 3 (25 participants) statistical-learning tests are given as t(179), and an offline general-skill change of 20.29 with SD 26.35 is given as t(24) = 11.59.
 
 ## Related Claims
 - [Statistical learning in the ASRT task increases during practice periods and decreases during rest periods](statistical-learning-online-during-practice.md) — reports the opposite

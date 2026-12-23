@@ -58,4 +58,3 @@ The article states this as the motivating gap for developing ChatGPT-FLGA, witho
 - [Three challenges recur in chatbot-supported flipped learning: limited technical functionality, lacking authenticity, and insufficient student motivation](chatbot-flipped-learning-challenges-three.md) — related
 - [Instant replies from ChatGPT 3.5 contributed to a flow experience and sustained motivation during learning](instant-replies-flow-learning-chatgpt.md) — related
 - [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — related
-- The chatbot provided broader, more flexible, personalized practice opportunities and instant feedback unavailable in conventional learning — related

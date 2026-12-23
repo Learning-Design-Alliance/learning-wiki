@@ -9,7 +9,6 @@ generated:
   at: 2026-11-03
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-22
 sources:
   - id: oliva-parera-2015
     resource: "https://doi.org/10.26817/16925777.269"
@@ -25,10 +24,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Regarding the second hypothesis, the portfolio promoted greater autonomy in CLIL learners: 85% of experimental-group students showed evidence of all parts of the portfolio versus 57% in the control group. [→ Oliva Parera 2015](#oliva-parera-2015)
+`q2 i?` Regarding the second hypothesis, the authors read the portfolios as showing greater autonomy in the CLIL class: 85% of experimental-group students showed evidence of all parts of the portfolio versus 57% in the control group. [→ Oliva Parera 2015](#oliva-parera-2015)
 
 ## Evidence
 
@@ -47,5 +46,5 @@ Portfolio analysis at semester's end using a rubric with two criteria (student e
 
 ## Related Claims
 - [Postgraduate students in a CLIL Spanish class demonstrated greater autonomy at posttest than students in a traditional textbook class, with 40% reaching the 'largely aware' level versus 12% in the control group](clil-class-greater-autonomy-posttest.md) — related
-- [Most experimental-group students (61%) showed evidence of reflection in their portfolio writing](portfolio-reflection-61-percent-experimental.md) — related
+- [Similar shares of students in the CLIL class (61%) and the textbook class (57%) showed evidence of reflection in their portfolio writing](portfolio-reflection-61-percent-experimental.md) — related
 - [E-portfolio content analysis shows groups addressed conceptualisation, practicality, and knowledge application in CBR](eportfolios-show-conceptualisation-practicality-application.md) — related

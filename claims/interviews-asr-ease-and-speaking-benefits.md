@@ -51,7 +51,6 @@ Semi-structured interviews with the 17 participants were coded for positive, neg
 - [Chinese EFL learners' positive perceptions of GenAI-based pronunciation feedback are positively associated with their English pronunciation self-efficacy](genai-pronunciation-feedback-associated-with-pronunciation-self-efficacy.md) — related
 - [Through Chapelle's CALL evaluation criteria, participants experienced ASR writing as useful, authentic, meaning-focused, and matched to their proficiency level](chapelle-criteria-asr-writing-affordances.md) — related
 - [Twelve semi-structured interviews with university students and lecturers identified twelve knowledge-based design requirements for tutoring GSRs across three knowledge types](twelve-kbd-requirements-gsr-higher-education.md) — related
-- ESL learners trained in metacognitive strategies hold more positive views of the strategies' effectiveness than untrained peers — related
 - [Trainees found text-to-speech websites user-friendly and useful and expressed intent to use them again](tts-reflections-user-friendly-useful.md) — related
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related
 - [Learners perceive ASR scoring as more objective and fair than teacher assessment](asr-scoring-perceived-objectivity.md) — related

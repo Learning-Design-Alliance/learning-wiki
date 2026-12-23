@@ -48,4 +48,3 @@ Results section on technology-supported professional development: the interview 
 ## Related Claims
 - [Schools that had previously invested in technology and professional development for digital learning responded more quickly to the shift to online teaching during COVID-19 closures](prior-digital-investment-greater-ert-capacity.md) — possibly the same claim (merge candidate)
 - [Teacher educators observed that, during the pandemic, professional learning about online and blended learning became immediately relevant and highly sought after by teachers who had previously been difficult to persuade to prioritise it](pandemic-tpd-relevance-shift.md) — related
-- Teaching in the post-professional era confronts a paradox of preserving pedagogical tradition while facing a challenging educational future — related

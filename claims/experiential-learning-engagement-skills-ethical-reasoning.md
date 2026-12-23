@@ -84,5 +84,4 @@ Narrative review attribution: the article reports, citing Gates and Dauenhauer (
 - [Evaluations of parent education initiatives using experiential methods found positive results for parents](parent-education-experiential-evaluations-positive.md) — related
 - [Immigrant graduates of a healthcare-aide training program described completing it as raising their confidence and self-esteem, which for some aided settlement and integration in Canada](program-completion-increased-confidence-autonomy-settlement.md) — related
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related
-- [Two included studies allowed participants to act on feedback from an earlier simulation attempt, enabling a 'second go'](second-go-feedback-iteration-simulation.md) — a narrower finding that bears on this claim
-- Included studies reported improved comfort, confidence and empathy, but used no standardised outcome measures — related
+- [In two small uncontrolled studies, learners repeated a deaf-patient simulation after feedback, and better performance was noted on later attempts](second-go-feedback-iteration-simulation.md) — a narrower finding that bears on this claim

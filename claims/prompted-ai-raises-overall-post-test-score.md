@@ -37,7 +37,7 @@ Xiaoyu Hou, Bo Xiao, Hexu Liu and Shane Mueller. (2026). The Role of Instruction
 
 `q3 · i?` · `causal · r2`
 
-Overall post-intervention test (multiple-choice plus open-ended, max 18) in the same randomized experiment (n = 95). The prompted group's total of 18.86 "significantly exceeding both the NA (15.35) and Unprompted (15.73) groups (F = 6.82, p = 0.0017)".
+Overall post-intervention test (nine multiple-choice items worth 1 point each plus three open-ended items worth 6, so a maximum of 27) in the same randomized experiment (n = 95). The prompted group's total of 18.86 "significantly exceeding both the NA (15.35) and Unprompted (15.73) groups (F = 6.82, p = 0.0017)"; that is an omnibus test, and no pairwise comparisons are reported.
 
 > "The Prompted group achieves the highest mean performance (18.86), significantly exceeding both the NA (15.35) and Unprompted (15.73) groups (F = 6.82, p = 0.0017)."
 
@@ -48,11 +48,11 @@ Overall post-intervention test (multiple-choice plus open-ended, max 18) in the 
 - [Prompted, unprompted, and slide-based learning conditions yield statistically comparable multiple-choice performance](no-multiple-choice-difference-prompted-ai-learning.md) — reports the opposite
 - [Theory-guided five-step prompting of AI interaction improves open-ended explanation performance in construction education review, while unprompted AI access alone does not](structured-prompting-improves-open-ended-ai-learning.md) — related
 - [The post-test advantage of generative AI-supported instruction persists after controlling for pre-test performance (ANCOVA)](genai-geometry-ancova-group-effect.md) — related
-- [Structured prompting raises perceived interaction clarity and dependability but reduces perceived novelty of AI-supported learning](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related
+- [Students rated AI-supported review clearer but less novel than slide-based review, with structured prompting rated slightly higher than unprompted AI on clarity and dependability](prompting-raises-perspicuity-dependability-lowers-novelty.md) — related
 - [Cognitive elaboration strategy significantly affects overall posttest performance, with self-generated elaboration highest](elaboration-strategy-affects-posttest-performance.md) — related
 - [PSBLW with open problems yields the highest posttest scores](psblw-open-problems-highest-posttest.md) — related
 - [No significant overall difference in Learner+AI task performance across guidance types or LLM prompting, though examples and metacognitive questioning paired with an unprompted LLM showed exploratory gains](no-overall-performance-difference-guidance-llm-type.md) — reports the opposite
 - [Open-ended LLM-feedback self-explanation shows no significant advantage over control or menu-based conditions on ordinary post-test problem-solving accuracy in calculus.](no-condition-difference-post-test-problem-solving-accuracy.md) — related
 - [In Experiment 1, the three PEIM experimental groups exceeded the two control groups significantly in verbal problem-solving means at end-of-course evaluation](peim-experiment1-experimental-groups-exceed-control.md) — related
 - [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
-- [Posttest problem-solving scores were higher in the experimental group than the control group but the difference was not statistically significant](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite
+- [Undergraduates taught with a scenario-based, Polya-integrated Go approach did not score significantly higher on a problem-solving posttest than those given conventional instruction](sbl-polya-go-posttest-control-difference-not-significant.md) — reports the opposite

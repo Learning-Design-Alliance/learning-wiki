@@ -46,7 +46,7 @@ Theme 2 (theoretical-practical integration) of the thematic analysis of focus gr
 
 ## Related Claims
 - [Students perceive that contextualizing physiology in clinical cases improves conceptual clarity, retention and understanding of abstract mechanisms](cbl-perceived-conceptual-clarity-retention.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Students perceived community care simulation scenarios as realistic and valuable for applying theory, clinical reasoning and communication](ccs-perceived-strengths-realism-reasoning-communication.md) — possibly the same claim (merge candidate)
 - [Nursing students perceive simulation-based BLS scenarios as realistic and clinically relevant, which enhances their understanding of BLS procedures and readiness for emergencies](simulation-bls-perceived-realism-clinical-relevance.md) — related
 - [Undergraduate nursing students perceive global linear virtual patients as a relevant learning activity for integrating theory and practice](nursing-students-perceive-global-linear-vps-relevant-theory-practice.md) — related

@@ -42,7 +42,7 @@ The authors report findings from their three-factor between-subjects experiment 
 > "The findings indicate that animation was overall beneficial to retention, while for transfer, only learners studying collaboratively benefited from animated over static graphics."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Animation produces a small overall learning advantage over static graphics in multimedia instruction](animation-small-overall-advantage-over-static-graphics.md) — related
@@ -52,5 +52,4 @@ The authors report findings from their three-factor between-subjects experiment 
 - [The animation advantage is larger when animation is coupled with auditory commentary](animation-advantage-larger-auditory-commentary.md) — a narrower finding that bears on this claim
 - [Prior research failed to find clear evidence that animated graphics improve comprehension over static graphics](animation-research-lacks-clear-evidence-over-static.md) — reports the opposite
 - [Animations can be superior to static graphics for learning tasks involving human motor movement](human-movement-effect-animations-motor-tasks.md) — related
-- The article reports that students taught with animated instructional material showed retention ability beyond those taught without it — related
 - [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related

@@ -47,6 +47,6 @@ Direct observation of the three game jams identified the five phases, described 
 
 ## Related Claims
 
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md)
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](game-jams-develop-4c-skills.md)
 - [Individual and teamwork challenges (language barriers, personality, competition, skill screening, software, duration) can affect game jam learning processes](game-jam-challenges-4c-affected.md) — related
 - [Using graphical tools within a phased activity can enhance learners' dialogical skills, as illustrated with Digalo](graphical-tools-phased-activity-enhance-dialogical-skills.md) — related

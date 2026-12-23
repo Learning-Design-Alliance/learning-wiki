@@ -45,12 +45,10 @@ Mixed-effects model on posttest item accuracy in the randomized factorial experi
 
 
 ## Related Claims
-- [Redundant text in the diagram made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
+- [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) — related
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [Elaborative interrogation produced lower posttest accuracy than reading the lesson twice in a written lesson on posterior probability](elaborative-interrogation-lower-posttest-than-read-twice-posterior-probability.md) — related
 - [A regression discontinuity design on Review Exercise data supports a causal link between leveling up and higher assessment accuracy, at least for the first level-up](rdd-review-exercises-causal-leveling-up.md) — related
-- For students who answered the pretest incorrectly, diagrams helped only in the read-twice control condition and only when the diagram information was also presented in the text — related
-- Diagrams improve posttest performance on posterior probability problems for students who answered the pretest correctly, whether or not the diagram text is redundant — related
 - [EDI increased the total number of diagrams students constructed from pretest to posttest](edi-total-diagram-gain.md) — related
 - [Students performed significantly better on test questions containing a patient-vignette context than on context-free questions, in both pretest and posttest, regardless of learning condition](framing-effect-context-test-questions.md) — related
 - [Diagram condition did not affect scores on inference questions in Experiment 1](no-diagram-effect-inference-questions-exp1.md) — related

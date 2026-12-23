@@ -71,7 +71,7 @@ In the present experiment's descriptive results, even learners provided with exp
 ## Related Claims
 
 - [Providing expert example standards reduces bias in learners' evaluations of self-generated examples](expert-example-standards-reduce-bias.md) — related
-- [Learners partly use example length as a cue when evaluating their self-generated examples](length-cue-example-evaluation.md) — related
+- [Learners tend to rate their longer self-generated examples higher, so they may partly use length as a cue to quality](length-cue-example-evaluation.md) — related
 - [Readers in all conditions except sketching were overconfident, with the most overconfidence in the photograph condition and the least in the sketching condition](overconfidence-all-conditions-except-sketching.md) — related
 - [In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further](apca-improves-self-assessment-accuracy-overconfidence.md) — related
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — a broader claim this one bears on

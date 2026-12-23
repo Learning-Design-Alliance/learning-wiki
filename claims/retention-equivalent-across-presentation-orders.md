@@ -67,4 +67,4 @@ Experiment 2 retention test: the PP group "recalled approximately the same numbe
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — related
 - [Subjective difficulty ratings changed across presentations in the pattern cognitive load theory predicts](difficulty-ratings-track-part-whole-transition.md) — related
 - [Treatment groups showed equivalent retention exceeding control, except the animation-only group, in the brake lesson](mayer-anderson-1992-retention-brakes.md) — related
-- [All narration or animation treatments produced equivalent retention that exceeded a no-instruction control in the pump lesson](mayer-anderson-1992-retention-pumps.md) — related
+- [All narration or animation treatments exceeded a no-instruction control on retention in the pump lesson, with only one difference among the treatments](mayer-anderson-1992-retention-pumps.md) — related

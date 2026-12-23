@@ -12,8 +12,8 @@ newest_evidence: 2012
 recheck_by: 2017
 sources:
   - id: vansteenkiste-2012
-    resource: "https://scholar.google.com/scholar?q=On+Psychological+Growth+and+Vulnerability"
-    title: "Vansteenkiste, M., & Ryan, R. M. (2012). On Psychological Growth and Vulnerability: Basic Psychological Need Satisfaction and Need Frustration as a Unifying Principle. https://scholar.google.com/scholar?q=On+Psychological+Growth+and+Vulnerability"
+    resource: "https://doi.org/10.1037/a0032359"
+    title: "Vansteenkiste, M., & Ryan, R. M. (2012). On Psychological Growth and Vulnerability: Basic Psychological Need Satisfaction and Need Frustration as a Unifying Principle. [doi:10.1037/a0032359](https://doi.org/10.1037/a0032359)"
     author: "Vansteenkiste, M., & Ryan, R. M."
     q: 2
     i: "?"
@@ -34,7 +34,7 @@ sources:
 
 ### Vansteenkiste 2012
 
-Vansteenkiste, M., & Ryan, R. M. (2012). On Psychological Growth and Vulnerability: Basic Psychological Need Satisfaction and Need Frustration as a Unifying Principle. https://scholar.google.com/scholar?q=On+Psychological+Growth+and+Vulnerability
+Vansteenkiste, M., & Ryan, R. M. (2012). On Psychological Growth and Vulnerability: Basic Psychological Need Satisfaction and Need Frustration as a Unifying Principle. [doi:10.1037/a0032359](https://doi.org/10.1037/a0032359)
 
 `q2 · i?` · `review · r2`
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: On the fitness measure, genetic algorithms provide more inter-homogeneous groups while MECG provides more intra-heterogeneous groups
-description: On the fitness measure, genetic algorithms provide more inter-homogeneous groups while MECG provides more intra-heterogeneous groups
+title: "In synthetic classrooms, a genetic algorithm formed groups more alike to one another, while the authors suggest their entropy-based method (MECG) formed groups more mixed within"
+description: "In synthetic classrooms, a genetic algorithm formed groups more alike to one another, while the authors suggest their entropy-based method (MECG) formed groups more mixed within"
 id: mecg-intra-heterogeneous-ga-inter-homogeneous
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# On the fitness measure, genetic algorithms provide more inter-homogeneous groups while MECG provides more intra-heterogeneous groups
+# In synthetic classrooms, a genetic algorithm formed groups more alike to one another, while the authors suggest their entropy-based method (MECG) formed groups more mixed within
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Computed on synthetic-classroom optimal partitions, the genetic algorithm provides more inter-homogeneous groups while MECG provides more intra-heterogeneous groups, indicating a trade-off between the two objectives. [→ Vallès-Català T 2023](#valles-catala-t-2023)
+`q1 i?` Computed on synthetic-classroom optimal partitions, the fitness value favours the genetic algorithm for groups alike to one another, while the authors suggest from the entropy results that MECG gives more mixed groups; they read this as a trade-off. [→ Vallès-Català T 2023](#valles-catala-t-2023)
 
 ## Evidence
 
@@ -43,6 +43,5 @@ Synthetic-framework analysis computing the fitness value defined by Moreno et al
 
 
 ## Related Claims
-- [LML-based MECG heterogeneous groups perform significantly better than random groups on 4 of 6 team-performance scales in higher education](lml-mecg-groups-outperform-random-four-scales.md) — related
-- [In synthetic classrooms, MECG partitions achieve lower entropy than random grouping and a genetic algorithm across all tested configurations](mecg-lower-entropy-than-random-genetic.md) — related
+- [Master's students rated teams formed by a learning-patterns (LML) grouping algorithm higher than randomly formed teams on 4 of 6 scales of how the team worked](lml-mecg-groups-outperform-random-four-scales.md) — related
 - [Process mining of two fitness-typical groups suggests the group with more heterogeneous yellow markers and shared red markers worked more efficiently while both achieved the same summary outcome](process-mining-heterogeneous-yellow-group-more-efficient.md) — related

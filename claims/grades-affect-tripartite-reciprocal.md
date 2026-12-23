@@ -55,4 +55,4 @@ Tripartite RI-CLPM combining all seven emotions into higher-order positive and n
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — a narrower finding that bears on this claim
 - [Enjoyment and math grades are linked by positive reciprocal effects over time](enjoyment-grades-positive-reciprocal-effects.md) — related
 - [Math achievement reciprocally predicts subsequent emotions: grades positively predict positive emotions and negatively predict negative emotions](achievement-predicts-subsequent-emotions.md) — a narrower finding that bears on this claim
-- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — a narrower finding that bears on this claim
+- [Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included](math-emotions-achievement-reciprocal.md) — a narrower finding that bears on this claim

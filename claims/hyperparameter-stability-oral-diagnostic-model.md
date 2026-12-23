@@ -47,15 +47,11 @@ Hyperparameter sensitivity analysis of the diagnostic model, presented in Fig. 5
 
 ## Related Claims
 - [A multi-task CNN-LSTM diagnostic model with attention-based fusion achieves correlations of 0.887, 0.862, 0.824, and 0.793 with human expert ratings across four oral proficiency dimensions under speaker-independent testing](cnn-lstm-multitask-oral-diagnostic-accuracy.md) — related
-- DynEmb's response-prediction AUC is stable over a wide range of question-embedding dimensionalities — related
-- OptimNN is insensitive to optimizer learning rate and network hyperparameters, unlike plain SGD on BKT — related
 - [ProPRL is sensitive to learning rate but comparatively insensitive to its structural hyperparameters, with propagation depth around 5 capturing most multi-hop benefit](proprl-hyperparameter-sensitivity.md) — related
-- Task F1 saturates by K≈4 concepts and is insensitive to hidden dimension once d≥384, while learning rate forms a sharp inverted-U with collapse at LR≥10−3 — related
 - [Hyperparameter sensitivity in PKT is an inherent characteristic of programming interaction data, varying across models and across assignments within the same model](pkt-hyperparameter-sensitivity-varies-by-model-and-assignment.md) — related
 - [MBP-KT performance is optimal with sliding-window size N between 2 and 4 and is not sensitive to pattern-set length K (variation within 2%)](mbp-kt-hyperparameter-sensitivity-n-k.md) — related
 - [Task-specific hyperparameter optimization substantially raises baseline DKT performance, indicating prior DKT-vs-PKT gaps partly reflect insufficient baseline tuning](task-specific-hyperparameter-tuning-raises-dkt-baseline.md) — related
 - [Model clustering performance rises monotonically with hidden dimensionality, with the steepest gains over the first three dimensions](hidden-dimensionality-monotonic-vmeasure-rise.md) — related
 - [TASA performance is stable for retrieval weight λ in the range 0.3–0.7, with optimal results at λ = 0.5](retrieval-weight-lambda-stable-range.md) — a narrower finding that bears on this claim
 - [SurgGraph's accuracy is stable over wide ranges around its two calibrated depth thresholds and degrades only at physically implausible settings](surggraph-threshold-sensitivity-stability.md) — a narrower finding that bears on this claim
-- Systematic grid-search hyperparameter tuning improved the Siamese network's text-similarity accuracy — related
 - [LECDPR hyperparameters on MOOC show inverted-U sensitivity, with performance peaking at wtarget 0.88, mask ratio 0.22, and learning rate 2.8e-5](lecdpr-hyperparameter-inverted-u-mooc.md) — related

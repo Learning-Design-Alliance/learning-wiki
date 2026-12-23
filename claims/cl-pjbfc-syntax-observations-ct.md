@@ -62,10 +62,10 @@ Authors' interpretive conclusion drawn from observations of each PjBFC syntax du
 > "Therefore, based on these observations, the PjBFC model in the MPPG course can develop critical thinking."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 and Table 10 cannot both be right: with 17 control students at 66-80, 12 at 56-65 and 1 at 41-55, the control mean could not exceed about 73, yet 77.73 is printed; the experimental counts and SD do not fit 83.93 either.
 
 ## Related Claims
-- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
+- [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Post-test critical thinking qualifications reached the top categories far more often in the PjBFC group than in the PjBL group](cl-pjbfc-posttest-top-qualification-distribution.md) — related
 - [Observed implementation of the model was practical: learning-activity elements averaged in the good category and 85.7% of students responded positively](cmtl-model-practicality-observations.md) — related
 - [During classroom observation, think-talk-write students appeared more enthusiastic and confident in mathematics than expository-taught students](ttw-classroom-observation-enthusiasm-confidence.md) — related

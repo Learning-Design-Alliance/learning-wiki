@@ -45,7 +45,7 @@ The review reports, citing Kundu and Bej (2025), a systematic review of empirica
 
 
 ## Related Claims
-- [AI tools support learner autonomy and self-directed learning, though nine studies report reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — a narrower finding that bears on this claim
+- [In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — a narrower finding that bears on this claim
 - [Adaptive AI feedback provides tailored scaffolding and AI simulates authentic interaction scenarios (Contextual Affordance Pathway)](ai-contextual-affordances-scaffolding-simulation.md) — a narrower finding that bears on this claim
 - [EFL learners perceive AI-mediated instruction as engaging, personalized, anxiety-reducing, and empowering for autonomous learning](learner-perceptions-ai-engagement-personalization.md) — a narrower finding that bears on this claim
 - [AI-supported adaptive systems are reported to enhance adult learner engagement, motivation, and outcomes when aligned with learner goals and prior knowledge](ai-adaptive-systems-enhance-adult-engagement.md) — related

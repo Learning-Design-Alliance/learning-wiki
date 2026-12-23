@@ -49,7 +49,7 @@ The article quotes Professor Sobel's published response arguing that favorable o
 
 ## Related Claims
 - [Laboratory-established learning principles do not automatically translate to learning gains for all students in real classrooms](lab-principles-not-automatic-classroom-gains.md) — possibly the same claim (merge candidate)
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Students and faculty value real-world examples in gateway math, but limited resources and training often lead to procedural instruction](real-world-relevance-gateway-math-procedural-instruction.md) — related
 - [Self-taught mindfulness training may be a useful option for teachers who cannot access or commit to an instructor-led program, provided they engage with mindfulness practice](self-taught-mt-fallback-when-access-limited.md) — related
 - [Real-world translation was the most frequently endorsed strength, with 92% of users saying content and examples are translatable to daily clinical work](real-world-translation-top-strength.md) — related

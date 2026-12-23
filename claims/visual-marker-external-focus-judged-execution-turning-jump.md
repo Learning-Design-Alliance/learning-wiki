@@ -44,6 +44,6 @@ The review reports, citing Abdollahipour et al. (2015), that judged execution de
 
 ## Related Claims
 - [Across the mapped evidence base, external-focus cueing was not associated with a uniform performance or learning advantage in gymnastics skill execution](external-focus-not-uniform-advantage-gymnastics.md) — a broader claim this one bears on
-- [No instruction-group differences across nine outcomes, with performance deteriorating from the uninstructed baseline, in a study of 29 skilled artistic gymnasts performing stretching jumps with a 450-degree turn](no-group-differences-stretch-jump-skilled-gymnasts.md) — reports the opposite
+- [No differences between imagery-match, no-match, and neutral focus groups across nine outcomes, with performance deteriorating from the uninstructed baseline, in a study of 29 skilled artistic gymnasts performing stretching jumps with a 450-degree turn](no-group-differences-stretch-jump-skilled-gymnasts.md) — reports the opposite
 - [A visual-marker external focus reduced immediate judged L-support deductions compared with internal focus and no-focus control in a counterbalanced study of 12 experienced female aerobic gymnasts](tape-marker-external-focus-l-support-deductions.md) — related
 - [A chest-mounted tape-marker external focus improved immediate jump height in a counterbalanced study of 24 experienced youth gymnasts performing a 180-degree turning jump](visual-marker-external-focus-jump-height-turning-jump.md) — related

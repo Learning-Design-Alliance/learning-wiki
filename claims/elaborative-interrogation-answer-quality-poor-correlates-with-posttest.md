@@ -23,7 +23,7 @@ sources:
     title: "Clinton, V., Alibali, M. W., & Nathan, M. J. (2016). Learning About Posterior Probability: Do Diagrams and Elaborative Interrogation Help? The Journal of Experimental Education, 84(3), 579-599. https://doi.org/10.1080/00220973.2015.1048847"
     author: "Clinton, V., Alibali, M. W., & Nathan, M. J."
     q: 3
-    i: 1
+    i: 2
     kind: causal
     rigour: 2
   - id: clinton-2016-3
@@ -39,13 +39,13 @@ sources:
 # Answers to elaborative interrogation questions were mostly poor in quality, and answer quality correlated positively with posttest scores
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Clinton 2016 (2): no comparison group · Clinton 2016 (3): no comparison group (read from the study by two models, 2026-11-04)
 
 ## Subclaims
 `q3 i?` The overwhelming majority of elaborative interrogation answers were missing, circular, wrong, or inadequate. [→ Clinton 2016](#clinton-2016)
-`q3 i1` Elaborative interrogation answer scores correlated positively with posttest scores. [→ Clinton 2016 (2)](#clinton-2016-2)
+`q3 i2` Elaborative interrogation answer scores correlated positively with posttest scores. [→ Clinton 2016 (2)](#clinton-2016-2)
 `q3 i?` Embedded question answer accuracy showed no association with posttest scores. [→ Clinton 2016 (3)](#clinton-2016-3)
 
 ## Evidence
@@ -64,7 +64,7 @@ Rubric-coded answers (Cohen's κ = .84 reliability) from the elaborative-interro
 
 Clinton, V., Alibali, M. W., & Nathan, M. J. (2016). Learning About Posterior Probability: Do Diagrams and Elaborative Interrogation Help? The Journal of Experimental Education, 84(3), 579-599. https://doi.org/10.1080/00220973.2015.1048847
 
-`q3 · i1` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Spearman rank-order correlation between elaborative interrogation answer quality and posttest accuracy in the elaborative-interrogation condition: ρ(62) = .40, p = .001. Correlational, not causal.
 
@@ -90,10 +90,5 @@ Spearman rank-order correlation in the embedded-questioning condition (mean 3.08
 - [Elaborative interrogation increased perceived difficulty and time spent with the lesson](elaborative-interrogation-increases-difficulty-and-time-on-lesson.md) — related
 - [Elaborative interrogation produced lower posttest accuracy than reading the lesson twice in a written lesson on posterior probability](elaborative-interrogation-lower-posttest-than-read-twice-posterior-probability.md) — related
 - [Elaborative interrogation benefits increase as learners' prior knowledge increases](elaborative-interrogation-prior-knowledge-moderator.md) — related
-- Question quality, not study time, predicted comprehension test performance among questioners — related
-- Generating a good question for a topic strongly predicts answering the matching test item correctly — related
-- There were no differences in answer quality between pretest-correct and pretest-incorrect students for either questioning type, and no association between embedded-question accuracy and posttest scores — related
-- Answers to embedded questions and elaborative interrogations were of poor quality, and elaborative-interrogation answer quality correlated with posttest scores only for pretest-incorrect students — related
-- For students who answered the pretest incorrectly, reading the lesson twice yielded higher posttest scores than either embedded questioning or elaborative interrogation — related
 - [Higher performance on embedded comprehension questions predicted higher posttest scores on the Hurricane! Concept Knowledge Task](embedded-questions-predict-hurricane-posttest.md) — related
-- [Quality of prompt elaboration has a positive, large effect on argumentation competence after the intervention (Study 1, experimental condition).](prompt-elaboration-quality-large-effect-posttest.md) — related
+- [Students who elaborated on the prompts better had higher argumentation competence after the intervention (Study 1, experimental condition, η² = 0.24)](prompt-elaboration-quality-large-effect-posttest.md) — related

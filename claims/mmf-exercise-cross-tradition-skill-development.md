@@ -45,4 +45,3 @@ Authors' observational report from the MMED 2010 and 2011 clinics, where partici
 
 
 ## Related Claims
-- The 2010 and 2011 MMF outbreaks differed in R0, initial infectious count, and initial immunity, and epidemics burn out when the effective reproductive number falls below 1 — related

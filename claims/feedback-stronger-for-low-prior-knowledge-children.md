@@ -60,4 +60,4 @@ Moderator synthesis across 25 papers examining individual differences: "children
 - [Rank feedback did not produce the detrimental effects on low-ability students reported in some prior relative-rewarding studies](no-detrimental-effect-low-ability-students.md) — related
 - [Iconic representations of key information particularly help learners with low prior knowledge and younger learners](iconic-representations-low-prior-knowledge.md) — related
 - [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](expertise-reversal-prior-knowledge-simulation-support.md) — related
-- [Worked examples benefit low-prior-knowledge primary students more, supporting the expertise reversal effect](worked-examples-advantage-low-prior-knowledge-students.md) — related
+- [With worked examples, primary students with low prior knowledge gained more in evidence skills than those with high prior knowledge, but not in claim or reasoning skills](worked-examples-advantage-low-prior-knowledge-students.md) — related

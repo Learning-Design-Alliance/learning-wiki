@@ -45,5 +45,4 @@ A qualitative analysis of the surveyed textbook material found that several orig
 
 
 ## Related Claims
-- The PSSC 1962 edition contains the largest number of stroboscopic photos among surveyed physics textbooks — related
 - [Stroboscopic photos retain pedagogical value even though Tracker can automatically track motion and plot graphs](stroboscopic-photos-value-despite-automatic-tracking.md) — related

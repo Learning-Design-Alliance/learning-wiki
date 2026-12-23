@@ -17,7 +17,7 @@ sources:
 # Engineering design task combining digital modelling with physical validation of calculations
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A concrete STEM–PBL activity recipe in which students design a protective roof for a cone-shaped haystack: they build a digital 3D model in GeoGebra 3D, calculate the cone's volume and lateral surface area, estimate roofing material mass, and evaluate structural safety. The article reports that "By modifying key model parameters, including the height and diameter of the cone, students compared the effectiveness of alternative design solutions and identified the safest and most cost-effective option". Students then "constructed a physical paper model of the cone, covered it with roofing material, and experimentally verified the accuracy of their calculations".
@@ -44,8 +44,7 @@ A concrete STEM–PBL activity recipe in which students design a protective roof
 
 - [Grade 11 students taught with STEM–PBL achieved significantly higher mathematical literacy outcomes than students receiving conventional instruction](../claims/stem-pbl-higher-mathematical-literacy-grade-11.md) [+W]
 - [The greatest posttest improvements under STEM–PBL were in formulating mathematical problems and mathematical reasoning](../claims/stem-pbl-greatest-gains-formulating-reasoning.md) [+W]
-- [Most surveyed Grade 11 students preferred collaborative project-based learning and engineering-oriented activities](../claims/grade-11-students-prefer-collaborative-pbl.md) [+W]
-- [Students' understanding of geometry–STEM connections correlated positively with interest in engineering design projects (r = 0.73)](../claims/geometry-stem-understanding-correlates-engineering-interest.md) [+W]
+- [Students' self-rated understanding of geometry–STEM connections correlated positively with their stated interest in engineering design projects (r = 0.73)](../claims/geometry-stem-understanding-correlates-engineering-interest.md) [+W]
 
 ## Related Strategies
 

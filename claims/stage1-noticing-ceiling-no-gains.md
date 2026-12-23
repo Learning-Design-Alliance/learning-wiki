@@ -45,4 +45,4 @@ Stage I rmANOVAs in the three-group randomized quasi-experiment: neither effect 
 
 
 ## Related Claims
-- [Synthetic competence improved significantly in the annotation and text-only groups but not in the video-only group](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related
+- [Gains in synthetic competence did not differ significantly between annotation, video-only and text-only reflection, although only the annotation and text-only groups improved significantly on their own](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related

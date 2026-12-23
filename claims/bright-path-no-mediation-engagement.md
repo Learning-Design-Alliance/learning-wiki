@@ -65,4 +65,3 @@ In the bright-path PP-LGCM, the only significant association was intercept-to-in
 
 ## Related Claims
 - [In the dark path, exhaustion does not mediate the self-criticism–GPA relationship, but higher initial self-criticism links to higher initial exhaustion and lower GPA, and decreasing exhaustion links to rising GPA](dark-path-self-criticism-exhaustion-gpa.md) — related
-- Nationality and gender covariates predict engagement, self-criticism and exhaustion trajectories among medical Bachelor students — related

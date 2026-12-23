@@ -59,9 +59,7 @@ Independent-samples t test comparing GPA between good (PSQI ≤ 5) and poor (PSQ
 - [Students with good sleep quality scored higher on the most recent exam than students with poor sleep quality, but cumulative GPA did not differ between the groups](exam-grade-higher-good-sleep-quality-gpa-null.md) — reports the opposite
 - [In men with low academic performance, GPA is multivariately associated with admission exam test, self-motivation, neuroticism and having a romantic partner positively, and with having children and weekly physical activity hours negatively](men-gpa-multivariate-model-low-performers.md) — related
 - [Sleep satisfaction, sleep quality and alcohol consumption frequency show no association or tendency with GPA in low-performing university students of either sex](sleep-quality-no-gpa-association-low-performers.md) — reports the opposite
-- Performance metrics did not differ by sex, self-identified hobbies, or correlate with age, caffeine, or sleep — related
 - [Poor sleep duration predicts lower odds of higher academic performance among Native American college students, while PA does not](poor-sleep-lower-academic-performance-pa-null.md) — related
-- Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance — related
 - [Good sleepers obtain significantly higher average academic grades than poor sleepers among nursing students](good-sleepers-higher-grades-nursing-students.md) — a narrower finding that bears on this claim
 - [Not meeting age-based sleep recommendations is associated with lower GPA among university students](inadequate-sleep-lower-gpa-university-students.md) — related
 - [University students with poor sleep quality obtain lower academic scores than students with good sleep quality](poor-sleep-quality-lower-academic-scores.md) — related

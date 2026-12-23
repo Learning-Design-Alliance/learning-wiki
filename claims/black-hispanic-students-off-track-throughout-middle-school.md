@@ -50,11 +50,9 @@ Abstract contrast between named groups in the national longitudinal analysis: "h
 
 ## Related Claims
 - [Being male, Black, or Hispanic and changing schools predict lower odds of moving on-track; the reading findings are qualitatively similar](demographics-predict-moving-on-track.md) — related
-- Always on-track and always off-track students attend schools with systematically different demographic compositions — related
 - [Among students initially on-track, being male, Black, or Hispanic and attending higher-FRPL schools predict higher odds of falling off track in math](demographics-predict-falling-off-track.md) — related
 - [Among students starting 6th grade on track, being male, Black, Hispanic, or attending a higher low-income school is associated with falling off track](falling-off-track-predictors-on-track-6th-graders.md) — related
 - [Large-scale longitudinal study measures middle school academic trajectories relative to college readiness benchmarks for more than 360,000 US students](college-readiness-trajectories-360k-students.md) — a broader claim this one bears on
 - [Black and Hispanic students attained postsecondary readiness and success outcomes at substantially lower rates than White students](black-hispanic-lower-postsecondary-outcomes.md) — related
 - [Middle school on-track status for college readiness is stable for most students across grades 6 to 8](middle-school-on-track-status-stable.md) — related
 - [Racial achievement gaps persist among California middle and high school students, with Asian and White students reporting higher academic achievement than African American, American Indian, and Hispanic students](california-racial-achievement-gap-persists.md) — related
-- Student-level and school-level demographic characteristics significantly predict middle school academic trajectories toward college readiness — related

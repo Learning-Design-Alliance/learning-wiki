@@ -48,8 +48,6 @@ Earlier Consortium survey research on CHSRI schools, cited in the report's intro
 ## Related Claims
 - [Chicago charter high school teachers report leadership perceptions similar to non-charter peers but higher trust and collective responsibility among colleagues, and their schools differ most in future preparation: more promotion/graduation requirements, innovative instruction, and college-going emphasis](cps-charter-organizational-capacity-differences.md) — related
 - [Over two decades, Chicago teachers reported increasing program coherence and higher trust in their principals](teacher-reports-coherence-trust-increased.md) — related
-- Teachers are more likely to stay in schools where they perceive colleagues as collaborators, feel influence over their work environment, and trust their principal as an instructional leader — related
-- Relational trust appears to materialize in schools regardless of vast differences in environments — related
 - [CHSRI students graduated at significantly higher four-year rates than similar students, with differences of 7 to more than 9 percentage points across cohorts](chsri-higher-four-year-graduation-rates.md) — related
 - [Elementary LAUNCH principals' schools rated significantly lower on 5 of 12 measures compared to schools led by non-program principals](launch-elementary-schools-rated-lower.md) — related
 - [CHSRI freshman on-track rates were typically higher than similar students' but the difference was not statistically significant and converged by 2007-08](chsri-on-track-rates-converged.md) — related
@@ -63,5 +61,4 @@ Earlier Consortium survey research on CHSRI schools, cited in the report's intro
 - [In schools characterized by high relational trust, educators were more likely to experiment with new practices and work together with parents to advance improvements](high-relational-trust-educators-experiment-and-partner-with-parents.md) — related
 - [Student reports of instruction were generally similar across school types, with juniors in small schools reporting higher academic press and support](chsri-student-experiences-academic-press-support.md) — related
 - [Schools small by design showed significantly higher teacher influence and all four professional capacity measures](small-by-design-schools-higher-teacher-influence-and-capacity.md) — related
-- Teachers valued Lesson Study as professional development and reported changes to their practice despite null pupil outcomes — related
 - [TTI had no statistically significant impacts on school climate, collaboration, or how students were assigned to teachers](tti-no-significant-impacts-collaboration-student-assignment.md) — related

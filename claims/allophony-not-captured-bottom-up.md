@@ -45,7 +45,6 @@ ABX comparison of the three Mandarin allophones of /i/ (i, ɹ̩, ɻ̩) against v
 
 
 ## Related Claims
-- On the general ABX test over all phone pairs, models discriminate exposed-language phones significantly better than foreign-language phones — related
 - [Autoencoders trained on context-free acoustic input develop phone clustering well above chance in both native and foreign evaluation conditions](autoencoder-clustering-above-baseline-both-languages.md) — related
 - [Unsupervised clustering on realistic speech converges on short context-sensitive acoustic clusters rather than phonemes](clustering-speech-converges-acoustic-clusters-not-phonemes.md) — related
 - [On specific minimal phonetic contrasts, models show no significant exposed-vs-foreign difference regardless of the contrast's distribution in the training language](minimal-contrasts-no-native-advantage.md) — related

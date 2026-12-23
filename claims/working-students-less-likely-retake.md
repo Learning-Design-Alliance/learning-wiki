@@ -51,6 +51,5 @@ Logistic regression results for Course 2 (n = 614 analyzed students) show that "
 - [Students who scored higher on first attempts were less likely to retake exams, and participation differed by social identity and by whether retakes were offered outside of class time](retake-participation-demographic-differences.md) — related
 - [Racial/ethnic and socioeconomic score disparities increased from before to after optional exam retakes in one group with no comparison group; differences in participation were also reported](retakes-exacerbate-score-disparities.md) — related
 - [Optional exam retakes significantly improved student exam scores in all three courses](retakes-improve-scores.md) — related
-- Students overwhelmingly liked optional exam retakes and perceived them as helping their learning, with most retakers reporting substantial study effort — related
 - [Pell-eligible, Black, Latinx, International students, and students working jobs received lower scores on first exam attempts than reference groups](first-attempt-score-disparities.md) — related
 - [Retesting does not reduce White–Black subgroup differences even with repeated exposure](retesting-does-not-reduce-subgroup-differences.md) — related

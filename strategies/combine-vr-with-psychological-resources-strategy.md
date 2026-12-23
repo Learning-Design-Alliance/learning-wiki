@@ -16,7 +16,7 @@ sources:
 # Combine immersive VR technology with development of participants' psychological resources when training for high-stress decision-making
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's findings support designing high-stress training so that immersive VR practice is paired with attention to learners' individual psychological resources. The authors state that "la combinación de tecnologías inmersivas y los recursos psicológicos de los participantes contribuyó a la formación de estrategias cognitivas más eficaces". Resilience and emotional self-regulation were among the strongest predictors of effectiveness, so training should address these resources alongside the immersive scenarios themselves.
@@ -39,9 +39,8 @@ The article's findings support designing high-stress training so that immersive 
 
 ## Claims
 
-- [Combining immersive VR technology with participants' psychological resources fostered more effective cognitive strategies for situation analysis](../claims/vr-plus-psychological-resources-cognitive-strategies.md) [+W]
-- [VR use intensity, psychological resilience, and emotional self-regulation are the strongest predictors of VR training effectiveness](../claims/vr-training-effectiveness-regression-predictors.md) [+W]
-- [VR-based training produces better decision-making outcomes than traditional scenario training in high-stress occupations](../claims/vr-training-outperforms-scenario-training-decision-skills.md) [+M]
+- [VR training intensity, psychological resilience, and emotional self-regulation were the strongest predictors of decision-making effectiveness in high-stress training scenarios](../claims/vr-training-effectiveness-regression-predictors.md) [+W]
+- [Trainees for high-stress occupations who trained in VR were rated higher on decision-making in scenarios than those given traditional scenario training](../claims/vr-training-outperforms-scenario-training-decision-skills.md) [+M]
 
 ## Related Strategies
 

@@ -43,6 +43,5 @@ ANCOVA group-by-time interaction for promotion of academic competencies [F (1.29
 
 
 ## Related Claims
-- [The cognitive component of attitudes toward inclusion increased significantly in all three groups, with the increase in IG 2 significantly higher than in IG 1 after controlling for pre-test differences](ig2-cognition-attitude-increase-exceeds-ig1.md) — related
-- [At pre-measurement the three groups already differed significantly on all attitude subscales and on self-efficacy, with IG 2 highest](pre-measurement-group-differences-attitudes.md) — related
+- [The cognitive component of attitudes toward inclusion rose in all three groups; the rise in IG 2 was larger than in IG 1 but did not differ from the control group's](ig2-cognition-attitude-increase-exceeds-ig1.md) — related
 - [Willingness to teach inclusively increased significantly only in IG 2, and its increase was significantly higher than in IG 1](willingness-teach-inclusively-increased-only-ig2.md) — related

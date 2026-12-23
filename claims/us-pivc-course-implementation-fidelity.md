@@ -46,10 +46,8 @@ Implementation-domain evaluation combining participant survey responses with obj
 
 ## Related Claims
 - [Final-year medical students achieve a 98% pass rate on an objective US-PIVC competency assessment after a structured simulation course, with 84% completing all procedural aspects in full.](us-pivc-course-98-percent-objective-pass-rate.md) — related
-- Implementation fidelity and global instructional quality were high across the intervention's instructional components — related
 - [Teachers implemented Preschool PATHS with high fidelity and positive engagement in the trial](paths-preschool-high-implementation-fidelity.md) — related
 - [Nearly all teachers implemented the TEC Summer Learning Program as planned despite wide variation in program conditions](tec-summer-high-fidelity-despite-variation.md) — related
 - [Personalized Learning Effects Vary With Fidelity](personalized-learning-effects-vary-with-fidelity.md) — related
 - [Program activities were delivered as intended 80% of the time, but key messages were omitted in 40% of observed sessions](hl-fidelity-key-messages-suboptimal.md) — reports the opposite
-- Exposure fidelity was achieved (all six 90-minute sessions delivered) and program differentiation showed no duplication of regular curriculum content — related
 - [First-year medical students who participated in supplemental high-fidelity simulation scored higher on the global cardio-pulmonary curriculum test than lecture-only peers](sbe-higher-global-cardiopulmonary-test-scores.md) — related

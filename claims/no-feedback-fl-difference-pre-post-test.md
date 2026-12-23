@@ -64,6 +64,6 @@ Post-test Mann–Whitney U comparison between the Feedback FL and Non-feedback F
 
 
 ## Related Claims
-- [Flipped learning produced significant pre-to-post gains in perceived competence in both the Feedback FL and Non-feedback FL groups](fl-significant-perceived-competence-gains-both-groups.md) — related
-- [Flipped learning produced significant pre-to-post gains in resilience in both the Feedback FL and Non-feedback FL groups](fl-significant-resilience-gains-both-groups.md) — related
+- [Self-rated competence was higher after a flipped-learning course than before it, with or without teacher feedback](fl-significant-perceived-competence-gains-both-groups.md) — related
+- [Self-reported resilience was higher after a flipped-learning course than before it, with or without teacher feedback](fl-significant-resilience-gains-both-groups.md) — related
 - [No Time × Treatment interaction effect on resilience or perceived competence in flipped learning with versus without teacher feedback](no-time-treatment-interaction-fl-soft-skills.md) — related

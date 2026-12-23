@@ -59,7 +59,6 @@ A correlational study reviewed by the article showed that "measures of working m
 - [The central executive component of working memory is the most important domain-general predictor of later-grade mathematics achievement](central-executive-top-domain-general-predictor.md) — related
 - [Beyond prior achievement, predictor groups (IQ, grades, motivation and emotion, cognitive strategies, classroom/home environments, demographics) show smaller yet consistent contributions to predicting math achievement over time](predictor-groups-smaller-consistent-contributions-math.md) — related
 - [Pre-intervention executive function correlates with information integration, but not value assessment or belief assessment](pre-intervention-set-shifting-correlates-information-integration.md) — related
-- Cognitive outcomes are more consistently assessed than academic outcomes, and the cognitive-to-academic link is rarely tested within the same design — related
 - [Neither inhibitory/attentional control nor delay aversion predicts early academic skills in preschoolers](inhibition-delay-aversion-no-academic-prediction.md) — related
 - [Neither the SEMLA nor the DIL intervention produced measurable effects on preschool children's language, communication, executive functions, socioemotional comprehension, or early math skills](semla-dil-preschool-intervention-null-effects.md) — related
 - [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related

@@ -51,7 +51,6 @@ In the Discussion, the authors state "the change in tools that caused the most d
 - [The authors argue formative feedback is critical for making student behaviour 'seen' in asynchronous online learning where the teacher is not physically present](feedback-makes-behaviour-seen-asynchronous.md) — related
 - [Creating community and interacting with students online required deliberate, planned effort unlike spontaneous face-to-face co-presence](online-community-requires-conscious-effort.md) — related
 - [SCMD activity systems exhibit three categories of rules and four types of participant roles](scmd-rules-and-division-of-labor.md) — related
-- Cultural mediation has four implications, including that artifacts fundamentally transform mental functioning and the mind is distributed in artifacts — a broader claim this one bears on
 - [Teachers used Forms to support social-emotional learning through daily well-being check-ins and anonymous voice](forms-sel-checkins-anonymity.md) — related
 - [Moderation of synchronous computer-mediated interaction differs from face-to-face or asynchronous moderation](moderation-synchronous-cmc-differs-from-other-modes.md) — related
 - [Engaging whole-class teaching used simple communication, concrete and visual aids, and simple interactive activities](engaging-teaching-simple-concrete-interactive.md) — related

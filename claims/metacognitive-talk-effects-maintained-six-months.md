@@ -43,7 +43,7 @@ The article's highlights state, for the RCT with 43 parent–toddler dyads, that
 > "Both effects are maintained at 6-month follow-up."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied

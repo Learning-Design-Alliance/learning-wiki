@@ -45,7 +45,6 @@ Multiple linear regression for each primary outcome with pre-test score, group, 
 
 
 ## Related Claims
-- Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level — related
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
 - [The formulation of claims and counter-arguments during group work each predicted delayed content knowledge scores, while arguments and argumentative questions did not](claims-counterarguments-predict-delayed-dck.md) — related
 - [The triadic programme is associated with higher adjusted post-test scores on mathematical fluency, calculation and mathematical competence than traditional instruction on the same content](triadic-programme-higher-primary-math-outcomes.md) — related

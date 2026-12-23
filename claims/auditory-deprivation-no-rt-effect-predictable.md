@@ -45,4 +45,3 @@ Null result from Part A's paired-samples t-test on reaction time (Table 1 report
 ## Related Claims
 - [Auditory deprivation significantly reduces badminton players' stroke scores in a predictable-shot context](auditory-deprivation-lowers-stroke-score-predictable.md) — related
 - [Auditory deprivation significantly increases badminton players' failure rates when returning smashes](auditory-deprivation-raises-failure-rate.md) — related
-- Visual reaction time differed across BMI groups, with normal-weight students faster than underweight students, while auditory reaction time showed no effect — related

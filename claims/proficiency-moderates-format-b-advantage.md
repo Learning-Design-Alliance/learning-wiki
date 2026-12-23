@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers"
-description: "Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers"
+title: "Format B readers had higher median scores than Format A readers at low, mid and high proficiency; the authors call the high-proficiency difference non-significant although its p-value was .013"
+description: "Format B readers had higher median scores than Format A readers at low, mid and high proficiency; the authors call the high-proficiency difference non-significant although its p-value was .013"
 id: proficiency-moderates-format-b-advantage
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers
+# Format B readers had higher median scores than Format A readers at low, mid and high proficiency; the authors call the high-proficiency difference non-significant although its p-value was .013
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2`
@@ -33,7 +33,7 @@ sources:
 
 ## Subclaims
 `q2 i?` For low and mid reading proficiency participants, Format B yielded significantly higher median scores than Format A. [→ Fahmi A 2024](#fahmi-a-2024)
-`q2 i?` For high proficiency participants, Format B's higher median over Format A was not statistically significant. [→ Fahmi A 2024 (2)](#fahmi-a-2024-2)
+`q2 i?` For high proficiency participants, the authors report Format B's higher median over Format A (58.00 vs 56.00) as not statistically significant, although the printed p-value is .013. [→ Fahmi A 2024 (2)](#fahmi-a-2024-2)
 
 ## Evidence
 
@@ -53,12 +53,12 @@ Fahmi A, Mukminatien N, Ginting D, Kusumaningrum SR (2024) The impact of flippin
 
 `q2 · i?` · `causal · r1`
 
-Mann-Whitney comparison of the high proficiency subgroup in the same quasi-experiment: Format B's higher median was "not statistically significant (P-value = .013)" at the 95.77% confidence level.
+Mann-Whitney comparison of the high proficiency subgroup in the same quasi-experiment: Format B's higher median was "not statistically significant (P-value = .013)" at the 95.77% confidence level. A p-value of .013 is below the .05 threshold the article uses elsewhere, and only 9 students were at this level, so this does not show that the advantage disappears for strong readers.
 
 > "However, for high proficiency, while Format B (58.00) has a higher median than Format A (56.00), the difference is not statistically significant (P-value = .013) at the 95.77% confidence level."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 4 and 5 give N = 58 for Format A and N = 58 for Format B (20, 29 and 9 per level in each), but only 58 students took part, 30 in one format and 28 in the other; and p = .013 is called non-significant.
 
 ## Related Claims
 - [Format B Online Prereading Outperformed Format A](format-b-online-prereading-outperformed-format-a.md)

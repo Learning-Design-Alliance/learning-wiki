@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped learning produced significant pre-to-post gains in perceived competence in both the Feedback FL and Non-feedback FL groups
-description: Flipped learning produced significant pre-to-post gains in perceived competence in both the Feedback FL and Non-feedback FL groups
+title: "Self-rated competence was higher after a flipped-learning course than before it, with or without teacher feedback"
+description: "Self-rated competence was higher after a flipped-learning course than before it, with or without teacher feedback"
 id: fl-significant-perceived-competence-gains-both-groups
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Flipped learning produced significant pre-to-post gains in perceived competence in both the Feedback FL and Non-feedback FL groups
+# Self-rated competence was higher after a flipped-learning course than before it, with or without teacher feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` The Non-feedback FL group improved significantly in perceived competence from pre-test to post-test (ES = 0.44). [→ Sanchez-Gil-Machín 2025](#sanchez-gil-machin-2025)
-`q2 i2` The Feedback FL group improved significantly in perceived competence from pre-test to post-test (ES = 0.55). [→ Sanchez-Gil-Machín 2025 (2)](#sanchez-gil-machin-2025-2)
+`q2 i2` The Non-feedback FL group's self-rated competence rose significantly from pre-test to post-test (ES = 0.44); there was no group taught without flipped learning. [→ Sanchez-Gil-Machín 2025](#sanchez-gil-machin-2025)
+`q2 i2` The Feedback FL group's self-rated competence rose significantly from pre-test to post-test (ES = 0.55); there was no group taught without flipped learning. [→ Sanchez-Gil-Machín 2025 (2)](#sanchez-gil-machin-2025-2)
 
 ## Evidence
 
@@ -64,6 +64,6 @@ Wilcoxon intra-group comparison for the Feedback FL group: significant improveme
 
 
 ## Related Claims
-- [Flipped learning produced significant pre-to-post gains in resilience in both the Feedback FL and Non-feedback FL groups](fl-significant-resilience-gains-both-groups.md) — related
+- [Self-reported resilience was higher after a flipped-learning course than before it, with or without teacher feedback](fl-significant-resilience-gains-both-groups.md) — related
 - [No statistically significant differences between the Feedback FL and Non-feedback FL groups at pre-test or post-test in resilience or perceived competence](no-feedback-fl-difference-pre-post-test.md) — related
 - [No Time × Treatment interaction effect on resilience or perceived competence in flipped learning with versus without teacher feedback](no-time-treatment-interaction-fl-soft-skills.md) — related

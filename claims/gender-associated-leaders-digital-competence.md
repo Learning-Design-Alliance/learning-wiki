@@ -49,7 +49,6 @@ Narrative synthesis of cross-sectional studies included in the review; the Adata
 
 ## Related Claims
 - [Higher education level is significantly associated with leaders' ICT use and informatics competencies](education-level-associated-informatics-competencies.md) — related
-- Healthcare leaders' experiences with digital competence fall into five main categories identified by qualitative synthesis — related
 - [Female students reported significantly lower initial self-efficacy for quantitative biology problems than male students, with small effect sizes](female-students-lower-initial-quantitative-self-efficacy.md) — related
 - [Male secondary students report higher self-efficacy than female students after learning from video modeling examples, without higher performance](male-students-higher-self-efficacy-video-modeling.md) — related
 - [Male students report significantly higher overall technological self-efficacy than female students (p = 0.001)](overall-gender-gap-technological-confidence.md) — related

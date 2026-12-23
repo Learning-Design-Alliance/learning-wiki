@@ -67,4 +67,3 @@ Third-year Spearman correlations show "only between perceived knowledge and atti
 
 ## Related Claims
 - [Third-year rehabilitation students reported higher perceived knowledge but lower motivation than first-year students](third-year-higher-knowledge-lower-motivation.md) — related
-- Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group — related

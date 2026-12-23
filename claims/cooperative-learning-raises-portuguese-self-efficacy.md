@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese"
-description: "Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese"
+title: "6th graders' self-reported self-efficacy in Portuguese rose significantly from pre-test to post-test in a class taught creative writing with cooperative learning"
+description: "6th graders' self-reported self-efficacy in Portuguese rose significantly from pre-test to post-test in a class taught creative writing with cooperative learning"
 id: cooperative-learning-raises-portuguese-self-efficacy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Cooperative learning significantly increased 6th graders' self-efficacy in Portuguese
+# 6th graders' self-reported self-efficacy in Portuguese rose significantly from pre-test to post-test in a class taught creative writing with cooperative learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

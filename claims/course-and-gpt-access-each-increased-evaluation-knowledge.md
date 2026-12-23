@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Both course access and GPT access produced significantly larger pre-to-post knowledge gains than no access in a randomized 2x2 factorial pilot. [→ Lendel Kade Narine and John M. Diaz 2026](#lendel-kade-narine-and-john-m-diaz-2026)
+`q3 i3` Course access (partial η² = 0.23) and, with a smaller effect, GPT access (partial η² = 0.07) each produced significantly larger pre-to-post knowledge gains than no access in a randomized 2x2 factorial pilot. [→ Lendel Kade Narine and John M. Diaz 2026](#lendel-kade-narine-and-john-m-diaz-2026)
 
 ## Evidence
 

@@ -57,7 +57,7 @@ Motivation questionnaire (interest, enjoyment, effort, competence, etc.) compare
 > "Each of the 9 items of the questionnaire were compared between the cumulative and delayed feedback conditions using a Wilcoxon signed-rank test. No significant effect of condition was found in any of the items"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: r = -1.12 for the instruction comparison, and F(1,12) = 0.13 with p = 0.27 and partial eta squared = 0.10 for feedback timing (that p and eta squared fit F of about 1.3).
 
 ## Related Claims
 - [Brain injury type and location do not affect task performance or appreciation ratings of the serious game](no-brain-injury-type-location-effects-usability.md) — related

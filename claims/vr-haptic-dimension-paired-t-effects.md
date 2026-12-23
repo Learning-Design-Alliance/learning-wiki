@@ -45,10 +45,9 @@ Paired t-test and effect-size analysis (Table 3) for the 50-student single-group
 
 
 ## Related Claims
-- [The educational content dimension reached the highest posttest scores among the four software-evaluation dimensions, while the authors note haptic feedback does not directly support content-related judgments](educational-content-highest-dimension.md) — possibly the same claim (merge candidate)
 - [In a small-group CME context, problem-based learning produced significant pre- to post-intervention gains in all three dimensions of clinical competence (cognitive, habitual behavioral, affective)](pbl-significant-gains-all-three-cc-dimensions.md) — related
 - [Operating room nurses' total MDRPI knowledge scores rose from pre-test to post-test after hybrid PBL–simulation training in one uncontrolled pre-post study (Cohen's dz = 2.231)](pbl-simulation-training-increased-or-nurse-mdrpi-knowledge.md) — related
 - [Knowledge scores rose significantly from 5.63/15 at baseline to 7.07/15 at post-program among physiotherapy students in a 10-week online ethics program, in a single-group pre-post study with no comparison group (dz = 0.81)](knowledge-scores-increase-online-ethics-program-physiotherapy.md) — related
-- [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks, with larger gains and larger decline in the VR group](within-group-score-trajectories-fidic-vr-traditional.md) — related
+- [Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks; the larger gain and larger decline in the VR group were descriptive only, as the interaction was not significant](within-group-score-trajectories-fidic-vr-traditional.md) — related
 - [A co-taught session with case-based learning and peer role-play is associated with a large immediate self-reported increase in fourth-year medical students' understanding of medical social workers' roles](cotught-session-large-immediate-self-reported-msw-role-understanding-gain.md) — related
 - [VSP training improved Content (task-completeness) items far more than Process (sustained-empathy) items (dz = 1.84 vs dz = 0.63)](content-process-divergence-vsp-segue.md) — related

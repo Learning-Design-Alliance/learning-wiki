@@ -40,7 +40,7 @@ Meta-analytic sub-study of 15 quantitative studies; only one study (ID15, speaki
 > "a standardized mean diﬀerence (Hedges g = 2.13) was calculated, indicating a very large improvement associated with TikTok-based speaking tasks."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself: it reports a pre/post Wilcoxon gain in emotional-intelligence clarity from a one-time survey, and counts twelve studies with significant gains although its tables show seven of 15 are surveys or audits with no change scores.
 
 ## Related Claims
 - [Students taught with a structured AI-supported writing workflow rated their own digital critical thinking and AI literacy much higher at posttest than traditionally taught students](structured-ai-workflow-dcts-gains-efl.md) — related

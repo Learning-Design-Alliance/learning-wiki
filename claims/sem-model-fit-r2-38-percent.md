@@ -47,9 +47,7 @@ Fit evaluation of the full structural model in the 398-respondent dataset; the a
 ## Related Claims
 - [Growth mindset is positively associated with academic performance among Chinese female art majors (direct effect 0.25, p < .001)](growth-mindset-positive-direct-effect-female-art-majors.md) — related
 - [Self-efficacy partially mediates the relationship between externally oriented thinking and clinical communication competence](self-efficacy-partial-mediator-eot-communication.md) — related
-- Six predictor constructs jointly explain 44.0% of the variance in ethical GenAI use among university students, with all structural paths positive and significant — related
 - [The structural model explains about half the variance in critical thinking and technical problem-solving and about a third in metacognitive self-regulation](sem-variance-explained-outcomes.md) — related
-- The models' moderate R² (about 0.38) indicates substantial unexplained variance in academic performance, attributed to absent psychosocial, behavioral and contextual factors — possibly the same claim (merge candidate)
 - [Social support explains 14% of variance in self-efficacy and, with self-efficacy, 26% in learning engagement; the full model explains 47% of variance in academic performance](variance-explained-structural-model-social-support.md) — related
 - [The mediation models fit well and explain 22% of variance in extra training and 37% in academic performance](mediation-model-fit-variance.md) — related
 - [The supervisory-styles model explains 26% of variance in trainee doctors' talent development](model-explains-26-percent-variance-talent-development.md) — related

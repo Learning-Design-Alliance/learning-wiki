@@ -66,4 +66,3 @@ Four-year descriptive mobility analysis (2015–16 to 2018–19) of enrollment r
 
 ## Related Claims
 - [Each within-year school move is associated with lower CAASPP achievement among students in foster care](school-mobility-associated-lower-achievement.md) — related
-- School stability for students in foster care improved from 62 percent to 66 percent but remained far below the roughly 90 percent rate of other groups — related

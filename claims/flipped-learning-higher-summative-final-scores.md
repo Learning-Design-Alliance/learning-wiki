@@ -47,4 +47,4 @@ Quasi-experimental comparison of two class sections (EG N = 81 flipped; CG N = 7
 ## Related Claims
 - [Second-year nursing students taught with blended learning combined with a flipped classroom design achieved significantly higher course grades than students taught by traditional teacher-centred learning](blended-flipped-learning-higher-nursing-course-grades.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher regular academic grades in pediatric dentistry than traditional instruction](boppps-flipped-higher-regular-grades-pediatric-dentistry.md) — related
-- [Flipped learning students rated significantly higher than lecture-centered peers on all six learning-performance sub-dimensions across Bloom's three domains](flipped-learning-significant-all-six-subdimensions.md) — related
+- [Flipped learning students rated their own learning performance significantly higher than lecture-centered peers did on all six questionnaire sub-dimensions](flipped-learning-significant-all-six-subdimensions.md) — related

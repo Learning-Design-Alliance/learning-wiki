@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "People solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, a process qualitatively different from ACME's parallel constraint satisfaction"
-description: "People solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, a process qualitatively different from ACME's parallel constraint satisfaction"
+title: "People appear to solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, unlike ACME's parallel constraint satisfaction"
+description: "People appear to solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, unlike ACME's parallel constraint satisfaction"
 id: humans-re-represent-unnatural-analogies-serially
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# People solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, a process qualitatively different from ACME's parallel constraint satisfaction
+# People appear to solve semantically empty unnatural analogies by consciously re-representing the analogs and serially testing correspondences, unlike ACME's parallel constraint satisfaction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
 > **Currency** · newest study 1997 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the unnatural boys-dogs analogy, people succeed by consciously re-representing the analogs and explicitly stepping through possible correspondences, unlike ACME, which finds all mappings in parallel. [→ Hummel and & Holyoak 1997](#hummel-and-holyoak-1997)
+`q2 i?` On the unnatural boys-dogs analogy, informal observation suggests that people succeed by consciously re-representing the analogs and explicitly stepping through possible correspondences, unlike ACME, which finds all mappings in parallel. [→ Hummel and & Holyoak 1997](#hummel-and-holyoak-1997)
 
 ## Evidence
 

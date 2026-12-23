@@ -69,7 +69,6 @@ Limitation reported in the Discussion: the reaction-time effect did not extend t
 ## Related Claims
 - [Seven nonacademic variables are selected as predictors of GMKT performance from 98 candidate nonacademic factors in Chinese medical students](seven-nonacademic-predictors-gmkt.md) — related
 - [Faster reaction time on the 2-back working memory task is associated with better GPA](faster-2back-reaction-time-better-gpa.md) — related
-- With increasing n-back task difficulty, reaction times increase and accuracy decreases — a broader claim this one bears on
 - [Reaction times and accuracy in n-back tasks have dissociable correlates and should not be interpreted interchangeably](nback-rt-accuracy-dissociable.md) — a broader claim this one bears on
 - [Body mass index shows a direct negative effect on GMKT performance in Chinese medical students](bmi-direct-negative-gmkt.md) — related
 - [Psychological and personality features (state anxiety, conscientiousness, openness) indirectly affect GMKT performance via BMI, with no significant direct effect](psych-personality-indirect-via-bmi.md) — related

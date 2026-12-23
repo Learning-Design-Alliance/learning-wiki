@@ -46,7 +46,6 @@ The review's synthesis across its categorization tables (Tables 6–8) of the 51
 
 ## Related Claims
 - [Points, leaderboards, and badges were the most commonly implemented motivational affordances among ten affordance categories identified in the reviewed studies](points-leaderboards-badges-most-common-affordances.md) — related
-- [Points, competition, leaderboards/rankings and badges are the most commonly used game elements in educational gamified learning strategies](gamification-most-used-elements-points-competition-leaderboards-badges.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — related
 - [Using all game elements (points + badges + challenges) produced significantly higher learning performance than no gamification, but the isolated-element groups did not outperform control](gamification-all-elements-learning-performance-gain.md) — related
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related

@@ -66,11 +66,9 @@ Self-reported 2025 CSAC survey data (Figure 7) show "over 7 in 10 (71%) identifi
 ## Related Claims
 - [GSTG recipients report teaching in high-need schools and shortage subjects, with most intending to stay after their service obligation](gstg-recipients-high-need-schools-subjects.md) — related
 - [The GSTG supported over 28,600 aspiring educators in its first 5 years, reaching 45% of California's new teacher candidates in 2023–24](gstg-supported-28600-aspiring-educators.md) — related
-- The GSTG likely contributed to a 23% increase in California-prepared preliminary teaching credentials between 2022–23 and 2023–24 — related
 - [The 2024 reduction of the maximum GSTG award from $20,000 to $10,000 left recipients with more unmet need, greater loan reliance, and more work during preparation](gstg-reduced-award-lessens-impact.md) — related
 - [Teacher shortages disproportionately impact students in priority and highest-need California schools, which have fewer fully credentialed and more inexperienced teachers](california-shortages-disproportionately-impact-priority-schools.md) — related
 - [Golden State Teacher Grant recipients reported the scholarship made teaching financially feasible and led them to plan longer stays in high-need schools](gstg-made-teaching-financially-feasible.md) — related
 - [National Board Certification candidates more than tripled after the 2022 incentive program began, with a fourfold jump in high-need schools from 415 to 1,764](nbct-incentive-quadrupled-high-need-candidates.md) — related
 - [Nearly 4 in 5 GSTG teacher candidate recipients were income-eligible for the federal Pell Grant, far above the statewide undergraduate rate](gstg-recipients-pell-eligible-financial-need.md) — related
-- The American Mock WHO simulation reported 90%–98% participant approval and perceived career influence — related
 - [Junior doctor tutors reported strong likelihood to make teaching a major part of their future careers, and attributed this aspiration partly to their NPMT experience](near-peer-tutoring-future-teaching-aspirations.md) — related

@@ -64,6 +64,6 @@ Hypothesis test in Table 2: H2 was rejected with F=6.782, p<0.040, so demographi
 
 
 ## Related Claims
-- [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [Exploratory subgroup and correlation analyses show mostly no significant differences in benefit or experience scores by child and family characteristics](aac-perceptions-null-subgroup-associations.md) — related
 - [Background variables (need for cognition, test anxiety, mindset, puzzle experience) showed no consistent moderating patterns across the three experiments](background-moderators-no-consistent-patterns.md) — related

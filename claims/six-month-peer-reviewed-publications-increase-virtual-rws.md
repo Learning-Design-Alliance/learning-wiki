@@ -42,7 +42,7 @@ The same 166-responder follow-up survey compared publication counts before and a
 > "In comparison to 14 (8.4%) partici- pants with peer-reviewed publications before the RWs, 26 (15.8%) students reported having peer-reviewed publi- cations 6 months after RWs (p = 0.043)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [Research involvement rose from 40.4% to 62.8% in the six months after the virtual research workshop series](six-month-research-involvement-increase-after-virtual-rws.md) — related

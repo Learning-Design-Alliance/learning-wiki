@@ -47,4 +47,4 @@ Eye-tracking study of 59 higher education students reading two peers' feedback o
 ## Related Claims
 - [Dwell time on the essay correlates positively with the quality of revised essays as assessed by professors](dwell-time-on-essay-correlates-with-revision-quality.md) — related
 - [Students who did not report the discrepancy in peer feedback showed longer first-pass reading times](non-reporters-longer-first-pass-reading-times.md) — related
-- [Perceived discrepancy between actual teaching performance and goals motivates teachers to change their teaching](performance-goal-discrepancy-motivates-teacher-change.md) — a broader claim this one bears on
+- [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](performance-goal-discrepancy-motivates-teacher-change.md) — a broader claim this one bears on

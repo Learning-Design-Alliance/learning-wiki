@@ -1,7 +1,7 @@
 ---
 type: claim
-title: SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving
-description: SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving
+title: "In students' self-ratings, critical thinking, problem-solving, logical reasoning and creativity were positively related in a structural equation model"
+description: "In students' self-ratings, critical thinking, problem-solving, logical reasoning and creativity were positively related in a structural equation model"
 id: sem-paths-among-cognitive-skills-pbl
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: "?"
 ---
 
-# SEM showed significant positive interrelationships among the five cognitive skills, including a positive effect of creativity on problem-solving
+# In students' self-ratings, critical thinking, problem-solving, logical reasoning and creativity were positively related in a structural equation model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Structural equation modeling demonstrated significant positive relationships between critical thinking and problem-solving, critical thinking and logical reasoning, logical reasoning and problem-solving, and logical reasoning and creativity, with creativity also exhibiting a significant positive effect on problem-solving. [→ Tursynkulova E 2023](#tursynkulova-e-2023)
+`q2 i?` Structural equation modeling of students' self-ratings found significant positive relationships between critical thinking and problem-solving, critical thinking and logical reasoning, logical reasoning and problem-solving, and logical reasoning and creativity, with creativity also positively related to problem-solving; these are cross-sectional associations. [→ Tursynkulova E 2023](#tursynkulova-e-2023)
 
 ## Evidence
 
@@ -35,12 +35,12 @@ Tursynkulova E, Madiyarov N, Sultanbek T and Duysebayeva P (2023) The effect of 
 
 `q2 · i?` · `causal · r?`
 
-Structural equation modeling (SmartPLS 4.x) of interrelationships among the five cognitive skills; the abstract reports "significant positive relationships" among critical thinking, problem-solving, logical reasoning, and creativity, with creativity also showing a significant positive effect on problem-solving.
+Structural equation modeling (SmartPLS 4.x) of interrelationships among the five cognitive skills; the abstract reports "significant positive relationships" among critical thinking, problem-solving, logical reasoning, and creativity, with creativity also positively related to problem-solving (β = 0.322, p = 0.019). The data are one round of self-ratings, so the paths do not show cause.
 
 > "the analysis demonstrated significant positive relationships, particularly between critical thinking and problem-solving, critical thinking and logical reasoning, logical reasoning and problem-solving, and logical reasoning and creativity. Notably, creativity also exhibited a significant positive effect on problem-solving."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: with 49 experimental and 53 control students, the printed means and SDs give t of about 2.7 (critical thinking), 5.1 (problem-solving), 7.1 (creativity) and 6.4 (decision-making), not the printed 1.52, 2.86, 4.23 and 1.67; the 'non-significant' decision-making and critical-thinking results would be significant.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
@@ -51,4 +51,3 @@ Structural equation modeling (SmartPLS 4.x) of interrelationships among the five
 - [AI task scaffolding is positively associated with critical thinking and technical problem-solving among AI-using university students](ai-task-scaffolding-positive-higher-order-outcomes.md) — related
 - [In the SEM, GenAI dependence is positively associated with critical thinking (β = 0.492), human–AI collaboration quality (β = 0.538), and research creativity (β = 0.064), with satisfactory model fit](sem-genai-dependence-positive-paths-creativity.md) — related
 - [Cognitive offloading tendency is negatively associated with critical thinking, technical problem-solving, and metacognitive self-regulation](cognitive-offloading-negative-higher-order-outcomes.md) — related
-- PLS-SEM shows positive relationships among assistive tools, accessibility, educational game effectiveness, and learning achievement — related

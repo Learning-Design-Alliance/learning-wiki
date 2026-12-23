@@ -48,6 +48,6 @@ Focus group direct observation and feedback theme; one resident said "I have nev
 ## Related Claims
 - [Residents perceived procedural skills assessment on the OSCE as a useful formative tool for direct observation and immediate feedback](osce-formative-procedural-assessment.md) — related
 - [Interns highly accepted the formative OSCE, with 97% agreeing it was valuable and 94% agreeing it should continue](osce-high-acceptance-interns-valuable-continue.md) — related
-- [Knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) — reports the opposite
+- [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](self-analysis-knowledge-drives-teacher-change.md) — reports the opposite
 - [Residents judged procedure logbooks inadequate as assessment because they do not reflect performance, ensure direct observation or provide feedback](procedure-logbooks-inadequate-assessment.md) — related
 - [Residents agree autopsies are an important learning tool but report lacking knowledge and skills for the requisition process](residents-lack-autopsy-requisition-skills.md) — related

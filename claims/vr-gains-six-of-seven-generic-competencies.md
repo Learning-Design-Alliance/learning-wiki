@@ -61,12 +61,12 @@ Same pre/post analysis of generic competencies; the article reports r-coefficien
 > "Effect sizes, calculated using the r coefficient, confirmed moderate to significant impacts (0.35–0.45), with the most substantial gains observed in the adaptability to change dimension, followed by the practical application of knowledge."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The headline 25.93% improvement cannot come from the VR group's printed means (5.86, 7.92, 7.99 give +36% from diagnostic and +1% from post-practice); it is close to the gap between the groups at 15 days (7.99 against 6.34).
 
 ## Related Claims
 - [A blended professional holistic reflective learning program produced significant time-by-group interaction effects on overall professional competency and all six of its dimensions in geriatric nursing internship students](gee-time-group-interaction-pc-geriatric-nursing.md) — related
 - [Largest professional development gains occur in practical application (+27%) and critical evaluation (+26%), with ethical awareness showing the smallest gain (+18%)](pd-gains-largest-application-evaluation-smallest-ethics.md) — related
-- [Learning-style-matched teaching strategies during a 4-week nursing graduation internship significantly improved holistic clinical competence (total score 114.35 ± 13.54 before vs 133.23 ± 20.54 after)](learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) — related
+- [Nursing interns' self-rated holistic clinical competence rose over a 4-week internship taught with learning-style-matched strategies (114.35 ± 13.54 before vs 133.23 ± 20.54 after; no comparison group)](learning-style-matched-internship-strategies-improve-holistic-clinical-competence.md) — related
 - [PBL-DeepSeek students show higher Mini-CEX clinical competence across all seven domains than traditionally taught students](deepseek-pbl-minicex-clinical-gains.md) — related
 - [Interns taught with combined sandwich-case teaching scored higher than traditionally taught interns on all seven Mini-CEX dimensions, including clinical judgment and communication skills](sandwich-case-teaching-higher-mini-cex-scores.md) — related
 - [Total core competence scores of new graduate paediatric surgery nurses rose significantly after Jeffries-framework simulation training, in one uncontrolled pre/post study](jeffries-simulation-improves-core-competence-new-graduate-paediatric-nurses.md) — related

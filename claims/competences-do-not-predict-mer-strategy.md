@@ -49,4 +49,3 @@ One-way MANOVA (Pillai's trace) comparing the three pre-test competence scores a
 - [The omnibus multivariate effect of the digital game delivery method on the two achievement outcomes was non-significant with a small printed effect size (Partial η² = .04)](manova-omnibus-dgbl-effect-negligible.md) — related
 - [The four detected learning tactics differ significantly across all nine learning actions (MANOVA)](manova-significant-tactic-differences.md) — related
 - [High-school physics learners fall into four time-aggregated representation-selection strategies: no elaborated feedback, all three representations, verbal-dominant, and moderate mixed use](four-mer-selection-strategy-clusters.md) — related
-- [The two groups did not differ significantly in stroke performance at baseline, with a marginal (non-significant) serve difference checked by ANCOVA](self-talk-study-baseline-equivalence-serve-ancova.md) — possibly the same claim (merge candidate)

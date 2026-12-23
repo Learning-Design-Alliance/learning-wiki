@@ -67,4 +67,3 @@ Post-tutorial exam results (Fig. 5) for matched students; all 13 School 1 studen
 - [Many upper-division students do not invoke the Boltzmann factor in appropriate contexts even after lecture instruction](students-not-using-boltzmann-factor-after-lecture.md) — related
 - [Students who received lecture instruction used the Boltzmann factor on the pretest significantly more than students who had not yet received instruction](lecture-instruction-increases-boltzmann-factor-invocation.md) — related
 - [Video data show students gain appreciation for the origin of the Boltzmann factor while participating in the tutorial](tutorial-video-appreciation-of-origin.md) — related
-- EEQ response patterns are statistically similar between two institutions on three of four sub-questions, but differ significantly on the Carnot working-substance question — related

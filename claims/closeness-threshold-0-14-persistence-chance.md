@@ -45,6 +45,5 @@ Threshold analysis of out-of-class closeness for the intermediate grade cohort i
 
 
 ## Related Claims
-- Mutual information optimization yields predictability thresholds for each centrality measure, verified significant by chi-square test — a broader claim this one bears on
 - [Closeness centrality above an optimized threshold predicts persistence with up to 75% probability of successful inference](closeness-threshold-75-percent-inference.md) — related
 - [For students with intermediate final grades, out-of-class network centrality—not grade or in-class centrality—is the statistically significant predictor of persistence](out-of-class-network-predicts-persistence-intermediate-grades.md) — a broader claim this one bears on

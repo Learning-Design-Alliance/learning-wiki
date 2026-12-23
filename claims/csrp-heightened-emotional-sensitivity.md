@@ -67,5 +67,4 @@ Same adolescent EGNG assessment, D-Prime accuracy measures. The article reports 
 - [CSRP showed no long-run effects on adolescent internalizing or externalizing behavioral problems](csrp-no-long-term-behavior-effects.md) — related
 - [Maltreated and neglected children show less accurate facial emotion identification, difficulty with positive emotions, and higher rumination](maltreated-children-emotion-identification-deficits.md) — related
 - [CSRP assignment produced a marginally significant long-term improvement in adolescent executive function (H&F mixed-trial accuracy) once baseline covariates were included](csrp-long-term-executive-function-gain.md) — related
-- Athletes' pre-training attentional bias toward negative emotional faces is interpreted as arising from an evolved threat-warning system that prioritizes negative signals — related
 - [Attentional bias correction training reverses athletes' attentional bias toward negative emotional faces, shifting them toward avoidance of negative information](abmt-reverses-negative-face-attentional-bias.md) — reports the opposite

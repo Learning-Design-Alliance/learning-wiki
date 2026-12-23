@@ -52,4 +52,4 @@ Narrative review of Johnson et al.'s study of students' procedural learning of e
 - [Education experts judged Physics Playground not usable on its own and recommended teacher-led introduction and richer visual representation of abstract concepts](experts-vr-needs-teacher-integration.md) — related
 - [Students reported the concrete, visual nature of the simulation as helpful for learning relativity](rtr-visual-nature-helpful.md) — related
 - [A concreteness fading progression that becomes more idealized produced more correct transfer problems than the reverse order in Fyfe et al. (2015), per the review](fading-order-more-idealized-better-transfer.md) — related
-- [Multi-stage concreteness fading progressions produce better transfer than instruction with a single representation, per studies the review reports](fading-progression-beats-single-representation.md) — related
+- [A two-stage concreteness fading progression produced better transfer than a single representation in one study the review reports, while generic-only instruction did better in another](fading-progression-beats-single-representation.md) — related

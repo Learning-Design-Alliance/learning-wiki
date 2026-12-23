@@ -46,14 +46,12 @@ Systematic review narrative synthesis of eight studies (four RCTs, four non-rand
 
 ## Related Claims
 - [VR training improved mental health knowledge in two non-randomized studies but showed no statistically significant effect on diagnostic recognition in a cohort study](vr-training-knowledge-nonrandomized-mixed.md) — a narrower finding that bears on this claim
-- The RCTs showed some concern or high overall risk of bias and the non-randomized studies moderate to serious risk, making the evidence base uncertain — possibly the same claim (merge candidate)
 - [Virtual standardized patient training improved alcohol screening and brief intervention skills and diagnostic accuracy for depression and PTSD in two RCTs, while a suicide risk assessment RCT found no significant effect](vsp-training-skills-rct-mixed-results.md) — a narrower finding that bears on this claim
 - [All included VR training interventions used non-immersive desktop systems; no immersive VR studies met the review's inclusion criteria](all-included-vr-interventions-non-immersive-desktop.md) — related
 - [A single-group pretest–posttest study found no significant effect of VSP training on attitudes toward individuals with substance abuse disorders but a significant increase in perceived competence](vsp-training-attitudes-null-competence-gain.md) — a narrower finding that bears on this claim
 - [VR tools enhance acquisition and retention of clinical and procedural skills but face barriers including cybersickness, limited tactile feedback and variable long-term skill transfer](vr-enhances-practical-skill-acquisition-with-barriers.md) — a broader claim this one bears on
 - [The included studies do not reflect which intervention is better or which favours the acquisition and retention of knowledge more effectively.](studies-do-not-reflect-which-intervention-is-better.md) — a narrower finding that bears on this claim
 - [An RCT using self-reported combined knowledge and skills found a significant within-group pretest-to-posttest increase with a large effect size, but reported no between-group comparison](self-report-knowledge-skills-within-group-gain.md) — a narrower finding that bears on this claim
-- Perceived knowledge, skills and attitudes toward mental health care are strongly positively correlated (r = 0.606–0.790) — related
 - [VP training does not enhance knowledge about mental disorders](vp-training-no-knowledge-gains.md) — related
 - [Game ratings do not differ significantly between health care professionals and students and the general public, though playtime is shorter among health care respondents](no-rating-differences-hcp-versus-general-public.md) — related
 - [Psychophysiological improvement during VR training correlates almost perfectly with mental health improvement](correlation-psychophysiological-mental-health-vr.md) — related

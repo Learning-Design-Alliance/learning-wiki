@@ -46,4 +46,4 @@ Observation sessions in which students "freely explored the simulations and work
 
 ## Related Claims
 - [Explicit, separately numbered comparison questions in activities increased students' detailed engagement with connections between mathematical and simulation representations](explicit-comparison-questions-link-representations.md) — a narrower finding that bears on this claim
-- [Virtual simulation stimulated higher self-reported purposefulness (active reflection) than authentic video](vs-higher-purposefulness-reflection.md) — related
+- [Students rated their own purposefulness (active reflection) higher after a virtual-simulation workshop than after the authentic-video workshop that followed it](vs-higher-purposefulness-reflection.md) — related

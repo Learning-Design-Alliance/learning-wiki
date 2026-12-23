@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [Chatbot Raises Efl Oral Expression Posttest](chatbot-raises-efl-oral-expression-posttest.md)
-- The authors report differential chatbot effects across oral expression dimensions, with greater gains in fluency and communicative interaction than in pronunciation — related
 - [The ASR experimental group significantly outperformed the control group on speed fluency at post-intervention and showed significant within-subjects improvement, while the control group did not](asr-flipped-speed-fluency.md) — related
 - [Students in a chatbot-supported section scored higher on a sustainability post-test than sections given traditional instruction or no intervention, with condition associated with 57% of score variance](chatbot-support-higher-sustainability-posttest-omnibus.md) — related
 - [Swimming students taught with an AI-driven wearable model had higher psychomotor scores than a conventionally taught group in a quasi-experiment (8.8 vs. 7.1)](ai-wearable-model-higher-psychomotor-swimming-scores.md) — related

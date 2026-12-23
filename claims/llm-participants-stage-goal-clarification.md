@@ -66,12 +66,9 @@ Focus group interview data. Participants reported that "the agents' questions pr
 ## Related Claims
 - [An LLM facilitator agent maintains pace and coherence in structured group ethics discussions](llm-facilitator-pace-coherence.md) — related
 - [Ethical issue awareness improved more than ethical consequence reasoning after LLM-supported group ethics discussion](ethical-issue-awareness-greater-gain-than-reasoning.md) — related
-- [Definitions, checkpoints, and staged pacing improved conceptual clarity for novice programmers](checkpoints-and-definitions-improved-clarity.md) — related
+- [Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms](checkpoints-and-definitions-improved-clarity.md) — related
 - [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — related
-- LLM assessment conversations can be derailed off-topic by gaming attempts, and one successful prompt revision was not demonstrated to be replicable — related
-- Students perceived ChatGPT as a valuable learning tool for asking questions, getting explanations, and clarifying understanding — related
 - [Attentional Drift, reported by 125 participants, reflects pace impatience and restless switching after AI-supported work](attentional-drift-pace-impatience-restless-switching.md) — related
 - [Group ethical discussion with multiple LLM agents significantly increases ethical sensitivity in STEM undergraduates](llm-ethics-discussion-ethical-sensitivity-gains.md) — related
 - [LLM coders replicate many human discursive moves but lack questioning, adaptive responsiveness, and emotional expressiveness](claim-llms-replicate-discursive-moves-lack-questioning.md) — related
 - [Students early in the transition to active learning may have a lower tolerance of uncertainty and need clarity at the end of a case](low-tolerance-uncertainty-cbl-clarity.md) — related
-- Active-condition participants rated the virtual peer questions positively as attentional and metacognitive cues, but did not strongly view them as questions they would have asked — related

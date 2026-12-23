@@ -67,7 +67,6 @@ Randomized controlled trial with 78 secondary teachers randomly assigned to MTP-
 
 ## Related Claims
 
-- Only one of six identified MTP-S studies met WWC group design standards, and only for general achievement — related
 - [MTP-S showed no statistically significant effect on general achievement during the intervention year](mtp-s-no-significant-effect-intervention-year.md) — related
 - [WWC rates MTP-S as having potentially positive effects on general achievement, with a small extent of evidence](mtp-s-potentially-positive-general-achievement.md) — a broader claim this one bears on
 - [The MTP-S intervention showed no significant effect on student achievement during the intervention year itself](mtp-s-no-intervention-year-effect.md) — related

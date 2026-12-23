@@ -50,4 +50,4 @@ This strategy structures the moment of cognitive conflict in the bouncing-ball l
 -
 
 ## Key Sources
-- David Marasco. (2015). Teaching an Old Ball New Tricks: Another Look at Energetics, Motion Detectors and a Bouncing Rubber Ball. https://www.google.com/search?q=Teaching+an+Old+Ball+New+Tricks
+- David Marasco. (2015). Teaching an Old Ball New Tricks: Another Look at Energetics, Motion Detectors and a Bouncing Rubber Ball. [doi:10.48550/arXiv.2009.12713](https://doi.org/10.48550/arXiv.2009.12713)

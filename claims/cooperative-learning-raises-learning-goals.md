@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Structured cooperative learning raises university students' learning goals relative to traditional group work"
-description: "Structured cooperative learning raises university students' learning goals relative to traditional group work"
+title: "University students in structured cooperative learning groups reported higher learning goals at posttest than students in non-randomised traditional group-work classes"
+description: "University students in structured cooperative learning groups reported higher learning goals at posttest than students in non-randomised traditional group-work classes"
 id: cooperative-learning-raises-learning-goals
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 2
 ---
 
-# Structured cooperative learning raises university students' learning goals relative to traditional group work
+# University students in structured cooperative learning groups reported higher learning goals at posttest than students in non-randomised traditional group-work classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2`–`i3`
@@ -58,7 +58,7 @@ ANCOVA of AGQ posttest scores with pretest as covariate and group as fixed facto
 > "The ANCOVA (Table 3) shows signiﬁcant diﬀerences (p < 0.05) between the groups (experimental and control) for the learning goals factor, with a large eﬀect size (η2 = 0.14), and the achievement goals factor, with a small eﬀect size (η2 = 0.02)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints the same t (7.558) for the learning-goals change in both groups, though the mean changes (+1.51 and −1.12), group sizes and effect sizes (0.32 and 0.22) differ, so one is probably a copying error. Table 2 also has 121 control students against 187 enrolled, with no explanation.
 
 ## Related Claims
 - [The cooperative learning group scored higher on achievement goals at posttest, with a small effect](cooperative-learning-raises-achievement-goals.md) — related

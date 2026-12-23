@@ -45,10 +45,4 @@ The report's framing statement, offered without cited evidence, asserts that alt
 
 
 ## Related Claims
-- Learning to deal with uncertainty and ill-defined dilemmas is often not a priority in preservice teacher education programs — related
 - [Students with alternatively certified teachers did no worse on achievement tests than students with traditionally certified teachers](alt-cert-teachers-no-worse-student-achievement.md) — related
-- Little is known about teachers certified through alternative certification programs and their experiences after certification — related
-- Online college courses are a rapidly expanding feature of higher education, with little prior research on their relative effects — related
-- Alternative certification programs grew to account for about one-third of all new teachers certified annually in the United States — related
-- Alternatively certified teachers are 25% more likely to leave their schools and the profession, controlling for other factors — related
-- Despite research effort since the 1980s, misconceptions research had little impact on physics teaching and little incorporation into didactic materials and teacher training — related

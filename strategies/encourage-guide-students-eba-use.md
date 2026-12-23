@@ -17,7 +17,7 @@ sources:
 # Encourage and guide students to use the Education Informatics Network to build experience and performance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors recommend that students be encouraged and guided to use the Education Informatics Network environment. They argue that students' performances to benefit from the environment "increase due to an increase in their experiences of using Education Informatics Network environment", based on the observation that students in a FATIH school with computer and Internet experience completed the authentic tasks successfully. The strategy is an implementable teaching activity: orienting and guiding students in using the portal during lectures.
@@ -38,9 +38,7 @@ The authors recommend that students be encouraged and guided to use the Educatio
 
 ## Claims
 
-- [All 10 secondary school students completed all 10 analysed authentic tasks on the Education Informatics Network portal](../claims/eba-students-100-task-success.md) [+W]
 - [Student usability findings for EBA differ from earlier teacher-based findings, with students reaching videos, presentations and images easily where teachers reported difficulty](../claims/eba-student-teacher-usability-differences.md) [+W]
-- [Task completion times on EBA varied widely, with the login task slowest (37.5 s mean) and the applications-listing task fastest (9 s mean)](../claims/eba-task-completion-durations.md) [+W]
 
 ## Related Strategies
 - 

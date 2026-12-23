@@ -47,5 +47,4 @@ Mann-Whitney U comparison of ten self-reported items between anxiety groups duri
 ## Related Claims
 - [Higher preoperative anxiety correlates weakly with lower self-confidence (mandibular) and lower comprehension plus greater perceived obturation difficulty (maxillary)](anxiety-correlations-confidence-comprehension.md) — related
 - [Preoperative state anxiety shows no significant effect on root canal treatment performance scores or procedure duration in simulation-based endodontic training on extracted molars](anxiety-no-effect-endodontic-simulation-performance.md) — related
-- Female students are overrepresented in the high-anxiety group for mandibular procedures, but gender is not associated with performance differences — related
 - [High-anxiety students report greater perceived obturation difficulty and lower comprehension during maxillary root canal procedures](high-anxiety-subjective-maxillary-obturation-comprehension.md) — related

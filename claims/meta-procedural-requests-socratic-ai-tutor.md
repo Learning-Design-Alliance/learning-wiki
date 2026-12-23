@@ -43,7 +43,7 @@ Observational frequency analysis of the 2,874-turn corpus from 221 sessions. The
 > "A second large band consists of turns in which the student does not advance the problem themselves but instead asks the tutor what to do:Next Step Guidance(4.4%, the second-largest category overall)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's "roughly a third of all student turns in the top 20" for equation-handling does not match its own figures: the band it lists sums to about 26.5% of all turns, which is about 56% of the top-20 turns (47.2%). It also lists "Identifying Energy Conservation (1.6%)", which is not in Table I.
 
 ## Related Claims
 - [Student discourse with a Socratic AI physics tutor concentrates sharply: of 357 consolidated categories, the top 25 cover roughly half of all student turns](ai-tutor-discourse-concentrates-top-categories.md) — a broader claim this one bears on
@@ -57,5 +57,4 @@ Observational frequency analysis of the 2,874-turn corpus from 221 sessions. The
 - [AutoTutor cannot handle most student questions, so student question frequency extinguishes quickly in tutoring sessions](autotutor-student-questions-extinguish.md) — related
 - [Post-solution dialogues in physics tutoring most prominently serve explaining conceptual knowledge and integrating it with strategic problem-solving knowledge](post-solution-dialogue-roles-conceptual-integration.md) — related
 - [Treatment group discourse followed a seven-step developmental process while control group discourse followed only three steps and rarely settled on a position](seven-step-versus-three-step-discourse-process.md) — related
-- Guided Socratic worked examples carry the chapter's mathematical content, with the learner supplying each intermediate step — related
 - [A NotebookLM-based tutor configured with a Training Manual and teacher-curated sources can facilitate Socratic dialogue for conceptual physics problems](notebooklm-socratic-tutor-facilitates-dialogue.md) — related

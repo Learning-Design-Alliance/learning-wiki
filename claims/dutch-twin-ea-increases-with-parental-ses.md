@@ -48,8 +48,4 @@ Descriptive analysis of national EA test scores for 12,889 Dutch twins from 6929
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Genetic and environmental variance components of educational achievement decrease with increasing parental SES — related
-- The boys-versus-girls achievement gap narrows and disappears in the highest SES group — related
-- Educational achievement is highly heritable, and the common environmental variance is attributable to SES effects — related
-- In a genetically informed twin study, the effect of shared family environment was substantially reduced among twins whose tracking was delayed until a later age — related
 - [The chance of delayed tracking generally increases with the child's performance level, except among the highest performers](performance-predicts-delayed-tracking.md) — related

@@ -47,7 +47,7 @@ RM-ANOVA in a pre-post experiment with 154 trainees (77 dyads) comparing worked 
 
 ## Related Claims
 - [Worked examples did not improve application of CDR strategy knowledge relative to problem-solving](worked-examples-no-improvement-knowledge-application.md) — related
-- [Worked examples improved the exchange of relevant information in the CDR process, driven by the initial-situation step](worked-examples-improve-information-exchange-process.md) — related
+- [Worked examples improved the exchange of relevant information in collaborative diagnostic reasoning more than problem solving did, in the initial-situation and hypothesis-generation steps, but not the diagnostic outcome](worked-examples-improve-information-exchange-process.md) — related
 - [Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone](self-explanation-prompts-geometry-tutor-robust-learning.md) — a broader claim this one bears on
 - [Students who self-explain worked examples learn more effectively than those who do not, and the quality of self-explanations relates to explaining deep structure](self-explanation-effect-worked-examples.md) — related
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — a broader claim this one bears on

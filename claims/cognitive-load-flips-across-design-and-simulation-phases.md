@@ -44,7 +44,7 @@ Post-hoc analysis of the two-way interaction in the N = 68 randomized experiment
 
 ## Related Claims
 - [The effect of VR interaction modality on cognitive-load physiology in an IVR serious game is phase-dependent, with no uniform main effect on blink rate or EDA peaks](ivr-interaction-modality-cognitive-load-phase-dependent.md) — a broader claim this one bears on
-- [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users fixated the tie-dye fabric and virtual hand less long than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
+- [Eye-tracking fixation patterns differed by modality during process simulation: natural-interaction users had shorter average fixations on the tie-dye fabric and virtual hand than controller users](fixation-patterns-differ-by-interaction-modality.md) — related
 - [Increased physiological arousal and higher physiological synchrony relate to more monitoring with negative valence](arousal-synchrony-negative-valence-monitoring.md) — related
-- [Both interaction modalities improved tie-dye knowledge, but natural interaction yielded significantly higher delayed post-test scores after pre-test adjustment](natural-interaction-higher-delayed-knowledge-gains.md) — related
+- [Learners using natural interaction scored significantly higher on a one-week delayed tie-dye knowledge test than controller users after pre-test adjustment; both groups scored above their own pre-test](natural-interaction-higher-delayed-knowledge-gains.md) — related
 - [Natural interaction produced significantly higher flow experience and self-efficacy than controller interaction in the tie-dye IVR-SG](natural-interaction-higher-flow-and-self-efficacy.md) — related

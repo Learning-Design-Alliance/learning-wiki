@@ -80,7 +80,7 @@ The authors' fine-motor argument: game-style VR's controller interaction "does n
 > "Although game-style VR allows for an interactive learning process by grabbing and manipulating PPE in virtual space through the movement of controllers, it does not facilitate the learning of detailed hand movements."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
 - [All modalities met usability expectations, but Game-VR incurred the highest cognitive workload while remaining within tolerable limits](vr-workload-usability-tradeoff.md) — related

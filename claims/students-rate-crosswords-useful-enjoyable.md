@@ -48,7 +48,6 @@ Perception survey of the intervention group (n = 35) using a pre-validated 10-it
 ## Related Claims
 - [Compliance with the crossword activity was 100% and the average crossword completion index was 92.86%](crossword-completion-index-92-86.md) — related
 - [Pharmacology students who used crossword puzzles in a self-learning module scored significantly higher on the post-test than control students (p < 0.001)](crossword-puzzles-higher-posttest-pharmacology.md) — related
-- [First-year medical students largely perceived gamified TurningPoint ARS games as engaging and as an effective learning tool in medical microbiology lectures.](gamified-ars-games-engaging-learning-medical-students.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related
 - [Participants strongly agreed that the cases enhanced thinking and learning and highly expected the course to change their professional behavior](tbl-cpd-high-acceptance-cases-enhanced-learning.md) — related
 - [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related

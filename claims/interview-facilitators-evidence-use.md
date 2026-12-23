@@ -47,12 +47,10 @@ Phase 2 qualitative interviews with experts in evaluation, dissemination, and ev
 
 ## Related Claims
 - [Subject matter interviews reveal barriers to evidence use in government: untimely evidence, research not geared to decision-makers, limited understanding of evidence, and organizational influences](interview-barriers-evidence-use-government.md) — related
-- A literature review identifies misalignment between conducted research and needed evidence, contextual factors, and rarely used bridging frameworks as challenges to evidence use in policy decisions — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [In a qualitative user study, participants' accounts suggest that user interaction and control in the indicator implementation process can support transparency, trust, satisfaction, and acceptance in LA](ssla-user-control-improves-transparency-trust-acceptance.md) — related
 - [Governance structures that exclude faculty and support staff responsible for implementation produce policies that do not stick](exclusive-governance-produces-ignored-policies.md) — related
 - [Eight enabling factors support relationship-centered school transformation in comprehensive high school settings](enabling-factors-relationship-centered-transformation.md) — related
-- Problematic one-way links between production and consumption processes impede the technology's circulation, with only one manufacturer responding to users — related
 - [In 78% of interviews, higher education decision-makers reported conducting their own internal investigations of educational technology products](internal-investigations-78-percent-interviews.md) — related
 - [Interviews revealed a discrepancy between researchers and policy-makers that impedes a unified language for planning and implementing health programmes](researcher-policy-maker-language-gap.md) — related
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](four-phase-collaboration-process.md) — related

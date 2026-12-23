@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset"
-description: "An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset"
+title: "First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes"
+description: "First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes"
 id: inquiry-final-project-real-world-inquiry-mindset
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# An inquiry-based final project strengthens first graders' self-efficacy for real-world problem solving and their inquiry-oriented learning mindset
+# First graders in classes with an inquiry-based final project reported higher self-efficacy for real-world problem solving and a more inquiry-oriented view of learning than control classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -68,7 +68,7 @@ Third interview item in the same 176-child comparison: the final-project group w
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [Participation in an inquiry-based final robotics project is associated with more positive attitudes toward peer collaboration among first graders](inquiry-final-project-peer-collaboration-attitudes.md) — related
 - [First graders who complete an inquiry-based final robotics project report significantly higher problem-solving self-efficacy than controls](inquiry-final-project-problem-solving-self-efficacy.md) — related
-- [Gender moderates the effects of an inquiry-based final project, with significant gains for girls in problem-solving self-efficacy and no significant change for boys](gender-moderation-inquiry-robotics-gains.md) — related
+- [Girls in classes with an inquiry-based final robotics project reported higher problem-solving self-efficacy than control-class girls, while boys showed no significant difference](gender-moderation-inquiry-robotics-gains.md) — related
 - [Most students (71–83%) experienced working more on real-world problems in CCS projects than in everyday school (33–44%), while collaboration showed no significant distinction from everyday schoolwork](ccs-real-world-problem-solving-distinct-collaboration-not.md) — related
 - [Spontaneous responsiveness to real-world events in PBL can deepen student-directed inquiry beyond what designed curriculum achieves](spontaneous-authenticity-in-pbl-deepens-student-directed-inquiry.md) — related
 - [Authentic, challenging projects in the Learning Studio developed students' self-efficacy for future careers](authentic-projects-build-career-self-efficacy.md) — related

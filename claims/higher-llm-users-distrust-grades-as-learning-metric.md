@@ -45,5 +45,4 @@ Student survey correlation between self-reported LLM use and the Grades composit
 
 
 ## Related Claims
-- Students who reported higher LLM use for graded assignments also reported higher LLM use for learning concepts (Spearman r = 0.52, p = 0.033) — related
 - [Self-reported LLM use showed no significant association with GPA, study time, or the conceptual-understanding composite in this sample](llm-use-not-associated-with-gpa-study-time-concal.md) — related

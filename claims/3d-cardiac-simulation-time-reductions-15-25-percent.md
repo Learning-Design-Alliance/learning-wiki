@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Repeated simulation on 3D heart models reduces procedural completion time, with reported reductions of 15% to 25% and lesion-specific gains"
-description: "Repeated simulation on 3D heart models reduces procedural completion time, with reported reductions of 15% to 25% and lesion-specific gains"
+title: "Procedural completion time fell across repeated simulation attempts on 3D heart models, with reported reductions of 15% to 25% and larger falls for some lesion-specific tasks"
+description: "Procedural completion time fell across repeated simulation attempts on 3D heart models, with reported reductions of 15% to 25% and larger falls for some lesion-specific tasks"
 id: 3d-cardiac-simulation-time-reductions-15-25-percent
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Repeated simulation on 3D heart models reduces procedural completion time, with reported reductions of 15% to 25% and lesion-specific gains
+# Procedural completion time fell across repeated simulation attempts on 3D heart models, with reported reductions of 15% to 25% and larger falls for some lesion-specific tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
@@ -45,7 +45,7 @@ Descriptive review of lesion-specific time outcomes reported across studies. The
 
 
 ## Related Claims
-- [Simulation-based training on 3D congenital heart models is consistently associated with improved technical performance scores across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — a broader claim this one bears on
+- [Repeated practice on 3D congenital heart models is consistently associated with higher technical scores, shorter procedure times or both across the included studies](3d-cardiac-model-training-improves-technical-scores.md) — a broader claim this one bears on
 - [In one single-group pre-post study, VSD and RVOT patch appliance times fell significantly from the first to third simulation surgery among inexperienced cardiothoracic surgeons on a 3D-printed TOF model](simulation-surgery-3d-tof-model-reduces-patch-appliance-time.md) — possibly the same claim (merge candidate)
 - [Operation time on the 3D-printed simulation model decreases across repeated training sessions and plateaus by the fifth session](repeated-3d-simulation-training-reduces-operation-time.md) — a broader claim this one bears on
 - [A 3-week high-fidelity mitral valve repair simulation program improved residents' scores on all 11 OSATS assessment points and reduced completion time](joyce-mvr-osats-improvement.md) — related

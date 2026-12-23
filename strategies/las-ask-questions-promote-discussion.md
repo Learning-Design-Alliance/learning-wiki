@@ -40,7 +40,7 @@ This strategy comes from the review's account of an observational study of small
 
 ## Claims
 
-- [LAs increase time spent in productive clicker-question discussion, and the discussion techniques LAs use shape that discussion](../claims/la-technique-shapes-clicker-discussion.md) [+W]
+- [Students working with LAs spent more time in clicker-question discussion, with a larger productive share, and LAs' prompting questions drew out more discussion than their own explanations did](../claims/la-technique-shapes-clicker-discussion.md) [+W]
 - [In a small-group physics class, the instructor spent most time clarifying instructions and observing while the LA spent most time explaining content and dialoguing](../claims/riot2-la-instructor-behavior-differences-small-groups.md) [-W]
 
 ## Related Strategies

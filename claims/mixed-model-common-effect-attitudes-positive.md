@@ -46,4 +46,3 @@ General mixed model intercept findings (Table 6) tested the common effect of tre
 
 ## Related Claims
 - [Excel-based statistics instruction improved pre-service teachers' attitudes towards statistics more than theoretical instruction on all six SATS-36 factors](excel-instruction-improves-attitudes-towards-statistics.md) — possibly the same claim (merge candidate)
-- Control and experiment groups did not differ significantly in attitudes towards statistics before instruction — related

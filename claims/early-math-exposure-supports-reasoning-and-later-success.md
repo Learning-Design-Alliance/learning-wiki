@@ -45,7 +45,6 @@ This is the brief's stated rationale for integrating early math into family enga
 
 
 ## Related Claims
-- Supporting early childhood math development is important for young children's development — a broader claim this one bears on
 - [Early math exposure in young children is linked to development, math confidence, and later math use (authors' assertion)](early-math-exposure-supports-development-confidence-later-use.md) — related
 - [Parents play an important role in young children's math development](parents-role-early-math-development.md) — related
 - [Block Play Predicts Math Achievement](block-play-predicts-math-achievement.md) — a narrower finding that bears on this claim

@@ -48,4 +48,3 @@ Figure 2 cohort comparison in the survey study (n = 72 respondents). One-way ANO
 - [Listening to all podcast episodes once is associated with higher exam scores than listening to only some episodes](complete-once-podcast-listening-higher-exam-scores.md) — related
 - [Supporting continuation of the formative assignment is associated with a 13% higher mean exam score](formative-assignment-support-associated-with-higher-scores.md) — related
 - [TBL + peer teaching cohort achieved significantly higher theoretical test scores than the traditional cohort after three months of oral medicine residency training](tbl-pt-higher-theoretical-scores-dental-residency.md) — related
-- [Nearly three-quarters of Year 1 medical students report a positive or very positive overall experience of integrated team-based learning.](three-quarters-positive-overall-tbl-experience.md) — related

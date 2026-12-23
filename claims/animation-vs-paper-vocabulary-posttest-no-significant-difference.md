@@ -45,5 +45,3 @@ Small-scale quasi-experiment with two pre-intermediate classes (experimental n=1
 
 
 ## Related Claims
-- The animation group showed a statistically significant gain from pre-test to post-test in vocabulary achievement — related
-- The paper-based control group showed no statistically significant gain from pre-test to post-test — related

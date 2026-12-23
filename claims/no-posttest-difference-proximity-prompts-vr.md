@@ -64,7 +64,7 @@ Independent-samples t tests comparing prompt and control conditions on immediate
 
 
 ## Related Claims
-- [Both VR and conventional instruction produced substantial pretest-to-posttest declarative knowledge gains in CECT brain procedural workflow](both-methods-substantial-knowledge-gains-cect.md) — related
+- [Declarative knowledge scores on CECT brain workflow rose substantially from pretest to posttest with both VR and conventional document-based instruction](both-methods-substantial-knowledge-gains-cect.md) — related
 - [Students using either tutor version improved significantly from pretest to posttest in both classroom studies](prepost-gains-both-tutor-versions.md) — related
 - [No group differences on immediate posttests for either feedback type on either measure](no-immediate-posttest-feedback-group-differences.md) — related
-- [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
+- [Declarative (conceptual) knowledge scores after instruction did not differ significantly between VR and lecture groups](vr-lecture-declarative-no-difference.md) — related

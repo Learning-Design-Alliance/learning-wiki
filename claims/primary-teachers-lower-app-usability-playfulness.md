@@ -65,7 +65,6 @@ GAMEFULQUEST playfulness dimension compared across institutions. G3 also "percei
 
 ## Related Claims
 - [Student-teachers scored higher on a physical literacy quiz after using the ePhyLi e-book, platform and app than before, though only the group taught with them in weekly lectures gained significantly](ephyli-tools-improve-pl-knowledge.md) — related
-- Student-teachers reported strong self-perceived learning and confidence in applying physical literacy concepts after using the ePhyLi tools — related
 - [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — a broader claim this one bears on
 - [Student-teachers whose university built the e-book into weekly lectures gained more physical literacy knowledge than those at universities using autonomous study or a mixed approach](curricular-integration-best-learning-gains.md) — related
 - [Intervention-group athletes rated the Perform-UP Tennis app positively on the MARS, were highly satisfied, and mostly would recommend it](perform-up-mars-quality-satisfaction.md) — related

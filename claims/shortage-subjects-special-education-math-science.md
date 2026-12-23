@@ -51,6 +51,3 @@ Survey results on shortage subject areas and school levels (Figures 2 and 3): sp
 - [More experienced teachers earned additional certificates in shortage areas (47 percent) than in nonshortage areas (25 percent), with special education the most common shortage area (27 percent)](shortage-areas-dominate-additional-certification-special-education-most-common.md) — related
 - [Most surveyed districts used federal recovery funds to recruit and retain teachers, including creating new positions that increased staffing needs](recovery-funds-new-positions-shortages.md) — related
 - [Districts attribute shortages chiefly to a shrinking supply of newly credentialed teachers, cited by 79% of shortage districts](shrinking-teacher-supply-top-cited-shortage-cause.md) — related
-- Three out of four surveyed California districts reported teacher shortages in fall 2016, and most said shortages were worsening — related
-- About 75% of surveyed California districts report a shortage of qualified teachers for 2016-17, and over 80% of these say shortages have worsened since 2013-14 — a broader claim this one bears on
-- Most surveyed pre-service teachers aim for teaching positions, especially in science or mathematics — related

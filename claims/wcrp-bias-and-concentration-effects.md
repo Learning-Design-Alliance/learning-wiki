@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 2014
 sources:
   - id: lindsey-et-al-2014
-    resource: "https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning"
-    title: "Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning"
+    resource: "https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html"
+    title: "Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html"
     author: Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer
     q: 1
     i: "?"
     kind: design
     rigour: 2
   - id: lindsey-et-al-2014-2
-    resource: "https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning"
-    title: "Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning"
+    resource: "https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html"
+    title: "Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html"
     author: Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer
     q: 1
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Lindsey et al. 2014
 
-Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning
+Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html
 
 `q1 · i?` · `design · r2`
 
@@ -52,7 +52,7 @@ Simulation sampling from the WCRP (§4.1, Fig. 1a) with synthetic ground-truth a
 
 ### Lindsey et al. 2014 (2)
 
-Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://scholar.google.com/scholar?q=Automatic+Discovery+of+Cognitive+Skills+to+Improve+the+Prediction+of+Student+Learning
+Robert V. Lindsey, Mohammad Khajah, Michael C. Mozer. (2014). Automatic Discovery of Cognitive Skills to Improve the Prediction of Student Learning. https://proceedings.neurips.cc/paper_files/paper/2014/hash/a4bfca3e09377c477f2d70e104363061-Abstract.html
 
 `q1 · i?` · `design · r2`
 

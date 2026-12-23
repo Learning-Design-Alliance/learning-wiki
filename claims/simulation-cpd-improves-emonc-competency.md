@@ -45,11 +45,9 @@ Pilot quasi-experimental pre- and post-course study of a two-day obstetric criti
 
 
 ## Related Claims
-- A majority of respondents (19 of 31) reported being able to solve a clinical problem after the simulator course, with midwives and residents citing real hemorrhage, dystocia, and perineal repair cases — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — a narrower finding that bears on this claim
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [Annual obstetric emergency team training may reduce brachial plexus injury at birth, with low certainty evidence from cohort studies and a non-significant RCT result](obstetric-team-training-reduces-brachial-plexus-injury.md) — related
-- Knowledge and self-efficacy were positively correlated at training completion overall, but not within doctors and professional nurses except for shoulder dystocia — related
 - [All residents in high-fidelity scenarios diagnosed shoulder dystocia and called for assistance within one minute, but key tasks and documentation varied](high-fidelity-scenario-performance-gaps.md) — related
 - [Exploratory post hoc subgroup analysis suggests the postpartum haemorrhage e-learning module outperformed the preeclampsia module](pph-elearning-outperformed-pe-explorative.md) — related
 - [Multidisciplinary simulation training for shoulder dystocia reduced neonatal brachial plexus injury rates (RR 0.37), but the effect declined over time](shoulder-dystocia-simulation-brachial-plexus-reduction.md) — related

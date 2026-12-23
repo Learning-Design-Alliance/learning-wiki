@@ -13,7 +13,7 @@ generated:
 # Quizizz.com
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 Quizizz.com is an online quiz and gamification platform that teachers use to create, assign, monitor, and provide feedback on interactive individual or group assessments.
@@ -24,8 +24,7 @@ Quizizz.com is an online quiz and gamification platform that teachers use to cre
 - **Quizizz gamified educational application as a translation-classroom intervention**: Quizizz is a web-based online gamified educational application in which instructors create small quizzes and questions and can initiate in-class discussions. It carries "gamiﬁcation elements such as leader boards, time limits, points, and social relatedness" which the article says enhance participation and empowerment. In this study it was used in the first part of each of 12 sessions with 5–8 multiple-choice translation questions, in-class only, with power-ups and rewards disabled, delivering instant feedback and leaderboard ranking. (Zhang J (2026))
 
 ### Claims
-- [Students rated Quizizz favorably for vocabulary training and autonomy, with all means above 3.5](../claims/quizizz-favorable-perception-means-above-3-5.md) [+M]
-- [Using Quizizz in the translation classroom significantly improves EFL learners' translation proficiency compared with traditional non-gamified instruction](../claims/quizizz-improves-translation-proficiency.md) [+M]
+- [EFL learners in a translation class that used Quizizz scored significantly higher on a translation posttest than a class given the same items without gamification, after adjusting for pretest scores](../claims/quizizz-improves-translation-proficiency.md) [+M]
 
 ## Related Products and Programmes
 -

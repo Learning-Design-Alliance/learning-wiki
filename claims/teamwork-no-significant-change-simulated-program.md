@@ -61,7 +61,7 @@ Authors' interpretation in the practical implications section, not a tested resu
 > "the absence of significant change in the teamwork competency may be due to contextual factors or the individual nature of the proposed activities."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls five effects large by Cohen's benchmarks, but Table 4 prints d = 0.45 to 0.78 for them, all below 0.8.
 
 ## Related Claims
 - [The authors interpret expert supervision and accompaniment as key factors in the gains in self-reported competence they observed, which the uncontrolled design does not test](expert-supervision-interpreted-as-key-factor.md) — related

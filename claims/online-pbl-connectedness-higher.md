@@ -52,5 +52,5 @@ Self-report Classroom Community Scale (20 items, 5-level Likert) administered 15
 - [Online PBL students reported a stronger sense of class learning than traditional online students](online-pbl-learning-subscale-higher.md) — related
 - [The two teaching modes showed no significant difference in shaping physicians' sense of professionalism after the cardiac surgery internship](pbl-online-no-professionalism-difference.md) — related
 - [Metaverse-based instruction raised connectedness, feeling of learning, and overall classroom community feeling relative to traditional instruction](mblt-community-feeling-connectedness-learning.md) — related
-- [Online PBL tutoring with academic supervision raised absorption among master's students relative to standard online courses (EC M = 24.83 vs CC M = 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
-- [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
+- [Master's students who volunteered for online PBL tutoring with academic supervision reported higher absorption in their studies than students on standard online courses (M = 24.83 vs 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
+- [Master's students who volunteered for online PBL tutoring with academic supervision reported higher vigor in their studies than students on standard online courses (M = 23.18 vs 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related

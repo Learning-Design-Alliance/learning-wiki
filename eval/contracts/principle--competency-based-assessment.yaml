@@ -212,14 +212,6 @@ actions:
         slot: assessor_count
         in:
         - several
-    - claim: engineering-rubric-low-scoring-reliability
-      marker: -W
-      anchor: Fitting the design to a situation
-      contrast: descriptive
-      scope:
-        slot: assessor_count
-        in:
-        - several
     next_observation: Have assessors score shared anchor samples and inspect their spread.
   allow-comparable-reassessment:
     status: evidence-supported

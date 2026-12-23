@@ -40,7 +40,7 @@ The article recommends organizing STEM–PjBL around real-world engineering prob
 
 ## Claims
 
-- [Meta-analysis finds a large overall effect of STEM–PjBL in solar energy education on students' research and engineering activities (d = 1.75)](../claims/stem-pjbl-solar-energy-meta-analysis-large-effect.md) [+W]
+- [Meta-analysis of 15 STEM project-based learning studies finds a large pooled effect (d = 1.75) on student outcomes, falling to 1.07 after adjustment for small-study effects](../claims/stem-pjbl-solar-energy-meta-analysis-large-effect.md) [+W]
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](../claims/stem-pjbl-solar-experiment-post-test-difference.md) [+W]
 
 ## Related Strategies

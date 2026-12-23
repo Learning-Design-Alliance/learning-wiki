@@ -52,4 +52,3 @@ Survey of 44 respondents (30 HMD, 8 Desktop mode, 6 YouTube) summarised in Figur
 - [Participants in a VRChat virtual ALMA Observatory tour very positively accepted the lecture and guided tour, and 40 respondents reported increased interest in astronomy](vrchat-alma-tour-positive-acceptance.md) — related
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — reports the opposite
 - [General modality comparisons confound multiple technological features, making it difficult to isolate what drives social presence](modality-comparisons-confound-social-presence-predictors.md) — related
-- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related

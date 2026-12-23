@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "LLM scoring performance is dimension-specific: Reasoning shows the strongest agreement and Terminology the weakest across all three strategies"
-description: "LLM scoring performance is dimension-specific: Reasoning shows the strongest agreement and Terminology the weakest across all three strategies"
+title: "LLM scoring performance is dimension-specific: Terminology shows the weakest agreement with teachers under all three strategies, and Reasoning generally the strongest (level with Form under Fs+CoT)"
+description: "LLM scoring performance is dimension-specific: Terminology shows the weakest agreement with teachers under all three strategies, and Reasoning generally the strongest (level with Form under Fs+CoT)"
 id: dimension-specific-scoring-reasoning-strongest-terminology-weakest
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# LLM scoring performance is dimension-specific: Reasoning shows the strongest agreement and Terminology the weakest across all three strategies
+# LLM scoring performance is dimension-specific: Terminology shows the weakest agreement with teachers under all three strategies, and Reasoning generally the strongest (level with Form under Fs+CoT)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -47,9 +47,6 @@ Dimension-level analysis in Results Table 2 for the 300 responses: e.g., Fs+CoT 
 
 ## Related Claims
 - [The automated scoring system's agreement with human raters varied widely by dimension, with information fidelity showing a weak, non-significant correlation](yunyi-human-agreement-varies-by-dimension.md) — a broader claim this one bears on
-- LLM-human agreement is highest for identifying whether students listed a concept and lowest for judging definition correctness — a broader claim this one bears on
 - [Across rubric dimensions, content scored highest (A = 4.03) while production scored lowest (D = 3.41), driven by synthetic voice quality (D1 = 3.16)](bespoke-content-strongest-production-weakest-voice.md) — related
 - [Under single-pass deployment, Fs+CoT prompting yields the strongest agreement with teacher mean scores for music-analysis essay scoring (r = 0.795, ICC (2,1) = 0.657)](fscot-strongest-teacher-agreement-run1.md) — related
-- Median aggregation across three runs produces only minor changes in agreement and does not alter the ordering of prompting strategies — related
 - [Grammatical Accuracy is the most stable and objective scoring dimension for LLMs, while Task Response is the most challenging](grammatical-accuracy-most-stable-llm-scoring-dimension.md) — related
-- Students excelled in perceptual analysis, reaction and personal interpretation but performed weakest in synthesis across the five Anderson dimensions — related

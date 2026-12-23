@@ -43,7 +43,7 @@ Quasi-experiment with 382 senior secondary students in two intact classes; postt
 > "That is, Quade's ANCOVA produced a large effect, F(1, 380) = 518.11, p < .001, partial η2 = .577."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The test is described as 20 multiple-choice questions, yet the posttest means are 22.26 (SD 5.35) and 22.92; no scoring rule that allows more than 20 is given.
 
 ## Related Claims
 - [No significant gender difference in Algebra performance among students taught with Gagné's instructional strategy after adjusting for pretest scores](gagne-strategy-gender-neutral-algebra-performance.md) — related

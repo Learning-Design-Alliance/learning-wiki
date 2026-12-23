@@ -50,6 +50,5 @@ The paper recounts Seymour and Hewitt's (1997) undergraduate persistence study, 
 - [Interest and value were the dominant topics in leavers' explanations, especially among students leaving due to attraction](interest-value-dominant-topic-in-attrition-explanations.md) — related
 - [GRE scores do not differ between students who leave STEM PhD programs during the first year and those who complete](gre-no-difference-first-year-leavers.md) — related
 - [End-of-course interest in biology and introductory biology grades each predicted lower likelihood of leaving biomedical fields](end-of-course-interest-and-grades-predict-biomedical-attrition.md) — related
-- Dissatisfaction is the most-cited reason for leaving, cited by 55% of profession-leavers and 66% of school-movers — related
 - [URM students left biomedical fields at higher rates than majority students, an effect explained in part by their lower biology course grades](urm-higher-biomedical-attrition-mediated-by-grades.md) — related
 - [Engineering-bound leavers exit physics during or after the first E&M course, while other-STEM-bound leavers leave much later](exit-timing-differs-by-destination-degree.md) — related

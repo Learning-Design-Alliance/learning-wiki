@@ -64,6 +64,3 @@ Multinomial logistic regression found no association between EBF duration and fa
 
 
 ## Related Claims
-- Exclusive breastfeeding for 6 months was associated with lower odds of being over-age for grade at ages 6–9 but not at ages 10–13 — possibly the same claim (merge candidate)
-- Children exclusively breastfed for 6 months had lower odds of being over-age for grade than those exclusively breastfed for less than 3 months in rural Malawi — related
-- No evidence of an association between exclusive breastfeeding duration and age-for-grade at the age-11.5 cross-sectional assessment — related

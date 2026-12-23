@@ -66,6 +66,3 @@ Editorial identification of the second gap: research on administration and organ
 ## Related Claims
 
 - [The possibilities of the electronic computer as an instructional tool had been almost completely ignored in Title VII research.](titlevii-computer-instruction-ignored.md) — related
-- Almost half of the approved Title VII grants compare the instructional effectiveness of various media with conventional approaches to instruction. — related
-- About one-third of Title VII grants have been made for the study of televised teaching. — related
-- Title VII stimulated researchers to concentrate on relationships of educational media to instruction, broadening the Ford Foundation's earlier focus on educational television to a wider array of media applications. — related

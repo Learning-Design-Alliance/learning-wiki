@@ -49,7 +49,6 @@ The review reports, citing Koney et al. (2024), a 34% engagement increase for vi
 - [Physical Experience Enhances Science Learning](physical-experience-enhances-science-learning.md) — the general claim this finding bears on, with the studies behind it
 - [A theoretical article, citing two simulation studies, reports that novice clinical learners overestimated their performance and that their confidence exceeded their accuracy](novice-metacognitive-calibration-deficits.md) — related
 - [Voice modality roughly doubled dialogue turns and question-asking on equal engaged time within the same students](voice-doubles-turns-and-questions-equal-engaged-time.md) — related
-- Studies comparing digital tools to other instruction without hypothesizing instructional features cannot explain why effects occur — related
 - [Anatomy education faces declining curriculum hours and constrained cadaver access driven by cost, ethics, and culture, motivating alternative methods](anatomy-hours-cadaver-access-declining-motivating-alternatives.md) — related
 - [VR simulation is more cost-effective than cadaver-based and mannequin-based training](vr-training-cost-effectiveness.md) — related
 - [The VR-based station saves approximately €750 per semester in recurring costs, which must be weighed against approximately €25,000 in development costs](vrs-cost-savings-offset-development.md) — related

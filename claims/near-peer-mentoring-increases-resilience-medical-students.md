@@ -46,5 +46,4 @@ Non-randomised controlled trial at Semmelweis University; mixed linear model rep
 - [Depression scores increased significantly in the control group while remaining stable in the mentoring group over the semester](mentoring-protective-against-depression-worsening.md) — related
 - [Resilience changed differently over time by group: the mentoring group increased while the control group significantly decreased](mentoring-resilience-interaction-case-up-control-down.md) — possibly the same claim (merge candidate)
 - [Mentoring participation showed no significant group main effect on depression scores](no-group-main-effect-depression-mentoring.md) — related
-- [Gender, age, and time showed no significant main effects on resilience scores in the mentoring trial](no-gender-age-time-main-effect-resilience.md) — related
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related

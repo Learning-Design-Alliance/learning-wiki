@@ -55,7 +55,5 @@ The article asserts, citing prior literature (Richardson, Morgan, & Fleener; Sou
 - [Helping students make connections between prior knowledge and the texts they read is among the practices most consistently related to student growth](prior-knowledge-text-connections-related-to-growth.md) — related
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — related
 - [Focusing students' attention on the meaning of a text before reading, such as introducing the topic and encouraging predictions, is among the practices most consistently related to student growth](pre-reading-meaning-focus-related-to-growth.md) — related
-- Prior knowledge of AMOLED displays was low and did not differ between the video and text/image groups before instruction — related
 - [Only 9% of surveyed students reported sufficient prior knowledge of the image-formation topics covered by the exhibit](holographic-exhibit-low-prior-knowledge-9-percent.md) — a narrower finding that bears on this claim
 - [Participants with intermediate prior knowledge asked more questions than those with basic knowledge](sam-intermediate-knowledge-more-questions.md) — a narrower finding that bears on this claim
-- Active-condition participants rated the virtual peer questions positively as attentional and metacognitive cues, but did not strongly view them as questions they would have asked — related

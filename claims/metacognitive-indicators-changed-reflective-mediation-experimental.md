@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` In the experimental group, planning/organisation indicators P38 (rb = −.757) and P39 (rb = −.753) and self-regulation indicator P40 (rb = −.420) increased significantly from pre-test to post-test, as did knowledge-of-strategies indicators P35 and P36 (the latter two decreasing). [→ Valero Carrero S and Acedo Barroso AI 2026](#valero-carrero-s-and-acedo-barroso-ai-2026)
+`q3 i3` In the experimental group, planning/organisation indicators P38 (rb = −.757) and P39 (rb = −.753) and self-regulation indicator P40 (rb = −.420) increased significantly from pre-test to post-test, while knowledge-of-strategies indicators P35 and P36 decreased significantly. [→ Valero Carrero S and Acedo Barroso AI 2026](#valero-carrero-s-and-acedo-barroso-ai-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Wilcoxon signed-rank pre-test–post-test comparisons within the experimental gr
 > "In the sub-dimension of planning, organisation and time management, significant differences were observed in P38 (p < .001; rb = −.757; 95% CI [−.849, −.622]) and P39 (p < .001; rb = −.753; 95% CI [−.853, −.601]). For these two indicators, there was an increase in mean scores, from 3.02 to 4.03 for P38 and from 3.14 to 4.05 for P39."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Tables 1 and 2 print rank-biserial signs that contradict the means for some items (the article says negative means an increase, yet P43 falls from 3.73 to 3.48 with rb = -.271 and P42 rises from 3.82 to 3.91 with rb = .186), and the experimental group's overall metacognitive means (3.75, 3.91) are not the averages of its 12 items (about 3.59, 3.71).
 
 ## Related Claims
 - [The three problem-solving indicators of the metacognitive dimension showed no significant pre-test–post-test change in the experimental group](problem-solving-indicators-unchanged-experimental.md) — related

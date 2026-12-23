@@ -44,7 +44,7 @@ Educators described reflective feedback and formative assessment as essential fo
 - [The effectiveness of active learning in nursing education is shaped by multilevel conditions including learner readiness, psychological safety, instructional facilitation, classroom dynamics, and institutional support](../claims/multilevel-conditions-shape-active-learning-effectiveness.md) [~W]
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](../claims/psychological-safety-barrier-active-learning-nursing.md) [~W]
 - [The review reports that embedded analytics, timely feedback, and structured reflection strengthen conceptual consolidation and learning gains](../claims/analytics-feedback-reflection-strengthen-learning-gains.md) [+M]
-- [Formative participants preferred post-session debriefing over in-session interruption, with timing treated as contingent on error severity](../claims/feedback-timing-post-session-debrief-preference.md) [~W]
+- [Several medical students preferred a debrief after an AI patient consultation over in-session interruption, except where an error is severe or safety-critical](../claims/feedback-timing-post-session-debrief-preference.md) [~W]
 - [Immediate explanatory feedback prevents consolidation of erroneous concepts in interactive tutoring](../claims/immediate-explanatory-feedback-prevents-error-consolidation.md) [+W]
 
 ## Related Patterns

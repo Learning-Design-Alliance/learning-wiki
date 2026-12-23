@@ -48,17 +48,13 @@ Semi-structured interview data from AdLab students at the 10-week point. Tom's q
 ## Related Claims
 - [Time spent in inter-group interactions increased substantially over the semester in the advanced laboratory course](adlab-intergroup-interaction-time-increased-over-semester.md) — related
 - [The quality of inter-group interactions shifted from brief, superficial exchanges to long, detailed, collaborative discussions as community norms were negotiated](adlab-interaction-quality-shifted-from-superficial-to-collaborative.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](simucase-lacks-behavioral-authenticity.md) — related
 - [Each form of accountability can produce favorable or unfavorable effects](each-accountability-form-favorable-or-unfavorable-effects.md) — a broader claim this one bears on
 - [Students avoided metaphorical visualizations they perceived as childish or insufficiently rigorous, signaling disciplinary legitimacy concerns even when the tools could help them](legitimacy-disciplinary-identity-resistance.md) — related
-- High-school teachers favor laboratory tests in physics entrance examinations more than college physicists do — related
 - [Traditional rote-memorization exams became infeasible during online teaching, and teachers moved toward practices resembling authentic assessment](rote-exams-infeasible-authentic-assessment-shift.md) — related
 - [Students most strongly felt like data scientists during the open-ended final project, supporting disciplinary authenticity](final-project-felt-like-data-scientist.md) — related
 - [The VCL's open infrastructure leaves all variables to students' experimental design](vcl-open-infrastructure-student-design.md) — related
 - [Experiencing authentic research shifts the perceived threshold from doing research to doing independent research](authentic-research-shifts-threshold-to-independent-research.md) — related
-- In AdLab observations, a centrally-positioned student's positive affect toward physics became spontaneous and unsolicited — related
 - [Undergraduate lab courses did not adequately prepare most physics graduate students to use lab notebooks for research documentation](undergrad-lab-courses-inadequate-notebook-training.md) — related
 - [CDPA scores show statistically significant increases as students progress from introductory mechanics labs to advanced experimental laboratory courses](cdpa-scores-increase-across-curriculum-levels.md) — related
 - [A 2022 PHYS 359 cohort showed a significant CDPA jump from 2.5±2.0 to 4.5±1.0, attributed to small class size, more lab time, a self-paced Python curve-fitting module, and 20% of the grade on uncertainty skills](phys359-2022-cdpa-jump-design-factors.md) — related
-- Students consistently evaluated the course positively, with laboratory work described as the moment when theoretical concepts became meaningful — related

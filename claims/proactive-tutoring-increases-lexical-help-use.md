@@ -43,7 +43,7 @@ ANOVA on lexical help activations across the four tutoring conditions of the 120
 > "The analysis of variance (Table 9) conﬁrms that there is a signiﬁcant eﬀect due to the pro-active attitude of the tutor but no eﬀect due to the presence of a human tutor or to interaction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Learners use navigational help less when a human tutor is accessible, contradicting the expected direction](human-tutor-presence-reduces-navigational-help-use.md) — related
@@ -51,5 +51,5 @@ ANOVA on lexical help activations across the four tutoring conditions of the 120
 - [Proactive tutoring increases learners' use of metacognitive help tools compared with reactive tutoring](proactive-tutoring-increases-metacognitive-help-use.md) — related
 - [Learners heed proactive promptings more systematically when a human tutor is accessible than when it is not](promptings-heeded-more-with-human-tutor.md) — related
 - [Tutor promptings and information items explain only a limited share of variance in help tool use](promptings-limited-explanatory-power-help-use.md) — related
-- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, with proactive benefits increasing for students farther below the cutoff](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — related
-- [Proactive tutoring produced larger relative MAP growth than reactive tutoring on average (75% marginally significant in the IK bandwidth)](proactive-tutoring-larger-relative-map-growth.md) — related
+- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, and the larger proactive benefit estimated for students farther below the cutoff was not statistically significant](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — related
+- [Below-median students given proactive tutoring gained more in relative MAP growth than higher-scoring students given reactive tutoring, significantly in the full sample but only marginally near the cutoff (p = .065)](proactive-tutoring-larger-relative-map-growth.md) — related

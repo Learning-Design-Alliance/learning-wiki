@@ -40,7 +40,7 @@ Univariate GLM group-by-time effect from the same randomized controlled trial (7
 > "PSI [F(1,68) = 148.226, p < 0.001, η2 = 0.686]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: numerical-facts control rises 49.86 to 63.66 (13.80) but its change is printed as 7.03, and the printed between-group change 14.07 needs the 7.03; the F and η2 values in the text differ from Table 2 for every outcome; Table 3 prints F = 0.000, p = 1.000 for baseline WMI although the means differ by about 3 points; mental calculation speed is defined in seconds yet a rise is read as improvement.
 
 ## Learner Variables
 - [Processing Speed](../learner-variables/processing-speed.md) — outcome: measured as an outcome of the instruction studied

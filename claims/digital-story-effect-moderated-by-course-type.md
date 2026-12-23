@@ -46,4 +46,3 @@ Moderator analysis reported in the Findings section (Table 8): 30 mathematical/s
 
 ## Related Claims
 - [The pooled effect of self-regulated learning does not differ significantly by course type, though mathematics shows the largest descriptive effect](srl-effect-no-course-type-difference.md) — related
-- Teaching level significantly moderates the digital story effect, with kindergarten showing the highest joint effect size — related

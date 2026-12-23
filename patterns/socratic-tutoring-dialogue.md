@@ -109,7 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In a blinded study with 50 learners, TACTutor receives the highest overall mean rating (5.54/7) and is rated above its backbone across all four teaching-behavior dimensions (+0.39 overall)](../claims/tactutor-highest-blinded-learner-rating-5-54.md) [~M]
 - [Each agent role produces a distinct qualitative interaction pattern: Tutee elicits scaffolded cognitive acts, Peer sustains collaborative elaboration, Challenger prompts metacognitive self-monitoring, and Control collapses into turn-closing](../claims/role-specific-interaction-patterns.md) [~M]
 - [A role-engineered Gem provides multimodal feedback on hand-drawn force diagrams and enforces course-specific notational rules from a Knowledge file](../claims/gem-multimodal-force-diagram-notation-feedback.md) [+W]
-- [The AI chatbot produced significant improvements over textual support across every post-test variable, with small-to-medium effects](../claims/chatbot-affective-gains-over-textbook-physics.md) [~M]
+- [Ninth-graders using an AI chatbot reported lower cognitive load and more positive affect than those using textbook-style support on every post-test scale, with small-to-medium effects](../claims/chatbot-affective-gains-over-textbook-physics.md) [~M]
 - [Both AI chatbot and tiered support significantly reduce intrinsic and extraneous cognitive load compared with static textbook-style support in ninth-grade physics problem solving](../claims/chatbot-tiered-support-reduce-cognitive-load-vs-textbook-physics.md) [~M]
 
 ## Related Patterns

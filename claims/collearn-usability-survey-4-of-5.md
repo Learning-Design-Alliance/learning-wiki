@@ -54,4 +54,3 @@ Post-session Likert questionnaire with 16 raters across teacher, researcher, stu
 - [Nursing students reported high satisfaction with community care simulation, with all SDS domain means around 4.5 and support rated lowest](ccs-high-satisfaction-sds-domain-scores.md) — related
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
 - [Students evaluated the e-learning tool positively, with 75.0% overall agreement on functionality and satisfaction and 87.5% on scope](vp-elearning-high-satisfaction-evaluation.md) — related
-- Labster users rated the platform positively on usability, academic relevance, and motivation/satisfaction in an 11-item survey — related

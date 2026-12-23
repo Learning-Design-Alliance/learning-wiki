@@ -42,7 +42,7 @@ Pre-post comparison of experimental-group (n = 30) professional teaching ability
 > "it illustrates that the improvement in exercise load estimation ability is the most significant (the gain rate attains 34.2%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text cites Table 5 for a rise in safety compliance from 78.5% to 98.2% that Table 5 does not contain; it says a 0.4 load weight minimises prediction error, but Table 8 prints lower errors (2.15, 1.98) at 0.6 and 0.8; the study is called quasi-experimental although students were randomised.
 
 ## Related Claims
 - [MoE-Trans-MOPPO reduces lesson-plan preparation time and subjective cognitive load in pre-service PE teachers](moe-trans-moppo-reduces-preparation-time-cognitive-load.md) — related

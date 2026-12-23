@@ -43,14 +43,14 @@ ANCOVA on post-intervention originality with pre-intervention originality as cov
 > "However, there were no significant differences between the two groups in terms of originality (F(2,25) = 0.30; p = 0.58)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed degrees of freedom and p values do not agree: the creativity ANCOVAs are F(2,25) with 49 students, F(2,25) = 8.11 is printed as p < 0.001 (it gives about 0.002), and F(2,25) = 0.30 as p = 0.58 (it gives about 0.74).
 
 ## Learner Variables
 - [Creativity](../learner-variables/creativity.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
 - [Cps Ball Improves Creativity Fluency Flexibility](cps-ball-improves-creativity-fluency-flexibility.md)
-- [A cyber–physical ball unit providing multiple representations improved tenth-graders' physics grades more than video-and-numerical-exercise instruction](cps-ball-improves-physics-grades.md) — related
+- [Tenth-graders in the class that used a cyber–physical ball alongside videos scored higher on physics quizzes than the class that did numerical exercises instead (p = 0.05)](cps-ball-improves-physics-grades.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — reports the opposite
 - [A 13-week creativity course produced significant pre-post CEDA gains in fluidity, flexibility and usefulness but not originality among engineering students](ind8108-ceda-significant-gains-fluidity-flexibility-usefulness-not-originality.md) — related
 - [The combined escape room intervention significantly improved figural creative thinking across all four TTCT dimensions versus control, including elaboration](escape-room-improves-figural-creative-thinking.md) — reports the opposite

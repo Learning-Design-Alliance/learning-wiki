@@ -66,5 +66,5 @@ The review identifies a critical evidence gap: almost none of the included studi
 - [Emerging evidence supports transfer of VR-acquired skills to intraoperative and cadaveric performance, though it remains limited](emerging-transfer-evidence-vr-skills-clinical.md) — reports the opposite
 - [Simulation-based training in neurosurgery supports improvements in selected operative measures during subsequent clinical performance, though findings are not uniformly favourable](sbt-neurosurgery-selected-operative-improvements.md) — related
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
-- [VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant](assessment-predicts-transfer-regardless-expertise.md) — related
+- [HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level](assessment-predicts-transfer-regardless-expertise.md) — related
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — related

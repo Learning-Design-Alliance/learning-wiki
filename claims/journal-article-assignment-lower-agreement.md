@@ -102,4 +102,4 @@ Same end-of-course Likert survey. For the Journal Article assignment, "34.9%" of
 
 ## Related Claims
 - [Most students agreed that interactive e-modules were useful for completing assignments and developing scientific literacy, communication, and writing skills in a large online molecular biology course](e-modules-useful-assignment-completion-literacy-skills.md) — related
-- [The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL](redesigned-unit-engaged-all-framework-elements.md) — related
+- [Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5](redesigned-unit-engaged-all-framework-elements.md) — related

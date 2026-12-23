@@ -25,7 +25,7 @@ An English computer-based serious game developed by Akbari and colleagues for op
 - **Surgical Instrument Arrangement Game**: A drag-and-drop computer game built in Articulate Storyline and delivered in SCORM format through the university's LMS, teaching and assessing the arrangement of surgical instrument sets across six surgery categories. It "composes of two parts, the teaching and the learning assessment"; in the assessment section "students could place any surgical instrument in any box", correct placements earned a plus point, and scores were displayed confidentially on an LMS leaderboard with virtual avatars. (Mohsen Masoumian Hosseini et al. (2023))
 
 ### Claims
-- [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](../claims/cabg-puzzle-game-improved-knowledge.md) [+M]
+- [Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study](../claims/cabg-puzzle-game-improved-knowledge.md) [+M]
 - [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](../claims/cabg-puzzle-game-improved-cognitive-function.md) [+M]
 - [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](../claims/game-based-outperformed-traditional-osce-performance.md) [+M]
 - [Game-based learning showed no significant OSCE 2 to OSCE 3 decline while traditional-group scores declined significantly](../claims/game-based-retention-osce2-osce3-no-decline.md) [+M]

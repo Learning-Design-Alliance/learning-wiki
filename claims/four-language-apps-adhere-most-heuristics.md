@@ -52,5 +52,4 @@ Expert inspection study in which the researchers, as design experts, tested four
 - [Livemocha combines conventional learning with online interaction with native speakers through social networking features](livemocha-native-speaker-social-learning.md) — related
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related
 - [Heuristic evaluation of PEMT by three usability experts identified 127 violations with a mean severity of 3 on a 0-4 scale](pemt-heuristic-evaluation-127-violations.md) — related
-- [The authors report that the user-based heuristic evaluation method is an easier and more cost-effective way to evaluate the usability of educational websites](heuristic-evaluation-cost-effective-educational-websites.md) — related
 - [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — related

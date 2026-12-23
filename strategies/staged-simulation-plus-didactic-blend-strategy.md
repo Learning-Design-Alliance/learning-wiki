@@ -17,7 +17,7 @@ sources:
 # Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 5 claims rest on one study
 
 ## Description
 The article proposes that, because full-scale simulation is resource-intensive, a feasible approach "may combine targeted simulation with complementary didactic or active-learning activities, such as case-based, problem-based, or team-based learning, allowing learners to revisit and progressively integrate diagnostic knowledge". This staged approach is presented as consistent with blended or flipped instructional models in which preparatory knowledge acquisition precedes active learning and targeted simulation-based application.
@@ -40,7 +40,6 @@ The article proposes that, because full-scale simulation is resource-intensive, 
 
 - [Formative OSCE-based training yields higher overall summative OSCE performance on the RA diagnostic strategy than lecture-based training in sixth-year medical students](../claims/formative-osce-higher-summative-osce-ra.md) [+W]
 - [The summative OSCE advantage favors interaction-linked stations (history-taking, physical examination, behavioral skills), but not the complementary-investigations station](../claims/osce-advantage-station-specific-ra.md) [+W]
-- [Students rate formative OSCE-based training as highly acceptable and educationally valuable](../claims/osce-training-high-acceptability-ratings.md) [+W]
 - [Formative OSCE-trained students achieve higher behavioral skills scores than lecture-trained students on the summative OSCE](../claims/osce-training-higher-behavioral-skills.md) [+W]
 - [No significant difference between formative OSCE and lecture-based training on post-training MCQ scores or pre-to-post MCQ change](../claims/osce-training-no-mcq-difference.md) [+W]
 - [A blended learning course combining H5P online modules with face-to-face standardized patient training was feasible and acceptable for medical students](../claims/blended-learning-communication-course-feasibility-pilot.md) [+W]

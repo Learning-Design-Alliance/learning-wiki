@@ -65,5 +65,5 @@ Spearman correlations from the same prompt-response coding analysis: fear during
 
 
 ## Related Claims
-- [Adaptive proximity-framed prompts reduce surprise and fear expression times during VR-based learning relative to no prompts](adaptive-proximity-prompts-reduce-surprise-fear-vr.md) — related
+- [Nursing students given adaptive proximity-framed prompts during VR-based learning showed shorter facial expression times for surprise and fear than students given no prompts](adaptive-proximity-prompts-reduce-surprise-fear-vr.md) — related
 - [Prompt-related reduction in surprise was most pronounced during procedural VR phases, with no group-by-phase interaction for fear](surprise-reduction-procedural-phases-vr.md) — related

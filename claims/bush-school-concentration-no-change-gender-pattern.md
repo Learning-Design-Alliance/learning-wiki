@@ -67,7 +67,7 @@ Same analysis split by gender: boys declined (MD = −0.54, 95% CI [–1.15, 0.0
 - [Concentration levels increased in all three in-class break intervention groups (BALANCE, CARDIO and MENTAL) after 5 weeks of daily 15-min sessions in primary school children](in-class-breaks-increase-concentration-all-formats.md) — related
 - [In the low-concentration subsample, BALANCE showed marginally larger concentration gains than CARDIO, while BALANCE vs. MENTAL differences were uncertain (exploratory)](low-concentration-subsample-balance-vs-cardio-concentration.md) — related
 - [Agreement that children like playing in nature at Bush School rose from post-intervention to follow-up for boys and girls](bush-school-nature-liking-increase.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Children increasingly preferred Bush School over school across the program](bush-school-preferred-over-school.md) — related
 - [Perceived autonomy in choosing activities at Bush School declined at follow-up, particularly for girls](bush-school-perceived-autonomy-decline.md) — related
 - [Bush School participation showed no significant between-group difference in Year One reading scores](bush-school-reading-no-significant-difference.md) — related

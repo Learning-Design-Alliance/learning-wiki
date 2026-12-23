@@ -96,7 +96,6 @@ In the same study, the main effect for relevancy was also significant for the lo
 - [Chunking reduces working memory load.](../claims/chunking-reduces-working-memory-load.md) — selective emphasis helps learners chunk the most relevant content first
 - [Von Restorff effect and text marking.](../theories/von-restorff-effect-text-marking.md) — distinctiveness of marking underlies the attention shift
 - [Highlighting shows low utility for improving learning outcomes](highlighting-low-utility.md) — related
-- Classroom interactional structures such as questions, recasts, and feedback influence students' processing of targeted content — related
 - [Prior knowledge is not significantly related to test performance in this sample](prior-knowledge-not-related-to-performance.md) — related
 - [Students' prior knowledge about a topic impacts their understanding of text as they read](prior-knowledge-impacts-text-understanding.md) — related
 - [Ten-year-old readers predominantly underline subordinate passage details rather than superordinate conceptual material, even when conceptual postquestions focus attention on topic sentences](children-underline-subordinate-details-not-superordinate-material.md) — related
@@ -107,5 +106,4 @@ In the same study, the main effect for relevancy was also significant for the lo
 - [Recall of passage details is most depressed when children receive both underlining and conceptual postquestions](underlining-plus-postquestions-most-depress-detail-recall.md) — related
 - [Structuring worked examples to emphasize subgoals, via labels or visual segmentation, enhances transfer to novel problems](subgoal-labels-worked-examples-transfer.md) — a narrower finding that bears on this claim
 - [Engagement via annotation (underlining, highlighting, notes) shows no significant effect on comprehension](annotation-engagement-no-comprehension-effect.md) — related
-- Bold-text visual attention cues do not significantly affect trust in AI-generated health information in either experiment (null) — related
 - [Interviewed learners found object highlighting helpful for IVR operation, while some high-prior-knowledge learners reported text annotations interrupted their thinking](ivr-signal-qualitative-learner-views.md) — related

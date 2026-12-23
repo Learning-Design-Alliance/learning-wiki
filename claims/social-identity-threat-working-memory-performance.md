@@ -55,7 +55,6 @@ The review reports experimental social identity threat research (Beilock et al.,
 - [Working memory effectiveness mediates the relation between chronic stereotype threat and mathematical achievement only for highly gender-identified girls](working-memory-mediation-chronic-stereotype-threat.md) — related
 - [Intellectual helplessness mediates the relation between chronic stereotype threat and mathematical achievement only for highly gender-identified girls](intellectual-helplessness-mediation-stereotype-threat.md) — related
 - [Stereotype threat in collaborative contexts can interfere with working memory and reduce meaningful contribution](stereotype-threat-undermines-collaborative-contribution.md) — related
-- Negative stereotype salience combined with high ethnic self-identification inhibits academic performance, while positive stereotypes facilitate it — related
 - [Sequential mediation through both intellectual helplessness and working memory is not significant](no-sequential-mediation-helplessness-working-memory.md) — related
 - [Threat of an aversive scream lowers verbal working memory accuracy at low and medium load but not at high load in both adolescents and adults](threat-impairs-accuracy-low-medium-not-high-load.md) — related
 - [White men performed measurably worse on tests of innate athletic ability when under stereotype threat](stereotype-threat-athletic-task-white-men.md) — a narrower finding that bears on this claim
@@ -66,5 +65,4 @@ The review reports experimental social identity threat research (Beilock et al.,
 - [Technical skill assessments show mixed gender effects, with initial task differences disappearing after training and no evidence that stereotype threat impairs female performance](technical-skills-gender-mixed-training-erases-gaps.md) — related
 - [BME students report masking their identity to fit in and to avoid negative stereotyping](bme-students-identity-masking.md) — related
 - [Instructors can incorporate the history of women's exclusion from physics into classrooms in varied ways, but should avoid teaching it immediately before an exam to avoid activating stereotype threat](teaching-womens-history-physics-classroom-strategy.md) — related
-- At the unit level, out-group requests for change are experienced by the privileged in-group as status threats, producing defensiveness that deepens group separation — related
 - [Perceived fixed-mindset teacher climates are associated with greater stereotype threat and mathematics anxiety](fixed-teacher-climate-stereotype-threat-math-anxiety.md) — related

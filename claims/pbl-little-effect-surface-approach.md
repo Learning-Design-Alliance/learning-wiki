@@ -47,4 +47,3 @@ Vote-count and effect-size synthesis of the same 21 studies. The review reports 
 ## Related Claims
 - [Curriculum-wide PBL implementation has a more positive impact on the deep approach (ES = .18) than single-course implementation (ES = −.05)](curriculum-wide-pbl-deep-approach-advantage.md) — related
 - [Problem-based learning enhances deep approaches to learning with a small positive average effect size of .11, though the vote-count difference is not statistically significant](pbl-small-positive-effect-deep-approach.md) — related
-- Differences in PBL effects on deep and surface approaches cannot be explained by study quality — related

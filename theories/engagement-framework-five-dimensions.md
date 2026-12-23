@@ -39,9 +39,9 @@ The Engagement Framework addresses how students engage, offering "five distincti
 ### Claims
 
 - [The different elements of the Engagement Framework are interrelated in practice, with gains in one dimension reinforcing others](../claims/framework-elements-interrelated-in-practice.md) [+W]
-- [The redesigned unit promoted engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 on SETL](../claims/redesigned-unit-engaged-all-framework-elements.md) [+M]
-- [A student-led small-group discussion assessment sustained online participation and produced denser peer interaction than a standard teacher-led discussion board](../claims/student-led-discussion-task-sustains-online-participation.md) [+W]
-- [Fortnightly web conferences with open-ended discussion supported students' academic and social engagement and community formation](../claims/web-conferences-support-online-community.md) [+W]
+- [Students in one redesigned online unit showed or reported engagement across all five elements of the Engagement Framework, including professional relevance rated 4.86 out of 5](../claims/redesigned-unit-engaged-all-framework-elements.md) [+M]
+- [In one online unit, participation in an assessed student-led small-group discussion was generally sustained across the semester, and its interaction maps were denser than that of a teacher-led whole-class board](../claims/student-led-discussion-task-sustains-online-participation.md) [+W]
+- [Teachers of one redesigned online unit judged that fortnightly web conferences with open-ended discussion engaged students in the content and helped form their learning community](../claims/web-conferences-support-online-community.md) [+W]
 
 ## Related Theories
 - 

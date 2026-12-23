@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Case-study states combine performance assessments with, rather than replace, standardized multiple-choice testing, embedding them in broader assessment systems such as Virginia's Balanced Assessment Plan and Colorado's Graduation Menu of Options. [→ Jenna Howard Terrell 2023](#jenna-howard-terrell-2023)
+`q2 i?` Case-study states use performance assessments as a complement or an alternative to multiple-choice tests, embedding them in broader assessment systems such as Virginia's Balanced Assessment Plan and Colorado's Graduation Menu of Options. [→ Jenna Howard Terrell 2023](#jenna-howard-terrell-2023)
 
 ## Evidence
 
@@ -51,4 +51,3 @@ Cross-case synthesis of the landscape scan and state interviews. The report foun
 - [Evidence on reliability and validity of alternative student growth measures, especially student learning objectives, is limited](limited-reliability-validity-evidence-alternative-growth-measures.md) — related
 - [Case-study states use performance-based assessments to provide more opportunities for students to demonstrate mastery of skills and content](performance-assessments-expand-mastery-demonstration-opportunities.md) — a narrower finding that bears on this claim
 - [Standardized tests measure only part of what teachers expect students to learn and are not taken in all subjects](standardized-tests-partial-information-learning.md) — related
-- POG development approaches vary across states, with about a dozen state education agencies leading standardized statewide frameworks and other states leaving development to individual districts — related

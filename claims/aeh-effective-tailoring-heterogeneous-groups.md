@@ -50,7 +50,7 @@ Background review statement in the article's Background section, citing prior st
 - [A systematic literature review of intelligent tutoring systems asserts, citing one source, that students in personalized learning environments outperform peers in standardized settings](personalized-learning-outperforms-standardized-settings.md) — related
 - [Reviewed studies indicate AI-enabled personalization benefits both academic performance and student motivation](ai-personalization-benefits-performance-motivation.md) — related
 - [Adaptive learning systems report academic performance gains of 15–25% and engagement increases of up to 40%](adaptive-learning-gains-15-25-percent.md) — related
-- [Learner engagement was strengthened when the AI tutor adapted to learners' pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — a narrower finding that bears on this claim
+- [Two K-12 beginners said an AI programming tutor kept them engaged because it adapted to their pace and prior knowledge](ai-tutor-pace-adaptation-strengthened-engagement.md) — a narrower finding that bears on this claim
 - [Personalized learning systems and recommender algorithms support effective AI-powered collaborative learning through tailored content and peer matching](ai-personalization-recommenders-support-collaborative-learning.md) — related
 - [The amplifying effect of personalized persuasive strategies on engagement was not statistically significant in the MindTap learning platform.](personalization-effect-not-significant-mindtap.md) — related
 - [Hypermedia-assisted learning was reported to raise academic achievement over conventional learning, citing Zywno and Waalen](hypermedia-assisted-achievement-gain-zywno-waalen.md) — related

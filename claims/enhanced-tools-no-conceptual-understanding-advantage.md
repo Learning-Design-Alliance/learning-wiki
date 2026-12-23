@@ -43,7 +43,7 @@ MANOVA including the control group on the three conceptual-understanding measure
 > "Post-hoc univariate ANOVAs revealed significance for the variables 'understanding of interrelations', F(2,137) = 6.530, p = 0.002, partial η2 = 0.087, and 'transfer knowledge', F(2,137) = 4.294, p = 0.016, partial η2 = 0.059, both indicating that the control group outperformed the two other conditions"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The partial η2 = 0.60 printed for self-assessed knowledge gain cannot be right: F(1,93) = 5.907 gives about 0.06.
 
 ## Related Claims
 - [Learners using annotations report higher self-assessed knowledge gain than learners using hyperlinks](annotations-higher-self-assessed-knowledge-gain.md) — related

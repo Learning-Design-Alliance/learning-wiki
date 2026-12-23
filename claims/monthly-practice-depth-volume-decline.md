@@ -43,7 +43,7 @@ Review's summary of Oermann et al. (n = 606 nursing students; control group with
 > "Among these groups, no differences were established in terms of the number of compressions, volume: minute, or hand placements, but there were in relation to depth and volume administered, which decreased significantly as the measurements were taken over time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review contradicts itself on Roppolo et al. [9]: the results text says voice advisory manikin groups had significantly better skills, Table 3 says the only significant skill difference favoured the traditional group.
 
 ## Related Claims
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
@@ -51,7 +51,6 @@ Review's summary of Oermann et al. (n = 606 nursing students; control group with
 - [Some accelerometer-based and AED-integrated audiovisual feedback devices improved certain CPR parameters but reduced compression depth](some-feedback-devices-reduce-compression-depth.md) — related
 - [Feedback from trained humans was in some settings as effective as mechanical feedback devices for CPR quality](human-feedback-equivalent-to-mechanical-devices.md) — related
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on
-- Most Nigerian students were willing to perform CPR on strangers and trauma victims — related
 - [Safety-control skill declines significantly over the year after BLS training, and chest compression depth deteriorates and becomes too deep](safety-control-and-compression-depth-decline-over-time.md) — related
 - [CPR performance improved further over time after feedback-equipped training, with gains at both 3 and 6 months relative to baseline](cpr-performance-retained-improved-3-6-months.md) — related
 - [Providers completed about two self-practise sessions per month over three months, fewer than the expected fortnightly schedule, with a median of 30 minutes spent practising](eenc-self-practise-two-sessions-per-month-fidelity.md) — related

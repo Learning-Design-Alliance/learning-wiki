@@ -40,7 +40,7 @@ Mixed repeated-measures ANOVA in the Tanzanian RCT (310 analysed students). Part
 > "There was a significant main effect of time, F (1, 308) = 113.61, p < .001, partial η2 = 0.27, indicating a substantial improvement in sexual health communication competence from baseline to six months across both groups"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints an effect size of r = 0.8 for item C9 with p = 0.160 and means of 1.89 and 1.93; probably a misprint for 0.08.
 
 ## Related Claims
 - [Exploratory item-level analysis found treatment students scored higher than controls on most SP-rated communication items at follow-up, with small effect sizes](item-level-gains-most-competencies-small-effects.md) — related

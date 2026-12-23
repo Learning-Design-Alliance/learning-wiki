@@ -46,4 +46,4 @@ Phase One preliminary online survey of learning preferences and game elements di
 
 ## Related Claims
 - [The Bloch sphere mini-game ranked highest for preference, teaching effectiveness and motivation, while quantum circuits ranked lowest across all criteria](qubitquest-mini-game-rankings.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related

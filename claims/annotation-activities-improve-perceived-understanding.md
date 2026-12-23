@@ -45,7 +45,6 @@ Online questionnaire administered before the timed quiz in both cohorts; Mann-Wh
 
 
 ## Related Claims
-- Undergraduate students on a BSc programme found the virtual microscope easy to use and enjoyable despite finding histology subject matter difficult. — related
 - [Collaborative annotation is equivalent to individual annotation for junior medical science students' quiz performance (no significant difference)](collaborative-wsi-annotation-equivalent-junior-students.md) — related
 - [Collaborative annotation of whole slide images significantly improves quiz performance over individual annotation for senior medical students, with a large effect size](collaborative-wsi-annotation-superior-senior-students.md) — related
 - [Senior students rated learning effectiveness through collaboration significantly higher than junior students](senior-students-rate-collaboration-effectiveness-higher.md) — related

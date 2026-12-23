@@ -88,7 +88,6 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [First-cycle underperformance was attributed to low-quality student-generated questions that failed to represent journal article patterns](question-quality-limited-first-cycle-outcomes.md) — related
 - [Rereading is less effective than retrieval practice](rereading-less-effective-than-retrieval-practice.md) — related
 - [In a Terracotta study across classes, retrieval practice review outperformed restudy review on subsequent exams](terracotta-retrieval-practice-outperforms-restudy.md) — related
-- Retrieval practice strengthens memory and produces stronger, more enduring learning — related
 - [Quizzing outperforms no/filler activity, fewer-question testing and restudying, with a larger advantage over no/filler activity (low reexposure) than over restudying (high reexposure); against other elaborative strategies its advantage is small and not significant.](quizzing-beats-restudying-and-elaborative-controls.md) — related
 - [Elaborative interrogation improved true/false test performance in an introductory biology course context](elaborative-interrogation-biology-course-context.md) — related
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — a broader claim this one bears on
@@ -96,7 +95,6 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Offering a monetary incentive in both test and study conditions strengthens the case that testing has a true learning advantage over motivated restudy](monetary-incentive-rules-out-motivation-confound.md) — related
 - [Rereading significantly improves metacomprehension monitoring accuracy relative to reading once (Experiment 1)](rereading-improves-metacomprehension-accuracy.md) — reports the opposite
 - [A self-explanation instruction during rereading improves monitoring accuracy for all readers above mere rereading (Experiment 2)](self-explanation-improves-metacomprehension-accuracy.md) — related
-- Questioning-with-training produced higher posttest scores than read-reread study (Experiment 2) — a narrower finding that bears on this claim
 - [On a one-week delayed test, multiple text reading and rereading both outperform single reading, but on a one-day delayed test the differences are non-significant](distributed-reading-beats-single-reading-one-week.md) — related
 - [Retrieval practice conditions produced significantly higher cognitive load than rereading](retrieval-practice-increases-cognitive-load.md) — related
 - [Restudy of an evidence summary alone produces no measurable skill improvement between simulator attempts](restudy-alone-no-skill-improvement.md) — a narrower finding that bears on this claim
@@ -108,7 +106,7 @@ Undergraduates read educational texts (textbook chapters or a Scientific America
 - [Ineffective learning strategies show substantially higher habit strength than effective strategies in a proof-of-concept survey](ineffective-strategies-higher-habit-strength.md) — a narrower finding that bears on this claim
 - [Retrieval practice boosts learning, and the testing effect generalizes to the acquisition of entirely new material (forward testing effect)](testing-effect-backward-and-forward.md) — related
 - [Generating information produces a memory advantage over passively reading it (the generation effect)](generation-effect-memory-advantage.md) — related
-- [Post-testing yields significantly better retention than pre-testing when total retrieval-practice time is held comparable (position effect)](quiz-position-post-beats-pre-latimier.md) — related
+- [Post-testing yields significantly better retention than pre-testing with the same quiz questions, even though the pre-testing group spent longer in training (position effect)](quiz-position-post-beats-pre-latimier.md) — related
 - [Both groups shifted from information-collection strategies toward retrieval-based strategies as the exam approached](strategy-use-shifts-toward-retrieval-near-exam.md) — related
 - [Group studiers and solo studiers differ in time spent on listening, rereading, and watching non-course videos, but not on high-impact strategies](group-solo-studiers-strategy-time-differences.md) — related
 - [On a short-answer comprehension test, only multiple-choice practice, not true—false practice, significantly beat rereading (Experiment 2)](mc-only-beats-rereading-on-short-answer.md) — a narrower finding that bears on this claim

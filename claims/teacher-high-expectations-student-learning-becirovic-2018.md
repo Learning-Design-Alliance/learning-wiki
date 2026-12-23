@@ -45,5 +45,4 @@ The article's own assertion, offered with no study design, sample, or effect siz
 
 
 ## Related Claims
-- [The perception that language minority students bring language disadvantages and knowledge deficiencies from home has too often led to lowered academic expectations for them.](deficit-view-of-minority-households-lowers-academic-expectations.md) — related
 - [Students show greater interest in participating when the teacher demonstrates care for their needs, hopes and dreams](teacher-care-participation-interest.md) — related

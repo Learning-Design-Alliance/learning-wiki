@@ -56,7 +56,6 @@ Within-group pre/post comparison in the VR-trained subgroup (n = 22) using a 15-
 - [Both groups improved theoretical knowledge significantly from baseline, with no statistically significant difference between the online-only and VR groups](online-module-knowledge-gains-no-vr-difference.md) — related
 - [Knowledge scores of nurses improved significantly from pre-test to post-test after the PPH training, with average correct answers rising from 3.8 of 15 to 13.24 of 15](pph-simulation-pre-post-knowledge-gain.md) — related
 - [Nurses' poststroke depression knowledge scores rose significantly from 62.5 to 86.07 out of 100 after the education program](psd-nurse-knowledge-score-increase.md) — related
-- Knowledge test scores increased significantly post-course, from a mean of 11.4 to approximately 13 out of 15 points (p<0.001) — related
 - [Final-year medical students' Quick Risk Test performance rose from a median of 50% to about 90% correct after a 90-minute training session, in one single-group pre-test–post-test study](ninety-minute-training-raises-statistical-literacy.md) — related
 - [A 100-minute mobile e-learning course produces significant gains in knowledge (median 50%) and competence (median 13%) in novice undergraduate medical students](mtel-knowledge-competence-gains-orl.md) — related
 - [Theoretical post-test scores rose from pre-test to post-test among undergraduate nursing students after an online basic life support course, in one uncontrolled pre-post study](online-bls-course-increased-theoretical-test-scores.md) — related
@@ -64,7 +63,6 @@ Within-group pre/post comparison in the VR-trained subgroup (n = 22) using a 15-
 - [Medical students scored significantly higher on the post-course multiple-choice test than on the pre-test (P<0.001)](abcs3-posttest-higher-than-pretest.md) — related
 - [Mean multiple-choice scores for declarative knowledge rose from 5 to 7 out of 10 after ALICE use, in one uncontrolled pre-post study (P<.01)](alice-mcq-declarative-knowledge-gain.md) — related
 - [An e-learning course on delirium significantly improved nursing staff's knowledge, with a mean change score of 8.1 points and an effect size of 0.8](e-learning-delirium-course-improved-nurse-knowledge.md) — related
-- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](teacher-self-training-modules-posttest-gains.md) — related
+- [Twelve teachers scored higher on a teamwork-knowledge test after one month of online self-training modules than before, meeting the 90/90 criterion](teacher-self-training-modules-posttest-gains.md) — related
 - [The VR sample group's scores were significantly higher at post-test than pre-test (mean 5.88 to 9.25), based on a within-group pre-test/post-test comparison](vr-sample-significant-prepost-gain.md) — related
 - [Mean correct response rate on the 13-item test rose from 46.6% to 66.3% after the educational video](correct-response-rate-46-6-to-66-3.md) — related
-- [Usability testing showed 80% knowledge accuracy, 100% module completion, and about 11.5 minutes mean lesson completion time](epst-knowledge-completion-efficiency.md) — related

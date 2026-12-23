@@ -38,7 +38,6 @@ Shared story reading (also called read alouds, repeated storybook reading, story
 
 ### Claims
 - Shared Story Reading Moderate Evidence Extensive Support Needs [+M]
-- Shared story reading was always implemented as one component of a multi-component intervention package, so component contributions are unknown [~M] — which of the common features does the work is not known
 
 ## Patterns Used
 - [Shared Reading](../strategies/shared-reading.md): a story read aloud with supported reader-listener interaction, adapted with repeated story lines, attention getters, picture symbols and controlled vocabulary for students with disabilities

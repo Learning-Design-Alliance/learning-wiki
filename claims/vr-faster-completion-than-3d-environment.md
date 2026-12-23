@@ -61,7 +61,7 @@ Post-hoc comparison from the same ANOVA: VR was 15.97 s faster on average than 2
 > "No significant difference was found between the 2D and VR environments (p = 0.212), although the VR group's average completion time was 15.97 s faster than that of the 2D group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4's sample figures cannot be right: 36 female of 102 is printed as 69.58% and 66 male as 30.42%, and the majors sum to 108; Table 14 prints an SD of 9.835 on a 5-point item. The randomised test results are not affected.
 
 ## Related Claims
 - [On a novel laparoscopic task, participants tested in 3D complete it significantly faster than those tested in 2D, regardless of training mode](novel-task-3d-testing-faster-regardless-of-training.md) — reports the opposite

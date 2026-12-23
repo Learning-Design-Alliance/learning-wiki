@@ -47,11 +47,9 @@ Wilcoxon signed-rank comparisons of pretest-posttest SMTML scores within each gr
 ## Related Claims
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — related
 - [The three teaching methods showed no significant post-test differences on the other five SMTML motivation dimensions](no-between-group-differences-other-motivation-dimensions.md) — related
-- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [The experimental group improved significantly from pre-test to post-test after learning the synthesis strategy](experimental-group-pre-post-gain.md) — related
 - [In the private-school experimental group only test anxiety changed significantly from pre-test to post-test, decreasing; pre-post differences on the other motivation dimensions were not statistically significant](grid-model-private-school-test-anxiety-decrease.md) — related
-- At-risk grade 2 experimental students made significant within-group gains in Applied Problems, but these gains were not significantly larger than their non-at-risk peers' gains — related
 - [Item-level gains differed by group: the experimental group improved significantly on items E and F while the control group did not, and vice versa for items A and C](clil-item-level-gain-differences-by-group.md) — related
 - [Ranks of ethical and individualistic values rose in the experimental group but changed little in the control group](value-ranks-rose-eg-not-cg.md) — related
-- [The inherent value of the end product, rather than the grade, stimulated student achievement in these group assignments](end-product-value-over-grades-motivates.md) — related
+- [Students in these group assignments said the inherent value of the end product, more than the grade, stimulated them to achieve](end-product-value-over-grades-motivates.md) — related
 - [Generative learning students scored higher on five of six motivation dimensions (self-efficacy, active learning strategies, value of learning, performance goals, stimulating learning environment), but not on science achievement goals](generative-learning-motivation-dimensions-mixed.md) — related

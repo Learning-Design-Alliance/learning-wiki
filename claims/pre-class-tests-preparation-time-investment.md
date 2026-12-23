@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Half of students spent over two hours preparing for each pre-class test
-description: Half of students spent over two hours preparing for each pre-class test
+title: "Half of surveyed neuroanatomy students reported spending over two hours preparing for each pre-class test"
+description: "Half of surveyed neuroanatomy students reported spending over two hours preparing for each pre-class test"
 id: pre-class-tests-preparation-time-investment
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Half of students spent over two hours preparing for each pre-class test
+# Half of surveyed neuroanatomy students reported spending over two hours preparing for each pre-class test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
@@ -46,4 +46,3 @@ Descriptive survey data on self-reported preparation time from the same 144-stud
 
 ## Related Claims
 - [Pre-class tests motivated 80.5% of neuroanatomy students to prepare more thoroughly for class](pre-class-tests-motivate-neuroanatomy-preparation.md) — related
-- Students spent only one to two hours weekly on out-of-class study, using video watching, revision, and summarization strategies — related

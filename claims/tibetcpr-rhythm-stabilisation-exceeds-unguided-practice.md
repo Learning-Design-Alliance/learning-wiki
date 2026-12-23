@@ -46,7 +46,7 @@ Randomised controlled study (T1 pre-test, T2 10-minute intervention, T3 post-tes
 
 ## Related Claims
 
-- [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 - [TibetCPR training produced depth-accuracy gains that substantially exceeded unguided practice and transferred to an unscaffolded post-test](tibetcpr-depth-accuracy-gains-exceed-control.md) — related
 - [Depth accuracy rose progressively during the intervention, with the experimental group improving roughly three percentage points per minute faster than the control group](tibetcpr-depth-progressive-within-session-gain.md) — related
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](tibetcpr-high-usability-sus-84-3.md) — related
@@ -55,4 +55,3 @@ Randomised controlled study (T1 pre-test, T2 10-minute intervention, T3 post-tes
 - [Demonstration-based CPR training tended to produce more accurate performance than lecture-based approaches](demonstration-beats-lecture-cpr-training.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [Rhythm-shadowing training produced measurable improvements in mean length of run and pause ratio as fluency indicators](rhythm-shadowing-fluency-gains.md) — related
-- Pre-training CPR skills were virtually zero and post-training gain was 92.0%, indicating training was highly effective — related

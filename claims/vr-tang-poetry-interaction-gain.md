@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)
-description: VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)
+title: "Sixth graders in VR-supported Tang poetry classes reported slightly more classroom interaction than traditionally taught classes (partial η² = 0.03) in a non-randomised comparison"
+description: "Sixth graders in VR-supported Tang poetry classes reported slightly more classroom interaction than traditionally taught classes (partial η² = 0.03) in a non-randomised comparison"
 id: vr-tang-poetry-interaction-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)
+# Sixth graders in VR-supported Tang poetry classes reported slightly more classroom interaction than traditionally taught classes (partial η² = 0.03) in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i1` small
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Lin Cheng 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i1` A significant between-group difference on classroom interaction favoured the VR group, with only a modest effect size. [→ Lin Cheng 2026](#lin-cheng-2026)
+`q2 i1` A significant between-group difference on students' reported classroom interaction favoured the VR group, with only a modest effect size. [→ Lin Cheng 2026](#lin-cheng-2026)
 
 ## Evidence
 
@@ -46,5 +46,5 @@ ANCOVA on a 13-item scale of students' perceived instructional interaction with 
 
 
 ## Related Claims
-- [VR-supported Tang poetry instruction produced significantly higher sixth-grade achievement than traditional instruction, with a small effect (partial η² = 0.04)](vr-tang-poetry-achievement-gain.md) — related
-- [VR-supported Tang poetry instruction produced significantly higher student engagement than traditional instruction, with a large effect (partial η² = 0.19)](vr-tang-poetry-engagement-gain.md) — related
+- [Sixth graders in VR-supported Tang poetry classes scored higher on an adjusted achievement post-test than traditionally taught classes, a small difference (partial η² = 0.04) in a non-randomised comparison](vr-tang-poetry-achievement-gain.md) — related
+- [Sixth graders in VR-supported Tang poetry classes reported higher engagement than traditionally taught classes, a large difference (partial η² = 0.19) in a non-randomised comparison](vr-tang-poetry-engagement-gain.md) — related

@@ -46,5 +46,4 @@ Stratified regression analysis of the 384-student survey cohort. Fall work-hours
 
 ## Related Claims
 - [Nonpharmacy-related work is significantly and positively associated with pharmacy students' GPA in both fall and spring semesters](nonpharmacy-work-positive-gpa-pharmacy-students.md) — related
-- Pharmacy-related work is not significantly related to pharmacy students' GPA in either semester — related
 - [GPA by weekly work hours follows an inverted-U pattern for P1 and P3 students, with 1–15 h/week highest and 16–40 h/week associated with lower GPA](inverted-u-workload-gpa-1-15-hours.md) — related

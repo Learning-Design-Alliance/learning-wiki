@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Sunita G. Chowrira 2019: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-26)
 
 ## Subclaims
-`q3 i1` In a quasi-experiment with 574 students, the PF condition coefficient on Midterm 2 topic scores was significant, b = 4.78, with an effect size of 0. [→ Sunita G. Chowrira 2019](#sunita-g-chowrira-2019)
+`q3 i1` In a quasi-experiment with 574 students, the PF condition coefficient on Midterm 2 topic scores was significant, b = 4.78, with an effect size of 0.32. [→ Sunita G. Chowrira 2019](#sunita-g-chowrira-2019)
 
 ## Evidence
 
@@ -46,8 +46,8 @@ Linear regression predicting Midterm 2 condition-topic scores (0–100) for 295 
 
 
 ## Related Claims
-- [Low-achieving students gained the most from PF on the midterm, scoring about eight points higher than AL peers](pf-largest-gain-low-achievers-midterm.md) — a narrower finding that bears on this claim
-- [PF still showed a positive, significant effect for combined medium- and high-achieving students on the midterm](pf-effect-med-high-combined.md) — a narrower finding that bears on this claim
+- [The PF section's midterm advantage over active learning was largest among low-achieving students, at about eight points](pf-largest-gain-low-achievers-midterm.md) — a narrower finding that bears on this claim
+- [Medium- and high-achieving students in the PF section, taken together, also scored higher on the midterm topics than their AL peers](pf-effect-med-high-combined.md) — a narrower finding that bears on this claim
 - [PF advantage on condition topics did not reach significance on the final exam overall](pf-final-exam-null-overall.md) — related
 - [Daily assessments improved final exam performance on five of eight topics](daily-assessments-improved-final-exam-topics.md) — related
 - [Training type has a significant positive effect on examination scores independent of gender and academic year (ANCOVA)](ancova-training-effect-independent-gender-year.md) — related

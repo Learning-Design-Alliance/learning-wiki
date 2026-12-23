@@ -42,7 +42,7 @@ Sensitivity analysis restricted to 16 studies with contemporaneous controls and 
 > "the pooled effect was large (SMD = 1.46, 95% CI = 0.97–1.95, p = 0.02) with high heterogeneity (heterogeneity test p < 0.001, I² = 97%); this analysis should therefore be regarded as exploratory"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The restricted analysis prints SMD = 1.46, 95% CI 0.97 to 1.95 with p = 0.02; that interval implies p < 0.001. Satisfaction is OR = 4.88 (2.83 to 8.42) in the text and OR = 4.77 (2.75 to 8.26) in Table 3.
 
 ## Related Claims
 -

@@ -13,7 +13,7 @@ sources:
   - id: meylani-r-and-kaya-i-2026
     title: Meylani R and Kaya I 2026
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 2
 ---
@@ -21,12 +21,12 @@ sources:
 # Within the Treatment group, implementation fidelity was positively associated with mathematics achievement gains
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Meylani R and Kaya I 2026: no comparison group (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Stronger implementation of the intervention was associated with improved student outcomes, with fidelity treated as a continuous, proportional construct. [→ Meylani R and Kaya I 2026](#meylani-r-and-kaya-i-2026)
+`q2 i3` Stronger implementation of the intervention was associated with larger mathematics gains (composite fidelity r = 0.68), with fidelity treated as a continuous, proportional construct. [→ Meylani R and Kaya I 2026](#meylani-r-and-kaya-i-2026)
 
 ## Evidence
 
@@ -34,14 +34,14 @@ sources:
 
 Meylani R and Kaya I (2026) Effectiveness of a cognitively grounded mathematics intervention in a high school blended learning environment: achievement gains, implementation fidelity, and demographic variability. Front. Psychol. 17:1800998. https://doi.org/10.3389/fpsyg.2026.1800998
 
-`q2 · i?` · `causal · r2`
+`q2 · i3` · `causal · r2`
 
-Correlational analysis of fidelity indicators (PD, consultation, usage, and a weighted composite) against MathGain within the Treatment group, using Pearson correlations. The article reports "positive associations between fidelity and mathematics achieve- ment gains"; no correlation coefficients were printed in the supplied text, and correlations were interpreted as implementation sensitivity rather than independent causal contributions.
+Correlational analysis of fidelity indicators (PD, consultation, usage, and a weighted composite) against MathGain within the Treatment group, using Pearson correlations. The article reports "positive associations between fidelity and mathematics achieve- ment gains"; the correlations with gain were r = 0.68 (composite), 0.61 (professional development), 0.41 (usage) and 0.35 (consultation), all p < 0.001, and were interpreted as implementation sensitivity rather than independent causal contributions.
 
 > "The observed positive associations between fidelity and mathematics achieve- ment gains suggest that stronger implementation of the interven- tion was associated with improved student outcomes."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed SDs contradict the reported equal regression slopes. Treatment pretest 4.79, posttest 4.93, gain 1.55 imply a pretest-posttest correlation of about .95 (slope near 1); Control 5.20, 4.63, 6.69 imply about .08 (slope near 0). With 127 and 128 students that interaction could not be non-significant, and a near-zero pre-post correlation on a statewide mathematics test is itself implausible.
 
 ## Related Claims
 - [The stronger a school's adherence to Montessori principles (implementation fidelity), the stronger its positive impact on maths](montessori-fidelity-moderates-maths-impact.md) — related

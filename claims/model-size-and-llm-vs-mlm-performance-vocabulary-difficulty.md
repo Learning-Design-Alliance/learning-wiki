@@ -55,6 +55,5 @@ Conclusion-level summary of the fine-tuning experiments (Section 5.1, Table 2; A
 - [Scaling Qwen2.5 from 3B to 32B parameters improved both metrics and reduced the consistency gap by approximately 50%](model-scaling-reduces-consistency-gap.md) — related
 - [Smaller LLMs more often used undefined symbols, missed equations, and hallucinated equations; a 14B parameter model (Phi4) achieved only about 70% accuracy on the task](small-llms-undefined-symbols-phi4-70-percent.md) — related
 - [Domain-adapted small math models outperform much larger general-purpose LLMs on mathematical reasoning benchmarks](small-math-tuned-models-beat-large-llms.md) — related
-- Injected conceptual hints consistently improve performance on logic and planning tasks across model sizes, with the largest gains in smaller models — related
 - [INSTRUCTKG performance improves with model size, with the largest gains between 8B and 14B](instructkg-performance-improves-with-model-size.md) — related
 - [Locally deployed Qwen3-8B (V3, High-Only) surpassed the expert baseline AUC (0.752 vs 0.717) despite far fewer parameters](qwen3-8b-v3-high-only-surpasses-expert-baseline-auc.md) — related

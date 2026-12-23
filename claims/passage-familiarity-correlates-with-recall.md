@@ -71,9 +71,8 @@ In Experiment 3 of the prior-knowledge article, familiarity and rated imageabili
 
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Passage cohesion showed no effect on delayed recall; means showed greater recall from less cohesive passages](cohesion-no-effect-delayed-recall.md) — related
-- The five passage attributes are significantly intercorrelated, with imagery, interest, and linkage highly correlated — related
 - [Interest-evoking text revision strategies raised fourth and sixth graders' recall of a history passage but not acquisition of abstract, general information](interest-evoking-strategies-recall-history-passage.md) — related
-- [Prior knowledge correlates negatively with delayed ICL and ECL and positively with delayed GCL, consistent with meta-analytic findings](prior-knowledge-correlates-with-load-types.md) — related
+- [Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings](prior-knowledge-correlates-with-load-types.md) — related
 - [Rated topic familiarity is only modestly related to technical passage comprehensibility](topic-familiarity-modest-comprehension-relation.md) — related
 - [Familiarity with the article topic correlates positively with bias against credibility of framed evidence](familiarity-correlates-credibility-bias.md) — related
 - [Only 9% of surveyed students reported sufficient prior knowledge of the image-formation topics covered by the exhibit](holographic-exhibit-low-prior-knowledge-9-percent.md) — related

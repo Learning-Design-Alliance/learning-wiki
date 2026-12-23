@@ -45,10 +45,7 @@ Post-hoc comparisons (Tukey HSD, Scheffé, Tamhane) on post-test scores of the t
 
 
 ## Related Claims
-- The online-lessons group posted the highest mean post-test percentage score (72.32%), followed by PjBL (64.29%) and conventional teaching (53.33%) — related
 - [Thai Grade 9 students learning IoT with online lessons achieved significantly higher post-test scores than students learning with PjBL or conventional teaching](online-lessons-outperform-pjbl-conventional-iot-achievement.md) — related
-- One-way ANOVA showed a significant overall difference in IoT achievement post-test scores among the three teaching-method groups — related
-- Both PjBL and online-lesson groups reported high satisfaction with their instructional method for learning IoT — related
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related
 - [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL showed significantly higher post-test achievement than students receiving conventional instruction, with a large effect size](stem-pjbl-optics-higher-posttest-achievement.md) — related

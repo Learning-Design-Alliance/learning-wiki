@@ -38,9 +38,9 @@ The authors recommend pairing immersive VR with explicit collaborative structure
 
 ## Claims
 
-- [VR-supported Tang poetry instruction produced significantly higher sixth-grade achievement than traditional instruction, with a small effect (partial η² = 0.04)](../claims/vr-tang-poetry-achievement-gain.md) [+W]
-- [VR-supported Tang poetry instruction produced significantly higher student engagement than traditional instruction, with a large effect (partial η² = 0.19)](../claims/vr-tang-poetry-engagement-gain.md) [+W]
-- [VR-supported Tang poetry instruction produced significantly higher perceived classroom interaction, but the effect was modest (partial η² = 0.03)](../claims/vr-tang-poetry-interaction-gain.md) [+W]
+- [Sixth graders in VR-supported Tang poetry classes scored higher on an adjusted achievement post-test than traditionally taught classes, a small difference (partial η² = 0.04) in a non-randomised comparison](../claims/vr-tang-poetry-achievement-gain.md) [+W]
+- [Sixth graders in VR-supported Tang poetry classes reported higher engagement than traditionally taught classes, a large difference (partial η² = 0.19) in a non-randomised comparison](../claims/vr-tang-poetry-engagement-gain.md) [+W]
+- [Sixth graders in VR-supported Tang poetry classes reported slightly more classroom interaction than traditionally taught classes (partial η² = 0.03) in a non-randomised comparison](../claims/vr-tang-poetry-interaction-gain.md) [+W]
 
 ## Related Strategies
 

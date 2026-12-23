@@ -49,5 +49,3 @@ Mann-Whitney comparisons of combined 24-point knowledge scores by facility type,
 - [Post-test knowledge scores varied by facility type, with tertiary-centre medical officers scoring highest and pre-test-to-post-test rises more pronounced at secondary and tertiary levels in one single-group pre-post study with no comparison group](facility-type-stratified-training-gains.md) — related
 - [Healthcare professionals in tertiary hospitals had significantly higher odds of high knowledge-based BLS competency than those in primary hospitals.](tertiary-hospital-higher-bls-competency-than-primary.md) — related
 - [Faculty and resident physicians scored significantly higher on baseline cCMV knowledge than midwives and advanced practice providers](role-difference-ccmv-knowledge-faculty-resident-vs-midwife.md) — related
-- Health facilities in Kinshasa show poor readiness to manage pre-eclampsia, with a median readiness score of 53.8% of 13 commodities — related
-- Midwives in public facilities are significantly more knowledgeable about pre-eclampsia than midwives in private facilities, while physicians show no such difference — related

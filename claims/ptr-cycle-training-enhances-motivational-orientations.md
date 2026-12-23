@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction"
-description: "Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction"
+title: "Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK"
+description: "Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK"
 id: ptr-cycle-training-enhances-motivational-orientations
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction
+# Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
@@ -42,12 +42,11 @@ Mixed ANOVA from the same two-month quasi-experimental pre-post study; the artic
 > "a strong effect of time on their (c) motivational orientations (F(1,23) = 29.68, p < 0.001, part. η2 = 0.56, d = 2.26"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not match their F as ordinary F tests: F(1,28) = 3.51 gives p = .07, not .04, and F(1,28) = 2.92 gives p = .10, not .04 (they look halved); the pretest t(26) = −0.63 is printed with p = .001 and d = 1.37. The two pPCK effects are not significant at .05 on the usual test.
 
 ## Related Claims
-- Pre-service biology teachers' pPCK, professional values, and motivational orientations show no significant pre-test correlations — related
-- [Training the Plan–Teach–Reflect Cycle of ePCK shows no effect on pre-service biology teachers' professional values regarding multilingualism and responsibility for language education](ptr-cycle-no-effect-professional-values.md) — related
-- [Training the Plan–Teach–Reflect Cycle of ePCK, as a whole or in parts, enhances pre-service biology teachers' pPCK in the field of academic and scientific language](ptr-cycle-training-enhances-ppck.md) — related
-- [Including the Teach component in the Plan–Teach–Reflect Cycle strongly strengthens the effect on pre-service biology teachers' motivational orientations compared with oral presentations of lesson plans](teach-component-strengthens-motivational-effect.md) — related
-- [Including the Teach component (real school teaching) in the Plan–Teach–Reflect Cycle strengthens the effect on pre-service biology teachers' pPCK compared with replacing it by oral presentations of lesson plans](teach-component-strengthens-ppck-effect.md) — related
+- [Pre-service biology teachers' professional values regarding multilingualism and responsibility for language education did not change over a seminar training the Plan–Teach–Reflect Cycle of ePCK](ptr-cycle-no-effect-professional-values.md) — related
+- [Pre-service biology teachers' pPCK in academic and scientific language rose from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK, in whole or in part](ptr-cycle-training-enhances-ppck.md) — related
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more in self-reported motivational orientations than a self-selected group that gave oral presentations of lesson plans instead](teach-component-strengthens-motivational-effect.md) — related
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead](teach-component-strengthens-ppck-effect.md) — related
 - [Replacing the Teach component with oral presentations shows no interaction effect on pre-service biology teachers' professional values](teach-component-no-effect-professional-values.md) — related

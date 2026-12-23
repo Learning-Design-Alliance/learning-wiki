@@ -46,7 +46,6 @@ Retrospective quasi-experimental comparison of two cohorts' OSCE data (2014 RP-o
 
 
 ## Related Claims
-- Baseline admission characteristics were equivalent between cohorts except UMAT scores, which were lower in the SP cohort — related
 - [The SP-trained cohort outperformed the roleplay cohort in the clinical communication (history-taking) OSCE domain](sp-cohort-superior-clinical-communication-osce.md) — possibly the same claim (merge candidate)
 - [The SP-trained cohort outperformed the roleplay cohort in the generic communication skills OSCE domain](sp-cohort-superior-generic-communication-osce.md) — related
 - [The SP-trained cohort unexpectedly outperformed the roleplay cohort in physical examination/procedural skills, which the authors attribute to patient compliance facilitated by good communication](sp-cohort-superior-physical-examination-osce.md) — related

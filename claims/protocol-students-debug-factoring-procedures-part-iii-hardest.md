@@ -43,7 +43,7 @@ sources:
 > **Currency** · newest study 1987 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most students in both conditions initially looked first for two numbers adding to the linear coefficient rather than using the more efficient product-first search. [→ Zhu and Simon 1987](#zhu-and-simon-1987)
+`q2 i?` Most students (12 of 19: 5 of 10 learning from examples and 7 of 9 learning by doing) initially looked first for two numbers adding to the linear coefficient rather than using the more efficient product-first search. [→ Zhu and Simon 1987](#zhu-and-simon-1987)
 `q2 i?` By the end of the session, all D-condition students and all but one E-condition student used the more efficient procedure of satisfying the product condition before the sum condition. [→ Zhu and Simon 1987 (2)](#zhu-and-simon-1987-2)
 `q2 i?` Only 5 of 9 D students and 6 of 10 E students could verbalize reasonably accurate rules for the Part III sign cases, although all solved such problems on the posttest. [→ Zhu and Simon 1987 (3)](#zhu-and-simon-1987-3)
 
@@ -55,7 +55,7 @@ Xinming Zhu and Herbert A. Simon. (1987). Learning Mathematics From Examples and
 
 `q2 · i?` · `causal · r1`
 
-Protocol analysis of the first exercises: most students in both conditions began by searching for two numbers adding to the linear coefficient; "5 of 10 in E condition and 7 of 9 in D condition" used this less efficient order.
+Protocol analysis of the first exercises: 12 of the 19 students began by searching for two numbers adding to the linear coefficient; "5 of 10 in E condition and 7 of 9 in D condition" used this less efficient order.
 
 > "Initially, however, most students (5 of 10 in E condition and 7 of 9 in D condition) look first for two numbers that add to the coefficient of the linear term."
 

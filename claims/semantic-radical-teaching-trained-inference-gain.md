@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals"
-description: "A 90-minute \"old-for-new\" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals"
+title: "After a 90-minute \"old-for-new\" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly"
+description: "After a 90-minute \"old-for-new\" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly"
 id: semantic-radical-teaching-trained-inference-gain
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-23
 sources:
   - id: nguyen-tp-2017
     title: Nguyen TP 2017
@@ -19,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# A 90-minute "old-for-new" semantic radical teaching session improves CFL learners' inference of unfamiliar characters containing taught radicals
+# After a 90-minute "old-for-new" semantic radical lesson, CFL learners inferred unfamiliar characters containing the taught radicals more accurately than before it, while a control group did not change significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` For Trained material, post-test accuracy in the experimental groups was significantly higher than pre-test accuracy (η2 = 0.88). [→ Nguyen TP 2017](#nguyen-tp-2017)
+`q3 i3` For Trained material, post-test accuracy in the experimental groups was significantly higher than pre-test accuracy (η2 = 0.88), while the control group's change was not significant (p = .08). [→ Nguyen TP 2017](#nguyen-tp-2017)
 
 ## Evidence
 
@@ -45,7 +44,7 @@ Simple-effect analysis of the 2 × 2 (Time × Material) repeated-measures ANOVA 
 
 ## Related Claims
 - [Control group showed no significant pre-to-post gain, ruling out cloze practice effects](control-group-no-cloze-practice-effect.md) — related
-- [After one year of Chinese study, CFL learners infer radical-based character meanings above chance without explicit teaching](one-year-cfl-learners-above-chance-radical-inference.md) — related
+- [After a year of Chinese study, CFL learners chose the right unfamiliar character in a sentence cloze about half the time (chance 25%) before any radical lesson, which the authors attribute to implicit radical knowledge](one-year-cfl-learners-above-chance-radical-inference.md) — related
 - [For Untrained material, accuracy for characters containing untaught radicals rose from pre-test to post-test within the experimental groups receiving semantic radical teaching](semantic-radical-strategy-transfer-untaught-radicals.md) — related
 - [The teaching effect on trained radicals was larger than the transfer effect on untaught radicals](teaching-effect-exceeds-transfer-effect-cloze.md) — related
 - [Variation-theory-based teaching significantly improves students' alternation of points of view on novel, untaught societal issues (transfer), with smaller effects than on the taught task](variation-theory-transfer-novel-issues.md) — a broader claim this one bears on

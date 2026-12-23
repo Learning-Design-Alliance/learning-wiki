@@ -61,7 +61,7 @@ Subgroup meta-analysis pooling two RCTs (IIAS-supported CBL and WFO-integrated C
 > "Subgroup analysis of the AI intervention group and the traditional PBL/CBL group31,33 indicated that the knowledge acquisition in the AI group was 31% higher than those in the traditional group, but this difference was not statistically significant (95% Cls [-0.33 to 0.66], P = .07)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The AI versus AI-free PBL/CBL subgroup interval is printed as [-0.33 to 0.66] beside a difference of 31% and P = .07; those fit [-0.03 to 0.66], so the lower limit is probably a misprint.
 
 ## Related Claims
 - [AI-powered PBL/CBL shows favourable but heterogeneous effects on clinical reasoning capability that could not be statistically pooled](ai-pbl-cbl-clinical-reasoning.md) — related

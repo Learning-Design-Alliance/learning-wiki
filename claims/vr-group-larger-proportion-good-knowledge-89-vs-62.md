@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: Table 3 
 ## Related Claims
 - [Item-level post-test performance favored the VR group across all 12 knowledge questions](vr-group-favored-all-12-item-posttest.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
-- [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
+- [A larger share of blended-arm than traditional-arm dental students scored 4 or higher out of 5 (88.7% vs. 61.9%), in an exploratory comparison of non-randomized groups that ignores subgroup allocation](high-mcq-score-proportions-blended-arm.md) — related
 - [Clinical medicine students showed the largest score gap, 89.88 versus 68.34, between virtual-simulation and control groups](clinical-medicine-largest-virtual-simulation-score-gap.md) — related
 - [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related
 - [Sub-group analysis: observational studies show a larger OBE advantage (MD 6.89) than quasi-experimental studies (MD 3.79), with no statistically significant difference between designs](obe-subgroup-observational-versus-quasi-experimental.md) — related

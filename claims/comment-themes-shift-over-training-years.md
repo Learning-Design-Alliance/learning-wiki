@@ -46,7 +46,6 @@ Longitudinal qualitative analysis contrasting theme counts across PGY1–PGY3 fo
 
 
 ## Related Claims
-- Work ethic is the most prevalent subtheme in resident narrative comments across all training years — related
 - [Negative narrative comments were nearly absent in knowledge, cognitive processes, and general comments, with similar percentages for attitude and clinical reasoning](negative-narrative-comments-nearly-absent-knowledge-general.md) — related
 - [The authors report that preclerkship narrative comments resemble those written by clinical teachers at later training stages](preclerkship-comments-resemble-later-stage-narrative-assessments.md) — related
 - [Interpersonal and communication skills ratings do not increase significantly over training, unlike other competencies](communication-skills-ratings-no-significant-increase.md) — related

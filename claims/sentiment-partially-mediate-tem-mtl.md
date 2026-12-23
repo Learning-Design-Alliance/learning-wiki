@@ -45,6 +45,5 @@ Mediation analysis at the student level within the partial mediation ML-SEM, wit
 
 
 ## Related Claims
-- A partial mediation model fits the TEM–sentiment–motivation data better than a full mediation model — possibly the same claim (merge candidate)
 - [Teachers' engaging messages predict students' sentiment about teacher communication, most strongly at the teacher level (β = 0.95)](tem-predict-student-sentiment-teacher-level.md) — related
 - [Sentiment, TEM and motivation to learn correlate positively at both student and teacher levels](sentiment-tem-mtl-positive-correlations.md) — related

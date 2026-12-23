@@ -65,4 +65,3 @@ Omnibus MANCOVA on the nine study variables in the randomized trial "did not rev
 - [emoWELL produced a statistically significant multivariate improvement in emotion regulation and well-being outcomes relative to control](cl-emowell-mancova-significant-multivariate-effect.md) — related
 - [No significant between-group difference in amotivation after the Sport Education Model intervention](sem-amotivation-no-between-group-difference.md) — related
 - [Five studies analyzing SEM versus DI reported a weighted effect size of d = 0.591](sem-vs-di-pooled-effect-size.md) — related
-- [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — reports the opposite

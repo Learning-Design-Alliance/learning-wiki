@@ -46,4 +46,3 @@ Authors' interpretation of ATI scores from 93 educators in the quantitative phas
 
 
 ## Related Claims
-- No significant gender differences in teaching experience or teacher-centric scores among Pakistani medical educators — related

@@ -45,6 +45,5 @@ EEG metric analysis of the professor's interest readings during online teaching;
 
 
 ## Related Claims
-- Focus and engagement showed closely connected behaviour in the captured EEG metrics — related
 - [Stress values stayed below the threshold of 50 throughout the monitored teaching period](stress-below-threshold-50-during-teaching.md) — related
 - [University students remain highly on-task throughout 70-minute lectures, refuting the 15–20 minute attention-span myth](rosengrant-vigilance-no-15-minute-decline.md) — related

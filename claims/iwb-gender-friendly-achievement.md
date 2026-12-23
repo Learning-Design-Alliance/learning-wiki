@@ -45,10 +45,6 @@ ANCOVA of posttest scores for male and female students in the IWB group (n = 39)
 
 
 ## Related Claims
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — related
-- No significant difference in achievement between male and female students taught with the demonstration method — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
 - [Students taught isometric and orthographic projection with interactive whiteboard significantly outperformed chalkboard-taught students on psychomotor skills achievement](iwb-outperforms-chalkboard-technical-drawing.md) — related
-- Male and female students taught Igbo language reading comprehension with the cloze approach do not differ significantly in achievement — related
 - [No statistically significant post-test difference between male and female students within the Prezi experimental group](no-gender-difference-prezi-group-posttest.md) — related
-- No significant difference in listening performance between male and female students taught with suggestopedia — related

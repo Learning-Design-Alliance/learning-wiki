@@ -48,5 +48,4 @@ Descriptive demographic analysis of 178 respondents; the article reports "84.8% 
 ## Related Claims
 - [Formal in-service wound-care training is the sole independent predictor of good theoretical knowledge](in-service-training-predicts-wound-knowledge.md) — related
 - [Only about one third of nurses and midwives at a Central Ethiopian referral hospital demonstrate good theoretical wound-care knowledge](one-third-good-wound-knowledge-ethiopian-referral-hospital.md) — related
-- Only 32% of Jordanian ICU nurses had received formal mental health training, and 79% felt they could be better prepared with additional education — related
 - [Specific training in dental first aid was largely absent, and most professionals felt insufficiently trained to manage dental trauma](dental-first-aid-training-absent-primary-care.md) — related

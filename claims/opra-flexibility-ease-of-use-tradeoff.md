@@ -47,6 +47,4 @@ The article reports, citing Luxton-Reilly (2009), "a significant tradeoff betwee
 ## Related Claims
 - [Authoring tool usability trades off against the depth and flexibility of the ITSs that can be built](authoring-tool-usability-power-tradeoff.md) — related
 - [OPRA systems lean toward either scaffolded or exploratory peer learning based on design choices](opra-scaffolded-vs-exploratory-orientation.md) — related
-- No existing OPRA solution addresses all user needs — related
-- A broad spectrum of system maturity exists across OPRA systems — related
 - [User questionnaire responses were mostly neutral, leaning slightly toward SystemB for usability and ease of learning, while SystemA was slightly preferred for modifying and iterating on existing plans](questionnaire-slight-preference-systemb.md) — a narrower finding that bears on this claim

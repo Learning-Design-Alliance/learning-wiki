@@ -47,5 +47,4 @@ Section 6, Figure 4: training-dynamics comparison with and without the instance-
 ## Related Claims
 - [An adaptive curriculum targeting the policy's measured weaknesses raises evaluation income by 18% over uniform sampling, 10% over a static curriculum, and 14% over random targeting at 100 updates](adaptive-curriculum-improves-shift-income.md) — related
 - [Reformulating hard open-ended problems into MCQ or cloze formats reduces empirical difficulty, with a consistent ordering MCQ4 ≤ MCQ10 ≤ Cloze ≤ Open-ended](reformulation-reduces-difficulty-ordering.md) — related
-- Under tailored curriculum learning, the proportion of harder training data rises from 0% in stage one to 34.6% in stage two and 55.1% in stage three — related
 - [Exposure to a diverse mixture of reformulations is critical for transfer; single-format training does not improve over no training](reformulation-diversity-critical.md) — related

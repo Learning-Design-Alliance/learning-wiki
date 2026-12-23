@@ -37,7 +37,7 @@ Cherif, I., Chellali, A., Babahenini, M. C., & Otmane, S. (2026). The role of ha
 
 `q3 · i?` · `causal · r2`
 
-Follow-up 2×2 ANOVAs on the 3×3 physical-setup completion-time ANOVA found no significant HC-versus-NC contrast; the article reports no effect size for this null comparison.
+Follow-up 2×2 ANOVAs on the 3×3 physical-setup completion-time ANOVA found no significant HC-versus-NC contrast; the follow-up table prints η2 = .04 (pre-test to post-test), .07 (pre-test to retention) and .03 (post-test to retention).
 
 > "In contrast, the results do not indicate a significant difference between the two training groups in terms of performance improvement over time."
 

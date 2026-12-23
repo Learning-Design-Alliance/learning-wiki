@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Situational comic play creation improved elementary students' English performance and expressed learning autonomy"
-description: "Situational comic play creation improved elementary students' English performance and expressed learning autonomy"
+title: "Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy"
+description: "Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy"
 id: comic-drama-creation-improved-english-autonomy
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: "?"
 ---
 
-# Situational comic play creation improved elementary students' English performance and expressed learning autonomy
+# Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Fifth graders learning English with comic drama creation outperformed those without such an experience. [→ Yu-Ju Lan 2018](#yu-ju-lan-2018)
-`q2 i?` Students expressed in questionnaires that using SCP improved their learning autonomy. [→ Yu-Ju Lan 2018 (2)](#yu-ju-lan-2018-2)
+`q2 i?` Fifth graders in three classes learning English with comic drama creation outperformed one class taught conventionally; the editorial does not say how classes were assigned. [→ Yu-Ju Lan 2018](#yu-ju-lan-2018)
+`q2 i?` In a questionnaire, students said that using SCP improved their learning autonomy (self-report only). [→ Yu-Ju Lan 2018 (2)](#yu-ju-lan-2018-2)
 
 ## Evidence
 
@@ -66,5 +66,5 @@ In the same SCP study, a questionnaire on learner autonomy and ownership was adm
 ## Related Claims
 - [Creating 3D virtual worlds in the Build & Show platform enhanced fifth graders' learning autonomy over four months](build-and-show-enhanced-autonomy.md) — related
 - [Cooperative storytelling tasks outperformed individual tasks across performance, autonomy, anxiety, and emotion measures](cooperative-storytelling-outperformed-individual.md) — related
-- [A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks](mmls-outperformed-conventional-efl.md) — related
+- [EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks](mmls-outperformed-conventional-efl.md) — related
 - [Collaborative online comic creation improved Mandarin vocabulary performance significantly more than individual online comic creation or paper-based comic creation](collaborative-online-comics-improve-mandarin-vocabulary.md) — related

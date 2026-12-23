@@ -61,7 +61,7 @@ Frequency analysis of all instructor interviews across the three model-cycle tas
 > "Findings from this analysis show Check Alignment of Model and Data as the most common theme to occur across all three tasks, followed closely by Encourage Modeling as a Cognitive Tool."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints '76% (n = 96 episodes)' of 131 episodes, but 96 of 131 is 73%. All findings rest on two instructors, who designed the curriculum; one is an author.
 
 ## Related Claims
 - [Analysis of 131 audio-recorded instructor–student episodes in AIM-Bio reveals 18 instructor supports that varied across the three modeling tasks, with 76% of episodes containing at least one support.](eighteen-instructor-supports-modeling-tasks.md) — related

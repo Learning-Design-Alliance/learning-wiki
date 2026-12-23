@@ -47,4 +47,3 @@ Quasi-experimental (nonequivalent control group) study of 138 M.Ed. graduate stu
 ## Related Claims
 - [Most treatment-group students successfully or partially successfully completed the pre-session homework exercise](high-completion-pre-session-homework.md) — related
 - [The pre-session homework group scored higher on posttest multiple-choice searching items, with the difference driven by a single keyword-selection question](pre-session-homework-multiple-choice-keyword-gain.md) — related
-- The control group improved significantly in completion speed from pretest to posttest while the treatment group showed no significant speed improvement — related

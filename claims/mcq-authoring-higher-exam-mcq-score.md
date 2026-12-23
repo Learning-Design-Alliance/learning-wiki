@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group"
-description: "Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group"
+title: "Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test"
+description: "Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test"
 id: mcq-authoring-higher-exam-mcq-score
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students who authored MCQs scored significantly higher on the exam's student-question-based MCQ test than a traditionally taught control group
+# Students who authored MCQs scored higher on an exam MCQ test drawn from their own question bank than the previous year's traditionally taught class scored on an instructor-written test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Enrique Abad 2019: the intervention came bundled with another change (read from the study by two models, 2026-11-17)
 
 ## Subclaims
-`q2 i?` The experimental group's MCQ test results were significantly better than the control group's (Mann-Whitney p = 0.021). [→ Enrique Abad 2015](#enrique-abad-2015)
+`q2 i?` The experimental group's results on a test drawn from the question repository they could study were significantly better than the previous year's control group's results on an instructor-written MCQ test (Mann-Whitney p = 0.021); problem-solving scores did not differ significantly (p = 0.579). [→ Enrique Abad 2015](#enrique-abad-2015)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Enrique Abad, Pilar Suárez, Julia Gil. (2015). A game-based educational method 
 
 `q2 · i?` · `causal · r1`
 
-Mann-Whitney U-test comparing final-exam MCQ test scores of a control group (N=13, traditional teaching) and an experimental group (N=11; 10 of them wrote the 550 MCQs, and one chose not to take part in writing questions but played the game and took the exam), reported in the statistical-analysis section. The comparison shows a statistically significant difference, with "p < 0.021" for the MCQ test; no effect size is printed.
+Mann-Whitney U-test comparing final-exam MCQ test scores of a control group (N=13, traditional teaching) and an experimental group (N=11; 10 of them wrote the 550 MCQs, and one chose not to take part in writing questions but played the game and took the exam), reported in the statistical-analysis section. The two groups were consecutive-year classes and sat different MCQ tests: the control group's 20 questions were written by the instructor, the experimental group's came from the repository already given to them with its answer key. The comparison shows a statistically significant difference, with "p < 0.021" for the MCQ test; no effect size is printed.
 
 > "for a signiﬁcance level equal to 0.05 the null hypothesis must be rejected in the comparison between the MCQ test results for both groups (p < 0.021), implying that the observed diﬀerences for the mean scores are statistically signiﬁcant"
 

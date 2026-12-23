@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test
-description: Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test
+title: "Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points"
+description: "Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points"
 id: wet-lab-beats-regular-teaching-molecular-biology
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test
+# Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2` · `i1`–`i2`
@@ -80,7 +80,7 @@ Tukey post hoc comparison against the control condition: "only the WL group diff
 > "Subsequent post hoc tests showed that only the WL group differed significantly from the RT group (t (225) = 3.15, p Tukey = 0.010)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the lab-safety ANCOVA treatment effect F(3, 224) = 17.23 implies a partial eta squared of about 0.19, not the printed 0.088 (which would need F of about 7.2).
 
 ## Related Claims
 - [Molecular biology knowledge retention at six weeks: large effect for the wet lab group, small effects for blended and virtual groups, no significant retention for regular teaching](molecular-biology-retention-lab-groups.md) — related

@@ -68,12 +68,12 @@ LSD post-hoc comparison of the A-5E-STEM class (6A3) and 5E-STEM class (6A4) on 
 - [Critical Thinking](../learner-variables/critical-thinking.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Teaching science using the A-5E-STEM model yielded higher learning achievements than 5E-STEM and conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
+- [A sixth-grade class taught with the A-5E-STEM model scored higher on a science unit posttest than classes taught with 5E-STEM or conventional didactic methods](a5e-stem-greater-achievement-than-5e-stem-and-didactic.md) — related
 - [Students using GCLA rated their higher-order thinking skills—critical thinking, problem-solving, and creativity—higher than students using traditional ChatGPT](gcla-improves-hots.md) — related
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [Peer tutors reported that tutoring developed their problem-solving, critical thinking, communication and patience skills, and some expressed interest in education roles](tutor-skill-development-peer-tutoring-nursing.md) — related
-- [A-5E-STEM teaching produced greater learning attention than 5E-STEM, which exceeded conventional didactic methods](a5e-stem-greater-learning-attention.md) — related
+- [A class taught with A-5E-STEM reported greater learning attention than a 5E-STEM class, which reported more than a conventional didactic class](a5e-stem-greater-learning-attention.md) — related
 - [A class taught with A-5E-STEM reported greater learning interest than classes taught with 5E-STEM and conventional didactic methods across cognitive attention, learning emotion, and thinking activity](a5e-stem-greater-learning-interest.md) — related
-- [A-5E-STEM raised learning relevance, confidence, and satisfaction, whereas 5E-STEM did not differ from conventional didactic methods](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
+- [A class taught with A-5E-STEM reported greater learning relevance, confidence and satisfaction than 5E-STEM and conventional didactic classes, which did not differ from each other](a5e-stem-relevance-confidence-satisfaction-5e-stem-null.md) — related
 - [Both robot-based groups showed stronger problem-solving tendency than the traditional instruction group](gaier-stronger-problem-solving-tendency.md) — related

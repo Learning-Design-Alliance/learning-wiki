@@ -40,7 +40,7 @@ The article recommends that interactive slider exploration be combined with teac
 
 - [Real-time spectral generation lowers the barrier to incorporating CMB power spectra into courses in more detail than solver-based approaches allow](../claims/realtime-spectra-lower-course-barrier.md) [+W]
 - [A CLASS-based computer lab comparing ΛCDM with exotic cosmological models enabled students to grasp the impact of cosmological parameters on CMB observables](../claims/class-exotic-models-cmb-lab-student-understanding.md) [+W]
-- [A student used slider extremes to make qualitative comparisons of skater mass effects](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
+- [A student used slider extremes to compare how skater mass affects motion, at first wrongly concluding that heavier skaters go faster](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
 
 ## Related Strategies
 

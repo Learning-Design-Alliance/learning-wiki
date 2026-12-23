@@ -41,7 +41,7 @@ Within the technical skills training on hand hygiene guidelines, "Using a fluore
 
 ## Claims
 
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](../claims/hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) [+W]
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](../claims/hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) [+W]
 
 ## Related Patterns
 - [Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain](../patterns/staged-skill-training.md): carries out Practice

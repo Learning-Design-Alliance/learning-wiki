@@ -48,5 +48,3 @@ Robust regression in the same cross-sectional survey of 2,625 physicians. The ar
 - [Primary healthcare physicians prefer public health, essentials and clinical emergency domains more, while specialists and subspecialists prefer them less](primary-care-specialist-domain-preference-split.md) — related
 - [Female physicians rate all six competency domains higher than male physicians](female-physicians-higher-competency-domain-scores.md) — related
 - [Public-sector university students show higher knowledge and more positive attitudes toward antifungal stewardship than private-sector students](public-sector-students-higher-knowledge-antifungal.md) — related
-- Sentiment toward GenAI in university guidelines is highly positive and does not differ significantly between private and public institutions — related
-- Sector persistence rates for fall 2015 entrants: 81.7 percent at four-year public, 84.9 percent at four-year private, 62.7 percent at two-year public, and 55.7 percent at four-year for-profit institutions — related

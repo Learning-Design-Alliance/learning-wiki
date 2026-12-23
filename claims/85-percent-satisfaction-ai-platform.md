@@ -45,8 +45,5 @@ In the end-of-course survey of the experimental group covering usability, access
 
 ## Related Claims
 - [74% of experimental-group students reported that the platform encouraged more active engagement than traditional methods](74-percent-motivation-ai-platform.md) — related
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related
-- Most respondents intended to keep using P-A.I.R. and would recommend it to peers, and the two intentions were positively associated — related
 - [Medical students reported positive satisfaction with the competitive learning experience and most would recommend it](positive-satisfaction-competitive-learning-medical-students.md) — related
-- Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5 — related

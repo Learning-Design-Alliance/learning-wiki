@@ -47,5 +47,4 @@ The article reports, citing studies on resident perception of autopsy importance
 
 ## Related Claims
 - [Before using the tool, undergraduate dental students mainly did not feel confident performing endodontic diagnostics independently and wanted more diagnostic training opportunities](baseline-low-endodontic-diagnostic-confidence.md) — related
-- Clinical diagnoses agree poorly with autopsy diagnoses, especially for pulmonary embolism and liver cirrhosis, in a 141-autopsy retrospective review — related
 - [Residents report that clinical observation rarely comes with appropriate feedback and that expert staff feedback is scarce and highly valued](lack-of-expert-staff-feedback.md) — related

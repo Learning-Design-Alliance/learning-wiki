@@ -48,9 +48,7 @@ Descriptive survey analysis of the AI chatbot exposure item in the 2023-24 six-s
 ## Related Claims
 - [In the second year of generative AI chatbot availability, 72.06% of high school students report engaging in at least one academically dishonest behavior in the prior month, comparable to historical baselines](second-year-ai-chatbot-cheating-rate-72-percent.md) — related
 - [Self-reported use of AI or digital devices as unauthorized aids on assessments or assignments (item C41) rose to 24.27% in the second year, much higher than the prior year's reported 6.44% and 15.20%](unauthorized-ai-device-use-c41-increased-second-year.md) — related
-- One-third of the Ukrainian general public does not know what AI is, and 64.1% do not use AI chatbots — related
 - [Non-users cite lack of training, distrust of responses, preference for teaching staff, academic-integrity fear and lack of interest as reasons for not using chatbots](non-user-reasons-training-trust-integrity.md) — related
 - [The most common reported AI chatbot use for school tasks is explaining concepts (81.63%), followed by idea generation (68.65%) and text summarization (59.21%)](ai-chatbot-school-task-use-concept-explanation-most-common.md) — related
-- Students express willingness to integrate GenAI in learning and future careers, and willingness correlates with knowledge and frequency of use — related
 - [Students strongly oppose allowing AI chatbots to complete entire assignments, with 82.73% saying it should never be allowed, while supporting AI for concept explanation and brainstorming](students-oppose-ai-complete-entire-assignments.md) — related
 - [Surveys reviewed report generative AI use by 65% to 90% of students, depending on country, sample, and definition of use.](genai-student-use-surveys-65-90-percent.md) — related

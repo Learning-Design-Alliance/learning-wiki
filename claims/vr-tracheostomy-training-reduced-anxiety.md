@@ -54,4 +54,4 @@ The review reports this prospective pre-post study of 60 health care providers, 
 - [VR education showed no difference on the APAIS anxiety scale between groups at follow-up](apais-anxiety-no-group-difference.md) — related
 - [Highly immersive didactic VR significantly improves mental states in young adulthood, raising activation, excitement, tone and euphoria and reducing asthenia](high-immersion-vr-improves-mental-states.md) — related
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related
-- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — related
+- [Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison](vr360-education-short-term-anxiety-reduction-rt.md) — related

@@ -15,7 +15,7 @@ sources:
     title: "Kemp J, Rosen A, Kim H, Adams Larsen M, Benito K, Freeman J, Machan J, Tuerk P. (2026). Enhancing Therapist Training in the Delivery of Exposure Therapy for Individuals with Anxiety Disorders Using Virtual Reality Simulation: Randomized Feasibility Trial. JMIR Medical Education. https://doi.org/10.2196/80087"
     author: Kemp J, Rosen A, Kim H, Adams Larsen M, Benito K, Freeman J, Machan J, Tuerk P.
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Clinicians in both desktop and HMD groups showed significant within-group changes in exposure knowledge, self-efficacy, and negative beliefs about exposure from baseline to post-didactic training
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Exposure knowledge, self-efficacy, and negative beliefs about exposure changed significantly from baseline to post-didactic training within both the desktop and HMD groups. [→ Kemp J 2026](#kemp-j-2026)
+`q3 i2` From baseline to post-didactic training, tested exposure knowledge rose moderately (d = 0.52 desktop, 0.58 HMD), self-rated self-efficacy rose strongly (d = 0.88, 1.36) and negative beliefs fell (d = 0.61, 1.05) within both groups. [→ Kemp J 2026](#kemp-j-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Kemp J, Rosen A, Kim H, Adams Larsen M, Benito K, Freeman J, Machan J, Tuerk P. (2026). Enhancing Therapist Training in the Delivery of Exposure Therapy for Individuals with Anxiety Disorders Using Virtual Reality Simulation: Randomized Feasibility Trial. JMIR Medical Education. https://doi.org/10.2196/80087
 
-`q3 · i3` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-In the randomized feasibility trial, all 41 clinicians received an identical 4-hour didactic workshop before modality randomization. GEE analysis showed within-group gains including "self-efficacy (d=0.88, P<.001; d=1.36, P<.001)" for desktop and HMD groups respectively; the self-efficacy d for HMD reached 1.36, a large effect.
+In the randomized feasibility trial, all 41 clinicians received an identical 4-hour didactic workshop before modality randomization. GEE analysis showed within-group gains including "self-efficacy (d=0.88, P<.001; d=1.36, P<.001)" for desktop and HMD groups respectively; knowledge gains were medium (d=0.52 and 0.58), and the desktop knowledge gain was not significant after Holm adjustment (adjusted P=.06).
 
 > "Both groups (desktop and HMD) showed significant improvement in exposure knowledge (d=0.52, P=.006; d=0.58, P=.002), self-efficacy (d=0.88, P<.001; d=1.36, P<.001), and beliefs (d=0.61, P=.001; d=1.05, P<.001) from baseline to post-didactic training using binomial generalized estimating equations."
 

@@ -46,7 +46,6 @@ In the same randomized controlled trial, the article reports that "Examination c
 Problems in the article itself, found on checking this page against it: The reporting is thin and partly inconsistent: heart rate variability is said to improve but no value is printed, the two figures show demand-resource and confidence scores that the methods never mention, no test is given for completion rate, and many entries in the reference list are on unrelated subjects such as wind farms, gut microbiota and mural painting.
 
 ## Related Claims
-- [Nursing students reported high satisfaction and acceptance of 360-degree VR, with 97.8% satisfied and 88.8% willing to repeat the experience](vr-high-satisfaction-acceptance-nursing-students.md) — related
 - [Both VR and mannequin simulation situational-awareness scores rose significantly from pre-test to post-test within each group](both-modalities-improved-sa-within-groups.md) — related
 - [Progressive simulation-based laparoscopic training raised residents' suture test performance from 29% to 43% to 88% across three test points with significant differences between all mean scores](simulation-training-raises-laparoscopic-performance-29-43-88.md) — related
 - [VR-based MRI preparation reduces pre-scan state anxiety more than standard verbal briefing in a randomized trial](vr-preparation-reduces-mri-state-anxiety.md) — related

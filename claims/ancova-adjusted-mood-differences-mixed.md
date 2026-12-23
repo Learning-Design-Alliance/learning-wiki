@@ -40,8 +40,8 @@ ANCOVA with baseline scores as covariates, same 32-runner sample. The same secti
 > "On the POMS subscales, the experimental group demonstrated signiﬁcantly lower depression- discouragement (adjusted mean diﬀerence =−11.31, 95% CI [−13.98, −8.64], p < 0.001), fatigue-inertia (adjusted mean diﬀerence =−6.71, 95% CI [−8.60, −4.82], p < 0.001), and anger-hostility"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: F(1,30) = 7.24 gives p of about .012 and partial eta squared of .19, not p = 0.049 and 0.12, and F(1,30) = 4.12 gives p of about .051, not 0.012. The ANCOVA reports confusion-perplexity higher in the experimental group and no difference in anxiety-tension, self-kindness or self-judgment, but Table 3 post-test means show the experimental group lower on confusion (18.31 vs 21.63) and anxiety (25.00 vs 30.80) and clearly better on self-kindness and self-judgment from near-equal baselines.
 
 ## Related Claims
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — related
-- [An 8-week self-compassion-based mental preparation program improved mood states in cadet cross-country runners more than regular training alone](self-compassion-program-improves-mood-cadet-runners.md) — reports the opposite
+- [Cadet cross-country runners in an 8-week self-compassion-based mental preparation program reported greater mood improvements than runners in regular training alone, in a non-randomised comparison](self-compassion-program-improves-mood-cadet-runners.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability
-description: Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability
+title: "Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students"
+description: "Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students"
 id: vrada-tolerability-minimal-adverse-effects
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability
+# Nausea, dizziness or other physical symptoms during VRADA dual-task VR training were reported by 7% of older people with MCI but 38% of university students
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q3`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Most participants tolerated VRADA well; interview data showed 93% of MCI patients reported no nausea, dizziness, or other physical symptoms. [→ Hassandra M 2021](#hassandra-m-2021)
+`q3 i?` In interviews, 93% of MCI patients but only 62% of students reported no nausea, dizziness, or other physical symptoms. [→ Hassandra M 2021](#hassandra-m-2021)
 
 ## Evidence
 
@@ -45,7 +45,6 @@ Discussion of the VR2a/VR2b questionnaire and interview tolerability items (dizz
 
 
 ## Related Claims
-- [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related
 - [Older people with MCI and university students significantly prefer simultaneous dual-task VR cycling training over the same training in a lab environment](vrada-vr-condition-preferred-over-lab.md) — related
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — reports the opposite

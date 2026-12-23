@@ -51,5 +51,4 @@ Evaluation of all 179 AlgoRAG responses against instructor reference answers fou
 - [The design strained on later proof-heavy topics, and students asked for better artifacts rather than fewer tests](proof-heavy-topics-strained-artifacts-requested.md) — related
 - [Cluster membership showed a strong multivariate effect on standard text-similarity metrics (Pillai's trace = 0.85, F(12, 248) = 15.31, p < 0.001)](manova-cluster-effect-text-metrics.md) — related
 - [Automatic text-similarity metrics do not correlate with manual evaluation for Socratic utterance generation](automatic-metrics-uncorrelated-socratic-manual-eval.md) — a broader claim this one bears on
-- NLP metrics indicate the chatbot's response quality reached BLEU 75% and ROUGE-L 82% — related
 - [The Ukrainian-T5-based chatbot achieved high automated and human-evaluated response quality in deployed use](ukrainian-chatbot-high-response-quality.md) — related

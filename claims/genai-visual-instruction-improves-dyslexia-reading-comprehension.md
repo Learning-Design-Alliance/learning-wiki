@@ -43,7 +43,7 @@ Multiple-probe single-case study with three fourth-grade male students with dysl
 > "All participants started with an initial low and stable baseline (0%–10%). Mastery in the treatment phase was determined by a score of 80% or higher on the assessments in three consecutive sessions. Using this criterion, two participants showed immediate level changes and the third showed a clear accelerating trend."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed scores cannot come from the stated measure: five questions scored 0 or 1 can only give multiples of 20%, but the article reports 10%, 30%, 50% and 90% for single sessions.
 
 ## Related Claims
 - [Ali showed a gradual accelerating trend to mastery (80% by Session 26) with slower initial response than the other participants](ali-gradual-trend-to-mastery-genai-instruction.md) — a narrower finding that bears on this claim

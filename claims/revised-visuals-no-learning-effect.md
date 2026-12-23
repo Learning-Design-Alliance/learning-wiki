@@ -44,6 +44,7 @@ ANOVA on post-lesson test scores (maximum 27 points) using data from all 62 part
 > "condition did not affect post-lesson test scores, F(1, 56) = .00, p = .96. However, level of prior knowledge did predict post-lesson test scores, F(2, 56) = 10.19, p < .001; pairwise comparisons revealed that participants in the low prior knowledge group had lower post-lesson test performance than did participants in the high prior knowledge group, p < .001, Cohen's d = 1.30"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Several printed F and p values do not agree with the printed df, e.g. F(1, 15) = 9.74, p = .003 (gives about .007), F(1, 15) = 9.82, p = .002 and F(2, 51) = 52.41, p = .01 (gives < .001); and the sentence on the middle group's total fixation on math visuals states the opposite direction from the conclusion that follows it.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — predictor: learners who differ on it differ in outcomes

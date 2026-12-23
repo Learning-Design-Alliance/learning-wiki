@@ -46,6 +46,5 @@ Descriptive frequencies from the practice form in the cross‐sectional survey: 
 
 
 ## Related Claims
-- Advanced wound treatments (growth factors, negative pressure wound therapy) are used only in advanced‐stage pressure ulcers and at low rates — related
 - [Intensive care nurses' pressure ulcer management self‐efficacy is above the moderate level, highest in assessment and lowest in planning](icu-nurses-pu-self-efficacy-above-moderate.md) — related
 - [ICU nurses widely perform pressure ulcer risk assessment with the Braden Scale but less often implement individualised nutrition plans and support surfaces](risk-assessment-high-prevention-low.md) — related

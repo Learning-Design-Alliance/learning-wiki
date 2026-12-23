@@ -42,7 +42,7 @@ Semi-structured interviews with Web-group students using the same three-stage co
 > "Overall, students in the Web group tended to engage in rational deliberation from policy-level and pluralistic perspectives."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the knowledge ANCOVA prints sums of squares (58.80 group, 146.48 error) larger than the total variation its own post-test means and SDs allow (about 91), and the cognitive-load t values (2.82, 3.67) do not follow from the printed means and SDs (about 4.9 and 6.3).
 
 ## Related Claims
 - [VR game interviews showed learners adopting pro-environmental positions after encountering non-player-character perspectives](vr-game-npc-perspectives-foster-pro-environmental-positions.md) — related

@@ -92,6 +92,5 @@ Follow-up (T6) estimates from the same N=662 models: "all significant HMP group 
 - [Mindfulness and stress management skills may produce positive effects on educator sleep, self-regulation, self-compassion, and job satisfaction](mindfulness-positive-effects-educator-wellbeing.md) — a broader claim this one bears on
 - [Implementation of the capabilities model of dementia care was associated with better staff work satisfaction and family-rated quality of life at 12 months](capabilities-model-dementia-care-improved-satisfaction-qol.md) — related
 - [The elaboration intervention increases self-reported mindfulness during learning with worked examples](elaboration-intervention-increases-mindfulness.md) — related
-- CALM participants improved in mindful observation compared to controls — related
 - [The mindfulness-based SEL program had no detectable effect on teachers' mindfulness, mental well-being, or professional life satisfaction, with low statistical power](mindfulness-sel-no-teacher-wellbeing-effect.md) — related
 - [Curriculum-embedded interventions showed non-significant improvements versus controls in mental wellbeing, loneliness, self-compassion and burnout](curriculum-embedded-wellbeing-interventions-null-wellbeing-outcomes.md) — related

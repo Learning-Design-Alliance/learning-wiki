@@ -42,7 +42,7 @@ Log file analysis of mouse clicks and keystrokes during the problem-solving scen
 > "They only significantly differ in their activities regarding reference books that contain a document showing the procedure of supplier selection (MDI-PS = 1.3; SDDI-PS = 2.89 and MPS-DI = 4.51; SDPS-DI = 4.67, d = .83)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics disagree: Table 6 gives the conceptual-knowledge interaction F = .73 with p = .04 (F that small gives p of about .4), and the DI-PS total scores (5.38 to 5.70) do not match the stated gain of 1.74.
 
 ## Related Claims
 - [DI-PS significantly outperformed PS-DI on the two supplier-reasoning problem-solving criteria (d = .60 and d = .64)](di-ps-outperforms-ps-di-supplier-reasoning-criteria.md) — related

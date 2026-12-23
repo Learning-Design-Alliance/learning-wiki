@@ -58,4 +58,4 @@ An implementable teaching recipe in two phases. Phase one: choose a semiotic res
 -
 
 ## Key Sources
-- Urban Eriksson (2015). Reading the sky and the spiral of teaching and learning in astronomy. https://scholar.google.com/scholar?q=%22Reading+the+sky%22+%22spiral+of+teaching+and+learning+in+astronomy%22
+- Urban Eriksson (2015). Reading the sky and the spiral of teaching and learning in astronomy. [doi:10.48550/arXiv.1705.05096](https://doi.org/10.48550/arXiv.1705.05096)

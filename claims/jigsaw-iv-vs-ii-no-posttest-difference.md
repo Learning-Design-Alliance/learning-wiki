@@ -45,7 +45,6 @@ Independent-group t-test comparing post-test scores of the 24-student Jigsaw IV 
 
 
 ## Related Claims
-- [Jigsaw II instruction produced a statistically significant pre-to-post achievement gain in the control group](jigsaw-ii-significant-pre-post-gain.md) — related
-- [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](jigsaw-iv-significant-pre-post-gain.md) — related
+- [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the control group taught with Jigsaw II](jigsaw-ii-significant-pre-post-gain.md) — related
+- [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](jigsaw-iv-significant-pre-post-gain.md) — related
 - [No significant difference in achievement between ABSI and control groups on pre-test or post-test scores](absi-control-posttest-no-difference.md) — related
-- No statistically significant difference in GPA between the Jigsaw and control groups before treatment — related

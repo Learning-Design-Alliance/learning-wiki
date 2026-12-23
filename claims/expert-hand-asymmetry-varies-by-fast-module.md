@@ -46,5 +46,4 @@ Within the same observational study of 40 faculty surgeons, per-module paired ha
 
 ## Related Claims
 - [Expert-derived benchmarks for 5 FAST arthroscopic skills modules are established as time-and-error thresholds from aggregated two-hand faculty performance](fast-five-module-proficiency-benchmarks.md) — related
-- The benchmarking cohort comprised 40 male, mostly right-handed sports medicine fellowship–trained faculty averaging 10.5 years in practice and 277 arthroscopic cases per year — related
 - [The FAST benchmarks are module-specific reference values from different expert cohorts and are not curriculum-level proficiency standards](fast-benchmarks-module-specific-not-curriculum-level.md) — related

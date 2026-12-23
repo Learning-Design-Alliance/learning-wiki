@@ -64,7 +64,6 @@ Free Generation Test at Posttest (N = 87), scored as practice minus control trip
 
 
 ## Related Claims
-- The increase in dual-task costs for the practiced sequence correlates positively with sequence learning and explicit sequence knowledge measures — related
 - [Visual recognition of the sequence benefits from intentional instruction only when anticipatory cues are given, and from cues only under incidental instruction](recognition-cues-instruction-interactions.md) — related
 - [Explicit spelling instruction improves spelling skills more than incidental instruction (Hedges' g = 0.43) and more than no instruction (g = 0.54)](explicit-spelling-instruction-beats-incidental.md) — related
 - [Participants respond increasingly faster to stimuli presented more often during the incidental letter-search task](faster-rt-more-exposures.md) — related

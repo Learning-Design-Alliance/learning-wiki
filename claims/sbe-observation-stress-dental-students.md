@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students experienced stress during simulation sessions from being observed and evaluated, and some expected stress to decline with repetition
-description: Students experienced stress during simulation sessions from being observed and evaluated, and some expected stress to decline with repetition
+title: "Dental students found being watched and evaluated during simulation stressful, and some thought the simulation could lower their stress in similar clinical situations later"
+description: "Dental students found being watched and evaluated during simulation stressful, and some thought the simulation could lower their stress in similar clinical situations later"
 id: sbe-observation-stress-dental-students
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Students experienced stress during simulation sessions from being observed and evaluated, and some expected stress to decline with repetition
+# Dental students found being watched and evaluated during simulation stressful, and some thought the simulation could lower their stress in similar clinical situations later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`

@@ -76,28 +76,25 @@ Within-group before-to-after score gains in the same assessor-blinded RCT of 50 
 - [Within the experimental group, theory examination scores improved significantly from before to after REPs-VS learning](reps-vs-within-group-theory-gain.md) — related
 - [Debridement operation time was significantly shorter for students taught with the virtual simulation platform than with a MOOC](virtual-simulation-shorter-debridement-operation-time.md) — related
 - [Mobile-based learning produces greater post-test knowledge gains than conventional education in nursing students learning operating theatre procedures](mbl-greater-knowledge-gains-than-conventional-ot-procedures.md) — possibly the same claim (merge candidate)
-- Most experimental-group students liked the blended design and found it fun, but minorities reported virtual simulation training and the PAL app were not helpful — related
 - [New nurses trained with role reversal and SPS report higher training satisfaction than routinely trained nurses](role-reversal-sps-higher-training-satisfaction.md) — related
-- PBL combined with situational simulation teaching yields higher nursing practice satisfaction scores than conventional teaching — related
 - [A blended learning block course significantly improves orthopedics and traumatology knowledge for both e-learning users and non-users](blended-pbl-course-improves-knowledge-both-groups.md) — related
 - [Constructivist simulation-based training produces higher immediate ACLS performance scores than traditional lecture-based simulation training](csbt-higher-immediate-acls-performance-than-tsbt.md) — related
 - [Simulator access produced no difference in students' self-assessed ACLS knowledge after the Mega Code](simulator-access-no-knowledge-self-assessment-difference.md) — related
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — related
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
 - [Both constructivist and teacher-centered groups improved significantly from pre-test to post-test, with a larger mean gain under the constructivist approach](both-groups-significant-gains-critical-reading.md) — related
-- [Peer mentoring improved academic progress of operating room students compared with traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — a broader claim this one bears on
+- [Operating room students trained with peer mentoring reported greater academic progress on a motivation questionnaire than students given traditional clinical training](peer-mentoring-improves-academic-progress-or-students.md) — a broader claim this one bears on
 - [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
 - [Peer mentoring increased self-confidence of operating room students compared with traditional clinical training](peer-mentoring-raises-self-confidence-or-students.md) — related
 - [Both the segmented and traditional teaching groups showed significantly higher post-training operational assessment scores compared to their pre-training scores](both-groups-operational-scores-improved-post-training.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](chatgpt-group-higher-orthopedics-test-score.md) — related
 - [GPT-group students showed significantly greater score improvement after training than the control group](gpt-group-greater-osce-score-improvement.md) — related
 - [Students taught with the combined virtual-real model scored higher on the theoretical knowledge test than the traditionally taught control group](virtual-real-combination-higher-theoretical-test-scores.md) — related
 - [AI-simulator group showed a greater descriptive gain than controls, but the between-group difference was not statistically significant](ai-group-did-gain-not-significant.md) — related
 - [Interns in the ChatGPT-supported arm reported higher self-reported mastery and teaching satisfaction than control-arm interns](chatgpt-arm-higher-mastery-and-satisfaction.md) — related
 - [The ChatGPT-supported arm showed a larger improvement in theoretical examination score from baseline (13.60 vs 4.83 points)](chatgpt-arm-larger-theoretical-score-gain.md) — related
 - [Virtual laboratory training produced higher practical skill scores than traditional instruction, with a smaller effect size than for theoretical knowledge](virtual-lab-higher-skill-score-rct.md) — related
-- [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](simulation-integrated-pbl-oxygen-use-improvement.md) — related
-- [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related
+- [After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar](simulation-integrated-pbl-oxygen-use-improvement.md) — related
 - [Unadjusted comparisons likewise favored digital-textbook practice on all three outcomes, with post-test Cohen's d = 0.873](unadjusted-outcomes-favor-digital-textbook.md) — related
 - [Blended laboratory instruction improves laboratory skills scores versus traditional teaching in a biochemistry laboratory course](blended-lab-instruction-improves-biochemistry-laboratory-skills.md) — related

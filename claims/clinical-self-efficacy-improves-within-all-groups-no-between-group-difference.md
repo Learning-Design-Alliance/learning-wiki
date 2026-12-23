@@ -65,7 +65,7 @@ Between-group ANOVA of change scores reported in the Results section. The study 
 
 ## Related Claims
 - [AI attitudes improve in all groups with no significant between-group differences](ai-attitudes-improve-all-groups-no-between-group-difference.md) — related
-- [VP simulation training increases clinical self-efficacy but not more than video training](vp-simulation-increases-clinical-self-efficacy.md) — possibly the same claim (merge candidate)
+- [Clinical self-efficacy rose after VP simulation training, but no more than after video training](vp-simulation-increases-clinical-self-efficacy.md) — possibly the same claim (merge candidate)
 - [In an RCT of ICU nurses summarised by a scoping review, the simulation-based education group improved within-group in knowledge, confidence and competence but did not differ from the video-only control at 6 weeks](sbe-icu-within-group-gains-no-between-group.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
 - [AI-supported scenario training improves rehabilitation students' digital competence more than traditional-only training](ai-scenario-training-improves-digital-competence-rehabilitation-students.md) — related

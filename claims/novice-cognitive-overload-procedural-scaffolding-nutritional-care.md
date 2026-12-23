@@ -53,4 +53,4 @@ Interpretive description study: face-to-face semi-structured interviews with 18 
 - [Medical students perceive Exploring 3D Anatomy as most valuable for novice learners, with advanced students requesting more clinical application](exploring-3d-anatomy-novice-advanced-theme.md) — related
 - [In TBLT, teachers perceive scaffolding collapse, a shortcut paradox, invisible inequity, and task realism corrosion](tblt-four-ethical-tensions.md) — related
 - [Absence of structured patient education and standardized wound care pathways leads to inconsistent use of evidence-based wound care practices](wcns-evidence-practice-gap-patient-education.md) — related
-- [Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase](scaffolded-task-progression-diagnostic-shift.md) — related
+- [As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging](scaffolded-task-progression-diagnostic-shift.md) — related

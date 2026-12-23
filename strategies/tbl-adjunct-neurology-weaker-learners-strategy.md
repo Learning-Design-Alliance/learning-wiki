@@ -53,7 +53,7 @@ Based on their findings, the authors recommend TBL as a useful adjunct for under
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](../claims/tbl-improves-self-study-communication-teamwork.md) [+W]
 - [TBL is associated with higher practical skill scores than LBL in Chinese neurology education (SMD = 1.72)](../claims/tbl-higher-practical-skill-scores-neurology-china.md) [+W]
 - [TBL is associated with higher theoretical knowledge scores than LBL in Chinese neurology education (SMD = 1.16)](../claims/tbl-higher-theoretical-knowledge-scores-neurology-china.md) [+W]
-- [Both Chinese and Western students benefit from TBL, with Western students showing larger score improvements](../claims/tbl-benefits-chinese-and-western-students.md) [+W]
+- [TBL students outscore LBL students both in Chinese studies and in studies from elsewhere, with a larger pooled difference outside China](../claims/tbl-benefits-chinese-and-western-students.md) [+W]
 
 ## Related Strategies
 - 

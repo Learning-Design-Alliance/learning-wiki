@@ -56,4 +56,4 @@ For large physics cohorts, deploy the FCI pre-test via a learning management sys
 -
 
 ## Key Sources
-- Chrysostomou, A., Cornell, A. S., & Naylor, W. (2023). A three-year comparative study of dominant misconceptions among first-year physics students at a South African university. https://scholar.google.com/scholar?q=A+three-year+comparative+study+of+dominant+misconceptions+among+first-year+physics+students
+- Chrysostomou, A., Cornell, A. S., & Naylor, W. (2023). A three-year comparative study of dominant misconceptions among first-year physics students at a South African university. [doi:10.1088/1361-6552/ad14ea](https://doi.org/10.1088/1361-6552/ad14ea)

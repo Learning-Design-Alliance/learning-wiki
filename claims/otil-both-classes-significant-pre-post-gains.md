@@ -46,16 +46,11 @@ Paired-samples T-test on each class (N=46 per class). Experimental class paired 
 
 ## Related Claims
 - [Both instructed and regular listening classes produce significant within-group gains in general listening comprehension over a 10-week course](both-groups-gain-listening-over-course.md) — possibly the same claim (merge candidate)
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [Video-based listening instruction produced a larger score improvement than audio-based instruction in an Indonesian EFL high-school experiment](video-beats-audio-listening-gain.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
-- Audio-only listening instruction produced no statistically significant pre-to-post change in listening comprehension in the control group — reports the opposite
-- EFL learners who listened to humorous songs gained significantly on a listening comprehension test while a control group did not, though the groups were not compared directly — related
 - [Experimental-group students showed significant pre-to-post gains in learning achievement with the CoBl model](cobl-achievement-pre-post-gains.md) — related
 - [The formative-assessment group improved significantly from pre-test to post-test while the control group did not](formative-group-pre-post-gain-significant-control-not.md) — reports the opposite
-- Both groups improved significantly from pre-test to post-test in the local history learning activities — related
 - [Control group also improved significantly from pre-test to post-test in both courses](control-group-significant-pre-post-gains.md) — related
 - [Experimental group outperformed control group on post-tests in both courses](experimental-group-outperformed-control-post-tests.md) — related
-- Guessing and making-inference strategy instruction in L1 significantly improves EFL listening comprehension — related
 - [Lecture-based instruction alone produced no significant pretest-to-post-test gain in News English learning performance](lecture-only-no-significant-news-english-gain.md) — reports the opposite
 - [Listening scores showed large gains from pre-test to post-test in the experimental class after 14 weeks of ChatGPT-4-based IDLE listening practice, in one uncontrolled pre-post study](chatgpt4-idle-listening-within-group-gains.md) — related

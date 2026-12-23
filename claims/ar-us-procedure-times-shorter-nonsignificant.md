@@ -67,4 +67,3 @@ The trial's authors interpret the consistently shorter but non-significant AR-US
 - [AR-US trainees required less instructor assistance during CVC placement steps than S-US trainees](ar-us-less-instructor-assistance.md) — related
 - [Needle passes and procedure time favoured the ultrasound-guided phase but did not reach statistical significance](needle-passes-and-time-favour-us-non-significant.md) — related
 - [Trainees performing ultrasound-guided CVC placement shift visual focus from the ultrasound display to the simulator far less often with AR-US than with S-US](ar-us-reduces-visual-focus-shifts-cvc.md) — related
-- [No statistically significant differences in placement error were found between the two trials](no-trial-difference-placement-error.md) — related

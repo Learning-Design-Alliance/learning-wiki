@@ -67,7 +67,6 @@ Review of Supekar et al. (2013), an 8-week one-on-one tutoring intervention stud
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- In children, arithmetic fact retrieval problems elicit increased activity in the left hippocampus rather than the angular gyrus — related
 - [Hippocampal engagement during arithmetic problem solving increases longitudinally in children while prefrontal-parietal engagement decreases](hippocampal-engagement-increases-prefrontal-parietal-decreases.md) — related
 - [Longitudinal gains in children's retrieval fluency are predicted by increased hippocampal-neocortical functional connectivity, not by hippocampal activation levels](hippocampal-connectivity-predicts-retrieval-gains.md) — possibly the same claim (merge candidate)
 - [Children shift from counting to memory-based retrieval strategies in single-digit addition over a 1.2-year interval in middle childhood](counting-to-retrieval-shift-longitudinal-childhood.md) — related

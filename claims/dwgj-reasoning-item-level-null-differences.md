@@ -53,6 +53,5 @@ Item-level comparison within the self-reported critical thinking dimension of th
 - [In the same RCT, the experimental group scored higher than the control group on all seven dimensions of critical thinking ability (all P < 0.05)](pbl-virtual-simulation-critical-thinking-all-dimensions-trauma-orthopedics.md) — related
 - [PBL-CBL teaching was associated with higher critical thinking disposition scores than LBL across CCTDI-adapted questionnaire traits](pbl-cbl-higher-critical-thinking-dispositions.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
-- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
 - [Several Classroom Community Scale items showed no significant difference between the PBL and control groups](ccs-items-null-pbl-control.md) — related
 - [No significant changes were observed in SBT-QA10 scores from pre- to post-questionnaire, with median scores between 4 and 5 across all items](no-sbt-qa10-pre-post-changes.md) — related

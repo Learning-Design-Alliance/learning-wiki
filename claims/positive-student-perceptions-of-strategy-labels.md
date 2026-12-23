@@ -47,4 +47,3 @@ End-of-semester survey of Section B (n = 17) with 10 Likert-scale items coded -2
 ## Related Claims
 - [Students taught discussion strategies with post type labels used more elaborating-and-clarifying, making-connections, challenging, and questioning strategies than control students, with no significant difference in building](strategy-instruction-labels-increase-strategy-use.md) — related
 - [The strategy-instruction-and-labels intervention increased discussion posts in Phases I and II of the interaction analysis model but produced no significant increase in Phases III to V](intervention-raises-phases-i-ii-not-iii-v.md) — related
-- In a voluntary group survey, all 12 module-activity items had a median of 4, with M5 implementation items rated highest — related

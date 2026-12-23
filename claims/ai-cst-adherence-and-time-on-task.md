@@ -50,4 +50,3 @@ Adherence reporting in the Results section of the crossover study. The article r
 - [The self-reported communication skills attainment increase was lower for AI-driven virtual patient simulator training than for actor-based simulation](ai-cst-attainment-gain-lower-than-ab-cst.md) — related
 - [Student satisfaction was significantly lower for AI-driven virtual patient simulator training than for actor-based simulation, though satisfaction was high for both](satisfaction-lower-for-ai-cst-than-ab-cst.md) — related
 - [Participants spent less time on an e-learning module (mean 88.1 minutes) than on all written course material (mean 162.9 minutes)](elearning-preparation-time-shorter.md) — related
-- Participants engaged with the intervention materials largely as intended, with 96% completing Session 1 and 84% recalling a negative mentor interaction — related

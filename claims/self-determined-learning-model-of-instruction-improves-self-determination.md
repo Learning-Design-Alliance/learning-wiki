@@ -66,7 +66,6 @@ A further measurement caveat: self-determination is typically assessed via self-
 - [Belonging interventions improve outcomes.](belonging-interventions-improve-outcomes.md) — like SDLMI, a brief structured intervention whose effects depend on fidelity and population fit
 - [Self-determination skills instruction for students with disabilities increases self-determination on some measures but not others](self-determination-instruction-improves-outcomes.md) — a broader claim this one bears on
 - [Self Directed IEP Increases Student Participation](self-directed-iep-increases-student-participation.md) — related
-- Three options exist for setting IEP goals: end-of-year benchmarks, intra-individual framework, and national norms — related
 - [More effective programs targeted teachers, trainees, and individuals with an autonomy causality orientation](recipient-moderators-teachers-trainees-autonomy-orientation.md) — related
 - [Young children ages 5-6 can set learning goals and use the Self-Determined Learning Model of Instruction to achieve them](young-children-set-goals-sdlmi-achieve.md) — related
 - [Middle school students with intellectual disabilities taught problem-solving or study planning skills showed significantly more capacity on the targeted skill than students in the alternating control group](self-determination-instruction-increased-targeted-skill-capacity.md) — related
@@ -76,7 +75,4 @@ A further measurement caveat: self-determination is typically assessed via self-
 - [Choice in retention programs is linked to retention gains, but autonomy is rarely a tested variable](choice-autonomy-rarely-tested-in-retention-programs.md) — related
 - [Motivational apprenticeship progresses through three phases from expert-directed to learner-directed control](motivational-apprenticeship-three-phases.md) — related
 - [Students reported that coaching enhanced their self-determination in five ways, including autonomy, self-awareness, self-esteem, goal effectiveness, and realistic goal setting](coaching-enhances-self-determination-five-ways.md) — related
-- The family-involved SDLMI significantly improves academic engagement of middle school students with disabilities who exhibit problem behavior — related
-- The family-involved SDLMI significantly improves goal attainment in Korean language of middle school students with disabilities who exhibit problem behavior — a narrower finding that bears on this claim
-- Teachers and families rate the family-involved SDLMI as highly acceptable and socially valid — related
 - [VRG training improved memory, perception, and self-control in people with intellectual disabilities across four studies with 167 participants](vrg-id-memory-self-control-gains.md) — related

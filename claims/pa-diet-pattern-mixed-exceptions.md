@@ -49,6 +49,3 @@ Table 2 t-tests comparing active and less active adolescents: the article's pros
 - [Adolescents doing more than three hours per week of physical activity report higher consumption of cereals, fruit, vegetables, fish, nuts and dairy, and lower consumption of commercially baked goods](pa-associated-dietary-pattern-adolescents.md) — reports the opposite
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
 - [Adolescents engaging in more than three hours per week of physical activity show higher overall adherence to the Mediterranean diet than less active peers](pa-three-hours-week-higher-md-adherence-adolescents.md) — reports the opposite
-- Unhealthy behaviors cluster: students with lower physical activity, irregular breakfast, and abnormal SDQ scores were more prone to frequent sweet eating — reports the opposite
-- Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades — related
-- Fruit intake may act as a marker of overall sweet consumption, possibly explaining its inverse association with English scores — related

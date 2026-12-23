@@ -56,12 +56,12 @@ Li Xiangyu, Zhang Longsheng, Sun Wenjun, Lei Min, Li Ying, Zhang Jiacheng, Huang
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Bayesian NMA pairwise results: CBL significantly outperformed PBL, FCM, EBM and CP on theoretical exam scores; Table 2 gives CBL a SUCRA of 98.4% and a 91.9% probability of being the best method. Only test significance is printed for these contrasts.
+Bayesian NMA pairwise results: CBL significantly outperformed PBL, FCM, EBM and CP on theoretical exam scores; Table 2 gives CBL a SUCRA of 98.4% and a 91.9% probability of being the best method. The printed mean differences are 5.32 versus PBL, 6.64 versus FCM, 6.83 versus EBM and 10.64 versus CP; no significant difference from TBL is reported.
 
 > "In comparison to PBL, FCM, EBM, and CP teaching methods, the CBL teaching method emerges as significantly more effective in improving theoretical exam scores."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several contrasts are printed with P < 0.001 although their 95% intervals nearly touch zero (for example MD = 6.98, 0.24 to 13.60, and MD = 6.83, 0.36 to 13.35), so those P values cannot be right; the claims rest on the intervals and rankings, not on them.
 
 ## Related Claims
 - [CBL is the highest-ranked strategy for enhancing medical students' theoretical test scores, with CBL, PBL, SBL and FC each significantly outperforming LBL](cbl-highest-ranked-theoretical-test-scores-nma.md) — possibly the same claim (merge candidate)

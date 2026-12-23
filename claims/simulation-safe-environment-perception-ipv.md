@@ -42,7 +42,7 @@ Qualitative content analysis of the coloured-card debriefing, safety theme. Stud
 > "The students reported that the clinical simulation training was a safe environment to help them focus on their feelings and accept feelings of each other."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The paired t-tests print impossible degrees of freedom for n = 34 (31.28, 19.46, 30.28); they look like mean differences (47.38 to 78.66 is 31.28) printed in the df slot. The Discussion also says older students differed, which Table 3 does not show.
 
 ## Learner Variables
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied

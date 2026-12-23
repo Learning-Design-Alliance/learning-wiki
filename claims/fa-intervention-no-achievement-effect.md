@@ -46,7 +46,6 @@ In the achievement path model of the cluster-randomized trial, the intervention 
 
 ## Related Claims
 - [A formative assessment intervention made students perceive their teacher's feedback as more useful than in the control condition](fa-intervention-increases-perceived-usefulness-of-feedback.md) — related
-- [Experimental and control groups did not differ significantly on pre-test NOS or SK scores](pretest-equivalence-noss-sks-groups.md) — related
 - [Practitioner-implemented Fusion produced a statistically significant positive effect on the proximal ProFusion mathematics measure in a quasi-experimental study](fusion-practitioner-implementation-significant-profusion-effect.md) — related
 - [Assigning schools to use RM-CC5 as their core Grade 5 mathematics curriculum for a full year did not significantly change state assessment achievement compared with business-as-usual schools](rm-cc5-core-curriculum-null-achievement-effect.md) — related
 - [The experimental and control groups were not equivalent at pre-test, with more positive results in the experimental group](pre-test-nonequivalence-robotics-groups.md) — related

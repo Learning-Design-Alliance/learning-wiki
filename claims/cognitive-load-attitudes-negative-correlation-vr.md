@@ -62,7 +62,7 @@ Correlational analysis of the same sample: Table 7 prints Posttest–Cognitive l
 > "Posttest performance was not significantly associated with either cognitive load or attitudes in either condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The learning-gain statistic (F = 31.420, partial eta squared 0.191) is the pretest covariate in Table 6, not a pre-to-post change. The cognitive-load F of 17.875 cannot follow from group means of 4.27 and 4.36.
 
 ## Related Claims
 - [Cognitive load and cybersickness correlate negatively with sense of relevance and confidence in VR anatomy learning, though cybersickness was rare in this cohort](vr-cognitive-load-cybersickness-negative-correlations.md) — related

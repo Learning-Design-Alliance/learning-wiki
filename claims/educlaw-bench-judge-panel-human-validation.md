@@ -55,7 +55,6 @@ Human validation with two domain experts scoring about 40 judged days per axis, 
 - [Human-LLM agreement on a complex multi-label codebook falls well below human-human agreement, while LLM-LLM agreement is comparable to human-human agreement](human-llm-agreement-gap-jaccard.md) — reports the opposite
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
 - [Automated judging aligns strongly with three domain experts (r = 0.82 for role fidelity) but exhibits a conservative bias, scoring ethical deviation 0.08 points lower than humans](automated-judge-human-alignment-conservative-bias.md) — related
-- An open-source Llama3 model reached substantial agreement with a human coder when sentiment-labeling pre-extracted student reflection quotes — related
 - [Unanimous-fail panels alone reduced benchmark activation by approximately 40% on average for three Critical evaluators, but were insufficient on their own](unanimous-panels-40-percent-activation-reduction.md) — related
 - [LLM-as-a-Judge scores correlate with blinded human expert judgments, more strongly for Medical Narrative Generation than Story Direction](llm-judge-correlates-human-experts-medgame.md) — related
 - [Automated metrics and LLM judges can misalign with expert human preferences in non-verifiable educational evaluation](non-verifiability-crisis-llm-judges-misalign.md) — reports the opposite
@@ -67,4 +66,3 @@ Human validation with two domain experts scoring about 40 judged days per axis, 
 - [A three-system human pilot (n=30) validates the VLM learner proxy: significant human posttest gain, 85.7% directional agreement, and perfect cross-system ranking consistency](slate-vlm-proxy-human-pilot-validation.md) — a narrower finding that bears on this claim
 - [Multi-model cross-verification outperformed the single best model, reaching 94.17% accuracy with two models and 96.33% with three](multimodel-cross-verification-accuracy-gains.md) — related
 - [No LLM judge tested reached the prespecified agreement with human labels on course items, and the best judge's agreement with physicians (κ=0.53–0.56 on differently defined composites) is preliminary, so physician review of content remains necessary](llm-judges-insufficient-agreement-physician-review-needed.md) — reports the opposite
-- Expert validators showed strong agreement on the website’s pedagogical validity, technical quality, and curriculum alignment under the LRMDS framework — related

@@ -57,7 +57,6 @@ Pre-/post-training self-assessment using a 10-point Likert scale among the enrol
 - [Novice trainees' confidence in laparoscopic skill rose from pre-test to post-test within Group A after training with AEDS real-time feedback](aeds-feedback-increases-novice-confidence.md) — related
 - [Students' self-rated competency scores across all 12 suturing techniques rose from 1.85 to 3.84 after the course, in one uncontrolled pre-post study](self-rated-competency-improved-median-1-85-to-3-84.md) — related
 - [Trainees rate simultaneous remote laparoscopic training favorably, with remote-coached trainees rating self-practice proficiency higher](favorable-ratings-remote-training.md) — related
-- No significant differences in rating-scale or TABLT task-performance scores were observed among the five STALS batches — related
 - [Both feedback groups improved significantly from first score to approval score on every laparoscopic exercise](lapp-significant-improvement-first-to-approval-score.md) — related
 - [Trainees strongly supported a standardised laparoscopic curriculum and identified motivators including assessments, defined expectations, competitions and live-operating incentives](trainee-support-standardised-curriculum.md) — related
 - [VR training on the SimNow platform significantly improved performance on all VR task metrics from pretest to posttest for the whole cohort and for each PGY class](simnow-vr-training-effectiveness.md) — related

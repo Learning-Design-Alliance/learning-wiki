@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language
-description: Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language
+title: "Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it"
+description: "Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it"
 id: role-play-improved-dialogue-skills-prepost
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language
+# Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -45,7 +45,6 @@ Pre–post analysis of the experimental group taught through role-play in the qu
 
 
 ## Related Claims
-- [Among the four dialogue skill standards, respect for others showed the highest post-administration mean and good listening the lowest](dialogue-standard-means-respect-highest-listening-lowest.md) — related
 - [Post-administration dialogue skills scores of the role-play group exceeded those of the traditionally taught control group](role-play-posttest-scores-exceeded-control.md) — related
 - [The control group's mean dialogue skills score rose only slightly, from 6.04 to 9.09, with no statistically significant pre–post difference](control-group-no-significant-dialogue-gain.md) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related

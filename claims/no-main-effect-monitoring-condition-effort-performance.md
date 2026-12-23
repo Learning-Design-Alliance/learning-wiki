@@ -50,4 +50,4 @@ Mixed ANOVA on performance: "but not for condition F(1, 63) = 3.00, p = 0.088, �
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](task-complexity-increases-mental-effort-both-conditions.md) — related
 - [Thinking aloud does not affect teachers' monitoring accuracy](think-aloud-no-effect-teacher-monitoring-accuracy.md) — related
 - [Task complexity lowered problem-solving performance in both conditions](task-complexity-lowers-problem-solving-performance.md) — related
-- [Think-aloud self-monitoring increased the time taken to complete the problem-solving session](think-aloud-monitoring-increases-completion-time.md) — related
+- [Students who thought aloud and rated their own performance after each problem took longer to complete the study session than control students (d = 0.66)](think-aloud-monitoring-increases-completion-time.md) — related

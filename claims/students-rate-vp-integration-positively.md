@@ -45,7 +45,6 @@ Satisfaction survey of all 47 VP users using the Huwendiek et al. questionnaire,
 
 
 ## Related Claims
-- [Students rated the integrated VP session positively, with role modelling (M = 4.44) and varied case practice (M = 4.35) rated higher than “what-if” discussions (M = 3.76)](positive-perceptions-vp-role-modelling-varied-cases-what-if.md) — related
 - [Students rated human-created VPs slightly better on helpfulness, preparedness, and learning experience](students-rate-human-vps-slightly-better.md) — related
 - [Students rate global linear VPs highest for active engagement in gathering patient information and overall worthwhile learning experience, and lower for feedback-driven reasoning support](vp-usefulness-strengths-data-gathering-overall-judgment.md) — related
 - [Students rate virtual patient cases as a rewarding learning experience that prepares them for real patients, but only partially experience authentic clinical decision-making](vp-design-evaluation-student-ratings.md) — related

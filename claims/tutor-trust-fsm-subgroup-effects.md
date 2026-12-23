@@ -45,13 +45,7 @@ Subgroup analysis conducted in line with EEF guidance to assess tutoring effecti
 
 
 ## Related Claims
-- FSM-eligible pupils made around five additional months' progress under TDTS (effect size +0.38), though this finding has lower security — related
 - [Mathematics effects on FSM pupils differed by outcome status: near-zero as primary outcome (0.01) and negative as secondary outcome (-0.07)](fsm-maths-primary-secondary-outcome-split.md) — related
-- EEF-funded interventions showed no evidence of positive or negative overall effects on FSM pupils' mathematics outcomes — related
-- Fresh Start showed positive progress results for FSM-eligible pupils and for all pupil sub-groups, though these findings are less secure — related
-- Subgroup analyses by gender, ethnicity, free school meal status and baseline ability all showed point estimates near zero with wide confidence intervals. — a broader claim this one bears on
-- FSM-eligible pupils receiving ReflectED made an average of two months' additional progress in maths, a result the report flags as less secure than the findings for all pupils — related
-- Any English benefit of the summer school extended to FSM-eligible pupils and boys, with no apparent benefit in maths for these groups — related
 - [No evidence of a positive impact on Key Stage 2 scores for FSM pupils, and a similar null result for boys and girls](chess-primary-schools-null-fsm-gender.md) — related
 - [In a re-analysis of 48 EEF-funded RCTs covering 84 outcomes, only 6 outcomes are statistically significant for FSM students](only-6-of-84-eef-outcomes-significant-fsm.md) — a broader claim this one bears on
 - [Using the Inspire Maths materials and teaching approach from September produced a small but significant positive effect on Year 1 pupils' mathematics progress by Term 3](inspire-maths-term3-significant-progress-gain.md) — related

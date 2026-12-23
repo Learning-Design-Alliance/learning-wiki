@@ -43,11 +43,11 @@ ANOVA on the 10-item self-report Meta-Creativity Questionnaire (Version A, Londo
 > "The ANOVA indicated significant differences between the experimental and control groups on the implementation of meta-creative processes after completion of the immediate task F(1, 98) = 11.05, p = .001, ηp²= 0.10."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the MANOVA time effect F(3, 96) = 2.66 is given p < .001 and partial eta squared 0.16, but that F gives p of about .05 and 0.08. No claim uses it.
 
 ## Related Claims
 
-- [CREATE meta-creative pedagogy produces a significant omnibus intervention effect on creative thinking components simultaneously in elementary students](create-omnibus-immediate-effect-creative-thinking.md)
+- [CREATE meta-creative pedagogy raised sixth-graders' fluency and originality on the immediate post-test, but not their flexibility](create-omnibus-immediate-effect-creative-thinking.md)
 - [CREATE benefits transfer to a new task on all three creativity components: fluency, flexibility, and originality](create-transfer-effects-all-components.md) — related
 - [CREATE improves students' fluency immediately after the intervention relative to control](create-immediate-fluency-gain.md) — related
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related

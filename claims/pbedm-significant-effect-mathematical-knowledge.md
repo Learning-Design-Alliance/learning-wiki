@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task"
-description: "Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task"
+title: "Pre-service elementary teachers scored higher on mathematical knowledge after a project-based ethno-didactics of mathematics unit than before it, but not on the geometry task"
+description: "Pre-service elementary teachers scored higher on mathematical knowledge after a project-based ethno-didactics of mathematics unit than before it, but not on the geometry task"
 id: pbedm-significant-effect-mathematical-knowledge
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-12
 evidence_strength: mixed
 newest_evidence: 2025
-source_checked: 2026-12-12
 sources:
   - id: putra-zh-2025
     resource: "https://doi.org/10.3389/feduc.2025.1568366"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task
+# Pre-service elementary teachers scored higher on mathematical knowledge after a project-based ethno-didactics of mathematics unit than before it, but not on the geometry task
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-12 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Pre-service teachers' mathematical knowledge differed significantly between pre- and post-test. [→ Putra ZH 2025](#putra-zh-2025)
@@ -49,4 +48,4 @@ In the same one-group pre-test–post-test quasi-experiment, the Wilcoxon test s
 - [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — possibly the same claim (merge candidate)
 - [Didactic knowledge showed the largest pre-to-post gain, moving from the poor to the good category](pbedm-didactic-knowledge-highest-gain.md) — related
 - [The ratio task was the most challenging ethnomathematical task, with average scores below 25% correct at both test points](pbedm-ratio-task-additive-reasoning.md) — related
-- [Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' perspectives on ethno-didactics instruction](pbedm-significant-effect-perspectives.md) — related
+- [Pre-service elementary teachers rated their own understanding of ethno-didactics of mathematics higher after a project-based unit than before it](pbedm-significant-effect-perspectives.md) — related

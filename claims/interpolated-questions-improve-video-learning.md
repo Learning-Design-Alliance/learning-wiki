@@ -58,8 +58,7 @@ The essay reports, citing Szpunar et al. (2013), a comparison of interpolated-qu
 - [Changing activities during lessons improves student attention during the activity and subsequent lecture segments](activity-changes-improve-lesson-attention.md) — related
 - [Learners engage in mind wandering approximately 30% of the time spent in educational activities, and this is associated with deteriorated learning outcomes](mind-wandering-30-percent-educational-time.md) — related
 - [Task-unrelated thoughts are consistently associated with lower test performance, accounting for approximately 7% of the variation in learning outcomes](tut-lower-test-performance-7-percent-variance.md) — related
-- Properly segmented text facilitates decoding, encoding, and retrieval better than poorly segmented text — related
-- [Guiding questions and student control over video movement improve learning outcomes and satisfaction](guiding-questions-and-video-control-improve-learning.md) — related
+- [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](guiding-questions-and-video-control-improve-learning.md) — related
 - [Continuously thematically structured lectures led to worse free recall than discontinuous lectures, contrary to intuition](lecture-structure-worse-recall-continuous.md) — related
 - [In complex materials, interim testing improves learning of new lecture-video segments and passage sections, including comprehension and integration](forward-testing-complex-materials.md) — possibly the same claim (merge candidate)
 - [Lab-trained mind wandering detectors generalize to in-the-wild lecture viewing across task, setting, and cultural group, with BiLSTM on latent features reaching F1 = 0.352](cross-dataset-generalization-mind-wandering-detection.md) — related
@@ -67,9 +66,8 @@ The essay reports, citing Szpunar et al. (2013), a comparison of interpolated-qu
 - [Instructor visuals do not reduce mind wandering during video lectures](instructor-visuals-no-mind-wandering-reduction.md) — related
 - [The benefit of multimedia pre-lectures depends on cognitive level of the question, largest for understanding (Level-2) and analyzing (Level-4)](prelecture-benefit-depends-cognitive-level.md) — related
 - [Students performed significantly better on comprehension questions after live lecture than after pre-recorded lecture](live-lecture-better-comprehension-questions.md) — related
-- [Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes](lecturer-generated-summaries-improve-video-recall.md) — related
-- [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% in the continuous-video control group)](segmented-interactive-video-competence-level-descriptive-advantage.md) — a narrower finding that bears on this claim
-- Students most often reported that recorded lectures, supportive multimedia, and an easy-to-use platform enhanced their subject understanding in eLearning — related
+- [Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries](lecturer-generated-summaries-improve-video-recall.md) — related
+- [More students in the segmented-interactive video group reached the competence level after the intervention (70.3% vs 55.6% with a continuous video), but the group difference in competency was not statistically significant](segmented-interactive-video-competence-level-descriptive-advantage.md) — a narrower finding that bears on this claim
 - [Heart-rate-based engagement returned to the lecture average after active learning interludes, with no post-interlude attention reset, in one uncontrolled pre-post study of lectures](no-attention-reset-after-al.md) — related
 - [Mind wandering increases and retention decreases across a 1-hour video lecture](mind-wandering-increases-across-long-lecture.md) — related
 - [Participants mind-wandered about 10% of module time (Q3: on-screen, off-task)](online-module-ten-percent-mind-wandering-q3.md) — related

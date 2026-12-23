@@ -37,7 +37,7 @@ Haiwen Chu, Leslie Hamburger, and Jill Neumayer DePiper. (2026). Implementation 
 
 `q2 · i?` · `causal · r2`
 
-Delayed-intervention RCT with all 114 students in District B (55 in Cohort 1, 59 in Cohort 2), analyzed with the regression model including demographic covariates. The article reports "neither cohort assignment nor other covariates have statistically significant coefficients" except SBAC math and Latino ethnicity, and no effect size is printed for the treatment contrast.
+Delayed-intervention RCT with all 114 students in District B (55 in Cohort 1, 59 in Cohort 2), analyzed with the regression model including demographic covariates. The article reports "neither cohort assignment nor other covariates have statistically significant coefficients" except SBAC math and Latino ethnicity, and the text gives no separate effect size for this sample; the abstract gives a range of 0.03 to 0.19 standard deviations across the study's analyses, none significant.
 
 > "As shown in Table 7, however, neither cohort assignment nor other covariates have statistically significant coefficients, with the exception of SBAC math score and the Latino demographic variable."
 

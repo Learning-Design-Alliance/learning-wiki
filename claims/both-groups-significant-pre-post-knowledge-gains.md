@@ -64,6 +64,6 @@ Within-group paired comparison in the intervention group receiving integrated PB
 
 
 ## Related Claims
-- [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](simulation-integrated-pbl-oxygen-use-improvement.md) — related
+- [After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar](simulation-integrated-pbl-oxygen-use-improvement.md) — related
 - [Emergency management of hemorrhagic shock and external fixation of pelvic fractures each improved significantly from pre- to postsimulation, with external fixation showing the largest mean gain (58.4 percentage points, Cohen d 5.3) and hemorrhagic shock the largest Cohen d (8.5)](hemorrhagic-shock-external-fixation-prepost-ttests.md) — related
 - [Operating room nurses' total MDRPI knowledge scores rose from pre-test to post-test after hybrid PBL–simulation training in one uncontrolled pre-post study (Cohen's dz = 2.231)](pbl-simulation-training-increased-or-nurse-mdrpi-knowledge.md) — related

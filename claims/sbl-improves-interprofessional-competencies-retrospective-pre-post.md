@@ -46,7 +46,7 @@ Retrospective pre-post study of N = 540 first-year health students using the ICC
 
 ## Related Claims
 - [Most students self-reported that their interprofessional collaboration ability was better after the program, in one single-group pre-post study](sbl-global-perceived-improvement-item.md) — a narrower finding that bears on this claim
-- [Educational programs incorporating realistic simulations, virtual technologies, and interprofessional exercises are most effective in improving technical skills, confidence, and crisis management](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — a broader claim this one bears on
+- [A rapid review of 36 disaster-education studies judges programs combining realistic simulation, virtual technologies and interprofessional exercises most effective for technical skills, confidence and crisis management, while finding no single strategy universally superior](rea-36-studies-simulation-virtual-interprofessional-most-effective.md) — a broader claim this one bears on
 - [Total self-reported ICCAS scores rose significantly from pre-test to post-test after the simulation intervention in one uncontrolled pre-post study](sbl-total-iccas-significant-increase.md) — related
 - [Most participants reported perceived competency gains in interprofessional collaboration, communication, teamwork and empathy, and professional knowledge and skills](mcleims-perceived-competency-gains.md) — related
 - [NTS training for emergency department professionals is associated with consistent pre- to post-training improvements in knowledge, teamwork attitudes, and self-confidence (low to moderate certainty).](nts-training-improves-ed-learning-outcomes.md) — related

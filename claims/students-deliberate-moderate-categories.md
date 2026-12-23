@@ -56,7 +56,6 @@ Think-aloud interviews with four introductory students plus a few graduate stude
 - [The problem-sorting exercise replacing strategy maps produced more enthusiastic, higher-level discussions and matched think-aloud videos as students' favorite exercise](problem-sorting-engagement.md) — related
 - [Experts use general patterns and broad categorizations when solving physics problems, but novices do not make this leap as readily](experts-categorize-novices-do-not-physics-problems.md) — related
 - [Distinguishing fundamental physical principles from surface features is a critical aspect of problem solving](distinguish-principles-from-surface-features.md) — related
-- The developers chose peer-reviewed simulations of specific named discs over generic models to maximise outreach value — related
 - [Evidence for the surface-feature specificity hypothesis was mixed: mismatched versions correlated more in Study 1 and for the near transfer pair, but matched versions correlated more for the far transfer pair](surface-feature-specificity-effect-mixed.md) — related
 - [Heuristic processes cued by task surface features can produce misleading initial task interpretations that students maintain rather than revise](heuristic-cues-produce-misleading-initial-task-interpretations.md) — related
 - [In a card-sorting proxy on 60 exam items, GPT-5 Thinking produces topic-oriented, solution-relevant categories rather than surface-driven ones](gpt5-card-sorting-solution-relevant.md) — related

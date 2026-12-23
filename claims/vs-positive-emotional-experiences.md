@@ -50,18 +50,15 @@ Synthesized finding from the meta-synthesis of 17 qualitative studies, drawing o
 
 ## Related Claims
 - [A minority of nursing students report negative emotional responses to virtual simulation teaching, including fear, anxiety, and burnout](vs-negative-emotional-experiences.md) — reports the opposite
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — related
 - [In a piloted virtual reality WIL, most students reported improved crisis-problem-solving understanding and high enjoyment](vr-wil-crisis-pilot-outcomes.md) — related
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](vs-challenges-realism-and-usability.md) — reports the opposite
-- A JBI meta-synthesis of 17 qualitative studies integrates nursing students' virtual simulation experiences into nine categories and four synthesized findings — a broader claim this one bears on
 - [Educators reported challenges including lacking confidence, feeling nervous, and requiring significant training and expertise when using online simulation approaches](educators-report-confidence-training-challenges-online-simulation.md) — related
 - [Extended immersive ward-based simulation may improve preparedness and self-confidence of nursing students](immersive-ward-simulation-improves-preparedness.md) — related
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
 - [XR gesture-simulation interventions reduce anxiety in most included midwifery and nursing education studies](xr-gesture-simulation-reduces-nursing-anxiety.md) — related
 - [Play rehearsal and performance were perceived as the most exciting and enjoyable RSA stages, building confidence in speaking English](rsa-acting-confidence-enjoyment.md) — related
-- Students hold positive attitudes toward culture-based activities — related
-- Pair interaction reportedly reduces anxiety and increases confidence and motivation — related
 - [Students report that progressive simulation practice builds handover confidence by reducing anxiety](progressive-simulation-practice-builds-confidence.md) — a narrower finding that bears on this claim
 - [Repeated clinical exposure reduces fear and develops professional self-efficacy in nursing students managing delirium](repeated-exposure-builds-delirium-self-efficacy.md) — a narrower finding that bears on this claim
 - [Students perceive virtual simulation as creating equitable, low-pressure, psychologically safe environments that enable autonomy and confidence](virtual-simulation-low-pressure-psychological-safety.md) — possibly the same claim (merge candidate)
@@ -93,7 +90,6 @@ Synthesized finding from the meta-synthesis of 17 qualitative studies, drawing o
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — related
 - [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](educator-mentoring-cpd-confidence-emonc.md) — related
 - [Simulation exposure improves learner-reported outcomes, including self-reported confidence, procedural knowledge, and career interest in interventional radiology](ir-simulation-learner-reported-outcomes.md) — related
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
 - [Highly immersive didactic VR significantly improves mental states in young adulthood, raising activation, excitement, tone and euphoria and reducing asthenia](high-immersion-vr-improves-mental-states.md) — related
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — related
 - [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related

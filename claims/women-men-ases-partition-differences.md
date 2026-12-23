@@ -66,8 +66,6 @@ Purity comparison of network partitionings between demographic splits and the fu
 ## Related Claims
 - [Each demographic-based ASES network contains a unique set of edges relative to the full network](demographic-networks-unique-edge-sets.md) — related
 - [Population size relates to network comparison measures but does not fully explain differences between demographic-based and full ASES networks](population-size-not-full-explanation-network-differences.md) — related
-- All clusters in the full ASES network are stable at the 50% bootstrap level, with cluster E least stable and cluster D most stable — related
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — related
 - [Men significantly under-nominate women as strong in lecture material in first-year physics courses, while women proportionately nominate both genders](men-under-nominate-women-first-year-physics-lecture.md) — related
-- Women nominated women significantly more than men nominated men in Course C's lecture perception network only — related
 - [Assignment submission structure relates to gender balance in interaction networks: contexts where assignments were submitted in groups showed proportionate interaction between men and women](assignment-structure-gender-balance-networks.md) — related

@@ -64,5 +64,4 @@ Merrill, Barton, and Wood (1970) repeated the 1965 study using only specific exp
 
 
 ## Related Claims
-- [Faded steps were hypothesized to trigger specific self-explanation activities, tested via think-aloud protocols in Experiment 2](faded-steps-hypothesized-trigger-self-explanations.md) — related
 - [Learners learned most about those principles that were faded](learners-learn-most-about-faded-principles.md) — related

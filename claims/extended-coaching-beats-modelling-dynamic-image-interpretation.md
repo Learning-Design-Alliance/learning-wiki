@@ -45,6 +45,5 @@ Randomised controlled study (73 dyads: 37 EM, 36 EC) at the University of Münst
 Problems in the article itself, found on checking this page against it: Section 3.4 prints F(1, 43) = 3.87 with p < 0.001 and η2 = 0.153 for the MCTQ modelling subscale; that F gives p of about .056 and a partial η2 of about .08. The other tests use 186 denominator degrees of freedom with only 73 participants, without explanation.
 
 ## Related Claims
-- The extended coaching group rated their teachers lower on the MCTQ modelling subscale than the extended modelling group did — related
 - [Extended modelling and extended coaching did not differ significantly in static image interpretation or practical skills scores](no-group-difference-static-interpretation-practical-skills.md) — related
 - [Extended modelling and extended coaching produced no significant differences in eye-movement metrics or joint visual attention](no-eye-movement-differences-between-training-groups.md) — related

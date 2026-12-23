@@ -45,5 +45,4 @@ Semi-structured interviews with 15 education researchers (December 2020 to Septe
 
 
 ## Related Claims
-- All fifteen interviewed education experts raised critical discussion points outside the traditional ML problem box — a broader claim this one bears on
 - [Improvements in prediction accuracy do not automatically translate into improved student outcomes, a gap surfaced in 12 of 15 interviews](prediction-accuracy-outcome-gap-ml4ed.md) — related

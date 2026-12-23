@@ -46,18 +46,14 @@ The article reports, citing Ravenscroft (2011), that "thinking in networks will 
 
 
 ## Related Claims
-- Knowledge development as social collaboration: ZPD and collective activity systems support CSL learning networks — related
 - [Connectivism is an iteration of architectonic/constructivist thought rather than a new theory of learning](connectivism-iteration-of-architectonics.md) — related
 - [Language and dialogue operationalize the networking capacities that connectivism values](language-operationalizes-network-learning.md) — related
-- The dialogical pair of responding and responded utterances, not a single utterance, is the minimum unit of analysis for SCMD research — related
-- DL2F aligns with social and cognitive constructivist theories of learning — related
 - [Hypertextuality extends intertextuality into the digital world, foreshadowing connectivism](hypertextuality-digitizes-intertextuality.md) — related
 - [Kantian architectonics is an early articulation of constructivism, with knowledge constructed into a system](kantian-architectonics-early-constructivism.md) — related
 - [Thought and language become increasingly interdependent in the first few years, with private speech evolving into inner speech as self-regulation](vygotsky-private-speech-inner-speech.md) — related
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [Teachers' engagement growth was negotiated through balancing challenges and cognitive load, with some experiences of strain and isolation](ai-pd-cognitive-strain-isolation.md) — related
 - [A collective unit of subjects emerges when two utterances form a dialogical pair in SCMD](collective-subject-emergence-dialogical-pair.md) — related
-- [Autonomy, diversity, interactivity, openness and Web 2.0 showed a positive significant effect on students' achievement in a structural model](connectivist-principles-positive-effect-achievement.md) — related
-- From a neo-Vygotskian perspective, research data are social constructs produced by the relationship of researcher, participants, context, and means of data collection — related
+- [Autonomy, diversity, interactivity, openness and Web 2.0 were significant positive predictors of students' achievement in one structural model](connectivist-principles-positive-effect-achievement.md) — related
 - [Included studies grounded their learning environments in diverse learning theories, and the review argues no single theory suffices](diverse-learning-theories-complementary-use.md) — related
 - [Participants in the connectivist activity predominantly agreed that connectivism is suitable for collaborative digital learning and that WhatsApp discussions helped them understand physics concepts](student-perceptions-connectivist-activity-favourable.md) — a narrower finding that bears on this claim

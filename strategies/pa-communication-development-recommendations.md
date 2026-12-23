@@ -39,7 +39,7 @@ The review concludes that PA communication should be developed toward adaptive, 
 ## Claims
 
 - [Pedagogical agent communication enhances learning through intrapersonal processes of motivation, self-regulation, self-efficacy, and metacognition](../claims/pa-communication-intrapersonal-processes.md) [+W]
-- [Feedback style effects are moderated by learner knowledge and preferences: politeness helped low-knowledge learners only, and elaborate feedback outperformed simple feedback](../claims/pa-feedback-style-moderators.md) [+W]
+- [Elaborate pedagogical-agent feedback outperformed simple feedback, while a politeness benefit for low-knowledge learners was not replicated](../claims/pa-feedback-style-moderators.md) [+W]
 - [At the interpersonal level, pedagogical agents scaffold learning by giving feedback, prompts, hints, and task-related messages](../claims/pa-interpersonal-scaffolding-feedback-prompts.md) [+W]
 - [Non-task messages can initially aid learning but excessive non-task communication harms learning and creates uncanny-valley unease](../claims/pa-non-task-messages-uncanny-valley.md) [+W]
 - [Reviews report only slight or small positive effects of pedagogical agents on learning, with inconsistent and contradictory results](../claims/pa-small-slight-learning-effects-reviews.md) [~W]

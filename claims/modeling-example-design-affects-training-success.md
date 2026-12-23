@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective"
-description: "The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective"
+title: "Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective"
+description: "Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective"
 id: modeling-example-design-affects-training-success
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2018
-source_checked: 2026-12-22
 sources:
   - id: raaijmakers-2018
     resource: "https://doi.org/10.1007/s11251-017-9434-0"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The design of video modeling examples strongly affects training success: screen-recording examples were ineffective while writing-out examples were effective
+# Screen-recording video modeling examples were ineffective for training self-regulated learning skills, and redesigning them so the model writes out each step made them more effective
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Screen-recording modeling examples proved ineffective, and redesigning them to show the model writing out steps made them effective. [→ Raaijmakers 2018](#raaijmakers-2018)
+`q2 i?` Screen-recording modeling examples proved ineffective, and redesigning them to show the model writing out steps made them more effective. [→ Raaijmakers 2018](#raaijmakers-2018)
 
 ## Evidence
 
@@ -38,7 +37,7 @@ Raaijmakers, S. F., Baars, M., Schaap, L., Paas, F., van Merriënboer, J., & van
 
 `q2 · i?` · `causal · r2`
 
-The authors report, from supplementary Experiments A and B, that screen-recording examples in the Qualtrics environment were ineffective, while redesigned examples similar to Kostons et al.'s writing-out style were effective (Experiment C).
+The authors report, from supplementary Experiments A and B, that screen-recording examples in the Qualtrics environment were ineffective, while redesigned examples similar to Kostons et al.'s writing-out style were more effective (Experiment C).
 
 > "Regrettably, this did not turn out to be a wise design choice, as the modeling examples turned out to be ineffective (see Experiment A and B in the supplementary materials); potentially because modeling examples are more effective at guiding and maintaining attention when information is drawn out by the model than when it is already present"
 

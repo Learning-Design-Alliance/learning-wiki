@@ -46,4 +46,3 @@ KR-21 reliability analysis of the pretest and posttest administered to all 40 pa
 
 
 ## Related Claims
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related

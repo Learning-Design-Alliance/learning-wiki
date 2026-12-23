@@ -45,7 +45,6 @@ The debate paper reports, citing Roche et al. (1996), that students exposed to i
 
 
 ## Related Claims
-- Most included studies sampled medical students (n=13), with few studies among nursing, pharmacy, physiotherapy, dentistry, or mixed disciplines — related
 - [Across the reviewed studies, simulation-based interventions consistently improved paediatric undergraduate learning outcomes, including clinical reasoning, procedural skills and confidence](sbe-consistently-improved-paediatric-ume-outcomes.md) — a broader claim this one bears on
 - [Blended education shows mixed evidence of greater skill improvement than digital education alone or usual learning](blended-education-greater-skill-smoking-cessation.md) — related
 - [Digital education is at least as effective as usual or traditional learning for improving health professionals' knowledge and skill in delivering smoking cessation therapy](digital-education-at-least-as-effective-smoking-cessation-training.md) — a narrower finding that bears on this claim

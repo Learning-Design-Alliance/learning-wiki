@@ -56,6 +56,6 @@ Parents completed the CBCL/4–18 (Arabic form) pre and post in the cluster-rand
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
 - [EMT reduces parent-reported externalizing behaviors 12 months after intervention](emt-reduces-externalizing-behaviors-12-months.md) — related
 - [Behavioral problem scores (externalizing, internalizing, hyperactivity) decreased after the playful program](playful-program-reduces-behavioral-problem-scores.md) — related
-- [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](ac1-externalizing-problems-reduction.md) — related
+- [Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast](ac1-externalizing-problems-reduction.md) — related
 - [Externalizing behaviors and conduct problems before the transition are associated with poorer academic outcomes after it](externalizing-behaviors-transition-gpa.md) — related
 - [Internalizing and externalizing behavioral problems decreased more in children taught by intervention-group preservice teachers than in the control group](integrated-teacher-training-reduced-behavioral-problems.md) — related

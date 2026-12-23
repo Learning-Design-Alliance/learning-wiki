@@ -42,7 +42,7 @@ Case-study coding of instructional scaffolding (direct, prompt, demonstrate) acr
 > "The T-teacher's students were provided with the most directions and prompts that were inappropriate related to setting a purpose compared to the high change teacher's students. The T-teacher's low change score students were provided with the least scaffolding during reading since students were seldom reminded to read with their purpose in mind"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says eight case-study students, but the coding tables and figures list six.
 
 ## Related Claims
 - [Feedback on domain information (partial and full feedback on how and why readers set purposes) was provided only to the high-gain teacher's high-change students](domain-feedback-key-ingredient-scaffolding.md) — related

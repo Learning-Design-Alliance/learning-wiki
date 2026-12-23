@@ -47,4 +47,3 @@ The review attributes to Meyer et al. (2021), a study of upper-division QISE stu
 ## Related Claims
 - [Upper-undergraduate students hold naïve ideas of revival and decay for quantum time evolution after measurement](naive-revival-decay-ideas-quantum-time-evolution.md) — related
 - [After an introductory quantum computing course, students commonly show strengths in measurement, matrix operations, the Bloch sphere, common gates, and interpreting quantum circuit diagrams](qc-intro-strengths-measurement-matrix-bloch-circuits.md) — related
-- Teaching of complex quantum behavior — time dependence, superposition, and the measurement problem — is barely investigated at the secondary and lower undergraduate level — related

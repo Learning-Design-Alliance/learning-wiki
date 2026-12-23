@@ -49,8 +49,5 @@ The Consortium report on YOUmedia Chicago reports attendance levels and particip
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- YOUmedia registration increased steadily across Year 1, reaching 1,593 registered teens by August 2010 — related
 - [YOUmedia cultivates a sense of community among participating teens that drives engagement with digital media](youmedia-sense-of-community-drives-digital-media-engagement.md) — related
 - [Participation at YOUmedia differs substantially across teens, spanning creation, homework, varied media use, and socializing](youmedia-participation-patterns-vary-substantially.md) — related
-- Most teens at any given time chose the hanging out space, though staff reported a substantial number also engaged in geeking out activities — related
-- Little research has examined minority students' use of online learning resources, per Kuo and Belland (2016) — related

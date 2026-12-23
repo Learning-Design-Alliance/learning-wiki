@@ -45,5 +45,5 @@ Qualitative interview study of 17 semi-structured interviews; the article states
 
 
 ## Related Claims
-- [Residing mainly within expatriate communities reduces retirement migrants' motivation and opportunities to learn the local language](expatriate-enclaves-reduce-language-learning-motivation.md) — related
+- [Retirement migrants in Spain who interact mainly within expatriate communities are described as having less urgency, motivation and opportunity to learn the local language](expatriate-enclaves-reduce-language-learning-motivation.md) — related
 - [Mere exposure to the target language does not automatically lead to native-like communicative competence in adult learners](mere-exposure-insufficient-advanced-l2-communicative-competence.md) — related

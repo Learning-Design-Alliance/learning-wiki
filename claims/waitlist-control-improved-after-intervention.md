@@ -64,8 +64,8 @@ In the waiting-list control group's post-intervention flanker data, accuracy imp
 
 
 ## Related Claims
-- [A four-week cognitively challenging physical activity game intervention improved children's design fluency performance more than regular physical education](cognitively-challenging-pa-games-improve-design-fluency.md) — related
-- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
+- [Children who played cognitively challenging physical activity games for four weeks gained more in design fluency than children in regular physical education](cognitively-challenging-pa-games-improve-design-fluency.md) — related
+- [Children in the game sessions gained more Stroop accuracy than children in regular physical education, but not more speed; the flanker accuracy difference fell just short of significance (p = 0.056)](stroop-flanker-accuracy-improved-speed-did-not.md) — related
 - [MindUP children respond faster but no less accurately than BAU children on demanding executive function tasks after the 4-month intervention](mindup-faster-ef-reaction-times.md) — related
 - [The HIIT-style VPA intervention did not significantly improve executive function, relational memory or processing speed in young adolescents](fit-to-study-null-cognition.md) — related
 - [After the waiting-list classes received Quiet Time, their emotional and behavioral difficulties stabilized or improved despite end-of-year exam stress](qt-waiting-list-crossover-stabilization.md) — related

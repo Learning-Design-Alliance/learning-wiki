@@ -47,6 +47,5 @@ The review's assessment of evaluation reporting quality across all 55 programmes
 ## Related Claims
 
 - [A systematic review through 2019 identified 55 unique narrative medicine programmes in academic health sciences, of which 75% reported some form of evaluation with inconsistent methods](55-nm-programmes-75-percent-evaluated-inconsistent-methods.md)
-- Participant satisfaction with narrative medicine programmes was high, with 87.9% combined agreement with satisfaction measures — related
 - [Among well-described quantitative NM programme evaluations, statistically significant impacts were reported for increased empathy (three programmes) and increased perspective-taking/reflection (one programme)](nm-significant-gains-empathy-perspective-taking.md) — related
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](nm-qualitative-evaluations-competency-impacts.md) — related

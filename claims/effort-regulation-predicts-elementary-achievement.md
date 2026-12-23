@@ -66,5 +66,4 @@ Initial HLM of behavioral strategies on math in the same KELS sample. The articl
 ## Related Claims
 - [Metacognitive strategy use positively predicts 6th-graders' literacy and math achievement both within and between schools](metacognition-predicts-elementary-literacy-math.md) — related
 - [Rehearsal and time regulation show negative within-school associations with elementary achievement, and help-seeking is negatively linked to math](rehearsal-time-help-seeking-negative-elementary.md) — related
-- About 14% of literacy and 19% of math achievement variability lies between schools in the KELS 6th-grade sample — related
 - [Help-seeking's within-school effect on literacy varies by school location: positive in urban and suburban schools, negative in rural schools](help-seeking-literacy-varies-by-location.md) — related

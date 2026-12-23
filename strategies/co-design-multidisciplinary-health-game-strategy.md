@@ -17,7 +17,7 @@ sources:
 # Co-design a health awareness game with a multidisciplinary team of lived-experience experts, charity advocates, healthcare professionals, and public end-users
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article describes an implementable co-design recipe: form a collaborative multidisciplinary expert team, run iterative workshops that engage members in conceptualisation and design, and establish continuous feedback loops on game mechanics, question content, and user experience. "The co-design process utilised in the present study allowed the priorities of those with professional expertise, lived experience, and the end users (public) to be incorporated into the short game." The team then collaborated with a game company to finalise the product.
@@ -42,7 +42,6 @@ The article describes an implementable co-design recipe: form a collaborative mu
 ## Claims
 
 - [Pre- to post-test gains in symptom awareness and help-seeking intentions did not differ significantly by previous knowledge or experience of pancreatic cancer, gender, or age group.](../claims/no-group-differences-in-game-awareness-gains.md) [+W]
-- [Participants evaluated the pancreatic cancer awareness game favourably, with a mean System Usability Scale score of 59.16 out of 70 and predominantly high star ratings.](../claims/participants-rated-pancreatic-game-favourably.md) [+W]
 - [Among members of the public, help-seeking intentions rose from pre-test to post-test after playing the pancreatic cancer awareness serious game, in a single-group pre-post study; the rise was statistically significant and had a large effect size (d = 1.10).](../claims/serious-game-increased-help-seeking-intentions.md) [+W]
 - [Public symptom awareness scores rose from pre-test to post-test after playing a co-designed pancreatic cancer awareness serious game, in one single-group pre-post study with no comparison group; statistically significant, with a large effect size (d = 1.43).](../claims/serious-game-increased-pancreatic-symptom-awareness.md) [+W]
 

@@ -64,8 +64,6 @@ Database findings listing service prevalence; tutoring, mentoring, priority regi
 
 
 ## Related Claims
-- California College Promise programs commonly impose full-time enrollment, GPA maintenance, and support-service participation requirements — related
-- Most California College Promise programs use a last-dollar financial aid model, with coverage varying across tuition, fees, and books — related
 - [College Promise programs are defined by place-based eligibility and direct financial support, and all 42 California programs met these criteria in fall 2017](college-promise-defining-features-42-ca-programs.md) — related
 - [No studies meeting WWC standards report summer bridge outcomes in college access and enrollment, credit accumulation, general academic achievement, or labor market domains](summer-bridge-no-evidence-four-other-domains.md) — related
 - [Most stakeholders believe College Promise programs will persist in California, with sustainability contingent on political and financial support](promise-viability-sustainability-conditions.md) — related

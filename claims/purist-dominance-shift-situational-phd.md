@@ -45,7 +45,7 @@ Qualitative phase 2 analysis examined the topography of knowledge practices in a
 
 
 ## Related Claims
-- [Cross-field application of disciplinary knowledge is only explicitly emphasised from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
+- [In one South African physicist's assessments, cross-field application of disciplinary knowledge was explicitly emphasised only from second year and foregrounded only in higher degrees](cross-field-application-timing-finding.md) — related
 - [Specialisation-plane analysis shows knowledge-code dominance in theoretical physics with a distinct code shift from undergraduate student to expert](knowledge-code-dominance-code-shift.md) — related
 - [The real shift toward identifying as a legitimate theoretical physicist appears at PhD and postdoctoral level, marked by strengthening social relations](phd-postdoc-social-relations-strengthening.md) — related
 - [Assessments at all levels emphasize epistemic relations over social relations (knowledge code)](physics-assessments-knowledge-code-dominance.md) — related

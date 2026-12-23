@@ -42,7 +42,7 @@ This strategy directs instructors to budget ample completion time when learners 
 
 - [The monitoring condition showed no significant main effect on mental effort or performance](../claims/no-main-effect-monitoring-condition-effort-performance.md) [-M]
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](../claims/task-complexity-increases-mental-effort-both-conditions.md) [~M]
-- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](../claims/task-complexity-reduces-self-assessment-accuracy.md) [~M]
+- [Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition](../claims/task-complexity-reduces-self-assessment-accuracy.md) [~M]
 
 ## Related Strategies
 

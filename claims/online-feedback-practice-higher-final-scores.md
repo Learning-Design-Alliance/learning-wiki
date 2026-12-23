@@ -65,7 +65,6 @@ Descriptive final-exam statistics on a 10-point scale for the same two-group exp
 
 
 ## Related Claims
-- Average scores under the online feedback practice model were similar across two successive subjects (7.22 in Programmable Logic Controller; 7.28 in Basic Electronics Laboratory) — related
 - [Final scores in the online feedback practice group showed greater variability than in the face-to-face group](online-feedback-practice-greater-score-variability.md) — related
 - [Integrated online-PBL-CBL teaching yields higher total theoretical examination scores than traditional lecture-based teaching in breast surgery education](online-pbl-cbl-higher-theoretical-exam-scores-breast-surgery.md) — related
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](boppps-pbl-higher-summative-scores-hematology.md) — related
@@ -75,4 +74,3 @@ Descriptive final-exam statistics on a 10-point scale for the same two-group exp
 - [Integrating a \"W + flipped classroom\" design with a \"B + BOPPPS\" model raised course scores, final-exam pass rate, and online learning engagement in Biological Separation Engineering](wfc-boppps-integration-improved-academic-performance.md) — related
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [A higher proportion of online feedback practice students reached the top grade level (Level 1) than face-to-face students](online-feedback-practice-more-top-level-scores.md) — related
-- Metaverse-enhanced learning produced 15% higher average final exam scores than traditional digital methods in a randomized controlled trial — related

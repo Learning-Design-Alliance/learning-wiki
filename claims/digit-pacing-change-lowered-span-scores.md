@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1918
 sources:
   - id: mitchell-1918
-    resource: "https://www.google.com/search?q=%22Variability+in+Memory+Span%22+Mitchell+1918"
-    title: "Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. https://www.google.com/search?q=%22Variability+in+Memory+Span%22+Mitchell+1918"
+    resource: "https://doi.org/10.1037/h0072434"
+    title: "Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. [doi:10.1037/h0072434](https://doi.org/10.1037/h0072434)"
     author: Mitchell, David
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Mitchell 1918
 
-Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. https://www.google.com/search?q=%22Variability+in+Memory+Span%22+Mitchell+1918
+Mitchell, David. (1918). Variability in Memory Span. The Journal of Educational Psychology. [doi:10.1037/h0072434](https://doi.org/10.1037/h0072434)
 
 `q2 · i?` · `associational · r1`
 
@@ -47,5 +47,3 @@ Incidental observation during the ten-day study: on the third trial one experime
 ## Related Claims
 - [Individual children's memory span scores vary considerably between two testings five weeks apart](memory-span-individual-scores-vary-five-weeks.md) — related
 - [Test-retest correlations of memory span are low, questioning the validity of a single memory span test](low-memory-span-retest-correlations.md) — related
-- The digit series used was too short, with 73 of 970 trials reaching the maximum score of ten — related
-- The study's conclusions rest on only sixty-five individually tested unretarded cases, limiting generalization — related

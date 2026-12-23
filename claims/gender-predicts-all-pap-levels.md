@@ -45,5 +45,4 @@ Multiple linear regression (Table 4) in the same 3374-student cross-sectional su
 
 
 ## Related Claims
-- Personal profiles, family environment, smartphone use patterns, and SA differ significantly across low, average, and high PAP groups — related
 - [Smartphone addiction significantly predicts low perceived academic performance among Filipino high school students](sa-predicts-low-pap-filipino-high-school.md) — related

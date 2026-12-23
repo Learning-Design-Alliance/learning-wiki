@@ -48,7 +48,6 @@ Six evaluators (three computer science students and three IT support staff) rate
 ## Related Claims
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [Expert evaluation refined the draft heuristics around language clarity, usability-accessibility separation, and meaningful data interpretation](expert-evaluation-refined-lxd-heuristics-two-rounds.md) — related
-- Heuristic evaluation of a Nigerian university e-learning system reveals strengths in Web 2.0 support, learning content and e-learning features — related
 - [Focus group interviews identified four user-experience themes: individualized learning, clinical reasoning engagement, educational applicability, and areas for improvement](vega-focus-group-four-themes.md) — related
 - [LangLingual identifies recurring improvement areas from aggregated learner input once a heuristic threshold of interactions is reached](langlingual-improvement-area-identification.md) — related
 - [Focused attention on interface design and user experience of eLearning systems is crucial for effective learning in higher education](ux-ui-attention-crucial-effective-elearning.md) — a broader claim this one bears on

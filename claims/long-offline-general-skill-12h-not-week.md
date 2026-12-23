@@ -43,7 +43,7 @@ Between-session offline analyses in Results: Experiment 1 (SRT, sessions 12 h ap
 > "In Experiment 1, ofﬂine change in general skill performance between sessions 12 h apart was signiﬁcant (MLongOfﬂine = 28.23 ± 61.88 s, t(62) = 3.59, p <1 0−3, d = 0.46). In Experiment 3, ofﬂine change in general skill performance between sessions a week apart was not signiﬁcant"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics, none used by the claims, cannot be right: in Experiment 3 (25 participants) statistical-learning tests are given as t(179), and an offline general-skill change of 20.29 with SD 26.35 is given as t(24) = 11.59.
 
 ## Related Claims
 - [General skill learning appears to occur during rest periods, but fatigue release cannot be excluded as an explanation](general-skill-learning-offline-fatigue-caveat.md) — related

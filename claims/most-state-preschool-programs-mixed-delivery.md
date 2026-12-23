@@ -47,7 +47,5 @@ Descriptive analysis of NIEER State of Preschool Yearbook data reported in the r
 
 ## Related Claims
 - [Setting common quality standards for all preschool classes helps address disparities in program quality requirements across the mixed delivery system](common-quality-standards-address-disparities.md) — related
-- New Jersey's share of children served in non-LEA settings is declining as state preschool enrollment grows because newly expanding LEAs are not mandated to subcontract — related
 - [The five case study states hold LEA and non-LEA providers to consistent quality standards, including class size of 20 or less and 1:10 ratios](consistent-quality-standards-across-settings.md) — related
-- Systemic quality differences between LEA and non-LEA providers are smallest where policies are similar across settings — related
 - [Alabama and New Jersey require and fund salary parity for non-LEA preschool teachers with LEA peers; New York City teachers achieved parity through unionizing](pay-parity-policies-nonlea-teachers.md) — related

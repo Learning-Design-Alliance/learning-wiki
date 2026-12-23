@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mastery learning effects are smaller in science than in mathematics, social studies, and language arts, contrary to theory, partly due to grade-level confounding
-description: Mastery learning effects are smaller in science than in mathematics, social studies, and language arts, contrary to theory, partly due to grade-level confounding
+title: "In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies"
+description: "In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies"
 id: mastery-science-smaller-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Mastery learning effects are smaller in science than in mathematics, social studies, and language arts, contrary to theory, partly due to grade-level confounding
+# In one synthesis, mastery learning effects were smaller in science than in mathematics, social studies and language arts, contrary to theory, which the authors think may be due mainly to the higher grade levels of the science studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
@@ -49,9 +49,6 @@ Moderator analysis grouping studies by subject area in the meta-analysis; the pr
 - [Mastery learning effects are larger for lower-aptitude students, narrowing the spread of achievement in a class](mastery-learning-effects-larger-for-lower-aptitude-students.md) — the general claim this finding bears on, with the studies behind it
 - [Group-based mastery learning programs yield positive achievement effects in every included study, but effect sizes vary so widely that an average was deemed inappropriate](group-mastery-positive-achievement-all-studies.md) — related
 - [Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students](mastery-effects-larger-elementary.md) — related
-- Up to about 35 IE sessions moderated the decline of report card marks in language-based subjects, but IE did not affect mathematics grades — related
-- IE participation correlated with improved Mathematics Computation NCE scores but lower Reading and Mathematics Concepts NCE scores on city-wide tests — related
-- Teachers account for large effects on student growth: effect sizes of .77–.88 in reading and .72–.85 in mathematics across years — related
 - [The effect of computer-based teaching on academic success does not differ significantly by subject area](cbt-effect-no-difference-by-course-type.md) — related
 - [Active learning benefits college humanities and social science students, with larger effects in smaller classes (≤20 students) and upper-level courses](active-learning-humanities-kozamitis-moderators.md) — related
 - [Reanalysis suggests the 2-sigma tutoring effect was confounded with mastery learning, yielding a net tutoring effect of about .85 ES](two-sigma-confound-mastery-learning-net-85.md) — related

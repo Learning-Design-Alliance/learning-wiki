@@ -79,7 +79,5 @@ The first Physics Playground lab study (44 participants, within-between design, 
 - [Science majors slightly outperformed non-science majors across all conditions when controlling for pre-test score](science-majors-outperform-non-science-majors-moon-phases.md) — related
 - [Immediate factual knowledge gains are media-equivalent across immersive VR, desktop VR, and control conditions](immediate-factual-learning-media-equivalent.md) — reports the opposite
 - [Textbook learning outperformed VR on both factual and conceptual knowledge gains in vegetation-fire training](textbook-beats-vr-factual-conceptual-knowledge.md) — related
-- Slideshow outperformed immersive VR on science posttest despite higher headset motivation; segmenting the lesson improved scores — possibly the same claim (merge candidate)
 - [Embodied VR produces larger cultural knowledge gains than a content-equivalent slideshow among cultural novices](embodied-vr-knowledge-gains-qiang-festival.md) — reports the opposite
-- VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related
 - [Embodied interactive VR produced no significant difference in factual knowledge gain compared with lecture-style informational video, though all four conditions showed significant pre–post knowledge gains](vr-no-medium-knowledge-gain.md) — related

@@ -61,7 +61,7 @@ Sensitivity analysis for RQ2a creating new effect sizes by subtracting posttest 
 > "The analysis resulted in a positive significant average weighted effect size of 0.22, 95% CI [0.04, 0.41], indicating that the results are being maintained."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The untaught-structure transfer result is called non-significant in the text, but Table 8 prints p = .048 with a 95% CI of 0.007 to 1.23, and the abstract calls it effective. The text also gives 45 studies for a pooled estimate that Table 5 bases on 40.
 
 ## Related Claims
 - [Effects of text structure instruction are significantly smaller when compared to competing comprehension instruction than to business-as-usual](tsi-effects-tempered-competing-treatments.md) — related
@@ -69,4 +69,4 @@ Sensitivity analysis for RQ2a creating new effect sizes by subtracting posttest 
 - [Text structure instruction has a large effect for students with or at-risk for learning disabilities (g = 0.96)](tsi-large-effect-students-disabilities.md) — related
 - [Corrective feedback on second-language errors has a significant effect on L2 development that is maintained on delayed tests](corrective-feedback-effect-on-l2-development-is-significant-and-durable.md) — a broader claim this one bears on
 - [Corrective feedback facilitates L2 grammatical development, with explicit feedback stronger immediately and implicit feedback better maintained over time](cf-facilitates-l2-grammar-explicit-implicit-durability.md) — a broader claim this one bears on
-- [Near-transfer to untaught text structures is non-significant with wide uncertainty (g = 0.62, CI crossing near zero)](tsi-near-transfer-untaught-structure-nonsignificant.md) — related
+- [Near-transfer of text structure instruction to untaught text structures is uncertain (g = 0.62, 95% CI 0.01 to 1.23), and only four of seven studies were positive](tsi-near-transfer-untaught-structure-nonsignificant.md) — related

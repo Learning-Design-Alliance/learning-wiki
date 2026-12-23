@@ -42,7 +42,7 @@ Robustness analysis using proportional-odds ordinal logistic regression on the f
 > "Across all adjusted models, the control group consistently showed significantly poorer knowledge performance than the graphical intervention group (p = 0.019–0.025), whereas no statistically significant differences were observed between the graphical and text-based interventions (p = 0.097–0.118)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge means of 6.0 to 7.0 are printed as the number of incorrect answers on a five-item test, which allows at most 5.
 
 ## Related Claims
 - [Knowledge scores differed significantly across the three groups, with the text-based intervention outperforming the control group while differences involving the graphical intervention were not significant after adjustment](text-intervention-beats-control-knowledge-scores.md) — reports the opposite

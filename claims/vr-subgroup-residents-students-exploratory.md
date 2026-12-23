@@ -42,7 +42,7 @@ Exploratory subgroup meta-analysis of randomized controlled trial datasets group
 > "VR demonstrated a large and statistically significant effect on post-intervention learning scores among residents compared with the control group (SMD = 1.06; 95% CI 0.72–1.40; p < 0.00001; I² = 53%), whereas for students, VR showed a smaller effect (SMD = 0.37; 95% CI 0.08–0.67; p = 0.01; I² = 74%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The domain-difference test is printed as Q = 7.78, p = 0.005, but the two printed estimates (0.43, 95% CI 0.20 to 0.66; 0.90, 95% CI 0.43 to 1.37) give Q of about 3.1, p of about 0.08. Whether the procedural effect is significantly larger is therefore doubtful.
 
 ## Related Claims
 - [The pooled VR effect is significantly larger for procedural/technical outcomes than for cognitive/knowledge outcomes](vr-domain-difference-procedural-versus-knowledge.md) — related

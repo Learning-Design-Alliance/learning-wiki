@@ -70,5 +70,4 @@ In the same pilot RCT, the Drinks sub-score showed no significant between-group 
 - [The intervention changed dietary behaviors for fruits, vegetables, meats and 'other' foods, but not for dairy or grains](constructivist-nutrition-education-behavior-changes.md) — related
 - [For grains consumption, the group main effect and group x time interaction were significant but the time main effect was not](grains-behavior-null-time-effect.md) — related
 - [Significant knowledge gains occurred in food-and-nutrients and food-pyramid dimensions but not in food safety and package](board-game-knowledge-dimension-gains-uneven.md) — related
-- The control group showed a statistically significant improvement in grain-foods knowledge (P=.03). — related
 - [Overall nutrition knowledge did not change significantly in either group; Foodbot Factory classes scored higher afterwards on vegetables and fruit (P=.04) and protein foods (P=.03)](within-group-nutrition-knowledge-changes.md) — related

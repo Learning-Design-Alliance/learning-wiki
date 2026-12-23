@@ -17,7 +17,7 @@ sources:
 # Culturally localize gamified learning tools beyond language translation, aligning with local pedagogical values
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article advocates adapting gamified tools to the local cultural and academic context, not just translating them. Its authors write that their results "underscores the necessity of cultural adaptation beyond mere language translation to include alignment with local pedagogical values", and recommend future designs integrate "more collaborative features or aligning game mechanics more closely with professional identity formation" to strengthen intrinsic motivation.
@@ -38,8 +38,7 @@ The article advocates adapting gamified tools to the local cultural and academic
 
 ## Claims
 
-- [PharmaQuest plus lectures improved immediate cardiovascular pharmacology recall among Iranian health professions students versus lecture-only controls (d = 1.02)](../claims/pharmaquest-mcq-recall-gain.md) [+W]
-- [TAM motivation was positive for usefulness and concentration but behavioral intention for long-term use was only moderate](../claims/tam-motivation-moderate-behavioral-intention.md) [~W]
+- [Iranian health professions students using PharmaQuest plus lectures scored higher on immediate cardiovascular pharmacology recall than the previous year's lecture-only cohort (d = 1.02)](../claims/pharmaquest-mcq-recall-gain.md) [+W]
 
 ## Related Strategies
 

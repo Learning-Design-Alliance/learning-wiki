@@ -42,10 +42,8 @@ Content analysis of the same post-application interviews (Table 12, total f=14);
 > "it is time consuming and boring (f=5), Good for the teacher, difficult for the learner (f=4), Creates a negative impact on students with low performance (f=3), Necessitates continuous participation (f=2)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: final-test t = 41.318 for means 83.04 and 71.96 (SD 6.61 and 6.17, n = 23 each), which give t of about 5.9; the jigsaw final mean is 83.70 in Table 7 and 83.04 in Table 8; the 22.18-point rise matches neither.
 
 ## Related Claims
 - [Students most frequently cited increased course success as the jigsaw technique's main advantage](student-reported-jigsaw-advantages-success-and-cooperation.md) — related
 - [Experimental group students valued expert roles and group knowledge exchange but reported boredom, lack of time and uneven member preparation](jigsaw-group-opinions-expert-roles-and-drawbacks.md) — related
-- On retrospective rating scales, US high school students reported feeling stressed 79.83% and bored 69.51% of the time, with positive feelings (46.60%) slightly exceeding negative feelings (40.67%) — related
-- In open-ended responses to a national survey, about three-quarters of the feelings US high school students reported about school were negative, with tired, stressed, and bored the most frequent — related

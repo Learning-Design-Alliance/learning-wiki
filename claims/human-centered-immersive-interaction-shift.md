@@ -42,7 +42,7 @@ Narrative review interpretation of HCI-focused literature, including a cited sys
 > "the literature indicates a shift from immersion as an end in itself toward human-centered immersive interaction in which usability, accessibility, cognitive workload, safety, and contextual appropriateness are central design considerations"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 -

@@ -47,7 +47,6 @@ Exploratory section-level Welch's t-tests with Holm's correction for three compa
 
 ## Related Claims
 - [Student perceptions were descriptively more favorable in the STEM PjBL group across all six questionnaire items, with the largest differences on lesson clarity and connection between theory and practice](pjbl-optics-descriptive-perception-differences.md) — related
-- [No statistically significant between-group difference in pre-test optics scores was detected between the STEM PjBL and control classes](pjbl-optics-no-pretest-group-difference.md) — related
-- [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
+- [PBL students gained more from pre- to post-test in conceptual understanding and problem-solving than lecture-taught controls (19.9 versus 6.6 points)](pbl-physics-large-gains-conceptual-problem-solving.md) — related
 - [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL showed significantly higher post-test achievement than students receiving conventional instruction, with a large effect size](stem-pjbl-optics-higher-posttest-achievement.md) — a broader claim this one bears on
 - [Thai Grade 9 students learning IoT with online lessons achieved significantly higher post-test scores than students learning with PjBL or conventional teaching](online-lessons-outperform-pjbl-conventional-iot-achievement.md) — related

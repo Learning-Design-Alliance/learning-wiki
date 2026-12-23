@@ -45,5 +45,5 @@ Within the prompted biology group, high explainers (averaging 87 SEIs) "answered
 
 
 ## Related Claims
-- [Generating more self-explanations while studying worked-out problems improves transfer performance (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
+- [College students who generated more self-explanations while studying worked-out problems solved more transfer problems than those who generated few (the self-explanation effect)](self-explanation-effect-transfer-worked-examples.md) — related
 - [Elaborative interrogation produced greater pretest-to-posttest gains on items about common misbeliefs than reading control in Experiment 2](elaborative-interrogation-improves-misbelief-items-pretest-posttest.md) — related

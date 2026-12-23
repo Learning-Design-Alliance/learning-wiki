@@ -46,6 +46,5 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 - [The association between provinces' medical staff deployment and students' professional identity persisted after controlling for provincial GDP and pandemic severity](prosocial-modelling-effect-robust-to-gdp-and-pandemic-severity.md) — related
-- A randomised-deployment counterfactual test found no association, supporting the plausibility of the prosocial modelling interpretation — related
 - [Medical students' endorsement of doctor as their ideal career rose more after the COVID-19 outbreak in provinces that sent more medical staff to Hubei](prosocial-modelling-increased-medical-student-professional-identity.md) — related
 - [Among medical students under economic pressure, staff deployment was significantly associated with professional identity only for those in the bottom half academically; subgroup differences were not tested](prosocial-modelling-larger-effect-economically-pressured-students.md) — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Most students reported that preparing materials required in-depth research and that learning by creating felt more permanent than reading alone. [→ Serhatlıoğlu Seda 2026](#serhatloglu-seda-2026)
+`q2 i?` Most students (23 of 26) wrote that preparing the material increased their knowledge of the course topics and made it more permanent; one described learning by creating as more lasting than just reading. [→ Serhatlıoğlu Seda 2026](#serhatloglu-seda-2026)
 
 ## Evidence
 
@@ -47,4 +47,3 @@ Thematic analysis of anonymous written reflection forms from 26 third-year midwi
 ## Related Claims
 - [Students perceived that producing visual material outputs helped them understand and explain abstract anatomical course content](sglm-perceived-visual-learning.md) — related
 - [Students reported that preparing and presenting their own materials increased their self-confidence and let them experience an educator role](sglm-self-confidence-educator-role.md) — related
-- All participating students perceived their generated materials as usable for teaching, and some envisioned clinical or field use — related

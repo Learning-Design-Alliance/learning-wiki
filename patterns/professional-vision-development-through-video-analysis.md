@@ -113,7 +113,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Experienced teachers can deduce student engagement profiles from visual observation, while beginning teachers struggle](../claims/experienced-teachers-deduce-engagement-profiles-visually.md) [+M]
 - [Expert teachers interpret complex classroom phenomena more accurately and fluidly than novices and postulants](../claims/expert-teachers-interpret-classroom-phenomena-better.md) [+M]
 - [An expert appraisal workshop of an early VER prototype by twenty international experts stressed the importance of annotation to connect rubric and video](../claims/expert-workshop-stressed-annotation-importance.md) [+W]
-- [Video cases increase the number of design patterns from the pattern language 'Teaching' that pre-service teachers mention in written advice.](../claims/video-cases-increase-pattern-language-teaching.md) [+M]
+- [Pre-service teachers in a course with video cases mentioned more design patterns in written advice after it than before, while those without video cases did not, in a small trial with heavy dropout](../claims/video-cases-increase-pattern-language-teaching.md) [+M]
 
 ## Related Patterns
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md): moves from expert modelling to learner performance across any domain; this pattern is specific to training perception with video, and its end point is analysis of own recorded practice.

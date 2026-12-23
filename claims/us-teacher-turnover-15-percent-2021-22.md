@@ -66,18 +66,10 @@ Historical descriptive comparison of NCES turnover rates over time (Figure 3). T
 
 ## Related Claims
 - [Turnover is higher in charter schools (17.8%) than traditional public schools (14.9%) and higher in city schools (17.7%) than other locales](school-type-locale-turnover-differences.md) — a narrower finding that bears on this claim
-- Teacher attrition rose from 5.1% in 1992 to 8.4% in 2005 and has hovered around 8% since — related
 - [Overall U.S. teacher turnover is about 16% annually, with about 8% leaving the profession and about 8% moving schools](teacher-turnover-16-percent-annual.md) — possibly the same claim (merge candidate)
-- Nearly three quarters (74%) of teacher turnover between 2020–21 and 2021–22 was voluntary and preretirement — related
 - [Teachers who are not fully certified have higher turnover than fully certified teachers (20.1% vs. 14.7%), with a larger gap among early-career teachers](uncertified-teachers-higher-turnover.md) — related
 - [Teachers of color leave schools or the profession at higher annual rates than White teachers, driven largely by school moving](teachers-of-color-higher-turnover-mover-rates.md) — related
 - [Teachers of color leave the teaching profession at higher rates than white teachers (about 19 percent vs. 15 percent turnover).](toc-higher-turnover-than-white-teachers.md) — related
-- Dissatisfaction is the most-cited reason for leaving, cited by 55% of profession-leavers and 66% of school-movers — related
 - [Attrition gaps between staff of color and non-Hispanic White staff grew during the pandemic except for school administrators, where they narrowed](pa-attrition-racial-gaps-grew-except-administrators.md) — related
-- Teachers of color disproportionately enter through alternative certification pathways, which predict higher turnover — related
-- Louisiana teachers of color report working conditions, not salary, as primary reasons for leaving high-need schools — related
-- Texas teacher attrition has exceeded the national average by about 25% over the past decade, reaching nearly 12% in 2021–22 — related
 - [Teaching has a relatively high turnover rate compared to nursing and national employee turnover benchmarks](teaching-turnover-high-versus-other-occupations.md) — related
-- Teachers of color are more likely than White teachers to intend to leave teaching and to actually leave the profession — a narrower finding that bears on this claim
-- A statewide cohort analysis found 8% of new Texas teachers left after year 1, 26% by year 5, and 46% by year 8 — related
 - [Programmatic churn from constant turnover of curricula and initiatives hindered teachers' capacity for personalized, evaluation-driven improvement](programmatic-churn-hinders-personalized-improvement.md) — related

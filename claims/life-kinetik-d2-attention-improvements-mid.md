@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education
-description: Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education
+title: "Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only"
+description: "Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only"
 id: life-kinetik-d2-attention-improvements-mid
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education
+# Boys with mild intellectual disability who added Life Kinetik training gained more on d2 test attention, concentration, speed and error measures than a non-randomised group with regular physical education only
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q2` · `i3` large
@@ -57,14 +57,13 @@ Repeated measures ANOVA on the d2 commissions-error parameter (E2) in the same s
 > "For E2, the EG decreased by 13.8% versus 0.64% in the CG, with a significant interaction (F = 7.04, p = 0.018, η2 = 0.319)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The balance statistics cannot be right together: F = 0.78 with df 1,15 gives p of about .39 and η2 of about 0.05, not p = 0.727 and η2 = 0.128. Bilateral-coordination means of 10.25 and 13.75 are not possible for whole-number scores from 9 participants, and the limitations section says the study had no control group.
 
 ## Related Claims
-- [Eight weeks of Life Kinetik exercise produces greater bilateral coordination improvement in male adolescents with mild intellectual disability than regular physical education](life-kinetik-bilateral-coordination-mid-improvement.md) — related
+- [Boys with mild intellectual disability who added eight weeks of Life Kinetik to weekly physical education gained more in bilateral coordination than a non-randomised group with physical education only](life-kinetik-bilateral-coordination-mid-improvement.md) — related
 - [Physical fitness measures correlate with selective attention and concentration in adolescents, with VO2max showing moderate correlations](fitness-correlates-attention-concentration-adolescents.md) — related
 - [Selective attention (d2 test accuracy) showed no significant changes in either group over the 16-week intervention](d2-attention-no-significant-change.md) — reports the opposite
 - [Omissions, commissions and variation index of the d2 test are not related to any physical fitness variable](d2-error-measures-unrelated-to-fitness.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
 - [Adolescents in the higher physical fitness cluster score better on attention and concentration than the lower-fitness cluster, in both boys and girls](higher-fitness-cluster-better-attention.md) — related
-- The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
 - [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related

@@ -49,5 +49,5 @@ In the same adjusted logistic regression models of 34,103 adolescents, MVPA was 
 - [Leisure-time moderate-to-vigorous physical activity is associated with higher perceived academic performance in a dose–response manner](mvpa-dose-response-academic-performance.md) — related
 - [Mathematics outcomes benefit from PA with academic instruction of 6–10-week duration at moderate or moderate-to-vigorous intensity, and language outcomes from enriched PA programmes](pa-academic-instruction-benefits-maths-enriched-benefits-language.md) — related
 - [More sports club participation is associated with higher odds of high mathematics and language performance in both sexes](sports-club-hours-associated-higher-performance-both-subjects.md) — related
-- [Classroom-based physical activity interventions improve attention and/or on-task behavior in most reviewed studies of schoolchildren aged 4–18](cbpa-improves-attention-on-task-schoolchildren.md) — related
+- [In most reviewed studies (16 of 20), attention and/or on-task behavior was significantly better after classroom-based physical activity in students aged 7–16](cbpa-improves-attention-on-task-schoolchildren.md) — related
 - [Leisure-time moderate-to-vigorous physical activity is associated with lower school burnout and higher school enjoyment in a dose–response manner](mvpa-dose-response-burnout-enjoyment.md) — related

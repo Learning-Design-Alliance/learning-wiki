@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Task complexity reduced self-assessment accuracy in the think-aloud condition only
-description: Task complexity reduced self-assessment accuracy in the think-aloud condition only
+title: "Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition"
+description: "Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition"
 id: task-complexity-reduces-self-assessment-accuracy
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Task complexity reduced self-assessment accuracy in the think-aloud condition only
+# Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large

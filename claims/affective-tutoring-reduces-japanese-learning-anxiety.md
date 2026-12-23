@@ -53,4 +53,4 @@ Lin, Chao, and Huang's study with college students learning Japanese, in which a
 - [Learners showed reliable pre–post changes in facial, vocal, and lexical expressive signals after sustained system use](prepost-changes-expressive-emotion-signals.md) — related
 - [MathBuddy's multimodal emotion aggregation matched participant-reviewed emotions at 60% overall accuracy, with sharply reduced recall for the Neutral class](multimodal-emotion-aggregation-60-percent-accuracy.md) — related
 - [Anxiety in foreign language classroom learning experiences is linked with oral performance among Japanese EFL learners](flca-linked-with-oral-performance-japanese-efl.md) — related
-- [Using the ITS reduced executive state-math anxiety and improved algebra learning across conditions](its-reduces-executive-state-ma-improves-algebra.md) — related
+- [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related

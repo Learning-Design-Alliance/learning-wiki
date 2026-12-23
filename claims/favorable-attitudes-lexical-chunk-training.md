@@ -62,8 +62,7 @@ The article reports this result in the abstract without printing an instrument, 
 > "The results also showed that the participants in the experimental group had positive attitudes toward explicit instruction of lexical chunks."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally impossible: 10.05 (SD 1.9686) vs 12.021 (SD 1.3752), n=30 each, gives t of about 4.5 (p<.001), but t=1.9733 and p=0.3971 are printed (and t=1.97 with df 58 would itself be p of about .05). Table 1 prints df = 2 for 30 pairs.
 
 ## Related Claims
 

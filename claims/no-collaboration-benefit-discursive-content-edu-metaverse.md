@@ -47,4 +47,4 @@ Between-subjects study with 52 participants (individual vs. pairs) in the immers
 
 ## Related Claims
 - [Collaborative learning improves knowledge gain and retention of concise cultural heritage content in an immersive VR Edu-Metaverse](collaboration-improves-concise-content-knowledge-in-edu-metaverse.md) — related
-- [Activations of concise-content objects were higher in the collaborative condition, while discursive-content activations showed no significant difference](concise-content-activations-higher-collaborative.md) — related
+- [Pairs activated more concise-content objects per session than individuals, but not more per person, while discursive-content activations per session did not differ](concise-content-activations-higher-collaborative.md) — related

@@ -46,7 +46,7 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 
 ## Related Claims
 - [The Photon Fusion VR learning system achieves stable real-time communication with minimal device load](photon-fusion-stable-realtime-communication.md) — related
-- [In one group measured before and after, learning satisfaction and self-evaluation ratings were significantly higher after VR-based training than after conventional training](vr-training-higher-satisfaction-self-evaluation.md) — related
+- [Students rated learning satisfaction and self-evaluation significantly higher after VR-based training than after conventional training, which all of them completed first](vr-training-higher-satisfaction-self-evaluation.md) — related
 - [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — related
 - [Higher-visuospatial-ability learners experienced lower motion sickness in Desktop-VR, with a tendency for an interaction with format](vsa-motion-sickness-desktop-vr.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
@@ -54,7 +54,6 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Adverse effects of IVR simulation in nursing education are generally mild visual and vestibular symptoms](ivr-adverse-effects-mild-visual-vestibular.md) — related
-- Reviews of eduXR experiences reveal human interface issues, motion sickness, and problems with interaction affordances — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
 - [VR participants report more technical issues and cybersickness symptoms than slideshow participants](vr-technical-issues-cybersickness.md) — related
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
@@ -77,11 +76,10 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
 - [Fully immersive enriched-environment VR cognitive training is feasible and usable for patients with mild cognitive impairment and mild dementia, with high satisfaction among specialists and patients](vr-cognitive-training-feasible-mci-dementia.md) — a broader claim this one bears on
 - [Users reported high satisfaction with the cardboard VR wetland system, with slight dizziness the main complaint](cardboard-vr-wetland-satisfaction-dizziness.md) — related
-- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Retail trainees reported moderate motion sickness symptoms after IVR lessons, with means below the scale midpoint at all three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [Players reported spatial unawareness and disorientation in VR, with Explorers more likely to experience it](spatial-unawareness-in-vr-explorers.md) — related
 - [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
-- Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events — related
 - [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
 - [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
 - [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related

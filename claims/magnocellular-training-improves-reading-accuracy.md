@@ -48,7 +48,6 @@ Repeated-measures ANOVA of APRA reading accuracy in the 24-student matched contr
 - [Reading Fluency](../learner-variables/reading-fluency.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Magnocellular-based visual motion training is a multi-component program combining saccadic, motion-detection, counting and accommodation tasks with home practice — related
 - [Magnocellular training improved coherent motion detection (RDK thresholds) in children with reading difficulty, with gains persisting at one-month follow-up](magnocellular-training-improves-rdk-threshold.md) — related
 - [Visual reading errors decreased after magnocellular training, but only from the twelfth session onward](visual-reading-errors-reduced-late.md) — related
 - [Reading comprehension improved in both groups, with a between-group difference only at follow-up](comprehension-gains-limited-follow-up-only.md) — related

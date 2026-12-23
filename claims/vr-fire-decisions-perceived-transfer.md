@@ -45,7 +45,5 @@ Post-experience self-report from the 300-user evaluation: "100% of the users who
 
 
 ## Related Claims
-- Only 6.4% of participants saw at least one evacuation signal while moving to a safe zone in the virtual fire evacuation — related
-- Virtual environments make it possible to capture and record the key variables of human behavior in fires and analyze decision-making from the moment the alarm sounds, safely — a broader claim this one bears on
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — reports the opposite

@@ -49,4 +49,3 @@ Same pilot (N=37); a 20-item expert-developed multiple-choice knowledge test (CV
 - [Adults rated their learning satisfaction higher for one HEAL for Baby mobile VR session than for their previous non-VR learning](heal-for-baby-learning-satisfaction-increase.md) — related
 - [Adults rated one HEAL for Baby mobile VR session as more useful and easier to use than their previous non-VR learning](heal-for-baby-technology-acceptance-increase.md) — related
 - [In open comments, participants called VR-based emergency training more fun and engaging than static video, and asked for clearer buttons, a more natural voice and better pacing](heal-for-baby-qualitative-feedback.md) — related
-- [The knowledge gains from the ToddMed® escape room should be interpreted cautiously due to low instrument reliability, absent control group, and possible ceiling effect](toddmed-knowledge-interpretation-cautions.md) — related

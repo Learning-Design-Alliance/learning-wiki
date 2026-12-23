@@ -68,4 +68,3 @@ Four-item patient questionnaire on involvement (N = 219); 90% answered 'Yes' to 
 - [Physiotherapists evaluated the PSG positively and perceived increased patient participation, while identifying the electronic patient system as the main implementation barrier](psg-physiotherapist-experiences-positive-with-e-system-barrier.md) — related
 - [In daily physiotherapy practice, the PSG method's steps were almost always performed, but the 'setting goals' and 'planning treatment' steps were not performed in detail](psg-steps-performed-but-goal-setting-planning-lack-detail.md) — related
 - [Patients were highly satisfied with the collaborative clinic model involving a physiotherapy student](high-patient-satisfaction-student-clinic.md) — related
-- Participants in Study 1 reported high satisfaction with the training and high intentions to apply the acquired knowledge in daily work. — related

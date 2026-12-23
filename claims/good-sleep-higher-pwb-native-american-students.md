@@ -54,4 +54,3 @@ Univariate general linear model on the secondary analysis of the Spring 2023 ACH
 - [Poor sleep duration predicts lower odds of higher academic performance among Native American college students, while PA does not](poor-sleep-lower-academic-performance-pa-null.md) — related
 - [Physical activity appears to partially offset the adverse association between poor sleep and GPA](pa-offsets-sleep-gpa-association.md) — related
 - [Higher psychological well-being is associated with increased odds of higher academic performance, but PWB does not moderate the sleep or PA associations](pwb-predicts-academic-performance-no-moderation.md) — related
-- Biological sex is associated with meeting PA guidelines (more males than females), but not with sleep duration, PWB, or academic performance — related

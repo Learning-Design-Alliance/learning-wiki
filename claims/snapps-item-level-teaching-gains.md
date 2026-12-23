@@ -45,5 +45,4 @@ Item-level analysis of the SFDP-26 scores in the same randomized case-control st
 
 
 ## Related Claims
-- Items measuring listening, respect, and answering questions showed no interaction effects in any setting — related
 - [A 45-minute SNAPPS lecture significantly improves psychiatry residents' case-discussion teaching scores across outpatient, ward, and emergency settings](snapps-lecture-improves-resident-teaching-scores.md) — a broader claim this one bears on

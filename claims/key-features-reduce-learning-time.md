@@ -42,7 +42,7 @@ ANCOVA on self-noted learning time in the randomized experiment with 181 student
 > "The learning time significantly differed as a function of the factor provision of key features: The groups with key features needed less time (M = 12.16 min) than the two groups without provided key features (M = 16.88 min), F(3, 161) = 23.10, p < .001, η2 = 0.30."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The effect size printed for germane load (F(2, 169) = 32.73, ηp² = 0.61) cannot be right: that F gives at most about 0.28, and the group means (4.82 and 4.82 against 3.99 and 4.09) suggest about 0.16, so 0.61 is probably a misprint.
 
 ## Related Claims
 

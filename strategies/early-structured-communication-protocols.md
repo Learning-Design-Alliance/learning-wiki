@@ -41,7 +41,7 @@ The study identifies the lower frequency of references to safe communication pro
 - [Simulation-based handoff training with a structured communication tool enhanced nurse anesthesia students' perceived confidence in team communication and patient safety interventions.](../claims/sim-handoff-training-increased-perceived-team-communication-safety-confidence.md) [+M]
 - [Structured communication tools such as SBAR incorporated into simulation are associated with improved team coordination and information transfer](../claims/sbar-structured-communication-in-simulation.md) [+M]
 - [Effects of SBAR-based simulation on communication ability, critical thinking, confidence, learning self-efficacy, and attitude toward patient safety are divergent across studies](../claims/sbar-simulation-divergent-other-outcomes.md) [~M]
-- [Role-playing simulation with SBAR-based observation improves nurse-patient communication behaviors among nursing students](../claims/role-play-sbar-improves-nurse-patient-communication.md) [+M]
+- [Among nursing students, observed nurse-patient communication behaviors improved between the first and second role-playing simulations, in one uncontrolled pre-post study](../claims/role-play-sbar-improves-nurse-patient-communication.md) [+M]
 
 ## Related Strategies
 

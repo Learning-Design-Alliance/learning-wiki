@@ -41,7 +41,6 @@ Null result from the same quasi-experimental pre-post study: Table 3 reports ATM
 > "However, no significant differences were observed in the STATM questionnaire in the ITT and PP analysis (p > 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract's Rho = -0.37 (overall motivation and social justice awareness) and the conclusion's negative link between external regulation and mathematics attitudes appear in no table; the printed matrices give positive correlations for the first and non-significant values (-0.11, +0.21) for the second.
 
 ## Related Claims
-- [Higher overall motivation was related to lower social justice awareness, and externally regulated motivation was negatively related to attitudes toward Mathematics](higher-motivation-lower-social-justice-awareness.md) — related

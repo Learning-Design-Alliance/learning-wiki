@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders"
-description: "An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders"
+title: "Turkish fifth graders in an 11-week \"11 for Health\" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education"
+description: "Turkish fifth graders in an 11-week \"11 for Health\" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education"
 id: 11-for-health-physical-performance-gains-turkish-children
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# An 11-week '11 for Health' football program produced greater baseline-adjusted gains than standard physical education in balance, jump, and agility among Turkish fifth-graders
+# Turkish fifth graders in an 11-week "11 for Health" football class had better baseline-adjusted balance, jump and agility scores than a class given standard physical education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large

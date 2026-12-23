@@ -46,14 +46,11 @@ Mixed-effect regression with Bonferroni post hoc correction across 160 adolescen
 
 ## Related Claims
 - [Reaction times differ significantly across all three cue conditions, with fastest RT for valid cues and slowest for no-cue stimuli](rt-differs-across-cue-conditions.md) — related
-- A significant main effect of stimuli category exists on reaction time in the Posner cue task — related
 - [Reaction times are faster during threat than safe conditions only on the high-load (3-back) task, in both adolescents and adults](threat-speeds-rt-high-load-only.md) — related
 - [Working memory load degrades discrimination accuracy and slows responses in youth](load-degrades-discrimination-and-slows-responses.md) — possibly the same claim (merge candidate)
 - [Free-living sleep measures show no association with visual attention task performance in older adolescents](sleep-no-visual-attention-association.md) — related
 - [Threat of an aversive scream lowers verbal working memory accuracy at low and medium load but not at high load in both adolescents and adults](threat-impairs-accuracy-low-medium-not-high-load.md) — related
 - [Higher cardiorespiratory fitness is associated with faster reaction times for stimuli following valid cues in healthy male high-school students](vo2max-associated-faster-rt-valid-cue.md) — related
-- With increasing n-back task difficulty, reaction times increase and accuracy decreases — possibly the same claim (merge candidate)
-- Neither muscle mass nor weekly training frequency is associated with reaction time across cue conditions in healthy male high-school students — related
 - [In an immersive VR dual-task search-and-learning environment, both a pedagogical agent cue and a light cue produced faster search times than no cueing](vr-agent-light-cues-reduce-search-time.md) — related
 - [Reasoning-enabled LLM modes improved accuracy but required excessively long generation times, creating a speed-accuracy trade-off](llm-reasoning-speed-accuracy-tradeoff-dental-exam.md) — related
 - [Gamified driving interventions may reduce unsafe driving by reducing boredom, but visual cues can increase cognitive workload and slow reaction times](gamification-reduces-boredom-visual-cues-workload.md) — a narrower finding that bears on this claim

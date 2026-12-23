@@ -80,11 +80,11 @@ Publication-bias screening of the 31 selected studies using a funnel plot and th
 > "Therefore, it could be said that there was no publication bias among the studies selected for the meta-analysis."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints some confidence limits that cannot be right, apparently with minus signs lost: mathematics 0.156 [0.765, 0.454] has a lower limit above its upper limit.
 
 ## Related Claims
 - [The effect of immersive virtual reality on academic achievement was highest at secondary school (d = 0.617), university (d = 0.612) and high school (d = 0.502)](immersive-vr-effect-size-grade-level-moderator.md) — a narrower finding that bears on this claim
-- [The effect of immersive virtual reality on academic achievement was largest in occupational safety (d = 2.124) and STEM (d = 0.700) among subject areas](immersive-vr-effect-size-subject-area-moderator.md) — related
+- [Among subject areas, immersive virtual reality had its largest point estimates on academic achievement in occupational safety (d = 2.124, not distinguishable from zero) and STEM (d = 0.700), each from two studies](immersive-vr-effect-size-subject-area-moderator.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
 - [Immersive procedural training in VR shows a significant medium positive effect on learning outcomes compared to less immersive environments (Hedges' g = 0.58)](ivr-procedural-training-medium-positive-effect.md) — related
 - [VR improved movement-based transfer test performance versus reading in security training, while learning in VR without the possibility to act was detrimental](vr-transfer-benefit-but-actionless-vr-detrimental.md) — related

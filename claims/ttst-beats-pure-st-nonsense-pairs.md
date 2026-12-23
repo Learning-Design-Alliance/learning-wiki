@@ -42,7 +42,7 @@ Laboratory experiment with 61 subjects (data from 56 analyzed) learning 40 CVC t
 > "More pairs from the TTST condition than the pure ST condition were correctly completed [F(l,52) = 7.48, MSe = 1.68, P < .01], and more pairs were correctly completed on Day 1 than on Day 2 of testing"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 3's sign test is printed as z = 1.83 for 32 against 13 subjects, but those counts give about 2.7; 1.83 is also Experiment 2's Day 2 value, so it looks like a misprint. The conclusion (reliable) is unchanged.
 
 ## Related Claims
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — related

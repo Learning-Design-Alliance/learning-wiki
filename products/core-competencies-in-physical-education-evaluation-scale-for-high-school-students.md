@@ -13,7 +13,7 @@ generated:
 # Core Competencies in Physical Education Evaluation Scale for High School Students
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A 45-item, five-point Likert self-report scale developed by Wang et al. to measure Chinese high school students’ perceived physical-education competencies across athletic ability, health behaviors, and sport morals.
@@ -22,7 +22,6 @@ A 45-item, five-point Likert self-report scale developed by Wang et al. to measu
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [EPE and conventional PE groups showed no baseline differences in CCPE or any domain before the intervention](../claims/epe-study-baseline-equivalence-ccpe.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -17,7 +17,7 @@ sources:
 # Two-part EmONC educator training workshop (virtual plus face-to-face)
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A two-part capacity-building workshop upskilled midwifery educators to deliver the updated EmONC-enhanced curriculum: a two-day virtual theoretical component (including a module on facilitating online teaching) and a two-day face-to-face skills-based component preceded by self-directed learning of EmONC complications and teaching pedagogy. Content covered adult teaching and learning, clinical teaching methodologies, a staged approach to EmONC skills teaching, assessment, and feedback and mentoring. "Each small group/skills breakout session had 7–8 participants to allow for sufficient time for hands-on skills training, return demonstrations and skills transfer."

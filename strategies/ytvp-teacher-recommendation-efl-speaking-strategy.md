@@ -17,7 +17,7 @@ sources:
 # Recommend EFL teachers use the YouTube video platform within their instructional strategies for speaking
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 On the basis of its findings, the article recommends that "English as foreign language teachers are suggested to use YouTube video platform in their instructional strategies", describing YTVP as "an effective instructional approach for enhancing English as a Foreign Language learners’ English speaking self-efficacy beliefs and motivation" and "a pedagogical tool for English speaking instruction". The recommendation targets systematic incorporation of YTVP materials to add audio-visual language input and engagement opportunities.
@@ -41,8 +41,6 @@ On the basis of its findings, the article recommends that "English as foreign la
 
 ## Claims
 
-- [Baseline speaking self-efficacy and motivation did not differ significantly between the two intact classes before the intervention](../claims/ytvp-baseline-equivalence-two-intact-classes.md) [+W]
-- [The adapted SEBQ and SMQ showed acceptable internal consistency in both pilot (α = 0.840, α = 0.798) and main-study (α = 0.824, α = 0.781) samples](../claims/ytvp-questionnaire-reliability-alphas.md) [+W]
 
 ## Related Strategies
 

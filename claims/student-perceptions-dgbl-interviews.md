@@ -46,9 +46,8 @@ Semi-structured interviews after the experiment with EG1 and EG2 students, using
 ## Related Claims
 - [Students learning with digital game-based learning in a competitive environment (EG2) achieved higher learning achievement than game-only (EG1) and conventional (CG) groups](dgbl-competition-higher-achievement.md) — related
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
-- [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
+- [Medical students rated friendly peer competition and focus on the activity highest among the engagement features of gamified TurningPoint games, and focus on the prize lowest](peer-competition-focus-top-engagement-aspects.md) — related
 - [Both interventions were very well accepted, with significantly more game participants finding the activity fun](insuonline-both-activities-well-accepted.md) — related
 - [Group-based game-based learning produced higher feedback, goal clarity, and social interaction flow than individual format](group-format-higher-feedback-goal-clarity-social-interaction.md) — related
 - [Participants rated the game-based simulation workshop positively, with 73% reporting it helped them acquire new knowledge](sonogames-participant-feedback-ratings.md) — related
-- [Experimental-group participants regarded the gamified activity as fun, peer-interactive, hands-on, and supportive of content learning](gamified-activity-fun-peer-interactive-feedback.md) — related
 - [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related

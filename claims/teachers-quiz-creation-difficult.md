@@ -42,9 +42,8 @@ Task-based questionnaire responses from 10 teachers (4 from U1, 6 from U2) who p
 > "the results indicate that the majority of teachers reported that they found it easy to perform tasks one, two, and three. However, task four which was related to the creation of a quiz was difficult and required help."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed tables are unreliable: Table XX, given as the 10 teachers' difficulty ratings, repeats the 140 students' ratings in Table XV figure for figure, so the claim teachers-quiz-creation-difficult rests on the text only; Table IX counts more respondents (for example 83 students at U1) than the 72 reported; and r = 0.989 between two single Likert items is implausibly high.
 
 ## Related Claims
 - [In cognitive walkthroughs, most SEP-CyLE tasks were easy for students, but tasks 4, 8, 11 and 12 (counting content pages, tutorials, tutorial videos and external links) were relatively difficult](cognitive-walkthrough-task-difficulty-pattern.md) — related
 - [Participants found the true/false quizzes relatively easy but the detailed descriptions difficult because they contained many technical words, and sentences were too long](ebm-elearning-quizzes-easy-explanations-technical-words-difficult.md) — related
-- [Most students found all four Moodle tasks easy to perform in lab-based usability testing](students-found-moodle-tasks-easy.md) — related

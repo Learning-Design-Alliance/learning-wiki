@@ -49,4 +49,3 @@ Machine scoring of the same 100 sampled images using gpt-4.1-mini, iteratively c
 ## Related Claims
 - [Generative AI (Midjourney v 6.1) produces stereotypical images of scientists, with lab coat in 97%, eyeglasses in 97%, male gender in 81% and Caucasian in 85% of the 100 human-scored images](midjourney-scientist-images-stereotyped-dast.md) — related
 - [Machine-human agreement on DAST-C features varies widely, from 49-100%, being high for concrete features and low for uncertain ones such as scientist working indoors and middle-aged/elderly appearance](mha-varies-concrete-vs-uncertain-features.md) — related
-- Machine scoring of an additional 1,000 Midjourney images replicates the stereotype pattern (lab coat 97%, eyeglasses 95%, male gender 82%, Caucasian 67%) — related

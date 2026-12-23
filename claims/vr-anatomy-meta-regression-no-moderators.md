@@ -42,7 +42,7 @@ Meta-regression analysis conducted to explore sources of heterogeneity in the pr
 > "We regressed effect sizes on 7 potential moderators: year, country, learners, course, intervention, comparator, and duration. As shown in Table 3, none of the moderators were significant at a level of p < 0.05."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 (meta-regression) prints confidence intervals that do not fit their coefficients and standard errors, e.g. year −0.12, SE 0.20, CI −3.06 to 0.67; intervention −0.33, SE 0.79, CI −0.53 to 0.27. The residents' upper limit is 1.01 in the text and 1.79 in Table 2.
 
 ## Related Claims
 - [Course type is the significant confounding factor causing heterogeneity in the examination-score meta-analysis](course-type-confounds-examination-score-heterogeneity.md) — reports the opposite

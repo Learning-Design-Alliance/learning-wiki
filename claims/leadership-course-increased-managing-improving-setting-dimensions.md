@@ -84,7 +84,6 @@ Problems in the article itself, found on checking this page against it: Table 7 
 
 ## Related Claims
 - [After a short podcast-based leadership course, residents rated themselves higher than before on personal qualities and working with others, with no control group](leadership-course-increased-personal-qualities-working-with-others.md) — related
-- The Persian self-assessment questionnaire of clinical leadership competencies showed high reliability in this residency sample (Cronbach’s alpha 0.956) — related
 - [Residents' self-assessed clinical leadership competence was higher after a short podcast-based leadership course than before it, with no control group](leadership-course-increased-residents-clinical-leadership-competence.md) — a broader claim this one bears on
 - [After a face-to-face leadership lecture, seven nursing students rated themselves higher on 2 of 20 leadership items: listening and giving guidance](cg-quapeel-significant-items-listening-guidance.md) — related
 - [Among participating residents, self-rated confidence scores rose from pre-test to post-test after team-based simulation training in one group with no comparison group; the change was statistically significant](confidence-gain-significant.md) — related

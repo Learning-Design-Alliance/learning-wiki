@@ -43,7 +43,7 @@ The article's motivating statement, offered without cited data in the available 
 > "it also imposes high demands on the learners and often does not lead to the expected results, especially because the learners do not integrate the different representations."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Typical verbal achievement tests may underestimate students' subject-matter knowledge because of a mismatch between the test's symbolic form and students' symbolic encoding](verbal-achievement-tests-may-underestimate-via-symbolic-mismatch.md) — related

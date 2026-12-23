@@ -48,4 +48,4 @@ Perceived-benefit question in the 226-resident survey (219 answering this item).
 - [Residents report spending the greatest share of learning time listening to podcasts (mean 35.0%), ahead of textbooks (33.6%) and Google (21.4%)](podcasts-greatest-learning-time-share.md) — related
 - [Students most strongly endorsed the perceived advantages of mobile learning, with 70.3% responding positively to the advantages items](perceived-advantages-mobile-learning-70-percent.md) — related
 - [Treatment-group students rated Osmosis above the textbook for information retention, concept learning, and test-score improvement](osmosis-rated-above-textbook-perceptions.md) — related
-- [Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines](foamed-materials-rated-more-favorably.md) — related
+- [Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines](foamed-materials-rated-more-favorably.md) — related

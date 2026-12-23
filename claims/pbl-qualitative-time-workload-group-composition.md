@@ -46,7 +46,6 @@ Descriptive content analysis of Post-PBL1 comments (101 with content) and Post-P
 
 ## Related Claims
 - [Students rated task distribution and timing in the refined second PBL case higher than an earlier sample had rated the first case for improving group-work ability (different survey items)](pbl2-higher-group-task-organisation-than-pbl1.md) — related
-- The refined PBL2 sample scored higher than the PBL1 sample on perceived need for an ethical and social perspective (p = 0.039) — related
 - [Thematic coding of open-ended feedback showed positive learning outcomes reported by 58.54%, 63.64%, and 100.00% of respondents across the three academic years](qlab-qualitative-thematic-positive-outcomes.md) — related
 - [After the first PBL case, students perceived task distribution within groups as less fair than at baseline](pbl1-lower-perceived-fair-task-distribution.md) — related
 - [First-year nursing students surveyed after an introductory PBL case reported higher motivation, understanding, independent inquiry and autonomy than the pre-intervention sample](pbl1-post-higher-motivation-understanding-autonomy.md) — related

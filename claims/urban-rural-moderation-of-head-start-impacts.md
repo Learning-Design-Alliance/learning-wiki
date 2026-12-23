@@ -52,9 +52,5 @@ Impact-variation analysis with urbanicity as a site-level predictor (McCoy et al
 ## Related Claims
 - [Head Start's impacts on children's cognitive outcomes vary substantially across centers, but not for early numeracy](cross-site-variation-in-cognitive-outcome-impacts.md) — related
 - [Head Start impacts on vocabulary and numeracy are larger for dual language learners, especially those with low pretest scores, than for their peers](head-start-impacts-larger-for-dll-and-low-pretest-children.md) — related
-- Head Start impacts on children's PPVT receptive vocabulary scores are larger in communities with lower availability of non-Head Start child care options — related
 - [Head Start's vocabulary impacts are concentrated among children who would otherwise receive home-based care, with no average advantage over other center-based alternatives](counterfactual-care-type-moderates-head-start-impacts.md) — related
-- Head Start reduced individual residual outcome variance for treatment group members on receptive vocabulary and early numeracy, indicating compression of the outcome distribution — related
-- Head Start had small but statistically significant average impacts on children's receptive vocabulary, early reading, early numeracy, and externalizing skills, with no average impact on oral comprehension or self-regulation — related
-- An additional hour per day in Head Start increases receptive vocabulary (PPVT) scores by .062 SD for the full sample — related
 - [Social tracking of intact student groups from grade 1 to grade 2 was greater in urban schools and coincided with greater school-level variability in reading](social-tracking-urban-schools-reading-variability.md) — related

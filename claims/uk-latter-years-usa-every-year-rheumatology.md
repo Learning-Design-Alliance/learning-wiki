@@ -48,5 +48,3 @@ Synthesis of the four studies reporting year of teaching (three UK, one USA); th
 - [Lack of undergraduate rheumatology exposure is associated with low uptake of rheumatology as a career](rheumatology-exposure-career-uptake-link.md) — related
 - [Exposure to and student awareness of clinical rheumatology has markedly decreased over time](rheumatology-exposure-decreased-over-time.md) — related
 - [Undergraduate rheumatology teaching hours range widely from 4 to 120 hours per medical student across institutions](rheumatology-teaching-hours-4-120-range.md) — related
-- Factors identified for poor rheumatology exposure include lack of full-time rheumatologists, absent local specialty training, and emphasis on acute specialties — related
-- Reported rheumatology teaching methods include lectures, PBL, inpatient service, shadowing, electives and patient educators — related

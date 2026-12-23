@@ -69,5 +69,5 @@ Delayed post-test gains in the same RCT maintained the monotonic ordering across
 - [Under Procedural ABICAP's assumptions, cognitive load increases monotonically with engagement mode, and constructive practice reinforces connections rather than transferring skill immediately](abicap-two-assumptions.md) — related
 - [Final examination performance did not differ between conditions, placing a boundary at the pathway from prompting skill to achievement](final-exam-null-difference.md) — related
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [Students in every condition sustained voluntary pedagogical prompting use above once per week, and confidence grew in step with skill](voluntary-use-confidence-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students
-description: Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students
+title: "In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested"
+description: "In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested"
 id: online-pbl-higher-test-gains-chinese-engineering
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students
+# In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

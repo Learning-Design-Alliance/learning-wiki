@@ -75,9 +75,7 @@ The report states this as a finding from CCSR's longitudinal studies of Chicago 
 - [Ninety-five Chicago elementary schools showed substantial improvement in academic productivity, accumulating an extra half year of learning in reading and over 1.25 years in mathematics over eight grades](95-improving-schools-extra-half-year-reading-1-25-math.md) — related
 - [Fewer than 10 percent of elementary schools with a sustained weakness in one essential support showed improvements in student outcomes (attributed to Bryk et al., 2010)](sustained-weakness-one-support-few-improve.md) — related
 - [Chicago students gain most in achievement when strong academic press and strong social support occur together, and learn less when either is strong and the other weak](press-plus-support-combined-gains.md) — a narrower finding that bears on this claim
-- Schools strong in five essential supports were at least ten times more likely to show substantial reading and math gains — a narrower finding that bears on this claim
 - [Academic achievement is more likely in classrooms that combine personalism with a strong press toward academic work](personalism-plus-press-toward-academic-work-achievement.md) — related
-- Schools that improved focused on multiple mutually-reinforcing aspects of school organization rather than a single aspect — related
 - [The five essential supports reinforce each other and depend on a school environment infused with mutual trust](essential-supports-mutual-trust-reinforce-each-other.md) — related
 - [Student learning improves most where multiple related essential supports are implemented and evaluated](multiple-related-essential-supports-improve-learning-most.md) — a broader claim this one bears on
 - [Elementary attendance improved more in schools that were strong or growing on 5Essentials Survey measures, in both pooled and within-school models](elementary-attendance-improves-strong-5essentials-measures.md) — related

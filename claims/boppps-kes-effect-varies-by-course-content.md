@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS effects on knowledge scores differ by course content, with the largest significant advantages in pathology (SMD 3.13) and internal medicine (SMD 2.01)
-description: BOPPPS effects on knowledge scores differ by course content, with the largest significant advantages in pathology (SMD 3.13) and internal medicine (SMD 2.01)
+title: "BOPPPS effects on knowledge scores vary widely by course content, from SMD 0.22 in physiology to 5.80 in general medicine (one study each), with SMD 3.13 in pathology and 2.01 in internal medicine"
+description: "BOPPPS effects on knowledge scores vary widely by course content, from SMD 0.22 in physiology to 5.80 in general medicine (one study each), with SMD 3.13 in pathology and 2.01 in internal medicine"
 id: boppps-kes-effect-varies-by-course-content
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# BOPPPS effects on knowledge scores differ by course content, with the largest significant advantages in pathology (SMD 3.13) and internal medicine (SMD 2.01)
+# BOPPPS effects on knowledge scores vary widely by course content, from SMD 0.22 in physiology to 5.80 in general medicine (one study each), with SMD 3.13 in pathology and 2.01 in internal medicine
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Subgroup analysis across 13 courses shows significant differences in BOPPPS effects on KES, with BOPPPS significantly superior to LBL in pathology (SMD 3.13) and internal medicine (SMD 2.01). [→ Ma X 2022](#ma-x-2022)
+`q3 i3` Subgroup analysis across 13 courses shows significant differences in BOPPPS effects on KES, with BOPPPS significantly superior to LBL in pathology (SMD 3.13, two studies) and internal medicine (SMD 2.01, nine studies); single-study courses ranged from SMD 0.22 (physiology) to 5.80 (general medicine). [→ Ma X 2022](#ma-x-2022)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Subgroup analysis of course contents across 13 courses within the KES meta-analy
 > "The outcome demonstrated that the BOPPPS strategy was signiﬁcantly superior to traditional LBL teaching in the courses teaching of pathology (SMD 3.13, 95% CI 0.77–5.50) and internal medicine (SMD 2.01, 95% CI 1.19–2.84)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](boppps-kes-larger-effect-undergraduates-than-graduates.md) — related

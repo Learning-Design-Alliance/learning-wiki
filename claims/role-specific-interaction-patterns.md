@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Tutee interactions centered on cognitive acts (141 coded messages) following a scaffolded progression up Bloom's taxonomy. [→ Zhengtao Xu 2026](#zhengtao-xu-2026)
-`q2 i?` Control interactions showed a marked absence of sustained dialogue, with Turn Closing/Refusal to Elaborate the most frequent behavior (49). [→ Zhengtao Xu 2026 (2)](#zhengtao-xu-2026-2)
+`q2 i?` Control interactions showed a marked absence of sustained dialogue, with Turn Closing/Refusal to Elaborate (49 messages) seen only in this group and dominant by the final round. [→ Zhengtao Xu 2026 (2)](#zhengtao-xu-2026-2)
 
 ## Evidence
 
@@ -61,7 +61,7 @@ Coded chat messages in the Control condition showed disengagement beginning by t
 > "In the Control group, we observed a marked absence of sustained dialogue. The most frequent behavior wasTurn Closing/Refusal to Elaborate(49)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls Turn Closing (49) the most frequent Control-group behavior, but Table 3 prints Elaborating Causality at 53 for that group; the entry carrying the quotation keeps the article's wording.
 
 ## Related Claims
 - [Agent pedagogical role shapes engagement in learning-by-explaining: Tutee and Challenger roles elicit longer explanations, and the Tutee role drives more frequent and longer material review than the Peer role](agent-role-shapes-explanation-engagement.md) — related
@@ -69,4 +69,4 @@ Coded chat messages in the Control condition showed disengagement beginning by t
 - [The Peer role fosters the deepest learning absorption, exceeding the Tutee role, and Peer and Challenger roles exceed Control in absorption and fluency](peer-role-fosters-absorption-and-fluency.md) — related
 - [Problematizing scaffolds elicit constructive, interaction-embedded metacognitive activities, whereas structuring scaffolds elicit application of examples](problematizing-scaffolds-elicit-constructive-interaction.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
-- [Sustained scaffolding—continuing to guide rather than execute on the student's behalf—differentiates high- from low-performing optimization methods across dialog turns](sustained-scaffolding-differentiates-method-performance.md) — related
+- [In LLM tutoring of a simulated student, higher-scoring prompt-optimization methods kept scaffolding across turns while lower-scoring ones did more of the work for the student](sustained-scaffolding-differentiates-method-performance.md) — related

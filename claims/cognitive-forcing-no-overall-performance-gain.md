@@ -44,4 +44,4 @@ Mixed-effects ANOVA across all task instances found both SXAI and CFF improved p
 ## Related Claims
 - [Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect](cognitive-forcing-reduces-overreliance-on-ai.md) — related
 - [Cognitive forcing interventions benefited participants high in Need for Cognition more than those low in Need for Cognition, creating intervention-generated inequalities](nfc-moderates-cognitive-forcing-effectiveness.md) — related
-- [A trade-off exists between acceptability of the human-AI interface and its effectiveness at reducing overreliance: participants preferred and trusted the designs that reduced overreliance the most the least](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related
+- [Participants who trusted and preferred the AI interface more made fewer correct decisions when the AI was wrong, which the authors read as a trade-off between acceptability and effectiveness](acceptability-effectiveness-tradeoff-cognitive-forcing.md) — related

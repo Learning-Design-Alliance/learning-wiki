@@ -48,4 +48,4 @@ In the same 285-participant three-condition online experiment, the quiz-reading 
 - [Post-testing after reading produces a large retention benefit over re-reading at a 7-day delay (d = 0.74 on trained questions)](post-testing-effect-dna-course-latimier.md) — related
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — possibly the same claim (merge candidate)
 - [Retrieval practice improves long-term retention](retrieval-practice-improves-retention.md) — a broader claim this one bears on
-- [Post-testing yields significantly better retention than pre-testing when total retrieval-practice time is held comparable (position effect)](quiz-position-post-beats-pre-latimier.md) — related
+- [Post-testing yields significantly better retention than pre-testing with the same quiz questions, even though the pre-testing group spent longer in training (position effect)](quiz-position-post-beats-pre-latimier.md) — related

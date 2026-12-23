@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 12-week gamified digital programme produced greater gains in social-cognitive composite performance than an active non-digital programme for deaf and hard-of-hearing primary-school children
-description: A 12-week gamified digital programme produced greater gains in social-cognitive composite performance than an active non-digital programme for deaf and hard-of-hearing primary-school children
+title: "Deaf and hard-of-hearing primary-school children in a 12-week gamified digital programme gained more on a social-cognitive composite than children in an active non-digital programme, in a non-randomised comparison"
+description: "Deaf and hard-of-hearing primary-school children in a 12-week gamified digital programme gained more on a social-cognitive composite than children in an active non-digital programme, in a non-randomised comparison"
 id: gamified-intervention-social-cognitive-composite-dhh
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# A 12-week gamified digital programme produced greater gains in social-cognitive composite performance than an active non-digital programme for deaf and hard-of-hearing primary-school children
+# Deaf and hard-of-hearing primary-school children in a 12-week gamified digital programme gained more on a social-cognitive composite than children in an active non-digital programme, in a non-randomised comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -44,7 +44,7 @@ Multisite class-level quasi-experiment with 120 children in 12 classes across th
 
 
 ## Related Claims
-- [The gamified intervention improved emotion recognition more than the active comparison condition](gamified-emotion-recognition-dhh.md) — a narrower finding that bears on this claim
+- [Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes](gamified-emotion-recognition-dhh.md) — a narrower finding that bears on this claim
 - [Social-situation interpretation improved more in the gamified condition than in the active comparison condition](gamified-situation-interpretation-dhh.md) — a narrower finding that bears on this claim
 - [No clear between-group difference in observed everyday social behaviour was detected after the gamified intervention](gamified-observed-behaviour-null-dhh.md) — related
 - [The social decision-making advantage in the gamified condition was positive but did not remain significant after multiplicity correction](gamified-decision-making-inconclusive-dhh.md) — a narrower finding that bears on this claim

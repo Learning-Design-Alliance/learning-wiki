@@ -43,7 +43,7 @@ Observational frequency analysis of the 2,874-turn corpus; Table I shows Writing
 > "Roughly a third of all student turns in the top 20 are engaging in one of these tasks: writing down a specific physical relationship, manipulating it algebraically, substituting values, or reporting a numerical result."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's "roughly a third of all student turns in the top 20" for equation-handling does not match its own figures: the band it lists sums to about 26.5% of all turns, which is about 56% of the top-20 turns (47.2%). It also lists "Identifying Energy Conservation (1.6%)", which is not in Table I.
 
 ## Related Claims
 - [Student discourse with a Socratic AI physics tutor concentrates sharply: of 357 consolidated categories, the top 25 cover roughly half of all student turns](ai-tutor-discourse-concentrates-top-categories.md) — a broader claim this one bears on

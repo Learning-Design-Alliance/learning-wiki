@@ -46,14 +46,12 @@ Interview finding on mentorship: mentors offered real-world examples, consistent
 
 
 ## Related Claims
-- Apprentices most valued paid, job-embedded in-classroom experience with students as the central component of their preparation — related
 - [Mentors of color were especially valuable to apprentices of color, who wanted more intentional mentor matching](rtap-mentors-of-color-especially-valuable.md) — a narrower finding that bears on this claim
 - [Students in three consortium districts reported positive experiences with the cross-grade mentorship program and with campus social workers](west-kern-student-climate-survey-outcomes.md) — related
 - [Field-based internships and on-the-job coaching by expert principals are reported as principals' most valuable but least experienced learning opportunity](principal-internships-expert-coaching-value.md) — a broader claim this one bears on
 - [Only 46% of principals reported a preparation internship involving real leadership responsibilities, and few in-service principals had coaching or mentoring](limited-access-job-based-principal-learning.md) — related
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related
-- Learning was observed even when teachers engaged in the training alone without mentoring or feedback — related
-- [SL placement duration and mentor preparation moderate the effectiveness of SL experiences](sl-duration-and-mentor-moderators.md) — related
+- [A meta-synthesis names short placements and mentors unprepared for linguistically relevant teaching as limits on service-learning with ELLs](sl-duration-and-mentor-moderators.md) — related
 - [Effective telementored psychomotor feedback requires a shared psychomotor vocabulary and a dual feedback role combining real-time instruction with supportive mentorship](telementoring-dual-feedback-mentorship.md) — related
 - [Healthcare leaders in the Balkans acquire leadership skills through experiential learning and mentorship rather than formal training programs](leadership-skills-experiential-mentorship.md) — related
 - [Without formal training, peer teachers develop their teaching role through informal strategies, which give unequal opportunities across students](informal-strategies-support-teaching-role.md) — related
@@ -63,7 +61,6 @@ Interview finding on mentorship: mentors offered real-world examples, consistent
 - [Mentorship overlap and regular mentor meetings supported learner progress; same-discipline physician mentors served as role models](mentorship-overlap-and-role-modelling.md) — related
 - [Assigned mentors can produce superficial mentoring relationships; mentees should instead choose from a list of potential mentors](assigned-mentors-superficial-relationship.md) — related
 - [Scholars especially value mentors who attend to their well-being as a whole person, and identity-matched mentoring relationships can be especially meaningful or transformative](whole-person-and-identity-matched-mentoring-valued.md) — related
-- Semester-extension interns were selected by scored factors of mentor input, peer and expert feedback on final presentations, and lecture attendance — related
 - [Intentional teacher groupings with responsive regrouping during in-person PD supported the formation of informal mentorships](intentional-grouping-supports-informal-mentorship.md) — related
 - [REU mentors' expectations for students varied widely, from appropriately scoped projects to tasks mismatched with students' skill levels](reu-mentor-expectations-varied.md) — related
 - [Industry mentors reported learners became comfortable with Python and used ChatGPT as just-in-time support for troubleshooting](mentor-reports-chatgpt-just-in-time-support.md) — related

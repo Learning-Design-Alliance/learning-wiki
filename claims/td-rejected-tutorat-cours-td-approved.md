@@ -65,6 +65,3 @@ Questionnaire result on the cours-TD alternative: "65 % des EC interrogés appro
 
 ## Related Claims
 - [A majority of academics who call the amphi irreplaceable nevertheless approve an exclusive cours-TD format, indicating they want the format's content changed rather than removed](amphi-content-change-tension-cours-td.md) — related
-- Physics academics regard the lecture hall (amphi) as an irreplaceable teaching format whose success is judged by student participation and presence, not by exam results — related
-- Academics favour mixed evaluation of students, overwhelmingly support external evaluation of their teaching, but fewer than half endorse clickers — related
-- Academics are split on teacher training, yet 55% would accept being filmed and taking part in autoconfrontation sessions, and 98% report learning to teach on the job — related

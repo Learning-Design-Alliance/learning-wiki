@@ -27,4 +27,4 @@ Software developed by Frolov (2009) that processes schoolchildren's physical-fit
 -
 
 ## Key Sources
-- Тulegen A. Botagariyeva, Svetlana S. Kubiyeva, Venera E. Baizakova, Nurolla Mambetov, Yerkin K. Tulegenov, Alpysbay S. Aralbayev and Dulat U. Kairgozhin. (2016). Studying the Effectiveness of Physical Education in the Secondary School (by the Example of Kazakhstan). International Journal of Environmental & Science Education, 11(10), 3575-3594. http://creativecommons.org/licenses/by/4.0/
+- Тulegen A. Botagariyeva, Svetlana S. Kubiyeva, Venera E. Baizakova, Nurolla Mambetov, Yerkin K. Tulegenov, Alpysbay S. Aralbayev and Dulat U. Kairgozhin. (2016). Studying the Effectiveness of Physical Education in the Secondary School (by the Example of Kazakhstan). International Journal of Environmental & Science Education, 11(10), 3575-3594. https://eric.ed.gov/?id=EJ1114737

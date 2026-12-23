@@ -49,6 +49,5 @@ Multiple-choice survey item among the 25 respondents; answers summarised in Figu
 - [Communication Skills](../learner-variables/communication-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- 39% of surveyed students described the outreach course as an area of freedom or intermission in an otherwise formal and intensive physics curriculum — related
 - [Instructors' assessment philosophies centered on promoting non-technical discipline-independent skills, providing authentic learning experiences, and emphasizing individualized assessment](instructor-philosophies-ntdis-authentic-individualized.md) — related
 - [Specialists reflecting on their own consultations focused on generic communication skills rather than specific intercultural communication skills](specialists-focus-generic-not-icc-skills.md) — related

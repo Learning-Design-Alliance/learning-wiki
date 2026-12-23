@@ -47,7 +47,6 @@ In the cross-sectional survey (N = 600), the chi-square test found no significan
 ## Related Claims
 - [Anxiety severity (GAD-7) is not statistically significantly associated with GPA category among Saudi physical therapy students](gad7-not-associated-gpa-saudi-pt-students.md) — related
 - [Low physical activity and psychological distress are highly prevalent among Saudi physical therapy students](high-prevalence-low-activity-distress-saudi-pt-students.md) — related
-- Living with one's family is associated with increased odds of a high GPA among Saudi physical therapy students — related
 - [Older age is associated with lower odds of high GPA among Saudi physical therapy students](older-age-lower-odds-high-gpa-saudi-pt-students.md) — related
 - [Physical activity category is not statistically significantly associated with GPA category among Saudi physical therapy students](pars3-category-not-associated-gpa-saudi-pt-students.md) — related
 - [Physical activity, anxiety, and depression scores are not independent predictors of GPA category after demographic adjustment](pars3-gad7-phq9-not-independent-gpa-predictors.md) — a broader claim this one bears on

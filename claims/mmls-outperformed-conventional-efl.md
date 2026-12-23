@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks"
-description: "A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks"
+title: "EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks"
+description: "EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks"
 id: mmls-outperformed-conventional-efl
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: "?"
 ---
 
-# A mobile multimedia learning system improved EFL students' posttest performance, and cooperative tasks outperformed individual tasks
+# EFL students using a mobile multimedia learning system outperformed conventionally taught students at posttest, and students did better on cooperative than on individual tasks
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`
@@ -64,7 +64,7 @@ In Study 2 of the same MMLS research, students carried out both individual and c
 
 
 ## Related Claims
-- [Situational comic play creation improved elementary students' English performance and expressed learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
+- [Fifth graders in classes that created situational comic plays outperformed a conventionally taught class in English and reported greater learning autonomy](comic-drama-creation-improved-english-autonomy.md) — related
 - [Cooperative storytelling tasks outperformed individual tasks across performance, autonomy, anxiety, and emotion measures](cooperative-storytelling-outperformed-individual.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Science-classroom studies of cooperative learning show mixed results, with several null or negative comparisons](cooperative-learning-science-studies-mixed.md) — related

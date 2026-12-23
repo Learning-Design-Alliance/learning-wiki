@@ -42,9 +42,9 @@ Exploratory LMM with timepoint (post-intervention 1–4) as fixed effect in the 
 > "Across timepoints, the VP group showed significant insecurity reduction that persisted throughout only after the second session (Fig. 4; Table S7 in the Supplementary Information), indicating multiple VP interactions are necessary to achieve an effect. Video training showed significant reductions already after one session"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not fit their t values (for example Table 6, Time: t = 2.68 with p = 1; Table 7, Building relationship, Time: t = -2.87 with p = 1; Table 2, Counseling process, Time: t = 1.82 with p = .016), so the adjusted main effects of time are unreliable.
 
 ## Related Claims
-- [VP simulation training reduces perceived insecurity across most subdomains](vp-simulation-reduces-perceived-insecurity.md) — related
-- [Perceived insecurity varies across patient cases in VP training, with the suicidal-tendencies case eliciting the highest insecurity](insecurity-varies-by-patient-case-vp.md) — related
-- [VP simulation training increases clinical self-efficacy but not more than video training](vp-simulation-increases-clinical-self-efficacy.md) — related
+- [Perceived insecurity fell across most subdomains after VP simulation training, but no more than after video training](vp-simulation-reduces-perceived-insecurity.md) — related
+- [Perceived insecurity varied by patient case overall in VP training, but no two cases differed significantly](insecurity-varies-by-patient-case-vp.md) — related
+- [Clinical self-efficacy rose after VP simulation training, but no more than after video training](vp-simulation-increases-clinical-self-efficacy.md) — related

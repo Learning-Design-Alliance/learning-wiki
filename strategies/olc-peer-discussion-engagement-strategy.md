@@ -50,4 +50,4 @@ The article recommends that art teachers engage students in online research and 
 -
 
 ## Key Sources
-- Lovin, E., & Lambeth, D. T. (2014). Effects of information and communication technology on engagement and art production for eighth-grade students. li-manager's Journal of School Educational Technology, 10(3). https://scholar.google.com/scholar?q=Effects+of+Information+and+Communication+Technology+on+Engagement+and+Art+Production+for+Eighth-Grade+Students
+- Lovin, E., & Lambeth, D. T. (2014). Effects of information and communication technology on engagement and art production for eighth-grade students. li-manager's Journal of School Educational Technology, 10(3). https://eric.ed.gov/?id=EJ1097404

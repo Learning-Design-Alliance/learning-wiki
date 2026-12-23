@@ -66,5 +66,4 @@ Three-round Delphi study with 69 initial participants, of whom 43 (62%) complete
 - [Experts proposed new activities and modifications that were incorporated into the model, while several checklist-derived activities failed to reach consensus](delphi-expert-proposals-and-exclusions.md) — related
 - [Panel consensus on the required level was reached for 32 of 46 competencies, all categorized as practical rather than theoretical](consensus-level-32-of-46-competencies-practical.md) — related
 - [A modified Delphi panel of 23 health professions education experts reached consensus on 62 of 64 health literacy educational competencies and 32 of 33 health literacy practices after four rating rounds](delphi-consensus-62-competencies-32-practices.md) — related
-- A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related
 - [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related

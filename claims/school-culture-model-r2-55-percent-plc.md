@@ -45,6 +45,5 @@ Structural model assessment in the PLS-SEM analysis of the 612-teacher survey. T
 
 
 ## Related Claims
-- Collaboration, Collegiality, Emphasis on Learning and Professional Value showed no significant relationship with PLC — related
 - [Sharing Planning is significantly related to PLC practice among Malaysian teachers (β=0.071, t=3.462, p=0.001)](sharing-planning-significant-plc-predictor.md) — a narrower finding that bears on this claim
 - [Transformational Leadership is significantly related to PLC practice among Malaysian teachers (β=0.04, t=11.573)](transformational-leadership-significant-plc-predictor.md) — related

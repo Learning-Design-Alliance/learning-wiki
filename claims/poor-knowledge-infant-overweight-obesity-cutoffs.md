@@ -46,5 +46,4 @@ Knowledge item from the MENA physician survey (n = 999), with responses by age g
 
 
 ## Related Claims
-- 83.1% of surveyed MENA physicians considered childhood obesity a serious issue, while 16.9% did not — related
 - [Only 0.7% of surveyed physicians answered all survey knowledge questions correctly](only-0-7-percent-answered-all-knowledge-questions-correctly.md) — a broader claim this one bears on

@@ -40,7 +40,7 @@ Moderator analysis by discipline group in the random-effects meta-analysis (Tabl
 > "Speciﬁcally, the eﬀect size of science (including performances of mathematics and physics) was relatively higher than that of language (including performances of Chinese and English)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled effect is 0.435 in the text but 0.365 with a CI of 0.392–0.401 in Table 2, which excludes its own estimate; the table row is misprinted.
 
 ## Related Claims
 - [Subject-level effects of the SRL training were significant only at follow-up, for science, Spanish language, and English language, but not mathematics](srl-training-subject-level-followup-effects.md) — related

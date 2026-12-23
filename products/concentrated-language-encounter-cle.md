@@ -24,7 +24,7 @@ Concentrated Language Encounter (CLE) is a named language-teaching curriculum ap
 
 ### Claims
 
-- [In the large-scale Thai CLE project (2,945 experimental vs 2,397 control students), 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](../claims/cle-thailand-large-scale-experiment-73-74-percent.md) [+M]
+- [In the large-scale Thai CLE project, 73% of control students in the northeast and 74% in the southern provinces scored below the experimental-group mean on Thai communicative performance](../claims/cle-thailand-large-scale-experiment-73-74-percent.md) [+M]
 - [A replicated grade-11 study of CLE model III used a one-experimental-group time-series design with MANOVA repeated measures, reporting significant development in reading and creative writing at the .001 level](../claims/cle-model-3-grade-11-time-series.md) [+M]
 
 ## Related Products and Programmes

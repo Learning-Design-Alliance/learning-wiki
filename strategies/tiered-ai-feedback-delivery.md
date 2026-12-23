@@ -17,7 +17,7 @@ sources:
 # Deliver AI feedback in tiers starting with critical errors, calibrated to learner profiles
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends two feedback-design practices drawn from its responsiveness case analysis: "Tiered Feedback Delivery: Use AI to deliver feedback in layers—starting with critical errors, then stylistic or optimization suggestions" and integrating AI with learner profiles to adjust feedback density and complexity. These target the observed problem that dense or technical feedback led some students to disengage.
@@ -40,7 +40,6 @@ The article recommends two feedback-design practices drawn from its responsivene
 
 ## Claims
 
-- [Feedback responsiveness under AI-assisted assessment varied widely across 10 students, with high responders revising most flagged items and low responders showing overload signs](../claims/fref-responsiveness-case-analysis.md) [+W]
 
 ## Related Strategies
 

@@ -117,7 +117,6 @@ Qualitative analysis of Study One, in which eight physics PhD students and eight
 
 - [Novices and experts differ in problem representation: novices segment the problem and use surface analogies, while experts apply general underlying principles](novices-segment-experts-generalize-problem-representation.md) — a broader claim this one bears on
 - [The report attributes to expert-novice comparisons that experts relate symptoms to inoperative system functions while novices focus on physically proximal components](expert-deep-versus-novice-surface-device-models.md) — related
-- Experts work forwards from givens while novices work backwards via means-ends analysis — related
 - [Novices' categorization tendency shifted toward categorizing problems by principle rather than surface feature from pre-test to post-test after brief exposure to computer-constrained conceptual analysis, in one uncontrolled pre-post study](computer-constrained-conceptual-analysis-shifts-categorization.md) — a narrower finding that bears on this claim
 - [Structure-emphasizing example sets, using varied cover stories across problem types, lead students to categorize problems by structure rather than surface features](structure-emphasizing-cover-stories-categorization.md) — related
 - [Expert and novice card sorters are not distinguishable by the number of categories they create](expert-novice-category-number-ks-null.md) — related
@@ -156,5 +155,5 @@ Qualitative analysis of Study One, in which eight physics PhD students and eight
 - [Think-aloud interviews show students sometimes deliberately chose surface or moderate categories like friction despite knowing the relevant physics principle](students-deliberate-moderate-categories.md) — related
 - [No child ever used an illegitimate addition strategy, suggesting a goal sketch constrains strategy generation](goal-sketch-constrains-strategy-discovery.md) — related
 - [Students tend to focus on a problem's surface structure, blocking transfer of a known solution to a new scenario](surface-structure-blocks-analogical-transfer.md) — related
-- [In textbook kinematics problems, experts solve in less than one-quarter the time novices require and with fewer errors](expert-faster-fewer-errors-kinematics.md) — related
+- [In a comparison of one expert and one novice, the expert solved textbook kinematics problems in less than one-quarter of the novice’s time and with fewer errors](expert-faster-fewer-errors-kinematics.md) — related
 - [Children transfer principles most successfully when they understand events at a deep causal level rather than as surface behaviors](deep-causal-understanding-promotes-transfer.md) — a narrower finding that bears on this claim

@@ -46,5 +46,4 @@ Exemplary item analysis within the pre/post questionnaire study: players answeri
 
 ## Related Claims
 - [Students' averaged number of correct physics answers was statistically significantly higher at posttest than pretest after completing the Eurogame escape room in physics, in one uncontrolled pre-post study](eerp-significant-knowledge-increase.md) — a broader claim this one bears on
-- [The normalized increase in quantified knowledge averaged ≈ 0.44 ± 0.15 and 0.47 ± 0.13 across physics disciplines (excluding the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — a broader claim this one bears on
-- [Students earned on average ≈ 20.1 victory points per player in the eEERP, far below the maximum of 166 VP](eerp-vp-earned-per-player.md) — related
+- [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](eerp-normalized-knowledge-increase-means.md) — a broader claim this one bears on

@@ -66,5 +66,4 @@ Comparing mean grades by sex, "an independent samples t-test was performed, whic
 ## Related Claims
 - [Older children within the 8–10 year range scored lower on reading, spelling and math computation, and the gender difference disappeared after adjustment](younger-children-higher-achievement-scores-rural-bangladesh.md) — related
 - [Gender and age group negatively predict academic achievement, with females and older adolescents at disadvantage in this sample](gender-age-negatively-predict-adolescent-achievement.md) — reports the opposite
-- Effects of pre-admission predictors on GPA are moderated by interactions, including age moderated by high school grade and aptitude score and conditional effects of gender, marital status, suspension, and English proficiency — related
 - [Older age and male gender were associated with greater resilience to the negative effects of mental health problems on academic performance](age-gender-moderate-mental-health-academic-impact.md) — reports the opposite

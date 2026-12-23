@@ -50,7 +50,7 @@ Systematic review of 22 studies of AI in undergraduate higher education, coded w
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [AlSheikh MH 2026](https://doi.org/10.3389/feduc.2026.1871468) | q3 · review · r2 | i? | this claim |
-| [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Most ITS applications augment existing mathematics teaching practices rather than transfor](its-applications-augment-not-transform.md) (supports) |
+| [Ogunsakin IB 2026](https://doi.org/10.3389/feduc.2026.1943906) | q2 · review · r2 | i? | [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) (supports) |
 | [Albardía MS 2025](https://doi.org/10.3389/fhumd.2025.1608911) | q1 · qualitative · r2 | i? | [Experts report that critical media literacy remains insufficiently integrated into curricu](experts-superficial-technology-integration.md) (supports) |
 <!-- synthesis:end -->
 
@@ -58,10 +58,8 @@ Systematic review of 22 studies of AI in undergraduate higher education, coded w
 
 
 ## Related Claims
-- Included AI-in-higher-education studies were geographically concentrated in North America and Asia, with medicine, computer science, and engineering as leading disciplines — related
 - [Most AI-for-sustainability initiatives in higher education remain limited in scope, exploratory, and not integrated into institutional strategies](ai-sustainability-initiatives-limited-exploratory.md) — a narrower finding that bears on this claim
-- [Most ITS applications augment existing mathematics teaching practices rather than transform instruction, indicating technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — possibly the same claim (merge candidate)
-- Most GenAI educational applications operate at SAMR's lowest level, substitution, replicating rather than transforming practice — related
+- [Many ITS applications augment existing mathematics teaching practices and fewer transform instruction, suggesting technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — possibly the same claim (merge candidate)
 - [Pedagogically scaffolded generative AI in design thinking education augments rather than replaces human judgment](genai-scaffolded-augments-human-judgment-design-thinking.md) — related
 - [AI is not yet ready to replace teachers but presents a real possibility to augment them](ai-augments-not-replaces-teachers.md) — related
 - [ChatGPT was the most widely adopted AI platform in undergraduate higher education studies, with applications clustering around assessment automation and personalized learning support](chatgpt-dominant-platform-assessment-personalization.md) — related

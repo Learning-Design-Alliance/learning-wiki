@@ -45,7 +45,7 @@ In the quasi-experimental pre-post study, Helmert contrasts comparing the comple
 
 
 ## Related Claims
-- [Studying double-content examples before video-based analyses hindered student teachers' noticing and reasoning compared to studying without them](double-content-examples-hindered-noticing-reasoning.md) — related
+- [Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not](double-content-examples-hindered-noticing-reasoning.md) — related
 - [Double-content examples had no significant effect on generating alternatives of action, drawing inferences, or taking multiple perspectives](double-content-examples-no-effect-other-measures.md) — related
 - [Self-explanations from faded double-content examples did not predict change in professional vision, with two isolated exceptions](self-explanations-no-predictive-effect-pvcm.md) — related
 - [The focus-on-students effect was not robust: significant in the ANOVA but not in non-parametric tests](focus-on-students-effect-not-robust.md) — related

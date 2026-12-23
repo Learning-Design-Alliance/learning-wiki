@@ -50,6 +50,3 @@ Heuristic evaluation survey on a 5-point Likert scale completed by 24 of 25 recr
 - [Students rated their overall reaction to SEP-CyLE positively (mean 4.10), with testing tutorials rated 3.49 and the collaborative learning component 3.83](sep-cyle-ux-survey-positive-ratings.md) — related
 - [In cognitive walkthroughs, most SEP-CyLE tasks were easy for students, but tasks 4, 8, 11 and 12 (counting content pages, tutorials, tutorial videos and external links) were relatively difficult](cognitive-walkthrough-task-difficulty-pattern.md) — related
 - [Students explicitly assigned software testing learning objects in SEP-CyLE showed a statistically significant pre-to-posttest gain in software testing knowledge](sep-cyle-treatment-prepost-significant-gain.md) — related
-- Help and Support was the highest-rated survey category, with about 75% of users agreeing — related
-- Learners rated the VULMS interface below satisfaction on effectiveness and satisfaction, with about 55% disagreeing — related
-- Survey respondents reported dissatisfaction with consistency and relevance (about 60% disagree) and efficiency and flexibility (above 50% disagree) — related

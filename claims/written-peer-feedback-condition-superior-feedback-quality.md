@@ -61,9 +61,9 @@ Post hoc comparison of written versus managed feedback quality; the article repo
 > "The researcher also found that the feedback quality score in the written condition was higher than the managed condition with p < 0.001."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics cannot be right: 270 students in three conditions are reported with F(1, 48) and F(1, 50) (three conditions need 2 numerator df), F(1, 50) = 4.44 is given as p < 0.001 (it is about .04; the table prints 0.01), and essay and feedback F values differ by 1.00 between text and table.
 
 ## Related Claims
-- [Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition](online-peer-feedback-increases-domain-specific-knowledge.md) — related
+- [Written and managed online peer feedback conditions showed higher domain-specific knowledge than the unwritten condition](online-peer-feedback-increases-domain-specific-knowledge.md) — related
 - [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](written-peer-feedback-condition-superior-essay-quality.md) — related
 - [Students held positive opinions of the online peer feedback system, with condition differences only in perceived learning outcomes](student-opinions-online-peer-feedback-conditions.md) — related

@@ -65,7 +65,7 @@ Categorization performance in the same low-discriminability condition showed "19
 
 ## Related Claims
 - [Massing was superior for high-discriminability categories while interleaving was superior for low-discriminability categories](massing-better-high-discriminability-interleaving-low.md) — related
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — related
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — related
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — a broader claim this one bears on
 - [Interleaving Improves Discrimination](interleaving-improves-discrimination.md) — related
 - [Learners misapprehend the benefits of spacing: most perform better with spaced presentation but believe massed presentation helped more](spacing-benefits-misapprehended.md) — related

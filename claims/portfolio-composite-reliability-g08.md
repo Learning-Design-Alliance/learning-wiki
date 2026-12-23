@@ -49,4 +49,3 @@ Multivariate generalisability D-study of WBA tools combined in resident portfoli
 - [Individual WBA tools reach a generalisability coefficient of at least 0.80 with nine DOPS, eight mini-CEX, and nine MSF rounds](individual-wba-tools-g08-thresholds.md) — related
 - [Multivariable optimisation of WBA weights minimising SEM yields weights of 0.371 (DOPS), 0.314 (mini-CEX), 0.314 (MSF) for the complete dataset and 0.316, 0.342, 0.342 for year 1](optimised-wba-weights-sem-minimisation.md) — related
 - [Adding a second MSF round per year raises composite reliability by about 5% (complete dataset) and 3% (year 1), with a 10–15% decrease in SEM](second-msf-round-reliability-gain.md) — related
-- [Resident-to-resident variation explains about one-third of total variance in the complete dataset and more than 40% in the year-1 portfolio](resident-variance-proportion-wba-portfolio.md) — related

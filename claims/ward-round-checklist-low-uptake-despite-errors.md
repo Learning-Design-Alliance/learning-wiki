@@ -46,6 +46,4 @@ The review's checklist section reports that "the introduction of ward round chec
 
 ## Related Claims
 - [In simulated ward rounds, junior surgical residents leading a SWR manage fewer integral issues and commit more adverse events than senior residents](junior-residents-simulated-swr-fewer-issues.md) — related
-- Nurses are present in only 44% of surgical ward rounds, with patient notes forming the main doctor–nurse communication channel — related
-- Surgeons spend under 2 min 30 s per patient at the bedside on ward rounds, less than a third of the recommended 9–10 min — related
 - [Stations covering frequently practised tasks (ward rounds, tonsillectomy, elective tracheostomy) showed high baseline self-rated confidence and smaller rises in confidence from pre-test to post-test after the bootcamp, in one uncontrolled pre-post study](high-baseline-common-ent-stations-smaller-gains.md) — related

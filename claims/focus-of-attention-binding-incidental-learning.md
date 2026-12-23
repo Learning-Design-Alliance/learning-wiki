@@ -45,5 +45,4 @@ Review reports the Cowan, Donnell, and Saults incidental word-list study with a 
 
 
 ## Related Claims
-- Unintentional learning of word associations occurs when items co-occur in the focus of attention — possibly the same claim (merge candidate)
 - [Items are more likely to be learned in shorter lists: 75% correct in a five-item list versus 59% in a ten-item list](list-length-effect-five-versus-ten-item-lists.md) — related

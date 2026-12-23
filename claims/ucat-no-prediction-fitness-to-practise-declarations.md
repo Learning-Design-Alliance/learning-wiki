@@ -46,7 +46,6 @@ Narrative synthesis of fitness-to-practise outcomes; only one study (Paton et al
 
 
 ## Related Claims
-- The medical school attended has only a trivial effect on the likelihood of a fitness-to-practise declaration — related
 - [Male gender is independently associated with increased odds of a conduct-related fitness-to-practise declaration among UK medical undergraduates](male-gender-independent-predictor-conduct-declarations.md) — related
 - [Higher self-reported 'self-esteem' on the MEARS non-cognitive test is independently associated with increased odds of a conduct-related declaration](mears-self-esteem-independent-predictor-conduct-declarations.md) — related
 - [SJT scores show statistically significant associations with later fitness-to-practise outcomes, with the null independent effect attributed to low power](sjt-predicts-fitness-to-practise-events.md) — related

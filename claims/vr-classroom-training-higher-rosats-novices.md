@@ -53,9 +53,8 @@ The review reports a randomised crossover study of 11 novice surgical trainees a
 - [AR-assisted training improves OSATS Global scores in novice laparoscopic learners](ar-training-improves-osats-global-laparoscopic.md) — related
 - [OSATS was the most frequently used technical-skills assessment tool, but many OSATS variations were used without validity evidence](osats-most-common-ts-tool-variations-lack-validity.md) — related
 - [Surgical performance improvement after virtual reality simulator training is limited to novice and intermediate trainees, not experienced or expert surgeons](vrs-performance-gains-novice-intermediate-only.md) — related
-- [Virtual reality simulation training is associated with safer cataract surgery outcomes than supervised surgical training on actual patients alone](vrs-safer-than-supervised-cataract-training.md) — related
+- [Across separate studies, complication rates were lower after virtual reality simulation training than in supervised cataract surgery training on patients](vrs-safer-than-supervised-cataract-training.md) — related
 - [Simulation-based training significantly improves surgical trainees' time to completion, technical errors, skills scores and theoretical knowledge in heart valve surgery](sbt-improves-valve-surgery-trainee-outcomes.md) — related
-- In a randomised crossover trial, simulation training produced a 22% absolute increase in scores for assessing critically unwell patients versus didactic lectures — related
 - [Simulation-based training significantly improves technical performance and accelerates skill acquisition in robotic surgery](simulation-training-improves-technical-performance.md) — related
 - [Robotic simulation training independently associated with higher OSATS and TSM scores after adjustment](robotic-simulation-training-higher-performance.md) — related
 - [Robotic simulation training improves surgical skill acquisition, with progressive competency-based training raising competence rates in junior residents](robotic-simulation-competency-training.md) — related
@@ -66,7 +65,6 @@ The review reports a randomised crossover study of 11 novice surgical trainees a
 - [In the cross-over phase, the group that newly received virtual classroom training improved mean proficiency while the self-directed-only group did not change](crossover-vct-improvement-frs-only-no-change.md) — a narrower finding that bears on this claim
 - [Trainees who have practised on simulators enter the operating room more self-assured, and expert mentors spend less time teaching basic skills](simulation-confidence-and-mentor-time-benefits.md) — related
 - [Novice trainees who received FRS plus virtual classroom training achieved greater mean R-OSAT proficiency than trainees receiving the FRS curriculum alone](vct-frs-greater-proficiency-than-frs-alone.md) — possibly the same claim (merge candidate)
-- Surgical educators and trainees hold an overwhelmingly positive attitude toward simulation as an adjunct to acquiring surgical skills — related
 - [Adding a nodal point operation primer to video-assisted self-educational training yields a higher composed laparoscopic knot score than video-assisted learning alone in surgical novices](operation-primer-higher-composed-knot-score.md) — related
 - [Transparent simulator training yields higher OSATS-rated endourological proficiency than opaque simulator training and than verbal instruction alone](transparent-simulator-higher-osats-than-opaque-and-verbal.md) — related
 - [Supplemental VR simulator training produced no statistically significant difference in novices' first clinical USgABPB performance versus standard training alone in this discontinued pilot RCT](vr-simulation-no-gain-first-usgabpb-performance-pilot.md) — related

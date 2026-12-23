@@ -46,7 +46,7 @@ Pre-registered RCT with 141 valid respondents (71 control, 70 treatment) in an i
 
 
 ## Related Claims
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [In a controlled study, introductory students taught with tutorials performed significantly better on post-tests than traditionally taught students, who showed no significant improvement from pre-test to post-test](tutorials-improve-conductor-insulator-posttest-performance.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [Replacing traditional labs with Real Time Physics labs plus recitations doubled algebra-based FCI normalized gain even under traditional lecture, but gains stayed below the interactive-engagement region](rt-labs-double-fci-gain-traditional-lecture.md) — related

@@ -46,5 +46,4 @@ Simulation results across four conditions (child/adult vocabularies crossed with
 
 ## Related Claims
 - [Training sequences sampled from an optimized time-varying word distribution yield significantly higher generalization accuracy than frequency-based and uniform baselines in a connectionist reading model](optimized-word-sequence-beats-frequency-baselines-reading-ann.md) — a broader claim this one bears on
-- Curriculum strategies in AI training often yield faster convergence and better generalization, but difficulty in ML reflects optimization rather than learner readiness — a broader claim this one bears on
 - [Training set size moderates on-task word recognition gains: larger trained sets (600 words) yielded smaller improvements (about 20%) than smaller sets (150 words; 40–55%)](cbat-set-size-moderates-word-gains.md) — related

@@ -45,7 +45,6 @@ Questionnaire survey of 153 students; frequency analysis. Table 2 shows 81 (52.9
 
 
 ## Related Claims
-- Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate. — related
 - [Facilitator techniques such as advocacy-inquiry, guided self-correction, and the plus-delta method function as metacognitive practices that shift focus from retrodiction to prediction](debriefing-techniques-as-metacognitive-practices.md) — related
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](simulation-course-features-hands-on-debriefing-continuity.md) — related
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](sbl-collaborative-learning-reflection-questioning.md) — a broader claim this one bears on

@@ -46,7 +46,5 @@ Questionnaire analysis of six selected teams grouped by course grade; team famil
 
 ## Related Claims
 - [All teams rated the lecture intervention above average, with high and low grade teams rating it higher (M = 4.00) than middle grade teams (M = 3.50), and students complained of excessive, sometimes confusing lecture content](lecture-intervention-perception-grade-groups.md) — related
-- [All teams rated the team management plan intervention above average, though middle grade teams reported the lowest values and described its added value as minimal](team-management-plan-perception.md) — related
-- [All analyzed teams reported higher-than-average perceived learning, with high grade teams reporting the highest learning outcome values](learning-outcome-perception-by-grade-groups.md) — related
-- [Team goal clarity rose between the first and second hackathon events, team process rose then dropped at the third event, and team participation dropped then rose, with all team property perceptions remaining at or above 4.00](team-property-trends-across-hackathon-events.md) — related
+- [Students' ratings of team goal clarity rose between the first and second hackathon events, ratings of team process rose then dropped at the third event, and ratings of team participation dropped then rose, with all of these remaining at or above 4.00](team-property-trends-across-hackathon-events.md) — related
 - [All teams rated the feedback intervention above average, and students preferred real-time online feedback sessions over written feedback](feedback-intervention-online-sessions-preferred.md) — related

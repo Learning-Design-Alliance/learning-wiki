@@ -45,7 +45,6 @@ Primary outcome of a randomized, controlled, assessor-blinded trial at a Thai me
 
 
 ## Related Claims
-- [WBVE and F2F groups had comparable pretest knowledge scores (mean difference –0.17, P=.70), confirming baseline equivalence](wbve-f2f-comparable-pretest-knowledge.md) — related
 - [Overall course satisfaction was significantly higher in the F2F group than in the WBVE group (mean difference 0.42, P=.01)](f2f-higher-overall-satisfaction-wbve.md) — related
 - [F2F delivery rated significantly higher on interaction-related satisfaction items: encouraging class discussion and inviting the sharing of ideas](f2f-higher-discussion-and-idea-sharing-satisfaction.md) — related
 - [F2F delivery rated significantly higher on clear explanations, well-prepared materials, teaching methods, content coverage, and other satisfaction items](f2f-higher-explanations-materials-teaching-methods-satisfaction.md) — related

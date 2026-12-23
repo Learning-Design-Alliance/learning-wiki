@@ -45,8 +45,8 @@ Multivariate stepwise linear regression of Berlin Questionnaire score (N=107) in
 
 
 ## Related Claims
-- [Team-based learning and group discussions produced equivalent Berlin Questionnaire scores for critical appraisal in preclinical medical students, with no significant difference between the two formats](tbl-equivalent-to-group-discussions-critical-appraisal.md) — related
+- [Preclinical medical students randomised to team-based learning or group discussions for critical appraisal did not differ significantly on the Berlin Questionnaire (80.4 vs 80.1); equivalence was not tested](tbl-equivalent-to-group-discussions-critical-appraisal.md) — related
 - [First-year medical students completing an 8-week critical appraisal worksheet intervention showed an average 4% improvement in Berlin questionnaire correct answers](caw-pbl-4-percent-berlin-improvement.md) — related
 - [Among students scoring at or below the 50th percentile on the pretest, number of correct answers rose by an average of 12% from pre-test to post-test in one uncontrolled pre-post study, with greatest gains among those most deficient in critical appraisal](caw-lowest-half-12-percent-gain.md) — related
-- [A longitudinal multifaceted EBM curriculum for medical students significantly increased Berlin questionnaire and Fresno test knowledge scores over two and three years](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
+- [Medical students' Berlin questionnaire and Fresno test scores rose significantly over two and three years of a longitudinal multifaceted EBM curriculum](west-longitudinal-ebm-curriculum-knowledge-gains.md) — related
 - [Blended learning is no more effective than didactic learning at increasing medical students' EBM competency as measured by the Berlin Questionnaire](bl-vs-dl-no-competency-difference-berlin.md) — related

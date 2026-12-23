@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learning factoring from examples and by doing produced understanding rather than rote memorization of rules
-description: Learning factoring from examples and by doing produced understanding rather than rote memorization of rules
+title: "Think-aloud protocols suggested that students who learned factoring from examples or by doing understood the rules rather than memorizing them by rote"
+description: "Think-aloud protocols suggested that students who learned factoring from examples or by doing understood the rules rather than memorizing them by rote"
 id: example-learning-yields-understanding-not-rote-factoring-rules
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Learning factoring from examples and by doing produced understanding rather than rote memorization of rules
+# Think-aloud protocols suggested that students who learned factoring from examples or by doing understood the rules rather than memorizing them by rote
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`

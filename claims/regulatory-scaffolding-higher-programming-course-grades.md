@@ -46,4 +46,4 @@ Single-blind randomized controlled trial (n = 71) over ten weeks in an online in
 
 ## Related Claims
 - [Only students receiving SSRL and co-regulation support achieved superior performance in collaborative programming activities](ssrl-support-collaborative-activity-performance.md) — related
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](regulatory-support-no-increase-srl-aptitude.md) — related
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related

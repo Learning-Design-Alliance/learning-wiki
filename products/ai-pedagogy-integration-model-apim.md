@@ -13,7 +13,7 @@ generated:
 # AI-Pedagogy Integration Model (APIM)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A four-phase Assessment, Policy Development, Implementation, and Monitoring framework proposed to guide ethical, pedagogically aligned AI adoption and accountability in higher education.
@@ -22,7 +22,6 @@ A four-phase Assessment, Policy Development, Implementation, and Monitoring fram
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](../claims/institutional-ai-adoption-alignment-apim.md) [+W]
 
 ## Related Products and Programmes
 -

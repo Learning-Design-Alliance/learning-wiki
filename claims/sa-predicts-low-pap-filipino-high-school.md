@@ -45,9 +45,6 @@ Multiple linear regression analysis (Table 4) predicting low PAP from personal p
 
 
 ## Related Claims
-- Father's education and smartphone addiction are significant predictors of both low and average perceived academic performance — a broader claim this one bears on
-- Personal profiles, family environment, smartphone use patterns, and SA differ significantly across low, average, and high PAP groups — related
 - [Higher smartphone use duration and frequency are associated with better perceived academic performance in this sample](high-smartphone-use-associated-high-pap.md) — related
-- Nomophobia and smartphone addiction are highly prevalent among Filipino high school students — related
 - [Grade, only-child status, high-school class-official experience, alexithymia and mobile phone addiction are significant independent predictors of self-directed learning in multiple regression](regression-predictors-of-sdl-nursing-undergraduates.md) — related
 - [Gender is a significant predictor of low, average, and high perceived academic performance](gender-predicts-all-pap-levels.md) — related

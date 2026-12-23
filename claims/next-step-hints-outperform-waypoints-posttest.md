@@ -37,12 +37,12 @@ Christa Cody, Mehak Maniktala, Nicholas Lytle, Min Chi, Tiffany Barnes. (2021). 
 
 `q3 · i?` · `causal · r2`
 
-ANCOVA analysis (controlling for pretest) of 114 students in the Deep Thought tutor study found the Next-Step group significantly outperformed the Waypoint group on posttest Total Steps and Accuracy; "The WP group had 28 more total steps and had a 5% lower accuracy" on the posttest.
+ANCOVA analysis (controlling for pretest) of 114 students in the Deep Thought tutor study found the Next-Step group significantly outperformed the Waypoint group on posttest Total Steps and Accuracy; "The WP group had 28 more total steps and had a 5% lower accuracy" on the posttest. The accuracy result is uncertain: the printed F(2, 111) = 2.38 corresponds to p of about .10, not the printed .05.
 
 > "More importantly, on the posttest, the NS group signiﬁcantly outper- formed the Waypoint group on Total Steps ( F (2, 111) = 3 .73, p = 0.02) and Accuracy ( F (2, 111) = 2 .38, p = 0 .05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: posttest accuracy F(2, 111) = 2.38 gives p of about .10, not the printed .05, and a two-group contrast should have 1 numerator degree of freedom, not 2.
 
 ## Related Claims
 - [Next-Step hints outperform Waypoint hints during training on time, steps, accuracy, and score](next-step-hints-outperform-waypoints-training.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches
-description: Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches
+title: "Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches"
+description: "Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches"
 id: transversal-competences-covariate-favors-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Only previous transversal competences influenced pre-to-post changes, favoring students with greater awareness of digitally supported tools and bibliographic searches
+# Only self-rated previous transversal competences were related to the pre-to-post changes, in favor of students reporting greater awareness of digitally supported tools and bibliographic searches
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

@@ -45,7 +45,7 @@ Agent-based educational science (AES) is a research agenda in which educational 
 - Ahana Biswas. (2026). Modeling AI Overreliance as a Complex Adaptive System. arXiv. https://arxiv.org/abs/2608.19616
 - Jianxiao Jiang, Yu Zhang. (2025). Student Development Agent: Risk-free Simulation for Evaluating AIED Innovations. Preprint. https://arxiv.org/abs/2510.09183
 <!-- merged 2026-10-17 from research-methods/student-development-agents ("Student Development Agents"), thin research-method page folded into the method it is a variant of (maintainer, 2026-10-17): its body as it stood. Its bullets this page lacked were added above.
-- Velásquez-Rojas, F., & Laguna, M. F. (2019). The knowledge acquisition process from a complex system perspective: observations and models. https://scholar.google.com/scholar?q=%22The+knowledge+acquisition+process+from+a+complex+system+perspective%22
+- Velásquez-Rojas, F., & Laguna, M. F. (2019). The knowledge acquisition process from a complex system perspective: observations and models. [doi:10.48550/arXiv.2103.06926](https://doi.org/10.48550/arXiv.2103.06926)
 
 # Student Development Agents
 

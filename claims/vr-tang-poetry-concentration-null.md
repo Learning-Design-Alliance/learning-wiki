@@ -46,7 +46,6 @@ ANCOVA on a 10-item concentration questionnaire in the six-week quasi-experiment
 
 
 ## Related Claims
-- [VR-supported Tang poetry instruction produced significantly higher sixth-grade achievement than traditional instruction, with a small effect (partial η² = 0.04)](vr-tang-poetry-achievement-gain.md) — related
-- [VR-supported Tang poetry instruction produced significantly higher student engagement than traditional instruction, with a large effect (partial η² = 0.19)](vr-tang-poetry-engagement-gain.md) — related
-- [The relationship between pre-test and post-test concentration differed across the VR and control groups (significant Group × Pre-test interaction)](vr-concentration-group-pretest-interaction.md) — related
+- [Sixth graders in VR-supported Tang poetry classes scored higher on an adjusted achievement post-test than traditionally taught classes, a small difference (partial η² = 0.04) in a non-randomised comparison](vr-tang-poetry-achievement-gain.md) — related
+- [Sixth graders in VR-supported Tang poetry classes reported higher engagement than traditionally taught classes, a large difference (partial η² = 0.19) in a non-randomised comparison](vr-tang-poetry-engagement-gain.md) — related
 - [Adjusted between-group difference in learning motivation is not statistically significant between immersive 180° VR video and 2D video instruction](vr-180-video-motivation-no-between-group-difference.md) — related

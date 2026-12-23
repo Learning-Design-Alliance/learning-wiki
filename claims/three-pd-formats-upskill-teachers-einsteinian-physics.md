@@ -65,7 +65,6 @@ Interview study with selected primary teachers who implemented Einstein-First mo
 
 ## Related Claims
 - [The online micro-credential course produced high self-assessed confidence to run Einstein-First activities and modules among its five respondents](mc2-online-course-high-confidence.md) — a narrower finding that bears on this claim
-- One-day PD workshops produced uniformly positive reactions and high self-assessed learning and confidence among 22 teachers with little prior Einsteinian physics knowledge — a narrower finding that bears on this claim
 - [Upskilling teachers through the same physical models and activity-based learning used with students was more effective than approaches relying on documents or videos alone](physical-models-pd-more-effective-than-documents-videos.md) — related
 - [Self-assessment via questionnaires gave a consistent measure of PD effectiveness across three different questionnaire formats](self-assessment-questionnaires-consistent-pd-measure.md) — related
 - [Teachers exposed to a professional development workshop overwhelmingly supported early teaching of Einsteinian physics (94%), with most (88%) requesting extra training](pdw-teachers-support-with-training-need.md) — related

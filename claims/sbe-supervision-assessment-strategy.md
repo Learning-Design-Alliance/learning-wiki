@@ -64,7 +64,6 @@ A clinical instructor in the interview data explained that students who grasp de
 
 
 ## Related Claims
-- Students perceive that frequent use of SBE would sharpen lecturers' and clinical instructors' own clinical skills and knowledge — related
 - [Nursing students report ineffective and inconsistent feedback in clinical practice due to overcrowded groups and limited instructor availability](students-report-ineffective-clinical-feedback-nanda.md) — related
 - [Limited instructor feedback and inadequate clinical supervision were associated with clinical skill anxiety](feedback-and-supervision-associated-with-csa.md) — related
 - [Instructor supervision during procedures is associated with higher clinical practice competency (AOR = 2.97)](instructor-following-procedure-associated-competency-ethiopia.md) — related

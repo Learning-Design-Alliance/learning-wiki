@@ -39,7 +39,7 @@ A set of example-tracing tutors for fractions learning created with the Cognitiv
 ### Claims
 
 - [Interleaving multiple graphical representations of fractions gave a qualified advantage over blocked practice, mainly on delayed conceptual transfer and for low-prior-knowledge students](../claims/interleaved-representations-better-learning.md) [~W]
-- [CTAT-built example-tracing tutors have been shown to be effective in helping students learn in real educational settings, often with large pre/post effect sizes.](../claims/example-tracing-tutors-effective-real-settings-large-effect-sizes.md) [+W]
+- [Students using CTAT-built example-tracing tutors in real educational settings often show large pretest-to-posttest gains](../claims/example-tracing-tutors-effective-real-settings-large-effect-sizes.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -17,7 +17,7 @@ sources:
 # Organise gamified sessions as ten discipline-specific activities in three categories with embedded peer discussion
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The intervention replaced conventional board explanations with "ten discipline-specific gamified activities specifically designed for Agricultural Engineering education", organised into educational escape rooms and time-attack challenges, forensic engineering role-playing and real-case investigations, and competitive high-speed problem-solving contests. Each activity included a structured peer discussion phase before individual response submission through Wooclap, following Peer Instruction principles. The design mapped each activity to an engineering competency, learning objective, and gamification mechanism.
@@ -43,8 +43,7 @@ The intervention replaced conventional board explanations with "ten discipline-s
 - [Perceived social interaction gains differed by course, with Agricultural Structures II reporting 4.80 and Machine Elements 2.80](../claims/course-difference-perceived-interaction.md) [+W]
 - [One-month delayed assessments showed statistically significant retention of performance gains, with large effect sizes (d = 1.42 and d = 1.20)](../claims/gamified-srs-medium-term-retention.md) [+W]
 - [Wooclap-supported gamified active learning was associated with statistically significant short-term performance gains in three of four comparisons, with medium-to-large effect sizes](../claims/gamified-srs-short-term-performance-gains.md) [+W]
-- [One short-term single-group pre-post study showed a small, non-significant rise in academic-performance scores (d = 0.18)](../claims/non-significant-comparison-two.md) [-W]
-- [Students reported high technological usability, engagement, knowledge retention, and reduced calculation-related stress after the intervention](../claims/perceived-usability-engagement-stress-reduction.md) [+W]
+- [One of four short-term comparisons after Wooclap-supported gamified sessions showed only a small, non-significant rise in scores (d = 0.18)](../claims/non-significant-comparison-two.md) [-W]
 
 ## Related Strategies
 

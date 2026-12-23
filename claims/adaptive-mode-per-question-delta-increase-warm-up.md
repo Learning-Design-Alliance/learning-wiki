@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In one group with no comparison group, mean per-question learning delta in the adaptive mode rose progressively across the session, from Δ = 3.16 on Q1 to Δ = 19.97 on Q9
-description: In one group with no comparison group, mean per-question learning delta in the adaptive mode rose progressively across the session, from Δ = 3.16 on Q1 to Δ = 19.97 on Q9
+title: "In the EEG-adaptive mode, mean learning gain per question rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors read as a warm-up effect of an unfamiliar system"
+description: "In the EEG-adaptive mode, mean learning gain per question rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors read as a warm-up effect of an unfamiliar system"
 id: adaptive-mode-per-question-delta-increase-warm-up
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# In one group with no comparison group, mean per-question learning delta in the adaptive mode rose progressively across the session, from Δ = 3.16 on Q1 to Δ = 19.97 on Q9
+# In the EEG-adaptive mode, mean learning gain per question rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors read as a warm-up effect of an unfamiliar system
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the adaptive condition, mean per-question learning delta rose progressively across the session, from Δ = 3.16 on Q1 to Δ = 19.97 on Q9. [→ Alexandre Clin Deffarges 2026](#alexandre-clin-deffarges-2026)
+`q2 i?` In the adaptive condition, mean per-question learning delta rose from Δ = 3.16 on Q1 to Δ = 19.97 on Q9, which the authors attribute to participants having had no practice with the EEG feedback beforehand; each question covered a different topic and no test of the trend is reported. [→ Alexandre Clin Deffarges 2026](#alexandre-clin-deffarges-2026)
 
 ## Evidence
 

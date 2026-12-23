@@ -46,5 +46,4 @@ Self-reported awareness changes from the qualitative interviews with 15 experime
 
 ## Related Claims
 
-- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related
 - [Students reported that news about people in difficulty — especially a poor Turkish child sending 1 lira to Pakistan after the earthquake — attracted the most attention in the unit](student-attention-elements-global-education-unit.md) — related

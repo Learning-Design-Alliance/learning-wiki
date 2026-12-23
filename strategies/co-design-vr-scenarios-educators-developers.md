@@ -41,7 +41,7 @@ The review recommends close collaboration between nurse educators and technology
 
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](../claims/vr-communication-training-challenges-realism-urgency-language.md) [+W]
 - [Nursing students express needs for optimized VS technology and cases: more diverse scenarios, greater realism, multilingual support, flexible training content, and culturally contextualized cases](../claims/vs-student-needs-optimization.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 - [The most frequently reported challenge of virtual simulation teaching is its lack of realism, alongside operational complexity, English-language demands, cultural mismatch, and adverse physical reactions](../claims/vs-challenges-realism-and-usability.md) [+W]
 
 ## Related Strategies

@@ -42,12 +42,9 @@ Pearson correlation analysis across the two teaching groups in the randomized co
 > "the online score of students was significantly correlated with the final exam scores in the flipped classroom (r = 0.3945, P < 0.01, Fig. 1B), but not in the traditional teaching class (r = 0.1522, P = 0.2119, Fig. 1A)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 significance marks do not fit its means and SEMs: subjective score 42.67 (0.75) vs 40.74 (0.78) gives t = 1.78, p of about 0.08 (printed P < 0.05); objective score gives p of about 0.014 (printed P < 0.01).
 
 ## Related Claims
 - [Classroom performance scores correlated with final scores in the RFPETM group (R2 = 0.6823, P < .01) but not in the TPETM group](classroom-performance-final-score-correlation-rfpetm-only.md) — related
 - [Students' online activity score on the mobile app showed a weak but significantly positive correlation with their final examination score](online-score-weak-positive-correlation-final-exam.md) — related
 - [Formative scores correlated weakly positively with summative scores (r = 0.29, p < 0.01)](formative-summative-weak-correlation.md) — related
-- In the flipped group after the experiment, critical thinking correlated with final class grades — related
-- In the flipped group after the experiment, perception of learning correlated with final survey scores and final grades — related
-- Teamwork correlated with grades in the flipped group before the experiment but not after, and never converged in canonical analysis — related

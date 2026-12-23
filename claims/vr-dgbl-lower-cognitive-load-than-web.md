@@ -61,10 +61,10 @@ Same t-test analysis on the mental-load dimension of the cognitive load question
 > "On the mental-load dimension, the VR group likewise outperformed the PC group, t = 3.67, p < 0.01, implying that VR imposed a lighter affective and stress burden during learning."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics cannot be right: the knowledge ANCOVA prints sums of squares (58.80 group, 146.48 error) larger than the total variation its own post-test means and SDs allow (about 91), and the cognitive-load t values (2.82, 3.67) do not follow from the printed means and SDs (about 4.9 and 6.3).
 
 ## Related Claims
-- [VR game-based learning significantly improved elementary students' environmental knowledge relative to Web-based learning](vr-dgbl-improves-environmental-knowledge.md) — related
+- [VR game-based learning raised elementary students' scores on an environmental-knowledge scale with self-report items relative to Web-based learning](vr-dgbl-improves-environmental-knowledge.md) — related
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related
 - [MetaRoundWorm reduced subjective mental, temporal and frustration workload relative to interactive slides](vr-condition-lower-mental-temporal-frustration-workload.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related

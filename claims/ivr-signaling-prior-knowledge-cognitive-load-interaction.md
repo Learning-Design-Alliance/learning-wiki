@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)
-description: In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise...
+title: "In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher"
+description: "In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher"
 id: ivr-signaling-prior-knowledge-cognitive-load-interaction
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-22
 sources:
   - id: han-j-2023
     title: Han J 2023
@@ -19,11 +18,11 @@ sources:
     rigour: 1
 ---
 
-# In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)
+# In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
-> **Currency** · newest study 2023 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i3` The signaling × prior knowledge interaction on cognitive load in an IVR laboratory is significant and large (η² = 0.765), with signaling lowering cognitive load for low-prior-knowledge learners and raising it for high-prior-knowledge learners. [→ Han J 2023](#han-j-2023)
@@ -36,7 +35,7 @@ Han J, Liu G and Zheng Q (2023) Prior knowledge as a moderator between signaling
 
 `q3 · i3` · `causal · r1`
 
-A 2×2 between-subjects ANOVA with 40 undergraduates (10 per cell) learning a low-carbon steel tensile experiment in an IVR laboratory. The interaction on cognitive load was significant and large: "F(3, 34) = 117.388, p = 0.000, η2 = 0.765". Descriptively, signaling condition low-PK learners showed lower load (M = 3.067) than no-signal low-PK learners (M = 5.383).
+A 2×2 between-subjects ANOVA with 40 undergraduates (10 per cell) learning a low-carbon steel tensile experiment in an IVR laboratory. The interaction on cognitive load was significant and large: "F(3, 34) = 117.388, p = 0.000, η2 = 0.765". Descriptively, signaling condition low-PK learners showed lower load (M = 3.067) than no-signal low-PK learners (M = 5.383), and high-PK learners rated their load higher with signals (M = 5.184) than without (M = 3.183). Load was self-rated (NASA-TLX), no simple-effects tests are reported, and the abstract says signaling had no significant effect on the load of high-PK learners.
 
 > "The interaction eﬀect between signaling and learners’ prior knowledge level was signiﬁcant, F(3, 34) = 117.388, p = 0.000, η2 = 0.765, p-value less than 0.05."
 

@@ -84,7 +84,7 @@ The authors state perceived knowledge retention (Kahoot 89.2% yes vs paper 60.6%
 
 ## Related Claims
 - [Kahoot-based formative assessment showed nominally significant exploratory reductions in state anxiety and total CSI scores versus paper-based quizzes](kahoot-exploratory-state-anxiety-csi.md) — related
-- [Flipped classroom instruction produced higher instructional material motivation scores than traditional instruction](flipped-classroom-higher-motivation-imms.md) — related
+- [Students in a flipped classroom group rated their instructional material motivation higher than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-motivation-imms.md) — related
 - [The hybrid group reported higher motivation toward instructional materials than the conventional group, while the digital-only group did not](hybrid-model-higher-imms-motivation-than-conventional.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
 - [Motivation toward instructional materials increased significantly within all three delivery-mode groups after instruction](within-group-imms-increases-all-three-groups.md) — related

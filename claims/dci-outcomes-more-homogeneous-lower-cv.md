@@ -44,6 +44,6 @@ Descriptive comparison of post-test distributions from Table 4 and Raincloud plo
 
 
 ## Related Claims
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — possibly the same claim (merge candidate)
-- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](dci-model-improves-esp-posttest-scores.md) — related
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — possibly the same claim (merge candidate)
+- [An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)](dci-model-improves-esp-posttest-scores.md) — related
 - [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — related

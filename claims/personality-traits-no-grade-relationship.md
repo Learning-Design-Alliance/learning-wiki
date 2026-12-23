@@ -68,7 +68,6 @@ In the second (N=80) and third (N=46) studies, correlations between all Big Five
 - [Personality Traits](../learner-variables/personality-traits.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Conscientiousness and openness to experience related to Twitter activity only in the third study; no relationships appeared in the first two studies — related
 - [All five Big Five personality traits significantly predict academic achievement among medical master's students](big-five-traits-predict-achievement-medical-postgraduates.md) — reports the opposite
 - [Of the Big Five personality traits, only conscientiousness (r = .22) and openness (r = .13) correlate appreciably with mathematics achievement](big-five-traits-correlate-weakly-with-math-achievement.md) — related
 - [For agreeableness, the language–STEM difference in achievement correlations is significant only for test scores, yielding a significant domain × measure interaction](agreeableness-domain-measure-interaction.md) — related

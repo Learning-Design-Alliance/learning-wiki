@@ -56,7 +56,6 @@ The authors are explicit that the co-variation between student-resource invocati
 - [Anonymous real-time sharing of student responses mitigates evaluation apprehension while preserving individual accountability (authors' account)](anonymity-mitigates-evaluation-apprehension.md) — related
 - [Dialogic teacher support cultivates all four aspects of statistical modeling practice over a multi-week unit](dialogic-teacher-support-cultivates-statistical-modeling-practice.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
-- Outdoor learning activities with Elders increased participation among children who rarely spoke or answered questions in class — related
 - [Translanguaging practices briefly afforded multilingual participation, but this positioning did not endure across the unit](translanguaging-afforded-participation-not-enduring.md) — related
 - [The IRE classroom discourse structure constrains students' everyday mathematical register, conjectures, and participation of lower socioeconomic groups](ire-structure-constrains-math-participation.md) — a narrower finding that bears on this claim
 - [Small-group interaction generates and retains resources across all three planes](small-group-interaction-generates-shared-resources.md) — related
@@ -65,7 +64,6 @@ The authors are explicit that the co-variation between student-resource invocati
 - [Task-level and process-level prompts in support software mediate and alter students' group argumentation discourse practice and potentially their individual argumentation style](task-process-prompts-alter-argumentation-style.md) — related
 - [Pupils taught with prior knowledge questions showed greater involvement and participation in lessons](prior-knowledge-questions-increase-engagement.md) — a narrower finding that bears on this claim
 - [Prior research indicates argumentative scripts improve argumentation skill development but not participation and interactivity](argumentative-scripts-improve-skills-not-participation.md) — related
-- Only a third of observed teachers showed an alternative construction of the learning process with a creative approach — related
 - [Co-construction of answers was common in team discourse, particularly in response to higher-level questions](co-construction-common-with-higher-level-questions.md) — related
 - [Students show greater interest in participating when the teacher demonstrates care for their needs, hopes and dreams](teacher-care-participation-interest.md) — related
 - [Off-topic peer conversation was rare: only 3 of 72 recorded conversations contained no meaningful science content](off-topic-conversations-rare-in-middle-school-clickers.md) — related

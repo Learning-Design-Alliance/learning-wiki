@@ -43,7 +43,7 @@ The detector is "structurally a Latent Response Model" that assesses gaming by f
 ## Key Sources
 - Baker, R.S.J.d. (2006). Is Gaming the System State-or-Trait? Educational Data Mining Through the Multi-Contextual Application of a Validated Behavioral Model. Learning Sciences Research Institute, University of Nottingham. https://educationaldatamining.org
 - Ryan Shaun Baker, Ido Roll, Albert T. Corbett, Kenneth R. Koedinger. (2004). Do Performance Goals Lead Students to Game the System? Carnegie Mellon University. https://www.cmu.edu
-- Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Ido Roll. (2004). Detecting When Students Game The System, Across Tutor Subjects and Classroom Cohorts. https://scholar.google.com
-- Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. https://scholar.google.com/scholar?q=Detecting+Student+Misuse+of+Intelligent+Tutoring+Systems
+- Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger, Ido Roll. (2004). Detecting When Students Game The System, Across Tutor Subjects and Classroom Cohorts. [doi:10.1007/11527886_28](https://doi.org/10.1007/11527886_28)
+- Ryan Shaun Baker, Albert T. Corbett, Kenneth R. Koedinger. (2004). Detecting Student Misuse of Intelligent Tutoring Systems. [doi:10.1007/978-3-540-30139-4_50](https://doi.org/10.1007/978-3-540-30139-4_50)
 - Ryan S.J.d. Baker, Albert T. Corbett, Ido Roll, Kenneth R. Koedinger. (2007). Developing a Generalizable Detector of When Students Game the System. https://doi.org/10.1007/978-3-540-73079-6_15
 - Ryan S.J.d. Baker. (2007). Modeling and Understanding Students' Off-Task Behavior in Intelligent Tutoring Systems. CHI 2007, San Jose, California, USA. https://doi.org/10.1145/1240624.1240968

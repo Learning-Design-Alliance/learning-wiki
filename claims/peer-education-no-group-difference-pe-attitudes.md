@@ -45,10 +45,6 @@ A quasi-experimental study of 120 7th-grade students in two Turkish secondary sc
 
 
 ## Related Claims
-- At post-test, the e-learning experimental group significantly outperformed the control group in attitude toward physics — related
-- ICT-supported teaching improved pupils' attitudes toward ICT but not their attitudes toward social studies — related
-- Standard IX students taught with an interactive multimedia learning package show significantly higher post-test attitude towards mathematics than students taught by the traditional method — related
-- Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test — related
 - [All three instructional groups showed significant pre- to post-class quiz improvements with no statistically significant between-group difference in knowledge gains](equal-quiz-gains-across-srp-teaching-groups.md) — related
 - [Component-level privacy outcomes favor group discussion, with non-significant attitude differences in social privacy and practice differences significant only in physical and social privacy](privacy-component-level-results-mixed.md) — related
 - [SEM significantly outperforms Traditional Teaching in enhancing students' affective attitudes toward physical education in 11 of 13 reviewed studies](sem-outperforms-tt-affective-attitudes.md) — related

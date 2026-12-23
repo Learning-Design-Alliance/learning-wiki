@@ -47,4 +47,3 @@ Fidelity assessment via training attendance (16 teachers from 11 treatment schoo
 
 ## Related Claims
 - [Ongoing technical and pedagogical support plus ample mathematics resources were the two elements teachers identified as key to successful implementation](mathsflip-implementation-support-resources.md) — related
-- Home internet access gaps and pupil independence were key challenges; schools used homework clubs, and an estimated 10–15% of pupils did not do home tasks — related

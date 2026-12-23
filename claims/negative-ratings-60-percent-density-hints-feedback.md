@@ -46,5 +46,4 @@ Graphical analysis (Fig. 5) of feedback ratings across density levels found "a d
 
 ## Related Claims
 - [Students tolerate higher cultural density for semantically contextualised content (descriptions, images), peaking at 40%, than for linguistically modified hints and feedback, peaking at 20%](density-peaks-vary-by-content-type.md) — related
-- Students rate culturally contextualised educational content positively overall, with the 'Liked' category receiving the largest share of ratings — reports the opposite
 - [Student ratings of culturally contextualised content show no statistically significant effects of cultural density level or content type, and no significant interaction](no-significant-density-content-type-effects.md) — related

@@ -61,9 +61,7 @@ This is a single-domain (natural selection), single-population (undergraduates, 
 - [AI-assisted inquiry produced larger decision-making gains than inquiry-only and traditional instruction in secondary climate-change education](ai-assisted-inquiry-largest-decision-making-gains-climate.md) — related
 - [AI-section students showed tool-linked self-efficacy and attenuated metacognitive calibration, with the human-pair contrast group showing larger concept-map gains in cross-links and hierarchy](attenuated-calibration-tool-linked-self-efficacy.md) — related
 - [AI-driven methodologies in chemistry laboratory classes foster deeper understanding of chemical phenomena while raising questions about human intuition and creativity](ai-lab-methodologies-deeper-understanding-questions-intuition.md) — related
-- Openness to material feedback is proposed as the single organizing dimension behind the FRA differences between science and generative models — related
-- [Scaffolding effects varied by education population, with traditional learners significantly outperforming underperforming learners](education-population-moderates-scaffolding-effect.md) — related
-- Models can only be understood with respect to the aims and intentions of a cognitive agent, not solely in terms of representation — related
+- [Scaffolding effects varied by education population, with a significantly larger effect for traditional than for underperforming learners](education-population-moderates-scaffolding-effect.md) — related
 - [Misconceptions decreased over time in all three instructional methods, with no difference between methods](misconceptions-decreased-similarly-all-methods.md)
 - [AI-supported inquiry-based learning significantly improved secondary students' creative mathematical performance compared with traditional instruction](ai-ibi-improves-creative-mathematical-performance.md) — related
 - [The learning cycle is reported as an effective means for learning science concepts and processes](learning-cycle-effective-science-learning.md) — related
@@ -77,9 +75,8 @@ This is a single-domain (natural selection), single-population (undergraduates, 
 - [Argumentation-based teaching produces more frequent clear conceptual comprehension and fewer misconceptions about Functions than traditional teaching](argumentation-improves-conceptual-comprehension-functions.md) — related
 - [Instruction with visual materials rectified more global warming misconceptions than traditional instruction (about 40% versus about 12% success)](visual-materials-rectify-global-warming-misconceptions.md) — related
 - [Under traditional teaching the worst results occurred on tasks requiring specific and non-specific transfer, confirmed by the 2012 FCI](traditional-teaching-worst-on-transfer-tasks.md) — related
-- Analogical instruction reduced students' misconceptions about direct current circuits more than traditional instruction, though not completely — related
 - [Direct scaffolding improves scientific inquiry performance more than indirect scaffolding, especially for students with high prior reasoning skills](direct-scaffolding-outperforms-indirect-inquiry.md) — related
 - [There was no difference between groups in the change in deep learning approach across time](no-difference-deep-approach-change-cbl.md) — related
 - [A structured-inquiry remote telescope evaluation showed highly significant gains in astronomical understanding and reduced alternative conceptions, with perception gains varying dramatically between schools](csurtp-eye-observatory-evaluation-gains.md) — related
 - [Across the whole sample, teacher-guided inquiry instruction on floating and sinking strongly reduced misconceptions and moderately to strongly increased intermediate and scientific conceptions](floating-sinking-instruction-misconception-reduction-gains.md) — related
-- [Mixed models corroborate robust overall growth and a trend-level advantage of roughly 2½ points for the annotation scaffold](lmm-corroborates-annotation-trend-advantage.md) — related
+- [Structured video annotation did not produce a significantly larger gain in analysis competence than text-only reflection, though the estimate favoured it by about 2½ points](lmm-corroborates-annotation-trend-advantage.md) — related

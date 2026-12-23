@@ -50,13 +50,12 @@ Authors' analysis of the interview transcript, describing valuable habits of min
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — related
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
 - [Many students in a sophomore mechanics class incorrectly insert a minus sign in front of the ma term when setting up a scalar net-force equation.](students-incorrect-minus-sign-ma-term-scalar-equation.md) — related
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [Pat's explanation of the velocity equation evidenced the Base + Change symbolic form, connecting the whole equation to an intuitive conceptual schema](pat-base-change-symbolic-form.md) — related
 - [SQILab students can recognize limitations of the small-angle model when their precise measurements conflict with class expectations](sqilab-students-recognize-model-limitations.md) — related
 - [Students showed strong and accurate physical intuitions for extreme or special cases across multiple physics problems](strong-accurate-intuitions-extreme-cases.md) — related
 - [Students struggled to match correct physical intuition to equations in the springs-in-series problem despite extreme case reasoning](springs-series-intuition-equation-mismatch.md) — related
 - [Both case-study students distinguished sign meanings and had sound algebra, so their struggles stemmed from the physical meaning embodied in signs rather than missing mathematical tools](struggles-not-from-missing-math-tools.md) — related
 - [Students self-reported increased conceptual understanding of the physical systems they modeled, including mechanisms, vector-field intuition, and physically reasonable magnitudes](self-reported-conceptual-gains-from-essays.md) — related
-- [Tasks that together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — related
+- [A theoretical argument holds that tasks which together cue real-world contexts, mechanistic explanation, multiple representations, and physical interpretation of mathematics increase the likelihood of student sensemaking in physics](task-features-increase-likelihood-sensemaking-physics.md) — related
 - [Students choose incorrect symbolic representations of the temperature gradient by including temporal rate of change](apos-gradient-symbolic-temporal-error.md) — related
 - [Students can productively engage in seeking coherence between formal mathematics and conceptual reasoning](students-engage-coherence-seeking.md) — related

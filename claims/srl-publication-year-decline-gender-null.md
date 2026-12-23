@@ -41,7 +41,7 @@ Meta-regression on publication year and proportion of female across the 1998–2
 > "From 1998 to 2016, the eﬀect size of SRL gradually declined [Slope = −0.020, Qmodel(1) = 147.470, p < 0.001. See Figure 2]. The moderating eﬀect of the proportion of female was not found [SlopeFisherZ = 0.001, Qmodel(1) = 0.273, p = 0.601; Sloped = 0.001, Qmodel(1) = 49.642, p < 0.001]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pooled effect is 0.435 in the text but 0.365 with a CI of 0.392–0.401 in Table 2, which excludes its own estimate; the table row is misprinted.
 
 ## Related Claims
 - [Mean age and proportion of female students do not significantly moderate anxiety prevalence across studies, and no publication bias is detected](anxiety-prevalence-moderators-meta-regression-null.md) — related

@@ -53,4 +53,4 @@ A lesson/lab pattern in which students draw graphite conductive traces on standa
 -
 
 ## Key Sources
-- Pablo Bastante and Andres Castellanos-Gomez. (2021). Pencil and Paper Electronics: An Accessible Approach to Teaching Basic Physics Concepts. https://www.google.com/search?q=Pencil+and+Paper+Electronics+An+Accessible+Approach+to+Teaching+Basic+Physics+Concepts
+- Pablo Bastante and Andres Castellanos-Gomez. (2021). Pencil and Paper Electronics: An Accessible Approach to Teaching Basic Physics Concepts. [doi:10.48550/arxiv.2405.07646](https://doi.org/10.48550/arxiv.2405.07646)

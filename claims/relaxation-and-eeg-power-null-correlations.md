@@ -66,7 +66,5 @@ Secondary analysis of the same classroom dataset using normalized EEG power in f
 
 ## Related Claims
 - [Inter-brain attention coupling to class-average attention dynamics during lectures is positively correlated with primary school students' academic performance](inter-brain-attention-coupling-correlates-academic-performance.md) — related
-- Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands — related
 - [Single-brain EEG features (relative frequency-band power) do not correlate significantly with disciplinary final exam scores](single-brain-power-null-correlation.md) — a narrower finding that bears on this claim
-- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
 - [Static same-wave student-teacher inter-brain coupling is negatively associated with concurrent math performance](static-coupling-negative-math-association.md) — related

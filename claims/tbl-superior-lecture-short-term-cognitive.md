@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Across 17 of 23 reviews, evidence consistently supported TBL's superiority over lecture in enhancing students' cognitive performance in theoretical exams. [→ Alizadeh Maryam 2024](#alizadeh-maryam-2024)
+`q2 i?` Of the 23 reviews, 17 reported cognitive outcomes and 13 of those compared TBL with lecture; these consistently found better performance in theoretical exams under TBL. [→ Alizadeh Maryam 2024](#alizadeh-maryam-2024)
 
 ## Evidence
 
@@ -45,7 +45,7 @@ Umbrella review synthesis of 23 reviews: 17 reported cognitive outcomes, 13 of w
 
 
 ## Related Claims
-- [TBL in medical ethics education improves knowledge retention compared to lectures](tbl-improves-ethics-knowledge-retention.md) — related
+- [In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly](tbl-improves-ethics-knowledge-retention.md) — related
 - [In Chinese neurology training, CBL, PBL, TBL, FCM and EBM each significantly improve theoretical exam scores compared with lecture-based learning](nma-modern-methods-beat-lbl-theoretical-neurology.md) — a broader claim this one bears on
 - [TBL shows favorable outcomes for clinical performance, skills and learner engagement](tbl-performance-engagement-favorable.md) — related
 - [Two controlled studies found significantly higher examination scores and satisfaction in TBL groups compared with traditional lecture-based instruction](tbl-exam-scores-higher-than-lecture-two-studies.md) — a narrower finding that bears on this claim

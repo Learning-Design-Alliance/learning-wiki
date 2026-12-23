@@ -71,7 +71,7 @@ Sanders, M. R., Markie-Dadds, C., Tully, L. A., & Bor, W. (2000). The triple P-p
 | [Kaminski et al. 2008](https://doi.org/10.1007/s10802-007-9201-9) | q4 · quant-synthesis · r? | i? | this claim |
 | [Sanders et al. 2000](https://doi.org/10.1037/0022-006x.68.4.624) | q3 · causal · r? | i? | this claim |
 | Carmouche 2018 | q2 · review · r2 | i? | [Supervisory teacher coaching shows mixed effects, with six of sixteen reviewed studies rep](supervisory-coaching-mixed-teacher-student-outcomes.md) (qualifies) |
-| Tingey 2023 | q2 · design · r2 | i? | [Training SRAE facilitators significantly increased their self-reported knowledge of self-r](srae-co-regulation-training-increases-self-regulation-knowledge.md) (qualifies) |
+| Tingey 2023 | q2 · design · r2 | i? | [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) (qualifies) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -91,7 +91,6 @@ Sanders, M. R., Markie-Dadds, C., Tully, L. A., & Bor, W. (2000). The triple P-p
 - [Cognitive apprenticeship](../theories/cognitive-apprenticeship.md) — the modeling–coaching–fading sequence describes exactly how coached parent training scaffolds complex interaction skills.
 - [Expertise reversal effect](../theories/expertise-reversal-effect.md) — instructional support that helps novice parents can become inefficient for those who already possess the component skills.
 - [Feedback improves learning](../elements/feedback.md) — feedback at the point of performance is the ingredient information-only formats structurally lack.
-- Coaching components are inconsistently reported: face-to-face feedback appeared in 94% of studies but coaching fidelity was collected in only 50% — related
 - [Dialogic Reading Improves Expressive Language](dialogic-reading-improves-language-outcomes.md) — related
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — related
 - [Research on value education in India reports that lecturing on values does not transact values effectively to children](lecturing-on-values-does-not-transact-values-effectively.md) — related
@@ -114,8 +113,6 @@ Sanders, M. R., Markie-Dadds, C., Tully, L. A., & Bor, W. (2000). The triple P-p
 - [Training combining educational and practical elements improves more delivery-quality outcomes (52%) than education-only training (23%)](combined-educational-practical-training-more-effective-than-education-only.md) — a narrower finding that bears on this claim
 - [Students who voluntarily requested coaching possessed more academic risk factors than the comparison group on all three baseline surveys](coaching-self-selectors-higher-academic-risk.md) — related
 - [PFS was implemented with high coach and teacher fidelity and child compliance, but parent compliance was low](pfs-implementation-fidelity-high-parent-compliance-low.md) — related
-- Intervention parents were more likely than control parents to ask their child about revising for upcoming tests — related
-- Learning was observed even when teachers engaged in the training alone without mentoring or feedback — related
 - [Training combining five or six evidence-based adult learning characteristics produces the largest effects on assistive technology use and child benefits](adult-learning-characteristics-assistive-technology-training.md) — related
 - [JASPER parent coaching produces significantly greater increases in parent-child joint engagement than a psychoeducational parent intervention, with a large effect maintained at follow-up](jasper-joint-engagement-large-effect-maintained.md) — a narrower finding that bears on this claim
 - [Adapted BPT delivery models (STEPP, COACHES, single-session, telephone-based) engage underserved families while maintaining treatment gains](bpt-adaptations-engage-underserved-families.md) — related

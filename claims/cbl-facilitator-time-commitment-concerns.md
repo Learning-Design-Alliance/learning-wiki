@@ -51,7 +51,6 @@ IPA interview theme on workload: each case required four 90-minute sessions tota
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Teachers viewed the flipped classroom favourably overall but raised workload and student-preparation concerns, with experienced flipped teachers more receptive](fc-teacher-perception-workload-resistance.md) — related
-- Students felt overwhelmed by the course workload and found contact time with lecturers inadequate — related
 - [Resistance from specific stakeholders who believed traditional teaching superior to flipped teaching emerged despite preparation](stakeholder-resistance-flipped-teaching.md) — related
 - [Lack of fixed time constraints and pressure was an important reason some students discontinued the online ECG course prematurely](lack-of-time-pressure-online-course-discontinuation.md) — related
 - [The authors attribute students' strong preference for expert facilitators to lack of prior cultural exposure to active-learning pedagogies](lack-of-pbl-exposure-shapes-facilitator-expertise-perceptions.md) — related

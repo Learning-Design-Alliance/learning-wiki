@@ -52,4 +52,3 @@ Cross-sectional demographic comparison (Table 2) using Wilcoxon rank-sum tests. 
 ## Related Claims
 - [Applicants offered admission and matriculants showed lower explicit anti-Indigenous bias than unsuccessful applicants, with matriculants also showing no median implicit preference](admitted-applicants-lower-anti-indigenous-bias-than-unsuccessful.md) — related
 - [Medical school applicants report warm feelings toward Indigenous people, no explicit preference for white or Indigenous people, and a mild implicit preference for European faces](medical-applicants-low-explicit-anti-indigenous-bias-mild-implicit-preference.md) — related
-- Undergraduate math students showed greater explicit and implicit anti-Indigenous bias than medical school applicants — related

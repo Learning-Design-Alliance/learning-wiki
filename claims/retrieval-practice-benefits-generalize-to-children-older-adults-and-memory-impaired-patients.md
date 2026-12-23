@@ -100,6 +100,7 @@ The chapter reports that "Several recent studies have shown promising results us
 > "Several recent studies have shown promising results using retrieval practice as a memory remediation technique. This work has been done with patients with multiple sclerosis (Sumowski et al., 2010a ; Sumowski et al., 2013 ), traumatic brain injuries ( Pastotter et al., 2013 ; Sumowski et al., 2010b ), and dementia of the Alzheimer ’s type ( Balota et al., 2006 )."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Learner Variables
 - [Age and Developmental Stage](../learner-variables/age-and-developmental-stage.md) — moderator: an instructional effect differs with it

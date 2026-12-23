@@ -46,5 +46,4 @@ Descriptive comparison of language-level distribution (based on GPA bands) befor
 
 ## Related Claims
 - [Students taught using multiple intelligences scored 89% on the language test versus 44% for the traditional memorization group](mi-instruction-higher-language-test-scores.md) — related
-- Traditional teaching strategies dominated the classroom (87%) with no multiple intelligences activities before the intervention — related
 - [Multiple-choice reading test scores failed to significantly improve at all proficiency levels after the intervention](reading-test-no-significant-improvement.md) — related

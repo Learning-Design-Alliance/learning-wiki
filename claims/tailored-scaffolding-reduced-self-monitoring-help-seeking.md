@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: weak
 newest_evidence: 2024
-source_checked: 2026-12-22
 sources:
   - id: faber-2024
     resource: "https://doi.org/10.1186/s12909-024-05698-3"
@@ -33,10 +32,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Tailored supportive information decreased self-monitoring frequency, with no large influence on help-seeking. [→ Faber 2024](#faber-2024)
+`q2 i?` Tailored supportive information decreased self-monitoring frequency, with no large influence on help-seeking, but tailoring had no significant effect on self-monitoring once the presence of the checklist was modelled. [→ Faber 2024](#faber-2024)
 `q2 i?` Tailored procedural information decreased help-seeking without significantly influencing self-monitoring. [→ Faber 2024 (2)](#faber-2024-2)
 
 ## Evidence
@@ -47,7 +46,7 @@ Faber, T. J. E., Dankbaar, M. E. W., van den Broek, W. W., Bruinink, L. J., Hoge
 
 `q2 · i?` · `causal · r2`
 
-Exploratory multilevel regression of SRL traces in the nonadaptive group. Tailored supportive information "decreased the frequency of self-monitoring" (β = -0.85) but had no large influence on help-seeking.
+Exploratory multilevel regression of SRL traces in the nonadaptive group. Tailored supportive information "decreased the frequency of self-monitoring" (β = -0.85) but had no large influence on help-seeking. A further post hoc model that added whether the support was present suggested that its presence raised self-monitoring, "while tailored scaffolding had no significant effects on self-monitoring frequency".
 
 > "Tailored supportive information decreased the frequency of self-monitoring in the scenario in which it was provided (β = -0.85, SE = 0.30, 95% CI [-1.44 – -0.26]) but had no large influence on help-seeking."
 
@@ -71,7 +70,7 @@ The same exploratory models for the procedural component. Tailored procedural in
 ## Related Claims
 - [Adaptive scaffolding did not significantly change accuracy, scenario completion time, systematicity, cognitive load, self-monitoring, or help-seeking during gameplay](adaptive-vs-nonadaptive-scaffolding-no-differences-gbl.md) — related
 - [The presence of the extended checklist increased self-monitoring regardless of whether it was tailored (post hoc)](extended-checklist-presence-increased-self-monitoring.md) — related
-- [Tailored supportive and procedural information predicted faster scenario completion, with opposite effects on time to vital interventions (exploratory)](tailored-scaffolding-faster-scenario-completion.md) — related
+- [Tailored supportive information predicted faster scenario completion and faster vital interventions, while tailored procedural information had no clear effect on either (exploratory)](tailored-scaffolding-faster-scenario-completion.md) — related
 - [Tailored scaffolding lowered cognitive load in the nonadaptive group (exploratory)](tailored-scaffolding-lowered-cognitive-load-abcdesim.md) — related
 - [Tailored supportive information decreased self-monitoring and tailored procedural information decreased help-seeking, while the mere presence of the extended checklist increased self-monitoring](tailored-scaffolding-self-regulation-effects.md) — possibly the same claim (merge candidate)
 - [Adaptive scaffolding did not significantly predict gameplay learning performance, cognitive load, or self-regulation compared with nonadaptive scaffolding in a medical emergency game](adaptive-scaffolding-no-gameplay-differences-yoked-rct.md) — related

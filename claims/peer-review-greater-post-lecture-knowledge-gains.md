@@ -75,4 +75,3 @@ Within-group pre-to-post knowledge comparisons after the intervention using pair
 - [Peer-led simulation-based learning produces knowledge-test gains equivalent to peer-led lectures in PGY-I residents](peer-led-simulation-knowledge-gains-equivalent-to-lecture.md) — related
 - [A blended learning block course significantly improves orthopedics and traumatology knowledge for both e-learning users and non-users](blended-pbl-course-improves-knowledge-both-groups.md) — related
 - [GPT-group students showed significantly greater score improvement after training than the control group](gpt-group-greater-osce-score-improvement.md) — related
-- [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related

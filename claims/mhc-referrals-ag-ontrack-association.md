@@ -45,7 +45,6 @@ Multiple linear regression of change in A-G percentage on-track on support chang
 
 
 ## Related Claims
-- Most schools improved attendance and academic benchmarks from 2021-2022 to 2022-2023 — related
 - [Increases in individual mental health supports, MHC referrals, and attendance counseling are associated with improvements in school-wide average attendance rate](mhwb-support-increases-attendance-association.md) — related
 - [The association between support increases and outcomes is moderated by school poverty and racial composition](support-outcome-moderators-poverty-race.md) — related
 - [Increases in individual and school-wide supports are associated with DIBELS benchmark improvements in elementary schools, but not significantly in mutually controlled models](supports-dibels-benchmark-association.md) — related

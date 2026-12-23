@@ -46,4 +46,3 @@ The article reports, citing Dalton and colleagues' work, the Rasch-analysis vali
 
 
 ## Related Claims
-- The 20-item attitude towards statistics scale showed acceptable Rasch fit and reliability, supporting a unidimensional construct — related

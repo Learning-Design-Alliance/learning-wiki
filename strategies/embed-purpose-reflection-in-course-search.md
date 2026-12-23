@@ -58,4 +58,4 @@ The article demonstrates a low-cost intervention that reframes a course catalog'
 -
 
 ## Key Sources
-- Chen, Y., Iyer, P., & Kizilcec, R. F. (2022). Reflection on Purpose Changes Students' Academic Interests: A Scalable Intervention in an Online Course Catalog. https://www.google.com/search?q=%22Reflection+on+Purpose+Changes+Students%27+Academic+Interests%22
+- Chen, Y., Iyer, P., & Kizilcec, R. F. (2022). Reflection on Purpose Changes Students' Academic Interests: A Scalable Intervention in an Online Course Catalog. [doi:10.48550/arXiv.2412.19035](https://doi.org/10.48550/arXiv.2412.19035)

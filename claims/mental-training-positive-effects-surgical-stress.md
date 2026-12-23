@@ -79,7 +79,6 @@ Review synthesis noting a dissociation between subjective and physiological outc
 - [The iCare Stress Management e-Training Program significantly reduced perceived stress in the iCare condition but not the education-only condition](icare-stress-training-reduced-caregiver-stress.md) — related
 - [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — related
 - [Students describe EI as a mechanism for managing academic stress through time management and mastery-oriented cognitive reframing](ei-stress-management-time-mastery-reframing.md) — related
-- Surgical trainees show a dual emotional pattern of high engagement alongside early signs of burnout — related
 - [Students describe acquiring evidence-based stress management skills whose adoption was grounded in psychoeducation about stress physiology and the autonomic nervous system](stress-skills-psychoeducation-grounding.md) — a narrower finding that bears on this claim
 - [Trauma care training on the job is suboptimal for 3 stated reasons: variable trainee experience, unmanaged stress exposure, and inadequate leadership training](on-the-job-trauma-training-suboptimal.md) — related
 - [Releasing unnecessary muscle tension while performing everyday actions can foster a more relaxed, open mind that supports learning](releasing-muscle-tension-relaxed-mind-learning.md) — related

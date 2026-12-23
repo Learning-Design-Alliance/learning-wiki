@@ -46,6 +46,4 @@ Cross-sectional questionnaire study of 201 PHC physicians in Jeddah's Ministry o
 
 
 ## Related Claims
-- Lack of knowledge about the guidelines was the most frequently self-reported barrier to adequate practice in asymptomatic hyperuricemia — related
-- 88.1% of surveyed physicians would recommend a low-purine diet and lifestyle changes for asymptomatic hyperuricemia, while 27.4% and 21.9% would prescribe short-term and long-term ULT respectively — related
 - [Knowledge adequacy in hyperuricemia ranged from 3% (factors/mechanisms) to 62.7% (dietary recommendations), with pathophysiological mechanisms the most deficient area](knowledge-subscale-adequacy-range-mechanisms-deficient.md) — a narrower finding that bears on this claim

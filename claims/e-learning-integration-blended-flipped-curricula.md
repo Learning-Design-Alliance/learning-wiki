@@ -45,6 +45,5 @@ Thematic synthesis of included studies. The review reports "Six out of 24 studie
 
 
 ## Related Claims
-- [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](flipped-classroom-theoretical-foundations.md) — related
 - [Modern physics courses are predominantly lecture-based (74.9%) with low adoption of interactive pedagogical approaches](modern-physics-pedagogy-lecture-dominant-low-interactivity.md) — related
 - [E-learning is not suitable for all disciplines or contents](e-learning-not-suitable-all-disciplines.md) — related

@@ -39,8 +39,8 @@ The article's concluding recommendation is that training institutions adopt the 
 ## Claims
 
 - [The hybrid VSP group showed the highest positive attitude toward the need for a special assessment approach for older adults by domain](../claims/hybrid-vsp-highest-positive-attitude-special-approach.md) [+W]
-- [Difference-in-Difference analysis showed video-selfie pedagogy had a significantly positive effect on nursing students' attitudes toward gerontological assessment versus control, with the hybrid group showing the largest effect](../claims/vsp-did-improved-gerontological-assessment-attitudes.md) [+W]
-- [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](../claims/vsp-training-improved-gerontological-assessment-skills.md) [+W]
+- [Nursing students taught with video-selfie pedagogy showed larger gains in self-rated attitudes toward gerontological assessment than a control group, with no significant difference between the hybrid and pure video-selfie groups](../claims/vsp-did-improved-gerontological-assessment-attitudes.md) [+W]
+- [Observer-rated gerontological assessment skills rose over time in nursing students taught with video-selfie pedagogy, while students taught conventionally showed no significant change](../claims/vsp-training-improved-gerontological-assessment-skills.md) [+W]
 - [Virtual standardized patient training improved alcohol screening and brief intervention skills and diagnostic accuracy for depression and PTSD in two RCTs, while a suicide risk assessment RCT found no significant effect](../claims/vsp-training-skills-rct-mixed-results.md) [+M]
 - [Student satisfaction did not differ significantly between AI-VSP and SP groups](../claims/ai-vsp-sp-satisfaction-similar.md) [~W]
 

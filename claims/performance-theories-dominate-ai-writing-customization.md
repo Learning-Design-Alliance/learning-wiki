@@ -47,5 +47,3 @@ Systematic review coding of theoretical principles across 23 studies, reported i
 ## Related Claims
 - [Customized AI writing systems show benefits in writing quality, learning processes, assessment reliability, and feedback literacy](customized-ai-writing-positive-outcomes.md) — related
 - [Structural misalignment: learning-oriented goals are predominantly operationalized through performance-driven theories and modular customization](structural-misalignment-pedagogy-theory-customization.md) — a narrower finding that bears on this claim
-- Prompt engineering is the most prevalent customization method in AI writing education research — related
-- Six implementation modes operationalize customized AI writing systems, with standalone evaluation most common — related

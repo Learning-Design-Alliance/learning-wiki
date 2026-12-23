@@ -66,8 +66,4 @@ The review reports that "Children who developed dyslexia, already before reading
 ## Related Claims
 - [Dyslexia is associated with dynamic white matter differences that the review interprets as delayed rather than altered development](dyslexia-white-matter-delayed-development.md) — related
 - [An intensive 8-week reading intervention in children with reading difficulties changed white matter integrity in reading-related tracts, coupled to improved reading skill](reading-intervention-white-matter-plasticity.md) — related
-- Children with developmental dyslexia have larger white matter volume in the left posterior thalamic radiation and ILF than typically developing children — related
-- Typical reading development is accompanied by gray matter decreases and increasing white matter integrity in left-hemispheric language tracts — related
-- Compromised left-hemispheric tract integrity in children at risk for dyslexia may be compensated by higher integrity of homologous right-hemisphere tracts — related
 - [Prediction of dyslexia can be improved by adding neuroimaging measures to behavioral precursors, with infant auditory ERPs and pre-reading left vOT print sensitivity among the most consistent markers](neuroimaging-markers-improve-dyslexia-prediction.md) — a broader claim this one bears on
-- Individual improvements in letter knowledge and decoding did not correlate with structural changes of the left arcuate or left ILF after multiple-comparison correction — related

@@ -43,8 +43,8 @@ The authors recommend adding game-based learning alongside the standard curricul
 
 ## Claims
 
-- [Significant group × time interactions favor the GBL intervention for visual, tactile, and auditory learning strategy domains](../claims/gbl-group-time-interactions-visual-tactile-auditory.md) [+W]
-- [Game-based learning intervention produces higher post-intervention visual and kinesthetic learning strategy scores than standard curriculum in physiotherapy students](../claims/gbl-higher-visual-kinesthetic-posttest-scores.md) [+W]
+- [Self-reported visual and tactile learning strategy scores rose more with added game-based learning than with the standard curriculum alone; the auditory interaction the article reports does not match its group means](../claims/gbl-group-time-interactions-visual-tactile-auditory.md) [+W]
+- [Adding game-based learning sessions to the standard curriculum produces higher self-reported visual and kinesthetic learning strategy scores than the standard curriculum alone in physiotherapy students](../claims/gbl-higher-visual-kinesthetic-posttest-scores.md) [+W]
 - [Within-group learning strategy scores increase in all domains in the GBL group but show no significant change in the control group](../claims/gbl-within-group-learning-strategy-increases.md) [+W]
 - [Dominant learning strategy distribution is unchanged by the intervention in either group](../claims/gbl-dominant-strategy-distribution-unchanged.md) [~W]
 - [No significant group × time interaction for kinesthetic learning strategies despite within-group improvement](../claims/gbl-no-kinesthetic-interaction.md) [~W]

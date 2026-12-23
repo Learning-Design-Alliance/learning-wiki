@@ -46,7 +46,6 @@ Sensitivity analysis excluding 24 laboratory-based effect sizes from Meta-Analys
 ## Related Claims
 
 - [ITS evaluation results depend strongly on test type: effects are large on locally developed tests (ES = 0.73) and small on standardized tests (ES = 0.13)](test-type-moderates-its-effects.md) — the general claim this finding bears on, with the studies behind it
-- Seven moderators did not significantly affect CALL feedback: intervention length, modeling, status, language proficiency, measures of proficiency, publication type, and research setting — related
 - [Class size, course level, and discipline did not explain significant variation in how achievement gaps changed under active learning](class-size-level-discipline-not-significant-moderators.md) — related
 - [The effect of cooperative learning did not differ statistically by teaching style, outcome type, publication quality, bias status, or report type](cooperative-learning-nonsignificant-moderators.md) — related
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — related
@@ -56,7 +55,6 @@ Sensitivity analysis excluding 24 laboratory-based effect sizes from Meta-Analys
 - [No correlation between an intervention's attitude effect and its achievement effect across studies](no-attitude-achievement-correlation-across-studies.md) — related
 - [Correlational meta-analyses of learning styles and achievement average r = 0.24 but do not test or support the matching hypothesis](learning-style-achievement-correlations-r24.md) — related
 - [Intervention effects on empathy were larger on objective measures than on self-report measures](objective-measures-larger-empathy-effects.md) — related
-- Across the total sample, exam scores correlated only weakly with total course points earned in learning activities (r = 0.30), suggesting grades did not strictly follow assessed learning — related
 - [E-CLASS scores correlate weakly with final course grade overall, with a significant but still weak correlation in beyond-first-year labs](eclass-convergent-validity-grades.md) — related
 - [Project-lab format selection showed no significant correlation with student course grade](claim-no-correlation-project-selection-course-grade.md) — related
 - [I/E correlations are more positive when grades rather than standardized tests are the achievement indicator](grades-strengthen-ie-correlations.md) — related

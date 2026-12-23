@@ -68,5 +68,4 @@ Summary result line from the Results section of the same survey: motivation favo
 - [Meta-analytic effects of PBL on expectancy-value constructs: self-efficacy/control d = 0.403, task value d = 0.587, attitude toward learning d = 0.240](pbl-meta-analysis-expectancy-value-effects.md) — related
 - [Students rate skills gained from PBL much higher than from lectures (total skill score 47.2 vs 33.0, t = 20.9, P<.001)](pbl-higher-rated-skills-total-score.md) — related
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — related
-- [PBL is associated with improved trainee satisfaction in PGME (8 of 12 reaction studies reported high satisfaction)](pbl-improves-resident-satisfaction.md) — related
 - [Students prefer PBL over traditional lectures for better linking knowledge of basic and clinical sciences (t = 10.15, P<.001)](pbl-preferred-linking-basic-clinical-sciences.md) — related

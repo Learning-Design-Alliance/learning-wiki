@@ -59,5 +59,5 @@ Quasi-experimental study randomly dividing 215 first-year medical and dental stu
 - [In Kahoot! quizzes, higher scores were observed for questions with lower response time (P<0.001)](kahoot-response-time-score-relation.md) — related
 - [Human histology grades were significantly higher in the Kahoot! year than the traditional-methodology year, except for the practical exam](kahoot-year-higher-histology-grades-than-traditional-year.md) — related
 - [Kahoot-integrated sessions produced notably higher student engagement, with no significant differences in perceived impact across ages, genders, and social backgrounds](kahoot-engagement-demographic-invariance-almusharraf.md) — related
-- [Collaborative-phase quiz scores were 70% greater than individual-phase scores in an included medical-student study](collaborative-phase-quiz-scores-greater.md) — related
+- [Medical students scored higher on quizzes answered in teams than on quizzes answered individually in one included study](collaborative-phase-quiz-scores-greater.md) — related
 - [Poll Everywhere in an online practical histology course yielded significantly higher exam scores than traditional methods](poll-everywhere-histology-higher-exam-scores.md) — related

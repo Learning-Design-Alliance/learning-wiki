@@ -49,6 +49,6 @@ Qualitative interview and survey-comment analysis of the NENC MECC TtT programme
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — a broader claim this one bears on
 - [Quantity-based monitoring of TtT success (numbers trained and sessions delivered) can encourage undue focus on numbers rather than quality of cascaded MECC training](quantity-monitoring-overlooks-cascade-quality.md) — related
-- [The TtT model has unique value for MECC because trainers' knowledge of the organizations and individuals they train to increases the quality of MECC training delivered](ttt-local-knowledge-increases-training-quality.md) — related
+- [Participants saw unique value in the TtT model for MECC: trainers who know the organizations and individuals they train were felt to deliver better-quality MECC training](ttt-local-knowledge-increases-training-quality.md) — related
 - [Trainers structure sessions by setting clear goals, forming small groups with clear roles, and using a whiteboard to summarize procedure logic](sbl-session-structuring-practices.md) — related
 - [Teachers whose profession involves teaching or training others perform better as agent trainers](teaching-experience-better-agent-trainer.md) — related

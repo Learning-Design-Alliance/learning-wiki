@@ -46,5 +46,5 @@ Pre–post analysis of the control group taught with traditional textbook-based 
 
 ## Related Claims
 - [The control group taught by the traditional method showed no significant pre-test to post-test improvement](traditional-group-no-vocabulary-gain.md) — possibly the same claim (merge candidate)
-- [Role-play instruction improved dialogue skills from pre-administration to post-administration among advanced-level learners of Arabic as a second language](role-play-improved-dialogue-skills-prepost.md) — related
+- [Advanced learners of Arabic as a second language scored higher on a dialogue skills scale after ten weeks of role-play instruction than before it](role-play-improved-dialogue-skills-prepost.md) — related
 - [Post-administration dialogue skills scores of the role-play group exceeded those of the traditionally taught control group](role-play-posttest-scores-exceeded-control.md) — related

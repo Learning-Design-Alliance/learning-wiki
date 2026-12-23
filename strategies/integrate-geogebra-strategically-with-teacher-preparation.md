@@ -44,7 +44,7 @@ The article recommends that GeoGebra® be integrated "strategically into mathema
 ## Claims
 
 - [Students taught with GeoGebra®-based dynamic visualization achieved significantly higher post-test mastery of circle theorems than students taught with conventional instruction](../claims/geogebra-dynamic-visualization-higher-circle-theorem-posttest.md) [+M]
-- [Among senior high school students taught with GeoGebra®, circle theorem performance scores rose significantly from pre-test to post-test in one uncontrolled pre-post study](../claims/geogebra-experimental-group-significant-sign-test-improvement.md) [+M]
+- [Among senior high school students taught with GeoGebra®, circle theorem scores rose significantly from pre-test to post-test, a within-group change in a two-class study](../claims/geogebra-experimental-group-significant-sign-test-improvement.md) [+M]
 - [Students perceived GeoGebra®-based dynamic visualization as enhancing conceptual understanding, reasoning, problem-solving and engagement in circle theorems](../claims/students-perceive-geogebra-enhances-circle-theorem-understanding-engagement.md) [+W]
 
 ## Related Strategies

@@ -45,7 +45,5 @@ Retrospective comparison of 422 ureterorenoscopy procedures at one Croatian depa
 
 
 ## Related Claims
-- Patients operated on by early-trained urologists spent significantly less time in hospital after ureterorenoscopy — related
-- Operator training group, stone position, and stone size are independent predictors of ureterorenoscopy success in multiple logistic regression — a broader claim this one bears on
 - [Complication rates did not differ significantly between early-trained and later-trained ureterorenoscopy operators](ureteroscopy-complications-not-different-between-operator-groups.md) — related
 - [Early-trained operators' success advantage over later-trained operators holds for distal and middle ureteral stones but not significantly for proximal stones](ureteroscopy-success-advantage-by-stone-location.md) — a narrower finding that bears on this claim

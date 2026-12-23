@@ -84,5 +84,4 @@ In interviews, experimental-group participants "reported that they enjoyed and g
 
 ## Related Claims
 - [Experimental-group students rated their performance positively on self-evaluation forms but found the presentation phase most challenging due to anxiety](pbl-game-self-evaluation-presentation-anxiety.md) — possibly the same claim (merge candidate)
-- Experimental-group self-assessment responses fell within and above the average range — possibly the same claim (merge candidate)
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related

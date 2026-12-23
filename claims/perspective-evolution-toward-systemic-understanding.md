@@ -50,9 +50,7 @@ Theme 4 traced how transformative patient encounters, Asian American identity de
 - [Civic Mindedness](../learner-variables/civic-mindedness.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- Asian American physicians occupy a liminal position in diversity frameworks, sometimes seen as people of colour and sometimes as overrepresented in medicine — related
-- Most Asian American physicians in this study supported race-conscious admissions, challenging representations of Asian Americans as uniformly opposed — related
 - [Supporters and non-supporters of race-conscious admissions differed in whether they viewed race and socioeconomic status as intertwined structural forces or separate variables](intersectional-versus-separate-race-ses-views.md) — related
 - [Prenatal clinicians report increased empathy and understanding of patient behavior through TIC learning](tic-increased-empathy-prenatal-clinicians.md) — related
 - [Widespread misunderstanding of race-conscious admissions practices exists, particularly among unsupportive physicians, including those with admissions experience](widespread-misunderstanding-race-conscious-admissions-unsupportive.md) — related
-- [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
+- [Across four small studies of reverse mentoring, participants described broadened perspectives, which the review attributes to experiential dialogue rather than knowledge transfer](reverse-mentoring-perspective-transformation.md) — related

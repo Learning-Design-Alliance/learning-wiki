@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components
-description: Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components
+title: "Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components"
+description: "Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components"
 id: tgfu-se-better-sport-enjoyment-tgfu
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: pan-y-h-2023
     title: Pan Y-H 2023
@@ -25,11 +24,11 @@ sources:
     rigour: 2
 ---
 
-# Hybrid TGfU-SE improved sport enjoyment more than TGfU alone across all four enjoyment components
+# Junior high classes taught with hybrid TGfU-SE reported higher sport enjoyment than classes taught with TGfU alone on all four enjoyment components
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Pan Y-H 2023: groups were assigned but students were analysed as independent · Pan Y-H 2023 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -59,18 +58,17 @@ Independent t-test on progress scores for achievement – extrinsic enjoyment, w
 > "the statistical analysis results indicated that the TGfU-SE experimental group made more significant progress than the TGfU control group in achievement – extrinsic (t (88) = 2.70, p < 0.05) with a medium effect size (d = 0.55)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on group sizes: the text gives 46 students in TGfU-SE and 44 in TGfU, Table 3 the reverse.
 
 ## Learner Variables
 - [Achievement Emotions](../learner-variables/achievement-emotions.md) — outcome: measured as an outcome of the instruction studied
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Hybrid TGfU-SE improved learning motivation more than TGfU alone in junior high physical education](tgfu-se-better-learning-motivation-tgfu.md) — related
+- [Junior high classes taught with hybrid TGfU-SE reported higher learning motivation after 10 weeks of physical education than classes taught with TGfU alone](tgfu-se-better-learning-motivation-tgfu.md) — related
 - [TGfU studies generally report positive results for game performance and understanding, but reveal weaknesses in the social domain relative to other models](tgfu-positive-results-with-social-domain-weakness.md) — related
-- [Video-based fidelity checks indicated both teachers implemented TGfU and TGfU-SE with all fit means above 0.80](tgfu-se-model-fidelity-checks.md) — related
-- [TGfU-SE improved responsibility more than TGfU on effort, self-direction, helping others and following class rules, but not on respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
-- [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
+- [Junior high classes taught with TGfU-SE reported more effort, self-direction, helping others and following class rules than classes taught with TGfU alone, but not more respect for others or cooperation](tgfu-se-responsibility-mixed-components.md) — related
+- [Junior high classes taught with TGfU-SE made better decisions in games than classes taught with TGfU alone, but did not differ significantly in skill execution or support](tgfu-se-game-performance-decision-making-only.md) — related
 - [In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero, led by Hybrid TGfU-SE (SMD 1.35)](tgfu-se-nonlinear-functional-games-beat-control-under18.md) — related
 - [The Sport Education Model group scored significantly higher than the control group on all three intrinsic motivation dimensions after the intervention](sem-intrinsic-motivation-posttest-advantage.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — a broader claim this one bears on

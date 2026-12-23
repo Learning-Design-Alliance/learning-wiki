@@ -47,4 +47,4 @@ Pre/post comparison of the 90-teacher experimental group on a 60-item test after
 ## Related Claims
 - [The experimental group's brain-based learning management scores were significantly higher than the control group's after training (t = 47.98, .05)](experimental-group-outperforms-control-brain-based-competency.md) — related
 - [Experts rated the CBT curriculum's overall implementation efficiency at the highest level, with contents rated highest quality](expert-evaluation-cbt-curriculum-highest-efficiency.md) — related
-- [Training SRAE facilitators significantly increased their self-reported knowledge of self-regulation](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
+- [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related

@@ -48,5 +48,5 @@ IOTA360 institutional evaluation compared retrospectively between the 2018 lectu
 - [Students in the flipped section reported higher satisfaction and perceived learning despite equivalent exam grades](flipped-section-higher-perceived-learning-satisfaction.md) — related
 - [The 2020 online open book mid-semester mean score (62.8%) was statistically significantly lower than the 2019 invigilated mid-semester mean (71.8%), a pattern the author reads as evidence against cheating](online-open-book-midsemester-lower-mean-no-cheating.md) — related
 - [A flipped cohort with repeated review outperformed a lecture cohort without review in retrospective comparison](flipped-cohort-review-outperformed-lecture-cohort.md) — related
-- [Additional review questions raised exam scores within the same class format](additional-review-questions-raise-scores-within-format.md) — related
+- [Cohorts given more review questions scored higher on exams than earlier cohorts taught in the same class format](additional-review-questions-raise-scores-within-format.md) — related
 - [Students in flipped college algebra rated the course overall significantly lower than lecture-based students (p = .04)](flipped-course-lower-overall-rating.md) — reports the opposite

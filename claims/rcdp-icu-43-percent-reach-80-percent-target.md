@@ -46,7 +46,6 @@ Prospective observational educational initiative at a Canadian tertiary ICU: 23 
 
 ## Related Claims
 - [Average attendance at weekly RCDP sessions was 77% among available learners, and 23 of 85 rotating learners (27%) completed the week-4 formative assessment](rcdp-attendance-77-percent-assessment-uptake.md) — related
-- [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
 - [Learner performance after RCDP-based ICU simulations did not differ by specialty, training level, or number of RCDP sessions attended](rcdp-performance-no-difference-experience-sessions.md) — related
 - [Completion rates varied widely across the 22 key clinical tasks, with oxygen titration, fluid administration, and requesting bloodwork achieved by all participants and calling for help achieved in under 60% of cases](rcdp-task-completion-variation-checklist.md) — a narrower finding that bears on this claim
 - [RCDP simulation sessions were perceived as psychologically safe by almost all participants, regardless of the number of facilitators present](rcdp-psychological-safety-high.md) — related

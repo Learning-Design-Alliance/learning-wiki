@@ -65,6 +65,5 @@ Per-question analysis in the pilot evaluation: the share of students correctly a
 
 ## Related Claims
 - [A three-part liquid crystals teaching module efficiently increases knowledge among undergraduate non-physics students](lc-module-increases-knowledge.md) — possibly the same claim (merge candidate)
-- Light propagation in birefringent materials showed the biggest knowledge jump in the module but the largest drop at delayed testing — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Retention and transfer knowledge decreased significantly between the immediate posttest and the test one week later across conditions and groups](retention-transfer-decrease-over-one-week.md) — a broader claim this one bears on

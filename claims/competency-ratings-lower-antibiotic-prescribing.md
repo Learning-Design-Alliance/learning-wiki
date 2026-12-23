@@ -45,7 +45,6 @@ Retrospective national cohort linking mid-final-year Milestone ratings to Medica
 
 
 ## Related Claims
-- Male sex, non–US medical school graduation, and DO degree are associated with higher adjusted antibiotic prescribing rates — related
 - [Antibiotic prescribing increases with each year since residency graduation despite overall secular declines](prescribing-increases-years-since-graduation.md) — related
 - [The competency-rating–prescribing association is consistent across sensitivity analyses using raw ratings, individual domains, imputed counts, and inverse-probability weighting](sensitivity-analyses-competency-prescribing-robust.md) — related
 - [Residency program and practice-state prescribing levels are additively associated with early-career antibiotic prescribing](program-and-state-prescribing-additive.md) — related

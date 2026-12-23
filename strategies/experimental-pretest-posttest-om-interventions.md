@@ -40,7 +40,7 @@ The authors recommend moving beyond descriptive and predictive studies of open-m
 ## Claims
 
 - [Four CTDI-CV dimensions (open-mindedness, inquisitiveness, cognitive maturity, systematicity) scores rose significantly from pre-test to post-test after mind mapping, in one uncontrolled pre-post study](../claims/mind-mapping-improved-four-ctdi-dimensions.md) [+W]
-- [Within the experimental class, SHOM scores rose significantly from pre- to post-test (d = 2.94, effect size 0.662, moderate), with open-mindedness showing the largest gain (0.312) and objectivity decreasing](../claims/shom-prepost-gain-experimental-class.md) [+M]
+- [In the class taught by inquiry with socio-scientific issues, self-rated scientific habits of mind were moderately higher after than before, with the largest rise in open-mindedness and a slight fall in objectivity](../claims/shom-prepost-gain-experimental-class.md) [+M]
 - [\"Learning, Thinking & Conveying\" training with experiential learning improves critical thinking disposition in 5 of 7 CTDI-CV dimensions but not systematicity or cognitive maturity](../claims/ltc-training-improves-ctdi-cv-critical-thinking-partially.md) [+M]
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](../claims/hots-teaching-improves-ct-dispositions.md) [+W]
 

@@ -46,10 +46,8 @@ Overall interpretation of the retrospective single-center registry cohort (295 p
 
 ## Related Claims
 - [Beginner operators achieved higher first-pass success and fewer passes than intermediate-level operators, despite lower cumulative experience](mt-beginners-outperform-intermediate-on-first-pass-and-passes.md) — related
-- Beginners had shorter door-to-groin-puncture times than both intermediate and expert operators, attributed to system-level rather than operator factors — related
 - [Experienced interventional neuroradiologists performed a simulated mechanical thrombectomy significantly faster than trainee INRs on the VIST virtual reality simulator](vr-metrics-experts-faster-mt.md) — related
 - [Consultant INRs completed 20% more procedure steps than trainees in the simulated MT procedure](vr-metrics-experts-more-steps.md) — related
 - [Consultant INRs completed 40% more procedure phases than trainees in the simulated MT procedure](vr-metrics-experts-more-phases.md) — related
 - [Operator experience is associated with shorter mechanical thrombectomy procedure duration during early independent practice](mt-procedure-duration-decreases-with-operator-experience.md) — related
 - [Trainee performance on the simulated MT procedure was more variable than consultant performance across all six measured dependent variables](trainee-performance-variability-mt.md) — related
-- Other procedural metrics (door-to-groin time, passes, first-pass success, mTICI, recanalization) showed no significant association with increasing operator experience — related

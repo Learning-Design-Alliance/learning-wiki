@@ -42,7 +42,7 @@ Pre/post Wilcoxon signed-rank analysis of the VR group's seven competency dimens
 > "In contrast, the digital skills (ICT, D3) dimension showed only a marginal improvement (p = 0.0885), suggesting that this specific competency may require additional or complementary interventions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The headline 25.93% improvement cannot come from the VR group's printed means (5.86, 7.92, 7.99 give +36% from diagnostic and +1% from post-practice); it is close to the gap between the groups at 15 days (7.99 against 6.34).
 
 ## Learner Variables
 - [Digital Literacy](../learner-variables/digital-literacy.md) — outcome: measured as an outcome of the instruction studied

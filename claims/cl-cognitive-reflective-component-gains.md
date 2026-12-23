@@ -65,4 +65,3 @@ Within-group pre–post analysis of the reflective component in the experimental
 
 ## Related Claims
 - [A modular three-component instructional framework produced a statistically significant pre–post gain in graphic digital competence in the experimental group, while the control group showed no significant change](cl-eg-prepost-gdc-gain.md) — possibly the same claim (merge candidate)
-- Control-group changes in digital competence indicators over the same period are not statistically significant — related

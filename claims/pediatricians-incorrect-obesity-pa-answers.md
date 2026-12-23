@@ -49,7 +49,4 @@ Table 3 results from the congress questionnaire: for weight-loss activity type, 
 - [Only 0.7% of surveyed physicians answered all survey knowledge questions correctly](only-0-7-percent-answered-all-knowledge-questions-correctly.md) — related
 - [Baseline PA prescription knowledge is associated with specialty, country, age over 40, meeting aerobic PA recommendations, and overweight/obesity](pretest-score-correlates-regression-pa-workshop.md) — related
 - [Most surveyed pediatricians incorrectly reported 30 min as the minimum daily physical activity for youth instead of 60 min](pediatricians-mistake-30min-youth-pa-recommendation.md) — related
-- Most surveyed pediatricians report including physical activity guidance in prescriptions despite limited specific knowledge — related
-- Fewer than 40% of surveyed pediatricians correctly identified the maximum daily screen time for youth, and nearly half did not recognize active video games as activity helpers — related
-- More than two thirds of surveyed pediatricians incorrectly reported that children cannot do strength training — related
 - [Most surveyed pediatricians were unaware of ACSM physical activity recommendations for the pediatric population](pediatricians-unaware-acsm-pediatric-recommendations.md) — related

@@ -46,5 +46,4 @@ Narrative comparison in the discussion, attributing the 57% handoff figure to He
 
 
 ## Related Claims
-- Only 35% of residencies report any organized patient experience curriculum, most offering multiple modalities — a narrower finding that bears on this claim
 - [AOA and ACGME programs show no significant differences in PS data provision or PE curricula](aoa-acgme-no-significant-difference-pe.md) — related

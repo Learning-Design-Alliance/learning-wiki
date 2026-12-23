@@ -66,7 +66,6 @@ Post-hoc pairwise comparisons of knowledge scores between the four intervention 
 ## Related Claims
 - [Students taught with gamification (in a flipped learning environment or alone) were more satisfied than students taught by flipped class or lecture](gamification-methods-higher-satisfaction.md) — related
 - [All four teaching methods were followed by significant pre-to-post gains in learning, satisfaction and self-efficacy](all-methods-pre-post-gains.md) — related
-- A mobile application combining educational content with scenario-based games was designed and used as the gamified flipped learning environment — related
 - [Flipped classroom produced significantly higher adjusted post-test knowledge scores than lecture-based learning in a fluids and electrolytes course (partial η² = 0.65)](flipped-classroom-higher-posttest-knowledge-nursing-rct.md) — related
 - [Four weeks post-intervention, midwifery students taught childbirth-protocol topics via gamification showed significantly higher knowledge scores than students taught the same topics by lecture](gamification-higher-childbirth-knowledge-four-weeks.md) — related
 - [GBL and gamification produced significantly higher sexual health post-test scores than traditional teaching in a Tanzanian secondary school RCT](gbl-gamification-higher-sexual-health-posttest-than-traditional.md) — related

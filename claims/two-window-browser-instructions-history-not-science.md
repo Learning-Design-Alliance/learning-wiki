@@ -66,7 +66,6 @@ In the science experiment with 40 undergraduates, the article reports the window
 
 ## Related Claims
 - [Students are reluctant to use two-window browsers without explicit direction](student-reluctance-two-window-browsers.md) — related
-- [Scientific web site materials were more difficult than history materials](science-materials-more-difficult-than-history.md) — related
 - [Argument-condition readers show a second phase of selective re-reading of inference-relevant sentences](argument-second-phase-selective-rereading.md) — related
 - [Students are reluctant to use a two-window browser and many fail to use the second window unless instructed and forced](students-reluctant-two-window-browser.md) — related
 - [In Experiment 1, the two-window/argument condition with instructions outperformed single-window/narrative writing on all measures, but only when students were given specific instructions](two-window-instructions-argument-outperformed-exp1.md) — related

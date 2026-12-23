@@ -64,7 +64,7 @@ Wald chi-square test comparing regression coefficients between contact indicator
 
 
 ## Related Claims
-- [Baseline math performance interacted with teacher–student contact level, with low contact amplifying disadvantages for below-baseline students](baseline-performance-contact-interaction-math.md) — related
+- [Below-average starting math performance went with lower end-of-grade math achievement more strongly under low than under medium teacher–student contact during pandemic closures](baseline-performance-contact-interaction-math.md) — related
 - [Schooling during the COVID-19 pandemic produced no significant negative effects on first-grade students' reading or math achievement compared with regular schooling](covid-grade1-no-achievement-decline.md) — related
 - [Low teacher–student contact during pandemic closures was associated with negative effects on first-grade students' reading and writing motivation](low-teacher-contact-motivation-decline.md) — related
 - [Low teacher–student contact combined with low family SES amplified negative motivational effects during pandemic closures](low-contact-ses-motivation-interaction.md) — related

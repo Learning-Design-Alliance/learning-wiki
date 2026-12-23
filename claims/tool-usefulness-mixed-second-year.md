@@ -45,6 +45,5 @@ Survey item on W&B and Google Colab usefulness in the 2024/2025 cohort. The arti
 
 
 ## Related Claims
-- Most 2024/2025 students rated the project very helpful for collaborative learning (95.8%) — related
 - [Perceived fairness of peer evaluation declined in year two (66.7% fair vs 76.0% in year one)](peer-eval-fairness-declined-year-two.md) — related
 - [ECT visitors' utility ratings are associated with their prior GP-supervisor experience, gender, and discussion of consultation organisation and flow, but not modality](ect-visitor-utility-rating-associations.md) — related

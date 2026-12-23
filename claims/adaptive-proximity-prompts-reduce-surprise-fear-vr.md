@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adaptive proximity-framed prompts reduce surprise and fear expression times during VR-based learning relative to no prompts
-description: Adaptive proximity-framed prompts reduce surprise and fear expression times during VR-based learning relative to no prompts
+title: "Nursing students given adaptive proximity-framed prompts during VR-based learning showed shorter facial expression times for surprise and fear than students given no prompts"
+description: "Nursing students given adaptive proximity-framed prompts during VR-based learning showed shorter facial expression times for surprise and fear than students given no prompts"
 id: adaptive-proximity-prompts-reduce-surprise-fear-vr
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Adaptive proximity-framed prompts reduce surprise and fear expression times during VR-based learning relative to no prompts
+# Nursing students given adaptive proximity-framed prompts during VR-based learning showed shorter facial expression times for surprise and fear than students given no prompts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -47,4 +47,3 @@ Linear mixed-effects model comparison in a two-group quasi-experiment (prompt co
 ## Related Claims
 - [Prompt-related reduction in surprise was most pronounced during procedural VR phases, with no group-by-phase interaction for fear](surprise-reduction-procedural-phases-vr.md) — a narrower finding that bears on this claim
 - [Lower psychological distance in prompt responses is associated with lower surprise and fear during procedural learning, with spatial distance and hypotheticality most consistent](psychological-distance-correlates-surprise-fear-procedural.md) — related
-- [The group-by-emotion interaction in facial-expression time was statistically significant, indicating prompt effects varied by emotion type](group-emotion-interaction-facial-expression-vr.md) — a broader claim this one bears on

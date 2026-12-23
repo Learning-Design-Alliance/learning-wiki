@@ -42,11 +42,11 @@ Pre-registered randomized experiment with 49 student teachers (n = 94 observatio
 > "A significant interaction (/uni0302.s1β = −0.51, t(45) = −2.90, p = 0.006, d = −0,97) between group and time for the triggered interest demonstrated that the increment in triggered interest in the VR group was significantly larger than the video group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA on extraneous cognitive load reports F(1, 87), but the measure was taken once from 47 participants, which allows about 43 error degrees of freedom; the test appears to count each participant twice, so its p value and eta squared are doubtful.
 
 ## Related Claims
 - [Neither VR nor video significantly changed maintained interest in classroom management](maintained-interest-unchanged-vr-video.md) — related
-- [Video viewing tasks also improve student teachers' triggered interest and self-efficacy in classroom management, though less than VR](video-also-improves-interest-and-self-efficacy.md) — related
+- [Student teachers' triggered interest and self-efficacy in classroom management also rose from pretest to posttest with a video task, by less than with VR](video-also-improves-interest-and-self-efficacy.md) — related
 - [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](vr-higher-self-efficacy-than-video-classroom-management.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
 - [VR induces higher extraneous cognitive load than video, and extraneous load is negatively associated with self-efficacy](vr-higher-extraneous-cognitive-load-than-video.md) — related

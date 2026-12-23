@@ -40,7 +40,7 @@ A design recommendation the article reports for constructing cases: the ideal ca
 ## Claims
 
 - [Students prefer case-based learning to traditional didactic lecturing (review-reported)](../claims/students-prefer-cbl-over-didactic-lecturing.md) [+W]
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](../claims/contextualized-teaching-facilitates-transfer.md) [+W]
 
 ## Related Strategies
 

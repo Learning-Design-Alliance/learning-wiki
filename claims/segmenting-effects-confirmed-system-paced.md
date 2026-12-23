@@ -64,8 +64,7 @@ Meta-analysis of the segmenting effect derived from Mayer's CTML, summarized in 
 > "Rey and colleagues identified 57 individual studies for inclusion in the meta-analysis, finding that for system-paced instruction, segmentation increased learning time, reduced cognitive load, and improved retention and transfer test performance."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Learner Variables
 

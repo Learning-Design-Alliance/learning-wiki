@@ -45,7 +45,6 @@ Descriptive observational findings from two in-vivo observations of each of nine
 
 
 ## Related Claims
-- Higher facilitator content adherence at both observation time points was associated with greater weekly reduction in youth percent overweight — related
 - [Paraprofessionals and mental health professionals show no significant differences in adherence or competency when delivering the Mothers and Babies group intervention](paraprofessional-mhp-no-fidelity-difference-mb.md) — related
 - [Facilitators previously trained on the 1-on-1 MB modality plus a call showed significantly greater adherence than those trained via a recording of an in-person training](training-modality-adherence-mb.md) — related
 - [Facilitators with less than a master's degree tended to show better adherence to the MB curriculum than those with a master's degree or higher](facilitator-education-adherence-mb.md) — related

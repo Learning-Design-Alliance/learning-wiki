@@ -47,4 +47,4 @@ ANCOVA of post-test scores (OkPos) with pre-test scores (OkPre) as covariate in 
 
 ## Related Claims
 - [AI-supported analysts achieved a statistically significant, modestly higher percentage of correct image classifications than controls](ai-component-higher-percentage-correct-responses.md) — possibly the same claim (merge candidate)
-- [ANCOVA showed higher adjusted post-test scores for the MP-AILOF experimental group than the conventional-instruction control group](ancova-experimental-higher-adjusted-posttest.md) — related
+- [Undergraduates given MP-AILOF-supported AI literacy instruction had higher baseline-adjusted self-reported self-efficacy and motivation, and higher GPA, than a conventional-instruction control group](ancova-experimental-higher-adjusted-posttest.md) — related

@@ -62,11 +62,11 @@ Rosenthal effect sizes computed across the post-intervention phases of the same 
 > "The effect size increased over time, ranging from small (0.3671) in the post-practice phase to large (0.7386) in the 15-day retention assessment"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The headline 25.93% improvement cannot come from the VR group's printed means (5.86, 7.92, 7.99 give +36% from diagnostic and +1% from post-practice); it is close to the gap between the groups at 15 days (7.99 against 6.34).
 
 ## Related Claims
 - [Immediately after a single 90‐minute session, physiotherapy students learning neuroanatomy with immersive VR scored higher overall than students studying with atlases and textbooks](ivr-higher-neuroanatomy-posttest-overall.md) — related
-- [The VR group improved 25.93% from diagnostic to 15-day retention while the control group declined 9.87%](vr-group-25-93-gain-versus-control-9-87-decline.md) — related
+- [Between the post-practice and 15-day tests, mean physiology scores fell in the dissection-lab group (7.04 to 6.34) but held in the VR group (7.92 to 7.99)](vr-group-25-93-gain-versus-control-9-87-decline.md) — related
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [Scores rose after virtual lab simulations for blood typing, with reported motivation benefits and technical and language barriers](virtual-labs-improve-blood-typing-knowledge-motivation.md) — related
 - [BMV skills declined significantly at 3 months in all groups, but at 6 months the decline remained significant only in the video and control groups, not the VR group](ehbb-bmv-retention-vr-no-significant-decline.md) — related

@@ -47,10 +47,7 @@ Descriptive statistics from Table 1 of the quasi-experiment: post-test means of 
 ## Related Claims
 - [In a quasi-experiment with 40 fifth-grade girls in Kermanshah, Iran, those taught science through inquiry-based instruction supported by the 5E learning cycle achieved significantly higher post-test scores than those taught by traditional methods](5e-inquiry-higher-achievement-than-traditional.md) — possibly the same claim (merge candidate)
 - [The 5E instructional model shows a large, significant pooled effect on academic achievement versus traditional teaching methods in Turkish studies (2008-2014)](5e-model-large-effect-academic-achievement.md) — a broader claim this one bears on
-- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
-- The practical-work group's post-test scores were more homogeneous (SD 7.9) than the control group's (SD 9.5) — related
 - [Scenario based learning produced higher academic achievement than reflective learning in a 12-week Teaching Practice course](sbl-higher-achievement-than-reflective-learning.md) — related
 - [The 5E learning cycle assisted with a spatial-based population geography textbook produced a significantly higher gain score than traditional instruction in a university population geography course](5e-cycle-spatial-textbook-higher-gain-score.md) — related
 - [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — related
-- [Experimental-group students achieve significantly higher academic performance than controls, with a large effect size](ei-integration-does-not-harm-academic-performance.md) — related
-- [Overall learning gains were observed across all three instructional groups, with mean post-test score of 6.37 (SD = 1.608) versus pre-test 3.8 (SD = 1.157)](all-groups-improved-pre-post.md) — related
+- [Trainee teachers whose course included an emotional intelligence programme scored higher on the course content test than those without it (d = 1.30)](ei-integration-does-not-harm-academic-performance.md) — related

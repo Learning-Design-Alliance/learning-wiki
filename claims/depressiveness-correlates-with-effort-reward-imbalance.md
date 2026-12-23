@@ -46,5 +46,3 @@ Spearman rank correlation analysis of the cohort's questionnaire data; acute tes
 
 
 ## Related Claims
-- Trait anxiety correlates with over-commitment and inversely with alternating-category verbal fluency — related
-- Test anxiety does not correlate with depressiveness in early-year medical students — related

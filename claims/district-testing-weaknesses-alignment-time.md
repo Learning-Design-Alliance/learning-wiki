@@ -49,6 +49,3 @@ Open-ended survey responses on weaknesses of district testing programs, displaye
 ## Related Claims
 
 - [Districts rate ISAT alignment to state learning standards highest among five rated areas, but fewer than half use the top two categories, and month administered and speed of reporting rate lowest](isat-ratings-alignment-highest-timing-lowest.md) — related
-- Districts' most frequent suggestions for improving ISAT are stability and consistency and faster turnaround, each urged by about one-quarter of districts — related
-- Districts most often cite quality and integrity of the testing program as its strength, followed by identifying student strengths and weaknesses — related
-- ANet teachers reported their math interim assessments as less aligned to standards and curriculum, and were no more likely to differentiate instruction — a narrower finding that bears on this claim

@@ -45,13 +45,7 @@ Annual Project Cal-Well School Staff Survey administered by Cohort 2 LEAs to ass
 
 
 ## Related Claims
-- School staff reports of mental health communication, emphasis, and referrals increased in DNUSD between 2021/22 and 2022/23 — related
 - [School staff confidence in mental health support actions increased from 2021 to 2023, with referring a student rising from 49 to 57 percent and recognizing distress rising from 39 to 44 percent](cal-well-staff-confidence-trends-2021-2023.md) — related
-- School health center users report more access to counseling and emotional support conversations than nonusers in the same schools — related
-- From fall 2020 through December 2023, 79 percent of the 828 students referred to mental health services in NHUHSD received services from school-based or community-based providers — related
-- From fall 2020 through December 2023, 78 percent of the 969 students referred to mental health services in PUSD received services — related
-- Nearly 70% of school principals said they could not meet students' growing pandemic-era mental health needs with existing staff — related
-- El Segundo Unified secured board funding for middle and high school wellness centers after observing Melbourne school wellness centers amid rising mental health needs — related
 - [Secondary students in PUSD increasingly reported open mental health conversations at school and knowing where to go for help from 2020/21 to 2022/23](pusd-chks-open-talk-help-seeking-increase.md) — related
 - [Mental Health First Aid training improved school staff mental health knowledge, attitudes and confidence in helping colleagues](mhfa-improves-staff-mental-health-literacy.md) — related
 - [Increases in individual mental health supports, MHC referrals, and attendance counseling are associated with improvements in school-wide average attendance rate](mhwb-support-increases-attendance-association.md) — related

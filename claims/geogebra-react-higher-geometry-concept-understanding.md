@@ -56,5 +56,5 @@ Quasi-experiment with control class without pre-test; 60 Grade 8 students in Bor
 - [Collaboration TPS Learning Model with Android-based m-Learning yields higher understanding of trigonometry concepts than conventional expository teaching](tps-android-mlearning-trigonometry-understanding.md) — related
 - [GeoGebra based teaching produces greater increases in students' self-efficacy than conventional learning](geogebra-teaching-increases-self-efficacy.md) — related
 - [Students taught with GeoGebra®-based dynamic visualization achieved significantly higher post-test mastery of circle theorems than students taught with conventional instruction](geogebra-dynamic-visualization-higher-circle-theorem-posttest.md) — related
-- [GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect](geogebra-instruction-higher-geometry-achievement.md) — related
-- [GeoGebra-supported instruction shifted more students from lower to higher performance levels than conventional instruction](geogebra-level-shift-lower-to-higher.md) — related
+- [Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference](geogebra-instruction-higher-geometry-achievement.md) — related
+- [In non-randomised classes, the share of students at the low performance level fell more in the GeoGebra-supported group than in the conventional group](geogebra-level-shift-lower-to-higher.md) — related

@@ -45,6 +45,4 @@ Theoretical argument (authors' exposition) about emergence and self-organisation
 
 
 ## Related Claims
-- Affordances are opportunities for action emerging from the learner-environment relationship — related
-- Learning emerges under interacting individual, environmental and task constraints — possibly the same claim (merge candidate)
 - [Dispositions such as openness and shared responsibility are shaped by conditions, not fixed individual traits](dispositions-shaped-by-conditions.md) — related

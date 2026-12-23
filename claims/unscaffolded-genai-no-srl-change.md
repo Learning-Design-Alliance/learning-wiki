@@ -57,4 +57,4 @@ One-way ANCOVA on SRL (seven-item scale) with pretest as covariate in the quasi-
 - [Using learning journals produces statistically significant gains in pre-service teachers' self-regulated learning relative to traditional instruction](learning-journals-improve-self-regulated-learning.md) — related
 - [Post-test SRL scores do not differ significantly between intervention and control groups](srl-posttest-no-group-difference.md) — related
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related
-- [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [Pre-service teachers in a class given teacher-guided GenAI use had higher adjusted GenAI literacy test scores than classes with self-directed GenAI use or traditional instruction](teacher-guided-genai-higher-literacy.md) — related

@@ -90,4 +90,3 @@ Moderation analysis across 16 pooled effects found the design principle itself e
 - [Clear Structure Improves Learning](clear-structure-improves-learning.md) — a narrower finding that bears on this claim
 - [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — a narrower finding that bears on this claim
 - [CTML multimedia design principles show much smaller effects on quiz performance in an authentic physics classroom than in Mayer's laboratory studies](ctml-principles-muted-effects-physics-classroom.md) — a narrower finding that bears on this claim
-- The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition — a narrower finding that bears on this claim

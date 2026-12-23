@@ -76,7 +76,6 @@ Within the Follow-Up Inquiry macro-category (26.4%, n = 746), the most common be
 - [Explanatory inquiries, factual queries, and tutorial requests are the most frequent LLM learning tasks](explanatory-factual-tutorial-top-llm-tasks.md) — related
 - [Students' GenAI prompts overwhelmingly exact-copy instructions and request information rather than review](genai-prompts-exact-copy-and-information-requests.md) — possibly the same claim (merge candidate)
 - [Students rated the LLM-based assignments as useful, challenging, engaging, and enjoyable at both the first and fifth iterations, with no significant change across the semester](positive-affective-responses-llm-assignments.md) — related
-- Assessment/Evaluation was the most common use of AIEd in higher education, with automatic assessment in 26 studies — related
 - [Technologically oriented help requests comprised 11.5% of requests and declined steeply from the first to the last post-experiment activity](tech-help-requests-steep-decline-across-activities.md)
 - [Socratic + No Context produces the highest query volume and Direct + No Context the longest messages](ai-ta-query-volume-and-message-length.md) — related
 - [Students' inquiry sequences differ by session: most start with Assertion questions in Session 1 (prob = 0.48) but with Instrumental/Procedural questions in Session 2 (prob = 0.43)](inquiry-state-transitions-differ-by-session.md) — related
@@ -86,7 +85,7 @@ Within the Follow-Up Inquiry macro-category (26.4%, n = 746), the most common be
 - [A small subset of question types accounts for the majority of student inquiries to AI, with Assertion the most frequent category in both CS2 sessions](few-question-types-dominate-student-ai-inquiries.md) — related
 - [Guest-mode usage dominates lightweight help-seeking, raising an equity concern that students without metacognitive support stay at shallow answer lookup](guest-mode-equity-metacognitive-labor.md) — related
 - [Students treated the genAI avatar as a sophisticated question base rather than a virtual patient, using predominantly closed-ended, efficiency-focused questioning](genai-avatar-treated-as-question-base.md) — related
-- [Case analysis assistance and Socratic dialogue simulation dominated GenAI usage, and dialogue-based interaction patterns were associated with better outcomes than passive use](genai-usage-patterns-dialogue-effective.md) — related
+- [Case analysis assistance and Socratic dialogue simulation were the most common GenAI uses in a property law course, and the author judged dialogue-based use more effective than passive use without testing it](genai-usage-patterns-dialogue-effective.md) — related
 - [GenAI chatbot support increased executive help-seeking but reduced metacognitive engagement compared to human expert support](genai-chatbot-increased-executive-help-seeking-reduced-metacognition.md) — related
 - [Sixth graders' pre-inquiries about 'Acid and Base' were mostly information-type questions, and 24 of 52 were selected as meaningful pre-inquiries](pre-inquiry-type-distribution-acid-base.md) — related
 - [Students interacted with ChatGPT mostly by entering worksheet questions as keywords; some requested shortened answers, role-plays, or follow-up detail](chatgpt-interaction-keyword-entry-role-play.md) — related

@@ -47,6 +47,5 @@ Multivariate analysis of the randomized trial's exam scores with gender and inte
 ## Related Claims
 - [Women had higher qualification rates than men in scenario-simulation COVID-19 clinical skills training, with a 27% lower unqualified rate after adjustment](women-higher-qualification-rate-covid-simulation-training.md) — reports the opposite
 - [Male chiropractic students report higher confidence in performing SMT force–time characteristics than female students, especially at higher target forces](male-students-higher-smt-confidence.md) — related
-- Demographic covariates (gender, age, birthplace, student cadre status, voluntary career choice) show no significant association with theoretical, practical, SRSSDL or CTDI-CV outcomes — a broader claim this one bears on
 - [Prior experience, gender, age, and preferred orientation showed no significant influence on the learning curve, though men benefited more from training in clinical yield](no-experience-influence-on-learning-curve-male-benefit.md) — related
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](peyton-four-step-superior-ospe-spinal-manipulation.md) — related

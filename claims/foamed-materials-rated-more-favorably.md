@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines
-description: Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines
+title: "Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines"
+description: "Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines"
 id: foamed-materials-rated-more-favorably
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines
+# Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

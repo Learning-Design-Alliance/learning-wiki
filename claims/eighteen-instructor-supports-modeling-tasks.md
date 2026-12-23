@@ -61,7 +61,7 @@ Coding coverage across the 131 episodes of instructor–student interaction. The
 > "Of the 131 episodes analyzed, 76% (n = 96 episodes) were coded as having at least one instructional support."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints '76% (n = 96 episodes)' of 131 episodes, but 96 of 131 is 73%. All findings rest on two instructors, who designed the curriculum; one is an author.
 
 ## Related Claims
 - [Interviews with experienced AIM-Bio instructors reveal five intention themes for guiding students in scientific practices, with Check Alignment of Model and Data the most common across all three model-cycle tasks.](five-instructor-intention-themes-model-based-inquiry.md) — related

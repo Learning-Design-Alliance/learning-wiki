@@ -1,7 +1,7 @@
 ---
 type: claim
-title: I3E intervention raises the system-ability dimension of Wade clinical thinking, while critical and evidence-based ability subdimensions did not differ significantly
-description: I3E intervention raises the system-ability dimension of Wade clinical thinking, while critical and evidence-based ability subdimensions did not differ significantly
+title: "Nursing interns taught with the I3E program scored higher on the system-ability dimension of a clinical thinking questionnaire than an earlier cohort taught conventionally, but not on critical ability, evidence-based ability, or the total score"
+description: "Nursing interns taught with the I3E program scored higher on the system-ability dimension of a clinical thinking questionnaire than an earlier cohort taught conventionally, but not on critical ability, evidence-based ability, or the total score"
 id: i3e-intervention-raises-system-ability-clinical-thinking
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# I3E intervention raises the system-ability dimension of Wade clinical thinking, while critical and evidence-based ability subdimensions did not differ significantly
+# Nursing interns taught with the I3E program scored higher on the system-ability dimension of a clinical thinking questionnaire than an earlier cohort taught conventionally, but not on critical ability, evidence-based ability, or the total score
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Intervention interns scored significantly higher on Wade clinical thinking system ability at leaving department than controls. [→ Wang Yan 2026](#wang-yan-2026)
+`q2 i?` Intervention interns scored significantly higher on Wade clinical thinking system ability at leaving department than controls, while the total score did not differ significantly (P = .053). [→ Wang Yan 2026](#wang-yan-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Wang Yan, Wang Pei, Zhu Jie, Shi Wenjie, Zhou Ping. (2026). Construction and app
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experiment, Table 1: system ability at leaving department 43.00 ± 5.48 (intervention) vs 38.30 ± 6.91 (control), t = −3.004, P = .004. The article reports "significantly enhanced Wade clinical thinking scores."
+Quasi-experiment, Table 1: system ability at leaving department 43.00 ± 5.48 (intervention) vs 38.30 ± 6.91 (control), t = −3.004, P = .004. The article's text reports "significantly enhanced Wade clinical thinking scores", but Table 1 shows this only for system ability; the total score was 87.03 ± 11.63 vs 80.70 ± 13.84, P = .053.
 
 > "the intervention group achieved significantly enhanced Wade clinical thinking scores (P = .004; Table 1)"
 

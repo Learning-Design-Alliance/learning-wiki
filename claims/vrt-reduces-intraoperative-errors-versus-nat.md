@@ -70,7 +70,7 @@ Single-centre two-arm RCT randomizing 13 participants to VR training or no addit
 - [Virtual reality training reduces time to completion of laparoscopic cholecystectomy tasks compared with no additional training](vrt-reduces-time-to-completion-versus-nat.md) — related
 - [No significant differences found between virtual reality training and simulation training in GOALS scores or time to completion](vrt-versus-st-no-significant-difference.md) — related
 - [Intraoperative feedback reduces error scores in cholecystectomy and simulated procedures](feedback-reduces-error-scores.md) — related
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — related
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — related
 - [Simulation-based training reduces intraoperative errors in laparoscopic surgery](simulation-training-reduces-intraoperative-errors.md) — a broader claim this one bears on
 - [Novice trainees completing a structured VR simulation curriculum achieved significantly higher total GOALS scores than controls in a porcine cholecystectomy post-test](structured-vrst-curriculum-higher-goals-total.md) — related
 - [Technical errors during biotissue training decreased significantly per attempt, but clinically relevant errors remained at the final attempt, especially for pancreaticojejunostomy](learnbot-error-decrease-residual-errors.md) — related

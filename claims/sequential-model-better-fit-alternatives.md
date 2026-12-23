@@ -47,7 +47,6 @@ Model-fit comparison of five competing SEMs (Table 5), with the hypothesized mod
 ## Related Claims
 - [Perceived peer support is positively associated with emotion regulation and behavioral engagement, which are in turn associated with achievement](peer-support-paths-er-be-achievement.md) — possibly the same claim (merge candidate)
 - [A sequential mediation pathway runs from perceived peer support through emotion regulation and behavioral engagement to academic achievement](sequential-mediation-er-be-pathway.md) — related
-- Cascade models in which IQ mediates the WM-to-achievement path fit comparably to, but not significantly better than, the original correlated models — related
 - [Vocabulary's relation to reading comprehension is completely mediated by listening comprehension and word reading for ELs, but exerts a direct effect for non-ELs](vocabulary-mediation-differs-els-non-els.md) — related
 - [Sensitivity analyses showed most sequential CVT paths were spurious due to confounders; only interest→enjoyment was robust](sensitivity-analyses-confounded-cvt-paths.md) — related
 - [Serial mediation supports a sequence from Reading-PGS through rapid bimodal temporal processing and phonological awareness to decoding and comprehension](serial-mediation-rbtp-pa-decoding-comprehension.md) — related

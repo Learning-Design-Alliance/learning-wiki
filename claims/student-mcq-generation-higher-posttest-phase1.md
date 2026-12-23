@@ -43,7 +43,7 @@ Randomized crossover trial at Nair Hospital Dental College: 32 students generate
 > "The intervention group showed significantly higher post-test scores (approximately 76.8% ± 7.6%) than the control group (approximately 65.3% ± 8.9%) (P < 0.001), with a large effect size (Cohen’s d = 1.38, 95% CI: 0.82–1.94)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together: knowledge d = 0.83 with P = 0.031 and comprehension d = 1.08 with P = 0.007 at 32 per group would give P near .001 and below .001; Table 4, labelled combined phases, repeats the Phase 1 domain means exactly; Table 3 prints the between-group d of 1.38 and 1.22 as pre-post effect sizes.
 
 ## Related Claims
 - [The MCQ-generation advantage replicates in Phase 2 on glass ionomer cements after crossover (d = 1.22)](student-mcq-generation-higher-posttest-phase2.md) — related

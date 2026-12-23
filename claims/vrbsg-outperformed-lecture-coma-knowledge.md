@@ -46,6 +46,3 @@ Independent t-test comparison in a randomized pretest-posttest trial of 50 medic
 
 ## Related Claims
 - [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
-- Most medical students were eager to be instructed through VRBSG despite low prior familiarity with e-learning and virtual reality serious games — related
-- The authors identify open questions about VRBSG's educational applications, integration into teaching, and advantages and disadvantages in clinical education — related
-- Students rated the usability of the VRBSG instruction as high, with a mean of 126.78 ± 10.34 out of 150 — related

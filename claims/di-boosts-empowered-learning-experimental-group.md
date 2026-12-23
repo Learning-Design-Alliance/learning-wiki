@@ -64,7 +64,7 @@ Same pre-post t-test in the experimental group, reported per subscale of the lea
 
 
 ## Related Claims
-- [Post-test empowered learning scores were significantly higher in the differentiated instruction group than in the control group](di-post-test-empowered-learning-exceeds-control.md) — related
+- [Post-test self-reported empowered learning scores were significantly higher in the differentiated instruction group than in the control group, which had also scored lower at pre-test](di-post-test-empowered-learning-exceeds-control.md) — related
 - [Students taught traditionally showed no significant pre-test to post-test change in empowered learning in the control group](no-pre-post-change-control-group-empowered-learning.md) — related
 - [Differentiated instruction strategies produced a statistically significant post-test difference in overall English achievement favoring the experimental group over the one-size-fits-all control group](di-significant-posttest-difference-jordan-grade8.md) — related
 - [The experimental group's pre-to-post achievement gain was statistically significant (t = 9.79473, P = 0.0001)](experimental-group-significant-prepost-gain.md) — related

@@ -65,7 +65,7 @@ Table 2 prints non-significant p-values (0.15-0.99) for maternal age, parity, BM
 ## Related Claims
 - [Shoulder dystocia incidence and its risk factors (gestational diabetes, induction, vacuum extraction) rose significantly across the study period](sd-incidence-and-risk-factors-rose.md) — related
 - [Permanent brachial plexus birth injury incidence decreased after implementation of systematic simulation training despite rising shoulder dystocia incidence](simulation-training-reduced-permanent-bpbi-incidence.md) — related
-- [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [Prior studies cited by the article report more successful shoulder dystocia deliveries and fewer brachial plexus injuries after simulation training than before it](prior-evidence-simulation-improves-outcomes.md) — related
 - [Among shoulder dystocia cases, the risk of permanent brachial plexus birth injury was significantly lower after simulation training (43.5% vs 6.0%)](sd-cases-bpbi-risk-lower-post-training.md) — related
 - [Documentation of oxytocin infusion interruption during shoulder dystocia increased significantly after simulation training (0% vs 15.8%)](oxytocin-interruption-documentation-increased.md) — related
 - [Fewer infants with shoulder dystocia were delivered instrumentally in the post-training period, with no increase in anal sphincter injury](fewer-instrumental-deliveries-post-training.md) — related

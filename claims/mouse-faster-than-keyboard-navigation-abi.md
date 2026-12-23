@@ -40,7 +40,7 @@ Within-subject usability experiment with 29 acquired brain injury patients navig
 > "A Wilcoxon signed-rank test revealed that time in the mouse control condition (M = 85.29, SD = 44.19) was significantly shorter than time in the keyboard control condition (M = 132.42, SD = 58.63), z = −4.68, p < 0.01, r = −0.61"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: r = -1.12 for the instruction comparison, and F(1,12) = 0.13 with p = 0.27 and partial eta squared = 0.10 for feedback timing (that p and eta squared fit F of about 1.3).
 
 ## Related Claims
 - [Cumulative versus delayed feedback timing does not affect performance or motivation in a navigation training game for acquired brain injury patients](feedback-timing-no-effect-navigation-game.md) — related

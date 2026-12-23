@@ -42,7 +42,7 @@ Post-hoc Scheffe's test on posttest SGSES means in the four-condition experiment
 > "a significant difference was found between the mean scores of the learners who were instructed to use collaborative journals with their teacher (TFC) and those in the NFC or NJC groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed omega squared of .061 cannot be right: Table 1's sums of squares give about .70.
 
 ## Related Claims
 - [Non-collaborative reflective journaling without feedback still improves self-efficacy relative to no journaling](no-feedback-journaling-still-improves-self-efficacy.md) — related

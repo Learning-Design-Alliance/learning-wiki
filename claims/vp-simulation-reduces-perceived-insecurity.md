@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VP simulation training reduces perceived insecurity across most subdomains
-description: VP simulation training reduces perceived insecurity across most subdomains
+title: "Perceived insecurity fell across most subdomains after VP simulation training, but no more than after video training"
+description: "Perceived insecurity fell across most subdomains after VP simulation training, but no more than after video training"
 id: vp-simulation-reduces-perceived-insecurity
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# VP simulation training reduces perceived insecurity across most subdomains
+# Perceived insecurity fell across most subdomains after VP simulation training, but no more than after video training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The VP group showed significant pre-post reductions in overall insecurity and four of five subdomains, but not insecurity regarding the therapeutic relationship. [→ Cecil Julia 2026](#cecil-julia-2026)
+`q3 i?` The VP group showed significant pre-post reductions in overall insecurity and four of five subdomains, but not insecurity regarding the therapeutic relationship; the time × group interaction was not significant, so the reductions were no greater than with video training. [→ Cecil Julia 2026](#cecil-julia-2026)
 
 ## Evidence
 
@@ -42,11 +42,11 @@ LMM analyses in the randomized N = 87 study showed a significant main effect of 
 > "Within-group contrasts showed significant pre-post reductions in the VP group for overall insecurity (estimate = −0.68, SE = 0.19, t(83) = −3.66, p < .001), insecurity in dealing with complex symptoms (estimate = −1.03, SE = 0.25, t(83) = −4.07, p < .001), insecurity about practical skills (estimate = −1.06, SE = 0.23, t(83) = −4.70, p < .001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not fit their t values (for example Table 6, Time: t = 2.68 with p = 1; Table 7, Building relationship, Time: t = -2.87 with p = 1; Table 2, Counseling process, Time: t = 1.82 with p = .016), so the adjusted main effects of time are unreliable.
 
 ## Related Claims
 - [Insecurity decreases earlier with video training than with VP training](insecurity-decreases-earlier-with-video-than-vp.md) — related
-- [Perceived insecurity varies across patient cases in VP training, with the suicidal-tendencies case eliciting the highest insecurity](insecurity-varies-by-patient-case-vp.md) — related
-- [AI-enabled virtual patient simulation training improves perceived psychotherapeutic competence over four sessions](vp-simulation-improves-perceived-psychotherapeutic-competence.md) — related
-- [VP simulation training increases clinical self-efficacy but not more than video training](vp-simulation-increases-clinical-self-efficacy.md) — related
+- [Perceived insecurity varied by patient case overall in VP training, but no two cases differed significantly](insecurity-varies-by-patient-case-vp.md) — related
+- [Perceived psychotherapeutic competence rose over four AI-enabled virtual patient sessions, but no more than after video training](vp-simulation-improves-perceived-psychotherapeutic-competence.md) — related
+- [Clinical self-efficacy rose after VP simulation training, but no more than after video training](vp-simulation-increases-clinical-self-efficacy.md) — related
 - [In one uncontrolled pre-post study of two e-learning modules, dental students used less complex jargon and more straightforward language in OSCE role-play with examiners as simulated patients](vdc-communication-jargon-reduction.md) — related

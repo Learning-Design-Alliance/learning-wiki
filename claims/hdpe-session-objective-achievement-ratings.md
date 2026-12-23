@@ -46,5 +46,4 @@ Postsession survey of 140 students rating achievement of learning objectives on 
 
 
 ## Related Claims
-- Facilitators rated the HDPE session positively, valuing the explicit emphasis on clinical reasoning in maneuver selection — related
 - [A hypothesis-driven physical exam session significantly increases rising third-year students' confidence in performing a problem-focused PE and using a differential diagnosis to select PE maneuvers](hdpe-session-increases-student-confidence.md) — related

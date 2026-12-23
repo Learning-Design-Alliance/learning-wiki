@@ -49,6 +49,5 @@ Theoretical analysis of three international case studies coded against the frame
 - [Leadership support and stakeholder connectivity support sustainability of innovations](leadership-connectivity-support-sustainability.md) — a broader claim this one bears on
 - [Netherlands case: design-based TPACK interventions improved student teachers' TPACK and were sustained, but scaling was delayed by leadership decision structures](netherlands-tpack-interventions-sustained-scaling-delayed.md) — related
 - [Australian case: classroom observation data collection was sustainable and scalable, but resulting changes in teachers' technology integration were not scaled](australia-observation-data-sustainable-practice-change-not-scaled.md) — a narrower finding that bears on this claim
-- Sustainability is a dimension and requirement of scalability — related
 - [Deeper co-leadership emerges when staff support lets partners progressively take on responsibility, but recedes when staff carry the process](calibrated-support-co-leadership.md) — related
 - [AI outcomes in higher education are shaped by leadership capacity, infrastructure readiness, and governance structures rather than functioning independently](ai-outcomes-shaped-by-leadership-infrastructure-governance.md) — related

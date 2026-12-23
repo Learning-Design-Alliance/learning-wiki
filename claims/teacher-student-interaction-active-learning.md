@@ -69,4 +69,4 @@ Same PLS-SEM analysis; teacher-student interaction significantly predicted emoti
 - [Social presence positively influences active learning in social web-based collaborative learning](social-presence-positive-influence-active-learning-swbcl.md) — related
 - [Opportunities for social interaction during online classes significantly predicted emotional engagement with online learning at both time points](social-interaction-predicts-emotional-engagement.md) — related
 - [Student interaction in work groups has a positive and significant influence on intra-group emotional support.](student-interaction-builds-emotional-support.md) — related
-- [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related
+- [In a path model of VR anatomy learning, rated interactivity predicts physical presence and agency, presence predicts intrinsic motivation and engagement, and engagement weakly predicts knowledge scores](sem-paths-presence-motivation-engagement.md) — related

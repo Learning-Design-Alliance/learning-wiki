@@ -42,7 +42,7 @@ Randomized controlled non-inferiority trial at Philipps University Marburg; 118 
 > "Between-group analysis indicated that blended learning achieved non-inferior OSCE total scores compared with the conventional format (14.68 ± 2.72 vs. 14.86 ± 2.67). The mean difference was 0.18 points (95% CI − 0.80 to 1.16)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The knowledge comparison prints p = 0.35, but its means, SDs and group sizes give p of about 0.63 two-sided; the conclusion (no significant difference) is unchanged.
 
 ## Related Claims
 - [Blended-learning students scored lower than conventional-course students in the device handling OSCE domain](blended-lower-device-handling-osce.md) — related

@@ -50,7 +50,6 @@ Multivariate logistic regression in the 1916-participant cross-sectional study f
 - [B.S.-degree nurses show significantly higher odds of palliative care knowledge than diploma nurses (AOR = 3.01)](bs-degree-nurses-higher-palliative-knowledge-odds-aor-3-01.md) — related
 - [Nurses with master's or doctoral degrees scored significantly lower in infectious disease emergency response competence than nurses with diploma or associate degrees](higher-degree-lower-competence.md) — reports the opposite
 - [Junior college–trained practitioners perceived lower school–clinical alignment in root canal treatment education than bachelor's and master's degree holders](junior-college-lower-perceived-rct-alignment.md) — related
-- Educational background relates only to the personal-experiences dimension of AI perception, with master's degree holders scoring higher than bachelor's degree holders — related
 - [Personnel with a bachelor's degree scored significantly higher than associate-degree holders in managing complicated child delivery](bachelor-degree-higher-ccd-score.md) — related
 - [Doctoral postgraduates found it harder to relax in the COVID-19 environment and were more worried about not meeting graduation standards than master's postgraduates](covid19-doctoral-postgraduates-greater-academic-stress.md) — related
 - [Teachers lacking nutrition education background were less likely to teach nutrition](nutrition-education-background-predicts-teaching.md) — related

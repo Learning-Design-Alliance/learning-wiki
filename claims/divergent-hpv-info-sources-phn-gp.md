@@ -83,6 +83,4 @@ Information-source survey among GPs. The results give Dagens Medisin at "80 (73�
 
 
 ## Related Claims
-- Public health nurses knew more about HPV infection, cervical cancer and the HPV vaccine than GPs on both self-reported and actual knowledge measures — related
-- The article reports that GPs in Norway, Australia and Italy have in common weak knowledge of HPV infection and vaccination — related
 - [Primary health care professionals' actual knowledge of HPV and cervical cancer was low, and self-reported knowledge exceeded actual knowledge in both professional groups](hpv-phc-low-actual-knowledge-self-reported-gap.md) — related

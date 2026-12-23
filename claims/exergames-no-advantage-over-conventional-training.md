@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Meta-analytic evidence finds exergames do not outperform cognitively demanding control conditions or conventional exercise for cognition in older adults
-description: Meta-analytic evidence finds exergames do not outperform cognitively demanding control conditions or conventional exercise for cognition in older adults
+title: "Published reviews find no evidence that exergames outperform cognitively demanding control conditions or conventional exercise for cognition"
+description: "Published reviews find no evidence that exergames outperform cognitively demanding control conditions or conventional exercise for cognition"
 id: exergames-no-advantage-over-conventional-training
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Meta-analytic evidence finds exergames do not outperform cognitively demanding control conditions or conventional exercise for cognition in older adults
+# Published reviews find no evidence that exergames outperform cognitively demanding control conditions or conventional exercise for cognition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · theoretical `r3` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The review reports that the most influential meta-analysis found a moderate positive effect of exergames on global cognition but no evidence of superiority over cognitively demanding control conditions. [→ Temprado J-J 2026](#temprado-j-j-2026)
-`q2 i?` The review reports a head-to-head meta-analysis finding no significant advantage of exergames over conventional exercise for cognitive outcomes under controlled conditions. [→ Temprado J-J 2026 (2)](#temprado-j-j-2026-2)
+`q2 i?` The review reports a later analysis (Sokolov et al.) finding, in head-to-head comparisons, no significant advantage of exergames over conventional exercise for cognitive outcomes under controlled conditions. [→ Temprado J-J 2026 (2)](#temprado-j-j-2026-2)
 
 ## Evidence
 

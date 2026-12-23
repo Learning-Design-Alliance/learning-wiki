@@ -63,7 +63,7 @@ Independent samples t-test on mean differences between the 97 baseline and 118 n
 > "the increases in amotivation [t(213) = 2.196, p = 0.029, d = 0.301] does differ significantly between the two conditions. More specifically, the increase was lower in the need supportive condition compared to the baseline condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives posttest amotivation as 2.38 in the need-supportive group and 2.18 in the baseline group, the reverse of Table 3 and of its own conclusion; the change scores the claim uses agree with Table 3.
 
 ## Related Claims
 - [Autonomous motivation decreased and controlled motivation increased overall, with no differences between the need-supportive and baseline conditions](autonomous-controlled-motivation-unaffected.md) — related

@@ -45,6 +45,6 @@ Review attribution: the chapter reports, citing Murray (1982), that "upward of 8
 
 
 ## Related Claims
-- [First- and second-grade nonconservers paired to discuss and agree on conflicting conservation items scored significantly higher on conservation posttests than children given the same conflicting information by modeling, pretense, physical demonstration, or no treatment](peer-social-conflict-promotes-conservation.md) — related
+- [First- and second-grade nonconservers who discussed and agreed on conflicting conservation items with a peer scored significantly higher on conservation posttests than children in the model, nonpeer conflict and control conditions](peer-social-conflict-promotes-conservation.md) — related
 - [Among social interaction children, exposure to at least one spontaneously generated conservation assertion during peer discussion predicted significantly higher conservation posttest scores](spontaneous-conservation-assertions-predict-gains.md) — related
 - [The authors conclude that exposure to correct information is not always necessary for cognitive growth, since conflicting but equally erroneous beliefs also stimulated change](incorrect-conflicting-information-stimulates-growth.md) — related

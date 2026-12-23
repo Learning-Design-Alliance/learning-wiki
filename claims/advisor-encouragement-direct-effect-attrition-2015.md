@@ -66,6 +66,4 @@ The multivariate analysis of the third LSAGS survey reports two direct effects o
 ## Related Claims
 - [Men were more likely than women to agree that their advisors encouraged them to attain their goals, with about 95% of men versus just over 80% of women agreeing or strongly agreeing](advisor-encouragement-gender-gap-evaluations.md) — related
 - [Gender does not directly impact whether one is working in astronomy but affects persistence indirectly through mediating factors](gender-indirect-effect-attrition.md) — related
-- The strongest predictor of working out of field in 2015 was having already been working out of field in 2012, meaning the likelihood of returning after leaving is low — related
 - [Having a mentor other than one's advisor during graduate school did not affect whether one was working in astronomy or physics after earning a PhD and completing any postdocs](extra-mentor-no-effect-on-retention.md) — related
-- Four factors directly affected working out of astronomy in 2012: changing advisors, not taking a post-doc, relocating for a spouse or partner, and limiting career options for someone else — related

@@ -45,6 +45,4 @@ Review's analysis of cognitive agents (Table 5, n = 14). The article states that
 
 
 ## Related Claims
-- Surveyed conversational agents split roughly evenly between face-to-face and distance-education delivery — related
-- Instructional is the most common pedagogical purpose of surveyed conversational agents, with pastoral close behind and cognitive smallest — related
 - [Motivate-and-inspire is the largest pastoral intent, deployed mostly in face-to-face programmes](motivate-inspire-largest-pastoral-intent.md) — related

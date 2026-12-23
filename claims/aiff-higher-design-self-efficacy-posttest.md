@@ -42,7 +42,7 @@ ANCOVA on a 12-item design self-efficacy scale (alpha = 0.84 at posttest), prete
 > "The group effect nonetheless remained significant, F(1, 74) = 7.48, p = 0.008, partial eta squared = 0.092. On the nine-point scale, AIFF students sat 0.58 points above TLC peers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA table does not fit the printed descriptives: for creative performance and self-efficacy the error mean squares (0.384, 1.247) imply residual SDs (0.62, 1.12) larger than the raw post-test SDs (0.54-0.59, 1.02-1.08), which a covariate can only reduce, and for design quality an adjusted difference of 0.33 with error 0.121 gives F of about 17, not 9.87. The printed d values do fit the means and SDs.
 
 ## Learner Variables
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied

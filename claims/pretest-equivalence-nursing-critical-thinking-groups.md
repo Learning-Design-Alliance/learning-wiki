@@ -46,15 +46,8 @@ Static-group comparison design; Levene's test and t-test on pre-test vignette sc
 
 ## Related Claims
 - [A critical thinking module produced significantly higher post-test achievement in health education than control among Malaysian nursing students](critical-thinking-module-improves-nursing-health-education-achievement.md) — related
-- Critical thinking disposition progress did not differ significantly among the four groups, and the teacher-only group gained the most — related
 - [Before the intervention, the control and experimental groups were statistically equivalent in geometric thinking](vhpi-groups-equivalent-at-pretest.md) — related
-- Before treatment, the Logo and control groups showed no statistically significant difference in achievement on two-dimensional shapes — related
-- The experimental and control classes were statistically equivalent before the intervention on prior economics achievement — related
-- Before the FCI treatment, the experimental and control groups showed no statistically significant difference in writing ability — related
-- The two groups did not differ significantly in writing quality before the treatment — related
 - [Experimental and control groups were equivalent in vocabulary before the glossing treatment](gloss-study-groups-equivalent-at-pretest.md) — related
-- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
-- The experiment and control groups were equivalent on the triangles achievement test before instruction — related
 - [Control group showed no statistically significant pre-test to post-test change in critical thinking disposition](control-group-no-cctdi-change.md) — related
 - [Experimental group's critical thinking disposition improved significantly from pre-test to post-test](experimental-group-cctdi-pre-post-gain.md) — related
 - [Active-learning sequence did not significantly improve critical thinking scores over control](active-learning-no-significant-critical-thinking-gain.md) — related

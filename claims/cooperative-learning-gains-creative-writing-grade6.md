@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not
-description: Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not
+title: "Overall creative writing scores rose significantly from pre-test to post-test in a 6th-grade class taught with cooperative learning, while a lecture-taught class showed no significant change"
+description: "Overall creative writing scores rose significantly from pre-test to post-test in a 6th-grade class taught with cooperative learning, while a lecture-taught class showed no significant change"
 id: cooperative-learning-gains-creative-writing-grade6
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Cooperative learning produced statistically significant pre-to-post gains in overall creative writing in 6th graders, whereas traditional lecture did not
+# Overall creative writing scores rose significantly from pre-test to post-test in a 6th-grade class taught with cooperative learning, while a lecture-taught class showed no significant change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -48,4 +48,4 @@ Wilcoxon signed-rank pre-post analysis in the study's experimental class (N = 16
 ## Related Claims
 - [The experimental group improved significantly from pre- to post-test while the control group did not](cm-cct-within-group-gain-control-null.md) — related
 - [Fourth-grade students in the experimental group significantly improved their overall creative writing skills from pre-test to post-test after the educational program](creative-writing-program-overall-gain.md) — related
-- [Cooperative learning via Jigsaw and Group Investigation raised critical and creative thinking skills more than lecture in Portuguese undergraduates](cooperative-methods-raise-cct-skills-over-lecture.md) — related
+- [Critical and creative thinking scores rose from pre-test to post-test in Portuguese undergraduate classes taught with Jigsaw or Group Investigation, but not in a lecture class](cooperative-methods-raise-cct-skills-over-lecture.md) — related

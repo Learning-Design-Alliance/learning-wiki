@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)
-description: A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)
+title: "University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change"
+description: "University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change"
 id: classcraft-gamification-intrinsic-motivation-increase
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)
+# University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Victor Javier Sotos-Martinez 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i2` In the gamified group, intrinsic motivation increased significantly from pre- to post-test (Z = −2.793; p < 0.01; ES = 0.431), supporting hypothesis 1. [→ Victor Javier Sotos-Martinez 2024](#victor-javier-sotos-martinez-2024)
+`q2 i2` In the gamified group, self-reported intrinsic motivation increased significantly from pre- to post-test (Z = −2.793; p < 0.01; ES = 0.431), while the control group did not change significantly (p = 0.818); no between-group test of the change is reported. [→ Victor Javier Sotos-Martinez 2024](#victor-javier-sotos-martinez-2024)
 
 ## Evidence
 

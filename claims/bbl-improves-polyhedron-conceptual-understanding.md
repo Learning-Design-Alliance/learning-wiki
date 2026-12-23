@@ -45,7 +45,4 @@ Post-test only control group quasi-experiment at SMP PGRI 8 Denpasar: 48 experim
 
 
 ## Related Claims
-- Junior secondary students taught algebraic expressions with card games and algebra tic-tacmatics achieved significantly higher adjusted post-test scores than students taught by conventional lecture method — related
-- Senior secondary students taught with CRAIS achieved significantly higher mathematics posttest scores than students taught with modified conventional teaching strategy — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [Brain-based learning delivered with technology outperformed conventional teaching on the immediate post-test in application level and overall achievement](technology-brain-based-group-post-test-advantage.md) — related

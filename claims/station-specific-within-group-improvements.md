@@ -43,7 +43,7 @@ Summary of within-group Wilcoxon/paired comparisons reported in the Results subs
 
 
 ## Related Claims
-- [Eight weeks of motor skill, imagery, or combined training produces significant between-group differences in post-test scores on seven of eight skill-track stations in 13-year-old boys](motor-imagery-between-group-station-score-differences.md) — related
+- [After eight weeks of motor skill, imagery, combined or no training, post-test scores differed significantly between groups on six of eight skill-track stations in 13-year-old boys](motor-imagery-between-group-station-score-differences.md) — related
 - [Slalom dribbling improves equally with basketball mathematics and basketball-only PE, and not in regular PE](slalom-dribbling-improves-bm-and-bcon-equally.md) — related
 - [Twelve weeks of structured game education significantly improved pre-school children's running, ball throwing, ball catching, long jump and vertical jump, but not stopping](game-education-improves-preschool-motor-skills.md) — related
 - [The table tennis program improved object control skills in both sexes, with post-test advantages over control in striking a stationary ball, overarm throw, and underhand roll](table-tennis-improved-object-control-skills.md) — related

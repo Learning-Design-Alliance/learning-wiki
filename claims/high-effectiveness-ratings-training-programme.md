@@ -46,4 +46,3 @@ Survey of 89 trainee nurses and 80 clinical instructors using a 20-item, 5-point
 
 ## Related Claims
 - [Trainee satisfaction with the retraining program is high in both formative and summative evaluations.](high-satisfaction-retraining-program-formative-summative.md) — related
-- Students assigned the highest clinical education scores to instructor performance and monitoring and evaluation, and the lowest to the learning environment. — related

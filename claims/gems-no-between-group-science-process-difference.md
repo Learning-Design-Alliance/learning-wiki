@@ -64,9 +64,6 @@ Wilcoxon Signed Rank tests on pre-post SPOF scores: the experimental group's tot
 
 
 ## Related Claims
-- Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean — related
-- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
-- Both the flipped-learning group and the lecture-based control group showed statistically significant within-group gains from pre-test to post-test — related
 - [Role-play training shows no significant difference between groups in theoretical examination scores](role-play-no-significant-theory-exam-difference.md) — related
 - [Knowledge test scores did not differ significantly overall between DMIS and control groups, but the DMIS group scored significantly higher on Lecture 2](dmis-knowledge-test-lecture2-advantage.md) — related
 - [Experimental and control groups did not differ significantly on pre-test science process skills or cognitive achievement scores](pretest-equivalence-environmental-approach-study.md) — related

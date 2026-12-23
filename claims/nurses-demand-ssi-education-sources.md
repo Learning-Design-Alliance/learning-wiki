@@ -47,6 +47,5 @@ Sources-of-information section of the national cross-sectional survey questionna
 
 ## Related Claims
 - [Italian surgical ward nurses show specific knowledge gaps about SSI prevention, with only 53.8% knowing correct preoperative hair-removal timing and 28.9% not knowing the definition of a care bundle](nurse-ssi-knowledge-gaps-hair-removal-bundle.md) — related
-- Knowledge of smoking as an SSI risk factor and of care bundles, and use of adhesive drapes, predict proper hand antisepsis, while graduation 16–30 years earlier predicts lower odds — related
 - [Nearly all Jamaican healthcare students agree more sepsis training is needed and that sepsis care bundles should be implemented during training, though few knew the SSC guidelines](students-agree-more-sepsis-training-needed.md) — related
 - [Students' main information source about radioactivity is mass media and the internet (73%), with only 14% citing school, which the author reads as the educational system failing as an information source](media-outperforms-school-nuclear-information.md) — related

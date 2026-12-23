@@ -46,11 +46,7 @@ A 2x2 ANCOVA examined gender effects on Torrance posttest scores. The article st
 
 ## Related Claims
 - [No statistically significant post-test difference between male and female students within the Prezi experimental group](no-gender-difference-prezi-group-posttest.md) — related
-- The teaching-method effect on achievement interacts with student sex — related
-- Gender has no significant main effect on gifted students' post-test achievement in the study — related
-- Achievement differences favor females over males under both teaching conditions, with a small effect — related
 - [A Six Hats Model training program significantly improves creative thinking scores of gifted seventh-grade students](six-hats-training-improves-creative-thinking-gifted.md) — related
 - [Female and male students' histology post-test scores did not differ significantly](no-gender-difference-histology-posttest.md) — related
 - [Gender differences in satisfaction were not statistically significant in either curriculum group](satisfaction-gender-differences-nonsignificant-both-groups.md) — related
-- No apparent patterns between gender and control or agreement scores in the preliminary subset — related
-- [STEAM-based curriculum effects on scientific creativity are similar across genders, though control-group females showed no significant pretest-posttest gain](steam-gender-similar-scientific-creativity-gains.md) — related
+- [Scientific creativity scores rose significantly for both boys and girls overall after a STEAM curriculum, though girls in the control group showed no significant gain](steam-gender-similar-scientific-creativity-gains.md) — related

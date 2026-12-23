@@ -47,8 +47,5 @@ Static Bayesian LME model relating same-wave TI values to concurrent normalized 
 ## Related Claims
 - [Coupling effects are limited to contiguous waves and do not generalize across subjects](coupling-effects-contiguous-subject-specific.md) — related
 - [Within-student increases in high-beta student-teacher inter-brain coupling predict subsequent improvement in both Chinese and math scores](high-beta-coupling-increase-predicts-score-improvement.md) — related
-- Peer-based inter-brain coupling predicts math improvement only via class-average coupling and shows subject-specific static patterns — related
-- Outcome-related inter-brain coupling is frequency-specific: theta for Math and alpha for Chinese, with no significant correlations in the beta bands — related
-- Theta-band student-class coupling during Math classes is positively correlated with Math final exam scores — related
 - [Single-brain EEG features (relative frequency-band power) do not correlate significantly with disciplinary final exam scores](single-brain-power-null-correlation.md) — related
 - [Relaxation-index and EEG-power-based coupling analyses show no significant correlations with academic performance](relaxation-and-eeg-power-null-correlations.md) — related

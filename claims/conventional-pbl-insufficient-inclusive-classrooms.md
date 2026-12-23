@@ -65,8 +65,6 @@ Same descriptive questionnaire analysis, PBL dimension. "83.75% of teachers repo
 
 
 ## Related Claims
-- [PBL students gave positive feedback on the implementation of PBL in a nine-question Likert survey](pbl-positive-student-feedback-survey.md) — reports the opposite
-- [Students identified group collaborative learning as the dominant contributor to flipped classroom's effect on learning effectiveness](fc-perceived-contributors-collaborative-learning.md) — related
 - [Students most frequently reported active participation, student-teacher interaction, flexibility, repetitive watching, and peer interaction as advantages of the flipped classroom](flipped-classroom-perceived-advantages.md) — related
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — related
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](boppps-rain-classroom-supplementary-questionnaire-perceptions.md) — related

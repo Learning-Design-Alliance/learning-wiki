@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes
-description: Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes
+title: "Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries"
+description: "Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries"
 id: lecturer-generated-summaries-improve-video-recall
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Lecturer-generated summaries spliced into online video lectures improve student recall of lecture content on quizzes
+# Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Students in the Summaries Only group significantly outperformed the control group on multiple-choice recall quizzes (mean difference .998, p < .05). [→ Fanguy 2017](#fanguy-2017)
-`q3 i?` The omnibus ANOVA showed a statistically significant difference among the three experimental conditions (F = 3.633, p = .005). [→ Fanguy 2017 (2)](#fanguy-2017-2)
+`q3 i?` The article reports a statistically significant omnibus difference among the three conditions, but its printed F and p do not agree (F = 3.633 with 2 and 132 degrees of freedom gives p of about .03, not .005). [→ Fanguy 2017 (2)](#fanguy-2017-2)
 
 ## Evidence
 
@@ -56,12 +56,12 @@ Fanguy, M., Costley, J., & Baldwin, M. (2017). Pinch Hitter: The Effectiveness o
 
 `q3 · i?` · `causal · r1`
 
-One-way ANOVA on quiz scores across the three conditions (control, summaries only, summaries with guest lecturer) found a significant omnibus difference, F = 3.633, p = .005, supporting the presence of a condition effect before pairwise testing.
+One-way ANOVA on quiz scores across the three conditions (control, summaries only, summaries with guest lecturer) is reported as a significant omnibus difference, F = 3.633, p = .005. Those two figures do not agree, and the ANOVA table's degrees of freedom are for 135 students while the group means are for 118.
 
 > "Table 4 shows that there was a statistically significant difference between the three groups that were a part of this study (p = <.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints F = 3.633 with 2 and 132 df and p = .005, but that F gives p of about .03; its df imply 135 students where Table 3 has 118, and Table 3's means and SDs give F of about 5.5.
 
 ## Related Claims
 - [Abrupt scene changes in video lectures may distract students and negate the benefits of embedded summaries](abrupt-scene-changes-negate-summary-benefits.md) — related
@@ -73,4 +73,4 @@ One-way ANOVA on quiz scores across the three conditions (control, summaries onl
 - [Audio-visual lecture clips produce better comprehension than audio-only clips, and the multimedia advantage holds at accelerated speed](audio-visual-outperforms-audio-only-at-speed.md) — related
 - [Integrating YouTube videos into EFL instruction produced significantly higher post-test content learning than lecture-based instruction](youtube-integration-higher-efl-posttest-scores.md) — related
 - [Questions interpolated between video lecture segments improve subsequent test performance and reduce mind wandering](interpolated-questions-improve-video-learning.md) — related
-- [Students perceive lecturer-generated summaries in video lectures as helpful for review, note-taking, and maintaining attention](student-perceptions-of-video-summaries-positive.md) — related
+- [Some students found summaries in video lectures helpful for review, note-taking and attention, while others found them redundant in short or simple videos, or distracting](student-perceptions-of-video-summaries-positive.md) — related

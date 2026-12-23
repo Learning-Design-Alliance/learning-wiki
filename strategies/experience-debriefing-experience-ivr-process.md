@@ -43,10 +43,10 @@ The article recommends that "the general process of 'experience–debriefing–e
 ## Claims
 
 - [Debriefing improves pedestrian behavior in the peer-influence and backing-vehicle challenges but not significantly in the flashing-light challenge](../claims/debriefing-behavior-gains-vary-by-challenge-difficulty.md) [+W]
-- [Debriefing raises both interpretation and decision-making knowledge scores, with a larger effect on decision making](../claims/debriefing-effect-decision-making-greater-than-interpretation.md) [+W]
+- [After an IVR pedestrian lesson, debriefed children scored higher on interpretation and especially decision-making questions, but their overall knowledge gain from pretest was not significantly larger](../claims/debriefing-effect-decision-making-greater-than-interpretation.md) [+W]
 - [Debriefing significantly moderates the effect of IVR experience on behavioral performance but not on knowledge acquisition](../claims/debriefing-moderates-ivr-behavior-not-knowledge.md) [+W]
 - [Group effect sizes for learning gains are higher with debriefing, and the moderating effect on behavior is far greater than on knowledge](../claims/debriefing-moderating-effect-greater-on-behavior-than-knowledge.md) [+W]
-- [Engagement in an IVR pedestrian safety experience significantly improves children's traffic knowledge and pedestrian behavior regardless of debriefing](../claims/ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) [~W]
+- [Children's traffic knowledge and pedestrian behavior scores rose from before to after an IVR pedestrian safety session, with and without debriefing](../claims/ivr-experience-improves-childrens-pedestrian-knowledge-and-behavior.md) [~W]
 
 ## Related Strategies
 - 

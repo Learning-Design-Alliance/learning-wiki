@@ -43,10 +43,9 @@ The meta-analysis authors' summary conclusion from analyzing the 69 effect sizes
 > "We found that self-explanation prompts are a potentially powerful intervention across a range of instructional conditions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- The meta-analysis coded and analyzed 20 moderator variables of the self-explanation effect — related
 - [Elaborative Encoding Improves Retention](generative-processing-improves-learning.md) — possibly the same claim (merge candidate)
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](self-explanation-improves-conceptual-understanding.md) — related
 - [Elaborative Interrogation Improves Learning](elaborative-interrogation-improves-learning.md) — related

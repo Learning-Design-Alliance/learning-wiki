@@ -72,5 +72,4 @@ Same ANOVA analysis for the Satisfaction dimension. The article reports no stati
 - [Attitude toward programming shows the strongest correlation with Code.org achievement, followed by motivation and then computational thinking](attitude-strongest-achievement-correlation.md) — related
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — related
 - [Satisfaction is the one IMMS dimension without a statistically significant difference between video and paper case formats](satisfaction-not-significantly-different-case-format.md) — related
-- The smallest group difference across IMMS domains was in attention (d = .118) and the largest in satisfaction (d = .282), with all four effects small — related
 - [High video users scored significantly higher on the motivation/learning satisfaction factor than low users (d = 0.744)](motivation-factor-higher-high-usage.md) — related

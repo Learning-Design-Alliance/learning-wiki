@@ -46,4 +46,3 @@ Grade-level moderation reported for the same stepped-wedge cluster-randomized tr
 
 ## Related Claims
 - [Oral sentence generation training leads to significant gains in written sentence generation, sentence reformulation, and text macrostructural quality](oral-sentence-generation-training-improves-writing.md) — related
-- [Experimental and wait-list groups differed significantly in pretest compositional text fluency at both grade levels](pretest-text-fluency-group-difference.md) — related

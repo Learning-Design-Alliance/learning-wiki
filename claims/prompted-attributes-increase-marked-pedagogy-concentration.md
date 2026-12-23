@@ -45,8 +45,7 @@ Regression analysis of feedback generated for 600 PERSUADE essays across prompt 
 ## Related Claims
 - [Names alone elicit weaker, less consistent identity-marked feedback language than explicit attribute prompts](names-alone-elicit-weaker-marked-language.md) — reports the opposite
 - [Race prompts elicit culturally stereotyped feedback: Black, Hispanic, and Asian students are positioned through cultural or linguistic stereotypes while White students receive argument-structure feedback](race-prompts-cultural-stereotype-feedback.md) — related
-- [LLM feedback for students marked by race, language, disability, gender, or motivation shows positive feedback bias and feedback withholding bias — more praise and less substantive critique than for unmarked counterparts](marked-students-praise-withholding-bias.md) — related
+- [LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts](marked-students-praise-withholding-bias.md) — related
 - [LLMs exhibit demographic sensitivity: systematic output differences attributable solely to demographic context when task inputs are held constant](llm-demographic-sensitivity-educational-tasks.md) — a broader claim this one bears on
 - [Motivation prompts shift feedback tone: unmotivated students receive enthusiastic, collaborative encouragement while motivated students receive direct, higher-level critique](motivation-prompt-enthusiasm-pedagogy.md) — related
 - [Feedback prompted with ELL status narrows to surface-level grammar and mechanics corrections, assuming limited language competency rather than addressing argument and reasoning](ell-feedback-language-inadequacy-pedagogy.md) — related
-- Identical student essays attributed to a \"White\" versus \"Black\" student receive different scores and feedback from ChatGPT, with the \"White\" student scored higher — related

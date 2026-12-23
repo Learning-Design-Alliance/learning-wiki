@@ -9,7 +9,6 @@ generated:
   at: 2026-10-13
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-10
 sources:
   - id: tanmay-sinha-and-manu-kapur-2021
     resource: "https://doi.org/10.3102/00346543211019105"
@@ -25,12 +24,12 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 <!-- title before 2026-10-15: The fidelity benefit of PS-I reverses for very short interventions: fidelity gains shrink when everything is crammed into a few hours -->
 
 ## Subclaims
-`q4 i?` Although effect size increased with overall PF fidelity overall, it decreased for interventions spanning only a few hours, suggesting cramming many design features into short interventions is not optimal. [→ Tanmay Sinha and Manu Kapur 2021](#tanmay-sinha-and-manu-kapur-2021)
+`q4 i?` Effect size increased with overall PF fidelity, but the increase was smaller for interventions spanning only a few hours (interaction β = −0.0116, p = .0546), which the authors read as a sign that cramming many design features into short interventions may not be optimal. [→ Tanmay Sinha and Manu Kapur 2021](#tanmay-sinha-and-manu-kapur-2021)
 
 ## Evidence
 
@@ -49,6 +48,6 @@ Meta-regression within the meta-analysis modeling the interaction of interventio
 ## Related Claims
 
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — the general claim this finding bears on, with the studies behind it
-- [PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — related
+- [PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences](pf-fidelity-predicts-psi-effect-size.md) — related
 - [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related

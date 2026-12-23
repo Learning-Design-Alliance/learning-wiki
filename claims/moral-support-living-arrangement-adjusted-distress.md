@@ -65,7 +65,6 @@ Same adjusted ordinal logistic regression model. The article reports "OR = 0.47,
 
 
 ## Related Claims
-- The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds — related
 - [Lower motivation shows a strong graded adjusted association with higher psychological distress severity among Palestinian medical students](low-motivation-graded-adjusted-distress-association.md) — related
 - [Political anxiety retains a graded adjusted association with psychological distress severity among Palestinian medical students](political-anxiety-graded-adjusted-distress.md) — related
 - [Psychological distress is common among Palestinian undergraduate medical students, with a mean GHQ-12 score of 15.63 and 66.0% above the study-defined normal/minimal band](palestinian-medical-students-high-distress-burden.md) — a broader claim this one bears on

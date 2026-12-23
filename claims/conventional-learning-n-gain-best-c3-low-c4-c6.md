@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)
-description: Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)
+title: "Under conventional teaching, science gains were smallest on the evaluating and creating items (normalized gains of 23-36%)"
+description: "Under conventional teaching, science gains were smallest on the evaluating and creating items (normalized gains of 23-36%)"
 id: conventional-learning-n-gain-best-c3-low-c4-c6
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Conventional-learning outcome gains were better on formula application (C3) and very low on analysis, evaluation and creation (C4-C6)
+# Under conventional teaching, science gains were smallest on the evaluating and creating items (normalized gains of 23-36%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Under conventional learning, outcome improvement was strongest for applying mathematical formulas (C3) and very low for analyzing (C4), evaluating (C5) and creating (C6). [→ Simanjuntak 2023](#simanjuntak-2023)
+`q2 i?` Under conventional learning, normalized gains were smallest for evaluating (C5: 34% and 30%) and creating (C6: 36% and 23%) in the two schools; applying (C3) gained 57% and 52% and analyzing (C4) 40% and 46%. [→ Simanjuntak 2023](#simanjuntak-2023)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Simanjuntak, M. P., Sihite, E. I., & Suyanti, R. D. (2023). The effect of blende
 
 `q2 · i?` · `causal · r2`
 
-Authors' interpretation of the per-cognitive-level N-gain data (Table 9): for conventional-class students, improvement was "better on the application of mathematical formulas (C3)" and "very low" for C4-C6.
+Authors' interpretation of the per-cognitive-level N-gain data (Table 9): for conventional-class students, improvement was "better on the application of mathematical formulas (C3)" and "very low" for C4-C6. Table 9 supports this only in part: in school A the largest gain was for remembering (C1, 70%), and C4 gained 40-46%.
 
 > "The improvement of learning outcomes for conventional grade students is better on the application of mathematical formulas (C3), while in terms of analysis (C4), evaluating (C5), and creating (C6), it is very low."
 
@@ -45,7 +45,7 @@ Authors' interpretation of the per-cognitive-level N-gain data (Table 9): for co
 
 
 ## Related Claims
-- [Blended learning with an Edmodo-assisted scientific approach has a significant effect on grade VIII students' independence and science learning outcomes, better than conventional learning](bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) — related
+- [Grade VIII students taught with Edmodo-assisted blended learning and a scientific approach ended with higher self-rated independence and science test scores than conventionally taught classes](bl-edmodo-scientific-approach-significant-effect-independence-outcomes.md) — related
 - [No significant change over the first year in residents' expression corrections, diagnosis corrections, or proposals of additional tests](no-significant-change-c4-c6.md) — related
 - [First-year radiology residents significantly improve in adding missing positive findings, deleting findings, and adding negative findings between first and last terms](resident-report-improvement-c1-c3.md) — related
 - [Interviews indicate students can recite relevant formulas but struggle with mathematical application and need visualization tools for potential difference](interviews-formula-recital-math-application-gap.md) — related

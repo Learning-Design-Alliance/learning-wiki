@@ -58,7 +58,7 @@ Theoretical argument in a commentary: the authors argue that action helps when i
 - [Current evidence does not establish that embodied representations are necessary for semantic understanding](embodiment-necessity-not-established.md) — related
 - [Deictic gestures had stronger connections to other features in the high-learning group, suggesting a more effective use of embodied representations to ground abstract concepts and direct attention.](deictic-gestures-stronger-connections-high-learning.md) — related
 - [Students transferred abstract area concepts to concrete app examples, cultivating mathematical thinking](abstract-area-to-concrete-app-examples.md) — related
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — a narrower finding that bears on this claim
 - [Transforming quantum-mechanics concepts into concrete computer representations is proposed as a route to deeper understanding than abstract representations allow](computer-representations-deeper-quantum-understanding.md) — related
 - [Using graphs effectively in physics requires four general skills](four-skills-graphs-physics.md) — related
 - [In a 7-student narrative-to-graph study, conceptual actions 4–7 were not achieved and only two students moderately achieved the central action 5](narrative-graphic-actions-not-achieved.md) — related

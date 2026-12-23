@@ -38,7 +38,7 @@ The article organizes classification of school-age children into three approache
 
 ### Claims
 
-- [Dimensional classification was superior for predicting Opportunity Room visits and suspensions](../claims/dimensional-method-superior-behavioral-outcomes.md) [+W]
+- [Dimensional classification predicted Opportunity Room visits better than both other methods, and suspensions better than the person-oriented method only](../claims/dimensional-method-superior-behavioral-outcomes.md) [+W]
 - [Person-oriented and dimensional methods each predicted reading achievement significantly better than the categorical method](../claims/dimensional-person-oriented-beat-categorical-reading-prediction.md) [+W]
 - [No classification method was significantly superior for predicting mathematics achievement](../claims/no-method-superior-predicting-math-achievement.md) [~W]
 - [Person-oriented classification predicts later GPA significantly better than dimensional or categorical methods](../claims/person-oriented-classification-best-predicts-gpa.md) [+W]

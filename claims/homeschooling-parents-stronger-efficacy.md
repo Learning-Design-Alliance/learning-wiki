@@ -46,7 +46,3 @@ Ice and Hoover-Dempsey (2011) compared 64 parent-child dyads (30 public, 34 home
 
 
 ## Related Claims
-- Homeschooled adolescents fall behind academically and face more social difficulties — related
-- Quantitative research on homeschooling covers available data sources, estimates of homeschooled children, part-time homeschooling, and families' reasons for homeschooling — related
-- Racism in public schools drives African American families toward homeschooling — related
-- Process evaluation participants perceived that Parent Academy increased parents' confidence and skills to engage with their children's learning — related

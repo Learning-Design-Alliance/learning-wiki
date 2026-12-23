@@ -29,4 +29,4 @@ A released dataset of free-association responses and valence ratings from Italia
 
 ## Key Sources
 - Massimo Stella. (2020). Forma mentis networks reconstruct how Italian high schoolers and international STEM experts perceive teachers, students, scientists, and school. https://arxiv.org/abs/2001.02596
-- M. Stella, A. Kapuza, C. Cramer and S. Uzzo. (2020). Mapping computational thinking mindsets between educational levels with cognitive network science. https://scholar.google.com/scholar?q=Mapping+computational+thinking+mindsets+between+educational+levels+with+cognitive+network+science
+- M. Stella, A. Kapuza, C. Cramer and S. Uzzo. (2020). Mapping computational thinking mindsets between educational levels with cognitive network science. [doi:10.1093/comnet/cnab020](https://doi.org/10.1093/comnet/cnab020)

@@ -42,15 +42,13 @@ An ANCOVA on post-achievement-test scores compared 60 PBL and 67 LBCC pre-servic
 > "According to Table 4, there is a meaningful difference between the groups in terms of post -AT scores [F (1-124)=39.228, p<0.001]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The groups are called randomly assigned, yet their pre-test means were 0.40 (PBL) and 13.09 (lecture), p<0.001, which random assignment of 127 students would hardly produce.
 
 ## Related Claims
-- [PBL group pre-service teachers report higher self-confidence, self-efficacy, and intrinsic motivation than LBCC peers](pbl-affective-attainments-motivation.md) — related
-- Pre-service teachers in a dynamic-web-technology-supported problem-based collaborative learning environment achieved higher post-test course achievement scores than peers in the face-to-face version — related
-- [PBL supports deep, meaningful, and permanent learning while LBCC is associated with superficial learning](pbl-deep-learning-vs-lbcc-superficial.md) — related
+- [In interviews, PBL pre-service teachers cited more self-confidence, self-efficacy and intrinsic motivation, while lecture-based course peers cited feeling inadequate and ineffective](pbl-affective-attainments-motivation.md) — related
+- [In interviews, PBL pre-service teachers described their learning as deep, meaningful and permanent, while most lecture-based course peers described superficial learning](pbl-deep-learning-vs-lbcc-superficial.md) — related
 - [LBCC group pre-service teachers report ease of learning and effective learning as positive keys but superficial learning and adverse affective aspects as negative keys](lbcc-learning-keys-qualitative.md) — related
-- ANCOVA of post-test scores covarying pre-test scores confirms the ITS group outperformed the face-to-face group — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](pbl-positive-learning-keys-qualitative.md) — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
 - [Peer instruction produced significantly higher post-test conceptual comprehension scores than traditional lecture in a pre-service teacher methodology course](peer-instruction-higher-posttest-conceptual-comprehension.md) — related

@@ -65,6 +65,4 @@ Overlap analysis of Course Level tags across the 62 Exercise Sets (Figure 3). Th
 
 ## Related Claims
 - [Most PICUP Exercise Sets can be completed in 2 hours or less, and nearly one-third of First Year and Beyond the First Year Exercise Sets fall below 1,000 words](picup-es-brief-assignment-size.md) — related
-- Mechanics and Electricity & Magnetism dominate PICUP Course Contexts, with many junior/senior-level subjects unrepresented and 60 unique topics identified — related
 - [Over two-thirds of PICUP Exercise Sets provide code for only a single programming platform despite a three-platform recommendation, though nearly all (57 of 62) are platform agnostic](picup-es-single-platform-dominance.md) — related
-- Line graphs are the most common engagement element in the PICUP Collection, followed by three-dimensional graphics — related

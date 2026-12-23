@@ -23,7 +23,7 @@ A researcher-developed facilitated board-game educational tool for teaching adul
 - **Let's Learn Diabetes board game for diabetes education in adults starting insulin therapy**: Let's Learn Diabetes is a board-game educational tool developed by the researchers (Turkish Patent Office Design Registration No: 2023 013290) for adults with T2DM newly started on insulin. The game "incorporates competition, teamwork, feedback, and progressive difficulty levels to support active learning". Sessions were facilitated by a trained nurse and covered diabetes knowledge, insulin administration, self-monitoring, nutrition, exercise, and complication prevention across four weekly two-hour sessions. (Erdem E (2026))
 
 ### Claims
-- [Game-based board-game education improved total treatment compliance more than standard lecture-based education in adults with T2DM initiating insulin therapy](../claims/game-based-education-improves-t2dm-treatment-compliance.md) [+M]
+- [Game-based board-game education improved self-reported treatment compliance more than standard lecture-based education in adults with T2DM initiating insulin therapy](../claims/game-based-education-improves-t2dm-treatment-compliance.md) [+M]
 - [Game-based education reduced anxiety more than lecture-based education, with a large effect size (partial η² = 0.14)](../claims/game-based-education-reduces-anxiety-insulin-initiation.md) [+M]
 
 ## Related Products and Programmes

@@ -65,4 +65,4 @@ Survey results shown in Figure 5: a majority of experts rated the model "Excelle
 
 ## Related Claims
 - [Students rated the dermatology e-learning course highly, with 90.9% rating it very good to excellent](elearning-dermatology-high-satisfaction-90-9.md) — related
-- [Attainment of learning outcomes in the e-service learning social marketing course steadily increased from 3.8/5 in 2017 to 4.8/5 in 2020](esl-learning-outcome-attainment-increased.md) — related
+- [Students' course-evaluation ratings of learning-outcome attainment rose from 3.8/5 in 2017 to 4.8/5 in 2020 as a social marketing course moved online](esl-learning-outcome-attainment-increased.md) — related

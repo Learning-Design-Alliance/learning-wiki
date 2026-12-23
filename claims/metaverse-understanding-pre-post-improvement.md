@@ -46,10 +46,9 @@ Wilcoxon signed-rank comparison of pre- and post-test understanding scores for t
 
 ## Related Claims
 - [Media students' recalling of cultural content was significantly higher at post-test than pre-test after a metaverse-based learning experience, in a pre-test/post-test comparison](metaverse-recall-pre-post-improvement.md) — related
-- [Gender had no effect on recalling cultural content, while post-test understanding favored female students](gender-favoring-females-understanding-metaverse.md) — related
+- [Male and female students did not differ significantly in recalling cultural content after a metaverse experience, while female students scored higher on understanding](gender-favoring-females-understanding-metaverse.md) — related
 - [The VR-headset group achieved higher post-test understanding of cultural content than the mobile-phone group](vr-headset-understanding-beats-mobile-posttest.md) — related
 - [The VR-headset group achieved higher post-test recalling of cultural content than the mobile-phone group](vr-headset-recall-beats-mobile-posttest.md) — related
 - [Gain scores in recalling, understanding and total achievement were significantly higher in the VR-headset group than the mobile-phone group](vr-headset-gain-scores-exceed-mobile.md) — related
-- Qualitative feedback indicated high cultural appreciation, with 77% of participants reporting better understanding of Lanna Dance's cultural context — related
 - [In one single-group pre-post study, self-reported intrinsic motivation scores rose from pre-test to post-test across perceived competence, interest, and effort after Metaverse-based Lanna Dance learning](metaverse-lanna-intrinsic-motivation.md) — related
 - [The VR-headset advantage on post-test achievement remains statistically significant after adjusting for pre-test performance](vr-headset-advantage-persists-after-covariate.md) — related

@@ -52,4 +52,4 @@ The article recommends that instructors use the two-way communication enabled by
 -
 
 ## Key Sources
-- Zahra Derakhshandeh and Babak Esmaeili. (2010). Active-Learning in the Online Environment. https://scholar.google.com/scholar?q=Active-Learning+in+the+Online+Environment+Tele-instruction
+- Zahra Derakhshandeh and Babak Esmaeili. (2010). Active-Learning in the Online Environment. [doi:10.48550/arXiv.2004.08373](https://doi.org/10.48550/arXiv.2004.08373)

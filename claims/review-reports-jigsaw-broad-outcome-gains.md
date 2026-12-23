@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education
-description: Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education
+title: "One review of eleven studies, as cited in a nursing-education trial, reported that Jigsaw learning improved achievement, communication, motivation, self-confidence and clinical skills"
+description: "One review of eleven studies, as cited in a nursing-education trial, reported that Jigsaw learning improved achievement, communication, motivation, self-confidence and clinical skills"
 id: review-reports-jigsaw-broad-outcome-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Prior reviews report that Jigsaw learning improves academic achievement, communication skills, motivation, self-confidence and clinical skills in nursing and health-professions education
+# One review of eleven studies, as cited in a nursing-education trial, reported that Jigsaw learning improved achievement, communication, motivation, self-confidence and clinical skills
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -48,6 +48,6 @@ Narrative discussion in the present article attributing this finding to Özkan a
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Jigsaw cooperative learning produced better retention of knowledge after 11 weeks than traditional teaching](jigsaw-better-retention-eleven-weeks.md) — related
+- [Seventh graders taught with jigsaw scored higher on a retention test after 11 weeks than a traditionally taught class](jigsaw-better-retention-eleven-weeks.md) — related
 - [Integrating jigsaw teaching into SRL cycle instruction improves nursing students' total self-regulated learning ability more than traditional lecture teaching](jigsaw-srl-instruction-raises-srl-ability-nursing.md) — related
 - [Group discussion (case-oriented small group discussion and Jigsaw) improves perceptions and retention versus lectures in dental materials science](group-discussion-jigsaw-dental-materials.md) — related

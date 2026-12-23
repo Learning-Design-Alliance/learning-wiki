@@ -45,6 +45,6 @@ Paired-sample t-tests within each of the three groups (N = 20 per group as print
 
 
 ## Related Claims
-- [Both TTS tools outperform traditional instruction while Google Translate and Natural Reader do not differ significantly in reading fluency outcomes](tts-outperforms-traditional-but-tts-groups-equivalent.md) — related
-- [Natural Reader-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](natural-reader-improves-efl-reading-fluency.md) — a narrower finding that bears on this claim
-- [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — a narrower finding that bears on this claim
+- [Groups taught with Google Translate or Natural Reader both scored higher in reading fluency than a traditionally taught group and did not differ significantly from each other, in a non-randomised comparison](tts-outperforms-traditional-but-tts-groups-equivalent.md) — related
+- [Thai EFL Grade 10 students taught with Natural Reader support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](natural-reader-improves-efl-reading-fluency.md) — a narrower finding that bears on this claim
+- [Thai EFL Grade 10 students taught with Google Translate support scored higher on post-test English reading fluency than traditionally taught students, in a non-randomised comparison](google-translate-improves-efl-reading-fluency.md) — a narrower finding that bears on this claim

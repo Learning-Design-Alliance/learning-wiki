@@ -45,10 +45,5 @@ Path analysis in the same cross-sectional survey of 1243 Chinese university stud
 
 
 ## Related Claims
-- GenAI use is positively associated with attitude, subjective norm, perceived behavioral control, and behavioral intention toward GenAI-assisted learning — related
 - [Learning GenAI anxiety moderates the intention–procrastination association, which is negative and significant at high anxiety but absent at low anxiety](learning-genai-anxiety-moderates-intention-procrastination.md) — related
-- The structural model explains 71.6% of variance in GenAI-assisted learning procrastination and 58.5% in behavioral intention — related
-- TPB constructs indirectly link GenAI use to lower GenAI-assisted learning procrastination, accounting for about 30.9% of the total association — related
 - [University students' use of GenAI for learning task completion is negatively associated with GenAI-assisted learning procrastination](genai-use-negatively-associated-genai-learning-procrastination.md) — related
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
-- Subjective norm showed no linear relationship with perceived ease of use or perceived usefulness, and its hypotheses were rejected — related

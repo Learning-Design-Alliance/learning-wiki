@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' perspectives on ethno-didactics instruction"
-description: "Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' perspectives on ethno-didactics instruction"
+title: "Pre-service elementary teachers rated their own understanding of ethno-didactics of mathematics higher after a project-based unit than before it"
+description: "Pre-service elementary teachers rated their own understanding of ethno-didactics of mathematics higher after a project-based unit than before it"
 id: pbedm-significant-effect-perspectives
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' perspectives on ethno-didactics instruction
+# Pre-service elementary teachers rated their own understanding of ethno-didactics of mathematics higher after a project-based unit than before it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,4 +45,4 @@ Item-level Wilcoxon tests on the six perspective questionnaire items each reache
 
 
 ## Related Claims
-- [Project-based ethno-didactics of mathematics learning significantly improved pre-service elementary teachers' mathematical knowledge overall, but not on the geometry task](pbedm-significant-effect-mathematical-knowledge.md) — related
+- [Pre-service elementary teachers scored higher on mathematical knowledge after a project-based ethno-didactics of mathematics unit than before it, but not on the geometry task](pbedm-significant-effect-mathematical-knowledge.md) — related

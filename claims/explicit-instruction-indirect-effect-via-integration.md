@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes
-description: Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes
+title: "Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration"
+description: "Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration"
 id: explicit-instruction-indirect-effect-via-integration
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Explicit instruction through video-modelling affected socio-scientific content learning indirectly, through learning of argument–counterargument integration processes
+# Explicit instruction through video-modelling without a guide, compared with no instructional aids, was linked to greater socio-scientific content learning only indirectly, through gains in argument–counterargument integration
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
@@ -75,7 +75,7 @@ Casado-Ledesma, L., Cuevas, I., & Martín, E. (2023). Learning science through a
 
 `q2 · i?` · `causal · r2`
 
-The article reports that "receiving explicit instruction were significantly predictive of greater socio-scientific content learning indirectly through greater integration processes learning", i.e. a significant indirect effect via the integration-learning mediator.
+The article reports that "receiving explicit instruction were significantly predictive of greater socio-scientific content learning indirectly through greater integration processes learning", i.e. a significant indirect effect via the integration-learning mediator (.15, 95% CI [.006, .400]). The program that combined explicit instruction with the guide showed no such path (path a; t = −.28, p = .78).
 
 > "In terms of the indirect effect, receiving explicit instruction were significantly predictive of greater socio-scientific content learning indirectly through greater integration processes learning"
 

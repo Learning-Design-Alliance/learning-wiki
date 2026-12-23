@@ -30,4 +30,4 @@ An 18-item five-point Likert self-report inventory developed by Xiaoxia Wang et 
 -
 
 ## Key Sources
-- Xiaoxia Wang, Xiaoxiao Sun, Tianhao Huang, Renqiang He, Weina Hao, Li Zhang. (2015). Development and validation of Critical Thinking Disposition Inventory for Chinese medical college students (CTDI-M). https://scholar.google.com/scholar?q=Development+and+validation+of+Critical+Thinking+Disposition+Inventory+for+Chinese+medical+college+students+(CTDI-M)
+- Xiaoxia Wang, Xiaoxiao Sun, Tianhao Huang, Renqiang He, Weina Hao, Li Zhang. (2015). Development and validation of Critical Thinking Disposition Inventory for Chinese medical college students (CTDI-M). [doi:10.48550/arxiv.1806.11428](https://doi.org/10.48550/arxiv.1806.11428)

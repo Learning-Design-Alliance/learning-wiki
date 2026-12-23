@@ -47,6 +47,4 @@ Retrospective single-surgeon cohort of 51 consecutive THD-Anolift cases analyzed
 ## Related Claims
 - [The operative-time CUSUM identified a concordant proficiency point at case 26, suggesting technical efficiency and clinical outcomes mature in parallel](concordant-time-based-proficiency-case-26.md) — related
 - [Operative time decreased significantly across the learning curve, from 27.1 to 20.4 minutes between phases](operative-time-reduction-thd-anolift.md) — related
-- The case-23 proficiency point was robust across sensitivity analyses including recurrence-only CUSUM, risk-adjusted CUSUM, and best-case/worst-case imputation — related
 - [Case-mix imbalance (all grade IV patients and more prior procedures in Phase 1) did not fully explain the learning effect in risk-adjusted analysis](case-mix-imbalance-exploratory-adjustment.md) — related
-- Tertile analysis showed a significant stepwise decrease in operative time across experience but only a non-significant decreasing trend in composite failure — related

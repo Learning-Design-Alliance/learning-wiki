@@ -93,4 +93,4 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — a narrower finding that bears on this claim
 - [Effects of math achievement on subsequent emotions are mediated by perceived competence, as posited in control-value theory](achievement-effects-on-emotions-mediated-by-competence.md) — related
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](control-appraisals-predict-subsequent-math-emotions.md) — related
-- [Enjoyment, anger, and boredom show fully reciprocal relations with math achievement across three waves](math-emotions-achievement-reciprocal.md) — related
+- [Enjoyment, anger, and boredom show reciprocal relations with math achievement across three waves in bivariate models, but emotions no longer predict achievement once perceived competence is included](math-emotions-achievement-reciprocal.md) — related

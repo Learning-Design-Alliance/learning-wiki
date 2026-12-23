@@ -65,10 +65,6 @@ Baseline questionnaire, question 7 on maintenance treatment of COPD (GOLD B pati
 
 
 ## Related Claims
-- GP COPD scores differ by PHCC, tending to be low in socially deprived areas and at privately owned PHCCs — related
-- Professionals' device-suitability judgments vary by inspiratory flow, coordination and exacerbation status, with wide dispersion across devices — related
-- Presence of a nurse-led asthma/COPD clinic at the PHCC does not correlate with better GP COPD scores, and is associated with worse exacerbation follow-up scores — related
-- Professionals rank previous experience, severity and patient preference as the main criteria for choosing a COPD inhaler — related
 - [Spirometry interpretation is the weakest COPD skill area among Swedish GPs, with only 23% answering correctly](spirometry-interpretation-weakest-gp-skill.md) — related
 - [Many Spanish health professionals cannot identify the critical steps for correct inhalation with pMDI and DPI devices](copd-inhaler-critical-steps-knowledge-gaps-survey.md) — related
 - [Compared with a decade earlier, pMDI knowledge declined slightly while DPI knowledge improved and routine technique assessment increased](inhaler-knowledge-change-over-decade-spain.md) — related

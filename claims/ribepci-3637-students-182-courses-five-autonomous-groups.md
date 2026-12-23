@@ -65,5 +65,4 @@ Results section reports five groups created sequentially in four countries, with
 
 ## Related Claims
 - [Nurses with Basic Life Support certification obtained within the previous two years showed a significantly higher overall self-efficacy gain](recent-blsl-certification-higher-self-efficacy-gain.md) — related
-- Since 2021, advanced life support is no longer a mandatory requirement of the UK Foundation Programme, and preparedness now depends on local opportunity rather than a national threshold. — related
 - [A cross-sectional study of junior doctors found confidence was high for basic CPR tasks and lower for advanced interventions such as defibrillation and administration of resuscitation drugs.](junior-doctors-confidence-basic-cpr-higher-than-advanced.md) — related

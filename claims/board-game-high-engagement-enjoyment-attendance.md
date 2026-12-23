@@ -102,4 +102,3 @@ Post-test enjoyment ratings (two smiley-scale questions averaged) analyzed in a 
 - [No significant differences among DC, DR, VI, and VE conditions on engagement, enjoyment, user experience, or memory performance](no-significant-differences-four-cvr-control-conditions.md) — related
 - [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](no-media-segmentation-effect-interest-enjoyment.md) — related
 - [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related
-- Preschool children reported high interest in learning through the computer games (mean 4.18 on a 5-point scale) — related

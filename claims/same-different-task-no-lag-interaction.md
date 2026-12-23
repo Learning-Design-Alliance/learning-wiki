@@ -65,13 +65,10 @@ Experiment 3 analysis of words repeated within List 3, presented and tested in t
 
 
 ## Related Claims
-- Preschoolers' recall of repeated items exceeds the maximum predicted by encoding variability theories assuming independent encodings — related
-- [When the orienting task prevented interitem associations, the within-list lag effect was attenuated after long retention intervals and this attenuation was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
+- [When the orienting task prevented interitem associations, the within-list lag effect was significant in immediate recall of the latest list and absent after a 1-day interval, though the interaction only approached significance; the absence was not a floor effect](lag-effect-eliminated-long-retention-no-associations.md) — related
 - [A within-list lag effect appeared in almost every list, at retention intervals up to 7 days, when the orienting task allowed interitem associations, contrary to what a context-only retrieval account predicts for that condition](within-list-lag-persists-with-interitem-associations.md) — related
 - [With incidental orienting tasks that focus processing on individual words and give no incentive to form associations, distributed presentations produce better free recall than massed presentations](contextual-spacing-effect-survives-orienting-tasks.md) — related
 - [Eliminating differential storage of structural components reduces the free-recall spacing effect at moderate to long lags](free-recall-lag-effect-structural-components.md) — related
 - [Selective attention reduces encoding of unattended information and induces learned inattention that makes future learning more difficult](selectivity-costs-learned-inattention.md) — related
-- Verbal learning tasks with intervals filled with other to-be-learned items test the discriminative-contrast hypothesis rather than the spacing effect — related
-- Unintentional learning of word associations occurs when items co-occur in the focus of attention — related
 - [Distributed presentation yields better recall than both clustered and massed presentation, while clustered is no better than massed, for children and adults alike](distributed-beats-clustered-and-massed.md) — related
 - [Difference affects memory without perceptual salience when sufficient item information is encoded to represent the differences among items](distinctive-trace-without-perceptual-salience.md) — related

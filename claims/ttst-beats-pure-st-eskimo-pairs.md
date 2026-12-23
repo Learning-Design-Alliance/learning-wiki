@@ -42,7 +42,7 @@ Laboratory experiment with 59 subjects (data from 53 analyzed) learning 40 Eskim
 > "The effect of presentation condition was reliable [F(l,48) = 9.08, MSe = 2.74, p < .01], indicating that more pairs from the TTST condition were correctly completed than pairs from the pure ST condition."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 3's sign test is printed as z = 1.83 for 32 against 13 subjects, but those counts give about 2.7; 1.83 is also Experiment 2's Day 2 value, so it looks like a misprint. The conclusion (reliable) is unchanged.
 
 ## Related Claims
 - [The TTST advantage persists in a pure-list design, ruling out differential rehearsal (Experiment 4)](ttst-advantage-not-differential-rehearsal.md) — related

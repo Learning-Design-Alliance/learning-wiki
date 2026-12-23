@@ -17,7 +17,7 @@ sources:
 # The RTVR instructional design framework for procedure-focused VR modules using 360-degree video
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The Radiologic Technology Virtual Reality (RTVR) framework is a three-layer instructional design framework guiding RT educators from learning outcomes to VR activities to small content blocks assembled on a platform such as Spatial.io. It maps each outcome to activities including "concept introduction", "environment orientation", "procedural demonstration", and "reflection prompts", implements them as 360-degree demonstration videos with labeled overlays and pop-up guides, and frames the VR experience with instructor-led prebriefing, debriefing, and formative assessment. It is grounded in constructive alignment, competency-based curriculum design, and cognitive load management, aiming to let educators build VR content "without needing specialist skills".
@@ -42,7 +42,6 @@ The Radiologic Technology Virtual Reality (RTVR) framework is a three-layer inst
 ### Claims
 - [Both Methods Substantial Knowledge Gains Cect](../claims/both-methods-substantial-knowledge-gains-cect.md) [+M]
 - [Vr Vs Document No Knowledge Gain Difference Cect](../claims/vr-vs-document-no-knowledge-gain-difference-cect.md) [+M]
-- [High Acceptance Satisfaction Validity Vr Module](../claims/high-acceptance-satisfaction-validity-vr-module.md) [+M]
 
 ## Patterns Used
 - [Video-Based Instruction Cycle](../patterns/video-based-instruction-cycle.md): structures the VR lesson as instructor-led prebriefing before viewing, guided viewing of 360-degree demonstration videos with overlays as the shared input, and debriefing with reflection prompts and formative assessment to consolidate

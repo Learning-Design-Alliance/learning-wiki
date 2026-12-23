@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not"
-description: "SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not"
+title: "Students given SRL instruction reported gains in self-efficacy and intrinsic motivation for classical Chinese reading while a teacher-centered group did not; the groups’ changes differed significantly only for self-efficacy"
+description: "Students given SRL instruction reported gains in self-efficacy and intrinsic motivation for classical Chinese reading while a teacher-centered group did not; the groups’ changes differed significantly only for self-efficacy"
 id: srl-instruction-raises-reading-motivation
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# SRL instruction raised students' self-efficacy and intrinsic motivation in classical Chinese reading while teacher-centered instruction did not
+# Students given SRL instruction reported gains in self-efficacy and intrinsic motivation for classical Chinese reading while a teacher-centered group did not; the groups’ changes differed significantly only for self-efficacy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Both experimental groups reported significant increases in self-efficacy and intrinsic motivation across post-tests, while the control group showed no significant change in either motivation type over two years. [→ Kit-Ling Lau 2025](#kit-ling-lau-2025)
-`q2 i?` Repeated measures ANOVA revealed a significant time × group interaction effect in self-efficacy. [→ Kit-Ling Lau 2025 (2)](#kit-ling-lau-2025-2)
+`q2 i?` Repeated measures ANOVA revealed a significant time × group interaction effect in self-efficacy but not in intrinsic motivation. [→ Kit-Ling Lau 2025 (2)](#kit-ling-lau-2025-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Kit-Ling Lau, & Quan Qian. (2025). Enhancing students' classical Chinese reading
 
 `q2 · i?` · `causal · r1`
 
-Repeated measures ANOVA of motivation questionnaire data across the three treatment groups "indicated a significant time × group interaction effect in self-efficacy (see Table 3)".
+Repeated measures ANOVA of motivation questionnaire data across the three treatment groups "indicated a significant time × group interaction effect in self-efficacy (see Table 3)". The interaction for intrinsic motivation was not significant (F = 2.04, partial η2 = 0.013).
 
 > "The results of repeated measures ANOVA indicated a significant time × group interaction effect in self-efficacy (see Table 3)."
 
@@ -65,6 +65,6 @@ Repeated measures ANOVA of motivation questionnaire data across the three treatm
 
 ## Related Claims
 - [All treatment groups improved classical Chinese reading comprehension similarly; neither SRL instruction nor added eLearning produced larger reading gains than teacher-centered instruction](reading-comprehension-gains-similar-across-groups.md) — related
-- [Two years of SRL instruction increased classical Chinese reading strategy use more than teacher-centered instruction, with no additional benefit from out-of-class eLearning](srl-instruction-strategy-use-classical-chinese.md) — related
+- [Students given two years of SRL instruction reported larger increases in classical Chinese reading strategy use than a teacher-centered group, with no additional gain where out-of-class eLearning was added](srl-instruction-strategy-use-classical-chinese.md) — related
 - [Self-efficacy and performance goal motivation did not change significantly in any of the three groups](no-change-self-efficacy-performance-goal.md) — reports the opposite
 - [The two-year program feasibly implemented all TSAE SRL instructional principles in regular Chinese lessons, with the largest perceived change in student autonomy](tsae-principles-feasible-regular-lessons.md) — related

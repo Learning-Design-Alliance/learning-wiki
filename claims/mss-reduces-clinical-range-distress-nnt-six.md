@@ -42,7 +42,7 @@ Dichotomisation of observed examination-period CORE–OM scores in the same rand
 > "MSS participants were a third less likely than support as usual participants to be in this clinical range of distress (risk ratio 0·65, 95% CI 0·53–0·80; p<0·0001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract prints the exam-period adjusted mean difference as -0.14 (p=0.001); Table 3 and the Results give -0.25 for that outcome and -0.14 for post-intervention. The wiki claims use neither figure.
 
 ## Related Claims
 - [Students assigned to MSS were slightly more likely to obtain first-class or third-class examination grades, a mixed finding the authors view with caution](mss-exam-grades-nonlinear-first-third-class.md) — related

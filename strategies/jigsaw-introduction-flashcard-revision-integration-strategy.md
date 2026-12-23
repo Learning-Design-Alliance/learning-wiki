@@ -17,7 +17,7 @@ sources:
 # Integrate jigsaw learning for introducing conceptually difficult topics with student-generated flashcards for later revision and self-directed retrieval practice
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends sequencing the two learner-centred methods across phases of learning rather than choosing between them. Jigsaw, a cooperative method in which students "first become experts in one component of a topic through discussion in expert groups and subsequently teach the acquired knowledge to their peers in home groups", suits initial conceptual learning, while flashcards suit later spaced self-study. Students themselves saw the methods as complementary.
@@ -38,10 +38,9 @@ The article recommends sequencing the two learner-centred methods across phases 
 
 ## Claims
 
-- [The jigsaw and flip flashcard groups were comparable in baseline academic performance before the intervention](../claims/comparable-baseline-formative-scores-groups.md) [~W]
 - [Student-generated flip flashcards were valued as a self-paced revision aid despite lower post-test scores, and learners saw the two methods as complementary](../claims/flashcards-valued-revision-aid-complementary.md) [+W]
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](../claims/jigsaw-advantage-constructed-response-not-mcqs.md) [~W]
-- [Jigsaw learning produced significantly higher immediate total post-test scores than student-generated flip flashcard learning among Phase I MBBS students](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+W]
+- [Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+W]
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](../claims/jigsaw-preferred-perceptions-likert.md) [+W]
 
 ## Related Strategies

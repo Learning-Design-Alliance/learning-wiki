@@ -48,4 +48,3 @@ Review reports an animal study of observational learning and vicarious reinforce
 ## Related Claims
 - [Reward prediction error: achieving less than expected causes a dopamine dip below baseline that discourages future effort, while external reward surges are followed by compensatory dips](dopamine-reward-prediction-error-crash.md) — related
 - [Excessive smartphone use in adolescents is associated with reduced frontostriatal connectivity and greater cortisol-related withdrawal symptoms](excessive-smartphone-frontostriatal-cortisol.md) — related
-- Striatum computes other-referenced prediction errors in social and economic games, including without added payoff — a broader claim this one bears on

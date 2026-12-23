@@ -51,5 +51,5 @@ Electrodermal activity was recorded continuously during the consultation and mea
 - [Skin conductance is higher during low-interest lecture segments than high-interest segments](low-interest-elevated-skin-conductance.md) — related
 - [Turn-taking and verbal dominance do not significantly differ between early and advanced medical students in a short standardized simulated consultation](turn-taking-verbal-dominance-no-semester-difference.md) — related
 - [Blinded expert raters judge the communication quality of 5th/7th semester medical students as significantly better than 1st semester students in a standardized simulated consultation](expert-ratings-better-advanced-medical-students-simulated-consultation.md) — related
-- [Learning outcome and retention differ significantly across academic semesters, with 7th-semester students scoring higher](semester-effect-knowledge-anesthesia-lecture.md) — related
+- [Knowledge after an anesthesia lecture differed by academic semester, with 3rd-semester students scoring lowest](semester-effect-knowledge-anesthesia-lecture.md) — related
 - [Skin conductance level showed no significant condition effect after biofeedback training, although a significant Time effect emerged and the authors judged the direction of change positive](scl-no-significant-condition-effect.md) — related

@@ -49,4 +49,3 @@ Structural equation model in the ALSPAC cohort regressed latent parenting factor
 - [Conflictual early parent–child relationships are also associated with offspring depressed mood at age 16, though more weakly than with behavioural disorders](early-conflict-predicts-adolescent-depressed-mood.md) — related
 - [Parental enjoyment buffers the association between conflictual relationships and offspring behavioural disorders at age 16](enjoyment-buffers-conflict-behavioural-disorders.md) — related
 - [Parental enjoyment shows no evidence of direct association with offspring behavioural disorders or depressed mood at age 16](no-enjoyment-main-effect-emotional-behavioural-outcomes.md) — related
-- SNP-based heritability of the three early parenting domains is small and estimated with low precision — related

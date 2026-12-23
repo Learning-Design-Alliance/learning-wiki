@@ -53,4 +53,4 @@ For students in the At Risk profile, the article recommends that "teachers shoul
 -
 
 ## Key Sources
-- Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. https://www.google.com/search?q=Profiles+of+the+Sources+of+Science+Self-Efficacy
+- Jason A. Chen, Ellen L. Usher. (2012). Profiles of the Sources of Science Self-Efficacy. [doi:10.1016/j.lindif.2012.11.002](https://doi.org/10.1016/j.lindif.2012.11.002)

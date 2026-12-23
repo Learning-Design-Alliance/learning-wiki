@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially
-description: Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially
+title: "Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially"
+description: "Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially"
 id: mindfulness-cognitive-skills-ancova-swimmers
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially
+# Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` ANCOVA adjusting for baseline differences showed higher adjusted post-test cognitive skills scores in the experimental group compared with the control group. [→ Sifi 2026](#sifi-2026)
-`q3 i?` The control group also showed a large improvement in cognitive skills (p < 0.001, d = 1.52), which the authors attribute to normal experiential learning. [→ Sifi 2026 (2)](#sifi-2026-2)
+`q3 i?` ANCOVA adjusting for baseline differences showed higher adjusted post-test self-ratings of cognitive skills in the experimental group compared with the control group. [→ Sifi 2026](#sifi-2026)
+`q3 i?` The control group's self-rated cognitive skills also rose substantially (p < 0.001, d = 1.52), which the authors say likely reflects normal experiential learning. [→ Sifi 2026 (2)](#sifi-2026-2)
 
 ## Evidence
 
@@ -61,7 +61,7 @@ Within-group paired comparisons reported as supplementary descriptive analyses i
 > "However, CG showed no significant changes in basic or psychosomatic skills and only large improvement in cognitive skills (p < 0.001, d = 1.52)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article prints η²p = 123 for the swim-time interaction (evidently 0.123).
 
 ## Related Claims
 - [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related

@@ -68,8 +68,4 @@ Quantitative item from the online survey of 61 teachers using a six-point impact
 - [Self-Efficacy](../learner-variables/self-efficacy.md) — outcome: instruction changes it
 
 ## Related Claims
-- Teachers and pupils reported that P4C benefited wider outcomes such as confidence to speak, listening, and self-esteem — a broader claim this one bears on
-- TAs and coordinators reported improved pupil confidence, engagement and willingness to attempt numeracy problems during the intervention — a broader claim this one bears on
 - [Peer tutoring in clinical simulation is associated with gains in non-technical skills including self-efficacy, self-confidence, self-perception of learning, and reflective abilities](peer-tutoring-simulation-non-technical-gains.md) — a broader claim this one bears on
-- TDTS teachers reported more positive views of pupils' ability and engagement, and judged the approach beneficial across the ability range including pupils with special educational needs — a broader claim this one bears on
-- Students' journal entries and observed behaviour suggested increased writing self-confidence and interest — related

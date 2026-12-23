@@ -87,4 +87,3 @@ Q16LS responses of the correct Q16 responders from Universities B-F; "only 47% s
 - [Students correct on both car-truck questions with N3 alone in Q15LS often failed to select N3 alone in Q16LS, and Q16LS responses correlate with Q15 correctness](q16ls-q15ls-mismatch-longitudinal.md) — related
 - [Most students answer FCI Q16 correctly, but many attribute their answer to Newton's First Law or the Superposition Principle rather than Newton's Third Law, especially pre-instruction](q16-correct-responses-conceal-n1-sp-reasoning.md) — related
 - [Multiple-choice and free-text versions of FCI car-truck questions Q15 and Q16 produce similar patterns of student responses](fci-mc-free-text-similar-response-patterns-q15-q16.md) — related
-- Pre-test success on FCI Q15 and Q16 at University A was higher than in the early published FCI data — related

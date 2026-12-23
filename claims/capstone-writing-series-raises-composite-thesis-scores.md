@@ -46,7 +46,6 @@ Pre/post comparison of 84 senior theses (2006–2013) scored on a six-dimension 
 
 ## Related Claims
 - [Intervention theses scored significantly higher on most rubric dimensions tied to science literacy and critical thinking, especially analysis](rubric-dimension-gains-inquiry-analysis.md) — related
-- Composite score gains remained stable across the intervention years — related
 - [Intervention effectiveness on thesis scores varied significantly across faculty research laboratories](research-lab-block-variation-thesis-scores.md) — related
 - [Thesis-score gains from the writing intervention did not differ by ethnicity, Hispanic identity, or first-generation legacy status](equal-writing-intervention-gains-across-demographics.md) — related
 - [On-time senior thesis completion rose from roughly 36% to 80% after the writing-intensive intervention](on-time-thesis-completion-increase.md) — related

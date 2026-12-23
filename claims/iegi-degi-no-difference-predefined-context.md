@@ -46,8 +46,5 @@ Independent-samples t-test on post-treatment grammar test means (EG M=.624, SD=.
 
 ## Related Claims
 - [Knowledge of grammar rules correlates positively with subsequent receptive and productive use of tenses in both groups, more strongly in the IEGI group](rule-knowledge-correlates-with-tense-use.md) — related
-- A remedial grammar error correction session produced no statistically significant posttest difference between the experimental and control groups — related
-- Pre-test comparison showed no significant difference between experimental and control groups before implementation — related
-- The GCR and control groups were equivalent in grammar performance before treatment — related
 - [IEGI students significantly outperformed DEGI students in oral production of English tenses one week after treatment](iegi-outperforms-degi-oral-production.md) — related
 - [EFL students taught with indirect explicit grammar instruction (consciousness-raising tasks) significantly outperformed direct-instruction peers on rule analysis of English tenses](iegi-outperforms-degi-rule-analysis.md) — related

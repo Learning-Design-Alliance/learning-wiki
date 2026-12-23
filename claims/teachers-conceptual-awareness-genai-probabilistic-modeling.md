@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box"
-description: "Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box"
+title: "Interviewed teachers described a growing awareness of generative AI's probabilistic modeling and a shift from viewing AI as a static black box"
+description: "Interviewed teachers described a growing awareness of generative AI's probabilistic modeling and a shift from viewing AI as a static black box"
 id: teachers-conceptual-awareness-genai-probabilistic-modeling
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Teachers developed conceptual awareness of generative AI's probabilistic modeling and shifted from viewing AI as a static black box
+# Interviewed teachers described a growing awareness of generative AI's probabilistic modeling and a shift from viewing AI as a static black box
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Through the module, teachers began to develop a conceptual awareness of how generative AI processes, predicts, and refines language based on probabilistic modeling, though not in highly technical terms. [→ Yuan Zhang and Mohd Ali Samsudin 2026](#yuan-zhang-and-mohd-ali-samsudin-2026)
+`q2 i?` In interviews after the module, teachers described beginning to develop a conceptual awareness of how generative AI processes, predicts, and refines language based on probabilistic modeling, though not in highly technical terms. [→ Yuan Zhang and Mohd Ali Samsudin 2026](#yuan-zhang-and-mohd-ali-samsudin-2026)
 
 ## Evidence
 

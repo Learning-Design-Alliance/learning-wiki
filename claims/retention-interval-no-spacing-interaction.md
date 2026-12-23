@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals
-description: Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals
+title: "Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval"
+description: "Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval"
 id: retention-interval-no-spacing-interaction
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Shorter retention intervals predict higher quiz grades, and the spacing benefit holds even at short retention intervals
+# Shorter retention intervals predict higher quiz grades, and the positive association between spacing and quiz grades did not vary significantly with retention interval
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2` · `i0` negligible

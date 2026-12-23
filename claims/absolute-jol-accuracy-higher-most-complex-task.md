@@ -46,7 +46,7 @@ Repeated measures ANOVA with complexity (three levels, within-subjects) and cond
 
 
 ## Related Claims
-- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](task-complexity-reduces-self-assessment-accuracy.md) — reports the opposite
+- [Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition](task-complexity-reduces-self-assessment-accuracy.md) — reports the opposite
 - [JoL–mastery accuracy trajectories over the five weeks rose in the elicit condition, declined in the none condition, and were mixed in the tell condition](jol-accuracy-trajectories-by-condition.md) — related
 - [Solving practice problems after worked example study improves secondary students' absolute JOL accuracy, though not after Bonferroni adjustment](practice-problems-improve-absolute-jol-accuracy-secondary.md) — related
 - [Immediate versus delayed JOL timing does not significantly affect JOL accuracy when learning to solve problems from worked examples](jol-timing-no-effect-problem-solving.md) — related

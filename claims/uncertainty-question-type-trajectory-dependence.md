@@ -46,7 +46,6 @@ Chi-square tests of parent-child question-type dependence against a null model o
 
 
 ## Related Claims
-- COVID-19 pandemic uncertainty showed minimal and inconsistent statistical effects on student question-posing — related
 - [Exam-period uncertainty is linked to faster first replies to questions, but mainly when academic stakes are high](exam-uncertainty-faster-first-replies.md) — related
 - [Seasonal educational phases with structured, domain-relevant uncertainty are linked to increased collective question-posing across all discussion topics](seasonal-exam-uncertainty-increases-question-posing.md) — related
 - [At the discourse-act level, notes expressing uncertainty are associated with more follow-up and notes open on community orientation with less, and notes lacking building-knowledge openness receive less follow-up](uncertainty-discourse-act-more-followup.md) — related

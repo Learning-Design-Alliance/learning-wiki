@@ -50,5 +50,3 @@ Subgroup analyses of the paired pre/post performance test (N=92: 59 female, 33 m
 - [Jigsaw's advantage over conventional instruction held for both male and female students, with no significant main effect of treatment on gender](jigsaw-gender-neutral-attitude-effect.md) — related
 - [No statistically significant gender difference in students' attitudes towards physics at pre- or post-test](no-gender-difference-physics-attitude.md) — related
 - [Female students significantly outperformed male students in problem-solving accuracy at both pre-test and post-test, with no gender differences in metacognitive or collaborative measures](cpssm-female-advantage-problem-solving.md) — related
-- [Reading comprehension post-test scores differed by gender in favor of female third-grade students](gender-effect-favoring-females-third-grade-reading-comprehension.md) — related
-- [The instructional advantage of AI-assisted assessment held for both female and male students on cognitive load and achievement](aaam-simple-main-effects-gender.md) — related

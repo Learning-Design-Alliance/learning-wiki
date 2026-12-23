@@ -47,7 +47,6 @@ Table 5 reports MOR at 54.1% of MR turns for the less successful and 58.2% for t
 ## Related Claims
 - [IMR occurred mainly in less successful outcome groups and was absent or rare in more successful outcome groups](imr-mainly-less-successful-groups.md) — related
 - [MR of less successful outcome groups focused more on low-level cognitive activity in Finnish high school and Australian veterinary contexts](low-focus-mr-less-successful-two-contexts.md) — related
-- SSMR comprised the majority of social MR turns in both less and more successful outcome groups in Australian university veterinary science and American university engineering contexts — related
 - [American university engineering students showed the opposite foci pattern: the less successful group manifested more high-level MR than the more successful group](opposite-foci-pattern-engineering.md) — related
 - [In the engineering context, SSMR focus showed an opposite pattern to veterinary science: the less successful group had proportionally more SSMR-High than the more successful group](opposite-ssmr-foci-engineering.md) — related
 - [VMSR occurred at low levels across all groups and contexts](vmsr-low-across-contexts.md) — related

@@ -49,4 +49,3 @@ Pooled STARTS estimates across the 11 studies show the autoregressive trait is t
 - [Mathematical self-concept is more stable than verbal self-concept, driven by a higher proportion of state variance in the verbal domain](math-asc-more-stable-than-verbal.md) — related
 - [Stability parameters of ASC vary substantially across studies, with stable trait proportions ranging from 8% to 49%](asc-stability-heterogeneity-across-studies.md) — related
 - [Occasion-specific state variance is the smallest ASC variance component, and is larger in the verbal than the mathematical domain](asc-state-variance-smallest-component.md) — related
-- [Math achievement and perceived control show substantial autoregressive stability over the three waves](high-autoregressive-stability-achievement-and-control.md) — related

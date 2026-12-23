@@ -61,9 +61,9 @@ The same paired-t-test analysis for PE in project 1; the Results text reports "A
 > "A significant difference was measured for Maintained-SI Feelings in PE in favor of the interdisciplinary sequence."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on project 1 in PE: the abstract and Results give the significant difference as Maintained-SI Feelings, the Discussion as Maintained-SI Value (the claim already says so).
 
 ## Related Claims
 - [When integration was limited (multidisciplinary PE–science sequences), students had higher Maintained-SI Feelings in the disciplinary PE sequence than in the multidisciplinary sequence](multidisciplinary-pe-lowered-maintained-si-feelings.md) — reports the opposite
 - [Situational interest (SI) factors were mainly influenced by the activity context rather than by II, with exceptions in the PE test sequences](si-context-over-individual-interest-regressions.md) — related
-- [Interdisciplinary sequences benefited students' interest only when disciplines were sufficiently integrated; multidisciplinary sequences lacking true integration did not, with negative effects on positive feelings in PE](integration-degree-moderates-interest-effects.md) — a broader claim this one bears on
+- [The authors conclude that interdisciplinary PE sequences raise students' interest only when disciplines are sufficiently integrated, from one integrated project that favored the sequence and two multidisciplinary ones that did not](integration-degree-moderates-interest-effects.md) — a broader claim this one bears on

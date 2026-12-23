@@ -47,5 +47,5 @@ Prospective study of 46 novice residents guided through the SIMULATE curriculum;
 ## Related Claims
 - [Adding fresh frozen cadaver training to the curriculum shows no significant difference in OR performance versus VR-plus-bench training](ffc-addition-no-or-performance-difference.md) — related
 - [XR simulator training of residents improved live-patient surgical outcomes compared to residents not trained with XR](xr-training-transfers-to-live-patient-outcomes.md) — a broader claim this one bears on
-- [Simulation-based training improves laparoscopic performance time in the operating room](simulation-training-improves-performance-time.md) — a broader claim this one bears on
+- [Most studies in a review found that simulation-based training shortened laparoscopic performance time in the operating room or on a porcine model](simulation-training-improves-performance-time.md) — a broader claim this one bears on
 - [Adding URO Mentor VR simulator training shows no statistically significant difference in OR performance versus non-VR training](vr-addition-no-or-performance-difference.md) — related

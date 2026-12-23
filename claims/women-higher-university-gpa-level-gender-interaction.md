@@ -67,7 +67,5 @@ Bonferroni-corrected post-hoc tests of the significant level-by-gender interacti
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Women outperform men in first-year GPA, with no heterogeneous personality-trait effects by gender — reports the opposite
 - [Young women outperformed young men in every grading category family in unweighted points, with the largest gap in assignments and smallest in assessments; weighting reversed this ordering](gender-gap-varies-by-grading-category-family.md) — related
 - [Young women were more likely than young men to both immediately enroll in and persist through college, in both four-year and two-year colleges](gender-gap-enrollment-persistence-cps.md) — related
-- First-year students and Medicine majors had lower adjusted GPA than third-year and Dentistry peers respectively — related

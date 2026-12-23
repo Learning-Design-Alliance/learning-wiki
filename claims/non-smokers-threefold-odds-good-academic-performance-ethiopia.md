@@ -45,13 +45,8 @@ Multivariable logistic regression among 615 Hawassa University students in an in
 
 
 ## Related Claims
-- Medical/health science students had about two and a half times higher odds of good academic performance than non-medical/non-health students — related
 - [Cigarette smoking and khat use were bivariably associated with poor academic performance](smoking-khat-bivariable-poor-academic-performance.md) — related
-- Two-thirds of surveyed university students in Southern Ethiopia achieved good academic performance — related
 - [Smoking and snuffing are inversely associated with high academic achievement in both adolescent girls and boys](smoking-snuffing-inversely-associated-academic-achievement.md) — a broader claim this one bears on
-- Students aged 25–29 years had higher odds of good academic performance than students aged 20–24 years — related
 - [Current smoking is associated with lower odds of high academic achievement among Lebanese adolescents](current-smoking-lower-academic-achievement.md) — related
-- Non-Jordanian students have lower odds of high academic performance than Jordanian students — related
 - [Tobacco use, including cigarettes, waterpipe, and e-cigarettes, increases during exam periods among Palestinian medical students](tobacco-use-increases-during-exams.md) — related
 - [Avoiding e-cigarette/vape use was the only tobacco behavior associated with GPA among undergraduates, with higher prevalence of non-use among A and B GPA students](gpa-vaping-avoidance-only-tobacco-link.md) — a narrower finding that bears on this claim
-- Smokers had lower GPA than non-smokers, with the association attenuated in a sensitivity analysis — related

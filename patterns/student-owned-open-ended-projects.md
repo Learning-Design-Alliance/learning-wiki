@@ -14,7 +14,7 @@ grain_size: course
 # Student-Owned Open-Ended Projects
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (21 for, 6 mixed, 3 against) · 21 studies (11 design, 8 qualitative, 2 associational), `q1`–`q3` · 0 of 21 report an effect size · 30 claims rest on one study
+> **Evidence** · 28 claims (20 for, 5 mixed, 3 against) · 21 studies (11 design, 8 qualitative, 2 associational), `q1`–`q3` · 0 of 21 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 
@@ -53,7 +53,7 @@ A request to "add a final project" does not specify these inputs. Ask for them b
 | Advisors cannot tell how much to help | Ask the student what they decided and who did the work after a session. | Negotiate next steps rather than supplying them, and agree in advance what advisors will and will not do. The same instructor survey quoted mentoring difficulty as knowing how much to help without doing the project in the students' stead [-W]. |
 | One member holds the plan, others wait | Ask each member privately to explain the next step and why. | Combine a division of labour with a shared planning session. A multiple case study of three project groups reported that coupling division of labour with collective brainstorming can help balance student agency, instructor mentorship and peer collaboration [(division of labour)](../claims/division-of-labor-collective-brainstorming-balance-ownership.md) [+M]. |
 | Students report the load or scope is too much | Compare the milestone plan with logged hours and what is finished. | Rescope at a check-in. Students in one additive-manufacturing course raised concerns about time demands and scope of open-ended term projects [(student feedback)](../claims/student-feedback-am-course-scope-concerns.md) [-M]. |
-| The final presentation is polished but students describe little they learned | Ask each student individually what changed in their understanding and why. | Add audience questions and an individual explanation. In one interview study, few students described new understanding in the deliverables phase [(deliverables phase)](../claims/deliverables-phase-limited-knowledge-patterns.md) [~M]. Why is not established. |
+| The final presentation is polished but students describe little they learned | Ask each student individually what changed in their understanding and why. | Add audience questions and an individual explanation. This is an untested proposal; no claim in this wiki tests it. |
 
 ## Choosing configurations from evidence
 
@@ -104,7 +104,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In one extreme case, two sixth-graders with a choice-rich, ungraded STEAM infrastructure extended a game-design challenge into a year-long self-directed project well beyond its designed scope](../claims/choice-rich-infrastructure-supports-productive-deviation-and-learning.md) [+M]
 - [Six of 25 pilot-section students pursued independent projects with the WinterLab board outside the course](../claims/winterlab-six-of-25-independent-projects.md) [+M]
 - [Self-paced problem-solving simulation projects can facilitate in-depth exploration of course contents (authors' experience)](../claims/self-paced-simulation-projects-in-depth-exploration.md) [+W]
-- [In interviews at five institutions, every interaction category and every project phase of the ownership model was identified in a majority of participant transcripts](../claims/ownership-model-maps-majority-transcripts.md) [+M]
 - [Students in a pilot computational-essay project reported that open-ended programming offered creative freedom at both a micro level (varied approaches to sub-tasks) and a macro level (choice of topics and projects)](../claims/computational-essays-creative-freedom-micro-macro.md) [+M]
 - [Students' open-ended feedback centered on teamwork, freedom and autonomy, the link between theory and reality, time constraints, low-cost tools, and the pleasure of being in the forest](../claims/student-feedback-themes-forest-physics.md) [+M]
 

@@ -48,14 +48,12 @@ Theoretical argument in this commentary: for heterogeneous knowledge tests like 
 
 ## Related Claims
 - [Confidence intervals around alpha do not resolve the problem because they inherit alpha's failure to indicate knowledge-test reliability](alpha-ci-does-not-fix-reliability.md) — a narrower finding that bears on this claim
-- Fixed alpha cutoff values create publication bias so knowledge tests with low alphas are underrepresented in the literature — a narrower finding that bears on this claim
 - [A low alpha does not necessarily indicate high content validity, because reliability and validity can both be high](low-alpha-not-evidence-of-content-validity.md) — related
 - [Adding items to a knowledge test can increase reliability without requiring the added items to be redundant with existing items](adding-items-increases-reliability-without-redundancy.md) — related
 - [A high Cronbach's alpha across items measuring distinct knowledge aspects indicates the test is not working as intended](high-alpha-indicates-domain-knowledge-test-failure.md) — related
 - [Reflective modeling of formative knowledge constructs risks misrepresenting domain knowledge as a general factor such as intelligence](reflective-model-misrepresents-domain-knowledge.md) — related
 - [Domain knowledge is theoretically a formative construct formed by distinct, not necessarily associated, aspects](domain-knowledge-formative-construct.md) — possibly the same claim (merge candidate)
 - [Available AI-dependence and attachment instruments follow three non-interchangeable measurement logics and do not converge on one stable construct](ai-dependence-scales-three-non-interchangeable-logics.md) — related
-- Reliability evidence in prescribing assessment studies generally employs Classical Test Theory — related
 - [Reliability is context-dependent rather than a static attribute of a measurement tool](reliability-context-dependent-not-static.md) — related
 - [Alpha is affected by test length, so a high alpha does not always mean high internal consistency](alpha-affected-by-test-length.md) — related
 - [Cronbach's alpha is a lower-bound estimate of reliability under violations of tau-equivalence](alpha-lower-bound-tau-equivalence.md) — related

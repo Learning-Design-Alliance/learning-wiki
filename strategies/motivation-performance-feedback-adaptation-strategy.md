@@ -17,7 +17,7 @@ sources:
 # Use learner motivation and performance evidence as ongoing feedback to adapt AI literacy instructional support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 5 studies (3 causal, 2 associational), `q2`–`q3` · 1 of 5 report an effect size · 7 claims rest on one study
+> **Evidence** · 7 claims (7 for) · 5 studies (3 causal, 2 associational), `q2`–`q3` · 2 of 5 report an effect size · 7 claims rest on one study
 
 ## Description
 MP-AILOF recommends a closed feedback process in which improvements in motivation and self-efficacy contribute to academic performance while observed academic progress refines subsequent learning support. Instructional decisions are 'determined through predictive evidence rather than fixed instructional settings', adapting training intensity, instructional content, and learning activity design to individual learner requirements. This strategy targets psychological readiness alongside technical competence.
@@ -47,7 +47,7 @@ MP-AILOF recommends a closed feedback process in which improvements in motivatio
 
 - [MP-AILOF-supported AI literacy training was followed by statistically significant within-group increases in academic self-efficacy and GPA](../claims/ailof-training-gains-efficacy-gpa.md) [+W]
 - [MP-AILOF-supported AI literacy training was followed by statistically significant within-group increases in learning motivation](../claims/ailof-training-gains-motivation.md) [+W]
-- [ANCOVA showed higher adjusted post-test scores for the MP-AILOF experimental group than the conventional-instruction control group](../claims/ancova-experimental-higher-adjusted-posttest.md) [+W]
+- [Undergraduates given MP-AILOF-supported AI literacy instruction had higher baseline-adjusted self-reported self-efficacy and motivation, and higher GPA, than a conventional-instruction control group](../claims/ancova-experimental-higher-adjusted-posttest.md) [+W]
 - [Maths self-efficacy showed a statistically significant pre-to-post change in the experimental group, with the printed mean declining slightly](../claims/maths-self-efficacy-declines-cooperative-writing.md) [+W]
 - [Within the experimental group, motivation and behavior scores rose significantly from pre-test to post-test, while cognition scores did not change significantly](../claims/paired-prepost-srl-variables-mixed.md) [+W]
 - [Dual Empowerment positively predicts affective, motivational, and cognitive mediating processes](../claims/dual-empowerment-predicts-psychological-mediators.md) [+W]

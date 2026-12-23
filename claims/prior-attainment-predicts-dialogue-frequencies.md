@@ -47,5 +47,4 @@ Preliminary multiple regression analyses (11 backward elimination analyses with 
 ## Related Claims
 
 - [Prior biology knowledge predicted new AI knowledge in Lessons 1 and 2 but not in Lessons 3 and 4](prior-biology-predicts-ai-lessons-one-two-not-three-four.md)
-- Turn-level dialogue codes cluster into three components: Elaborated, Reasoned and Non-Dialogic — related
 - [Expert rankings validate the Ratio variables, not absolute frequencies, as meaningful proxies for productive dialogue](expert-rankings-validate-ratio-variables.md) — related

@@ -67,4 +67,3 @@ The author's argument in Sec. III that statistical uncertainty is not represente
 ## Related Claims
 - [Coordinate-specific uncertainties with model-specific error estimates give a more accurate representation of model-space span than pooled, equal-fractional assumptions, and show greater post-test than pretest uncertainty](coordinate-specific-uncertainties-more-accurate.md) — related
 - [Assuming equal fractional uncertainty makes model plot error bars proportional to the coordinate value, which may misrepresent the class's model-state uncertainty](equal-fractional-uncertainty-assumption-limitation.md) — related
-- In the worked example, a class's model plot point moves from the Model 2 region at pretest to the Model 1 region at post-test — a narrower finding that bears on this claim

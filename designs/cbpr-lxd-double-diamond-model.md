@@ -17,7 +17,7 @@ sources:
 # CBPR-centered conceptual model pairing Community Advisory Boards and Community Engagement Studios with learning experience design on the Double Diamond
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's conceptual model "places CBPR at the methodological core, pairs participatory mechanisms (Community Advisory Board or Community Engagement Studios) with learning experience design to convert community partner input into design principles, and maps these strands onto the Double Diamond". The Community Advisory Board (n=33) provided sustained, shared-leadership partnership across the project lifecycle, while 10 Community Engagement Studios used focused, iterative sessions to obtain targeted feedback. Learning experience design guided the Discover, Define, Develop, and Deliver phases, from empathy interviews through personas, prototyping, and usability testing, positioning community members as consultants and experts rather than passive subjects.
@@ -39,7 +39,6 @@ The article's conceptual model "places CBPR at the methodological core, pairs pa
 
 ### Claims
 - [Multistakeholder Design Requirements Tbi](../claims/multistakeholder-design-requirements-tbi.md) [+M]
-- [Epst High Causlt Overall Usability](../claims/epst-high-causlt-overall-usability.md) [+M]
 
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running its Double Diamond sequence as an iterative design cycle on an authentic challenge — empathy interviews to investigate needs, personas and design principles to define solutions, prototyping, and usability testing to refine the mHealth problem-solving training with community partners

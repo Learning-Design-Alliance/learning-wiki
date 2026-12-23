@@ -24,7 +24,7 @@ An assessment developed by Rosenkränzer et al. that measures student teachers' 
 
 ### Claims
 - [Student teachers showed a very low pretest level of reflective CRK for teaching systems thinking, identifying on average only one of six planted errors](../claims/low-pretest-reflective-crk-systems-thinking.md) [+M]
-- [Teacher education interventions can promote student teachers' reflective CRK for teaching systems thinking, with a significant improvement emerging at follow-up](../claims/intervention-promotes-reflective-crk-systems-thinking-followup.md) [+M]
+- [Student teachers' reflective knowledge for teaching systems thinking differed across three courses and an untaught control group at a two-week follow-up, but not right after the courses](../claims/intervention-promotes-reflective-crk-systems-thinking-followup.md) [+M]
 
 ## Related Products and Programmes
 -

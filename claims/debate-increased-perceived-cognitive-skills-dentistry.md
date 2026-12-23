@@ -43,11 +43,10 @@ Same pre/post questionnaire study; an 8-item 5-point Likert questionnaire measur
 > "the students’ perception of critical thinking abilities (P < 0.001), Presentation ability (P < 0.001), reasoning ability (P = 0.003), Data analysis ability (P < 0.001), ability to find information and scientific databases use (P < 0.001), and their ability to analyze primary literature (P < 0.001) significantly increased after the intervention"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article's text reads the tutor scores as shares of students (93.1%, 88.5%), but Table 5 shows they are mean checklist scores rescaled to 0–100 (11.18 and 10.63 of 12).
 
 ## Learner Variables
 - [Statistical Reasoning](../learner-variables/statistical-reasoning.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Tutors rated the large majority of dental students as having reasoning and critical thinking skills after the debate intervention](tutor-rated-debate-skills-dentistry-high.md) — related
 - [The vast majority of EFL learners perceive debate instruction as effective for developing critical thinking skills](students-perceive-debate-effective-for-ct.md) — related

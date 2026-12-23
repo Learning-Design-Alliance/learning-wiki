@@ -48,4 +48,4 @@ The chapter's central recommendation is "That SDG 12, centered on our functional
 -
 
 ## Key Sources
-- Chirag Dhara, Vandana Singh. (2020). The Elephant in the Room: Why Transformative Education Must Address the Problem of Endless Exponential Economic Growth. https://scholar.google.com/scholar?q=The+Elephant+in+the+Room+Why+Transformative+Education+Must+Address+the+Problem+of+Endless+Exponential+Economic+Growth
+- Chirag Dhara, Vandana Singh. (2020). The Elephant in the Room: Why Transformative Education Must Address the Problem of Endless Exponential Economic Growth. [doi:10.1163/9789004471818_008](https://doi.org/10.1163/9789004471818_008)

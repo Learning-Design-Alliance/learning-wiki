@@ -66,4 +66,3 @@ System-level ablation (Table 4): the Generic LLM workflow took 90–120 minutes 
 ## Related Claims
 - [Teachers and students report strong satisfaction with ConnectED, with 94% of teachers willing to reuse it](connected-high-teacher-student-satisfaction.md) — related
 - [ConnectED reduces 45-minute lesson preparation time to approximately 15–20 minutes in-system, versus 3–4 hours for manual preparation](connected-reduces-lesson-preparation-time.md) — related
-- Implementing a student-made glossary significantly lowered first-year engineering students' satisfaction with the M-Tutor tutorial — related

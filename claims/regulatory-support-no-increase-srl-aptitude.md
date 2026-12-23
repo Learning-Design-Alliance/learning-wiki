@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The intervention did not increase students' SRL aptitude, yet supported higher course grades"
-description: "The intervention did not increase students' SRL aptitude, yet supported higher course grades"
+title: "Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude"
+description: "Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude"
 id: regulatory-support-no-increase-srl-aptitude
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# The intervention did not increase students' SRL aptitude, yet supported higher course grades
+# Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Regulatory support raised course grades even though students' SRL aptitude, measured pre and post with the MSLQ, did not increase. [→ Leonardo Silva 2023](#leonardo-silva-2023)
+`q3 i?` Groups with regulatory support had higher course grades than the control group, while self-reported SRL aptitude, measured pre and post with the MSLQ, did not differ significantly (p = 0.32). [→ Leonardo Silva 2023](#leonardo-silva-2023)
 
 ## Evidence
 
@@ -38,16 +38,16 @@ Leonardo Silva, António Mendes, Anabela Gomes, Gabriel Fortes. (2023). Fosterin
 
 `q3 · i?` · `causal · r2`
 
-SRL aptitude was measured with a Portuguese MSLQ translation (Cronbach alpha 0.81) in a pre and post-test design across the three randomized conditions; the article reports that "students did not increase in SRL aptitude". No effect size is printed in the supplied text.
+SRL aptitude was measured with a Portuguese MSLQ translation (Cronbach alpha 0.81) in a pre and post-test design across three conditions, each assigned at random to one whole course offering (71 completers; 52 of 123 enrolled students dropped out); the article reports that "students did not increase in SRL aptitude". No effect size is printed for SRL aptitude; for course grades the article prints a partial eta-squared of 0.18.
 
 > "Even though students did not increase in SRL aptitude, the intervention pro - vided support for achieving higher grades in the course."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Described as a randomised controlled trial of students, but the method says each whole course was one condition; the sample is given as 71 while Table 3's group sizes sum to 72.
 
 ## Related Claims
 - [Programming students who receive computational regulatory scaffolding achieve higher course grades than students who receive no regulatory support](regulatory-scaffolding-higher-programming-course-grades.md) — related
-- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — reports the opposite
+- [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — reports the opposite
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Keeping a structured learning diary without further intervention did not improve university students' self-regulation](learning-diary-alone-no-self-regulation-gain.md) — related
 - [Only students receiving SSRL and co-regulation support achieved superior performance in collaborative programming activities](ssrl-support-collaborative-activity-performance.md) — related

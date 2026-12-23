@@ -1,7 +1,7 @@
 ---
 type: claim
-title: BOPPPS combined with a virtual simulation platform produced significantly higher experimental report total and individual experiment scores than traditional teaching in preventive medicine undergraduates
-description: BOPPPS combined with a virtual simulation platform produced significantly higher experimental report total and individual experiment scores than traditional teaching in preventive medicine undergraduates
+title: "Preventive medicine undergraduates taught with BOPPPS plus a virtual simulation platform had higher experimental report scores than a traditionally taught class"
+description: "Preventive medicine undergraduates taught with BOPPPS plus a virtual simulation platform had higher experimental report scores than a traditionally taught class"
 id: boppps-virtual-simulation-higher-experimental-report-scores
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# BOPPPS combined with a virtual simulation platform produced significantly higher experimental report total and individual experiment scores than traditional teaching in preventive medicine undergraduates
+# Preventive medicine undergraduates taught with BOPPPS plus a virtual simulation platform had higher experimental report scores than a traditionally taught class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -45,6 +45,5 @@ Same quasi-experimental class comparison of the four graded experiments (OPI, SP
 
 
 ## Related Claims
-- [Experimental-group students clustered in the quadrant with better organophosphate poisoning virtual simulation scores, with a stated need to strengthen formaldehyde determination and bulk food sampling](correspondence-analysis-opi-strong-fcd-bfs-weak.md) — related
 - [Deep learning motivation and total deep learning scores were higher under the combined BOPPPS-virtual simulation model, with no significant difference in shallow learning](boppps-virtual-simulation-higher-deep-learning-motivation.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related

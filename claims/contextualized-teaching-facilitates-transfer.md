@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The closer training content is to authentic clinical scenarios, the smoother its translation into practice
-description: The closer training content is to authentic clinical scenarios, the smoother its translation into practice
+title: "Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice"
+description: "Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice"
 id: contextualized-teaching-facilitates-transfer
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# The closer training content is to authentic clinical scenarios, the smoother its translation into practice
+# Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Alignment of training content with real clinical scenarios directly influenced transfer; practice-oriented methods such as case analysis, scenario simulation, and bedside teaching helped trainees link knowledge, context, and action. [→ Liang 2026](#liang-2026)
+`q2 i?` Interviewees reported that alignment of training content with real clinical scenarios influenced transfer, and that practice-oriented methods such as case analysis, scenario simulation, and bedside teaching helped trainees link knowledge, context, and action. [→ Liang 2026](#liang-2026)
 
 ## Evidence
 
@@ -76,15 +76,12 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Simulation Based Education Improves Outcomes](simulation-based-education-improves-outcomes.md) — related
 - [Students recommend integrating computer-based simulation cases into each course to make learning more concrete](students-recommend-simulation-in-each-course.md) — related
 - [In a qualitative pilot with 10 speech-language pathology graduate students, most felt the Simucase assessment cases lacked authenticity because they included too few behavioral modifications](simucase-lacks-behavioral-authenticity.md) — related
-- AI presents four solution types for overcoming situated learning barriers: adaptive systems, intelligent tutoring in authentic scenarios, administrative automation, and data-driven teacher support — related
-- AI-driven situated learning reshapes education by enhancing authenticity and transforming evaluation into assessment woven into the learning process — a broader claim this one bears on
 - [Specialty nurses and their managers describe clear role positioning and multidisciplinary support as facilitating training transfer](organizational-empowerment-enables-transfer.md) — related
 - [Training transfer among neurosurgical specialty nurses is an adaptive reconstruction process, not linear replication of training content](training-transfer-as-adaptive-reconstruction.md) — a broader claim this one bears on
 - [Mixed interprofessional group training promoted mutual respect, understanding of roles, and appreciation of teamwork among ED participants](interprofessional-mixed-groups-mutual-respect-consent-training.md) — related
 - [Effective AI use positively influences sustainable learning performance](effective-ai-use-improves-sustainable-learning-performance.md) — related
 - [Authentic assessment designs in higher education predominantly replicate professional workplace scenarios, with few addressing social authenticity](aa-designs-predominantly-professional-authenticity.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
-- Learning-stories research indicates meaningful learning involves felt ownership of knowledge, emotional integration, generativity, real-life context, interaction with others' learning, and transformed self-perceptions — related
 - [After implementing collaboratively designed changes (emergency trolley, grab bags, orientation rules), the second in-situ simulation showed smoother, faster emergency care delivery](simlab-second-iss-improved-equipment-access.md) — a narrower finding that bears on this claim
 - [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — related
 - [When a real-life quilt problem was turned into a contextualized mathematics task, its context dropped out during solving and both designers judged it too school-like](contextualized-real-life-task-reverted-to-pure-mathematics-and-felt-too-school.md) — related
@@ -109,7 +106,6 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [AR-based remote neurosurgical training system combining cloud computing and AR/VR showed significant skill improvements, with AR outperforming VR in tactile realism and scene authenticity](remote-ar-training-cloud-5g-skill-gains.md) — related
 - [Gamification carries a risk of negative skill transfer when game scenarios differ from real-life practice](gamification-negative-transfer-risk.md) — related
 - [Nurses show a steep learning curve after initial USG-PVC training, reaching over 70% success probability after four to nine real-world attempts](steep-learning-curve-usg-pvc-nurses-attempts.md) — related
-- The framework adapts Benner's novice-to-expert model because UK nurses now enter practice at degree level with baseline clinical competencies already attained — related
 - [Improved performance in the simulation environment may not transfer to real-life clinical settings, with almost no studies assessing translated clinical performance](hf-simulation-transfer-untested.md) — related
 - [Simulation-based CRM training transfers to the workplace: three of four studies found simulation-enhanced CRM training significantly more effective than no intervention or didactic teaching](simulation-crm-training-transfers-to-workplace.md) — related
 - [Laboratory-established learning principles do not automatically translate to learning gains for all students in real classrooms](lab-principles-not-automatic-classroom-gains.md) — related
@@ -131,7 +127,6 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Perceived realism and transferability to clinical practice influenced residents' motivation to use VR simulation](realism-transferability-shape-vr-motivation.md) — related
 - [First-year residents describe VR simulation as a safe and flexible learning tool for training in emergency care](residents-perceive-vr-safe-flexible-emergency-care.md) — related
 - [Students report that the VR learning resource helps translate theoretical knowledge into practical skills and increases attention to family-focused care](vr-translation-theory-into-practical-skills.md) — a narrower finding that bears on this claim
-- Facilitators reported professional and personal rewards from delivering the intervention, including transferable communication skills — related
 - [Participants described standardized clinical scenarios in VR as promoting objectivity and uniformity in clinical training and assessment](vr-standardized-scenarios-objectivity-uniformity.md) — related
 - [Technology-enhanced simulation improves knowledge, procedural skills, teamwork behaviors, and transfer to practice](simulation-improves-knowledge-skills-teamwork-transfer.md) — related
 - [Faculty regard bedside teaching as irreplaceable for learning empathy and communication, and students say simulation cannot fully replicate real patients](bedside-teaching-irreplaceable-empathy-communication.md) — related
@@ -157,13 +152,11 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Interns who experienced real patient CPR had higher skill confidence and skill test scores than those who did not](real-cpr-experience-higher-confidence-skill.md) — a narrower finding that bears on this claim
 - [Cases based on or aligned with real patient cases increased student engagement through authenticity](real-patient-case-authenticity-engagement.md) — related
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
-- A mobile application combining educational content with scenario-based games was designed and used as the gamified flipped learning environment — a narrower finding that bears on this claim
 - [Manual handling and hospital-equipment training during the simulation placement prepared students for neurological practice placements](sbl-generic-skills-manual-handling.md) — a narrower finding that bears on this claim
 - [Physiotherapy students report that group-based work during a simulation-based placement enhanced teamwork skills that transferred to subsequent practice placements](sbl-group-work-teamwork-transfer.md) — related
 - [A simulation-based placement introduced professionalism, time management and reflective practice that students carried into external practice placements](sbl-professionalism-reflective-practice.md) — a narrower finding that bears on this claim
 - [Students perceive that interacting with service users enhanced the authenticity of a simulation-based placement and improved communication and clinical reasoning for subsequent placements](service-user-authenticity-sbl.md) — a narrower finding that bears on this claim
 - [A two-day professional development training prepared in-service physics teachers to implement PBL with real-life wave problems](two-day-pbl-teacher-training-waves.md) — a narrower finding that bears on this claim
-- Most students who performed the VR cricothyrotomy subjectively reported improved speed, improved procedure, and transfer of theoretical knowledge — related
 - [Students valued the uncomfortable, low-stakes bedside-assist simulation exercise as facilitating learning through stress in a realistic setting](uncomfortable-simulation-low-stakes-stress-facilitates-learning.md) — related
 - [High-resolution clinical cases with feedback helped residents link theory to practice and recognize conditions in daily practice](elearning-cases-link-theory-practice.md) — possibly the same claim (merge candidate)
 - [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — a narrower finding that bears on this claim
@@ -184,13 +177,12 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Students regarded the primary care VP as an authentic intermediate learning activity between theory and clinical practice with immediate feedback](vp-intermediate-learning-activity-authenticity.md) — a narrower finding that bears on this claim
 - [Tutors regarded keeping EBM relevant and applicable to students' clinical practice as key to successful learning](tutors-relevance-to-clinical-practice-key.md) — related
 - [Instructional gains in special small-group programs may not generalize to real-world teaching conditions](special-program-gains-not-real-world.md) — related
-- [Authentic, complex level-boss tasks helped students feel prepared for real-world computational work](authentic-level-bosses-real-world-preparation.md) — a narrower finding that bears on this claim
+- [Five of eleven interviewed students linked authentic level-boss tasks with preparation for real-world work](authentic-level-bosses-real-world-preparation.md) — a narrower finding that bears on this claim
 - [Improvements in prediction accuracy do not automatically translate into improved student outcomes, a gap surfaced in 12 of 15 interviews](prediction-accuracy-outcome-gap-ml4ed.md) — related
 - [Case studies linking physics concepts to real-world pharmaceutical problems improve student engagement and comprehension](physics-case-studies-improve-engagement-comprehension.md) — a narrower finding that bears on this claim
 - [Simulated case studies of NMC2025 use report qualitative learning outcomes in domain content, process skills, and exposure to research knowledge](nmc2025-case-studies-qualitative-outcomes.md) — related
 - [Group work on a shared clinical scenario led students to integrate social-history elements into personalized weight-loss program recommendations](group-scenario-personalized-recommendations.md) — a narrower finding that bears on this claim
 - [Both groups rated the topic as highly meaningful in real life (situational interest-value), with no significant difference between simulation and control conditions](si-value-high-both-groups-no-difference.md) — related
-- Students overwhelmingly valued industry integration, with 92% valuing authentic workforce insights and behavioral strengths rated highest (95%) — related
 - [Improvements in health care professionals' knowledge and skills do not translate into improved patient outcomes or clear economic benefit](knowledge-gains-no-patient-outcome-benefit.md) — related
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — a narrower finding that bears on this claim
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim

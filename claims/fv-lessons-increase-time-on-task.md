@@ -83,7 +83,7 @@ The condition × observation moment interaction in the final multilevel model in
 
 
 ## Related Claims
-- [Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments](sdc-lower-time-on-task-than-nonsdc.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme](sdc-lower-time-on-task-than-nonsdc.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related
 - [Dose-response evidence suggests 10-minute active breaks, moderate intensity, and twice-daily frequency favour academic-related outcomes](active-break-dose-response-academic-outcomes.md) — a broader claim this one bears on
 - [No significant relationship between the percentage of MVPA during F&V lessons and time-on-task in the immediately following lessons](no-mvpa-timeontask-relationship.md) — related

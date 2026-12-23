@@ -38,7 +38,7 @@ Lovett, N. (2026). The tragedy of the cognitive commons: How AI could disrupt th
 
 `q3 · i?` · `theoretical · r3`
 
-The article cites Wiles et al.'s (2024) experimental evidence on AI assistance during a skill-building task. Assisted performance gains did not transfer to unassisted contexts; a companion citation reports no significant advantage on unassisted assessment after AI-assisted training. No effect size is printed.
+The article cites Wiles et al.'s (2024) experimental evidence on AI assistance during a skill-building task. Assisted performance gains did not transfer to unassisted contexts; the article later adds that the same study found no significant advantage on unassisted assessment after AI-assisted training. No effect size is printed.
 
 > "when AI assistance was provided during a skill-building task, participants performed significantly better during the access period, but this performance advantage did not transfer to subsequent unassisted performance"
 

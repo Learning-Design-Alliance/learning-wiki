@@ -45,7 +45,6 @@ Moderated regression using the PROCESS macro with mean-centered variables in the
 
 
 ## Related Claims
-- Teachers' creative teaching ability correlates with creative teaching behaviors, most strongly with characteristics and motivations — related
 - [Creative teaching self-efficacy fully mediates the effect of school teamwork climate on teachers' characteristics-and-motivations creative teaching behavior](self-efficacy-fully-mediates-teamwork-creative-teaching.md) — related
 - [Teamwork climate correlates moderately with the characteristics-and-motivations creative teaching behavior of health care teachers](teamwork-correlates-characteristics-motivations.md) — related
 - [Perceived climate for innovation negatively moderates the creative self-efficacy–clinical competence association, weakening it as climate improves](innovation-climate-negative-moderation-cse-competence.md) — related

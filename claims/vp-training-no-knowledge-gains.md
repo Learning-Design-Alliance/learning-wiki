@@ -42,7 +42,7 @@ In the randomized N = 87 experiment, an LMM on ICD-10-based multiple-choice know
 > "No significant main or interaction effects emerged for knowledge about mental disorders (Table 6), failing to support H3, which predicted greater knowledge improvements in the VP group compared to video-based training."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not fit their t values (for example Table 6, Time: t = 2.68 with p = 1; Table 7, Building relationship, Time: t = -2.87 with p = 1; Table 2, Counseling process, Time: t = 1.82 with p = .016), so the adjusted main effects of time are unreliable.
 
 ## Related Claims
 - [VR training improved mental health knowledge in two non-randomized studies but showed no statistically significant effect on diagnostic recognition in a cohort study](vr-training-knowledge-nonrandomized-mixed.md) — related

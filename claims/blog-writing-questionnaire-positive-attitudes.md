@@ -46,4 +46,3 @@ End-of-experiment questionnaire completed by all members of the experimental gro
 
 ## Related Claims
 - [EFL students in the blended Blackboard course reported positive attitudes toward using discussion boards, blogs and wikis for integrated reading/writing](blackboard-cmc-positive-attitudes.md) — related
-- Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively — related

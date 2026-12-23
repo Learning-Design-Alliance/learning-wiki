@@ -38,8 +38,8 @@ The authors propose using sports analytics, which "provides more insights into t
 
 ## Claims
 
-- [The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group](../claims/cps-ball-improves-creativity-fluency-flexibility.md) [+M]
-- [A cyber–physical ball unit providing multiple representations improved tenth-graders' physics grades more than video-and-numerical-exercise instruction](../claims/cps-ball-improves-physics-grades.md) [+M]
+- [Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit](../claims/cps-ball-improves-creativity-fluency-flexibility.md) [+M]
+- [Tenth-graders in the class that used a cyber–physical ball alongside videos scored higher on physics quizzes than the class that did numerical exercises instead (p = 0.05)](../claims/cps-ball-improves-physics-grades.md) [+M]
 
 ## Related Strategies
 - Cyber Ball Cyber Physical System Element

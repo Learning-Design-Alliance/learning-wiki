@@ -46,7 +46,6 @@ Item-level results from the requirements section of the survey (10 items, 3-poin
 
 ## Related Claims
 - [GPs' internet use is high in general but the internet is rarely used or valued for CME learning activities](high-internet-use-low-cme-use.md) — related
-- The internet's usefulness for professional life varied by age and specialty among Norwegian doctors in 2004, with younger doctors more positive and GPs least positive — related
 - [Across all survey items, learners rated the CME modules highly, with median Likert scores of 4 and means above 4.0 for content quality, clarity, motivation, competence, and perceived educational value](espe-cme-high-likert-satisfaction.md) — related
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [German GPs most frequently use quality circles, journals and colleagues for their learning activities, and value them as efficacious](gps-most-frequently-use-quality-circles-journals-colleagues.md) — related

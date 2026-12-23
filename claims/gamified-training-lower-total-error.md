@@ -43,10 +43,10 @@ Table 2 of the RCT (34 control vs. 34 training) reports total error medians of 9
 > "The training group showed significantly lower error scores for the molar average error, premolar right error, molar right error, molar left error, and total error (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls U = 420, p = 0.053 the overall average error, but Table 2 gives it for the premolar average (total error p = 0.013); CADEP is scored 0 = appropriate to 2 = inappropriate, yet higher scores are reported as better.
 
 ## Related Claims
 - [Premolar left cavity outline error does not differ significantly between gamified training and control groups](premolar-left-error-null-result.md) — related
-- [Overall average cavity outline error is lower in the gamified training group, but the difference is only borderline significant](overall-average-error-borderline-significant.md) — related
+- [Premolar average cavity outline error was lower in the gamified training group than in the control group, but the difference was not statistically significant (p = 0.053)](overall-average-error-borderline-significant.md) — related
 - [Gamified smartphone indirect vision training significantly reduces cavity outline percentage error in four of six parameters compared with conventional training in preclinical dental students](gamified-indirect-vision-training-reduces-cavity-outline-error.md) — related
 - [No significant group differences emerge in cavity outline, floor, internal line angles, marginal ridge, retention form, or cavity width after short-term simulation training](no-differences-other-cavity-parameters.md) — related

@@ -39,7 +39,7 @@ The article's closing recommendation is to compute both reliability statistics r
 
 ## Claims
 
-- [Cohen's kappa exhibits a paradox in which high observed agreement yields low kappa, making it unsuitable for pass/fail decision consistency](../claims/cohens-kappa-paradox-decision-consistency.md) [+W]
+- [Cohen's kappa can be low even when observed agreement is high, one reason it is not commonly used for pass/fail decision consistency](../claims/cohens-kappa-paradox-decision-consistency.md) [+W]
 - [LLM agreement with human raters is lower for holistic CT quality scores (71% exact agreement, MAE 0.29) than for binary sub-practices](../claims/llm-71-percent-holistic-quality-agreement.md) [+W]
 - [Remote OSCE double scoring shows high rater agreement and total-score consistency (weighted Cohen's Kappa 0.97; Pearson correlation 0.9; Cronbach's alpha 0.66)](../claims/remote-osce-double-scoring-high-agreement-kappa-097.md) [+W]
 

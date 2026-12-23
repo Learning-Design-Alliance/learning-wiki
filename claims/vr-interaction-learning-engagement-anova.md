@@ -42,9 +42,8 @@ One-way ANOVA in the five-group VR anatomy experiment (N = 173) found "Significa
 > "Significant differences in learning engagement scores were detected among groups with different interaction modalities (F(4, 168) = 6.510, p < 0.001), supporting Hypothesis 5."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics that cannot be right: embodied learning F(4, 168) = 4.978 is reported with p = 0.448 (that F gives p below 0.001), and β = 0.090 with p = 0.003 is called not significant. The claim resting on them is marked for removal.
 
 ## Related Claims
-- [Embodied learning does not significantly differ by interaction modality, and its paths in the SEM were not supported](embodied-learning-null-vr-medical-theory.md) — related
-- [More complex VR interaction modalities yield higher anatomy knowledge scores, but differences among the interaction groups themselves are not significant](vr-interaction-complexity-knowledge.md) — related
+- [Interacting with VR bone models in any way gave higher anatomy knowledge scores than passive viewing, with only minor differences among the interaction types](vr-interaction-complexity-knowledge.md) — related
 - [Interaction modality significantly affects intrinsic motivation, with scores increasing with interaction complexity](vr-interaction-intrinsic-motivation-anova.md) — related

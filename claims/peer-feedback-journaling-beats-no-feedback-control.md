@@ -42,7 +42,7 @@ Scheffe's post-hoc comparisons in the same four-condition experiment. "a signifi
 > "In addition, a significant difference can be seen among the mean scores of the PFC, NFC, and NJC groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed omega squared of .061 cannot be right: Table 1's sums of squares give about .70.
 
 ## Related Claims
 - [Non-collaborative reflective journaling without feedback still improves self-efficacy relative to no journaling](no-feedback-journaling-still-improves-self-efficacy.md) — related

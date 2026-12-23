@@ -45,6 +45,5 @@ Wilcoxon signed-rank pre-post comparison within the control year, which received
 
 
 ## Related Claims
-- Control and implementation groups were largely equivalent at pre-test on ethical reasoning, with one exception — related
 - [Students receiving the dialogue-based curriculum improved significantly from pre-test to post-test on seven measures of ethical reasoning](cl-implementation-prepost-gains-seven-measures.md) — reports the opposite
 - [Implementation-year students scored higher than control students at post-test on four measures of ethical reasoning about values and policy](cl-post-test-reasoning-gains-dialogue-curriculum.md) — related

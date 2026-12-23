@@ -47,5 +47,4 @@ Pearson correlation analysis (SPSS 27.0) between NSCS and PPNSCS subscales for 1
 ## Related Claims
 - [Students' Ethics and Professional Responsibility competence shows moderate correlations with patients' Assurance and Interpersonal Relationships](ethics-competence-moderate-correlations-patient-trust.md) — related
 - [Students' General Clinical Skills competence correlates moderately with patients' Assurance and Interpersonal Relationships perceptions](general-clinical-skills-correlate-assurance-relationships.md) — related
-- Total competence score correlates strongly with total care perception (r = 0.812), with Assurance and Interpersonal Relationships showing the strongest subscale correlations — related
 - [Technical and cognitive competencies (Clinical Biomedical Knowledge, Critical Thinking and Reasoning, Lifelong Learning) show weaker links with patients' care perceptions](technical-competencies-weaker-links-patient-perceptions.md) — related

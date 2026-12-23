@@ -63,7 +63,7 @@ ANCOVA on the extrinsic motivation sub-scale of the ESMS in the same experiment.
 ## Related Claims
 - [Students using a gamified interactive e-book in a flipped classroom achieved higher Chinese character learning achievement than students in a traditional flipped classroom and a traditional teaching classroom](giefc-higher-chinese-character-achievement.md) — related
 - [Students using the gamified interactive e-book in a flipped classroom reported higher learning motivation than students in a traditional flipped classroom and a traditional teaching classroom](giefc-higher-learning-motivation.md) — related
-- [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
+- [High school students taught language with flipped learning reported higher intrinsic and extrinsic learning motivation than students taught traditionally](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
 - [The gamified e-book flipped group outperformed both comparison groups on Chinese character writing and lexical comprehension](giefc-higher-writing-and-comprehension.md) — related
 - [Both intrinsic and extrinsic dimensions of academic motivation increased significantly in the flipped-jigsaw group (p = 0.003 and p = 0.031)](flipped-jigsaw-intrinsic-extrinsic-dimensions-increased.md) — related
 - [After the intervention, academic motivation and its intrinsic and extrinsic dimensions were significantly higher in the flipped-jigsaw group than in the synchronous online group (ANCOVA p = 0.007, 0.038, 0.010)](ancova-flipped-jigsaw-higher-than-synchronous-online.md) — related

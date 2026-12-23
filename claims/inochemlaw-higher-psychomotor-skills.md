@@ -47,5 +47,4 @@ Psychomotor (character-chemistry skills) measured by checklist rubrics during cl
 ## Related Claims
 - [Existing conventional chemistry laboratory workbooks fell short of BSNP feasibility standards and lacked project-based learning, laboratory skills content and daily-life applications](conchemlaw-needs-analysis-shortcomings.md) — related
 - [Grade 12 students using InoChemLaW achieved higher post-test learning achievement than students using ConChemLaW, with a significant difference](inochemlaw-higher-cognitive-achievement.md) — related
-- Before instruction, the experimental and control classes did not differ significantly in prior academic ability on the pre-test — related
 - [Expert standardization judged the InoChemLaW package highly valid or valid on all four BSNP feasibility indicators](inochemlaw-expert-standardization-valid.md) — related

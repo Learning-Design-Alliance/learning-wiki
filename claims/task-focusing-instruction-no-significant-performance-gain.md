@@ -61,10 +61,10 @@ Intention-to-treat comparison of time to the first meaningful CPR measure betwee
 > "there were no differences in time to start CPR (difference −1.4 (95% CI −8.4, 5.7), p=0.71)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a 95% CI of -2.1 to -0.1 with p=0.08 for baseline stress, which cannot both be right (probably a sign error in the upper limit); the main -0.6 (-1.3, -0.1), p=0.04 may have the same rounding or sign problem.
 
 ## Related Claims
 - [More leadership statements are associated with earlier CPR start and more hands-on time, but the stress-coping instruction did not increase leadership statements](leadership-statements-associated-cpr-performance.md) — related
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](stress-overload-negatively-correlated-hands-on-time.md) — related
-- [A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR](task-focusing-instruction-reduces-cpr-stress.md) — related
-- [Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance](subgroup-exploratory-benefit-stress-coping.md) — a narrower finding that bears on this claim
+- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](task-focusing-instruction-reduces-cpr-stress.md) — related
+- [In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level](subgroup-exploratory-benefit-stress-coping.md) — a narrower finding that bears on this claim

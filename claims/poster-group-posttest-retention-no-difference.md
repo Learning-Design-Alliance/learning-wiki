@@ -49,6 +49,5 @@ Paired t test comparing the experimental group's post-test (mean 19.8, SS = 4.71
 
 ## Related Claims
 - [Students taught with activity-based posters scored significantly higher on a retention test 21 days after the post-test than the control group](activity-based-posters-higher-retention-21-days.md) — related
-- No significant difference between the control group's post-test and its 21-day retention test scores — related
 - [No significant differences between conditions on the retention test, and scores of the Visual and Timeline conditions decreased significantly from post-test to retention](timeline-effect-disappears-at-retention.md) — related
 - [Delayed-posttest retention scores did not significantly differ by digital storytelling, though experimental-group means were higher](digital-storytelling-math-delayed-posttest-no-significant-difference.md) — related

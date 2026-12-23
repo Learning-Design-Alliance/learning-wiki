@@ -45,6 +45,6 @@ Theoretical argument, drawing on Biesta (2015) and Schwandt and Dahler-Larsen (2
 
 
 ## Related Claims
-- [Cultural and linguistic background influences measured learning and cognitive styles, and should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
+- [Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
 - [A student model that is easily ported to another ITS may still fail there, because student behaviour depends on domain, interface, and the system that generated training data, so ported models must be re-tested.](ported-models-context-sensitive-must-be-retested.md) — related
 - [The information-processing model of PBL assumes generalized problem-solving skills, but problem-solving skills are context-bound, isolating education from context.](pbl-information-processing-generalized-skills-context-bound.md) — related

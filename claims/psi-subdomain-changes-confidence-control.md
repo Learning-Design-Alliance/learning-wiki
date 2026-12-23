@@ -42,15 +42,14 @@ Repeated-measures ANOVA on the three PSI subdomains in the 72-participant cohort
 > "Significant changes were observed in problem-solving confidence (F = 32.13, p < 0.001, partial η² = 0.312), approach–avoidance style (F = 11.68, p = 0.001, partial η² = 0.141), and personal control (F = 11.27, p = 0.001, partial η² = 0.137)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's totals do not equal the sums of their subscales (reflective thinking at T4 34.25 against a sum of 32.29; PSI at T4 67.27 against 63.63), and the text says habitual action changed least although its printed effect (0.289) is second largest and understanding's (0.166) is smallest.
 
 ## Related Claims
 - [Self-rated Problem-Solving Inventory scores decreased significantly across four assessment points after integrating Borton's reflective model into routine morning reports, in one single-group pre-post study](borton-morning-report-psi-decrease.md) — a broader claim this one bears on
-- [Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns](borton-morning-report-reflective-thinking-increase.md) — related
-- [Reflective-thinking changes were domain-specific: all four Kember domains changed significantly, with the largest change in Critical Reflection and the smallest in Habitual Action](domain-specific-reflective-thinking-changes.md) — related
+- [Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study](borton-morning-report-reflective-thinking-increase.md) — related
+- [Self-reported reflective thinking changed in all four Kember domains in one group with no comparison group: Understanding, Reflection and Critical Reflection rose, and Habitual Action fell](domain-specific-reflective-thinking-changes.md) — related
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [Improvement spans all problem-solving subcategories: personal control, avoidance/approach, and confidence](psi-subcategories-all-improved-high-tech.md) — related
 - [Among the three problem-solving components, only problem-solving confidence changed significantly after simulation-based training](problem-solving-confidence-only-component-changed.md) — related
 - [Students in the TFC group reported better problem-solving on the PSI than controls, except on the Negative Problem Orientation subscale](tfc-improves-problem-solving-skills.md) — related
-- [Repeated-measures ANOVA showed statistically significant change over time in the SDLRS and PSI subscales across the study periods (p < 0.001)](repeated-measures-anova-sdlrs-psi-significant.md) — a broader claim this one bears on
 - [At post-intervention, higher reflective thinking was negatively correlated with PSI scores, indicating an association with better perceived problem-solving ability](reflective-thinking-psi-negative-correlation.md) — related

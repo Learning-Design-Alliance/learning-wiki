@@ -47,7 +47,5 @@ Discussion of the shared/unique variance results (Table 2, Fig. 3): observer and
 
 
 ## Related Claims
-- Standard multiple regression analyses showed suppressor effects that the novel correction method revealed and corrected — related
 - [Same-rater associations between teacher behavior ratings and emotions are unlikely to result from common-method bias only](common-method-bias-not-full-explanation.md) — related
-- Observer, student, and teacher perspectives on teacher agency overlap largely, but observed and teacher-self-reported communion are not significantly associated — related
 - [Teacher communion is a stronger predictor of student emotions than teacher agency](communion-stronger-predictor-student-emotions.md) — related

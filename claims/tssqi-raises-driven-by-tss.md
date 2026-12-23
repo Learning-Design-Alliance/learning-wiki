@@ -48,6 +48,5 @@ Observational weekly survey data from both semesters, illustrated in Figure 2. T
 - [Time and Continuity](../learner-variables/time-and-continuity.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- The TSS/QI ratio during the surgical and internal medicine semesters stays mainly below 1.0 and exceeds 1.0 only prior to exams — related
 - [TSS/QI is higher in the semester with two assessments than in the semester with one assessment, significantly when compared globally and at week 8](tssqi-higher-with-two-assessments.md) — related
 - [TSS/QI and quantity of instruction appear inversely related, with TSS/QI tending to be higher at two assessments given the same QI](tssqi-inversely-related-to-qi.md) — related

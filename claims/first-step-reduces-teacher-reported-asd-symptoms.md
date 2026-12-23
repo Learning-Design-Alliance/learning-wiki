@@ -71,7 +71,6 @@ Subsample analysis of 34 children at risk for ASD (17 intervention, 17 control) 
 
 - [Parents of children at risk for ASD reported significantly greater reductions in autism symptoms and gains in empathy after First Step, with medium but non-significant effects on communication and cooperation](first-step-parent-reported-asd-outcomes.md) — related
 - [In a responder analysis, 38% of intervention versus 7% of control children recovered or improved on parent-reported autism symptoms, a non-significant difference](first-step-responder-analysis-asd-risk.md) — related
-- The ASD-risk subsample differed from the non-identified sample on all parent-reported baseline outcomes but on only one teacher-reported measure (SSiS Empathy) — related
 - [Parents of children at risk of ASD reported significantly greater reductions in autism symptoms and improved empathy after First Step, with non-significant medium effects on communication and cooperation](first-step-parent-reported-outcomes-asd-risk.md) — related
 - [Based on teacher report, 46% of intervention children versus 31% of control children recovered or improved on the SSiS Autism subscale, a non-significant difference](first-step-responder-analysis-teacher-report.md) — related
 - [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](placement-driven-by-district-policy-not-child-progress.md) — related

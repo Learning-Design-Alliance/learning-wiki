@@ -49,5 +49,4 @@ Paired and independent-samples t-tests (with Bayesian t-tests) on pre/post self-
 - [Lecturers rate practical skills acquired higher in the group taught without patient contact](lecturers-rate-practical-skills-higher-non-bedside.md) — related
 - [Students grade a non-bedside neurological teaching course significantly worse than the same course with patient contact](non-bedside-course-graded-worse-by-students.md) — related
 - [Both teaching formats produce highly significant self-rated gains in knowledge and skills from pre to post course](significant-within-group-gains-both-formats.md) — related
-- T1 dropout was largely non-selective: gender, age and patient experience were not significantly associated with dropout, though T1 participants had slightly higher T0 self-assessments on three items — related
 - [Both curriculum groups rated knowledge and skills gain highly, with nearly identical perceived practical skills gain and comparable course organization ratings](blended-ultrasound-high-acceptance.md) — related

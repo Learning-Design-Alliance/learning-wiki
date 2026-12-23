@@ -42,7 +42,7 @@ Analysis of variance on the Experiment 1 recall data, comparing students given t
 > "An analysis of variance (ANOVA) conducted on the recall data revealed that the Group x Type interaction presented in the left panel of Figure 3 is significant, F{lt 32) = 4.513, MSe - .011, p \< .02."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The Experiment 1 recall interaction, F(1, 32) = 4.513, is printed as p < .02 but gives about p = .04; still significant.
 
 ## Related Claims
 - [In Experiment 2, labeled illustrations raised explanative recall above both control groups, and labels alone beat pictures alone](labeled-illustrations-versus-labels-or-pictures-recall-exp2.md) — related

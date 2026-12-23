@@ -48,5 +48,5 @@ Paired t-test on the eight-item anxiety scale (adapted from the Math Anxiety Rat
 - [Preservice teachers in inquiry-based courses significantly increased their enjoyment of science](hos-inquiry-increases-science-enjoyment.md) — related
 - [Preservice teachers in inquiry-based courses slightly but significantly increased their perceptions of the relevance of science](hos-inquiry-increases-perceived-relevance.md) — related
 - [Preservice elementary teachers in inquiry-based science content courses significantly increased their science confidence over two semesters](hos-inquiry-increases-science-confidence.md) — related
-- [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
+- [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) — related
 - [For the enjoyment-of-science items, PSTs' anxiety significantly decreased and the motivation effect significantly increased from pre- to post-test](enjoyment-of-science-anxiety-decreased-motivation-increased.md) — related

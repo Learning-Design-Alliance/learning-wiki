@@ -48,4 +48,3 @@ Posttest comparison of the 12-item self-efficacy scale (1-100) across game, e-mo
 - [Patient safety knowledge improved equally after the serious game and the e-module compared with a no-extra-education control group](game-and-e-module-equal-knowledge-gains-patient-safety.md) — related
 - [Reported stress and patient safety awareness during a 10-week rotation were low and similar across game, e-module, and control groups](no-group-difference-rotation-stress-awareness.md) — related
 - [Both flipped and traditional patient safety training significantly improved self-reported competency within groups](both-groups-prepost-competency-improvement.md) — related
-- Autonomy-scale scores show no significant correlation with self-efficacy across or within the two serious games — related

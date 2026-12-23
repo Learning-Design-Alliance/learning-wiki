@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Working in groups improved graduate students' FCI-related PCK performance, and discussions tended to converge on more common student alternate conceptions"
-description: "Working in groups improved graduate students' FCI-related PCK performance, and discussions tended to converge on more common student alternate conceptions"
+title: "Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception"
+description: "Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception"
 id: group-discussion-improves-graduate-fci-pck
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: "?"
 ---
 
-# Working in groups improved graduate students' FCI-related PCK performance, and discussions tended to converge on more common student alternate conceptions
+# Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r?` · `q2`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Graduate students' group PCK performance was significantly better than their individual performance (p = 0.040). [→ Alexandru Maries and Chandralekha Singh 2016](#alexandru-maries-and-chandralekha-singh-2016)
+`q2 i?` Graduate students' group PCK performance was significantly better than their individual performance on the same task just before (p = 0.040). [→ Alexandru Maries and Chandralekha Singh 2016](#alexandru-maries-and-chandralekha-singh-2016)
 `q2 i?` When graduate students who had chosen different incorrect answers converged in groups, they converged on the more common student alternate conception in 74% of instances. [→ Alexandru Maries and Chandralekha Singh 2016 (2)](#alexandru-maries-and-chandralekha-singh-2016-2)
 
 ## Evidence

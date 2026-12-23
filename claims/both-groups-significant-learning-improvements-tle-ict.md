@@ -47,6 +47,6 @@ Quasi-experimental study with two intact Grade 7 TLE-ICT sections of 15 students
 
 ## Related Claims
 - [The self-learning website produced no significant learning-outcome advantage over regular instruction in a Grade 7 TLE-ICT quasi-experiment](no-significant-difference-website-vs-control.md) — related
-- [Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching](multimodal-receptive-vocabulary-gains-thai-primary.md) — related
+- [Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class](multimodal-receptive-vocabulary-gains-thai-primary.md) — related
 - [Both groups improved from pre-test to post-test, with a larger descriptive gain in the motion graphic group](descriptive-gains-motion-graphic-versus-control.md) — related
 - [Both blended and traditionally trained teacher groups improved significantly on all four TPACK-based ICT knowledge dimensions from pretest to posttest](both-groups-pre-post-tpack-gains.md) — related

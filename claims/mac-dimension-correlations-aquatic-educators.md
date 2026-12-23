@@ -47,4 +47,3 @@ Bivariate correlation analysis across MAC, self-efficacy and methodology dimensi
 ## Related Claims
 - [Cognitive, behavioural and MAC methodologies positively predict teaching self-efficacy in aquatic educators](cognitive-behavioural-mac-predict-teaching-self-efficacy.md) — related
 - [Cognitivist and constructivist methodologies positively predict use of the Comprehensive Aquatic Method, while behaviourist and laissez-faire methodologies predict it negatively](cognitivist-constructivist-predict-mac-behaviourist-laissez-faire-negative.md) — related
-- Cognitive methodologies were the most valued by aquatic educators, followed by behavioural, constructivist and laissez-faire — related

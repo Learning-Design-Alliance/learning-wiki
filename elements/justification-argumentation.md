@@ -19,7 +19,7 @@ sources:
 # Justification & Argumentation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (6 for, 3 mixed, 1 against) · 14 studies (4 causal, 3 quant-synthesis, 3 associational, 2 review, 1 qualitative, 1 theoretical), `q2`–`q4` · 3 of 14 report an effect size · 8 claims rest on one study
+> **Evidence** · 9 claims (5 for, 3 mixed, 1 against) · 13 studies (4 causal, 3 quant-synthesis, 3 associational, 2 review, 1 qualitative), `q2`–`q4` · 3 of 13 report an effect size · 7 claims rest on one study
 
 ## Description
 Justification and argumentation require learners to support a claim with evidence and explicit reasoning, and often to respond to counterarguments and rebuttals. Rather than receiving conclusions, learners must construct, defend, and critique them — making the epistemic work of a discipline (what counts as evidence, what makes reasoning valid) visible and practiced.
@@ -66,7 +66,6 @@ Argumentation improves conceptual understanding and scientific reasoning because
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Pilot students reported the conversational format forced explanation of reasoning, with a majority agreeing it combats rote memorization](../claims/socratic-test-pilot-beyond-recall.md) [+W]
 - [Implementing collaborative argumentation is challenged by time constraints, curriculum fit, teacher training, and system-level support](../claims/argumentation-implementation-challenges.md) [~W]
 - [Relationship-focused PD shifts teacher conceptions of rigor and safety in argumentation instruction](../claims/relationship-focused-pd-shifts-teacher-conceptions-of-rigor-and-safety.md) [+M]
 - [Quality of staff-student and staff-parent relationships most strongly defines safe schools, with disadvantaged high-relationship schools feeling safer than advantaged low-relationship schools](../claims/relationship-quality-defines-safe-schools.md) [+W]

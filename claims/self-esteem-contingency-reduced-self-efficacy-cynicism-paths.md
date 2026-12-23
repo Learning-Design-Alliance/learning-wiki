@@ -65,7 +65,4 @@ In the same SEM, the cynicism pathway showed no mediation through excessive stud
 
 ## Related Claims
 - [Excessive study behaviour mediates the relationship between academic self-esteem contingency and exhaustion in university students](excessive-study-behaviour-mediates-self-esteem-contingency-exhaustion.md) — related
-- Parental negative conditional regard at school age is associated with cynicism at university via academic self-esteem contingency, but not via excessive study behaviour — related
-- Parental academic negative conditional regard at school age is indirectly associated with exhaustion at university via self-esteem contingency and excessive study behaviour — related
-- No significant total effect of parental negative conditional regard at school age on reduced self-efficacy at university — related
 - [Interventions show no significant effects on exhaustion, cynicism, or reduced efficacy in students](interventions-nonsignificant-burnout-symptoms.md) — related

@@ -42,7 +42,7 @@ ANCOVA on posttest attitudes towards writing with the pretest score as covariate
 > "Although the ANCOVA revealed a main effect of pretest attitudes, F(1, 86) = 118.24, p < .001, η2 p = 0.58, no posttest differences between groups were observed, F(2, 86) = 0.75, p = .48, η2 p = 0.02."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The direction of the executive-function result needs a check: the example CHEXI items are worded as difficulties (5 = strongly agree), so a higher score would mean worse functioning unless reversed, yet the adjusted means are higher in both SRSD groups than in the wait list and the article reads them as better. It does not mention reverse scoring.
 
 ## Related Claims
 - [Both SRSD interventions improved teacher-rated cognitive planning, working memory, and inhibition relative to wait list, but showed no group effect on regulation](srsd-groups-improved-executive-functions-vs-waitlist.md) — related

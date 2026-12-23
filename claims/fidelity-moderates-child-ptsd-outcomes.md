@@ -46,4 +46,3 @@ Hierarchical linear regression of pre-post outcomes in the pilot cohorts tested 
 
 ## Related Claims
 - [Child PTSD, depression, and behavioral symptoms and caregiver distress decrease significantly from pre- to post-treatment in fidelity-monitored TF-CBT delivered by LC-trained community clinicians](tf-cbt-community-clinician-symptom-decreases.md) — related
-- Greater depression improvements occur among older youth, and most other clinician and child characteristics are unrelated to TF-CBT outcomes — related

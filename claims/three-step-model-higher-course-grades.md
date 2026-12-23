@@ -62,7 +62,7 @@ Multivariable linear regression fitted to adjust for the multicenter design, wit
 
 ## Related Claims
 - [Higher mean course grades for the intervention cohort were directionally and quantitatively consistent across all three participating universities](institute-stratified-grade-differences-consistent.md) — a broader claim this one bears on
-- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — related
+- [The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported](three-step-clinical-skills-improved.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — reports the opposite
 - [Thematic analysis of student feedback identified engagement and integration benefits of the three-step model alongside implementation barriers of digital practice time and equipment access](student-feedback-themes-three-step.md) — related
 - [Self-reported proficiency after the three-step model was mixed and did not consistently parallel objective clinical performance](self-reported-proficiency-mixed.md) — related

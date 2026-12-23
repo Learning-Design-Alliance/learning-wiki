@@ -42,7 +42,7 @@ Pairwise contrast follow-up to the main ANOVA of tutorial-group achievement in t
 > "Pairwise contrasts analyses revealed that differences in year 1 and 4 are nonsignificant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Prior field experiments found no achievement differences between staff- and student-tutored groups](no-achievement-difference-staff-versus-student-tutoring.md) — a broader claim this one bears on

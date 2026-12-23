@@ -46,7 +46,6 @@ Economic evaluation using FLNP implementation costs (£648 per family per progra
 
 ## Related Claims
 - [The 12-week KOKU programme is dominant over usual care in cost-effectiveness, with a significant QALY gain and non-significant cost savings](koku-cost-effective-dominant.md) — related
-- In a crude sensitivity comparison, orlistat dominated e-learning devices and cost almost £6,000 per additional QALY against conventional care — related
 - [E-learning devices for weight loss appear cost-effective only when their fixed cost is removed or substantially lowered](e-ld-cost-effective-only-lower-fixed-cost.md) — related
 - [The e-LEEM base case suggests e-learning devices cost approximately £102,000 per additional QALY compared with conventional care in obese adults](e-ld-icer-102000-per-qaly.md) — related
 - [Secondary outcomes showed no statistically significant differences at 3 or 9 months, with 12 of 17 favouring the FLNP arm non-significantly](flnp-secondary-outcomes-non-significant.md) — related

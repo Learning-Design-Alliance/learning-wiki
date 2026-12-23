@@ -52,4 +52,3 @@ Exploratory moderation ANCOVA omitting the school factor; the adjusted effect wa
 - [No significant change was found in the importance of creating a safe learning environment, likely due to a ceiling effect](lq-no-change-importance-safe-environment-ceiling.md) — related
 - [The programme is associated with higher adjusted post-test scores on all competence sub-domains and all four adapted attitude items](triadic-programme-secondary-outcomes-attitudes.md) — related
 - [Items on patient background and sustainable care showed only small pre-post changes, likely due to ceiling effects from high baseline ratings](small-changes-patient-background-sustainable-care-ceiling.md) — related
-- Post-intervention awareness did not differ by school type, and by school year only the cognitive dimension differed significantly with a very small effect size — related

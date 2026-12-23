@@ -46,4 +46,3 @@ Chi-square test of association between categorical personality types and learnin
 
 ## Related Claims
 - [Group activity orientation is the preferred learning style of Grade 12 Thai EFL students, ahead of project and individual orientations](gao-preferred-learning-style-thai-g12.md) — related
-- Univariate ANOVAs show school significant for both GPA and QPT, gender significant only for GPA, and learning styles significant for both outcomes, while personality types are non-significant — related

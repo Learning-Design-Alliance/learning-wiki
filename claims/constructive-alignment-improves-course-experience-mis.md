@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Implementing constructive alignment in a scientific MIS course significantly improved students' course experience scores across most questionnaire items"
-description: "Implementing constructive alignment in a scientific MIS course significantly improved students' course experience scores across most questionnaire items"
+title: "Students in a constructively aligned management information systems course rated their course experience higher than the previous, traditionally taught cohort on 14 of 16 questionnaire items"
+description: "Students in a constructively aligned management information systems course rated their course experience higher than the previous, traditionally taught cohort on 14 of 16 questionnaire items"
 id: constructive-alignment-improves-course-experience-mis
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Implementing constructive alignment in a scientific MIS course significantly improved students' course experience scores across most questionnaire items
+# Students in a constructively aligned management information systems course rated their course experience higher than the previous, traditionally taught cohort on 14 of 16 questionnaire items
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -46,8 +46,7 @@ Quasi-experiment comparing a constructively aligned MIS course (experimental gro
 
 
 ## Related Claims
-- [Students in the constructively aligned group showed more consistent course experience ratings than the control group](constructive-alignment-consistent-experience-ratings.md) — related
 - [Two teacher-related course experience items showed no statistically significant difference between the aligned and traditional groups](constructive-alignment-null-items-teacher-enthusiasm-promptness.md) — a narrower finding that bears on this claim
-- [Constructive alignment significantly improved students' academic performance in the MIS course](constructive-alignment-improves-academic-performance-mis.md) — related
+- [A management information systems cohort taught with constructive alignment earned higher final grades than the previous, traditionally taught cohort](constructive-alignment-improves-academic-performance-mis.md) — related
 - [The authors conclude that implementing feedback-based formative assessments, while ensuring constructive alignment, may reduce stress and improve learning experiences for graduate anatomy students](feedback-based-assessment-reduces-graduate-stress.md) — related
 - [Intervention students rated the blended learning experience less favorably but rated learning-goal clarity, structure, and curricular alignment higher than controls](mixed-course-evaluation-favors-structure-not-format.md) — related

@@ -52,6 +52,6 @@ Pre- and post-training questionnaire in the single-arm study; participants rated
 - [Control-group overall self-efficacy did not change significantly over the study period while the intervention group's did](control-group-self-efficacy-unchanged.md) — related
 - [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related
 - [Surgical technology students' cognitive function scores in the scrub technologist role rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled pre-post study](cabg-puzzle-game-improved-cognitive-function.md) — related
-- [Playing the CABG surgery puzzle game significantly improved surgical technology students' knowledge of CABG surgery stages and instruments](cabg-puzzle-game-improved-knowledge.md) — related
+- [Surgical technology students' knowledge scores on CABG surgery stages and instruments rose from pre-test to post-test after playing the CABG surgery puzzle game, in one uncontrolled study](cabg-puzzle-game-improved-knowledge.md) — related
 - [Among students in the intervention group, confidence in performing visual acuity measurement rose from pre-test to post-test after viewing the EME visual acuity video.](eme-video-confidence-increase.md) — related
 - [Self-efficacy significantly decreased after IVR training despite performance gains](self-efficacy-decreased-after-ivr-training.md) — related

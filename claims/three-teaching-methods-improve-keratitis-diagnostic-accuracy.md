@@ -48,4 +48,3 @@ Quasi-experimental clerkship study of 97 fourth-year medical students in three t
 - [After AI-generated-image teaching, post-teaching bacterial keratitis accuracy was significantly lower than in the real-image group, though accuracy improvement did not differ](g2-bacterial-accuracy-lower-than-g3-post-teaching.md) — related
 - [No statistically significant differences in mean accuracy or accuracy improvement among the real-case, AI-generated-image, and real-image teaching groups](no-group-differences-ai-vs-real-image-keratitis-teaching.md) — related
 - [Pre- and post-teaching diagnostic accuracies showed significant positive correlations only for some keratitis types in some groups](pre-post-accuracy-correlations-keratitis-by-group.md) — related
-- [Overall learning gains were observed across all three instructional groups, with mean post-test score of 6.37 (SD = 1.608) versus pre-test 3.8 (SD = 1.157)](all-groups-improved-pre-post.md) — related

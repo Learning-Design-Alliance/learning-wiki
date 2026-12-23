@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments
-description: Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments
+title: "VR environments can offer students with autism safe, predictable and sensory-controllable conditions for practising social interaction, according to earlier work cited in a review"
+description: "VR environments can offer students with autism safe, predictable and sensory-controllable conditions for practising social interaction, according to earlier work cited in a review"
 id: vr-safe-social-practice-asd
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments
+# VR environments can offer students with autism safe, predictable and sensory-controllable conditions for practising social interaction, according to earlier work cited in a review
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` VR learning spaces for students with ASD offer manageable, personalized, sensory-controllable conditions in which students can safely practice social interaction. [→ Murrugarra-Retamozo 2026](#murrugarra-retamozo-2026)
+`q2 i?` VR learning spaces for students with ASD can offer manageable, personalized, sensory-controllable conditions in which students can safely practice social interaction; the review cites this as background and does not report a test of it. [→ Murrugarra-Retamozo 2026](#murrugarra-retamozo-2026)
 
 ## Evidence
 
@@ -45,6 +45,6 @@ Background synthesis, citing Bradley & Newbutt (2018) as reported in Bravou et a
 
 
 ## Related Claims
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Teachers promoted inclusive classroom environments by organizing time and space and fostering peer inclusion](inclusive-environment-time-space-peer-inclusion.md) — related
 - [Students saw virtual patients as a safe, standardised complement to clinical rotations that guarantees exposure to representative diagnoses](vp-potential-safe-standardised-rotation-complement.md) — related

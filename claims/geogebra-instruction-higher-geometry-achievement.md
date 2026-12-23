@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect
-description: GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect
+title: "Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference"
+description: "Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference"
 id: geogebra-instruction-higher-geometry-achievement
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-23
 sources:
   - id: ardabayeva-a-2026
     title: Ardabayeva A 2026
@@ -19,11 +18,11 @@ sources:
     rigour: 2
 ---
 
-# GeoGebra-supported instruction produced significantly higher geometry achievement scores than conventional instruction, with a small effect
+# Students in intact classes taught with GeoGebra-supported instruction scored higher in geometry achievement than conventionally taught classes, with a small difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Ardabayeva A 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
@@ -42,7 +41,7 @@ Independent-samples t test of post-intervention geometry achievement scores in t
 > "the independent-samples t test showed that the experimental group (M = 3.28, SD = 1.06) achieved significantly higher scores than the control group (M = 2.98, SD = 1.02), t (367) = 2.76, p = .006, mean difference = 0.30, 90% CI [0.09, 0.51], Cohen’s d = 0.29."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The experimental group's post-intervention high level is 35 (19.4%) in the text but 40 in Table 7 and in the chi-square calculation; only 40 adds up to the 185 students.
 
 ## Learner Variables
 - [Geometric Reasoning](../learner-variables/geometric-reasoning.md) — outcome: measured as an outcome of the instruction studied

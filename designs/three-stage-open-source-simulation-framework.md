@@ -17,7 +17,7 @@ sources:
 # Three-stage framework for using open source simulation: design, customization and implementation
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article proposes classifying the use of open source simulation into three stages. In the design stage the team decided on features in a paper design exercise and chose a base simulation close to requirements; in the customization stage cognitive-load principles were applied using EJS; in the implementation stage the customized simulation was taught in a 5E enrichment lesson. The authors state 'Such classification can possibly guide the interested educators and researchers in the use of open source simulation.'
@@ -37,7 +37,6 @@ The article proposes classifying the use of open source simulation into three st
 - understanding energy conversion (gravitational potential energy and kinetic energy)
 
 ### Claims
-- [Elementary Positive Learning Experience Energy Simulation](../claims/elementary-positive-learning-experience-energy-simulation.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -52,7 +52,6 @@ Bivariate correlation analysis (n = 430) in the Linear Association section found
 - [Self-regulation is positively associated with academic self-efficacy in adolescents](self-regulation-positively-associated-academic-self-efficacy.md) — related
 - [Self-regulation is the most potent personal predictor of academic achievement in Colombian adolescents](self-regulation-strongest-personal-predictor-adolescent-achievement.md) — related
 - [Academic procrastination and learned helplessness positively predict cheating tendency, while academic self-efficacy negatively predicts it among university students](psychological-antecedents-predict-cheating-tendency.md) — related
-- SES and individual-characteristic variables relate to academic achievement, with grade retention (ES = 1.616) and college admissions test (ES = 1.416) showing very large effects and procrastination a small negative effect (ES = -.357) — related
 - [Procrastination is highly prevalent, affecting the large majority of college students and roughly 15-20% of adults chronically](procrastination-prevalence-college-students-adults.md) — related
 - [Self-regulated learning correlated negatively with procrastination and positively with course-content knowledge in both modalities](self-regulation-correlates-procrastination-knowledge.md) — related
 - [Low academic procrastination students achieved higher physics achievement than high procrastination students](lap-higher-physics-achievement-than-hap.md) — related

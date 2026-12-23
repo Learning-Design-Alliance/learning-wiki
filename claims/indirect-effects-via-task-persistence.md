@@ -12,7 +12,7 @@ newest_evidence: 2017
 sources:
   - id: viljaranta-2017
     resource: "https://doi.org/10.1016/j.learninstruc.2018.04.005"
-    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
+    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
     author: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E."
     q: 3
     i: 0
@@ -20,7 +20,7 @@ sources:
     rigour: 3
   - id: viljaranta-2017-2
     resource: "https://doi.org/10.1016/j.learninstruc.2018.04.005"
-    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
+    title: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)"
     author: "Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E."
     q: 3
     i: "?"
@@ -42,7 +42,7 @@ sources:
 
 ### Viljaranta 2017
 
-Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
+Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
 
 `q3 · i0` · `associational · r3`
 
@@ -52,7 +52,7 @@ The model also showed "mothers’ help in grade 2 had a marginally significant i
 
 ### Viljaranta 2017 (2)
 
-Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. https://scholar.google.com/scholar?q=Maternal+Homework+Assistance+and+Children%E2%80%99s+Task-Persistent+Behavior+in+Elementary+School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
+Viljaranta, J., Silinskas, G., Lerkkanen, M.-K., Hirvonen, R., Pakarinen, E., Poikkeus, A.-M., & Nurmi, J.-E. (2017). Maternal Homework Assistance and Children’s Task-Persistent Behavior in Elementary School. [doi:10.1016/j.learninstruc.2018.04.005](https://doi.org/10.1016/j.learninstruc.2018.04.005)
 
 `q3 · i?` · `associational · r2`
 

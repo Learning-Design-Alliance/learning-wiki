@@ -46,4 +46,3 @@ Self-report multiple-choice question in the student survey (12 of 14 students co
 
 
 ## Related Claims
-- Learner satisfaction with the telestroke simulation training is excellent, with more than 95% rating it 5/5 — related

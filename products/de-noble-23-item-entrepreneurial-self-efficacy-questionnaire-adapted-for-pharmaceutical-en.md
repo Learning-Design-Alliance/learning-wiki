@@ -22,7 +22,7 @@ A 23-item questionnaire adapted from De Noble's entrepreneurial self-efficacy me
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Post-intervention self-efficacy improved significantly across the De Noble domains, with the smallest change in initiating investor relationships (p = 0.012)](../claims/self-efficacy-domain-gains-de-noble-pharmacy.md) [+M]
+- [Pharmacy students' self-ratings were higher after a gamified entrepreneurship program than before it in every De Noble self-efficacy domain, least so for initiating investor relationships (p = 0.012)](../claims/self-efficacy-domain-gains-de-noble-pharmacy.md) [+M]
 
 ## Related Products and Programmes
 -

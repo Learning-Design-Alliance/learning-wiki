@@ -66,4 +66,4 @@ Theme 3 (Barriers) from thematic analysis of open-ended responses across both in
 - [Students identified SBL weaknesses of insufficient resources and facilities (68%), lack of trained staff (66%), and lack of accessibility (58%)](sbl-weaknesses-resources-staff-accessibility.md) — related
 - [Residents found mannequins unrealistic in physical characteristics but acknowledged simulation allowed verification of technique](mannequin-realism-technique-verification.md) — related
 - [Skills lab infrastructure gaps and restricted student access limited simulation-based EmONC skills practice](skills-lab-infrastructure-access-barriers-emonc.md) — related
-- [The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group](role-play-flexibility-low-cost-mannequin-realism.md) — related
+- [The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic](role-play-flexibility-low-cost-mannequin-realism.md) — related

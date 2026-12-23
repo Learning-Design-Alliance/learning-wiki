@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Clinical simulation improved pathophysiology learning with a significant grade shift toward higher marks
-description: Clinical simulation improved pathophysiology learning with a significant grade shift toward higher marks
+title: "Pathophysiology grades were higher in cohorts taught case studies through clinical simulation than in an earlier cohort"
+description: "Pathophysiology grades were higher in cohorts taught case studies through clinical simulation than in an earlier cohort"
 id: clinical-simulation-improves-pathophysiology-grades
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Clinical simulation improved pathophysiology learning with a significant grade shift toward higher marks
+# Pathophysiology grades were higher in cohorts taught case studies through clinical simulation than in an earlier cohort
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Clinical simulation to deliver case studies was more effective for learning pathophysiology concepts than traditional case study delivery, with a significant shift toward higher grades. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
+`q2 i?` In one included Australian study, grades shifted significantly toward higher marks in the 2011–2013 cohorts, taught case studies through clinical simulation, compared with the 2010 cohort; the cohorts were not randomised. [→ Owolabi Joshua O. 2025](#owolabi-joshua-o-2025)
 
 ## Evidence
 

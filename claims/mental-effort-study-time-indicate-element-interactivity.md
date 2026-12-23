@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Mental effort and study time increase with a topic's element interactivity level, making them indicators of element interactivity"
-description: "Mental effort and study time increase with a topic's element interactivity level, making them indicators of element interactivity"
+title: "In the software group of one thermodynamics study, mental effort and study time per screen were higher for sessions experts rated higher in element interactivity"
+description: "In the software group of one thermodynamics study, mental effort and study time per screen were higher for sessions experts rated higher in element interactivity"
 id: mental-effort-study-time-indicate-element-interactivity
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# Mental effort and study time increase with a topic's element interactivity level, making them indicators of element interactivity
+# In the software group of one thermodynamics study, mental effort and study time per screen were higher for sessions experts rated higher in element interactivity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q2`
@@ -45,8 +45,8 @@ sources:
 
 ## Subclaims
 `q2 i?` Experimental-group students spent the most mental effort on the very-high interactivity sessions (3 and 8) and the least on the low interactivity sessions (1 and 4). [→ Kala 2023](#kala-2023)
-`q2 i?` The ordering of sessions by study time and by cognitive load was almost exactly the same, and both rankings coincided with the experts' element interactivity classification. [→ Kala 2023 (2)](#kala-2023-2)
-`q2 i?` Across eight sessions, high element interactivity topics led students to dedicate more time and mental effort to learning. [→ Kala 2023 (3)](#kala-2023-3)
+`q2 i?` In the experimental group, the ordering of sessions by study time per software screen and by cognitive load was almost exactly the same, and both rankings coincided with the experts' element interactivity classification. [→ Kala 2023 (2)](#kala-2023-2)
+`q2 i?` From eight sessions, the authors conclude that students dedicate more time and mental effort to topics high in element interactivity; the control group's mental effort differed little between sessions, and its study time was set by the lecturer. [→ Kala 2023 (3)](#kala-2023-3)
 
 ## Evidence
 
@@ -66,7 +66,7 @@ Kala, N., & Ayas, A. (2023). Effect of instructional design based on cognitive l
 
 `q2 · i?` · `causal · r2`
 
-Comparing the per-session study-time ranking (Table 2: Sessions 3, 8, 2, 7, 6, 5, 1, 4) with the mental-effort ranking (Figure 5: Sessions 8, 3, 2, 7, 6, 5, 1, 4), the authors found "the order of loading and studying time ... is almost exactly the same."
+Comparing the ranking by study time per software screen (Table 2: Sessions 3, 8, 2, 7, 6, 5, 1, 4) with the mental-effort ranking (Figure 5: Sessions 8, 3, 2, 7, 6, 5, 1, 4), the authors found "the order of loading and studying time ... is almost exactly the same."
 
 > "the order of loading and studying time of the students in the experimental group according to the sessions is almost exactly the same."
 

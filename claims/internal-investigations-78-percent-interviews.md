@@ -47,5 +47,4 @@ Qualitative interview study finding that internal investigations varied widely i
 
 ## Related Claims
 - [Higher education educational technology decision-makers rarely use externally-produced, scientifically-rigorous research, which was mentioned in less than 20% of interviews](edtech-decisions-rigorous-external-research-under-20-percent.md) — related
-- The research activities decision-makers most often counted as research were internal: staff/student/faculty interviews, surveys or focus groups (40% of interviews) and looking at student outcomes after implementation (38%) — related
 - [Interview respondents identify collaborative relationships, trust in evidence and its users, clarity on research types, and supportive leadership as facilitators of evidence use](interview-facilitators-evidence-use.md) — related

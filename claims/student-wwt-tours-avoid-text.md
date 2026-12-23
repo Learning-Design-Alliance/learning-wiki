@@ -45,7 +45,6 @@ Practitioner experience report from the planetarium presentations unit: the team
 
 
 ## Related Claims
-- Before the mobile project, no Seattle Public High School reserved UW planetarium shows even though the program served on average 1,000 students a year and every SPHS lay within 10 miles of the planetarium — related
 - [In its first six months of operation the UW mobile planetarium gave shows to over 1500 people, and 150 high school students created and presented their own astronomy projects in the dome at their school](uw-mobile-planetarium-six-month-reach.md) — related
 - [Small device displays and limited input create interface challenges for implementing mobile tutors designed as multi-region desktop interfaces](mobile-tutor-small-display-interface-challenge.md) — related
 - [Pico-projector interaction with maps improves task completion time, errors and satisfaction over smart phone screens](pico-projector-interaction-advantages-over-smartphone-screens.md) — related

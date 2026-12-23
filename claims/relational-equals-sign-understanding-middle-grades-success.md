@@ -49,11 +49,8 @@ The brief reports, citing Knuth et al. (2006) and Rittle-Johnson & Star (2009), 
 
 ## Related Claims
 - [After an early algebra intervention, the number of kindergarteners giving a relational definition of the equal sign went from one to nine, and acceptance of non-standard equation forms rose, as reported from the authors' earlier study](kindergarten-early-algebra-intervention-shifts-equal-sign-understanding.md) — related
-- In a kindergarten early algebra intervention, the teacher's equal-sign language shifted with lesson focus, from definitions and \"is the same as\" early on to \"balanced\" talk and balance gestures when evaluating and solving equations — related
 - [Across seven kindergarten equivalence lessons, the teacher's sides-of-equation gesture (GSIDES) was coded 38 times, the most of any language or gesture code](gsides-gesture-most-frequent-teacher-code-in-kindergarten-equal-sign-lessons.md) — related
-- The kindergarten teacher explicitly discussed the forms an equation can take (FORM) with the goal of expanding the range of equations students would accept as valid — related
-- A combined language-gesture move, saying \"is the same as\" while pointing to the sides of an equation (ISA + GSIDES), occurred rather frequently in the kindergarten lessons where students wrote equations — related
 - [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](comparing-contrasting-cases-improves-learning.md) — related
 - [A procedural \"answer is coming\" interpretation of the equals sign leads students to chain arithmetic and errors on missing-number equations](answer-coming-equals-sign-misconception.md) — related
 - [Students' knowledge of equals sign definitions relates to their equation-solving performance at the student level](definition-relates-equation-solving.md) — related
-- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related
+- [During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference](relational-definition-order-effect-math-equivalence.md) — related

@@ -45,5 +45,4 @@ Replication of the loss-masking experiment with a misaligned Qwen teacher traine
 
 
 ## Related Claims
-- Meaning-preserving prompt paraphrasings usually suppress subliminal learning, even when done by the biased teacher — related
 - [Mixing data from multiple teachers weakens subliminal learning even when teachers share the same bias](multi-teacher-mixing-weakens-subliminal-learning.md) — related

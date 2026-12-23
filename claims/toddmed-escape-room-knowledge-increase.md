@@ -46,8 +46,6 @@ Quasi-experimental single-group pretest–posttest component of a mixed-methods 
 
 
 ## Related Claims
-- [The knowledge gains from the ToddMed® escape room should be interpreted cautiously due to low instrument reliability, absent control group, and possible ceiling effect](toddmed-knowledge-interpretation-cautions.md) — related
-- [Students reported high post-intervention learning satisfaction and self-confidence after the digital escape room](toddmed-high-satisfaction-self-confidence.md) — related
 - [Item-level gains after the escape room were significant only for some items (developmentally appropriate communication, medication safety, ibuprofen calculation), not all](toddmed-item-level-improvements.md) — related
 - [Students experienced the escape room as knowledge reinforcement, emotional engagement, and realistic clinical role experience, while reporting dose-calculation difficulty and technical problems](toddmed-qualitative-four-themes.md) — related
 - [The proportion of students scoring 9–10 rose from 41.25% at pretest to 71.25% at posttest](toddmed-high-scorer-proportion-increase.md) — related

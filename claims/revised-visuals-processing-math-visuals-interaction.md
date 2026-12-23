@@ -43,6 +43,7 @@ Eye-tracking experiment measuring total fixation duration on math-relevant visua
 > "There was an interaction between condition and prior knowledge group for total fixation duration on the math-relevant visuals, F(2, 51) = 6.57, p = .002 (see Figure 7). Participants in the low prior knowledge group had longer total fixation duration on the math-relevant visuals in the original condition than in the revised condition, F(1, 21) = 6.43, p = .01."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Several printed F and p values do not agree with the printed df, e.g. F(1, 15) = 9.74, p = .003 (gives about .007), F(1, 15) = 9.82, p = .002 and F(2, 51) = 52.41, p = .01 (gives < .001); and the sentence on the middle group's total fixation on math visuals states the opposite direction from the conclusion that follows it.
 
 ## Learner Variables
 - [Prior Knowledge](../learner-variables/prior-knowledge.md) — moderator: an instructional effect differs with it

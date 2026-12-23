@@ -46,6 +46,5 @@ Linear regression analyses predicting observer reports from the non-verbal param
 
 ## Related Claims
 - [Blinded expert raters judge the communication quality of 5th/7th semester medical students as significantly better than 1st semester students in a standardized simulated consultation](expert-ratings-better-advanced-medical-students-simulated-consultation.md) — related
-- Learners show significantly lower skin conductance level across the task than non-learners — related
 - [Advanced medical students show significantly elevated skin conductance levels during simulated consultations compared to 1st semester students](skin-conductance-elevated-advanced-medical-students.md) — related
 - [Standardized patients report significantly higher satisfaction and communication comfort after consultations with 5th/7th semester medical students than with 1st semester students](sp-satisfaction-higher-advanced-medical-students.md) — related

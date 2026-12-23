@@ -14,7 +14,7 @@ grain_size: lesson
 # Exemplar-Based Criteria Co-Construction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (10 for, 13 mixed, 2 against) · 19 studies (9 causal, 4 design, 2 review, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 4 of 19 report an effect size · 24 claims rest on one study
+> **Evidence** · 25 claims (10 for, 13 mixed, 2 against) · 19 studies (9 causal, 4 design, 2 review, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 5 of 19 report an effect size · 24 claims rest on one study
 
 ## Description and scope
 
@@ -104,10 +104,10 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The Trainer is expected to make peer comments more specific, criterion-referenced, and evidence-based](../claims/trainer-expected-improve-comment-quality.md) [~W]
 - [Language teachers in two workshops responded positively to the evaluation framework, leading to a four-category revision](../claims/teacher-workshops-validate-app-evaluation-framework.md) [~M]
 - [Deeper engagement in cooperative question authoring with peer feedback predicts metabolism exam performance on both multiple-choice and short-answer sections](../claims/cooperative-question-authoring-predicts-metabolism-exam.md) [~M]
-- [Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 632+-student biochemistry cohort](../claims/question-authoring-quality-predicts-mcq-exam.md) [~M]
+- [Question-authoring quality predicts molecular biology multiple-choice exam performance after controlling for prior grades and self-testing, in a 634-student biochemistry cohort](../claims/question-authoring-quality-predicts-mcq-exam.md) [~M]
 - [In open-ended constructivist activities, task success or failure is not a reliable indicator of learning, so learner models based only on performance risk misjudging learners](../claims/performance-not-indicator-learning-open-ended.md) [~M]
 - [In the Soil case, apparent early success in evaluating alternatives was attributed to ready-made matrix tables, while by the last activity the group's decision matrices reflected multi-criteria decision making](../claims/dbl-case-decision-matrix-development.md) [~W]
-- [Worked examples improved the exchange of relevant information in the CDR process, driven by the initial-situation step](../claims/worked-examples-improve-information-exchange-process.md) [~M]
+- [Worked examples improved the exchange of relevant information in collaborative diagnostic reasoning more than problem solving did, in the initial-situation and hypothesis-generation steps, but not the diagnostic outcome](../claims/worked-examples-improve-information-exchange-process.md) [~M]
 
 ## Related Patterns
 - [Structured Peer Review](../patterns/structured-peer-review.md): learners give structured feedback on one another's work. This pattern builds the criteria first from exemplars and centres on revising one's own work.

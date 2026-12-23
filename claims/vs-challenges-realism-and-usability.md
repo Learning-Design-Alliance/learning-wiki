@@ -75,7 +75,6 @@ Synthesized student-challenges finding; one student described sweating and feeli
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [A minority of nursing students report negative emotional responses to virtual simulation teaching, including fear, anxiety, and burnout](vs-negative-emotional-experiences.md) — related
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — reports the opposite
-- A JBI meta-synthesis of 17 qualitative studies integrates nursing students' virtual simulation experiences into nine categories and four synthesized findings — a broader claim this one bears on
 - [Visual and auditory features of DPBL technologies are appreciated but tactile realism is limited](dpbl-visual-auditory-appreciated-tactile-limited.md) — related
 - [Linguistic and cultural barriers are the most frequently mentioned challenges CALD students face in SBL](linguistic-cultural-barriers-sbl-cald-students.md) — related
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related
@@ -92,10 +91,8 @@ Synthesized student-challenges finding; one student described sweating and feeli
 - [Students most often credit the virtual system with enhanced safety (90.8%), unlimited repetition (79.6%), and cost reduction (74.6%)](student-perceived-advantages-safety-repetition-cost.md) — related
 - [Participants report that realism and fidelity in SBTT are important for learning outcome and transfer of learning](sbtt-realism-fidelity-learning-outcome.md) — related
 - [VR showed no statistical difference from physically operating a real CT scanner for technical knowledge and decision-making](vr-equivalent-real-ct-scanner-outcomes.md) — related
-- Working post-graduate nursing students' reactions to forced e-learning shifted from a predominantly emotional reaction to a more rational, analytic and realistic one over six months — related
 - [Non-clinicians at high risk of opioid overdose experienced the overdose simulation as realistic due to physical fidelity, emotional activation, and memory reactivation](overdose-simulation-realism-lived-experience.md) — related
 - [Semi-structured interviews identified time and energy demands, lack of realism in simulated scenes, and network connectivity issues as drawbacks of the blended teaching mode](interview-identified-blended-mode-limitations.md) — related
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — related
-- [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
 - [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related

@@ -47,7 +47,6 @@ Descriptive results of the authors' social validity questionnaire completed by 1
 ## Related Claims
 - [The two-hour praise training course significantly decreased teachers' criticism of both task performance and social behaviour](brief-praise-training-decreased-teacher-criticism-rates.md) — related
 - [A two-hour praise training course significantly increased Italian primary school teachers' task performance praise and social behaviour praise rates](brief-praise-training-increased-teacher-praise-rates.md) — related
-- Students in the PBL-ChatGPT group gave highly positive satisfaction feedback, with no dissatisfied responses reported — related
 - [Participants report strong future engagement intentions and high enjoyment of the e-textile STEAM PD program](e-textile-pd-future-engagement-satisfaction.md) — related
 - [Most teachers favored FSP-TCM: 83% were willing to continue using it and 91.66% agreed it supplements bedside teaching and reduces costs](teachers-favor-fsp-tcm-continuation.md) — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related

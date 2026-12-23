@@ -42,6 +42,7 @@ Authors' interpretive note (type e) on one case's argumentation, illustrating li
 > "the group was probably justified in interpreting one marginally high reading of mercury as evidence for it in the environment, but not in throwing out their hypothesis altogether."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

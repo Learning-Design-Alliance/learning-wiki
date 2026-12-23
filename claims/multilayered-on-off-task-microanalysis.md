@@ -49,4 +49,3 @@ Microanalysis (close transcription and analysis of focal video segments by conve
 - [Gestures and bodily actions lighten cognitive load and extend mathematical ideas across group members during collaboration](gestures-material-scaffolding-collaboration.md) — related
 - [Body movements and positions focusing on virtual objects, and shifts away from or around them, signal key interactional collaborative events in shared VR](body-movement-signals-collaborative-events-vr.md) — related
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related
-- [High-school students in cooperative learning appear on-task about 60% of the time, off-task 11%, and idle 13%](on-task-60-percent-cooperative-learning.md) — related

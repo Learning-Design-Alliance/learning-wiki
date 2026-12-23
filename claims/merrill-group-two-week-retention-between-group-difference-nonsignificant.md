@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: The sati
 ## Related Claims
 - [Knowledge differences between IVR and textbook groups were no longer statistically significant four weeks after the intervention](ivr-knowledge-advantage-not-maintained-at-4-weeks.md) — related
 - [Knowledge gains from the CMV eLearning course decline by three months but remain significantly above pre-course levels](cmv-elearning-knowledge-retained-three-months.md) — related
-- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related
+- [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related
 - [Phase 1 participants retained their knowledge gains at a 4-week follow-up, with a slight nonsignificant decline from post-test.](venomventure-4week-retention.md) — related
 - [Midwives' knowledge gains from e-learning decay: one-month retention knowledge is significantly lower than immediately post-intervention but still significantly above pre-intervention](knowledge-decays-one-month-after-e-learning-but-stays-above-baseline.md) — related
 - [Heuristic worked examples improve fifth graders' modeling-specific strategy knowledge at posttest, but the effect fades by follow-up](worked-examples-improve-grade5-strategy-knowledge-posttest.md) — related

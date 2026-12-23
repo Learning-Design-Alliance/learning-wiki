@@ -49,4 +49,3 @@ Prospective cohort of 2615 Chinese college students (Decoding Happiness Gene Coh
 - [Depressive symptoms predict subsequent academic engagement more strongly than academic engagement predicts depressive symptoms in Chinese college students](ds-predicts-later-academic-engagement-cross-lagged.md) — related
 - [Depressive symptoms are detected in 26.35% of secondary vocational students](vocational-students-depression-detection-26-35-percent.md) — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — related
-- 72% of surveyed Chinese college students reported a certain level of general anxiety during first-wave COVID-19 e-learning — related

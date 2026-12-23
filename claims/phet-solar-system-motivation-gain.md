@@ -46,7 +46,5 @@ Motivation questionnaire (20 statements adapted from CAQ, Science Motivation Que
 
 ## Related Claims
 - [Learning the Solar System with PhET simulation produced significantly higher normalized-gain improvement in conceptual understanding than learning with PowerPoint slides](phet-solar-system-higher-understanding-gain.md) — related
-- Game-based and PowerPoint instruction produced no significant difference in students' attitudes toward the nutrition course — related
 - [The understanding (C2) cognitive domain showed the smallest but still favorable gain favoring PhET, with experimental N-gain 0.49 versus control 0.31](phet-cognitive-domain-c2-gain.md) — related
 - [Students' conceptual understanding and motivation correlate moderately (score correlation 0.46) when learning the Solar System with PhET simulation](phet-understanding-motivation-correlation.md) — related
-- Students hold moderately positive attitudes toward physics learning (65.69%) but learning effort averages only 62.02% — related

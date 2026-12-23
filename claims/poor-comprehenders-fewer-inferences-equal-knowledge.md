@@ -58,4 +58,4 @@ Experiment with 13 skilled and 13 less skilled 7- to 8-year-old comprehenders ma
 - [Low-skilled readers with strong background knowledge partially compensate for poor reading skill at the textbase level but not for inferencing](knowledge-compensates-textbase-not-inference.md) — related
 - [Second law decline at RB stems from failure to infer acceleration when it is not explicitly given, suggesting second law and acceleration develop in tandem](second-law-acceleration-entangled.md) — related
 - [The summary advantage remains after removing the memory requirement and correcting for failure to notice relevant information](summary-advantage-open-book-correction.md) — related
-- [The summary advantage generalizes across students of varying abilities](summary-advantage-generalizes-ability-levels.md) — related
+- [The summary advantage appeared in both the higher-scoring and the lower-scoring half of students](summary-advantage-generalizes-ability-levels.md) — related

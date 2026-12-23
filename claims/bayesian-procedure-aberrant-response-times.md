@@ -48,4 +48,3 @@ Analytical derivation reported in the abstract: a lognormal response-time model 
 ## Related Claims
 - [A power study using simulated cheating behavior on an adaptive test evaluated the detection procedures](power-study-simulated-cheating-adaptive-test.md) — related
 - [The increased efficiency effect threatens the validity of response-time models that presume item response time is influenced only by item time intensity, ability, and working speed](increased-efficiency-threatens-response-time-model-validity.md) — related
-- Computer-based testing's routine capture of item-level response times has driven increased interest in applications of response time to measuring ability and achievement — a broader claim this one bears on

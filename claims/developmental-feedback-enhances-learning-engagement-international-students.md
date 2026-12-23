@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Developmental feedback substantially enhances international students' overall learning engagement compared with traditional evaluative feedback"
-description: "Developmental feedback substantially enhances international students' overall learning engagement compared with traditional evaluative feedback"
+title: "International students in a class given developmental feedback reported higher learning engagement than those in a class given traditional evaluative feedback, in a non-randomised comparison of two intact classes"
+description: "International students in a class given developmental feedback reported higher learning engagement than those in a class given traditional evaluative feedback, in a non-randomised comparison of two intact classes"
 id: developmental-feedback-enhances-learning-engagement-international-students
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 2
 ---
 
-# Developmental feedback substantially enhances international students' overall learning engagement compared with traditional evaluative feedback
+# International students in a class given developmental feedback reported higher learning engagement than those in a class given traditional evaluative feedback, in a non-randomised comparison of two intact classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -26,7 +26,7 @@ sources:
 > **Design limits** · Cai L and Wu H 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i3` In a 16-week quasi-experiment, the developmental feedback group's covariate-adjusted post-test learning engagement (M = 46.780) was significantly higher than the control group's (M = 33.190), with a very large effect (partial eta squared = 0.872). [→ Cai L and Wu H 2026](#cai-l-and-wu-h-2026)
+`q2 i3` In a 16-week quasi-experiment, the developmental feedback group's covariate-adjusted post-test self-reported learning engagement (M = 46.780) was significantly higher than the control group's (M = 33.190), with a very large effect (partial eta squared = 0.872). [→ Cai L and Wu H 2026](#cai-l-and-wu-h-2026)
 
 ## Evidence
 
@@ -44,5 +44,5 @@ Quasi-experimental one-way ANCOVA in a 16-week Chinese Culture course with 53 in
 
 
 ## Related Claims
-- [Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks](developmental-feedback-immediate-autonomy-activation.md) — related
+- [Students in a class given developmental feedback reported higher autonomy need satisfaction than an evaluative-feedback class from Week 4 through Week 16, in a non-randomised comparison](developmental-feedback-immediate-autonomy-activation.md) — related
 - [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](developmental-feedback-relatedness-latency-late-eruption.md) — related

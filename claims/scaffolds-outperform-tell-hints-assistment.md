@@ -43,7 +43,7 @@ Controlled experiment reported in the chapter's abstract: students worked on a s
 > "Our results show that students that were given the scaffolds performed better although the results were not always statistically significant."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md) — a broader claim this one bears on

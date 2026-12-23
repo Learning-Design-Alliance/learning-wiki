@@ -45,7 +45,6 @@ Post-course to 6-month Wilcoxon signed-rank comparisons in the same cohort (15 p
 
 
 ## Related Claims
-- Independent surgeons reported higher confidence than trainees, with differences persisting at 6 months only for tracheostomy — related
 - [Bootcamp gains in confidence and preparedness occur across ward, elective and emergency ENT stations, with greatest preparedness gains in rigid bronchoscopy and greatest confidence gains in SPA ligation](ent-bootcamp-station-level-gains-bronchoscopy-spa.md) — related
 - [Extremity tourniquet skill and self-confidence decline significantly at two months while remaining above baseline](extremity-tourniquet-skill-decay-two-months.md) — a broader claim this one bears on
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — a broader claim this one bears on

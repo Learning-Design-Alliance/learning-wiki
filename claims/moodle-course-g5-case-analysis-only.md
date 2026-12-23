@@ -45,8 +45,7 @@ Within-group paired comparison for the 30 fifth-year (clinical internship) stude
 
 
 ## Related Claims
-- [Post-intervention G4 scores were statistically indistinguishable from G5 baseline scores, indicating the course elevated pre-clinical students toward internship levels](g4-post-matches-g5-baseline.md) — related
+- [After the course, pre-clinical (G4) students’ test scores did not differ significantly from the baseline scores of students already in clinical internships (G5); equivalence was not tested and there was no control group](g4-post-matches-g5-baseline.md) — related
 - [In pre-clinical (G4) dental students, case analysis scores rose from pre-test to post-test after a 4-week Moodle-based clinically oriented supplementary course, while total CCT scores rose marginally in one uncontrolled pre-post study](moodle-course-improves-g4-case-analysis.md) — related
 - [A significant post-intervention case analysis gap remained between G4 and G5 students, which the authors attribute to the irreplaceable value of authentic clinical exposure](post-intervention-g4-g5-gap-remains.md) — related
-- [Item-level DREEM ratings differed by stage: G4 students rated teacher role-modeling and resource richness highest, while G5 students prioritized flexible access and case discussion](stage-specific-item-level-needs.md) — related
 - [Adding concept mapping to cooperative learning yielded no statistically significant difference in total CCT score compared with cooperative learning alone](no-total-cct-difference-cl-vs-cl-cm.md) — related

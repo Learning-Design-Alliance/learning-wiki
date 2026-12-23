@@ -46,6 +46,6 @@ Between-group comparison in the same quasi-experimental two-campus study (indepe
 
 
 ## Related Claims
-- [The flipped classroom produced significantly higher post-intervention scores than microlearning for attitude, perceived behavioral control, and behavioral intention regarding sexual counseling](flipped-beats-microlearning-tpb-midwifery.md) — related
+- [Midwifery students at a flipped-classroom campus reported higher post-intervention attitude, perceived behavioral control and behavioral intention toward sexual counseling than students at a microlearning campus](flipped-beats-microlearning-tpb-midwifery.md) — related
 - [Improvements in attitudes towards confidentiality guidance and subjective norms towards reflection persisted three months after the intervention](doad-tpb-changes-persisted-three-months.md) — related
 - [For reflective practice, only subjective norms improved; attitudes and intentions did not change significantly in the intervention group](reflection-only-subjective-norms-improved.md) — related

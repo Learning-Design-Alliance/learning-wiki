@@ -50,4 +50,3 @@ Descriptive standard-deviation comparison across the study dimensions in the qua
 - [Peer graders in these MOOCs score more leniently and with greater dispersion than the instructor](peer-grading-lenient-high-dispersion-moocs.md) — a broader claim this one bears on
 - [Secondary students taught physical education with the Makey Makey robotic device rate all studied psychosocial and educational dimensions higher than students taught with a conventional method](makey-makey-pe-higher-ratings-all-dimensions.md) — a broader claim this one bears on
 - [Grade dispersion was lower in experimental groups using didactic stations than in control groups across academic periods](didactic-stations-lower-grade-variability.md) — related
-- [Users reported high overall engagement (UES-SF median 4.02), with Reward highest and Focused Attention lowest and most dispersed](ues-engagement-profile-gesture-totem.md) — related

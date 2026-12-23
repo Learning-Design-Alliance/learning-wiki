@@ -47,7 +47,6 @@ Reported fields of teaching in the cross-sectional survey (n = 105): e.g. the re
 
 ## Related Claims
 - [Most residents at FMSo enter residency with no prior training on how to teach, and most receive RaT training only during residency](fmso-residents-no-prior-teaching-training.md) — related
-- 68.6% of residents at FMSo report teaching weekly, but most spend only 1–5 hours and a quarter report zero teaching hours — related
 - [Residency year is the only independent predictor of residents' contribution to teaching at FMSo](residency-year-predictor-teaching-contribution.md) — related
 - [Patient-centered communication with patients, families, and communities accounts for 23.13% of quotes and is concentrated in clinical courses](patient-communication-second-theme.md) — related
 - [Most participants reported perceived competency gains in interprofessional collaboration, communication, teamwork and empathy, and professional knowledge and skills](mcleims-perceived-competency-gains.md) — related

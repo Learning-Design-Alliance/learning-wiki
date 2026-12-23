@@ -37,7 +37,7 @@ Ruhland Stefanie, Lange Klaus W. (2021). Effect of classroom-based physical acti
 
 `q3 · i?` · `review · r3`
 
-Observational study within the review (Carlson et al., 2015; n = 1322, mean age 8.8 years, Instant Recess TAKE 10! & CATCH, 10-min blocks each school day for 1 school year); "MVPA level was negatively associated with students being off task or inattentive in the classroom (β = −0.17; p = 0.042)". β is an unstandardised printed coefficient; no standardised effect size printed.
+Observational study within the review (Carlson et al., 2015; n = 1322, mean age 8.8 years, Instant Recess TAKE 10! & CATCH, 10-min blocks each school day for 1 school year); "MVPA level was negatively associated with students being off task or inattentive in the classroom (β = −0.17; p = 0.042)". The review does not say whether β is standardised, so no magnitude is coded.
 
 > "MVPA level was negatively associated with students being off task or inattentive in the classroom (β = −0.17; p = 0.042)"
 

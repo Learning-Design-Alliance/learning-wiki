@@ -64,13 +64,9 @@ Stated limitation: the pooled state samples were heterogeneous by gender and eth
 ## Related Claims
 - [The dashboard's cohort view restricts results to students who consistently tested across selected terms, and those outcomes may be positively biased](cohort-view-consistent-testers-positive-bias.md) — related
 - [The authors conclude that MAP reading and mathematics CAT constructs are invariant across five time points in ten states (except Indiana mathematics), though their mathematics tables show strong-invariance CFI drops above 0.01 in most states](map-cat-longitudinal-construct-invariance-ten-states.md) — related
-- Some bias may remain in nonexperimental estimates even when rich pre-intervention data are used — a broader claim this one bears on
 - [Teacher effects may be heterogeneous across students of differing aptitudes, affecting growth modeling and teacher evaluation](teacher-effect-heterogeneity-across-aptitudes.md) — related
-- Sample truncation based on at-risk status can induce collider bias that undermines internal as well as external validity — related
 - [Participant samples in AI trust research skew WEIRD: mostly Western, adult, university-educated participants, limiting external validity](weird-bias-ai-trust-research.md) — related
-- Establishing longitudinal factorial invariance is neither sufficient nor necessary for examining developmental change — related
 - [Sample selection bias may have led the study to overestimate language outcomes for adolescents with long-term CI use](ci-study-selection-bias-overestimate.md) — related
 - [The time model has group invariance, so it captures problem difficulty without the selection bias that biases mean solving times](group-invariance-time-model-difficulty.md) — related
-- The WATS efficacy estimate is qualified by high instructor attrition, and replication with a second cohort is underway — related
 - [Self-report bias is a stated limitation for younger students' usage data](self-report-bias-younger-students-limitation.md) — related
 - [Time Management was the lowest-rated SRL construct in the longitudinal sample, which the authors attribute to teacher interference during the lockdown](time-management-lowest-srl-construct-lockdown.md) — related

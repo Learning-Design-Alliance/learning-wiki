@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Delayed cognitive load assessments after learning exceed the average of during-learning assessments only when complexity decreases across the learning material
-description: Delayed cognitive load assessments after learning exceed the average of during-learning assessments only when complexity decreases across the learning material
+title: "Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material"
+description: "Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material"
 id: delayed-icl-exceeds-average-only-decreasing-complexity
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Delayed cognitive load assessments after learning exceed the average of during-learning assessments only when complexity decreases across the learning material
+# Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -52,7 +52,6 @@ Mixed ANOVA in the main study (N=100, between-subjects complexity sequence) comp
 - [A single delayed cognitive load rating after a problem sequence is significantly higher than the average of immediate ratings for both mental effort and perceived difficulty (Experiment 1)](delayed-cognitive-load-ratings-higher-than-immediate-averages-exp1.md) — a broader claim this one bears on
 - [Delayed cognitive load ratings appear to be based more on the more complex problems in the series than on a recency effect](delayed-ratings-based-on-complex-problems.md) — related
 - [GCL ratings move opposite to the hypothesised pattern, decreasing in the increasing-complexity condition and increasing in the decreasing-complexity condition](gcl-ratings-opposite-hypothesized-pattern.md) — related
-- [ICL ratings track the manipulated complexity sequence: increasing across units in the increasing condition and decreasing in the decreasing condition](icl-ratings-track-complexity-sequence.md) — related
 - [Delayed ratings of affective variables (interest and motivation) do not differ from the average of immediate ratings, unlike cognitive load ratings](affective-ratings-immune-to-delayed-versus-immediate-difference.md) — related
 - [ECL ratings also follow the complexity sequence, rising in the increasing condition and falling in the decreasing condition, though ECL was not manipulated](ecl-ratings-follow-complexity-sequence.md) — related
 - [Stepwise guidance in high-cognitive-load code requests was followed by greater confusion decrease than its absence](stepwise-guidance-confusion-decrease-high-load-code-requests.md) — related

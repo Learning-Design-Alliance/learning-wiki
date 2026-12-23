@@ -48,5 +48,4 @@ Correlational analysis of 72 undergraduates using the Genetics Cognitive Tutor t
 - [The immediate peak visual form is significantly positively associated with retention and marginally with transfer](immediate-peak-form-positive-retention.md) — related
 - [Negative associations of plateau and close multi-spike forms with posttests are partly explained by lower pretest knowledge](low-entry-knowledge-explains-negative-curve-associations.md) — related
 - [Single spike and separated multi-spike visual forms are not significantly associated with any of the four learning measures](spike-forms-null-learning-associations.md) — related
-- Effort (unique problems and problem-solving attempts) does not differ between moment-by-moment learning curve forms. — related
 - [A student's spikiness of momentary learning predicts their final knowledge in both tutoring systems.](spikiness-predicts-final-knowledge.md) — related

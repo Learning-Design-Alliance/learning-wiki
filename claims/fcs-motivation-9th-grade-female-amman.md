@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction
-description: The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction
+title: "9th-grade female students in a flipped mathematics class reported higher motivation to learn mathematics than a class taught traditionally"
+description: "9th-grade female students in a flipped mathematics class reported higher motivation to learn mathematics than a class taught traditionally"
 id: fcs-motivation-9th-grade-female-amman
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The flipped classroom strategy significantly increased motivation to learn mathematics among 9th-grade female students compared with traditional instruction
+# 9th-grade female students in a flipped mathematics class reported higher motivation to learn mathematics than a class taught traditionally
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -47,7 +47,7 @@ Descriptive statistics on the post-test motivation scale in the same quasi-exper
 
 ## Related Claims
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
-- [The flipped classroom approach significantly enhanced senior high school students' learning achievement in textile weaving compared with traditional teacher-centred teaching](fc-enhances-weaving-achievement-shs.md) — related
+- [First-year senior high school students in a flipped-classroom weaving class scored higher on the textile weaving post-test than a class taught in the traditional teacher-centred way](fc-enhances-weaving-achievement-shs.md) — related
 - [Flipped classroom instruction increases Iranian eleventh-grade EFL students' willingness to communicate compared with traditional instruction](flipped-classroom-increases-efl-willingness-to-communicate.md) — related
 - [The flipped classroom significantly increased English test scores versus traditional teaching](flipped-classroom-raises-english-test-scores.md) — related
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related

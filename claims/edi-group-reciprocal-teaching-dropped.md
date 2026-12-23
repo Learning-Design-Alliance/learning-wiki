@@ -47,4 +47,3 @@ Reflection on weaknesses of the learning structure during implementation of the 
 
 ## Related Claims
 - [Some classroom discussion approaches improve text comprehension, but gains are not uniform across approaches and more student talk alone does not produce them](structured-discussion-methods-improve-comprehension.md) — related
-- Learning and teaching processes in networked learning are not static but have different dynamics at various stages of collaborative work — related

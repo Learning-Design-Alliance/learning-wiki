@@ -47,4 +47,4 @@ Repeated-measures ANOVA of the randomized controlled experiment (N = 60). Social
 
 ## Related Claims
 - [The differences in children's self-reported metacognitive awareness and social–emotional learning after chess training persisted after adjusting for baseline age differences](chess-effects-persist-age-adjusted.md) — related
-- [An 8-week chess training program significantly increased metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related
+- [An 8-week chess training program increased self-reported metacognitive awareness in children aged 9–12 relative to a passive control group](chess-training-increases-metacognitive-awareness.md) — related

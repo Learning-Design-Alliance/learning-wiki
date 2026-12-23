@@ -47,4 +47,3 @@ Theoretical argument in the current-context section: the author argues researche
 ## Related Claims
 - [US News graduate-program rankings give student selectivity, including mean GRE scores, a total weight of 18%, exceeding several productivity measures](us-news-selectivity-weighting-gre.md) — related
 - [Even a small amount of rapid-guessing behavior can impact institutional rankings](small-rapid-guessing-impacts-institutional-rankings.md) — related
-- Australian universities show an escalating trend toward contingent academic appointments and a declining trend in continuing teaching-and-research staff — related

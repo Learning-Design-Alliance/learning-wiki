@@ -46,22 +46,13 @@ Pilot EFA (principal axis factoring with oblimin rotation) with an independent s
 
 
 ## Related Claims
-- Exploratory factor analysis indicates a four-factor solution best fits the survey response data — related
-- A four-factor principal component model of the MRBQ provides some empirical ground for the proposed structure of students' mathematics-related beliefs — related
-- The adapted 15-item Internet Skills Scale replicates a three-factor structure (formal/navigation, informational/evaluation, operational) in Latin American college students — related
 - [Playful study design is measured as a two-dimensional construct of designing fun and designing competition, supported by exploratory and confirmatory factor analyses](psd-two-factor-structure.md) — related
 - [Exploratory factor analysis supports a five-factor GAA-LS structure explaining 67.82% of variance](gaa-ls-five-factor-efa-structure.md) — related
 - [The 18-item PSRBVBQ yields a balanced three-factor structure (perceived severity, likelihood of responding to the bully, likelihood of responding to the victim) in Romanian middle school teachers](psrbvbq-three-factor-structure-romanian-teachers.md) — related
 - [Item-to-factor loading patterns qualitatively differ between human and LLM EFA solutions](human-llm-loading-structures-qualitatively-different.md) — related
-- The MRIM scale has a three-factor structure of planning, monitoring, and evaluating of interactive metadiscourse, cross-validated by EFA and CFA — related
 - [Pilot testing found the initial problem posing test response time too short, with most pilot students unable to complete all three items](pilot-response-time-insufficient-problem-posing-test.md) — related
-- A principal component analysis of the new cognitive load questionnaire yields a 15-item, three-component solution explaining 74.3% of total variance — related
 - [Children's scientific reasoning at the end of primary school has a three-component structure: Hypothesis validation, Experimentation, and Generating conclusions](three-component-scientific-reasoning-structure.md) — related
-- Principal component analysis of the AITAQS extracts four factors accounting for 65.421% of variance, with item loadings from 0.64 to 0.85 matching the four hypothesized dimensions. — related
 - [The faculty readiness scale required two model modifications (a cross-loading item and two residual correlations) to reach adequate fit](genai-rp-faculty-readiness-modified-model.md) — related
-- Four factors of ICT use explain 57.4% of the total variance in university students' types of ICT use — related
-- Motivation and learning-strategy scales cluster into three factors: High-Level Learning Strategies, High-Level Motivation, and Low-Level Learning Strategies and Motivation — related
-- Factor analysis identifies three components of ICT consideration: help/importance, tools for an end, and negative valuation — related
 - [Cognitive interviewing informed differentiated item-level decisions for ITEM: 11 questions received proposed wording or contextual revisions, 2 presentation-only modifications, and 6 were retained unchanged, with no items removed](item-item-level-decision-distribution.md) — reports the opposite
 - [Exploratory factor analysis with 350 ICU nurses identified a three-factor structure (AECR, PCER, ROPR) explaining 57.34% of variance, with all 19 items loading strongly (0.633–0.853) and no substantial cross-loadings.](crcdc-efa-three-factor-structure.md) — related
 - [Item refinement reduced the scale from 45 to 36 items through NGT and pilot testing](hspncs-item-refinement-process.md) — related
@@ -71,4 +62,3 @@ Pilot EFA (principal axis factoring with oblimin rotation) with an independent s
 - [The 10-item self-efficacy instrument yields a two-factor solution (leadership/management and communication/teamwork) explaining 74% of variance](self-efficacy-scale-two-factor-solution.md) — related
 - [Factor analysis of the assessment tool reveals four factors: initial assessment, physical examination planning, planning patient management, and patient education/involvement](virtual-case-tool-four-factors.md) — related
 - [A Spanish-adapted physics identity instrument retains a four-factor structure accounting for 54% of item variance in Mexican STEM students](spanish-physics-identity-instrument-four-factor-structure.md) — related
-- Human random generation performance is nonunitary: a principal components analysis of written random number sequences yields four factors accounting for 66.9% of variance — related

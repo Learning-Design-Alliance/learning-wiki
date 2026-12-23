@@ -47,5 +47,4 @@ Post-hoc development reported in the Discussion: a quiz built on Dahlke et al.'s
 ## Related Claims
 - [The cesarean section simulation produced statistically significant improvement in perceived instrument knowledge and suturing skills among all participants](cs-simulation-improved-instrument-knowledge-suturing-all-participants.md) — related
 - [Students' written-exam knowledge of surgical instruments, materials, and techniques rises from 54% to 87% after the CBVT elective (P < 0.01)](cbvt-written-exam-54-to-87-percent.md) — related
-- Paired pre/post AI readiness scores rose descriptively from 82.5% to 89.9% (mean gain 7.4 percentage points) among seven co-creation clients, treated as descriptive context only — related
 - [Knowledge questions on Gagne's model and deliberate practice improved after the workshop, but the small sample did not allow significance testing](gagne-deliberate-practice-questions-untested-improvement.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change
-description: Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change
+title: "After a year-long accompaniment course students rated their deep look, personal development and effective communication higher than before it, but their teamwork self-ratings did not change significantly"
+description: "After a year-long accompaniment course students rated their deep look, personal development and effective communication higher than before it, but their teamwork self-ratings did not change significantly"
 id: teamwork-subdimension-no-significant-change
 status: review
 generated:
@@ -24,7 +24,7 @@ sources:
     rigour: 1
 ---
 
-# Subdimensions deep look, personal development and effective communication improve, but the teamwork subdimension shows no significant change
+# After a year-long accompaniment course students rated their deep look, personal development and effective communication higher than before it, but their teamwork self-ratings did not change significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r1` · `q3` · `i0`–`i1`
@@ -57,9 +57,9 @@ Paired t-tests on the teamwork subdimension in the same sample. The article repo
 > "No significant differences were found for the teamwork subdimension, nor for their respective competences: cooperative work, work environment management and orientation towards results."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed faculty scores cannot be right: Law, Business and Government pre-test means of 47.3 and 43.7 against post-test means of 89.8 and 91.3 with a printed progress of only 2.2 and 0.3; the power section prints d = 4.05 for Experimental Sciences.
 
 ## Related Claims
-- [Six of nine social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related
-- [Structured trauma resuscitation team training augmented by simulation improved teamwork domain ratings and reduced time to CT scanner, intubation, and operating room](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
+- [Six of nine self-rated social–emotional competence sub-dimensions improved significantly in the LARP group, with Assertiveness showing a large interaction effect](larp-improved-six-sec-subdimensions.md) — related
+- [After structured trauma resuscitation team training augmented by simulation, teamwork ratings were higher and times to CT scanner, intubation, and operating room were shorter than before](simulation-augmented-team-training-improves-trauma-care-efficiency.md) — related
 - [Personalised video-assisted feedback improves selected simulation-based learning subdimensions: nursing process, patient safety and reflective behaviour](personalised-video-feedback-improves-nursing-process-safety-reflection.md) — related

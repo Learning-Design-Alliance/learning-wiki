@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences
-description: PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences
+title: "PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences"
+description: "PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences"
 id: pf-fidelity-predicts-psi-effect-size
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-13
 evidence_strength: moderate
 newest_evidence: 2021
-source_checked: 2026-12-05
 sources:
   - id: tanmay-sinha-and-manu-kapur-2021
     resource: "https://doi.org/10.3102/00346543211019105"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# PF design fidelity predicts larger PS-I effects, with four fidelity criteria showing significant subgroup differences
+# PF design fidelity predicts larger PS-I effects, with four of seven fidelity criteria showing significant or marginally significant subgroup differences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q4`
-> **Currency** · newest study 2021 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q4 i?` The overall PF fidelity score (percentage of seven criteria implemented) was a significant positive predictor of effect size in meta-regression. [→ Tanmay Sinha and Manu Kapur 2021](#tanmay-sinha-and-manu-kapur-2021)
@@ -66,5 +65,4 @@ Meta-regression within the three-level meta-analytic model on 166 comparisons, u
 - [Practice-problem performance favored PS-I overall, but the advantage was concentrated on the first two worksheets (d = 0.52)](practice-problems-favor-ps-i-first-worksheets.md) — related
 - [Productive failure before instruction outperforms instruction followed by problem-solving](productive-failure-before-instruction-strong-effect.md) — related
 - [Emotion dynamics during problem-solving predict learning outcomes in a manner that depends on scaffolding design](emotion-dynamics-during-problem-solving-predict-learning-outcomes-context-dependently.md) — related
-- [The manipulation worked as intended: I-PS students largely succeeded on the problem-solving sheets while PS-I students largely failed](ps-i-manipulation-check-problem-solving-sheets.md) — related
 - [PF and DI produce similar initial programming performance on Python list tasks immediately after instruction](pf-di-similar-initial-python-list-performance.md) — related

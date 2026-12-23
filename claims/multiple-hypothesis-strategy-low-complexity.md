@@ -47,8 +47,7 @@ The review reports Quinn and Alessi's experiment with a disease-spread simulatio
 ## Related Claims
 - [Model progression benefits learning only in sufficiently complex simulations; in a simple domain it was less efficient than full complexity from the start](model-progression-complexity-boundary.md) — related
 - [Learners have difficulty generating and adapting hypotheses, with low process validity and strong persistence of initial hypotheses](hypothesis-generation-difficulties.md) — related
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — related
-- KLI complexity-matching hypothesis: instructional principles of a given complexity are effective for knowledge components of equal or greater complexity but not less complex ones — related
 - [The authors hypothesize that use of good strategies when building science models is linked to better learning outcomes on science and CT concepts](good-strategies-linked-to-better-outcomes-hypothesis.md) — related
 - [The Google Trends class exhibited 'hypothesis-perplexity', making no hypotheses throughout their researches, unlike the schoolyard class](gt-hypothesis-perplexity.md) — related

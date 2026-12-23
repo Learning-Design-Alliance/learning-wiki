@@ -43,10 +43,10 @@ Chi-square test of homogeneity on dropout across the three 120-student condition
 > "a chi-square test of homogeneity revealed a statistically significant difference between the three conditions (χ 2 = 22.08, p < 0.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed exit-quiz statistics do not agree with each other: group means 8.46, 11.46 and 11.71 give differences of 3.00 and 3.25, but the Tukey differences are printed as 3.74 and 3.72, and those means and SDs with n=120 a group give F of about 8.2, not the printed 13.65. The ANOVA also counts all 360 students although 84 dropped out.
 
 ## Related Claims
-- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
+- [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
 - [Both SRL intervention modes produced higher course exit quiz scores than control in a programming MOOC](srl-interventions-raised-exit-quiz-scores-mooc.md) — related
 - [Both general and personalized SRL interventions increased students' participation in chat-based collaborative activities compared to control](srl-interventions-increased-chat-activity-participation.md) — related
 - [Logged time investment on an online mathematics preparation platform differed significantly across SRL intervention groups, rising from control through diary and training + diary to training + diary + peer feedback groups](srl-interventions-increase-logged-time-investment-online-math-prep-course.md) — related

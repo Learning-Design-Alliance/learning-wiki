@@ -47,6 +47,5 @@ Nonrandomized interventional comparison of an experimental group (n=24) receivin
 ## Related Claims
 - [Baseline IADL, frontal functioning, MMSE, and memory scores correlate with specific VRT performance parameters](baseline-cognition-correlates-vrt-performance.md) — related
 - [Within the VRT group, in vivo correct responses increased from pre- to post-training while the control group showed no within-group change](vrt-group-in-vivo-gains-control-null.md) — related
-- Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events — related
 - [Across VRT sessions, correct responses rose while missing responses, clues, and execution times fell, but errors did not change](vrt-session-learning-curve-parameters.md) — related
 - [Most VRT learning gains occur within the first ten sessions, with smaller improvements thereafter](vrt-gains-first-ten-sessions.md) — related

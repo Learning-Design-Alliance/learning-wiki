@@ -62,11 +62,11 @@ Phase-I Global Assessment scores (Table 3) from the same trial: "Aggregate Score
 > "Aggregate Score 17.5 7.5 0.0004 * Statistical analysis was performed using Mann-Whitney-Wilcoxon test with Bonferroni correction, significance set at p = 0.008 Results were significant in all categories."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints the mean checklist steps as VR 1.5 (63%) and SG 3.8 (25%); the two counts look swapped. The abstract calls the knowledge-of-instruments improvement significant (p,0.01) while Table 6 gives p = 0.03 and says it failed to reach significance.
 
 ## Related Claims
-- [VR trainees showed a larger knowledge-of-instruments improvement between phases, which the article reports inconsistently](knowledge-instruments-improvement-mixed-reporting.md) — related
-- [VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training](vr-advantage-persists-phase2.md) — related
+- [VR trainees' larger knowledge-of-instruments improvement between phases did not reach significance after Bonferroni correction](knowledge-instruments-improvement-mixed-reporting.md) — related
+- [VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training](vr-advantage-persists-phase2.md) — related
 - [VR-trained novices completed the simulated tibial IMN procedure faster than standard-guide trainees in phase I](vr-faster-procedure-completion-phase1.md) — related
 - [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](vr-more-checklist-steps-correct-phase1.md) — related
 - [HMD VR groups completed tibial intramedullary nail tasks more often and with fewer errors than technique-guide-only controls among novice medical students (review reports, citing Orland et al. and Blumstein et al.)](hmd-vr-tibial-nail-novice-completion-orland-blumstein.md) — related

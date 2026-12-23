@@ -40,7 +40,7 @@ Omnibus repeated-measures GLM (PA group/Waitlist group × pre-/post-treatment) w
 > "This effect was driven by a significant interaction effect for Group by Time, revealing that changes in outcome measures over time were largely explained by group membership (Table 2)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: numerical-facts control rises 49.86 to 63.66 (13.80) but its change is printed as 7.03, and the printed between-group change 14.07 needs the 7.03; the F and η2 values in the text differ from Table 2 for every outcome; Table 3 prints F = 0.000, p = 1.000 for baseline WMI although the means differ by about 3 points; mental calculation speed is defined in seconds yet a rise is read as improvement.
 
 ## Related Claims
 - [Ten weekly sessions of rPA-coupled cognitive training were significantly more effective than waitlist in adolescents with developmental dyslexia](rpa-cognitive-training-more-effective-than-waitlist-dd.md) — related

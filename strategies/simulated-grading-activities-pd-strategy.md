@@ -54,4 +54,4 @@ A professional development strategy in which TAs grade authentic student solutio
 -
 
 ## Key Sources
-- Emily Marshman, Alexandru Maries, Ryan T. Sayer, Charles Henderson, Chandralekha Singh, and Edit Yerushalmi. (2018). Physics postgraduate teaching assistants’ grading approaches: Conflicting goals and practices. https://scholar.google.com/scholar?q=%22Physics+postgraduate+teaching+assistants%27+grading+approaches%22
+- Emily Marshman, Alexandru Maries, Ryan T. Sayer, Charles Henderson, Chandralekha Singh, and Edit Yerushalmi. (2018). Physics postgraduate teaching assistants’ grading approaches: Conflicting goals and practices. [doi:10.48550/arXiv.1601.08210](https://doi.org/10.48550/arXiv.1601.08210)

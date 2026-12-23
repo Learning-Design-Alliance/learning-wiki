@@ -65,8 +65,6 @@ Independent-samples t-test of composite OSCE scores by medical school entry sche
 
 ## Related Claims
 - [No statistically significant difference in physics attitudes between public and private school students under PBL or traditional instruction](no-school-type-difference-physics-attitude.md) — related
-- Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test — reports the opposite
 - [Baseline self-efficacy and knowledge differed by university type and GPA, and gain patterns differed: public students started higher while private students and low-GPA students gained more](demographic-moderators-of-training-gains.md) — related
-- Private middle school students significantly outperformed the three public middle schools on the environmental knowledge test, with no significant difference among the public schools — related
 - [Private schools outperform subsidised schools, which outperform public schools, on eighth-grade academic performance](institution-type-performance-gradient-chile.md) — related
 - [No significant difference in physics classroom practices between Government and Private schools](no-school-ownership-difference-rtop-uganda.md) — related

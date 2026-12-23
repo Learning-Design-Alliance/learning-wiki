@@ -46,7 +46,6 @@ Welch's t-test comparison of NASA-TLX scores between the AI-CAS-PBL (n = 32) and
 
 
 ## Related Claims
-- [AI-CAS-PBL students reported high perceived usefulness and ease of use of the AI agent and positive cognitive apprenticeship experience](ai-cas-pbl-high-tam-mctq-descriptives.md) — related
 - [Self-directed AI training produced no additional perceived cognitive workload compared with expert tutor instruction on the NASA-TLX](ai-training-no-extra-cognitive-workload-nasa-tlx.md) — related
 - [Just-in-time coaching significantly lowered trainee cognitive load on the mental demand, temporal demand, effort, and frustration NASA-TLX domains](jit-coaching-lowers-cognitive-load-nasa-tlx.md) — related
 - [AR-assisted training reduces subjective workload (NASA-TLX) in novice learners](ar-training-reduces-subjective-workload.md) — a broader claim this one bears on

@@ -54,4 +54,3 @@ Narrative review of readability assessment research. The review reports that ove
 - [SHAP analysis identifies Hapax Ratio as the most influential stylometric feature in Random Forest predictions, followed by NSR, Noun Ratio, Adverb Ratio, and TTR](shap-hapax-ratio-most-influential-feature.md) — related
 - [GPT-4 revision of educational math content improves readability metrics but yields mixed K-12 learning outcomes, with improved mastery in some content areas and higher error rates in others](gpt4-rewritten-math-content-mixed-outcomes.md) — related
 - [Readability of online CVD prevention decision aids exceeds recommended levels, requiring about a US grade 9-10 reading level](cvd-decision-aids-readability-too-high.md) — a narrower finding that bears on this claim
-- PEMAT-P understandability scores correlate with readability scores across CVD decision aids (r = -0.60 Gunning-Fog; r = 0.59 Flesch-Kincaid) — related

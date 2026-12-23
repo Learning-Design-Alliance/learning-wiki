@@ -48,7 +48,7 @@ Retrospective comparison of 4th-year exam marks between tournament participants 
 
 ## Related Claims
 - [Tournament participants and non-participants showed similar pharmacology levels in the year before the tournament](pharmacotrophy-baseline-equivalence.md) — related
-- [Students who progressed furthest in the tournament achieved higher pharmacology marks than the rest of the class](pharmacotrophy-progression-pharmacology-marks.md) — a narrower finding that bears on this claim
+- [Tournament participants who reached the quarter-finals or later scored higher on pharmacology questions than non-participants, but not significantly higher than participants eliminated in the group stage](pharmacotrophy-progression-pharmacology-marks.md) — a narrower finding that bears on this claim
 - [Full engagement with weekly Smartwork active-learning quizzes is associated with significantly higher marks on class test, exam, coursework and overall module performance](full-engagement-smartwork-higher-performance-all-assessments.md) — a broader claim this one bears on
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — a broader claim this one bears on
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — a broader claim this one bears on
 - [Cohorts taught with the flipped classroom earned significantly higher average grades than earlier cohorts taught traditionally, in a non-equivalent-groups comparison](flipped-classroom-higher-grades-than-traditional.md) — a broader claim this one bears on

@@ -42,7 +42,7 @@ The narrative review's comparative analysis of Ukrainian-language sources retrie
 > "Україномовні праці здебільшого теоретичні й стосуються шкільного контексту та підготовки вчителів, а системних емпіричних даних про студентів і ветеранів з інвалідністю в музичних ЗВО бракує."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Even in developed education systems, support for students with disabilities in music higher education remains fragmented and compensatory, many impairments are hidden, and academic accommodations encounter ableism](music-he-disability-support-fragmented-compensatory-ableism.md) — related

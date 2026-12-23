@@ -49,7 +49,6 @@ Ordinal regression analyses for the training condition only (mathematics N = 79,
 ## Related Claims
 - [Neither static nor dynamic series completion measures significantly predicted spelling achievement](no-spelling-prediction-series-completion.md) — related
 - [Teacher ratings of school performance and learning potential did not correlate significantly with the trained group's dynamic post-test score, suggesting dynamic testing provides teachers with new information](teacher-ratings-uncorrelated-dynamic-posttest.md) — related
-- Exposure to dynamic assessment and potential giftedness scores each correlate significantly with posttest math scores — related
 - [Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students](dynamic-assessment-improves-elementary-math-achievement.md) — related
 - [The number of prompts children need decreases across the series of training problems](prompt-requirements-decrease-across-series.md) — related
 - [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — related

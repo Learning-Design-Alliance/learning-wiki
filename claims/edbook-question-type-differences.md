@@ -48,6 +48,5 @@ Manual coding of LLM questions using Bloom's Taxonomy levels in the within-subje
 - [Learners attempted more coding quizzes and example-code experiments in EDBook than with webpage content plus ChatGPT](edbook-more-practice-attempts.md) — related
 - [Participants preferred EDBook content when learning material for the first time and standard LLM interactions when already familiar with the material](edbook-preferred-for-first-time-learning.md) — related
 - [Student chatbot queries were overwhelmingly task-oriented initial inquiries, dominated by definition requests and pasted assignment questions rather than iterative critique](initial-inquiry-dominates-chatbot-question-types.md) — related
-- About 61% of observed in-class student behavior was actively seeking knowledge or asking questions — related
 - [Participants found it easier to navigate and search tutorial content in the webpage-plus-ChatGPT condition than in EDBook](webpage-easier-navigation-than-edbook.md) — related
 - [Students predominantly used iterative formative feedback (Evaluate My Work) over more solution-revealing tools, with participation declining across assignment problems](evaluate-my-work-dominant-formative-usage.md) — related

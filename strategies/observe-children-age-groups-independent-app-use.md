@@ -17,7 +17,7 @@ sources:
 # Evaluate children's mobile learning applications by observing children of different age groups as they respond to, comprehend, and independently use the applications.
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's evaluation strategy is direct observation of child users: its "main focus ... is to observe and evaluate how easily children of different age groups respond to different applications, how effectively the children understand the core features of the applications and how easily they are able to use the application by themselves." The strategy treats independent child use as the usability criterion and covers multiple age groups so that usability differences across development can inform design. It is implemented in the study of Android Islamic learning applications.
@@ -39,8 +39,7 @@ The article's evaluation strategy is direct observation of child users: its "mai
 
 ## Claims
 
-- [The study evaluates how easily children of different age groups respond to applications, how effectively they understand core features, and how easily they use the applications by themselves.](../claims/three-foci-child-usability-evaluation.md) [+W]
-- [The article presents a usability study of Islamic learning mobile applications for children on the Android platform, evaluating children's responsiveness, understanding of core features, and independent use across age groups.](../claims/usability-study-islamic-learning-apps-children-android.md) [+W]
+- [Children aged 5 to 12 completed most set tasks in 15 Islamic learning apps, with trouble where features were hard to see or navigation was unclear](../claims/usability-study-islamic-learning-apps-children-android.md) [+W]
 
 ## Related Strategies
 

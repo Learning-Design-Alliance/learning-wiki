@@ -64,8 +64,6 @@ Descriptive Likert ratings from the same perception questionnaire: usefulness wa
 
 
 ## Related Claims
-- [Undergraduates rated perceived enjoyment most positively while postgraduates rated it least positive, with learning-process enjoyability the lowest-rated single item among postgraduates.](gvdc-enjoyment-divergence-ug-pg.md) — related
-- [Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).](gvdc-knowledge-gains-both-groups.md) — related
+- [Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group](gvdc-knowledge-gains-both-groups.md) — related
 - [Postgraduate entrants started with higher pre-knowledge than undergraduates (P = 0.041), but post-intervention scores and score improvements did not differ significantly between the groups.](gvdc-pg-pre-higher-post-equivalent.md) — related
 - [Dental students hold positive perceptions of SimOL, rating perceived usefulness highest and perceived enjoyment lowest](simol-user-satisfaction-usefulness-highest-enjoyment-lowest.md) — related
-- [After the VR sessions, students reported very positive perceptions of VR, with subdimension means from 4.18 to 4.45 on a five-point scale and most students agreeing it was useful, enjoyable, easy to use, and engaging](vr-solar-system-student-perceptions-positive.md) — related

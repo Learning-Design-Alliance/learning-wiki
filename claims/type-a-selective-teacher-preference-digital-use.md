@@ -45,6 +45,5 @@ Qualitative multiple-case analysis of School A, a public lower-secondary school,
 
 
 ## Related Claims
-- The three case schools were selected as the highest digital-technology-use schools among 31 Swiss personalized-learning schools surveyed via 1017 8th-grade students — related
 - [In Type B schools, digital technology is used selectively according to individual student preference](type-b-selective-student-preference-digital-use.md) — related
 - [In Type C schools, digital technology is used systematically according to a school-wide strategy](type-c-structural-school-wide-digital-use.md) — related

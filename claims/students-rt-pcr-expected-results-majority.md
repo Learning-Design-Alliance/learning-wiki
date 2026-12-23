@@ -46,5 +46,4 @@ Report of the student practical's Part 2 (1.8% agarose gels, Fig 5), where stude
 
 
 ## Related Claims
-- A549 cells transfected with the pCMV3-Spike-GFPSpark plasmid showed GFP fluorescence in at least 70–80% of the cell population — related
 - [Most students correctly performed agarose-gel quality control of plasmid DNA and RNA during the practical, with 5 errors over 81 attempts (6.17%)](students-gel-qc-5-errors-81-attempts.md) — related

@@ -45,7 +45,5 @@ Cross-tabulation of round three ease and influence ratings (80 complete response
 
 
 ## Related Claims
-- Experts identified workload, training and cost as key barriers, and funding, clear policy documents and regulatory requirements as key enablers, for implementing ECEC physical activity policy — related
-- Experts rated websites and electronic media, ECEC launch events, direct mail outs and professional associations as the most effective methods for disseminating a physical activity policy to ECEC providers — related
 - [Experts reached consensus that ECEC services are responsible for having a physical activity policy and on the components such a policy should include](ecec-policy-responsibility-and-components-consensus.md) — related
 - [Prior studies report that the mere presence of an ECEC physical activity policy shows little effect on children's physical activity, attributed to poor implementation](policy-presence-alone-little-effect.md) — related

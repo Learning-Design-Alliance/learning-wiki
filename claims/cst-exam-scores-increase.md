@@ -45,6 +45,6 @@ Observational comparison of final exam averages from 2013 to 2018 (cohorts of 36
 
 
 ## Related Claims
-- [The review attributes to a meta-analysis that PBL pharmacy students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](meta-analysis-pbl-pharmacy-exam-performance-advantage.md) — related
+- [A pharmacy PBL course study cites a meta-analysis in which PBL students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](meta-analysis-pbl-pharmacy-exam-performance-advantage.md) — related
 - [Overall cumulative final exam scores showed no significant difference before versus after implementing the story](final-exam-overall-no-significant-difference.md) — related
 - [Nearly 96% of surveyed pharmaceutical analysis students reported that the chemical structure teaching method aroused their interest](cst-survey-burden-interest.md) — related

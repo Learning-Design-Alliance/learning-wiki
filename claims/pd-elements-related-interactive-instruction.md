@@ -48,12 +48,10 @@ Cross-sectional analysis of the 1997 and 1999 citywide teacher surveys (13,000 t
 
 ## Related Claims
 - [Professional development frequency shows no significant relationship to didactic teaching, while quality and basic-skills content do](pd-frequency-null-didactic-quality-content-positive.md) — related
-- In Chicago middle grades, schools with more extensive CCSS-M professional learning showed significantly greater post-implementation improvements in instructional practices, math grades, pass rates, and test scores — related
 - [Student reports of standards-aligned instructional practices improved more in Chicago middle-grade schools with more extensive CCSS-M professional learning](standards-aligned-practice-reports-improved-with-pl.md) — related
 - [Interactive instruction is positively associated with one-year achievement gains in reading and mathematics in Chicago elementary schools](interactive-instruction-positive-achievement-gains-chicago.md) — related
 - [Higher quality professional development in 1997 predicts increases in school orientation toward innovation from 1997 to 1999](pd-quality-predicts-innovation-growth.md) — related
 - [Teachers with more professional preparation use interactive instruction more often](teacher-preparation-associated-interactive-instruction.md) — related
 - [Teachers who need the strongest support receive less high-quality professional development: high school, beginning elementary, and large-school teachers](underserved-teachers-less-quality-pd.md) — related
 - [Interactive instruction declines and didactic instruction increases across elementary grade levels](interactive-declines-didactic-increases-across-grades.md) — related
-- SEED PD increased frequency of teaching argument writing strategies — a narrower finding that bears on this claim
 - [Professional development curriculum students scored higher on use of silence and frequency of interruptions, and showed a large increase in keeping the discussion relevant](pd-cohort-higher-silence-interruptions-relevance.md) — a narrower finding that bears on this claim

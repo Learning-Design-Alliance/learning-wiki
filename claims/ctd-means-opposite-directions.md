@@ -52,7 +52,6 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [CCTDI subscale improvements favour non-traditional methods on six of seven dispositions, with maturity not reaching significance](cctdi-subscales-favour-non-traditional-methods.md) — related
 - [HOTS-oriented teaching improves disposition towards critical thinking subscales including truth-seeking, open-mindedness, self-confidence, and maturity](hots-teaching-improves-ct-dispositions.md) — related
 - [Infusing higher-order thinking skills into Engineering Drawing instruction produced significantly higher critical thinking disposition than conventional drill-based teaching after 8 weeks](infusion-approach-engineering-drawing-critical-thinking-disposition.md) — related
-- Critical thinking disposition progress did not differ significantly among the four groups, and the teacher-only group gained the most — related
 - [Control group showed no statistically significant pre-test to post-test change in critical thinking disposition](control-group-no-cctdi-change.md) — related
 - [Experimental group's critical thinking disposition improved significantly from pre-test to post-test](experimental-group-cctdi-pre-post-gain.md) — related
 - [Moodle-based online argumentation implementation improved critical thinking disposition of science teacher candidates compared with a control group](moodle-online-argumentation-critical-thinking-disposition.md) — related
@@ -61,8 +60,6 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [The experimental group's distribution across motivational levels shifted toward higher levels from pre-test to post-test while the control group's did not](experimental-group-level-shift-motivational-component.md) — related
 - [PBL teaching significantly improves the critical thinking temperament dimensions of analysis, openness and justice in English-major sophomores](pbl-improves-analysis-openness-justice-temperament.md) — related
 - [Both groups improved significantly from pre-test to post-test with no pre-existing difference between them](significant-pre-post-gains-both-esp-groups.md) — related
-- No significant differences in critical thinking dispositions were found among PBL, B-PBL, and traditional lecture groups at pretest or posttest — related
-- Theoretical competence improved after theory training with no significant group differences — related
 - [The iHEC cohort showed higher post-rotation critical thinking disposition than the conventional cohort (Cohen's d = 0.75)](ihec-higher-critical-thinking.md) — related
 - [Digital RPP improves critical thinking disposition more than traditional group practice](rpp-digital-platform-critical-thinking-gains.md) — possibly the same claim (merge candidate)
 - [Complications and length of stay fell in the active group and rose in the control group after the intervention, but none of the clinical outcome changes reached statistical significance](clinical-outcomes-trended-better-not-significant.md) — related
@@ -70,8 +67,7 @@ Descriptive statistics from the quasi-experiment (Table 3): control group M 51.6
 - [Students in labs designed to teach critical thinking score about 0.52 points higher at post-test controlling for pre-score](ctlabs-higher-post-scores.md) — related
 - [Experimental group's CT scores rose significantly from pretest to posttest after CT-infused writing instruction](eg-prepost-significant-gain.md) — related
 - [Teaching philosophy for children increased critical thinking disposition scores among female first-grade junior high students](p4c-increased-critical-thinking-khash-girls.md) — related
-- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
-- Control-group critical thinking remained at a medium level after the experiment, with high-level numbers increasing but not significantly — related
+- [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [The share of experimental-group students at a low critical thinking level decreased by 22.3% by the experiment's end, versus a change of 11.2 in the control group](low-level-cctdi-decrease-experimental-22-3.md) — related
 - [Social justice was a notable exception among the constructs, with significant differences both pretest–post-test in the experimental group and between groups at post-test](social-justice-exception-significant-gains.md) — related
 - [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — related

@@ -42,7 +42,7 @@ The trial reported significant improvements in total knowledge, academic self-ef
 > "significant improvements were observed in total knowledge, academic self-efficacy, and self-directed learning readiness among both experimental groups compared with the control group (P < 0.001)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Post hoc knowledge differences (8.10, 23.14, 15.04) do not match the means they compare (77.30, 72.22, 59.98 give 5.08, 17.32, 12.24), and the baseline p values in Table 9 are copied from Table 7. The direction of the results is unaffected.
 
 ## Related Claims
 - [Baseline comparability across study groups](baseline-comparability-three-groups.md) — related

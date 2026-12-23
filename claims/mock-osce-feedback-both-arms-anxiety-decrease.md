@@ -48,4 +48,3 @@ Wilcoxon signed-rank tests within the randomised pilot (n = 20) showed "median a
 - [Students receiving individual feedback in a peer-led mock OSCE rated feedback quality more favourably than the group feedback arm across most domains](individual-feedback-rated-higher-quality-than-group.md) — related
 - [Post-feedback confidence and anxiety did not differ significantly between the individual and group feedback arms](post-feedback-no-between-arm-differences.md) — related
 - [Within a peer-led mock OSCE, median confidence increased significantly in both the individual and group feedback arms from pre-OSCE to post-feedback](mock-osce-feedback-both-arms-confidence-increase.md) — related
-- [Students in both feedback arms evaluated the peer-led mock OSCE setup positively](positive-osce-setup-evaluation-both-arms.md) — related

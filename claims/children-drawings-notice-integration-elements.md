@@ -64,7 +64,6 @@ Qualitative analysis of the drawings (Fig. 3) in the exploratory classroom study
 
 
 ## Related Claims
-- Children's artwork and written stories offer insight into children's cognitive development and literacy development — a broader claim this one bears on
 - [Strategy variety for drawing attention was higher in the no-instruction and peer tutoring groups, while frequency was higher in the instruction groups](drawing-attention-variety-no-instruction-peer-tutoring.md) — related
 - [Students exposed to robot storytelling report significantly higher enjoyment than students exposed to robot explanation in a 1-week classroom study](robot-storytelling-higher-enjoyment-than-explanation.md) — related
 - [Students preferred robot-assisted storytelling and some students treated the robot as a more equal communication partner than the instructor](students-prefer-and-trust-robot-storytelling-partner.md) — related

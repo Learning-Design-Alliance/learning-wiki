@@ -47,5 +47,4 @@ Discussion section of the observational cross-sectional study of 224 second-year
 
 ## Related Claims
 - [Students who passed to the contest's second phase scored markedly higher on general capacity than those who did not (median 8.8 vs 2.3, p < 0.001)](contest-phase-two-score-gap-groups.md) — related
-- Twenty-three of 30 primary variables and all secondary variables correlate significantly with general medication calculation ability — related
 - [Mathematical competence is the main predictor of general medication calculation ability, explaining R² = 0.609 of the final score](mathematical-competence-predicts-medication-calculation.md) — related

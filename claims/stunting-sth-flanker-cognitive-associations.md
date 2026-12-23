@@ -64,8 +64,6 @@ Mixed regression models for boys (n = 664; n = 641 after chance-level exclusion)
 
 
 ## Related Claims
-- South African schoolgirls infected with soil-transmitted helminths show lower accuracy on congruent Flanker trials than non-infected girls, with no differences in other Flanker domains — a narrower finding that bears on this claim
-- No evidence that soil-transmitted helminth infections are associated with academic achievement in multivariate analyses of South African primary schoolchildren — related
 - [Among South African girls, stunting, low dietary diversity, and food insecurity are associated with poorer academic achievement, but no such associations are found among boys](stunting-nutrition-girls-academic-achievement-south-africa.md) — related
 - [In this sample, 9.1% of children were stunted, 7.1–7.2% infected with STH, and 19.2% anemic](stunting-sth-anemia-prevalence-port-elizabeth.md) — related
 - [Academic achievement correlates weakly with Flanker task performance, with somewhat stronger correlations among girls than boys](weak-correlations-achievement-flanker.md) — related

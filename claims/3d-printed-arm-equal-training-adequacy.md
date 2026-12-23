@@ -47,4 +47,3 @@ Adequacy/quality of training rated in three categories after each cross-over tra
 ## Related Claims
 - [Health care workers' realism ratings did not differ significantly between a 3D-printed venipuncture arm and a commercial arm](3d-printed-arm-equal-perceived-realism.md) — related
 - [The 3D-printed simulator differentiated skill level by ASSET score while the commercially available simulator did not](cl-asset-differentiation-3dp-not-control.md) — related
-- Perceived realism of the 3D-printed arm was significantly lower among participants who trained on it first, suggesting a sequence effect favoring the second arm — related

@@ -57,15 +57,14 @@ Bonferroni-corrected post hoc comparisons in the same experiment: "A mean differ
 > "A mean difference of Chinese reading accuracy rates was −0.286 between Mandarin music and English music condition (95% CI: [−0.392, −0.180]), and was −0.378 between Mandarin music and no music condition (95% CI: [−0.484, −0.272])."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several post hoc t values cannot be right: t(58) = -150.401 for a mean difference of -0.467 and t(58) = -14.524 for a difference of -0.045 with 95% CI [-0.086, -0.003], in comparisons of cells with 15 participants each (30 per comparison, not 60).
 
 ## Learner Variables
 - [Reading and Language](../learner-variables/reading-and-language.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Baseline reading comprehension did not differ across the three music groups before the experiment](baseline-comprehension-equal-across-music-groups.md) — related
 - [Pop music with lyrics lowers reading comprehension accuracy compared to no music](lyrics-music-lowers-reading-comprehension.md) — related
-- [Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups](mandarin-lyrics-lowest-average-accuracy.md) — related
+- [With Mandarin-lyric music, average reading comprehension accuracy was below no music for both listening-habit groups, and significantly below English-lyric music only for non-listeners](mandarin-lyrics-lowest-average-accuracy.md) — related
 - [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — related
 - [Background music with lyrics impaired reading comprehension and listening performance, especially under high linguistic load](lyrical-bgm-interference.md) — a broader claim this one bears on
 - [Weeding extraneous information such as music and complex backgrounds improves retention and transfer from video](weeding-extraneous-content-improves-video-learning.md) — related

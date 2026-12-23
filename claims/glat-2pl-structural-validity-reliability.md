@@ -68,12 +68,10 @@ The article reports the final 2PL model's fit (M2 = 225.325, RMSEA 0.031, SRMSR 
 - [Ignoring testlet effects by fitting a unidimensional 2PL model produced mild shrinkage of item intercept and loading estimates toward zero relative to the bifactor model](ignoring-testlet-effects-shrinks-parameter-estimates.md) — related
 - [A multidimensional IRT model with simple structure fits testlet-based reading data better than both the general polytomous testlet model and the standard 2PL/GPCM](mirt-ss-fits-testlet-data-better.md) — related
 - [In an empirical comparison on a testlet-based English assessment test, the bifactor model is preferred over the second-order and unidimensional 2PL models by both AIC and BIC](bifactor-model-preferred-aic-bic-testlet-test.md) — related
-- Some reviewed studies with polytomous items used dichotomous IRT models such as 2PLM or Rasch — related
 - [In operational reading-test data, item parameter estimates from a standard 2PL/GPCM that ignores local dependence closely match those from the testlet model (average correlations 0.9893 and 0.9978)](local-dependence-small-impact-item-parameters-real-data.md) — related
 - [Item parceling at the testlet level substantially improves model fit, allowing partial (Rasch, 2PL) or full (bifactor) recovery of CAT constructs](parceling-testlet-level-recovers-cat-construct.md) — related
 - [GLAT scores predicted performance on GenAI-supported tasks better than perceived ChatGPT proficiency](glat-predicts-task-performance-better-than-self-report.md) — related
 - [Most Turkish IRT-based scale development studies did not check the unidimensionality or local independence assumptions](irt-assumptions-often-unchecked-turkey.md) — related
-- The 20-item attitude towards statistics scale showed acceptable Rasch fit and reliability, supporting a unidimensional construct — related
 - [The two-parameter logistic model showed acceptable to excellent fit for all three course assessments](2pl-model-fit-preclinical-exams.md) — a narrower finding that bears on this claim
 - [IRT shows the scale's items provide overlapping, redundant information concentrated on high communication-skill levels](irt-items-overlapping-high-cs-levels.md) — reports the opposite
 - [Fit parameters and local independence assumptions were satisfied in both scoring conditions](rasch-fit-parameters-optimal-both-conditions.md) — related
@@ -82,4 +80,3 @@ The article reports the final 2PL model's fit (M2 = 225.325, RMSEA 0.031, SRMSR 
 - [The two-parameter logistic IRT model fit best only for the hypotheses-concerning-means bank; the one-parameter model sufficed for the other three banks](irt-model-fit-varies-by-item-bank.md) — related
 - [A 30-item Rasch calibration of the PSCI-ALPHA on a pooled sample of 83 response patterns satisfies the Rasch model, with item 7.1 easiest (β=-1.31) and item 4.4 most difficult (β=1.24), and independent-sample invariance supporting construct validity](psci-alpha-rasch-calibration-83-patterns.md) — related
 - [Guessing is a significant factor in LSCI responses, favoring the 3PL model (RMSEA 0.06) over the 2PL model (RMSEA 0.07)](3pl-guessing-parameter-lsci.md) — related
-- The 2-PL model is the best-fitting IRT model for the LPCA dataset — related

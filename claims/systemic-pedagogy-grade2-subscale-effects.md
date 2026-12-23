@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Grade 2 subscale effects extended to cognitive dimensions, with four of five subscales significant per subject, including listening comprehension (d = 1.30) and curricular content mastery (d = 0.80)
-description: Grade 2 subscale effects extended to cognitive dimensions, with four of five subscales significant per subject, including listening comprehension (d = 1.30) and curricular content mastery (d = 0.80)
+title: "In Grade 2, teacher ratings favored the systemic-pedagogy classroom over the control classroom on four of five subscales in each subject, including listening comprehension (d = 1.30) and curricular content mastery (d = 0.80)"
+description: "In Grade 2, teacher ratings favored the systemic-pedagogy classroom over the control classroom on four of five subscales in each subject, including listening comprehension (d = 1.30) and curricular content mastery (d = 0.80)"
 id: systemic-pedagogy-grade2-subscale-effects
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Grade 2 subscale effects extended to cognitive dimensions, with four of five subscales significant per subject, including listening comprehension (d = 1.30) and curricular content mastery (d = 0.80)
+# In Grade 2, teacher ratings favored the systemic-pedagogy classroom over the control classroom on four of five subscales in each subject, including listening comprehension (d = 1.30) and curricular content mastery (d = 0.80)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
@@ -66,6 +66,6 @@ Grade 2 Mathematics subscale ANCOVAs with Bonferroni-adjusted threshold α = 0.0
 
 ## Related Claims
 - [After adjusting for baseline, the systemic-pedagogy Grade 1 classroom showed higher teacher-rated Language performance than the control classroom (d = 0.40)](systemic-pedagogy-grade1-language-ancova.md) — related
-- [In Grade 2, the systemic-pedagogy classroom showed a larger adjusted Language advantage over the control classroom (d = 1.16), with the control group declining over time](systemic-pedagogy-grade2-language-ancova.md) — related
-- [Subscale differences were concentrated in relational/procedural dimensions in Grade 1 but generalized to cognitive dimensions in Grade 2, supporting a hypothesized temporal sequence](systemic-pedagogy-subscale-grade-pattern.md) — possibly the same claim (merge candidate)
-- [Grade 1 subscale effects were driven by oral expression (d = 0.32) and, in Mathematics, daily work (d = 0.72) and mental calculation (d = 0.56) after Bonferroni correction](systemic-pedagogy-grade1-subscale-effects.md) — related
+- [In Grade 2, the systemic-pedagogy classroom had higher adjusted teacher-rated Language scores than the control classroom (d = 1.16), whose own ratings declined over the term](systemic-pedagogy-grade2-language-ancova.md) — related
+- [Teacher-rated differences between systemic-pedagogy and control classrooms were limited to a few mostly relational and procedural subscales in Grade 1 and broader in Grade 2, which does not establish a temporal sequence](systemic-pedagogy-subscale-grade-pattern.md) — possibly the same claim (merge candidate)
+- [In Grade 1, teacher ratings favored the systemic-pedagogy classroom over the control classroom on oral expression (d = 0.32), Mathematics daily work (d = 0.72) and mental calculation (d = 0.56) after Bonferroni correction](systemic-pedagogy-grade1-subscale-effects.md) — related

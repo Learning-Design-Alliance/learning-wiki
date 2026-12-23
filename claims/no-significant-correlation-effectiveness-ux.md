@@ -45,7 +45,6 @@ Pearson's correlation analysis in the 20-participant usability study relating th
 
 
 ## Related Claims
-- Participants rated the pseudo-hologram 3D visualization highest for learning motivation (Q10 mean 4.80) among the surveyed items — related
 - [Students' use of LPQs to understand learning material positively correlated with their confidence in succeeding and their sense of connection with others](lpq-comprehension-use-correlated-confidence-connection.md) — related
 - [Objective cricothyrotomy performance was not significantly correlated with students' subjective improvement ratings](no-correlation-objective-performance-subjective-improvement.md) — related
 - [Leap Motion convenience and interface usability were the lowest-rated user-experience items in a sign language learning system](lmc-convenience-and-interface-rated-low.md) — related

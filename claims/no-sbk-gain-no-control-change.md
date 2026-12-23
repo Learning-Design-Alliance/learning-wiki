@@ -62,4 +62,3 @@ The same study's untrained control group, assessed at both stages. The article r
 ## Related Claims
 - [Trained mentors differed from untrained controls at post-test in four knowledge domains, with no significant difference in approaches to learning](post-test-knowledge-differences-trained-vs-control.md) — related
 - [A structured mentors' training program significantly increased mentors' knowledge in four of five domains, with large to moderate effects](mentors-training-increased-knowledge-four-domains.md) — related
-- [Within the control group, the change from pre-test to post-test knowledge scores was not statistically significant](dildav-pilot-control-group-no-significant-change.md) — related

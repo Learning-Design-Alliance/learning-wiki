@@ -41,11 +41,11 @@ The article prescribes a concrete implementable recipe for teachers: follow the 
 
 ## Claims
 
-- [A significant Time × Group interaction shows the integrated situational frustration education group improved total psychological resilience more than the conventional PE control group](../claims/sfe-pe-greater-resilience-gain-than-conventional.md) [+M]
-- [Integrating situational frustration education into PE significantly improves overall psychological resilience of junior high school students (within-group effect)](../claims/sfe-improves-total-resilience.md) [+M]
-- [The integrated intervention produced differential effects on the five resilience dimensions, improving Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition but not Family Support](../claims/sfe-differential-dimension-effects.md) [+M]
-- [In the conventional PE control group, total resilience and the dimensions Emotion Control, Goal Focus, and Positive Cognition rose significantly from pre-test to post-test, while Interpersonal Assistance and Family Support did not change significantly](../claims/conventional-pe-also-improves-resilience.md) [~M]
-- [The intervention effect does not differ by gender: both male and female students improved significantly, with no significant gender difference](../claims/sfe-no-gender-difference-effect.md) [~M]
+- [A significant Time × Group interaction shows the integrated situational frustration education class improved self-reported total psychological resilience more than the conventional PE control class](../claims/sfe-pe-greater-resilience-gain-than-conventional.md) [+M]
+- [Self-reported psychological resilience rose from pre-test to post-test in a junior high school class whose PE integrated situational frustration education (within-group change)](../claims/sfe-improves-total-resilience.md) [+M]
+- [After PE with integrated situational frustration education, one class's self-reported Emotion Control, Goal Focus, Interpersonal Assistance, and Positive Cognition rose but Family Support did not, and no dimension differed significantly from the control class at post-test](../claims/sfe-differential-dimension-effects.md) [+M]
+- [In the conventional PE control group, self-reported total resilience and the dimensions Emotion Control, Goal Focus, and Positive Cognition rose significantly from pre-test to post-test, while Interpersonal Assistance and Family Support did not change significantly](../claims/conventional-pe-also-improves-resilience.md) [~M]
+- [In the class taught PE with situational frustration education, self-reported resilience rose in both male and female students, with no significant gender difference at post-test](../claims/sfe-no-gender-difference-effect.md) [~M]
 
 ## Related Strategies
 

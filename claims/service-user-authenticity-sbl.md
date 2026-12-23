@@ -46,7 +46,7 @@ Interview findings from the 'Working with Service Users' theme: participants rep
 
 ## Related Claims
 - [Subjective and objective assessment skills were the most coded learning gain from the simulation placement, with outcome-measure practice carried into clinical placements](sbl-assessment-skills-most-coded.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a broader claim this one bears on
 - [Interviewed students experienced the social robotic platform as superior to the computer-based platform for interactivity, engagement, clinical reasoning and communication practice, while emotional-skill practice fell short of real encounters](interviews-robot-superior-cr-communication-emotional-skills.md) — related
 - [Physiotherapy students report that group-based work during a simulation-based placement enhanced teamwork skills that transferred to subsequent practice placements](sbl-group-work-teamwork-transfer.md) — related
 - [Students perceive consequence-based virtual scenarios as developing real-time collaborative communication and shared decision-making](consequence-based-virtual-scenarios-collaborative-communication.md) — related

@@ -47,4 +47,3 @@ The commentary describes Fryer's (2017) integrative argument that "perceived con
 ## Related Claims
 
 - [Review of 23 ILS studies since 2004 finds more dimensionality in learning patterns than previously considered](ils-learning-patterns-greater-dimensionality.md)
-- The special issue's contributions divide between narrative-review and systematic-review methodologies — related

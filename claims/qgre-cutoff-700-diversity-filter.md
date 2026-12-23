@@ -48,8 +48,8 @@ The author's descriptive analysis of ETS QGRE score distributions by race/ethnic
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — a broader claim this one bears on
-- [Women admitted to MIT with lower SAT math scores perform as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — a broader claim this one bears on
+- [Testimony at a 1987 congressional hearing reported that women MIT admitted with lower SAT math scores did as well as men in freshman math classes](mit-lower-sat-math-scores-equal-performance.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related
 - [Standardized admission tests introduced since the 1940s were found to be better predictors of gender and color than of professional success, keeping women and minorities out of top schools](standardized-tests-predict-demographics-not-success.md) — a broader claim this one bears on
 - [Women rejected by an employer are 1.5 times less likely than men to apply to another job opening by the same employer](women-rejection-reapplication-gap.md) — related
@@ -57,4 +57,3 @@ The author's descriptive analysis of ETS QGRE score distributions by race/ethnic
 - [Admissions predictions show a rough physics GRE cutoff around 700 that high GPA can partially compensate below](rough-physics-gre-cutoff-700-gpa-compensation.md) — related
 - [Women and B/L/M/N applicants are admitted at higher or equal rates than male and white/Asian applicants with similar physics GRE scores, but this cannot be attributed to standing out via the test](women-blmn-higher-admission-rates-similar-scores.md) — related
 - [GRE score cutoffs used to triage doctoral applicants disproportionately excluded URM applicants, with triage rates for Black and Hispanic applicants roughly double to triple those of white male applicants](gre-cutoff-triage-disproportionately-excluded-urm-applicants.md) — related
-- Men perform considerably better than women in the physics and mathematics parts of the admission test — related

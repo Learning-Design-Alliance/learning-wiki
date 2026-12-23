@@ -45,14 +45,7 @@ Content analysis of semi-structured interviews with the 18 experimental-group st
 
 
 ## Related Claims
-- Students in the experimental group reported that Kahoot quizzes helped, were fun, and left them feeling positive about exam preparation — related
-- Students respond positively to the OD3R method, reporting the course becomes more fun and laboratory reports easier to prepare — related
-- Entertainment was the most frequently reported reason young children liked using computers, and it increased post-intervention — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Formative focus groups found 5th graders most liked choosing story locations, and nearly all felt they learned from the app](cityhacks-formative-focus-groups.md) — related
 - [Students reported learning to construct arguments and design experiments during the activities](students-learned-arguments-experiment-design.md) — related
 - [Students’ emotional experience of SGLM was mixed: most found it enjoyable while about half reported initial stress and tension](sglm-mixed-enjoyment-and-stress.md) — related
-- Users predominantly accepted the VI positively, with 79% reporting enhanced knowledge and themes of entertaining, engaging, and fun, though some reported technical loading issues — related
 - [Freedom was the most frequently written word in students' explanations of why they liked a lab unit, written by 25% of students](freedom-most-frequent-word-favorite-lab.md) — related
-- Students most frequently describe PRiSE experiences as interesting, challenging, exciting, inspiring and fun — related
-- Focus-group students valued the ball activities as their favorite part of class and related them to the theory — related

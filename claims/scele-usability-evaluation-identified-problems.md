@@ -52,4 +52,3 @@ Single-platform usability evaluation of SCeLE, the Moodle-based system of the co
 - [Pilot participants recommended revising the lecture-heavy session format and revisiting content to remove redundancies across sessions](sattaa-pilot-feedback-redesign.md) — related
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](usability-test-strengths-and-limits.md) — related
 - [Polytechnic lecturers found the CIDOS e-learning system not user friendly, too complex and difficult to use](cidos-elearning-not-user-friendly-lecturers.md) — related
-- [Combining task-oriented eye tracking with a subsequent questionnaire yields tangible indications of test users' search patterns and their appraisal of usability and web design](eye-tracking-survey-yields-search-pattern-indications.md) — related

@@ -45,8 +45,5 @@ Cross-sectional survey of 170 undergraduate Faculty of Science students at Memor
 
 
 ## Related Claims
-- Higher seasonal respiratory illness scores correlated with more perceived class absences due to illness — related
 - [Higher seasonal respiratory illness scores correlated with lower ranked academic performance](sri-scores-negatively-correlated-academic-performance.md) — related
 - [Higher seasonal respiratory illness scores correlated with lower academic self-efficacy](sri-scores-negatively-correlated-self-efficacy.md) — related
-- Self-efficacy partially mediated the association between seasonal respiratory illness and academic performance — related
-- Perceived relative absences showed only a small, non-significant correlation with academic performance — related

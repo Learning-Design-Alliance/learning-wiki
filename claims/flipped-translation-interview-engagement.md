@@ -42,12 +42,11 @@ Independent interviews on 10 students from each class, each lasting 5-7 minutes 
 > "Students from the experimental class expressed strong interest and greater initiatives in the flipped learning methodology. The on-line study checklist exercises and the division of client and translator groups in and out of class were acknowledged by the students as very useful in engaging them"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints t = -3.456 with p = .011 for 84.4 (SD 8.716, n = 32) against 79.8 (SD 12.364, n = 33); those figures give t of about 1.7 (p about .09), and a t of 3.456 would give p of about .001.
 
 ## Related Claims
-- [A project-based flipped learning model raised translation competence test scores in a Business English Translation course over one 16-week semester](flipped-translation-competence-posttest-gain.md) — related
-- [Classroom participation was rated significantly higher in the flipped project-based class than in the control class](flipped-translation-classroom-participation-higher.md) — related
+- [A class taught with a project-based flipped model averaged higher on a Business English translation test than a traditionally taught class after one 16-week semester (84.4 vs 79.8)](flipped-translation-competence-posttest-gain.md) — related
+- [Students in the flipped project-based class rated their classroom participation higher than students in the control class did](flipped-translation-classroom-participation-higher.md) — related
 - [Students in the flipped project-based class rated their translation competence self-evaluation higher than control-class students](flipped-translation-self-evaluation-higher.md) — related
 - [Out-of-class motivation showed a smaller group difference but greater within-class spread in the flipped class, attributed to client versus translator roles](flipped-translation-out-of-class-motivation-mixed.md) — related
 - [Self-rated mastery of translation skills differed little between the flipped and traditional classes](flipped-translation-skills-mastery-small-difference.md) — related
-- After-class reflection in an online discussion forum and group project work supplemented the flipped cycle — related

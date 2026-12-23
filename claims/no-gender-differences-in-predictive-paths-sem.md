@@ -66,7 +66,6 @@ In all three SEM models (Figs. 1, 2, 3) the gender differences took the same for
 ## Related Claims
 - [The motivation–self-efficacy–innovation model holds invariantly across gender, career stage, and academic discipline](sem-model-invariant-across-demographics.md) — related
 - [The GenAI-SRL scale achieves measurement invariance across gender groups at metric and scalar levels](genai-srl-measurement-invariance-gender.md) — related
-- Teenagers’ gender moderates the links between parental socialization and adjustment and academic performance: the model structure is equivalent across gender but the structural relationships are not invariant — reports the opposite
 - [Measurement invariance across gender is supported, but full structural equivalence is rejected, with differences localized to transformational-leadership paths](measurement-invariance-gender-structural-equivalence-rejected.md) — reports the opposite
 - [The cross-lagged model holds equally for intervention and control groups and for boys and girls](model-invariance-gender-and-intervention-groups.md) — related
 - [Gender differences in end-of-course outcomes are mediated rather than direct: no moderation by gender was found and gender did not directly predict any outcome](gender-effects-mediated-not-moderated.md) — related

@@ -48,7 +48,6 @@ Authors' summary of the mixed regression results (Tables 3–5) for the full sam
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 
 ## Related Claims
-- Among South African primary school boys, higher socioeconomic status is associated with better end-of-year results and grades in life skills and mathematics — reports the opposite
 - [Sex, hemoglobin level, age, and baseline scores were significant predictors of cognitive and academic outcomes](kazifya-sex-hb-baseline-predictors.md) — reports the opposite
 - [Socioeconomic status and epilepsy-related clinical variables show no significant effect on cognitive test scores in this sample](clinical-variables-no-cognitive-effect.md) — related
 - [Post-intervention executive functions are predicted by pre-intervention EF, age, and socioeconomic status in preschool children](ef-post-predicted-by-pre-age-ses.md) — reports the opposite

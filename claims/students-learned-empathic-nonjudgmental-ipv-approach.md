@@ -42,8 +42,7 @@ Qualitative content analysis of the six coloured-card debriefing questions, skil
 > "Regarding skills, the students reported that they had learned how to address the topic with survivors in an empathic, non-judgmental manner."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The paired t-tests print impossible degrees of freedom for n = 34 (31.28, 19.46, 30.28); they look like mean differences (47.38 to 78.66 is 31.28) printed in the df slot. The Discussion also says older students differed, which Table 3 does not show.
 
 ## Related Claims
 - [Students reported gaining non-technical skills (active listening, communication, empathy, trust-building) from simulated GBV video consultations](gbv-simulation-non-technical-skills.md) — related
-- Dietetic supervised practice directors most frequently rate 'perform effectively in an interprofessional team' and 'discuss obesity in a non-judgmental manner' as very important competencies — related

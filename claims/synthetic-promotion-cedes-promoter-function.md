@@ -49,5 +49,4 @@ Conceptual analysis within Dialogical Self Theory: because the synthetic positio
 - [Installing the synthetic position as promoter can raise self-narrative coherence while lowering authorship of it (authorship-coherence dissociation)](authorship-coherence-dissociation-prediction.md) — a narrower finding that bears on this claim
 - [Repeated reflective prompts may habituate, so scaffolding can replace rather than strengthen the user's own metacognitive habits](reflective-scaffolding-habituation-deskilling.md) — possibly the same claim (merge candidate)
 - [Outcome turns on the structural location the synthetic position occupies, not the volume of use; population-level studies indexing use alone should record a washed-out average effect](structural-location-moderates-not-volume.md) — related
-- People may absorb bias from AI and carry it beyond their interactions with the algorithm — related
 - [Paired and grouped collaborative activities in blended learning promoted authorial production and reflective meta-analysis in the studied dyad](blended-collaborative-activities-promote-authorial-production.md) — related

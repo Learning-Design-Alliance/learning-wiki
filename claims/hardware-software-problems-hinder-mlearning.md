@@ -56,4 +56,3 @@ The review's Device Usability theme examined physical, technical, and functional
 - [Digital NCD education faces implementation challenges including time constraints, outdated hardware, connectivity limits and low uptake](digital-hpe-implementation-challenges.md) — related
 - [Participants who accessed the report card site with mobile devices had more difficulty using it](mobile-access-increases-report-card-difficulty.md) — related
 - [mLearning devices are valued for efficiency and personalization but raise concerns over vigilance and poor device functionality](mlearning-devices-valued-efficiency-personalization-concerns.md) — related
-- Within academia, hardware constraints have hindered the ability to provide positive empirical evidence of flight simulator XR effectiveness — related

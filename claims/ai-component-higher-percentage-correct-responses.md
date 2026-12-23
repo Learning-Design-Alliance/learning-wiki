@@ -46,7 +46,5 @@ Between-group comparison in the RCS on the percentage of correct responses; mean
 
 ## Related Claims
 - [AI-supported analysts achieved significantly higher post-test classification ability than controls after adjusting for pre-test performance, with modest explained variance](ancova-posttest-classification-ability-gain.md) — possibly the same claim (merge candidate)
-- [Number of correct classifications scales strongly with number of images assessed in both groups, supporting quality maintenance at higher throughput](correct-responses-scale-with-productivity.md) — related
 - [Analyst performance with AI support was heterogeneous relative to the standalone AI component: 21 of 39 analysts outperformed it with broadly comparable aggregate accuracy](human-ai-collaboration-heterogeneous-vs-standalone-ai.md) — related
 - [AI decision support nearly quintuples analyst productivity in textbook image assessment within a 30-minute window](ai-component-increases-image-assessment-productivity-pnld.md) — related
-- Experimental-group analysts reported predominantly positive perceptions of the AI component's usefulness, acceptance, and productivity potential, with mixed views on role replacement — related

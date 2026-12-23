@@ -89,9 +89,7 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
 - [Teachers hold conflicting attitudes about whether gameful assessments support students’ intrinsic motivation and desire to learn](teacher-attitudes-gameful-assessment-conflicted.md) — related
 - [Faculty attitudes toward AI fall into four profiles—optimistic, critical, critically reflective, and neutral—and optimistic faculty with high AI self-efficacy are more likely to adopt AI](faculty-four-ai-attitude-profiles.md) — related
-- Effortful learning strategies posed a student motivation challenge at d.tech, which teachers addressed by explaining the underlying science directly to students — related
 - [AI applications support prompt engineering, professional skill development, technology acceptance, and active participation in science and chemistry education](ai-outcome-themes-prompt-skills-technology-acceptance.md) — related
-- Teachers combined high concern about education's future with belief that change requires active effort and that AI is associated with progress — related
 - [AI applications in STEM education foster positive affective perception, including attitude, interest, and motivation](ai-stem-positive-affective-perception-effects.md) — related
 - [The teacher behaviours most predictive of engagement change do not neatly fit within any single motivational theory, supporting theoretical integration](cross-theoretical-71-teacher-behaviors-predict-engagement.md) — related
 - [A teacher's positive initial response to blended delivery was shaped by experience, TELL beliefs and personality](experience-belief-personality-shape-initial-agency-response.md) — related
@@ -104,7 +102,6 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [A gap exists between theory and practice: teachers do not optimally apply the effective teaching principles, and teacher beliefs and contextual factors account for this gap](theory-practice-gap-teacher-beliefs-context.md) — related
 - [Expectations about the application context, not only actual experience at learning, shape generalization breadth](expectations-shape-generalization-not-only-experience.md) — related
 - [Outcome expectations have a stronger direct influence on technology integration intentions than self-efficacy, and interests contribute directly](outcome-expectations-stronger-than-self-efficacy-on-intentions.md) — related
-- Prior research identifies motivational, cognitive, affective, contextual, and ethical factors influencing GenAI adoption among instructors and students — related
 - [Higher education teachers entered the pandemic with heterogeneous self-perceived digital pedagogical skills, which shaped their ability to respond to the disruption](heterogeneous-teacher-digital-skills-at-got-onset.md) — a narrower finding that bears on this claim
 - [Teachers' technology acceptance follows the TAM: perceived usefulness, perceived ease of use, and attitude toward technology predict technology integration, moderated by organizational, technological, and individual factors](tam-predicts-teacher-technology-integration.md) — related
 - [A developmental teaching approach, positive technology attitudes and expectations, and perceived principal support related to a high extent of technology integration](teacher-perceptions-related-to-technology-integration.md) — related
@@ -114,7 +111,6 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [Institutional culture, prior teaching experience, and motivational profiles shape residents' teaching effectiveness](factors-shaping-resident-teaching-effectiveness.md) — related
 - [Applying formative evaluation strengthened the teacher's beliefs that every student can learn and boosted students' self-confidence](formative-evaluation-boosts-teacher-beliefs.md) — related
 - [Supportive coaching had no direct impact on technology integration strategies due to standardized testing](coaching-no-direct-impact-tech-integration.md) — related
-- Self-handicapping thoughts were the largest inhibitor of science teachers' ICT use, explaining about 38.2% of lack of utilization — related
 - [Interventions giving teachers opportunities to practice teaching are likely to be effective for developing self‐efficacy beliefs](practice-opportunities-develop-teacher-self-efficacy.md) — related
 - [Student buy-in matters for PER-based pedagogies: explicitly discussing that struggling is integral to learning, and improving students' attitudes and beliefs about physics, supports motivation and learning](student-buy-in-struggle-physics-beliefs.md) — related
 - [Most immersive learning frameworks are theoretical models of causal relationships between factors influencing learning outcomes, while practical frameworks are limited and context-specific](il-frameworks-mostly-theoretical-causal-models.md) — related

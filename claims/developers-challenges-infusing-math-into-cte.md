@@ -48,4 +48,3 @@ The brief's practical response is to [secure detailed feedback from CTE teachers
 
 ## Related Claims
 - [Incorporating academic learning into CTE requires substantial time, effort, and other resources](academic-cte-integration-requires-substantial-resources.md) — a broader claim this one bears on
-- Integrating academic learning into CTE classes is challenging for educators and curriculum developers — a broader claim this one bears on

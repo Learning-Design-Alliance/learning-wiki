@@ -50,10 +50,8 @@ Regression analyses in the cross-sectional survey (Table 2). All five Big Five t
 ## Related Claims
 - [Of the Big Five personality traits, only conscientiousness (r = .22) and openness (r = .13) correlate appreciably with mathematics achievement](big-five-traits-correlate-weakly-with-math-achievement.md) — reports the opposite
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related
-- Teaching type interacts with personality factors on academic achievement for all Big Five traits except neuroticism — related
 - [Openness shows larger correlations with achievement in language than in STEM subject domains, a pattern that holds for both grades and test scores](openness-language-stem-domain-moderation.md) — related
 - [Big Five personality traits show no significant association with dental students' radiographic diagnostic accuracy](personality-traits-no-effect-radiographic-accuracy.md) — related
-- Agreeableness is the dominant Big Five personality type among Grade 12 Thai EFL students, at 59.7% of respondents — related
 - [VA-MeCo scores show near-zero to low correlations with Big Five personality traits, smaller than typically found for SJTs](va-meco-personality-discriminant-validity.md) — related
 - [Grade-12 students with higher GPA score significantly higher on conscientiousness than lower-GPA peers, with no difference in the other four Big Five domains](conscientiousness-higher-in-academic-achievement-group.md) — reports the opposite
 - [Extraversion, Agreeableness, and Conscientiousness are positively associated with non-performance and performance components of academic achievement](personality-traits-academic-achievement-paths.md) — related
@@ -71,5 +69,4 @@ Regression analyses in the cross-sectional survey (Table 2). All five Big Five t
 - [Study period moderates the Agreeableness–grades relationship, with higher correlations for basic/Bachelor than main/Master studies](study-period-moderates-agreeableness-grades.md) — related
 - [Big Five traits do not predict academic retention; Conscientiousness–retention could not be meta-analyzed for lack of coefficients](big-five-no-retention-prediction.md) — related
 - [Personality traits correlate with GPA: openness, agreeableness and conscientiousness positively, neuroticism negatively, per the review's report](personality-traits-correlate-with-gpa.md) — related
-- High-neuroticism, high-conscientiousness, low-extraversion 'brooders' show higher perceived stress than low-neuroticism, low-conscientiousness, high-extraversion 'hedonists'. — related
 - [Conscientiousness shows neither a main effect nor moderation of camera-condition effects on stress or performance](conscientiousness-no-effect-no-moderation.md) — related

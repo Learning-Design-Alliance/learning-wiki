@@ -46,5 +46,5 @@ Postexperiment questions in Experiments 1–3 asked which presentation method pa
 
 ## Related Claims
 - [Learners often fail to recognize that interleaving helped them even after benefiting from it](learners-fail-to-recognize-interleaving-benefit.md) — related
-- [Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving](metacognitive-illusion-blocking-interleaving.md) — possibly the same claim (merge candidate)
+- [About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance](metacognitive-illusion-blocking-interleaving.md) — possibly the same claim (merge candidate)
 - [Telling participants that pronunciation rules exist does not reverse the blocking advantage](rule-awareness-does-not-reverse-blocking-advantage.md) — related

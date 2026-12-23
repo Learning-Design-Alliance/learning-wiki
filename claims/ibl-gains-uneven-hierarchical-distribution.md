@@ -64,4 +64,3 @@ The level-specific synthesis across the quasi-experiment concludes that "the cog
 ## Related Claims
 - [IBL's between-group contrasts are largest at passive application, active application and synthesis (r = 0.816–0.831) where both groups had near-zero baselines](ibl-largest-effects-application-synthesis.md) — related
 - [Seventh-graders taught with an inquiry-based tea-heritage package scored higher overall on TCH cognition at post-test than a conventionally taught class (r = 0.769)](ibl-overall-tch-cognition-advantage.md) — a broader claim this one bears on
-- [Experimental and control groups showed no significant pre-test differences in overall or level-specific TCH cognition](tch-baseline-comparability-null.md) — related

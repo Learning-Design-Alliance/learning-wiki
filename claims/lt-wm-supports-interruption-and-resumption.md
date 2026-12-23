@@ -12,7 +12,7 @@ newest_evidence: 1995
 sources:
   - id: ericsson-1993
     resource: "https://doi.org/10.1037/0033-295x.102.2.211"
-    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
+    title: "K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)"
     author: K. Anders Ericsson and Walter Kintsch
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Ericsson 1993
 
-K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. https://scholar.google.com/scholar?q=Long-Term+Working+Memory [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
+K. Anders Ericsson and Walter Kintsch. (1995). Long-Term Working Memory. [doi:10.1037/0033-295x.102.2.211](https://doi.org/10.1037/0033-295x.102.2.211)
 
 `q1 · i?` · `theoretical · r3`
 
@@ -53,5 +53,4 @@ This is the article's own theoretical argument (type e) for why temporary-storag
 - [With appropriate retrieval cues, selective retrieval from LTM after brief presentation can reach speeds comparable to retrieval from STM](ltm-retrieval-speed-comparable-to-stm.md) — related
 - [Working memory slots are unlimited for relationships quickly recallable from long-term memory but very limited for other data](wm-unlimited-for-recallable-relationships.md) — related
 - [Selective attention facilitates working memory retrieval, and selecting from WM resembles visual search](attention-facilitates-wm-retrieval.md) — related
-- Memories can persist and be reinstated in the absence of learning-induced synaptic alterations, supporting cell-intrinsic storage — related
 - [Interruption-task accuracy correlates with resumption time only in the no-acronym group](interruption-accuracy-resumption-correlation-no-acronym-only.md) — related

@@ -47,4 +47,4 @@ The review reports, citing Guerrasio and Aagaard (2014), a prospective cohort st
 ## Related Claims
 - [In a program combining coaching, deliberate practice, formative feedback, and enhanced supervision, 55% of residents and fellows with primary clinical reasoning deficits graduated in good standing](parsons-coaching-program-clinical-reasoning-outcomes.md) — related
 - [Across remediation programs reviewed, 55%–100% of residents successfully completed remediation and finished residency in good standing, while 4%–23% did not](remediation-completion-rates-residents-good-standing.md) — a broader claim this one bears on
-- [Effects of coaching on academic performance outcomes are mixed, with benefits for exam remediation but non-significant effects on GPA and exam scores](coaching-academic-performance-mixed.md) — possibly the same claim (merge candidate)
+- [Evidence on coaching and academic performance is mixed: most learners passed a repeat exam after coaching in an uncontrolled study, but comparisons in two other studies found no significant differences in GPA or exam scores](coaching-academic-performance-mixed.md) — possibly the same claim (merge candidate)

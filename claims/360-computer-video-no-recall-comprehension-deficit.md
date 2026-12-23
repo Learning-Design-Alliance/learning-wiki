@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.64548/amrj.2026.26"
     title: "Rashied, E. K., & El-Sherif, S. A. A. E.-A. (2026). The Impact of 360-Degree Video on Presence and Knowledge Acquisition from News Content: A Quasi-Experimental Study. Arab Media Renewal Journal, 1(4), 113-138. https://doi.org/10.64548/amrj.2026.26"
     author: "Rashied, E. K., & El-Sherif, S. A. A. E.-A."
-    q: 2
+    q: 3
     i: "?"
     kind: causal
     rigour: 2
@@ -23,11 +23,11 @@ sources:
 # Non-immersive 360° video viewed on computers shows no statistically significant difference from 2D video in comprehension and recall of news content
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Mean scores for comprehension and recall of news content did not differ significantly between the 360° video group using computers and the 2D video group. [→ Rashied 2026](#rashied-2026)
+`q3 i?` Mean scores did not differ significantly between the 360° video group using computers and the 2D video group in comprehension (1.83 against 2.10 of 3, p = .141) or recall (2.10 against 2.20 of 6, p = .613). [→ Rashied 2026](#rashied-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Rashied, E. K., & El-Sherif, S. A. A. E.-A. (2026). The Impact of 360-Degree Video on Presence and Knowledge Acquisition from News Content: A Quasi-Experimental Study. Arab Media Renewal Journal, 1(4), 113-138. https://doi.org/10.64548/amrj.2026.26
 
-`q2 · i?` · `causal · r2`
+`q3 · i?` · `causal · r2`
 
-Quasi-experimental study conducted in the 2022–2023 academic year in which 90 students were randomly assigned to three groups. Findings indicated "no statistically significant differences between the 360° video group using computers and the 2D video group" on comprehension and recall. Only significance is reported; no effect size is printed.
+Post-test experiment, which the authors call quasi-experimental, conducted in the 2022–2023 academic year; 90 secondary-school students in Egypt were randomly assigned to three groups of 30. Findings indicated "no statistically significant differences between the 360° video group using computers and the 2D video group" on comprehension and recall. No effect size is printed and equivalence was not tested; with 30 students a group, a moderate difference could have been missed.
 
 > "The results showed no statistically significant differences between the 360° video group using computers and the 2D video group in mean scores for comprehension and recall of the news content."
 

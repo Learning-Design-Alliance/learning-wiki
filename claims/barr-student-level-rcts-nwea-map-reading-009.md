@@ -46,9 +46,6 @@ Student-level randomized studies in high schools in three states (n = 2,126) fou
 
 ## Related Claims
 - [BARR produces a small statistically significant positive effect on NWEA MAP math outcomes in a multi-site student-level randomized trial](barr-multisite-rct-map-math-es-008.md) — related
-- BARR improves reading achievement across grades 7–12 with an average effect size of +0.08 across three randomized studies — a broader claim this one bears on
-- Across three randomized studies in grades 7–12, BARR shows positive effects on math achievement, qualifying it for a Strong rating with an average effect size of +0.09 — related
-- In a large suburban southern California high school, BARR produced a significant positive reading effect (+0.14), larger for struggling readers (+0.21) — a narrower finding that bears on this claim
 - [BARR produces a larger statistically significant effect on NWEA MAP math scores in a single-school student-level randomized study, stronger for struggling students](barr-suburban-rct-map-math-es-033.md) — related
 - [Assignment to BookNook tutoring produces a small but statistically significant increase in reading growth on the NWEA MAP for grade 1-4 students](booknook-small-positive-map-reading-growth.md) — related
 - [In a large multi-site cluster randomized study, BARR improved PSAT/NMSQT math scores in one cohort but the second cohort performed similarly to comparison students](barr-cluster-randomized-psat-math-mixed-cohorts.md) — related

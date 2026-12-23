@@ -69,9 +69,7 @@ Subgroup analysis including only intervention participants who logged on at leas
 - [Poor academic skills do not moderate the efficacy of Youth COMPASS on stress or academic buoyancy outcomes](academic-skills-do-not-moderate-youth-compass.md) — related
 - [Per-protocol completion of Youth COMPASS produces a small but statistically significant increase in academic buoyancy relative to control](youth-compass-per-protocol-buoyancy-increase.md) — reports the opposite
 - [Per-protocol completion of the Youth COMPASS program produces a small but statistically significant decrease in overall stress relative to control](youth-compass-per-protocol-stress-decrease.md) — reports the opposite
-- [Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance](subgroup-exploratory-benefit-stress-coping.md) — related
+- [In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level](subgroup-exploratory-benefit-stress-coping.md) — related
 - [A brief web-based empowerment intervention for disability claimants had no significant short- or long-term effects on empowerment, self-efficacy, mastery, or coping](web-empowerment-intervention-no-empowerment-effect.md) — related
 - [The web-based intervention significantly increased claimants' subjective knowledge about social security arrangements and disability assessment procedures](web-intervention-increased-claimant-knowledge.md) — related
-- Only 64% of intervention-group respondents used the Web-based Healthy Weight Assistant at least once, and only 3% used it as often as intended — related
-- Intention-to-treat analyses showed no meaningful significant effects of the HWA intervention on dietary or physical activity behavior — related
 - [Most intervention physicians engaged with the Web-based intervention at least once, but fewer than half completed the course](low-completion-high-partial-engagement.md) — related

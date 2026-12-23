@@ -45,15 +45,10 @@ Pre-test equivalence check comparing intact groups formed by the school; the art
 
 
 ## Related Claims
-- The two intact classes did not differ significantly in overall English proficiency before the study — related
 - [The two groups did not differ significantly in age or psychology pretest scores before the treatment](pretest-equivalence-cooperative-learning-groups.md) — reports the opposite
-- The two intervention groups were equivalent at baseline except in practical reasoning, where group 1 scored higher — reports the opposite
-- The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite
-- Control and experimental groups were equivalent at pre-test but differed significantly at post-test in mathematics achievement — reports the opposite
 - [The two classes were equivalent in writing competence and thematic structure before instruction](pretest-equivalence-theme-theory-study.md) — related
 - [The two test forms used as pre- and post-tests were statistically equivalent, with mean pre-test scores of 44% ±9.2% and 43% ±12%](equivalent-test-forms-pretest-scores.md) — reports the opposite
 - [The two intact classes differed significantly in pretest mathematical problem-solving performance, favoring the experimental group](baseline-difference-intact-classes-lcm-gcf.md) — possibly the same claim (merge candidate)
 - [The formative assessment intervention did not improve mathematics learning progress relative to control](fa-intervention-no-achievement-effect.md) — related
 - [Intervention classrooms scored significantly higher than control classrooms on all CLASS dimensions at baseline](baseline-imbalance-class-scores.md) — possibly the same claim (merge candidate)
 - [At baseline, the experimental and control groups did not differ significantly in mathematics teaching competence](mtcs-pretest-baseline-group-equivalence.md) — reports the opposite
-- [The control and experimental groups did not differ significantly at baseline in AI competence-level distribution](ticii-baseline-comparability.md) — reports the opposite

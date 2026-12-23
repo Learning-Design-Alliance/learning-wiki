@@ -40,14 +40,14 @@ Repeated measures ANOVA of the digital Corsi Block Test in the quasi-experimenta
 > "The Time × Group interaction was not significant (F(1,15) = 2.31, p = 0.149, η2 = 0.133), suggesting that the magnitude of change did not differ statistically between the experimental (EG) and control (CG) groups"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The balance statistics cannot be right together: F = 0.78 with df 1,15 gives p of about .39 and η2 of about 0.05, not p = 0.727 and η2 = 0.128. Bilateral-coordination means of 10.25 and 13.75 are not possible for whole-number scores from 9 participants, and the limitations section says the study had no control group.
 
 ## Learner Variables
 - [Spatial Ability](../learner-variables/spatial-ability.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
 - [Balance improves over time in both Life Kinetik and regular physical education groups, with no significant between-group difference](life-kinetik-balance-no-differential-effect.md) — related
-- [Eight weeks of Life Kinetik exercise produces greater bilateral coordination improvement in male adolescents with mild intellectual disability than regular physical education](life-kinetik-bilateral-coordination-mid-improvement.md) — related
+- [Boys with mild intellectual disability who added eight weeks of Life Kinetik to weekly physical education gained more in bilateral coordination than a non-randomised group with physical education only](life-kinetik-bilateral-coordination-mid-improvement.md) — related
 - [Visuospatial working memory (Corsi total score) improved more in the control group than the intervention group over 16 weeks](corsi-total-score-interaction-favors-control.md) — reports the opposite
 - [ER-Lab training showed no significant effects on Forward/Backward Corsi Block Tapping or Pippo Says](er-lab-no-effect-corsi-pippo-says.md) — related
 - [Anodal HD-tDCS over left dlPFC during multi-session working memory training yields larger d-prime improvements than sham that persist three weeks](tdcs-wmt-enhances-d-prime-lasting-three-weeks.md) — related

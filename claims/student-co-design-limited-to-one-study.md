@@ -45,6 +45,5 @@ The review reports that "the inclusion of students in the design of online simul
 
 
 ## Related Claims
-- No primary study or review in undergraduate nursing online simulation‐based learning defined or made explicit reference to the concept of inclusive pedagogy — related
 - [Participatory design yields teacher ownership but carries tradeoffs and omits the learner](participatory-design-ownership-tradeoffs.md) — related
 - [User-centered and participatory AIEd approaches engage users mainly in early design, limiting recognition of FATE issues arising in use](participatory-design-limits-fate-in-use.md) — related

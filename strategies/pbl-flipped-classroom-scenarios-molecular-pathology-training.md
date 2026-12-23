@@ -17,7 +17,7 @@ sources:
 # Use PBL with flipped classroom and scenario-based troubleshooting modules for specialized molecular pathology technique training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 A concrete implementation recipe the article tested: combine problem-based learning with a flipped classroom in three phases—pre-class self-directed learning with operational videos, probe-design materials, and guidelines; in-class group presentations with instructor feedback correcting procedural descriptions and interpretation logic; and structured laboratory practice validating hypothesized technical modifications. Students were "organized into six collaborative learning groups, with each group assigned one to two problem scenarios" drawn from ten real-world EBERs-ISH-focused clinical and experimental problems. The authors recommend standardizing and disseminating their multi-level assessment framework, including the Protocol Comprehension Examination, to other molecular pathology technique curricula.
@@ -51,7 +51,6 @@ A concrete implementation recipe the article tested: combine problem-based learn
 - [PBL raises student satisfaction and learning interest, and both correlate positively with final overall academic performance](../claims/pbl-satisfaction-interest-correlate-performance.md) [+W]
 - [PBL students rate instructors higher on engagement-fostering teaching dimensions, while both groups rate foundational teaching competencies equally](../claims/pbl-teaching-effectiveness-evaluations-ebers-ish.md) [+W]
 - [Assessment scoring standards remained stable across the four-year study period, with no significant inter-year score differences in either group](../claims/inter-year-score-stability-ebers-ish-assessment.md) [~W]
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](../claims/fc-satisfaction-and-implementation-challenges.md) [~W]
 
 ## Related Strategies
 

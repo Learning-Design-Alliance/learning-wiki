@@ -64,7 +64,6 @@ Two-level moderator regressions for separate outcomes. Dimensionality significan
 
 
 ## Related Claims
-- Publication bias is present to a varying degree, with published studies reporting larger belief and student-behavior effects than unpublished studies — related
 - [Teachers' growth mindset is associated with mastery goal structures but not performance goal structures](teacher-growth-mindset-mastery-goal-structures.md) — related
 - [Growth-mindset interventions have weak average effects on achievement, including a negligible GPA gain (d = 0.11) for lower-achieving US ninth-graders in one preregistered national trial](growth-mindset-improves-achievement.md) — related
 - [Country of publication moderates multigrade cognitive effects, with a small negative effect only for European studies](country-moderates-multigrade-effects.md) — related
@@ -72,9 +71,6 @@ Two-level moderator regressions for separate outcomes. Dimensionality significan
 - [Geographical region moderated several engagement-correlate relations, with Eastern students showing higher relations than Western students](region-moderates-engagement-correlate-relations.md) — related
 - [Teachers' growth mindset is unrelated to performance-approach goals, performance-avoidance goals, teachers' test performance, and student achievement](teacher-growth-mindset-null-performance-student-achievement.md) — related
 - [Region, study quality, and interaction domain moderate associations between factors and interactive skills](moderators-region-quality-domain.md) — related
-- The SES–heritability interaction on intelligence differs cross-nationally: positive in US studies but absent in more egalitarian Western European and Australian studies — related
-- Study quality is modest but improving over time, with a moderate positive correlation between publication year and QATSDD score — related
-- Publication year significantly moderates flipped classroom effect sizes in meta-regression — related
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](psu-achievement-link-robust-to-methodological-demographic-moderators.md) — related
 - [Growth mindset is positively associated with mastery-approach, mastery-avoidance, and performance-approach goals and negatively with performance-avoidance goals](growth-mindset-predicts-achievement-goal-orientations.md) — related
 - [Nationality and publication status moderate mastery-based goal–performance correlations; age and sex do not](nationality-publication-moderate-mastery-goals.md) — related

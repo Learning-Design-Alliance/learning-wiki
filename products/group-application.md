@@ -28,4 +28,4 @@ An Android client-server application developed by Khaled Elleithy for synchronou
 -
 
 ## Key Sources
-- Khaled Elleithy, Abdul Razaque. (2012). Fostering of innovative usability testing to develop mobile application for mobile collaborative learning (MCL). ICGST-AIML Journal, Volume 12, Issue 1, July 2012. https://scholar.google.com/scholar?q=Fostering+of+innovative+usability+testing+to+develop+mobile+application+for+mobile+collaborative+learning
+- Khaled Elleithy, Abdul Razaque. (2012). Fostering of innovative usability testing to develop mobile application for mobile collaborative learning (MCL). ICGST-AIML Journal, Volume 12, Issue 1, July 2012. [doi:10.48550/arXiv.1410.5129](https://doi.org/10.48550/arXiv.1410.5129)

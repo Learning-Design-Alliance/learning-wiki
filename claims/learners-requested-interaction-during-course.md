@@ -45,7 +45,6 @@ Survey results showed "81.3%" of learners for modules 1-4 would have appreciated
 
 
 ## Related Claims
-- Almost 100% of learners would recommend the modules to others and intended to take future UMC courses — related
 - [Students valued the live chat module and perceived direct interaction during the electronic ward round, and appreciated schedule flexibility](e-visite-interaction-and-flexibility.md) — related
 - [Students rated video and audio transmission quality, connection stability, case comprehensibility and interaction options consistently good to very good](e-visite-technical-quality-ratings.md) — related
 - [Nearly all students appreciate instructor-generated videos, mainly because they perceive improved understanding](students-appreciate-instructor-generated-videos.md) — related

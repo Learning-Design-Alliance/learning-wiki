@@ -45,10 +45,9 @@ Experiment 1, a 2×2 between-subjects design (restudy vs. testing; 5-min vs. 1-w
 
 
 ## Related Claims
-- [Disrupting text coherence lowered both practice-test and retention-test performance](coherence-disruption-lowered-recall-performance.md) — related
+- [Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)](coherence-disruption-lowered-recall-performance.md) — related
 - [For incoherent text presented as a list of facts, testing slows the rate of forgetting compared to restudy](incoherent-material-testing-slows-forgetting.md) — related
 - [Testing effect disappears for a coherent complex text but reappears, as reduced forgetting, when the same sentences are scrambled](testing-effect-disappears-coherent-text-reappears-scrambled.md) — a broader claim this one bears on
-- [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Taking a fill-in-the-blank test is more time-consuming than restudying the same material](fill-in-blank-testing-more-time-consuming-than-restudy.md) — related
 - [Retrieval practice benefits generalize across test direction and slow the rate of forgetting](retrieval-practice-generalizes-slows-forgetting.md) — related
 - [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — related

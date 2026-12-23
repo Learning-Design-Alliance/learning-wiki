@@ -65,8 +65,6 @@ Scheffe post-hoc analysis located the direction of differences among the three a
 
 ## Related Claims
 - [Achievement level significantly influenced performance within computer-assisted Jigsaw II, with high achievers outperforming medium and low achievers.](caj2-achievement-level-moderation.md) — related
-- Achievement level significantly differentiated posttest performance among students taught with PowerPoint, with high achievers outperforming medium and low achievers — related
-- Sidak post-hoc comparisons show high achievers significantly outperformed medium and low achievers, and medium achievers outperformed low achievers, under PowerPoint instruction — related
 - [Achievement groups differ significantly in Computational Concepts and Perspectives but not in Computational Practices](anova-pcts-achievement-groups.md) — related
 - [High prior knowledge learners show worse learning outcomes under high-assistance than low-assistance instruction (d = −0.428)](high-prior-knowledge-learners-benefit-from-low-assistance.md) — related
 - [Student achievement level and acceptance of CAI moderate outcomes: medium achievers favored CAI in one study while low achievers favored CAI in skills in another, and low acceptance may depress CAI outcomes](achiever-level-and-acceptance-moderate-cai-outcomes.md) — related

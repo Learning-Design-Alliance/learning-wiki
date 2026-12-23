@@ -46,7 +46,5 @@ Finetuning experiment training CLIP ViT-L/14@336px on each subject's entire trai
 
 
 ## Related Claims
-- Zero-shot CLIP accuracy improves with model size but saturates, indicating scaling alone is insufficient — related
 - [CLIP-RN50x64 is the best zero-shot model on STEM, outperforming GPT-3.5-Turbo by 5.9 percentage points, but math improves only marginally](clip-best-zero-shot-math-hardest.md) — related
 - [State-of-the-art foundation models remain well below average elementary students on STEM, mastering only 2.5% of third-grade skills](foundation-models-below-elementary-students-stem.md) — a broader claim this one bears on
-- Zero-shot CLIP is overconfident and poorly calibrated; finetuning improves calibration — related

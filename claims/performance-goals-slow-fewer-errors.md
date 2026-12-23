@@ -49,4 +49,3 @@ Log analysis across 30,900 actions found performance-goal students answered more
 - [Mindful-condition students completed fewer problem-solving steps and requested fewer hints per step than Cognitive-condition students](mindful-condition-fewer-steps-hints.md) — related
 - [The experimental group spent significantly more time per problem and completed significantly fewer problems than the control group](se-prompts-increase-time-per-problem.md) — related
 - [The AI-fallibility warning did not significantly change error rate or time spent per problem-solving step](ai-fallibility-warning-no-performance-effect.md) — related
-- [Heat maps suggest students who complete a task more slowly focus on different screen points for longer, indicating cognitive effort](eba-heatmap-slow-completers-focus-longer.md) — related

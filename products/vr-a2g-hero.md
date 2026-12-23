@@ -23,7 +23,7 @@ VR-A2G HERO is a self-paced 360-degree virtual-reality training programme for em
 
 ### Claims
 - [Emergency nurses trained with VR simulation reported larger gains in air-to-ground patient handoff preparedness than nurses trained with a traditional drill, still larger at 8 weeks](../claims/vr-simulation-air-to-ground-handoff-preparedness.md) [+M]
-- [VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined](../claims/vr-training-psychological-safety-handoff.md) [+M]
+- [Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill](../claims/vr-training-psychological-safety-handoff.md) [+M]
 
 ## Related Products and Programmes
 -

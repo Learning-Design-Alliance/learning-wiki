@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time"
-description: "Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time"
+title: "CS1 STEM students in gamified cohorts attempted more problems, used the IDE more and accessed the system more over the semester than an earlier non-gamified cohort, which was not significantly ahead at any time-point"
+description: "CS1 STEM students in gamified cohorts attempted more problems, used the IDE more and accessed the system more over the semester than an earlier non-gamified cohort, which was not significantly ahead at any time-point"
 id: gamification-overall-positive-behavioral-outcomes
 status: review
 generated:
@@ -44,7 +44,7 @@ sources:
     rigour: 1
 ---
 
-# Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time
+# CS1 STEM students in gamified cohorts attempted more problems, used the IDE more and accessed the system more over the semester than an earlier non-gamified cohort, which was not significantly ahead at any time-point
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1` · `q2` · `i0`–`i3`
@@ -54,7 +54,7 @@ sources:
 `q2 i0` Overall, gamified students attempted problems 17.5% more than non-gamified students, a small difference (g = 0.144). [→ Rodrigues 2022](#rodrigues-2022)
 `q2 i1` Overall, gamified students used the IDE 48.6% more than non-gamified students (g = 0.341). [→ Rodrigues 2022 (2)](#rodrigues-2022-2)
 `q2 i3` Overall, gamified students accessed the system 220% more than non-gamified students, a large difference (g = 0.948). [→ Rodrigues 2022 (3)](#rodrigues-2022-3)
-`q2 i?` The gamification effect was positive overall and was not negative at any point in time. [→ Rodrigues 2022 (4)](#rodrigues-2022-4)
+`q2 i?` Over the semester the gamified cohorts were ahead on all three measures, and the non-gamified cohort was not significantly ahead at any time-point. [→ Rodrigues 2022 (4)](#rodrigues-2022-4)
 
 ## Evidence
 
@@ -102,8 +102,8 @@ Authors' summary of the per-time-point post-hoc results across all three behavio
 
 
 ## Related Claims
-- [The effect of gamification on attempts changed over time: moderate-to-large at time-points one and two, insignificant at three to five, small-to-moderate at six and seven](gamification-attempts-effect-varies-over-time.md) — related
-- [The effect of gamification decreased after four weeks for all behavioral measures, with the decline ending sooner for attempts than for system access and IDE usage, supporting the novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — related
+- [Gamified cohorts' lead in problem attempts over an earlier non-gamified cohort changed over time: moderate to large at time-points one and two, not significant at three to five, small to moderate at six and seven](gamification-attempts-effect-varies-over-time.md) — related
+- [Gamified cohorts' lead over an earlier non-gamified cohort shrank after four weeks on all behavioral measures, for less time on attempts than on system access and IDE usage, which the authors read as a novelty effect](gamification-novelty-effect-decrease-after-four-weeks.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Gamification did not increase behavioral engagement, enjoyment, usability, or satisfaction in a single session](gamification-no-behavioral-engagement-effect.md) — related
 - [The laboratory pilot experiment showed no significant differences between the gamified and nongamified conditions, likely a power issue](pilot-experiment-no-gamification-differences.md) — related

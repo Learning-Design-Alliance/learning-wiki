@@ -45,5 +45,4 @@ Quasi-experiment with 42 experimental and 40 control students; N-gain data for b
 
 
 ## Related Claims
-- In CORE-model classes, mathematical communication, connection and disposition are significantly intercorrelated — related
 - [The CORE learning model improves students' mathematical communication skills more than expository learning in grade X trigonometry](core-model-improves-mathematical-communication.md) — related

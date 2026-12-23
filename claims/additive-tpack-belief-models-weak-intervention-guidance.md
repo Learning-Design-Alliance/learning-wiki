@@ -43,11 +43,9 @@ Theoretical argument in the article's review of additive TPACK–belief integrat
 
 
 ## Related Claims
-- Capability and PBC must be separated by a priori discriminant-validity criteria including HTMT below .85 — a broader claim this one bears on
 - [SDT need satisfaction predicted post-intervention willingness beyond baseline capacity, while post-intervention TPACK showed only a weak, non-significant association with willingness](need-satisfaction-predicts-willingness-beyond-capacity.md) — a narrower finding that bears on this claim
 - [Review reports that teachers' beliefs, attitudes and TPACK—not AI knowledge alone—mediate AI integration](teacher-beliefs-mediate-ai-integration.md) — related
 - [The study demonstrates the need for particular instructional supports, including differentiated expertise-building opportunities and addressing teacher beliefs about computational-model construction](instructional-supports-needed-for-complex-systems-implementation.md) — related
 - [AI knowledge and attitudes toward AI did not significantly predict teachers' AI integration ability](ai-knowledge-attitudes-not-significant-predictors.md) — related
 - [AI literacy relates to AI integration intention through a serial indirect pathway via AI-TPACK and science teaching self-efficacy](serial-mediation-ai-literacy-tpack-efficacy-intention.md) — related
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
 - [Moral norm, beliefs about capabilities and beliefs about consequences influenced post-course intention, explaining about 82% of its variance](moral-norm-capabilities-consequences-predict-post-course-intention.md) — related

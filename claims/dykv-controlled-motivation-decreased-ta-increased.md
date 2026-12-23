@@ -42,7 +42,7 @@ Wilcoxon pre-post comparison of the SIMS controlled motivation index in the DYKV
 > "In the DYKV group, a statistically significant decrease in the CMI (z = 4.36; p < 0.001) was observed, indicating a large effect size (r = 0.87). Specifically, the mean CMI score in the DYKV group declined from 4.51 ± 0.88 points before the intervention to 2.98 ± 1.23 points post-intervention, measured on a 7-point Likert scale."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interaction effect size for motor performance is printed as 0.124 and as 0.096; F(1,52) = 5.53 gives 0.096. The abstract attaches ηp² = 0.51 to the group difference in knowledge, but that is the effect of test time; the group interaction is 0.096.
 
 ## Related Claims
 - [The DYKV blended learning group achieved significantly greater improvement in gymnastics floor routine performance than the traditional approach group](dykv-greater-motor-performance-gains-gymnastics.md) — related

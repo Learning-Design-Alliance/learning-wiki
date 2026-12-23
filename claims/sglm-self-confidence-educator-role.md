@@ -45,6 +45,5 @@ Self-confidence sub-theme from written reflections of 26 midwifery students, cod
 
 
 ## Related Claims
-- All participating students perceived their generated materials as usable for teaching, and some envisioned clinical or field use — related
 - [Midwifery students perceived that generating learning materials deepened and made more lasting their knowledge of course topics](sglm-perceived-knowledge-increase-retention.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — a broader claim this one bears on

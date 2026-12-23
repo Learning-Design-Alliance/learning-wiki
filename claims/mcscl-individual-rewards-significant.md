@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Individual rewards yield significant mCSCL effects while group reward methods do not
-description: Individual rewards yield significant mCSCL effects while group reward methods do not
+title: "mCSCL effects were significant in studies using individual rewards but not in the few using group rewards, and the difference between reward methods was not significant"
+description: "mCSCL effects were significant in studies using individual rewards but not in the few using group rewards, and the difference between reward methods was not significant"
 id: mcscl-individual-rewards-significant
 status: review
 generated:
@@ -15,19 +15,19 @@ sources:
     title: "Sung Yao-Ting, Yang Je-Ming, Lee Han-Yueh. (2017). The Effects of Mobile-Computer-Supported Collaborative Learning: Meta-Analysis and Critical Synthesis. Review of Educational Research. https://doi.org/10.3102/0034654317704307"
     author: Sung Yao-Ting, Yang Je-Ming, Lee Han-Yueh
     q: 3
-    i: "?"
+    i: 2
     kind: quant-synthesis
     rigour: 2
 ---
 
-# Individual rewards yield significant mCSCL effects while group reward methods do not
+# mCSCL effects were significant in studies using individual rewards but not in the few using group rewards, and the difference between reward methods was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Studies using individual rewards had the largest ES (g = 0.580); group rewards for individual learning (g = 0.476) and group rewards for group outcomes (g = −0.069) were not significant. [→ Sung Yao-Ting 2017](#sung-yao-ting-2017)
+`q3 i2` Studies using individual rewards had the largest ES (g = 0.580); group rewards for individual learning (g = 0.476) and group rewards for group outcomes (g = −0.069) were not significant, with four studies each, and the between-method test was not significant (QB = 6.179, df = 3). [→ Sung Yao-Ting 2017](#sung-yao-ting-2017)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Sung Yao-Ting, Yang Je-Ming, Lee Han-Yueh. (2017). The Effects of Mobile-Computer-Supported Collaborative Learning: Meta-Analysis and Critical Synthesis. Review of Educational Research. https://doi.org/10.3102/0034654317704307
 
-`q3 · i?` · `quant-synthesis · r2`
+`q3 · i2` · `quant-synthesis · r2`
 
 Random-effects moderator analysis of reward methods. Table 4 reports individual rewards g = 0.580 (k = 39), group rewards for individual learning g = 0.476 (k = 4), group rewards for group outcomes g = −0.069 (k = 4); QB = 6.179 was not significant. Bundled group rewards were again not significant.
 

@@ -47,5 +47,4 @@ Descriptive satisfaction report from the intervention arm of the quasi-experimen
 ## Related Claims
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ communication skill scores over eight weeks, while control-group scores changed minimally and non-significantly](gibbs-narrative-writing-communication-increase.md) — related
 - [Students evaluate structured debriefing positively across knowledge, emotional attitude, and nursing skills](debriefing-positive-student-evaluations.md) — related
-- Over 90% of virtual simulation students expressed satisfaction with the platform, rating realism, knowledge coverage, system smoothness and evaluation criteria above 4.5 — related
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](nm-qualitative-evaluations-competency-impacts.md) — related

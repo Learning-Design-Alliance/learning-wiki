@@ -17,7 +17,7 @@ sources:
 # Extend word part strategy research through random selection, larger samples, more morphological units, longer duration, and follow-up interviews
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
 
 ## Description
 A research-agenda strategy the authors propose for strengthening the evidence base on word part strategy instruction: random selection of participants at larger scale, teaching more morphological units, extending instruction time and overall duration, and following up questionnaire respondents with interviews. The article states that "Future research may randomly select the participants on a larger scale and expand the study's scope by increasing the number of morphological units taught, extending the instruction time, or lengthening the overall duration of the experiment."
@@ -38,11 +38,10 @@ A research-agenda strategy the authors propose for strengthening the evidence ba
 
 ## Claims
 
-- [Word part strategy instruction produced higher posttest L1 Translation Test scores than control instruction among Thai primary school learners](../claims/l1tt-posttest-word-part-instruction-effect.md) [+W]
-- [Thai primary school students expressed high agreement about word part strategy instruction, with an overall attitude mean of 4.10 (S.D. = 0.79)](../claims/thai-primary-student-attitudes-word-part-instruction.md) [+W]
-- [Word part strategy instruction produced higher posttest Test of Word Part use scores than control instruction among Thai primary school learners](../claims/twp-posttest-word-part-instruction-effect.md) [+W]
+- [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the L1 Translation Test posttest than a class at another school that was not](../claims/l1tt-posttest-word-part-instruction-effect.md) [+W]
+- [In a quasi-experiment with one class per condition, Thai sixth graders given word part strategy instruction scored higher on the Test of Word Part use posttest than a class at another school that was not](../claims/twp-posttest-word-part-instruction-effect.md) [+W]
 - [Thai primary school students scored highest on the word segmentation test, followed by the L1 translation test and the test of word part use](../claims/vocabulary-aspect-ordering-wst-l1tt-twp.md) [+W]
-- [Sixteen hours of word part strategy instruction produced higher posttest Word Segmentation Test scores than no word part instruction among Thai primary school learners](../claims/wst-posttest-word-part-instruction-effect.md) [+W]
+- [In a quasi-experiment with one class per condition, Thai sixth graders given 16 hours of word part strategy instruction scored higher on the Word Segmentation Test posttest than a class at another school that was not](../claims/wst-posttest-word-part-instruction-effect.md) [+W]
 
 ## Related Strategies
 - 

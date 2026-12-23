@@ -46,5 +46,4 @@ Paired pre/post questionnaire data from over 120 questionnaires, self-assessed o
 
 ## Related Claims
 - [A media-supported 4-step approach produces practical external chest compression performance comparable to the standard 4-step approach one week after BLS training](msa-comparable-ecc-performance-one-week.md) — related
-- Participants widely accepted the media-supported approach, agreeing the video provided an adequate, explicit and sufficiently explained introduction to BLS skills — related
 - [Comparable chest-compression performance between the media-supported and standard approaches persists at six months, including retention of skills](msa-comparable-retention-six-months.md) — related

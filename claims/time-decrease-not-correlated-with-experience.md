@@ -50,4 +50,4 @@ Secondary correlational analysis of the six attendees' time reductions against t
 - [All participants improved their surgical performance over the course of the training sessions](all-attendees-improved-surgical-performance-training.md) — a broader claim this one bears on
 - [Senior residents achieved significantly faster final anastomosis times than junior residents in S-T-S, E-T-S, and E-T-E anastomoses (P=0.039)](senior-faster-final-anastomosis-time-than-junior.md) — related
 - [Gamified simulation-based training improved resident competency, engagement, and narrowed baseline skill disparities across residency programs](gamification-improves-resident-training-engagement.md) — related
-- [Repeated simulation on 3D heart models reduces procedural completion time, with reported reductions of 15% to 25% and lesion-specific gains](3d-cardiac-simulation-time-reductions-15-25-percent.md) — related
+- [Procedural completion time fell across repeated simulation attempts on 3D heart models, with reported reductions of 15% to 25% and larger falls for some lesion-specific tasks](3d-cardiac-simulation-time-reductions-15-25-percent.md) — related

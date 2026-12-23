@@ -60,9 +60,9 @@ Phase 2 domain-level analysis after crossover. The article reports the same rank
 > "Application/analysis: Intervention approximately 66.5% vs. Control approximately 50.7% (P < 0.001, Cohen’s d = 1.57, 95% CI: 1.00-2.14)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together: knowledge d = 0.83 with P = 0.031 and comprehension d = 1.08 with P = 0.007 at 32 per group would give P near .001 and below .001; Table 4, labelled combined phases, repeats the Phase 1 domain means exactly; Table 3 prints the between-group d of 1.38 and 1.22 as pre-post effect sizes.
 
 ## Related Claims
-- [Active-learning flipped instruction improved correct answers at all three Bloom difficulty levels, with the largest gains on medium and difficult questions](active-learning-gains-across-bloom-difficulty-levels.md) — related
+- [A flipped section with active learning answered more questions correctly than a flipped section with minimal discussion at all three Bloom difficulty levels, with the widest gaps on medium and difficult questions](active-learning-gains-across-bloom-difficulty-levels.md) — related
 - [LLM accuracy declines steadily as question complexity increases, from roughly 80% on recall questions to 28.6–33.3% on case-analysis questions, mirroring the human trend](llm-accuracy-declines-with-question-complexity.md) — related
 - [The MCQ-generation advantage replicates in Phase 2 on glass ionomer cements after crossover (d = 1.22)](student-mcq-generation-higher-posttest-phase2.md) — related

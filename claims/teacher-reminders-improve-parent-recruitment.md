@@ -45,7 +45,6 @@ Observational comparison across the 2 classroom pairs in the feasibility study: 
 
 
 ## Related Claims
-- The Foodbot Factory classroom research protocol is feasible to implement with select modifications to recruitment and data collection procedures. — a broader claim this one bears on
 - [Text-message alerts to parents about incomplete middle-school homework raise student performance](parent-text-alerts-incomplete-homework-raise-performance.md) — related
 - [Weekly email reminders roughly quadruple instructors’ likelihood of checking automated feedback in an online course](email-reminders-increase-checking-automated-teacher-feedback.md) — related
 - [Email reminder messages increase average homework performance by about 4 percentage points](email-reminders-increase-homework-performance.md) — related

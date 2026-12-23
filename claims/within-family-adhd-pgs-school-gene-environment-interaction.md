@@ -64,5 +64,4 @@ Methodological check reported in the Methods: once parental ADHD-PGS is accounte
 
 
 ## Related Claims
-- Environmental mediation of polygenic score effects on achievement is nearly exclusively observed between families, consistent with passive gene-environment correlation — related
 - [A positive G×E interaction between the education PGS and SES indicates a favorable SES environment enhances the effect of offspring genome](gene-environment-interaction-ses-pgs.md) — related

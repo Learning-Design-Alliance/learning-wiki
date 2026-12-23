@@ -49,5 +49,5 @@ The trial's mixed-effects models with a school random intercept estimated "2.0 p
 
 ## Related Claims
 - [A 12-week NCDC-aligned gradual-release blending routine improves oral blending in Luganda-medium Primary 3 classrooms (g = 0.63).](blending-routine-luganda-oral-blending-gain.md) — related
-- [The NCDC-aligned blending routine supports early reading instruction in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms.](ncdc-routine-effective-both-languages.md) — a broader claim this one bears on
+- [A 12-week NCDC-aligned blending routine improves oral blending in both Luganda- and Lusoga-medium Ugandan Primary 3 classrooms, but carry-over to decoding and word reading is uncertain in Lusoga](ncdc-routine-effective-both-languages.md) — a broader claim this one bears on
 - [Luganda showed descriptively larger intervention effects than Lusoga for segmentation, pseudoword decoding, and timed word reading.](luganda-descriptively-larger-secondary-effects.md) — related

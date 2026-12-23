@@ -49,10 +49,8 @@ Chi-square test examining whether epistemic perspective and my-side bias in writ
 
 ## Related Claims
 - [Epistemic beliefs, prior knowledge, and the think-aloud emotion of anger jointly predict low-epistemic processing during reading of the other-side text](epistemic-beliefs-anger-predict-low-epistemic-processing.md) — related
-- Four intermediate epistemic levels — late absolutist, early multiplist, late multiplist, and early evaluatist — emerged when students' forced-choice assumptions were triangulated with their written justifications — related
 - [Among students choosing multiplist and evaluatist assumptions, 11th-grade students were more likely than eighth-grade students to justify their views with pragmatic and evidential criteria of knowing](older-students-pragmatic-evidential-criteria-justification.md) — related
 - [Young adults exhibit my-side bias when writing summaries of contradictory historical accounts, with 72% producing one-sided reports despite explicit instructions to summarize both texts](my-side-bias-written-summaries-controversial-history.md) — related
 - [Preservice teachers with placements promoting successful constructivist science teaching were more likely to report evaluativist personal epistemologies](constructivist-placements-evaluativism-preservice.md) — related
 - [Epistemological beliefs relate to tolerance of uncertainty: evaluativist approaches pair better with uncertainty in problem-solving than absolutist ones](epistemological-beliefs-uncertainty-tolerance.md) — related
 - [Gains in evaluativist epistemological understanding occur only in the intervention's own domain, with the greatest change in the science domain among science-condition participants](epistemological-advance-domain-specific.md) — related
-- [Evaluativist students had significantly better scientific argumentation skills than absolutist students and a higher chance of solving problems correctly](evaluativist-higher-problem-solving-chance-than-absolutist.md) — related

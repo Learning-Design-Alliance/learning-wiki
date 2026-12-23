@@ -63,7 +63,4 @@ Observational account of the parallel frontal lesson. The worksheet task ran to 
 
 
 ## Related Claims
-- In a 45-minute equations lesson, students in the tablet-and-iTunesU individualized group solved more problems than students in the frontal-instruction control group — related
-- In the frontal-instruction control lesson, teacher attention concentrated on the student at the blackboard and most students remained passive — related
 - [The experimental group answered achievement tests faster (6.18 minutes) than the control group (7.51 minutes)](cft-hypertext-design-faster-test-completion.md) — related
-- The teacher and researcher judged the individualized tablet-group students more motivated than the control group, but report this as a subjective opinion — related

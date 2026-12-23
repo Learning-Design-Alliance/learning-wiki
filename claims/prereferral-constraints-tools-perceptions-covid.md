@@ -45,11 +45,8 @@ Interview study of CSPP coordinators. A special education coordinator worried ch
 
 
 ## Related Claims
-- CSPP pre-referral decisions draw on baseline data from the ASQ, ASQ:SE-2, and the DRDP administered twice per year — related
 - [CSPP pre-referral processes mirror the K-12 MTSS approach and apply fundamentally the same steps to ML and non-ML children](cspp-prereferral-mirrors-mtss-same-for-ml-children.md) — related
 - [Multidisciplinary teams often provide home language support and delay referral to rule out lack of opportunity to learn before evaluating ML children](home-language-support-rules-out-opportunity.md) — related
 - [Bilingual staff help differentiate typical language development from disability, but interviewees described no systematic process for doing so](bilingual-staff-differentiation-no-systematic-process.md) — related
 - [Assessment of young multilingual learners is hampered by a dearth of valid, linguistically appropriate measures and by English-only administration](assessment-barriers-young-multilingual-learners.md) — related
-- Experts report likely overrepresentation of foster children in special education and no direct clear evidence that special education works for them — related
-- Subgroup analyses indicate school staff identification and referral services and informal networks both contribute to learning-mode differences in children’s SSI applications — related
 - [Teacher-administered trauma screening tools showed statistically significant inconsistencies in student risk identification, and validated measures outperformed referrals but were overly inclusive](trauma-screening-tool-risk-identification-inconsistencies.md) — related

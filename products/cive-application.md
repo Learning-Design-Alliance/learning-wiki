@@ -24,7 +24,7 @@ CIVE is a collaborative immersive virtual environment application developed at M
 
 ### Claims
 - [Individual learning of geography in immersive virtual reality: hypsography test score and solving speed rose from pre-test to post-test in one uncontrolled pre-post study](../claims/individual-ivr-learning-increases-geo-score-and-speed.md) [+M]
-- [Collaborative learning of geography in immersive virtual reality significantly increases test score but not solving speed](../claims/collaborative-ivr-learning-increases-score-not-speed.md) [+M]
+- [In students who learned geography collaboratively in immersive virtual reality, test scores rose from pre-test to post-test but solving speed did not change significantly](../claims/collaborative-ivr-learning-increases-score-not-speed.md) [+M]
 
 ## Related Products and Programmes
 -

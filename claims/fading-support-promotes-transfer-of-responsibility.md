@@ -78,7 +78,7 @@ Across a field experiment and two laboratory experiments, the authors compared a
 | [Belland 2017](https://doi.org/10.3102/0034654316670999) | q3 · quant-synthesis · r? | i? | [Scaffolding's effect did not vary by customization (fading/adding), change logic, or scope](scaffolding-design-features-no-moderation.md) (counts against) |
 | [Kalyuga et al. 2003](https://doi.org/10.1207/s15326985ep3801_4) | q3 · review · r? | i? | [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (supports) |
 | [Renkl & Atkinson 2003](https://doi.org/10.1207/s15326985ep3801_3) | q3 · theoretical · r? | i? | [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) (supports) |
-| [Gupta 2020](https://doi.org/10.20897/ejsteme/9252) | q3 · causal · r2 | i? | [Lower-prior-knowledge learners scored higher on an algebra posttest after full-worked than](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) (qualifies) |
+| [Gupta 2020](https://doi.org/10.20897/ejsteme/9252) | q3 · causal · r2 | i? | [On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way](lower-prior-knowledge-learners-score-higher-with-full-than-completion-worked-examples.md) (qualifies) |
 | [Ye 2026](https://doi.org/10.1186/s41239-026-00606-9) | q2 · causal · r? | i? | [Adaptive fading with periodic reinforcement yields higher independence than fixed-high or ](adaptive-fading-beats-fixed-and-linear-scaffolding.md) (qualifies) |
 | [van Gog et al. 2011](https://doi.org/10.1016/j.cedpsych.2010.10.004) | q3 · causal · r? | i? | [Example-first conditions outperformed problem-first conditions on an immediate circuit tes](worked-example-problem-sequences.md) (supports) |
 | [Slava Kalyuga 2010](https://doi.org/10.1007/s11251-009-9102-0) | q3 · review · r2 | i? | [Cognitive and metacognitive prompts in learning journals helped early in a term but became](expertise-reversal-writing-journal-prompts-fading.md) (supports) |
@@ -89,7 +89,7 @@ This is sometimes called the "completion effect" in cognitive load literature. H
 
 ## Related Claims
 
-- [In one experiment with 256 undergraduates, computer-based lesson versions that included practice produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
+- [In one experiment with 18 class sections (256 undergraduates), computer-based lesson versions that included practice with feedback produced significantly higher posttest scores than versions without practice](practice-presence-raises-cbi-posttest-achievement.md) — the general claim this finding bears on, with the studies behind it
 
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — the general claim this finding bears on, with the studies behind it
 - [Contingent scaffolding improves learning more than fixed or absent support.](contingent-scaffolding-improves-learning.md)

@@ -65,12 +65,8 @@ Same LCFF spending analysis for high school college-readiness outcomes, attribut
 
 ## Related Claims
 - [A $1,000 increase in district per-pupil revenue in grades 10–12 was associated with a 5.3 percentage-point increase in high school graduation rates in California](california-lcff-graduation-gains.md) — related
-- A school finance reform analysis found that a 20% increase in per-pupil spending for a child's k-12 schooling raised high school completion and adult earnings — a broader claim this one bears on
 - [Research on school finance reforms finds increased spending improves educational and life outcomes, with larger effects for students from low-income backgrounds, including causal evidence from California's Local Control Funding Formula](increased-funding-improves-outcomes-low-income.md) — a broader claim this one bears on
 - [LCFF-induced spending increases reduced suspensions and expulsions, with larger effects for boys and the most pronounced effects for Black students](lcff-spending-reduces-suspension-expulsion-disparities.md) — related
-- Increases in per-pupil spending improve educational attainment, wages, and adult poverty outcomes, with stronger effects for low-income children — related
-- Student outcome improvements from LCFF funding were more pronounced for cohorts exposed to funding increases for more of their school-age years — related
-- LCFF-induced spending increases reduced the probability of grade repetition, particularly in elementary school — related
 - [Increased per-pupil spending across all 12 years of public school is associated with more completed education, higher wages, and reduced adult poverty, with larger effects for low-income children](per-pupil-spending-long-term-outcomes.md) — a broader claim this one bears on
 - [Exploratory analysis found lower-funded schools (below $14,000 per pupil) grew graduation rates faster (1.4%) than higher-funded schools (0.75%), suggesting compensatory funding does not explain the negative spending trend](exploratory-growth-rate-by-funding-level.md) — reports the opposite
 - [Per-pupil spending shows no statistically significant relationship with 4-year graduation rate in the DMV sample](per-pupil-spending-not-significant-graduation-dmv.md) — reports the opposite

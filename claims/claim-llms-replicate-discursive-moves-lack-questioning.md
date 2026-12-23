@@ -66,8 +66,6 @@ Qualitative comparison of AI-agent and human discursive moves. The authors find 
 
 ## Related Claims
 
-- Human-LLM sentiment divergences were patterned: the LLM tended to assign affective labels to statements a human coder read as neutral — related
-- LLM-based transcript classifications agreed highly with human judgment for explicit questions (κ = .778) and math talk (κ = .722), but only moderately for need for help (κ = .562) and confusion (κ = .531) — related
 - [Standalone LLM tutors replicate Phase II's profile: strong single-interaction intelligence without systematic control over the learning trajectory](standalone-llm-tutors-lack-trajectory-control.md)
 - [The adaptive virtual patient produces a steadily climbing disclosure trajectory across a session while a prompt-only baseline with the same LLM and persona stays flat](avp-climbing-disclosure-vs-static-flat.md)
 - [Ignoring the emotion strategy neither recognizes nor explores the displayed emotion, closing the discursive space](ignoring-emotion-closes-discursive-space.md)
@@ -82,4 +80,3 @@ Qualitative comparison of AI-agent and human discursive moves. The authors find 
 - [Ontic and discursive relations progressively weaken from first year to Honours and postgraduate assessment](progressive-weakening-ontic-discursive-relations.md) — related
 - [AI responses reflect how physics is talked about while student responses reflect how physics is practiced](ai-talked-about-versus-students-practiced.md) — related
 - [Some pilot participants reported frustration with ChatGPT dialogues, sometimes becoming overly exhausting](chatgpt-dialogue-frustration-pilot.md) — related
-- Active-condition participants rated the virtual peer questions positively as attentional and metacognitive cues, but did not strongly view them as questions they would have asked — related

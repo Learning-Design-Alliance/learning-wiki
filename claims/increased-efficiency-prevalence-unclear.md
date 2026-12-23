@@ -46,6 +46,5 @@ The author's explicit statement of an open question in the commentary: "How comm
 
 
 ## Related Claims
-- The increased efficiency effect confounds attempts to exploit the speed-ability trade-off central to many response-time models — related
 - [Test takers tend to increase their time efficiency during MAP test events, an effect the author observed in data from 2 very different testing programs](increased-efficiency-effect-observed-two-testing-programs.md) — related
 - [The increased efficiency effect threatens the validity of response-time models that presume item response time is influenced only by item time intensity, ability, and working speed](increased-efficiency-threatens-response-time-model-validity.md) — related

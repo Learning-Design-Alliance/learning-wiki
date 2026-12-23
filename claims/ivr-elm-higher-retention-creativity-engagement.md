@@ -1,7 +1,7 @@
 ---
 type: claim
-title: IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons
-description: IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons
+title: "Middle-school Arts students taught with IVR-supported experiential learning had higher knowledge retention, creative design abilities, engagement, interest and perceived competency than students in a traditional classroom"
+description: "Middle-school Arts students taught with IVR-supported experiential learning had higher knowledge retention, creative design abilities, engagement, interest and perceived competency than students in a traditional classroom"
 id: ivr-elm-higher-retention-creativity-engagement
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons
+# Middle-school Arts students taught with IVR-supported experiential learning had higher knowledge retention, creative design abilities, engagement, interest and perceived competency than students in a traditional classroom
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
@@ -42,7 +42,7 @@ Quasi-experimental study comparing an IVR-supported experiential learning group 
 > "Quantitative results revealed significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency in the IVR group compared to a traditional classroom."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [The review finds flipped learning, PBL, gamification, and collaborative learning adapted to digital environments produced positive effects on motivation, participation, and transversal competences](flipped-pbl-gamification-collaborative-digital-effects.md) — a broader claim this one bears on

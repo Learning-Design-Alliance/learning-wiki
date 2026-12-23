@@ -46,7 +46,7 @@ Between-group comparison of exam components in the non-randomized cohort study. 
 
 ## Related Claims
 - [The written-exam advantage of the BOPPPS-based workshop lay in application-type questions, not single-answer basic-concept items](boppps-workshop-application-question-advantage.md) — related
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — reports the opposite
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](boppps-advantage-single-choice-only.md) — reports the opposite
 - [No significant difference in basic theoretical knowledge scores between BOPPPS-CBL and LBL groups after training](no-theoretical-knowledge-difference-post-training.md) — related
 - [Hybrid BOPPPS group achieved modestly higher formative, final exam and comprehensive scores than the LBL group](boppps-higher-comprehensive-grades-radiology.md) — a broader claim this one bears on
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — a broader claim this one bears on

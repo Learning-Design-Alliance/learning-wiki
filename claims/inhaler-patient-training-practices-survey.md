@@ -47,4 +47,3 @@ Survey results on training practices (Table 4): "Near 71% of respondents always 
 ## Related Claims
 - [Most professionals prefer reviewing inhalation technique over changing the device when patients report difficulties](review-technique-before-changing-device-preference.md) — related
 - [Compared with a decade earlier, pMDI knowledge declined slightly while DPI knowledge improved and routine technique assessment increased](inhaler-knowledge-change-over-decade-spain.md) — related
-- Professionals rank previous experience, severity and patient preference as the main criteria for choosing a COPD inhaler — related

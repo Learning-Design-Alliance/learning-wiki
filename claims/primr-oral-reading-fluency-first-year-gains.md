@@ -69,7 +69,5 @@ Authors' interpretation of the pattern of DID fluency estimates across grade, sc
 
 ## Related Claims
 - [PRIMR's first-year effects on reading comprehension were positive but inconsistent across language, grade, and school type](primr-comprehension-effects-mixed.md) — related
-- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — a broader claim this one bears on
-- Previous non-longitudinal analyses of the PRIMR dataset reported statistically significant impacts on English and Kiswahili outcomes, with impacts ranging from .3 to .5 standard deviations. — related
 - [The authors caution that PRIMR's first-year effects may not generalize beyond the study's disproportionately peri-urban setting](primr-peri-urban-scope-limit.md) — related
 - [Uganda's SHRP produced oral reading fluency effect sizes ranging from 0.17 to 1.12 SD across eight local languages](uganda-shrp-fluency-effect-sizes-by-language.md) — related

@@ -42,10 +42,10 @@ Two-way ANOVA on HPQ in the lab experiment; "dyads (M = 4.82, SD = 0.6) slightly
 > "a marginal significant effect for Setting was found, F(1,88) = 3.605, p = 0.061, partial η 2 = 0.039, d = 0.36, indicating that dyads (M = 4.82, SD = 0.6) slightly outperformed individuals (M = 4.63, SD = 0.5), as expected in H2c."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The partial η2 = 0.60 printed for self-assessed knowledge gain cannot be right: F(1,93) = 5.907 gives about 0.06.
 
 ## Related Claims
 - [Situational knowledge is fostered by collaboration, tool format, and tool-use, with arithmetical format outperforming textual](situational-knowledge-setting-format-tooluse.md) — related
-- [Collaborative inquiry learners obtain significantly higher post-test overall scores than individual learners](collaborative-inquiry-outperforms-individual-overall.md) — related
+- [Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment](collaborative-inquiry-outperforms-individual-overall.md) — related
 - [Snapshots of critical steps were marginally beneficial for individual learners but significantly detrimental for dyads](snapshots-detrimental-in-dyads-beneficial-individually.md) — related
 - [Learners using hyperlinks produce hypervideo products of higher quality than learners using annotations](hyperlinks-higher-hypervideo-product-quality.md) — related

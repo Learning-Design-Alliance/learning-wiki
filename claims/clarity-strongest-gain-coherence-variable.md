@@ -47,4 +47,4 @@ Dimension-specific analysis of the 30-student pilot found "Clarity improvements 
 ## Related Claims
 - [Temperature-construct interactions: constructs with moderate theoretical coherence benefited from higher temperatures, while well-defined constructs required deterministic settings](temperature-construct-type-interaction-coding.md) — related
 - [Most empathy training studies lack coherence between trained and evaluated empathy dimensions](incoherence-trained-evaluated-empathy-dimensions.md) — related
-- [Differential improvements favoured the experimental group across all four communicative dimensions, most pronounced for communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related
+- [Pre-service language teachers taught with an AI-integrated LMS model gained more than a conventional-LMS group on all four communicative dimensions, most in communicative effectiveness and fluency](ai-lms-model-all-four-dimensions-improved.md) — related

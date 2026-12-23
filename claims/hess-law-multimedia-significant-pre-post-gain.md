@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores"
-description: "Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores"
+title: "In one group with no comparison group, pre-service science teachers' Hess' Law test scores were significantly higher after using multiple-representation multimedia than before"
+description: "In one group with no comparison group, pre-service science teachers' Hess' Law test scores were significantly higher after using multiple-representation multimedia than before"
 id: hess-law-multimedia-significant-pre-post-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Multimedia based on multiple representations of Hess' Law produced a statistically significant increase from pre-test to post-test scores
+# In one group with no comparison group, pre-service science teachers' Hess' Law test scores were significantly higher after using multiple-representation multimedia than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
@@ -45,8 +45,5 @@ Paired-samples t-test of field-trial pre- and post-test scores, run in SPSS afte
 
 
 ## Related Claims
-- [Quality ratings placed the Hess' Law multiple-representation multimedia in the good criterion in both small-group and field trials](hess-law-multimedia-quality-good-ratings.md) — related
-- Pre-service science teachers reported feeling challenged and actively involved when learning Hess' Law through the multiple-representation multimedia — related
-- Most field-trial respondents reported being able to study Hess' Law independently without lecturer accompaniment — related
-- [All ten multimedia treatment conditions produced significant pre-to-post achievement gains with medium or high effect sizes](all-treatments-produced-significant-gains.md) — a broader claim this one bears on
+- [In all ten multimedia conditions, post-test electricity scores were higher than pre-test scores (d = .34 to .86); no untaught comparison group was included](all-treatments-produced-significant-gains.md) — a broader claim this one bears on
 - [Android-based learning media with local cultural content produced a statistically significant difference in the increase of learners' diagrammatic and argumentative representation competence between experimental and control classes](android-local-culture-media-improves-representation-competence.md) — related

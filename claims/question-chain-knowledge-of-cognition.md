@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms
-description: Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms
+title: "Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms"
+description: "Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms"
 id: question-chain-knowledge-of-cognition
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Question-chain groups scored significantly higher than the control group on knowledge of cognition, with no difference between the two chain forms
+# Question-chain groups rated their own knowledge of cognition significantly higher than the control group did, with no significant difference between the two chain forms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The control group scored lower on knowledge of cognition than both chain groups (F = 3.406, p = .038; post hoc p = .025 and .029). [→ Xiuyu Lin 2026](#xiuyu-lin-2026)
+`q2 i?` The control group rated its own knowledge of cognition lower than both chain groups did (F = 3.406, p = .038; post hoc p = .025 and .029). [→ Xiuyu Lin 2026](#xiuyu-lin-2026)
 
 ## Evidence
 
@@ -42,9 +42,9 @@ One-way ANOVA on a 10-item adapted Metacognitive Awareness Inventory (Cronbach's
 > "For knowledge of cognition, the control group (M = 3.96, SD = 0.47) scored lower than Experimental Group 1 (M = 4.23, SD = 0.40) and Experimental Group 2 (M = 4.24, SD = 0.52). The overall group difference was significant, F = 3.406, p = .038."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed achievement ANOVA (F = 3.807, p = .035) does not fit 83 students (df 2, 80 gives p = .026); it fits about 30 graded units (df 2, 27), so grades were probably analysed per film group. The SDs printed for regulation of cognition (0.07-0.10) cannot be SDs given F = 3.323 and are probably standard errors.
 
 ## Related Claims
 - [Students in both question-chain groups earned significantly higher course grades than the free-form control group](question-chain-higher-achievement-genai-course.md) — related
-- [Both progressive and divergent question-chain groups showed significantly more learning-strategy and learning-monitoring behaviors in GenAI logs than a free-form questioning control group](question-chain-increases-srl-behaviors-genai-logs.md) — related
-- [Question-chain groups scored significantly higher than the control group on regulation of cognition, with no difference between the two chain forms](question-chain-regulation-of-cognition.md) — related
+- [GenAI logs of both question-chain groups contained more learning-strategy and learning-monitoring behaviors than a free-form questioning group's, and the mix of the two differed significantly across groups](question-chain-increases-srl-behaviors-genai-logs.md) — related
+- [Question-chain groups rated their own regulation of cognition significantly higher than the control group did, with no significant difference between the two chain forms](question-chain-regulation-of-cognition.md) — related

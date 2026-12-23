@@ -54,7 +54,7 @@ Structured discussion is the element in which talk is guided by prompts, roles, 
 - [Students tended to ignore adaptive prompts while collaborating, motivating socially sensitive or implicit support](../claims/students-ignore-adaptive-prompts-collaborating.md) [~W]
 - [Prompt requirements for each scenario-protocol change differently over the series of problems](../claims/scenario-by-series-interaction-prompts.md) [~W]
 - [About half of participating students revised their CAT paper after structured asynchronous peer discussion in a CSCL environment](../claims/half-of-students-revised-cat-papers-after-cscl-discussion.md) [+W] — attached 2026-11-10 from Koops Willem JM et al. (2012), which proposed "DOKEOS-based structured asynchronous discussion environment for peer review of CAT papers in clerkships".
-- [All four programs improved argumentative synthesis integration equally over time, but the DD + EI program reached a higher final integration level than the other conditions](../claims/integration-learning-gains-dd-ei-highest.md) [~W] — attached 2026-12-10 from Casado-Ledesma et al. (2023), which proposed "Four intervention programs combining deliberative dialogues with explicit instruction and/or a written guide".
+- [Students in all four programs wrote more integrated argumentative syntheses after than before, with no difference in improvement, though the DD + EI group ended at a higher integration level than the others](../claims/integration-learning-gains-dd-ei-highest.md) [~W] — attached 2026-12-10 from Casado-Ledesma et al. (2023), which proposed "Four intervention programs combining deliberative dialogues with explicit instruction and/or a written guide".
 
 ## Related Elements
 - [Discussion Prompt](discussion-prompt.md)

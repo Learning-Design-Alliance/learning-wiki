@@ -69,7 +69,7 @@ A Digital Promise framework of system-wide K–12 computational-thinking learnin
 - Finding kinship in a far away land: The relevance of Japanese cultural perspectives to education research in Eastern Kentucky. (2022). https://bit.ly/TANrefs
 - Quinn Burke, Jeremy Roschelle, Pati Ruiz, & Josh Weisgrau. (2021). Understanding and Supporting District Systems Change Around Computer Science Education. AERA Annual Conference, Division L Structured Poster Session. https://bit.ly/36szXLy
 - Pati Ruiz, Kelly Mills, Quinn Burke, and Merijke Coenraad. (2021). Student Empathy Interviews: An Instrument For Considering More Inclusive K-12 Computing Pathways. Digital Promise White Paper. https://bit.ly/36szXLy
-- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction. https://creativecommons.org/licenses/by/4.0/
+- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction.
 - Digital Promise. (2021). The “Science” of Computing: Inclusive Computing Pathways in Iowa City Community School District. Digital Promise. https://doi.org/10.51388/20.500.12265/133
 - Digital Promise. (2021). Defining computational thinking for a district: Inclusive computing pathways in Indian Prairie School District. Digital Promise. https://doi.org/10.51388/20.500.12265/131
 - Emi Iwatani. (2023). Tough as Nails & Drawing on Kinship: Rigorous and inclusive educational research in Kentucky Appalachia [Invited speaker session]. American Educational Research Association Annual Meeting, Chicago, IL. https://bit.ly/TANrefs
@@ -77,7 +77,7 @@ A Digital Promise framework of system-wide K–12 computational-thinking learnin
 
 <!-- merged 2026-10-10 from elements/computing-pathways-rpp-districts ("Computing Pathways Research Practice Partnership of districts designing K-12 CS/CT pathways"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 - Pati Ruiz, Kelly Mills, Quinn Burke, and Merijke Coenraad. (2021). Student Empathy Interviews: An Instrument For Considering More Inclusive K-12 Computing Pathways. Digital Promise White Paper. https://bit.ly/36szXLy
-- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction. https://creativecommons.org/licenses/by/4.0/
+- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction.
 - Digital Promise. (2021). The “Science” of Computing: Inclusive Computing Pathways in Iowa City Community School District. Digital Promise. https://doi.org/10.51388/20.500.12265/133
 - Digital Promise. (2021). Defining computational thinking for a district: Inclusive computing pathways in Indian Prairie School District. Digital Promise. https://doi.org/10.51388/20.500.12265/131
 - Emi Iwatani. (2023). Tough as Nails & Drawing on Kinship: Rigorous and inclusive educational research in Kentucky Appalachia [Invited speaker session]. American Educational Research Association Annual Meeting, Chicago, IL. https://bit.ly/TANrefs
@@ -251,7 +251,7 @@ The project is described as "an ever-expanding partnership" organized by Floyd C
 -
 
 ## Key Sources
-- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction. https://creativecommons.org/licenses/by/4.0/
+- Drawing on Kinship: Rurally Sustaining Computational Thinking Pathways. (2022). Presentation, Learning Design Wiki extraction.
 -->
 
 <!-- merged 2026-10-10 from elements/iccsd-inclusive-ct-pathways-competency-map ("ICCSD Inclusive CT Pathways competency map with five key competencies"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.

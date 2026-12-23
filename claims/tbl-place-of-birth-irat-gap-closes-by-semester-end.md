@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students born outside the UK achieved lower iRAT scores than home students, yet this difference did not persist in the final semester test, suggesting that TBL's collaborative structure may help consolidate understanding and close early gaps in knowledge. [→ Sheader Elizabeth 2026](#sheader-elizabeth-2026)
+`q3 i?` Students born outside the UK achieved lower iRAT scores than home students, yet this difference did not persist in the final semester test, which the authors say warrants further investigation; the iRAT difference itself did not narrow over time. [→ Sheader Elizabeth 2026](#sheader-elizabeth-2026)
 
 ## Evidence
 

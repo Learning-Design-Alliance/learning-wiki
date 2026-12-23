@@ -43,7 +43,7 @@ Pearson correlation analysis of the questionnaire data (Table 2) from the study'
 > "All the correlations between the factors were substantial, with the relationship between perceived interaction control and VR visual reality proving the most significant (r = 0.82)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: motivation is 4.10 vs 3.20 in the text but 3.79 vs 2.78 in Table 1; the printed change-in-R2 values do not give the printed F values (0.09 with total R2 0.60 on 1,90 df gives about 20, not 7.12); Table 3 and Table 2 disagree with the text on the predictors and correlations; and perceived interaction control has no score for the control group although the regression uses all 93 students.
 
 ## Related Claims
 - [Emergency physicians' experience of presence in immersive VR correlates strongly with their perceived training effectiveness (r=.53)](presence-correlates-perceived-training-effectiveness-vr.md) — related

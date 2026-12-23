@@ -67,6 +67,4 @@ Cohort ANOVA result in Results §3.4: student scores declined from 4.50 (Class o
 - [Post-COVID clinical skills scores declined significantly among dental students on community rotations](covid-decline-clinical-skills-dental-rotations.md) — related
 - [Post-COVID community rotation scores for diagnosis and treatment planning declined significantly for both students and faculty evaluations](covid-decline-diagnosis-treatment-planning-dental-rotations.md) — related
 - [Post-COVID time management scores declined significantly, with partial recovery for the class of 2022](covid-decline-time-management-dental-rotations.md) — related
-- Professionalism scores increased after COVID-19, but the increase was not statistically significant — related
-- Qualitative interviews revealed benefits gained through interprofessional socialisation among healthcare educators — related
 - [Facilitators to interprofessional socialisation among healthcare educators include educator role, individual personalities, institutional encouragement, pre-existing relationships and interprofessional work settings](facilitators-to-interprofessional-socialisation.md) — related

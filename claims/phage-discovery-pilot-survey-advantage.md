@@ -46,6 +46,5 @@ Pilot of the Phage Discovery lab in two of seven BIOL 101 lab sections (32 stude
 
 ## Related Claims
 - [One-semester Phage Discovery students report similar or lower research-related gains than students who complete both SEA-PHAGES semesters](one-semester-gains-lower-than-two-semester.md) — related
-- Open-ended exit-survey responses show students experienced the one-semester course as an authentic research experience, dominated by thinking and working like a scientist — related
 - [Students in the one-semester Phage Discovery course show significantly higher content-test scores after the course than before](phage-discovery-content-test-gains.md) — related
 - [One-semester Phage Discovery students report learning gains comparable to or higher than national CRE-course and summer-research students, except in primary-literature reading and oral presentation](phage-discovery-cure-gains-comparable.md) — related

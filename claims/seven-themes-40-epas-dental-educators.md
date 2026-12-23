@@ -45,4 +45,3 @@ Thematic synthesis of the five included articles, using NVivo 15 for qualitative
 
 
 ## Related Claims
-- [The identified EPAs for dental educators were mapped to the twelve competency domains of Chuenjitwongsa et al. (2018), chosen as the most comprehensive available competency framework](epas-mapped-to-chuenjitwongsa-twelve-competency-domains.md) — related

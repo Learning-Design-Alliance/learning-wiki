@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles
-description: Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles
+title: "Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme"
+description: "Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme"
 id: baskin-self-efficacy-fragile-students
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles
+# Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q1`
@@ -38,15 +38,15 @@ Gianluca Gravino, Davide Di Palma, Maria Giovanna Tafuri, Giovanna Scala, Giovan
 
 `q1 · i?` · `causal · r1`
 
-Qualitative analysis of weekly sports diaries from the experimental group, within the self-efficacy and self-esteem thematic macro-category. Students with disabilities or relationship fragilities reported the experience as highly valuing; one student with anxiety disorder described feeling useful in a group without feeling judged for the first time.
+Qualitative analysis of weekly sports diaries from the experimental group, within the self-efficacy and self-esteem thematic macro-category. Several students with disabilities or relationship fragilities reported the experience as highly valuing; one student with anxiety disorder described feeling useful in a group without feeling judged for the first time.
 
 > "The data collected in the diaries show a progressive increase in positive self-referential vocabulary, in particular in the concepts of self-efficacy"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on its qualitative sample: 40 interviews in the design and findings sections, but 20 students plus 10 teachers in the tools section; Table 1's values are missing from the source text, so the means quoted in the claims could not be checked.
 
 ## Related Claims
-- [Baskin's differentiated roles led students to revalue disability and diversity as a resource for the group rather than an obstacle](baskin-revalues-diversity-as-resource.md) — related
-- [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — related
+- [Students in a Baskin programme with differentiated roles described coming to see disability and diversity as a resource for the group rather than an obstacle](baskin-revalues-diversity-as-resource.md) — related
+- [Students and teachers described new relationships across the class and fewer static subgroups during a Baskin programme built on role rotation and cooperative play](baskin-reduces-static-subgroups.md) — related
 - [Sharing roles shows the strongest positive effect on attitudinal outcomes, statistically significant only for self-efficacy](sharing-roles-positive-self-efficacy.md) — related
-- [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](baskin-climate-transfer-other-subjects.md) — related
+- [Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects](baskin-climate-transfer-other-subjects.md) — related

@@ -49,5 +49,4 @@ Post-course intergroup comparison in the randomized controlled trial: practical 
 - [Debriefing-based scenario simulation produces higher OSCE scores than traditional teaching in bone marrow aspiration training](debriefing-simulation-higher-osce.md) — related
 - [Debriefing-based scenario simulation produces higher posttest theoretical knowledge scores in bone marrow aspiration training than traditional teaching](debriefing-simulation-higher-theoretical-posttest.md) — related
 - [Theoretical knowledge and practical skills scores rose from pretest to posttest under both traditional teaching and debriefing-based simulation in bone marrow aspiration training](both-methods-improve-pre-post-bone-marrow.md) — related
-- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related
 - [Flipped classroom students scored higher than traditional classroom students on average OSCE puncture skill scores](fc-group-higher-average-puncture-osce-score.md) — related

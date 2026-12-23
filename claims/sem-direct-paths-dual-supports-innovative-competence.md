@@ -51,6 +51,4 @@ Structural equation model (maximum likelihood estimation) on the 3003-teacher su
 - [Pre-service teachers' innovative competence is at a medium-to-high level, with innovation practice the lowest subdimension](preservice-innovative-competence-medium-high-practice-lowest.md) — related
 - [Perceived AIGC affordance enhances AIGC self-efficacy and directly predicts self-regulated learning in IEI undergraduates](aigc-affordance-boosts-self-efficacy-and-srl.md) — related
 - [AI technological support is positively associated with innovative competence at all quantiles, with stronger associations at medium-to-high competence levels](ai-technological-support-rising-quantile-pattern.md) — related
-- SEM shows software interface and content design positively and directly influence learning attitude and self-awareness learning results, and learning attitude influences results — related
-- The ethical foundation directly influences effective communication, personal mastery, and authentic collaboration in the holistic leadership model. — related
 - [Supportive coaching had no direct impact on technology integration strategies due to standardized testing](coaching-no-direct-impact-tech-integration.md) — related

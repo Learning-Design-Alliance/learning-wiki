@@ -50,7 +50,6 @@ Counterfactual analysis by SES group (parental education combined with household
 - [Socioeconomic Status](../learner-variables/socioeconomic-status.md) — moderator: an instructional effect differs by group
 
 ## Related Claims
-- Limited socioeconomic heterogeneity in the embeddedness–pandemic-effect association: multigroup model fits better but point estimates are largely consistent across SES groups — related
 - [The pandemic had a slight positive average effect (+0.011 levels) on ninth-grade track level, unlike the negative effects on earlier outcomes](pandemic-positive-ninth-grade-track-effect.md) — related
 - [The COVID-19 pandemic had small but statistically significant negative average effects on Dutch students' track recommendation (-0.068 levels) and seventh-grade track enrollment (-0.039 levels)](pandemic-small-negative-effects-track-recommendation-enrollment.md) — a broader claim this one bears on
 - [Children from low-SES families were more negatively affected by COVID-19 school closures than children from high-SES families](covid-closures-low-ses-students-more-affected.md) — related
@@ -59,7 +58,6 @@ Counterfactual analysis by SES group (parental education combined with household
 - [Parental education is not related to whether children are tracked immediately or delayed](parental-education-not-related-delayed-tracking.md) — related
 - [Markers of vulnerability (rural residence, disadvantaged caste, poverty) amplified pandemic learning loss for girls but not boys](vulnerability-markers-amplify-girls-learning-loss.md) — a narrower finding that bears on this claim
 - [The pandemic negatively affected most children's lifestyle domains regardless of vulnerability status](pandemic-negative-lifestyle-effects-across-groups.md) — related
-- Income-related differences in COVID-19 learning losses were estimated net of parental education via additional interaction controls — related
 - [Learning losses varied by parental education and parental income, on top of already existing inequalities](covid-learning-loss-inequality-parental-education-income.md) — possibly the same claim (merge candidate)
 - [Four of eight studies observed increased inequality, with disadvantaged demographics experiencing larger Covid-19 learning losses](covid-learning-loss-inequality-increase.md) — a broader claim this one bears on
 - [Effects of family income on achievement are greater for more disadvantaged children, but the subgroup difference is statistically significant only by maternal education](income-effects-larger-for-disadvantaged-children.md) — related

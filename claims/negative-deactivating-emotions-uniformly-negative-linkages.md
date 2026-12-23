@@ -51,5 +51,4 @@ External-validity correlational analysis in the same 389-student sample. The art
 - [Within persons, grades negatively predict subsequent anger and hopelessness, and anger, anxiety, boredom, and hopelessness negatively predict subsequent grades](grades-negative-emotions-within-person-effects.md) — related
 - [Positive emotions and motivation are positively associated with medical students' academic achievement, while negative emotions show small negative correlations](positive-emotions-motivation-academic-achievement-medical-students.md) — related
 - [Achievement boredom relates positively to attention problems and negatively to intrinsic motivation, effort, and self-regulation of learning](boredom-attention-motivation-effort-selfregulation.md) — a narrower finding that bears on this claim
-- Achievement boredom is an unpleasant, physiologically deactivating emotion — related
 - [Boredom relates negatively to students' academic performance, including perceived current progress and subsequent course grades](boredom-negatively-related-academic-performance.md) — a narrower finding that bears on this claim

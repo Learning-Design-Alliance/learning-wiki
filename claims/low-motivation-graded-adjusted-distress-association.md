@@ -48,5 +48,4 @@ Multivariable ordinal logistic regression for distress category in 391 students 
 ## Related Claims
 - [Political anxiety retains a graded adjusted association with psychological distress severity among Palestinian medical students](political-anxiety-graded-adjusted-distress.md) — related
 - [Lack of moral support and living alone are associated with higher adjusted odds of psychological distress severity among Palestinian medical students](moral-support-living-arrangement-adjusted-distress.md) — related
-- The gender association with distress reverses direction after adjustment: females show higher unadjusted severe distress but lower adjusted odds — related
 - [Psychological distress is common among Palestinian undergraduate medical students, with a mean GHQ-12 score of 15.63 and 66.0% above the study-defined normal/minimal band](palestinian-medical-students-high-distress-burden.md) — related

@@ -46,8 +46,7 @@ Qualitative artifact analysis in Section 4.2: three student projects (roller-bla
 
 ## Related Claims
 - [In a Singapore Grade 9 physics cohort, only the high-performing mathematically-inclined class showed increased enjoyment of physics after the Tracker performance task, while the whole cohort showed practically no change](tracker-task-enjoyment-gains-only-high-performing-class.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis](tracker-video-modeling-iterative-self-invented-models.md) — related
 - [Among 273 Secondary Three students doing the Tracker performance task, only the best class registered a significant positive pre-post change in affective perceptions of physics](tracker-pt-survey-only-best-class-significant-affective-change.md) — related
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — related
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — related
 - [Elementary school students can perform video analysis of Brownian motion with little stress when a pre-compiled analysis file is prepared for them](elementary-students-video-analysis-brownian-motion-feasible.md) — related

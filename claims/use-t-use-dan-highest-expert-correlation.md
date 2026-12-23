@@ -66,7 +66,6 @@ Regression analysis (JMP software) of agreed expert scores against each model's 
 
 ## Related Claims
 - [The eight sentence embedding models produce discrepant similarity scores for the same pairs of cocreative ideas, motivating validation against expert novelty scores](embedding-models-discrepant-similarity-scores.md) — related
-- The three human experts showed significantly high Pearson and Spearman correlations in their individual novelty scores before consensus scoring — related
 - [Probability distribution analysis across low, medium, and high novelty categories confirms that USE-T, USE-DAN, all-MiniLM-L6, and all-mpnet-base align closest with experts' category distributions](probability-distribution-confirms-four-models.md) — related
 - [Pre-trained sentence embedding models can evaluate the novelty of open-ended, generic, small datasets of ideas co-generated during classroom PBL cocreation without fine-tuning](sentence-embedding-novelty-evaluation-pbl-cocreation.md) — a broader claim this one bears on
 - [Four of eight sentence embedding models (USE-T, USE-DAN, all-MiniLM-L6, all-mpnet-base) correlate significantly highly with experts' evaluations while the remaining four correlate weakly](four-embedding-models-high-expert-correlation.md) — a broader claim this one bears on

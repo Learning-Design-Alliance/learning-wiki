@@ -17,7 +17,7 @@ sources:
 # Implement LOA in reading and speaking classes through self-assessment, feedback cycles, and student-selected criteria
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that teachers "incorporate LOA in the classroom by using activities such as structured peer-assessment tasks, self-reflection checklists, ongoing formative feedback cycles, learning journals, and student-selected assessment criteria". In the study itself, LOA was operationalized through learner self-assessment, teacher and peer feedback, active learner involvement in assessment, and supportive teacher-learner relationships, combined with context, cognitive, metacognitive, procedural, and motivational scaffolding and problem-based assessment. Learners also chose the type and form of assessment and applied self-regulatory strategies.
@@ -45,9 +45,8 @@ The article recommends that teachers "incorporate LOA in the classroom by using 
 
 ## Claims
 
-- [Learning-oriented assessment significantly improves Iranian EFL learners' reading comprehension compared with traditional assessment (d = 1.26)](../claims/loa-improves-efl-reading-comprehension-iran.md) [+W]
-- [Learning-oriented assessment significantly improves Iranian EFL learners' speaking performance compared with traditional assessment (d = 1.49)](../claims/loa-improves-efl-speaking-performance-iran.md) [+W]
-- [LOA and control groups were equivalent in reading comprehension and speaking before the intervention](../claims/loa-groups-equivalent-at-pretest.md) [~W]
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on reading comprehension than a class given traditional assessment (d = 1.26)](../claims/loa-improves-efl-reading-comprehension-iran.md) [+W]
+- [An intact class of Iranian EFL learners taught with learning-oriented assessment scored higher on a speaking test than a class given traditional assessment (d = 1.49)](../claims/loa-improves-efl-speaking-performance-iran.md) [+W]
 
 ## Related Strategies
 

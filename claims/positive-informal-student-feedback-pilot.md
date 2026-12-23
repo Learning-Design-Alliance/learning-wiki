@@ -47,10 +47,8 @@ Informal student feedback collected during the closing session of the pilot, rep
 ## Related Claims
 - [Key Stage 3 pupils in the London Discovery pilot discovered nine previously unknown variable stars, four accepted into the VSX database](nine-variable-stars-discovered-ks3-pilot.md) — related
 - [Only 21% of surveyed students felt the essays increased their interest in astronomy, while 49% felt the essays were not educationally beneficial and should not be offered again](essay-survey-interest-and-benefit-minority.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Reported increase in interest in astronomy was uniform across essay grade levels, with higher-scoring students not feeling more interested than lower-scoring ones](interest-increase-independent-of-essay-grade.md) — related
 - [Embedding gravitational-wave science across a year-long astronomy curriculum gave coherence to previously disconnected units and motivated students](grav-wave-theme-coheres-curriculum.md) — related
-- Pupil discoveries spanned multiple variable star types, including a delta Scuti star with the shortest period of the project at 1.82 hours — related
 - [Pilot workshop feedback indicates increased interest in physics among KS4 students after an art-based particle physics workshop](art-workshop-increased-physics-interest-ks4.md) — related
 - [Visitors surveyed at the Royal Society Summer Science Exhibition stand featuring an interactive gravitational-wave detector model reported increased interest in physics and awareness of gravitational waves](interactive-gw-detector-model-increased-visitor-interest.md) — related
 - [High-school students reported the planetarium helped them understand astronomical concepts, while younger students experienced it as somewhere between a TV show and magic](planetarium-age-group-differences-in-experience.md) — related

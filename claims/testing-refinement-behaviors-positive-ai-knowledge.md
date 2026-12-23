@@ -67,5 +67,4 @@ In the same correlation analysis, the strongest negative associations involved a
 - [Higher-quality chatbot groups showed stronger testing self-loops and more frequent transitions among development and testing activities](development-behaviors-differ-chatbot-quality-groups.md) — related
 - [AI knowledge outcomes were negatively associated with dialogue sequences dominated by directive and suggestion acts](directive-suggestion-sequences-negative-ai-knowledge.md) — related
 - [AI knowledge outcomes were positively associated with dialogue sequences centered on explanation, repeat, and chatbot response](explanation-repeat-sequences-positive-ai-knowledge.md) — related
-- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — related
 - [Platform logs show behavioral shifts toward goal-oriented optimization between workshop Days 4 and 5](behavioral-shift-goal-oriented-optimization.md) — related

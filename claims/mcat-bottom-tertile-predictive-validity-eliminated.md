@@ -49,7 +49,6 @@ Tertile stratification of 349 admitted students based on admission composite sco
 - [Including MCAT scores in admissions composites does not improve prediction of overall academic performance compared with composites excluding MCAT](mcat-no-incremental-validity-academic-performance.md) — related
 - [Including MCAT scores in admissions composites weakens prediction of clinical skills performance measured by OSCE scores](mcat-inclusion-reduces-osce-prediction.md) — related
 - [Incorporating ML-predicted MCAT scores into admissions composites reduces correlations with subsequent medical school performance](predicted-mcat-reduces-performance-correlations.md) — related
-- Baseline academic comparability of the two MD cohorts was established on MCAT scores, uGPA, and sGPA — related
 - [Compared with published evidence on other admissions tests, BMAT seems less useful than comparable tools such as UCAT, UMAT, MCAT and GAMSAT](bmat-less-useful-than-comparable-admissions-tests.md) — related
 - [Compensatory selection eliminates or tempers the positive correlation between valid standardized test scores and degree completion among accepted students](compensatory-selection-eliminates-valid-test-correlation.md) — related
 - [US medical school admission is highly competitive, with 53,029 applicants and 21,025 matriculants in 2016 (39.6% acceptance rate), and MCAT scores show limited predictive validity](us-admission-acceptance-rate-mcat-validity.md) — related

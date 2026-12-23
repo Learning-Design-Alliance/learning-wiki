@@ -45,4 +45,3 @@ Chi-square analysis (section 8.1.1) on the contingency table cross-tabulating ra
 
 
 ## Related Claims
-- 98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good — possibly the same claim (merge candidate)

@@ -45,7 +45,6 @@ Quasi-experimental pre-/post-test study of two groups (n = 70) of A1-level stude
 
 
 ## Related Claims
-- Integrating a conversational chatbot into project-based learning enhances oral fluency and communicative self-efficacy in A1 students — related
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [PBL improves EFL writing proficiency across nine reviewed studies, including essay, paragraph, and descriptive writing](pbl-improves-efl-writing-proficiency.md) — related
 - [In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores showed no significant pre-post difference](clil-gains-vocabulary-pronunciation-only.md) — related

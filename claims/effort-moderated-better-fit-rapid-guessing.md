@@ -70,4 +70,3 @@ Same likelihood-ratio analysis for examinees who rapid-guessed at least once: "t
 - [In simulated data with rapid guessing, standard 3PL item parameters were positively biased while effort-moderated estimates showed smaller bias and RMSE](simulation-effort-moderated-parameter-recovery.md) — related
 - [With rapid guessing present, the standard 3PL yielded higher discrimination and difficulty estimates than the effort-moderated model, with information appearing much greater for the standard model](3pl-inflated-parameter-estimates-rapid-guessing.md) — related
 - [Correlations between proficiency estimates and external variables were consistently higher for the effort-moderated model than the standard 3PL model](effort-moderated-higher-convergent-validity.md) — related
-- [Computational expressions approximate the posterior mean and variance of ability under the three-parameter logistic (3PL) model](posterior-mean-variance-approximations-3pl.md) — related

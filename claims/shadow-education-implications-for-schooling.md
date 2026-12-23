@@ -46,6 +46,5 @@ A statement in the commentary's section on where we learn, identifying shadow ed
 
 
 ## Related Claims
-- Households pay substantial recurring sums for private supplementary language education, with Korea at 29.2 trillion won in 2024 and English the leading subject — a narrower finding that bears on this claim
 - [Regional context moderates GenAI effects: positive in China and Pakistan, negative in Korea and Turkey](genai-effects-vary-by-country.md) — related
 - [Adding a listening component to China's college-entrance English exam widened the rural-urban gap in college access by roughly 30 percent, as the article reports citing Li et al.](china-listening-exam-widened-rural-urban-gap.md) — related

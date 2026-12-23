@@ -45,4 +45,3 @@ The review reports, citing a study of music's effect on pediatric patients' atte
 
 
 ## Related Claims
-- Anxious patients and children show altered fixation patterns on dental stimuli — related

@@ -45,8 +45,5 @@ Separate-sample pre-post comparison of two groups of doctoral supervisors on an 
 
 
 ## Related Claims
-- Supervisors' self-rated feedback perceptions shifted significantly after the workshop, with 5 of 33 questionnaire items reaching the Bonferroni-corrected threshold and more than half of supervisors showing significant overall change — related
 - [The workshop aligned supervisors' and supervisees' perceptions of feedback practices: the supervisor–supervisee perception difference dropped from r = 0.29 before the workshop to r < .001 after](workshop-aligned-supervisor-supervisee-perceptions.md) — related
 - [Supervisees' perceptions of their supervisors' feedback practices changed little: only items 6 and 26 shifted significantly, and supervisees of only one supervisor showed significant overall change](supervisee-perceptions-largely-unchanged.md) — related
-- Participants reported high satisfaction with the micro-feedback workshop, rating all 22 workshop feedback items at 4 or higher on a 5-point scale — related
-- Most invited doctoral supervisors (17 of 24, 71%) were willing to undertake faculty development training despite hectic schedules — related

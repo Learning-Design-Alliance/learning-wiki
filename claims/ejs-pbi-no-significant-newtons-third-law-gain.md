@@ -50,7 +50,6 @@ The same quasi-experimental comparison, on the 4-mark Newton's 3rd Law section: 
 - [The Experimental Group's advantage on Newton's 1st Law persisted on the mid-year common test, while the groups did not differ in the 3rd Law's favor](ejs-pbi-first-law-advantage-persists-mid-year-test.md) — related
 - [Students using the PbI worksheet with a customized EJS simulation significantly outperformed traditional-instruction peers on Newton's 1st Law post-test items at a 95% confidence level](ejs-pbi-significant-newtons-first-law-gain.md) — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
-- Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [Correct responses to Newton's Third Law questions rose while forces were taught, peaked at the end of that instruction and fell back toward chance by the end of the quarter](instruction-positive-effect-peaks-then-diminishes.md) — related
 - [Traditional curriculum students outperformed M&I students on every FCI concept category.](traditional-outperforms-mi-all-fci-concepts.md) — related
 - [The two sections performed roughly the same on the first midterm, which covered topics many students study in high school](no-advantage-first-midterm-kinematics-newtons-laws.md) — related

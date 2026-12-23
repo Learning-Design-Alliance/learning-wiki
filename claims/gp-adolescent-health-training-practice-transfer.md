@@ -45,6 +45,4 @@ Qualitative finding from the six focus group interviews conducted within four we
 
 
 ## Related Claims
-- Private practice clinicians report high willingness to pay for PR training when linked to funding rebates — related
-- Teachers and pupils reported that P4C benefited wider outcomes such as confidence to speak, listening, and self-esteem — related
 - [Most students in the CL class held positive attitudes toward cooperative learning, including perceived listening gains](cl-questionnaire-positive-attitudes.md) — related

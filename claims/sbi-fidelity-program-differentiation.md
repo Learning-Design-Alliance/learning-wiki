@@ -46,13 +46,11 @@ Videotaped-lesson fidelity coding (7-item procedural measure, inter-rater reliab
 
 
 ## Related Claims
-- Students with MD-PS and their teachers reported positive perceptions of the SBI intervention's diagrams and problem-solving procedures — related
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — a broader claim this one bears on
 - [Treatment classrooms used technology far more intensively than control classrooms, whose technology use remained supplemental](rm-cc5-treatment-higher-technology-use.md) — related
 - [Schema-based instruction improves immediate proportional problem-solving performance of seventh graders with mathematics problem-solving difficulties](sbi-improves-pps-posttest-mdps.md) — related
 - [The intervention did not change overall classroom instructional quality as measured by the CQELL Generic Lesson Elements and EL Support subscales](dccs-pd-no-change-cqell-general-quality.md) — related
 - [START-Play and usual early intervention differed significantly in rates of START-Play key component use and quality ratings, differentiating the interventions](start-play-differentiated-from-uei.md) — related
-- Implementation fidelity and instructional quality ratings were not significantly associated with student outcome gains in treatment classrooms, with mixed positive and negative associations — related
 - [Schema-based instruction significantly improves seventh-grade students' proportional problem solving at posttest compared with business-as-usual instruction](sbi-improves-proportional-problem-solving-posttest.md) — related
 - [Treatment teachers implemented proportional problem solving instruction with substantially higher fidelity to SBI practices than control teachers](sbi-fidelity-implementation-differences.md) — possibly the same claim (merge candidate)
 - [Teacher experience with SBI did not significantly affect fidelity of implementation, as both experienced and novice implementers achieved similar fidelity scores](sbi-teacher-experience-no-fidelity-effect.md) — related

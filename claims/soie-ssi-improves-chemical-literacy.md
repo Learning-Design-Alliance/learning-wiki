@@ -48,6 +48,6 @@ Quasi-experiment with pretest-posttest control group design; two classes of firs
 ## Related Claims
 - [The SOIE strategy shows large effects on content and epistemic knowledge aspects of chemical literacy](soie-large-effect-content-epistemic.md) — a narrower finding that bears on this claim
 - [The SOIE strategy has a large effect on procedural knowledge, the largest of the three chemical literacy aspects](soie-large-effect-procedural-knowledge.md) — a narrower finding that bears on this claim
-- [Inquiry learning using SSI context produced a significant simultaneous difference in students' SHOM and chemical literacy versus the scientific-approach control (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
-- [Within the experimental class, chemical literacy improved significantly from pre- to post-test (d = 1.85, effect 0.448, small-moderate)](chemical-literacy-prepost-gain-experimental-class.md) — related
+- [Students taught by inquiry with socio-scientific issues differed significantly from a scientific-approach class on habits of mind and chemical literacy taken together (MANOVA p = 0.000, 32.3% effective contribution)](ssi-inquiry-manova-omnibus-significant.md) — related
+- [In the class taught by inquiry with socio-scientific issues, chemical literacy scores were significantly higher at post-test than at pre-test (printed d = 1.85)](chemical-literacy-prepost-gain-experimental-class.md) — related
 - [The between-group advantage of SSI-inquiry learning held for chemical literacy (p = 0.000, 32.2%) but not for SHOM (p = 0.663; d = 0.025, zero effect size)](ssi-inquiry-between-subjects-literacy-yes-shom-no.md) — related

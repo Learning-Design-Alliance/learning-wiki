@@ -47,4 +47,3 @@ Qualitative thematic content analysis of group-task written responses from the c
 ## Related Claims
 - [ChatGPT and Google groups produced the most additional correct information beyond the sample solution; paper and video groups produced less](chatgpt-google-most-additional-information.md) — a narrower finding that bears on this claim
 - [In a communication-based counseling task, the ChatGPT group achieved the highest conformity with the sample solution, followed by the video, Google, and paper groups](chatgpt-group-highest-conformity-counseling-task.md) — a narrower finding that bears on this claim
-- Students strongly endorsed the importance of understanding and treating childhood obesity but reported little practical counseling experience — related

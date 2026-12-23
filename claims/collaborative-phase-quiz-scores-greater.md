@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Collaborative-phase quiz scores were 70% greater than individual-phase scores in an included medical-student study"
-description: "Collaborative-phase quiz scores were 70% greater than individual-phase scores in an included medical-student study"
+title: "Medical students scored higher on quizzes answered in teams than on quizzes answered individually in one included study"
+description: "Medical students scored higher on quizzes answered in teams than on quizzes answered individually in one included study"
 id: collaborative-phase-quiz-scores-greater
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Collaborative-phase quiz scores were 70% greater than individual-phase scores in an included medical-student study
+# Medical students scored higher on quizzes answered in teams than on quizzes answered individually in one included study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In Vázquez-García et al., average quiz scores in the collaborative phase were 70% greater than in the individual phase (subtopic quizzes 69.8+/-2.7 vs. 47.2+/-2.2, P < 0.001; global assessment 61.0+/-0.6 vs. 44.8+/-0.8, p<0.001). [→ Joshi Tilak 2022](#joshi-tilak-2022)
+`q2 i?` In Vázquez-García et al., average quiz scores were higher in the collaborative phase, when students could team up for answers, than in the individual phase (subtopic quizzes 69.8+/-2.7 vs. 47.2+/-2.2, P < 0.001; global assessment 61.0+/-0.6 vs. 44.8+/-0.8, p<0.001). [→ Joshi Tilak 2022](#joshi-tilak-2022)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Joshi Tilak, Budhathoki Pravash, Adhikari Anurag, Poudel Ayusha, Raut Sumit, Shr
 
 `q2 · i?` · `review · r2`
 
-Included study (Vázquez-García et al., Mexico): 69 second-year medical students took multiple-choice tests after each subtopic in an individual phase and a collaborative phase in which students teamed up for answers, analyzed with t-tests. The collaborative phase scored 70% greater than the individual phase with P < 0.001; no standardized effect size is printed.
+Included study (Vázquez-García et al., Mexico): 69 second-year medical students took multiple-choice tests after each subtopic in an individual phase and a collaborative phase in which students teamed up for answers, analyzed with t-tests. The collaborative phase scored higher (P < 0.001). The review calls this "70% greater", but its printed means (69.8 vs. 47.2; 61.0 vs. 44.8) are about 48% and 36% higher; no standardized effect size is printed.
 
 > "The average score observed using t-test in CP was found to be 70% greater than in IP (average subtopic quizzes score CP vs. IP 69.8+/-2.7 vs. 47.2+/-2.2, P < 0.001"
 

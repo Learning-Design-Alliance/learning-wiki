@@ -48,6 +48,5 @@ Spearman correlation between the perceived administrative workload item and the 
 - [Professional learning on emerging technologies is widely available but misaligned with faculty workload, time, and incentives](professional-learning-misaligned-faculty-workload.md) — related
 - [Clear role assignment, training resources, and advisory support facilitated CA-supported continuous improvement and reduced faculty workload perceptions](clear-roles-and-training-support-ca-implementation.md) — related
 - [Lack of time and heavy workload are organizational barriers to team-based professional development in higher education](time-workload-barriers-team-pd.md) — related
-- Resistance to digital innovation is particularly evident in institutions with rigid administrative structures where innovation is perceived as an added burden — related
 - [Faculty identify administrative workload as a primary barrier to intrinsic motivation and teaching innovation](administrative-workload-barrier-faculty-innovation.md) — related
 - [Preschool educators face implementation challenges including misalignment between home and preschool values, cultural diversity, administrative burdens, and a lack of professional development](ve-implementation-challenges-preschool-educators.md) — related

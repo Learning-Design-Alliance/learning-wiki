@@ -98,7 +98,7 @@ Other common item-writing mistakes cut across formats: unclear wording (leaving 
 - [Chat-GPT generated more valid physiology MCQs than Bard and Bing, but at a lower difficulty level](../claims/chatgpt-more-valid-lower-difficulty-than-bard-bing.md) [~W]
 - [A post-search study found no significant difference in item difficulty between AI- and human-generated MCQs, but higher discriminatory power for human questions](../claims/laupichler-difficulty-equal-discrimination-human-higher.md) [~W]
 - [Practicing French vocabulary by writing or typing leads to higher spelling scores than practicing by multiple choice](../claims/writing-typing-beat-multiple-choice-spelling.md) [-W]
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](../claims/boppps-advantage-single-choice-only.md) [~W]
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](../claims/boppps-advantage-single-choice-only.md) [~W]
 - [GPA and gender effects on performance vary by question format](../claims/gpa-gender-effects-vary-by-format.md) [~W]
 - [Discrimination factor does not differ significantly among EMQ, MCQ, and SAQ formats](../claims/discrimination-factor-no-format-difference.md) [~W]
 - [The facial nerve anatomy knowledge test showed high reliability with KR20 of 0.96 after pilot removal of two questions](../claims/facial-nerve-test-kr20-reliability.md) [~W]

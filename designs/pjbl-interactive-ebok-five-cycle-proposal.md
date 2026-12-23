@@ -17,7 +17,7 @@ sources:
 # Project-based interactive Indonesian-language e-book structured as five weekly project cycles culminating in a mini-research proposal
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 An interactive flipbook e-book on the Heyzine platform developed through the ADDIE model, structured into five chapters representing five weekly project cycles leading to "a mini-research proposal". Each chapter repeats seven components: a driving question, an annotated worked example, a worksheet, source-search guidance, a multimedia element, a peer critique protocol, and a weekly output with a reflection prompt. The complete e-book is publicly accessible as an interactive flipbook.
@@ -41,8 +41,6 @@ An interactive flipbook e-book on the Heyzine platform developed through the ADD
 
 ### Claims
 - [Pjbl Interactive Ebook Posttest Proposal Writing](../claims/pjbl-interactive-ebook-posttest-proposal-writing.md) [+M]
-- [Expert Validation Project Based Ebok High](../claims/expert-validation-project-based-ebok-high.md) [+M]
-- [Practicality Ratings Ebook Lecturer Student Gap](../claims/practicality-ratings-ebook-lecturer-student-gap.md) [+M]
 
 ## Related Designs
 - [Project Based Learning](../patterns/project-based-learning.md)

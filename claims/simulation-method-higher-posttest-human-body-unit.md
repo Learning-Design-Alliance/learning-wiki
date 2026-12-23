@@ -46,18 +46,11 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 
 
 ## Related Claims
-- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
-- Computer-based science and technology instruction produces significantly higher corrected post-test achievement than traditional teaching in the Earth, Sun and Moon unit — related
-- Computer-based science and technology instruction produces significantly higher corrected post-test problem solving skill scores than traditional teaching — related
-- Graphical calculator instruction produces significantly higher post-test performance in linear functions than traditional lecture method among Ghanaian SHS students — related
 - [Smart board-supported teaching of the 7th-grade unit 'electricity in our lives' produced higher post-test achievement than the 2005 Science and Technology curriculum](smart-board-higher-posttest-achievement-electricity-unit.md) — related
-- Tenth-grade students taught electrical charging with real experiments or PhET simulations gave more correct posttest answers on a like-charge interaction question than students taught by traditional direct teaching — related
-- Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization — related
 - [Seventh graders taught technical education with a hypertext didactic text scored higher on a final didactic test than pupils taught by traditional methods](hypertext-didactic-text-higher-didactic-test-scores-grade-7.md) — related
 - [Simulation-based biology teaching produced significantly higher post-test success scores than traditional teaching methods for education students.](simulation-biology-higher-posttest-success.md) — related
 - [Seventh-grade students taught science with an educational modules strategy significantly outperform conventionally taught students on the direct (immediate) achievement test](modules-strategy-superior-direct-achievement-science.md) — related
 - [A gain- and activity-based web-assisted virtual material produced significantly higher 6th-grade achievement on the 'Systems in our body' unit than usual teaching](web-assisted-virtual-material-achievement-gain.md) — related
-- Practical competencies-oriented teaching materials with supplementary local cases produce significantly better learning achievement than traditional lecture in a Human Resource Management unit — related
 - [Inquiry-based learning yields greater achievement gains than traditional teaching in a 7th-grade science and technology course](inquiry-greater-achievement-gains-than-traditional.md) — related
 - [A ChatGPT-supported virtual manipulative learning environment produces higher anatomy academic achievement than simulation-only and traditional teaching](chatgpt-virtual-manipulatives-higher-anatomy-achievement.md) — related
 - [Medical students using a virtual simulation experiment system achieved higher operational skill scores than students taught by traditional laboratory methods](vse-higher-operational-skill-scores.md) — related
@@ -75,8 +68,7 @@ Pretest/post-test control-group quasi-experiment with 35 experimental and 35 con
 - [Seventh graders learning wetland ecology with a cardboard VR 360° panoramic system achieved significantly higher post-test scores than peers using conventional multimedia teaching materials](cardboard-vr-wetland-higher-achievement.md) — a narrower finding that bears on this claim
 - [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — related
 - [Grade 10 students taught with a structured BIO-VR intervention scored significantly higher on an immediate post-test of eukaryotic cell structure and function than students receiving conventional instruction](bio-vr-posttest-advantage-cell-biology.md) — related
-- [Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related
-- Fifth graders taught the human body organ systems with VR media scored higher than pupils in another province taught conventionally — related
+- [In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)](virtual-lab-grade7-biology-higher-posttest.md) — related
 - [Ninth-standard students taught the circulatory and skeletal systems through virtual reality scored significantly higher on the post-test than control-group peers](vr-biology-posttest-beats-control-ninth-standard.md) — related
 - [Secondary physics students in a class using VR simulations scored higher on a conceptual post-test than a class doing conventional laboratory work](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related
 - [Eighth graders taught conductivity and electrolysis with simulations and physical models scored higher than traditionally taught classes (d = 0.45)](simulations-boost-achievement-conductivity-electrolysis.md) — related

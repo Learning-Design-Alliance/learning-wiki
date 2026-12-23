@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study
-description: Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study
+title: "Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study"
+description: "Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study"
 id: tbl-improves-engagement
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Team-based learning improves learner engagement relative to lecture-based teaching, including a large printed engagement effect in one included study
+# Learners report higher engagement with team-based learning than with lectures, including a large difference in one included non-randomised study
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i3` large
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` About twenty studies in the review reported favorable responses of health professionals toward team-based learning, including improved engagement, understanding and communication skills. [→ Joshi Tilak 2022](#joshi-tilak-2022)
-`q3 i3` In one included US study of third-year medical students, the overall engagement score showed d = 1.13 for team learning activities compared to the replaced lectures. [→ Joshi Tilak 2022 (2)](#joshi-tilak-2022-2)
+`q2 i?` About twenty studies in the review reported favorable responses of health professionals toward team-based learning, including reported gains in engagement, understanding and communication skills. [→ Joshi Tilak 2022](#joshi-tilak-2022)
+`q2 i3` In one included US study of third-year medical students, the overall engagement score was higher for team learning activities than for the lectures they replaced (4.24 vs. 3.46, d = 1.13). [→ Joshi Tilak 2022 (2)](#joshi-tilak-2022-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Joshi Tilak, Budhathoki Pravash, Adhikari Anurag, Poudel Ayusha, Raut Sumit, Shr
 
 `q2 · i3` · `review · r2`
 
-Included study (Levine et al., USA) reported within the review's narrative table: third-year medical students studying psychiatry under a revised curriculum with team learning, compared against lecture-only controls, printed engagement effect d = 1.13 (M=4.24, SD=0.61, N=281).
+Included study (Levine et al., USA) reported within the review's narrative table: third-year medical students studying psychiatry under a revised curriculum with team learning, with engagement in the team learning activities (M=4.24, SD=0.61, N=281) compared with the lectures they replaced (M=3.46, SD=0.95, N=71), printed d = 1.13; controls came from an earlier period and were not randomised.
 
 > "Overall engagement score, (d=1.13) for the team learning activities (M=4.24, SD=0.61, N=281) compared to the replaced lectures"
 
@@ -65,7 +65,7 @@ Included study (Levine et al., USA) reported within the review's narrative table
 
 ## Related Claims
 - [More than two-thirds of included studies report improved academic performance with team-based learning compared to traditional lecture-based teaching across health professions](tbl-improves-academic-performance-health-professions.md) — related
-- [TBL increases student satisfaction and engagement in ethics education](tbl-increases-ethics-satisfaction-engagement.md) — related
+- [Students rate TBL in ethics education favorably, and one study found higher satisfaction and engagement than with lectures](tbl-increases-ethics-satisfaction-engagement.md) — related
 - [TBL shows favorable outcomes for clinical performance, skills and learner engagement](tbl-performance-engagement-favorable.md) — possibly the same claim (merge candidate)
 - [Student satisfaction with CBL, PBL and TBL in public health education was high, reported in 21 of 22 studies (95.4%)](high-satisfaction-21-of-22-public-health-active-learning.md) — related
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related

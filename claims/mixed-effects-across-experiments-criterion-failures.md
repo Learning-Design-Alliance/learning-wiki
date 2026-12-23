@@ -62,6 +62,7 @@ In both experiments, instructed students did not apply the three-recall criterio
 > "students failed to recall all items to the criterion specified by the strategy instructions (i.e., recall every translation correctly 3 times) in both sessions of the experiment. Why students failed to use this strategy consistently for all items is unclear."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Experiment 2 cumulative recall contradicts itself: the text says the instructed group recalled more unique items during learning (significant in the transfer session, d = 0.61), but Table 2 prints lower final values for it than for control (.73 vs .81; .92 vs .94).
 
 ## Related Claims
 

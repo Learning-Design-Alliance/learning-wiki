@@ -49,7 +49,6 @@ Hierarchical multiple regression (Model 2) in the peri-pandemic sample found "a 
 - [Pooled burnout prevalence was slightly lower during the COVID-19 pandemic (11.5%) than before it (12.2%)](burnout-prevalence-covid-19-pandemic-stratification.md) — related
 - [Trauma exposure is widespread among school students and is associated with adverse cognitive, academic, behavioral, and socioemotional outcomes](trauma-exposure-adverse-school-outcomes.md) — related
 - [Many students and staff will return to school with trauma that can adversely affect teaching and learning](covid-trauma-adversely-affects-teaching-and-learning.md) — related
-- Educators during the pandemic may experience secondary traumatic stress, compassion fatigue, and community trauma alongside their own individual trauma — related
 - [Growth mindset is positively associated with autonomous motivation during COVID-19 home-based learning, controlling for pre-pandemic motivation](growth-mindset-protects-autonomous-motivation-home-based-learning.md) — related
 - [During the COVID-19 pandemic, most surveyed Chinese medical postgraduates had no or mild anxiety or depression symptoms and none had severe depression](covid19-medical-postgraduates-mild-mental-health-symptoms.md) — related
 - [University freshmen recruited after the COVID-19 pandemic report lower psychological distress on the GHQ-12 than propensity-matched freshmen recruited before the pandemic, though both remain above the distress cut-off](post-pandemic-freshmen-lower-ghq12-distress.md) — related

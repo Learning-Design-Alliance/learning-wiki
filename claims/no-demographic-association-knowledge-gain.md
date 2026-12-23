@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Knowledge improvement from microlearning showed no significant association with demographic variables in this sample
-description: Knowledge improvement from microlearning showed no significant association with demographic variables in this sample
+title: "Knowledge change after a microlearning course showed no significant association with gender, semester or grade point average in one 35-student sample"
+description: "Knowledge change after a microlearning course showed no significant association with gender, semester or grade point average in one 35-student sample"
 id: no-demographic-association-knowledge-gain
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Knowledge improvement from microlearning showed no significant association with demographic variables in this sample
+# Knowledge change after a microlearning course showed no significant association with gender, semester or grade point average in one 35-student sample
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`

@@ -46,6 +46,6 @@ Manipulation check comparing LSA sentence-to-sentence cosines of the scrambled v
 
 
 ## Related Claims
-- [Disrupting text coherence lowered both practice-test and retention-test performance](coherence-disruption-lowered-recall-performance.md) — related
+- [Practice-test and retention-test scores were lower in the experiment using scrambled facts than in the one using the coherent text (untested comparison across experiments)](coherence-disruption-lowered-recall-performance.md) — related
 - [For incoherent text presented as a list of facts, testing slows the rate of forgetting compared to restudy](incoherent-material-testing-slows-forgetting.md) — related
 - [Incoherent text content led to better knowledge acquisition than coherent content in IVR, regardless of environmental detail, contrary to the coherence-based hypothesis](incoherent-content-better-knowledge-acquisition-ivr.md) — related

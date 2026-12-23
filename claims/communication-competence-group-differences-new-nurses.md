@@ -83,6 +83,5 @@ The comparison table shows only children (n = 31) averaging "225.06 ± 34.396" v
 
 
 ## Related Claims
-- Only-child status and personality type are independent influencing factors of clinical communication competence in regression — related
 - [Hospital grade, educational background, employment type, only-child status, marital status, family background, and childbearing status showed no significant association with narrative competence](no-association-background-factors-narrative-competence.md) — related
 - [Only-child status, living situation and work experience were associated with caring perception profile membership](only-child-living-situation-work-experience-associated-with-caring-profile-membership.md) — related

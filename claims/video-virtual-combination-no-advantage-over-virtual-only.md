@@ -46,7 +46,7 @@ Direct test of H2 in the randomized three-condition experiment (N = 154): an ANC
 
 ## Related Claims
 - [The order of video and virtual experiments (video-virtual vs. virtual-video) does not affect conceptual understanding in remote inquiry learning](experiment-sequence-no-effect-remote-inquiry.md) — related
-- [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
+- [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [Learning gains from remote inquiry with virtual and video experiments remain relatively stable from post-test to eight-week follow-up, with a slight decline](remote-inquiry-gains-stable-at-follow-up.md) — related
 - [Seventh-graders in remote inquiry learning accurately monitor their own learning, with no differences between experimentation conditions](accurate-metacognitive-monitoring-remote-inquiry.md) — related
 - [Accuracy of experimentation shows no condition differences but a small condition effect and correlates strongly with conceptual understanding at post-test](experimentation-accuracy-correlates-with-understanding.md) — related
@@ -56,6 +56,5 @@ Direct test of H2 in the randomized three-condition experiment (N = 154): an ANC
 - [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
 - [Combining real and virtual laboratories outperforms either single modality in physics learning outcomes](combined-real-virtual-labs-outperform-single-modes.md) — reports the opposite
 - [Virtual laboratories match physical laboratories on conceptual mastery, with domain-specific advantages and disadvantages](virtual-matches-physical-conceptual-mastery.md) — related
-- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - [Small-group discussion combined with a subsequent mini-lecture is reported to be substantially more effective than either alone, with group work benefiting weaker and stronger students alike](group-discussion-plus-mini-lecture-more-effective.md) — reports the opposite
 - [No significant differences in conceptual understanding between scaffolding conditions (no group × time interaction)](qookies-no-scaffolding-condition-differences-learning.md) — related

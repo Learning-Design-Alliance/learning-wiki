@@ -42,7 +42,7 @@ Weekly independent t-tests within the same quasi-experiment found significant di
 > "significant differences were noticed in the results of vocabulary tests 2 (t(2, 98) = 3.229, p = 0.002) and 4 (t(2, 98) = 3.465, p = 0.001) where the students in the experimental groups achieved higher scores"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The autonomy t-test prints p = 1.05, which is impossible; t(49) = 1.652 gives about 0.105.
 
 ## Related Claims
 - [Quizizz-supported outside-classroom vocabulary practice produced no significant overall vocabulary test advantage over paper-based study](quizizz-overall-vocabulary-no-significant-difference.md) — related

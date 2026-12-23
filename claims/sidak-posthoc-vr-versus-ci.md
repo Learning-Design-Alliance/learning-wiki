@@ -47,5 +47,5 @@ Sidak post hoc analysis of the same 30-participant ANCOVA study, reported in Tab
 
 ## Related Claims
 - [Mean gain scores favour VR-PC (3.4), then VR-MQ (2.8), then conventional instruction (1.5)](mean-gain-scores-vr-pc-highest.md) — a broader claim this one bears on
-- [No statistically significant difference between the VR-Meta Quest and VR-PC groups, suggesting the learning gains derive from the immersive VR environment rather than the hardware platform](vr-mq-vs-vr-pc-no-significant-difference.md) — related
+- [A virtual workshop used on a Meta Quest headset and on a PC gave post-test scores that did not differ significantly](vr-mq-vs-vr-pc-no-significant-difference.md) — related
 - [AI-supported immersive VR instruction (Meta Quest or PC) produces significantly higher engineering workshop practice achievement than conventional instruction](vr-workshop-outperforms-conventional-instruction.md) — a broader claim this one bears on

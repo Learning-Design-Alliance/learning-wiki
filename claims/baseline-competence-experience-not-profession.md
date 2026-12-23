@@ -45,7 +45,7 @@ Baseline one-way ANOVA across the full cohort of 337 with six experience groups.
 Problems in the article itself, found on checking this page against it: The text and Table 3 print different F and p values for the same one-way ANOVAs by experience (4.258, p = .002 vs 3.410, p = .005; 4.613, p = .001 vs 3.686, p = .003), and the reported df (4, 332) fits five groups, not the six described.
 
 ## Related Claims
-- [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — possibly the same claim (merge candidate)
+- [Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — possibly the same claim (merge candidate)
 - [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — related
 - [Older, more experienced nurses, those in internal/surgical units, those familiar with communication concepts, and those who consider spiritual care necessary score higher on therapeutic communication skills](tcssn-group-differences-descriptive-characteristics.md) — related
 - [Age and working experience each significantly predict higher spiritual care competency scores](age-experience-predict-spiritual-care-competency.md) — related

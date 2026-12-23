@@ -50,5 +50,4 @@ Qualitative synthesis of ten reviews presenting best-practice examples in teache
 ## Related Claims
 - [Reviews find no differences in developing digital literacy between in-service and pre-service teachers, dispelling the digital natives myth](no-in-service-preservice-digital-literacy-difference.md) — related
 - [Educator-focused digital literacy frameworks prioritize pedagogy, empowering learners, and curriculum and assessment, with more evenly distributed categories](educator-frameworks-pedagogy-and-systemic-capacities.md) — related
-- [Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development](mentors-may-inhibit-concern-development.md) — related
-- Previous reviews of teachers' role in digitalizing education cluster into six main research themes, with digital literacy the most prominent (addressed in 14 of 23 reviews) — a broader claim this one bears on
+- [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related

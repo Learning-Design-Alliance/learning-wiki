@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers
-description: The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers
+title: "Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers"
+description: "Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers"
 id: dci-reduces-achievement-gap-cv
 status: review
 generated:
@@ -18,7 +18,7 @@ sources:
     rigour: 1
 ---
 
-# The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers
+# Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
@@ -41,11 +41,11 @@ Descriptive comparison of post-test score dispersion from the quasi-experiment (
 > "The Coeﬃcient of Variation (CV) for the experimental group (0.094) was notably lower than that of the control group (0.149). This suggests that the DCI model was eﬀective across the board, reducing the performance gap between high and low achievers more eﬀectively than conventionalinstruction."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The descriptive tables disagree: Table 3 gives the experimental group a post-test mean of 26.69 with subscores that fit 13 students, not 15, while Table 4 gives 26.80 for n = 15.
 
 ## Related Claims
 - [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](dci-lexical-sensitivity-and-confidence.md) — related
-- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](dci-model-improves-esp-posttest-scores.md) — related
+- [An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)](dci-model-improves-esp-posttest-scores.md) — related
 - [The CTa module reduces the academic achievement gap between students compared with the commonly used module](cta-module-lower-achievement-gap.md) — possibly the same claim (merge candidate)
 - [Post-test scores of the supplementary-reading group were more homogeneous and covered a higher range than control-group scores](posttest-score-range-homogeneity.md) — related
 - [All training policies narrowed the prior-knowledge achievement gap from pretest to posttest, with BKT achieving the largest reduction (77.1%)](bkt-largest-achievement-gap-reduction.md) — related

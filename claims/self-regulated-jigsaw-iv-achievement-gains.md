@@ -50,8 +50,7 @@ Quasi-experimental non-equivalent control group pre-test/post-test study with 40
 
 ## Related Claims
 - [Self-regulated jigsaw IV did not significantly increase students' attitudes towards the English course; the significant gain-score difference reflected a control-group decline](jigsaw-iv-attitude-no-significant-increase.md) — related
-- EFL students taught grammar and vocabulary with Pixton comic strips scored significantly higher on a post-test than control students taught without Pixton — related
-- [Jigsaw IV instruction produced a statistically significant pre-to-post achievement gain in the experiment group](jigsaw-iv-significant-pre-post-gain.md) — related
-- [Jigsaw cooperative learning produced higher achievement than traditional teaching in the 7th-grade unit \"Science within Time\"](jigsaw-higher-achievement-science-within-time.md) — related
+- [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](jigsaw-iv-significant-pre-post-gain.md) — related
+- [Seventh graders taught the unit "Science within Time" with jigsaw scored higher on achievement tests than traditionally taught students](jigsaw-higher-achievement-science-within-time.md) — related
 - [Jigsaw cooperative learning produces higher posttest achievement than traditional teaching for preschool sense-organs instruction](jigsaw-outperforms-traditional-preschool-sense-organs.md) — a narrower finding that bears on this claim
-- [A jigsaw and digitally supported task program produced significant pre-to-post increases in all measured psychological and motivational variables](jigsaw-digital-program-prepost-psychological-gains.md) — related
+- [After a jigsaw and digitally supported task program, one group of university students rated task climate, psychological need satisfaction, intrinsic motivation and academic self-concept higher than before, but not ego climate](jigsaw-digital-program-prepost-psychological-gains.md) — related

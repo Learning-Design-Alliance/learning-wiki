@@ -42,7 +42,7 @@ Background finding the abstract attributes to Domitrovich and Greenberg's (2000)
 > "Domitrovich and Greenberg's (2000) review of several social-emotional learning (SEL) programs, which found that implementation fidelity was closely linked to positive program outcomes for teachers and students"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Program and delivery characteristics moderate SEL effects: implementation quality, duration, skill practice, and delivery agent](sel-effects-moderators-implementation-delivery.md) — possibly the same claim (merge candidate)

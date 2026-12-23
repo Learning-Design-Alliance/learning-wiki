@@ -42,8 +42,8 @@ Descriptive analysis of Engagement and Cognitive Clarity Questionnaire responses
 > "Across all dimensions, students exposed to culturally familiar word problems consistently reported higher engagement, greater perceived clarity, and stronger confidence, while experiencing lower cognitive load compared to their peers in the unfamiliar context."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Abstract and results contradict each other: performance M 7.21 vs 5.83, d=.89 (abstract) against 18.35 vs 14.70, d=.96 (Table 4); interaction F=4.31 favouring high-proficiency students (abstract) against F=8.31 favouring low-proficiency students (Table 5). Error df of 71 and 74 in the regression and MANOVA do not fit n=160.
 
 ## Related Claims
-- [Cultural familiarity of word problems predicts higher engagement, lower anxiety, and greater perceived relevance of tasks](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
+- [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
 - [Culturally familiar mathematics word problems produce significantly higher problem-solving accuracy than culturally unfamiliar problems in multilingual Ghanaian classrooms](culturally-familiar-word-problems-higher-math-performance.md) — related

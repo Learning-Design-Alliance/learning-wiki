@@ -42,7 +42,7 @@ Effect size analysis by gender in both cohorts (Table 4). The article reports th
 > "Males had signiﬁcantly higher scores than females on the cognitive ability tests (d = 0.17 and d = 0.16 in 2012 and 2013, respec- tively, indicating little or no effect), whereas females signiﬁcantly outperformed males on the SJT"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 (SES simulation) cannot be literal shares of admitted students: lower-SES applicants are 23.2% of the 2012 pool, so they cannot be 47.2% of the top 85%, and the "All" row (76.8% and 33.2%) sums to 110%. The claim sjt-weighting-simulation-increases-lower-ses-female-admits rests on this table.
 
 ## Learner Variables
 - [Gender](../learner-variables/gender.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause

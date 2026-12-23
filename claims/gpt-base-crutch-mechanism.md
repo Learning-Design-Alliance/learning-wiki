@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students use standard GPT-4 access as a crutch—copying answers rather than engaging with the material—which explains the harm to learning
-description: Students use standard GPT-4 access as a crutch—copying answers rather than engaging with the material—which explains the harm to learning
+title: "Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning"
+description: "Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning"
 id: gpt-base-crutch-mechanism
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 3
 ---
 
-# Students use standard GPT-4 access as a crutch—copying answers rather than engaging with the material—which explains the harm to learning
+# Students mostly asked standard GPT-4 for answers rather than engaging with the material, which the authors suggest is the main way it harmed learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r3` · `q2`–`q3`

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Planetarium immersion coincides with gains on daily motion of stars, while school-only 3D-model exercises coincide with gains on annual star trails
-description: Planetarium immersion coincides with gains on daily motion of stars, while school-only 3D-model exercises coincide with gains on annual star trails
+title: "Students who added a planetarium visit gained most on the daily motion of stars, while students taught only at school gained on annual star trails"
+description: "Students who added a planetarium visit gained most on the daily motion of stars, while students taught only at school gained on annual star trails"
 id: per-question-gain-differences-daily-vs-annual-star-motion
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Planetarium immersion coincides with gains on daily motion of stars, while school-only 3D-model exercises coincide with gains on annual star trails
+# Students who added a planetarium visit gained most on the daily motion of stars, while students taught only at school gained on annual star trails
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -65,4 +65,4 @@ Question-level analysis (Figure 6) shows the school-only group improved on annua
 
 ## Related Claims
 - [The direction of Sun-versus-star learning gains reverses between the school-only and school-plus-planetarium groups](reversed-sun-star-gain-pattern-between-groups.md) — reports the opposite
-- [A school learning module and a school-plus-planetarium sequence produce similarly limited overall learning gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — related
+- [Students taught with a school module and students taught with a school-plus-planetarium sequence showed similarly limited overall gains on the AMoSS test](taste-similar-limited-learning-gains-both-treatments.md) — related

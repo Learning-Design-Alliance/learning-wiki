@@ -49,7 +49,6 @@ Course quality dimension of the adapted CEQ-28 in the randomized trial: the CSP-
 - [CSP-CBL students scored significantly higher than TSP-CBL students on post-intervention basic knowledge of colorectal cancer, and higher than their own baseline](csp-cbl-higher-basic-knowledge-scores.md) — related
 - [Teachers and students report strong satisfaction with ConnectED, with 94% of teachers willing to reuse it](connected-high-teacher-student-satisfaction.md) — related
 - [Students in the 3D+CBL group rated the teaching higher than the CBL group on hip fundamentals, diagnostic and treatment-planning ability, interest, willingness to communicate, and satisfaction](3d-cbl-higher-questionnaire-ratings-ddh.md) — related
-- A majority of participants in both groups said they would play the game again and would be open to using such a game in their own future classrooms — related
 - [Experimental-group trainees report higher satisfaction than controls in teaching atmosphere, learning interest, and learning efficiency](digital-cbl-higher-satisfaction-interest-efficiency.md) — related
 - [Residents taught with CBL plus 3D reconstruction report higher satisfaction than residents taught with traditional lectures across all five survey domains](cbl-3d-reconstruction-higher-satisfaction-liver-ultrasound.md) — related
 - [Peer role-play groups report more favorable teamwork attitudes than TSP, while overall course attitude and clinical-skills attitudes show no group differences](rpr-teamwork-attitude-advantage.md) — related

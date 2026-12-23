@@ -44,6 +44,5 @@ Correlation and multiple regression analyses of 291 nurses' survey data. Table 2
 ## Related Claims
 - [Among South Korean clinical nurses, patient safety skills competency shows the strongest positive association with patient safety activities in multiple regression](nurse-safety-skills-strongest-association-activities.md) — related
 - [Teamwork within patient safety culture is positively associated with nurses' patient safety activities](teamwork-culture-associated-safety-activities.md) — related
-- Age correlates with patient safety activities but is not a significant regression predictor — related
 - [Nurses who received patient safety education only once in the past year showed lower patient safety activities than those receiving it four or more times](single-annual-safety-education-lower-activities.md) — related
 - [Patient safety activities correlate positively with most culture subdomains and all competency subdomains among clinical nurses](activities-correlations-culture-competency-subdomains.md) — related

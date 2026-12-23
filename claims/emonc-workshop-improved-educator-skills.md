@@ -45,7 +45,6 @@ Pre-post OSCE assessment of two skills (shoulder dystocia management, newborn re
 
 
 ## Related Claims
-- Most Kenyan university midwifery educators had no recent hands-on basic EmONC training before the workshop — related
 - [Midwifery educators' mean knowledge scores in Kenya rose from 60.3% before to 88.3% after a four-day EmONC capacity strengthening workshop in one uncontrolled pre-post study](emonc-workshop-improved-educator-knowledge.md) — related
 - [Healthcare workers' written knowledge scores rose from 44% to 89% immediately after EENC coaching in Solomon Islands hospitals, in one uncontrolled pre-post study](eenc-coaching-increased-written-knowledge-scores.md) — related
 - [Residents' theoretical knowledge scores for shoulder dystocia management rose from pre-test to post-test after simulation training, in a single-group pre-post study](simulation-improved-theoretical-knowledge-shoulder-dystocia.md) — related

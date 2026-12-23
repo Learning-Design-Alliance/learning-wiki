@@ -47,5 +47,4 @@ Study-specific questionnaire item asking about interest in VR use in anatomy exa
 ## Related Claims
 - [Students strongly preferred physical specimens over VR and 2D, but modality preference did not affect exam performance](modality-preference-no-performance-effect.md) — related
 - [Participants rated the VR learning experience positively with minimal cybersickness, yet most did not prefer VR over prosection as a drawing reference](vr-satisfaction-but-not-preferred-reference.md) — related
-- VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again — related
 - [Motion sickness remains a disagreeable side effect of IVR serious games for a minority of participants](ivr-sgs-motion-sickness-side-effect.md) — related

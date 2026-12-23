@@ -46,10 +46,8 @@ Retrospective predictive analysis on one stratified 75/25 question-level split (
 
 
 ## Related Claims
-- Gradient boosting and extreme gradient boosting are the highest-performing classifiers for predicting enrollment, with balanced accuracy 0.91, F-score 0.88 and AUC 0.96 — related
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
 - [A random forest classified flagged versus non-flagged word problems with the best accuracy of five tested models (AUC = 0.75)](random-forest-best-auc-flagged-problems.md) — related
-- Simple classifiers (Logistic Regression, Naive Bayes) outperformed tree-based models on this small dataset — related
 - [Baseline LR and XGBoost models achieve comparable predictive performance on OULAD, with XGBoost slightly higher AUC-ROC](baseline-model-performance-oulad-lr-xgboost.md) — related
 - [The deterministic pattern detector achieves high pair precision (73.21%) with explicit abstention but covers only 32% of real queries](pattern-detector-high-precision-low-coverage.md) — related
 - [DeBERTa achieved the highest overall accuracy (86.36%) among the evaluated NLP models for classifying learner-generated questions, yet struggled with contextual nuances in complex queries](deberta-highest-accuracy-86-36-learner-question-classification.md) — related

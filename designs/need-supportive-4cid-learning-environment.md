@@ -41,7 +41,7 @@ An adapted version of the baseline 4C/ID-based online learning environment for r
 - Need Support Higher Two Pager Scores [+M]
 - [Amotivation Increase Lower Need Support](../claims/amotivation-increase-lower-need-support.md) [+M]
 - [Need Support No Lrst Effect](../claims/need-support-no-lrst-effect.md) [-M]
-- [A 4C/ID-based online learning environment improves upper secondary students' research skills test scores from pretest to posttest](../claims/4cid-environment-improves-lrst-scores.md) [+M]
+- [Upper secondary students scored higher on a research skills test after working in a 4C/ID-based online learning environment than before it](../claims/4cid-environment-improves-lrst-scores.md) [+M]
 
 ## Patterns Used
 - [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md): The design's base sequence is a deliberately designed 4C/ID environment for research skills, running whole-task learning tasks with support and information components adapted to upper secondary behavioral sciences

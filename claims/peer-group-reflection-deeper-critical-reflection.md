@@ -45,6 +45,6 @@ Study reported in this review (attributed to Boerboom et al., 2011): teachers re
 
 
 ## Related Claims
-- [Comparing their decisions with other teachers' reflections led a majority (70% to 80%) of pre-service teachers to modify or entirely re-invent their responses to classroom challenges](video-comparative-reflection-response-modification.md) — related
+- [After comparing their decisions with other teachers' reflections, a majority (70% to 80%) of pre-service teachers modified or entirely re-invented their responses to classroom challenges](video-comparative-reflection-response-modification.md) — related
 - [A structured feedback-and-reflection cycle (pre-lesson plan review, immediate verbal comments, written feedback, take-up time, and open-ended questioning) supported the mentee's reflective development](structured-feedback-reflection-cycle-mentoring.md) — related
 - [Repeating one short lesson six times with small groups gave the mentee repeated opportunities to review and modify her classroom management strategies and build confidence](repeated-short-lessons-scaffold-mentee-behaviour-management.md) — related

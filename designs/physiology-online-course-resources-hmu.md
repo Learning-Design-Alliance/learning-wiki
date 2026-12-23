@@ -17,7 +17,7 @@ sources:
 # Self-created physiology online course resource on Xueyin Online with Chaoxing Group task lists
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The authors created a physiology online resource on the Xueyin Online MOOC platform as the major learning material for the flipped classroom: "Our physiology course resources include 85 recorded micro-videos, 9 virtual simulation experiment teaching videos, 12 courseware and 12 sets of chapter test questions". The materials cover all physiology teaching content, and students can learn at their own pace before formal class time via a Chaoxing Group task list.
@@ -39,7 +39,6 @@ The authors created a physiology online resource on the Xueyin Online MOOC platf
 
 ### Claims
 
-- [Fc Perceived Contributors Collaborative Learning](../claims/fc-perceived-contributors-collaborative-learning.md) [+M]
 - [Supplementary questionnaire responses from the experimental group indicate perceived gains in learning experience, problem-solving, cooperation, communication, and commitment](../claims/boppps-rain-classroom-supplementary-questionnaire-perceptions.md) [+W]
 
 ## Sequence

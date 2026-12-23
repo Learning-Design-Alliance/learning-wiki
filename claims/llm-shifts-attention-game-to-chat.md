@@ -49,4 +49,3 @@ Run-level eye-tracking mixed-effects analysis of fixation time in areas of inter
 
 ## Related Claims
 - [Expertise moderates LLM-driven attention allocation: experts maintain greater engagement with the task environment than novices and show stronger LLM-related changes in visual exploration](expertise-moderates-llm-attention-allocation.md) — related
-- LLM support reduces mean fixation duration in simulated SAR, consistent with partial offloading of information acquisition — related

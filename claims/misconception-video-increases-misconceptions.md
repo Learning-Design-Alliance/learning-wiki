@@ -47,4 +47,3 @@ Experiment by Kulgemeyer and Wittwer dividing 149 physics learners into two grou
 ## Related Claims
 - [About one quarter of physics students treat inertial forces as having the same effects on objects as real forces](inertial-forces-treated-as-real-misconception.md) — related
 - [Students can hold contradictory patterns of association simultaneously when no motivation, logic, or experimental evidence forces a choice](contradictory-patterns-held-simultaneously.md) — related
-- Children's abstract causal abstractions may arise either automatically from viewing or ad hoc from still-present concrete knowledge — untested alternatives — related

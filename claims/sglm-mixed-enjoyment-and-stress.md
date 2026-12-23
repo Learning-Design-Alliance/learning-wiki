@@ -65,6 +65,4 @@ Stress sub-theme from the same written-reflection corpus, coded in 13 of 26 refl
 
 ## Related Claims
 - [Students found argumentation-based activities fun and instructive, with experimenting the most-liked part](student-views-argumentation-activities-fun-instructive.md) — related
-- Most students were satisfied with the SGLM process and wanted it continued, but three reported dissatisfaction tied to time pressure and material difficulties — related
-- All participating students perceived their generated materials as usable for teaching, and some envisioned clinical or field use — related
 - [Students perceive peer interaction—companionship, support as a social buffer, and cooperation toward shared goals—as a key element of fun in learning](peer-interaction-fun-element.md) — related

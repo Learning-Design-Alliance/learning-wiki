@@ -52,6 +52,6 @@ Cross-study synthesis observation spanning five studies of RR with models and ma
 - [Flashcard training focus did not differentially affect reading accuracy, and no speed-accuracy trade-off occurred](no-speed-accuracy-tradeoff-flashcard-focus.md) — reports the opposite
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — related
 - [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](rr-moderators-criterion-text-difficulty.md) — related
-- [No speed–comprehension trade-off: comprehension was not lower on the passages where students read fastest](no-speed-comprehension-tradeoff-children.md) — related
+- [No speed–comprehension trade-off was detected: speed did not predict comprehension on children's fastest passage, and comprehension did not differ between their fastest and slowest spacing passages](no-speed-comprehension-tradeoff-children.md) — related
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — a broader claim this one bears on
 - [Repeated reading is associated with positive outcomes in reading rate, accuracy, and comprehension for elementary students with LD](rr-positive-outcomes-students-with-ld.md) — a broader claim this one bears on

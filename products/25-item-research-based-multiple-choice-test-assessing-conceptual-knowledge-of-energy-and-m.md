@@ -32,4 +32,4 @@ A 25-item conceptual multiple-choice test developed by Chandralekha Singh and co
 
 ## Key Sources
 - Chandralekha Singh and David Rosengrant. (2016). Students’ conceptual knowledge of energy and momentum. https://arxiv.org/abs/1602.07756
-- Brundage, M. J., Maries, A., & Singh, C. (2024). Using the Energy and Momentum Conceptual Survey to investigate progression in student understanding from introductory to advanced levels. https://scholar.google.com
+- Brundage, M. J., Maries, A., & Singh, C. (2024). Using the Energy and Momentum Conceptual Survey to investigate progression in student understanding from introductory to advanced levels. [doi:10.1103/physrevphyseducres.19.020132](https://doi.org/10.1103/physrevphyseducres.19.020132)

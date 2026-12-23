@@ -51,7 +51,6 @@ Univariate repeated measures ANOVAs (Table 3) on each BOT-2 Short Form subscale,
 - [A 12-week dance program of 2 × 35 min per week improves fine motor precision (drawing lines through paths) in preschool children more than standard physical education](dance-2x35-fine-motor-precision-improvement.md) — related
 - [Enjoyment of physical activity increased significantly more in the dance group than in controls](hiphop-dance-enjoyment-increase.md) — related
 - [Fine motor precision, manual dexterity and body strength changed no more in girls given extra hip-hop dance classes than in girls at a comparison school](hiphop-dance-no-gain-strength-fine-motor.md) — related
-- Baseline differences between groups were non-significant on most measures, with small, practically limited differences in manual dexterity and running speed & agility — related
 - [Daily steps rose by about 560 in girls given extra hip-hop dance classes and by about 165 in girls at a comparison school](hiphop-dance-daily-steps-increase.md) — related
 - [Two 35-minute and three 25-minute dance sessions per week give preschool children similar motor competence gains](longer-sessions-beat-shorter-frequent-dance-sessions.md) — related
 - [A 12-week dance program of 3 × 25 min per week improves dynamic balance (walking forward on a line) in preschool children more than standard physical education](dance-3x25-dynamic-balance-improvement.md) — related

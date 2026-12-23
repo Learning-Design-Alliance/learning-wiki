@@ -45,8 +45,7 @@ The study reports a quasi-experiment at MA Islamiyah Candi Sidoarjo in which "a 
 
 
 ## Related Claims
-- Writing an Instagram caption about a personal idol fulfilled the descriptive-text task criteria and drew teacher feedback in the comments — a narrower finding that bears on this claim
-- [Vocational high school students who wrote Instagram captions through a process approach scored higher on English recount writing than a comparison class](instagram-caption-process-approach-writing-effect.md) — related
+- [Vocational high school students who wrote Instagram captions through a process approach scored higher in recount writing than a conventionally taught class](instagram-caption-process-approach-writing-effect.md) — related
 - [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](instagram-caption-improves-eighth-grade-vocabulary-mastery.md) — related
 - [After the treatment, the Instagram-caption group's vocabulary post-test mean (79.96) exceeded the control group's (68.92)](instagram-caption-posttest-mean-difference.md) — related
 - [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related

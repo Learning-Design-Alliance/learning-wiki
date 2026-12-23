@@ -47,4 +47,3 @@ Pre/post assessment study of 18 K-12 STEM teachers in the TaL session, using six
 ## Related Claims
 - [Short-duration TPACK-based professional development improved teachers' ML knowledge and interest (ML4STEM)](ml4stem-teacher-pd-initial-evidence.md) — a broader claim this one bears on
 - [Teachers' confidence and interest in ML integration progressively increased from the Teachers-as-Learners to the Teachers-as-Designers session.](ml-confidence-interest-increase.md) — related
-- Teachers' post-TaL technology knowledge is not significantly associated with their technology content knowledge. — related

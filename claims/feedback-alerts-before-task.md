@@ -46,6 +46,6 @@ Feature coding of the 60 unique feedback conditions identified feedback alerts p
 
 ## Related Claims
 - [Corrective feedback largely benefits children ages 3-11 relative to practice without feedback, with 93% of reviewed papers reporting at least one positive effect](corrective-feedback-benefits-children-ages-3-11.md) — related
-- [LLM feedback for students marked by race, language, disability, gender, or motivation shows positive feedback bias and feedback withholding bias — more praise and less substantive critique than for unmarked counterparts](marked-students-praise-withholding-bias.md) — related
+- [LLM feedback for students identified as Black, Hispanic, Asian, female, unmotivated or learning-disabled carries more praise and less constructive criticism than feedback for their counterparts](marked-students-praise-withholding-bias.md) — related
 - [Positive feedback effects occur across the full age range 3-11, with no pattern of stronger effects in older children](feedback-effects-no-age-gradient.md) — related
 - [Feedback effects on children's learning are variable: 57% of papers reported at least one neutral or negative effect, especially on maintenance and transfer](feedback-effects-variable-neutral-negative.md) — related

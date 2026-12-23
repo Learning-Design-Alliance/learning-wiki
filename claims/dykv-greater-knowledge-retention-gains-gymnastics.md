@@ -62,7 +62,7 @@ ART analysis of knowledge test scores for the same 54 students. The omnibus inte
 > "the interaction between “group” and “test time” was also significant [F(1,52) = 5.58; p < 0.05], indicating a medium effect size (ηp 2 = 0.096) and a statistical power of 64%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The interaction effect size for motor performance is printed as 0.124 and as 0.096; F(1,52) = 5.53 gives 0.096. The abstract attaches ηp² = 0.51 to the group difference in knowledge, but that is the effect of test time; the group interaction is 0.096.
 
 ## Related Claims
 - [The DYKV blended learning group achieved significantly greater improvement in gymnastics floor routine performance than the traditional approach group](dykv-greater-motor-performance-gains-gymnastics.md) — related

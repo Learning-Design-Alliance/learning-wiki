@@ -52,7 +52,6 @@ Before	After
 - [Residents perceived marked improvements in basic laparoscopic skills, VR-based surgical skills, animal-based procedural ability, and clinical environment adaptability after the program](perceived-competency-gains-laparoscopic-program.md) — related
 - [Residents' self-assessed laparoscopic knowledge and skills shifted upward after simulation training, but only 10.7% fully agreed they could perform a low-complexity procedure unsupervised](self-assessment-gain-but-low-unsupervised-confidence.md) — related
 - [Participants reported high satisfaction with the progressive laparoscopic program, with 80% strongly agreeing it stimulated learning interest and 64% stating it exceeded expectations](laparoscopic-program-high-satisfaction-interest.md) — related
-- All residents rated the training very important and approved it despite having little prior box trainer and no animal training experience — related
 - [Novice trainees' confidence in laparoscopic skill rose from pre-test to post-test within Group A after training with AEDS real-time feedback](aeds-feedback-increases-novice-confidence.md) — related
 - [Most residents reported improved skills and confidence after the ex vivo training experiment](resident-survey-perceived-skill-improvement.md) — related
 - [Self-assessment of knowledge improved in all branches, led by the e-learning group](self-assessment-improved-el-led.md) — related

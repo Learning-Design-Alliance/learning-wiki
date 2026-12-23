@@ -46,5 +46,4 @@ Table 7 survey of 30 teachers on selection criteria for authentic listening mate
 
 ## Related Claims
 - [Iranian EFL teachers hold positive attitudes toward using authentic listening materials and report enhanced listening comprehension relative to simplified materials](iranian-efl-teachers-positive-attitudes-authentic-listening.md) — related
-- Iranian EFL learners at pre-intermediate proficiency level hold positive attitudes toward authentic listening materials — related
 - [Teachers most prefer taped short stories and novels, cartoons, TV, and songs as authentic listening material types](preferred-authentic-listening-material-types.md) — related

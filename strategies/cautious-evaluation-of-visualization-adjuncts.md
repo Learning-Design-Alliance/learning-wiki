@@ -38,10 +38,10 @@ The article argues that improved visualization and learner engagement do not nec
 
 ## Claims
 
-- [Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences](../claims/both-groups-improved-over-time-all-outcomes.md) [+M]
+- [Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences](../claims/both-groups-improved-over-time-all-outcomes.md) [+M]
 - [CTDI-CV critical-thinking disposition was the only outcome whose fourth-quarter Horos-group advantage survived multiplicity adjustment, with a medium exploratory effect size](../claims/ctdi-cv-contrast-robust-after-bonferroni.md) [~M]
 - [Exploratory fourth-quarter between-group contrasts favored the Horos group on all three outcomes, but only the CTDI-CV contrast remained significant after Bonferroni adjustment](../claims/exploratory-fourth-quarter-contrasts-favor-horos-group.md) [~M]
-- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence](../claims/horos-cardiac-visualization-no-additional-longitudinal-effect.md) [+M]
+- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence](../claims/horos-cardiac-visualization-no-additional-longitudinal-effect.md) [+M]
 - [A medium feature's affordance does not guarantee its actual cognitive effects: LOGO instruction designed to enhance conditional reasoning may not do so](../claims/affordance-does-not-guarantee-cognitive-effect.md) [+W]
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](../claims/immersive-lessons-small-advantage-presence-not-sufficient.md) [+M]
 

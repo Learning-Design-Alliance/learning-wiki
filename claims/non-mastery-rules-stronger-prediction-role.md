@@ -48,6 +48,4 @@ The abstract reports a global-explanation analysis of the learnable rule weights
 
 ## Related Claims
 - [Symbolic knowledge injection improves temporal reliability of predictions, yielding lower early- and mid-sequence errors and the lowest prediction inconsistency rates across sequence lengths](responsible-dkt-temporal-reliability.md) — related
-- Under standard BKT with non-degenerate parameters, the mastery probability stays above the learn rate even after unboundedly many incorrect responses — related
-- BKTransformer's generated parameters evolve intuitively with student response sequences, supporting interpretability of mastery and correctness predictions — related
 - [Responsible-DKT outperforms a neural-symbolic baseline without knowledge injection and a fully data-driven PyTorch DKT in predictive accuracy across training ratios and sequence lengths](responsible-dkt-outperforms-baselines-predictive-accuracy.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups
-description: Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups
+title: "English grammar scores rose significantly in both the flipped and the active-learning groups, with no significant difference in gains"
+description: "English grammar scores rose significantly in both the flipped and the active-learning groups, with no significant difference in gains"
 id: flipped-efl-grammar-both-strategies-improve
 status: review
 generated:
@@ -44,7 +44,7 @@ sources:
     rigour: 1
 ---
 
-# Both flipped classroom and active-learning strategies significantly improved English grammar, with no statistically significant difference between the two groups
+# English grammar scores rose significantly in both the flipped and the active-learning groups, with no significant difference in gains
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r1` · `q2`
@@ -55,7 +55,7 @@ sources:
 `q2 i?` The experimental group improved significantly on B2 First grammar scores (7.0 ± 1.2, p < 0.0001). [→ Birova L 2023](#birova-l-2023)
 `q2 i?` The control group also improved significantly on grammar (5.4 ± 1.3, p = 0.0004). [→ Birova L 2023 (2)](#birova-l-2023-2)
 `q2 i?` A Mann–Whitney test found no statistically significant difference in grammar improvement between the two groups (p = 0.2302, U = 227). [→ Birova L 2023 (4)](#birova-l-2023-4)
-`q2 i?` Both teaching strategies were therefore deemed equally effective for teaching English grammar. [→ Birova L 2023 (3)](#birova-l-2023-3)
+`q2 i?` The authors conclude that both strategies may be considered equally effective for grammar; equivalence was not tested. [→ Birova L 2023 (3)](#birova-l-2023-3)
 
 ## Evidence
 
@@ -103,8 +103,6 @@ Mann–Whitney test comparing grammar improvement between the flipped and contro
 
 
 ## Related Claims
-- [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
+- [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related
 - [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — reports the opposite
 - [Flipped classroom grammar students scored higher on the post-test than traditional-class students, but the difference was not statistically significant](flipped-classroom-grammar-posttest-not-significant-saudi-secondary.md) — related
-- ANCOVA with pre-test covariates showed no statistically significant baseline differences between the flipped and control groups in listening or grammar — related
-- [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related

@@ -46,7 +46,6 @@ Pre-specified simple-effects moderator analysis from adjusted multivariable mode
 
 
 ## Related Claims
-- Faculty success rates in the coaching program exceeded national NIH benchmarks for R01-equivalent and K awards — related
 - [Structured engagement of participants' scientific advisors in group coaching is associated with significantly higher odds of faculty receiving national grant awards, driven by NIH K awards](structured-sa-engagement-faculty-award-odds.md) — a broader claim this one bears on
 - [Structured scientific advisor engagement, but not extended coaching dose, doubled faculty success odds among submitters of national proposals](structured-sa-engagement-faculty-success-rates.md) — a broader claim this one bears on
 - [Extended coaching dose benefited faculty with prior research grant submissions but not those without](extended-dose-prior-submission-moderator.md) — related

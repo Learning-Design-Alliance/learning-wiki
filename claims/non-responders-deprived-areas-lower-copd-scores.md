@@ -66,4 +66,3 @@ Secondary baseline analysis using the Care Need Index deprivation measure. The a
 
 ## Related Claims
 - [No statistically significant difference between case method and traditional lecture CME in improving GPs' COPD knowledge, and no significant change in the no-CME reference group](no-difference-case-method-vs-lectures-copd.md) — related
-- GP COPD scores differ by PHCC, tending to be low in socially deprived areas and at privately owned PHCCs — a broader claim this one bears on

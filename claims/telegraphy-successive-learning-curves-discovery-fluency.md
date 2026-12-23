@@ -65,4 +65,3 @@ The review reports the cited test experiments confirming subjects' reports about
 
 
 ## Related Claims
-- In natural learning, elemental and higher-order habits develop together, so the most economic method is to practice with the highest-order habits possible — related

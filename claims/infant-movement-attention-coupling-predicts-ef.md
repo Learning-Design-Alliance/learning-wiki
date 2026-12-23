@@ -55,4 +55,3 @@ The review reports a longitudinal study cited as background evidence that physic
 - [Lower temperamental effortful control at 36 months directly predicts reduced N2 amplitude in adolescence, above and beyond ADHD symptoms](early-effortful-control-predicts-adolescent-n2.md) — related
 - [Inhibitory and attentional control deficit at age 5 is the strongest neuropsychological predictor of ADHD symptoms concurrently and one year later](inhibitory-attentional-control-strongest-adhd-predictor.md) — related
 - [In early childhood, mobile device use for more than 2 hours per day is strongly associated with inattention and hyperactivity symptoms](early-childhood-mobile-use-2h-inattention-hyperactivity.md) — related
-- Early neonatal sepsis is associated with parent-rated inattention and hyperactivity symptoms, and severe intraventricular hemorrhage with altered Piaget operational stage — related

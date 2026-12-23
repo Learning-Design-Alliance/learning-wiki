@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)"
-description: "Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)"
+title: "Master's students who volunteered for online PBL tutoring with academic supervision reported higher vigor in their studies than students on standard online courses (M = 23.18 vs 19.76)"
+description: "Master's students who volunteered for online PBL tutoring with academic supervision reported higher vigor in their studies than students on standard online courses (M = 23.18 vs 19.76)"
 id: pbl-tutoring-online-raised-vigor-masters
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)
+# Master's students who volunteered for online PBL tutoring with academic supervision reported higher vigor in their studies than students on standard online courses (M = 23.18 vs 19.76)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Experimental-group students showed significantly higher vigor (energy, mental resilience, persistence while studying) than control-group students on the UWES-9S post-test. [→ Dumitru C 2024](#dumitru-c-2024)
+`q2 i?` Experimental-group students, who took part voluntarily, reported significantly higher vigor (energy, mental resilience, persistence while studying) than control-group students on the UWES-9S post-test. [→ Dumitru C 2024](#dumitru-c-2024)
 
 ## Evidence
 
@@ -42,11 +42,10 @@ Post-test independent sample t-test comparing the experimental group, which rece
 > "Vigor dimension (VI) is significantly different for students from EC, they tend to have higher levels of energy and mental resilience while studying, more motivated to spend their time working and are persistent when faced with challenges (M = 23.18, SD = 5), than students from CC (M = 19.76, SD = 6.21)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed subscale means (vigor 23.18, dedication 26.93, absorption 24.83) exceed 18, the highest score a three-item UWES-9S subscale rated 0-6 can give. The dedication difference is called non-significant in the text but has p = 0.013 in Table 6, and Table 7 gives n = 313 where 91 students answered the scale.
 
 ## Related Claims
-- [Online PBL tutoring with academic supervision raised absorption among master's students relative to standard online courses (EC M = 24.83 vs CC M = 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
-- Among master's students, age correlated significantly with vigor (r = 0.281) and dedication (r = 0.247), but not with absorption — related
+- [Master's students who volunteered for online PBL tutoring with academic supervision reported higher absorption in their studies than students on standard online courses (M = 24.83 vs 19.95)](pbl-tutoring-online-raised-absorption-masters.md) — related
 - [In the same RCT, PBL combined with virtual simulation produced significantly higher total critical thinking scores than lecture-based teaching (314.12 ± 10.68 vs. 270.28 ± 19.76, p < 0.05)](pbl-virtual-simulation-higher-critical-thinking-trauma-orthopedics.md) — related
 - [Online PBL students reported a stronger sense of connectedness than traditional online students on the Classroom Community Scale](online-pbl-connectedness-higher.md) — related
 - [In the same RCT, PBL combined with virtual simulation received significantly higher student evaluations of teaching effectiveness (17.72 ± 1.24 vs. 12.72 ± 1.02, p < 0.01) and teaching satisfaction (86.96 ± 6.46 vs. 70.24 ± 8.71, p < 0.05)](pbl-virtual-simulation-higher-satisfaction-trauma-orthopedics.md) — related

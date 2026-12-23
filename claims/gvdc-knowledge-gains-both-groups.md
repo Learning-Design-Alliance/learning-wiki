@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).
-description: Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).
+title: "Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group"
+description: "Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group"
 id: gvdc-knowledge-gains-both-groups
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-11
 sources:
   - id: peanchitlertkajorn-2024
     resource: "https://doi.org/10.1038/s41598-024-75128-3"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Completing the gamified virtual dental clinic produces statistically significant knowledge score increases in both undergraduate and postgraduate dental learners (P < 0.001).
+# Knowledge scores were significantly higher after than before completing a gamified virtual dental clinic in both undergraduate and postgraduate dental learners (P < 0.001), with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Both UG and PG groups demonstrated statistically significant increases in knowledge assessment scores after completing the GVDC (P < 0.001). [→ Peanchitlertkajorn 2024](#peanchitlertkajorn-2024)
@@ -52,5 +51,4 @@ Quasi-experimental pre-post study in which 20 dental undergraduates and 20 ortho
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — a broader claim this one bears on
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [In a crossover study, first-year dental students' oral histology cognitive skills scores rose significantly from pre-test to post-test on both topics, with changes measured within study groups](historm-improved-oral-histology-cognitive-skills.md) — related
-- [Undergraduates rated perceived enjoyment most positively while postgraduates rated it least positive, with learning-process enjoyability the lowest-rated single item among postgraduates.](gvdc-enjoyment-divergence-ug-pg.md) — related
 - [Dental students hold positive perceptions of SimOL, rating perceived usefulness highest and perceived enjoyment lowest](simol-user-satisfaction-usefulness-highest-enjoyment-lowest.md) — related

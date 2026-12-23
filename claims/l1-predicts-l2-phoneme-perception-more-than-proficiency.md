@@ -79,8 +79,6 @@ some configurations.
 - [Phoneme awareness is a stronger predictor of reading development than rhyme awareness](phoneme-awareness-stronger-predictor-than-rhyme.md) — phonemic sensitivity as a predictor, in first-language reading
 - [Prior Knowledge Determines New Learning](prior-knowledge-determines-new-learning.md) — the general principle this instantiates
 - [Preservation of the mother tongue predicts second-language achievement among migrant children](mother-tongue-preservation-predicts-l2-achievement.md) — related
-- Morpheme difficulty orders were similar across first-language backgrounds, suggesting universals in language acquisition — related
-- Adults may have superior language learning capabilities in vocabulary and language structure — related
 - [A learner's mother language affects second language acquisition, particularly in production of absent sounds](mother-tongue-affects-sla-production.md) — related
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](phonological-orthographic-efficiency-predicts-esl-reading.md) — related
 - [Cross-linguistic transfer is skill-specific: phonological awareness and print concepts are more likely to transfer across languages, while vocabulary and comprehension are more language-dependent](cross-linguistic-transfer-skill-specific.md) — related
@@ -88,5 +86,5 @@ some configurations.
 - [Ultimate attainment and optimal-period length do not reliably differ across major native-language groups, with slightly more evidence for differences in learning curves](native-language-group-differences-small-unreliable.md) — related
 - [Young DLLs have two separate phonological and grammatical language systems early in life](dlls-two-separate-language-systems-early.md)
 - [Common serious mispronunciations of Indonesian learners were reported alongside absent L1 phonemes and different sound categorisation in the L1](l1-absence-and-categorization-cause-mispronunciations.md) — related
-- [Linguistically relevant teaching, including L1 as a springboard for L2 acquisition, is necessary for ELL success](linguistically-relevant-teaching-l1-springboard.md) — related
+- [Half the studies in a synthesis of service-learning with ELLs argue that teachers should use ELLs' first language as a springboard for L2 acquisition](linguistically-relevant-teaching-l1-springboard.md) — related
 - [EFL learners' difficulty acquiring voiced/voiceless contrasts arises from three interacting challenge categories: L1 phonological interference, articulatory and perceptual difficulty, and limited phonological awareness among learners and teachers.](three-challenges-voiced-voiceless-acquisition.md) — related

@@ -52,5 +52,5 @@ N = 159) = 23.18, p < .001."
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](exploration-strategy-variability-encoding.md) — related
 - [Students' knowledge of equals sign definitions relates to their equation-solving performance at the student level](definition-relates-equation-solving.md) — related
 - [A procedural \"answer is coming\" interpretation of the equals sign leads students to chain arithmetic and errors on missing-number equations](answer-coming-equals-sign-misconception.md) — related
-- [Instruct–practice children were much more likely to give a relational definition of the equal sign, with no instruction-type differences on intervention knowledge measures](relational-definition-order-effect-math-equivalence.md) — related
+- [During the lesson, children already taught about the equal sign (instruct–practice) were much more likely to define it relationally than children not yet taught (solve–instruct), and instruction type made no difference](relational-definition-order-effect-math-equivalence.md) — related
 - [Instruction order shaped in-lesson process measures: instruct–practice yielded higher problem-solving accuracy, while solve–instruct yielded more answer changes](instruction-order-effects-intervention-process-measures.md) — related

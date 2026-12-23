@@ -61,15 +61,12 @@ Theoretical argument in the digest, not a tested result. It states that in expec
 
 ## Related Claims
 - [Task Value Increases Motivation And Engagement](task-value-increases-motivation-and-engagement.md)
-- The ARCS Model is described as an easy-to-apply heuristic approach to increasing the motivational appeal of instruction, asserted without evidence in this digest — related
 - [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist through, and recover from difficulty on academic tasks.](self-efficacy-predicts-academic-persistence.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Teachers who believe AI use will contribute to their professional success and identity (attainment value) may be more motivated to use it (theoretical argument).](teacher-attainment-value-increases-motivation-to-use-ai.md) — related
 - [Teachers who believe AI will help them reach professional goals and improve students' learning outcomes (utility value) may be more motivated to use it (theoretical argument).](teacher-utility-value-increases-motivation-to-use-ai.md) — related
 - [Student-centered writing environments are argued to lower anxiety, increase confidence, and provide natural language contexts](student-centered-environments-lower-anxiety-increase-confidence.md) — related
 - [Teachers' expectancy beliefs about successfully using AI applications shape their motivation to use them (theoretical argument).](teacher-expectancy-beliefs-shape-motivation-to-use-ai.md) — a narrower finding that bears on this claim
-- Appropriately used technology can support practices that improve achievement, but inappropriate use can harm student performance — related
-- Preservice elementary teachers hold positive outcome expectancy beliefs that effective teaching improves student EE learning — a narrower finding that bears on this claim
 - [Developing a common understanding of expected learning helps all students succeed, not only those with school-aligned prior knowledge](shared-understanding-expected-learning-helps-all-students.md) — related
 - [Chatbot integration in a smart classroom is expected by the authors to increase learner engagement and academic achievement](chatbot-engagement-achievement-expectation.md) — a narrower finding that bears on this claim
 - [Expectancies of success and intrinsic task value positively predict achievement test scores, but language-related variables show no indirect effects on achievement via these beliefs](expectancy-value-beliefs-predict-achievement-no-indirect-language-effects.md) — a narrower finding that bears on this claim
@@ -87,13 +84,12 @@ Theoretical argument in the digest, not a tested result. It states that in expec
 - [AI-featured methods significantly increased motivation across all four ARCS categories for computational problem-solving activities](ai-scaffolding-computational-problems-increases-all-arcs-motivation.md) — a narrower finding that bears on this claim
 - [Theory-informed studies of online motivational design target a more pluralistic range of motivational constructs than studies without a theoretical basis](theory-informed-studies-more-pluralistic-in-constructs.md) — related
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](students-choose-enjoyable-feasible-activities.md) — a narrower finding that bears on this claim
-- Integrating dynamic and standardized assessments produces positive washback and higher task-intrinsic motivation — a narrower finding that bears on this claim
 - [Novice trainees rate PLAN A as engaging and helpful for understanding escalation rationale, though feedback was informal and not formally measured](plan-a-learner-engagement-feedback.md) — related
 - [Participants' intrinsic motivation to improve safety culture and the programme's evidence base drove implementation enthusiasm](intrinsic-motivation-evidence-base-networkz.md) — a narrower finding that bears on this claim
 - [A timezone analogy for U(1) gauge theory has been used with success in the classroom, showing gauge theory can be introduced without much mathematics but requires more effort on the concept of symmetry](gauge-theory-teachable-without-much-mathematics.md) — related
 - [Students high in academic self-efficacy engage more, exert more and better-quality effort, and persist longer at challenging tasks](high-efficacy-effort-persistence-engagement.md) — a narrower finding that bears on this claim
 - [Exerted physical effort adds value to outcomes](exerted-effort-adds-value-to-outcomes.md) — related
 - [Personality and psychological features shape engagement and outcomes in online peer feedback](psychological-features-shape-peer-feedback-engagement.md) — related
-- [Motivational planning deliberately avoids advancing to a harder topic for low-confidence students who succeed, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — a narrower finding that bears on this claim
+- [MORE's motivational planner avoids advancing to a harder topic when a low-confidence student succeeds only with considerable effort, disagreeing with the domain-based planner](motivational-planner-overrides-domain-traversal-low-confidence.md) — a narrower finding that bears on this claim
 - [Control-group students, unlike gamified students, believed that only the best students could solve the classroom tasks](control-group-only-best-students-belief.md) — a narrower finding that bears on this claim
 - [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — related

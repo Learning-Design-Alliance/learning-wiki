@@ -42,7 +42,7 @@ Narrative review attributing this finding to Rozimela (2014), a study of 34 EFL 
 > "His study illustrated that there is a meaningful relationship between genre awareness and reading comprehension of EFL students. Furthermore, the results of his study showed that the students with higher genre awareness significantly outperformed on reading comprehension."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints a mean paired difference of -1.53750 with a 95% interval of -20.99 to -9.75; the means (52.12, 67.50) give -15.375, so this looks like a misplaced decimal. The text also reports the posttest significance as .000 where Table 6 prints .027.
 
 ## Related Claims
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) — related

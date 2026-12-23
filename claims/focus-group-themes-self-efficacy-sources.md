@@ -48,7 +48,6 @@ Qualitative strand: 24 residents in eight stratified focus groups analysed by Br
 - [Focus groups identify structured practice, limited emotional realism, and recommendations for case variety and curriculum integration](aisp-focus-group-three-themes.md) — related
 - [Integrated PBL-CBL-CTTM residents score highest on all four Bandura self-efficacy sources, while PBL+LBL does not differ from control](integrated-arm-highest-self-efficacy-sources.md) — related
 - [She-identifying students show significant self-efficacy gains in three of four Bandura sources but not vicarious learning](tbl-ipls-three-of-four-sources-gain-she-students.md) — related
-- Student interviews yielded three themes: emotions, feelings of being a doctor, and interactions with simulated participants — related
 - [The TBL readiness assessment process provides immediate feedback that may drive mastery-experience and verbal-persuasion self-efficacy gains](tbl-readiness-assessment-immediate-feedback-mastery-source.md) — related
 - [Large, diverse, long-lasting TBL teams are posited as drivers of verbal-persuasion self-efficacy gains in she-identifying students](tbl-team-structure-verbal-persuasion-source.md) — related
 - [Real multidisciplinary teams support motivation and preparedness for learning better than improvised teams in simulated training](real-teams-support-self-efficacy-sim-training.md) — related

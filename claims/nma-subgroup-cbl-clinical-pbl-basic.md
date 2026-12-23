@@ -43,7 +43,7 @@ Subgroup analyses by region, curricula, and educational background within the NM
 > "Notably, PBL was found to be particularly effective in enhancing theoretical test scores in developing countries with a probability of 86.6%, as well as in basic courses with a probability of 78.3%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The practical-test paragraph prints PBL SMD 3.37 with a 95% CI of 0.18 to 1.25, which cannot contain the estimate (the abstract gives 1.23 to 5.51); the interval repeats one from the theory-test results. No claim here uses it.
 
 ## Related Claims
 - [CBL is the most effective method overall for both theoretical and practical neurology teaching outcomes, with no evidence of publication bias](cbl-optimal-strategy-neurology-nma.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test"
-description: "Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test"
+title: "Final-year medical students' MCQ scores rose from pre-test to post-test in both the mannequin and the role-play group"
+description: "Final-year medical students' MCQ scores rose from pre-test to post-test in both the mannequin and the role-play group"
 id: both-modules-improved-mcq-pre-to-post-neck-stabilization
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Both simulation modules significantly improved final-year medical students' MCQ scores from pre-test to post-test
+# Final-year medical students' MCQ scores rose from pre-test to post-test in both the mannequin and the role-play group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -43,12 +43,10 @@ Quasi-experimental education intervention at a single orthopaedics department, a
 > "There was a statistically significant difference in the mean scores of Group A and B between the time intervals observed at pre-test and post-test (p = 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two different sets of post-test MCQ means are printed for the same groups (8.73 vs 8.67, p = 0.70; and 8.24 vs 8.82, p = 0.001) with no label separating them, and the results text swaps group and time means; the second set may be the one-month test. The study calls itself quasi-experimental but describes envelope randomisation.
 
 ## Related Claims
-- [The role-play group scored higher than the mannequin group on the post-test MCQ](role-play-higher-post-test-mcq.md) — related
+- [The role-play group scored higher than the mannequin group on one of two reported post-test MCQ comparisons; the other showed no difference](role-play-higher-post-test-mcq.md) — related
 - [Both conventional tutorials and the jigsaw peer learning module significantly improved first-year medical students' pre-to-post test scores](plm-and-ct-both-improve-pre-post-scores.md) — related
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
 - [High-fidelity simulation training produced larger immediate MCQ knowledge gains than interactive video-case training for acute asthma management in final-year medical students](hfs-larger-mcq-gains-than-ivc-acute-asthma.md) — related
-- [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](within-group-significant-improvement-both-groups.md) — related
-- The two training groups did not differ significantly in pre-test MCQ scores — related

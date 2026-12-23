@@ -43,7 +43,7 @@ Analysis of weekly reflective journals (300–400 words) across the semester; St
 > "Students demonstrated increasing sophistication in metacognitive behaviours across the semester. Early reflections were descriptive (“I used the GPT to explain…”). In contrast, later entries displayed strategic awareness (“I realised that adjusting the temperature setting gave me more creative responses when brainstorming assessments.”)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 gives 89%, 90% and 82% agreement for n = 14, which 14 respondents cannot produce, and the 12 interview groups of 6 to 8 do not fit a cohort of 14. No claim uses these figures.
 
 ## Learner Variables
 - [Metacognition](../learner-variables/metacognition.md) — outcome: instruction changes it

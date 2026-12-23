@@ -47,5 +47,4 @@ Authors' interpretive statement in the discussion, attributed to prior studies (
 ## Related Claims
 - [Open inquiry positively influences students' attitudes towards science, including satisfaction, collaboration and self-confidence](open-inquiry-attitudes-towards-science.md) — related
 - [Students report positive attitudes towards studying physics in the blended web-based environment](web-based-learning-positive-attitudes-toward-physics.md) — related
-- Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively — related
 - [Positive learner attitudes were measured after only one supervised application and may decline with repeated or mandatory use](attitudes-after-one-supervised-use.md) — related

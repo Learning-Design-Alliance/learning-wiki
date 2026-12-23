@@ -52,4 +52,3 @@ SUS administered at the end of the 20-participant experiment to assess usability
 - [Students rated Orthotrainer as usable (mean SUS 77.62) and reported high online learning readiness](orthotrainer-sus-and-olrs-favourable.md) — related
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [The VR MVF system achieves above-average usability and a substantial level of presence](vr-mvf-system-usability-presence-ratings.md) — related
-- Fifth-grade students rated the SIRKULASIKU visual novel game Good in usability (mean SUS 73.75) with acceptable internal consistency — related

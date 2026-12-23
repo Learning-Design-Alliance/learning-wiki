@@ -50,4 +50,4 @@ A diagnostic teaching and probing technique in which a student attempts a delibe
 -
 
 ## Key Sources
-- Wood, B. D., & Bell, J. C. (1914). Solution of problems in geometry. The Journal of Educational Psychology. https://scholar.google.com/scholar?q=Wood+Bell+Solution+of+Problems+in+Geometry
+- Wood, B. D., & Bell, J. C. (1920). Solution of Problems in Geometry. *Journal of Educational Psychology, 11*(6), 316-326. [doi:10.1037/h0070304](https://doi.org/10.1037/h0070304)

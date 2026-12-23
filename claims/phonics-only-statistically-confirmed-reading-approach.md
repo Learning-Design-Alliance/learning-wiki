@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling
-description: Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling
+title: "Among treatments for children and adolescents with reading disabilities, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling"
+description: "Among treatments for children and adolescents with reading disabilities, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling"
 id: phonics-only-statistically-confirmed-reading-approach
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling
+# Among treatments for children and adolescents with reading disabilities, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A meta-analysis of 22 randomised trials, cited by the paper, found systematic phonics instruction the most studied approach and the only one with statistically confirmed efficacy on reading and spelling; alternatives such as coloured lenses or overlays did not reach statistical significance. [→ Cris Olmedo 2026](#cris-olmedo-2026)
+`q2 i?` A meta-analysis of 22 randomised trials with children and adolescents with reading disabilities, cited by the paper, found systematic phonics instruction the most studied approach and the only one with statistically confirmed efficacy on reading and spelling; alternatives such as coloured lenses or overlays did not reach statistical significance. [→ Cris Olmedo 2026](#cris-olmedo-2026)
 
 ## Evidence
 

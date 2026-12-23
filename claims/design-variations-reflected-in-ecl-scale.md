@@ -70,4 +70,4 @@ Between-subject experiment (N = 51) comparing split-source versus integrated tex
 - [An integrated format facilitated understanding more than a split-source format in Experiment 1](integrated-format-beats-split-source-exp1.md) — related
 - [In study 2, split-source material raised extraneous load relative to integrated material, with no ICL differences](split-source-material-raises-ecl.md) — a narrower finding that bears on this claim
 - [In study 1, worked examples reduced extraneous load and improved learning outcome, while ICL showed no group differences](worked-examples-reduce-ecl-improve-outcome.md) — possibly the same claim (merge candidate)
-- [Worked examples impose lower extraneous cognitive load than question prompts, with equal intrinsic load](worked-examples-lower-extraneous-cognitive-load.md) — related
+- [Primary students taught with worked examples reported lower extraneous cognitive load than a class taught with question prompts, with no significant difference in intrinsic load](worked-examples-lower-extraneous-cognitive-load.md) — related

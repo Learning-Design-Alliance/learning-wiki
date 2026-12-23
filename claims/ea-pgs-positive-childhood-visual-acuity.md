@@ -47,6 +47,4 @@ Same PGS regression analysis; the myopia PGS association (standardised β = −0
 ## Related Claims
 - [Polygenic scores based on the Lee et al. (2018) GWAS show a meta-analytic association of ρ = 0.27 with educational attainment](pgs-educational-attainment-rho-27-meta.md) — a broader claim this one bears on
 - [Polygenic scores show a meta-analytic association of ρ = 0.24 with educational achievement](pgs-educational-achievement-rho-24-meta.md) — a broader claim this one bears on
-- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [GWAS identifies genome-wide significant association of childhood visual acuity at the NPLOC4 locus on chromosome 17](nploc4-gwas-visual-acuity.md) — related
-- The number of genome-wide significant loci associated with educational attainment increases with GWAS discovery sample size — related

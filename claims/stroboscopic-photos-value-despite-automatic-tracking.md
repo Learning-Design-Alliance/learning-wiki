@@ -48,4 +48,4 @@ Authors' interpretation (type e) in the final comments: although Tracker allows 
 - [PSSC stroboscopic photos are highlighted and carry the information needed for quantitative analysis, unlike most other surveyed books](pssc-photos-quantitative-analysis-information.md) — related
 - [Stroboscopic photos from student-made videos let students analyse motion intuitively and work outside the laboratory at their own pace](stroboscopic-photos-student-videos-outside-classroom.md) — related
 - [Students' courses of action differed by instrumentation: photogate and tape-timer groups centred on numbers and dots with motion concepts rare, while probeware groups centred on motion concepts](lab-discourse-differs-by-instrumentation.md) — related
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — related
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — related

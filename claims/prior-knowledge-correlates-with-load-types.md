@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Prior knowledge correlates negatively with delayed ICL and ECL and positively with delayed GCL, consistent with meta-analytic findings
-description: Prior knowledge correlates negatively with delayed ICL and ECL and positively with delayed GCL, consistent with meta-analytic findings
+title: "Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings"
+description: "Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings"
 id: prior-knowledge-correlates-with-load-types
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Prior knowledge correlates negatively with delayed ICL and ECL and positively with delayed GCL, consistent with meta-analytic findings
+# Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Krieglstein 2025: no comparison group (read from the study by two models, 2026-10-25)
 
 ## Subclaims
-`q3 i2` Prior knowledge was negatively correlated with delayed ICL (r = −0.24) and delayed ECL (r = −0.28), and positively with delayed GCL (r = 0.31). [→ Krieglstein 2025](#krieglstein-2025)
+`q3 i2` Self-rated prior knowledge was negatively correlated with delayed ICL (r = −0.24) and delayed ECL (r = −0.28), and positively with delayed GCL (r = 0.31). [→ Krieglstein 2025](#krieglstein-2025)
 
 ## Evidence
 
@@ -48,9 +48,7 @@ Correlational analysis in the main study between self-assessed prior knowledge (
 ## Related Claims
 - [Delayed post-learning assessments of ICL, ECL, and GCL do not differ between increasing and decreasing complexity sequences](delayed-assessments-invariant-to-sequence.md) — related
 - [Correlations among cognitive load types partially contradict theory-based assumptions of the additivity hypothesis](load-type-correlations-partially-contradict-clt.md) — related
-- Correlations of cognitive load types with learning outcomes and prior knowledge support CLT assumptions, and results support the three-factor model — related
 - [Germane load measurement is problematic: GCL-outcome correlations and item understanding show weaknesses across instruments](germane-load-measurement-problems.md) — related
 - [Passage familiarity (prior related knowledge) correlates .52 with recall, and only familiarity, not imageability, affected one-week delayed recall](passage-familiarity-correlates-with-recall.md) — related
-- In the new questionnaire, ICL and ECL correlate positively while both correlate negatively with GCL — related
 - [No group differences in intrinsic or germane cognitive load between video-analysis and traditional conditions](no-group-differences-icl-gcl.md) — related
 - [Prior knowledge correlates with transfer performance and metacognitive competencies correlate negatively with recall](pk-transfer-mc-recall-correlations.md) — related

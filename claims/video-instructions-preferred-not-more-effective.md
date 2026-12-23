@@ -42,7 +42,7 @@ van der Kuil MNA, Visser-Meily JMA, Evers AWM and van der Ham IJM (2018) A Usabi
 
 `q3 · i?` · `causal · r1`
 
-Within-subject instruction comprehension task with 27 patients answering 12 true/false statements after each instruction modality. A Wilcoxon signed-rank test found no significant effect; only a test statistic was printed, so impact is coded i? (no magnitude reported; not a null effect).
+Within-subject instruction comprehension task with 27 patients answering 12 true/false statements after each instruction modality. A Wilcoxon signed-rank test found no significant effect; the printed effect size, r = −1.12, is outside the possible range, so impact is coded i? (no usable magnitude; not a null effect).
 
 > "No significant effect of instruction modality was found, z = −0.82, p = 0.41, r = −1.12. Percentage correct did not differ between the video-based (M = 70.20, SD = 15.64 ) and text-based (M = 66.13, SD = 17.25) condition."
 
@@ -57,7 +57,7 @@ Preference proportions from open questionnaire responses (29 patients) analyzed 
 > "65.51% of participants indicated a preference for the video-based instructions compared while 20.69% of the patients preferred the text-based instructions"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: r = -1.12 for the instruction comparison, and F(1,12) = 0.13 with p = 0.27 and partial eta squared = 0.10 for feedback timing (that p and eta squared fit F of about 1.3).
 
 ## Related Claims
 - [Practice tests with closed-ended inference questions in either multiple-choice or true—false format improve essay-based comprehension over rereading (Experiment 1)](closed-ended-inference-practice-tests-improve-essay-comprehension.md) — related

@@ -46,5 +46,4 @@ Path analysis across Models 1 and 2 on 226 low-income African American mother–
 
 ## Related Claims
 - [Cognitive stimulation in the home at age 14 is positively related to academic achievement at age 16, controlling for age-14 achievement, among low-income African American adolescents](cognitive-stimulation-home-predicts-achievement-gains-african-american-adolescents.md) — related
-- Nearly all low-income African American mothers in the sample indicated they would respond to a low report card, endorsing punitive or nonpunitive responses at high rates — related
 - [Nonpunitive responses to inadequate grades relate to later achievement without prior-achievement control, but this association becomes nonsignificant when age-14 achievement is controlled](nonpunitive-responses-grades-achievement-signal-fades-with-prior-achievement-control.md) — related

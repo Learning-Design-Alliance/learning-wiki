@@ -63,7 +63,7 @@ Model-fit comparison across the original data set and "two other data sets from 
 > "This change to the student model better fits student data not only in the original data set, but also in two other data sets from different sets of students."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](datashop-model-improved-geometry-mastery.md) — related

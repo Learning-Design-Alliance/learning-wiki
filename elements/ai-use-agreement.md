@@ -13,7 +13,7 @@ generated:
 # AI Use Agreement
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 13 claims (10 for, 3 mixed) · 13 studies (4 design, 3 causal, 3 qualitative, 2 associational, 1 review), `q1`–`q4` · 0 of 13 report an effect size · 12 claims rest on one study
+> **Evidence** · 12 claims (10 for, 2 mixed) · 12 studies (4 design, 3 qualitative, 2 causal, 2 associational, 1 review), `q1`–`q4` · 0 of 12 report an effect size · 11 claims rest on one study
 
 ## Description
 
@@ -39,7 +39,7 @@ No claim in this wiki tests the AI Use Agreement as an intervention. The claims 
 
 - Rules differ between courses, and students and educators interpret AI use differently. A generic institution-wide statement is therefore unlikely to settle a given task, and the agreement has to be written per task ([rules vary across courses](../claims/assessment-validity-over-detection.md) [~M]).
 - Self-reports can diverge from recorded use. In a randomized experiment, self-reported drafting and editing were lower than log-based rates, though the overall picture was similar. A declaration should not be treated as a complete record of use ([logs vs self-reports](../claims/genai-first-stage-usage-patterns.md) [~M]).
-- Compliance with instructions is imperfect. In a randomized peer-feedback study, a few students in the self-generated condition reported using AI despite their instructions ([independent AI use](../claims/ai-group-usage-prompt-then-modify-pattern.md) [~M]).
+- Compliance with instructions is imperfect. In a randomized peer-feedback study, a few students in the self-generated condition reported using AI despite their instructions (independent AI use [~M]).
 - Surveyed students favored flexible over restrictive policies, and none supported an outright ban. A blanket prohibition may therefore meet resistance, and permissions tied to specific functions may be better received ([flexible policy preferences](../claims/student-ai-policy-preferences-flexibility.md) [~M]).
 - Declarations record use but do not verify it. This page offers no evidence that agreements deter disallowed use (no claim in this wiki tests that).
 
@@ -72,7 +72,7 @@ No claim in this wiki tests the AI Use Agreement as an intervention. The claims 
 - [Students oppose full completion](../claims/students-oppose-ai-complete-entire-assignments.md) [+M]: in a descriptive survey, most students said AI should never complete entire assignments, and they supported concept explanation and brainstorming. Forbidding full completion while permitting those uses would match these stated attitudes.
 - [Flexible policy preference](../claims/student-ai-policy-preferences-flexibility.md) [~M]: students favored flexible policies and none backed a ban, so the agreement should differentiate functions rather than prohibit across the board.
 - [Self-reports vs logs](../claims/genai-first-stage-usage-patterns.md) [~M]: self-reported writing uses were lower than logged uses, so declarations may undercount some functions.
-- [Draft-then-modify](../claims/ai-group-usage-prompt-then-modify-pattern.md) [~M]: AI-assisted students mostly drafted with AI and then modified the output. A declaration should therefore capture what was generated and what was changed, not only whether AI was used.
+- Draft-then-modify [~M]: AI-assisted students mostly drafted with AI and then modified the output. A declaration should therefore capture what was generated and what was changed, not only whether AI was used.
 - [Self-set rules](../claims/self-set-ai-rules-better-assignments.md) [+M]: students with their own rules for using AI did better on assignments, which suggests inviting learners to add their own rules.
 - [Student-written rules](../claims/student-authored-instructor-ai-rules-accountability.md) [+W]: in one class, groups wrote rules for the instructor's own AI use, and the instructor found the result more usable than institutional guidance. This is a practitioner judgment from one exercise, with no learning-outcome claim, so treat it as a lead for co-authoring the agreement.
 - [Envisioned purposes](../claims/envisioned-ai-usage-six-purposes-pbl.md) [+M]: students in co-design workshops described AI purposes (automating tedious tasks, supporting divergent thinking, selecting among alternatives, drafting solutions, feedback, guiding learning). These could seed the function list.

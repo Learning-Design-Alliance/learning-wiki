@@ -50,7 +50,6 @@ Soft-DTW clustering restricted to successful learners (N = 476; 85% learner rate
 - [Affinity propagation clustering of gameplay attempts yielded an interpretable six-cluster solution (part.6)](affinity-propagation-six-cluster-solution.md) — related
 - [Three distinct learner profiles emerge from function art activities: Repetitivists, Simplists, and Multifunctionists](function-art-three-learner-profiles.md) — related
 - [Optimal clustering of five-channel CPS sequences detected three types of collaborative patterns among graduate student groups](three-collaborative-pattern-types-cps.md) — related
-- Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile — related
 - [Across experiments (N = 560), learning and generalization vary continuously with the ratio of outer to inner targets, forming a constraint continuum](target-geometry-continuum-hypothesis-adoption.md) — related
 - [In visuomotor rotation learning, constrained outer-target geometry slows learning at trained targets but yields more consistent generalization to a probe target than unconstrained inner-target geometry](target-geometry-dissociation-learning-generalization-exp1.md) — related
 - [Three post-graduation profiles differ across outcomes; academically successful 'Bright' report lowest income and life satisfaction](three-post-graduation-profiles-bright-clever-committed.md) — a narrower finding that bears on this claim

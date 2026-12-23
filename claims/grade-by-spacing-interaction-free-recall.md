@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 1984
 sources:
   - id: thomas-c-toppino-and-william-digeorge-1984
-    resource: "https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984"
-    title: "Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984"
+    resource: "https://doi.org/10.3758/bf03198425"
+    title: "Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. [doi:10.3758/bf03198425](https://doi.org/10.3758/bf03198425)"
     author: Thomas C. Toppino and William DiGeorge
     q: 3
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Thomas C. Toppino and William DiGeorge 1984
 
-Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. https://scholar.google.com/scholar?q=The+spacing+effect+in+free+recall+emerges+with+development+Memory+%26+Cognition+1984
+Thomas C. Toppino and William DiGeorge. (1984). The spacing effect in free recall emerges with development. Memory & Cognition, 12(2), 118-122. [doi:10.3758/bf03198425](https://doi.org/10.3758/bf03198425)
 
 `q3 · i?` · `causal · r2`
 
@@ -47,5 +47,4 @@ A reported footnote analysis of Experiment 2 data found the grade-level by spaci
 ## Related Claims
 - [First-grade children show the typical spacing effect in free recall with the same picture procedures](first-graders-spacing-effect-free-recall.md) — related
 - [Preschool children do not exhibit a spacing effect in free recall, although they benefit from repetition](preschoolers-no-spacing-effect-free-recall.md) — related
-- A rehearsal-based deficient-processing account cannot explain the developmental emergence of the spacing effect — related
 - [Preschool children benefit from repetition in free recall, recalling repeated pictures better than once-presented ones](preschoolers-benefit-from-repetition-free-recall.md) — related

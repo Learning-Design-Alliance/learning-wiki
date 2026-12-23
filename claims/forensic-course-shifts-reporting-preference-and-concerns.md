@@ -66,7 +66,5 @@ Wilcoxon signed-rank comparison of pre- and post-training concern items (Table 3
 ## Related Claims
 - [Perceived forensic competence and defensive reporting attitudes differ across specialties, with emergency medicine residents scoring highest and obstetrics-gynecology and general surgery residents lowest](forensic-competence-differs-by-specialty.md) — related
 - [In one uncontrolled pre-post study, residents’ self-rated medicolegal competence rose significantly from pre-test to post-test after a short structured forensic medicine course, across all measured propositions](forensic-course-increases-perceived-competence.md) — related
-- Residents report anxiety about legal repercussions and malpractice pressure, and only a small minority prefer issuing final rather than provisional forensic reports — reports the opposite
-- Before forensic training, residents report low perceived medicolegal competence, with only a small proportion rating their knowledge of physicians’ legal responsibilities and malpractice as sufficient — related
 - [The vast majority of residents perceive their undergraduate forensic medicine education as insufficient and call for more training](residents-perceive-undergraduate-forensic-education-insufficient.md) — related
 - [Residents’ self-rated endorsement of the need for forensic education rose from pre-test to post-test after forensic medicine training in one uncontrolled pre-post study, with most items showing large effect sizes](forensic-course-increases-education-need-endorsement.md) — related

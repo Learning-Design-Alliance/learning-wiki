@@ -17,7 +17,7 @@ sources:
 # Combine real-time AI visualizations with instructor-led analytical scaffolding in geography lessons
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends that “Geography teachers are encouraged to combine real-time AI visualizations with guided analytical scaffolding”: while the GenAI interface transforms maps and boundaries visually, the instructor translates those visuals into structural, step-by-step logic. The authors present this synergy as maximizing instructional equity and engagement across baseline cognitive processing preferences, with the teacher’s narrative role remaining critical alongside the technology.
@@ -41,8 +41,7 @@ The article recommends that “Geography teachers are encouraged to combine real
 ## Claims
 
 - [Ninth-grade students using the Neuro-Adapter generative AI environment significantly outperformed the control group in spatial imagination at post-test, with a very large effect size (η² = 0.86)](../claims/neuro-adapter-outperformed-control-posttest.md) [+M]
-- [Within the experimental group, the post-test difference between holistic-visual and sequential-analytical learners was non-significant (p = .067, d = 0.58), suggesting the pre-existing skill gap was reduced](../claims/experimental-group-cognitive-gap-nonsignificant.md) [+W]
-- [Before intervention, ninth-grade students with right-hemisphere (holistic-visual) dominance scored significantly higher in spatial imagination than left-hemisphere-dominant (sequential-analytical) peers](../claims/pretest-spatial-gap-favors-visual-dominance.md) [~W]
+- [Within the Neuro-Adapter class, holistic-visual and sequential-analytical learners did not differ significantly at post-test (18.00 vs 17.45 of 20, p = .067), but with 11 students per group this does not show the gap had closed](../claims/experimental-group-cognitive-gap-nonsignificant.md) [+W]
 
 ## Related Strategies
 

@@ -42,7 +42,7 @@ Effect size computed from the same quasi-experiment per the Gay, Mills, and Aira
 > "It was found that the effect size was (2.27), which means the presence of a large size effect for the flipped classroom approach on the students’ achievement in English language ."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports 30 students per group, but its t-test has 38 degrees of freedom and t = 8.34, which fit 20 per group (30 per group would give 58 and about 10.3).
 
 ## Related Claims
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — a broader claim this one bears on

@@ -17,7 +17,7 @@ sources:
 # Integrate IVR as warmup or refresher training with self-guided or peer-to-peer debriefs followed by facilitated large-group debriefing
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A concrete integration recipe proposed by the study's participants for exploiting IVR's scalability while preserving debriefing quality. Simple IVR scenarios with computer-based feedback serve as "a warmup for large-scale simulations or as refresher training in between large-scale simulations". Learners are trained to conduct self-guided or peer-to-peer debriefs, potentially followed by a facilitated debriefing in a larger group, and learners receive prompts to guide their debriefing or reflection.
@@ -43,7 +43,6 @@ A concrete integration recipe proposed by the study's participants for exploitin
 - [Simulation leaders perceive IVR as a supplement rather than a replacement for other simulation modalities, best suited to familiarising junior learners with algorithms, clinical findings and verbal communication](../claims/ivr-perceived-as-supplement-not-replacement.md) [+W]
 - [Self-operating IVR scenarios offer scalability and resource efficiency, but their rigidity reduces debriefer engagement](../claims/self-operating-ivr-scenarios-rigidity-reduces-debriefer-engagement.md) [+W]
 - [Learner reactions to IVR technical aspects consume more debriefing time than in mannequin-based simulation; debriefers suggest allocating dedicated feedback channels](../claims/ivr-technical-discussions-consume-debriefing-time.md) [~W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 
 ## Related Strategies
 

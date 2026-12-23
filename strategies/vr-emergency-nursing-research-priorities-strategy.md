@@ -40,7 +40,7 @@ The review identifies five priority areas for strengthening the VR emergency nur
 ## Claims
 
 - [Immersive VR produced cognitive knowledge outcomes non-inferior to conventional physical training for ABCDE assessment, with differences of 2.3 to 7.8 percentage points within a pre-specified 13% margin](../claims/vr-abcde-knowledge-non-inferiority-berg.md) [+W]
-- [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](../claims/vr-affective-gain-attenuation-follow-up.md) [+W]
+- [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](../claims/vr-affective-gain-attenuation-follow-up.md) [+W]
 - [Affective outcomes (confidence, self-efficacy, motivation) were the most consistently reported positive domain across all 17 studies, but between-group differences in RCTs were often non-significant](../claims/vr-affective-outcomes-consistent-within-group.md) [+W]
 - [VR-based emergency nursing training in RCTs is generally non-inferior or equivalent to traditional training, while quasi-experimental studies report larger outcome magnitudes](../claims/vr-emergency-nursing-rct-non-inferiority-design-gradient.md) [+W]
 - [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](../claims/vr-psychomotor-task-specific-emergency-nursing.md) [+W]

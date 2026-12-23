@@ -376,14 +376,6 @@ actions:
         slot: outcome
         in:
         - skill-performance
-    - claim: simple-house-final-product-very-good-ratings
-      marker: +M
-      anchor: Sequence and conditional policy
-      contrast: causal
-      scope:
-        slot: outcome
-        in:
-        - skill-performance
     next_observation: Ask each member to explain a design decision alone, in writing or aloud.
   revise-question-or-constraint:
     status: untested

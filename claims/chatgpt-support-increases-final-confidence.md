@@ -40,6 +40,7 @@ Randomized three-condition experiment (114 per condition) on reasoning and infor
 > "The condition eﬀect on ﬁnal conﬁdence was signiﬁcant,F(2,339) = 10.34,p < 0.001, η2p = 0.06.Holm-adjustedpairwisecontrastsshowedthatstudentsintheopen ChatGPT condition reported higher ﬁnal conﬁdence than students in the independent condition (Mdiﬀ = 7.7, 95% CI [4.37, 11.03], adjustedp < 0.001)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together. (1) Table 3's behavioural reliance (0.59 open, 0.47 reflection, defined as the share of all AI trials where the final answer matched ChatGPT) cannot hold with 62.4% acceptance of incorrect advice and 72.4% final accuracy when ChatGPT was right on 66.3% of trials: that accuracy needs about 90% agreement with correct advice, so reliance near 0.8. (2) Signed discrepancies are differences of z-scores standardised across the two AI groups, so equal-sized groups must average to zero, but the printed means are -0.22 and -0.02.
 
 ## Related Claims
 

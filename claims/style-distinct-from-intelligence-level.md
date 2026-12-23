@@ -49,7 +49,6 @@ Theoretical argument in Sternberg's chapter contrasting standard ability theorie
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — related
 - [Schools overwhelmingly reward executive styles and confuse style with level of intellect](schools-reward-executive-styles.md) — a narrower finding that bears on this claim
 - [Embedded figures test performance differed by sex and correlated relatively highly with intelligence](embedded-figures-test-sex-difference-intelligence-correlation.md) — related
-- A century of psychometric data consistently shows performances on intellectual tests are correlated, which MI must account for — related
 - [Intellectual styles are partly socialized and therefore modifiable to some degree](styles-socialized-and-modifiable.md) — related
 - [Instruction organized to promote authentic intellectual work was associated with more complex student thinking and greater standardized test gains](authentic-intellectual-work-complex-thinking-gains.md) — related
 - [Intelligence is positively associated with SPT accuracy, with strength varying by measure](intelligence-correlates-with-spt-accuracy.md) — related

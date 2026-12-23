@@ -42,7 +42,7 @@ Education-level subgroup meta-analysis found point estimates favoring blended le
 > "The formal test for subgroup differences showed no statistically significant difference between the two groups (Chi² = 0.01, df = 1, p = 0.90, I² = 0%). However, this non-significant test does not prove equivalent effects, especially given the high within-subgroup heterogeneity"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The restricted analysis prints SMD = 1.46, 95% CI 0.97 to 1.95 with p = 0.02; that interval implies p < 0.001. Satisfaction is OR = 4.88 (2.83 to 8.42) in the text and OR = 4.77 (2.75 to 8.26) in Table 3.
 
 ## Related Claims
 - [BOPPPS effect on knowledge examination scores is larger for undergraduates (SMD 1.75) than for university graduates (SMD 0.80)](boppps-kes-larger-effect-undergraduates-than-graduates.md) — related

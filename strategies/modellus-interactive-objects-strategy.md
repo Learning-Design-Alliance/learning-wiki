@@ -42,8 +42,8 @@ A concrete implementation recipe from the article: let students create vectors i
 ## Claims
 
 - [Modellus activities surfaced specific student difficulties, such as defining direction angles in the navigation convention and choosing appropriate time steps](../claims/modellus-activity-identified-student-difficulties.md) [+W]
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](../claims/modellus-multiple-representations-interpretation.md) [+W]
-- [Real-time correspondence between Modellus animations and model mathematics helped students resolve cognitive conflicts and difficulties in key concepts](../claims/modellus-real-time-correspondence-resolved-difficulties.md) [+W]
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](../claims/modellus-multiple-representations-interpretation.md) [+W]
+- [Instructors judged that the real-time link between Modellus animations and model mathematics helped students resolve difficulties in key concepts](../claims/modellus-real-time-correspondence-resolved-difficulties.md) [+W]
 - [Multiple representations improve learning](../claims/multiple-representations-improve-learning.md) [+M]
 - [Students showed difficulties distinguishing vectors from their magnitudes and with radian-degree conversion during the circular motion modelling activities](../claims/student-difficulties-vector-magnitude-radian-conversion.md) [~W]
 

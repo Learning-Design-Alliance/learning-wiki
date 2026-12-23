@@ -78,7 +78,6 @@ The same multiple regression on motivational factors found no significant predic
 - [Extensive reading increased the Intellectual Value Japanese EFL learners attached to foreign-language reading (r = .26)](er-increased-intellectual-value-reading-attitude.md) — related
 - [Extensive reading reduced Japanese EFL learners' anxiety about foreign-language reading (r = .34)](er-reduced-anxiety-efl-reading-attitude.md) — related
 - [At semester end, intrinsic motivation was positively correlated and programming anxiety negatively correlated with programming performance](motivation-anxiety-correlate-with-programming-performance.md) — a narrower finding that bears on this claim
-- The SRL and SAL perspectives on student motivation and learning differ, and the article discusses those differences — related
 - [AI-mediated language instruction increases EFL learners' L2 motivation more than traditional instruction](ai-instruction-increases-l2-motivation.md) — related
 - [Self-efficacy positively and test anxiety negatively predicted classroom grades, while test anxiety positively predicted cognitive strategy use but negatively predicted regulatory strategy use](self-efficacy-and-test-anxiety-predict-performance.md) — related
 - [The predictive effects of writing self-efficacy and motivation regulation strategies on writing achievement vary across achievement goal profiles and writing genre](profile-varying-predictive-effects-writing-achievement.md) — related

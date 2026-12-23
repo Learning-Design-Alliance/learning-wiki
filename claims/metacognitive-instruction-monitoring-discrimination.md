@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test
-description: Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test
+title: "Metacognitive instruction reduced students' tendency to be more confident in wrong than in right answers on a conceptual physics test, but did not improve two other measures of monitoring accuracy"
+description: "Metacognitive instruction reduced students' tendency to be more confident in wrong than in right answers on a conceptual physics test, but did not improve two other measures of monitoring accuracy"
 id: metacognitive-instruction-monitoring-discrimination
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Metacognitive instruction improved monitoring accuracy (discrimination) on a conceptual physics test
+# Metacognitive instruction reduced students' tendency to be more confident in wrong than in right answers on a conceptual physics test, but did not improve two other measures of monitoring accuracy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students taught metacognition made less biased metacognitive judgments, showing higher discrimination between correct and incorrect FCI answers than controls. [→ Zepeda 2015](#zepeda-2015)
+`q3 i2` Students taught metacognition made less biased metacognitive judgments, showing higher discrimination scores on FCI answers than controls, though their own score was near zero; absolute accuracy and gamma did not differ. [→ Zepeda 2015](#zepeda-2015)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Zepeda, C. D., Richey, J. E., Ronevich, P., & Nokes-Malach, T. J. (2015). Direct
 
 `q3 · i2` · `causal · r2`
 
-Results-table row for posttest FCI confidence ratings: the experimental group's discrimination mean was 0.01 versus -0.13 for controls, "Medium, d = 0.65", indicating better differentiation of correct from incorrect answers.
+Results-table row for posttest FCI confidence ratings: the experimental group's discrimination mean was 0.01 versus -0.13 for controls, "Medium, d = 0.65", meaning controls were more confident in answers they got wrong while the experimental group could not tell right from wrong answers either way. Absolute accuracy (d = 0.27) and gamma (d = 0.46) did not differ significantly.
 
 > "FCI: Discrimination Metacognition 23 0.01 (0.20) [-0.07, 0.10] 21 -0.13 (0.23) [-0.22, -0.03] Medium, d = 0.65"
 

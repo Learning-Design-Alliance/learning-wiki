@@ -43,14 +43,13 @@ Meta-analysis of 26 experimental studies (n = 36 comparisons) from 1988–2010 w
 > "In general, according to the random effect size model, the upper limit of the confidence interval was found to be 0.80, the lower limit was 0.38 and the effect size mean ES = 0.59. This indicated that the cooperative learning method was more influential than the traditional learning method for academic achievement."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Attitude result is inconsistent: abstract and discussion give d = 0.16 'significant', the findings print 'ES = 0.6' with a 95% CI of -0.20 to 0.52, which includes zero. The publication-status test (QB = 3.97, two groups) is printed with p = 0.70, but Q = 3.97 on 1 df gives p of about .046.
 
 ## Related Claims
 - [Mathematical modelling produces a moderate positive effect on high school and college students' mathematics achievement compared with traditional instruction](mathematical-modelling-moderate-positive-achievement-effect.md) — related
-- Student-centred strategies, methods and techniques produce a moderate-to-high overall effect on primary school students' mathematics achievement compared to traditional teaching (ES = 0.787, random-effects model) — a broader claim this one bears on
 - [Cooperative learning has a medium positive effect (0.89) on vocational high school students' mathematics learning outcomes compared with conventional learning](cooperative-learning-vhs-math-medium-effect.md) — related
 - [Cooperative and collaborative learning show larger achievement effects than problem-based and peer-led team learning in engineering and technology classrooms](cooperative-collaborative-larger-effects-than-pbl-peer-led.md) — related
-- [Cooperative learning has a small, positive, significant effect on attitudes towards mathematics (d++ = 0.16)](cooperative-learning-small-effect-attitude-math.md) — related
+- [Cooperative learning's pooled effect on attitudes towards mathematics is small and uncertain (d++ = 0.16, 95% CI includes zero)](cooperative-learning-small-effect-attitude-math.md) — related
 - [Small-group learning methods produce a moderate positive overall effect on college students' achievement in undergraduate engineering and technology classrooms compared with lecture-based and individualized instruction](small-group-learning-achievement-engineering-technology-meta-analysis.md) — related
 - [Cooperative learning has a medium positive effect on mathematics achievement in Turkey (average ES = 0.840, random-effects model)](cooperative-learning-medium-positive-math-effect-turkey.md) — possibly the same claim (merge candidate)
 - [Flipped classrooms in higher education show a medium overall positive effect on student outcomes compared with traditional lecture-based classrooms](flipped-classroom-medium-overall-effect-higher-education.md) — related

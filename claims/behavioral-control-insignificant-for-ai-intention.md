@@ -67,4 +67,3 @@ Same model: the indirect effect through behavioral control was "negligible and i
 - [Ai Literacy Predicts Perceived Behavioral Control](ai-literacy-predicts-perceived-behavioral-control.md)
 - [Post-training AI literacy exerted a positive significant effect on pre-service physics teachers' intention to utilize AI-integrated solutions](ai-literacy-predicts-intention-utilize-ai-solutions.md) — related
 - [Perceived usefulness partially mediated the relationship between AI literacy and behavioral intention toward AI](perceived-usefulness-partially-mediates-literacy-intention.md) — related
-- Perceived usefulness of AI positively and significantly predicted behavioral intention toward AI, with a small effect — related

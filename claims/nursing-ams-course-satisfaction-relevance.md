@@ -46,14 +46,10 @@ A mandatory electronic course evaluation survey administered at the end of the c
 
 
 ## Related Claims
-- The course was launched in April 2024 and delivered with a total capacity of 200 participants per course — related
 - [Most students (492 of 516) expressed willingness to engage in online courses during their spare time, and 511 were satisfied with course content selection](high-acceptance-hybrid-sim-lab-course.md) — related
 - [Nurses generally report satisfaction with e-learning in continuing education, though dissatisfaction arises from technical difficulties and preference for face-to-face formats](nurse-satisfaction-e-learning-ce-mixed-drivers.md) — a broader claim this one bears on
 - [Students rated course content (68.6% substantial) and teaching quality (64.5% satisfied) more positively than method diversity (52.8%) and encouragement to participate (50.0%)](content-rated-above-interactive-teaching-dimensions.md) — related
-- Students from nursing, pharmacy, and physical therapy expressed slightly higher satisfaction than other programs — related
-- Nursing students express positive perception of preclinical maternity simulation sessions, with objectives and information rated highest and fidelity/realism rated lowest — related
 - [Nursing students reported high satisfaction with community care simulation, with all SDS domain means around 4.5 and support rated lowest](ccs-high-satisfaction-sds-domain-scores.md) — related
 - [Participants rated satisfaction with the e-PBL program content 3.5 out of 5](e-pbl-satisfaction-3-5-of-5.md) — related
 - [Educational interventions designed around assessed participant needs produced greater satisfaction and significant knowledge gains](needs-assessment-nutrition-education-design.md) — related
 - [Nursing students reported high learning satisfaction after participating in the S-PBL sessions](spbl-high-learning-satisfaction.md) — related
-- Process evaluation found participants satisfied with the SEL training content and sessions and judged the interventions applicable — related

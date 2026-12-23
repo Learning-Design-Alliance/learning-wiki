@@ -65,7 +65,7 @@ Eric Klopp and Robin Stark. (2022). How to Change Epistemological Beliefs? Effec
 
 `q3 · i?` · `causal · r2`
 
-The LCSRM for absolutism shows a "statistically significant disordinal interaction effect of the experimental conditions", which the article describes as having "a medium effect and a relatively high power"; because no numeric effect size is printed, impact is uncoded.
+The LCSRM for absolutism shows a "statistically significant disordinal interaction effect of the experimental conditions", which the article describes as having "a medium effect and a relatively high power"; Table 8 prints η2 = 0.065 for the interaction.
 
 > "Table 8 reveals a statistically significant disordinal interaction effect of the experimental conditions, which can also be seen in Figure 4, and which has a medium effect and a relatively high power."
 
@@ -86,8 +86,7 @@ Simple main effects of the disordinal interaction show the change score is great
 - [Epistemic Beliefs](../learner-variables/epistemic-beliefs.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Evaluativism increases in a condition-specific pattern: without sensitization the general approach yields the larger increase, with sensitization only the infusion approach fosters evaluativism, via a disordinal interaction](evaluativism-increase-condition-specific.md) — related
+- [Evaluativism rose more with the infusion than the general approach when students had an epistemological sensitization; without it the two approaches did not differ significantly](evaluativism-increase-condition-specific.md) — related
 - [Multiplicism declines significantly in all four conditions, but the reduction is smaller with an epistemological sensitization and most effective without sensitization under the general approach](multiplicism-declines-all-conditions-sensitization-hampers.md) — related
-- [Randomization checks show no pretest differences in absolutism or multiplicism, but evaluativism pretest scores differ between sensitization conditions (d = 0.579)](pretest-evaluativism-differs-by-sensitization.md) — related
 - [Exploratory D-index analyses indicate presenting diverging information produced stronger change toward advanced topic-specific beliefs than control, with no differences among treatment groups](diverging-information-dindex-exploratory-advantage.md) — related
-- [Essay argumentation scores rise overall and significantly in the SI condition, but the desired evaluativist argumentation level only seems to emerge without sensitization combined with the infusion approach](evaluativist-argumentation-infusion-without-sensitization.md) — related
+- [Essay argumentation scores rose significantly only in the two infusion-approach conditions, but the four conditions did not differ at posttest](evaluativist-argumentation-infusion-without-sensitization.md) — related

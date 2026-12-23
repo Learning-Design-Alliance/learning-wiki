@@ -61,7 +61,7 @@ Paired t-tests within the observation group: total rose from "91.44 ± 3.735 bef
 > "In the observation group, the mean score for total independent learning ability was 91.44 ± 3.735 before the teaching process and 108.94 ± 6.014 after the teaching process. Paired samples t-test showed a statistically sig- nificant difference (P < .001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 5 prints control-group before-after effect sizes that its means and SDs cannot give (learning motivation 33.81 to 34.47, SD about 2.2, printed d = 2.210; self-management 31.72 to 31.81, printed d = 2.171), and Table 2 prints P = .649 for t = 1.879 and P = .032 for t = 3.061. The between-group d values used in the claims do fit their means.
 
 ## Related Claims
 - [SPOC+TBL blended teaching raises IRAT, final exam and total scores versus lecture-based teaching in undergraduate ophthalmology](spoc-tbl-blended-higher-ophthalmology-test-scores.md) — related

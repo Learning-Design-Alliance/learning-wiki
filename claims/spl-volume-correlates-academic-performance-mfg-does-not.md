@@ -49,4 +49,3 @@ Correlational analysis in the same sample testing whether GMV in the regions ide
 - [Trait conscientiousness in adolescents is positively associated with gray matter volume in the bilateral superior parietal lobe and negatively with the right middle frontal gyrus](conscientiousness-spl-positive-mfg-negative-gmv.md) — related
 - [The conscientiousness–brain structure and mediation findings persist after controlling for general intelligence, family SES and other Big Five traits](findings-robust-to-intelligence-ses-personality-controls.md) — related
 - [Alternative mediation models in which brain structure mediates conscientiousness effects, or performance mediates conscientiousness effects on brain structure, were not significant](alternative-mediation-models-null.md) — related
-- A reliable positive relationship between parietal NRE and math achievement appears only in children, not adolescents or adults — related

@@ -43,7 +43,7 @@ ANCOVA analysis of the N=92 between-subjects experiment (Outcome ~ Pre-test + Co
 > "ANCOVA revealed a significant effect: the open-ended condition scored 11.9 percentage points higher than control (β=+11.9%, SE=5.8%, t=2.06, p=.030, 95% CI [1.2%, 22.6%], d=0.44). Menu-based did not differ from control (β=+4.7%, p=.343)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: the printed t=2.06 for the NEI explanation effect gives a two-tailed p of about .042, not the printed .030; still below .05, so the claim stands
 
 ## Related Claims
 - [Across all post-test open-ended transfer explanations combined, the open-ended condition shows a marginally significant advantage over control (β=+7.3%, p=.057, d=0.38).](combined-open-ended-transfer-explanation-marginal-advantage.md) — a broader claim this one bears on

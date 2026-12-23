@@ -38,7 +38,7 @@ The Einstein-First approach represents photons physically with small foam projec
 
 ## Claims
 
-- [Embodied Nerf-gun activities increased students' self-reported understanding of, and ability to explain, key neural communication concepts in a pre-post seminar design](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+W]
+- [Students rated their understanding of, and ability to explain, key neural communication concepts higher after a seminar of embodied Nerf-gun activities than before it (one group, no comparison)](../claims/embodied-nerf-activities-increase-self-reported-understanding-neural-communication.md) [+W]
 
 ## Related Strategies
 

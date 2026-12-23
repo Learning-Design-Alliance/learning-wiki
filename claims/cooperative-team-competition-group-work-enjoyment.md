@@ -65,20 +65,17 @@ Authors' interpretation (type e) offered in the results and discussion, contrast
 
 
 ## Related Claims
-- Students in two gamified undergraduate media studies courses reported high enjoyment and that gamification held their attention at mid-course and term end — a broader claim this one bears on
-- Student engagement in individual-level Kahoot! competition declined over the semester while team-based WWTBAM engagement remained unchanged — related
-- Students reported that gamified weekly challenges and presentations encouraged participation with other students and supported practical application of course concepts — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — a broader claim this one bears on
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — reports the opposite
 - [Students strongly oppose preassigned teams and value autonomy in review game participation](review-game-team-autonomy.md) — reports the opposite
-- [Students reported preparation effort for the collaborative exam comparable to individual examinations, indicating the team format did not reduce preparation](whisper-exam-preparation-effort-comparable.md) — related
+- [About two-thirds of surveyed students disagreed that they had prepared less for the collaborative exam than for individual examinations](whisper-exam-preparation-effort-comparable.md) — related
 - [The effectiveness of gamification in medical education is context-dependent, with design choices such as competition versus collaboration and personalization moderating outcomes](gamification-effectiveness-context-dependent.md) — a broader claim this one bears on
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — related
 - [Students preferred competitive TP environments, with 53% selecting individual competition with one clicker per student as the environment in which they learned best.](students-prefer-individual-competition-tp.md) — related
 - [Gamification shows mixed results for learning performance, especially when based on scores and leaderboards](gamification-mixed-learning-results-leaderboards.md) — related
 - [Participants found the leaderboard competitive, enjoyed gaining positions, and wanted it in other platforms' user interfaces](participants-found-leaderboard-competitive-enjoyable.md) — related
 - [Cooperation and interpersonal competition, separately implemented, lead to differential instrumental gamification outcomes in the fitness context](sim-separate-differential-instrumental-outcomes.md) — related
-- [Most surveyed students in one elective evidence-based-medicine course rejected competition in the gamified e-learning programme (31 of 42)](students-rejected-competition-mc-duell.md) — related
-- [Cooperative-only versus mixed cooperative-and-competitive game mechanics showed no statistically significant difference in classroom climate or engagement outcomes](game-mechanics-no-differential-effect.md) — related
+- [Before using a competitive quiz game, most surveyed students in one elective evidence-based-medicine course said they did not enjoy competing with fellow students (31 of 42)](students-rejected-competition-mc-duell.md) — related
+- [Cooperative-only and mixed cooperative-and-competitive games did not differ significantly on classroom climate; the article's results for engagement are inconsistent](game-mechanics-no-differential-effect.md) — related
 - [Team-based competitive–collaborative setups outperform pure competition on behavioural indicators](team-competitive-collaborative-beats-pure-competition.md) — related
 - [Empirical research on gamified learning is fragmented, with no identifiable pattern linking game element configurations, activities and outcomes](fragmented-gamification-research-no-pattern.md) — related

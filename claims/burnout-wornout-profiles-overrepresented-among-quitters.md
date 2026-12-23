@@ -47,5 +47,4 @@ Retention analysis within the longitudinal sample of 414 Australian teachers; th
 
 ## Related Claims
 - [Most teachers moving from maladaptive profiles recovered to more adaptive profiles by mid-career](maladaptive-profile-movers-mostly-recover-mid-career.md) — related
-- Latent transition profile analysis shows 28% of teachers changed striving and wellbeing profiles from early to mid-career — related
 - [Striving and wellbeing profiles relate to professional engagement, with Wornout lowest and Ambitious and Good health highest by mid-career](profiles-relate-to-professional-engagement-wornout-lowest.md) — related

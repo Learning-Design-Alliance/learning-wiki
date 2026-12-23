@@ -53,4 +53,3 @@ Feasibility analysis using module export data in the pilot RCT: mean active logi
 - [Excluding two participants in acute crisis reduced the negative effect estimates to very small or small](story-mine-sensitivity-crisis-exclusion.md) — related
 - [Proactive engagement support (pre-session walkthrough calls and login monitoring) produced successful session logins](proactive-engagement-support-logins.md) — related
 - [Older adults logged into the platform significantly more often than young-old adults during the intervention week](epa-coach-usage-logins-older-adults.md) — related
-- Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed — related

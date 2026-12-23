@@ -45,7 +45,6 @@ Within-group gender comparison in the ANCOVA analysis of the interactive engagem
 
 
 ## Related Claims
-- Female students answered correctly less often than males, with statistically significant differences on questions A3, A5, B1 and B2 — reports the opposite
 - [First-year gender differences in physics grades favored male students among low-GPE students, but were reduced or reversed in second-year courses](first-year-physics-gender-gap-low-gpe-reverses-second-year.md) — related
 - [Male and female students in EBAE introductory physics courses outperform their counterparts in LB courses on FCI/CSEM posttests despite no pretest difference](ebae-outperforms-lb-conceptual-posttest.md) — related
 - [Interactive engagement students achieved higher mean quantum physics scores than traditional-lecture students among senior secondary students](interactive-engagement-higher-quantum-achievement.md) — related

@@ -45,7 +45,7 @@ In a randomized trial of 100 elementary schools with half assigned to the progra
 
 
 ## Related Claims
-- [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](leader-teacher-diffusion-uneven.md) — related
+- [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related
 - [The principal professional development program did not improve student achievement in English language arts or math](principal-pd-no-student-achievement-improvement.md) — related
 - [Teachers whose principals received the professional development reported receiving less frequent instructional support and feedback than teachers whose principals did not](principal-pd-teachers-report-less-instructional-support.md) — a narrower finding that bears on this claim
 - [Teachers whose principals received the program were no more likely to report positive perceptions of the usefulness of the feedback provided](principal-pd-no-change-feedback-usefulness-perceptions.md) — related

@@ -25,7 +25,7 @@ CTAT is Carnegie Mellon University's suite of authoring tools for building and d
 ### Claims
 
 - [Building example-tracing tutors with CTAT is 4–8 times as cost-effective as estimates for ITS development from the literature.](../claims/example-tracing-tutors-4-8-times-cost-effective.md) [+W]
-- [CTAT-built example-tracing tutors have been shown to be effective in helping students learn in real educational settings, often with large pre/post effect sizes.](../claims/example-tracing-tutors-effective-real-settings-large-effect-sizes.md) [+W]
+- [Students using CTAT-built example-tracing tutors in real educational settings often show large pretest-to-posttest gains](../claims/example-tracing-tutors-effective-real-settings-large-effect-sizes.md) [+W]
 - [CTAT-built example-tracing tutors have been used by approximately 44,000 students and account for 40% of the data sets in DataShop.](../claims/example-tracing-tutors-44000-students-40-percent-datashop.md) [+W]
 
 ## Related Products and Programmes

@@ -16,7 +16,7 @@ sources:
 # Integrar tecnologías de VR en programas de entrenamiento deportivo con innovación y evaluación continuas
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 against) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Estrategia recomendada por las autoras a partir de sus resultados: incorporar sistemas de entrenamiento inmersivo en VR en programas de entrenamiento deportivo para mejorar habilidades atléticas específicas como la precisión de tiro y los tiempos de reacción. Los hallazgos "apoyan la integración de tecnologías de VR en programas de entrenamiento deportivo", con la condición de mantener "innovación continua y evaluación" de estos sistemas. Los beneficios cognitivos permanecen sin establecer claramente y requieren más investigación.
@@ -41,8 +41,8 @@ Estrategia recomendada por las autoras a partir de sus resultados: incorporar si
 
 - [Los estudiantes de cultura física entrenados con VR inmersiva mostraron mejoras significativas en precisión de tiro y tiempos de reacción en una comparación con entrenamiento tradicional](../claims/vr-training-improves-shooting-accuracy-reaction-time-basketball.md) [+W]
 - [No hay diferencias significativas en carga cognitiva entre el entrenamiento en VR y el entrenamiento tradicional](../claims/vr-training-no-cognitive-load-difference-basketball.md) [+W]
-- [El grupo de escritorio obtuvo puntuaciones de rendimiento superiores al grupo inmersivo, con tamaños del efecto moderados](../claims/desktop-vr-higher-performance-than-immersive.md) [-W]
-- [Ambas modalidades de realidad virtual (inmersiva y de escritorio) producen mejoras significativas en el rendimiento académico en objetos de aprendizaje](../claims/vr-learning-objects-significant-gains-both-modalities.md) [+W]
+- [El grupo de escritorio obtuvo puntuaciones de rendimiento superiores al grupo inmersivo, con un tamaño del efecto pequeño (r = 0,154)](../claims/desktop-vr-higher-performance-than-immersive.md) [-W]
+- [Los estudiantes puntuaron más alto en el postest que en el pretest tras usar un objeto de aprendizaje en realidad virtual, tanto en versión inmersiva como de escritorio](../claims/vr-learning-objects-significant-gains-both-modalities.md) [+W]
 
 ## Related Strategies
 - 

@@ -61,7 +61,7 @@ Field experiment reported by the review: Levitt et al. (2012) rewarded improveme
 > "They ﬁnd that immediate high ﬁnancial incentives ($20) and non-ﬁnancial rewards (a trophy) improve performance, while low ﬁnancial rewards ($10) do not."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [All program types show positive effects when controlling for other influences, with attendance monitoring and incentives, child care, community service, and school restructuring producing the best results](dropout-program-type-effectiveness.md) — related

@@ -74,7 +74,7 @@ Per-period exam averages show that "in almost all the periods, the results from 
 > "in almost all the periods, the results from the students in the control groups are higher than the ones in the experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The with-stations percentages do not fit the stated 105 students: 6.45% and 42.74% are exactly 8 and 53 of 124. The without-stations percentages do fit the stated 86.
 
 ## Related Claims
 -

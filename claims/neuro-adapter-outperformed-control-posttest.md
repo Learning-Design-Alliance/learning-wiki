@@ -36,14 +36,13 @@ Abu-Seif RM, Assali A and Ayyoub A (2026) Effect of the “Neuro-Adapter” gene
 
 `q2 · i3` · `causal · r2`
 
-Quasi-experimental non-equivalent control group study (experimental n = 22, control n = 23), four-week intervention on the “Colonialism in the Arab World” unit, ANCOVA with pre-test as covariate. Post-test means: experimental 17.68 (SD 1.086) versus control 10.96 (SD 1.609). The effect size was “very large (η^2 = 0.86)”. Quasi-experimental design with intact classes caps quality.
+Quasi-experimental non-equivalent control group study (experimental n = 22, control n = 23), four-week intervention on the “Colonialism in the Arab World” geography unit, one intact class per condition. The reported result is an independent-samples t-test on post-test scores (t = 16.358); the article names ANCOVA as its method but prints no ANCOVA. The 20-item test asked map-based questions about the unit taught. Post-test means: experimental 17.68 (SD 1.086) versus control 10.96 (SD 1.609). The effect size was “very large (η^2 = 0.86)”. Quasi-experimental design with intact classes caps quality.
 
 > "The results indicated that the experimental group significantly outperformed the control group in the Post-Test (t = 16.358, p < 0.001), as shown in Table 5. The effect size, calculated using Eta Squared, was very large (η^2 = 0.86)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed subgroup d = 0.58 does not match its means and SDs (18.00 ± 0.775 vs 17.45 ± 0.522 gives about 0.83).
 
 ## Related Claims
-- [Before intervention, ninth-grade students with right-hemisphere (holistic-visual) dominance scored significantly higher in spatial imagination than left-hemisphere-dominant (sequential-analytical) peers](pretest-spatial-gap-favors-visual-dominance.md) — related
-- [Within the experimental group, the post-test difference between holistic-visual and sequential-analytical learners was non-significant (p = .067, d = 0.58), suggesting the pre-existing skill gap was reduced](experimental-group-cognitive-gap-nonsignificant.md) — related
+- [Within the Neuro-Adapter class, holistic-visual and sequential-analytical learners did not differ significantly at post-test (18.00 vs 17.45 of 20, p = .067), but with 11 students per group this does not show the gap had closed](experimental-group-cognitive-gap-nonsignificant.md) — related
 - [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — related

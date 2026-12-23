@@ -45,10 +45,6 @@ Comparison of pre-test (EOTOFTE) and post-test (PTCT) mean scores for the whole 
 
 
 ## Related Claims
-- First-year students taught Calculus with Microsoft Mathematics achieved higher post-test scores than students taught conventionally — related
-- Students taught with Razalas' Method of Grouping achieved significantly higher gain scores than students in Individual Learning in Integral Calculus — related
-- First-year Calculus students taught with Microsoft Mathematics showed a larger pre-to-post test gain than conventionally taught controls — related
-- In one quasi-experiment with two intact senior secondary classes in Ilorin, Nigeria, students taught Civic Education with the 5Es strategy scored higher on civic literacy than a conventionally taught class — related
 - [Both groups improved from pre-test to post-test on both topic tests, with the experimental group's Test 2 post-test mean exceeding the control group's](pre-post-improvement-both-groups-physics-tests.md) — related
 - [The experimental group's RCT mean-score increment exceeded the control group's increment (53.26 to 59.63 versus 54.14 to 55.34)](elbrcs-larger-mean-increment-than-control.md) — related
 - [Year 6 students taught with the M-PBL method achieved significantly higher post-test academic performance in mathematical problem-solving than students taught conventionally](mpbl-higher-problem-solving-performance-year6.md) — related

@@ -24,7 +24,7 @@ A 3D virtual-reality educational simulation developed for undergraduate medical 
 ### Claims
 - [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](../claims/simulation-higher-post-intervention-knowledge.md) [+M]
 - [Simulation Group students retained knowledge significantly better than Lecture Group students on a delayed retention test three weeks after the intervention](../claims/simulation-better-delayed-retention.md) [+M]
-- [Simulation-based learning significantly increased medical students' subjective task values, while the online lecture significantly decreased them](../claims/simulation-increased-subjective-task-values.md) [+M]
+- [Medical students' self-reported subjective task values rose significantly after a virtual reality simulation and fell significantly after an online lecture, each tested within its own group](../claims/simulation-increased-subjective-task-values.md) [+M]
 
 ## Related Products and Programmes
 -

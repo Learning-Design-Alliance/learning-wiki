@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching
-description: Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching
+title: "Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class"
+description: "Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class"
 id: multimodal-receptive-vocabulary-gains-thai-primary
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: mixed
 newest_evidence: 2023
-source_checked: 2026-12-11
 sources:
   - id: bansong-2023
     resource: "https://doi.org/10.5539/jel.v12n6p46"
@@ -37,11 +36,11 @@ sources:
     rigour: 1
 ---
 
-# Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching
+# Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Bansong 2023 (2): groups were assigned but students were analysed as independent · Bansong 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims

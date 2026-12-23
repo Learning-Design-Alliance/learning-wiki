@@ -46,5 +46,3 @@ Scheffe post-hoc analysis in the same experiment compared AT with lecture; print
 
 
 ## Related Claims
-- Animation-with-narration CAI produced significantly higher solid geometry achievement than lecture method among senior secondary students — related
-- No significant difference in solid geometry achievement between animation-with-narration and animation-with-text CAI groups — related

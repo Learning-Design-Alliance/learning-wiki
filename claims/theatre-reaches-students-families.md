@@ -45,5 +45,4 @@ The authors' argument (Section 3, Sketch 2 discussion) about the outreach value 
 
 
 ## Related Claims
-- The play's script was built to revisit concepts from earlier sketches to familiarize the audience with the concepts and scientific language used. — related
 - [A multidisciplinary art-physics laboratory on light polarization is reported by the author to make students more engaged and the learning of the physics concepts more effective](art-physics-polarization-lab-engagement.md) — related

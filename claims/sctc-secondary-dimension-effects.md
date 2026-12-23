@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SCTC intervention significantly improved psychological safety, institutional support, and respect for diversity, with respect for diversity showing the smallest effect
-description: The SCTC intervention significantly improved psychological safety, institutional support, and respect for diversity, with respect for diversity showing the smallest effect
+title: "SCTC schools' teachers also rated psychological safety, institutional support and respect for diversity higher than matched comparison schools' teachers, with the smallest difference for respect for diversity"
+description: "SCTC schools' teachers also rated psychological safety, institutional support and respect for diversity higher than matched comparison schools' teachers, with the smallest difference for respect for diversity"
 id: sctc-secondary-dimension-effects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The SCTC intervention significantly improved psychological safety, institutional support, and respect for diversity, with respect for diversity showing the smallest effect
+# SCTC schools' teachers also rated psychological safety, institutional support and respect for diversity higher than matched comparison schools' teachers, with the smallest difference for respect for diversity
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
@@ -42,12 +42,12 @@ Dimension-level multilevel models of the 12-week intervention. "The smallest, th
 > "Moderate-to-large effects were also found for Psychological Safety (g = 0.71) and Institutional Support for Diverse Learners (g = 0.62)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed effect sizes do not match the printed means: B = 0.41 with post-test SDs of 0.33–0.35 is about g = 1.2, not 0.76. The methods report coin-toss allocation of schools; the limitations say allocation was non-randomised.
 
 ## Learner Variables
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools](sctc-improves-inclusive-school-climate.md) — a broader claim this one bears on
-- [The SCTC intervention produced the largest dimension-level gains in collaborative professional culture and perceived belonging](sctc-largest-gains-collaboration-belonging.md) — related
-- [The SCTC intervention effect is robust to teacher-level covariates and does not vary by years of teaching experience](sctc-effect-robustness-sensitivity.md) — related
+- [Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice](sctc-improves-inclusive-school-climate.md) — a broader claim this one bears on
+- [Teacher-rated differences between SCTC and matched comparison schools were largest for collaborative professional culture and perceived belonging](sctc-largest-gains-collaboration-belonging.md) — related
+- [Teachers' higher inclusive-climate ratings in SCTC schools hold after adjusting for teaching experience and subject, with no significant interaction with experience](sctc-effect-robustness-sensitivity.md) — related

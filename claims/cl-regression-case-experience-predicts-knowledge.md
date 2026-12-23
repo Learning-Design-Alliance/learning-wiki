@@ -65,5 +65,4 @@ In the same regression model, "students reporting 1–5 completed endodontic cas
 
 ## Related Claims
 - [Total endodontic knowledge scores differed by number of completed endodontic cases, but year of study and case experience were structurally confounded](cl-case-experience-knowledge-association-confounded.md) — related
-- Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students — related
 - [Prior knowledge and individual effort, not classroom type, predict postcourse content knowledge](prior-knowledge-effort-predict-post-knowledge.md) — related

@@ -46,9 +46,7 @@ The commentary's abstract states this as its reading of Bennett et al.'s researc
 
 
 ## Related Claims
-- Bennett et al.'s research has limited detail about faculty design skills and emphasizes how faculty design resembles others' design approaches. — related
 - [The reported teacher design process is not specifically for online learning design, but may inform best practices for supporting faculty's online learning design](design-process-not-specific-to-online-learning.md) — related
-- A limitation of the Bennett et al. study is reliance on self-reported interview data without design artifacts for triangulation — related
 - [Bennett et al.'s qualitative study found university instructors' design process is top-down, breadth-first, iterative, responsive, and reflective](university-instructor-design-process-characteristics.md) — related
 - [Teachers' design work extends before, while, and after a unit is taught](design-work-extends-before-while-after-unit.md) — related
 - [Bennett et al.'s study engaged a diverse cross-section of university teachers across disciplines and modalities, yet reported common shared design practices](diverse-cohort-common-shared-design-practices.md) — a narrower finding that bears on this claim

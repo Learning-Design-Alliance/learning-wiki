@@ -51,10 +51,8 @@ Multilevel interaction models on PISA 2012 and 2015 data with family economic ca
 ## Related Claims
 - [Academic anxiety mediates between one-tenth and one-fifth of the social class test gap across social class indicators, anxiety forms, and school domains](anxiety-mediation-social-class-test-gap.md) — related
 - [All three social class indicators (parental education, family cultural capital, family economic capital) positively predict standardized test performance among 15-year-olds](social-class-indicators-positive-predictors-pisa-performance.md) — a broader claim this one bears on
-- National income inequality weakens the culturally based social class test gap (parental education, cultural capital) — related
 - [Whether anxiety explains the income inequality × social class interaction remains inconclusive](moderated-mediation-anxiety-inconclusive.md) — related
 - [The pandemic strengthened the link between socioeconomic status and mathematics scores, but only in countries with closures shorter than 22 weeks](escs-slope-increase-short-closures.md) — related
 - [Home computer access, linguistic capital, socioeconomic status, and years of computer experience are the most important factors in Chilean 10th graders' digital skills test performance](hlm-factors-chilean-digital-skills.md) — related
 - [Family income is the strongest positive predictor of good academic performance among Haor secondary students](family-income-strongest-predictor-haor-academic-performance.md) — related
 - [Absolute economic disparity between a doctor's country of nationality and country of qualification predicted less satisfactory ARCP outcomes, regardless of direction](gdp-disparity-country-nationality-qualification-predicts-arcp.md) — related
-- Higher national economic inequality is associated with higher individual students' academic perseverance after covariate adjustment, alone explaining .8%–1.9% of variance — related

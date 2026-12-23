@@ -53,4 +53,3 @@ Post-programme System Usability Scale administration in the pilot; participants 
 - [The FACTRIA-aware chatbot received good usability ratings (SUS 70.84) and high usefulness ratings from most of the 11 stakeholders](factria-chatbot-usability-sus-70-84.md) — related
 - [AR participants rated the remote AR system usable, with an average SUS score of 73.8](remote-ar-sus-usability-73-8.md) — related
 - [A home-based online group pulmonary rehabilitation programme is well accepted by COPD patients across disease severity grades I–IV](online-home-pulm-rehab-acceptable-copd.md) — a broader claim this one bears on
-- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related

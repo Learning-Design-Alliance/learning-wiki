@@ -42,13 +42,12 @@ Meta-regression of the achievement omnibus effect by class size and discipline (
 > "Both variables, class size and disciplinary domain, were not significant moderators [QM = 2.22, df = 3, p = 0.527]. However, the test for residual heterogeneity was significant [QE = 142.90, df = 22, p < 0.0001]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics cannot be right: the chemistry effect g = 0.22 is given a 95% CI of -0.024 to 0.414 (includes zero) with p = 0.028, probably a sign misprint for 0.024; and Q = 16.32 for six training studies is given df = 15 where 5 is expected.
 
 ## Related Claims
-- Task type significantly moderates the effect of peer-led learning: sessions where student leaders facilitate complete problem-based learning tasks yield achievement 0.30 standard deviation units higher than non-PBL sessions — related
-- [POGIL's pass-rate advantage holds across class sizes and regardless of reported instructor training, though small-class estimates rest on very few studies](pogil-pass-rate-moderators.md) — related
+- [POGIL's pass-rate advantage was significant in medium-sized classes and with or without reported instructor training; the small-class estimate was not significant and large classes were not analysed](pogil-pass-rate-moderators.md) — related
 - [Substantial unexplained heterogeneity characterises short-term effects of targeted K-6 interventions](substantial-heterogeneity-short-term-effects.md) — a broader claim this one bears on
-- [POGIL's achievement effect is smaller in chemistry (g = 0.22) than in other STEM disciplines (g = 0.40)](pogil-effect-smaller-in-chemistry.md) — related
+- [POGIL's pooled achievement effect was smaller in chemistry (g = 0.22) than in other STEM disciplines (g = 0.40), but discipline was not a significant moderator](pogil-effect-smaller-in-chemistry.md) — related
 - [Substantial heterogeneity between studies in the effects of interventions on teacher self-efficacy](substantial-heterogeneity-teacher-self-efficacy-interventions.md) — related
 - [Effect sizes show substantial residual heterogeneity across and within studies of dialogue-based CALL](dialogue-based-call-heterogeneity-substantial.md) — related
-- [Study effects of STEM–PjBL in solar energy education are heterogeneous, with moderate overall I² but high residual heterogeneity](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim
+- [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60](stem-pjbl-solar-studies-heterogeneity.md) — a narrower finding that bears on this claim

@@ -46,7 +46,6 @@ The authors' interpretive analysis (type e) of the Episode 1 small-group discuss
 
 ## Related Claims
 - [Lynn's substance-based reasoning mapped gravity onto force per unit mass, the correct definition of gravitational field](substance-gravity-mapped-to-gravitational-field.md) — a narrower finding that bears on this claim
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [Michael's epistemological stance leads him to seek physically and mathematically convincing explanations while many classmates seek the \"right answer\"](sense-maker-different-warrants-peers.md) — related
 - [Student realist perspectives on quantum mechanics are nuanced, with some students distinguishing intuition from perceived correct answers](student-realist-perspectives-nuanced-intuition-versus-authority.md) — related
 - [Students most often vacillate in interpretive responses when intuitive sense conflicts with what they consider a correct response](students-vacillate-personal-versus-public-perspectives.md) — a broader claim this one bears on

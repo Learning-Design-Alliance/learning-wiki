@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [The 10-item CSeS-MS shows a one-dimensional factor structure with acceptable internal consistency in a pretest sample of 104 final-year medical students](cses-ms-one-dimensional-acceptable-consistency-sample1.md) — related
-- The initial 16-item item pool did not support one-dimensionality and was iteratively reduced through factor analysis, item analysis, and content-validity checks — related
 - [Multigroup CFA supports configural and loading invariance across gender groups, but scalar and strict invariance could not be evaluated conclusively](multigroup-cfa-gender-invariance-partial.md) — related
 - [Scalar measurement invariance of the GenAI-RTS holds across gender, first-generation status, and STEM/non-STEM majors](genai-rts-scalar-invariance-demographic-groups.md) — related
 - [The GenAI-SRL scale achieves measurement invariance across gender groups at metric and scalar levels](genai-srl-measurement-invariance-gender.md) — related

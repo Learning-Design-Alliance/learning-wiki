@@ -46,7 +46,5 @@ K-means cluster analysis of country-level PISA 2022 Global Crises Module data (N
 
 
 ## Related Claims
-- Cluster 2 countries outperformed Cluster 1 countries in PISA 2022 only in science (about 20 PISA points, p = .002), with no significant differences in mathematics or reading — related
 - [Countries with Accentuated Teacher-Led Synchronous Instruction showed better PISA 2022 performance than countries with Accentuated Instructional Disruption across all domains, with modest effects](teacher-led-synchronous-higher-performance-vs-disruption.md) — a narrower finding that bears on this claim
-- Pandemic-related performance change was more positive in Cluster 2 than Cluster 3 countries across all domains, and more positive than Cluster 1 in reading and science — a narrower finding that bears on this claim
 - [Teaching and learning conditions did not statistically significantly explain cross-national differences in the pandemic-related widening of the socio-economic performance gap](conditions-did-not-explain-socio-economic-gap-change.md) — a narrower finding that bears on this claim

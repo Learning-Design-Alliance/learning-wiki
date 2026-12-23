@@ -45,6 +45,6 @@ GEE analysis of HADS-D at both follow-ups (Post-test 1 β = −0.88, p = 0.16; P
 
 
 ## Related Claims
-- [The anxiety-reducing benefit of VR-360 education did not persist after radiation therapy treatment initiation](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
-- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — related
+- [The greater anxiety reduction seen in patients given VR-360 education had disappeared by the fifth radiation therapy session](vr360-anxiety-benefit-not-sustained-after-treatment-start.md) — related
+- [Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison](vr360-education-short-term-anxiety-reduction-rt.md) — related
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related

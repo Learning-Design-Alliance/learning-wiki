@@ -46,4 +46,3 @@ Theoretical argument in the abstract. The author states plainly: "We argue for s
 
 ## Related Claims
 - [Statistical item selection that maximizes norm-referenced discrimination undermines criterion-referenced test definitions](statistical-item-selection-conflicts-criterion-referenced-definition.md) — related
-- The book argues that quality assessments can provide accurate and timely information to maximize student learning, in contrast to punitive testing rhetoric — related

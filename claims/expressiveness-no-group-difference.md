@@ -47,5 +47,4 @@ Null secondary outcome from Table 2 of the randomized trial, reported as median 
 ## Related Claims
 - [Step-by-step teaching improves work attitude, team spirit and analytical ability, but not expression or communication skills, in postgraduate reproductive ultrasound trainees](sbs-mixed-effects-clinical-competence-subdomains.md) — related
 - [In an exploratory blinded comparison of five double-marked submissions, no statistically significant differences were detected between AI-generated and faculty-generated feedback across rated domains](blinded-comparison-no-significant-difference-ai-vs-faculty-feedback.md) — related
-- Before treatment, experimental and control groups did not differ significantly in Willingness to Communicate — related
 - [Experimental group's expressive language disorder scores declined from pretest through follow-up while control groups' scores intensified](cbpt-group-decline-control-increase-trajectory.md) — reports the opposite

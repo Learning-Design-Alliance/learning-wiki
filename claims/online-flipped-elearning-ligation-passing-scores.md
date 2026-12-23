@@ -45,6 +45,5 @@ Retrospective study of 134 fourth- and fifth-year medical students trained onlin
 
 
 ## Related Claims
-- Most online ligation students were first-time learners, and 73% reported high satisfaction with the online practice — related
 - [Introducing a mid-term check on day 8 of online ligation practice did not significantly increase examination scores](midterm-check-no-significant-score-increase.md) — related
 - [Students without prior ligation training scored the same as experienced students in the online practice](no-score-difference-experienced-inexperienced-ligation.md) — related

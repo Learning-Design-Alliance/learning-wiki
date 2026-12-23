@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals
-description: Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals
+title: "Children who requested help for early unsolved puzzles solved more later puzzles on their own"
+description: "Children who requested help for early unsolved puzzles solved more later puzzles on their own"
 id: early-help-seeking-predicts-later-independent-solving
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# Children who requested help for early unsolved puzzles solved more later puzzles on their own, especially under task goals
+# Children who requested help for early unsolved puzzles solved more later puzzles on their own
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Frequent requesters of help for early unsolved puzzles later solved more puzzles by themselves (M = 0.37) than infrequent requesters (M = 0.16). [→ Butler 1995](#butler-1995)
-`q3 i?` The effect of early help requests on later independent solving was more marked in the task-focus condition (M = .43 vs .17) than in the ego-focus condition (M = .18 vs .16). [→ Butler 1995 (2)](#butler-1995-2)
+`q3 i?` The association of early help requests with later independent solving looked more marked in the task-focus condition (M = .43 vs .17) than in the ego-focus condition (M = .18 vs .16), but the interaction was only marginally significant (p < .10). [→ Butler 1995 (2)](#butler-1995-2)
 
 ## Evidence
 

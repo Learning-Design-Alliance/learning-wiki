@@ -45,5 +45,5 @@ Table 2 of the Results reports the 'Longitudinal effect sizes (Hedges' gav) for 
 
 
 ## Related Claims
-- [Both approaches produced pronounced pre–post learning gains on most resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related
+- [Students in both the sequential and concurrent conditions scored higher at posttest than pretest on most proof-related resources, but problem-solving skills showed small to no gains](resource-gains-pss-null.md) — related
 - [Sequential and concurrent approaches did not differ significantly on mathematical topic knowledge, methodological knowledge, or problem-solving skills](no-condition-differences-other-resources.md) — related

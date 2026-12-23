@@ -45,5 +45,4 @@ Correlation analyses across the whole fMRI sample tested whether individual diff
 
 
 ## Related Claims
-- Individual differences in audience effects are not correlated with self-reported resistance to peer influence — possibly the same claim (merge candidate)
 - [A peer audience differentially modulates fronto-parietal activation by age: increased in adolescents, decreased in adults](peer-audience-age-differential-frontoparietal-activation.md) — related

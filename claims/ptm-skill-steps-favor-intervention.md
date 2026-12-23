@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On individual skill checklist steps, most intervention-group participants performed newborn-care steps that few or no control-group participants performed. [→ Kavya C 2026](#kavya-c-2026)
+`q2 i?` On most individual skill checklist steps, a larger share of intervention-group than control-group participants performed the step; some steps, such as the C-hold or folding a cloth diaper, were done by few or no control participants. [→ Kavya C 2026](#kavya-c-2026)
 
 ## Evidence
 
@@ -55,12 +55,12 @@ Kavya C, Shashidhara YN, Manjula U. (2026). Prenatal training module (PTM) with 
 
 `q2 · i?` · `causal · r1`
 
-Observational checklist (Table 8) for the personal hygiene domain: 19 (95%) of intervention participants used a square cloth to prepare a cloth diaper while all 20 control participants used disposable diapers; hygiene skill overall was 6.60 ± 9.9 versus 8.05 ± 2.35 total for control.
+Observational checklist (Table 8) for the personal hygiene domain: 19 (95%) of intervention participants used a square cloth to prepare a cloth diaper while all 20 control participants used disposable diapers; hygiene skill overall was 6.60 ± 9.9 (as printed) in the intervention group; the total skill score across all domains was 24.65 ± 1.56 versus 8.05 ± 2.35 for control.
 
 > "Most of the participants took a square cloth to prepare a cloth diaper in the interventional group 19(95%), whereas none performed in the control group; instead, they used the disposable diapers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 8 prints the intervention group's hygiene skill as 6.60 ± 9.9, an SD impossible on a 7-item yes/no checklist (probably 0.99).
 
 ## Related Claims
 - [PTM knowledge gains occurred across thermoregulation, breastfeeding, and personal hygiene domains in the interventional group but not the control group](ptm-knowledge-gains-across-domains.md) — related

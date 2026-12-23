@@ -13,7 +13,7 @@ generated:
 # 21st-Century Skills assessment sheet covering creative thinking, critical thinking, collaboration, and communication
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 An expert-validated performance and peer assessment instrument for rating tenth-grade students' creative thinking, critical thinking, collaboration, and communication in online and in-person learning contexts.
@@ -22,7 +22,6 @@ An expert-validated performance and peer assessment instrument for rating tenth-
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Experimental groups reached an average 21st-century skills level of 85 (high category) with a moderate N-Gain of 0.64](../claims/networked-inquiry-85-average-ngain-064.md) [+M]
 
 ## Related Products and Programmes
 -

@@ -50,5 +50,4 @@ Indirect-effects tests in the full-sample SEM with delta-method standard errors:
 ## Related Claims
 - [Parent and youth economic perceptions are selectively linked: needs worries align, parent wants worries relate to lower youth SSS, but parent and youth SSS are unrelated](parent-youth-perception-links.md) — related
 - [Lower youth subjective social status is marginally associated with lower academic motivation](youth-sss-academic-motivation.md) — related
-- Youth who worry more about their family's economic needs have lower parent-reported academic achievement — related
 - [Among medical students under economic pressure, staff deployment was significantly associated with professional identity only for those in the bottom half academically; subgroup differences were not tested](prosocial-modelling-larger-effect-economically-pressured-students.md) — related

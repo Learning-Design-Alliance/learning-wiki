@@ -65,5 +65,5 @@ Experiment 1 paired-samples t-tests on retrieval practice beliefs for the same-s
 
 
 ## Related Claims
-- [Individual feedback impacted perceived utility only to a limited extent, and general feedback lowered perceived utility of retrieval practice (Experiment 2)](perceived-utility-limited-impact-individual-feedback.md) — related
-- [Individual performance feedback increased retrieval practice choice only among students who had actually benefited from retrieval practice (Experiment 1)](individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries.md) — related
+- [Individual feedback impacted perceived utility of retrieval practice only to a limited extent, and perceived utility was lower after general feedback than before it (Experiment 2)](perceived-utility-limited-impact-individual-feedback.md) — related
+- [After individual performance feedback, retrieval practice choice rose only among students who had actually benefited from retrieval practice (Experiment 1, no comparison group)](individual-feedback-increases-retrieval-practice-choice-only-for-beneficiaries.md) — related

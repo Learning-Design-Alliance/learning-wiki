@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scripts scaffolding coordination alone or negotiation with information sharing show the largest domain-learning effects, while three-way combinations show smaller significant effects
-description: Scripts scaffolding coordination alone or negotiation with information sharing show the largest domain-learning effects, while three-way combinations show smaller significant effects
+title: "The effect of collaboration scripts on domain learning did not differ significantly by which activities they scaffold, though coordination alone and negotiation with information sharing had the largest average effects"
+description: "The effect of collaboration scripts on domain learning did not differ significantly by which activities they scaffold, though coordination alone and negotiation with information sharing had the largest average effects"
 id: specific-activity-combinations-domain-learning-moderator
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# Scripts scaffolding coordination alone or negotiation with information sharing show the largest domain-learning effects, while three-way combinations show smaller significant effects
+# The effect of collaboration scripts on domain learning did not differ significantly by which activities they scaffold, though coordination alone and negotiation with information sharing had the largest average effects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q2` · `i2` medium
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` For domain learning, scripts prompting coordination alone (g = 0.46) or negotiation and information sharing (g = 0.43) showed significant positive effects, whereas information sharing alone (g = 0.34) was marginally significant and three-way combinations smaller (g = 0.20). [→ Radkowitsch 2020](#radkowitsch-2020)
+`q2 i2` For domain learning, scripts prompting coordination alone (g = 0.46) or negotiation and information sharing (g = 0.43) showed significant positive effects, as did information sharing alone (g = 0.34, p < .05) and three-way combinations (g = 0.20), but the effect did not depend significantly on the combination (Q(6) = 5.84, p = .44). [→ Radkowitsch 2020](#radkowitsch-2020)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Radkowitsch, A., Vogel, F., & Fischer, F. (2020). Good for learning, bad for mot
 
 `q2 · i2` · `quant-synthesis · r?`
 
-Moderator analysis (Table 2) of specific combinations of scaffolded collaborative activities for domain learning: coordination alone (k = 3, g = 0.46, p < .01) and negotiation & information sharing (k = 4, g = 0.43, p < .01) were significant; negotiation & coordination was not estimated due to a small number of studies.
+Moderator analysis (Table 2) of specific combinations of scaffolded collaborative activities for domain learning: coordination alone (k = 3, g = 0.46, p < .01) and negotiation & information sharing (k = 4, g = 0.43, p < .01) were significant; negotiation & coordination was not estimated due to a small number of studies. The overall moderator test was not significant (Q(6) = 5.84, p = .44), so the differences between combinations are descriptive.
 
 > "Coordination 3 0.46** 0.12 0.22 0.70 3.27 2 .195 0.016 35.43% Negotiation & information sharing 4 0.43** 0.16 0.11 0.75 2.10 3 .552 .007 6.26%"
 

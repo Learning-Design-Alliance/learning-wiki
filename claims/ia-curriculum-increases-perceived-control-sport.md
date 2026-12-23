@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The IA curriculum increases students' perceived control during sport challenges relative to controls, with a small effect"
-description: "The IA curriculum increases students' perceived control during sport challenges relative to controls, with a small effect"
+title: "Students taught the IA curriculum reported larger gains than controls in perceived control during sport challenges, a small difference"
+description: "Students taught the IA curriculum reported larger gains than controls in perceived control during sport challenges, a small difference"
 id: ia-curriculum-increases-perceived-control-sport
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 2
 ---
 
-# The IA curriculum increases students' perceived control during sport challenges relative to controls, with a small effect
+# Students taught the IA curriculum reported larger gains than controls in perceived control during sport challenges, a small difference
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` The group × time interaction for perceived control during sport (IA Survey Q5) was significant but small, F(1,233) = 3.92, p = 0.048, ηp² = 0.02; post hoc d = 0.30. [→ Tuohey S 2026](#tuohey-s-2026)
+`q3 i1` The group × time interaction for perceived control during sport (IA Survey Q5) was significant but small, F(1,233) = 3.92, p = 0.048, ηp² = 0.02; within-group post hoc d = 0.30 for the IA group. [→ Tuohey S 2026](#tuohey-s-2026)
 
 ## Evidence
 
@@ -35,14 +35,14 @@ Tuohey S, Rich BA, Lochbaum M, Acer V, Maulik L and Phillips I (2026) A play-bas
 
 `q3 · i1` · `causal · r2`
 
-Combined-study repeated-measures ANOVA on IA Survey Q5. The IA group increased perceived control during sports significantly (p < 0.001; post hoc d = 0.30) while the control sample showed a non-significant decrease (p = 0.34).
+Combined-study repeated-measures ANOVA on IA Survey Q5. The item asks how often students stop and use a learned breath when angry during sports. The IA group's rating rose significantly (p < 0.001; within-group post hoc d = 0.30) while the control sample showed a non-significant decrease (p = 0.34).
 
 > "The repeated-measures ANOVA across all 277 students revealed a significant group × time interaction, F(1,233) = 3.92, p = 0.048, and ηp2 = 0.02, indicating a small intervention effect."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree: the CD-RISC-2 means in the IA group (5.12, SD 1.29, to 6.41, SD 1.18) imply d of about 1.0 and the GAD-2 means (2.31 to 1.62) about 0.5, but both are printed as d = 0.28 with t(70) of about 2.0; post hoc p values are one-tailed although the methods say two-tailed; and pooled F tests carry 233 error df for 277 students.
 
 ## Related Claims
-- [The IA play-based curriculum increases elementary-to-middle-school students' persistence under challenge relative to an activity-matched control](ia-curriculum-increases-persistence-under-challenge.md) — related
-- [The IA curriculum's effects generalize across elementary and middle school populations in both randomized and quasi-experimental designs](ia-effects-generalize-across-age-groups.md) — a broader claim this one bears on
+- [Elementary and middle school students taught the play-based IA curriculum reported larger gains in persistence under challenge than controls given activity without the mental skills training](ia-curriculum-increases-persistence-under-challenge.md) — related
+- [Self-reported gains with the IA curriculum pointed the same way in a randomised elementary study and a quasi-experimental middle school study, but anxiety and resilience were measured only in middle school](ia-effects-generalize-across-age-groups.md) — a broader claim this one bears on
 - [IA showed no significant group × time effects on four IA Survey items: feeling better when down, temper during sports, feeling better during sport, and feeling better at home](ia-null-items-emotion-feel-better.md) — related

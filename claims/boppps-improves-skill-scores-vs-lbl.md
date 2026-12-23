@@ -43,7 +43,7 @@ Meta-analysis of 10 included studies (429 BOPPPS vs 424 LBL students) using a fi
 > "Compared with the LBL teaching, the pooled eﬀect of 10 studies (SMD 1.15, 95% CI: 1.00–1.30, Z = 15.43, P < 0.00001) showed a signiﬁcant improving eﬀect on SS in the group of BOPPPS."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related

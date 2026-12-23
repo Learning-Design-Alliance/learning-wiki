@@ -51,5 +51,4 @@ Qualitative card-sorting activity in three of four first-cycle courses, analyzed
 - [LO assessment supported by CA tools prompted faculty toward more authentic, participatory, and reflective teaching practices](ca-assessment-prompts-authentic-reflective-teaching.md) — related
 - [Perceived ease-of-use based on simplicity and familiarity with common chart types heavily influenced teachers' visualization preferences](simplicity-familiarity-drive-dashboard-preference.md) — related
 - [Students strongly prefer qualitative tree visualizations over quantitative radar charts of classroom collaboration](students-prefer-qualitative-tree-over-radar.md) — related
-- [Students and teachers responded positively to automatically generated textbook videos, finding explanations easier to follow than plain text](generated-textbook-videos-easier-to-follow-than-plain-text.md) — related
 - [Text and graphic cue-based action observation improve novices' working-memory accuracy for badminton tactical decisions more than plain action observation or control](cued-action-observation-improves-working-memory-accuracy-novices.md) — related

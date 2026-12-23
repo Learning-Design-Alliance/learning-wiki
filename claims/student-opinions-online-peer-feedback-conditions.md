@@ -61,7 +61,7 @@ The article reports "no significant difference in the aspects of student conveni
 > "Another finding is that there is no significant difference in the aspects of student convenience and appreciation of the online learning system owned by the campus."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics cannot be right: 270 students in three conditions are reported with F(1, 48) and F(1, 50) (three conditions need 2 numerator df), F(1, 50) = 4.44 is given as p < 0.001 (it is about .04; the table prints 0.01), and essay and feedback F values differ by 1.00 between text and table.
 
 ## Related Claims
 - [Lapp received mostly positive usability ratings from the remote-feedback group, with some reported navigation problems](lapp-positive-usability-survey-navigation-problems.md) — related

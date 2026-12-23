@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome
-description: Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome
+title: "In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome"
+description: "In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome"
 id: students-criticize-inquiry-worksheets-low-thinking
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: weak
 newest_evidence: 2015
-source_checked: 2026-12-23
 sources:
   - id: loo-kang-wee-2015
     resource: "http://iwant2study.org/ospsg/index.php/interactive-resources/physics/02-newtonian-mechanics/02-dynamics/46-one-dimension-collision-js-model"
@@ -29,16 +28,16 @@ sources:
     rigour: 2
 ---
 
-# Some students found the guided-inquiry worksheet activities insufficiently thought-provoking and the data exchange troublesome
+# In feedback on a guided-inquiry simulation lesson, one student comment called the worksheet insufficiently thought-provoking and another called the data exchange troublesome
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
-> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q1 i?` Student feedback indicated the activity worksheet did not generate much thinking or concept understanding, mainly presenting values to copy. [→ Loo Kang WEE 2015](#loo-kang-wee-2015)
-`q1 i?` Students also reported that exchanging data in the worksheet activities was troublesome, though the virtual lab hastened learning. [→ Loo Kang WEE 2015 (2)](#loo-kang-wee-2015-2)
+`q1 i?` One student comment said the activity worksheet did not generate much thinking or concept understanding, mainly presenting values to copy. [→ Loo Kang WEE 2015](#loo-kang-wee-2015)
+`q1 i?` Another student comment said that exchanging data in the worksheet activities was troublesome, though the virtual lab hastened learning. [→ Loo Kang WEE 2015 (2)](#loo-kang-wee-2015-2)
 
 ## Evidence
 
@@ -72,19 +71,15 @@ Another student comment in the same theme, noting the virtual lab hastened learn
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — reports the opposite
 - [Inquiry activities can be especially beneficial for students in low-income schools, yet resource demands can impede equitable scaling](inquiry-benefits-low-income-equity-tension.md) — related
 - [High school students report they learn best through interactive, hands-on projects, real-world applications, and discussions rather than lectures, note-taking, and worksheets](students-report-hands-on-learning-most-effective.md) — related
 - [Virtual labs showed a limitation in helping students transfer what they learned from teacher demonstration to new inquiry contexts](virtual-lab-transfer-from-demonstration-limited.md) — related
 - [Wavelength (and analogously voltage) is a difficult concept for learners: most show no improvement and some regress, even under systematic inquiry](wavelength-voltage-hard-to-learn-simulations.md) — related
 - [Leveraging appropriate types of guidance during the relevant phases of inquiry benefits student inquiry in virtual and remote labs](phase-appropriate-guidance-benefits-inquiry-labs.md) — related
-- The virtual and remote labs literature to 2015 can be characterized by its most influential publications, most researched topics, and evolving topic interest — related
-- Control group students showed score improvement attributed to after-lecture worksheets, with some showing less improvement — related
 - [Students perceived the flipped classroom as more interactive and thought-provoking but rated teachers as less helpful and called preparation time-consuming](fc-student-perception-interactive-time-consuming.md) — related
-- [Interactive elements (worksheets and computer exercises) helped students better understand the lecture's content, with students scoring about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — reports the opposite
+- [Students in one small course reported that worksheets and computer exercises helped them understand the lecture's content, and they scored about two-thirds of the points on the worksheet-supported exam question versus usually well under half on similar questions](interactive-elements-improve-content-understanding-atomistic-modeling.md) — reports the opposite
 - [A single Sage worksheet resource can combine theoretical information with interactive examples of its practical application](sage-worksheet-theory-plus-interactive-examples.md) — related
 - [Inquiry-based Real-Time Physics labs promoted peer discussion of physics concepts, but students struggled with troubleshooting and independent investigation](rtp-labs-promoted-peer-concept-discussion.md) — related
 - [Students independently characterize sources after guided work on the first source, reaching the day's research objective](guided-to-independent-source-characterization.md) — related
 - [A step-by-step remote-lab manual made students faster but produced more basic mistakes from unreasoned copying of example code](step-by-step-manual-speed-but-more-mistakes.md) — related
 - [Teachers reported significant shifts toward valuing guided inquiry labs after one or more years in the IPaSS Community of Practice.](retrospective-gis-perception-shifts-toward-guided-inquiry.md) — related
-- The optics inquiry activities were piloted with primary and secondary pupils in an informal physics education centre in 2024/2025 and the worksheets revised based on feedback — related

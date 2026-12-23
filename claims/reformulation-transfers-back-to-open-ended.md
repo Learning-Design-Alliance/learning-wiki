@@ -47,6 +47,5 @@ Rejection fine-tuning (RFT) experiment in Section 3.2 and Figure 2(b): correct c
 
 ## Related Claims
 - [Training on reformulated hard problems improves pass@k at test time, suggesting acquisition of new reasoning capabilities](cog-drift-improves-passk.md) — related
-- Cog-DRIFT outperforms GRPO and guided-exploration baselines, unlocking gains on originally unsolvable problems (+10.11% Qwen, +8.64% Llama on BigMath-Hard) — a broader claim this one bears on
 - [Exposure to a diverse mixture of reformulations is critical for transfer; single-format training does not improve over no training](reformulation-diversity-critical.md) — related
 - [Reformulating hard open-ended problems into MCQ or cloze formats reduces empirical difficulty, with a consistent ordering MCQ4 ≤ MCQ10 ≤ Cloze ≤ Open-ended](reformulation-reduces-difficulty-ordering.md) — related

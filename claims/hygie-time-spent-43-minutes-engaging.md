@@ -55,4 +55,3 @@ Server usage data for included Hygie participants, plus self-reported time in th
 - [The game group spent roughly three times more self-reported learning time than the e-module group, with no association between learning time and outcomes](game-group-longer-learning-time-no-outcome-association.md) — related
 - [Residents preparing with the serious game spent 2.5 extra hours on self-study compared with manual-only preparation](game-preparation-increased-self-study-time.md) — related
 - [Undergraduate presenters invested considerably more case-preparation time than resident moderators](ccd-oncology-preparation-time-difference.md) — related
-- Participants engaged actively with RhythmPath, logging in an average of 32 times with a mean total usage of 7.2 ± 1.8 hours, with the practice module most accessed — related

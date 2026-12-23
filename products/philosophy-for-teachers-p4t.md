@@ -22,8 +22,8 @@ Philosophy for Teachers (P4T) is a facilitated, democratic community-of-inquiry 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Within the experimental group, teachers' need for cognition increased significantly from pretest to posttest after the P4TEduP, with a large effect size](../claims/p4tedup-within-group-nfc-increase.md) [~M]
-- [Within the experimental group, teachers' self-rated progressivism scores increased significantly from pretest to posttest after the P4TEduP, with a large effect size](../claims/p4tedup-within-group-progressivism-increase.md) [~M]
+- [Teachers' self-rated need for cognition rose from pretest to posttest in the group that took the P4TEduP (d = −1.21 as printed), but did not differ from the control group after adjusting for pretest scores](../claims/p4tedup-within-group-nfc-increase.md) [~M]
+- [Teachers' self-rated progressivism rose from pretest to posttest in the group that took the P4TEduP (d = −1.06 as printed), but did not differ from the control group after adjusting for pretest scores](../claims/p4tedup-within-group-progressivism-increase.md) [~M]
 
 ## Related Products and Programmes
 -

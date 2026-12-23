@@ -47,9 +47,7 @@ The report's conceptual analysis of Oklahoma's A–F letter grades argues that c
 
 ## Related Claims
 - [Course grades and GPA predict high school and college outcomes better than standardized test scores or coursework](grades-better-predictor-than-test-scores.md) — related
-- Focus group stakeholders across roles see statewide summative assessments as only one indicator of college readiness and want information on additional skills — possibly the same claim (merge candidate)
 - [Noncognitive factors have a direct positive relationship to students' school performance and future outcomes](noncognitive-factors-positive-relationship-school-performance.md) — related
-- More than three of four ESSA plans (41 of 53, 77%) include a postsecondary readiness indicator as a scoring element in state accountability systems — related
 - [Oklahoma achievement declined rather than grew across 2012–2014 under the A–F letter grade system, with the largest drops in F schools](oklahoma-achievement-declined-2012-2014-under-a-f.md) — related
 - [Course grades are more predictive than standardized test scores of high school and college success](grades-more-predictive-than-test-scores.md) — related
 - [Analysis of 52 higher-education assessment plans found outcome-based orientation dominant, with dynamic elements subsumed under summative scoring](assessment-plans-outcome-based-dominant.md) — a narrower finding that bears on this claim
@@ -61,7 +59,6 @@ The report's conceptual analysis of Oklahoma's A–F letter grades argues that c
 - [Many state assessments incorporated more sophisticated response formats to better assess college- and career-readiness](state-assessments-sophisticated-response-formats.md) — related
 - [Reading score distributions within A–F letter grades overlap heavily, so letter grades misrepresent the achievement of many individual students](letter-grades-hide-within-grade-score-variation.md) — a narrower finding that bears on this claim
 - [Raw postsecondary data are useful for descriptive purposes but may not give educators substantial new information beyond high school indicators](raw-postsecondary-data-limited-new-information.md) — related
-- Methodological quality of LC assessment-tool studies is moderate (MERSQI median 12.5) and outcomes rarely extend beyond performance-level measures — related
 - [Heavy emphasis on knowledge assessment may limit measurement of complex competencies such as advocacy and system-level engagement](knowledge-emphasis-limits-complex-hl-competency-assessment.md) — a narrower finding that bears on this claim
 - [Formative feedback supports grader learning and author improvement but is seldom incorporated as a weighting factor in summative grade synthesis](formative-feedback-learning-and-underuse-in-weighting.md) — related
 - [The effect of collaborative testing on retention does not differ across achievement levels from A to F letter grades](no-format-effect-any-letter-grade.md) — related

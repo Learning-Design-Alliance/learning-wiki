@@ -66,7 +66,7 @@ Algebra-based course recitation-quiz results (Tables 3 and 4): intervention 2 (n
 
 
 ## Related Claims
-- [Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — related
+- [Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — related
 - [Providing the solved problem only after students attempt the quiz problem on their own was the most beneficial scaffolding in both course types](solved-example-after-self-attempt-most-beneficial.md) — reports the opposite
 - [Simply guiding students to work through the analogical tension problem's solution was insufficient: students reproduced the tension solution well but mostly failed to discern the deep similarity with the friction problem](analogy-alone-insufficient-discern-similarity.md) — related
 - [In intervention 2, average normalized gains from pre-test to post-test were 79% (calculus-based) and 52% (algebra-based) among students who re-solved the quiz problem after studying the solved analog, in a single-group pre-post comparison](intervention2-normalized-gains-79-52.md) — a narrower finding that bears on this claim

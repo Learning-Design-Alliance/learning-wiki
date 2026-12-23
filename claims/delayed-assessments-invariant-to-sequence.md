@@ -46,10 +46,9 @@ Two-tailed t-tests in the main study comparing the two sequence conditions on th
 
 
 ## Related Claims
-- [Delayed cognitive load assessments after learning exceed the average of during-learning assessments only when complexity decreases across the learning material](delayed-icl-exceeds-average-only-decreasing-complexity.md) — related
-- [Prior knowledge correlates negatively with delayed ICL and ECL and positively with delayed GCL, consistent with meta-analytic findings](prior-knowledge-correlates-with-load-types.md) — related
+- [Delayed ratings of intrinsic cognitive load exceed the average of ratings made during learning only when complexity decreases across the learning material](delayed-icl-exceeds-average-only-decreasing-complexity.md) — related
+- [Self-rated prior knowledge correlates negatively with delayed ICL and ECL ratings and positively with delayed GCL ratings, consistent with meta-analytic findings](prior-knowledge-correlates-with-load-types.md) — related
 - [The first impression of complexity best predicts the overall post-learning cognitive load assessment, indicating a primacy effect in learning contexts](first-impression-primacy-effect-overall-icl.md) — related
-- [ICL ratings track the manipulated complexity sequence: increasing across units in the increasing condition and decreasing in the decreasing condition](icl-ratings-track-complexity-sequence.md) — related
 - [ECL ratings also follow the complexity sequence, rising in the increasing condition and falling in the decreasing condition, though ECL was not manipulated](ecl-ratings-follow-complexity-sequence.md) — related
 - [Correlations among cognitive load types partially contradict theory-based assumptions of the additivity hypothesis](load-type-correlations-partially-contradict-clt.md) — related
 - [GCL ratings move opposite to the hypothesised pattern, decreasing in the increasing-complexity condition and increasing in the decreasing-complexity condition](gcl-ratings-opposite-hypothesized-pattern.md) — related

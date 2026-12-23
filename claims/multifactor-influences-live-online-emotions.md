@@ -46,4 +46,3 @@ Content analysis of semi-structured interviews with 16 students; the article rep
 
 ## Related Claims
 - [Instructor competencies were the most critical factor in students' emotions and attention during live online lectures](instructor-competencies-most-critical-factor-live-lecture-emotions.md) — related
-- CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — a broader claim this one bears on

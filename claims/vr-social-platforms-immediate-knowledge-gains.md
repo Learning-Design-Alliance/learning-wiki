@@ -52,4 +52,3 @@ Within-subject experiment in which 34 college students took two online lecture m
 - [Students found the video conferencing platform easier to use than the VR social platform, attributed to its familiarity and user-friendliness](vc-easier-to-use-than-vr.md) — related
 - [Questionnaires showed no significant social presence difference between VR and VC, while interviews suggested VR's heightened interactivity may be offset by not seeing others' real appearances](vr-social-presence-questionnaire-null-interview-nuance.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — a broader claim this one bears on
-- Platforms not originally developed for education reduced learning effectiveness, especially in STEM — reports the opposite

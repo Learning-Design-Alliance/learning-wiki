@@ -45,7 +45,7 @@ Mann–Whitney U comparison of all flow dimensions between the game-based group 
 
 
 ## Related Claims
-- [Both groups reported overall flow significantly above the scale median, but the experimental group was significantly above the median in action-awareness merging and time distortion while the control group was not](flow-subdimensions-significant-only-in-game-group.md) — reports the opposite
+- [Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion](flow-subdimensions-significant-only-in-game-group.md) — reports the opposite
 - [Canadian and Korean students did not differ significantly in overall opinions about GenAI's impact on academic integrity and learning quality, and academic progress did not affect scenario judgments](no-country-difference-in-overall-genai-opinions-or-year-of-study.md) — related
 - [NNG 3's added reward system, level arrangement and Help page did not improve fourth graders' game experiences over NNG 2, and Flow decreased](nng3-reward-help-additions-no-game-experience-gain.md) — related
 - [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related

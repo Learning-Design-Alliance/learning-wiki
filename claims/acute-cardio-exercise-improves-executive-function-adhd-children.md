@@ -80,4 +80,4 @@ The review reports improved academic performance "in both children with ADHD and
 - [Swimming training improves academic performance in reading comprehension, math, and pass marks in children with ADHD](swimming-improves-academic-performance-adhd.md) — a narrower finding that bears on this claim
 - [Acute physical activity significantly improves processing speed, attention and inhibition, but not cognitive flexibility or working memory](acute-pa-domain-effects.md) — related
 - [Acute exercise improves reading achievement on the WRAT3 but not spelling or arithmetic](acute-exercise-improves-wrat3-reading-only.md) — related
-- [The program group showed greater baseline-adjusted improvements than controls in response inhibition, reaction time, planning/problem-solving, and working-memory outcomes](11-for-health-executive-function-gains.md) — related
+- [Children in the "11 for Health" class had better baseline-adjusted scores than a standard PE class on response inhibition, reaction time, working memory and most planning measures](11-for-health-executive-function-gains.md) — related

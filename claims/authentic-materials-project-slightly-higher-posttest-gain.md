@@ -45,6 +45,5 @@ Quasi-experimental comparison of two A2 courses (experimental n = 14, control n 
 
 
 ## Related Claims
-- Both groups started with similar pre-test skill levels, with visibly low listening and speaking performance — related
 - [Both groups improved from pre-test to post-test on both topic tests, with the experimental group's Test 2 post-test mean exceeding the control group's](pre-post-improvement-both-groups-physics-tests.md) — a broader claim this one bears on
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — a broader claim this one bears on

@@ -48,5 +48,5 @@ time, location, causes, results, etc), and it was difficult for them to mine inf
 
 
 ## Related Claims
-- [CoNewsReader increases comment exploration interest among students who typically do not read comments](conewsreader-noncomment-readers-engagement.md) — related
+- [Students who rarely read news comments said CoNewsReader could increase their interest in exploring them](conewsreader-noncomment-readers-engagement.md) — related
 - [CoNewsReader yields more comprehensive comprehension and more focused, diverse, logical, and solid critical reflections than a Twitter-like baseline](conewsreader-outperforms-baseline-cnr.md) — related

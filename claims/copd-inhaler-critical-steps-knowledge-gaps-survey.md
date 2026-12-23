@@ -48,10 +48,8 @@ Descriptive cross-sectional survey of 554 Spanish health professionals conducted
 ## Related Claims
 - [Compared with a decade earlier, pMDI knowledge declined slightly while DPI knowledge improved and routine technique assessment increased](inhaler-knowledge-change-over-decade-spain.md) — possibly the same claim (merge candidate)
 - [Systematic review evidence indicates only a minority of health care professionals demonstrate correct inhaler technique, with declining rates over time](minority-hcp-correct-inhaler-technique-review.md) — a broader claim this one bears on
-- Professionals' device-suitability judgments vary by inspiratory flow, coordination and exacerbation status, with wide dispersion across devices — related
 - [Most professionals prefer reviewing inhalation technique over changing the device when patients report difficulties](review-technique-before-changing-device-preference.md) — related
 - [Baseline inhaler technique knowledge among Northern Greek health care providers was inadequate, with nurses scoring lowest](baseline-it-knowledge-inadequate-nurses-lowest.md) — related
-- Professionals rank previous experience, severity and patient preference as the main criteria for choosing a COPD inhaler — related
 - [Only 28% of IHCPs knew dry cord care is best practice, and 51% would apply antibiotic powder to the umbilical cord](ihcp-cord-care-antibiotic-powder-misconception.md) — related
 - [GPs frequently choose incorrect corticosteroid treatment for COPD, omitting oral steroids in exacerbations and over-selecting ICS in maintenance therapy](gp-incorrect-corticosteroid-choices-copd.md) — related
 - [Incorrect inhalation technique is related to uncontrolled asthma symptoms, and most healthcare professionals cannot educate patients in correct technique](incorrect-inhalation-uncontrolled-symptoms.md) — related

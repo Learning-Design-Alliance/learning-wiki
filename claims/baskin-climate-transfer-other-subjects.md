@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines
-description: Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines
+title: "Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects"
+description: "Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects"
 id: baskin-climate-transfer-other-subjects
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines
+# Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Gianluca Gravino 2026: no comparison group; the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q1 i?` Students and teachers reported decreased conflicts, increased solidarity, greater empathy and transfer of the climate of trust to other subjects. [→ Gianluca Gravino 2026](#gianluca-gravino-2026)
+`q1 i?` Students and teachers reported decreased conflicts, increased solidarity, and greater empathy, and several students said the climate of trust carried over to other subjects. [→ Gianluca Gravino 2026](#gianluca-gravino-2026)
 
 ## Evidence
 
@@ -43,13 +43,13 @@ Thematic analysis (Braun and Clarke's model, double coding and triangulation) of
 > "Several students pointed out that the climate of trust generated during the Baskin sessions also transferred to other disciplines, suggesting a systemic effect of the intervention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on its qualitative sample: 40 interviews in the design and findings sections, but 20 students plus 10 teachers in the tools section; Table 1's values are missing from the source text, so the means quoted in the claims could not be checked.
 
 ## Related Claims
-- [Baskin participation markedly increased autonomous school motivation, particularly self-determination and sense of belonging](baskin-autonomous-motivation-increase.md) — related
-- [Baskin acted as a social bridge, significantly increasing willingness to cooperate, solidarity and mutual respect among class members](baskin-social-bridge-cohesion.md) — related
+- [Secondary students in Baskin classes reported higher school motivation than students in regular physical education, with the most marked difference in autonomous motivation](baskin-autonomous-motivation-increase.md) — related
+- [Students in Baskin classes rated classroom cohesion (cooperation, solidarity and mutual respect) higher than students in regular physical education classes](baskin-social-bridge-cohesion.md) — related
 - [Implementing proactive plus reactive circles together is associated with decreases in discipline referrals and suspensions and improvements in social and emotional skills](proactive-reactive-circles-reduce-discipline-referrals.md) — related
 - [Social dynamics — trust, friendship, openness, and rudeness — shape the effectiveness of dialogic interactions](trust-and-social-dynamics-shape-dialogic-effectiveness.md) — related
 - [Co-regulation strategies were reported to create a safe, positive classroom climate and to help youth manage emotions](co-regulation-supports-climate-and-youth-emotion-regulation.md) — related
-- [A 12-week school Baskin program produced significantly higher perceived inclusion, classroom cohesion and school motivation than regular physical education in secondary students](baskin-improves-inclusion-cohesion-motivation.md) — related
-- [Students with disabilities or relational fragilities developed self-efficacy and self-esteem through recognition in responsible Baskin roles](baskin-self-efficacy-fragile-students.md) — related
+- [Secondary students in a 12-week school Baskin program reported higher perceived inclusion, classroom cohesion and school motivation than students in regular physical education classes that were not randomly assigned](baskin-improves-inclusion-cohesion-motivation.md) — related
+- [Several students with disabilities or relational fragilities described feeling more capable and valued through responsible roles in a Baskin programme](baskin-self-efficacy-fragile-students.md) — related

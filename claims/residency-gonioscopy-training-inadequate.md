@@ -67,6 +67,5 @@ Subgroup comparison of training ratings between glaucoma specialists (n = 23) an
 ## Related Claims
 - [Ophthalmologists most commonly attribute low gonioscopy utilization to insufficient visit time and lack of experience](cited-barriers-time-and-experience.md) — related
 - [Only 46.9% of non-glaucoma specialists perform the correct order of basic ocular examination compared to 78.3% of glaucoma specialists](correct-examination-order-ngs-versus-gs.md) — related
-- One-third of surveyed ophthalmologists do not perform gonioscopy even for patients anatomically predisposed to angle closure, and over one-third had seen acute attacks after dilation — related
 - [Only 29.2% of non-glaucoma-specialist ophthalmologists report high confidence in gonioscopy, and that confidence correlates with perceived residency training but not years of experience](ngs-gonioscopy-confidence-tied-to-training-not-experience.md) — related
 - [Low frequency of performing gonioscopy correlates with low confidence, but not with practice setting or years of experience among non-glaucoma specialists](gonioscopy-use-correlates-with-confidence-not-setting.md) — related

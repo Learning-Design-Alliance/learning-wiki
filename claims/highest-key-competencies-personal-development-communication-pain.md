@@ -45,4 +45,3 @@ Delphi key-competency ratings (N = 54): the three top-scoring competencies were 
 
 
 ## Related Claims
-- The highest-rated enabling competency is communicating with respect and empathy with patients and loved ones (mean 5.02) — related

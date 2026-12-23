@@ -62,13 +62,10 @@ Multivariable linear regression taking the end-of-class total average as depende
 > "Students with higher ALMAS scores had significantly higher total averages compared to those with lower scores (Beta = 0.296, 95% CI 0.110–0.545, p = 0.004)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The questionnaire was given only to the game-based group, yet the ROC curve is described as comparing that group with traditional learners; the article does not explain where the comparison scores came from.
 
 ## Related Claims
-- [The ALMAS shows a two-factor structure with high internal consistency for measuring motivation to engage in game-based learning](almas-two-factor-high-reliability.md) — related
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — related
-- [ROC analysis establishes an ALMAS cutoff of 33.50 for better motivation, with 91.3% sensitivity, 76.9% specificity and an AUC of 0.878](almas-roc-cutoff-diagnostic-accuracy.md) — related
 - [Game-based learners attained a significantly higher total exam average than traditional learners in a pharmacy practice experience course](gbl-higher-total-exam-average-ppe.md) — related
 - [Educational games raise posttest averages across all four competency domains of the pharmacy practice experience course](gbl-higher-competency-domain-averages.md) — related
-- [Pharmacy students who participated in instructional educational games achieved significantly higher total posttest course averages than control students (Beta = 7.695)](gamification-higher-posttest-total-average-ppe.md) — related
-- [Higher GPA is associated with higher total posttest course average (Beta = 10.949)](gpa-associated-posttest-average-ppe.md) — related
+- [Pharmacy students who volunteered for instructional educational games had significantly higher total posttest course averages than students who opted out (Beta = 7.695)](gamification-higher-posttest-total-average-ppe.md) — related

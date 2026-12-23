@@ -48,4 +48,3 @@ Structural equation modeling with Satorra–Bentler robust adjustments on latent
 - [Neither motivation nor flow experience mediated the relationship between sense of presence and performance](no-mediation-of-presence-by-motivation-or-flow.md) — related
 - [Sense of presence and motivation together explained 20% of the variance in performance](presence-motivation-explain-20-percent-variance.md) — related
 - [Performance correlated negatively and weakly with sense of presence, positively and moderately with motivation, and not at all with flow experience](correlations-performance-presence-motivation-flow.md) — related
-- The article reports, as prior research, a negative correlation between education level and sense of presence in virtual environments — related

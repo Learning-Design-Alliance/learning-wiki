@@ -46,5 +46,4 @@ Spearman correlation (Table 2) between the STAI state anxiety score and the ASSI
 
 
 ## Related Claims
-- The academic performance coefficient of medical students is negatively correlated with the intensity of tobacco, alcohol, cannabis and hypnotic/sedative use — related
 - [Trait anxiety of medical students is positively correlated with use of tobacco, amphetamines/ecstasy and hypnotics/sedatives, and is related to needing intervention for amphetamine and sedative use](trait-anxiety-associated-substance-use-medical-students.md) — related

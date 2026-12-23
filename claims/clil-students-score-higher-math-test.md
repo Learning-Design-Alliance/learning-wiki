@@ -37,7 +37,7 @@ Ouazizi, K. (2016). The Effects of CLIL Education on the Subject Matter (Mathema
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental comparison of a CLIL group (11 students) and a control group (20 students) on a quadratic-equations test. The author reports "the mean of frequency distribution of CLIL student is 9.15 whereas it is only 7.8 for the control group". No inferential statistics are printed.
+Quasi-experimental comparison of a CLIL group (10 tested of 11 students) and a control group (20 students) on a quadratic-equations test. The author reports "the mean of frequency distribution of CLIL student is 9.15 whereas it is only 7.8 for the control group". No inferential statistics are printed.
 
 > "a close scrutiny to these results show also that CLIL’s students achieved higher results than the control group when we take the mean score of each group separately: the mean of frequency distribution of CLIL student is 9.15 whereas it is only 7.8 for the control group"
 
@@ -50,7 +50,6 @@ Quasi-experimental comparison of a CLIL group (11 students) and a control group 
 ## Related Claims
 - [Tenth-grade students in a PBL environment enriched with virtual manipulatives significantly outperformed students in a traditional PBL environment on an achievement test in Polynomials and Quadratic Equations](vm-enriched-pbl-outperformed-traditional-pbl-achievement.md) — related
 - [Students exposed to AI-generated responses achieved higher performance in solving quadratic equations than those taught through conventional teaching methods](ai-generated-responses-higher-quadratic-achievement.md) — related
-- [CLIL applications helped an initially disadvantaged experimental group become statistically similar to the control group in English test scores](clil-experimental-group-levels-with-control-posttest.md) — related
+- [Nursing students taught with CLIL activities started behind a comparison group in English and no longer differed significantly from it at post-test, though both groups gained similar amounts](clil-experimental-group-levels-with-control-posttest.md) — related
 - [CLIL instruction significantly improved aviation English posttest performance compared to traditional instruction](clil-improved-aviation-english-posttest-performance.md) — related
-- [CLIL students scored high marks on teacher continuous assessment integrating language and mathematics elements](clil-teacher-continuous-assessment-high-marks.md) — related
 - [A pilot AR application for plotting quadratic equations was viewed by students as enhancing the teaching-learning process](ar-quadratic-pilot-positive-reaction.md) — related

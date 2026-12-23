@@ -50,7 +50,6 @@ Analysis of utterance distribution across Swedish and Romance-language interacti
 
 ## Related Claims
 - [The amount of input in each language is related to syntactic development and language dominance](input-amount-relates-to-syntactic-development.md) — related
-- The Ivy Hypothesis differs from the Dominant Language Hypothesis and Bilingual Bootstrapping Hypothesis in developmental scope and hierarchical prediction — related
 - [Code-mixing decreases and ceases as the weaker language syntactic structure develops to CP level](mixing-ceases-when-cp-acquired-in-weaker-language.md) — related
 - [MLU differs by about one word between the stronger and weaker language throughout development](mlu-difference-one-word-between-languages.md) — related
 - [Vocabulary is poorer in the weaker language, with roughly one-third the word types of the stronger language](vocabulary-poorer-in-weaker-language.md) — related

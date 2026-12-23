@@ -50,8 +50,8 @@ Mixed ANOVA on 65 undergraduates (30 think-aloud, 35 control) solving heredity p
 - [Self-Regulation](../learner-variables/self-regulation.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- [Task complexity reduced self-assessment accuracy in the think-aloud condition only](task-complexity-reduces-self-assessment-accuracy.md) — related
+- [Think-aloud students judged their own performance less accurately on complex than on simple problems; accuracy was not measured in the control condition](task-complexity-reduces-self-assessment-accuracy.md) — related
 - [Task complexity lowered problem-solving performance in both conditions](task-complexity-lowers-problem-solving-performance.md) — related
 - [The monitoring condition showed no significant main effect on mental effort or performance](no-main-effect-monitoring-condition-effort-performance.md) — related
 - [Task complexity increased perceived mental effort during problem-solving in both conditions](task-complexity-increases-mental-effort-both-conditions.md) — related
-- [Think-aloud self-monitoring increased the time taken to complete the problem-solving session](think-aloud-monitoring-increases-completion-time.md) — related
+- [Students who thought aloud and rated their own performance after each problem took longer to complete the study session than control students (d = 0.66)](think-aloud-monitoring-increases-completion-time.md) — related

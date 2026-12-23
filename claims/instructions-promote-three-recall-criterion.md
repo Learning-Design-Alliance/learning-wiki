@@ -61,6 +61,7 @@ Experiment 1 analysis of the proportion of items reaching criteria of 0, 1, 2, o
 > "the minimal retrieval practice instructions used in our intervention decreased the number of items that were never recalled, t(58) = 2.07, p < .05, d = 0.52 [0.02, 1.05], or recalled only once, t(58) = 2.15, p < .05, d = 0.56 [0.04, 1.07], while increasing the number of items that were recalled 3 or more times during practice, t(58) = 3.49, p < .01, d = 0.91 [0.37, 1.43]"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Experiment 2 cumulative recall contradicts itself: the text says the instructed group recalled more unique items during learning (significant in the transfer session, d = 0.61), but Table 2 prints lower final values for it than for control (.73 vs .81; .92 vs .94).
 
 ## Related Claims
 

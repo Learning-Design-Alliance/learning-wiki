@@ -46,7 +46,7 @@ Controller comparison within the skipping-permitted condition of the fixed-time 
 
 
 ## Related Claims
-- [When total learning time is fixed, permitting learners to skip feedback after retrieval improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
+- [When total learning time is fixed, allowing feedback after retrieval to be skipped, by the learner or by a computer, improves delayed final recall compared with mandatory feedback](skipping-feedback-fixed-time-improves-recall.md) — related
 - [Participants' feedback-skipping decisions diverge from the optimal computer algorithm: they skip after some incorrect responses and fail to skip after many correct responses](skipping-decisions-diverge-from-computer.md) — related
 - [Permitting feedback skipping increases the number of retrieval attempts completed within a fixed learning time](skipping-permits-more-retrieval-attempts.md) — related
 - [Participants' willingness to skip feedback after correct responses increases substantially across retrieval-practice cycles](skipping-after-correct-increases-across-cycles.md) — related

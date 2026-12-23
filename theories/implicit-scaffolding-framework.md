@@ -43,7 +43,7 @@ The implicit scaffolding framework holds that scaffolding need not be written or
 
 - [Authors report that flexibility in sim access supports student agency while students tend to explore in a productive sequence](../claims/flexibility-supports-agency-productive-sequence.md) [+W]
 - [A student began interacting with the sim within 10 seconds and verbalized sense-making without explicit guidance](../claims/implicit-scaffolding-supports-immediate-exploration.md) [+W]
-- [A student used slider extremes to make qualitative comparisons of skater mass effects](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
+- [A student used slider extremes to compare how skater mass affects motion, at first wrongly concluding that heavier skaters go faster](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
 - [Minimal guidance is less effective for novices than explicit instruction](../claims/minimal-guidance-less-effective-for-novices.md) [-M]
 
 ## Related Theories

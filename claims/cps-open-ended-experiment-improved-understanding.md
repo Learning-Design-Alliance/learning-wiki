@@ -65,7 +65,7 @@ Independent t-test run in SPSS after Shapiro-Wilk normality and Levene homogenei
 
 
 ## Related Claims
-- [Guided inquiry learning produces a higher normalized gain in physics concept understanding than conventional learning among vocational high school students](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
+- [A vocational high school class taught by guided inquiry had a higher normalized gain in physics concept understanding than a conventionally taught class](guided-inquiry-higher-concept-understanding-gain-smk.md) — related
 - [N-Gain for understanding was higher in the experimental class than the control class on the scientific work indicators](n-gain-higher-scientific-work-indicators.md) — related
 - [Innovative learning is more effective than conventional learning for junior high school students' mathematical problem-solving ability (summary effect 0.95, 95% CI 0.71–1.19)](innovative-learning-more-effective-problem-solving-meta-analysis.md) — related
 - [Experimental-class students completed each scientific work stage, using simple tools from their surroundings within the open-ended experiment](students-completed-scientific-work-stages-simple-tools.md) — related

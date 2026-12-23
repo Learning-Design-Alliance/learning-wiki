@@ -51,7 +51,5 @@ Pedagogic experiment with 12 control groups (300 pupils, traditional teaching) a
 - [Experimental-group pupils outperformed control-group pupils at the memorization level of the Niemierko taxonomy](hypertext-text-memorization-level-advantage.md) — a narrower finding that bears on this claim
 - [The largest experimental–control difference appeared at the specific transfer level](hypertext-text-specific-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
-- Seventh-grade pupils taught chemical content with a virtual laboratory acquired more knowledge than pupils taught without dynamic visualization — related
 - [Ninth-grade students taught Newton's Laws through project-based learning game techniques scored significantly higher on a concept achievement post-test than students taught by traditional methods](pbl-game-techniques-higher-physics-posttest.md) — related
-- Combining analogy-based simulation with laboratory activities produces significantly higher corrected post-test achievement in simple electricity than either environment alone — related
 - [Fourth graders taught with conceptual change texts scored significantly higher on the post-test than peers taught with traditional methods](cct-posttest-favors-experimental-group.md) — related

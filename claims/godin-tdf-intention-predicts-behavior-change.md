@@ -42,7 +42,7 @@ Pre–post observational study by Kanyinga et al. of physicians' CPD courses, re
 > "the study found that intention increased significantly after the course and that higher post-course intention predicted self-reported behaviour change at six-month follow-up"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives 74% vs. 42% as implementation rates in Table 3 but as intentions in its text; the claim follows the table.
 
 ## Related Claims
 - [A priori hypotheses: CPD participation will be positively associated with physician intentions, and instrument scores will correlate with self-reported behaviour at three months](cpd-intentions-behaviour-predictive-validity-hypotheses.md) — a broader claim this one bears on

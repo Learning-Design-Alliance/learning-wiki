@@ -46,7 +46,6 @@ Neighborhood analysis of the students' forma mentis network around scientist sho
 
 
 ## Related Claims
-- Both students' and researchers' forma mentis networks show a small-world structure distributing connectivity mainly through hubs rather than clustering — related
 - [Italian high school students perceive school as a negative concept surrounded by a mostly negative emotional aura, while researchers perceive school positively](students-negative-aura-school-researchers-positive.md) — related
 - [Restorying supports Black girls' identification of and resistance to dominant narratives in computing](restorying-supports-computing-identity-reconstruction.md) — related
-- [The show reduced 'crazy', 'nerdy' and 'evil' stereotypes of scientists, with a larger reduction among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related
+- ['Crazy', 'nerdy' and 'evil' words for scientists were less common after a role model show than before it, with a larger drop among girls](show-reduced-nerdy-crazy-evil-stereotypes.md) — related

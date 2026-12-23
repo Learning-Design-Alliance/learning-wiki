@@ -45,7 +45,6 @@ The review's synthesis of the engagement–effectiveness literature. Mechanisms 
 
 
 ## Related Claims
-- [Increased student engagement is proposed as the mechanism for guided notes' achievement effect, but remains untested](guided-notes-engagement-mechanism-untested.md) — a narrower finding that bears on this claim
 - [Social support features of DBCIs positively influence engagement, with baseline social support moderating use of social elements](social-support-features-increase-engagement.md) — related
 - [Control features positively influence engagement; an RCT found participants disengaged more when content was delivered sequentially](control-features-sequential-delivery-disengagement.md) — related
 - [The authors propose, without testing it here, that competitive environments may provide clear goals, structures, and rewards that foster engagement, particularly for students less familiar with such environments](competitive-environments-clear-goals-engagement-interpretation.md) — a narrower finding that bears on this claim

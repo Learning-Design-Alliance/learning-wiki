@@ -47,5 +47,4 @@ Conclusions of the national survey (n = 444) relating its three measured constru
 ## Related Claims
 - [Graduates and less experienced optometrists report greater training needs than Masters/PhDs and more experienced peers](graduates-less-experienced-greater-training-needs.md) — related
 - [Intervention designs with frequent supervision and continuous training led to better CHW performance in certain settings](frequent-supervision-continuous-training-better-chw-performance.md) — related
-- Optometrists with more years of professional practice perform Basic Binocular Vision procedures more frequently — related
 - [As predicted by the adaptive strategy choice model, children's retrieval frequency correlates with retrieval efficiency but not with procedural efficiency](retrieval-frequency-correlates-retrieval-efficiency.md) — related

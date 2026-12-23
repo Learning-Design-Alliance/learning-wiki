@@ -44,7 +44,7 @@ Evaluation phase of the trial: 1051 orthopedics MCQs curated from the National M
 > "ChatGPT-4.0 answered the 1051 orthopedics-related MCQs with a satisfactory accuracy rate of 70.60% (742/1051; Figure 3E and 3F)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ChatGPT group's orthopedics mean is 141.20 (SD 26.68) in the abstract but 138.46 (SD 26.97) in the results; the printed difference of 10.40 fits only the abstract's figure.
 
 ## Related Claims
 - [ChatGPT-4.0 accuracy is lowest on case analysis MCQs (58.5%) and only 33% on multi-answer case analysis questions](chatgpt-case-analysis-mcq-accuracy-lowest.md) — related

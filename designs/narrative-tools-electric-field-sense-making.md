@@ -17,7 +17,7 @@ sources:
 # Oral and visual narratives as tools for high school students to make sense of the electric field
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (2 for, 1 mixed) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 qualitative), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The study argues that "oral and visual narratives can become tools for high school students to make sense of concepts such as the electric field". A narrative is defined as a story comprising "characters (who), time (when), location (where), and a series of events (what happened)". Before formal instruction, students cast electric charges as characters and electric interactions as events in drawings and speech, and the author reads these narratives to access the electrostatic ideas students express.
@@ -39,7 +39,6 @@ The study argues that "oral and visual narratives can become tools for high scho
 ### Claims
 - [Zixuan Embedded Physical Ideas In Charge Narratives](../claims/zixuan-embedded-physical-ideas-in-charge-narratives.md) [+W]
 - [Mengdi Narrative Ideas Increased Across Sections](../claims/mengdi-narrative-ideas-increased-across-sections.md) [+W]
-- [No Electricity Ideas In First Narrative](../claims/no-electricity-ideas-in-first-narrative.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

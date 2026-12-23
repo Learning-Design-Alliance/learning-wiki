@@ -45,5 +45,3 @@ Phase 1 cross-sectional correlational analysis using SmartPLS on mothers of pret
 
 
 ## Related Claims
-- Conventional leaflet-based instruction places mothers as passive recipients and yields smaller independence gains than ELC — related
-- In the PLS inner model, maternal judgement has the largest significant path coefficient to interaction, and all six paths are significant — related

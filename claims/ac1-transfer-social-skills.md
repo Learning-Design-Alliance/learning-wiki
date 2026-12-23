@@ -1,7 +1,7 @@
 ---
 type: claim
-title: AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)
-description: AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)
+title: "After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant"
+description: "After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant"
 id: ac1-transfer-social-skills
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# AC1 transferred to untrained social skills, with a high effect on social interaction (d = 0.94) and medium effects on social cooperation (d = 0.68) and social independence (d = 0.73)
+# After AC1, children in the program preschool showed more social interaction (d = 0.94) and social independence (d = 0.73) than a comparison preschool, while the group contrast for social cooperation was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Between-group differences were observed in social interaction and social independence, with higher scores in the experimental group. [→ Justicia-Arráez 2021](#justicia-arraez-2021)
-`q3 i2` Between-group effect sizes were medium for social cooperation (d = 0.68) and social independence (d = 0.73) and high for social interaction (d = 0.94). [→ Justicia-Arráez 2021 (2)](#justicia-arraez-2021-2)
+`q3 i2` Between-group effect sizes were medium for social cooperation (d = 0.68) and social independence (d = 0.73) and high for social interaction (d = 0.94), though the pairwise group contrast for social cooperation was not significant. [→ Justicia-Arráez 2021 (2)](#justicia-arraez-2021-2)
 
 ## Evidence
 
@@ -68,7 +68,7 @@ Mann–Whitney-based between-group effect sizes on social skills and externalizi
 - [Social Awareness and Relationship Skills](../learner-variables/social-awareness-and-relationship-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — related
-- [AC1 reduced externalizing problems in the experimental group, with a small between-group effect (d = 0.24)](ac1-externalizing-problems-reduction.md) — related
-- [The control group scored higher than the experimental group in sharing personal belongings, with a medium between-group effect size (d = 0.59) favoring the control group](ac1-sharing-personal-belongings-control-advantage.md) — related
+- [Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these](ac1-trained-skills-improvement.md) — related
+- [Externalizing problems fell significantly in the preschool that used AC1 and not in the comparison preschool, but the difference between the groups was small (d = 0.24) and not significant in the pairwise contrast](ac1-externalizing-problems-reduction.md) — related
+- [Across both time points the control group scored higher than the AC1 group on sharing personal belongings, although only the AC1 group improved significantly on it](ac1-sharing-personal-belongings-control-advantage.md) — related
 - [Group×time interactions were significant in emotion regulation, communication skills, sharing personal belongings, and solving problems, with emotion regulation and sharing personal belongings improving only in the experimental group](ac1-group-time-interaction-program-outcomes.md) — related

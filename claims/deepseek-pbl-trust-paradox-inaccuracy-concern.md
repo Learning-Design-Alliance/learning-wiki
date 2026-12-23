@@ -66,10 +66,7 @@ A further survey item in the same questionnaire showed the DeepSeek-assisted gro
 ## Related Claims
 - [Residents find DeepSeek-assisted PBL more engaging and want to continue the approach in future PBL courses](deepseek-pbl-engagement-future-use-preference.md) — related
 - [Residents rate DeepSeek-assisted PBL as more effective for case analysis and feedback quality than traditional PBL](deepseek-pbl-perceived-effectiveness-case-analysis.md) — related
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [The most frequent limitation of AI in instructional design is content reliability and transparency (16 of 28 studies, 57.14%)](ai-id-limitation-content-reliability-transparency.md) — a broader claim this one bears on
 - [General-purpose LLMs show accuracy and reliability limits, including hallucinations and task-specific accuracy below perfect, making them risky as expert advice sources](llm-accuracy-hallucination-coaching-risk.md) — a broader claim this one bears on
 - [ChatGPT-guided PBL residents reported higher teaching satisfaction and self-assessed teaching effectiveness than controls](chatgpt-pbl-higher-satisfaction-effectiveness.md) — related
-- Leipzig medical students are aware of online information validity problems and only a small proportion trust online information unquestioningly — related
-- Experts credit ChatGPT and DeepSeek with explaining complex concepts and personalizing assistance — related

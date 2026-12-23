@@ -61,9 +61,9 @@ Fixed-coefficient estimates for the MSCEIT model (Table 6). The intervention-typ
 > "All other things being equal, we would expect the MSCEIT Total post-test score of a student in the control group to be − 534.89 points lower than a student in experimental group."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints paired effect sizes that cannot be right (d = .13 for t = -14.52 with n = 93; d = .12 for t = -9.83); no claim uses them.
 
 ## Related Claims
-- [The EI programme produces significantly higher post-test ability EI (MSCEIT) than control, with a large effect size](ei-programme-improves-msceit-posttest-trainee-teachers.md) — related
+- [Trainee teachers given a curriculum-integrated EI programme score higher on post-test ability EI (MSCEIT) than control classes, with a large difference](ei-programme-improves-msceit-posttest-trainee-teachers.md) — related
 - [Multilevel modelling shows intervention type significantly predicts EQ-i post-test score, with control students expected to score 3.16 points lower](multilevel-eq-i-intervention-effect-significant.md) — related
 - [Pre-service teachers who completed a 30-h online emotional intelligence training program achieved significantly higher academic achievement at the end of their bachelor's degree than control students](ei-training-improved-final-academic-achievement.md) — related

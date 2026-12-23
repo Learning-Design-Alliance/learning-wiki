@@ -45,7 +45,7 @@ The essay reports Zhang et al.'s (2006) comparison of interactive and noninterac
 
 
 ## Related Claims
-- [Guiding questions and student control over video movement improve learning outcomes and satisfaction](guiding-questions-and-video-control-improve-learning.md) — related
+- [In studies one essay cites, students given guiding questions while watching a video scored higher on a later test, and students who could control movement through a video learned more and were more satisfied](guiding-questions-and-video-control-improve-learning.md) — related
 - [Interactive CAL tutorials produced significant learning outcomes compared to non-CAL users but were not superior to noninteractive CAL](interactive-cal-not-superior-to-noninteractive-cal.md) — related
 - [SVVR training produces greater gains in nurses' delirium care knowledge than noninteractive video education immediately after training and at 1-month follow-up](svvr-greater-delirium-knowledge-gains-than-video.md) — related
 - [SVVR training produces a larger immediate increase in nurses' confidence in delirium management than noninteractive video, but the between-group difference is not sustained at 1-month follow-up](svvr-immediate-confidence-gain-not-sustained.md) — related

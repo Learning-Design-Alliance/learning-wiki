@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition
-description: Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition
+title: "Written and managed online peer feedback conditions showed higher domain-specific knowledge than the unwritten condition"
+description: "Written and managed online peer feedback conditions showed higher domain-specific knowledge than the unwritten condition"
 id: online-peer-feedback-increases-domain-specific-knowledge
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Online peer feedback increased domain-specific knowledge, with written and managed conditions outperforming the unwritten condition
+# Written and managed online peer feedback conditions showed higher domain-specific knowledge than the unwritten condition
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -42,7 +42,7 @@ Between-condition comparison of domain-specific knowledge; the article reports "
 > "From the results of this test, it was also found that there were differences in the level of domain-specific knowledge between conditions with a value of F(1, 50) = 4.44, p <0.001, η2 = 0.16."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed statistics cannot be right: 270 students in three conditions are reported with F(1, 48) and F(1, 50) (three conditions need 2 numerator df), F(1, 50) = 4.44 is given as p < 0.001 (it is about .04; the table prints 0.01), and essay and feedback F values differ by 1.00 between text and table.
 
 ## Related Claims
 - [The written peer feedback condition produced higher argumentative essay quality than the unwritten and managed conditions](written-peer-feedback-condition-superior-essay-quality.md) — related

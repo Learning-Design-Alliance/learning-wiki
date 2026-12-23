@@ -61,13 +61,9 @@ Chi-square test on theme exemplification essay score distributions across four c
 > "post-hoc analyses indicate that experimental approaches produced significantly greater numbers of students receiving a full score of 4 than did the control approach (χ2 = 19.80; p = .019)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7's basal mean of 18.17 contradicts Table 8 and the text; every Table 8 difference implies 15.17, so it is probably a misprint.
 
 ## Related Claims
-- [One EFL study reports that discussion-based instruction improved transfer of reading comprehension to beyond-lesson texts, but its printed means favour the control group](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
+- [In one EFL study, students taught with discussion-based approaches scored higher than basal-instruction students on comprehension of texts beyond the lessons, though the printed basal mean appears to be a misprint](discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) — related
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](discussion-based-instruction-improves-interpretive-comprehension-efl.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
-- Instruction in thematic choice produced positive effects on Chinese college students' use of topical Themes, interpersonal Themes, unmarked Themes, and conjunctive adjuncts in academic English writing — related
-- After instruction, the experimental group used significantly more linear progressions and fewer new Themes than the control group — related
-- Instruction in thematic progression significantly reduced Chinese college students' use of new Themes between pre- and post-essays — related
-- The experimental group moved closer to native speakers in constant progression, though less significantly than in linear progression or new Themes — related

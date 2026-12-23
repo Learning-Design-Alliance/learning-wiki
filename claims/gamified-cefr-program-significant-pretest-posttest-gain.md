@@ -45,10 +45,6 @@ Single-group design with no comparison group: paired t-test comparing UDRU-ET pr
 
 
 ## Related Claims
-- Pretest and posttest UDRU-ET scores were strongly positively correlated among the 33 students (r = 0.980) — related
 - [Thai undergraduates' business vocabulary test scores rose from pre-test to post-test after four weeks of out-of-class role-playing gamification with Mangomon, in a single-group study with no control group](mangomon-rpg-gamification-improves-business-vocabulary.md) — related
-- Students held very positive perceptions of the gamified CEFR-aligned program, with an overall mean of 4.50 on a 5-point scale — related
 - [Vocabulary performance shifted from B1–B2 CEFR levels at pre-test to B2–C1 at post-test after four weeks of Mangomon play](cefr-band-shift-business-vocabulary-mangomon.md) — related
-- After the program, most of the 33 students placed at A2 level (45.5%) or A1 level (30.3%) on the standardized English Discoveries placement test — related
-- Posttest UDRU-ET scores were strongly positively correlated with CEFR placement levels from the English Discoveries test (Spearman's rho = .888) — related
 - [Thai EFL learners' essay writing scores were higher at post-test than at pre-test after the 15-week e-Writing instructional design program, in one single-group pre-post study with no comparison group; statistical significance at the 0.001 level](ewriting-program-improved-essay-writing-scores.md) — related

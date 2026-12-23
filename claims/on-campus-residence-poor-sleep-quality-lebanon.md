@@ -45,4 +45,3 @@ Multivariable logistic regression model including the predictors significant in 
 
 
 ## Related Claims
-- Student status, employment status, and daytime napping were associated with sleep quality in simple logistic regression only, losing significance in the multiple model — related

@@ -55,6 +55,3 @@ Cross-sectional study of 120 medical students at Bahir Dar University reviewed i
 - [Tertiary institutions face substantial ICT infrastructure constraints, with 54.2% of colleges lacking well-equipped computer laboratories and only 46% ICT usage reported](ict-infrastructure-constraints-tertiary-colleges.md) — related
 - [During spring 2020 remote instruction, internet connectivity and hardware/software problems interfered with course participation for large shares of undergraduates](remote-covid-technology-access-problems-widespread.md) — related
 - [Lack of study space and financial issues are associated with higher test anxiety in online exams, and reliable technology with lower](contextual-factors-increase-test-anxiety.md) — related
-- Schools serving large numbers of students of color and students from low-income families have significantly fewer resources than schools serving more affluent White students — related
-- Being a health science student and being aged 20–24 are associated with good academic performance — related
-- Missing facilities, infrastructure, and large class sizes impede PBL delivery — related

@@ -48,4 +48,3 @@ Benefits item of the structured interviews with 10 students after both treatment
 - [Students unanimously enjoyed the offline HOTS reading-response task and found the classroom discussion stimulating and enriching](hots-task2-offline-response-positive-perceptions.md) — related
 - [Students reported that analysing authentic TED talks was motivating and that self/peer evaluation of their video-recorded speaking tasks helped them overcome anxiety and track their progress](task-cycle-activities-reported-benefits.md) — related
 - [Students perceived the online HOTS reading-response task as innovative and interesting, though poor internet dampened some enthusiasm](hots-task1-online-response-positive-perceptions.md) — related
-- About 60 percent of interviewed students understood what HOTS was, attributing this to being the first batch experiencing HOTS implementation — related

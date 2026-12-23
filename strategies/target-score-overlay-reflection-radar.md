@@ -49,4 +49,4 @@ In the reflection module, the dashboard overlays each student's self-set target 
 -
 
 ## Key Sources
-- Angxuan Chen. (2024). When learning analytics dashboard is explainable: An exploratory study on the effect of GenAI-supported learning analytics dashboard. https://scholar.google.com/scholar?q=When+learning+analytics+dashboard+is+explainable
+- Angxuan Chen. (2024). When learning analytics dashboard is explainable: An exploratory study on the effect of GenAI-supported learning analytics dashboard. [doi:10.48550/arXiv.2506.16312](https://doi.org/10.48550/arXiv.2506.16312)

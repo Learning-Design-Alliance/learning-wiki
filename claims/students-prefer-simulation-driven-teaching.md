@@ -49,7 +49,6 @@ Text-response survey question asking students to compare simulation-driven with 
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
 - [Students articulated a strong preference for iPad work over traditional physics work and initiated out-of-class physics activity](ipad-work-preferred-over-traditional-physics-work.md) — related
 - [Students consistently report enjoying the observing sessions and learning that measurements can be made from their own images](students-report-enjoyment-and-measurement-learning.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Weekly surveys found 83% of students thought Mathematica and LabVIEW activities were very helpful but only 65% enjoyed them due to short time](weekly-survey-83-percent-helpful-65-percent-enjoyed.md) — related
 - [Students enjoyed interactive game adventure writing significantly more than traditional story writing, with no significant gender difference.](enjoyment-interactive-over-traditional.md) — related
 - [Majorities in both arms preferred traditional teacher-led workshops over the self-directed video format, with the instructor-led arm preferring it more](learners-prefer-traditional-instructor-led-workshop.md) — related

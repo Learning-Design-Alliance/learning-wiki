@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Fractions Tutor leads to significant learning gains in fractions knowledge that persist over at least one week.
-description: The Fractions Tutor leads to significant learning gains in fractions knowledge that persist over at least one week.
+title: "Students' fractions knowledge rose from pretest to posttest after work with the Fractions Tutor, and the gain was still there a week later"
+description: "Students' fractions knowledge rose from pretest to posttest after work with the Fractions Tutor, and the gain was still there a week later"
 id: fractions-tutor-significant-learning-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# The Fractions Tutor leads to significant learning gains in fractions knowledge that persist over at least one week.
+# Students' fractions knowledge rose from pretest to posttest after work with the Fractions Tutor, and the gain was still there a week later
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students working with the Fractions Tutor showed significant learning gains with a medium effect size of d=0.40 at posttest and d=0.60 at delayed posttest. [→ Rau 2014](#rau-2014)
+`q3 i2` Students working with the Fractions Tutor scored higher after than before, with pre/post effect sizes of d=0.40 at posttest and d=0.60 at delayed posttest; there was no comparison group without the tutor. [→ Rau 2014](#rau-2014)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Rau, M. A., Aleven, V., Rummel, N., & Pardos, Z. (2014). How Should Intelligent 
 
 `q3 · i2` · `causal · r?`
 
-In a classroom experiment with 599 4th- and 5th-graders using the Fractions Tutor as supplemental instruction, students improved significantly with "a medium effect size of d=0.40 at the posttest" and retained gains with "an effect size of d=0.60" a week later.
+In a separate, later classroom experiment that this article cites, with 599 4th- and 5th-graders using the Fractions Tutor as supplemental instruction, students improved significantly with "a medium effect size of d=0.40 at the posttest" and retained gains with "an effect size of d=0.60" a week later.
 
 > "After 10 h of instruction with the Fractions Tutor, students improved significantly with a medium effect size of d=0.40 at the posttest ( p<0.01). When we administered a delayed posttest a week later, we found that students retained these learning gains with an effect size of d=0.60 (p<0.01)."
 

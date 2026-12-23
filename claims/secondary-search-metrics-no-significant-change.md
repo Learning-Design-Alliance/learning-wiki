@@ -51,5 +51,4 @@ Mixed-effect ANOVA on the four secondary outcome measures in the randomized tria
 - [Attendings fixate a significantly greater percentage of the fundus image area than PGY2 residents, with coverage increasing across experience levels](attendings-greater-image-area-fixated.md) — related
 - [Attending ophthalmologists show significantly shorter fixation durations than PGY2 residents when reading fundus images](attendings-shorter-fixation-durations-fundus-reading.md) — related
 - [Mixed-reality feedback condition did not significantly affect novices' visual attention or mental workload during laparoscopic training](mr-feedback-no-significant-effect-attention-workload.md) — related
-- Access to the Acuity Predictive interim assessment produced no statistically significant treatment-control differences in math content coverage in any of seven content areas in year one — related
 - [Teaching systematic or full-coverage viewing strategies improved search behavior but did not improve diagnostic performance, with full coverage performing worse than non-systematic viewing](teaching-search-strategies-no-performance-gain.md) — related

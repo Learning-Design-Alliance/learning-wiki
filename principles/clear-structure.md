@@ -101,7 +101,7 @@ Claims this page cited before it was rewritten as a conditional model. Each was 
 - [Process goals lead to better skill acquisition for novices than outcome goals.](../claims/process-goals-outperform-outcome-goals-for-novices.md) [+M] — not settled: the text available could not confirm the entries (abstract); read 2026-10-15: what a goal names (the process or the result), not how material is organized.
 - [A teacher's appropriation of the engineering design process reframed restrictive STEM narratives in her teaching and personal life](../claims/teacher-appropriation-of-edp-reframes-restrictive-stem-narratives.md) [+W]
 - [Instructional Clarity Main Effect Concept Achievement](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](../claims/clarity-concept-structure-interaction.md) [+M]
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](../claims/clarity-concept-structure-interaction.md) [+M]
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](../claims/students-perceive-lesson-clarity.md) [+W]
 - [In the scanned textbooks, statistics terms such as cluster and outlier are defined vaguely before any examples, and more formal criteria are never developed](../claims/vague-statistics-definitions-never-formalized.md) [+W]
 - [Under structured pre-session planning, students across four repeatedly taught groups reported no significant differences in perceptions of structure and organization](../claims/pre-session-planning-consistent-structure-perceptions.md) [~W] — attached 2026-11-05 from Alotiby Amna (2025), which proposed "Use structured pre-session planning to maintain teaching consistency across repeated delivery of identical sessions".
@@ -122,7 +122,7 @@ A gain on an immediate test, a change in what is recalled, delayed retention, tr
 
 ## Claims
 
-- [The signaling effect holds only for abstract animation representations: signaling significantly improved achievement over written text with abstract animation but not with concrete animation](../claims/signaling-effect-abstract-only.md) [~W]
+- [In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference with concrete animation did not reach significance (p = .074)](../claims/signaling-effect-abstract-only.md) [~W]
 - [Students responded most positively to projects that felt authentic and were organized in a clear sequence with manageable milestones](../claims/student-engagement-authenticity-clear-sequence.md) [+W]
 - [Under unclear presentation, a more complex concept structure lessens students' ability to identify concepts](../claims/unclear-presentation-complex-structure-penalty.md) [+W]
 - [Maker Education Assessment Principles Practices Framework](../theories/maker-education-assessment-principles-practices-framework.md) [+M]
@@ -432,7 +432,7 @@ Instructional clarity is "a cluster of instructor behaviors that contains an app
 
 - [Positive Clarity Moves Correlate Achievement](../claims/positive-clarity-moves-correlate-achievement.md) [+M]
 - [Instructional Clarity Main Effect Concept Achievement](../claims/instructional-clarity-main-effect-concept-achievement.md) [+M]
-- [Clarity and concept structure interact for defining and applying concepts, each accounting for about 40-44% of variance](../claims/clarity-concept-structure-interaction.md) [+M]
+- [Clarity and concept structure interact for defining and applying concepts, with the interaction reported to account for 41-44% of score variance](../claims/clarity-concept-structure-interaction.md) [+M]
 - [Clarity matters less as concept structure becomes simpler: no significant clear-vs-unclear difference for constant successive lessons](../claims/clarity-less-relevant-simpler-structures.md) [~W]
 - [A clear variable coordinate lesson produced higher achievement than an unclear lesson with the same concept structure on all five measures](../claims/clear-variable-coordinate-beats-unclear.md) [+W]
 - [Students accurately perceive differences between clear and unclear lessons regardless of concept structure](../claims/students-perceive-lesson-clarity.md) [+W]

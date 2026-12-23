@@ -65,4 +65,3 @@ Authors' interpretation of post-test reductions on items 9, 11 and 13 (understan
 
 ## Related Claims
 - [Knowledge item scores rose slightly and statistically significantly from pre-test to post-test after VPS in one single-group pre-post study, with the median unchanged](vps-small-knowledge-score-increase.md) — related
-- Attitude and satisfaction outcomes were mostly measured by item-by-item survey comparisons and showed generally positive but mixed results — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Some Peer participants felt pandered to by excessive agreement, and a minority of Challenger participants (4/24) found the questioning overly confrontational. [→ Zhengtao Xu 2026](#zhengtao-xu-2026)
+`q2 i?` One Peer participant described feeling pandered to by excessive agreement, and a minority of Challenger participants (4/24) found the questioning overly confrontational. [→ Zhengtao Xu 2026](#zhengtao-xu-2026)
 
 ## Evidence
 
@@ -42,7 +42,7 @@ Thematic analysis of open-ended responses (inter-rater alpha = 0.875). One Peer 
 > "The Peer's supportive style sometimes tipped into excessive agreement, reducing opportunities for genuine reasoning"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text calls Turn Closing (49) the most frequent Control-group behavior, but Table 3 prints Elaborating Causality at 53 for that group; the entry carrying the quotation keeps the article's wording.
 
 ## Related Claims
 - [AI-generated virtual patients exhibit limitations including inauthentic conversational flow, excessive agreeableness, role departure, and clinical inaccuracy](ai-virtual-patient-limitations-flow-agreeableness-role-departure.md) — related

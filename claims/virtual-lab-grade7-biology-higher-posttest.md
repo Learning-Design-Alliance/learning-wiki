@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)"
-description: "Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)"
+title: "In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)"
+description: "In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)"
 id: virtual-lab-grade7-biology-higher-posttest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)
+# In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
@@ -47,7 +47,7 @@ Quasi-experimental pre-test–post-test control-group study of 366 seventh grade
 
 ## Related Claims
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
-- [Guided inquiry learning with virtual and video experiments during Covid-19 remote schooling significantly improves seventh-graders' conceptual understanding in physics](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
+- [Seventh-graders' conceptual understanding scores in physics rose from pre-test to post-test across a guided remote lesson with virtual and video experiments](remote-inquiry-virtual-video-experiments-improve-conceptual-understanding.md) — related
 - [Virtual laboratory training produced higher practical skill scores than traditional instruction, with a smaller effect size than for theoretical knowledge](virtual-lab-higher-skill-score-rct.md) — related
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related

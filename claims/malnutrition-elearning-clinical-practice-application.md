@@ -64,7 +64,6 @@ Twelve-month follow-up of in-service and graduate preservice participants on cli
 
 
 ## Related Claims
-- Most workshop participants planned to apply the training in clinical practice and to share it with other health professionals and students — related
 - [Knowledge was retained at 6 months, and retention was higher among participants who applied their knowledge in clinical practice (66% vs 39%)](malnutrition-elearning-knowledge-retention-application.md) — related
 - [Participants' self-reported perceptions of malnutrition and its management changed from before to after the course, most commonly regarding case management (45.0% of described changes), in one uncontrolled pre-post study](malnutrition-elearning-perception-changes.md) — related
 - [Trained participants reported institutional, operational, and policy changes, including active screening and establishment of malnutrition units](malnutrition-elearning-policy-operational-changes.md) — related

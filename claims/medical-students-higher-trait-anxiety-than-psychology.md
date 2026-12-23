@@ -49,7 +49,6 @@ Cross-sectional mixed-effects regression on trait anxiety (STAI-X2) in 717 Czech
 - [Longer MCT completion time is associated with higher moral competence among medical students but not psychology students](completion-time-moral-competence-medical-students.md) — related
 - [Female students report significantly higher trait anxiety than male students](female-students-higher-trait-anxiety.md) — related
 - [Trait anxiety in the sample was elevated (mean 49.03 ± 12.05; 22.8% classified as high)](elevated-trait-anxiety-first-year-cohort.md) — related
-- Students with very low trait anxiety report more sport, less benzodiazepine use and less psychological follow-up than those with high/very high trait anxiety. — related
 - [Trait anxiety is only weakly associated with final national ranking in a high-stakes medical examination.](trait-anxiety-weakly-associated-with-ranking.md) — related
 - [Moral competence diverges by fifth year: psychology students score higher than medical students, with a significant field-by-year interaction](moral-competence-declines-medical-students-fifth-year.md) — related
 - [No statistically significant differences in moral competence between online and paper-based test administration](no-format-effect-online-paper-moral-competence.md) — related

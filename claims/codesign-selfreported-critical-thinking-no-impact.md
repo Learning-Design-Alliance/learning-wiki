@@ -47,4 +47,3 @@ Post-evaluation survey items (n = 25, five-point Likert scale): participants ind
 ## Related Claims
 - [Second-year physiotherapy students' overall critical thinking (HSRT-N) scores rose from before to after six weeks of co-designing 360-degree clinical virtual environments, with no comparison group](hsrt-overall-improved-360-codesign.md) — reports the opposite
 - [Virtual environments favor clinical reasoning, self-regulation and peer collaboration, while physical environments engage critical reasoning, professionalism and communication abilities](virtual-physical-environments-different-competencies.md) — a broader claim this one bears on
-- Peer evaluators rated other groups' 360 virtual environments as highly usable, engaging and more authentic learning than other modes, with critical-thinking challenge rated slightly lower — related

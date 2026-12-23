@@ -51,5 +51,5 @@ Random-effects meta-analysis of three RCTs (140 CBL, 140 LBL students) pooling c
 - [CBL significantly increases skill scores compared with LBL (SMD=1.22)](cbl-increases-skill-scores-chinese-dental.md) — related
 - [CBL improves medical students' theoretical knowledge scores more than LBL (pooled SMD 0.93, 10 RCTs)](cbl-improves-theoretical-knowledge-smd-0-93.md) — related
 - [CBL significantly increases knowledge scores compared with LBL in Chinese dental education (SMD=1.58)](cbl-increases-knowledge-scores-chinese-dental.md) — related
-- [PBL improves comprehensive question scores compared with LBL (pooled SMD 0.53)](pbl-comprehensive-question-scores-smd-053.md) — related
+- [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
 - [Combined CBL interventions yield larger effects than standalone CBL on theoretical knowledge (SMD 1.29 vs 0.44)](combined-cbl-larger-effect-than-standalone.md) — related

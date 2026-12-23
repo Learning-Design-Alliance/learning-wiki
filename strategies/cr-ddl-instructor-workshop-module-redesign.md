@@ -46,7 +46,7 @@ The study implemented CR-DDL through a structured preparation sequence: instruct
 
 - [Greater LMS-based participation was observed in CR-DDL courses than in comparison courses](../claims/cr-ddl-greater-lms-participation.md) [+W]
 - [CR-DDL participation was associated with a 3.41-point higher final course score after adjustment](../claims/cr-ddl-higher-final-course-score.md) [+W]
-- [CR-DDL courses showed a larger increase in total engagement than standard LMS-based courses over the semester](../claims/cr-ddl-larger-total-engagement-gain.md) [+W]
+- [Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison](../claims/cr-ddl-larger-total-engagement-gain.md) [+W]
 - [Lower-SES students in CR-DDL courses showed larger descriptive engagement gains, but effect modification is unverified (exploratory)](../claims/cr-ddl-lower-ses-engagement-gains-exploratory.md) [+W]
 
 ## Related Strategies

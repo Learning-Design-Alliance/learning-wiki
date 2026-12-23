@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range"
-description: "OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range"
+title: "OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range"
+description: "OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range"
 id: pt-osce-pooled-cronbach-alpha-weak
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range
+# OSCEs used with physical therapy students show moderate internal consistency, with a pooled Cronbach's alpha of 0.55, slightly below the acceptable range
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r2`–`r3` · `q3`
@@ -65,7 +65,6 @@ Univariate meta-regression investigating sources of the moderate heterogeneity i
 
 
 ## Related Claims
-- Canada (excluding Quebec) is the only country of 17 requiring a clinical competency examination for licensure of domestic physical therapy graduates — related
 - [Practising physical therapists outperformed physical therapy students on a single-station simulated OSCE, supporting known-groups construct validity](pt-osce-known-groups-validity-practising-vs-students.md) — related
 - [Cronbach's alpha values for OSCE scores vary widely across studies, ranging from 0.43 to 0.93, with most studies not reaching good internal consistency](osce-cronbach-alpha-wide-variability.md) — a broader claim this one bears on
 - [Correlations between different OSCE station scores are weak, with a pooled Pearson correlation of 0.27](pt-osce-station-station-correlation-weak.md) — related

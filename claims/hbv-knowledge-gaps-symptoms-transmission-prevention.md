@@ -67,5 +67,4 @@ Knowledge-section results from the same survey; the modes-of-transmission item s
 ## Related Claims
 - [Only 31% of surveyed health workers knew the recommended tests for monitoring chronic HBV infection and screening for liver cancer](hbv-monitoring-test-knowledge-low.md) — a narrower finding that bears on this claim
 - [Trainee nurses in Ho, Ghana showed satisfactory overall knowledge of hepatitis B (mean score 29.6) but with specific gaps in transmission and curability knowledge](ho-trainee-nurses-hepatitis-b-knowledge-satisfactory.md) — related
-- Lower HBV knowledge scores were associated with poorer personal and local preventive practices — related
 - [HBV knowledge among surveyed Chinese health professionals was inadequate despite a median knowledge score of 81% correct](hbv-knowledge-inadequate-chinese-health-professionals.md) — related

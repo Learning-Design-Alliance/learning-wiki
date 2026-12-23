@@ -46,5 +46,4 @@ Qualitative content analysis of the critical incident narrative, in the "Process
 
 
 ## Related Claims
-- Students propose humanizing care for critically ill patients and better supporting their families, including adequate information and comfortable visiting — related
 - [The hidden curriculum may perpetuate undesirable behaviors such as doctor-centered interviewing, humiliating students, and disparaging remarks about specialties](hidden-curriculum-perpetuates-undesirable-behaviors.md) — related

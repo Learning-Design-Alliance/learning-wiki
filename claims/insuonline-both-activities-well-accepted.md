@@ -46,7 +46,6 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 
 ## Related Claims
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
-- [Students rated the interdisciplinary escape room positively, with the highest ratings for recommendation to peers, fun, relevance, and learning atmosphere](escape-room-student-satisfaction.md) — related
 - [The European Researchers' Night was judged positively by about 85% of participants, with about 98% willing to participate again](ern-high-satisfaction-repeat-intent.md) — related
 - [Participants rated the VOC training highly on means efficacy, usefulness, and satisfaction, suggesting strong perceived value of the tool.](voc-training-high-means-efficacy-satisfaction.md) — related
 - [Motivation, participation, encouragement, fun and interest rated high during the intervention; critical thinking more modest](mbot-motivation-engagement-high.md) — related
@@ -62,4 +61,3 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [The Happy Teeth gamified app was highly acceptable, with 87% of children reporting they liked it and 68% of surveyed parents agreeing they would recommend it to other parents](happy-teeth-high-child-parent-acceptability.md) — related
 - [Children rated the VR experience significantly more acceptable than an active video/mobile-game control in a pilot RCT](vr-higher-child-acceptability-than-active-control.md) — related
 - [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related
-- Preschool children reported high interest in learning through the computer games (mean 4.18 on a 5-point scale) — related

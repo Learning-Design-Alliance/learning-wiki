@@ -41,7 +41,7 @@ The review organizes the factors enhancing incidental L2 vocabulary acquisition 
 - [Exposure Frequency Predicts Incidental Gains](../claims/exposure-frequency-predicts-incidental-gains.md) [+M]
 - [Marginal Glosses Most Beneficial Task](../claims/marginal-glosses-most-beneficial-task.md) [+M]
 - [Proficiency Motivation Involvement Gains](../claims/proficiency-motivation-involvement-gains.md) [+M]
-- [Incidental vocabulary gains show retention problems, with losses over time moderated by feedback timing and topic interest](../claims/incidental-vocabulary-retention-problems.md) [+W]
+- [Findings on how well incidental vocabulary gains last are mixed, with delayed feedback and interesting topics linked to better retention](../claims/incidental-vocabulary-retention-problems.md) [+W]
 - [Mastery of incidental vocabulary learning strategies positively predicts L2 incidental vocabulary acquisition through reading](../claims/strategy-mastery-predicts-incidental-vocabulary-acquisition.md) [+W]
 - [L2 proficiency positively predicts L2 incidental vocabulary acquisition through reading](../claims/l2-proficiency-predicts-incidental-vocabulary-acquisition.md) [+W]
 - [A four-predictor model of L2 proficiency, anxiety, strategy mastery and motivation explains 18% of variance in incidental vocabulary acquisition](../claims/learner-factors-model-18-percent-variance.md) [+W]

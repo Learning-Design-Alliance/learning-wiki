@@ -73,6 +73,5 @@ Meta-analysis of studies correlating chess skill with cognitive outcomes reporte
 - [Chess, music, and working memory training show small to moderate overall far-transfer effect sizes in typically developing children and young adolescents](chess-music-wm-training-small-moderate-overall-effects.md) — related
 - [Chess instruction shows a moderate overall positive effect on children's academic and cognitive skills (g = 0.338)](chess-instruction-moderate-overall-effect.md) — related
 - [Habitual action video game players show a positive average cognitive advantage of about half a standard deviation (g = 0.55) in cross-sectional studies](avgp-cross-sectional-g-055.md) — related
-- [The article reports that in Western education systems chess teaching shows significant social-skills and logical-thinking effects but limited long-term cognitive improvement](chess-effects-differ-western-education-systems.md) — related
 - [The chess-player cognitive advantage does not corroborate the academic selection hypothesis](academic-selection-hypothesis-not-supported-in-chess.md) — related
 - [Chess players outperform non-chess players on intelligence-related cognitive skills (d = 0.49)](chess-players-outperform-non-players-cognitive-ability.md) — related

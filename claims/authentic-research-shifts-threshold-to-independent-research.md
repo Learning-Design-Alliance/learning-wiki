@@ -48,5 +48,3 @@ Authors' interpretive analysis (Section V) of the Doing Independent Research cat
 - [Classroom activities are often not authentic enough to count as central practices of the community of practicing physicists](classroom-activities-not-central-practices-of-practicing-physicists.md) — a broader claim this one bears on
 - [Students who gained undergraduate research experience shifted toward research-centered perceptions of being a physicist](undergraduate-research-shifts-perceptions-toward-research.md) — related
 - [Students perceived a jump in accountable disciplinary knowledge in the advanced laboratory, describing more authentic, less prescribed work than in previous labs](adlab-students-perceived-adk-jump-and-authentic-practice.md) — related
-- Most reinterviewed students shifted their perception category over three to six semesters — related
-- Students' perceptions of being a physicist cluster around research, mindset differences, and exclusivity of accomplishments — a broader claim this one bears on

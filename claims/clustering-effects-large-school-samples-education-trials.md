@@ -70,17 +70,8 @@ The paper's empirical analysis of statistical power for education experiments fi
 
 ## Related Claims
 
-- Large school samples are required to achieve appropriate precision standards in clustered education experiments — possibly the same claim (merge candidate)
-- Sample size formulas for clustered designs with school- or teacher-level random assignment are derived using generalized estimating equation methods — related
-- Most education impact studies can rigorously address only broad questions due to power constraints — related
-- Many education evaluations have sufficient power to detect precise impacts only for relatively large subgroups of sites — related
-- Required numbers of schools differ across school, classroom, and student random-assignment designs — a narrower finding that bears on this claim
 - [The evaluation used a school-level cluster-randomized quasi-experiment (N = 50) that was powered only to detect large effects (d = 0.81)](cluster-randomized-quasi-experiment-powered-for-large-effects.md) — a narrower finding that bears on this claim
 - [In a large-scale 106-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 0.48 (improvement index +18)](building-blocks-clements-2011-scale-up-effect.md) — related
 - [In a 28-classroom cluster randomized trial, Building Blocks raised end-of-intervention REMA scores with an effect size of 1.07 (improvement index +36)](building-blocks-clements-2008-large-effect.md) — related
 - [The WWC Adolescent Literacy review rates PALS as having potentially positive effects on reading comprehension from one trial of students averaging 9.8 years old, with an effect size of 0.48 that is not statistically significant when adjusted for clustering](pals-potentially-positive-comprehension-effect-adolescent.md) — related
-- Most studies of literacy resilience have (very) small sample sizes and low statistical power to find relevant effects — related
-- The study was adequately powered only for medium-to-large effects on the critical three-way interaction — related
-- The study was powered to detect effect sizes from d = 0.34 to 0.65 across the five tasks, so smaller effects would not have been reliably detected — related
 - [The positive worksheet effect was obtained mainly in secondary-school studies with large samples (more than 30 students) and random sampling](worksheet-effect-secondary-large-random-samples.md) — related
-- The article develops closed-form analytic expressions for the test statistic of the 3-2-1 cross-level mediation effect in three-level cluster randomized trials — related

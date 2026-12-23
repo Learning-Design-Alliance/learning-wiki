@@ -47,4 +47,4 @@ Quasi-experiment (N = 200) randomly assigning cultural novices to a 20-min embod
 - [Embodied VR raises heritage support intentions more than a content-equivalent slideshow](embodied-vr-heritage-support-intention.md) — related
 - [Slideshow learning was slightly more effective than VR learning in enhancing physics knowledge in this study](slideshow-outperformed-vr-physics-knowledge.md) — reports the opposite
 - [Slideshow control participants outperformed both VR conditions on spatial learning tasks in RHOME-VR](rhome-vr-spatial-control-outperformed.md) — reports the opposite
-- [Most participants named new intangible cultural heritage items after the VR experience compared with before, in one single-group pre-post study (84% naming new items)](vr-knowledge-acquisition-ich-items.md) — related
+- [Most participants named more intangible cultural heritage items after a VR experience than before, in one single-group pre-post study that reports the share as both 84% and 64%](vr-knowledge-acquisition-ich-items.md) — related

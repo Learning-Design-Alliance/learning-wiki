@@ -46,6 +46,5 @@ Cluster-randomized (by childcare center) feasibility trial with two intervention
 
 
 ## Related Claims
-- At baseline, intervention-center boys scored lower than control boys on stationary, object manipulation and gross motor quotient, while final stationary and GMQ differences favored intervention girls — related
 - [The physical literacy intervention produced no significant effects on locomotor, object control, or total motor competency scores in preschoolers](pl-intervention-null-locomotor-object-motor.md) — related
 - [The physical literacy intervention did not significantly impact behavioral self-regulation in preschoolers (IRR = 0.98, non-significant)](pl-intervention-null-behavioral-sr.md) — related

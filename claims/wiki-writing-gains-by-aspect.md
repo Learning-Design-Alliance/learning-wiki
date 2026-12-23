@@ -48,8 +48,4 @@ Table 2 reports independent-samples t-tests per TBWS aspect, each significant at
 - [Wiki-based instruction improved business writing more than traditional instruction among 60 second-year Business Administration EFL students at one Saudi university](wikis-improve-business-writing-skills-efl.md) — possibly the same claim (merge candidate)
 - [The Experimental group significantly outperformed the Control group on each post-test variable, including Content, Organization, Expression and Mechanical Accuracy](process-approach-posttest-all-variables.md) — related
 - [Wiki-based instruction reduces writing anxiety of EFL business students relative to traditional instruction](wikis-reduce-writing-anxiety-efl.md) — related
-- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
-- Wiki-based writing environments increase EFL writing achievement in content compared with traditional pen-and-paper process writing. — related
-- Both wiki-based and traditional pen-and-paper process-based writing instruction improve EFL writing achievement across all measured subskills. — related
-- The writing scoring rubric weighted content most heavily, with five components adapted from Reid (1993) and Brown (2006) — related
 - [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — related

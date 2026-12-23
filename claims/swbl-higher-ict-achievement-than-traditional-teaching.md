@@ -47,20 +47,14 @@ Quasi-experiment with 98 pre-service teachers (52 SWBL, 46 TT) in an ICT course;
 
 ## Related Claims
 - [Pre-service teachers who learned via SWBL reported high satisfaction with the environment](swbl-high-satisfaction-pre-service-teachers.md) — related
-- Secondary students taught in an e-classroom with ICT resources significantly outperform students taught by conventional methods on post-test achievement — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related
-- Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - Undergraduate students using a web-based ITS scored significantly higher on the post-test than students receiving traditional face-to-face instruction — related
-- Prospective teachers taught with an activity-based blended learning strategy scored significantly higher on post-test achievement than those taught with conventional blended learning — related
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
-- CAMI produces significantly higher learning achievement than traditional narrative teaching in a Chinese musical instruments appreciation course — related
-- Pre-service teachers in a dynamic-web-technology-supported problem-based collaborative learning environment achieved higher post-test course achievement scores than peers in the face-to-face version — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [Computer-assisted mathematics instruction through a computer algebra system at the transformation level produces higher parabola achievement than traditional teaching with ICT at the replacement level](cami-cas-transformation-beats-replacement-parabola-achievement.md) — related
 - [Pre-service teachers in PBL groups achieve significantly higher post-test scores than those in lecture-based computer course groups](pbl-higher-achievement-than-lbcc-pre-service-teachers.md) — related
-- Teachers reported high student motivation and self-directed learning when teaching through ICT tools — related
 - [The review reports that project-based learning participation was associated with higher motivation and academic achievement than traditional instruction](pbl-higher-motivation-achievement-review.md) — related
 - [Integrating flipped learning with ICT tools produced significantly higher academic achievement than traditional instruction in a secondary ADT computing module](flipped-learning-ict-higher-adt-achievement.md) — related
 - [After a four-week intervention, pre-service teachers in the experimental group demonstrated significantly higher mathematics teaching competence than the control group](ict-pedagogy-posttest-higher-teaching-competence.md) — related
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
-- [Animation-supported instruction significantly improved pre-service teachers' overall mathematical connection skills compared with conventional teaching (ANCOVA η² = .360).](animation-instruction-improves-mathematical-connection-skills.md) — related
+- [Pre-service teachers taught with animation-supported instruction scored higher on mathematical connection skills than those taught conventionally, after adjusting for pretest (η² = .360)](animation-instruction-improves-mathematical-connection-skills.md) — related
 - [After controlling for pre-test scores, undergraduate law students who played the GenAI-assisted SMRPG educational game scored significantly higher on the post-test than students receiving traditional lecture-based instruction](genai-smrpg-game-higher-posttest-law-students.md) — a narrower finding that bears on this claim

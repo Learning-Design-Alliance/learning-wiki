@@ -46,7 +46,7 @@ Randomized controlled crossover study of 60 laparoscopic novices at Heidelberg; 
 
 ## Related Claims
 - [AR telestration reduces error rates and raises scored points across laparoscopic training tasks compared with verbal guidance only](ar-telestration-reduces-training-errors.md) — related
-- [AR telestration guidance reduces intraoperative complications in novice-performed laparoscopic cholecystectomies compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
+- [AR telestration guidance reduces intraoperative complications when novices perform laparoscopic cholecystectomies on ex vivo porcine livers, compared with verbal-only guidance](isurgeon-fewer-complications.md) — related
 - [AR telestration lowers cognitive workload during surgical training as measured by validated instruments](ar-lowers-cognitive-workload.md) — related
 - [AR training is consistently associated with reduced procedural errors across all studies measuring that outcome](ar-reduces-procedural-errors.md) — related
 - [AR telestration guidance does not change total operating time in repeated novice laparoscopic cholecystectomies](isurgeon-no-operating-time-difference.md) — related

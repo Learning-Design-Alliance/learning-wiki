@@ -50,7 +50,6 @@ Marginal means table (Table 3) for the control group (Group 4, n = 48): Total EQ
 - [EITP significantly improves both trait EI (EQ-i factors) and skill-based EI (STEU and STEM) after the intervention](eitp-improves-eqi-and-steu-stem.md) — related
 - [The coaching modality achieved the best results in teaching emotional intelligence among the three EITP modalities](coaching-modality-best-ei-results.md) — related
 - [The EITP significantly improves university students' emotional intelligence in all three delivery modalities compared with a control group](eitp-improves-ei-three-modalities.md) — related
-- Both experimental and control groups improved significantly from pretest to posttest over the four-month period — related
 - [The training program increases teachers' emotional intelligence on the EQ-i](teacher-training-increases-emotional-intelligence-eqi.md) — related
 - [EI training improved emotional intelligence on the EQi:YV interpersonal, adaptability, and total scales](eqi-yv-ei-gains-interpersonal-adaptability-total.md) — related
 - [The socio-emotional program significantly improved emotional intelligence (EQ-i total, partial η² = 0.57) in third-grade students](socio-emotional-program-improved-eq-i-emotional-intelligence.md) — related

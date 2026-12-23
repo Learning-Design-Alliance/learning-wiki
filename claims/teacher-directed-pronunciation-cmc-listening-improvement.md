@@ -47,5 +47,4 @@ Paired-samples t-test comparing pretest and posttest for the teacher-directed gr
 ## Related Claims
 - [Teacher-directed pronunciation instruction outperforms technology-assisted instruction on listening posttest on the Google Meet CMC platform](teacher-directed-outperforms-technology-assisted-pronunciation-cmc.md) — related
 - [EFL learners' listening scores rose after ten sessions of pronunciation practice with the LAAD dictionary app on Google Meet](technology-assisted-pronunciation-cmc-listening-improvement.md) — related
-- Participants perceived the Google Meet CMC platform as effective for pronunciation learning, citing face-to-face interaction and user-friendliness — related
 - [Interviewed learners valued a dictionary app's native pronunciation models and self-recording, and a teacher's encouragement and feedback](laad-usefulness-and-teacher-impact-themes.md) — related

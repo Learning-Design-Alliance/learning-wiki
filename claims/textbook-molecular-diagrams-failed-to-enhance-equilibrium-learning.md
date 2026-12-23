@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2007
 sources:
   - id: davenport-et-al-2007
-    resource: "https://scholar.google.com/scholar?q=%22When+do+diagrams+enhance+learning%22"
-    title: "Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger. (2007). When do diagrams enhance learning? A framework for designing relevant representations. https://scholar.google.com/scholar?q=%22When+do+diagrams+enhance+learning%22"
+    resource: "https://doi.org/10.22318/icls2008.1.191"
+    title: "Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger. (2007). When do diagrams enhance learning? A framework for designing relevant representations. [doi:10.22318/icls2008.1.191](https://doi.org/10.22318/icls2008.1.191)"
     author: Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger
     q: 2
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Davenport et al. 2007
 
-Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger. (2007). When do diagrams enhance learning? A framework for designing relevant representations. https://scholar.google.com/scholar?q=%22When+do+diagrams+enhance+learning%22
+Jodi L. Davenport, David Yaron, David Klahr and Kenneth Koedinger. (2007). When do diagrams enhance learning? A framework for designing relevant representations. [doi:10.22318/icls2008.1.191](https://doi.org/10.22318/icls2008.1.191)
 
 `q2 · i?` · `causal · r2`
 

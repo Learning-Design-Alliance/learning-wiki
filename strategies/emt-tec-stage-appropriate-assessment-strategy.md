@@ -39,7 +39,7 @@ The article used the Emotion Matching Task for children aged 3–6, covering rec
 
 ## Claims
 
-- [In Early Childhood Education, the intervention produced moderate-to-large gains in emotion matching and labeling, with large effects for School B in emotional-situation knowledge](../claims/emt-gains-early-childhood.md) [+W]
+- [In Early Childhood classrooms, emotion matching and labeling scores rose over a seven-month SEL intervention, by small-to-moderate amounts in one school and mostly moderate-to-large amounts in the other, with no control group](../claims/emt-gains-early-childhood.md) [+W]
 - [Primary-stage gains concentrated in the Mental and Reflective TEC dimensions for School B, with a ceiling effect limiting External-dimension improvement](../claims/tec-dimension-gains-primary.md) [+W]
 
 ## Related Strategies

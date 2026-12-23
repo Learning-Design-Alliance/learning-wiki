@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Engagement and motivation remained high in both game conditions over six weeks, with marginally higher participation and task completion in the offline group
-description: Engagement and motivation remained high in both game conditions over six weeks, with marginally higher participation and task completion in the offline group
+title: "Engagement stayed high in both game formats over six weeks; participation and task completion were described as marginally higher with offline games, without figures or a test"
+description: "Engagement stayed high in both game formats over six weeks; participation and task completion were described as marginally higher with offline games, without figures or a test"
 id: offline-games-marginally-higher-participation
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Engagement and motivation remained high in both game conditions over six weeks, with marginally higher participation and task completion in the offline group
+# Engagement stayed high in both game formats over six weeks; participation and task completion were described as marginally higher with offline games, without figures or a test
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Arif 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` The offline group showed marginally higher participation and task-completion rates, attributed to the collaborative and tactile nature of non-digital games. [→ Arif 2026](#arif-2026)
+`q2 i?` The authors describe marginally higher participation and task-completion rates in the offline group, giving no figures or test, and suggest as the reason the collaborative and tactile nature of non-digital games. [→ Arif 2026](#arif-2026)
 
 ## Evidence
 

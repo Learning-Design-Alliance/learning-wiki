@@ -47,5 +47,4 @@ Mann–Whitney U test comparing independent Post-PBL1 (n = 112) and Post-PBL2 (n
 ## Related Claims
 - [Qualitative comments valued the additional time in PBL2, while PBL1 comments raised time and workload concerns and PBL2 comments were divided on teacher-assigned groups](pbl-qualitative-time-workload-group-composition.md) — related
 - [After the first PBL case, students perceived task distribution within groups as less fair than at baseline](pbl1-lower-perceived-fair-task-distribution.md) — related
-- After the refined second PBL case, students rated contextualisation, ethical awareness, content understanding, nursing-practice alignment and teamwork above four on a five-point scale — related
 - [First-year nursing students surveyed after an introductory PBL case reported higher motivation, understanding, independent inquiry and autonomy than the pre-intervention sample](pbl1-post-higher-motivation-understanding-autonomy.md) — related

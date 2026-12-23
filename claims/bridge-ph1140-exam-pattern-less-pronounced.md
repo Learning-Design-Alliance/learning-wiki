@@ -66,4 +66,3 @@ Comparison of the three 1999 EE2014 exams where bridged material was only a mino
 
 ## Related Claims
 - [Bridge students scored between 7% and 25% better than Non-bridge students on EE2014 exams covering bridged material, though differences were not statistically significant](bridge-students-ee2014-bridged-exam-gains.md) — related
-- PH1140 enrollment increased from 39 to 67 (nearly 70%) during the bridging years, attributed primarily to word of mouth and recruiting — related

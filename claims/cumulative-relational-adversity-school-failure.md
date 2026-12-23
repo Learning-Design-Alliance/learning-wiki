@@ -50,10 +50,6 @@ Discussion interpretation of the trajectory-achievement findings: worst underach
 ## Related Claims
 - [Conflict trajectory classes predict grade 6 achievement: chronic high-stable conflict shows the worst underachievement, rising conflict coincides with underachievement, but declining conflict does not](conflict-trajectories-predict-achievement.md) — a narrower finding that bears on this claim
 - [Chronicity, developmental timing, and intensity of adversity exposure shape children's neurobiological stress responses](adversity-timing-intensity-shape-responses.md) — related
-- Early life stress produces structural and functional alterations in prefrontal-hippocampal-amygdala circuits in animals and humans, with reduced hippocampal volume among the most reliable human findings — related
-- Chronic HPA axis activation via CRH and glucocorticoids is proposed to partially mediate the neural effects of early life stress — related
-- Threat and deprivation show overlapping effects on PFC-amygdala connectivity and hippocampal volume — related
-- Unpredictability and lack of contingent caregiver responding in childhood is associated with increased adolescent externalizing behaviors and altered prefrontal-hippocampal-amygdala circuits — related
 - [Exposure to adverse early circumstances affects the developing brain in ways that increase risk for later problems](adversity-affects-developing-brain-increasing-risk.md) — a broader claim this one bears on
 - [Low warmth trajectories predict lower achievement gains for boys but not for girls](warmth-trajectories-boys-not-girls.md) — related
 - [Teacher-student conflict follows distinct longitudinal trajectory classes across elementary school, including low-stable, low-increasing, high-declining, and (for boys only) high-stable patterns](conflict-trajectory-classes-elementary.md) — related

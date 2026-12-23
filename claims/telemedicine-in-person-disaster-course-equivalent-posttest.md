@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Telemedicine and in-person disaster preparedness courses both increased knowledge, with no significant difference in posttest scores between modalities
-description: Telemedicine and in-person disaster preparedness courses both increased knowledge, with no significant difference in posttest scores between modalities
+title: "Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more"
+description: "Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more"
 id: telemedicine-in-person-disaster-course-equivalent-posttest
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Telemedicine and in-person disaster preparedness courses both increased knowledge, with no significant difference in posttest scores between modalities
+# Knowledge scores rose from pretest to posttest in both telemedicine and in-person disaster preparedness courses; posttest scores did not differ significantly, but the in-person cohort gained more
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -42,7 +42,7 @@ Comparative quasi-experimental pre–post study (Dorigatti et al. 2018, Brazil) 
 > "Both modalities demonstrated significant knowledge increase from pre‐ to posttest (p < 0.001). Telemedicine: mean increased from 6.95 ± 1.60 to 8.20 ± 1.34. In‐person: mean increased from 6.51 ± 1.68 to 8.69 ± 1.22. No statistically significant difference in posttest scores between modalities (p = 1.0). In‐person course showed greater gain between pre–post scores (p < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review prints telemedicine posttest 8.20 ± 1.34 (n = 44) and in-person 8.69 ± 1.22 (n = 914) with p = 1.0 for the difference; those figures give p of about .02, so the p value looks wrong.
 
 ## Related Claims
 - [An 8-hour online educational program significantly improved emergency nurses' knowledge, skills, and personal preparedness, though scores remained moderate](online-program-improved-knowledge-skills-preparedness.md) — related

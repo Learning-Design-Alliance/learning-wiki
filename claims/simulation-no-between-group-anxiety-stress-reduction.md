@@ -79,7 +79,7 @@ Within-group paired comparisons in the experimental group from T1 to T2 on STAI-
 - [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — reports the opposite
 - [Students' anxiety in error situations was not reduced by the training, and experimental-group students reported higher anxiety at post-test](pd-training-anxiety-not-reduced.md) — related
 - [Both breathing interventions lower self-reported stress and raise internal relaxation before simulated critical scenarios](breathing-lowers-stress-raises-relaxation.md) — related
-- [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related
+- [No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training](stai6-change-no-difference-btsf-em-residents.md) — related
 - [The six-session VR training reduced perceived stress after training relative to untreated baselines](vr-biofeedback-game-reduces-perceived-stress.md) — related
 - [Three sessions of public-speaking practice, in VR or alone in a classroom, significantly reduce high-school students' self-assessed anxiety at post-training](vr-or-classroom-practice-reduces-speaking-anxiety.md) — related
 - [The proportion of patients above the state-anxiety cut-off rose during the waiting period in controls but fell in the VR group](anxious-threshold-proportions-shift.md) — related

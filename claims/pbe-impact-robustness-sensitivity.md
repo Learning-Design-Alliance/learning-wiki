@@ -49,4 +49,3 @@ Sensitivity analyses re-estimated the impact models with different combinations 
 - [Problem Based Economics improves students' economics problem-solving skills on open-ended performance tasks (effect size 0.27)](pbe-improves-performance-task-skills.md) — related
 - [PBE shows no statistically significant effect on teachers' self-reported pedagogical practices, and the survey measure may lack sensitivity](pbe-no-pedagogical-practice-effect.md) — related
 - [PBE professional development shows no statistically significant effect on teachers' economics content knowledge, possibly masked by a ceiling effect](pbe-no-teacher-knowledge-effect.md) — related
-- [Class-aware sensitivity analyses yielded estimates of 5.32–6.42 skips and leave-one-class-out estimates of 5.87–6.92 skips, all directionally consistent with the primary estimate](sensitivity-analyses-directionally-consistent.md) — related

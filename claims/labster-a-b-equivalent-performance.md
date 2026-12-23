@@ -45,4 +45,3 @@ Problems in the article itself, found on checking this page against it: The Krus
 ## Related Claims
 - [Psychology students who chose to use Labster rose more from the first to the final exam than classmates who did not](labster-greater-learning-gain-control.md) — related
 - [Voluntary Labster simulation participation predicted higher final grades among first-year Psychology students after controlling for baseline performance](labster-predicts-higher-final-grades-psychology.md) — related
-- Labster users rated the platform positively on usability, academic relevance, and motivation/satisfaction in an 11-item survey — related

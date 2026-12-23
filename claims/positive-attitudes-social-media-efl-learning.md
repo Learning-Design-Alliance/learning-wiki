@@ -46,10 +46,8 @@ Descriptive analysis of the Shaheen et al. (2020) 19-item attitude questionnaire
 ## Related Claims
 - [Instagram feed-based tasks improved EFL learners' grammar post-test performance relative to webinar-based online instruction](instagram-feed-based-tasks-improve-efl-grammar.md) — related
 - [Iranian EFL learners taught via Telegram held significantly positive attitudes toward using it for English learning](positive-attitudes-toward-telegram-efl.md) — related
-- Chinese college EFL learners held strongly favorable attitudes toward a multimedia vocabulary application, with more than 80% reacting positively — related
 - [Learners perceived social media use as developing grammar skills, particularly through watching videos](social-media-videos-perceived-grammar-gains.md) — related
 - [Chinese EFL undergraduates perceived WeChat as user-friendly for collaborative writing and reported improved confidence, vocabulary and grammar](efl-student-perceptions-wechat-collaborative-writing.md) — a narrower finding that bears on this claim
-- EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary — a narrower finding that bears on this claim
 - [Instagram feed-based vocabulary activities raised informal digital learning of English among intermediate EFL learners relative to control](instagram-feed-idle-increase.md) — related
 - [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](instagram-feed-online-engagement-increase.md) — related
 - [Instagram feed-based vocabulary activities reduced technostress among intermediate EFL learners relative to control](instagram-feed-technostress-reduction.md) — related

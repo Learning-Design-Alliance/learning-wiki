@@ -65,6 +65,5 @@ Same administrative dataset. "the percentage of children with chronic absenteeis
 - [Four-year-olds who miss more preschool score lower on kindergarten readiness measures of math, letter recognition, and social-emotional development, even after controlling for incoming skills](preschool-absence-lower-kindergarten-readiness-scores.md) — related
 - [EWIMS reduced the percentage of students who were chronically absent after one year of implementation](ewims-reduced-chronic-absence-one-year.md) — related
 - [Chronic absenteeism decreased from 54.2% to 35% in UBC schools that prioritized attendance](ubc-attendance-priority-chronic-absenteeism-decrease.md) — related
-- Chronic absence among students in foster care peaked after the pandemic, with nearly half chronically absent in 2021–22 — related
 - [Race is more strongly associated with preschool chronic absenteeism than neighborhood poverty; African American students are about twice as likely to be chronically absent](race-stronger-than-poverty-preschool-chronic-absence.md) — related
 - [Health is the most commonly reported reason preschool students miss school, with logistical obstacles second, and reasons differ by race/ethnicity](illness-and-logistics-reasons-preschool-absences.md) — related

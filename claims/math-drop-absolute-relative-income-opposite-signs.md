@@ -65,6 +65,5 @@ Linear regression of the relative math score drop on district income (Results, F
 
 
 ## Related Claims
-- ELA and math performance scores are strongly correlated across states, with the correlation weakening from 3rd to 8th grade — related
 - [Math proficiency declines from 3rd to 8th grade in more than 82% of districts, while ELA performance changes are roughly symmetric](math-proficiency-decline-grade-3-to-8.md) — related
 - [School test score averages are strongly related to the income of the families a school serves](school-test-scores-strongly-related-to-family-income.md) — related

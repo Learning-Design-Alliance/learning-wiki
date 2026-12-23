@@ -47,6 +47,4 @@ Quasi-experimental study of 215 eighth-graders (84 control, 131 treatment) at on
 ## Related Claims
 - [Music workshop students developed more positive geography-related attitudes than controls (effect size=.569)](music-workshops-improve-geography-attitudes.md) — related
 - [95% of treatment students improved on the NCGE versus 32% of controls, and negative change was rarer in the treatment group](ncge-improvement-proportions-treatment-vs-control.md) — related
-- No statistically significant difference in geographic concepts acquisition attributable to gender — related
-- Eighth-grade students taught geography with Web Quest Strategy scored significantly higher on a geographic concepts acquisition test than students taught by the traditional method — related
 - [The treatment effect on attitudes held after controlling for demographic covariates, with GATE students gaining more on both measures](togra-regression-group-effect-covariates.md) — related

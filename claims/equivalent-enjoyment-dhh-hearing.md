@@ -50,6 +50,5 @@ Audience survey analysis of the enjoyment Likert item comparing hearing and DHH 
 - [Interest](../learner-variables/interest.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- AstroDance surveyed audiences were roughly evenly split by hearing status and gender, mostly aged 13–21, with 89% self-reporting ethnicity — related
 - [DHH students reported a statistically significantly higher how-much-I-learned-about-science rating than hearing students after AstroDance performances](dhh-higher-learned-science-ratings.md) — related
 - [DHH participants reported higher science anxiety than hearing peers, but the groups did not differ in math anxiety, spatial anxiety, spatial habits, mental rotation performance, or STEM interest](dhh-higher-science-anxiety-only.md) — related

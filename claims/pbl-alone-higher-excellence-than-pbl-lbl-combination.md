@@ -1,7 +1,7 @@
 ---
 type: claim
-title: PBL vs LBL alone produces higher excellence rates than PBL+LBL vs LBL in Chinese medical courses
-description: PBL vs LBL alone produces higher excellence rates than PBL+LBL vs LBL in Chinese medical courses
+title: "Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant"
+description: "Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant"
 id: pbl-alone-higher-excellence-than-pbl-lbl-combination
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 3
 ---
 
-# PBL vs LBL alone produces higher excellence rates than PBL+LBL vs LBL in Chinese medical courses
+# Excellence rates exceeded lecture-based learning by more with PBL alone (RR = 2.02) than with PBL+LBL (RR = 1.57) in Chinese medical courses, but the difference was not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In subgroup analyses, the PBL vs LBL comparison yielded a higher excellence rate RR (2.02) than the PBL+LBL vs LBL comparison (RR = 1.57), suggesting exclusive PBL application produces larger excellence-rate gains. [→ Zhang Yanqi 2015](#zhang-yanqi-2015)
+`q2 i?` In subgroup analyses, the PBL vs LBL comparison yielded a higher excellence rate RR (2.02) than the PBL+LBL vs LBL comparison (RR = 1.57), but teaching pattern was not a significant moderator in the meta-regression (P = 0.417). [→ Zhang Yanqi 2015](#zhang-yanqi-2015)
 
 ## Evidence
 

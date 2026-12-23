@@ -45,15 +45,9 @@ Observation-based fidelity assessment of 15 sessions; the article reports activi
 
 
 ## Related Claims
-- Very few interviewed staff reported learners receiving the intended two 15-minute sessions a week, and they named timetabling and absence as barriers — related
-- Implementation of the FLL intervention varied widely, with some schools delivering fewer weeks and some omitting the linked English literacy component — related
-- Schools delivered very few RTI sessions in practice, making it impossible to implement, monitor and adjust the intervention as intended — related
 - [Teachers reported insufficient time to deliver PATHS at the recommended frequency, with on average only half of lessons delivered](paths-dosage-shortfall-time.md) — related
 - [The course was delivered with high fidelity: 81% of participants reported minimal problems, and objective assessment outcomes were consistent across all six sessions with a median score of 40/40.](us-pivc-course-implementation-fidelity.md) — reports the opposite
-- Implementation fidelity and global instructional quality were high across the intervention's instructional components — reports the opposite
 - [Stakeholders perceived the museum-delivered Healthy Living program as feasible, with all 56 planned sessions implemented](hl-program-feasible-museum.md) — related
 - [Students engage in activity for only about 40% of PE lesson time, and few after-school program observations meet physical activity targets](low-activity-levels-pe-and-asp-sessions.md) — related
-- Implementation fidelity of the programme was high, with a global fidelity index of 98% across one third of sessions observed — related
 - [Program implementation was incomplete, with experiential learning exercises frequently omitted](s4l-implementation-fidelity-incomplete.md) — related
 - [Fidelity observations found movement assessment and individual feedback in fewer than half of lessons, while class engagement increased over the intervention](mogba-fidelity-observation-adherence.md) — related
-- [All seven syntaxes of the INSPIRE learning model were implemented as intended throughout the intervention, per two trained observers' fidelity monitoring](inspire-seven-syntaxes-implemented-as-intended.md) — related

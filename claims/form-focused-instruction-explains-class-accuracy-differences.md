@@ -48,7 +48,6 @@ Analysis of a large corpus of classroom observation data from four intact classe
 - [Substantial between-class differences exist in the accuracy with which intensive ESL students use structures such as progressive -ing and adjective–noun order in noun phrases](between-class-accuracy-differences-intensive-esl.md) — related
 - [Between-class accuracy differences were not correlated with performance on listening comprehension tests](accuracy-differences-uncorrelated-listening-comprehension.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — a broader claim this one bears on
-- Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course — related
 - [Form-focused instruction on noun endings significantly increases French immersion students' ability to correctly assign grammatical gender, with gains maintained on delayed posttests](ffi-noun-endings-improves-gender-attribution.md) — related
 - [Second language instruction increases the rate of acquisition of English relativization by ESL learners](sl-instruction-effective-relativization-rate.md) — related
 - [Both chatbot and control groups progressed on the grammar posttest, an improvement the authors attribute to teachers' in-class instructions](both-groups-progressed-grammar-posttest.md) — related

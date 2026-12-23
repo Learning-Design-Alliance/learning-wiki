@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The PST group improved DP scores significantly more than the control group, with a large Group × Time interaction effect (ηp2 = 0.216), although the main effect of time was not significant. [→ Tutal V 2026](#tutal-v-2026)
+`q3 i3` The PST group improved DP scores significantly more than the control group, with a significant Group × Time interaction (ηp2 = 0.216), which the authors call moderate, although the main effect of time was not significant. [→ Tutal V 2026](#tutal-v-2026)
 
 ## Evidence
 
@@ -43,4 +43,4 @@ In the same randomized trial's repeated-measures ANOVA, PST DP scores rose from 
 
 
 ## Related Claims
-- [Intervention effects on self-defense capacity remained robust after baseline-adjusted ANCOVA](pst-effects-robust-to-baseline-adjustment.md) — related
+- [Gains in perceived self-defense capacity after psychological skills training remained significant after baseline-adjusted ANCOVA in elite female wrestlers](pst-effects-robust-to-baseline-adjustment.md) — related

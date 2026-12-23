@@ -35,7 +35,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Immediate post-test performance exceeded baseline, with the largest gain in Comparison 3 rising from 45.00% to 80.00% (Cohen's d = 1.33). [→ Patricia Marín-Membrive 2026](#patricia-marin-membrive-2026)
+`q2 i3` Immediate post-test performance exceeded baseline, with the largest gain in Comparison 3 rising from 45.00% to 80.00% (Cohen's d = 1.33). [→ Patricia Marín-Membrive 2026](#patricia-marin-membrive-2026)
 `q2 i?` Overall short-term performance increased 16.86 percentage points from baseline to immediate post-test. [→ Patricia Marín-Membrive 2026 (2)](#patricia-marin-membrive-2026-2)
 
 ## Evidence
@@ -65,5 +65,4 @@ Same quasi-experimental within-subject study; descriptive results across the ins
 
 ## Related Claims
 - [One-month delayed assessments showed statistically significant retention of performance gains, with large effect sizes (d = 1.42 and d = 1.20)](gamified-srs-medium-term-retention.md) — related
-- [One short-term single-group pre-post study showed a small, non-significant rise in academic-performance scores (d = 0.18)](non-significant-comparison-two.md) — related
-- [Students reported high technological usability, engagement, knowledge retention, and reduced calculation-related stress after the intervention](perceived-usability-engagement-stress-reduction.md) — related
+- [One of four short-term comparisons after Wooclap-supported gamified sessions showed only a small, non-significant rise in scores (d = 0.18)](non-significant-comparison-two.md) — related

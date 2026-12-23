@@ -47,4 +47,4 @@ System validation via external IOP accreditation of the new programme, quoted fr
 
 ## Related Claims
 - [Faculty consider their courses in broader departmental and accountability contexts, including program-level assessment and accreditation-driven pressures.](broader-context-program-assessment-accreditation-pressures.md) — related
-- [Students reported that interlinking physics, mathematics and computational content across modules helped them see connections and accelerated understanding of complex topics](cross-module-integration-accelerates-understanding.md) — related
+- [Students said interlinking physics, mathematics and computational content across modules helped them see connections between areas of physics; the authors, citing unquantified staff and student feedback, judged that it sped up understanding](cross-module-integration-accelerates-understanding.md) — related

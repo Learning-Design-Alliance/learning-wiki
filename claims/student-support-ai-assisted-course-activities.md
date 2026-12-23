@@ -46,7 +46,6 @@ Descriptive student-support responses from the 305-student course survey (Table 
 
 ## Related Claims
 - [Positive PBL experience, but not frequent AI use, was exploratorily associated with willingness to participate in and support AI-assisted course activities](pbl-experience-associated-ai-support-responses.md) — related
-- [Students in the PBL-DeepSeek group report high satisfaction and would continue using the approach, but a minority worry about AI accuracy](deepseek-pbl-satisfaction-and-accuracy-concerns.md) — related
 - [Most student participants are extremely willing to use pedagogical prompts in future learning, though a minority express reluctance](student-willingness-to-use-pedagogical-prompts.md) — related
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related
 - [Nursing students most often use generative AI for homework assistance, knowledge expansion, and course preparation](ai-learning-tasks-nursing-survey.md) — related

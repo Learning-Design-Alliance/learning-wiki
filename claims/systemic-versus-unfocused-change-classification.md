@@ -47,4 +47,3 @@ Classification derived from the study's combined case study and survey data on C
 
 ## Related Claims
 - [The indicator system correctly classifies 96 percent of case-study schools' politics and 92 percent of their improvement approach](indicator-system-validity-96-92-percent.md) — related
-- The Chicago reform study joins the politics of local control to school change through intertwined narrative and quantitative analysis — a broader claim this one bears on

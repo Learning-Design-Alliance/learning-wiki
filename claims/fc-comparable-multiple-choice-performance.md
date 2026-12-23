@@ -42,11 +42,11 @@ Null finding from the theoretical examination component analysis in the randomiz
 > "Analysis of specific assessment components revealed comparable performance in multiple-choice questions assessing knowledge retention (FC: Mean = 52.29, SD = 4.73; TC: Mean = 51.89, SD = 1.43; p = 0.651)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 does not add up: the multiple-choice and case means sum to 85.90 (FC) and 83.32 (TC) but the printed totals are 90.98 and 89.16, and the printed p values do not follow from the means and SDs (case analysis p = 0.010 should be below .001).
 
 ## Related Claims
 - [Flipped classroom teaching improves medical students' multiple-choice question scores compared to traditional teaching](flipped-classroom-improves-mcq-scores-medical-students.md) — reports the opposite
 - [Flipped classroom instruction is associated with higher final knowledge scores than traditional instruction in medical education (SMD 0.90).](flipped-classroom-higher-knowledge-scores-medical-education.md) — related
-- [Team-based learning shows no significant difference in multiple-choice question scores compared to traditional teaching](team-based-learning-no-significant-difference-mcq-scores.md) — related
+- [Team-based learning shows no clear difference in multiple-choice question scores from traditional teaching in two pooled comparisons](team-based-learning-no-significant-difference-mcq-scores.md) — related
 - [Flipped classroom residents score higher on case analysis questions than traditional classroom residents (33.61 ± 2.61 vs. 31.43 ± 3.17, p = 0.010)](fc-higher-case-analysis-scores-gastroenterology.md) — related
 - [Students rated the flipped classroom more positively than the traditional classroom, but the satisfaction difference was not statistically significant](fc-satisfaction-higher-not-significant.md) — related

@@ -61,7 +61,7 @@ Baseline equivalence check for the same quasi-experiment: pre-test achievement d
 > "Mean pre-test scores stood at M = 27.65 (SD = 5.10) in the experimental group and M = 28.35 (SD = 4.16) in the control group. The gap was not significant on an independent-samples t-test, t(44) = −0.24, p = 0.81"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree. Motivation: adjusted means 4.36 and 3.57 (SE 0.05 each, n = 23 each) imply F of about 125 and a group sum of squares of about 7, but the table prints F = 31.75, a group sum of squares of 1.75 and a corrected total of only 5.79. Achievement: the total and corrected total sums of squares imply a grand mean of about 73.6, while the adjusted means average 77.7. The baseline achievement t should be about -0.51, not -0.24.
 
 ## Related Claims
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related

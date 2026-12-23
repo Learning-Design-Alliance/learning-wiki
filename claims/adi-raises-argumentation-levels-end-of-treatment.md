@@ -64,8 +64,5 @@ Descriptive analysis of student reports coded with the Erduran et al. framework 
 
 ## Related Claims
 - [ADI-based laboratory instruction does not significantly change pre-service teachers' argumentativeness compared to traditional laboratory instruction](adi-no-change-argumentativeness.md) — reports the opposite
-- Within the experimental group, achievement rose significantly from pre-test to post-test, while the control group's gain was not statistically significant — related
 - [Interviewed ADI students reported engaging in scientific practices such as identifying variables, finding patterns in data, and developing methods, while no comparison-group students did](interviews-adi-scientific-thinking-practices.md) — related
-- Experimental and comparison teacher groups were comparable at pre-assessment, with no significant differences in complete argument description rates — related
-- The roadmap-based blended learning methodological system is associated with statistically valid improvement in diagnostic-group results from the beginning to the end of the experiment, while control-group change was random — related
 - [Attitude scores rose markedly in the active learning group while the control group's attitudes stayed almost unchanged](attitude-gain-experimental-only-active-learning.md) — related

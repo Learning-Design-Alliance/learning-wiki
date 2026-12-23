@@ -50,4 +50,3 @@ Pearson correlation analysis within each quasi-experimental group, reported in R
 - [Students who received VR-supplemented LP training report higher interest in LP and higher training satisfaction than conventionally trained students](vr-training-higher-interest-and-satisfaction.md) — related
 - [Gender differences in satisfaction were not statistically significant in either curriculum group](satisfaction-gender-differences-nonsignificant-both-groups.md) — related
 - [Total academic performance favored the blended AI-integrated curriculum group but the difference was not statistically significant](total-performance-nonsignificant-trend-blended-ai-curriculum.md) — related
-- Within the experimental group, satisfaction with the unit was positively correlated with interest, attitudes, and science self-efficacy — related

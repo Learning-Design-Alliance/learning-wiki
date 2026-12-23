@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase
-description: Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase
+title: "As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging"
+description: "As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging"
 id: scaffolded-task-progression-diagnostic-shift
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-05
 sources:
   - id: leyi-li-2026
     resource: "https://doi.org/10.1145/3800645.3813071"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Scaffolded task progression shifts novice reasoning from local completion toward diagnosis and systematic debugging as task demands increase
+# As high-school novices moved through a scaffolded task progression, their observed reasoning shifted from local completion toward diagnosis and systematic debugging
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students moved from trial-and-check completion on introductory tasks to inspecting programs for specific faults on intermediate tasks and externalized planning on advanced tasks. [→ Leyi Li 2026](#leyi-li-2026)

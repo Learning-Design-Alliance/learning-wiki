@@ -64,9 +64,7 @@ ANOVA reported in the study found "an F-value of 99.613 (p < 0.001) for between-
 
 
 ## Related Claims
-- Traditional teaching models were seen as ineffective for training critical thinking in science teacher candidates — a broader claim this one bears on
-- A significant interaction emerged between test repetition (pretest–posttest) and group on critical thinking scores — possibly the same claim (merge candidate)
 - [Hybrid-PjBL produces significantly higher learning outcomes than lecture-based instruction in an environmental knowledge course for preservice teachers](hybrid-pjbl-higher-learning-outcomes.md) — related
-- [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
+- [In an online Geography Education Research Methods course, a class taught with PjBFC scored higher on a critical thinking post-test than a class taught with PjBL](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Hybrid-PjBL produces significantly higher creative thinking skills than conventional instruction in preservice teacher education](hybrid-pjbl-higher-creative-thinking.md) — related
 - [PjBL students achieved higher physics achievement than DI students in a grade X quasi-experiment](pjbl-higher-physics-achievement-than-di.md) — related

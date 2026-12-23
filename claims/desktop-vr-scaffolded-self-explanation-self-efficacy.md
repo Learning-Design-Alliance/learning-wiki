@@ -15,7 +15,7 @@ sources:
     title: "Adurangba Victor Oje, Nathaniel J. Hunsu. (2026). Desktop virtual reality with scaffolded interaction and reflective explanation: effects on cognitive, motivational, and learning outcomes in engineering education. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10722-y"
     author: Adurangba Victor Oje, Nathaniel J. Hunsu
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Desktop VR with scaffolded interaction and reflective self-explanation increases self-efficacy compared to traditional instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Students in the VR + self-explanation group reported higher confidence in their ability to understand and apply engineering concepts (d = 0.78). [→ Adurangba Victor Oje 2026](#adurangba-victor-oje-2026)
+`q3 i2` Students in the VR + self-explanation group reported higher confidence in their ability to understand and apply engineering concepts (d = 0.78). [→ Adurangba Victor Oje 2026](#adurangba-victor-oje-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Adurangba Victor Oje, Nathaniel J. Hunsu. (2026). Desktop virtual reality with scaffolded interaction and reflective explanation: effects on cognitive, motivational, and learning outcomes in engineering education. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10722-y
 
-`q3 · i3` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Bayesian estimation using a t-distribution model with unequal variances compared self-efficacy between conditions. The VR + self-explanation group reported higher confidence ("β = 0.73 (95% CI [0.10, 1.35])") with a large effect size.
 

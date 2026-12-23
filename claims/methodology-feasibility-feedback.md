@@ -46,5 +46,4 @@ Authors' evaluative account in the Discussion of applying the methodology to the
 
 ## Related Claims
 - [Formative evaluation by staff and students rated the MOLH positively on usability, content, and engagement.](molh-formative-evaluation-positive-ratings.md) — related
-- Students rate debriefing feedback as easy to understand, relevant, and constructive, and generally feel positive about debriefing — related
 - [Nursing students reported high satisfaction and usability for the clinical-skills app, with all respondents satisfied and recommending it](nursing-app-high-satisfaction-usability.md) — related

@@ -45,4 +45,3 @@ Within the telecast evaluation, learning differed by how topics were treated. Th
 
 
 ## Related Claims
-- Army reservists of all grades made statistically significant gains on information tests after viewing instructional telecasts — a broader claim this one bears on

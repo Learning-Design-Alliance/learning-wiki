@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention produced no significant change in Spanish narrative productivity or lexical diversity, indicating the Catalan gains were language-specific
-description: The intervention produced no significant change in Spanish narrative productivity or lexical diversity, indicating the Catalan gains were language-specific
+title: "No significant change in Spanish narrative productivity or lexical diversity was detected after the Catalan intervention, but the tests had very low power (7–13%)"
+description: "No significant change in Spanish narrative productivity or lexical diversity was detected after the Catalan intervention, but the tests had very low power (7–13%)"
 id: spanish-output-unchanged-language-specific-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The intervention produced no significant change in Spanish narrative productivity or lexical diversity, indicating the Catalan gains were language-specific
+# No significant change in Spanish narrative productivity or lexical diversity was detected after the Catalan intervention, but the tests had very low power (7–13%)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -38,7 +38,7 @@ Joel Espejo-Álvarez, Júlia Florit-Pons, Mireia Gómez i Martínez, Claire Lien
 
 `q3 · i?` · `causal · r2`
 
-Null result from the same cluster-randomized trial, analyzed in the Spanish portions of the pre/post narratives: "did not show any significant main effect of Test (p = 0.259) or Condition (p = 0.807) or their interaction (p = 0.411)". Post hoc power for this interaction was 12.80%.
+Null result from the same cluster-randomized trial, analyzed in the Spanish portions of the pre/post narratives: "did not show any significant main effect of Test (p = 0.259) or Condition (p = 0.807) or their interaction (p = 0.411)". Post hoc power for this interaction was 12.80%, and the authors caution that the Spanish nulls are not strong evidence of no effect.
 
 > "Model D tested changes in TNW in Spanish and did not show any significant main effect of Test (p = 0.259) or Condition (p = 0.807) or their interaction (p = 0.411)."
 

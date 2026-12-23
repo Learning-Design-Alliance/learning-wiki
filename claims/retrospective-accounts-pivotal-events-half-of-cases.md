@@ -46,5 +46,4 @@ The review reports, citing Lessard et al. and Bridgeland et al., that a majority
 
 
 ## Related Claims
-- Major dropout theories acknowledge precipitating events only as side notes rather than central model components — related
 - [Proximal events emerging during high school are associated with dropout over and above pre-existing vulnerabilities](proximal-events-associated-with-dropout.md) — related

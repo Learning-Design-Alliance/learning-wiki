@@ -46,7 +46,5 @@ The review compares stakeholder perceptions of transition learning needs, report
 
 
 ## Related Claims
-- Several personal background characteristics influence fit during the transition from higher education to the labour market — related
-- The transition from higher education to the labour market is characterised by extensive changes that act as triggers for learning — related
 - [In the higher-education-to-labour-market transition, most emphasis is placed on theoretical knowledge, communication, problem-solving, and learning skills](transition-emphasises-knowledge-communication-problem-solving-learning-skills.md) — related
 - [Students report significant perceived improvement in the five competencies they consider most relevant to BA graduate employability, including teamwork and foreign language](als-redesign-improves-top-five-employability-competencies.md) — related

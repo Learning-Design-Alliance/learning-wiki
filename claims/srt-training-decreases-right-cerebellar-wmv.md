@@ -45,6 +45,5 @@ Same longitudinal VBM analysis of the two-session SRT study in 17 DD and 18 TD c
 
 
 ## Related Claims
-- Group membership moderates the correlation between white matter volume of the left precentral gyrus and implicit sequence learning change, with a negative correlation in TD children but none in DD children — related
 - [General visuomotor skill learning on the SRT task occurs in both DD and TD children with no group difference](gsl-present-both-groups-no-group-difference.md) — related
 - [Two SRT training sessions increase gray matter volume in right cerebellar lobule 8 in children regardless of dyslexia status](srt-training-increases-right-cerebellar-gmv-children.md) — reports the opposite

@@ -45,7 +45,6 @@ Pre- and post-workshop questionnaire data on skills, satisfaction, perceived cha
 
 
 ## Related Claims
-- The EOL simulation project produced unanticipated system-level ripple effects, including a national preparedness survey, new palliative care units, and demand for workshops in additional disciplines — related
 - [Residents rated PERCS-ICU as very useful and high-quality, rated the case scenario as very realistic, and all would recommend the course](percs-icu-high-satisfaction-ratings.md) — related
 - [Participants rated the training highly relevant and reported clear objectives and applicability to practice](training-rated-relevant-and-applicable.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related

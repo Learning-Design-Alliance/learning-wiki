@@ -45,7 +45,6 @@ Observation of debriefing sessions (26 min on average) plus interviews in the se
 
 
 ## Related Claims
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [Trainees valued grief training activities involving reflection, debriefing with peers and the direct involvement of bereaved caregivers](trainees-value-reflective-and-bereaved-caregiver-involvement.md) — related
 - [Trainees' self-regulated learning activities around encounters depend on the type of medical problem and on patient, trainee and supervisor characteristics](srl-activities-depend-on-problem-and-context.md) — related
 - [Trainees engage in self-regulated learning activities before, during and after patient encounters, which supports them to increasingly perform independently in the workplace](srl-around-patient-encounters-supports-independent-performance.md) — related

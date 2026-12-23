@@ -53,7 +53,6 @@ Descriptive bivariate correlation analyses in the French panel of 8934 students 
 - [Academic performance correlates positively with intrinsic knowledge motivation, intrinsic achievement motivation, and self-efficacy](performance-correlates-intrinsic-motivation-self-efficacy.md) — related
 - [Self-regulation level (low/medium/high) differentially predicts self-efficacy, procrastination and achievement, with family socio-educational level also affecting achievement](sr-level-by-family-level-anova-achievement.md) — related
 - [Self-efficacy is positively correlated with academic achievement](self-efficacy-positively-correlated-academic-achievement.md) — related
-- The association between birth length and school performance is stronger in low and intermediate family socio-economic position families than in high SEP families — related
 - [Some students transform early socio-economic disadvantage into better academic performance, described as educational resilience](educational-resilience-ses-disadvantage.md) — related
 - [Intelligence shows a significant, positive, moderate correlation with academic performance (r = 0.367)](intelligence-moderate-correlation-academic-performance.md) — related
 - [Prior single-country studies report small positive SES–achievement motivation correlations, mostly r = .04 to r = .27](prior-studies-small-ses-motivation-correlations.md) — related

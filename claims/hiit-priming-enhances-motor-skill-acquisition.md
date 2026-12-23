@@ -45,7 +45,6 @@ Linear mixed model of standardised SVIPT skill (Skill ~ Group x Block + (1 | Par
 
 
 ## Related Claims
-- The HIIT and active control exercise conditions were physiologically distinct, confirming the intended exercise manipulation — related
 - [HIIT participants achieved greater total SVIPT learning than active controls over the session (d = 0.58)](hiit-greater-total-svipt-learning.md) — possibly the same claim (merge candidate)
 - [The HIIT benefit on skill learning is driven primarily by improved accuracy, shown by a Group × Block interaction for force error](hiit-skill-gains-driven-by-accuracy.md) — a narrower finding that bears on this claim
 - [HIIT did not selectively influence online or offline learning subcomponents relative to active control](no-selective-hiit-effect-online-offline.md) — related

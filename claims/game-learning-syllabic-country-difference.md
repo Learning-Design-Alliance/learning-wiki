@@ -64,6 +64,5 @@ Combined syllabic-plus-phonetic decoding comparison between the two country coho
 
 
 ## Related Claims
-- After the intervention, Ecuadorian learners showed somewhat larger phonemic decoding gains than Costa Rican learners — related
 - [After six months, 49% of Game-Learning students correctly identified the vowel \"a\" versus 25% of controls](game-learning-vowel-mastery-double-control.md) — related
 - [Baseline learner category predicted post-intervention decoding, with Normal students outperforming Risk and Deficit groups](learner-category-predicts-decoding-gains.md) — related

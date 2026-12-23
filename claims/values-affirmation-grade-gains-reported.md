@@ -52,9 +52,6 @@ Narrative review attributing this to Cohen, Garcia, Apfel, and Master (2006): a 
 - [Belonging Interventions Improve Outcomes](belonging-interventions-improve-outcomes.md) — related
 - [Brief social-belonging interventions improve academic outcomes and well-being, especially for students facing identity threat, but risk being used to fix students rather than structures](social-belonging-intervention-improves-outcomes-but-misuse-risk.md) — related
 - [A policy report's narrative review states that values affirmation reduced stereotype-threat effects among middle-school students, with higher academic performance for Black students up to 7–9 years later](values-affirmation-long-term-benefits-black-students.md) — related
-- Gender and ethnicity moderated the impact of self-affirmation rather than a uniform main effect — related
-- Self-affirmation did not close the Black-White achievement gap, contradicting earlier findings — reports the opposite
-- Self-affirmation writing showed no overall average effect on seventh-grade state test scores in a district-wide randomized trial — related
 - [Ethnic, gender and socio-environmental group differences in higher education assessment are pervasive but small in practical terms](he-assessment-group-differences-pervasive-but-small.md) — related
 - [Reformed pedagogies and a values-affirmation exercise reduced or eliminated gender gaps in some studies, with replication failures reported](reformed-pedagogy-gender-gap-reduction-mixed-replication.md) — related
 - [A brief written self-affirmation intervention produced a significant ethnicity by intervention interaction on adjusted written examination scores, driven by lower performance in white intervention students rather than improved ethnic minority performance](self-affirmation-written-interaction-reversed-direction.md) — related

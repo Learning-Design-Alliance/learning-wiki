@@ -46,4 +46,3 @@ The authors' interpretation in the discussion of their CFA results: the PF dimen
 
 
 ## Related Claims
-- Perceived AI competence is best modeled as a latent factor over four dimensions after removing PF and AT — related

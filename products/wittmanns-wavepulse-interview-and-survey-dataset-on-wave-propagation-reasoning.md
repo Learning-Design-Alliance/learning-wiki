@@ -32,4 +32,4 @@ A corpus assembled by Michael C. Wittmann containing high-school and college stu
 -
 
 ## Key Sources
-- Michael C. Wittmann. (2008). Using conceptual blending to describe emergent meaning in wave propagation. https://scholar.google.com/scholar?q=Using+conceptual+blending+to+describe+emergent+meaning+in+wave+propagation
+- Michael C. Wittmann. (2008). Using conceptual blending to describe emergent meaning in wave propagation. [doi:10.48550/arxiv.1008.0216](https://doi.org/10.48550/arxiv.1008.0216)

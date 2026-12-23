@@ -61,7 +61,7 @@ The authors' discussion summarizes the trial outcome: self-concept, "which inclu
 > "Self-concept, which includes dimensions such as physical, social, family, intellectual, personal, and sense of control (Putnick et al., 2020), showed significant improvements in the EG after the intervention."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values for the social-skills scales have inconsistent signs (impulsiveness runs opposite to overconfidence and inappropriate assertiveness, and appropriate social skills has the same sign as those problem scales), and the means are not in the text, so the direction of these changes rests on the author's word that they are improvements.
 
 ## Learner Variables
 - [Identity](../learner-variables/identity.md) — outcome: measured as an outcome of the instruction studied

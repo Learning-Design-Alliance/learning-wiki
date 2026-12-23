@@ -42,9 +42,9 @@ The authors' discussion of the trial's social-skills outcomes reports that "no s
 > "However, no significant differences were found in dimensions such as jealousy or loneliness, suggesting that these areas might require a more specific approach or a longer intervention time."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values for the social-skills scales have inconsistent signs (impulsiveness runs opposite to overconfidence and inappropriate assertiveness, and appropriate social skills has the same sign as those problem scales), and the means are not in the text, so the direction of these changes rests on the author's word that they are improvements.
 
 ## Related Claims
-- [Active gamification improved social-skill subdomains in primary students, including appropriate social skills, impulsiveness, and overconfidence](gamification-improves-social-skill-subdomains.md) — related
+- [Active gamification in physical education improved primary students' questionnaire scores for appropriate social skills, impulsiveness, and overconfidence compared with usual classes](gamification-improves-social-skill-subdomains.md) — related
 - [Curriculum-embedded interventions showed non-significant improvements versus controls in mental wellbeing, loneliness, self-compassion and burnout](curriculum-embedded-wellbeing-interventions-null-wellbeing-outcomes.md) — related
 - [Extended chatbot use produced dose-dependent increases in loneliness and emotional dependence alongside lower socialisation (review attribution)](chatbot-use-dose-dependent-loneliness.md) — related

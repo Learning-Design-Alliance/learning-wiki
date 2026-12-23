@@ -43,11 +43,11 @@ Pearson correlation analyses of T4 scores in the full 72-participant cohort, rep
 > "The modest associations were observed between total reflective thinking and total PSI scores (r = − 0.32, p < 0.01) and between critical reflection and approach–avoidance style (r = − 0.39, p < 0.01)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2's totals do not equal the sums of their subscales (reflective thinking at T4 34.25 against a sum of 32.29; PSI at T4 67.27 against 63.63), and the text says habitual action changed least although its printed effect (0.289) is second largest and understanding's (0.166) is smallest.
 
 ## Related Claims
 - [Self-rated Problem-Solving Inventory scores decreased significantly across four assessment points after integrating Borton's reflective model into routine morning reports, in one single-group pre-post study](borton-morning-report-psi-decrease.md) — related
-- [Integrating Borton's reflective model into routine morning reports is associated with a significant increase in overall reflective thinking among medical residents and interns](borton-morning-report-reflective-thinking-increase.md) — related
+- [Self-reported overall reflective thinking scores rose among medical residents and interns after Borton's reflective model was integrated into routine morning reports, in one single-group pre-post study](borton-morning-report-reflective-thinking-increase.md) — related
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [Self-rated PSI subdomains changed significantly across four assessment points in one group with no comparison group, with the largest change in problem-solving confidence](psi-subdomain-changes-confidence-control.md) — related
 - [Productive failure plus debriefing training shifts problem-solving style toward rational-positive and away from negative-avoidant approaches](productive-failure-debriefing-problem-solving-styles.md) — related

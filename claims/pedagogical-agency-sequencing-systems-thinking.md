@@ -64,7 +64,5 @@ Interview 4 narrative data in which Kayla attributes the systems-thinking shift 
 
 
 ## Related Claims
-- Types of agency interact at micro, meso and macro levels, and their combination expresses agency at increasing scales — a broader claim this one bears on
 - [CoP participation shifted from peripheral, support-seeking engagement to central, contributing membership recognized by peers](cop-participation-peripheral-to-central-shift.md) — related
 - [Sustained strategic persistence within CoP support secured school-board approval for AP Physics after 3.5 years](strategic-persistence-ap-physics-approval.md) — related
-- The final synthesis identifies improving interactions between systems as the path to effective curricular change adoption — related

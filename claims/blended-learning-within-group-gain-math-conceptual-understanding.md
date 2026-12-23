@@ -45,10 +45,6 @@ Paired sample t-test within the experimental group (n=38) in the quasi-experimen
 
 
 ## Related Claims
-- Both groups improved from pretest to posttest, with the blended group's posttest means exceeding the control group's — related
-- Both groups improved significantly from pretest to posttest, and the experimental group's posttest scores significantly exceeded the control group's — related
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related
-- Both ITS and traditionally instructed groups improved significantly from pre-test to post-test — related
-- Student success scores increased in both the traditional and the WhatsApp-supported environments — related
 - [Both groups improved significantly from pre-test to post-test, but the treatment group's mean gain (32.95) exceeded the control group's (14.09)](disney-nlp-gain-difference.md) — related
 - [Both the blended learning and traditional groups improved significantly from pre-test to post-test, with a substantially larger effect size for the blended learning group](significant-prepost-gains-both-groups-larger-blended.md) — related

@@ -50,4 +50,3 @@ Descriptive analysis of trajectory groups in a longitudinal sample of 363,685 mi
 - [Among students initially on-track, being male, Black, or Hispanic and attending higher-FRPL schools predict higher odds of falling off track in math](demographics-predict-falling-off-track.md) — related
 - [Higher proportions of Black and Hispanic students than White and Asian students are off-track for college readiness throughout middle school](black-hispanic-students-off-track-throughout-middle-school.md) — related
 - [Most high-achieving middle schoolers were on track for college readiness, but students in wealthy schools were more often on track than those in poor schools](college-readiness-gaps-high-achievers-poverty.md) — related
-- Student-level and school-level demographic characteristics significantly predict middle school academic trajectories toward college readiness — related

@@ -62,7 +62,7 @@ Main-study paired-samples t-test across both script groups: pre-test M = 13.13 v
 > "a paired samples t-Test clearly suggested that students in both groups showed a performance increase from the first knowledge test to the second knowledge test with a medium to large effect for the time of testing"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

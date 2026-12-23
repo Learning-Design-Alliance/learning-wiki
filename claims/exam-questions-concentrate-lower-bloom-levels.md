@@ -59,9 +59,6 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 
 
 ## Related Claims
-- Question-level emphasis varied by academic designation, with professors omitting synthesis and lecturers omitting evaluation entirely — a narrower finding that bears on this claim
-- Higher-order questions (synthesis and evaluation) were rarely present in the examined question papers — a narrower finding that bears on this claim
-- Adult teachers' questions concentrate at low Bloom's levels, and cooperative learning's dialogue and questioning support critical thinking across Bloom's taxonomy — related
 - [Student-authored physics questions mostly require application or analysis, with under 5% at the lowest recall level](student-questions-majority-above-recall-bloom.md) — related: a different population (questions written by physics students for a peer repository, not teachers' examination papers), so it does not contradict this claim <!-- relabelled 2026-10-05; was "reports the opposite" -->
 - [Pre-service teachers' self-efficacy and instructional-planning levels were relatively high, but Bloom taxonomy classification was low](preservice-planning-high-taxonomy-low.md) — related
 - [Analysis of 52 higher-education assessment plans found outcome-based orientation dominant, with dynamic elements subsumed under summative scoring](assessment-plans-outcome-based-dominant.md) — related
@@ -71,7 +68,6 @@ Manual content analysis of 115 question papers from University of Agriculture Fa
 - [Students perform better overall on LOCS exam questions than on HOCS exam questions](locs-exam-questions-outperform-hocs.md) — related
 - [Students answer lower-taxonomy-category questions more frequently, but only by a factor of about 2](lower-taxonomy-questions-answered-more.md) — related
 - [Grading time varied systematically with Bloom's taxonomy category: procedural knowledge was fastest to grade and conceptual knowledge slowest](grading-time-varies-with-bloom-taxonomy-category.md) — related
-- Knowledge-level assessments (written and oral exams) are underrepresented in the physical therapy assessment literature relative to performance-based assessments — related
 - [An earlier analysis found 94% of student game questions were Knowledge-level and none exceeded Application](barbour-kromrei-94-percent-knowledge-questions.md) — related
 - [DRM knowledge scores rose from pre-test to post-test after e-learning in one group with no comparison group; recall and comprehension were reported as comparatively stronger than complex decision-making knowledge afterward](e-learning-serves-recall-not-complex-decisions.md) — related
 - [Exam cognitive level, question type, and content coverage were similar across control and reading-quiz terms, ruling out reduced exam rigor](exam-rigor-similar-across-quiz-and-control-terms.md) — related

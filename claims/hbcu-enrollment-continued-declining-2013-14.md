@@ -52,7 +52,5 @@ Institution-level analysis of the second affected academic year (2013-14); the a
 - [Enrollment at HBCUs decreased more than enrollment at other institutions after the PLUS credit-standard tightening](hbcu-enrollment-declined-more-than-other-institutions.md) — related
 - [Other types of federal financial aid did not fully make up for the decline in PLUS borrowing at HBCUs](other-federal-aid-did-not-offset-plus-decline.md) — related
 - [After the tightening of PLUS credit standards, both the share of PLUS participants and PLUS loan dollar amounts declined substantially at HBCUs](plus-decline-hbcus-after-credit-standard-tightening.md) — related
-- Black teachers were more likely than other teachers to have borrowed for their education and to report high stress from student loan debt — related
-- The 2011 tightening of Parent PLUS credit standards sharply reduced PLUS access at HBCUs and cost them about $168 million — related
 - [PLUS loan volume at HBCUs declined substantially in 2012-13 after credit standards were tightened](plus-loans-declined-substantially-hbcus-2012-13.md) — related
 - [Black Parent PLUS borrowers default at disproportionately high rates compared with White parent borrowers](black-parent-plus-borrowers-disproportionate-default.md) — related

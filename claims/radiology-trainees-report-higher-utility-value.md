@@ -42,7 +42,7 @@ Independent-sample 2-tailed t tests comparing specialization groups on motivatio
 > "Radiology-specialized trainees reported higher utility value for the training than laboratory-focused trainees (t46=4.43; P<.001; Cohen d=1.28), whereas no group differences emerged in intrinsic value or self-efficacy."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F = 22.05 for time cannot be reproduced from the printed group means, SDs and pretest-posttest correlations, which give about 6.
 
 ## Related Claims
 - [Intrinsic value and self-efficacy are uniformly high across both specialization groups and do not differentiate learning outcomes](intrinsic-value-self-efficacy-uniformly-high.md) — related

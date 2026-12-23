@@ -45,7 +45,7 @@ Exploratory post hoc comparison (Table 6) among the 102 OSCE completers: partici
 
 
 ## Related Claims
-- [Prior neurology rotation experience did not moderate the effect of teaching modality on knowledge or OSCE outcomes (interaction P=.97)](no-rotation-experience-moderation.md) — related
+- [Prior neurology rotation experience did not significantly moderate the effect of teaching modality on OSCE scores (interaction P=.97) or on knowledge](no-rotation-experience-moderation.md) — related
 - [Participants without prior ultrasound course experience showed greater knowledge gains (26.7 vs 20 points, p = 0.003) despite lower pre- and post-course scores](rush-mooc-novice-greater-gains.md) — a broader claim this one bears on
 - [Prior UBE experience moderates e-learning knowledge gains but not simulator skill gains](prior-experience-moderates-elearning-not-simulator-gains.md) — related
 - [Posttest neurological examination knowledge scores were higher in the synchronous remote teaching group than in the in-person group, with a moderate unadjusted effect size that covariate adjustment reduced to nonsignificance](remote-teaching-higher-posttest-knowledge.md) — related

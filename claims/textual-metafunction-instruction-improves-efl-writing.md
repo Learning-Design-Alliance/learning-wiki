@@ -45,11 +45,10 @@ True-experimental pre-post study: 60 intermediate Iranian EFL learners randomly 
 
 
 ## Related Claims
-- Drama-based instruction produced statistically significant gains on all five writing aspects: thesis statement, unity, completeness and coherence, wording and cohesion, and organization — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [EFL students trained to use a rubric as an instructional tool outperformed control students on compare-and-contrast essay writing](rubric-instruction-improves-efl-writing-performance.md) — related
 - [Supplementary exercises targeting outlining, coherence, and unity developed experimental-group students' writing skills to some extent in a controlled pre/post-test experiment](supplementary-exercises-improve-organized-efl-writing.md) — related
 - [Explicit discourse-markers instruction improved EFL learners' scores on discourse cloze tests requiring them to choose discourse markers](dm-instruction-improves-cohesive-writing.md) — related
 - [Paper-and-pencil concept mapping at the pre-writing stage significantly improved EFL students' argumentative essay performance across five writing aspects](concept-mapping-prewriting-improves-efl-argumentative-essays.md) — related
 - [EFL learners taught writing with explicit CT instruction significantly outperformed writing-only learners on CT skills in argumentative essays](ct-infusion-writing-outperforms-writing-only.md) — related
-- [Corpus-based high-frequency word instruction produced gains across multiple writing subskills, largest in discourse coherence, cohesive device density, and collocational accuracy](corpus-intervention-multidimensional-subskill-gains.md) — related
+- [Scores on multiple writing subskills rose from pre-test to post-test during corpus-based high-frequency word instruction, notably in discourse coherence, cohesive device density, and collocational accuracy, in one group with no comparison group](corpus-intervention-multidimensional-subskill-gains.md) — related

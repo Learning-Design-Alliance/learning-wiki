@@ -46,7 +46,6 @@ Authors' guideline derived from the sustainability analysis of the IMPDET progra
 
 ## Related Claims
 - [Resilience and shared commitment of the learning community were crucial for the program's sustainability during economic and environmental challenges](community-resilience-shared-commitment-sustainability.md) — a broader claim this one bears on
-- A good economic situation can lead to insufficient use of resources, while declining funding can force focus on core aspects — related
 - [Departure of a key person together with the end of external funding posed a genuine threat to the continuation of the online doctoral program](key-person-departure-funding-end-threat.md) — related
 - [Positive pivotal factors in one sustainability pillar can compensate for negative pivotal factors in other pillars of an online study program](pillar-compensation-online-program-sustainability.md) — a broader claim this one bears on
 - [Extrinsic incentives have mixed results on effort and achievement, working better when immediate and larger](extrinsic-incentives-mixed-results-effort-achievement.md) — related

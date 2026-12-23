@@ -46,4 +46,4 @@ Post-intervention nominal and Likert comparisons (n = 92). Engagement was catego
 
 
 ## Related Claims
-- [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
+- [Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class](affective-gains-3d-phage-model.md) — related

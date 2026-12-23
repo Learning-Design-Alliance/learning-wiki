@@ -46,6 +46,6 @@ Quasi-experimental comparative study of 102 Phase I MBBS physiology students in 
 
 
 ## Related Claims
-- [Both instructional models produced statistically significant within-group score gains from pre-test to post-test](both-models-significant-within-group-gains.md) — related
+- [Medical students' clinical-vignette test scores rose significantly from pre-test to post-test under both the flipped classroom and the traditional lecture](both-models-significant-within-group-gains.md) — related
 - [Medical students taught histology with a flipped-classroom blended model scored significantly higher on the end-of-course exam than students taught conventionally in a randomized trial](flipped-classroom-higher-histology-exam-scores.md) — related
 - [Randomized trial: flipped classroom combined with PBL yields significantly higher post-quiz total scores than traditional lecture-based teaching in a hyperthyroidism endocrinology internship](flipped-pbl-combination-higher-post-quiz-hyperthyroidism.md) — related

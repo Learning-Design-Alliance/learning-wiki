@@ -47,5 +47,3 @@ Learner-side diagnostics reported in Fig. 2 across the three-domain evaluation. 
 
 ## Related Claims
 - [Across three domains the PRAXIS generator concentrates the training distribution while one-step KL drift stays bounded (RQ1)](praxis-generator-concentrates-with-bounded-drift.md) — related
-- Symbolic archive weights concentrate and non-elite programs are suppressed across domains (RQ3) — related
-- Component ablations show the empirical value of adaptive selection and archive regularization is domain dependent — related

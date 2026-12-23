@@ -48,7 +48,4 @@ Quasi-experimental pre-test/post-test design with two intact Grade 7 sections of
 
 ## Related Claims
 - [Both experimental and control groups of Grade 7 TLE-ICT students showed significant learning improvements from pre-test to post-test](both-groups-significant-learning-improvements-tle-ict.md) — related
-- Student users rated the self-learning website as acceptable in usability (SUS = 67.70) — related
-- [Multimodal teaching produced a significant within-group receptive vocabulary gain for Thai primary EFL students (effect size 0.56) but no significant between-group advantage over regular teaching](multimodal-receptive-vocabulary-gains-thai-primary.md) — related
-- Student users reported high perceived usefulness (M = 4.54) and perceived ease of use (M = 4.52) for the website — related
-- Expert validators showed strong agreement on the website’s pedagogical validity, technical quality, and curriculum alignment under the LRMDS framework — related
+- [Receptive vocabulary rose from pretest to posttest in a Thai grade 5 class taught multimodally (effect size 0.56), but the class did not score significantly higher than a regularly taught grade 6 class](multimodal-receptive-vocabulary-gains-thai-primary.md) — related

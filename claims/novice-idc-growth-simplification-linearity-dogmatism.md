@@ -63,17 +63,13 @@ Authors' interpretation (type e) drawn from the product analysis: novice IDC gro
 > "the growth of the instructional design competence of pre-service preschool teachers shows the characteristics of simplicity and framework, which confirms Harder's (2006) summary of simplification, linear, dogma of instructional design competence of novice teachers."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the post-test comparison is printed as T = 38.732 with p = 0.018, the control pre-test SD (3.8090) repeats its mean, and the pre-test p (-0.099) repeats the t value. No claim here rests on that table.
 
 ## Related Claims
 - [Lesson-plan quality grows steadily across three iterative design rounds, but no product reaches the excellent grade](iterative-design-steady-growth-no-excellent.md) — related
 - [Self-reported average level of technology use rose across three administrations of the LoA survey, though not for every technology](loa-pilot-self-reported-increase-all-20-technologies.md) — related
-- Interactive whiteboard results showed shifts between orientation/preparation after returning to schools, raising questions about perceived versus actual use — related
-- The CHAT approach yielded richer understanding of technology integration than a cognitive paradigm, but pilot findings must be interpreted cautiously (two subjects only) — related
-- Reported videoconferencing adoption rose significantly after practitioners returned to the workplace (p<0.005), with mean level increasing from 2.00 to 4.53 — related
 - [A 13-week TPACK-based course significantly improves pre-service preschool teachers' instructional design competence compared with traditional instruction](tpack-course-improves-preservice-preschool-idc.md) — related
 - [Across repetition cycles, attention can shift from message meaning to linguistic form, enabling recycled language and self-correction](attention-shift-meaning-to-form-over-cycles.md) — related
 - [In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies](online-tpack-program-shift-student-centered-strategies.md) — related
 - [In a single-teacher case study, redesigning a peer-feedback task produced more specific and varied student notes, which the authors read as a more engaged class](iterative-task-redesign-increased-engagement.md) — related
-- The effectiveness of the technologies shifts across school stages: 'I want to learn' decreased at secondary school while 'I can learn' increased — related
 - [Pre-service teachers using a design thinking approach in a makerspace produced educational video games with visual identity of significantly higher product quality than peers using a traditional linear design approach](dt-makerspace-product-quality-games.md) — related

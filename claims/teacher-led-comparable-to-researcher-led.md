@@ -64,6 +64,6 @@ Independent on-site observations over eight weeks using a 24-item observation fo
 
 
 ## Related Claims
-- [An eight-week school-based mindfulness program improves child-assessed school readiness in preschool children, with a significant Group × Time interaction (ηp2 = .342)](sbmp-improves-school-readiness-interaction.md) — related
+- [Preschool classes given an eight-week school-based mindfulness program gained more in child-assessed school readiness than a comparison class (Group × Time ηp2 = .342)](sbmp-improves-school-readiness-interaction.md) — related
 - [A 24-week teacher-delivered mindfulness-based SEL program reduces preschoolers' mental health difficulties and teacher-child conflict versus wait-list control](mindfulness-sel-reduces-preschool-mental-health-difficulties.md) — related
 - [Research-led creativity training for teachers enhances children's divergent thinking and moves teachers' conceptions closer to researchers' definitions](teacher-creativity-training-enhances-children-divergent-thinking.md) — related

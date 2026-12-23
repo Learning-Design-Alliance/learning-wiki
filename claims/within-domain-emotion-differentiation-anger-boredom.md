@@ -50,4 +50,3 @@ SEM analysis of within-domain latent emotion factors in four domains for both gr
 - [Momentary anxiety, enjoyment, and boredom are strongly coupled within persons, including an unexpected positive enjoyment–boredom coupling](tripartite-emotions-within-person-coupling.md) — related
 - [Reviewed interventions produced positive effects on fun with boredom reduction in 10/45 studies and on perceived usefulness in several others](fun-boredom-usefulness-effects.md) — related
 - [Constraining cross-loadings to zero under CFA inflates latent factor correlations, making anger and boredom appear almost redundant in the CAEQ-M](cfa-inflates-anger-boredom-correlation.md) — related
-- The CAEQ-M's cross-loading pattern is congruent with a bipolar valence dimension of achievement emotions — related

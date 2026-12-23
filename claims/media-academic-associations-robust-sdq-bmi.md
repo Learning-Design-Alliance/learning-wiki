@@ -50,7 +50,5 @@ Secondary analyses on the same cohort fitting progressively adjusted model sets 
 - [Fitness associations with academic achievement are attenuated or disappear after adjustment for BMI and cardiorespiratory fitness, indicating inter-dependence](fitness-academic-associations-interdependent-bmi-crf.md) — related
 - [Laboratory-based lower-limb muscular strength (1-RM leg press) is associated with mathematics skills and persists after adjustment for BMI and cardiorespiratory fitness](leg-press-mathematics-association-persists-adjustment.md) — related
 - [Higher BMI and extensive physical activity (2 h or more per day) are independently negatively associated with academic achievement](bmi-and-extensive-physical-activity-negative-factors-gpa.md) — related
-- Difficult behaviour was negatively associated with reading only, and anthropometry was largely null in adjusted models, with WAZ the sole remaining anthropometric predictor — related
 - [Concurrent television and computer effects on reading disappear after controlling for prior media use, while the numeracy associations persist](prior-media-control-reading-gone-numeracy-persists.md) — related
 - [Abnormal mental health scores on the Strengths and Difficulties Questionnaire are independently associated with lower GPA](abnormal-sdq-scores-lower-gpa-palestinian-students.md) — related
-- Mother's master-level education, self-reported exercise, television and computer use, hand strength, and Stroop performance predicted academic performance in adjusted models — a broader claim this one bears on

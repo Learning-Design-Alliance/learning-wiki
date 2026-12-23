@@ -70,6 +70,5 @@ Same trial's D2 analyses: after the significant concentration interaction, the a
 - [Post-intervention correlation patterns among cognitive scores differed between the abacus and control groups](abacus-post-correlation-patterns-differ.md) — related
 - [Creativity improved in the abacus group while the control group worsened](abacus-creativity-improved-eg.md) — related
 - [Rope-skipping improved d2 attention accuracy (TN-E) relative to control, with a medium interaction effect](rope-skipping-improves-d2-tn-e-accuracy.md) — related
-- The control group showed no statistically significant change over time on either outcome, though its confidence intervals did not exclude small changes — related
 - [First-cycle primary school children reported better self-regulation after a 12-week motor-games plus soroban abacus intervention than controls did](soroban-motor-games-intervention-improves-self-regulation.md) — related
 - [Participation in a 12-week sports-based cognitive game development program produced a greater improvement in selective attention (d2 TN-E) than no intervention in active athletes](sports-cognitive-game-program-improves-selective-attention.md) — related

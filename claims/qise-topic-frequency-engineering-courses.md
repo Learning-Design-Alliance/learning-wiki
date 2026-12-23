@@ -45,7 +45,6 @@ String searches of engineering course descriptions counted mentions of QISE topi
 
 
 ## Related Claims
-- Electrical and Computer Engineering offers the most quantum and QISE coursework among engineering subdisciplines — related
 - [A core set of QISE topics — including qubits, entanglement, superposition, quantum gates, key algorithms, measurement, circuit diagrams, teleportation, the Bloch sphere, and foundational math — is covered in at least 80% of surveyed introductory QISE courses](core-qise-topics-covered-in-80-percent-of-intro-courses.md) — a broader claim this one bears on
 - [Undergraduate and graduate introductory QISE courses differ significantly in coverage only for three closely related advanced topics (Shannon entropy, von Neumann entropy, density matrices/mixed states), with graduate courses covering them more](graduate-courses-more-entropy-density-matrices.md) — related
 - [QISE educators commonly embed QISE topics into existing quantum courses as a pragmatic, scalable entry point](qise-topics-embedded-existing-quantum-courses.md) — related

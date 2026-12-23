@@ -49,6 +49,5 @@ Between-group Mann–Whitney U comparison of single-item presence ratings from t
 - [Olfactory stimulus in IVR significantly increased positive emotional valence and emotional arousal relative to the non-olfactory control](olfactory-ivr-increased-valence-and-arousal.md) — related
 - [Olfactory stimulus in IVR significantly reduced cognitive load relative to the non-olfactory control, with a medium effect](olfactory-ivr-reduced-cognitive-load.md) — related
 - [Thematic analysis showed olfactory-enhanced IVR was reported far more often as delivering an authentic immersive experience, while knowledge-processing comments were mixed and similar between groups](thematic-immersion-experience-olfactory-ivr.md) — related
-- Quality of Experience for the olfactory IVR system was high, with all dimensions above 4.0 except distraction — related
 - [Olfactory stimulus combined with either VR or traditional 2D video prompted higher self-reported ratings of sensations and emotions related to immersion than plain 2D video](scent-conditions-higher-immersion-ratings.md) — related
 - [Adding olfactory stimulus to IVR fire safety training did not significantly improve learning performance relative to the non-olfactory control](olfactory-stimulus-no-learning-performance-gain.md) — related

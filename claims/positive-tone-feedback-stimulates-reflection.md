@@ -47,4 +47,3 @@ Study 2 t-test on the tone dimension found only a marginal difference, t(15) = �
 ## Related Claims
 - [No difference found on the focus dimension between comments perceived as stimulating and not stimulating reflection](feedback-focus-dimension-no-difference.md) — related
 - [Feedback comments phrased as questions are perceived as more stimulating of reflection than statement-formatted comments](question-format-feedback-stimulates-reflection.md) — related
-- The study did not include students, so which comment types actually stimulate student reflection remains untested — related

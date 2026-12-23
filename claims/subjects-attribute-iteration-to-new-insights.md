@@ -43,9 +43,8 @@ Open questionnaire questions about iteration. The most frequent self-reported re
 > "new insights or discovering later on that the initial choices were not the best (seven subjects), – new information e.g., from answers from experts by e-mail or from the e-mail about the resources available for simulator design and acquisition (three subjects)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 
 - [All subjects iterated while designing a training simulator specification, with iteration counts ranging from 10 to 30](all-subjects-iterated-log-evidence.md)
-- Markov transition analysis shows the three clusters differ in workflow dynamics: iterative optimization loops, rapid prototyping flows, and browsing-anchored exploration — related

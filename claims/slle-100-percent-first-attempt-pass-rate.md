@@ -47,6 +47,5 @@ Level 4 (Results) evaluation comparing the post-program cohort's first-attempt p
 
 ## Related Claims
 - [In 2022/23 the Blood Science unit showed higher first-attempt pass rates (+14%) than other biomedical science units, but no comparable assessment data exist for earlier cohorts](blood-science-first-attempt-pass-rates-14-percent.md) — related
-- Interns reported high satisfaction with all program sessions, with overall ratings between 94% and 100% — related
 - [MLS interns' scores rose from pre-test to post-test in all seven subject sessions of a six-week SLLE preparation program (p < 0.05), with no control group](slle-preparation-program-improved-all-subject-post-test-scores.md) — related
 - [Male sex showed higher first-sitting pass rates in this cohort, contrasting with earlier MRCP studies that found no difference or the reverse direction](mrcp-part1-male-higher-pass-rate-vs-prior-studies.md) — related

@@ -42,9 +42,7 @@ Follow-up univariate test from the repeated measures MANCOVA showed a significan
 > "Students in the treatment group decreased in self -awareness, while students in the control group increased."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The teacher-rating effect sizes cannot be right: partial eta = .97 is printed for F(1, 209) = 3.9 (about .02), and .15, .10 and .11 for F = 5.15, 3.72 and 4.07.
 
 ## Related Claims
-- The Respecting Diversity program significantly increased students' self-respect, awareness of others, and respect for others, while control students decreased in these factors. — related
-- Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — related
 - [In Study 1 the treatment group's self-assessed meeting-deadlines skill decreased while the control group's increased, suggesting calibration of overconfidence](meeting-deadlines-self-assessment-calibration.md) — related

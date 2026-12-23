@@ -45,6 +45,5 @@ Structural model assessment in the cross-sectional survey of 612 teachers. Table
 
 
 ## Related Claims
-- Collaboration, Collegiality, Emphasis on Learning and Professional Value showed no significant relationship with PLC — related
 - [Sharing Planning is significantly related to PLC practice among Malaysian teachers (β=0.071, t=3.462, p=0.001)](sharing-planning-significant-plc-predictor.md) — related
 - [The six school-culture dimensions collectively explain 55.3% of the variance in PLC](school-culture-model-r2-55-percent-plc.md) — related

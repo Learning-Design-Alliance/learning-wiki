@@ -47,4 +47,4 @@ Regressions included VR experience (none, minimal, moderate-to-high) and its int
 ## Related Claims
 - [Men outperformed in the VR condition, with gender and video game experience highly correlated, leaving the responsible variable unclear](gender-video-game-interaction-vr-advantage.md) — reports the opposite
 - [No significant interaction between condition and pre-test knowledge on learning outcomes in either topic](no-condition-pretest-interaction-we-ps.md) — related
-- [Gender and prior VR experience did not significantly moderate outcomes in the engineering cohort](gender-prior-vr-nonsignificant-moderators.md) — possibly the same claim (merge candidate)
+- [Gender and prior VR experience did not significantly add to the prediction of motivation in the engineering cohort](gender-prior-vr-nonsignificant-moderators.md) — possibly the same claim (merge candidate)

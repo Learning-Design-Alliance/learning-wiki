@@ -48,5 +48,4 @@ Sensitivity analysis (Table III) comparing session-gap caps of 10, 15, 20, and 3
 ## Related Claims
 - [The second-use participation benefit holds under every conversation-duration threshold from four to ten minutes](caisey-benefit-robust-to-duration-threshold.md) — a broader claim this one bears on
 - [Adding a quadratic achievement term leaves the negative contextual-mean effect essentially unchanged](curvature-adjustment-does-not-eliminate-bflpe.md) — related
-- [Pooled gamification effects remain stable when high-risk-of-bias studies are excluded and in leave-one-out and fixed-effect sensitivity analyses](gamification-sensitivity-analyses-stable-pooled-effects.md) — a broader claim this one bears on
 - [Across most exercises the attempt-count distribution is dense at low values with a long thin upper tail, distinguishing exercises needing targeted scaffolding for a struggling minority from uniformly hard ones.](long-tail-attempt-distributions-targeted-scaffolding.md) — related

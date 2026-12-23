@@ -52,4 +52,4 @@ Random-effects meta-analysis of five RCTs (511 CBL, 513 LBL students) pooling cl
 - [PBL significantly improves clinical skill scores compared with lecture-based learning in medical education](pbl-improves-clinical-skill-scores-versus-lbl.md) — related
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](boppps-improves-knowledge-examination-scores-vs-lbl.md) — related
 - [Teaching and management reforms significantly enhanced clinical skills (pooled SMD = 1.24, 95%CI 0.73–1.75) with very high heterogeneity](teaching-management-reforms-enhance-clinical-skills.md) — related
-- [PBL is associated with higher overall DREEM medical educational environment scores than LBL in randomized trials](pbl-higher-dreem-than-lbl.md) — related
+- [PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised](pbl-higher-dreem-than-lbl.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both learning activities individually significantly improved declarative clinical knowledge, with no significant difference between groups
-description: Both learning activities individually significantly improved declarative clinical knowledge, with no significant difference between groups
+title: "Declarative clinical knowledge scores rose after either a virtual-patient problem-solving activity or a video lecture, with no significant difference between the two groups"
+description: "Declarative clinical knowledge scores rose after either a virtual-patient problem-solving activity or a video lecture, with no significant difference between the two groups"
 id: both-activities-improve-declarative-ck
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Both learning activities individually significantly improved declarative clinical knowledge, with no significant difference between groups
+# Declarative clinical knowledge scores rose after either a virtual-patient problem-solving activity or a video lecture, with no significant difference between the two groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

@@ -46,5 +46,4 @@ Systematic review of 23 studies on VR in education in Türkiye (2013-2022, SCOPU
 
 ## Related Claims
 - [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — a narrower finding that bears on this claim
-- The most frequently coded strengths of VR in Türkiye are effectiveness (f=9) and motivation (f=6), while weaknesses (cost, isolation, online safety, access, technology gap, security) each appear only once — related
 - [The reviewed studies conclude that the quantum learning model increases academic achievement, ensures meaningful learning, and increases permanence in learning.](qlm-positive-effect-academic-achievement.md) — related

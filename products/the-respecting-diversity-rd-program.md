@@ -25,7 +25,7 @@ A nine-lesson social-emotional learning curriculum developed by Katz et al. for 
 
 - [Classroom climate significantly improved for treatment classrooms and decreased in control classrooms according to both teachers and students.](../claims/rd-program-improved-classroom-climate.md) [+M]
 - [Students in the treatment group decreased in self-awareness while control students increased, a finding the authors attribute to the self-consciousness measure used.](../claims/rd-program-self-awareness-decreased-in-treatment-group.md) [-M]
-- [Treatment students significantly increased in prosocial behaviors and social responsibility, and were less excluded by peers, while control students decreased in these behaviors.](../claims/rd-program-improved-prosocial-behavior-and-social-responsibility.md) [+M]
+- [Teachers rated treatment students as increasing in prosocial behaviors and social responsibility and as less excluded by peers, while ratings of control students declined](../claims/rd-program-improved-prosocial-behavior-and-social-responsibility.md) [+M]
 
 ## Related Products and Programmes
 -

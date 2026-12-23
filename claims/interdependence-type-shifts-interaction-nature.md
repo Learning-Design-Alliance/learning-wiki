@@ -73,9 +73,7 @@ Interaction quantity analysis of transcript data from the same 40 triads; combin
 - [In frequency-based models, Argue, Discuss, Evaluate, and Socialize show significant positive associations with grades, but no interaction type is significant in the full model](frequency-interaction-types-grades-null-full-model.md) — related
 - [Video review produces more structured reflective behavior patterns, with modality-specific video interaction sequences](video-review-structured-reflective-behavior-patterns.md) — related
 - [Higher numbers of interactions are associated with higher posttest scores in asynchronous online small group work](interaction-quantity-correlates-posttest-online-groups.md) — related
-- In a synchronous online environment, self-organization can be seen as a continuum, and there is strong interdependence between processes and content — related
 - [Kindergarten triads sharing one computer with three mice and interdependent roles enhanced social skills](kindergarten-triads-shared-computer-social-skills.md) — related
 - [Off-task activity appeared more common in the larger six-to-seven-member teams than in the compact teams, though not in every larger team](off-task-more-common-in-larger-making-teams.md) — related
-- Group discussion and interaction quality in cooperative learning groups was deeply affected by the group leader's attitude — related
 - [The relation between classroom centrality and performance depends on the nature of the task and learning environment](task-type-moderates-centrality-performance.md) — related
 - [Positive interdependence and individual accountability within Cooperative Learning structures support active participation and student self-management](cl-pe-team-participation-elements.md) — related

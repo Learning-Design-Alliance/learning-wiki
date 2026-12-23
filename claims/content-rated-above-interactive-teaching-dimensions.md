@@ -45,14 +45,12 @@ Descriptive survey results from the same 318-student cross-sectional study, repo
 
 
 ## Related Claims
-- Female students assign greater importance to planning and participation in their overall valuation, while course pacing matters only for male students — related
 - [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](lt-student-satisfaction-high-french-literature.md) — related
 - [The scenario-based group's overall experience score was substantially higher than the traditional group's](overall-experience-higher-simulation-group.md) — related
 - [Most nurses expressed satisfaction with the AMS course content and its relevance to everyday practice](nursing-ams-course-satisfaction-relevance.md) — related
 - [Nearly two-thirds of clinical-year health science students at an Ethiopian teaching hospital experienced clinical skill anxiety](csa-prevalence-64-percent-ethiopian-clinical-year-students.md) — related
 - [94.5% of surveyed nursing interns were relatively satisfied with teaching quality and 95.5% with their preceptors after certification implementation](intern-satisfaction-94-5-teaching-quality.md) — related
 - [Course participants reported high satisfaction (95.5%) and perceived clinical impact (97.7%), but nearly half reported a high or moderately high learning burden](tripartite-course-satisfaction-burden-survey.md) — related
-- Students rated online learning quality positively, with Quality of Online Resources and Perceived Importance of Online Resources the highest Q-OLQ components — related
 - [Students rated the ChatGPT-based virtual bedside teaching positively, with 75.6% satisfied with its impact on learning efficacy and 73.3% with learning experience](chatbot-bedside-teaching-positive-ratings.md) — related
 - [User satisfaction with the system is high overall (94%), with educators most satisfied (90%) and grade 4–6 students relatively less satisfied](hci-system-user-satisfaction-educators-highest.md) — related
 - [Among Pakistani pre-clinical health-sciences students experiencing e-learning for the first time, 81% report overall dissatisfaction with online learning](lmic-preclinical-students-81-percent-dissatisfied-with-e-learning.md) — related
@@ -60,4 +58,3 @@ Descriptive survey results from the same 318-student cross-sectional study, repo
 - [The quality of educational content matters most to online learners, more than interactivity or website design](content-quality-matters-most-to-learners.md) — related
 - [Participants reported high satisfaction with the e-learning course](high-satisfaction-elearning-course.md) — related
 - [Students rated all feedback types positively, with perceived quality higher than perceived motivational impact and no condition or achievement-level differences](feedback-quality-rated-higher-than-motivational-impact.md) — related
-- Participants reported high satisfaction with the virtual CPD program's content alignment, delivery, and facilities (Kirkpatrick Level 1) — related

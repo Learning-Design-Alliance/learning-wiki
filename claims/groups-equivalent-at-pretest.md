@@ -64,27 +64,13 @@ Mann-Whitney test on questionnaire pretest scores; mean ranks were 42.04 (experi
 
 
 ## Related Claims
-- The experimental and control groups differed significantly on the pre-test before the intervention — reports the opposite
-- The experimental and control groups were homogeneous in grammar knowledge before the intervention — possibly the same claim (merge candidate)
-- The GCR and control groups were equivalent in grammar performance before treatment — possibly the same claim (merge candidate)
-- Before implementation, treatment students performed significantly below control students on the standardized reading test — reports the opposite
 - [Experimental and control groups were homogeneous in idiom knowledge before treatment](idiom-drawing-groups-homogeneous-pretest.md) — related
-- The control and experimental groups did not differ significantly on the pre-test — related
 - [The experimental and control groups did not differ significantly on the Turkish grammar pretest, establishing homogeneity before the intervention](pretest-homogeneity-personalized-turkish-groups.md) — possibly the same claim (merge candidate)
-- The two groups did not differ significantly in writing quality before the treatment — related
 - [TBLT increased EFL junior high students' motivation significantly more than traditional instruction](tblt-increases-motivation-efl-junior-high.md) — related
 - [The experimental and control groups were statistically homogeneous in speaking ability before the treatment](groups-homogeneous-speaking-pretest.md) — related
 - [Experimental and control groups were equivalent in speaking achievement before the intervention](abl-speaking-pretest-equivalence.md) — related
-- The self-assessment and teacher-assessment groups did not differ significantly in motivation at pre-test — related
-- SL and traditional groups were equivalent in speaking achievement at pre-test — related
-- Inductive and deductive groups were statistically equivalent on grammar pre-tests at both university and elementary levels before the experiment — possibly the same claim (merge candidate)
-- Experimental and control groups were equivalent before treatment on both annual examination and pretest scores — related
 - [No pre-treatment differences in biofuels content knowledge existed between adaptive and innovative students before the treatment](pretest-equivalence-adaptive-innovative-groups.md) — related
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
-- No significant differences in TADI language scores existed between groups at pre-test, supporting baseline equivalence — related
 - [Before treatment, the flipped and non-flipped groups showed no significant difference in grammatical competence or paragraph writing pretest scores.](pretest-group-equivalence-grammar-writing.md) — a broader claim this one bears on
-- [Experimental and control groups were statistically equivalent on the pre-test before the flipped classroom treatment](pretest-equivalence-flipped-groups.md) — related
 - [The control and experimental groups were equivalent in academic achievement at pretest](sags-groups-equivalent-pretest.md) — related
 - [A pretest was used to measure grammatical knowledge and ensure homogeneity of the two groups before the chatbot treatment](grammar-pretest-homogeneity-check.md) — related
-- [Baseline pretest scores did not differ significantly between the experimental and control groups](proteus-study-baseline-pretest-equivalence.md) — related
-- [Baseline speaking self-efficacy and motivation did not differ significantly between the two intact classes before the intervention](ytvp-baseline-equivalence-two-intact-classes.md) — related

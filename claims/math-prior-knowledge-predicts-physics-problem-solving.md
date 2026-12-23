@@ -42,7 +42,7 @@ Linear regression analysis in the same study: mathematics prior knowledge "accou
 > "Linear regression analysis showed that mathematics prior knowledge accounted for 12.10 % of the variations in the problem-solving competency post-test scores (R2 = 0.121, t (124) = 3.68, sig (p) < 0.05)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed t values do not follow from the printed means, SDs and group sizes (125 and 123): the physics post-test should give t of about 8, not 4.19; the mathematics test about 6, not 3.34; level of sound intensity about 15, not 3.07; and Doppler effect about 28, not 4.12.
 
 ## Related Claims
 - [Mathematical disposition significantly and linearly predicts mathematical power ability in 8th-grade students (Y = 37.106 + 0.567X)](disposition-predicts-mathematical-power-regression.md) — related

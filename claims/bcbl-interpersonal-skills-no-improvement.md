@@ -70,7 +70,6 @@ Authors report students' lowest self-rated domains were "share information with 
 ## Related Claims
 - [Midwifery students' self-directed learning (SRSSDL) scores did not significantly change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](bcbl-no-significant-srssdl-change.md) — related
 - [Midwifery students' critical thinking disposition (CTDI-CV) scores showed no statistically significant change from pre-test to post-test over one semester of bedside case-based learning, in one group with no comparison group](bcbl-no-significant-ctdi-cv-change.md) — related
-- Students self-reported progress in awareness, learning activities, and evaluation despite non-significant SRSSDL changes — related
 - [Students self-assessed all five targeted skills as significantly improved after the combined simulation and bedside course](self-assessed-competence-gains-pain-course.md) — related
-- [Formative evaluation improved self-directed learning ability overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
+- [Intern nurses mentored with formative evaluation rated their self-directed learning higher than the comparison group overall and in four SRSSDL dimensions, with no significant difference in interpersonal skills](formative-evaluation-ed-intern-self-directed-learning.md) — related
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — related

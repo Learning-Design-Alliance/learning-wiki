@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)
-description: Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)
+title: "Children with poor calculation fluency and initially low math self-efficacy reported higher math self-efficacy after strategy training integrated with explicit self-efficacy support (large within-group change), but not after strategy training alone"
+description: "Children with poor calculation fluency and initially low math self-efficacy reported higher math self-efficacy after strategy training integrated with explicit self-efficacy support (large within-group change), but not after strategy training alone"
 id: integrated-se-intervention-boosts-math-se-low-se-children
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: "?"
 ---
 
-# Integrating explicit self-efficacy support with calculation strategy training improved math self-efficacy among low-performing children with initially low math self-efficacy (large effect size)
+# Children with poor calculation fluency and initially low math self-efficacy reported higher math self-efficacy after strategy training integrated with explicit self-efficacy support (large within-group change), but not after strategy training alone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among children with poor calculation fluency and initially low math SE, only the SE group (strategy training plus explicit SE support) showed improvements in math SE during the intervention period, with a large effect size. [→ Koponen T 2021](#koponen-t-2021)
+`q2 i?` Among children with poor calculation fluency and initially low math SE, only the SE group (strategy training plus explicit SE support) showed improvements in math SE during the intervention period, with a large within-group effect size (before to after, r = 0.61). [→ Koponen T 2021](#koponen-t-2021)
 
 ## Evidence
 
@@ -48,6 +48,6 @@ Within-group non-parametric analysis (Friedman test; Wilcoxon signed-rank with B
 
 ## Related Claims
 - [Among children with initially low math self-efficacy, the SE group increased math self-efficacy more than the skill-only group (r = 0.39)](low-se-children-se-group-exceeds-skill-group.md) — possibly the same claim (merge candidate)
-- [Calculation strategy training, with or without explicit SE support, increased math self-efficacy during the intervention while business-as-usual controls did not increase](strategy-training-increases-math-se-vs-controls.md) — related
+- [Children given calculation strategy training reported larger gains in math self-efficacy than business-as-usual classmates, but after correction for multiple tests only the group that also had explicit self-efficacy support differed](strategy-training-increases-math-se-vs-controls.md) — related
 - [Changes in mastery experiences and social persuasions were positively associated with changes in math self-efficacy in the SE group but not in the skill group](mastery-persuasion-changes-track-se-changes-se-group.md) — related
 - [Calculation fluency changed in all math-SE profiles on raw scores, but grade-adjusted (z-score) change was found only for the high-SE and low-to-high-SE profiles](se-profiles-calculation-fluency-growth.md) — related

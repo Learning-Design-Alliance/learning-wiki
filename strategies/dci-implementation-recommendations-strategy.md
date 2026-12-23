@@ -17,7 +17,7 @@ sources:
 # Implement corpus-based ESP instruction via BYOD smartphones, instructor corpus-literacy training, and bite-sized DDL micro-tasks
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (5 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 2 studies (2 causal), `q2`–`q3` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's conclusion gives three actionable recommendations for implementing DCI in resource-constrained contexts: institutions should "leverage students' existing smartphones as primary learning tools, using lightweighttechnologieslikeQRcodestodelivercontenteﬃciently" rather than waiting for computer labs; they should invest in corpus-literacy training so instructors can curate data and scaffold the initial cognitive struggle; and they should design "Bite-Sized" DDL tasks, introducing corpus exploration gradually through micro-tasks such as checking a single collocation via a mobile link instead of raw-data analysis in early stages.
@@ -45,10 +45,9 @@ The article's conclusion gives three actionable recommendations for implementing
 
 - [DCI implementation faced technical friction from unstable connectivity and a steep corpus-literacy learning curve students experienced as increased workload](../claims/dci-implementation-barriers-friction.md) [-M]
 - [Students taught with DCI reported attending more to sentence patterns in the corpus and feeling less anxious because they could validate choices with corpus data](../claims/dci-lexical-sensitivity-and-confidence.md) [+M]
-- [The DCI model produced a statistically significant between-group difference in ESP post-test scores over conventional instruction, with a very large effect size (Cohen's d = -1.933)](../claims/dci-model-improves-esp-posttest-scores.md) [+W]
-- [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](../claims/dci-reduces-achievement-gap-cv.md) [+W]
-- [DCI shifted classroom engagement from passive reception to active, data-driven inquiry](../claims/dci-shifts-passive-to-active-inquiry.md) [+W]
-- [Paired pre-to-post analysis showed a statistically significant overall gain with Cohen's d = 2.25, though the authors note gains were driven disproportionately by the experimental group](../claims/paired-within-group-gain-dci-study.md) [+W]
+- [An intact class taught with the DCI model scored higher on an ESP post-test than an intact class taught conventionally, with a very large difference (Cohen's d = 1.93)](../claims/dci-model-improves-esp-posttest-scores.md) [+W]
+- [Post-test scores were less spread out in an intact class taught with DCI than in a conventionally taught class, an untested difference the authors read as a narrower gap between high and low achievers](../claims/dci-reduces-achievement-gap-cv.md) [+W]
+- [Observers recorded active, data-driven inquiry in a class taught with DCI, where the conventionally taught class mostly took notes and responded to the instructor](../claims/dci-shifts-passive-to-active-inquiry.md) [+W]
 
 ## Related Strategies
 

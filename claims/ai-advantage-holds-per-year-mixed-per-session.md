@@ -61,7 +61,7 @@ Table 3 row for the Session 1 Year 2 contrast in the quasi-experiment: "AI Resou
 > "Year 2 Group A AI Resources 60.46% 0.132 Group B Traditional Resources 57.50%"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The overall AI-group score is printed as 68.70% in the text and abstract but 70.60% in Table 3.
 
 ## Related Claims
 - [Exam-score advantage of active learning held on exams one and two but not on exam three](active-learning-exam-advantage-varies-by-exam.md) — related

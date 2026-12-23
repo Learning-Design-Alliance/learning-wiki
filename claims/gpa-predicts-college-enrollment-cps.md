@@ -64,10 +64,7 @@ Same Figure 5 GPA analysis. The report concludes grades are an important lever f
 
 
 ## Related Claims
-- CPS graduates with higher ACT scores had higher overall and four-year enrollment rates, and at least an ACT score of 18 gave at least a 50 percent probability of four-year enrollment — related
 - [Ninth-grade GPA predicts college enrollment and one-year college persistence in linear, incremental patterns](ninth-grade-gpa-predicts-college-enrollment-persistence.md) — a broader claim this one bears on
 - [Students in higher CPS EOT categories had progressively higher rates of high school graduation and college enrollment](cps-eot-five-category-progressive-outcomes.md) — related
 - [High school GPA predicts four-year college graduation more strongly than achievement test scores among Chicago graduates](hsgpa-predicts-college-graduation-more-than-tests.md) — related
 - [Students' grades are a more important predictor of college enrollment than ACT scores, which mainly constrain the selectivity of colleges attended](grades-predict-enrollment-more-than-act-chicago.md) — related
-- Attending a high school with higher social-emotional value-added increases students' likelihood of graduating and enrolling in a four-year college — related
-- Ten percent of CPS graduates who did not enroll in college within six years had an average high school GPA above 3.0, a missed opportunity for high-achieving students — related

@@ -15,7 +15,7 @@ sources:
     title: "Samuel Tobler, Tanmay Sinha, Katja Köhler, Manu Kapur. (2025). Teaching biology with narratives: examining the impact of affective and cognitive variables on undergraduate student learning. Instructional Science. https://doi.org/10.1007/s11251-025-09723-w"
     author: Samuel Tobler, Tanmay Sinha, Katja Köhler, Manu Kapur
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Narrative and expository instruction produce no significant differences in recall or understanding of biological concepts
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` No significant differences between narrative and expository conditions were found for recall (d = 0.01, BF = 1.04) or understanding (d = 0.00, BF = 0.97). [→ Samuel Tobler 2025](#samuel-tobler-2025)
+`q3 i0` No significant differences between narrative and expository conditions were found for recall (d = 0.01, BF = 1.04) or understanding (d = 0.00, BF = 0.97). [→ Samuel Tobler 2025](#samuel-tobler-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Samuel Tobler, Tanmay Sinha, Katja Köhler, Manu Kapur. (2025). Teaching biology with narratives: examining the impact of affective and cognitive variables on undergraduate student learning. Instructional Science. https://doi.org/10.1007/s11251-025-09723-w
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
 The same two-way ANOVA (N = 90) found no significant learning-material differences for recall or understanding, with near-zero effect sizes ("d = 0.01" and "d = 0.00") and Bayes Factors near 1, indicating anecdotal evidence for the null.
 
@@ -46,7 +46,7 @@ The same two-way ANOVA (N = 90) found no significant learning-material differenc
 
 ## Related Claims
 
-- [Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition](learning-mechanisms-moderated-by-educational-background.md)
+- [Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students](learning-mechanisms-moderated-by-educational-background.md)
 - [Prior biology knowledge tentatively moderates material effectiveness: non-STEM students favor narratives, STEM students favor expository texts for recall and understanding](prior-knowledge-moderates-narrative-effectiveness.md) — related
 - [Narrative instruction produces higher transfer performance than expository instruction in undergraduate biology learning](narrative-instruction-higher-transfer-biology.md) — reports the opposite
-- [Narrative instruction leads to higher germane cognitive load and self-efficacy, and lower extraneous cognitive load, than expository instruction](narrative-instruction-learning-mechanisms-cognitive-load-self-efficacy.md) — related
+- [Narrative instruction leads to higher self-rated germane cognitive load than expository instruction, with no significant difference in self-efficacy or extraneous load](narrative-instruction-learning-mechanisms-cognitive-load-self-efficacy.md) — related

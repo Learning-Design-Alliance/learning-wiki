@@ -51,4 +51,4 @@ Problems in the article itself, found on checking this page against it: Table 2 
 - [Satisfaction with educational materials improved in both groups, with a larger but non-significant change in the intervention arm](satisfaction-nonsignificant-both-groups-improve.md) — related
 - [The flipped-classroom intervention increased patient self-assessed understanding of what to expect during daily radiation treatments (p = 0.0078)](flipped-classroom-increased-daily-treatment-understanding.md) — related
 - [Untested workflow measures gave a mixed picture of whether adding an immersive education program sped up radiation treatment sessions](workflow-efficiency-exploratory-trends-ipep.md) — related
-- [VR-360 education produced a significantly greater short-term reduction in anticipatory anxiety than conventional nurse-led education at the first follow-up after CT simulation](vr360-education-short-term-anxiety-reduction-rt.md) — related
+- [Patients given VR-360 education before radiation therapy showed a greater short-term drop in anxiety than patients given nurse-led education, in a non-randomised comparison](vr360-education-short-term-anxiety-reduction-rt.md) — related

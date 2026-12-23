@@ -48,4 +48,4 @@ Non-randomized controlled comparison of two class cohorts (n = 162 BOPPPS-PBL; n
 ## Related Claims
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher clinical case evaluation scores than LBL group](boppps-fc-cbl-higher-clinical-case-scores-than-lbl.md) — related
-- [BOPPPS-PBL produced large within-group gains in critical-thinking disposition, significantly larger than LBL for truthseeking, analysis ability and inquisitiveness](boppps-pbl-critical-thinking-gains.md) — related
+- [Self-rated critical-thinking disposition rose within the BOPPPS-PBL group, with small but significantly larger gains than lecture-based learning in truthseeking, analysis ability and inquisitiveness](boppps-pbl-critical-thinking-gains.md) — related

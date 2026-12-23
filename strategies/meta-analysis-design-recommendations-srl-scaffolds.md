@@ -38,7 +38,7 @@ For researchers studying SRL scaffolds, the article recommends methodological ch
 
 ## Claims
 
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](../claims/treatment-duration-moderates-scaffold-effects.md) [~W]
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](../claims/treatment-duration-moderates-scaffold-effects.md) [~W]
 
 ## Related Strategies
 

@@ -46,5 +46,4 @@ Spearman correlations between male and female BSMs in the high-school cohort sho
 
 
 ## Related Claims
-- Humanities and science learning evoke distinct bodily sensation map profiles in high school students — related
 - [Sex differences in bodily sensation maps are minimal across learning contexts but evident for anxiety, with females showing stronger head and torso activation](sex-difference-anxiety-bsm.md) — related

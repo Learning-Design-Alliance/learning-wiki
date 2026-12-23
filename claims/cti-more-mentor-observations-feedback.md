@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Treatment teachers received more class observations and feedback from mentors than control teachers
-description: Treatment teachers received more class observations and feedback from mentors than control teachers
+title: "Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers"
+description: "Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers"
 id: cti-more-mentor-observations-feedback
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Treatment teachers received more class observations and feedback from mentors than control teachers
+# Teachers in comprehensive induction reported more classroom observations by their mentor and more informal feedback on teaching than control teachers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Treatment teachers were observed by their mentor 2.81 times over 3 months versus 1.29 times for control teachers. [→ Hong 2013](#hong-2013)
+`q3 i?` Treatment teachers were observed by their mentor 2.81 times over 3 months versus 1.29 times for control teachers, and received feedback on teaching outside formal evaluation 2.20 versus 1.79 times. [→ Hong 2013](#hong-2013)
 
 ## Evidence
 
@@ -45,9 +45,7 @@ Table 3 reports times of class observation or feedback received by mentees over 
 
 
 ## Related Claims
-- Treatment and control groups differed significantly in dosage of induction content, engagement in mentoring activities, and exposure to class observations and feedback — a broader claim this one bears on
 - [Time spent on specific mentoring activities varied widely, with some teachers never observed by mentors and others observed an hour or more a month](mentoring-activity-time-varied-widely.md) — related
 - [Experimental-group trainees reported more frequent observations and more systematic, adequate feedback than control-group trainees](csm-more-observations-feedback.md) — related
 - [Treatment teachers received significantly more intensive mentoring activities than control teachers](cti-treatment-more-intensive-mentoring.md) — related
 - [Higher participation in CTI programs did not lead to superiority in teaching practices compared with control teachers](cti-participation-no-teaching-practice-advantage.md) — related
-- The zero effect of CTI programs cannot be attributed to lower participation rates, as treatment teachers participated at an equal or higher rate than control teachers — related

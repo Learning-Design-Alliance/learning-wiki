@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Pecha Kucha presentations yielded significantly higher creating-of-presentation-materials scores than traditional PowerPoint presentations, with an effect size of 0.53
-description: Pecha Kucha presentations yielded significantly higher creating-of-presentation-materials scores than traditional PowerPoint presentations, with an effect size of 0.53
+title: "Nursing students' self-rated creation of presentation materials was higher with Pecha Kucha at endline than with traditional PowerPoint at baseline in one uncontrolled pre-post study, with an effect size of 0.53"
+description: "Nursing students' self-rated creation of presentation materials was higher with Pecha Kucha at endline than with traditional PowerPoint at baseline in one uncontrolled pre-post study, with an effect size of 0.53"
 id: pecha-kucha-material-creation-gain
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Pecha Kucha presentations yielded significantly higher creating-of-presentation-materials scores than traditional PowerPoint presentations, with an effect size of 0.53
+# Nursing students' self-rated creation of presentation materials was higher with Pecha Kucha at endline than with traditional PowerPoint at baseline in one uncontrolled pre-post study, with an effect size of 0.53
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Creating presentation materials mean score was 4.58 ± 0.67 under Pecha Kucha versus 4.07 ± 0.71 under traditional PowerPoint, a mean change of 0.51 ± 0.96 (p < .0001) with an effect size of 0.53. [→ Haramba 2024](#haramba-2024)
+`q2 i2` Self-rated creation of presentation materials mean score was 4.58 ± 0.67 under Pecha Kucha versus 4.07 ± 0.71 under traditional PowerPoint, a mean change of 0.51 ± 0.96 (p < .0001) with an effect size of 0.53. [→ Haramba 2024](#haramba-2024)
 
 ## Evidence
 
@@ -42,13 +42,12 @@ Paired t-test results row for creating presentation materials among 230 nursing 
 > "the mean score was 4.58 ± 0.67 when using the Pecha Kucha presentation format, compared to 4.07 ± 0.71 when using the traditional PowerPoint presentation. Its mean change was 0.51 ± 0.96 (p < .0001) with an effect size of 0.53"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed effect sizes cannot all be right: sharing d = 4.7 rests on a change SD of 0.10 and mastery d = 1.48 on 0.27 beside score SDs of 0.65–0.78, and the overall 'effect size 0.78' is the SD of the change (0.4717 ± 0.7793), which gives about 0.61.
 
 ## Related Claims
-- [Pecha Kucha presentations yielded significantly higher preparation-of-presentation-content scores than traditional PowerPoint presentations, with an effect size of 0.61](pecha-kucha-content-preparation-gain.md) — related
-- [Self-reported mastery of learning content rose significantly, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study, with an effect size of 1.48](pecha-kucha-mastery-learning-content-gain.md) — related
-- [Pecha Kucha presentations yielded significantly higher sharing-of-presentation-materials scores than traditional PowerPoint presentations, with a large effect size of 4.7](pecha-kucha-material-sharing-gain.md) — related
-- [Nursing students' self-rated overall presentation skills rose from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study, with a change of 0.78](pecha-kucha-overall-presentation-skills-gain.md) — related
-- [Presentation skills under the Pecha Kucha format were not influenced by year of study, with second-year students scoring lower than under traditional PowerPoint](pk-skills-not-influenced-by-year-of-study.md) — related
+- [Nursing students' self-rated preparation of presentation content was higher with Pecha Kucha at endline than with traditional PowerPoint at baseline in one uncontrolled pre-post study, with an effect size of 0.61](pecha-kucha-content-preparation-gain.md) — related
+- [Self-reported mastery of learning content rose significantly, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study](pecha-kucha-mastery-learning-content-gain.md) — related
+- [Nursing students' self-rated sharing of presentation materials was higher with Pecha Kucha at endline (4.51) than with traditional PowerPoint at baseline (4.04) in one uncontrolled pre-post study](pecha-kucha-material-sharing-gain.md) — related
+- [Nursing students' self-rated overall presentation skills rose by 0.47 points from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study](pecha-kucha-overall-presentation-skills-gain.md) — related
 - [Under traditional PowerPoint presentations, nursing students' presentation skills were associated with study program, source of student income, and opportunity for individual presentations](traditional-powerpoint-presentation-skill-factors.md) — related
 - [Increases in nursing students' knowledge of the Pecha Kucha presentation format were significantly associated with increases in their presentation skills](pk-knowledge-presentation-skills-association.md) — related

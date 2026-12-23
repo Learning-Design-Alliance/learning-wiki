@@ -48,6 +48,5 @@ Year-by-year logistic analyses (Supplementary Table 5) of students enrolled in m
 - [Higher education polygenic scores predict placement into more advanced 9th-grade math courses, robust to family SES, school SES, and school fixed effects](education-pgs-predicts-9th-grade-math-tracking.md) — related
 - [Higher education polygenic scores predict persistence in mathematics coursetaking across four years of secondary school, robust to SES covariates, prior tracking, and school fixed effects](education-pgs-predicts-math-persistence.md) — possibly the same claim (merge candidate)
 - [School SES and education-PGS each predicted completing Calculus without a significant interaction, and even top-2% polygenic-score students rarely took Calculus](calculus-completion-pgs-school-ses-no-interaction.md) — related
-- Children in higher SES families have higher average polygenic scores for educational attainment — related
 - [SES differences in educational achievement persist after accounting for polygenic score differences between children](ses-ea-differences-persist-after-pgs-adjustment.md) — related
 - [Higher curriculum-sampling test scores are associated with higher odds of self-chosen enrollment, indicating the tests may promote self-selection](curriculum-sampling-scores-predict-enrollment-self-selection.md) — related

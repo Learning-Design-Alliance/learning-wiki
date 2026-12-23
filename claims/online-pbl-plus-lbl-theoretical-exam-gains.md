@@ -46,7 +46,7 @@ Yun Shang, Kun-Feng Cao, Jun-Yan Yue, Shu-Zhen Zhao, Shang-Hui Hao, Ya-Zhou Sun,
 
 `q2 · i?` · `causal · r2`
 
-Standardised theoretical exam (unified questions, unified time, scorer blinded to participant information) in the three-group comparison. Experimental groups 1 and 2 "performed better than the control group" (44. 9 ± 3.06 and 43.4 ± 2.27 vs. 39.6 ± 2.48).
+Standardised theoretical exam (unified questions, unified time, scorer blinded to participant information) in the three-group comparison. Experimental groups 1 and 2 "performed better than the control group" (43.4 ± 2.27 in group 1 and 44.9 ± 3.06 in group 2, vs. 39.6 ± 2.48 in the control group; Table 3).
 
 > "The theoretical exam results revealed that experimental groups 1 and 2 performed better than the control group (44. 9 ± 3.06 vs. 43.4 ± 2.27 VS 39.6 ± 2.48), and the difference was statistically significant."
 
@@ -61,7 +61,7 @@ Same three-group comparison; the pairwise contrast found "no significant differe
 > "There was no significant difference in the theoretical exam scores between experimental groups 1 and 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F values (7.62, 9.18, 8.36) do not match the printed means and SDs with n = 30 per group, which give F of roughly 30 or more; the year of the cohort is also given as both 2020 and 2023.
 
 ## Related Claims
 - [Both experimental groups outperformed the lecture-only control group in overall scores combining theoretical and clinical skills assessments](combined-mode-overall-score-superiority.md) — related

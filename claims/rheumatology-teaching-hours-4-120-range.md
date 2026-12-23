@@ -48,7 +48,5 @@ Systematic review of eight cross-sectional surveys of undergraduate rheumatology
 ## Related Claims
 - [Lack of undergraduate rheumatology exposure is associated with low uptake of rheumatology as a career](rheumatology-exposure-career-uptake-link.md) — related
 - [Exposure to and student awareness of clinical rheumatology has markedly decreased over time](rheumatology-exposure-decreased-over-time.md) — related
-- Reported rheumatology teaching methods include lectures, PBL, inpatient service, shadowing, electives and patient educators — related
-- Factors identified for poor rheumatology exposure include lack of full-time rheumatologists, absent local specialty training, and emphasis on acute specialties — related
 - [In the UK, rheumatology is taught in the latter years of study, whereas in the USA it is taught every year](uk-latter-years-usa-every-year-rheumatology.md) — related
 - [A dedicated second-year rheumatology course was followed by improved performance on the survey's arthritis-based question](rheumatology-course-arthritis-improvement.md) — related

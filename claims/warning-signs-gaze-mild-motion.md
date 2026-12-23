@@ -47,5 +47,5 @@ Eye-tracker AOI analysis of 23 participants in the With signs scenario across th
 ## Related Claims
 - [Under mild motion cues, warning signs impaired braking smoothness, with the mild-motion-with-signs profile braking harder than mild motion without signs](mild-motion-warning-signs-impaired-braking.md) — related
 - [Higher motion-cue levels gradually shift gaze fixation from the speedometer toward the track in the simulator](motion-level-increases-track-fixation.md) — related
-- [Full-level motion cues produce the smoothest braking to a target point in a driving simulator, with warning signs adding no significant benefit under full motion](full-motion-cues-smoothest-simulator-braking.md) — related
-- [Participants' subjective preference for motion level (highest for mild motion) was not correlated with their driving performance under those conditions](subjective-preference-uncorrelated-performance.md) — related
+- [Drivers braked most smoothly to a target point under full-level motion cues in a driving simulator, with warning signs making no visible further difference in the last 240 m](full-motion-cues-smoothest-simulator-braking.md) — related
+- [Participants rated mild motion closest to real driving, although they braked most smoothly under full motion](subjective-preference-uncorrelated-performance.md) — related

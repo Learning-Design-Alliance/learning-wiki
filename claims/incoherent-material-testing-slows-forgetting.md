@@ -66,7 +66,6 @@ Follow-up t-tests within Experiment 2 conditions: the restudy condition showed a
 ## Related Claims
 - [For a highly coherent text, taking a fill-in-the-blank practice test yields no retention benefit and does not slow forgetting compared to restudy](coherent-text-no-testing-benefit-fill-in-blank.md) — related
 - [Testing effect disappears for a coherent complex text but reappears, as reduced forgetting, when the same sentences are scrambled](testing-effect-disappears-coherent-text-reappears-scrambled.md) — related
-- [The retention-interval main effect shows forgetting occurred over one week in both experiments](one-week-forgetting-main-effect-both-experiments.md) — related
 - [Scrambling sentence order successfully disrupted text coherence as measured by latent semantic analysis](scrambling-disrupted-text-coherence-lsa.md) — related
 - [Test scores decline between one and four weeks regardless of practice amount in Experiment 2](retention-interval-decline-exp2.md) — related
 - [Testing reduces the rate of forgetting more than restudying according to power-function fits in two of three experiments, but ANOVA interactions were significant only in Experiment 2](testing-reduces-forgetting-rate-mixed-methods.md) — possibly the same claim (merge candidate)

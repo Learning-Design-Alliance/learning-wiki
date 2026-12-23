@@ -47,4 +47,3 @@ This is the authors' interpretive enumeration in the Results and Discussion sect
 ## Related Claims
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related
 - [The article claims methodical preparation should build teachers' abilities to set educational goals, analyze teaching kits, and design lesson models](methodical-preparation-teacher-abilities-goals-kits-lessons.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related

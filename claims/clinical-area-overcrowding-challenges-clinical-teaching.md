@@ -42,7 +42,5 @@ Theme 3 (transformative teaching) finding from the qualitative descriptive study
 
 
 ## Related Claims
-- Stakeholders in Polish public medical universities perceive space shortages and overcrowding as the most important organizational challenges of clinical teaching — related
 - [Exploratory correlation analysis of challenge ratings reveals two broad thematic patterns: space and overcrowding, and teaching methods](two-thematic-patterns-clinical-teaching-challenges.md) — related
 - [Faculty perceived that increased student admissions combined with faculty shortages compressed pedagogical space and reduced bedside teaching and supervision after the HTP](htp-student-admissions-faculty-shortages-constrained-teaching.md) — possibly the same claim (merge candidate)
-- Students reported higher mean ratings of organizational challenges than academic teachers, as a descriptive pattern rather than a statistically verified difference — related

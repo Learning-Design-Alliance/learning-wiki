@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Design features of the CSCL environment — procedural-only educational inscriptions on the website and the storyline of the 3D model — pulled interactions toward procedural problem solving
-description: Design features of the CSCL environment — procedural-only educational inscriptions on the website and the storyline of the 3D model — pulled interactions toward procedural problem solving
+title: "In one group's work in a CSCL environment, procedural-only website texts and the 3D model's storyline partly explained a focus on procedural problem solving, though the authors give the school's task focus as the main reason"
+description: "In one group's work in a CSCL environment, procedural-only website texts and the 3D model's storyline partly explained a focus on procedural problem solving, though the authors give the school's task focus as the main reason"
 id: website-inscriptions-procedural-only
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-18
 evidence_strength: moderate
 newest_evidence: 2008
-source_checked: 2026-12-22
 sources:
   - id: krange-2008
     resource: "https://doi.org/10.1007/s11412-007-9030-4"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# Design features of the CSCL environment — procedural-only educational inscriptions on the website and the storyline of the 3D model — pulled interactions toward procedural problem solving
+# In one group's work in a CSCL environment, procedural-only website texts and the 3D model's storyline partly explained a focus on procedural problem solving, though the authors give the school's task focus as the main reason
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2008 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The educational inscriptions on the website only supported procedural aspects of employing the codontable, while support for conceptual knowledge of what the table contributes suffered. [→ Krange 2008](#krange-2008)
@@ -47,7 +46,7 @@ Krange, I., & Ludvigsen, S. (2008). What does it mean? Students' procedural and 
 
 `q2 · i?` · `design · r2`
 
-From the interaction analysis of Extract 1: although the knowledge needed to answer Cornelia's conceptual question was available on the website, "the educational inscriptions on the website... only support procedural aspects". The authors call the codontable and website interdependent reinforced tendencies.
+From the interaction analysis of Extract 1: although the knowledge needed to answer Cornelia's conceptual question was available on the website, "the educational inscriptions on the website... only support procedural aspects". The authors call the codontable and website interdependent reinforced tendencies, and conclude that the design explains the procedural focus only partly: the main reason they give is the school's aim of having students solve the problems set by the syllabus.
 
 > "the educational inscriptions on the website, explaining for example, the codontable, only support procedural aspects of how to employ this table, while issues that could have been raised to support the students ’ conceptual knowledge of what this table actually contributes to suffer."
 
@@ -72,4 +71,3 @@ From the analysis of Extract 2: the authors claim "the 3D model comes with certa
 - [Teacher and peer explanations of the scientific concepts during problem solving were at times scientifically misleading or wrong](teacher-scientific-concepts-misleading.md) — related
 - [The field moved toward step-based problem solving and increased support for collaboration, while focusing on domain-level knowledge](aied-step-based-domain-focus-collaboration-growth.md) — related
 - [CSCL designers tend to leave gaps between the technical and social design of learning environments](cscl-designers-gaps-technical-social-design.md) — a broader claim this one bears on
-- In the studied group, the lower-expertise student's reduced inchargeness manifested differently across two concurrent storylines, catching up and moving forward — related

@@ -47,5 +47,4 @@ Thematic analysis of follow-up interviews with 24 trainees from the online progr
 
 ## Related Claims
 - [Collaborative learning did not appear to sustain trainees' motivation in the online programme](collaborative-learning-did-not-sustain-motivation.md) — related
-- The programme experienced high dropout, with 144 of the 2010 cohort's trainees dropping out between 2010 and 2013 — related
 - [Autonomy, course status, and course materials carried the highest motivation impact among survey categories](autonomy-status-materials-highest-motivation-impact.md) — related

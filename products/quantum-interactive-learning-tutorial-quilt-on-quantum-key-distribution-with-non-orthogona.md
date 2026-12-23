@@ -32,5 +32,5 @@ A guided quantum-physics tutorial developed by DeVore and colleagues that uses q
 - [QuVis suite of four interactive QKD simulations](quvis-suite-of-four-interactive-qkd-simulations.md)
 
 ## Key Sources
-- DeVore, S. and Singh, C. (2013). An Interactive Learning Tutorial on Quantum Key Distribution. https://scholar.google.com/scholar?q=An+Interactive+Learning+Tutorial+on+Quantum+Key+Distribution
+- DeVore, S., & Singh, C. (2020). Interactive learning tutorial on quantum key distribution. *Physical Review Physics Education Research, 16*(1). [doi:10.1103/physrevphyseducres.16.010126](https://doi.org/10.1103/physrevphyseducres.16.010126)
 - Seth DeVore and Chandralekha Singh. (2014). Development of an Interactive Tutorial on Quantum Key Distribution. 2014 PERC Proceedings. https://doi.org/10.1119/perc.2014.pr.011

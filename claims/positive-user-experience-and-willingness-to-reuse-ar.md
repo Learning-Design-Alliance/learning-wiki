@@ -46,7 +46,6 @@ User experience assessed via 10-point Likert items and open-ended questions. AR 
 
 ## Related Claims
 - [Medical students learning cranial nerve anatomy with hologram-based AR achieve significantly higher theoretical knowledge test scores than students using traditional learning methods](ar-higher-theoretical-anatomy-scores-than-traditional-learning.md) — related
-- VR-cohort students reported high self-reported understanding, positive format evaluations, and willingness to participate again — related
 - [Medical students learning cranial nerve anatomy with hologram-based AR achieve significantly higher practical knowledge test scores than students using traditional learning methods](ar-higher-practical-anatomy-scores-than-traditional-learning.md) — related
 - [Most students express positive attitudes and willingness toward virtual simulation training, but a substantial minority doubt it can match real clinical practice](student-attitudes-virtual-simulation-survey.md) — a broader claim this one bears on
 - [Students reported that HoloLens made anatomy spatially intelligible but not fully realistic, describing holograms as simplified or cartoon-like](hololens-spatial-intelligibility-not-realism.md) — related

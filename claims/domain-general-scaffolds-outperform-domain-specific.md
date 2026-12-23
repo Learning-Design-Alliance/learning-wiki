@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Combining domain-general and domain-specific scaffolds yields the highest effect, and domain-general scaffolds outperform domain-specific ones
-description: Combining domain-general and domain-specific scaffolds yields the highest effect, and domain-general scaffolds outperform domain-specific ones
+title: "In a meta-analysis, SRL scaffold studies using domain-general scaffolds showed larger effects than the three using domain-specific ones, and the single study combining both showed the largest"
+description: "In a meta-analysis, SRL scaffold studies using domain-general scaffolds showed larger effects than the three using domain-specific ones, and the single study combining both showed the largest"
 id: domain-general-scaffolds-outperform-domain-specific
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Combining domain-general and domain-specific scaffolds yields the highest effect, and domain-general scaffolds outperform domain-specific ones
+# In a meta-analysis, SRL scaffold studies using domain-general scaffolds showed larger effects than the three using domain-specific ones, and the single study combining both showed the largest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Mode of scaffolds significantly moderated effects (Q = 42.77, df = 2, p = 0.000): both modes combined had the highest effect (ES = 1.699), domain-general scaffolds (ES = 0.432) exceeded domain-specific scaffolds (ES = 0.102). [→ Lanqin Zheng 2016](#lanqin-zheng-2016)
+`q3 i2` Mode of scaffolds significantly moderated effects (Q = 42.77, df = 2, p = 0.000): the one study combining both modes had the highest effect (ES = 1.699), and the 25 studies of domain-general scaffolds (ES = 0.432) exceeded the three of domain-specific scaffolds (ES = 0.102). [→ Lanqin Zheng 2016](#lanqin-zheng-2016)
 
 ## Evidence
 
@@ -46,8 +46,8 @@ Moderator analysis of scaffold mode across the 29 studies: 25 studies coded doma
 
 ## Related Claims
 - [Individual treatment organization and delivery form significantly moderate scaffold effects; classroom settings and Web-based environments show the largest effects](delivery-organization-environment-moderators.md) — related
-- [Multiple kinds of scaffolds are more effective than a unique scaffold for academic performance](multiple-scaffolds-outperform-unique.md) — related
+- [In a meta-analysis, studies using multiple kinds of SRL scaffolds showed larger effects on academic performance than studies using a single scaffold](multiple-scaffolds-outperform-unique.md) — related
 - [SRL scaffolds in computer-based learning environments produce a medium, significantly positive effect on academic performance (ES = 0.438)](srl-scaffolds-positive-effect-academic-performance.md) — related
-- [Scaffolds supporting the whole SRL process are more helpful than scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
+- [Scaffolds supporting the whole SRL process did not differ significantly in effect from scaffolds supporting a single phase](whole-process-srl-scaffolding-more-effective.md) — related
 - [Student learning activity combined domain-specific academic practices and generic skill practices, supported partly by teachers' scaffolding and partly by self-organized group work](combined-scaffolding-and-self-organized-group-work.md) — related
 - [Behavioral/advance organizers show an effect size of ES = 0.41 that increases with prolonged use](advance-organizers-effect-increases-with-use.md) — related

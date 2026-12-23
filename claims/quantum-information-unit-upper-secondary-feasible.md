@@ -47,4 +47,3 @@ Practice report (case study) of the unit's implementation: "Die vorliegende Unte
 
 
 ## Related Claims
-- A need exists for assessment tools covering all major quantum topics suitable for statistical analysis at secondary and lower undergraduate levels — related

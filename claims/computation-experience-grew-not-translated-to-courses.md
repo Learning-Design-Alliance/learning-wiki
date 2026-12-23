@@ -47,5 +47,3 @@ The authors' interpretation in the discussion: survey findings demonstrate "a gr
 
 ## Related Claims
 - [Robotic telescope technology has outpaced widespread inquiry-based classroom implementation](robotic-telescope-implementation-gap.md) — related
-- e-MedEdu contents grew from 811 in 2009 to 1,636 in 2018 and faculty contributors grew from 80 to 220, with development fastest on videos and cases — related
-- Formal computational physics degree programs are absent from most departments — a narrower finding that bears on this claim

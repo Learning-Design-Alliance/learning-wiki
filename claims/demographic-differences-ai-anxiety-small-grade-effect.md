@@ -44,7 +44,6 @@ t-tests and one-way ANOVAs across demographic variables. Sophomores (M = 3.038) 
 
 
 ## Related Claims
-- Main structural paths remain substantively unchanged after controlling for gender, major, and AI tool use frequency — related
 - [Gender is associated with small differences in GenAI use, literacy, and monitoring, while educational level shows no significant differences](gender-small-differences-genai-use.md) — related
 - [Focal paths are robust to background controls, which did not directly predict AI integration intention](focal-paths-robust-to-background-controls.md) — related
 - [Age, gender, class level and voluntary programme choice do not significantly predict job search anxiety in the adjusted model](demographics-null-predictors-job-search-anxiety.md) — related

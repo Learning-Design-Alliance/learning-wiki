@@ -49,7 +49,7 @@ Bivariate correlations in the descriptive analysis of the full sample showed gen
 
 ## Related Claims
 - [Girls outperform boys on effortful control, teacher-rated social competence, and achievement in this sample](sex-differences-ec-social-achievement.md) — related
-- [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
+- [Testimony at a 1987 congressional hearing argued that the SAT underpredicts girls' academic performance, citing averages 61 points below boys' despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Ninth-grade GPAs varied substantially by gender, race/ethnicity, neighborhood SES, incoming test scores, course level, and school](ninth-grade-gpa-demographic-variation.md) — related
 - [No significant gender differences in CTAT performance within either educational pathway](no-gender-differences-ctat-performance.md) — related
 - [Girls report higher school engagement at time 1 and higher cumulative GPA than boys](girls-higher-engagement-and-gpa-than-boys.md) — related
@@ -58,7 +58,6 @@ Bivariate correlations in the descriptive analysis of the full sample showed gen
 - [Exploratory analyses found videos more beneficial for retention among boys than girls and among fifth graders more than sixth graders](modality-gender-grade-interactions.md) — related
 - [Gender affects levels of self-concept and mathematics achievement but not the pattern of causal predominance](gender-levels-not-causal-pattern.md) — related
 - [Boys report moderately higher academic self-concept than girls in fourth and fifth grades, but not in sixth grade](boys-higher-asc-grades-4-5-not-6.md) — related
-- Girls significantly outperformed boys on the sixth-grade Westest reading/language arts scaled scores, with a moderate effect size of .47 — reports the opposite
 - [Lecture attendance was related to better academic performance and lower average opportunity cost, but unrelated to gender](attendance-selectivity-grades-opportunity-cost.md) — related
 - [The knowledge test showed measurement invariance across gender and school grade, with girls and ninth-graders scoring better at small effect sizes](bls-test-measurement-invariance-gender-grade.md) — reports the opposite
 - [Girls earn significantly higher and significantly less variable teacher-assigned grades than boys overall](girls-higher-less-variable-grades-overall.md) — related

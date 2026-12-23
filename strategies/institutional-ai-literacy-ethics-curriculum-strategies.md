@@ -41,9 +41,9 @@ The study proposes institutional responses to generative AI in higher education:
 
 ## Claims
 
-- [AI use raised ethical dilemmas about empathy and academic integrity while fostering metacognitive reflection through fact-checking](../claims/ai-ethics-dilemmas-metacognitive-fact-checking.md) [+W]
+- [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](../claims/ai-ethics-dilemmas-metacognitive-fact-checking.md) [+W]
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](../claims/chatgpt-negligible-higher-order-effects.md) [+W]
-- [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W]
+- [Undergraduates using ChatGPT reported unreliable output, difficulty understanding the tool and one-sided answers, which the authors read as risks of over-reliance and superficial engagement](../claims/gai-risks-over-reliance-superficial-engagement.md) [+W]
 
 ## Related Strategies
 

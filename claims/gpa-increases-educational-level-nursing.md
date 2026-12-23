@@ -46,5 +46,4 @@ Cross-sectional survey; GPA compared across demographic variables. The article r
 
 ## Related Claims
 - [Critical thinking skills are not significantly related to the academic achievement of nursing students](critical-thinking-not-related-academic-achievement-nursing.md) — related
-- Academic success shows no statistically significant association with gender, marital status, GPA, academic year, residence status, or income adequacy — reports the opposite
 - [SDL readiness among nurses shows no significant correlation with age, gender, academic status, or marital status](sdl-readiness-no-demographic-correlations.md) — related

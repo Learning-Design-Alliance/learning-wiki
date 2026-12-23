@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The AI-label group made significantly more textual revisions, particularly replacements, than the teacher-label group despite rating the identical feedback less favorably
-description: The AI-label group made significantly more textual revisions, particularly replacements, than the teacher-label group despite rating the identical feedback less favorably
+title: "Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly"
+description: "Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly"
 id: ai-label-more-revisions-dissociation
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# The AI-label group made significantly more textual revisions, particularly replacements, than the teacher-label group despite rating the identical feedback less favorably
+# Learners told that feedback came from AI made significantly more replacements when revising than learners told the same feedback came from a teacher, though their ratings of the feedback did not differ significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Students who believed feedback came from AI made significantly more replacements (M = 11.00 vs M = 7.62), t(50) = 2.48, p = 0.017, revealing a dissociation between cognitive appraisal and behavioral engagement. [→ Haiyan Yu 2026](#haiyan-yu-2026)
+`q3 i2` Students who believed feedback came from AI made significantly more replacements (M = 11.00 vs M = 7.62), t(50) = 2.48, p = 0.017; other revision types and ratings of the feedback did not differ significantly. The authors read this as a dissociation between appraisal and engagement. [→ Haiyan Yu 2026](#haiyan-yu-2026)
 
 ## Evidence
 
@@ -46,4 +46,4 @@ Independent-samples t-test on coded textual revisions of the essay by the same 5
 
 ## Related Claims
 - [Non-significant revision differences consistently favored the AI-label group for deletions and additions, while re-ordering slightly favored the teacher-label group](other-revision-types-ai-favoring-trend.md) — related
-- [Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance](teacher-label-favorable-perceptions-non-significant.md) — related
+- [Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label](teacher-label-favorable-perceptions-non-significant.md) — related

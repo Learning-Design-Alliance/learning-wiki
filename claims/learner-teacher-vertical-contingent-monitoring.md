@@ -45,7 +45,6 @@ Wilcoxon signed rank comparison of bidirectional vertical-motion causal influenc
 
 
 ## Related Claims
-- Bidirectional causal influences in teacher-learner imitation are functionally distinct: a positive lateral impulse response at 400–600 ms and a negative vertical impulse response at 600–800 ms — related
 - [Vertical-motion causal influence from learner to teacher and lateral-motion noise covariance each significantly correlate with the learner's subsequent solo puzzle-solving time](interaction-measures-predict-solo-performance.md) — related
 - [Teacher-to-learner information transfer in the lateral component of motion significantly decreases as imitation learning progresses, evidencing fading of support](teacher-learner-lateral-influence-fades.md) — related
 - [Vertical-motion noise covariance did not differ significantly between the first and second halves of imitation trials](vertical-noise-covariance-null-half-comparison.md) — related

@@ -45,7 +45,4 @@ Odds-ratio comparison of management-strategy responses between familiar and unfa
 
 
 ## Related Claims
-- Podiatrists familiar with DCD are less likely than unfamiliar podiatrists to identify activities to promote coordination, despite that intervention being supported by evidence — related
-- Only a minority of Australian podiatrists are familiar with DCD as a diagnosis, though familiarity rises substantially when alternate or outdated terminology is used — related
-- Both DCD-familiar and unfamiliar podiatrists favour referral to other health professionals over completing assessments themselves — related
 - [Most Australian podiatrists are willing to receive further education on DCD, preferring clinical guidelines, factsheets and online presentations](podiatrists-willing-further-dcd-education.md) — related

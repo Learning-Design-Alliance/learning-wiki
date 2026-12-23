@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable
-description: Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable
+title: "After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar"
+description: "After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar"
 id: simulation-integrated-pbl-oxygen-use-improvement
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable
+# After training, 44% of interns taught with simulation-integrated PBL answered the oxygen-use test item correctly against 22% taught with PBL alone, a difference that was not tested, while venous access items were similar
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The intervention group showed greater post-training improvement in appropriate oxygen use than the control group (44.44% vs. 22.22%). [→ Jie Chen 2026](#jie-chen-2026)
-`q3 i?` Both groups showed comparable gains in venous access selection (66.67% vs. 70.37%). [→ Jie Chen 2026 (2)](#jie-chen-2026-2)
+`q3 i?` Post-training accuracy on the written-test item about appropriate oxygen use was higher in the intervention group than in the control group (44.44% vs. 22.22%); no significance test is reported. [→ Jie Chen 2026](#jie-chen-2026)
+`q3 i?` Post-training accuracy on venous access selection was similar in the intervention and control groups (66.67% vs. 70.37%). [→ Jie Chen 2026 (2)](#jie-chen-2026-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Jie Chen, Zhanwei Ruan, Mingchao Zhang, Jianyun Lin, Wei Lin, Yunfang Zhou, Youg
 
 `q3 · i?` · `causal · r2`
 
-Domain-specific item analysis reported in the Results after training. The article reports accuracy percentages: "the intervention group demonstrated greater improvement in appropriate oxygen use compared with the control group (44.44% vs. 22.22%)"; no inferential test or effect size is printed for this contrast.
+Domain-specific item analysis of the written knowledge test after training, not observed practice. The article reports accuracy percentages: "the intervention group demonstrated greater improvement in appropriate oxygen use compared with the control group (44.44% vs. 22.22%)"; no inferential test or effect size is printed for this contrast.
 
 > "Following training, the intervention group demonstrated greater improvement in appropriate oxygen use compared with the control group (44.44% vs. 22.22%), while both groups showed comparable gains in venous access selection (66.67% vs. 70.37%)."
 

@@ -40,8 +40,8 @@ Each GSA manual directs the teacher to code a videotaped lesson on a Coding Form
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
-- [Perceived discrepancy between actual teaching performance and goals motivates teachers to change their teaching](../claims/performance-goal-discrepancy-motivates-teacher-change.md) [+W]
+- [A 1970 teacher self-analysis programme argues, without data, that knowledge gained by self-analysis is more likely to produce constructive change in teaching than insights given by an observer](../claims/self-analysis-knowledge-drives-teacher-change.md) [+W]
+- [A 1970 teacher self-analysis programme argues, without data, that seeing a gap between their teaching and their goals on videotape motivates teachers to change](../claims/performance-goal-discrepancy-motivates-teacher-change.md) [+W]
 
 ## Related Elements
 - 

@@ -67,7 +67,6 @@ Descriptive posttraining evaluation survey in the enhanced arm only. "Most parti
 - [Blended digital training improves lay health care workers' acceptability of digital training modalities more than standard training alone](blended-digital-training-acceptability-gains.md) — related
 - [Blended digital training improves lay health care workers' knowledge of HIV index case testing modestly more than standard in-person training alone](blended-digital-training-modest-knowledge-gains-index-testing.md) — related
 - [Blended digital training substantially improves lay health care workers' fidelity to index and contact client counseling protocols](blended-digital-training-substantial-fidelity-gains.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Over 90% of students reported satisfaction with online learning resources and completion of online assignments in the blended PET course](high-online-self-learning-satisfaction-blended-pet.md) — related
 - [Training positively influenced CHW motivation, job satisfaction and performance, though effects varied across studies](training-positive-influence-chw-motivation-performance.md) — related
 - [A blended learning course combining H5P online modules with face-to-face standardized patient training was feasible and acceptable for medical students](blended-learning-communication-course-feasibility-pilot.md) — related

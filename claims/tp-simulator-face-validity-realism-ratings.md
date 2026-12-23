@@ -47,13 +47,11 @@ Face validity was collected via a standardised Likert questionnaire from 3 exper
 
 ## Related Claims
 - [Content validity: expert consensus identified six essential TP biopsy skills, with zone identification rated most important by 100% of respondents](tp-biopsy-essential-skills-content-validity.md) — related
-- Participants rated the simulator highly for educational value: 4.86/5 for confidence improvement and 85.7% strongly agreed it improved their confidence — related
 - [Experts rated the haptic interaction between instruments and artificial anatomy as less realistic and less learnable than intermediates and novices did](medusa-expert-haptic-ratings-lower.md) — related
 - [Neurosurgical simulation models across 18 included studies received favourable face validity ratings for visual realism, but haptic realism was a key limitation](neurosurgical-simulation-face-validity-visual-favourable-haptic-limited.md) — a broader claim this one bears on
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
 - [Content validity of the Endonix simulator is merely sufficient, with realism ratings lowest among experienced endoscopists](endonix-limited-content-validity-realism.md) — related
 - [The simulator shows construct validity: experts significantly more accurate than novices in 12-core systematic biopsy (p = 0.02)](tp-simulator-construct-validity-systematic-accuracy.md) — related
-- Time taken for systematic template biopsy did not differ significantly between experts and novices (p = 0.188) — related
 - [VR neurosurgical simulators show favourable visual realism but low haptic fidelity, with only 12% of participants in one study agreeing haptics were realistic](vr-neurosurgical-simulators-low-haptic-fidelity.md) — related
 - [Novices and experts rate the simulator's anatomical realism highly (means 4.4–5.39 on a 6-point scale), except the haptic realism of the pinna](vr-otoscopy-simulator-face-validity-ratings.md) — related
 - [NOViSE shows good face validity, with realism endorsed for graphics, tissue behavior, and overall realism](novise-good-face-validity.md) — related

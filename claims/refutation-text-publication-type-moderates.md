@@ -47,4 +47,4 @@ Publication-type moderator analysis across the 44 comparisons, the only moderato
 ## Related Claims
 - [Refutation text outperforms all coded comparison conditions, and methodological features (comparison type, learner age, prior knowledge, assignment, test format, location) did not significantly moderate the effect](refutation-text-methodological-features-no-moderation.md) — reports the opposite
 - [Refutation text produces a moderate positive effect on learning compared to non-refutation text conditions](refutation-text-moderate-overall-effect.md) — related
-- [Effect sizes of PBL on science achievement differ significantly by publication type, with conference proceedings showing a negative effect](pbl-effect-differs-by-publication-type.md) — related
+- [Effect sizes of PBL on science achievement differ significantly by publication type, with no gain shown in the two conference papers](pbl-effect-differs-by-publication-type.md) — related

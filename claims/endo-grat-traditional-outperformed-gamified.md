@@ -85,5 +85,4 @@ Team-level GRAT comparison in the CNS session showed no significant difference b
 ## Related Claims
 - [In Endocrinology, the traditional GRAT format showed a small but significant IRAT-to-AE decline while the gamified format's decline was non-significant; both formats showed significant gains in CNS](endo-irat-ae-decline-buffered-gamified.md) — related
 - [Post-session student perceptions rose from baseline in both formats, with the gamified group reporting notably higher scores across all four comparative domains in the CNS session](likert-post-session-gamified-higher-cns.md) — related
-- [Mixed-model ANOVA showed a significant main effect of Session on performance, no main effect of Format/Order, and no Session × Format/Order interaction](mixed-anova-session-main-effect.md) — reports the opposite
 - [The gamification reward structure was highly unequal and punitive, with 95% of CNS teams finishing with negative net scores and the steal mechanism allowing up to 22-coin losses](punitive-steal-mechanism-negative-net.md) — related

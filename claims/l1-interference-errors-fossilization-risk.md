@@ -65,9 +65,6 @@ Diary-based argument about advanced learners who already have working grammar an
 
 ## Related Claims
 - [Errors serve as valuable feedback for teachers and learners, but unhandled errors risk fossilization](errors-as-feedback-fossilization-risk.md) — a broader claim this one bears on
-- Morphological and derivational interference in Polish-English deceptive pairs is unidirectional, operating only in translation from Polish into English — related
-- Use of a deceptive word need not cause complete misunderstanding, but some semantic affinity in the pair is always necessary for such a translation to be correct — related
-- Risk of semantic interference varies systematically across the four relation types, with full contrast always producing faulty translation when a formal replica is used — related
 - [Learners show no first-language transfer for manner adverbs, judging sentence-final placement acceptable and pre-verbal placement unacceptable despite Chinese word order](no-l1-transfer-manner-adverb-positions.md) — reports the opposite
 - [Learner errors arise from interlingual transfer, intralingual overgeneralization, cultural interference, and communicative strategies](error-sources-interlingual-intralingual-cultural.md) — a broader claim this one bears on
 - [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related

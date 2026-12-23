@@ -43,7 +43,7 @@ In the same randomized experiment, motivation was measured with an 8-item Intrin
 > "On a 5-point scale, the WebVR group reported M = 4.10 (SD = 0.58) versus M = 3.20 (SD = 0.64) for video-based learning (t = 6.02, p < 0.001, d = 1.24)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: motivation is 4.10 vs 3.20 in the text but 3.79 vs 2.78 in Table 1; the printed change-in-R2 values do not give the printed F values (0.09 with total R2 0.60 on 1,90 df gives about 20, not 7.12); Table 3 and Table 2 disagree with the text on the predictors and correlations; and perceived interaction control has no score for the control group although the regression uses all 93 students.
 
 ## Related Claims
 - [WebVR with wearable-sensor motion tracking produced significantly greater conceptual learning gains than video-based instruction in engineering safety education](webvr-sensor-greater-learning-gains-video.md) — related

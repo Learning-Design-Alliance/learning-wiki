@@ -48,5 +48,4 @@ Qualitative analysis of 67 coded problem-solving attempts from think-aloud inter
 - [Novice physics students seldom shift epistemological frames during assessment, with most beginning problems in an Algorithmic Physics frame](students-seldom-shift-frames-assessment.md) — related
 - [Interviewer intervention targeting epistemic form can shift a student's epistemological frame](intervention-shifts-epistemic-form-and-frame.md) — related
 - [Epistemological frame shifts occur at the level of a shift in a single epistemological resource](frame-shifts-via-single-resource-shift.md) — related
-- Observed epistemological framings extend over durations from ten seconds to ten minutes — related
 - [Shifts from the blue to the green behavioral cluster correspond to shifts from completing the worksheet to discussing ideas](blue-green-shift-marks-framing-shift.md) — related

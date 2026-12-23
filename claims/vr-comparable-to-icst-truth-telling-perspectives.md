@@ -63,6 +63,5 @@ Figure 1 plots TTQ-20 score trends from T0 to T3; the discussion reports the VR 
 
 
 ## Related Claims
-- This is reported as the first study to prove VR's effectiveness in increasing medical students' communication skills in cancer truth-telling — related
 - [Medical students given in-person communication training plus VR rated their cancer truth-telling higher at six months than those given in-person training alone](icst-vr-combined-six-month-ttq-benefit.md) — reports the opposite
 - [Medical students' self-rated communication confidence rose over time after in-person, VR and combined training, with no significant differences between groups](confidence-improved-all-groups-no-differences.md) — related

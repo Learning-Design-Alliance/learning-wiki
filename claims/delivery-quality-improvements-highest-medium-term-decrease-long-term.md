@@ -46,5 +46,5 @@ Narrative synthesis of delivery-quality outcomes grouped by follow-up timeframe 
 
 ## Related Claims
 - [Training improves about half of healthcare professional delivery-quality outcomes, with communication (54%) and content-delivery (55%) outcomes improving similarly](training-improves-half-of-delivery-quality-outcomes.md) — related
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](treatment-duration-moderates-scaffold-effects.md) — related
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [Team training programs in hospitals produce sustained improvements in teamwork knowledge, skills, attitudes, and behaviors on the job, up to 12 months after training](team-training-sustained-ksa-transfer-hospitals.md) — related

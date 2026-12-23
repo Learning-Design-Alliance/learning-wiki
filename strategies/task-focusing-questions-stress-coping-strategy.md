@@ -39,11 +39,11 @@ A brief (10-minute) stress-coping instruction in which learners are told that fe
 
 ## Claims
 
-- [A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR](../claims/task-focusing-instruction-reduces-cpr-stress.md) [+M]
+- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](../claims/task-focusing-instruction-reduces-cpr-stress.md) [+M]
 - [Task-focusing stress-coping instruction did not significantly improve CPR performance measures](../claims/task-focusing-instruction-no-significant-performance-gain.md) [~M]
 - [Higher perceived stress/overload is associated with less hands-on time during simulated CPR](../claims/stress-overload-negatively-correlated-hands-on-time.md) [+W]
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](../claims/stress-overload-peaks-during-resuscitation.md) [~W]
-- [Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance](../claims/subgroup-exploratory-benefit-stress-coping.md) [~W]
+- [In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level](../claims/subgroup-exploratory-benefit-stress-coping.md) [~W]
 
 ## Related Strategies
 - 

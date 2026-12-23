@@ -42,7 +42,7 @@ Independent-samples t-test on the 24-item semantic differential scale in the ran
 > "The t -test revealed no statistically significant difference in attitudes between conditions, t(134) = −0.077, p = 0.939, Cohen’s d = 0.011 (negligible effect). The 95% confidence interval for the mean difference [−0.326, 0.306] includes zero, confirming that H 0 cannot be rejected."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The learning-gain statistic (F = 31.420, partial eta squared 0.191) is the pretest covariate in Table 6, not a pre-to-post change. The cognitive-load F of 17.875 cannot follow from group means of 4.27 and 4.36.
 
 ## Related Claims
 - [Immersive and desktop VR produce no statistically significant difference in knowledge acquisition](no-modality-difference-knowledge-acquisition-vr.md) — related

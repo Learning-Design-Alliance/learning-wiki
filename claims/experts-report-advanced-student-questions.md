@@ -46,5 +46,5 @@ Expert feedback and scenario station notes recorded during the sessions, documen
 
 ## Related Claims
 - [Thematic analysis identified hands-on practice, contextualization, educator variety, and clinical application as key student-perceived themes](thematic-themes-scenario-feedback.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — related
 - [Clinical case discussion cohorts outperformed the national average on integrated clinical-anatomy questions in the Proficiency Test, peaking at +3.37](cbl-integrated-proficiency-test-outperformed-national-average.md) — related

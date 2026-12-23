@@ -43,6 +43,8 @@ Domain-level independent-samples t-test analysis of the four psychological-safet
 > "At O2, being unsupported showed the highest mean score in the experimental group (3.96 ± 0.86), whereas interpersonal risk remained the highest in the control group (3.00 ± 0.95)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed statistics conflict: the GEE group-by-time coefficients (18.69, 13.07, 10.84, 7.95) equal the VR group's own gains, not the difference in gains; the 8-week preparedness row (means 53.3 and 67.7, t = -2.235, CI -17.80 to -0.96, g = 0.81) is not internally consistent; Table 5 repeats the O2 'being unsupported' t and CI at O3.
+
 Nurses were assigned by training date, not at random (sequential cohorts), and the outcome is self-reported. The authors say the findings are associations, not causal effects.
 
 
@@ -50,5 +52,5 @@ Nurses were assigned by training date, not at random (sequential cohorts), and t
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [VR simulation training increases emergency nurses' psychological safety during handoff training more than a traditional drill, while control-group psychological safety declined](vr-training-psychological-safety-handoff.md) — related
+- [Emergency nurses trained with VR simulation reported higher psychological safety after handoff training than nurses trained with a traditional drill](vr-training-psychological-safety-handoff.md) — related
 - [Female nursing students report lower psychological safety, particularly interpersonal risk, than male students after simulation-based assessments](female-students-lower-psychological-safety-interpersonal-risk.md) — related

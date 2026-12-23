@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Introducing human-AI tutoring improves relative MAP academic growth by 61% over an AI-only baseline within the IK bandwidth"
-description: "Introducing human-AI tutoring improves relative MAP academic growth by 61% over an AI-only baseline within the IK bandwidth"
+title: "Students near the placement cutoff showed 61% more relative MAP growth in the human-AI tutoring period than in the earlier AI-only period, with no concurrent comparison group and no significant rise in the full sample"
+description: "Students near the placement cutoff showed 61% more relative MAP growth in the human-AI tutoring period than in the earlier AI-only period, with no concurrent comparison group and no significant rise in the full sample"
 id: human-ai-tutoring-improves-map-growth-over-ai-only
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Introducing human-AI tutoring improves relative MAP academic growth by 61% over an AI-only baseline within the IK bandwidth
+# Students near the placement cutoff showed 61% more relative MAP growth in the human-AI tutoring period than in the earlier AI-only period, with no concurrent comparison group and no significant rise in the full sample
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,17 +38,17 @@ Ashish Gurung, Ge Gao, Jordan Gutterman, Danielle R. Thomas, Shivang Gupta, Lee 
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental within-subject DiD analysis of 635 students in grades 5-8 comparing winter-to-spring (human-AI) with fall-to-winter (AI-only) relative MAP growth, using a multilevel model with grade random effects. The IK-bandwidth estimate was "significant improvements in relative MAP growth by an additional 61% (p = .003)"; the full-sample trend of 26% was not significant.
+Within-subject comparison (the authors call it DiD) of the same students across two periods, from a study of 635 students in grades 5-8 (287 within the IK bandwidth), comparing winter-to-spring (human-AI) with fall-to-winter (AI-only) relative MAP growth, using a multilevel model with grade random effects. The IK-bandwidth estimate was "significant improvements in relative MAP growth by an additional 61% (p = .003)"; the full-sample trend of 26% was not significant.
 
 > "within the IK bandwidth, human-AI tutoring was associated with significant improvements in relative MAP growth by an additional 61% (p = .003). The full sample showed a similar but not significant trend of 26% improvement (p = .086)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the skill-proficiency gap widened by 3.69 skills, but Table 6 gives an interaction of -1.52 (not significant); 3.69 is the baseline gap (2.17) plus that estimate.
 
 ## Related Claims
-- [Proactive tutoring produced larger relative MAP growth than reactive tutoring on average (75% marginally significant in the IK bandwidth)](proactive-tutoring-larger-relative-map-growth.md) — related
-- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, with proactive benefits increasing for students farther below the cutoff](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — related
-- [Human-AI tutoring increases IXL time on task by 25% with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
-- [Human-AI tutoring is associated with a 36% rise in IXL skill proficiency, but the gap widened in favor of reactively tutored students (difference-in-differences preprint)](human-ai-tutoring-skill-proficiency-gap-widens.md) — related
+- [Below-median students given proactive tutoring gained more in relative MAP growth than higher-scoring students given reactive tutoring, significantly in the full sample but only marginally near the cutoff (p = .065)](proactive-tutoring-larger-relative-map-growth.md) — related
+- [At the median cutoff, proactive and reactive tutoring show no significant difference in MAP growth, and the larger proactive benefit estimated for students farther below the cutoff was not statistically significant](didc-cutoff-null-proactive-benefit-increases-below-cutoff.md) — related
+- [IXL time on task was 25% higher in the human-AI tutoring period than in the earlier AI-only period, with no significant difference between proactive and reactive groups](human-ai-tutoring-increases-time-on-task.md) — related
+- [IXL skill proficiency was 36% higher in the human-AI tutoring period than in the earlier AI-only period, and the lead of reactively tutored students grew significantly only in the full sample](human-ai-tutoring-skill-proficiency-gap-widens.md) — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — related
 - [Principal strata proportions: more than 61% never-applicants, more than 32% always-applicants, less than 6.5% compliant-applicants](principal-strata-proportions-italian-grants.md) — related

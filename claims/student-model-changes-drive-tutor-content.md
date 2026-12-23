@@ -42,7 +42,7 @@ The authors report showing that student model changes modify a tutoring system b
 > "such student model changes can be used to modify a tutoring system, not only in terms of the usual student model effects on the tutor’s problem selection, but also in driving the creation of new problems and hint messages."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [A warning message about potential AI mistakes increases seventh-graders' hint requests in a math intelligent tutoring system](ai-fallibility-warning-increases-help-seeking.md) — related

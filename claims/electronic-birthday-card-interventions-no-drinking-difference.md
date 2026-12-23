@@ -46,9 +46,7 @@ Randomized four-cohort experiment (n=702 respondents of 2,302 invited) at a larg
 
 
 ## Related Claims
-- Students nearly double their usual drinking on their 21st birthday, with males consuming more than females — related
 - [Negative consequences and protective behaviors did not differ significantly among cohorts, though most students used safe transportation and ate before drinking](consequences-protective-behaviors-no-cohort-difference.md) — possibly the same claim (merge candidate)
 - [Students overestimated peer 21st birthday drinking despite receiving a corrective social norms message](norms-message-failed-to-correct-misperceptions.md) — related
-- No significant difference among cohorts in hours spent drinking or in drinking-level categories on the 21st birthday — a narrower finding that bears on this claim
 - [Most students did not redeem the alcohol-alternative coupons included in the birthday card](low-coupon-redemption-alcohol-alternatives.md) — related
 - [Personalized Normative Feedback Corrects Misperceived Norms](personalized-normative-feedback-corrects-misperceived-norms.md) — related

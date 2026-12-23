@@ -44,8 +44,8 @@ The article describes a concrete implementation sequence for the 4C model: organ
 
 - [The 4C model's influence on cognitive-domain outcomes was not statistically significant](../claims/4c-cognitive-domain-not-significant.md) [+W]
 - [The 4C group outperformed the lecture group on five of six critical thinking aspects, but the lecture group scored higher on interpretation](../claims/4c-critical-thinking-aspect-pattern.md) [+W]
-- [The 4C learning model influenced students' psychomotor and affective learning outcomes](../claims/4c-influences-psychomotor-affective-outcomes.md) [+W]
-- [The 4C learning model produces higher critical thinking skill scores than lecture-and-presentation teaching in a philosophy of science course](../claims/4c-model-higher-critical-thinking-philosophy-of-science.md) [+W]
+- [Psychomotor and affective learning outcomes were reported to differ significantly between a class taught with the 4C model and a class taught with lectures](../claims/4c-influences-psychomotor-affective-outcomes.md) [+W]
+- [A university class taught with the 4C learning model scored higher on a critical thinking essay test than a class taught with lectures and presentations in a philosophy of science course](../claims/4c-model-higher-critical-thinking-philosophy-of-science.md) [+W]
 - [Students' academic capability did not influence learning outcomes, and did not interact with the 4C model](../claims/academic-capability-no-effect-no-interaction.md) [+W]
 
 ## Related Strategies

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' fastest passages fell disproportionately in the second half of the assessment, and mean WPMs were higher on the later spacing passages than the font passages"
-description: "Students' fastest passages fell disproportionately in the second half of the assessment, and mean WPMs were higher on the later spacing passages than the font passages"
+title: "Children read the last three passages of a digital reading test faster than the first eight, and the highest-speed readers' fastest font passage tended to fall in the second half"
+description: "Children read the last three passages of a digital reading test faster than the first eight, and the highest-speed readers' fastest font passage tended to fall in the second half"
 id: reading-speed-increased-across-arf-c-test
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Students' fastest passages fell disproportionately in the second half of the assessment, and mean WPMs were higher on the later spacing passages than the font passages
+# Children read the last three passages of a digital reading test faster than the first eight, and the highest-speed readers' fastest font passage tended to fall in the second half
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` A significant order effect showed students with the highest WPMs had their fastest passage in the second half of the ARF-C test. [→ Day 2024](#day-2024)
+`q3 i?` A significant order effect showed students with the highest WPMs had their fastest passage in the second half of the font test; across all students the split was even (48% first half, 52% second half). [→ Day 2024](#day-2024)
 `q3 i?` Mean WPMs were significantly greater on the last three spacing passages than on the eight font passages. [→ Day 2024 (2)](#day-2024-2)
 
 ## Evidence
@@ -61,9 +61,9 @@ Paired samples t-test comparing mean WPMs on the eight font passages versus the 
 > "mean WPMs for the spacing passages were greater for the last three passages on the VRL (t(35) = 3.187, p = 0.003)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Sample size is inconsistent for the spacing results: the text says 36 participants, but the paired t test is reported with 38 degrees of freedom (39 children).
 
 ## Related Claims
-- [Individual students read significantly faster in their best fitting font than their font clash (101 WPM difference), and no font was more likely to be an individual fit or clash](individual-font-fit-clash-speed-gains.md) — related
-- [No spacing variation was universally optimal at the group level, but individual students read significantly faster in their spacing fit than clash (82 WPM difference), and no spacing was more likely a fit or clash](no-universal-spacing-individual-spacing-gains.md) — related
-- [No speed–comprehension trade-off: comprehension was not lower on the passages where students read fastest](no-speed-comprehension-tradeoff-children.md) — related
+- [Children's fastest and slowest font passages differed by 101 words per minute on average, but no font was more likely to be a child's fastest or slowest](individual-font-fit-clash-speed-gains.md) — related
+- [No character spacing was fastest for children as a group; each child's fastest and slowest spacing passages differed by 82 words per minute, but no spacing was more likely to be fastest or slowest](no-universal-spacing-individual-spacing-gains.md) — related
+- [No speed–comprehension trade-off was detected: speed did not predict comprehension on children's fastest passage, and comprehension did not differ between their fastest and slowest spacing passages](no-speed-comprehension-tradeoff-children.md) — related

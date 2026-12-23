@@ -32,4 +32,4 @@ A statistical technique described by Stanovich and Siegel (1994) that tests whet
 
 ## Key Sources
 - Spencer, M., Wagner, R. K., & Petscher, Y. (2019). The Reading Comprehension and Vocabulary Knowledge of Children with Poor Reading Comprehension despite Adequate Decoding: Evidence from a Regression-Based Matching Approach. Journal of Educational Psychology. https://doi.org/10.1037/edu0000274
-- Marinus H. van IJzendoorn, Adriana G. Bus. (1994). Meta-analytic confirmation of the nonword reading deficit in developmental dyslexia. Reading Research Quarterly, 29/3. https://scholar.google.com/scholar?q=Meta-analytic+confirmation+of+the+nonword+reading+deficit+in+developmental+dyslexia
+- Marinus H. van IJzendoorn, Adriana G. Bus. (1994). Meta-analytic confirmation of the nonword reading deficit in developmental dyslexia. Reading Research Quarterly, 29/3. [doi:10.2307/747877](https://doi.org/10.2307/747877)

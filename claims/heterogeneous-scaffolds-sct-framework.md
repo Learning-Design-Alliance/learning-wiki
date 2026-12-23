@@ -45,12 +45,10 @@ The authors' sociocultural-theoretical interpretation of their quasi-experimenta
 ## Related Claims
 - [In university physics education, AI has been applied for tutoring and explanations, formative feedback and scaffolding, collaborative problem solving, simulation and modeling, instructional design, and AI literacy development](ai-university-physics-six-pedagogical-functions.md) — related
 - [Teacher-student scaffolding and autonomy support co-evolve into self-reinforcing attractor states over sustained one-on-one instruction](scaffolding-autonomy-dynamics-form-self-reinforcing-attractor-states.md) — related
-- K-means clustering of factor scores identifies 10 distinct types of teacher feedback content, mostly scaffolding-oriented — related
 - [Intelligent tutoring systems improve achievement over non-individualised instruction](adaptive-learning-improves-outcomes.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — related
 - [Human tutoring has a medium effect over no tutoring, and in one small study students learned as well when tutors only prompted them as when tutors also explained and gave feedback](tutoring-effectiveness-comes-from-scaffolding-and-feedback.md) — related
 - [Substantial existing research addresses the effectiveness of many types and formats of peer tutoring in colleges and universities](peer-tutoring-effectiveness-research-base.md) — related
 - [Peer tutoring has theoretical advantages as a teaching and learning method in higher education](peer-tutoring-theoretical-advantages.md) — related
-- Sociocultural theory emerged from the Russian Revolution, and English translations systematically deleted its Marxist references — related
 - [Personalized learning functions as a collaborative human–AI model in which teachers and AI systems play complementary roles](human-ai-collaborative-personalized-learning.md) — related
 - [Included studies grounded their learning environments in diverse learning theories, and the review argues no single theory suffices](diverse-learning-theories-complementary-use.md) — a broader claim this one bears on

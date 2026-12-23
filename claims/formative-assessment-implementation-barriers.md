@@ -71,6 +71,5 @@ Conceptual, framework-development article on differentiated instruction in secon
 - [Automated formative assessment and feedback with AI agents ranks second-highest in impact with moderate perceived challenge](automated-ai-assessment-high-impact-moderate-challenge.md) — related
 - [Teachers use Microsoft Forms for real-time formative assessment to make in-the-moment instructional adjustments](forms-realtime-formative-assessment-uses.md) — related
 - [Assessment pressure acts as a second-order barrier discouraging teachers from changing methodology](assessment-second-order-barrier-methodology.md) — related
-- Teacher educators implemented the e-assessments formatively and reported new procedures, materials and tools as outcomes of the interventions — related
 - [Early self-assessment research sought mark equivalence but foundered because student marks were insufficiently accurate and summative use incentivised inaccurate reporting](summative-self-assessment-mark-equivalence-founded.md) — related
 - [School-based assessment included insufficient formative assessment to adequately inform learning outcomes for disadvantaged students](insufficient-formative-assessment-disadvantaged-outcomes.md) — related

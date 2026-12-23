@@ -48,4 +48,3 @@ Subgroup estimates from the evaluation-type moderator analysis in the multilevel
 - [Label effects do not differ significantly across superordinate diagnostic categories, but subcategories differ, with combined intellectual-and-learning-disability labels most negative](diagnostic-category-moderation-label-effects.md) — related
 - [Diagnostic labels cause a moderately negative overall effect on how adults evaluate children (g = −0.42)](diagnostic-labels-negative-overall-evaluation-effect.md) — related
 - [The type of label used (person-first, 'sex offender', diagnostic, or offence-specific) does not significantly affect public perceptions of individuals who sexually offend](label-type-no-effect-public-perceptions-sexual-offenders.md) — related
-- Prior evidence on whether labels change public perceptions of people with sexual offences is mixed, with some studies finding label effects and others finding none — a broader claim this one bears on

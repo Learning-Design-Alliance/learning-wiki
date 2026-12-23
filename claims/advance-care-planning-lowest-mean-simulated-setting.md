@@ -45,5 +45,4 @@ Key-competency mean ratings from the Delphi results (N = 54, six-point scale): a
 
 
 ## Related Claims
-- The highest-rated enabling competency is communicating with respect and empathy with patients and loved ones (mean 5.02) — related
 - [A three-round Delphi panel of 30 Korean experts derived six core shared competencies for physician–nurse collaboration in primary care, all meeting consensus criteria](delphi-six-shared-competencies-primary-care.md) — a broader claim this one bears on

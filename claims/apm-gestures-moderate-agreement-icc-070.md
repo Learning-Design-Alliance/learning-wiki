@@ -49,5 +49,4 @@ ICC1 (one-way, random) analysis of pass/fail scores for novices and experienced 
 ## Related Claims
 - [Pass/fail levels based on both automated performance metrics and surgical gestures fully distinguish novice from experienced robotic surgeons in simulated RARP, with 100% sensitivity and specificity](apm-and-gestures-fully-distinguish-novices-experienced-simulated-rarp.md) — related
 - [APM and surgical gesture scores disagree on the skill level of 3 of 10 novice surgeons, driven by increased instrument collisions in the urethrovesical anastomosis](apm-gestures-disagree-three-novices-instrument-collisions.md) — related
-- APM and surgical gesture assessment methods are, as of now, only available to a limited extent in the clinical setting — related
 - [Gesture usage correlates with DART technical skills scores, with retraction proportion negatively associated with total DART score](gestures-correlate-dart-scores.md) — related

@@ -46,6 +46,6 @@ Qualitative content analysis of transcribed focus-group discussions among the te
 
 
 ## Related Claims
-- [Teachers reject a fixed 50% success threshold in favor of flexible Acquired–Not Acquired categorization](fixed-50-percent-reading-threshold-rejected.md) — a narrower finding that bears on this claim
+- [Five first- and second-grade teachers co-designing reading monitoring tools rejected a fixed 50% success threshold and recommended flexible Acquired–Not Acquired categories](fixed-50-percent-reading-threshold-rejected.md) — a narrower finding that bears on this claim
 - [Unclear policy, workload pressure, and lack of mechanisms to monitor student AI use undermined staff confidence and perceived fairness during AIAS implementation](aias-implementation-facilitating-conditions.md) — related
 - [Teachers on Instagram predominantly engage in low-cost collaboration (information seeking) and rarely in high-cost collaboration (co-creating)](instagram-low-cost-collaboration-predominates.md) — related

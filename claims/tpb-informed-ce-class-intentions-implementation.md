@@ -42,7 +42,7 @@ Randomized controlled trial by Casper, reported by the review, comparing a TPB-d
 > "Participants in the theory-guided CE class demonstrated significantly stronger intentions to implement and achieved higher implementation rates (74% vs. 42%) compared to those in the standard class, with changes in attitudes, norms, and perceived control accounting for the variance in these outcomes"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The review gives 74% vs. 42% as implementation rates in Table 3 but as intentions in its text; the claim follows the table.
 
 ## Related Claims
 - [Dentists' intention to manage drug users was significantly associated with perceived norms and perceived control, but not with participation in continuing education](tpb-dentist-intention-norms-control-not-ce.md) — related

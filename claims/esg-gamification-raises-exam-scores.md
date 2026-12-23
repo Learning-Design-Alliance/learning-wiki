@@ -61,11 +61,10 @@ Balance check within the same cluster randomized experiment: the analysis reveal
 > "The analysis revealed no significant differences in the initial ESG course per- formance between the control and intervention groups."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says psychological ownership significantly predicted academic performance, but Table 3 gives non-significant direct paths for both of its components (social influence p = 0.064, self-efficacy p = 0.400).
 
 ## Related Claims
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
-- [Psychological ownership had a significant positive effect on perceived importance of ESG course content](esg-ownership-raises-perceived-importance.md) — related
-- [Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses](esg-gamification-affordances-foster-ownership.md) — related
-- Students expressed satisfaction, engagement and motivation with all three systems, with final average assessments of 4.28, 4.61 and 4.47 out of 5. — related
-- [Psychological ownership and perceived importance were significant predictors of ESG academic performance](esg-ownership-importance-predict-performance.md) — related
+- [Students in a gamified ESG course who reported more psychological ownership also rated the course content as more important](esg-ownership-raises-perceived-importance.md) — related
+- [In gamified ESG courses, students who rated autonomy support, interactivity and competition higher also reported more psychological ownership](esg-gamification-affordances-foster-ownership.md) — related
+- [Perceived importance of the course predicted ESG exam scores in a gamified course; the two psychological ownership components did not do so significantly](esg-ownership-importance-predict-performance.md) — related

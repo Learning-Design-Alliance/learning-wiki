@@ -85,7 +85,4 @@ Subscale means within The Science dimension from the same self-assessment. 'Fina
 
 ## Related Claims
 - [Years of experience as a nurse manager was significantly associated with overall leadership competency](managerial-experience-associated-overall-leadership-competency.md) — related
-- Nurse managers employed in Hospital E reported significantly higher overall leadership competency than those working in Hospital A — related
 - [New nurse managers in Türkiye report high overall managerial competence (mean 4.44 on a 5-point scale), with most having received no formal managerial training before appointment](new-nurse-managers-high-competence-little-formal-training.md) — related
-- A 22-predictor multiple regression model significantly explained overall leadership competency among nurse managers in Riyadh — related
-- [After the intervention, rubric-based behavioral assessment showed a high overall level of instructional English competence, with confidence in using English the strongest dimension](high-rubric-rated-instructional-english-behaviors-post-intervention.md) — related

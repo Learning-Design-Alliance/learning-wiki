@@ -65,8 +65,6 @@ Two-way repeated-measures ANOVA for question 2 (waves). The article reports both
 
 ## Related Claims
 - [The gap between students' ratings of the sample solution and ChatGPT responses on scientific accuracy increases with their self-assessed knowledge, but only for the low- and medium-difficulty questions](accuracy-gap-increases-with-self-assessed-knowledge.md) — related
-- [Corrective feedback treatment and time interact significantly in shaping wh-question learning gains across the three testing periods](time-treatment-interaction-corrective-feedback.md) — related
 - [Students rate the linguistic quality of ChatGPT responses on the same level as a masked sample solution, but rate the sample solution's scientific accuracy significantly higher for low- and medium-difficulty questions](chatgpt-linguistic-quality-rated-equal-accuracy-lower.md) — related
 - [For the highest-difficulty question, one ChatGPT response was rated equal to the sample solution in linguistic quality, though the sample solution still scored significantly higher on scientific accuracy](chatgpt-response-rated-equal-on-hardest-question.md) — related
 - [Perceived linguistic quality impacts perceived scientific accuracy: the effect of response type on accuracy ratings persists after correcting for linguistic quality but is less pronounced](linguistic-quality-influences-accuracy-ratings.md) — related
-- For arthropod hostility ratings, Bayesian repeated measures ANOVA supports both main effects, and Bayesian model averaging shows strong inclusion support for the main factors but only weak support for the interaction — related

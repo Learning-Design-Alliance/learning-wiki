@@ -65,8 +65,5 @@ The smoothed average curve for the 76-student sample shows cyclical fluctuations
 
 
 ## Related Claims
-- Academic major did not significantly influence average sleep duration, and sleep–GPA relationships were similar for STEM and non-STEM majors — related
 - [The sleep–GPA association follows a U-shaped temporal pattern: strongest in freshman year (54 minutes/GPA point), weakest in junior year (5 minutes), and recovering in senior year (48 minutes)](u-shaped-sleep-gpa-temporal-pattern.md) — related
 - [Sleep duration is positively associated with GPA throughout college, with each GPA point associated with 27.4 additional minutes of sleep on average](positive-sleep-gpa-association-throughout-college.md) — related
-- Social network characteristics show no statistically significant associations with sleep patterns, though students with larger networks consistently slept slightly less — related
-- Females showed a stronger average sleep–GPA association (41.8 minutes/GPA point) than males (22.6 minutes/GPA point), though the difference was not consistently significant over time — related

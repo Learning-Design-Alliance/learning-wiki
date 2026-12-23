@@ -54,7 +54,6 @@ Cross-sectional survey of 355 registered nurses using a 15-item multiple-choice 
 - [Specific knowledge gaps persist: only about half of nurses correctly identified sepsis blood-sampling procedure and the most common nosocomial infection](nurse-knowledge-gaps-sepsis-sampling-and-uti.md) — related
 - [Jamaican healthcare students showed major gaps in septic-shock recognition and sepsis mortality knowledge, with only about 7% knowing the correct annual mortality rate](septic-shock-and-mortality-knowledge-gaps.md) — related
 - [ICU nurses report targeted knowledge gaps in sepsis risk factors, screening tools, and infection-prevention strategies](icu-nurse-sepsis-knowledge-gaps.md) — related
-- Most ICU nurses believe early sepsis detection saves lives and that their care can improve sepsis outcomes — related
 - [Perceived barriers and facilitators differ between sepsis recognition and sepsis management](recognition-vs-management-barriers.md) — related
 - [Provider awareness of maternal sepsis is low: most respondents had heard of maternal sepsis but few could correctly define it or identify its initial management](low-provider-sepsis-knowledge-baseline.md) — related
 - [In scenario-based assessment, knowledge of multiple trauma scored highest and septic shock lowest among the five tested life-threatening conditions](scenario-based-assessment-condition-score-ranking.md) — related

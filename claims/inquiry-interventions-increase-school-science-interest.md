@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2017
 sources:
   - id: potvin-et-al-2017
-    resource: "https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology"
-    title: "Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology"
+    resource: "https://doi.org/10.30935/scimath/9510"
+    title: "Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)"
     author: Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy
     q: 2
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Potvin et al. 2017
 
-Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. https://scholar.google.com/scholar?q=Using+inquiry-based+interventions+to+improve+secondary+students+interest+in+science+and+technology
+Patrice Potvin, Abdelkrim Hasni, and Ousmane Sy. (2017). Using inquiry-based interventions to improve secondary students' interest in science and technology. European Journal of Science and Mathematics Education, Vol. 5, No. 3, 262-270. [doi:10.30935/scimath/9510](https://doi.org/10.30935/scimath/9510)
 
 `q2 · i2` · `causal · r2`
 
@@ -47,7 +47,6 @@ Quasi-experimental pre/post comparison of gains on the six-item interest subcons
 ## Related Claims
 - [Inquiry-based interventions show no detectable difference from control teaching on students' school science and technology self-concept](inquiry-interventions-no-self-concept-difference.md) — related
 - [The 5E intervention produced no significant differences on any of the three attitude-scale subfactors](5e-attitude-scale-no-significant-differences.md) — reports the opposite
-- Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
 - [Digital tool use in secondary mathematics and science classes has a medium positive effect on student learning outcomes (g = 0.65)](digital-tools-secondary-math-science-positive-effect.md) — related
-- [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
+- [The 5E instructional model was followed by significantly higher scores on a six-item Likert instrument for meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
 - [Inquiry-based teaching strengthened students' professional ambitions in science and technology (medium-to-strong effect)](ibse-increased-professional-ambitions-stem.md) — related

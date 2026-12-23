@@ -45,9 +45,7 @@ Qualitative case description of Andrea Stanczyk's classroom project on environme
 
 
 ## Related Claims
-- AI-driven situated learning reshapes education by enhancing authenticity and transforming evaluation into assessment woven into the learning process — a broader claim this one bears on
 - [Embedded AI assistance enabled a novice student to troubleshoot in real time and stay in creative flow](copilot-embedded-support-real-time-troubleshooting.md) — related
-- Teachers find ChatGPT a creative, fast, iterative brainstorming partner that adds specific numbers and details when posing math questions from photos — related
 - [Students' main AI challenges are content reliability and depth, and most expect AI to serve as tutor, creative partner, and critical thinking partner rather than mere content generator](student-critical-ai-role-expectations.md) — related
 - [Attendees correctly identified AI-generated images in 82% of polling responses, and polling served as a scaffold for discussion rather than a measurement tool](polling-image-identification-82-percent.md) — related
 - [AI-driven PBL environments enhance educator and student collaboration via real-time feedback, intelligent scaffolding, and data-informed instructional decisions](ai-pbl-enhances-educator-student-collaboration.md) — related
@@ -58,4 +56,3 @@ Qualitative case description of Andrea Stanczyk's classroom project on environme
 - [AI-powered reading assistants enhanced student expression, personalized reading pathways and supported teacher feedback in literacy education](ai-reading-assistants-literacy-supportive-not-substitutive.md) — related
 - [GenAI content generation requires iterative refinement, accurate training material, and pre-processing of image-heavy reference data](genai-content-generation-iterative-refinement-accuracy.md) — a broader claim this one bears on
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](facet-single-iteration-sufficient.md) — related
-- [AI-assisted students uniformly used generative AI, mostly drafting with the provided prompt and then modifying the output](ai-group-usage-prompt-then-modify-pattern.md) — related

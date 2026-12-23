@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "I3E implementation improves clinical preceptors' teaching self-efficacy across course preparation, teaching behaviours, and evaluation techniques"
-description: "I3E implementation improves clinical preceptors' teaching self-efficacy across course preparation, teaching behaviours, and evaluation techniques"
+title: "Ten clinical preceptors' self-rated teaching self-efficacy was higher after I3E implementation than before it for course preparation, teaching behaviours, and teaching evaluation, with no comparison group"
+description: "Ten clinical preceptors' self-rated teaching self-efficacy was higher after I3E implementation than before it for course preparation, teaching behaviours, and teaching evaluation, with no comparison group"
 id: i3e-intervention-raises-preceptor-teaching-self-efficacy
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# I3E implementation improves clinical preceptors' teaching self-efficacy across course preparation, teaching behaviours, and evaluation techniques
+# Ten clinical preceptors' self-rated teaching self-efficacy was higher after I3E implementation than before it for course preparation, teaching behaviours, and teaching evaluation, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Preceptors' total teaching self-efficacy rose significantly after implementation of the plan. [→ Wang Yan 2026](#wang-yan-2026)
-`q2 i?` Preceptors improved significantly on course preparation, teaching behaviour, and teaching evaluation subdomains, but not on professional competence (P = .052) or student background (P = .343). [→ Wang Yan 2026 (2)](#wang-yan-2026-2)
+`q2 i?` Preceptors' self-ratings rose significantly on course preparation, teaching behaviour, and teaching evaluation subdomains, but not on professional competence (P = .052) or student background (P = .343). [→ Wang Yan 2026 (2)](#wang-yan-2026-2)
 
 ## Evidence
 
@@ -65,4 +65,4 @@ Table 2 subdomain rows: course preparation (t = 3.788, P = .004), teaching behav
 
 ## Related Claims
 - [Nurse preceptors' self-rated self-efficacy scores in clinical teaching and assessment rose significantly from pre-test to post-test after the CTBL program, in one uncontrolled pre-post study](ctbl-increased-preceptor-self-efficacy.md) — related
-- [I3E intervention raises nursing interns' academic self-efficacy, including learning ability and learning behaviour subdomains](i3e-intervention-raises-academic-self-efficacy.md) — related
+- [Nursing interns taught with the I3E program reported higher academic self-efficacy, including learning ability and learning behaviour, than an earlier cohort taught conventionally](i3e-intervention-raises-academic-self-efficacy.md) — related

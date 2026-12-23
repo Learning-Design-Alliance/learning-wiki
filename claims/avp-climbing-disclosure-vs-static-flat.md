@@ -43,12 +43,12 @@ Within-subjects evaluation (20 clinicians and trainees, 80 sessions, 1,033 turns
 > "the A VP climbs from ≈1.0 (Guarded) at the start of a session to ≈2.0 (Medium Disclosure) by the 80% mark, while the SVP starts already at≈1.7 and remains nearly flat."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The supplied text prints the consistency result as "p = baseline"; the wiki quotes p=.046, which could not be confirmed from it.
 
 ## Related Claims
 
 - [Higher-skill trainees elicit faster-climbing AVP disclosure trajectories, directionally supporting skill sensitivity, though the formal interaction test is underpowered](avp-skill-sensitivity-directional.md) — related
-- [Post-session subjective ratings favored the adaptive system for the expressive persona but showed a reversed adaptivity disadvantage for the guarded persona](avp-subjective-ratings-persona-divergence.md) — related
+- [For the expressive persona the adaptive system was rated significantly higher on character consistency; for the guarded persona its lower perceived-adaptivity rating was not statistically significant](avp-subjective-ratings-persona-divergence.md) — related
 - [The AVP's generated text matches its intended internal disclosure level about twice as often as the static baseline (0.651 vs. 0.311 agreement)](avp-faithful-realization-alignment.md) — related
 - [In the AVP, per-turn disclosure change responds to trainee exploration but not measurably to trainee empathy, and the static baseline shows no significant joint response](avp-exploration-drives-disclosure-change.md) — related
 - [The deployed empirically motivated weight vector outperforms equal, empathy-only, and exploration-only weightings in evaluator agreement, with exploration carrying most of the adaptive signal](avp-weight-ablation-exploration-dominant.md) — related

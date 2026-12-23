@@ -74,4 +74,3 @@ Alpha-if-item-deleted sensitivity analysis identified a specific problematic Gen
 - [The final exam multiple-choice set showed acceptable internal consistency (KR-20 = 0.63) and item-total correlations from 0.15 to 0.51](final-exam-kr20-reliability-063.md) — related
 - [The QMFPS is reliable and shows good item discrimination for low-stakes assessment](qmfps-reliable-kr20-item-discrimination.md) — related
 - [The written test comparison was underpowered and limited by low reliability](mini-cex-written-test-underpowered-low-reliability.md) — related
-- The 20-item science test used with the SSB achieved KR-20 = 0.746 in an independent pilot (n = 80) — related

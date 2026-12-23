@@ -55,4 +55,4 @@ Inferential analysis across all items of the field study, using Chi square tests
 - [No significant bivariate associations between TIA knowledge and age, professional cadre, or years of practice; specialty was independently associated with fair knowledge](tia-knowledge-null-bivariate-specialty-or.md) — related
 - [Chi-square tests show demographic variables relate selectively to specific competence areas rather than uniformly](demographic-competence-chi-square-associations-utm.md) — related
 - [Bivariate analyses link regional economic level, parental status, willingness to train, and experience to good SECD practice rates](bivariate-secd-practice-characteristics.md) — related
-- [Knowledge improvement from microlearning showed no significant association with demographic variables in this sample](no-demographic-association-knowledge-gain.md) — related
+- [Knowledge change after a microlearning course showed no significant association with gender, semester or grade point average in one 35-student sample](no-demographic-association-knowledge-gain.md) — related

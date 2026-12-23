@@ -48,4 +48,3 @@ The review reports, citing four primary studies, that CRA approaches "utilize ph
 - [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](manipulatives-require-connection-to-concept.md) — a broader claim this one bears on
 - [Use of visual representations and concrete materials shows positive effects in RCTs and meta-analysis, though usually studied in isolation](representations-manipulatives-positive-effects.md) — related
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — related
-- Lengthy verbal instructions and abstract representations without concrete examples hinder participation of students with moderate intellectual disabilities in conventional science lessons — related

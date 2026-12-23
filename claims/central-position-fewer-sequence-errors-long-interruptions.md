@@ -66,4 +66,4 @@ Post hoc paired comparison across both groups: "the analysis for long interrupti
 ## Related Claims
 - [A two-word mnemonic acronym produced mixed evidence of chunked task representation and position-specific resumption benefits](acronym-structure-chunked-representation-mixed-evidence.md) — related
 - [Longer interruptions impair resumption of a sequential task, lengthening resumption times and raising post-interruption sequence errors](longer-interruptions-worse-resumption-sequence-errors.md) — related
-- [Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions](error-type-shift-skip-repeat-interruption.md) — related
+- [In a sequential task, skipping a step is more common than repeating one in uninterrupted trials, but not after interruptions, where repeating is about as common](error-type-shift-skip-repeat-interruption.md) — related

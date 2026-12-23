@@ -42,7 +42,6 @@ Cross-sectional correlational analysis of 187 post-simulation score sets using S
 > "All three post‐simulation associations were positive: satisfaction–confidence ρ = 0.785, satisfaction–SDS agreement ρ = 0.756 and confidence–SDS agreement ρ = 0.796."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article gives two different data-collection periods (1 October to 30 December 2025 in the design section, 1 March to 15 May 2026 in the ethics section), and the ethics approval letter (10 February 2026) postdates the first. The printed statistics are consistent.
 
 ## Related Claims
-- [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related

@@ -64,7 +64,5 @@ Linear regression of final grade on absence rate plotted per sex per semester; "
 
 
 ## Related Claims
-- Correlation coefficients between absence rate and final grade were negative for both sexes, with a stronger relationship among male students — possibly the same claim (merge candidate)
 - [Change in anxiety across the semester is negatively correlated with course grade and GPA for male students but not female students](anxiety-change-performance-correlation-males.md) — related
-- Female medical laboratory sciences students earn significantly higher average final grades than male students in the same courses — related
 - [Absenteeism correlated negatively with grades for both groups but did not explain the difference between Regents Academy and comparison students](absenteeism-grades-regents-academy.md) — related

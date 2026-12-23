@@ -47,4 +47,3 @@ Short-term outcome of the matched-cohort study, comparing pre-graduation PubMed-
 ## Related Claims
 - [NZMSJ student authors are significantly more likely to publish in PubMed-indexed journals after graduation than matched controls (OR 3.09)](nzmsj-publication-associated-postgraduation-publishing.md) — related
 - [Publication in the Australian Medical Student Journal is associated with future PubMed-indexed publications (OR 3.43)](amsj-publication-associated-future-pubmed-publications.md) — related
-- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — related

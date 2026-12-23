@@ -66,5 +66,5 @@ Model-derived prediction from the discussion, not a tested comparison: branched 
 ## Related Claims
 - [Evidence comparing virtual patient design variants is too sparse to give clear recommendations, with only isolated significant design effects](vp-design-variants-insufficient-evidence.md) — related
 - [Branched decision-making VPs produced no significant difference in undergraduate medical students' motivation or learning strategies compared with linear VPs](branched-vp-decision-making-no-motivation-difference.md) — related
-- [Virtual patient design-variant comparisons rarely show significant differences, with feedback and scaffolding exceptions](vp-design-variants-mostly-null.md) — related
+- [Virtual patient design variants rarely differed in knowledge outcomes (1 of 8 studies), while 3 of 4 studies found a design difference in skills outcomes](vp-design-variants-mostly-null.md) — related
 - [Students report a learning–realism trade-off: branching cases feel more realistic but the linear case was judged the better learning experience](vp-learning-realism-tradeoff.md) — related

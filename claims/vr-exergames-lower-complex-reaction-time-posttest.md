@@ -50,7 +50,6 @@ Problems in the article itself, found on checking this page against it: The betw
 ## Related Claims
 - [After six months of VR exergames, the Ruler Drop difference from controls was significant for the dominant hand only, and only on a one-tailed test](ruler-drop-dominant-hand-only-significant.md) — related
 - [Within the experimental group, simple and complex reaction time improved significantly from pre- to post-intervention with large effect sizes](vr-exergames-within-group-rt-improvements.md) — related
-- The control group showed no significant pre-to-post change on any reaction time test during the 6-month study — related
 - [After six months of VR exergames, students had lower simple reaction time than controls (d = −0.71), clearly significant only on a one-tailed test](vr-exergames-lower-simple-reaction-time-posttest.md) — related
 - [Both the VR exergame and typical training programs reduce reaction time of correct answers on a selective attention test equally, with a large time effect and no significant difference between programs](vr-exergames-reduce-selective-attention-reaction-time.md) — related
 - [Pre-to-post change in simple reaction time did not differ significantly between VR and video training (p = .054), and neither group became faster on average](rt-group-interaction-not-significant.md) — reports the opposite

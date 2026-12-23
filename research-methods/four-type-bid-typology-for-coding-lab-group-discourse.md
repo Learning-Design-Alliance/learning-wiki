@@ -27,4 +27,4 @@ The article's Table 1 defines four kinds of bids used in the analysis: a prompt 
 -
 
 ## Key Sources
-- Sophia Jeon, Eleanor Sayre, N.G. Holmes. (2018). What do equitable physics lab groups look like in light of inchargeness? https://scholar.google.com/scholar?q=What+do+equitable+physics+lab+groups+look+like+in+light+of+inchargeness
+- Sophia Jeon, Eleanor Sayre, N.G. Holmes. (2018). What do equitable physics lab groups look like in light of inchargeness? [doi:10.48550/arxiv.2007.13014](https://doi.org/10.48550/arxiv.2007.13014)

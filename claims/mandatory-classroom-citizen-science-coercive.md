@@ -66,4 +66,3 @@ The article cites prior research (Gray et al. 2012) reporting no demonstrated le
 ## Related Claims
 - [Choice architecture that leaves only one reasonable choice cannot yield genuine consent and is coercion](choice-architecture-one-reasonable-choice-coercion.md) — related
 - [Teacher-scientist pairs in school citizen science are both motivated largely by educating students, with scientists showing only lesser utilitarian data-collection motives](scientists-motivated-by-educating-students-in-ccs.md) — related
-- Citizen science projects that allow participation without login constitute an unethical use of data because participants have not consented to how their data is used — related

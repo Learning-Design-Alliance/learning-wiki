@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Training the Plan–Teach–Reflect Cycle of ePCK, as a whole or in parts, enhances pre-service biology teachers' pPCK in the field of academic and scientific language"
-description: "Training the Plan–Teach–Reflect Cycle of ePCK, as a whole or in parts, enhances pre-service biology teachers' pPCK in the field of academic and scientific language"
+title: "Pre-service biology teachers' pPCK in academic and scientific language rose from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK, in whole or in part"
+description: "Pre-service biology teachers' pPCK in academic and scientific language rose from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK, in whole or in part"
 id: ptr-cycle-training-enhances-ppck
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Training the Plan–Teach–Reflect Cycle of ePCK, as a whole or in parts, enhances pre-service biology teachers' pPCK in the field of academic and scientific language
+# Pre-service biology teachers' pPCK in academic and scientific language rose from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK, in whole or in part
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i2` medium
@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Franziska Behling 2022: the intervention came bundled with another change (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i2` A two-month seminar training the Plan–Teach–Reflect Cycle produced a medium effect of time on pre-service biology teachers' pPCK (d = 0.70). [→ Franziska Behling 2022](#franziska-behling-2022)
+`q2 i2` Over a two-month seminar training the Plan–Teach–Reflect Cycle, pre-service biology teachers' pPCK rose with a medium effect of time (d = 0.70); no group went untrained. [→ Franziska Behling 2022](#franziska-behling-2022)
 
 ## Evidence
 
@@ -43,12 +43,11 @@ Mixed ANOVA in a two-month quasi-experimental pre-post study with 32 pre-service
 > "Results showed a medium effect of time on pre-service biology teachers' (a) pPCK (F(1,28) = 3.51, p = 0.04, part. η2 = 0.11, d = 0.70)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several printed p values do not match their F as ordinary F tests: F(1,28) = 3.51 gives p = .07, not .04, and F(1,28) = 2.92 gives p = .10, not .04 (they look halved); the pretest t(26) = −0.63 is printed with p = .001 and d = 1.37. The two pPCK effects are not significant at .05 on the usual test.
 
 ## Related Claims
-- Pre-service biology teachers' pPCK, professional values, and motivational orientations show no significant pre-test correlations — related
-- [Training the Plan–Teach–Reflect Cycle of ePCK produces a strong increase in pre-service biology teachers' motivational orientations to implement language-sensitive biology instruction](ptr-cycle-training-enhances-motivational-orientations.md) — related
-- [Including the Teach component (real school teaching) in the Plan–Teach–Reflect Cycle strengthens the effect on pre-service biology teachers' pPCK compared with replacing it by oral presentations of lesson plans](teach-component-strengthens-ppck-effect.md) — related
-- [Including the Teach component in the Plan–Teach–Reflect Cycle strongly strengthens the effect on pre-service biology teachers' motivational orientations compared with oral presentations of lesson plans](teach-component-strengthens-motivational-effect.md) — related
-- [Training the Plan–Teach–Reflect Cycle of ePCK shows no effect on pre-service biology teachers' professional values regarding multilingualism and responsibility for language education](ptr-cycle-no-effect-professional-values.md) — related
+- [Pre-service biology teachers' self-reported motivational orientations to implement language-sensitive biology instruction rose strongly from before to after a seminar training the Plan–Teach–Reflect Cycle of ePCK](ptr-cycle-training-enhances-motivational-orientations.md) — related
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more pPCK than a self-selected group that gave oral presentations of lesson plans instead](teach-component-strengthens-ppck-effect.md) — related
+- [Pre-service biology teachers who taught in a school as part of the Plan–Teach–Reflect Cycle gained more in self-reported motivational orientations than a self-selected group that gave oral presentations of lesson plans instead](teach-component-strengthens-motivational-effect.md) — related
+- [Pre-service biology teachers' professional values regarding multilingualism and responsibility for language education did not change over a seminar training the Plan–Teach–Reflect Cycle of ePCK](ptr-cycle-no-effect-professional-values.md) — related
 - [Replacing the Teach component with oral presentations shows no interaction effect on pre-service biology teachers' professional values](teach-component-no-effect-professional-values.md) — related

@@ -61,7 +61,7 @@ Independent t-test of post-test scores reported in the Results text: total self-
 > "The results showed that the mean total score for self-confidence and satisfaction of students was significantly higher in the intervention group (53.9 vs. 45.7, P = 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3's effect sizes (0.4 to 0.7) carry no metric; the printed means, SDs and t values give d of about 0.9 to 2.0, so they look like correlations (r), and the i2 codes read as d may be too low.
 
 ## Related Claims
 - [Screen-based simulation produces higher post-test student satisfaction and self-confidence in learning (SCLS overall) than verbal instruction](screen-simulation-raises-satisfaction-self-confidence-scls.md) — related

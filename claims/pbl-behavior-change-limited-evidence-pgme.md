@@ -46,11 +46,9 @@ Synthesis of three studies assessing subjective behavior change. Holmes et al. f
 
 ## Related Claims
 - [Findings from other postgraduate specialties suggest PBL and CBL improve performance, knowledge and confidence, but overall RCT quality in this field is deemed unsatisfactory](other-postgraduate-specialty-reviews-pbl-cbl-quality-unsatisfactory.md) — related
-- AI-based assessment practices within PBL contexts remain underdeveloped, with limited empirical evidence on automated feedback, formative assessment, and learning analytics — related
 - [Reviewed peer-tutoring simulation studies mostly reached only Kirkpatrick Level 2, with no assessment of behavior change or clinical-practice results](kirkpatrick-level2-ceiling-peer-tutoring-sbe.md) — related
 - [Objective knowledge assessments show no significant improvement after PBL in family medicine residency, with gains comparable to lectures](pbl-no-significant-objective-knowledge-gains-pgme.md) — related
 - [PBL is associated with improved self-reported behavioural outcomes in PGME residents](pbl-improves-self-reported-behaviours.md) — reports the opposite
-- Of 4310 screened abstracts, 21 studies of PBL in PGME were included, spanning eight specialties and four Kirkpatrick outcome levels — related
 - [RCTs report objective behavioral changes after simulation training, including increased peer referral, longer crisis-line calls, and improved management of suicidal crises](simulation-behavior-changes-rcts-suicide.md) — related
 - [Educational interventions for FM residents targeting the informal curriculum rarely produced behavior change: most were evaluated only at Kirkpatrick level 2 and study quality was low](informal-curriculum-interventions-low-kirkpatrick-quality.md) — related
 - [Residents spent significantly more time reading from pre-test to post-test in one uncontrolled pre-post study after reading assignments were coupled with their clinical work (Kirkpatrick level 3 behavior change)](clinical-pairing-reading-time-increase-significant.md) — a narrower finding that bears on this claim

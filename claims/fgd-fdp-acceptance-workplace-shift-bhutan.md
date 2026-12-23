@@ -68,4 +68,3 @@ FGD theme on workplace-based learning and assessment, which seeks active partici
 - [A structured faculty development programme significantly increased teacher self-efficacy scores among Bhutanese medical faculty, from 31 to 34 out of 40.](fdp-increased-teacher-self-efficacy-bhutan.md) — related
 - [The faculty development programme significantly increased teaching competency scores among Bhutanese medical faculty, from 56 to 64 out of 80.](fdp-increased-teaching-competency-bhutan.md) — related
 - [Faculty development in Bhutan faces major challenges from lack of stakeholder support and the absence of a medical education centre to sustain and monitor gains.](fdp-challenges-stakeholder-support-bhutan.md) — related
-- Faculty focus groups on the PBL-FDP yielded five themes spanning self-insight, challenges, preparation, feedback, and workshop improvement — related

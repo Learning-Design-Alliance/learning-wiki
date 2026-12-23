@@ -25,7 +25,7 @@ An online platform developed to support teaching and assessment of Liberal Studi
 
 - [Giving suggestions to peers is a significant predictor of assessors' own project performance](../claims/giving-suggestions-predicts-assessor-performance.md) [+M] (peer assessment run on iLAP)
 - [Receiving positive affective feedback from peers is a significant predictor of assessees' project performance](../claims/receiving-positive-affective-feedback-predicts-assessee-performance.md) [+M]
-- [Cognitive feedback benefits assessors rather than assessees, and weak students do not benefit from receiving more feedback](../claims/cognitive-feedback-benefits-assessors-not-assessees.md) [~M]
+- [Giving cognitive feedback to peers was associated with assessors' own project scores, while receiving it was not associated with assessees' scores](../claims/cognitive-feedback-benefits-assessors-not-assessees.md) [~M]
 
 ## Related Products and Programmes
 

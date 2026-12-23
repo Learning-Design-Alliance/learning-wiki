@@ -17,7 +17,7 @@ sources:
 # Structure geometry topics through van Hiele's five sequential learning phases, flexibly alternated
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q2`–`q3` · 1 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 3 studies (3 causal), `q2`–`q3` · 2 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 This instructional strategy sequences each topic through van Hiele's five phases of learning, moving from exploration to concept formation to consolidation while placing students at the centre of instruction. In the intervention, "topics were structured through five key activities aligned with van Hiele's learning phases: introductory discussion (Phase 1), focused independent work (Phase 2), explanation and reflection (Phase 3), application through varied tasks (Phase 4), and integration of results into a coherent whole (Phase 5)." Activities alternated according to topic demands and students' prior knowledge, with tasks of differing cognitive demand supporting exploration, construction and justification.
@@ -44,7 +44,7 @@ This instructional strategy sequences each topic through van Hiele's five phases
 
 ## Claims
 
-- [After instruction, the experimental group outperformed the control group on all VH post-test evaluation methods](../claims/post-test-between-group-van-hiele-advantage.md) [+W]
+- [After a semester of instruction, the group taught with the van Hiele-based approach scored higher than a non-randomised, traditionally taught group at another university on all van Hiele post-test scoring methods](../claims/post-test-between-group-van-hiele-advantage.md) [+W]
 - [The experimental group made statistically significant gains in van Hiele geometric thinking after 13 weeks of van Hiele-based instruction](../claims/van-hiele-instruction-significant-within-group-gains.md) [+W]
 - [Eighth-grade students taught with the Van Hiele learning model showed higher spatial ability scores than students taught with conventional learning in the platonic solid topic](../claims/van-hiele-model-higher-spatial-ability.md) [+W]
 - [Van Hiele model instruction improves third-grade students' learning transfer in geometry more than conventional teaching](../claims/van-hiele-improves-learning-transfer-geometry.md) [+W]

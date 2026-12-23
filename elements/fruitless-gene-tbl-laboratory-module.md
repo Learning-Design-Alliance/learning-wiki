@@ -45,7 +45,7 @@ A two-week learning module in which, per the abstract, "students tested the role
 
 ## Claims
 
-- [After the TBL module, students were better prepared to design and implement independent final research projects](../claims/tbl-module-prepares-independent-projects.md) [+W]
+- [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](../claims/tbl-module-prepares-independent-projects.md) [+W]
 - [Students perform significantly higher on the team portion of the Readiness Assessment Test than on the individual portion in a TBL laboratory module](../claims/team-rat-scores-higher-than-individual-rat.md) [+W]
 
 ## Related Elements

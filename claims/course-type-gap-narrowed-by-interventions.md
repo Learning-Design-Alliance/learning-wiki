@@ -45,7 +45,7 @@ Cross-course comparison of average quiz scores (Tables 2 and 3). The article rep
 
 
 ## Related Claims
-- [Scaffolding with a solved analogical problem raises quiz scores over no scaffolding in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — related
+- [Students given a solved analogous problem scored higher on the quiz problem than unscaffolded students in intervention 2 in both courses and intervention 1 in the algebra-based course, but not intervention 1 in the calculus-based course](analogical-scaffolding-raises-quiz-scores-most-groups.md) — related
 - [In intervention 2, average normalized gains from pre-test to post-test were 79% (calculus-based) and 52% (algebra-based) among students who re-solved the quiz problem after studying the solved analog, in a single-group pre-post comparison](intervention2-normalized-gains-79-52.md) — related
 - [Learning from a solved isomorphic problem with scaffolding significantly improves introductory students' quiz-problem scores in the algebra-based course (all three interventions) and for the struggle-first intervention in the calculus-based course](isomorphic-solved-problem-scaffolding-improves-quiz-scores.md) — related
 - [Scaffolding interventions did not significantly improve calculus-based students' putty-problem scores, while all three intervention groups in the algebra-based course scored significantly better than the comparison group (p < 0.05)](interventions-course-dependent-effects.md) — related

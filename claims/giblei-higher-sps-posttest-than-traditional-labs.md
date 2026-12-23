@@ -49,7 +49,6 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes (EG N=46,
 ## Related Claims
 - [ANCOVA controlling for pretest scores confirmed a significant intervention effect of GIBLEI on science process skills post-test scores](ancova-confirms-giblei-effect-on-sps.md) — possibly the same claim (merge candidate)
 - [Science process skills scores rose significantly from pre-test to post-test among students taught with GIBLEI, in one uncontrolled pre-post study](giblei-within-group-sps-gain-wilcoxon.md) — related
-- Scientific inquiry learning model based on conceptual change improves science process skills better than conventional learning — related
 - [Science process skills scores fell from pretest to posttest within the control group under traditional laboratory instruction, without a significant change](traditional-lab-instruction-no-sps-improvement.md) — related
 - [Science process skills post-test scores did not differ significantly by gender in either the guided-inquiry or the traditional instruction group](no-gender-difference-in-sps-posttest.md) — related
 - [Pre-service science teachers' scientific process skills rose significantly from pretest to post-test within the experimental group during inquiry-based instruction in a university biology laboratory](inquiry-instruction-improved-preservice-spst-pre-post.md) — related
@@ -59,6 +58,6 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes (EG N=46,
 - [The GIReSiMCo learning model had a significant effect on students' science process skills, with the GIReSiMCo group scoring higher than guided inquiry, RMS, and conventional groups](giresimco-significant-effect-science-process-skills.md) — related
 - [Among Ethiopian grade 12 students, SLI-SRL laboratory instruction produced significantly higher post-test conceptual understanding of acid–base and solution chemistry than regular instruction.](sli-srl-higher-posttest-conceptual-understanding.md) — related
 - [Environmental approach-based learning produced significantly higher science process skills post-test scores than conventional teaching in a quasi-experimental comparison of children](environmental-approach-improves-science-process-skills.md) — related
-- [GIBLEI produced its largest effect on understanding biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
+- [GIBLEI students' largest attitude advantage over traditionally taught students was on viewing biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
 - [Experimental-group students using the inquiry laboratory manual scored significantly higher on the biology achievement post-test than control-group students using existing textbooks](inquiry-manual-improves-biology-achievement.md) — related

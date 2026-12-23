@@ -44,7 +44,7 @@ Analysis of verbatim transcripts of verbal interaction and stimulated recall pro
 > "The results suggest that the verbal interaction in a group shows only the tip of the iceberg of the cognitive and metacognitive processes on which it is based."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Conceptual change by students during PBL problem analysis can be made visible in stimulated recall protocols](stimulated-recall-makes-conceptual-change-visible.md) — related

@@ -44,7 +44,7 @@ sources:
 
 ## Subclaims
 `q3 i?` In Experiment 3a, participants who solved problems showed a greater pretest-to-posttest improvement than those who answered multiple-choice reflection questions. [→ Lee 1998](#lee-1998)
-`q3 i?` For low-knowledge participants in Experiment 3a, solving problems was better than answering strategy questions (mean gains 3.28 versus 4.64). [→ Lee 1998 (2)](#lee-1998-2)
+`q3 i?` For low-knowledge participants in Experiment 3a, solving problems was better than answering strategy questions (mean gains 4.64 versus 3.28). [→ Lee 1998 (2)](#lee-1998-2)
 `q3 i?` In Experiment 3b, problem solving resulted in better learning than either reflection-question condition. [→ Lee 1998 (3)](#lee-1998-3)
 
 ## Evidence

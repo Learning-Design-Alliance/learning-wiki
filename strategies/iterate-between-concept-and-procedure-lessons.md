@@ -45,7 +45,7 @@ A sequencing recommendation from the review's future-research section: rather th
 
 - [Iterating between concept and procedure lessons supported equivalent conceptual and greater procedural knowledge than a conceptual-then-procedural sequence](../claims/iterative-order-beats-concepts-then-procedures-decimals.md) [+W]
 - [The advantage of iterative lesson ordering was mostly on procedural knowledge items (condition by knowledge type interaction)](../claims/condition-by-knowledge-type-interaction-procedural.md) [+W]
-- [During the intervention the conceptual task was novel and very challenging, and iterative-condition students outperformed concepts-first students on the later conceptual lessons](../claims/iterative-advantage-later-conceptual-lessons.md) [~W]
+- [Students taught in iterative order did somewhat better on the later conceptual lessons than concepts-first students, but the difference was not statistically reliable](../claims/iterative-advantage-later-conceptual-lessons.md) [~W]
 - [Two iterations of conceptual instruction produced better retention of procedural knowledge than combined instruction](../claims/conceptual-instruction-better-retention-procedural-knowledge.md) [+W]
 - [No identified study directly compared concepts-then-procedures instruction with procedures-then-concepts instruction](../claims/no-direct-evidence-on-instructional-ordering.md) [~W]
 - [Only-conceptual instruction showed slightly, non-significantly better performance than procedural-then-conceptual instruction (48 % vs 42 % correct at posttest)](../claims/only-conceptual-vs-procedural-then-conceptual-area-perimeter.md) [~W]

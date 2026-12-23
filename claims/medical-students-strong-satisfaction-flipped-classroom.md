@@ -46,7 +46,6 @@ Scoping review of 26 studies of FC applications in undergraduate medical educati
 
 ## Related Claims
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
-- [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Students rated the flipped classroom positively, emphasizing clinical-case activities and teacher involvement, with video-viewing time the main weakness](fc-neurosurgery-student-satisfaction.md) — a narrower finding that bears on this claim
 - [Medical students raise caveats about the flipped classroom: time-intensive pre-class material, misaligned resource difficulty, inadequate student preparation, and insufficient structure and faculty direction in active learning sessions](fc-student-caveats-preparation-structure.md) — related
 - [OMP/FC residents report significantly higher satisfaction with course content, classroom interaction and teaching method, but not with course resources or learning burden](omp-fc-satisfaction-higher-three-areas.md) — related

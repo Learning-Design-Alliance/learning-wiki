@@ -42,9 +42,9 @@ Within-group phase-I to phase-II checklist comparison in the same trial: "both S
 > "When comparing phase-I and phase-II procedure-specific checklist performance within each group, both SG and VR groups showed improvement in overall completion rates, however this was not statistically significant (VR: 6% improvement, SG: 8% improvement, p=0.17)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints the mean checklist steps as VR 1.5 (63%) and SG 3.8 (25%); the two counts look swapped. The abstract calls the knowledge-of-instruments improvement significant (p,0.01) while Table 6 gives p = 0.03 and says it failed to reach significance.
 
 ## Related Claims
-- [VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training](vr-advantage-persists-phase2.md) — related
+- [VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training](vr-advantage-persists-phase2.md) — related
 - [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](vr-more-checklist-steps-correct-phase1.md) — related
-- [VR trainees showed a larger knowledge-of-instruments improvement between phases, which the article reports inconsistently](knowledge-instruments-improvement-mixed-reporting.md) — related
+- [VR trainees' larger knowledge-of-instruments improvement between phases did not reach significance after Bonferroni correction](knowledge-instruments-improvement-mixed-reporting.md) — related

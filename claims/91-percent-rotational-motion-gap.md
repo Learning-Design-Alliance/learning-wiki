@@ -49,7 +49,6 @@ Curriculum mapping of A-Level Physics, Maths and Further Maths specifications fi
 - [Cohort Knowledge Gap 25 75 Band](cohort-knowledge-gap-25-75-band.md)
 - [Students often fail to use the concept of rotational inertia correctly, which the article attributes to limited exposure to computing moments of inertia](limited-rotational-inertia-computation-hurts-reasoning.md) — related
 - [Only about a third of first-year engineering students correctly compute moment of inertia in a two-ball system, and around a quarter give reductionist single-variable explanations](moment-of-inertia-first-year-categories.md) — related
-- Upper-level physics majors did not outperform non-honors introductory students on rotational-inertia question 3 — related
 - [Honor-class students averaged 71 percent correct on rotational-inertia questions versus 56 percent for the non-honor class](honor-71-percent-versus-non-honor-56-percent-rotational-inertia.md) — related
 - [Honor-class students answered fewer rotational-inertia questions correctly than expected despite the computations being fairly easy](honor-class-underperform-rotational-inertia-questions.md) — related
 - [Students readily perform a wrong surface-element computation that still yields the correct moment of inertia, illustrating why verification must be taught explicitly](wrong-surface-element-right-answer-cone-example.md) — related

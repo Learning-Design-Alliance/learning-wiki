@@ -47,4 +47,4 @@ Multilevel random effects analysis of a pre-midpoint-post-maintenance experiment
 
 ## Related Claims
 - [The integrated SRSD program improved reading-strategy knowledge relative to comparison and control groups, with gains maintained at six weeks](srsd-integrated-improves-reading-strategy-knowledge.md) — related
-- [Reading-strategy knowledge and reading comprehension significantly predicted written-expression improvement in the integrated group](reading-strategy-knowledge-predicts-written-expression.md) — related
+- [Within the integrated group, midpoint reading-strategy knowledge and reading comprehension were moderately correlated with written-expression scores](reading-strategy-knowledge-predicts-written-expression.md) — related

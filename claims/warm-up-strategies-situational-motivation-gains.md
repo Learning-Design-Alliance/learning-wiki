@@ -43,7 +43,7 @@ Situational Motivation Scale measured at predictive and summative sessions in th
 > "Intergroup comparisons of the ST–PT delta scores (Δ) revealed significant favorable effects for CVSMPM (intrinsic motivation: p = 0.009, d = 0.87 medium, mean difference 95% CI= [0.24 to 1.59]; identified regulation: p = 0.003, d = 1.00 medium, mean difference 95% CI= [0.46 to 2.08]; external regulation: p < 0.001, d = 1.69 large"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The subgroup correlations do not fit the stated n of about 20: r = 0.505 with p = 0.048 implies n of about 16, and r = 0.570 with p = 0.006 implies about 22.
 
 ## Related Claims
 - [Feeling-scale (affective) scores increased with large effects in the combined and music-only conditions relative to a control group whose affect deteriorated](preferred-music-feeling-scale-improvement.md) — related

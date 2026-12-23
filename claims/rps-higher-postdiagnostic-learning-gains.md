@@ -46,7 +46,6 @@ Linear regression (Model 4, Table 6) with post-diagnostic score as outcome on th
 
 ## Related Claims
 - [RPS students earned final course grades 0.52 standard deviations higher than lecture students controlling for pre-diagnostic scores](rps-higher-final-grades-controlling-prediagnostic.md) — related
-- Students who enrolled in the RPS course had lower pre-diagnostic scores than lecture-course students — related
 - [RPS students had higher odds of persisting in engineering after controlling for semester, an association attenuated and non-significant when controlling for final grade](rps-persistence-odds-logistic-regression.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — a broader claim this one bears on
 - [An interactive-engagement mechanics course using MasteringPhysics yields a normalised FCI gain of about 0.18 with a statistically significant pre-to-post improvement](cbcmp-fci-normalised-gain-018.md) — related

@@ -49,7 +49,6 @@ Cross-sectional survey of 600 undergraduate physical therapy students in Saudi A
 
 ## Related Claims
 - [Low physical activity and psychological distress are highly prevalent among Saudi physical therapy students](high-prevalence-low-activity-distress-saudi-pt-students.md) — related
-- Living with one's family is associated with increased odds of a high GPA among Saudi physical therapy students — related
 - [Older age is associated with lower odds of high GPA among Saudi physical therapy students](older-age-lower-odds-high-gpa-saudi-pt-students.md) — related
 - [Anxiety severity (GAD-7) is not statistically significantly associated with GPA category among Saudi physical therapy students](gad7-not-associated-gpa-saudi-pt-students.md) — related
 - [Depressive symptom severity (PHQ-9) is not statistically significantly associated with GPA category among Saudi physical therapy students](phq9-not-associated-gpa-saudi-pt-students.md) — related

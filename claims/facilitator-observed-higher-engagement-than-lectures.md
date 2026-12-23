@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Facilitator observations indicated higher student engagement than in lecture-based sessions
-description: Facilitator observations indicated higher student engagement than in lecture-based sessions
+title: "Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared"
+description: "Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared"
 id: facilitator-observed-higher-engagement-than-lectures
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-10
 sources:
   - id: abeysuriya-v-2026
     resource: "https://doi.org/10.1186/s12909-026-09488-x"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Facilitator observations indicated higher student engagement than in lecture-based sessions
+# Facilitator notes described higher engagement in a problem-based, scaffolded mind-mapping session than in lectures, but engagement was not measured or compared
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Facilitator notes recorded higher engagement compared with lecture-based sessions. [→ Abeysuriya V. 2026](#abeysuriya-v-2026)
+`q1 i?` In one postgraduate immunology module (30 students), facilitator notes described higher engagement than in lecture-based sessions; this is an impression, with no engagement measure and no comparison cohort. [→ Abeysuriya V. 2026](#abeysuriya-v-2026)
 
 ## Evidence
 

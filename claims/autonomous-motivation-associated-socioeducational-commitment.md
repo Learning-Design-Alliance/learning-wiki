@@ -61,10 +61,9 @@ Post-intervention ITT Spearman correlation matrix (n = 36), PLOC1 row of Table 4
 > "PL1 0.49* 0.53* 0.55* -0.14 1"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract's Rho = -0.37 (overall motivation and social justice awareness) and the conclusion's negative link between external regulation and mathematics attitudes appear in no table; the printed matrices give positive correlations for the first and non-significant values (-0.11, +0.21) for the second.
 
 ## Related Claims
-- [Service-Learning significantly increases student teachers' socioeducational commitment, including awareness of social justice and socioeducational action](service-learning-increases-socioeducational-commitment.md) — related
-- [Higher overall motivation was related to lower social justice awareness, and externally regulated motivation was negatively related to attitudes toward Mathematics](higher-motivation-lower-social-justice-awareness.md) — reports the opposite
+- [Student teachers’ self-reported socioeducational commitment, including awareness of social justice and socioeducational action, was higher after a Service-Learning project than before it, in one group with no comparison group](service-learning-increases-socioeducational-commitment.md) — related
 - [Autonomous regulation correlates positively with self-efficacy, learning strategies, and behavioral engagement, while controlled regulation shows no significant linear relations with these outcomes](autonomous-regulation-correlations-outcomes.md) — related
-- [Service-Learning significantly increases intrinsic motivation toward Physical Education but only in the intention-to-treat analysis](service-learning-increases-intrinsic-motivation-pe.md) — related
+- [Student teachers’ self-reported intrinsic motivation toward Physical Education was higher after a Service-Learning project than before it in the intention-to-treat analysis but not the per-protocol analysis, in one group with no comparison group](service-learning-increases-intrinsic-motivation-pe.md) — related

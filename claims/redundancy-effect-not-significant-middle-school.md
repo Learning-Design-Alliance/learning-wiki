@@ -65,7 +65,7 @@ Independent-sample t-test comparing spoken-text-only versus written-plus-spoken 
 > "between the mean achievement scores of the Sp-C group and of the W+Sp-C group; t (168) = .89, p = .372"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics disagree with each other: t(178) = .47 is given with p = .967 (it implies about .64), and t(148) = 2.49 with d = .35 (it implies about .41); no claim's direction or significance changes.
 
 ## Related Claims
 - [Abstract and concrete animation representations do not differ significantly in middle school students' electricity achievement under any of the five text-representation conditions](abstract-concrete-representation-no-difference.md) — related

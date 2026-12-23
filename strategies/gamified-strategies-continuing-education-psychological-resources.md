@@ -17,7 +17,7 @@ sources:
 # Incorporate gamified strategies into continuing education programs when the goal is short-term increases in psychological resources such as gratitude
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 3 claims rest on one study
 
 ## Description
 A practical strategy drawn from the study's implications: organizations add game-based, experientially designed sessions to continuing education offerings when the goal is to foster psychological resources. The article recommends that "organizations may consider incorporating gamified strategies into their continuing education programs, particularly when the goal is to foster short-term increases in psychological resources such as gratitude." Implementation follows the study's design: a single-session gamified activity with narrative framing, cooperative challenges, and a reflective consolidation phase.
@@ -42,10 +42,10 @@ A practical strategy drawn from the study's implications: organizations add game
 
 ## Claims
 
-- [A gamified intervention produced significantly greater short-term increases in total gratitude than psychoeducational training, infographic exposure, and no treatment in a four-condition quasi-experiment (F(3, 156.0) = 4.83, p = .003)](../claims/gamified-intervention-increases-total-gratitude-quasi-experimental.md) [+W]
-- [The gamified intervention significantly improved interpersonal gratitude (F(3,156.0) = 3.44, p = .018), with posttest advantages over training, infographic, and no-treatment conditions](../claims/gamified-intervention-interpersonal-gratitude-significant.md) [+W]
-- [The gamified intervention significantly improved recognition of gifts (F(3,156.0) = 4.46, p = .005), with posttest effects favoring the experimental condition over all three comparisons](../claims/gamified-intervention-recognition-of-gifts-significant.md) [+W]
-- [At posttest the gamified condition scored significantly higher on total gratitude than each comparison condition, with Cohen's d of 0.90 vs. training, 0.72 vs. infographic, and 0.70 vs. no-treatment](../claims/gamified-posttest-gratitude-pairwise-effect-sizes.md) [+W]
+- [Self-reported gratitude rose more from pretest to same-day posttest in a gamified session than in non-randomized training, infographic and no-treatment groups](../claims/gamified-intervention-increases-total-gratitude-quasi-experimental.md) [+W]
+- [Self-reported interpersonal gratitude rose more in a gamified session than in non-randomized training, infographic and no-treatment groups](../claims/gamified-intervention-interpersonal-gratitude-significant.md) [+W]
+- [Self-reported recognition of gifts rose more in a gamified session than in non-randomized training, infographic and no-treatment groups](../claims/gamified-intervention-recognition-of-gifts-significant.md) [+W]
+- [At posttest the gamified group reported higher total gratitude than each non-randomized comparison group (d = 0.70 to 0.90), but it already scored higher than the training and infographic groups at pretest (d = 0.60 and 0.45)](../claims/gamified-posttest-gratitude-pairwise-effect-sizes.md) [+W]
 
 ## Related Strategies
 

@@ -45,6 +45,4 @@ Author-reported comparison with standard gains from a review of intervention stu
 
 
 ## Related Claims
-- Program-specific gains appeared only in isolated t-tests: GRR on reading comprehension and RAVE-O on word-level efficiency measures — related
-- Tier 2 type reading interventions in grades K-3 show a small to moderate positive effect on standardized language/comprehension measures (mean ES = 0.38 across 31 studies). — related
 - [Students with LD made statistically significant gains in oral reading fluency on off-grade-level passages but no significant gains on word reading or comprehension standard scores](resource-room-orf-gains-only-off-grade-level.md) — related

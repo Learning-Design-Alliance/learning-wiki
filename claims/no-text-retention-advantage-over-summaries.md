@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year
-description: Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year
+title: "Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant"
+description: "Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant"
 id: no-text-retention-advantage-over-summaries
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Delay does not favor text over summaries; some summary advantage persists even at delays up to 1 year
+# Full text shows no retention advantage over summaries, and by 6 to 12 months the summary advantage is no longer significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i?` When initial performance is equated across study forms, delay does not interact with type of study, so the original text shows no retention advantage. [→ Reder 1980](#reder-1980)
-`q3 i?` Some advantage for summaries remains even at delays of up to 1 year. [→ Reder 1980 (2)](#reder-1980-2)
+`q3 i?` At delays of 6 to 12 months, accuracy was 59.5% after summaries and 57.5% after text, a difference that was not significant and close to the 50% chance floor. [→ Reder 1980 (2)](#reder-1980-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Reder, L. M., & Anderson, J. R. (1980). A comparison of texts and their summarie
 
 `q3 · i?` · `causal · r2`
 
-A follow-up that retested returning subjects from the earlier experiments on new true-false questions found "still some advantage for the summary" even at delays up to 1 year.
+A follow-up that retested returning subjects from the earlier experiments on new true-false questions found "still some advantage for the summary" at 6 to 12 months (.595 vs. .575), but the authors report that this difference was not significant and that scores were approaching the 50% floor.
 
 > "Even at a delay of up to 1 year, there is still some advantage for the summary con- dition."
 
@@ -70,4 +70,4 @@ A follow-up that retested returning subjects from the earlier experiments on new
 - [Studying prior related material as prose yields no transfer advantage over studying it as a summary](transfer-no-prose-advantage-related-material.md) — related
 - [The advantage of having read the story was evident up to three weeks later on both quiz and recall measures](story-advantage-persists-three-weeks.md) — related
 - [The retrieval (TTST) advantage appeared at both short (5 min) and long (24 h) retention delays, with no reliable evidence that it differed between them](ttst-advantage-not-different-at-5min-24h.md) — related
-- [Study form and question type interact: direct questions are answered better after summary study, indirect questions better after text study](summary-text-question-type-interaction.md) — reports the opposite
+- [The advantage of summaries over full text is larger for direct than for indirect questions](summary-text-question-type-interaction.md) — reports the opposite

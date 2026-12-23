@@ -45,7 +45,7 @@ The review's synthesis of included studies found that when traditional learning 
 
 
 ## Related Claims
-- [E-learning is an important adjunct to traditional learning methods in anaesthesia education](e-learning-adjunct-anaesthesia-education.md) — related
+- [A review of anaesthesia education calls e-learning an important adjunct to traditional methods, with no consistent advantage for either](e-learning-adjunct-anaesthesia-education.md) — related
 - [Online simulation training costs as little as 29% of mannequin-based simulation training with no quantitative difference in learning](online-simulation-29-percent-cost.md) — related
 - [Virtual patients show larger advantages over passive traditional learning (lectures, reading) than over active learning](vp-passive-versus-active-comparison.md) — related
 - [The review reports that high-fidelity simulation outperformed case-based discussion for clinical reasoning and leadership in paediatric emergencies](hfs-superior-case-based-discussion-reasoning.md) — related

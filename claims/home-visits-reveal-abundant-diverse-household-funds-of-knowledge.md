@@ -65,11 +65,9 @@ Descriptive report from the Tucson project's home visits: teachers learned "how 
 
 
 ## Related Claims
-- [Deficit View Of Minority Households Lowers Academic Expectations](deficit-view-of-minority-households-lowers-academic-expectations.md)
-- [Teachers who took part in funds of knowledge household research came to view their minority students as competent and raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
+- [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — related
 - [Assessment tasks built on family-identified funds of knowledge elicited computational thinking from K-2 children in a small design-based study that made no comparison with standard assessment](funds-of-knowledge-tasks-reveal-computational-thinking.md) — related
-- [Home visits in funds of knowledge research led teachers to see culture as a dynamic process rather than only dances, food and folklore.](home-visits-shift-teacher-views-of-culture-to-dynamic-process.md) — related
+- [Teachers who made home visits in funds of knowledge research are reported to have begun to see culture as a dynamic process rather than only dances, food and folklore.](home-visits-shift-teacher-views-of-culture-to-dynamic-process.md) — related
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related
 - [Teacher home visits slightly improved student attendance in the following school year (95.28% vs 94.93%; ES = +0.02 in the Evidence for ESSA summary)](pthv-home-visits-improve-attendance-slightly.md) — related
 - [Teachers doing household ethnography had readier entree to families than anthropologists and were welcomed without suspicion in the Tucson project.](teachers-have-readier-household-entree-than-anthropologists.md) — related
-- A collaborative action research project investigated how primary school teachers can use students' FoK/I in superdiverse classrooms — related

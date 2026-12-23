@@ -65,7 +65,6 @@ The article's own summary of the disparity across its three success measures in 
 
 ## Related Claims
 - [Lower starting age, higher GAMSAT score, and BME ethnicity independently predict successful completion of medical school among graduate entrants](gamsat-age-bme-predict-completion.md) — related
-- Female sex, white ethnicity, and higher UKCAT scores are significant predictors of FPAS SJT score among graduate entrants — related
 - [After adjusting for sociodemographic covariates and medical school clustering, odds of passing MRCP Part 1 at first sitting are greater for men and graduate-entry candidates and lower with increasing age, for minority ethnic candidates and for gateway-year candidates](mrcp-part1-model1-adjusted-odds.md) — related
 - [GAMSAT correlates more strongly with FPAS-EPM whereas UKCAT correlates more strongly with FPAS-SJT, though the two aptitude tests share much variance](gamsat-epm-ukcat-sjt-differential-validity.md) — related
 - [Successful completion rates of graduate entrants are about 95% and do not differ significantly between 4-year and 5-year medicine programme types](graduate-entrant-completion-95-percent-no-programme-type-difference.md) — related

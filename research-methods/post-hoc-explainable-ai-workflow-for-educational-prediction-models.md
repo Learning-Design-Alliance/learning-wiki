@@ -32,5 +32,5 @@ The article demonstrates an interpretability workflow in which complex ML models
 -
 
 ## Key Sources
-- Liu Liu, Rui Dai. (2025). Explainable AI for Predicting and Understanding Mathematics Achievement: A Cross-National Analysis of PISA 2018. https://www.google.com/search?q=%22Explainable+AI+for+Predicting+and+Understanding+Mathematics+Achievement%22+PISA+2018
+- Liu Liu, Rui Dai. (2025). Explainable AI for Predicting and Understanding Mathematics Achievement: A Cross-National Analysis of PISA 2018. [doi:10.1186/s40536-026-00320-y](https://doi.org/10.1186/s40536-026-00320-y)
 - Yu Lu, Deliang Wang, Qinggang Meng, Penghe Chen. (2020). Towards Interpretable Deep Learning Models for Knowledge Tracing. Artificial Intelligence in Education 12164:185–190. https://doi.org/10.1007/978-3-030-52240-7_34

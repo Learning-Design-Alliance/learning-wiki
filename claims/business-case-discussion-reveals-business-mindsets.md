@@ -47,7 +47,6 @@ Interview findings from admission staff reported in the Business Case Discussion
 
 ## Related Claims
 - [The portfolio adds context to holistic review that readers say helps level the playing field for applicants from under-resourced high schools](portfolio-adds-equity-context-holistic-review.md) — related
-- The Artifact captures learning experiences within and beyond the classroom, revealing learning habits and mindsets relevant to action-based pedagogy — related
 - [Narrow, skills-only KEAs can narrow the kindergarten curriculum and foster inappropriate teaching, while holistic observational assessment can drive developmentally appropriate practice](narrow-kea-content-narrows-curriculum-holistic-assessment-supports-dap.md) — related
 - [Balanced SEL frameworks cover intrapersonal, interpersonal, and cognitive competencies and mix skills, knowledge, and attitudes](balance-criterion-intrapersonal-interpersonal-cognitive-competencies.md) — related
 - [Requiring an admissions portfolio coincided with a large drop in BBA applications, consistent with filtering for intentional applicants, with volumes recovering after outreach](ross-portfolio-coincided-application-volume-drop.md) — related

@@ -75,6 +75,5 @@ The same SEM (Lavaan, maximum likelihood) also shows the interest pathway: "a si
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher enjoyment than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-enjoyment-than-2d-video.md) — related
 - [Middle-school students taking a virtual field trip via a 3D HMD report higher interest than students taking the same trip as a 2D video](hmd-virtual-field-trip-higher-interest-than-2d-video.md) — related
-- Waples defines interest as the emotional accompaniment of every attentive state, what remains of experience after subtracting thought and action — related
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
 - [An exploratory structural model supported a motivational pathway from Interest through Attention and Understanding to Passion, with an additional direct path from Cultural Awareness to Passion (β = 0.29)](ai-sbl-sem-motivational-cascade.md) — related

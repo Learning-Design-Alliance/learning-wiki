@@ -49,6 +49,5 @@ The article is an original comparative study (180 Jordanian university and eleme
 
 ## Related Claims
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian university EFL students](inductive-beats-deductive-grammar-university-jordan.md) — a narrower finding that bears on this claim
-- Inductive and deductive groups were statistically equivalent on grammar pre-tests at both university and elementary levels before the experiment — a narrower finding that bears on this claim
 - [Inductive grammar teaching produced significantly higher post-test grammar achievement than deductive teaching among Jordanian elementary-stage EFL students](inductive-beats-deductive-grammar-elementary-jordan.md) — a narrower finding that bears on this claim
 - [Grammar consciousness-raising activities produce significantly higher grammar posttest scores than deductive grammar teaching for young EFL learners](gcr-activities-significant-posttest-advantage-young-efl.md) — related

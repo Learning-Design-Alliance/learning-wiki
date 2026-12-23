@@ -45,6 +45,5 @@ Qualitative interview study of twelve observation-group nurses, 15–20 minutes 
 
 
 ## Related Claims
-- Baseline characteristics did not differ significantly between the TA+CBL and CBL-only groups before the teaching rounds — related
 - [New nurses in TA+CBL teaching rounds achieve higher case analysis scores than nurses in CBL-only rounds](ta-cbl-rounds-higher-case-analysis-scores.md) — related
 - [TA+CBL teaching rounds yield higher overall critical thinking ability scores than CBL-only rounds](ta-cbl-rounds-higher-critical-thinking-total.md) — related

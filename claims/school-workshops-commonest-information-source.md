@@ -47,4 +47,3 @@ Results subsection on information sources (Table 3); for US, 67 (54.9%) named sc
 ## Related Claims
 - [Only 23.3% of final-year midwifery students in the Volta Region of Ghana had heard of female genital schistosomiasis, compared with 64% for urinary schistosomiasis](fgs-awareness-23-percent-volta-midwifery-students.md) — related
 - [FGS-aware students showed relatively high recognition of genital symptoms: 95.4% genital itching/burning, 90.9% bloody vaginal discharge, 81.8% pelvic pain](fgs-symptom-recognition-high-among-aware.md) — related
-- School attended was associated with urinary schistosomiasis awareness (p = 0.002) but not with FGS awareness (p = 0.458) — related

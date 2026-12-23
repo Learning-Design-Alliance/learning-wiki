@@ -46,4 +46,3 @@ The article's summary of its own analytic strategy states it "presents multiple 
 
 ## Related Claims
 - [Feeling unsafe in the classroom is consistently negatively related to middle school students' test scores](feeling-unsafe-classroom-negative-test-scores.md) — possibly the same claim (merge candidate)
-- Physically or emotionally unsafe environments activate the adolescent stress-response system, which can impede cognition — related

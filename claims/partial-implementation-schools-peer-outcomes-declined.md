@@ -46,12 +46,10 @@ Difference-in-differences analysis of peer outcomes under the Philadelphia refor
 
 ## Related Claims
 - [In schools that eliminated classroom disorder out-of-school suspensions, peer math achievement and attendance were unaffected](full-implementation-schools-peer-outcomes-unaffected.md) — reports the opposite
-- Many Philadelphia schools did not comply with the policy change prohibiting out-of-school suspension for low-level offenses — related
 - [Peer outcomes following a district suspension reform varied with school-level implementation](school-level-implementation-moderates-discipline-reform-peer-effects.md) — a broader claim this one bears on
 - [District math and English language arts achievement declined in Philadelphia following the discipline policy reform](philadelphia-reform-math-ela-achievement-declined.md) — related
 - [Truancy rates increased in Philadelphia following the discipline policy reform](philadelphia-reform-truancy-increased.md) — related
 - [A Philadelphia reform prohibiting out-of-school suspension for classroom disorder decreased classroom disorder suspensions among students suspended before the reform](philadelphia-classroom-disorder-oss-ban-reduced-suspensions.md) — related
-- Philadelphia schools varied significantly in how they implemented the discipline policy change — a broader claim this one bears on
 - [Attendance, but not academic achievement, improved for previously suspended students following the suspension reform](suspension-reform-improved-attendance-not-achievement.md) — related
 - [District policies discouraging suspensions show mixed effects: shortened suspensions were associated with improved attendance but worse school climate](discipline-policy-changes-mixed-effects.md) — related
 - [Student exposure to restorative practices improves standardized test performance and reduces suspension probability and duration](restorative-practice-exposure-improves-achievement-reduces-suspension.md) — related

@@ -51,7 +51,5 @@ The review reports, citing Field (2019), that in that earlier review of 21 studi
 - [Interventions targeting teacher-student relationships improved relationship ratings, but effects on teacher wellbeing were mixed](tsr-interventions-relationship-gains-mixed-wellbeing.md) — related
 - [Teacher-student relationship measurement in middle/secondary wellbeing research is highly varied and mostly relies on tools formulated for primary school relationships](tsr-measurement-primary-tools-secondary-wellbeing-studies.md) — related
 - [Teacher burnout is linked to contextual and compositional elements of the school environment (as cited by the commentary from Shackleton et al., 2019)](teacher-burnout-school-environment-elements.md) — related
-- Variability in Katanga teachers' attitudes is distributed across teacher, school, cluster and subdivision levels, with burnout mostly between teachers and criticism of school varying strongly between subdivisions — related
-- Teachers in Katanga, DRC report high motivation and low job dissatisfaction alongside high criticism of their schools' teaching approach and moderate burnout — related
 - [High workload and classroom demands are associated with stress, burnout, and mental health problems, while reduced workload and job resources relate to better health and job satisfaction](teacher-workload-burnout-wellbeing.md) — related
 - [Primary school teachers report higher stress than secondary school teachers, who report moderate levels](primary-teachers-more-stressed-than-secondary.md) — related

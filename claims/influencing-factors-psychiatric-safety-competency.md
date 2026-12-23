@@ -48,7 +48,6 @@ Theme 2 of the interview study (subthemes: manpower resources, leadership, teamw
 ## Related Claims
 - [Psychiatric nurses conceptualize patient safety competency as comprising self-protection, understanding patients, observation, communication, nurse–patient relationships, and adverse event handling](psychiatric-nurse-safety-competency-connotation.md) — related
 - [Safety competency domains are covered unevenly: risk management and team work dominate, while optimising human and environmental factors is least assessed](uneven-domain-coverage-safety-competency-tools.md) — related
-- Qualitative findings across four studies describe improved leadership knowledge, skills, beliefs, attitudes, and stakeholder engagement — related
 - [Interviewees identified leadership prioritization, staff buy-in, and investments in staffing, training, partnerships, and funding as facilitators of trauma-engaged implementation](leadership-buy-in-investments-facilitate-trauma-engaged-implementation.md) — related
 - [Nurses identify observation of patients and environment as the most critical means of preventing psychiatric adverse events](observation-critical-means-preventing-adverse-events.md) — related
 - [Nurses report being discouraged from voluntarily reporting medication errors by blame-oriented cultures and cumbersome procedures](barriers-voluntary-medication-error-reporting.md) — related

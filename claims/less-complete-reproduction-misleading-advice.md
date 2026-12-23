@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Under misleading recommendations, complete reproduction of the misleading recommendation was less frequent in the independent-first group than the recommendation-first group (0.258 vs. 0.468; OR = 0.403, p < 0.001). [→ Yan D 2026](#yan-d-2026)
+`q3 i2` Under misleading recommendations, complete reproduction of the misleading recommendation was less frequent in the independent-first group than the recommendation-first group (0.258 vs. 0.468; OR = 0.403, p < 0.001). [→ Yan D 2026](#yan-d-2026)
 
 ## Evidence
 

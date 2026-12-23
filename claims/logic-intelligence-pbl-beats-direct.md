@@ -42,7 +42,7 @@ Follow-up t-test comparing the two mathematical-logic-intelligence cells (n=14 P
 > "The results of t -test (Table 7) showed that t -count (A1B1 vs A2B1) = 4.4346 was greater than the value of t -table= 2.0484 with α = 0.05"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: printed statistics do not agree with each other: the means and SDs give t of about 8.9 overall and 8.6 for spatial intelligence, against the printed 3.45 and 5.03, and the ANOVA error variance (65.3) exceeds every cell variance; the direction of the means is the same throughout
 
 ## Related Claims
 - [Students with mathematical logic intelligence taught with the direct learning model achieved significantly higher mathematics achievement than students with spatial intelligence taught with the direct learning model](direct-model-favours-logic-over-spatial.md) — related

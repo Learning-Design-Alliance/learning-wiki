@@ -46,5 +46,4 @@ Survey analysis of competence ratings (Table 2) among 210 GDPs who repaired or p
 
 ## Related Claims
 - [A majority of Dutch dentists express a need for additional theoretical education on bonded-retainer management](gdp-demand-additional-retainer-education.md) — related
-- Most Dutch dentists are aware of unintentionally active bonded retainers and would refer affected patients to an orthodontic practitioner — related
 - [Most students preferred rotary instrumentation over manual, but 26.4% did not feel confident to perform molar RCT without supervision](student-preference-rotary-confidence-gap.md) — related

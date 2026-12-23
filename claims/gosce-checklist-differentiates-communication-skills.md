@@ -66,5 +66,4 @@ Item-level SP checklist results across all cases (N = 39). The article reports 8
 ## Related Claims
 - [The lowest checklist performance occurred in the hearing-impairment case, suggesting a need for remediation around auditory impairment](hearing-impairment-case-lowest-checklist-performance.md) — a narrower finding that bears on this claim
 - [The GOSCE costs less than individual OSCEs for the same number of research staff](gosce-lower-cost-than-individual-osces.md) — related
-- Research staff rate the recruitment GOSCE as highly acceptable, with nearly all reporting it taught them something new and provided valuable feedback — related
 - [Research staff self-rated recruitment communication skills improve significantly after the GOSCE](gosce-significant-self-rated-skill-improvement.md) — related

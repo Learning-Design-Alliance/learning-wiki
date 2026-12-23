@@ -52,4 +52,3 @@ The authors identify this as a key challenge for implementing reflection with la
 ## Related Claims
 - [Asking introverted Chinese learners to express perceptions of online feedback through metaphors elicited more profound reflection than direct questions](metaphor-elicits-profound-reflection-introverted-learners.md) — related
 - [53% of experimental students considered themselves sufficient at describing terms, most often citing ability of expressing](orchetaboo-self-sufficiency-expressing.md) — related
-- The editorial argues that the real task of composition work is thought building rather than refining form of expression — related

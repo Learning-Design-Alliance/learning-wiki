@@ -65,4 +65,3 @@ Quasi-experimental pre-test/post-test comparison of fourth-grade experimental cl
 
 ## Related Claims
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
-- [Fourth-grade control classes showed a statistically significant but small improvement over time, indicating gains partly independent of the intervention](sl-control-grade4-small-gain.md) — related

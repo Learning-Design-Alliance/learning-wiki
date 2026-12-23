@@ -42,7 +42,7 @@ Randomized experiment with 27 undergraduates assigned to an ABM (n = 14) or vide
 > "Follow-up contrasts indicated that the ABM group demonstrated significant improvement from pre-test (M = 0.75, SD = 0.70) to post-test (M = 1.21, SD = 0.70), F(1, 25) = 6.12, p =.021, η2 =.20, whereas the video group showed minimal change (pre-test M = 0.50, SD = 0.46; post-test M = 0.54, SD = 0.56)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit each other: F(1, 24) = 83.841 is given with p = .007 and partial eta squared = .269, which imply F of about 8.8 (a likely misplaced decimal point); several chi-square values for a 2 x 2 table with n = 27 are about 29.6, above the maximum of 27, and phi = 1 is given where the text says "a few" video students also made causal inferences.
 
 ## Related Claims
 - [Both agent-based model and visualization video conditions produce comparable gains in declarative nanoscience knowledge, with no Group × Time interaction](abm-video-equal-declarative-knowledge-gains.md) — related

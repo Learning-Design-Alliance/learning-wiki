@@ -42,7 +42,7 @@ Omnibus ANOVA of the randomized trial's primary outcome found "a significant dif
 > "The ANOVA showed a significant difference in learning effectiveness among the VR, face-to-face, and video training methods (17.70 vs 17.57 vs 15.87 points; P = .009)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed 95% CI for the noninferiority difference (−1.41 to –1.67 around −0.133) cannot be right; the upper bound is evidently +1.67, which still supports noninferiority.
 
 ## Related Claims
 - [VR and face-to-face training each significantly outperformed video training on practical skills test scores](vr-face-to-face-outperform-video-ppe-score.md) — possibly the same claim (merge candidate)

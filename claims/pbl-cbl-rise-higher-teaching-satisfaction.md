@@ -42,7 +42,7 @@ Seven-item satisfaction questionnaire (satisfied vs. not satisfied, compared by 
 > "In particular, they demonstrated higher levels of satisfaction in learning motivation (93.33% vs. 51.72%), clinical reasoning (86.67% vs. 62.07%), literature retrieval and reading (93.33% vs. 51.72%), and consolidation of theoretical knowledge (96.67% vs. 55.17%)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a lower post-internship literature-reading score for the PBL-CBL-RISE group than for controls (72.75 against 78.93, P < 0.001); the article never mentions it and concludes the model was better throughout.
 
 ## Related Claims
 - [Experimental-group residents report significantly higher satisfaction than control-group residents across the seven measured teaching dimensions](boppps-flipped-higher-teaching-satisfaction.md) — possibly the same claim (merge candidate)

@@ -61,6 +61,6 @@ For this skill the pattern reversed: high proficiency 51.2% (2021) vs. 30.9% (20
 
 
 ## Related Claims
-- [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — reports the opposite
+- [The three-step teaching cohort had more excellent or good ratings and fewer fails than the previous year's cohort on five pediatric dentistry procedures, with no significance test reported](three-step-clinical-skills-improved.md) — reports the opposite
 - [Students self-reported improvement in treatment decision making, aesthetic restoration and dentist-patient communication after SCT, while difficult-issue selections showed no significant change](sct-subjective-gains-and-null-difficulties.md) — related
 - [Students taught with the project-driven offline–chairside–digital three-step model achieved higher overall pediatric dentistry course grades than students taught with traditional instruction](three-step-model-higher-course-grades.md) — related

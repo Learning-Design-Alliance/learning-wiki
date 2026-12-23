@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Situational anxiety rose immediately after the workshop in some intervention students, a possible anticipatory sensitization effect
-description: Situational anxiety rose immediately after the workshop in some intervention students, a possible anticipatory sensitization effect
+title: "Some students reported a marked rise in situational anxiety right after the workshop, but anxiety did not change significantly over time in the seven with complete data"
+description: "Some students reported a marked rise in situational anxiety right after the workshop, but anxiety did not change significantly over time in the seven with complete data"
 id: osce-tutoring-transient-anxiety-increase
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Situational anxiety rose immediately after the workshop in some intervention students, a possible anticipatory sensitization effect
+# Some students reported a marked rise in situational anxiety right after the workshop, but anxiety did not change significantly over time in the seven with complete data
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`

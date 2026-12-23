@@ -41,7 +41,7 @@ The review's first recommendation for instructors blending introductory programm
 
 ## Claims
 
-- [Blended learning shows a positive effect on teaching introductory programming and is perceived to support learning](../claims/blended-learning-positive-effect-intro-programming.md) [+W]
+- [Most reviewed studies of blended introductory programming courses report better performance than traditional courses, though a third of comparisons found no difference](../claims/blended-learning-positive-effect-intro-programming.md) [+W]
 - [The mixed model shows the most potential for improving novice programmers' performance](../claims/mixed-model-most-potential-performance.md) [+W]
 - [Online-heavy models (flipped, flex, online-practicing) pose challenges for first-year programming students](../claims/online-heavy-models-first-year-challenge.md) [~W]
 - [The supplemental model risks students skipping online work and course overload](../claims/supplemental-model-challenges.md) [~W]

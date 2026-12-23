@@ -47,4 +47,4 @@ Theoretical framing in the article's abstract poses the paradox that teachers sh
 ## Related Claims
 - [Teachers' subject-matter beliefs may constrain them from adopting instructional practices that conflict with those beliefs.](subject-matter-beliefs-constrain-reform-practices.md) — a broader claim this one bears on
 - [Technical restorative practices implementation falls short when the adaptive components of values, mindsets, and beliefs have not shifted](adaptive-shift-precedes-technical-restorative-success.md) — a broader claim this one bears on
-- [Intensive three-year professional development changed Leader Teachers' practice dramatically, but peer diffusion of reform was uneven](leader-teacher-diffusion-uneven.md) — related
+- [Leader Teachers’ practice changed dramatically over three years of intensive professional development, but spread of the reform to colleagues was uneven](leader-teacher-diffusion-uneven.md) — related

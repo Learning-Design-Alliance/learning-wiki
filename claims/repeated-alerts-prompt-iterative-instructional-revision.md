@@ -46,7 +46,7 @@ Qualitative analysis of one episode beginning at minute 33:20 with a red-framed 
 
 
 ## Related Claims
-- [Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion](affective-reinforcement-stabilizes-engagement-structure.md) — related
+- [Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance](affective-reinforcement-stabilizes-engagement-structure.md) — related
 - [A negative-emotion alert followed by cognitive-affective reframing of the task coincided with branching of one student's engagement structure from completion-oriented to exploratory engagement](alert-reframing-branches-engagement-structure.md) — related
 - [Strategic non-intervention informed by class-level emotional trends coincided with stabilization of students' engagement structures without reorganization](class-level-trends-inform-strategic-non-intervention.md) — related
 - [Three simultaneous negative-emotion alerts prompted a collective reframing of the task that coincided with branching of multiple students' engagement structures at once](simultaneous-alerts-prompt-collective-branching.md) — related

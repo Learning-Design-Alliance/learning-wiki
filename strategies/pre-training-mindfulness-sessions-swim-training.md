@@ -41,7 +41,7 @@ The strategy is to deliver a short mindfulness component immediately before regu
 
 ## Claims
 
-- [Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially](../claims/mindfulness-cognitive-skills-ancova-swimmers.md) [+W]
+- [Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially](../claims/mindfulness-cognitive-skills-ancova-swimmers.md) [+W]
 - [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](../claims/mindfulness-gains-basic-psychosomatic-skills-swimmers.md) [+W]
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](../claims/mindfulness-lower-internal-load-variability-swimmers.md) [~W]
 - [A three-week mindfulness intervention did not produce between-group differences in 400-m freestyle swim time or mean velocity in youth swimmers](../claims/mindfulness-no-short-term-400m-performance-gain.md) [~W]

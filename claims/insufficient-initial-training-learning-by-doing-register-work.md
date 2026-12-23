@@ -46,5 +46,4 @@ In the interviews, nurses described varied initial training: uncertainty about e
 
 ## Related Claims
 - [Working with a medical quality register increased rheumatology nurses' knowledge about pregnancy and rheumatic diseases](revnatus-register-work-increased-nurse-knowledge.md) — related
-- Nurses took main responsibility for register work, and lack of routines and collaboration made the work time-consuming — related
 - [Nurses used the register form as a template and checklist that structured and improved the content of their consultations](register-form-template-structures-consultations.md) — related

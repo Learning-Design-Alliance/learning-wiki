@@ -51,4 +51,3 @@ Authors' overall conclusion from the Kenyan library implementation, the first ti
 - [More enthusiastic library users completed more problems and shifted their study time toward afternoons before weekly deadlines](geas-enthusiastic-users-study-more.md) — related
 - [System quality has a positive significant effect on perceived usefulness and perceived ease of use of mobile library applications](system-quality-positive-effect-pu-peou-mla.md) — related
 - [Voluntary participation in the library-model program reached 11 libraries and 1301 students in 2021, with 450 students earning enough SMLY to purchase a tablet](kenya-library-model-participation-1301-students.md) — a narrower finding that bears on this claim
-- Adoption of the library program was initially slow and then increased dramatically through 2020 into 2021 — related

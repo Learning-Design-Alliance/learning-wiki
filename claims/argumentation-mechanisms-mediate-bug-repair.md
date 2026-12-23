@@ -11,16 +11,16 @@ evidence_strength: weak
 newest_evidence: 1999
 sources:
   - id: baruch-b-schwarz-1999
-    resource: "https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22"
-    title: "Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22"
+    resource: "https://doi.org/10.1207/s1532690xci1804_2"
+    title: "Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! [doi:10.1207/s1532690xci1804_2](https://doi.org/10.1207/s1532690xci1804_2)"
     author: Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner
     q: 1
     i: "?"
     kind: causal
     rigour: 1
   - id: baruch-b-schwarz-1999-2
-    resource: "https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22"
-    title: "Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22"
+    resource: "https://doi.org/10.1207/s1532690xci1804_2"
+    title: "Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! [doi:10.1207/s1532690xci1804_2](https://doi.org/10.1207/s1532690xci1804_2)"
     author: Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner
     q: 1
     i: "?"
@@ -43,7 +43,7 @@ sources:
 
 ### Baruch B. Schwarz 1999
 
-Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22
+Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! [doi:10.1207/s1532690xci1804_2](https://doi.org/10.1207/s1532690xci1804_2)
 
 `q1 · i?` · `causal · r1`
 
@@ -53,7 +53,7 @@ Case study of one Z-F pair (Ve and Si) solving the six-cards task; protocol anal
 
 ### Baruch B. Schwarz 1999 (2)
 
-Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! https://scholar.google.com/scholar?q=%22Two+Wrongs+May+Make+a+Right%22
+Baruch B. Schwarz, Yair Neuman, and Sarit Biezuner. (1999). Two Wrongs May Make a Right ... If They Argue Together! [doi:10.1207/s1532690xci1804_2](https://doi.org/10.1207/s1532690xci1804_2)
 
 `q1 · i?` · `causal · r1`
 

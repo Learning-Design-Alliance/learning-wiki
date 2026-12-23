@@ -45,7 +45,7 @@ Correlational analysis within the main experiment's Standard condition relating 
 
 
 ## Related Claims
-- [Control experiment shows streamlined-book effects are not due to enhanced text saliency and replicate the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
+- [Control experiment suggests streamlined-book effects are not solely due to enhanced text saliency, and replicates the negative gaze-comprehension association](control-experiment-rules-out-text-saliency.md) — related
 - [Children most prone to looking away from text and fixating extraneous details gain the most comprehension from the streamlined book](greatest-comprehension-gains-for-attentionally-vulnerable-children.md) — related
 - [Fixations to extraneous details uniquely predict comprehension gains, controlling for reading proficiency and relevant-illustration fixations](extraneous-fixations-unique-predictor-comprehension-gains.md) — related
 - [Beginning readers make more gaze shifts away from text when reading a book with extraneous illustrations than a streamlined version](extraneous-illustrations-increase-gaze-shifts-away-from-text.md) — related

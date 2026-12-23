@@ -46,10 +46,8 @@ The abstract asserts that "Using a multimethod approach would provide a richer p
 ## Related Claims
 
 - [Proposition 4: evidence gathered through distinct demands supports capability claims better than multiple records of the same performance](proposition-4-distinct-evidence-demands.md) — the general claim this finding bears on, with the studies behind it
-- The CHAT approach yielded richer understanding of technology integration than a cognitive paradigm, but pilot findings must be interpreted cautiously (two subjects only) — related
 - [Young children's video interpretation of their own mathematical play reveals both mathematical and social-affective sensemaking](childrens-video-interpretation-of-play-reveals-mathematical-and-social-sensemaking.md) — related
 - [Observational measures spanning the preschool to elementary age range offer an alternative to direct testing of young children.](observational-measures-alternative-direct-testing-early-grades.md) — related
 - [The EDIT uses a multimethod approach gathering evidence with checklists, ratings, and rubrics](edit-multimethod-checklists-ratings-rubrics.md) — a narrower finding that bears on this claim
 - [Whether an SRL component correlates with GPA depends on how it is assessed: cognition via a strategy knowledge test, motivation via questionnaire, metacognition via an open-ended microanalytic question](different-methods-different-srl-components-achievement.md) — related
-- A hybrid stealth assessment framework selecting the optimal model per concept outperforms any single homogeneous modeling technique for predicting student competencies — related
 - [The three equivalence approaches offer students multiple avenues for mathematical connections and arguments](equivalence-approaches-multiple-avenues-connections.md) — related

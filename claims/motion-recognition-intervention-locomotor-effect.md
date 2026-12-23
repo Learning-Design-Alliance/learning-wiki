@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The intervention improved locomotor skills with a large effect, supported across ANCOVA, change-score t-test, and Mann–Whitney analyses despite a slope-homogeneity violation
-description: The intervention improved locomotor skills with a large effect, supported across ANCOVA, change-score t-test, and Mann–Whitney analyses despite a slope-homogeneity violation
+title: "A motion recognition-based exercise intervention improved locomotor skills in children with intellectual disability (d = 0.78), supported across ANCOVA, change-score t-test and Mann–Whitney analyses despite a slope-homogeneity violation"
+description: "A motion recognition-based exercise intervention improved locomotor skills in children with intellectual disability (d = 0.78), supported across ANCOVA, change-score t-test and Mann–Whitney analyses despite a slope-homogeneity violation"
 id: motion-recognition-intervention-locomotor-effect
 status: review
 generated:
@@ -13,7 +13,7 @@ sources:
   - id: yang-h-and-lee-k-2026
     title: Yang H and Lee K 2026
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
   - id: yang-h-and-lee-k-2026-2
@@ -24,15 +24,15 @@ sources:
     rigour: 2
 ---
 
-# The intervention improved locomotor skills with a large effect, supported across ANCOVA, change-score t-test, and Mann–Whitney analyses despite a slope-homogeneity violation
+# A motion recognition-based exercise intervention improved locomotor skills in children with intellectual disability (d = 0.78), supported across ANCOVA, change-score t-test and Mann–Whitney analyses despite a slope-homogeneity violation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Yang H and Lee K 2026: the intervention came bundled with another change · Yang H and Lee K 2026 (2): the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i3` Locomotor skills improved significantly more in the intervention group than the control group across three parallel analyses, with a large effect (η2p = 0.306, d = 0.78). [→ Yang H and Lee K 2026](#yang-h-and-lee-k-2026)
+`q3 i2` Locomotor skills improved significantly more in the intervention group than the control group across three parallel analyses (η2p = 0.306, which the authors call large; d = 0.78, 95% CI -0.04 to 1.60). [→ Yang H and Lee K 2026](#yang-h-and-lee-k-2026)
 `q3 i?` The homogeneity-of-regression-slopes assumption was violated for locomotor skills, so the ANCOVA result is interpreted with caution. [→ Yang H and Lee K 2026 (2)](#yang-h-and-lee-k-2026-2)
 
 ## Evidence
@@ -41,7 +41,7 @@ sources:
 
 Yang H and Lee K (2026) Effects of a motion recognition-based exercise intervention on fundamental motor skills and physical self-efficacy in children with intellectual disabilities: a pilot randomized controlled trial. Front. Psychol. 17:2050008. doi: 10.3389/fpsyg.2026.2050008 https://doi.org/10.3389/fpsyg.2026.2050008
 
-`q3 · i3` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Pilot RCT locomotor subtest: ANCOVA F1,22 = 9.70, p = 0.005, η2p = 0.306, d = 0.78; change-score t-test t23 = 2.62, p = 0.015; Mann–Whitney U = 121.5, p = 0.018. "the improvement in locomotor skills wasconsistentlygreaterintheinterventiongroupthaninthecontrol group".
 

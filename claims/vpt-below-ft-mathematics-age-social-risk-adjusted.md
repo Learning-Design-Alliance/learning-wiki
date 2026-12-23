@@ -46,9 +46,6 @@ Linear regression comparison of academic scores between the VPT (n = 114) and FT
 
 
 ## Related Claims
-- Higher fractional anisotropy and lower radial and mean diffusivity in widespread bilateral white matter are associated with better mathematics performance in 13-year-old VPT and FT children — related
-- VPT children with a mathematics impairment have lower SMT neurite density than VPT children without an impairment — a narrower finding that bears on this claim
 - [Associations between white matter microstructure and mathematics and reading performance do not differ significantly between VPT and FT birth groups](no-birth-group-interaction-academic-white-matter.md) — related
-- Very preterm birth is associated with widespread white matter microstructural alterations across infancy, adolescence and young adulthood — related
 - [Children born preterm score significantly lower than term-born peers on aggregate standardized reading measures](preterm-aggregate-reading-deficit.md) — reports the opposite
 - [More than half of very preterm children do not meet expected school readiness or attainment levels at ages 5 to 7 years](half-very-preterm-below-expected-attainment.md) — related

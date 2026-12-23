@@ -47,5 +47,4 @@ Null finding from the same preregistered ANCOVA on the sticker-choice material e
 ## Related Claims
 - [The effect of self-esteem enhancement on preschoolers' materialism occurs only among children with well-developed Theory of Mind](tom-moderates-self-esteem-effect-on-materialism.md) — related
 - [Inducing high state self-esteem reduces materialism in preschoolers relative to a control condition](state-self-esteem-prime-reduces-preschool-materialism.md) — reports the opposite
-- Material entitlement correlates positively with Theory of Mind in preschoolers — related
 - [Story-based priming raises preschoolers' state self-esteem in targeted domains without changing mood](story-prime-raises-state-self-esteem-pilot.md) — related

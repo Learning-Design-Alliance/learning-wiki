@@ -49,5 +49,4 @@ McNemar χ2-tests with continuity correction on coded explanations of one basket
 - [Highly structured scaffolds do not significantly outperform regular scaffolds for overall estimation learning gains](highly-structured-scaffolds-no-significant-overall-advantage.md) — related
 - [Intervention groups gain substantially in benchmark knowledge, explaining strategies, and estimation accuracy across sub-scales](subscale-gains-benchmarks-explaining-accuracy.md) — related
 - [Both scaffolded strategy-instruction intervention groups significantly outperform the control group in mass estimation skills in a class-wise RCT](strategy-instruction-outperforms-control-mass-estimation.md) — a broader claim this one bears on
-- Fifth graders' mass estimation skills are severely limited at baseline, with average overestimation of 460% — related
 - [Guess rates fell after training and rose again at 3 months, while self-reported confidence improved across groups](guess-rates-confidence-shift-after-elearning.md) — related

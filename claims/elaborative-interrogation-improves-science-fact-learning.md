@@ -47,7 +47,7 @@ Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike. (1992). Using Elaborative Inte
 
 `q3 · i?` · `causal · r2`
 
-Experiment 1: 60 grade 6 and 7 students, randomly assigned to elaborative interrogation or reading control, studied 32 science facts in three text formats. A 2x2x3 ANOVA showed significant strategy main effects, with "significant main effects for strategy" favoring elaborative interrogation. The values printed as "g", "a" or "smaller a" in the quotes are Tukey HSD post hoc statistics (the source names Tukey's HSD as its post hoc method; the scan garbles the letter and the p values), not effect sizes, and no effect size is printed.
+Experiment 1: 60 grade 6 and 7 students, randomly assigned to elaborative interrogation or reading control, studied 32 science facts in three text formats. A 2x2x3 ANOVA showed significant strategy main effects, with "significant main effects for strategy" favoring elaborative interrogation. The values printed as "g", "a" or "smaller a" in the quotes are Tukey HSD post hoc statistics (the source names Tukey's HSD as its post hoc method; the scan garbles the letter and the p values), not effect sizes, but the discussion reports the gains in reading-control standard deviations: 0.46 to 1.44 SD, with four of the eight comparisons above 1 SD.
 
 > "Across all the recall and recognition measures, there were significant main effects for strategy [F(1,58) > 14.02, 2,(.001]. Instructions to use elaborative interrogation produced better learning performances than did instructions to read for understanding (g > 3.38, p<.01)."
 
@@ -57,7 +57,7 @@ Woloshyn, Vera E.; Paivio, Allan; Pressley, Mike. (1992). Using Elaborative Inte
 
 `q3 · i?` · `causal · r2`
 
-Experiment 2: 80 grade 6 and 7 students in four conditions (strategy x activation) studied 32 traditional-format science facts. ANOVA showed "a significant main effect for strategy" with F(1,76) > 50.31, p<.001, favoring elaborative interrogation. The values printed as "g", "a" or "smaller a" in the quotes are Tukey HSD post hoc statistics (the source names Tukey's HSD as its post hoc method; the scan garbles the letter and the p values), not effect sizes, and no effect size is printed.
+Experiment 2: 80 grade 6 and 7 students in four conditions (strategy x activation) studied 32 traditional-format science facts. ANOVA showed "a significant main effect for strategy" with F(1,76) > 50.31, p<.001, favoring elaborative interrogation. The values printed as "g", "a" or "smaller a" in the quotes are Tukey HSD post hoc statistics (the source names Tukey's HSD as its post hoc method; the scan garbles the letter and the p values), not effect sizes, but the discussion reports the gains in reading-control standard deviations: 0.40 to 1.88 SD, with 14 of the 28 comparisons above 1 SD.
 
 > "For both recall and recognition scores, there was a significant main effect for strategy [F(1,76) > 50.31, 2<.001]. Elaborative-interrogation subjects retained more study facts than did reading-controls (smallera= 7.82)."
 

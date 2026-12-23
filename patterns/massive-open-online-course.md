@@ -158,10 +158,10 @@ This pattern is scoped to open courses at a scale where teacher time per learner
 
 ## Claims
 
-- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](../claims/personalized-srl-interventions-raised-srl-scores-mooc.md) [~W]
+- [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](../claims/personalized-srl-interventions-raised-srl-scores-mooc.md) [~W]
 - [Drop rates did not vary with course structure except for an increase in the final high-enrollment quarter](../claims/drop-rate-stable-except-autumn-2009.md) [~W]
 - [MOOCs failed to deliver on their proponents' promises of transforming higher education](../claims/moocs-failed-to-deliver-on-promises.md) [-W]
-- [In a large online class, peer grades correlated highly with staff-assigned grades, with median agreement of 42.9% within 5% and 65.5% within 10% of staff grades in the second iteration](../claims/peer-grades-correlate-highly-with-staff-grades-mooc.md) [+W]
+- [In a large online class, peer grades correlated highly with staff-assigned grades; in the second iteration 42.9% of students' grades were within 5% and 65.5% within 10% of the staff grade](../claims/peer-grades-correlate-highly-with-staff-grades-mooc.md) [+W]
 - [Median student engagement with MOOC videos falls sharply as video length increases beyond 6 minutes](../claims/video-length-mooc-engagement-declines.md) [+W]
 - [Political ideology shows essentially no relationship with total forum activity in politically-themed MOOCs](../claims/ideology-no-relationship-forum-activity.md) [~W]
 - [Course-created forum threads in these MOOCs showed balanced ideological contribution, with only small conservative-leaning exceptions](../claims/threads-ideologically-balanced.md) [~W]
@@ -235,7 +235,7 @@ That original design was largely abandoned once the pattern scaled commercially.
 - [Connectivism](../theories/connectivism.md) [~M] — the pattern's original design rationale, though largely abandoned in mainstream commercial implementations
 - [Guo et al. found engagement depends on video production style: short videos, talking heads on slides, Khan-style drawing more engaging than slides or coding, classroom recording weak online](../claims/guo-video-style-engagement-findings.md) [+W]
 - [MOOC video styles cluster by discipline: humanities/arts favor speaker-centric, science/engineering favor board-centric](../claims/mooc-video-styles-discipline-clusters.md) [+W]
-- [Autonomy, diversity, interactivity, openness and Web 2.0 showed a positive significant effect on students' achievement in a structural model](../claims/connectivist-principles-positive-effect-achievement.md) [+W]
+- [Autonomy, diversity, interactivity, openness and Web 2.0 were significant positive predictors of students' achievement in one structural model](../claims/connectivist-principles-positive-effect-achievement.md) [+W]
 - [NLP-based automated grading in a MOOC platform reduced grading time by 70% and increased learner satisfaction by 15%](../claims/mooc-nlp-grading-70-percent-time-reduction.md) [+W]
 
 #### Contradicting / Qualifying

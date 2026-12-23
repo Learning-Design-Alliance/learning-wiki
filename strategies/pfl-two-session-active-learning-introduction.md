@@ -54,4 +54,4 @@ This strategy redesigns the first two class sessions so students experience prod
 -
 
 ## Key Sources
-- Burkholder, E. W., Sake, M., & Zhang, J. (2019). Preparation for future active learning. https://scholar.google.com/scholar?q=Preparation+for+future+active+learning
+- Burkholder, E. W., Sake, M., & Zhang, J. (2019). Preparation for future active learning. [doi:10.48550/arXiv.2204.09021](https://doi.org/10.48550/arXiv.2204.09021)

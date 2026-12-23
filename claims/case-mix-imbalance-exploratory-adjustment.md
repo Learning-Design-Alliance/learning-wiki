@@ -45,7 +45,6 @@ Risk-adjusted CUSUM on the 51-case cohort using a logistic model with grade IV (
 
 
 ## Related Claims
-- The case-23 proficiency point was robust across sensitivity analyses including recurrence-only CUSUM, risk-adjusted CUSUM, and best-case/worst-case imputation — a broader claim this one bears on
 - [Risk-adjusted learning-curve analysis showed a significant downward trend in predicted POPF risk and operative duration with increasing center experience, an upward trend in blood loss, and stable major complications](learnbot-learning-curve-popf-trend.md) — related
 - [Surgeons achieved proficiency in Versius-assisted radical prostatectomy within 40 cases, with experienced surgeons reaching proficiency after 23 cases and novice surgeons after 37](versius-rp-proficiency-under-40-cases.md) — related
 - [CUSUM analysis of a single surgeon's first 51 THD-Anolift cases identifies a proficiency point at case 23 for the composite failure endpoint](cusum-proficiency-case-23-thd-anolift.md) — related

@@ -67,5 +67,4 @@ Problems in the article itself, found on checking this page against it: The cont
 ## Related Claims
 - [Admissions-assessment associations with award outcomes show domain specificity aligned with assessment constructs](admissions-assessment-domain-specificity.md) — a broader claim this one bears on
 - [Casper SJT is the only admissions assessment significantly associated with Clinical award receipt, with a non-significant top-quintile association](casper-predicts-clinical-awards.md) — related
-- Cohort year effects did not significantly improve model fit for any award outcome — related
 - [Top-quintile MCAT performers were not significantly more likely to receive an Academic award](mcat-top-quintile-academic-award-null.md) — related

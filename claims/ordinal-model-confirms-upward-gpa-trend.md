@@ -49,4 +49,3 @@ Sensitivity analysis fitting Bayesian multilevel ordinal models with GPA grouped
 - [The magnitude of graduate grade inflation differs between master's and doctoral programs, with slightly higher cumulative inflation for master's programs](inflation-magnitude-masters-vs-doctoral.md) — related
 - [Students from General Science and Agricultural Science SHS backgrounds had higher odds of belonging to higher GPA categories than Home Economics students](shs-science-background-higher-gpa-nursing-ghana.md) — related
 - [Assignment redesign severity was minor before 2020, rose during the COVID-19 transition, and shows a renewed upward trend after Spring 2023 when GenAI became widely available](redesign-severity-timeline-covid-genai.md) — related
-- Grade-inflation trajectories varied substantially across academic programs, with some programs showing downward trends and no systematic STEM versus non-STEM differences — related

@@ -46,6 +46,5 @@ Same voluntary evaluation of 38 Olympiad students with 64 problem-level ratings 
 
 
 ## Related Claims
-- Participants of the German Physics Olympiad perceived the LLM-generated feedback as generally useful (M = 3.6, SD = 1.3 by rating) — related
 - [Preservice educators rate generative AI highest for logistical support (time saving, clarity, organizing thought) and lowest for epistemic trust, accuracy and consistency](preservice-educators-rate-ai-logistics-high-trust-low.md) — related
 - [Expert-rated quality of LLM feedback averages 3.98 on a five-point guidance rubric but varies substantially by item (Q9: 4.55; Q15: 3.33)](feedback-guidance-quality-varies-by-item.md) — related

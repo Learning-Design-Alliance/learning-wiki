@@ -46,8 +46,5 @@ The article reports this as background evidence from a cited systematic review (
 
 
 ## Related Claims
-- Adequate remuneration is the only barrier item dentists most commonly identified as an obstacle to practicing MID — related
-- Dentists in the Federal District, Brazil demonstrate high overall competency in MID, particularly in preventive and diagnostic domains — reports the opposite
-- Selective carious tissue removal is the MID procedure performed least frequently by dentists — a narrower finding that bears on this claim
 - [Formal MID training is associated with higher knowledge, skills and attitudes and fewer perceived barriers](mid-training-higher-competency-fewer-barriers.md) — related
 - [Less than half of pharmacy students demonstrate good antifungal stewardship practice despite good knowledge and attitudes](pharmacy-students-intention-practice-gap-antifungal.md) — a narrower finding that bears on this claim

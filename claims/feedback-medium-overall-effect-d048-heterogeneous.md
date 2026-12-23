@@ -61,15 +61,11 @@ Q-test of homogeneity across all 994 effect sizes shows "The probability of homo
 ## Related Claims
 
 - [Feedback improves learning by a medium amount on average, but its effect varies widely with the information it carries, and a substantial share of feedback effects are negative](feedback-improves-learning.md) — the general claim this finding bears on, with the studies behind it
-- Feedback in CALL has a significant moderate positive effect on student language learning outcomes (RE g = 0.56) across 21 studies — related
-- Variation in meta-analytic effect sizes stems from synthesists' methodological choices (inclusion criteria, data extraction, formulas, outlier handling) and from study quality — related
 - [Feedback Addressing Task Improves Learning](feedback-most-effective-at-task-and-process-levels.md) — related
 - [During feedback provision, both content-specific support (g = 0.48) and generic support (g = 0.55) positively affect peer-feedback processes and outcomes, with no significant difference between them](content-specific-and-generic-provision-support-both-effective.md) — related
 - [Meta-analysis yields a lower feedback effect (d = 0.48) than the Visible Learning meta-synthesis (d = 0.79), with three synthesized values overestimated](meta-analysis-lower-feedback-effect-than-visible-learning-synthesis.md) — related
 - [Effect sizes across included studies show high heterogeneity (all I² above 75%)](high-heterogeneity-er-burnout-effects.md) — related
 - [Effect sizes across studies show substantial heterogeneity, with wide prediction intervals spanning large negative to large positive true effects](heterogeneity-math-interventions-co-occurring.md) — related
-- Effect sizes across included studies were heterogeneous (Q=13.886, p<.05), and the article concludes a random-effects model is appropriate — related
-- Substantial between-study heterogeneity remained unexplained after the three design characteristics were accounted for (τ² = 0.03; QE = 101.25, df = 24, p < 0.001) — related
 - [Effect sizes across intervention studies are highly heterogeneous (I² = 85 for learning performance, I² = 69 for academic emotion)](academic-emotion-effect-heterogeneity-high.md) — related
 - [Motivational and behavioural feedback interventions show small-to-medium effects, cautioning generic porting of strategies](motivational-feedback-small-medium-effects.md) — a narrower finding that bears on this claim
 - [Individual gains in skills and knowledge were highly heterogeneous, ranging from 13% to 48%](individual-gain-heterogeneity-13-48-percent.md) — a narrower finding that bears on this claim

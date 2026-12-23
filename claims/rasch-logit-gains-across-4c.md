@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Rasch analysis showed consistent positive shifts in person ability logits across all four 4C dimensions, strongest for information synthesis and peer-feedback responsiveness
-description: Rasch analysis showed consistent positive shifts in person ability logits across all four 4C dimensions, strongest for information synthesis and peer-feedback responsiveness
+title: "Students' self-rated 4C skills shifted upward from before to after a Networked-Based Inquiry poetry course (Rasch person logits), most for information synthesis and responsiveness to peer feedback"
+description: "Students' self-rated 4C skills shifted upward from before to after a Networked-Based Inquiry poetry course (Rasch person logits), most for information synthesis and responsiveness to peer feedback"
 id: rasch-logit-gains-across-4c
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Rasch analysis showed consistent positive shifts in person ability logits across all four 4C dimensions, strongest for information synthesis and peer-feedback responsiveness
+# Students' self-rated 4C skills shifted upward from before to after a Networked-Based Inquiry poetry course (Rasch person logits), most for information synthesis and responsiveness to peer feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Rasch-validated questionnaire data showed positive logit shifts across all 4C dimensions, with the strongest increases in networked information synthesis (Critical Thinking) and responsiveness to peer feedback (Collaboration). [→ Kurniawan P 2026](#kurniawan-p-2026)
+`q2 i?` Rasch-scaled self-ratings on a Likert questionnaire showed positive logit shifts from before to after the course across all 4C dimensions, with the strongest increases in networked information synthesis (Critical Thinking) and responsiveness to peer feedback (Collaboration). [→ Kurniawan P 2026](#kurniawan-p-2026)
 
 ## Evidence
 
@@ -45,8 +45,8 @@ Rasch measurement analysis of the Likert-scale 4C questionnaire transformed ordi
 
 
 ## Related Claims
-- [All four 4C dimensions showed statistically significant differences favoring NBI, with the largest gains in Collaboration and Critical Thinking](nbi-4c-largest-collaboration-critical-thinking.md) — related
+- [Undergraduates taught poetry with Networked-Based Inquiry rated themselves significantly higher than a comparison group on all four 4C skills, with the largest differences in Collaboration and Critical Thinking](nbi-4c-largest-collaboration-critical-thinking.md) — related
 - [Qualitative findings indicate NBI fostered ecological agency, peer negotiation of meaning, and iterative draft refinement in networked poetry learning](nbi-ecological-agency-qualitative.md) — related
-- [The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related
+- [Poetry writing scores and self-rated 21st-century skills, taken together, differed significantly between students taught with Networked-Based Inquiry and students taught with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — related
 - [A 35-student PHYS3313 class showed an average estimated learning gain of +0.8-logit on the 18-item PSCI-BETA scale, raising the odds of answering all items correctly by a factor of 2.2](psci-learning-gain-0-8-logit.md) — related
 - [Fewer than 10% of students showed IRT-estimated gains of 0 logits or less, with an average gain of 1.1 logits across the data set](lsci-gain-distribution-few-negative.md) — related

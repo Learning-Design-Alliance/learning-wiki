@@ -60,5 +60,5 @@ Robustness test of the fsQCA results by adjusting the consistency threshold and 
 
 
 ## Related Claims
-- [Participating in a business simulation game significantly improves college students' entrepreneurial attitude, while attitude does not change significantly without the game](bsg-significantly-improves-entrepreneurial-attitude.md) — related
+- [Self-reported entrepreneurial attitude rose significantly among students who took a business simulation game course but not among a comparison group; the two changes were not tested against each other](bsg-significantly-improves-entrepreneurial-attitude.md) — related
 - [No single antecedent condition is necessary for improving entrepreneurial attitude in BSGs; improvement results from combinations of conditions](no-necessary-condition-attitude-improvement.md) — related

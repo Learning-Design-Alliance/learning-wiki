@@ -46,8 +46,6 @@ Action research with mixed-method analysis of Finnish first-graders: from 43 sch
 
 ## Related Claims
 - [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](four-reading-interventions-improved-third-grade-reading-one-year-later.md) — related
-- Mental differences between bright and dull pupils can be ascertained by means of simple group tests — related
 - [Neither promotion nor retention significantly closed the achievement gap of low-achieving students close to the cutoff, and the lowest achievers deteriorated further](retention-social-promotion-no-gap-closing.md) — related
 - [Computer-assisted GraphoGame remediation outperformed regular remedial phonics on word reading fluency in at-risk Finnish first graders](graphogame-outperformed-regular-remedial-phonics-fluency.md) — related
 - [The intervention substantially reduced the need for remedial teaching and grade retention](reduced-remedial-teaching-grade-retention.md) — related
-- Most Grade 1 pupils performed at low reading levels before the ARAL intervention — related

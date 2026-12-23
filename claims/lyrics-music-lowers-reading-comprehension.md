@@ -40,11 +40,10 @@ Three-way mixed ANOVA of reading comprehension accuracy rates in the formal expe
 > "Significant main effects of music type [F (2, 87) = 232.791, p < 0.001, η2 p = 0.847] were observed as shown in Table 2."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Several post hoc t values cannot be right: t(58) = -150.401 for a mean difference of -0.467 and t(58) = -14.524 for a difference of -0.045 with 95% CI [-0.086, -0.003], in comparisons of cells with 15 participants each (30 per comparison, not 60).
 
 ## Related Claims
-- [Baseline reading comprehension did not differ across the three music groups before the experiment](baseline-comprehension-equal-across-music-groups.md) — related
-- [Average reading comprehension accuracy is lowest in the Mandarin music condition for both listening-habit groups](mandarin-lyrics-lowest-average-accuracy.md) — a narrower finding that bears on this claim
+- [With Mandarin-lyric music, average reading comprehension accuracy was below no music for both listening-habit groups, and significantly below English-lyric music only for non-listeners](mandarin-lyrics-lowest-average-accuracy.md) — a narrower finding that bears on this claim
 - [Music type by text language interaction: same-language lyrics reduce reading comprehension accuracy more than different-language lyrics](same-language-lyrics-greater-reading-distraction.md) — related
 - [Non-listeners show lower reading comprehension accuracy than listeners when music is present](non-listeners-more-disrupted-by-lyrical-music.md) — related
 - [Background music with lyrics impaired reading comprehension and listening performance, especially under high linguistic load](lyrical-bgm-interference.md) — a broader claim this one bears on

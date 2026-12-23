@@ -42,7 +42,7 @@ ANCOVA of Consensual Assessment Technique ratings by three blind judges (ICC(2,1
 > "the group difference held after controlling for it, F(1, 74) = 8.94, p = 0.004, partial eta squared = 0.108. AIFF students averaged 0.37 points higher than TLC peers on the 1-7 CAT scale."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The ANCOVA table does not fit the printed descriptives: for creative performance and self-efficacy the error mean squares (0.384, 1.247) imply residual SDs (0.62, 1.12) larger than the raw post-test SDs (0.54-0.59, 1.02-1.08), which a covariate can only reduce, and for design quality an adjusted difference of 0.33 with error 0.121 gives F of about 17, not 9.87. The printed d values do fit the means and SDs.
 
 ## Related Claims
 - [After controlling for pretest performance, students receiving AI-supported iterative feedback earned higher design quality scores than students in teacher-led critique](aiff-higher-design-quality-than-teacher-led-critique.md) — related

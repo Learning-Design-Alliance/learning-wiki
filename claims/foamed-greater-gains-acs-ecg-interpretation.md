@@ -46,9 +46,9 @@ Controlled interventional trial with 103 paramedics and physicians at 5 German t
 
 ## Related Claims
 - [A 30-minute FOAMed self-learning session produces greater short-term gains in text-based ACS clinical decision-making than print-based materials among emergency care providers](foamed-greater-gains-acs-decision-making.md) — related
-- [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
+- [Emergency care providers' scores on high-risk ACS ECG interpretation and decision-making items rose after a single 30-minute self-learning session in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
 - [FOAMed participants report larger increases in confidence in high-risk ECG recognition and ACS treatment decisions than print-based participants](foamed-larger-confidence-gains.md) — related
-- [Emergency care providers rate FOAMed videos and podcasts more favorably as learning materials than textbooks and guidelines](foamed-materials-rated-more-favorably.md) — related
+- [Emergency care providers rated FOAMed videos more favorably as learning materials than textbooks, a podcast, and guidelines](foamed-materials-rated-more-favorably.md) — related
 - [Exploratory subgroup analyses show no evidence of differential learning effects across age, gender, or professional background](foamed-subgroups-no-differential-effects.md) — related
 - [Qualitative responses attribute unchanged or decreased perceived safety to structural learning barriers (time constraints, material navigation, lack of feedback) and individual factors (prior knowledge, cognitive load)](qualitative-barriers-perceived-safety.md) — related
 - [The synchronised EYE-ECG2 video produced a moderate but nonsignificant tendency toward better ECG interpretation performance than training as usual](eye-ecg2-video-nonsignificant-tendency.md) — related

@@ -48,7 +48,7 @@ The article proposes that immersive VR experiences, which let viewers "directly 
 - [Neither empathy nor compassion changed significantly from pre-test to post-test in single-group measurements with no comparison group after the VR experience](../claims/vr-no-empathy-compassion-change.md) [-W]
 - [Education level correlated with moral schema change in the treatment group](../claims/education-correlates-moral-schema-change.md) [~W]
 - [Adult learners expect AI to support transformative and experiential learning through assumption-challenging simulations, role play, and authentic virtual contexts](../claims/ai-supports-transformative-experiential-learning.md) [+W]
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](../claims/ai-simulation-safe-practice-environments.md) [+W]
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](../claims/ai-simulation-safe-practice-environments.md) [+W]
 
 ## Related Strategies
 

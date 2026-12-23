@@ -50,10 +50,5 @@ Cross-sectional comparison of three groups of Japanese EFL learners (ninth-grade
 - [Decoding](../learner-variables/decoding.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- False beginners' backsliding occurs in comprehension, and their main problem lies in recoding and decoding English words — related
-- On harder passages, false beginners' oral reading falls between true beginners and successful learners — related
-- False beginners and true beginners show no significant differences on any STEP 3 written test item — related
-- In word vocalization, false beginners read irregular words quickly with more unrepaired errors and the highest rate of regularization — related
-- False beginners read passages aloud significantly better than true beginners despite equal written-test scores — related
 - [Failure to transition to literacy early triggers a Matthew effect of widening reading and vocabulary gaps](matthew-effect-literacy-transition.md) — related
 - [Steeper summer learning losses for students with disabilities contribute to widening disparities with peers](swd-summer-loss-widens-disparities.md) — related

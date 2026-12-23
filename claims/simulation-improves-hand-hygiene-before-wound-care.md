@@ -47,7 +47,7 @@ Quasi-experimental before-and-after study with 50 nursing students; skills obser
 ## Related Claims
 - [Wound and periwound skin care skills, including aseptic dressing technique and hand hygiene before dressing, rose from pre-test to post-test after clinical simulation in one group with no comparison group](simulation-improves-dressing-technique-skills.md) — related
 - [Some VAP prevention skills did not show statistically significant changes from pre-test to post-test after simulation, in one group with no comparison group, including head-of-bed elevation, hand hygiene and cuff pressure measurement](non-significant-vap-skills-after-simulation.md) — related
-- [Hybrid simulation with role-playing improves hand hygiene compliance and PPE use in medication administration among nursing students](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
+- [Among nursing students, hand hygiene compliance and PPE use in medication administration rose between the first and second hybrid simulation sessions with role-playing, in one uncontrolled pre-post study](hybrid-simulation-improves-hand-hygiene-and-ppe-nursing.md) — related
 - [Clinical simulation improves physical examination skills and recognition of surgical wound infection signs](simulation-improves-infection-sign-recognition.md) — related
 - [Nursing students' documentation and recording of surgical wound assessment and care rose from pre-test to post-test after clinical simulation, in one uncontrolled pre-post study](simulation-improves-wound-care-documentation.md) — related
 - [Most students attribute their basic medical skills to the AaLplus program, except hand disinfection and blood pressure measurement](aalplus-skill-acquisition-attribution.md) — related

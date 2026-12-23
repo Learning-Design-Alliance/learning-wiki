@@ -51,9 +51,7 @@ Model-comparison results from the TIMSS 2019 cross-national analysis, in which 3
 - [In 8 countries, a non-parallel asymmetric congruence/incongruence polynomial explained a modest 4.1% of achievement variance yet a 41% increase over the additive model](group3-asymmetric-congruence-8-countries.md) — a narrower finding that bears on this claim
 - [In 3 countries, a quadratic-effects-of-x-and-y polynomial explained 7.2% of achievement variance (an 11% increase over the linear model)](group4-quadratic-effects-3-countries.md) — a narrower finding that bears on this claim
 - [SDT-based predictions on motivation and achievement hold for about 93% of students but may not generalize to extreme states of autonomous or controlled motivation](sdt-predictions-93-percent-extreme-states-limit.md) — related
-- The cubic RSA findings were cross-validated on replication data from TIMSS 2015 (N = 169,269) and an SDT college-student dataset (N = 270) using the Academic Motivation Scale — related
 - [The relation of autonomous motivation to grades is curvilinear, with grades accelerating at higher autonomous motivation](curvilinear-autonomous-motivation-grades.md) — related
 - [Higher grades occur when high autonomous motivation coincides with low controlled motivation (incongruence), not congruence](incongruence-high-autonomous-low-controlled-higher-grades.md) — a narrower finding that bears on this claim
 - [Common and exceptional problems elicit distinct speed-accuracy profiles: curvilinear for common problems versus linear for exceptional problems, converging in older and higher-achieving students](speed-accuracy-profiles-differ-by-problem-type.md) — related
 - [Linearized school mathematics contributed to a resilient clockwork-reality worldview](linearized-curriculum-clockwork-worldview.md) — related
-- The RFR-revealed association between academic achievement and CRF is not linear — a narrower finding that bears on this claim

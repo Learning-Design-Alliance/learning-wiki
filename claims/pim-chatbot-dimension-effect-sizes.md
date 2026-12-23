@@ -48,8 +48,6 @@ MANOVA follow-ups on the same 64-student two-group post-test. Table 6 prints F =
 Problems in the article itself, found on checking this page against it: The reported Blake modified gain ratio of 3.45 is impossible: the ratio is the gain over the possible gain plus the gain over the maximum score, so it cannot exceed 2.
 
 ## Related Claims
-- The Blake modified gain ratio of 3.45 indicated substantial effectiveness of the PIM-plus-chatbot strategy in developing deep understanding — related
-- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related
 - [Third-grade intermediate girls taught science with the Progressive Inquiry Model and a chatbot scored much higher on a deep understanding post-test than a traditionally taught group (ω² = 0.64)](pim-chatbot-improves-deep-understanding.md) — related
 - [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related
 - [Grade 11 students using AI chatbots with adaptive feedback outscored a control group on recall, understanding and application in mathematics and probability](chatbot-adaptive-feedback-significant-gains-probability-skills.md) — related

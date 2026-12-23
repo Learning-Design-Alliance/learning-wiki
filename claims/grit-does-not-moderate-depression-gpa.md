@@ -48,10 +48,8 @@ Cross-sectional moderated-moderation analysis in 520 undergraduates. The article
 - [Personality Traits](../learner-variables/personality-traits.md) — moderator: an instructional effect differs with it
 
 ## Related Claims
-- Class year and age predict GPA, but adding them as covariates does not change the grit, depression, and social desirability findings — related
 - [Depressive symptoms are negatively related to GPA among college students](depressive-symptoms-negatively-related-to-gpa.md) — related
 - [Grit's positive relationship with GPA is non-significant when depressive symptoms and social desirability are included in the model](grit-gpa-non-significant-with-covariates.md) — related
 - [Grit is related to GPA only at low levels of social desirability](grit-gpa-only-at-low-social-desirability.md) — related
-- Social desirability is negatively related to GPA among college students — related
 - [Grit does not buffer the effect of academic demands: no significant demands × grit interactions on exhaustion or engagement](no-demands-grit-interaction-effects.md) — related
 - [Fall-term GPA does not differ across depressive symptom trajectory groups, with spring-term differences emerging later in the academic year](fall-gpa-no-difference-trajectory-groups.md) — related

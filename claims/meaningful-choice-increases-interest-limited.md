@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Meaningful choice about learning tasks increases interest, but only under boundary conditions
-description: Meaningful choice about learning tasks increases interest, but only under boundary conditions
+title: "Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices"
+description: "Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices"
 id: meaningful-choice-increases-interest-limited
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-16
 evidence_strength: mixed
 newest_evidence: 2013
-source_checked: 2026-12-06
 sources:
   - id: belland-brian-r-2013
     resource: "https://doi.org/10.1080/00461520.2013.838920"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# Meaningful choice about learning tasks increases interest, but only under boundary conditions
+# Meaningful choice about learning tasks can increase interest, though the effect may be limited to students who already have good interest and enough prior knowledge about the choices
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Providing meaningful choice can increase interest, though the effect may be limited to students who already have good interest and situations with sufficient prior knowledge about the choices. [→ Belland Brian R. 2013](#belland-brian-r-2013)
@@ -38,7 +37,7 @@ Belland Brian R., Kim ChanMin, Hannafin Michael J. (2013). A Framework for Desig
 
 `q2 · i?` · `theoretical · r3`
 
-Narrative review attribution to Palmer (2009), Patall (2013), and Pintrich and Schunk (1996); the underlying studies were not read. The review reports that providing meaningful choice about learning tasks can increase interest, under the two stated boundary conditions. No effect size is printed.
+Narrative review attribution to Palmer (2009), Patall (2013), and Pintrich and Schunk (1996); the underlying studies were not read. The review reports that providing meaningful choice about learning tasks can increase interest, and that the effect may be limited by the two stated conditions. No effect size is printed.
 
 > "Research indicates that providing meaningful choice about learning tasks can increase interest (Palmer, 2009; Patall, 2013; Pintrich & Schunk, 1996), although this effect may be limited to (a) students with good interest already (Patall, 2013), and (b) situations in which students have enough prior knowledge about the choices (Palmer, 2009)."
 

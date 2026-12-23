@@ -50,6 +50,6 @@ EEG analysis (dDTF) of participants in the LLM, Search Engine, and Brain-only gr
 - [LLM-group participants reported low ownership of their essays and fell behind in their ability to quote from essays written minutes earlier](llm-group-low-ownership-poor-quoting-own-essays.md) — related
 - [Intensive LLM use in educational contexts may lead to an accumulation of cognitive debt that weakens critical thinking and epistemic ownership](llm-cognitive-debt-weakens-critical-thinking.md) — a broader claim this one bears on
 - [Acute exercise increases cortical delta, theta, alpha, and beta EEG power, with a moderately large effect size of 0.38 to 0.75 standard deviations](acute-exercise-increases-eeg-band-power.md) — related
-- [Over four months and four sessions, LLM-group participants performed worse than Brain-only participants at neural, linguistic, and scoring levels](llm-group-worse-neural-linguistic-scoring-four-sessions.md) — related
+- [The authors conclude that over four sessions LLM-group essay writers performed worse than Brain-only writers at neural, linguistic and scoring levels, though the LLM group swapped tools in session 4](llm-group-worse-neural-linguistic-scoring-four-sessions.md) — related
 - [Students using ChatGPT scored significantly worse on physics exercises than students using a search engine](chatgpt-condition-lower-physics-scores-than-search-engine.md) — related
 - [No statistically significant difference between LLM and search conditions in time spent searching or writing the essay](no-time-difference-llm-search.md) — related

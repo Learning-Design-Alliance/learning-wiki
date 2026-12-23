@@ -66,6 +66,5 @@ The same school‐level models showed indirect effects for judgement‐based rec
 ## Related Claims
 - [Students' prior performance explains the large majority of variance in track recommendations, the school leavers' test explains more than reading and mathematics scores for test‐based recommendations, and SES adds only about 0.5%](prior-performance-explains-track-recommendation-variance.md) — related
 - [At student level, SES has significant positive indirect effects on both recommendation types through students' prior performance](ses-indirect-effect-via-prior-performance-student-level.md) — related
-- Students' prior performance correlates highly with both track recommendation types, while SES correlates only weakly to moderately — related
 - [Students' SES is significantly positively related to both test‐based and judgement‐based track recommendations even after controlling for prior performance, with a small impact that does not differ between the two types](ses-positively-predicts-both-track-recommendation-types.md) — related
 - [At school level, SES has a direct effect on track recommendations for both test‐based and judgement‐based recommendations, with small effect sizes of 0.19](ses-direct-effect-school-level-both-types.md) — related

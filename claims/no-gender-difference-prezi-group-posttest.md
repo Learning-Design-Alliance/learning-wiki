@@ -45,21 +45,14 @@ T-test comparing male and female students' post-test means within the experiment
 
 
 ## Related Claims
-- Gender has no significant main effect on gifted students' post-test achievement in the study — related
 - [Within the brainstorming-taught experimental group, female students significantly outperformed male students on the English grammar post-test](brainstorming-grammar-achievement-gender-females-outperform.md) — related
-- No significant gender difference in mathematics achievement within the performance-assessment experimental group — related
-- Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
 - [Post-training communication skills did not differ significantly between male and female participants](cort-breadth-no-sex-difference-communication.md) — related
 - [Male and female experimental groups did not differ significantly in reading comprehension at post-test after Telegram instruction](no-gender-difference-telegram-reading-posttest.md) — related
-- No significant difference in organic chemistry post-test achievement between male and female students irrespective of instructional method — a broader claim this one bears on
 - [Female students taught French reading with Prezi scored significantly higher on the post-test than females taught the traditional way](prezi-advantage-females-posttest.md) — related
-- Within the group learning treatment, female students achieved significantly higher mathematics post-test scores than male students — related
 - [Male students taught French reading with Prezi scored significantly higher on the post-test than males taught the traditional way](prezi-advantage-males-posttest.md) — related
 - [University students taught French reading with Prezi scored significantly higher on a post-test than students taught the traditional way](prezi-outperforms-traditional-french-reading-instruction.md) — related
-- No significant difference in mathematics achievement due to gender among third graders — related
 - [No significant gender difference in achievement among students taught with interactive whiteboard](iwb-gender-friendly-achievement.md) — related
 - [Female gifted students slightly outperformed males on creative thinking posttests in both groups, with no group-by-gender interaction](six-hats-gender-difference-females-creative-thinking.md) — related
 - [Female and male students' histology post-test scores did not differ significantly](no-gender-difference-histology-posttest.md) — related
 - [No statistically significant post-test gender difference in English academic performance (d = −0.12)](no-posttest-gender-difference-english-performance.md) — related
-- Males in the program scored higher than females on being well-mannered, friendly and tidy — related
 - [No significant gender difference in achievement among students taught circle geometry with mastery learning](mastery-learning-no-gender-difference-circle-geometry.md) — related

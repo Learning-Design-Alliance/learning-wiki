@@ -62,15 +62,14 @@ Benefit-of-use coding of direct strategy promotion instances showed most lacked 
 > "In three-quarters of the instances of direct strategy promotion there was no mention of benefit of use. When teachers did provide explanations, they mostly focused on explaining the subject content being taught rather than the benefit of the strategy, and very few mentioned how the strategy being promoted could transfer to different situations."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two figures in the text contradict the tables: "29 out of the 78 tasks" should be 29 of 107 (Table 6: 78 tasks had no choice), and "85.5% of the total 38" explicit-strategy instances is 34 of 38, 89.5%, in Table 8. The quotations on the pages keep the article's wording.
 
 ## Related Claims
 - [Direct SRL promotion in observed classrooms was dominated by implicit strategy instruction, metacognitive support, and metacognitive reflection, with explicit strategy instruction rare](implicit-strategy-instruction-dominates-direct-srl-promotion.md) — related
 - [AI's direct impact on SRL concentrates on metacognitive and cognitive aspects while motivation remains underexplored](ai-srl-impact-metacognitive-cognitive-motivation-underexplored.md) — related
 - [SRL interventions combining metacognitive, cognitive, and motivational components were most frequent and, per the authors, had the greatest impact](mixed-srl-strategy-interventions-greatest-impact.md) — related
 - [The pooled effect of self-regulated learning does not differ significantly by strategy type (cognitive, metacognitive, resource management, motivational)](srl-effect-no-strategy-type-difference.md) — related
-- [Self-regulation limits supported a targeted teacher role: many students rarely thought before asking AI or could not tell when an AI explanation was wrong](teacher-role-shifted-diagnosis-coaching.md) — related
+- [Half of 18 surveyed students said they rarely or only sometimes thought before asking AI, and seven said the same of spotting wrong AI explanations, which the authors read as a reason to keep a targeted teacher role](teacher-role-shifted-diagnosis-coaching.md) — related
 - [SRL interventions for pre-service teachers unevenly cover SRL areas: cognition (n = 62) and metacognition (n = 55) dominate, while emotion (8 interventions) and context regulation (n = 6) are rare](uneven-srl-area-coverage-pst-interventions.md) — related
-- Zimmerman's (2000) model was the most frequently cited SRL model (74%) and Pintrich's (2000) model followed (67.4%), with model choice not affecting the areas promoted — related
 - [Contemporary SRL models largely omit the broader social context and implicitly assume all learners are available to learn](srl-models-assume-availability-omit-context.md) — related
 - [Self-directed learners benefited most from the experiential training, and learners managed competing clinical and research priorities](self-directed-learning-and-competing-priorities.md) — related

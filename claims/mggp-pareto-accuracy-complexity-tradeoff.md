@@ -47,4 +47,3 @@ Numerical result shown in Figure 6 (fitness vs. complexity of the evolved multi-
 ## Related Claims
 - [The multi-gene GP system minimized the evolved model to 4 of 6 predictor variables while predicting student failure rate](gpsfarps-minimal-model-four-predictors.md) — related
 - [GPSFARPS simulations show fast convergence of the multi-gene GP run at about 30 generations from a specified maximum of 500](gpsfarps-fast-convergence-30-generations.md) — related
-- [Reward weight ratio of logic 0.6 to load 0.4 yields a Pareto-optimal trade-off between text quality and load safety](reward-weight-logic-load-pareto-optimal.md) — related

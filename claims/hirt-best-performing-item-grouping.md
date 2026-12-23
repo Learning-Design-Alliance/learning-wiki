@@ -48,4 +48,3 @@ Five-fold cross-validated comparison across the three datasets (Figure 1). HIRT 
 ## Related Claims
 - [Simple IRT-based models do as well or significantly better than DKT across all three evaluated datasets on online response prediction](irt-models-match-or-beat-dkt-online-prediction.md) — related
 - [Temporal IRT improved prediction only on the dataset with non-trivial temporal structure, while DKT lagged regardless](tirt-improves-only-with-temporal-structure.md) — related
-- A windowed percent-correct analysis shows an optimal window length only in the Knewton dataset, indicating nontrivial temporal structure there — related

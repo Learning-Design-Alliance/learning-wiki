@@ -47,5 +47,5 @@ Theoretical argument in the Findings section of this critical discussion paper, 
 ## Related Claims
 - [A mixed-methods evaluation found SBE is a distinct learning environment with little or no support for students navigating between environments](sims-week-little-navigation-support.md) — possibly the same claim (merge candidate)
 - [Evidence for transfer of SBE-gained knowledge and skills to clinical practice is weak, with scarce control groups and longitudinal studies](sbe-evidence-gaps-transfer-weak.md) — related
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — reports the opposite
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — reports the opposite
 - [Evidence that higher simulation fidelity yields better learning outcomes is mixed, while the affective component of SBE is under-attended](sbe-fidelity-outcomes-mixed-emotions-underattended.md) — related

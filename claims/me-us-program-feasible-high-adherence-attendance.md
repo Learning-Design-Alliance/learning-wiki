@@ -81,7 +81,5 @@ Facilitator ratings showed "high levels of engagement in serious games (Min = 3,
 - [Hypothesized chain linking implementation supports to teacher fidelity to student responsiveness to child outcomes in the MindUP trial](implementation-outcomes-hypothesized-chain.md) — a broader claim this one bears on
 - [Fidelity of implementation of early language curricula varies widely across teachers and studies](wide-variability-foi-early-language-curricula.md) — related
 - [All three intervention programs were feasible, attended, and satisfying to families](three-program-feasibility-attendance-satisfaction.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Paraprofessional facilitators trained for 4.5 days plus weekly phone supervision adhered to over 90% of prescribed session content in a community pediatric weight control program](paraprofessional-high-content-adherence-community-weight-control.md) — related
 - [The computerized executive function training proved feasible when delivered in nine twice-weekly sessions within the school context during teaching hours](ef-training-feasible-school-context-teaching-hours.md) — related
-- Participants engaged with the intervention materials largely as intended, with 96% completing Session 1 and 84% recalling a negative mentor interaction — related

@@ -13,7 +13,7 @@ generated:
 # Ten-item SP-rated checklist of sexual health communication competence
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q4` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q4` · 1 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A calibrated standardized-patient observational checklist developed by Lukumay et al. to assess undergraduate medical and nursing students’ sexual-health communication competence in simulated consultations.

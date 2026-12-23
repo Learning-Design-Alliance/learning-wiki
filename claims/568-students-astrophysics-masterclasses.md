@@ -47,5 +47,4 @@ Descriptive participation report in the 'Participants and reactions' section, no
 
 ## Related Claims
 - [International Masterclasses reached over 10,000 students in 50 countries in the 2017 season](imc-2017-scale-10000-students-50-countries.md) — related
-- AstroCamp selected 118 students (67 girls, 51 boys) from 14 countries across its first 9 editions — related
 - [The authors claim some students who attended the astrophysics Masterclass later enrolled in the Physics degree course, as an orientation effect](masterclass-orientation-to-physics-degree.md) — related

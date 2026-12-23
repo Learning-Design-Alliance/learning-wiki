@@ -83,9 +83,8 @@ Exit-survey readiness theme across the full sample. The article reports "Twelve 
 
 ## Related Claims
 - [Most K-12 teachers who attended quantum professional learning workshops expressed excitement about and interest in teaching quantum](teacher-enthusiasm-quantum-k12.md) — related
-- [ePortfolio produced more powerful outcomes when faculty and staff received extended intensive professional development than brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — a broader claim this one bears on
+- [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](intensive-professional-development-stronger-epportfolio-outcomes.md) — a broader claim this one bears on
 - [Teachers exposed to a professional development workshop overwhelmingly supported early teaching of Einsteinian physics (94%), with most (88%) requesting extra training](pdw-teachers-support-with-training-need.md) — related
 - [Professional learning experiences shift teachers' beliefs away from traditional views toward practice-based science and increase implementation confidence, with gains leveling off after initial workshops](openscied-pd-shifts-teacher-beliefs-confidence.md) — related
 - [Three professional development formats enabled teachers with little prior Einsteinian physics knowledge to gain content knowledge and confidence to teach it from Year 3 to Year 10](three-pd-formats-upskill-teachers-einsteinian-physics.md) — related
-- Teachers reported little need for extra preparation time or implementation support for the quantum activities — related
 - [Professional development formats — implementation meetings, same-school collaboration, and summer workshops — are associated with larger effects, while online components are associated with smaller effects](pd-format-moderators-meetings-collaboration-summer-online.md) — related

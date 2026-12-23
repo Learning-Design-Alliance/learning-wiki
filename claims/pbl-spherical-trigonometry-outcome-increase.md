@@ -46,7 +46,6 @@ One-group pretest–posttest study with 65 nautical cadets at one Indonesian pol
 
 
 ## Related Claims
-- Cadets' manual and digital Great Circle navigation calculations showed high computational consistency (differences of 0.000% to 0.050%) — related
 - [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](pbl-perception-four-positive-one-decline.md) — related
 - [The experimental group's RCT mean-score increment exceeded the control group's increment (53.26 to 59.63 versus 54.14 to 55.34)](elbrcs-larger-mean-increment-than-control.md) — related
 - [Cadets' navigational knowledge scores rose from a pretest mean of 13.00 to a posttest mean of 25.00 after onboard navigational training aboard a university training vessel, in one uncontrolled pre-post study](onboard-training-navigational-knowledge-significant-increase.md) — related

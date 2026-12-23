@@ -64,8 +64,5 @@ Same mixed regression models for girls. The article reports "higher food diversi
 
 
 ## Related Claims
-- Among South African primary school girls, higher cardiorespiratory fitness is consistently associated with higher grades and stunting with poorer grades in language and mathematics — related
 - [Girls achieve higher school grades than boys, while boys show faster Flanker reaction times, in this South African sample](sex-differences-grades-flanker-speed.md) — related
-- No evidence that soil-transmitted helminth infections are associated with academic achievement in multivariate analyses of South African primary schoolchildren — related
 - [STH infection and stunting are associated with poorer Flanker task performance in sex-specific patterns: less accurate congruent responses in infected girls, slower congruent responses in stunted girls, and slower incongruent responses in stunted boys](stunting-sth-flanker-cognitive-associations.md) — related
-- Among South African primary school boys, higher socioeconomic status is associated with better end-of-year results and grades in life skills and mathematics — related

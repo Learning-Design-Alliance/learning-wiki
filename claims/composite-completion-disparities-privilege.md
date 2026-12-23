@@ -68,6 +68,5 @@ Same composite outcome analysis; Table 3 prints non-completion at 29.3% for Māo
 - [Māori and Pacific students achieved significantly lower programme-level outcomes, including graduation and year 2–4 GPA](maori-pacific-lower-programme-outcomes.md) — related
 - [Māori and Pacific students entered health professional programmes with significantly lower secondary school achievement than nMnP students](maori-pacific-lower-secondary-achievement-entry.md) — related
 - [Māori and Pacific students achieved significantly lower first-year academic outcomes than nMnP students](maori-pacific-lower-first-year-outcomes.md) — related
-- Māori and Pacific students reached health professional programmes via different pathways: more bridging programmes, fewer direct school-leaver admissions — related
 - [Māori and Pacific health professional students were far more likely than nMnP students to have attended low decile secondary schools](maori-pacific-low-decile-schools-overrepresented.md) — related
 - [The authors argue that achieving equitable outcomes for Māori and Pacific health students requires urgent institutional change, not student change](institutional-change-for-equitable-outcomes.md) — related

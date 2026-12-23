@@ -22,7 +22,7 @@ An author-developed web platform by Mehriniso Turakulova that delivers eight int
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Virtual-laboratory-supported Grade 7 biology instruction produced higher post-test achievement than instruction without the platform in all six schools (Cohen's d = 0.80–1.80)](../claims/virtual-lab-grade7-biology-higher-posttest.md) [+M]
+- [In six Uzbek schools, Grade 7 classes taught biology with a virtual laboratory platform scored higher on the post-test than classes taught without it (Cohen's d = 0.80–1.80)](../claims/virtual-lab-grade7-biology-higher-posttest.md) [+M]
 
 ## Related Products and Programmes
 -

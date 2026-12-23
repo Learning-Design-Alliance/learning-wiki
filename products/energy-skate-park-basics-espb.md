@@ -19,7 +19,7 @@ sources:
 # Energy Skate Park: Basics (ESPB)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (1 qualitative, 1 design), `q1`–`q2` · 0 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 qualitative), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 A PhET Interactive Simulations physics simulation that lets learners explore conservation of energy and energy relationships by manipulating a skater, track, mass, and friction.
@@ -33,8 +33,7 @@ A PhET Interactive Simulations physics simulation that lets learners explore con
 ### Claims
 - [A student began interacting with the sim within 10 seconds and verbalized sense-making without explicit guidance](../claims/implicit-scaffolding-supports-immediate-exploration.md) [+W]
 - [Authors report that flexibility in sim access supports student agency while students tend to explore in a productive sequence](../claims/flexibility-supports-agency-productive-sequence.md) [+W]
-- [A student used slider extremes to make qualitative comparisons of skater mass effects](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
+- [A student used slider extremes to compare how skater mass affects motion, at first wrongly concluding that heavier skaters go faster](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
 
 ## Related Products and Programmes
 -
@@ -76,8 +75,7 @@ Energy Skate Park: Basics (ESPB) is a PhET interactive simulation aimed at middl
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [A student began interacting with the sim within 10 seconds and verbalized sense-making without explicit guidance](../claims/implicit-scaffolding-supports-immediate-exploration.md) [+W]
 - [Authors report that flexibility in sim access supports student agency while students tend to explore in a productive sequence](../claims/flexibility-supports-agency-productive-sequence.md) [+W]
-- [A student used slider extremes to make qualitative comparisons of skater mass effects](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
+- [A student used slider extremes to compare how skater mass affects motion, at first wrongly concluding that heavier skaters go faster](../claims/slider-extremes-support-qualitative-comparisons.md) [+W]
 
 ## Related Elements
 - 

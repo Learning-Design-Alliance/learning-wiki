@@ -46,5 +46,4 @@ Narrative review content: the same survey sentence covers haptic feedback used i
 
 ## Related Claims
 - [The review reports innovative applications that combine eye tracking and haptic devices into multimodal frameworks for learning-based games](combined-eye-tracking-haptics-multimodal-applications.md) — related
-- The review reports that eye tracking has been used independently in serious games — related
 - [Recurring features across XR-simulation in dentistry are stereoscopic vision, immersion, interaction, modification and haptic feedback](xr-recurring-features-dental-simulation.md) — related

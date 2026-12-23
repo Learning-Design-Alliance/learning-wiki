@@ -46,6 +46,6 @@ Screening of 325 fifth graders in five Rome schools using AC-MT and MT tests wit
 
 
 ## Related Claims
-- [Different responsiveness-determination approaches (status vs. slope, criteria, domains, cut points) identify different students as adequate and inadequate responders, with little or no overlap](rti-responsiveness-criteria-disagree.md) — related
+- [Different ways of determining response to intervention (status vs. slope, criteria, domains, cut points) are likely to identify different students as adequate and inadequate responders, and there may be little or no overlap](rti-responsiveness-criteria-disagree.md) — related
 - [Four remedial reading interventions combined improved phonemic decoding, word reading accuracy and fluency, and reading comprehension for third-grade struggling readers one year after the interventions ended, though not on all measures](four-reading-interventions-improved-third-grade-reading-one-year-later.md) — related
 - [Word recognition interventions yield small to moderate effects on norm-referenced reading outcomes for fourth and fifth graders](word-recognition-small-moderate-effects-norm-referenced.md) — related

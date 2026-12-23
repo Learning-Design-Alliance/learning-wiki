@@ -47,9 +47,8 @@ Phenomenological qualitative phase: thematic analysis of semi-structured Zoom in
 ## Related Claims
 - [Educators use AI tools mainly for personalized learning and language support and frequently use generative AI for lesson planning](educators-ai-use-personalization-lesson-planning.md) — related
 - [State guidance documents describe opportunities for AI in education with encouraging tones that recommend safe exploration](state-ai-guidance-opportunities-safe-exploration.md) — related
-- AI presents four solution types for overcoming situated learning barriers: adaptive systems, intelligent tutoring in authentic scenarios, administrative automation, and data-driven teacher support — related
 - [Teachers rate the INSIGHT training as highly helpful and relevant for lesson planning and instructional design across disciplines, school types, and grade levels](insight-rated-helpful-relevant-lesson-planning.md) — related
 - [In teacher-AI learning task design studies, GenAI tools are predominantly used for lesson planning, prompt generation, and creative ideation, while traditional AI tools are commonly used for designing analytics and feedback](genai-for-planning-ideation-traditional-ai-for-analytics-feedback.md) — related
 - [Medical games are used mainly as complementary devices reinforcing traditional teaching rather than replacing it](games-complementary-not-replacement.md) — related
 - [Visualization functions as a planning and implementation tool, not only for assessing program output](visualization-planning-and-implementation-tool.md) — related
-- [Teacher guidance strengthened confidence mainly for structured GenAI-supported design tasks but did not remove uncertainty in unpredictable teaching situations](guided-confidence-task-specific.md) — related
+- [In interviews, teacher-guided pre-service teachers reported confidence mainly in structured GenAI-supported design tasks and remained uncertain about unpredictable teaching situations](guided-confidence-task-specific.md) — related

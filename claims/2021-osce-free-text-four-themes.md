@@ -46,13 +46,10 @@ Consensus open-coding of free-text questionnaire responses from the 2021 OSCE co
 
 ## Related Claims
 - [Thematic analysis of students' open-ended responses identified four themes about the blended course experience, including that LXD enhanced engagement and that the teacher's use of multiple solution strategies had pedagogical value](qualitative-four-themes-blended-lxd.md) — related
-- Open-ended student feedback yielded four themes: PBL is acceptable, challenging but beneficial, improves soft skills, and suits only students with basic accounting knowledge — related
 - [Qualitative feedback raised concerns about perceived lack of experience for certain tasks, such as complex endodontic treatment and communication skills](qualitative-concerns-experience-epas.md) — related
 - [Majorities of students rated both modified OSCEs as safe, well-coordinated and fair, but roughly half reported face masks impeded communication with patients](modified-osce-student-satisfaction-masks-communication.md) — related
-- Spidergram learning-outcome data showed safety practice marks higher in 2020 and communication skills marks higher in 2021 — related
 - [Students reported the virtual OSCE felt less stressful and a majority recommended keeping virtual telehealth stations in future OSCEs](virtual-osce-student-feedback-telehealth-stations.md) — related
 - [Applicant free-response feedback about the simulation-based MMI yielded four themes: showcasing strengths and passion, feelings of fairness, accessing program faculty, and impacts on certainty](mmi-simulation-applicant-experience-themes.md) — related
 - [Free comments from participants indicated the 1-hour practice session was perceived as too short for hands-on practice and that face-to-face training was valued during the pandemic](postcourse-comments-course-too-short-face-to-face-valued.md) — related
-- Students and examiners expressed high satisfaction with the Borderline grade, and the Faculty adopted OBM2 for all future clinical examinations — related
 - [All pedagogical strategies cited by respondents in free text could be classified within Calvani's taxonomy, supporting its validity for nursing education](calvani-taxonomy-valid-for-nursing.md) — related
 - [Almost all intervention-group students reported they would reuse the EME video resource, and free-text feedback clustered into four themes](eme-video-acceptability-feedback.md) — related

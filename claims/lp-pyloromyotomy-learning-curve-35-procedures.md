@@ -49,4 +49,3 @@ Retrospective comparison of the first 35 versus the next 35 laparoscopic pylorom
 - [CUSUM analysis shows no sustained upward drift in institutional adverse outcomes after trainee integration in laparoscopic pyloromyotomy](cusum-no-drift-after-trainee-integration.md) — related
 - [Prior studies report learning curves for laparoscopic pyloromyotomy of roughly 30 cases, reflected mainly in decreasing operating time](prior-lp-learning-curve-operating-time.md) — a broader claim this one bears on
 - [Complication rates did not differ significantly between pre- and post-training periods](no-significant-complication-change-after-porcine-training.md) — related
-- Postoperative complication rates did not differ significantly between open (21.5%) and laparoscopic (21.1%) pyloromyotomy — related

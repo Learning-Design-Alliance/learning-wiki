@@ -17,7 +17,7 @@ sources:
 # Integrate 3D computer animation and computer tutorial methods into the Motor Vehicle Mechanics Work curriculum to enhance technical college students' interest
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The authors recommend that both computer-based teaching methods be built into the Motor Vehicle Mechanics Work curriculum in technical colleges. The article states: "Based on these findings, the study suggestrs the integration of 3D computer animation and computer tutorial methods into the MVMW curriculum to enhance students’ interest in technical colleges across Delta State and Nigeria." The recommendation rests on the quasi-experimental finding of a notable variation in interest mean scores between the two methods.
@@ -38,8 +38,8 @@ The authors recommend that both computer-based teaching methods be built into th
 
 ## Claims
 
-- [In technical college Motor Vehicle Mechanics Work instruction, 3D computer animation and computer tutorial teaching produced a notable variation in students' interest mean scores, indicating the effectiveness of both teaching methods](../claims/3d-animation-and-computer-tutorial-vary-mvmw-interest.md) [+W]
-- [No discernible gender difference in interest among male and female technical college students taught Motor Vehicle Mechanics Work with 3D computer animation or computer tutorials](../claims/no-gender-difference-mvmw-interest-instruction.md) [+W]
+- [Technical college students taught Motor Vehicle Mechanics Work with 3D computer animation reported greater interest in the subject than intact classes taught with computer tutorials](../claims/3d-animation-and-computer-tutorial-vary-mvmw-interest.md) [+W]
+- [Male and female technical college students taught Motor Vehicle Mechanics Work with 3D computer animation or computer tutorials did not differ significantly in reported interest](../claims/no-gender-difference-mvmw-interest-instruction.md) [+W]
 
 ## Related Strategies
 - 

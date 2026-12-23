@@ -46,6 +46,6 @@ The review's Theme 3 synthesis argues the information-limited, high-pressure exa
 
 ## Related Claims
 - [Performance in high-stakes clinical examinations such as PACES plausibly reflects performance in actual clinical practice](paces-performance-reflects-practice.md) — reports the opposite
-- [Learners valued safe, repeatable, nonjudgmental AI practice environments that reduced anxiety and bridged the theory-practice gap](ai-simulation-safe-practice-environments.md) — related
+- [In qualitative studies, learners valued safe, repeatable, nonjudgmental AI practice environments and said they felt less anxious and better able to bridge theory and practice](ai-simulation-safe-practice-environments.md) — related
 - [Students report significant perceived improvement in the five competencies they consider most relevant to BA graduate employability, including teamwork and foreign language](als-redesign-improves-top-five-employability-competencies.md) — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related

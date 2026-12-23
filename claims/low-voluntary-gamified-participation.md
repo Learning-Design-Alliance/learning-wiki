@@ -49,5 +49,4 @@ Usage data for the 91 lower-scoring students in the nudged group of the same stu
 ## Related Claims
 - [Lower-scoring first-year students emailed nudges toward gamified vocabulary practice scored about 5% higher on quizzes than expected at the cut-off](digital-nudge-5-percent-quiz-treatment-effect.md) — related
 - [Viewing of the personalized AI videos declined sharply across the quarter, with views of the first week-9 video set suggesting fewer than 10% of the course population was watching voluntarily by the end of the course](video-views-declined-across-quarter.md) — related
-- The study demonstrates the effectiveness of nudging students to complete L2 learning activity — reports the opposite
 - [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — related

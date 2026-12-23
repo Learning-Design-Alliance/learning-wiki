@@ -46,7 +46,6 @@ Trends and comments from the Job or Graduate/Professional School Application ass
 
 ## Related Claims
 - [Three multilingual international students critically evaluated AI feedback, recognized peer-AI agreement, and maintained their voices while revising](multilingual-students-critically-evaluate-ai-feedback-pairr.md) — related
-- EFL students perceive AI-generated writing feedback as a competent source that improves vocabulary, grammar, structure, coherence, and values its immediacy — related
 - [K-12 students across five schools valued CyberScholar's detailed, specific, rubric-aligned feedback as helpful for identifying areas to revise](students-value-detailed-rubric-aligned-genai-feedback.md) — related
 - [After PAIRR, most students prefer combined peer and AI feedback over either source alone](pairr-builds-confidence-in-ai-while-affirming-human-feedback.md) — related
 - [ChatGPT-3.5 feedback on EAP argumentative essays aligns closely with human instructor scoring and identifies surface-level issues, but is less effective on rhetorical structure and contextual nuance](chatgpt-feedback-aligns-with-human-scoring-but-weak-on-rhetorical-structure.md) — related
@@ -68,7 +67,7 @@ Trends and comments from the Job or Graduate/Professional School Application ass
 - [LLM grading produced multi-sentence diagnostic feedback where human grader comments were typically two to three words](llm-grading-feedback-depth-advantage.md) — related
 - [Interview participants reported that low-stakes AI speaking practice improved communicative confidence, though automated feedback was sometimes too general for academic content](eap-talk-low-stakes-confidence-theme.md) — related
 - [AI-assisted peer feedback achieved higher median TGAP scores than self-generated feedback on the Task, Gap, and Action criteria](ai-assisted-peer-feedback-higher-tgap-medians.md) — related
-- [A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
+- [AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback](ai-feedback-larger-proportion-specific-comments.md) — related
 - [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — reports the opposite
 - [Students value the AI-generated feedback as concrete, specific, and more plentiful than feedback from peers or ordinary education](ai-generated-feedback-valued.md) — reports the opposite
 - [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](chatgpt-supports-performance-second-language-learners.md) — a broader claim this one bears on

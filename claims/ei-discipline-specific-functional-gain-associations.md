@@ -46,5 +46,4 @@ Adjusted linear regression on the 448-child subsample with complete COS data, es
 
 ## Related Claims
 - [Each additional hour per month of EI service was associated with a 3-point functional gain on Child Outcomes Summary scores](ei-intensity-associated-with-functional-gains.md) — a broader claim this one bears on
-- EI service intensity was low in the safety-net cohort, with a median of 2.7 hours per month across all services — related
 - [Family income and race/ethnicity were associated with occupational therapy intensity, with higher-income children receiving more intensive OT](ei-ot-intensity-income-and-race-disparities.md) — related

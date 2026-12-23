@@ -27,4 +27,4 @@ A longitudinal dataset of marks from 74 University of Johannesburg extended-prog
 -
 
 ## Key Sources
-- Visaya, M. V. and Limbada, T. (2015). Gender Performance in Physics Practicals. Department of Pure and Applied Mathematics, University of Johannesburg. https://scholar.google.com/scholar?q=Gender+Performance+in+Physics+Practicals
+- Visaya, M. V. and Limbada, T. (2015). Gender Performance in Physics Practicals. Department of Pure and Applied Mathematics, University of Johannesburg. [doi:10.48550/arXiv.1802.03929](https://doi.org/10.48550/arXiv.1802.03929)

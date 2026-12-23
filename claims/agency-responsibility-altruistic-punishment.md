@@ -45,5 +45,3 @@ A study by Singer (as reviewed here) within an altruistic-punishment paradigm in
 
 
 ## Related Claims
-- Heterogeneous learning curves across practitioners create organizational challenges including perceived unfairness — related
-- Intentional binding links voluntary actions to their outcomes in subjective time, creating experience of agency and responsibility — related

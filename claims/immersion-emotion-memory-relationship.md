@@ -46,7 +46,6 @@ From the same quasi-experimental mixed-methods study of 104 students, the articl
 Problems in the article itself, found on checking this page against it: Printed statistics do not agree: the posttest means and SDs give d of about 1.34 for retention and 1.12 for empathy, and the t values (n=52 per group) about 1.2 and 1.15, against printed d of 0.94 and 0.89; the single-predictor regressions (beta .71 and .64 with 52% and 47% of variance) do not match the correlations (.74 and .63). Stray Georgian, Arabic and Hebrew words sit in the English text, and participants, instruments and VR content are not described.
 
 ## Related Claims
-- Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention — a narrower finding that bears on this claim
 - [Narrative presence, but not spatial presence, increases historical interest in both modalities](narrative-presence-increases-historical-interest.md) — related
 - [Presence and emotional response increase enjoyment of historical VR, with modality-dependent patterns](presence-emotion-increase-enjoyment-historical-vr.md) — related
 - [Perceived interaction control, VR visual reality, immersive learning, and motivation show substantial positive correlations, the highest between interaction control and VR visual reality](substantial-correlations-immersion-motivation-factors.md) — related

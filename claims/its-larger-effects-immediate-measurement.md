@@ -37,7 +37,7 @@ Walter L. Leite, Huibin Zhang, Shibani Rana, Yide Hao, Amber D. Hatch, Lingchen 
 
 `q3 · i?` · `quant-synthesis · r3`
 
-Subgroup meta-regression across measurement timing (immediate K=23, end of school year K=47). Immediate measurement showed a significantly larger effect; one study measured at end of unit and six did not report timing.
+Subgroup meta-regression across measurement timing (immediate K=23, end of school year K=47). Immediate measurement showed a larger effect; each effect was significant, but the difference between them was not tested; one study measured at end of unit and six did not report timing.
 
 > "Outcomes measured immediately after the intervention produced a larger and effect size (g=0.460) than outcomes measured at end of the school year (g=0.155). Both effects were statistically significant."
 

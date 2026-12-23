@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group"
-description: "The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group"
+title: "Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit"
+description: "Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit"
 id: cps-ball-improves-creativity-fluency-flexibility
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-11
 sources:
   - id: guentulle-2024
     resource: "https://doi.org/10.3390/educsci14030293"
@@ -29,11 +28,11 @@ sources:
     rigour: 2
 ---
 
-# The cyber–physical ball unit improved students' creativity fluency and flexibility relative to the control group
+# Students in the class taught with a cyber–physical ball scored higher than the comparison class on creative fluency and flexibility after the unit
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The experimental group scored significantly higher than the control group on post-intervention creativity fluency. [→ Guentulle 2024](#guentulle-2024)
@@ -62,11 +61,11 @@ ANCOVA on post-intervention flexibility with pre-intervention flexibility as cov
 > "There were also significant differences (F(2,25) = 8.11; p < 0.001) in favor of the experimental group when it came to flexibility."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed degrees of freedom and p values do not agree: the creativity ANCOVAs are F(2,25) with 49 students, F(2,25) = 8.11 is printed as p < 0.001 (it gives about 0.002), and F(2,25) = 0.30 as p = 0.58 (it gives about 0.74).
 
 ## Related Claims
 - [Cps Ball Originality No Significant Difference](cps-ball-originality-no-significant-difference.md)
-- [A cyber–physical ball unit providing multiple representations improved tenth-graders' physics grades more than video-and-numerical-exercise instruction](cps-ball-improves-physics-grades.md) — related
+- [Tenth-graders in the class that used a cyber–physical ball alongside videos scored higher on physics quizzes than the class that did numerical exercises instead (p = 0.05)](cps-ball-improves-physics-grades.md) — related
 - [CREATE improves students' fluency immediately after the intervention relative to control](create-immediate-fluency-gain.md) — related
 - [CREACT groups outperformed control groups on all four TTCT subcomponents (fluency, flexibility, originality, elaboration)](creact-between-group-subcomponents-significant.md) — related
 - [CREATE does not produce a significant immediate interaction effect on flexibility, though the experimental group improved pre-to-post](create-immediate-flexibility-null-interaction.md) — related

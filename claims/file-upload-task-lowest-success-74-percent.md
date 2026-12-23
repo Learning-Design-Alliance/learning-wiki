@@ -45,6 +45,4 @@ Task-level analysis of the 12-task usability test with 42 users. The article rep
 
 
 ## Related Claims
-- [Teacher candidates achieved a 93% overall success rate across the 12-task usability test of the 5E-based e-learning environment](93-percent-usability-test-success-5e-srm-environment.md) — a broader claim this one bears on
-- [Most students found all four Moodle tasks easy to perform in lab-based usability testing](students-found-moodle-tasks-easy.md) — related
 - [Student participants completed 12 of 19 scenario tasks, with most difficulty in passport application, file upload, and locating feedback and scores.](students-completed-12-of-19-tasks.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment
-description: Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment
+title: "Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment"
+description: "Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment"
 id: social-engagement-builds-confidence-gateway-math
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-23
 sources:
   - id: higgin-2025
     resource: "https://eric.ed.gov/?id=ED677594"
@@ -21,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Social engagement in gateway math courses builds confidence and deepens understanding, dependent on faculty fostering a supportive learning environment
+# Gateway math faculty and students see social engagement as building confidence and deepening understanding, dependent on faculty fostering a supportive learning environment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Collaborative learning in gateway math fosters deeper understanding and confidence when faculty create safe spaces for questions and mistakes, but online and asynchronous formats can limit these interactions. [→ Higgin 2025](#higgin-2025)
+`q2 i?` Collaborative learning in gateway math was reported to foster deeper understanding and confidence when faculty create safe spaces for questions and mistakes, but online and asynchronous formats can limit these interactions. [→ Higgin 2025](#higgin-2025)
 
 ## Evidence
 

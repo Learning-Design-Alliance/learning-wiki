@@ -47,6 +47,5 @@ Independent-sample t-test comparing post-test word counts of the Moodle and Face
 ## Related Claims
 - [The Facebook group's post-test writing accuracy was significantly higher than the Moodle group's](facebook-post-test-accuracy-exceeds-moodle.md) — related
 - [Both Moodle and Facebook e-peer feedback significantly improved students' writing accuracy](e-peer-feedback-improves-writing-accuracy-both-platforms.md) — related
-- The Moodle and Facebook groups were statistically comparable in writing accuracy and fluency before the intervention — related
 - [Moodle e-peer feedback did not significantly improve students' writing fluency](moodle-peer-feedback-no-fluency-gain.md) — related
 - [Students using MIM (WeChat) were more behaviorally engaged than students using AOD (Moodle forum), producing more messages and showing higher participation and interaction rates](mim-higher-behavioral-engagement-than-aod.md) — related

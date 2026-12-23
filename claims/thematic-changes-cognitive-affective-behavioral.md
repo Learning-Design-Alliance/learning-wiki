@@ -46,4 +46,3 @@ Thematic analysis of experimental-group responses to GEFGP question 8 (before/af
 
 ## Related Claims
 - [A CBT-based psycho-educational group program reduced university students' academic procrastination scores at posttest](cbt-group-program-reduced-academic-procrastination-posttest.md) — related
-- All experimental-group participants reported benefiting from the group and would recommend it — related

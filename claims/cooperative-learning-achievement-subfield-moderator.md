@@ -42,7 +42,7 @@ Moderator analysis by mathematics sub-field (geometry, numbers, algebra, undefin
 > "the highest effect size was found in the geometry sub-field ( d+ = 0.67) and for algebra ( d+ = 0.82). The lowest effect size was found in the measurement sub-field ( d+ = 0.19). For the differences among grades, no significant differences was seen among the effect sizes (QB = 2.59; p = 0.63)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Attitude result is inconsistent: abstract and discussion give d = 0.16 'significant', the findings print 'ES = 0.6' with a 95% CI of -0.20 to 0.52, which includes zero. The publication-status test (QB = 3.97, two groups) is printed with p = 0.70, but Q = 3.97 on 1 df gives p of about .046.
 
 ## Related Claims
 - [Achievement effects do not differ significantly across cooperative learning techniques; unstructured and STAD show the highest point estimates](cooperative-learning-technique-moderator.md) — related

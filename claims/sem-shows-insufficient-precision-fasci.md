@@ -72,4 +72,4 @@ Plot of all 60 mean SCI scores with 95% confidence intervals based on SEM δ = 0
 - [DC estimates tend to be lowest when the cut score is set at the peak of the score distribution, where inconsistent decisions are most likely](dc-lowest-at-score-distribution-peak.md) — related
 - [In the G Study, most observed-score variance lies in the person-by-item interaction for FA (~60%) and in the items themselves for SCI (42%)](g-study-variance-items-dominate-error.md) — related
 - [The FCI showed very low reliability (alpha = 0.15) and high standard error of measurement (SEM = 2.1) in the Ugandan sample](fci-uganda-low-reliability-alpha-0-15.md) — related
-- [Annual school percent-passing estimates are expected to vary by one or more standard errors around the school's universe score mean](school-pass-rate-fluctuation-few-tasks.md) — related
+- [With few tasks, a school's average performance score is expected to fall one or more standard errors from its true mean in about a third of years, so its annual percent passing fluctuates](school-pass-rate-fluctuation-few-tasks.md) — related

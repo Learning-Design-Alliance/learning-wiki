@@ -1,7 +1,7 @@
 ---
 type: claim
-title: D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction
-description: D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction
+title: "Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas"
+description: "Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas"
 id: d-illustrate-most-consistent-tlx-gains
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# D-Illustrate shows the most consistent impact, significantly reducing multiple types of cognitive demand and enhancing satisfaction
+# Deaf and hard-of-hearing learners rated D-Illustrate clips as less demanding and more satisfying than the originals, the most consistent rating gains of four design ideas
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` D-Illustrate significantly reduced mental demand, physical demand, and temporal pressure and increased learning satisfaction relative to original clips. [→ Si Chen 2026](#si-chen-2026)
+`q2 i?` D-Illustrate clips were rated significantly lower in mental demand, physical demand, and temporal pressure and higher in learning satisfaction than the original clips. [→ Si Chen 2026](#si-chen-2026)
 
 ## Evidence
 
@@ -52,6 +52,6 @@ TLX post-hoc analysis in the 16-participant within-subject study (six clip pairs
 - [AR-assisted training reduces subjective workload (NASA-TLX) in novice learners](ar-training-reduces-subjective-workload.md) — related
 - [Just-in-time coaching significantly lowered trainee cognitive load on the mental demand, temporal demand, effort, and frustration NASA-TLX domains](jit-coaching-lowers-cognitive-load-nasa-tlx.md) — related
 - [AI assistance reduces subjective mental effort across all tasks even when it does not reduce completion time, dissociating time and effort](ai-effort-reduction-time-effort-dissociation.md) — related
-- [D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands](d-illustrate-best-lcd-ratings.md) — related
+- [Deaf and hard-of-hearing learners rated replacing irrelevant visuals with caption-matched ones (D-Illustrate) above slowed visuals for focusing on essentials and above decluttered text for connecting text and image](d-illustrate-best-lcd-ratings.md) — related
 - [DHH learners perceive motion-driven designs as more helpful for focusing on essential information and fostering text-image connection than for reducing irrelevant information](lcd-main-effect-essential-connection-over-irrelevant.md) — related
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related

@@ -47,4 +47,3 @@ Multivariable conditional logistic regression model built to adjust for confound
 ## Related Claims
 - [NZMSJ student authors are significantly more likely to attain academic faculty positions after graduation than matched controls (OR 2.90)](nzmsj-publication-associated-faculty-positions.md) — related
 - [AMSJ publication remains independently predictive of future PubMed-indexed publication after adjustment for higher degree and faculty position (OR 2.56)](amsj-publication-independently-predictive-pubmed-multivariable.md) — related
-- The Australian findings replicate the New Zealand MSJ association for publications and higher degrees, but not for PhDs or faculty positions — related

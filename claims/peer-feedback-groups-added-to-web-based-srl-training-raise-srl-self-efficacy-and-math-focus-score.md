@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding small peer feedback groups to web-based SRL training and a diary (Group TDP) produced statistically significant gains in SRL knowledge, the SRL overall score, self-efficacy and the mathematics focus score, the last of which Group TD did not show
-description: Adding small peer feedback groups to web-based SRL training and a diary (Group TDP) produced statistically significant gains in SRL knowledge, the SRL overall score, self-efficacy and the mathematics focus score, the...
+title: "Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) showed statistically significant pre-post gains in SRL knowledge, self-reported SRL, self-efficacy and the mathematics focus score; only the mathematics gain was absent in Group TD, which had no peer feedback"
+description: "Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) showed statistically significant pre-post gains in SRL knowledge, self-reported SRL, self-efficacy and the mathematics focus score; only the mathematics gain was absent in Group TD, which had no peer feedback"
 id: peer-feedback-groups-added-to-web-based-srl-training-raise-srl-self-efficacy-and-math-focus-score
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Adding small peer feedback groups to web-based SRL training and a diary (Group TDP) produced statistically significant gains in SRL knowledge, the SRL overall score, self-efficacy and the mathematics focus score, the last of which Group TD did not show
+# Students given web-based SRL training, a diary and small peer feedback groups (Group TDP) showed statistically significant pre-post gains in SRL knowledge, self-reported SRL, self-efficacy and the mathematics focus score; only the mathematics gain was absent in Group TD, which had no peer feedback
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
@@ -61,6 +61,7 @@ Same planned contrasts on the mathematics focus score (ten self-chosen chapters)
 > "By contrast to Group TD, Group TDP showed statistically significant increases in the mathematics focus score (β = 1.23; p < 0.001)."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The time-investment contrast between Groups D and TD is printed as p = 0.02, but means of 28.23 h (SD 14.13, n 28) and 29.32 h (SD 17.79, n 40) differ by 1.09 h, which cannot be significant; C versus D (p < 0.01) is also not reproducible from the printed means and SDs.
 
 ## Related Claims
 
@@ -70,9 +71,9 @@ Same planned contrasts on the mathematics focus score (ten self-chosen chapters)
 - [A daily learning diary alone (Group D) did not produce statistically significant pre-post gains on any measured outcome in an online mathematics preparation course](learning-diary-alone-no-significant-srl-gains-online-math-prep-course.md) — related
 - [Web-based SRL training combined with a learning diary (Group TD) produced statistically significant pre-post gains in SRL knowledge, the SRL overall score and self-efficacy, but not in mathematics scores, among prospective university students in an online preparation course](web-based-srl-training-with-diary-raises-srl-knowledge-and-self-efficacy-not-math.md) — related
 - [SRL interventions in a four-week online mathematics preparation course did not significantly change the mathematics overall score (interaction marginal), while the mathematics focus score on self-chosen chapters showed a statistically significant group by time interaction](srl-interventions-math-overall-score-marginal-focus-score-significant-online-prep-course.md) — related
-- [With peer feedback groups added to web-based SRL training (Group TDP), students showed statistically significant gains in self-motivation, volition and reflection, beyond the planning and metacognition gains also seen in Group TD; goal-setting and elaboration gains stayed non-significant](peer-feedback-groups-add-self-motivation-volition-reflection-gains-to-web-based-srl-training.md) — related
+- [In Group TDP (web-based SRL training, diary and peer feedback groups), students reported statistically significant gains in self-motivation, volition and reflection, beyond the planning and metacognition gains also seen in Group TD; self-reported goal-setting and elaboration gains stayed non-significant](peer-feedback-groups-add-self-motivation-volition-reflection-gains-to-web-based-srl-training.md) — related
 - [Self Assessment Improves Self Regulated Learning](self-assessment-improves-self-regulated-learning.md) — related
-- [Training SRAE facilitators significantly increased their self-reported knowledge of self-regulation](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
+- [SRAE facilitators rated their own knowledge of self-regulation higher after an initial training than before it](srae-co-regulation-training-increases-self-regulation-knowledge.md) — related
 - [Logged time investment on an online mathematics preparation platform differed significantly across SRL intervention groups, rising from control through diary and training + diary to training + diary + peer feedback groups](srl-interventions-increase-logged-time-investment-online-math-prep-course.md) — related
 - [Learning paths used for SRL improved accuracy and performance without increasing effort, and tutoring-system benefits required sustained practice](learning-paths-srl-accuracy-without-effort.md) — related
 - [Post-training self-efficacy did not differ significantly between ITS-based and paper-based practice; baseline self-efficacy was the only significant predictor](its-practice-no-self-efficacy-gain.md) — related

@@ -61,7 +61,7 @@ Transfer does not happen spontaneously; it must be prompted by tasks that differ
 - [Self-explaining a worked example of a learning journal entry enhances strategy use and transfer of journal-writing benefits to a new topic](../claims/worked-example-self-explanation-journal-transfer.md) [+W]
 - [The improved probabilistic inference of VGPs generalizes to a novel auditory tone-location discrimination task](../claims/vgp-improved-inference-auditory-task.md) [+W]
 - [In School B the practised group outscored the non-practised group in final reasoning tests, but the author judged the gain unsafe evidence of transfer](../claims/winch-1910-school-b-small-reasoning-advantage.md) [~W]
-- [Near-transfer to untaught text structures is non-significant with wide uncertainty (g = 0.62, CI crossing near zero)](../claims/tsi-near-transfer-untaught-structure-nonsignificant.md) [-W]
+- [Near-transfer of text structure instruction to untaught text structures is uncertain (g = 0.62, 95% CI 0.01 to 1.23), and only four of seven studies were positive](../claims/tsi-near-transfer-untaught-structure-nonsignificant.md) [-W]
 - [Intervention transfers to an integrative number knowledge task with ES = 0.27](../claims/intervention-transfer-number-knowledge-es-027.md) [+W]
 - [Sequential activities that include more than one variable support transfer of the pole concept to new magnet shapes without focusing on the end variable.](../claims/multivariable-activities-support-pole-concept-transfer.md) [+W]
 

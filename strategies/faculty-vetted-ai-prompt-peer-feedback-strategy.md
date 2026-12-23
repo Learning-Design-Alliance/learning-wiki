@@ -42,7 +42,7 @@ The article recommends integrating generative AI into peer evaluation through a 
 
 - [AI-assisted peer feedback achieved higher median TGAP scores than self-generated feedback on the Task, Gap, and Action criteria](../claims/ai-assisted-peer-feedback-higher-tgap-medians.md) [+W]
 - [AI-assisted comments far more often met all three TGAP criteria simultaneously than self-generated comments](../claims/ai-comments-more-often-meet-all-tgap-criteria.md) [+W]
-- [A significantly larger proportion of AI-assisted feedback provided specific comments on strengths, areas for improvement, and gaps than self-generated feedback](../claims/ai-feedback-larger-proportion-specific-comments.md) [+W]
+- [AI-assisted peer feedback more often gave specific comments on strengths and next steps, and more often mentioned a gap at all, than self-generated feedback](../claims/ai-feedback-larger-proportion-specific-comments.md) [+W]
 
 ## Related Strategies
 

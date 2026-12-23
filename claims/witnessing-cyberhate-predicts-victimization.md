@@ -48,4 +48,3 @@ Structural equation model of cross-sectional survey data from 6,829 adolescents 
 ## Related Claims
 - [The most common form of cyberhate victimization is being made jokes about because of religious affiliation or ethnic group](jokes-most-common-cyberhate-form.md) — related
 - [Instructive parental mediation is negatively associated with cyberhate victimization, while restrictive mediation is positively associated](parental-mediation-form-matters-cyberhate.md) — related
-- The RAT model explains more variance in religious-related than ethnic-related cyberhate victimization — related

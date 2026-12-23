@@ -60,7 +60,5 @@ Three-round online Delphi survey (November 2024–February 2025) with 30 experts
 - [Advance care planning received the lowest mean rating, indicating performance only in a simulated setting with teacher supervision](advance-care-planning-lowest-mean-simulated-setting.md) — a narrower finding that bears on this claim
 - [Shared construction of integrated care plans in multiprofessional student teams develops the interprofessional teamwork competency progressively](ipe-shared-care-plans-develop-teamwork-competency.md) — related
 - [A four-round Delphi panel of infection-control experts in Brazil reached consensus on 4 core, 14 generic and 17 specific competencies for HCRI prevention and control](delphi-consent-hcri-competencies-brazil.md) — related
-- The participatory development process yielded a nursing role profile structured into four competence areas focused on direct resident care — related
-- A Delphi expert panel finalized 72 clinical competencies for alcohol care teams, aligned to eight core service descriptors — related
 - [A two-round Delphi with 22 experts produced competency-based CPD curricula differentiated by professional title (primary, intermediate, senior)](delphi-competency-cpd-curriculum-military-nurses.md) — related
 - [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related

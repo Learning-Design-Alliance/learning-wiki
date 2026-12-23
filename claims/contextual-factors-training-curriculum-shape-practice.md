@@ -66,5 +66,4 @@ Same interview study: Nana noted islands with no network at all and Aswar that s
 ## Related Claims
 - [Teachers prefer oral questioning, interviews, and direct questioning over tests for diagnosing misconceptions](teachers-prefer-oral-questioning-diagnosis.md) — related
 - [AI was found lacking in diagnosing student misconceptions because models do not understand lack of logic or sense making](ai-lacking-diagnosing-misconceptions.md) — related
-- Phenomenological analysis of eight physics teachers' interview data yields four themes about diagnosing physics misconceptions — related
 - [Knowledge of formal diagnostic tools for physics misconceptions is limited among most teachers, differing by education level](limited-teacher-knowledge-diagnostic-tools.md) — related

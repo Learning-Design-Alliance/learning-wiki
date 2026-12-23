@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance
-description: Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance
+title: "In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level"
+description: "In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level"
 id: subgroup-exploratory-benefit-stress-coping
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-10
 evidence_strength: weak
 newest_evidence: 2013
-source_checked: 2026-12-22
 sources:
   - id: hunziker-s-2013
     resource: "https://doi.org/10.1186/1471-227X-13-8"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# Exploratory subgroup analyses suggest males and the most-stressed quartile may benefit more from the stress-coping instruction, but no subgroup effect reached significance
+# In exploratory analyses, a stress-coping instruction had no statistically significant effect on hands-on time in any subgroup, by sex or by stress level
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Male participants and participants in the highest stress quartile appeared to benefit more from the intervention on hands-on time, but these subgroup effects were not statistically significant. [→ Hunziker S 2013](#hunziker-s-2013)
@@ -43,7 +42,7 @@ Exploratory linear regression analyses with interaction terms for subgroups (Fig
 > "Male participants appeared to benefit more from the intervention compared to females (beta coefficient (95% CI) 9.05 (−2.69, 20.79) vs. 3.88 (−7.65, 15.41)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints a 95% CI of -2.1 to -0.1 with p=0.08 for baseline stress, which cannot both be right (probably a sign error in the upper limit); the main -0.6 (-1.3, -0.1), p=0.04 may have the same rounding or sign problem.
 
 ## Learner Variables
 - [Affect Regulation](../learner-variables/affect-regulation.md) — moderator: an instructional effect differs with it

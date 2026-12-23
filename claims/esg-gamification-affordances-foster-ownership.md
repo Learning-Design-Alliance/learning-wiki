@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses
-description: Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses
+title: "In gamified ESG courses, students who rated autonomy support, interactivity and competition higher also reported more psychological ownership"
+description: "In gamified ESG courses, students who rated autonomy support, interactivity and competition higher also reported more psychological ownership"
 id: esg-gamification-affordances-foster-ownership
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Autonomy support, interactivity, and competition each positively influenced psychological ownership in gamified ESG courses
+# In gamified ESG courses, students who rated autonomy support, interactivity and competition higher also reported more psychological ownership
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the Study 2 structural equation model, autonomy support, interactivity and competition all positively influenced Psychological Ownership. [→ Zhang F 2024](#zhang-f-2024)
+`q2 i?` In the Study 2 structural equation model, students' ratings of autonomy support, interactivity and competition were each positively associated with the two components of Psychological Ownership (social influence and self-efficacy). [→ Zhang F 2024](#zhang-f-2024)
 
 ## Evidence
 
@@ -42,12 +42,12 @@ Structural equation modeling of post-experiment survey data collected within the
 > "Autonomy support, interactivity, and competition (as elements of gamification affordances) all positively influenced Psychological Ownership."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says psychological ownership significantly predicted academic performance, but Table 3 gives non-significant direct paths for both of its components (social influence p = 0.064, self-efficacy p = 0.400).
 
 ## Related Claims
-- [Psychological ownership had a significant positive effect on perceived importance of ESG course content](esg-ownership-raises-perceived-importance.md) — related
+- [Students in a gamified ESG course who reported more psychological ownership also rated the course content as more important](esg-ownership-raises-perceived-importance.md) — related
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — related
 - [Personal learning goals are negatively linked to competition and public negative feedback, and contrary to expectations also negatively linked to interestingness, autonomy support and cognitive stimulation](learning-goals-negative-links-to-practices.md) — related
 - [Gamified ESG instruction raised ESG exam scores by approximately 19 points over traditional teaching in a cluster randomized experiment](esg-gamification-raises-exam-scores.md) — related
-- [Psychological ownership and perceived importance were significant predictors of ESG academic performance](esg-ownership-importance-predict-performance.md) — related
+- [Perceived importance of the course predicted ESG exam scores in a gamified course; the two psychological ownership components did not do so significantly](esg-ownership-importance-predict-performance.md) — related
 - [Teacher psychological control positively predicts academic stress while autonomy support negatively predicts it in university students](teacher-psychological-control-positively-predicts-academic-stress.md) — related

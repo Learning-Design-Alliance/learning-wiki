@@ -47,4 +47,3 @@ Authors' stated limitation of their own trial: the intervention combined individ
 ## Related Claims
 - [Challenging students to formulate an extra written question during small-group work does not significantly improve overall tumour pathology examination scores](written-question-intervention-no-overall-score-effect.md) — related
 - [The study cannot attribute the observed gains to any single component of the combined intervention, and its evidence is limited by small sample, short duration and possible assessor bias](combined-intervention-confounding-limitations-ultrasound-study.md) — a broader claim this one bears on
-- [E2R effects reflect the combined format and cannot be attributed to any single visual or typographic adaptation](e2r-combined-format-attribution-limit.md) — related

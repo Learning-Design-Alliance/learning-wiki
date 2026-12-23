@@ -46,6 +46,5 @@ fMRI subsequent memory analysis in 31 students during encoding of curriculum-emb
 
 ## Related Claims
 - [Encoding reaction times do not differ between schema-related and schema-unrelated trials](encoding-rt-no-schema-difference.md) — related
-- mPFC activity during schema-related encoding predicts normalized second-year course grades, with no such relation for MTL activity — related
 - [Students already show a pretest congruency effect: existing knowledge yields better baseline performance for schema-related questions](pretest-schema-congruency-effect.md) — related
 - [New facts related to students' prior disciplinary knowledge are better remembered after 24 hours than schema-unrelated facts](schema-related-facts-better-remembered.md) — related

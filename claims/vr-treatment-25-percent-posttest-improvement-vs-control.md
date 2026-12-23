@@ -46,7 +46,7 @@ Descriptive comparison of intervention and control groups in a study of 250 unde
 
 ## Related Claims
 - [Positive sustainability attitudes are associated with higher learning outcomes and post-test scores in VR-based engineering education](sustainability-attitudes-associated-learning-outcomes.md) — related
-- [Online PBL produced larger pre-to-post test-score gains than traditional online teaching in a practical Chinese course for engineering students](online-pbl-higher-test-gains-chinese-engineering.md) — related
+- [In a practical Chinese course for engineering students, test scores rose significantly from pre-test to post-test with online PBL (+8.27) but not with traditional online teaching (+2.775); the difference in gains was not tested](online-pbl-higher-test-gains-chinese-engineering.md) — related
 - [Medical students using the schistosomiasis VR simulation gained significantly more knowledge than lecture students on the immediate post-intervention test](simulation-higher-post-intervention-knowledge.md) — related
 - [The intervention group receiving lecture plus clinical simulation showed greater cognitive-performance improvement (67.8%) than the control group receiving lecture plus routine training (57.4%), a statistically significant intergroup difference](pph-simulation-outperforms-lecture-intergroup.md) — related
 - [VR-based soft skills training produces significantly larger knowledge gains than traditional workshop training, with a large effect size](vr-training-larger-knowledge-gains-than-traditional.md) — related

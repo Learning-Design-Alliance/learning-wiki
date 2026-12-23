@@ -42,7 +42,7 @@ Secondary decision-making outcome from the same repeated-measures ANOVA in the R
 > "The Decision Accuracy Index increased in both groups, but significantly faster and more consistently among participants in Group A, as indicated by a significant Time × Group interaction (F(2,156) = 10.98, p < 0.001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself on the statistics these claims rest on: Decision Latency Time × Group is F = 8.89, η² = 0.10 in the results but F = 6.73, η² = 0.08 in the conclusions; the same F values carry df (2,156) in the text and (2,340) in Table 3; the age moderation is β = −0.278 in Table 4 and −0.21 in the conclusions; 184 less 7 withdrawals is given as 171; ages are 18–25 but 18% of the sample is listed as 26–29.
 
 ## Related Claims
 - [Age moderated the intervention effect on the Decision Performance Index: younger participants were more responsive to individualised training](age-moderates-decision-performance-gains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions
-description: Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions
+title: "In a sequential task, skipping a step is more common than repeating one in uninterrupted trials, but not after interruptions, where repeating is about as common"
+description: "In a sequential task, skipping a step is more common than repeating one in uninterrupted trials, but not after interruptions, where repeating is about as common"
 id: error-type-shift-skip-repeat-interruption
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions
+# In a sequential task, skipping a step is more common than repeating one in uninterrupted trials, but not after interruptions, where repeating is about as common
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q3 i2` Sequence-error type showed a significant Context × Error type interaction. [→ Radović and & Manzey 2019](#radovic-and-manzey-2019)
-`q3 i?` Participants tended to skip steps in uninterrupted trials but to repeat steps after interruptions. [→ Radović and & Manzey 2019 (2)](#radovic-and-manzey-2019-2)
+`q3 i?` In uninterrupted trials participants skipped steps more often than they repeated them; after interruptions both errors were far more frequent, with repeating only slightly more common than skipping (0.079 vs 0.068). [→ Radović and & Manzey 2019 (2)](#radovic-and-manzey-2019-2)
 
 ## Evidence
 

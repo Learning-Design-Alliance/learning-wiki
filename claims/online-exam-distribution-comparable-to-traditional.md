@@ -46,4 +46,3 @@ Grading analysis comparing the share of students versus relative points obtained
 
 ## Related Claims
 - [Examination results in the digital-teaching semester were significantly worse than in prior face-to-face semesters, though the authors attribute part of the difference to normal fluctuation and pandemic conditions](e-visite-semester-exam-results-worse.md) — reports the opposite
-- Mean exam scores after remote-teaching semesters were at the lower end of the historical range in summer 2020 and at the higher end in winter and summer 2021, with attribution withheld — related

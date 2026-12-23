@@ -49,7 +49,6 @@ Thematic narrative synthesis across the review's included quantitative and quali
 - [Only a small minority of GPs had received formal ADHD training, and GPs commonly relied on media as an information source](gp-adhd-training-paucity-media-sources.md) — related
 - [GPs report low confidence in recognising ADHD and mislabel conduct and oppositional defiant symptoms as ADHD despite high accuracy on core symptoms](gp-low-confidence-adhd-recognition-mislabelling.md) — related
 - [GPs attribute ADHD to parenting and family factors as strongly as or more strongly than to biological factors](gps-attribute-adhd-to-parenting-over-biology.md) — related
-- GPs in gatekeeper settings show little interest in becoming more involved in active ADHD care or shared care — related
 - [GPs in gatekeeper settings under-recognise ADHD, with reported recognition rates under 1% in Australia and far lower recognition of ADHD than of mood disorders in Canada](gps-under-recognise-adhd-gatekeeper-settings.md) — related
 - [The Taiwanese panel ranked teach-back seventh, in contrast to its first-place US ranking, a difference the authors attribute to concerns about stigma in a collectivist culture](teach-back-ranked-seventh-taiwan-vs-first-us.md) — related
 - [Learners across groups reported that terms like 'disorder' medicalise autism and can elicit stigma in contexts such as schools](medicalising-terminology-elicits-stigma-schools.md) — related

@@ -46,6 +46,5 @@ Comparison of average interview-grade rankings (RI) and Abitur rankings (RA) per
 
 ## Related Claims
 - [Male candidates interviewed by all-female committees had a significantly higher probability of admission (45.6%) than female candidates (40.6%)](ff-committees-higher-admission-probability-men.md) — related
-- For male candidates in all-female committees, admission probability remained around 20% even with lower Abitur grades, unlike the other five interviewer-interviewee pairs — related
 - [All-female committees rated male candidates approximately one point higher than female candidates in semi-structured medical school interviews, though the difference was not statistically significant](ff-committees-rated-male-candidates-one-point-higher.md) — related
 - [The interview-rating benefit of voluntary service was gender-specific and reversed by committee composition: all-male and mixed committees rewarded women's volunteer work, all-female committees men's](voluntary-service-valuation-gender-specific-by-committee.md) — related

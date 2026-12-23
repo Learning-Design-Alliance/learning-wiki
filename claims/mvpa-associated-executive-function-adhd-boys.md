@@ -56,8 +56,6 @@ Cross-sectional correlational study by Gapin and Etnier of 18 school-age boys wi
 - [Small pilot studies provide preliminary evidence that exercise interventions improve behavioral symptoms and neuropsychological functioning in children with ADHD](exercise-pilots-improve-adhd-symptoms-cognition.md) — related
 - [Moderate-to-vigorous physical activity correlates positively with fluency, originality, flexibility and overall creativity, though less significantly than vigorous activity alone](mvpa-correlates-creativity-dimensions.md) — related
 - [Executive functions in childhood benefit from moderate-to-vigorous intensity and aerobic physical activity interventions](mvpa-aerobic-pa-benefits-executive-functions.md) — related
-- Physical activity did not increase and was unrelated to self-efficacy changes — related
-- Higher BMI z-score is associated with lower Stroop score and greater moderate-to-vigorous physical activity with higher Stroop score — related
 - [Moderate-to-vigorous physical activity improves cognitive function across the lifespan, with moderate-to-strong support](pa-improves-cognition-lifespan.md) — a broader claim this one bears on
 - [Physical activity shows predominantly positive associations with cognitive performance in adolescents, with vigorous activity specifically linked to cognitive gains](vigorous-pa-cognitive-performance-adolescents.md) — related
 - [Physical activity quantity (total or MVPA) was unrelated to executive function and vocabulary outcomes and did not mediate AEL intervention effects](ael-physical-activity-quantity-no-mediation.md) — reports the opposite

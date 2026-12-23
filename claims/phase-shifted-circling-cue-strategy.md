@@ -65,5 +65,4 @@ Preliminary observations with marks at 12 o'clock of the left circle and 9 o'clo
 
 ## Related Claims
 - [Students solving bimanual proportion tasks spontaneously develop attentional anchors, such as an imaginary diagonal line, that guide coordinated movement](attentional-anchors-emerge-math-trainer.md) — related
-- The bimanual finger-oscillation symmetry tendency is perceptual rather than neuromuscular: the symmetrical pattern stays stable across congruous and incongruous hand positions while the parallel pattern disintegrates with speed — related
 - [An otherwise impossible 4:3 bimanual circling frequency relationship can be performed comfortably when it serves visual symmetry of visible proxy flags](impossible-4-3-bimanual-circling-easy-in-gestalt.md) — related

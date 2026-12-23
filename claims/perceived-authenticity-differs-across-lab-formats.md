@@ -80,8 +80,8 @@ Pairwise comparison between the blended and regular teaching groups: "the percei
 > "Additionally, the perceived authenticity also differed significantly between the BL and the RT group (W = −3.70, p = 0.044)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic cannot be right: the lab-safety ANCOVA treatment effect F(3, 224) = 17.23 implies a partial eta squared of about 0.19, not the printed 0.088 (which would need F of about 7.2).
 
 ## Related Claims
 - [Perceived authenticity correlated positively with molecular biology knowledge gain and six-week retention in the overall sample, but not with laboratory safety knowledge gain](authenticity-correlates-with-molecular-biology-gain.md) — related
-- [Only the wet lab group significantly outperformed regular teaching in molecular biology knowledge at post-test](wet-lab-beats-regular-teaching-molecular-biology.md) — related
+- [Only the wet lab group had significantly higher molecular biology knowledge than the regular teaching group in post hoc comparisons across the three test points](wet-lab-beats-regular-teaching-molecular-biology.md) — related

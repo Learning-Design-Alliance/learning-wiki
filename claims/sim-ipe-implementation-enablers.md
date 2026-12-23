@@ -64,7 +64,6 @@ Faculty key-informant quote from Theme 3: "Simulation provides a safe platform f
 - [Lack of curriculum integration and unharmonized timetables are key structural barriers to implementing Sim-IPE](sim-ipe-curriculum-scheduling-barriers.md) — related
 - [Barriers arising during interprofessional simulation sessions include unclear team leadership, unequal profession numbers, unfamiliar teammates, perceived hierarchies, and information-sharing gaps](sim-ipe-session-level-barriers.md) — related
 - [Departmental and individual faculty support facilitates Sim-IPE, but the absence of formal administrative policies hinders it](sim-ipe-support-and-policy-gap.md) — a narrower finding that bears on this claim
-- Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant — related
 - [Focus groups identified four themes of interprofessional learning: awareness of perspective and expertise, growing communication and collaboration competence, professional identity, and reduced hierarchy](four-qualitative-ipe-simulation-themes.md) — related
 - [Policy awareness and professional advocacy are identified as part of preparedness for safe, accountable practice](policy-awareness-advocacy-preparedness.md) — related
 - [In limited-resource clinical settings, psychological safety in simulation functions as a necessary compensatory mechanism for hierarchies and risk that inhibit learner action](psychological-safety-compensatory-mechanism-simulation.md) — related

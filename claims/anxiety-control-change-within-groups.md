@@ -69,10 +69,8 @@ Paired-samples t-test within the control group (n=30): questionnaire means 2.52 
 ## Related Claims
 - [Explicit affective strategy training significantly improved Iranian pre-intermediate EFL learners' oral language proficiency compared with a placebo control group](affective-strategy-training-improves-oral-proficiency-iranian-efl.md) — related
 - [Explicit affective strategy training significantly raised Iranian EFL learners' level of anxiety control relative to the control group by the end of the study](affective-strategy-training-raises-anxiety-control.md) — a broader claim this one bears on
-- Relaxation training produced a significant pre-to-post reduction in test anxiety among third-grade students in the experimental group — related
 - [In the private-school experimental group only test anxiety changed significantly from pre-test to post-test, decreasing; pre-post differences on the other motivation dimensions were not statistically significant](grid-model-private-school-test-anxiety-decrease.md) — related
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](ssc-motivation-changes-test-anxiety-self-efficacy.md) — related
-- Explicit strategy instruction alone did not significantly improve learners' English self-efficacy. — related
 - [Control-group overall self-efficacy did not change significantly over the study period while the intervention group's did](control-group-self-efficacy-unchanged.md) — related
 - [Control-group students' academic performance means significantly decreased over the same period while the experimental group's increased](control-group-means-decreased-during-intervention-period.md) — related
 - [The program reduced personality anxiety in the experimental group in both grades, while control-group personality anxiety did not change significantly](pe-program-reduced-personality-anxiety.md) — related

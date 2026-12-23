@@ -56,4 +56,4 @@ During the workshop, visual curriculum materials were deliberately connected to 
 -
 
 ## Key Sources
-- Alexia M. De Costa. (2024). RoboBlimp: Enhancing Middle School STEM through Educational Bioinspired Blimps. https://www.google.com/search?q=%22RoboBlimp%22+De+Costa
+- Alexia M. De Costa. (2024). RoboBlimp: Enhancing Middle School STEM through Educational Bioinspired Blimps. [doi:10.48550/arXiv.2506.13844](https://doi.org/10.48550/arXiv.2506.13844)

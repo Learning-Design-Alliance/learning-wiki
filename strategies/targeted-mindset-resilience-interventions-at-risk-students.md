@@ -52,4 +52,4 @@ The article's findings motivate instructional strategies that promote resilience
 -
 
 ## Key Sources
-- Fargol Seifollahi, Christian D. Schunn, Chandralekha Singh. (2024). Questioning Your Brilliance in Physics: Differential Shifts in Fixed Mindsets by Grade and Gender. https://www.google.com/search?q=Questioning+Your+Brilliance+in+Physics+Differential+Shifts+in+Fixed+Mindsets+by+Grade+and+Gender
+- Fargol Seifollahi, Christian D. Schunn, Chandralekha Singh. (2024). Questioning Your Brilliance in Physics: Differential Shifts in Fixed Mindsets by Grade and Gender. [doi:10.48550/arXiv.2609.11659](https://doi.org/10.48550/arXiv.2609.11659)

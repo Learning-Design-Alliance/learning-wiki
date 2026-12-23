@@ -48,6 +48,6 @@ Qualitative synthesis of reassurance excerpts in the review's results. In Tambau
 - [Most identified scaffolding behaviours in expert-novice visual interaction are active verbal cueing, followed by active verbal chunking](cueing-dominates-scaffolding-excerpts.md) — related
 - [Novices seldom cue experts; novice information-seeking is rare and decreases as a design project progresses](novice-cueing-of-experts-rare.md) — related
 - [Experts introduce procedure and planning explanations over time, typically after an initial step or action is completed](planning-explanations-later-in-turn.md) — related
-- [Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion](affective-reinforcement-stabilizes-engagement-structure.md) — related
+- [Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance](affective-reinforcement-stabilizes-engagement-structure.md) — related
 - [Positive SLAM-student relationship qualities correlate with civic action](slam-relationship-quality-correlates-civic-action.md) — related
 - [Active verbal cues provide concrete, partial information that reduces novices' uncertainty during visual problem-solving](verbal-cues-reduce-uncertainty.md) — related

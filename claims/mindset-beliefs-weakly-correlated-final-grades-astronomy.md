@@ -45,7 +45,6 @@ Correlational analysis of postsurvey responses versus final grade percentage for
 
 
 ## Related Claims
-- Pre- and postsurvey attitude and mindset scores are moderately correlated over one semester (ρ = 0.5–0.6) — related
 - [Introductory astronomy students strongly agree with standard growth-mindset statements, stably across semesters and course delivery modes](astronomy-students-strong-growth-mindset-endorsement.md) — related
 - [The meta-analytic correlation between growth mind-set and academic achievement is weak (r = .10)](growth-mindset-achievement-correlation-weak.md) — a broader claim this one bears on
 - [Students with more positively oriented academic mindsets show better academic behaviors and earn better grades than students for whom the mindset beliefs do not feel true](positive-mindsets-better-behaviors-grades.md) — reports the opposite

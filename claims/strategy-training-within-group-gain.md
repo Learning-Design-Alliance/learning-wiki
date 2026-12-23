@@ -45,6 +45,6 @@ Paired t-test on the 26 experimental-group students' pre- and post-test Formulat
 
 
 ## Related Claims
-- [Strategy-based instruction in Finding Relationships, Using Variables, Drawing Diagrams and Simplification significantly improves tenth-graders' formulating skills compared with normal instruction](strategy-training-improves-formulating-skills.md) — a broader claim this one bears on
+- [Tenth graders taught four problem-formulating strategies (finding relationships, using variables, drawing diagrams, simplification) scored higher on a formulating test than a class given normal instruction (d = 0.876)](strategy-training-improves-formulating-skills.md) — a broader claim this one bears on
 - [Consistent IBSE implementation across STEM disciplines significantly improved upper-secondary students' inquiry skills with a medium effect (Cohen's d = 0.48)](ibse-consistent-stem-implementation-improves-inquiry-skills.md) — related
 - [The Formulate hypothesis skill showed a low initial level and no practical improvement after IBSE implementation](formulate-hypothesis-no-practical-improvement.md) — related

@@ -46,9 +46,7 @@ Analysis of administrative assessment records from the Phase 1 final OSCE (N = 2
 
 ## Related Claims
 - [Prior studies report OBM pass/fail decision accuracy of about 70% on simulated data and 77% for OBM2 on real data](obm-obm2-decision-accuracy-prior-studies.md) — related
-- Borderline grades constituted 4.69% of OSCE grades and were reclassified roughly evenly to Fail and Pass — related
 - [OBM2 reclassification of borderline grades did not significantly change mean scores across domains or stations](obm2-reclassification-no-mean-score-impact.md) — related
-- Examiners, students and program leaders expressed satisfaction with the Borderline grade, resolution formula and outcomes — related
 - [Students whose borderline grades were reclassified to Pass had significantly higher mean scores than those reclassified to Fail](reclassified-pass-higher-mean-scores-than-reclassified-fail.md) — related
 - [OBM2 pass/fail decisions correlate more strongly with observed OSCE marks than traditional-method decisions, with R2 often almost 50% higher](obm2-higher-correlation-pass-fail-decisions.md) — related
 - [Implementing OBM2 increased station failure rates two- to three-fold in eight of nine OSCE stations](obm2-increased-station-failure-rates.md) — related

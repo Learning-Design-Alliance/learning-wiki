@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation"
-description: "Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation"
+title: "No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training"
+description: "No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training"
 id: hrv-hr-no-difference-btsf-em-residents
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-22
 sources:
   - id: aronson-matthew-2022
     resource: "https://doi.org/10.5811/westjem.2021.10.53892"
@@ -21,11 +20,11 @@ sources:
     rigour: 1
 ---
 
-# Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation
+# No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Heart rate variability and heart rate changes during simulated resuscitation did not differ significantly between the intervention and control groups (mean HRV change −3.8 ms in both groups; p = 0.58). [→ Aronson Matthew 2022](#aronson-matthew-2022)
@@ -46,7 +45,7 @@ Objective biometric monitoring (Polar H10 monitors, Elite HRV application) durin
 
 
 ## Related Claims
-- [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related
+- [No significant difference in EM residents' STAI-6 anxiety change during a simulated resuscitation after brief didactic BTSF mental skills training](stai6-change-no-difference-btsf-em-residents.md) — related
 - [Heart rate and heart rate variability analysis is the most used physiological stress monitoring tool in surgical educational environments](hr-hrv-most-used-surgical-stress-monitoring.md) — related
 - [The LF/HF heart rate variability ratio increases significantly when surgeons perform or train under stressful situations](lf-hf-ratio-increases-under-surgical-stress.md) — related
 - [The AI-personalized group was associated with larger HRV improvement than standardized and control groups (HRV d = 1.13)](ai-personalized-hrv-improvement.md) — related

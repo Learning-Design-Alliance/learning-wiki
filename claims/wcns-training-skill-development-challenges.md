@@ -50,5 +50,4 @@ Inductive content analysis of open-ended questionnaire responses from 15 RNs in 
 - [Wound care nurse specialists in Finland experience limited organizational recognition of their specialist expertise, weakening their professional authority and identity](wcns-limited-role-recognition.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Registered nurses in a Finnish wound care specialization program report that workload and resource limitations impede their advancement as wound care nurse specialists](wcns-workload-resource-limitations-challenge.md) — related
-- RNs enroll in wound care specialization for four motivations of equal frequency: topical interest, workplace need, desire for knowledge and skills, and career advancement — related
 - [Common barriers to pressure injury prevention include staff shortages, high workload, limited resources, and insufficient institutional support.](systemic-barriers-pi-prevention.md) — related

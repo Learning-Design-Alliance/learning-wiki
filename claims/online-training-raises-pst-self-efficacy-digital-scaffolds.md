@@ -47,6 +47,5 @@ Paired t-tests pooled across ten imputed datasets in a single-group pre-post stu
 ## Related Claims
 - [Pre-service teachers' self-rated attitudes toward digital incremental scaffolds rose from pre-test to post-test after online training, and their self-rated behavioral intention to use them rose, in one uncontrolled pre-post study (d = 0.86 and d = 0.80)](online-training-raises-pst-attitude-and-intention-digital-scaffolds.md) — related
 - [TPACK (β = 0.35) and attitude (β = 0.57) significantly predicted pre-service teachers' self-efficacy for using digital incremental scaffolds](tpack-and-attitude-predict-scaffold-self-efficacy.md) — related
-- After training, attitude correlated strongly with self-efficacy (r = 0.64) while TPACK showed no significant correlation with behavioral intention (r = 0.14) — related
 - [The online training significantly increased pre-service teachers' TPACK (d = 0.70) and subjective norm (d = 0.55), the latter with the smallest effect of the five constructs](online-training-raises-pst-tpack-and-subjective-norm.md) — related
 - [A self-guided robotics intervention significantly increased preservice teachers' self-efficacy to teach with robotics (Cohen's d = 1.398)](self-guided-robotics-significant-self-efficacy-gain.md) — related

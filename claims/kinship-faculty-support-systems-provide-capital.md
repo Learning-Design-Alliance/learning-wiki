@@ -45,6 +45,5 @@ The review's synthesis of the included qualitative literature found that 'the ma
 
 
 ## Related Claims
-- [Aspirational and Navigational Capital serve as protective factors helping AAFS maintain the dual role of parent and student and prevent program incompletion](capital-protective-factors-dual-role-completion.md) — related
-- There is a dearth of research on factors contributing to African American Father Students' postsecondary completion, with most literature focused on community college settings — related
+- [A review infers, largely from research on African American male students, that aspirational and navigational capital help African American student fathers sustain both roles and complete postsecondary programs](capital-protective-factors-dual-role-completion.md) — related
 - [Navigational Capital provided to African American male students appears insufficient for AAFS, who face exclusive dual-role complexities](navigational-capital-insufficient-for-father-students.md) — related

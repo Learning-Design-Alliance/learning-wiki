@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Questionnaire, workshop and test-project scores differed statistically (p < 0.001) between the design thinking and traditional learning groups
-description: Questionnaire, workshop and test-project scores differed statistically (p < 0.001) between the design thinking and traditional learning groups
+title: "Design-thinking classes averaged higher on workshop and project marks but lower on the questionnaire than traditionally taught classes (p < 0.001), and final scores did not differ"
+description: "Design-thinking classes averaged higher on workshop and project marks but lower on the questionnaire than traditionally taught classes (p < 0.001), and final scores did not differ"
 id: dt-tl-questionnaire-workshop-project-differences
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-22
 sources:
   - id: vivanco-galván-o-2024
     resource: "https://doi.org/10.3389/feduc.2024.1364642"
@@ -29,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Questionnaire, workshop and test-project scores differed statistically (p < 0.001) between the design thinking and traditional learning groups
+# Design-thinking classes averaged higher on workshop and project marks but lower on the questionnaire than traditionally taught classes (p < 0.001), and final scores did not differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Vivanco-Galván O 2024: groups were assigned but students were analysed as independent · Vivanco-Galván O 2024 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
-`q2 i?` Scores on the questionnaire, test-project and workshop variables showed statistical differences related to the type of strategy analyzed (DT or TL). [→ Vivanco-Galván O 2024](#vivanco-galvan-o-2024)
+`q2 i?` Questionnaire, test-project and workshop scores differed by strategy (p < 0.001): class means were lower with DT on the questionnaire (1.33–1.38 vs. 1.44–1.76 of 2) and higher on the test-project (1.63–2.00 vs. 1.23–1.55), which was a project for DT classes and a test for TL classes; workshop marks were higher with DT on average. [→ Vivanco-Galván O 2024](#vivanco-galvan-o-2024)
 `q2 i?` The article characterizes the effect size as small for the questionnaire and workshop and medium for the test-project. [→ Vivanco-Galván O 2024 (2)](#vivanco-galvan-o-2024-2)
 
 ## Evidence

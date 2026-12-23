@@ -40,9 +40,8 @@ Two-way mixed-design ANOVA on total social anxiety scores in a randomized 12-wee
 > "conducted on total social anxiety scores after completion of the 12-week treatment program, showed an extremely high level of statistical significance for both main effect of Time, F(1, 78) = 13.04, p = 0.0008 and the Group × Time interaction F(1, 78) = 68.42, p < 0.0001; partial eta squared = 0.467."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed main effects of Time cannot be right: with the means in Table 2 and equal groups, F for Time must be about 4 times the Group x Time F (about 280 for the SASC total), but the article prints F(1, 78) = 13.04 beside an interaction of 68.42; the two subscales show the same problem.
 
 ## Related Claims
 - [Cooperative tactical volleyball training reduces both fear of negative evaluation and social avoidance and distress more than standard physical education](cvc-training-reduces-fne-and-sad.md) — a narrower finding that bears on this claim
-- [Collective volleyball cooperative tactical training was safely delivered with no major side effects and no attrition over 12 weeks](cvc-training-safety-and-acceptability.md) — related
 - [The 4-week game intervention did not significantly improve total social interaction development compared with the standard curriculum](game-intervention-no-social-interaction-gains.md) — related

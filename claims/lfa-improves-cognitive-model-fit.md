@@ -66,7 +66,6 @@ Experiment 2's A* search over binary splits, scored by AIC and BIC, found models
 
 - [LFA-discovered cognitive models outperformed both original in-use and best hand-generated models in all eleven DataShop datasets](lfa-discovered-models-beat-hand-generated-eleven-datasets.md) — a broader claim this one bears on
 - [LFA discovered that backward application of the circle area formula is a distinct, harder skill with no transfer from forward application](lfa-circle-area-backward-separate-skill.md) — related
-- The LFA implementation evaluates a single model in seconds and searches hundreds of models in 4-5 hours — related
 - [Full LFA is marginally superior to PFA on LL and BIC in 3 of 4 datasets, but PFA ties or beats LFA on the Fractions dataset](pfa-approaches-lfa-accuracy.md) — related
 - [Strategies combining data visualization and modeling tools with human input discover flaws and improvements in existing student models, as demonstrated on a Geometry model](human-machine-student-model-discovery.md) — related
 - [Merging related knowledge components, such as circle-circumference and circle-diameter into a single KC circle-CD, improved cognitive model fit with less complexity](merging-related-kcs-improves-model-fit.md) — a narrower finding that bears on this claim

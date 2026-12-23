@@ -64,4 +64,4 @@ Planned contrasts from baseline to Post1 in the same trial showed significantly 
 - [SDQ total difficulties and external symptoms showed the largest between-group improvements after Quiet Time, while prosocial behavior and internal symptoms did not differ significantly](sdq-subscales-qt-between-group-pattern.md) — related
 - [No significant group-by-time interactions on the SDQ emotional symptoms, conduct problems, or peer problems subscales](calm-space-null-behavior-subscale-interactions.md) — related
 - [Teacher-rated SDQ total difficulties improved more for CalmSpace children than for waitlist controls](calm-space-sdq-total-difficulties-improvement.md) — related
-- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
+- [Teacher-rated emotional symptoms (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related

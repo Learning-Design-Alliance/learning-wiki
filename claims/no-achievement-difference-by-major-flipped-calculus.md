@@ -46,7 +46,7 @@ One-way ANCOVA on the same 92-student quasi-experiment tested the students‟ ma
 
 ## Related Claims
 - [The Group by Major interaction on calculus achievement was not statistically significant](group-major-interaction-non-significant-flipped-calculus.md) — related
-- [Senior high school majors' background affects calculus conceptual understanding and self-efficacy, with no method-by-major interaction](majors-background-affects-outcomes.md) — related
+- [Natural science graduates scored higher than other senior high school majors on calculus conceptual understanding and self-efficacy, whichever flipped method they were taught with](majors-background-affects-outcomes.md) — related
 - [Flipped classroom instruction produced significantly higher calculus achievement than traditional instruction in a quasi-experiment at University of Tabuk](flipped-classroom-significant-achievement-gain-tabuk-calculus.md) — related
 - [Flipped classrooms benefit students in STEM subjects such as chemistry, engineering, mathematics, and physics less than students in other subjects](flipped-classroom-smaller-effects-stem-subjects.md) — related
 - [First-semester engineering students entering universities of applied sciences show widespread mathematics and physics misconceptions on easy science problems](first-semester-engineering-students-widespread-science-misconceptions.md) — related

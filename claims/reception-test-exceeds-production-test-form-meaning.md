@@ -60,8 +60,8 @@ Overall test performance plotted in Figure 1 and described in the Results text: 
 > "Specifically, after the audio-visual input, the reception test scores were higher than those for the production test."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Pre-post t values of 350.00 and 243.18 cannot be right for 51 students with d = 2.52 and 2.29, and Table 8 prints the receptive pre-test mean as 1.58 beside 38.64% of 30 items (11.6).
 
 ## Related Claims
-- [Audio-visual input significantly improved Thai EFL primary school students' production of form-meaning links](audio-visual-input-productive-form-meaning-gain.md) — related
+- [Thai EFL primary school students' production test scores for form-meaning links rose significantly from pre-test to post-test after audio-visual input, in one single-group pre-post study](audio-visual-input-productive-form-meaning-gain.md) — related
 - [Thai EFL primary school students' reception test scores for form-meaning links rose significantly from pre-test to post-test after audio-visual input, in one single-group pre-post study](audio-visual-input-receptive-form-meaning-gain.md) — related

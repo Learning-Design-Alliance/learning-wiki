@@ -66,4 +66,3 @@ Null between-arm findings from the review's synthesis of randomised trials in th
 ## Related Claims
 - [VR simulator performance of interventional radiologists improved significantly from pretest to posttest on all outcome measures in both test cases, except contrast volume in case 1](vr-simulator-performance-improves-after-thrombectomy-training.md) — a narrower finding that bears on this claim
 - [Simulation training in interventional radiology produces consistent within-learner pre–post improvements, with fluoroscopy time falling 50–72% and procedure time 27–53% across paired-data studies](ir-simulation-prepost-improvements.md) — related
-- After the learning-curve inflection, total procedure time, fluoroscopy time, and contrast dye volume were significantly reduced in later-experience TAVR cases for native AR — related

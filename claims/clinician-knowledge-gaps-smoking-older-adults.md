@@ -46,6 +46,5 @@ Cross-sectional survey of 171 NHS primary care clinicians (40% response rate) us
 
 
 ## Related Claims
-- Clinicians enquire about older patients' smoking status more often than they provide cessation support (90.0% vs 59.1%) — related
 - [Nearly two thirds of surveyed primary care practitioners had not received smoking cessation training, and half lacked awareness of waterpipe cigarette equivalence](training-gaps-and-cigarette-equivalence-unawareness.md) — related
 - [Most primary care practitioners lack knowledge of waterpipe smoking cessation techniques, including nicotine replacement therapy](pcps-lack-waterpipe-cessation-knowledge.md) — related

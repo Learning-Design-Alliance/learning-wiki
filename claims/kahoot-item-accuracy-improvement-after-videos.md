@@ -45,5 +45,3 @@ Item-level comparison of the first and second Kahoots on sport in Greece, plotte
 
 
 ## Related Claims
-- Correct-answer proportions for the four Kahoot! questions were higher in the final exam than in the quiz, though not significantly — related
-- Correct answer rates in the Kahoot! quiz exceeded 50% for all questions except one (28.8%) — related

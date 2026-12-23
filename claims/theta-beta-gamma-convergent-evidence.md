@@ -51,4 +51,3 @@ Supplementary oscillatory analyses reported in the discussion section provide co
 - [Acute exercise increases cortical delta, theta, alpha, and beta EEG power, with a moderately large effect size of 0.38 to 0.75 standard deviations](acute-exercise-increases-eeg-band-power.md) — related
 - [Time-related changes in attention within activities occurred only during independent work, not across the other activities](time-effect-only-independent-work.md) — related
 - [In the neurofeedback lesson, students gained objective control over theta/beta index in three of four exercises (large effects except the reading exercise), and objective control correlated with subjective control (r = −.420).](explore-your-brain-neurofeedback-implementation-success.md) — related
-- Reduced alpha power accompanies increased student-to-group alpha coherence, supporting a shared attention account — related

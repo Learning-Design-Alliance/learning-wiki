@@ -44,7 +44,6 @@ t-Student comparisons of country means on the questionnaire's Likert items found
 
 ## Related Claims
 - [Perceived positive outcomes of FLL decrease with age among Czech seniors while negative-outcome perceptions increase, with no significant age relationships among Polish seniors](age-correlations-fll-outcomes-czech-polish.md) — related
-- Older adults attending foreign language courses report high positive emotional and social well-being outcomes from FLL — related
 - [The type of language currently studied relates to perceived FLL outcomes, with significant mean differences between English, Russian and German learners in both groups](language-type-differences-perceived-outcomes.md) — related
 - [Number of languages studied correlates negatively with positive FLL outcomes in Czech seniors but positively in Polish seniors](number-of-languages-opposite-correlations.md) — related
 - [Sex differences in perceived FLL outcomes: Czech women rate learning as more stressful than men, while Polish women rate attention improvement higher than men](sex-differences-fll-outcomes-czech-polish.md) — related

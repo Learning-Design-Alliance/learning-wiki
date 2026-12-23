@@ -48,7 +48,6 @@ Behavioral retrieval test of 31 analyzed second-year undergraduates (19 biology,
 - [Encoding reaction times do not differ between schema-related and schema-unrelated trials](encoding-rt-no-schema-difference.md) — related
 - [Students already show a pretest congruency effect: existing knowledge yields better baseline performance for schema-related questions](pretest-schema-congruency-effect.md) — related
 - [Successful encoding of schema-related information recruits the mPFC whereas successful encoding of schema-unrelated information recruits the medial temporal lobe](schema-by-memory-mpfc-mtl-interaction.md) — related
-- mPFC activity during schema-related encoding predicts normalized second-year course grades, with no such relation for MTL activity — related
 - [New information fitting an existing schema is consolidated into neocortex more rapidly](schema-based-prior-knowledge-rapid-consolidation.md) — related
 - [ENEM 2009 percent correct is lower on Physics items requiring specific disciplinary knowledge](enem-2009-disciplinary-knowledge-items-lower-correct.md) — related
 - [Rapid hippocampus-independent neocortical learning without intervening sleep occurs via schema-based learning and fast mapping](rapid-neocortical-learning-schema-fast-mapping.md) — related

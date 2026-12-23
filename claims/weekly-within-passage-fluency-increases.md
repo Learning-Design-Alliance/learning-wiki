@@ -51,6 +51,5 @@ Weekly Monday/Friday progress-monitoring fluency charts for the treatment group 
 
 ## Related Claims
 - [Students with LD made statistically significant gains in oral reading fluency on off-grade-level passages but no significant gains on word reading or comprehension standard scores](resource-room-orf-gains-only-off-grade-level.md) — related
-- Both RT and regular remedial instruction significantly improved underachievers' oral reading fluency over 15 weeks — related
 - [Repeated peer reading did not produce transferable fluency gains on the AIMSweb posttest for most struggling adolescent readers](repeated-reading-no-fluency-transfer-adolescents.md) — related
 - [Treatment group participants showed larger comprehension gains than control group participants, with six increasing by at least 50 lexiles](repeated-reading-comprehension-gains-lexiles.md) — related

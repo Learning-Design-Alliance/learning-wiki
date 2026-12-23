@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Multicomponent FCT training in either VR or chatbot modality significantly improves trainees' FCT implementation performance from pretest to posttest"
-description: "Multicomponent FCT training in either VR or chatbot modality significantly improves trainees' FCT implementation performance from pretest to posttest"
+title: "Trainees' FCT implementation performance rose significantly from pretest to posttest after multicomponent training in either VR or chatbot modality, with no untrained comparison group"
+description: "Trainees' FCT implementation performance rose significantly from pretest to posttest after multicomponent training in either VR or chatbot modality, with no untrained comparison group"
 id: fct-training-gains-both-modalities
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Multicomponent FCT training in either VR or chatbot modality significantly improves trainees' FCT implementation performance from pretest to posttest
+# Trainees' FCT implementation performance rose significantly from pretest to posttest after multicomponent training in either VR or chatbot modality, with no untrained comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ King Seth Andrew, Flores Lee, Cho Eunhae, Ross May Kannika, Glazek Collin, Coghl
 
 `q3 · i?` · `causal · r2`
 
-Randomized trial of 23 university students assigned to VR (n=12) or chatbot (n=11) training; FCT steps correct (of 18) were analyzed with a binomial GLMM. The results state that "a main effect of time (OR 36.09, 95% CI 20.75‐62.75; P<.001) indicated significant learning gains" in both groups.
+Randomized trial of 23 university students assigned to VR (n=12) or chatbot (n=11) training; FCT steps correct (of 18) were analyzed with a binomial GLMM. The results state that "a main effect of time (OR 36.09, 95% CI 20.75‐62.75; P<.001) indicated significant learning gains" in both groups. No untrained group was included, so the rise is a before-after change.
 
 > "A main effect of time (OR 36.09, 95% CI 20.75‐62.75; P<.001) indicated significant learning gains for both groups."
 
@@ -47,5 +47,4 @@ Randomized trial of 23 university students assigned to VR (n=12) or chatbot (n=1
 ## Related Claims
 - [At posttest, chatbot-trained participants significantly outperformed VR-trained participants on the text-based probe of FCT implementation](chatbot-outperformed-vr-on-tbp.md) — related
 - [The pattern of FCT skill transfer from pretest to posttest differs by training modality and probe modality (significant three-way interaction)](fct-transfer-three-way-interaction.md) — related
-- Participants report positive perceptions of the AI-integrated VR FCT training experience — related
-- [Interaction with a VR learning object produces significant knowledge acquisition in university students, regardless of modality](vr-learning-object-significant-knowledge-gains.md) — related
+- [University students were reported to gain knowledge after one session with a VR learning object, immersive or desktop, with no untreated group for comparison](vr-learning-object-significant-knowledge-gains.md) — related

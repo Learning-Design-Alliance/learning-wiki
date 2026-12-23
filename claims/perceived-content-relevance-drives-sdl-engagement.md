@@ -9,12 +9,11 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
-source_checked: 2026-12-04
 sources:
-  - id: dahn-j-2018
+  - id: jeong-d-2018
     resource: "https://doi.org/10.1097/ACM.0000000000002237"
-    title: "Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
-    author: Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
+    title: "Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237"
+    author: Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S.
     q: 3
     i: "?"
     kind: review
@@ -25,16 +24,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Perception of SDL program content was the factor most often reported in the beliefs about consequences domain, both as facilitator (perceived usefulness/relevance) and barrier (perceived irrelevance). [→ Dahn J 2018](#dahn-j-2018)
+`q3 i?` Perception of SDL program content was the factor most often reported in the beliefs about consequences domain, both as facilitator (perceived usefulness/relevance) and barrier (perceived irrelevance). [→ Jeong D 2018](#jeong-d-2018)
 
 ## Evidence
 
-### Dahn J 2018
+### Jeong D 2018
 
-Dahn J, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
+Jeong D, Presseau J, ElChamaa R, Naumann DN, Mascaro C, Luconi F, Smith KM, Kitto S. (2018). Barriers and Facilitators to Self-Directed Learning in Continuing Professional Development for Physicians in Canada: A Scoping Review. Academic Medicine. https://doi.org/10.1097/ACM.0000000000002237
 
 `q3 · i?` · `review · r2`
 
@@ -43,7 +42,7 @@ Review synthesis attributing this pattern to cited source studies (refs 22–26,
 > "Physicians were more favorable toward the SDL program if they perceived the content to be useful and relevant to their clinical practice,22,26,32 but they were less likely to engage in the SDL program if they judged the content to be irrelevant to them.23,25"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The citation reverses the first author's name: the article is by Dahn Jeong (Jeong D), not Dahn J.
 
 ## Learner Variables
 - [Domain Context](../learner-variables/domain-context.md) — predictor: learners who differ on it differ in outcomes

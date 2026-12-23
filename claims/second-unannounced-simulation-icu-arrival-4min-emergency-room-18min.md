@@ -45,8 +45,6 @@ Second on-site simulation session, unannounced except a rough date, to test staf
 
 
 ## Related Claims
-- The 2017 pre-project simulation showed 6 minutes 45 seconds from discovery to arrival of support staff — related
 - [Postsimulation debriefing identified problems including first responders being medical physicists, unclear MET arrival notification, and an unclear shortest ICU route](debriefing-identified-first-responder-and-notification-problems.md) — related
 - [In the first on-site simulation the MET arrived at 5 minutes and the patient reached the emergency room at 16 minutes after the alarm](first-simulation-time-course-met-5min-emergency-room-16min.md) — related
-- In almost 95% of hospital cases from 2018 to 2020, the MET team arrived anywhere in the hospital within 5 minutes (external benchmark) — related
 - [On-site simulation training shortened MET arrival time from 7 minutes (2017 pre-project simulation) to 5 minutes in the first session and 4 minutes in the second session](simulation-training-shortened-met-arrival-time-7-to-4-minutes.md) — related

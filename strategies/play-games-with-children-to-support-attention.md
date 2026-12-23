@@ -49,4 +49,4 @@ The article recommends that "Attention may be improved by sharing time with chil
 -
 
 ## Key Sources
-- Altun, M., Hazar, M., & Hazar, Z. (2016). Investigation of the Effects of Brain Teasers on Attention Spans of Pre-School Children. International Journal of Environmental & Science Education, 11(15), 8112-8119. http://creativecommons.org/licenses/by/4.0/
+- Altun, M., Hazar, M., & Hazar, Z. (2016). Investigation of the Effects of Brain Teasers on Attention Spans of Pre-School Children. International Journal of Environmental & Science Education, 11(15), 8112-8119. https://eric.ed.gov/?id=EJ1118315

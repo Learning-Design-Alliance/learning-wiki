@@ -17,7 +17,7 @@ sources:
 # Integrate assessed, credit-bearing sustainability competencies into dental curricula with constructive alignment and prevention at the center
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article recommends that dental schools "integrate sustainability and One Health competencies as assessed and credit bearing outcomes, not as extracurricular content". Constructive alignment is to be achieved through OSCE stations, case write-ups, and clinical examples requiring carbon-aware decision-making, with placement-based sustainability projects anchoring learning in clinic operations and parallel continuing professional development for clinical tutors to reinforce role modelling.
@@ -41,9 +41,8 @@ The article recommends that dental schools "integrate sustainability and One Hea
 
 ## Claims
 
-- [GPA distributions differed significantly between the intervention and control cohorts at baseline and were therefore adjusted for in analysis](../claims/baseline-gpa-imbalance-covariate.md) [+W]
 - [Oral Health–specific perceptions did not differ significantly between the intervention and control groups at adjusted post-test despite a borderline within-group rise](../claims/oral-health-domain-null-between-group.md) [+W]
-- [In multivariable regression, group membership remained a significant positive predictor of post-test scores on five of six outcomes after demographic covariates](../claims/regression-confirms-group-predictor.md) [+W]
+- [Dental students who took a 14-week sustainability module reported stronger climate-health perceptions and willingness to act than students at another university after adjusting for demographics, but not on oral-health perceptions](../claims/regression-confirms-group-predictor.md) [+W]
 - [Control-group students declined significantly from pre-test to post-test in Awareness, Advocacy, and CCPS Total, while the intervention group improved in Health and Climate, CCPS Total, and Willingness to Act](../claims/within-group-change-contrasting-cohorts.md) [+W]
 
 ## Related Strategies

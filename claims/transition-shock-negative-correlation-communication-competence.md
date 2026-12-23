@@ -65,5 +65,4 @@ The correlation table row for the clinical communication skills total score prin
 
 ## Related Claims
 - [Transition Shock Independent Regression Factor](transition-shock-independent-regression-factor.md)
-- New nurses report upper-middle-range transition shock, highest for physical and knowledge-and-skill items — related
 - [New nurses' clinical communication competence is strongest in team communication and weakest in difficult-situation communication](new-nurse-communication-competence-dimension-profile.md) — related

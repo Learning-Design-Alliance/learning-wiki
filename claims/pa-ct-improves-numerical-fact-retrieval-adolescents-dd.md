@@ -40,7 +40,7 @@ Univariate GLM group-by-time effect in the randomized controlled trial, numerica
 > "NF [F(1,68) = 26.218, p < 0.001, η2 = 0.278]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: numerical-facts control rises 49.86 to 63.66 (13.80) but its change is printed as 7.03, and the printed between-group change 14.07 needs the 7.03; the F and η2 values in the text differ from Table 2 for every outcome; Table 3 prints F = 0.000, p = 1.000 for baseline WMI although the means differ by about 3 points; mental calculation speed is defined in seconds yet a rise is read as improvement.
 
 ## Related Claims
 - [A combined prismatic-adaptation plus cognitive-training intervention significantly improves mental calculation accuracy in adolescents with dyscalculia relative to waitlist](pa-ct-improves-mental-calculation-accuracy-adolescents-dd.md) — related
@@ -49,6 +49,5 @@ Univariate GLM group-by-time effect in the randomized controlled trial, numerica
 - [A combined prismatic-adaptation plus cognitive-training intervention significantly improves the working memory index in adolescents with dyscalculia relative to waitlist](pa-ct-improves-working-memory-index-adolescents-dd.md) — related
 - [Ten weekly sessions of rPA-coupled cognitive training were significantly more effective than waitlist in adolescents with developmental dyslexia](rpa-cognitive-training-more-effective-than-waitlist-dd.md) — related
 - [rPA-coupled cognitive training did not significantly improve word or pseudoword reading accuracy relative to waitlist; equivalence was not tested](no-between-group-reading-accuracy-gain-dd.md) — related
-- [Groups did not differ significantly at baseline on any outcome measure, while between-group differences emerged after treatment](pa-ct-no-baseline-differences-post-treatment-differences.md) — related
 - [Working memory index improved significantly more in the rPA treatment group than in waitlist among adolescents with developmental dyslexia](wmi-increased-treatment-group-only-dd.md) — related
 - [The intervention effect did not differ significantly by biological sex or age group in adolescents with dyscalculia](pa-ct-no-sex-or-age-moderation.md) — related

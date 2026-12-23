@@ -47,7 +47,6 @@ Thematic analysis of two focus groups found a critical discourse with four lines
 
 ## Related Claims
 - [Learners reported the peer-led session created a question-friendly, low-intimidation environment compared to faculty-led training](peer-led-low-intimidation-environment.md) — related
-- Alongside criticism, students voiced an apologetic discourse trusting the system's wisdom, the protective function of knowledge, and the developmental value of unsupervised responsibility — related
 - [Students perceive case-based learning in preclinical physiology as more engaging and motivating than traditional didactic lectures in a resource-limited setting](cbl-perceived-more-engaging-than-lectures.md) — related
 - [Students identify the sharp disconnection between preclinical and clinical education as a key shortcoming, and propose earlier patient exposure and extending preclinical content into clinical years](preclinical-clinical-disconnection-student-remedies.md) — related
 - [Survey-based statistics identify lack of engagement or motivation as the most significant barrier in online learning, reported by 76% of students, followed by isolation (51%), technical limitations (34%), and cultural/linguistic disconnection (22%).](online-learning-engagement-barriers-survey-percentages.md) — related

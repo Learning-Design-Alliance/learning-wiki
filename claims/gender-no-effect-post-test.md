@@ -54,8 +54,6 @@ Two-way between-groups ANOVA on post-test scores with gender and condition; "no 
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](gender-not-determining-factor-facts.md) — related
 - [ISIA effects showed no significant main effects of sex, but significant treatment-by-sex interactions for conceptual understanding and confidence](isia-sex-no-main-effect-interactions.md) — reports the opposite
 - [No statistically significant gender differences in learning similar English letters were found on the post-test or follow-up test](pictured-letters-no-gender-effect.md) — related
-- Gender and the method-by-gender interaction had no significant effect on posttest or delayed test success scores — related
-- The treatment-by-gender interaction on post-test achievement is not significant — related
 - [Gender moderates the retention benefit of text production: significant for female learners at 24 hours only, not for male learners](gender-moderates-text-production-retention-benefit.md) — related
 - [A three-way ANOVA found no significant interaction between posttest Awareness scores, treatment group, and gender, but a significant main effect for treatment group](dlist7-three-way-anova-awareness-treatment-gender.md) — related
 - [A statistically significant treatment-by-sex interaction emerged in magnetostatics scores, with females not disadvantaged by the VR treatment](treatment-sex-interaction-magnetostatics-vr.md) — reports the opposite
@@ -63,4 +61,3 @@ Two-way between-groups ANOVA on post-test scores with gender and condition; "no 
 - [No consistent GROUP × TIME interactions emerged, indicating all learner groups improved or stabilized at similar rates](no-consistent-group-time-interaction.md) — related
 - [Game-based VR teaching showed gender-differential effects on physics self-concept: significant three-way interaction of measurement points, group, and gender](vr-self-concept-three-way-gender-interaction.md) — related
 - [Game-based VR teaching showed gender-differential effects on interest in physics: significant three-way interaction of measurement points, group, and gender](vr-interest-three-way-gender-interaction.md) — related
-- Sex had a significant main effect on all three assessment scores, with no sex-by-modality interaction — reports the opposite

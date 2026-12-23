@@ -101,9 +101,9 @@ This pattern is scoped to teaching a general process across a series of lessons,
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Problem solving strategy is more effective than the scientific approach for 10th-grade students' mathematical communication ability](../claims/problem-solving-strategy-more-effective-communication.md) [+M]
-- [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](../claims/problem-solving-strategy-more-effective-creativity.md) [+M]
-- [The working-with-real-problems stage with guidance, networking, and gradation principles supported multiple correct solution paths](../claims/working-problems-stage-flexibility-finding.md) [~M]
+- [10th-grade students taught with a problem solving strategy scored higher in mathematical communication than students taught with the scientific approach in a quasi-experiment](../claims/problem-solving-strategy-more-effective-communication.md) [+M]
+- [10th-grade students taught with a problem solving strategy scored higher in mathematical creativity than students taught with the scientific approach in a quasi-experiment](../claims/problem-solving-strategy-more-effective-creativity.md) [+M]
+- [In the working-with-real-problems stage of a Treffinger-RME unit, students solved problems correctly in more than one way, which the authors read as flexibility](../claims/working-problems-stage-flexibility-finding.md) [~M]
 - [In the Bayesian-reasoning problem-solving phase, most students generated only one solution attempt, far fewer than in the original variance study](../claims/few-solution-attempts-bayesian-problem-solving.md) [~M]
 - [Instruction before problem solving leads students to generate fewer but higher-quality solution attempts than problem solving before instruction](../claims/instruction-first-fewer-better-solution-attempts.md) [~M]
 - [In Experiment 1, I-PS students solved the initial problem better but PS-I students learned more from the subsequent instructional video](../claims/exp1-process-measures-problem-solving-and-quiz.md) [~M]

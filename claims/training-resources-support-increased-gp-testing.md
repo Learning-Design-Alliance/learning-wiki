@@ -46,5 +46,4 @@ Narrative attribution within the Discussion of this cross-sectional review: the 
 
 ## Related Claims
 - [Countries where GPs regularly provide chlamydia testing (England, Sweden) had national STI strategies specifically mentioning chlamydia, GP-specific chlamydia guidelines, and STI management more firmly established in the GP residency training curriculum than France and Estonia](gp-chlamydia-testing-linked-to-strategy-guidelines-training.md) — related
-- In all four study countries a substantial proportion (over 60%) of young people aged 16–25 visit their general practitioner annually — related
 - [In one uncontrolled pre-post study, participants' scores rose from pre-test to post-test on 5 of 11 knowledge and attitude questions after completing the e-learning program 'The STI-consultation', with statistically significant changes](sti-elearning-knowledge-attitude-increase.md) — related

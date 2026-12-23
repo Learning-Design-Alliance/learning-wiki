@@ -68,6 +68,5 @@ Classifier training on the main dataset (Prolific Academic participants producin
 - [The non-expert-trained classifier also distinguishes expert definitions of curiosity and interest above chance](classifier-generalises-to-expert-definitions.md) — related
 - [Frequently used word stems such as \"can\", \"want\", \"thing\" and \"feel\" carry no discriminative value between curiosity and interest definitions](common-word-stems-no-discriminative-value.md) — related
 - [Education and age of English acquisition moderated classifier accuracy by definition type in the main test data](demographic-moderators-classifier-accuracy.md) — related
-- The consensus distinction characterises curiosity as active seeking of specific unknown information and interest as pleasurable, in-depth seeking in already-known domains — related
 - [Participants' ratings of how similar curiosity and interest are did not predict classifier accuracy](similarity-rating-no-effect-classifier-accuracy.md) — related
 - [Pain is highly discriminable from other psychological concepts, while conceptually related terms like executive and working memory are indistinguishable from chance](neurosynth-neural-similarity-structure.md) — related

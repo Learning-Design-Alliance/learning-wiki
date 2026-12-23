@@ -45,8 +45,6 @@ Analysis in this longitudinal study of African American high-school students: th
 
 
 ## Related Claims
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
-- The structural model explains 71.6% of variance in GenAI-assisted learning procrastination and 58.5% in behavioral intention — related
 - [Instructional communication strongly predicts perceived student engagement (β = 0.82)](ic-strongly-predicts-student-engagement.md) — related
 - [Attitudes, subjective norms, and perceived behavioral control predict intentions, with multiple correlations averaging .71](tpb-three-predictors-intention-average-r-71.md) — a broader claim this one bears on
 - [Previous-semester participation frequency, behavior-related student identity linkage, perceived behavioral control, and attitude predicted anticipated participation frequency; normative perceptions and demographics did not](predictors-anticipated-participation-frequency.md) — related

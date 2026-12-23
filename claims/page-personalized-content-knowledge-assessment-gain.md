@@ -47,8 +47,7 @@ In-situ user study: 40 university students randomly assigned to Personalized (n=
 ## Related Claims
 - [Learners attempted more coding quizzes and example-code experiments in EDBook than with webpage content plus ChatGPT](edbook-more-practice-attempts.md) — related
 - [Participants preferred EDBook content when learning material for the first time and standard LLM interactions when already familiar with the material](edbook-preferred-for-first-time-learning.md) — related
-- [Post-session subjective ratings favored the adaptive system for the expressive persona but showed a reversed adaptivity disadvantage for the guarded persona](avp-subjective-ratings-persona-divergence.md) — related
-- [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
+- [For the expressive persona the adaptive system was rated significantly higher on character consistency; for the guarded persona its lower perceived-adaptivity rating was not statistically significant](avp-subjective-ratings-persona-divergence.md) — related
+- [In math problem solving, unassisted post-task test accuracy was highest after a tutor-plus-peers LLM arrangement, significantly above no agents and peers alone but not significantly above a tutor alone](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [Ruffle&Riley, teacher QA and LLM QA chatbots and reading show no significant post-test differences in a between-subject online study](rr-no-posttest-difference-four-conditions.md) — related
 - [Learners spent significantly more time on learning materials in EDBook than with equivalent webpage content plus ChatGPT](edbook-more-time-on-learning-materials.md) — related
-- Students post significantly more in online discussion forums when instructor posts use standard auto-generated subject titles rather than personalized subject headings — related

@@ -46,14 +46,11 @@ Expert interview with Richard Lee in this qualitative narrative-analysis study. 
 
 
 ## Related Claims
-- School belonging research is marked by definitional ambiguity and terminology confusion, including conflation of belonging with acceptance, inclusion, and participation — a broader claim this one bears on
 - [Qualitative research shows marginalized students' sense of belonging depends on maintaining connections to their valued identities at school (self-concept fit)](self-concept-fit-qualitative-belonging.md) — related
 - [AMPT gave students the opportunity to express themselves and see their interests reflected in the math domain](ampt-interests-reflected-in-math.md) — related
 - [Collaborative pedagogies such as problem- and project-based learning are more likely to promote students' sense of belonging than lecture-based pedagogies, but effects depend on the group's attributes](collaborative-pedagogy-promotes-belonging.md) — related
-- [Active participation in a community has a more significant impact on learning than mere membership](active-participation-beats-mere-membership-for-learning.md) — related
+- [From a survey of 28 honours students' perceptions, one author concludes that active participation in a community matters more for learning than mere membership](active-participation-beats-mere-membership-for-learning.md) — related
 - [A single 30-minute session co-authoring math word problems with AMPT significantly increased students' sense of belonging in mathematics](ampt-session-increased-math-belonging.md) — related
-- Jingle-jangle fallacies fragment SR research in education and impede cumulative progress — a broader claim this one bears on
-- Jingle-jangle fallacies plague motivation constructs, requiring explicit justification of construct distinctions — a broader claim this one bears on
 - [Loose use of movement-based learning language risks conflating evidence-based embodied learning with debunked neuromyths](embodiment-terminology-neuromyth-conflation-risk.md) — related
 - [Assessment, evaluation, and research are distinct activities that leadership programs should not conflate](assessment-evaluation-research-distinction.md) — related
-- [Baskin participation markedly increased autonomous school motivation, particularly self-determination and sense of belonging](baskin-autonomous-motivation-increase.md) — related
+- [Secondary students in Baskin classes reported higher school motivation than students in regular physical education, with the most marked difference in autonomous motivation](baskin-autonomous-motivation-increase.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Narrative instruction leads to higher germane cognitive load and self-efficacy, and lower extraneous cognitive load, than expository instruction
-description: Narrative instruction leads to higher germane cognitive load and self-efficacy, and lower extraneous cognitive load, than expository instruction
+title: "Narrative instruction leads to higher self-rated germane cognitive load than expository instruction, with no significant difference in self-efficacy or extraneous load"
+description: "Narrative instruction leads to higher self-rated germane cognitive load than expository instruction, with no significant difference in self-efficacy or extraneous load"
 id: narrative-instruction-learning-mechanisms-cognitive-load-self-efficacy
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     title: "Samuel Tobler, Tanmay Sinha, Katja Köhler, Manu Kapur. (2025). Teaching biology with narratives: examining the impact of affective and cognitive variables on undergraduate student learning. Instructional Science. https://doi.org/10.1007/s11251-025-09723-w"
     author: Samuel Tobler, Tanmay Sinha, Katja Köhler, Manu Kapur
     q: 3
-    i: 1
+    i: 2
     kind: causal
     rigour: "?"
   - id: samuel-tobler-2025-2
@@ -28,14 +28,14 @@ sources:
     rigour: "?"
 ---
 
-# Narrative instruction leads to higher germane cognitive load and self-efficacy, and lower extraneous cognitive load, than expository instruction
+# Narrative instruction leads to higher self-rated germane cognitive load than expository instruction, with no significant difference in self-efficacy or extraneous load
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r?` · `q3` · `i1` small
+> **Evidence** · 1 study (2 entries) · causal `r?` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Germane cognitive load was significantly higher in the narrative condition (d = 0.43, BF = 31.42), and self-efficacy showed strong Bayesian evidence favoring narrative (d = 0.34, BF = 14.05) though nonsignificant. [→ Samuel Tobler 2025](#samuel-tobler-2025)
+`q3 i2` Germane cognitive load was significantly higher in the narrative condition (d = 0.43, BF = 31.42), and self-efficacy showed strong Bayesian evidence favoring narrative (d = 0.34, BF = 14.05) though nonsignificant. [→ Samuel Tobler 2025](#samuel-tobler-2025)
 `q3 i?` Extraneous cognitive load showed a small nonsignificant effect favoring the narrative group (d = −0.22, BF = 0.20). [→ Samuel Tobler 2025 (2)](#samuel-tobler-2025-2)
 
 ## Evidence
@@ -44,7 +44,7 @@ sources:
 
 Samuel Tobler, Tanmay Sinha, Katja Köhler, Manu Kapur. (2025). Teaching biology with narratives: examining the impact of affective and cognitive variables on undergraduate student learning. Instructional Science. https://doi.org/10.1007/s11251-025-09723-w
 
-`q3 · i1` · `causal · r?`
+`q3 · i2` · `causal · r?`
 
 Two-way ANOVAs on questionnaire ratings (N = 90) found only germane cognitive load reached statistical significance for the learning-material comparison; self-efficacy showed "d = 0.34, BF = 14.05" and germane load "d = 0.43, BF = 31.42", both favoring narrative.
 
@@ -64,6 +64,6 @@ The same ANOVA framework found a small nonsignificant effect for extraneous cogn
 
 
 ## Related Claims
-- [Learning mechanisms are triggered to a greater extent for non-STEM-background students in the narrative condition and for STEM-background students in the expository condition](learning-mechanisms-moderated-by-educational-background.md) — related
+- [Tentative, mostly non-significant evidence suggests narrative materials raise engagement-related and cognitive load ratings more for non-STEM-background students, and expository materials for STEM-background students](learning-mechanisms-moderated-by-educational-background.md) — related
 - [Narrative and expository instruction produce no significant differences in recall or understanding of biological concepts](narrative-expository-no-recall-understanding-difference.md) — related
 - [Narrative instruction produces higher transfer performance than expository instruction in undergraduate biology learning](narrative-instruction-higher-transfer-biology.md) — related

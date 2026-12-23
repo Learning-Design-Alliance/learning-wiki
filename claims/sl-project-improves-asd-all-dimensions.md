@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A service-learning project in Environmental Education yielded significant pretest–posttest differences on all attitude items and dimensions, with large effect sizes in Environment, Economy, and Education
-description: A service-learning project in Environmental Education yielded significant pretest–posttest differences on all attitude items and dimensions, with large effect sizes in Environment, Economy, and Education
+title: "Preservice teachers' self-reported attitudes towards sustainable development were higher after a service-learning project than before it, most of all on the environment dimension"
+description: "Preservice teachers' self-reported attitudes towards sustainable development were higher after a service-learning project than before it, most of all on the environment dimension"
 id: sl-project-improves-asd-all-dimensions
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# A service-learning project in Environmental Education yielded significant pretest–posttest differences on all attitude items and dimensions, with large effect sizes in Environment, Economy, and Education
+# Preservice teachers' self-reported attitudes towards sustainable development were higher after a service-learning project than before it, most of all on the environment dimension
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Large effect sizes for the Environment (d = 2.21), Economy (d = 1.24), and Education (d = 1.19) dimensions. [→ María Diez-Ojeda 2025](#maria-diez-ojeda-2025)
+`q2 i3` Pre-to-post changes were large for the Environment (d = 2.21), Economy (d = 1.24), and Education (d = 1.19) dimensions and smaller for Society (d = 0.74), in 44 students with no control group. [→ María Diez-Ojeda 2025](#maria-diez-ojeda-2025)
 `q2 i?` A significant difference between pretest and posttest for all items, for each dimension, and for the total. [→ María Diez-Ojeda 2025 (2)](#maria-diez-ojeda-2025-2)
 
 ## Evidence
@@ -66,4 +66,3 @@ Same paired-samples analysis of pretest and posttest ASD scores; the article rep
 ## Related Claims
 - [Within the experimental group, POESPBEE produced significant gains in attitudes and behaviors that were maintained at follow-up, with large within-group effect sizes](poespbee-within-group-gains-maintained-followup.md) — related
 - [No significant differences in attitudes towards sustainable development by gender before or after the service-learning project](no-gender-differences-asd-sl.md) — related
-- Several attitude items in the Society and Education dimensions showed effect sizes smaller than the article's average-effect value of d = 0.5 — related

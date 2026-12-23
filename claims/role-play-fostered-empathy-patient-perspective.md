@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training
-description: Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training
+title: "More role-play than mannequin students agreed that they attended to patients' emotions and perspectives, which the authors read as greater empathy"
+description: "More role-play than mannequin students agreed that they attended to patients' emotions and perspectives, which the authors read as greater empathy"
 id: role-play-fostered-empathy-patient-perspective
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Role-play training fostered empathy toward patients, with more favourable feedback on patient-perspective items than mannequin training
+# More role-play than mannequin students agreed that they attended to patients' emotions and perspectives, which the authors read as greater empathy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
@@ -37,12 +37,12 @@ Jeevan Pereira · Adam Zaneen · S B Kaushik · Rashmi Jain. (2026). Assessment 
 
 `q1 · i?` · `causal · r2`
 
-Authors' interpretation in the discussion, supported descriptively by Table 3 feedback where role-play students agreed more often on patient-perspective items (e.g., "I had Attentions to patients' emotions": 20 agree vs 11 for mannequin). The article offers an interpretive account, not a tested result.
+Authors' interpretation in the discussion, supported descriptively by Table 3 feedback where role-play students agreed more often on patient-perspective items (e.g., "I had Attentions to patients' emotions": 20 strongly agree and 13 agree, vs 16 and 11 for mannequin). The article offers an interpretive account, not a tested result.
 
 > "The RSM module, by immersing students in a more interactive and dynamic learning environment, allowed participants to take on the role of someone with a neck injury."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two different sets of post-test MCQ means are printed for the same groups (8.73 vs 8.67, p = 0.70; and 8.24 vs 8.82, p = 0.001) with no label separating them, and the results text swaps group and time means; the second set may be the one-month test. The study calls itself quasi-experimental but describes envelope randomisation.
 
 ## Related Claims
 - [The authors attribute the training benefit to experiential role-taking that builds empathy and patient-perspective thinking](role-reversal-empathy-mechanism-claim.md) — related
@@ -50,4 +50,4 @@ Authors' interpretation in the discussion, supported descriptively by Table 3 fe
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
 - [Semistructured interviews with student navigators identified three themes: increased empathy and understanding of patients' lives, improved clinical skills, and interpersonal enrichment](flip-interview-three-themes-empathy-skills-enrichment.md) — related
 - [Interviewed students reported empathy development through role-playing and enhanced cooperation awareness and skills](larp-qualitative-empathy-cooperation-themes.md) — related
-- [The role-play simulation module was judged more flexible and low-cost than mannequin simulation, with lower realism ratings from the mannequin group](role-play-flexibility-low-cost-mannequin-realism.md) — related
+- [The authors describe role-play simulation as flexible in cost and scenarios, and more role-play than mannequin students agreed the training felt realistic](role-play-flexibility-low-cost-mannequin-realism.md) — related

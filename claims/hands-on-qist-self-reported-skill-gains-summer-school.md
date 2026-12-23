@@ -52,6 +52,5 @@ Pre/post survey at the 2020 IBM Qiskit Global Summer School, the authors report 
 - [Students with only high-school-level math can learn rigorous fundamentals of quantum information and computation through a pictorial formalism](high-school-math-sufficient-quantum-information-fundamentals.md) — related
 - [Student feedback on the Quantum Communications Lab workshop was assessed as very positive, with attendees of diverse profiles showing interest in different fundamentals of quantum communication](quantum-comm-lab-positive-student-feedback.md) — related
 - [Students reported that hands-on quantum programming labs improved hands-on skills and understanding of the rationale behind experiments](positive-student-feedback-quantum-labs.md) — a narrower finding that bears on this claim
-- First-year undergraduates consistently provided very positive feedback on the quantum formalism approach in post-instruction surveys. — related
 - [High-school students rate their misty-states-based quantum learning experience higher (8.6/10) than their Quantum Flytrap experience (7.4/10)](hs-students-rate-misty-states-above-quantum-flytrap.md) — related
 - [Two Edu4Chip summer schools provided short-format entry points into chip design, reaching 45 and 51 participants from European universities](summer-schools-chip-design-entry-points.md) — related

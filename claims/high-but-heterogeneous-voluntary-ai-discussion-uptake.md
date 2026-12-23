@@ -49,11 +49,8 @@ Descriptive adoption analysis from platform logs across 39 classrooms and 77 imp
 - [Interest](../learner-variables/interest.md) — outcome: instruction changes it
 
 ## Related Claims
-- In a voluntary pilot of a GenAI practice platform, 34 of 95 registrants attempted at least one question, generating 230 submissions with highly uneven engagement — related
-- In a voluntary group survey, all 12 module-activity items had a median of 4, with M5 implementation items rated highest — related
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
 - [Chatbot engagement was highly uneven: 8 of 15 voluntary users interacted continuously while 7 interacted superficially](chatbot-engagement-bimodal-continuous-versus-superficial-users.md) — related
-- Student ratings of the AI-generated materials ranged from an average of 8.5 to 9.9 out of 10 across validated modules, based on over 600 voluntary anonymous evaluations. — related
 - [Students who continued feedback conversations with ChatGPT perceived more utility in AI feedback than one-shot users](continued-ai-conversations-linked-to-perceived-utility.md) — related
 - [Neither self-efficacy nor course type statistically predicted students' decisions to continue ChatGPT feedback conversations](self-efficacy-course-type-not-predict-continued-ai-conversations.md) — related
 - [Confidence in understanding and interest in the topic are the highest-endorsed factors influencing active learning participation, followed by teacher factors](contextual-and-teacher-factors-drive-participation.md) — related

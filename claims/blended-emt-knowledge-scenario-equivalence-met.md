@@ -84,7 +84,7 @@ Sensitivity analysis including all records with a scenario score gave a differen
 
 ## Related Claims
 - [Video demonstration teaching of paediatric abdominal examination is non-inferior to bedside tutorial teaching within a 10% margin on all assessed clinical examination domains](video-noninferior-bedside-paediatric-examination.md) — related
-- [Post-test performance fell within the equivalence margin for each of the four course subjects (shortness of breath, chest pain, abdominal pain, cardiovascular shock)](subject-subgroup-post-test-cis-within-equivalence-margin.md) — related
+- [By subject, low-fidelity simulation was non-inferior to high-fidelity simulation on all four post-tests, but only the chest pain interval fell wholly within the ±1-point equivalence margin](subject-subgroup-post-test-cis-within-equivalence-margin.md) — related
 - [The confidence interval excludes the prespecified 3-point clinically relevant difference, suggesting equivalence of the two debriefing timings](debriefing-timing-equivalence-three-point-threshold.md) — related
 - [Post-test medical knowledge performance was statistically equivalent between low-fidelity table-top and high-fidelity simulation groups in undergraduate emergency medicine education](post-test-equivalence-low-vs-high-fidelity-simulation.md) — related
 - [Knowledge acquisition (pre-to-post test improvement) was statistically equivalent between the low-fidelity and high-fidelity simulation groups](knowledge-acquisition-equivalence-simulation-modalities.md) — related

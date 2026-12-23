@@ -78,6 +78,5 @@ Comparison of exam grades for electricity and magnetism; the PL final exam avera
 
 ## Related Claims
 - [Final course grades were higher in the CBL model than in the PL model across mechanics, fluids and thermodynamics, and electricity and magnetism courses](cbl-final-course-grades-higher-than-pl.md) — related
-- [CBL total argumentative exam grades, which incorporate math and computing components, were higher than physics-only argumentative exam grades in all three disciplines](cbl-total-argumentative-exam-higher.md) — related
 - [Differences between CBL and PL average grades were statistically significant at the 0.001 level, with CBL outperforming PL in most metrics and disciplines](cbl-pl-grade-differences-significant.md) — related
 - [Project and challenge grades showed no consistent advantage across disciplines: CBL challenges scored higher in mechanics, while PL projects scored higher in fluids, thermodynamics, electricity and magnetism](project-challenge-grades-no-consistent-trend.md) — related

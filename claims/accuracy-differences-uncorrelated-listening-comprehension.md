@@ -48,12 +48,9 @@ Observational analysis of classroom data from the same four intact intensive ESL
 - [Oral Language](../learner-variables/oral-language.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Receptive vocabulary knowledge correlates moderately with advanced L2 listening comprehension in advanced Turkish EFL learners — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
-- Listening proficiency transfers to other language skills, including reading and writing, in second language learners — related
 - [Substantial between-class differences exist in the accuracy with which intensive ESL students use structures such as progressive -ing and adjective–noun order in noun phrases](between-class-accuracy-differences-intensive-esl.md) — related
 - [Between-class differences in structural accuracy were attributed, with some evidence, to differences in teachers' form-focused instruction](form-focused-instruction-explains-class-accuracy-differences.md) — related
-- Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course — related
 - [Quality out-of-class language learning combines focus on meaning and form and correlates with higher grades](quality-ocll-meaning-form-synergy-higher-grades.md) — related
 - [No improvement in students' listening comprehension was observed during the one-month evaluation](no-listening-comprehension-improvement.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — related

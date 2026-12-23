@@ -1,7 +1,7 @@
 ---
 type: claim
-title: OFC students felt it was harder to determine what standard of work was expected than traditional delivery students
-description: OFC students felt it was harder to determine what standard of work was expected than traditional delivery students
+title: "Medical students in an online flipped classroom were less likely than traditionally taught students to say they knew the standard of work expected, though not significantly after correction for multiple tests"
+description: "Medical students in an online flipped classroom were less likely than traditionally taught students to say they knew the standard of work expected, though not significantly after correction for multiple tests"
 id: ofc-harder-standard-of-work
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: 1
 ---
 
-# OFC students felt it was harder to determine what standard of work was expected than traditional delivery students
+# Medical students in an online flipped classroom were less likely than traditionally taught students to say they knew the standard of work expected, though not significantly after correction for multiple tests
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On the Clear Goals and Standards scale, OFC students were significantly less satisfied about knowing the standard of work expected (Q1, P = 0.046). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
+`q2 i?` On the Clear Goals and Standards scale, fewer OFC respondents (61% of 28) than TD respondents (87% of 23) agreed it was easy to know the standard of work expected (Q1, uncorrected P = 0.046; Bonferroni-corrected P = 1.000). [→ Ní Gabhann-Dromgoole J 2023](#ni-gabhann-dromgoole-j-2023)
 
 ## Evidence
 
@@ -43,6 +43,6 @@ CEQ36 survey comparing TD and OFC student perceptions of the ophthalmology modul
 
 
 ## Related Claims
-- [Online flipped classroom students reported the approach did not motivate students to do their best or provide adequate feedback, compared to traditional delivery students](ofc-lower-staff-motivation-feedback-satisfaction.md) — related
+- [Medical students in an online flipped classroom were less likely than traditionally taught students to say staff motivated them or gave helpful feedback, though not significantly after correction for multiple tests](ofc-lower-staff-motivation-feedback-satisfaction.md) — related
 - [OFC students felt they had little choice in the way they were assessed, compared to traditional delivery students](ofc-little-choice-in-assessment.md) — related
 - [Student satisfaction with the online flipped classroom course was significantly above the neutral point](ofc-student-satisfaction-above-neutral.md) — related

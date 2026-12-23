@@ -50,5 +50,3 @@ Scope statement from the report's summary: the multiyear Mathematica study is "t
 - [The findings come from Mathematica's multiyear study of KIPP middle schools conducted for Arnold Ventures](kipp-multiyear-study-mathematica-arnold.md) — related
 - [An earlier report of the national KIPP evaluation described strong positive achievement impacts in math and reading for 22 KIPP middle schools](kipp-first-report-positive-math-reading-impacts-22-schools.md) — related
 - [Students in Expeditionary Learning middle schools perform better in reading and math than counterparts in other public schools](el-middle-schools-better-reading-math-achievement.md) — related
-- The national KIPP evaluation uses experimental and quasi-experimental methods to estimate effects of KIPP middle schools across the country — a broader claim this one bears on
-- The second phase of the national KIPP evaluation nearly doubled the sample to 43 KIPP middle schools and estimated achievement impacts in four subjects — related

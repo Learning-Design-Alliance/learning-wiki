@@ -45,7 +45,7 @@ LMM fixed-effects results from the 36-student RCT: the test × year interaction 
 
 
 ## Related Claims
-- [Both VR and conventional instruction produced substantial pretest-to-posttest declarative knowledge gains in CECT brain procedural workflow](both-methods-substantial-knowledge-gains-cect.md) — related
+- [Declarative knowledge scores on CECT brain workflow rose substantially from pretest to posttest with both VR and conventional document-based instruction](both-methods-substantial-knowledge-gains-cect.md) — related
 - [Both lecture and VRBSG instruction produced significant pretest-to-posttest knowledge gains about the approach to coma](both-methods-significant-prepost-gains-coma.md) — related
 - [The benefit of interactive methods appeared independently of students' incoming knowledge, including weak and strong pretest performers](interactive-gains-independent-of-pretest.md) — related
 - [Pretest scores strongly predicted posttest performance and there was no expertise-reversal effect of context](no-expertise-reversal-context.md) — related

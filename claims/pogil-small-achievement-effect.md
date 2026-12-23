@@ -1,7 +1,7 @@
 ---
 type: claim
-title: POGIL instruction produces a small but statistically significant improvement in student achievement outcomes compared to standard lecture (g = 0.29)
-description: POGIL instruction produces a small but statistically significant improvement in student achievement outcomes compared to standard lecture (g = 0.29)
+title: "Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)"
+description: "Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)"
 id: pogil-small-achievement-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# POGIL instruction produces a small but statistically significant improvement in student achievement outcomes compared to standard lecture (g = 0.29)
+# Students taught with POGIL score slightly but significantly higher on achievement measures than students in standard lecture (g = 0.29)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i1` small
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Across 20 independent studies (Ntotal = 7876), POGIL raised achievement outcomes by roughly 0.3 standard deviations relative to standard lecture. [→ Walker L 2017](#walker-l-2017)
+`q3 i1` Across 20 independent studies (Ntotal = 7876), students in POGIL classes scored roughly 0.3 standard deviations higher on achievement measures than students in standard lecture. [→ Walker L 2017](#walker-l-2017)
 
 ## Evidence
 
@@ -42,12 +42,12 @@ Random-effects meta-analysis of 20 studies (Npogil = 2599, Ncontrol = 5277) usin
 > "POGIL had a small but statistically significant effect on student achievement measures with an overall positive effect size [g+ = 0.29, 95% CI = 0.15 to 0.43, Fig 2]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Some printed statistics cannot be right: the chemistry effect g = 0.22 is given a 95% CI of -0.024 to 0.414 (includes zero) with p = 0.028, probably a sign misprint for 0.024; and Q = 16.32 for six training studies is given df = 15 where 5 is expected.
 
 ## Related Claims
 - [Students in POGIL classrooms have roughly twice the odds of passing a course as students in standard lecture classrooms (OR = 2.02)](pogil-doubles-course-pass-odds.md) — related
-- [POGIL's achievement effect is smaller in chemistry (g = 0.22) than in other STEM disciplines (g = 0.40)](pogil-effect-smaller-in-chemistry.md) — a narrower finding that bears on this claim
-- [POGIL's pass-rate advantage holds across class sizes and regardless of reported instructor training, though small-class estimates rest on very few studies](pogil-pass-rate-moderators.md) — related
+- [POGIL's pooled achievement effect was smaller in chemistry (g = 0.22) than in other STEM disciplines (g = 0.40), but discipline was not a significant moderator](pogil-effect-smaller-in-chemistry.md) — a narrower finding that bears on this claim
+- [POGIL's pass-rate advantage was significant in medium-sized classes and with or without reported instructor training; the small-class estimate was not significant and large classes were not analysed](pogil-pass-rate-moderators.md) — related
 - [The POGIL-specific findings confirm the Freeman et al. active-learning meta-analysis, with nearly identical failure rates and odds ratios](pogil-confirms-freeman-meta-analysis.md) — related
 - [Active learning produces better student outcomes than lecture across STEM, including lower failure rates and higher test performance](active-learning-superior-to-lecture-stem.md) — related
 - [Guided inquiry in chemistry actively involves students, increases learning independence, and is associated with higher learning achievement](guided-inquiry-advantages-achievement.md) — related

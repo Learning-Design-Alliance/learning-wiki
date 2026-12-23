@@ -17,7 +17,7 @@ sources:
 # Short-story-based explicit strategy instruction package (strategy presentations, in-class examples, and student products)
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 An instructional package combining researcher-developed strategy presentations with English short story books. The presentations covered "the definition of strategies, where and how to utilize them, their benefits, key features, and effectiveness," were piloted over eight weeks with 25 A2-level students, and were used unchanged in the main study. After each strategy was presented and discussed with in-class examples, students read The Olympic Promise (A2) and Black Beauty (B1), implemented the strategies in class, and displayed their student products.
@@ -39,9 +39,8 @@ An instructional package combining researcher-developed strategy presentations w
 
 ## Claims
 
-- [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](../claims/explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) [+W]
-- [Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies](../claims/teacher-modeling-internalizes-reading-strategies.md) [+W]
-- [All experimental group EFL students expressed positive perspectives on explicit instruction of reading comprehension strategies](../claims/efl-students-positive-views-explicit-strategy-instruction.md) [+W]
+- [EFL preparatory students explicitly taught four reading comprehension strategies with short stories scored higher on a reading comprehension post-test than a non-randomised group following the regular syllabus, in a study with no pre-test](../claims/explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) [+W]
+- [In questionnaire comments, some EFL students valued the teacher's worked examples of reading strategies, which the author read as supporting their internalization of the strategies](../claims/teacher-modeling-internalizes-reading-strategies.md) [+W]
 
 ## Related Elements
 

@@ -48,7 +48,6 @@ Second-stage evaluation in Dhaka, Bangladesh, with five blind class I pupils age
 
 
 ## Related Claims
-- mBRAILLE met the five usability criteria of learnability, memorability, efficiency, error, and satisfaction in a first-stage evaluation with VI children and teachers — related
 - [The digital application received substantially higher usability (SUS) and user experience (UEQ) ratings than the analogue training condition](orthotrainer-higher-usability-and-ux.md) — related
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related
 - [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — related

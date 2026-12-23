@@ -45,5 +45,4 @@ Theoretical logic model (Figure I.1) presented as authors' hypothesis, not a tes
 
 
 ## Related Claims
-- The report measures intermediate impacts on collaboration, student assignment, mentoring, and leadership roles — possibly the same claim (merge candidate)
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related

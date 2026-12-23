@@ -46,5 +46,4 @@ Multilevel logistic regression (model 1, N = 5643) of TFS data with age entered 
 
 
 ## Related Claims
-- School organizational conditions—especially teacher classroom autonomy and faculty decision-making influence—are strongly related to minority teacher turnover — related
 - [Administrative support, student discipline, and faculty influence are associated with teacher turnover after controlling for teacher and school characteristics](organizational-conditions-predict-teacher-turnover.md) — related

@@ -51,5 +51,4 @@ Observational national data-linkage study using multilevel logistic regression o
 - [No significant difference in ARCP outcomes between UK overseas graduates expected to sit PLAB and those EEA-qualified and exempt from it](no-plab-status-difference-within-uk-og-arcp.md) — related
 - [Adjusting for background variables and excluding exam-failure ARCP outcomes eliminated the difference in ARCP outcomes between UK overseas and home graduates](arcp-gap-eliminated-after-adjustment-exam-exclusion.md) — related
 - [Non-UK/RoI medical graduates had significantly lower odds of receiving an ST3 surgical training offer than UK/RoI graduates in each of the five specialties modelled in 2024](non-uk-graduates-lower-odds-st3-surgical-selection.md) — related
-- Only 51 of 174 accredited ophthalmology training programs in the Western world publish a publicly available selection criteria policy — related
 - [Female applicants had significantly lower odds of an ST3 offer than male applicants only in trauma and orthopaedics, with no significant gender differences in the other specialties analysed](female-applicants-lower-odds-trauma-orthopaedics-only.md) — related

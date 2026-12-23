@@ -45,6 +45,6 @@ Authors' interpretation of descriptive means in the trained group (posttest M = 
 
 
 ## Related Claims
-- [A six-session PET-based parent training program significantly increases parents' active mediation of adolescents' smartphone use relative to no intervention](parent-training-increases-active-mediation.md) — related
+- [A six-session PET-based parent training program increased parents' self-reported active mediation of adolescents' smartphone use relative to no intervention](parent-training-increases-active-mediation.md) — related
 - [Cognitive training gains are maintained or further enhanced at two-month follow-up](act-cognitive-gains-sustained-follow-up.md) — a broader claim this one bears on
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related

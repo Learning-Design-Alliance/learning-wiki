@@ -49,6 +49,6 @@ ANCOVA of posttest scores for 145 first-year medical students; relevance (releva
 
 ## Related Claims
 - [A familiar paper-patient context led to better posttest performance than an unfamiliar context](familiar-context-better-performance.md) — reports the opposite
-- [Games with irrelevant story context show significantly larger learning effects than games with relevant story context, and games with no story show a larger, untested mean effect](irrelevant-story-larger-effects-than-relevant.md) — reports the opposite
+- [Games with irrelevant story context show larger learning effects than games with relevant story context, but the difference is not significant once other game features are controlled](irrelevant-story-larger-effects-than-relevant.md) — reports the opposite
 - [Perceived relevance vs. irrelevance shows no statistically significant differences on FCI pretest, posttest, or normalized gains](perceived-relevance-no-fci-differences.md) — related
 - [Relevant humour does not outperform no additional elements on learning outcomes](relevant-humour-no-benefit-vs-control.md) — related

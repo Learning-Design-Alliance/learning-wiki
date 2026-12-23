@@ -47,9 +47,6 @@ Annotation of Kohs (1915/1916, Chicago House of Corr., Psychopathic Dept. Bull. 
 ## Related Claims
 - [Applying the Stanford revision to selected children in four California cities, Williams classified 32% feeble-minded, 20% borderline, 22% dull normal, and 26% normal or superior.](williams-stanford-revision-four-california-cities-classification.md) — related
 - [Binet testing of one hundred juvenile court cases classified sixty-six per cent as feeble-minded](juvenile-court-binet-sixty-six-percent-feeble-minded.md) — related
-- In Wallin's St. Louis psycho-educational clinic, of 430 referred cases, 25.9% of 320 boys and 40% of 110 girls were found feeble-minded, with almost twice as many backward and retarded as feeble-minded. — related
 - [Terman and Knollin indicate the Stanford revision is more accurate than the Vineland revision in estimating dullness, borderlinity and feeble-mindedness.](stanford-revision-more-accurate-than-vineland-for-borderlinity.md) — related
 - [Woolley found 25.5% of 18-year-old industrial workers feeble-minded on the point scale and advised changing the definition of feeble-mindedness so tested deficiency better matched common-sense opinion.](woolley-18-year-industrial-workers-25-5-percent-feeble-minded.md) — related
 - [Application of the Stanford Revision to 1000 non-selected children found the intelligence quotient a valid expression of intelligence, practically no sex differences, and social status not a disturbing influence on mental-age estimates.](stanford-revision-1000-non-selected-children-iq-valid-no-sex-differences.md) — related
-- Correlation between initial ability and absolute improvement is negative but very small and unreliable in both groups — related
-- Feeble-minded intellectual development takes two forms: near-normal development to a limit followed by abrupt cessation, or constant slight retardation with increasing backwardness — related

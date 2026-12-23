@@ -45,10 +45,6 @@ Quantile regression at the 25th, 50th, and 75th percentiles of team age on post-
 
 
 ## Related Claims
-- AI-assisted teams have a higher probability of producing top-5%-FWCI publications than human-written teams — related
 - [AI-assisted teams comprise more junior authors and fewer senior authors](ai-assisted-teams-more-junior-fewer-senior-authors.md) — related
-- Teams using AI-assisted writing are smaller-sized, with the association stronger for Nature publications — related
-- Research teams using AI-assisted writing have a lower average career age than human-written teams — a broader claim this one bears on
-- Most publications show very low AI usage scores, with higher mean AI usage in PLoS than Nature — related
 - [AI-related guilt decreases with career stage, with early-career academics reporting the highest guilt](ai-guilt-decreases-with-career-stage.md) — related
 - [Academics' identity reconstruction through technology integration varies across career stages](career-stage-differences-identity-reconstruction-technology.md) — related

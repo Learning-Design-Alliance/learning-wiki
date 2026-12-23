@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective
-description: Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective
+title: "In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective"
+description: "In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective"
 id: context-change-complements-wise-interventions
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Wise interventions show larger or lasting effects only when the context is also changed to support the proffered perspective
+# In two studies, a wise intervention had its main effect only when the context was also changed to support the proffered perspective
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`

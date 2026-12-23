@@ -47,4 +47,3 @@ In the same PLS-SEM analysis of 175 students, the direct entrepreneurial-intenti
 ## Related Claims
 - [Personality traits significantly mediate the relationship between entrepreneurial intention and student academic performance among university students](personality-traits-mediate-ei-academic-performance.md) — related
 - [Entrepreneurial intention significantly predicts personality traits, and personality traits significantly predict student academic performance](ei-predicts-traits-traits-predict-performance.md) — related
-- The PLS-SEM model shows predictive relevance for personality traits and student academic performance, but not for entrepreneurial intention — related

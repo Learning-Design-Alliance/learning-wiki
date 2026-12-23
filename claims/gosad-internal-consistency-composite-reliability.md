@@ -54,7 +54,6 @@ Reliability analyses across the 57 rated debriefings reported in the abstract an
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
 - [The HSPNCS demonstrates excellent internal consistency (Cronbach's alpha 0.967)](hspncs-high-internal-consistency.md) — related
 - [The ICO-OCEX demonstrated high internal consistency with an overall Cronbach's alpha of 0.995](ico-ocex-internal-consistency-high-alpha.md) — related
-- [The SKT-SRL shows acceptable-to-very good internal consistency across subscales](skt-srl-reliability.md) — related
 - [The 'reaction phase' and 'application phase' categories of the G-OSAD showed the lowest interrater reliabilities and weak factor loadings](gosad-reaction-application-phase-low-reliability.md) — related
 - [Single-rater G-OSAD ratings are less reliable than averaged ratings, indicating two or three raters are needed for highly reliable debriefing-quality measurement](gosad-single-rater-reliability-lower-than-averaged.md) — related
 - [G-OSAD test-retest reliability over two months was excellent (ICC = 0.976), higher than the original English OSAD's reported value](gosad-test-retest-reliability-excellent.md) — related

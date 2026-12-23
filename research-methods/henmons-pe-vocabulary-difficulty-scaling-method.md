@@ -28,4 +28,4 @@ The article adapts Buckingham's spelling-scaling method to assign each Latin wor
 - [Henmon's P.E. sentence-difficulty scaling method](henmons-pe-sentence-difficulty-scaling-method.md)
 
 ## Key Sources
-- V. A. C. Henmon. (1917). The Measurement of Ability in Latin. Part I. Vocabulary. The Journal of Educational Psychology. https://www.google.com/search?q=%22The+Measurement+of+Ability+in+Latin%22+Henmon
+- V. A. C. Henmon. (1917). The Measurement of Ability in Latin. Part I. Vocabulary. The Journal of Educational Psychology. [doi:10.1037/h0075900](https://doi.org/10.1037/h0075900)

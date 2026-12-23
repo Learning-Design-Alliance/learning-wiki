@@ -42,9 +42,8 @@ Independent samples t-test on the second major assignment showed hybrid students
 > "students in the hybrid sections performed significantly better than those in the online section. The difference in their performances was statistically different at F-Value 8.755"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed F-values and p-values are Levene-type tests of equal variances (the article says each 'measured the difference between hybrid and online variances'), not tests of the means. t recomputed from the printed means and standard errors gives the same conclusions: weekly about 2.1, second major about 3.2, final about 0.7, overall about 1.4.
 
 ## Related Claims
-- No significant difference between online and hybrid students on the first major assignment — related
 - [Hybrid students significantly outperformed online students on weekly assignments](hybrid-outperform-weekly-assignments.md) — related
 - [Online students were as successful as hybrid students in overall course performance](online-as-successful-as-hybrid-overall-performance.md) — reports the opposite

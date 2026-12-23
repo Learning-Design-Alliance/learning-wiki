@@ -45,4 +45,3 @@ Within the same prospective simulator study, all groups improved between runs. T
 
 
 ## Related Claims
-- Faster completion correlates with higher total score, significant for Run 1 only — related

@@ -84,7 +84,7 @@ Boundary conditions to watch: the greeting must be genuinely positive and person
 - [Clear structure improves learning](../principles/clear-structure.md) — greetings are one routine within a broader set of transition-management structures
 - [Check-ins](../principles/check-ins.md) — relational-diagnostic moments at other points in the lesson serving a similar function
 - [A narrative review asserts, citing an earlier source second-hand, that behaviorist reinforcement methods are very effective in creating positive behavior in almost any learning environment](behaviorist-reinforcement-effective-positive-behavior.md) — related
-- [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
+- [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Disruptive student behavior is associated with less academic engaged time and lower achievement](disruptive-behavior-lowers-engagement-and-achievement.md) — related
 - [Teachers who effectively implement classroom management can engage students in learning activities for more than 90 percent of allocated time](effective-classroom-management-engages-students-over-90-percent-of-time.md) — related
 - [Teachers feel more in control and more competent when they have a formal plan for discipline and procedures](formal-discipline-plan-increases-teacher-control-and-competence.md) — related
@@ -101,6 +101,5 @@ Boundary conditions to watch: the greeting must be genuinely positive and person
 - [Ghanaian university teachers managing large virtual classes regulated learner behaviour through preventive measures such as setting rules and punitive measures such as muting or removing disruptive students](large-virtual-class-behaviour-regulation-preventive-punitive.md) — related
 - [Structure can be characterized by seven practice components: expectation/goal-setting, rules and routines, organization of lessons and materials, monitoring and signals, feedback, rewards and punishment, and eliciting student involvement](structure-seven-component-taxonomy.md) — related
 - [Teacher interviews indicate the intervention may work partly through improved classroom management, efficient lesson planning, and PLC-supported collaborative discussion](interview-mechanisms-management-planning-plc.md) — related
-- [Teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning](teach-first-focused-efficient.md) — related
-- Students were observed to be engaged throughout the story-based lesson, beginning discussion before being prompted — related
+- [One of three teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning](teach-first-focused-efficient.md) — related
 - [Student attention and active participation increase substantially during ESL lessons](esl-increases-student-attention-and-participation.md) — related

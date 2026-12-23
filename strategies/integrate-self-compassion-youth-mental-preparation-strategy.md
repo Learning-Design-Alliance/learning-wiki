@@ -38,11 +38,11 @@ The authors recommend, from a practical perspective, supporting "the integration
 
 ## Claims
 
-- [The program produced a modest but significant greater improvement in 3,000m performance than regular training](../claims/3000m-performance-greater-improvement-experimental-group.md) [+W]
+- [Cadet runners in an 8-week self-compassion-based program improved their 3,000m time slightly more than runners in regular training, in a non-randomised comparison](../claims/3000m-performance-greater-improvement-experimental-group.md) [+W]
 - [Adjusted post-intervention 3,000m performance was slightly faster in the experimental group (adjusted mean difference = −0.10 min, p = 0.006)](../claims/adjusted-3000m-time-shorter-experimental-group.md) [+W]
 - [After baseline adjustment, several mood-state differences favored the experimental group, but anxiety–tension showed no difference and confusion–perplexity was higher in the experimental group](../claims/ancova-adjusted-mood-differences-mixed.md) [+W]
 - [After baseline adjustment, only mindfulness and common humanity remained significantly higher in the experimental group; self-kindness, self-judgment, isolation, and over-identification did not differ](../claims/ancova-adjusted-self-compassion-partial-nulls.md) [+W]
-- [An 8-week self-compassion-based mental preparation program improved mood states in cadet cross-country runners more than regular training alone](../claims/self-compassion-program-improves-mood-cadet-runners.md) [+W]
+- [Cadet cross-country runners in an 8-week self-compassion-based mental preparation program reported greater mood improvements than runners in regular training alone, in a non-randomised comparison](../claims/self-compassion-program-improves-mood-cadet-runners.md) [+W]
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](../claims/mindfulness-programs-benefit-adolescent-regulation.md) [+W]
 
 ## Related Strategies

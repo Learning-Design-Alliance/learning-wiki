@@ -47,5 +47,3 @@ Reported within Theme 4 of the 20-clinician qualitative interview study. The art
 ## Related Claims
 - [Most participants in the STAR blended learning program reported increased awareness of antibiotic resistance, greater self-confidence, and at least some change in consultation style and prescribing behaviour](star-gps-reported-awareness-confidence-prescribing-change.md) — related
 - [Watching good practice in the animation reassured prescribers of their own practice and increased confidence in refusing antibiotics](animation-reassurance-increased-confidence-refusing-antibiotics.md) — related
-- Clinicians rely on clinical guidelines, history, and physical examination to diagnose febrile illness, but report lower confidence when presentations do not fit guideline flow charts — a broader claim this one bears on
-- Clinician discomfort with diagnosing primary viral illness leads to increased empiric antibiotic prescribing for febrile children — related

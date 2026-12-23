@@ -37,7 +37,7 @@ Silvia Artusi, Daniele Pannone, Gisela Canelhas, Giancarlo Marzano, Gianluca Pos
 
 `q2 · i?` · `design · r1`
 
-Secondary findings the article attributes to two cited 2025 empirical accessibility studies; these studies' designs were not read. The review reports them as support for Guideline 7's design indicators of configurable sensory settings and alternative input modalities.
+Secondary findings the article attributes to two cited 2025 sources: a user-centred design study of VR library orientation for visually impaired learners (Yensathit et al.) and a systematic review of XR for neurodivergent children (Valverde Olivares et al.). Neither was read. The review reports them as support for Guideline 7's design indicators of configurable sensory settings and alternative input modalities.
 
 > "Yensathit et al. (2025) demonstrated the value of spatial audio cues and gaze-based input for visually impaired learners [28]; Valverde Olivares et al. (2025) documented configurable contrast, text, and interaction modes for neurodivergent populations in XR [29]."
 

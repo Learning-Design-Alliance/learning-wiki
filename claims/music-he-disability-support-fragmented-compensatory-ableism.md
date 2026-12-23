@@ -43,7 +43,7 @@ The narrative review's own synthesis of English-language works on inclusive musi
 > "Аналіз англомовних праць засвідчив, що навіть у розвинених освітніх системах підтримка студентів з інвалідністю залишається фрагментарною та компенсаторною, значна частка порушень має прихований характер, а академічні адаптації стикаються з проявами ейблізму."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Ukrainian-language scholarship on inclusive music education is mostly theoretical, concerned with the school context and teacher preparation, with systematic empirical data on students and veterans with disabilities in music universities lacking](ukrainian-inclusive-music-literature-gap.md) — related

@@ -47,9 +47,7 @@ Independent samples t-test comparing the speaking pretest means of the control (
 ## Related Claims
 - [The control group showed no statistically significant change in speaking scores from pretest to posttest](control-group-no-significant-speaking-change.md) — related
 - [The experimental group's speaking scores improved significantly from pretest to posttest after metadiscourse instruction](experimental-group-speaking-prepost-gain.md) — related
-- Co-taught and single-taught groups were statistically equivalent in general English proficiency before treatment — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — related
-- Before treatment, the experimental and control groups showed no significant difference in overall language proficiency — related
 - [EFL learners who received metadiscourse instruction scored significantly higher on a speaking posttest than learners who received no such instruction](metadiscourse-instruction-higher-speaking-posttest.md) — related
 - [The no-treatment control group showed no significant score changes between pretest and posttest](control-group-no-significant-change.md) — related
 - [Before treatment, the cognition-based and objective-based groups did not differ significantly in speaking proficiency](pbl-groups-homogeneous-pretest-speaking.md) — possibly the same claim (merge candidate)

@@ -47,7 +47,6 @@ Spearman correlation analysis of KAP domain scores in the 931-nurse cross-sectio
 ## Related Claims
 - [Nurses report generally adequate knowledge, positive attitudes, and maximal self-reported practice for ANE management, with a ceiling effect in the practice scale](ane-kap-overall-levels-ceiling.md) — related
 - [Knowledge and practice scores correlate positively, and attitude correlates weakly with practice](knowledge-practice-spearman-correlation-wound-care.md) — reports the opposite
-- Post-test measures of teacher knowledge, self-efficacy, self-reported use, and application were significantly and positively intercorrelated, with the strongest link between self-efficacy and self-reported use — related
 - [GenAI feedback perceptions, pronunciation self-efficacy, and WTC are all positively intercorrelated, and learners report positive feedback perceptions and moderate self-efficacy and WTC](genai-epse-wtc-positive-correlations-descriptives.md) — related
 - [CSSC-trained nurses outperform untrained nurses on every KAP item subgroup, from ANE definitions to post-event psychological care](cssc-subgroup-item-advantages.md) — related
 - [Knowledge, attitude and practice scores for enteral nutrition are positively correlated](positive-kap-correlations-enteral-nutrition.md) — related
@@ -56,4 +55,4 @@ Spearman correlation analysis of KAP domain scores in the 931-nurse cross-sectio
 - [Knowledge and skills scores correlated strongly with attitude scores](knowledge-attitude-correlation.md) — possibly the same claim (merge candidate)
 - [Attitudes toward PBL, GPA, and PBL scores are positively and significantly intercorrelated](attitude-gpa-pbl-positive-correlations.md) — related
 - [Per-domain correlations show credit management and spending are the strongest behavioral predictors of learning gain, while investment logic does not reach significance due to a ceiling effect and sparse events](per-domain-credit-spending-strongest-predictors.md) — related
-- [Knowledge, attitude, and behavior scores were strongly positively intercorrelated, with the strongest link between knowledge and behavior](sustainability-knowledge-attitude-behavior-positive-correlations.md) — related
+- [Nursing students’ self-rated sustainability knowledge, attitude and behavior scores were strongly intercorrelated when trained and untrained groups were pooled, most strongly knowledge with behavior](sustainability-knowledge-attitude-behavior-positive-correlations.md) — related

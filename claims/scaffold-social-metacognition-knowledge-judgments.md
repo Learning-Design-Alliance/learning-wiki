@@ -15,7 +15,7 @@ sources:
     title: "Li, Y., Guo, X., Pi, Z., Yu, Q. & Yang, J. (2026). Fostering dialogic peer feedback in synchronous online discussions: the effect of argumentation scaffold and role assignment. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00603-y"
     author: "Li, Y., Guo, X., Pi, Z., Yu, Q. & Yang, J."
     q: 3
-    i: 1
+    i: 2
     kind: causal
     rigour: 2
 ---
@@ -23,11 +23,11 @@ sources:
 # Students given an argumentation scaffold reported higher social metacognitive knowledge and judgments, independent of role assignment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Significant main effects of argumentation scaffold on social metacognitive knowledge (η 2 p = 0.04) and social metacognitive judgments (η 2 p = 0.06), with no significant interaction for any social metacognition dimension (self-reported). [→ Li 2026](#li-2026)
+`q3 i2` Significant main effects of argumentation scaffold on social metacognitive knowledge (η 2 p = 0.04) and social metacognitive judgments (η 2 p = 0.06), with no significant interaction for any social metacognition dimension (self-reported). [→ Li 2026](#li-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Li, Y., Guo, X., Pi, Z., Yu, Q. & Yang, J. (2026). Fostering dialogic peer feedback in synchronous online discussions: the effect of argumentation scaffold and role assignment. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00603-y
 
-`q3 · i1` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
 Two-way ANOVA in the 98-student quasi-experiment: scaffold users "scored higher on social metacognitive knowledge (MD = 0.19, p = .045)" and social metacognitive judgments (MD = 0.28, p = .02); effect sizes were η 2 p = 0.04 and η 2 p = 0.06 respectively.
 

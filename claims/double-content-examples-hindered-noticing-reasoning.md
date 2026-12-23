@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Studying double-content examples before video-based analyses hindered student teachers' noticing and reasoning compared to studying without them"
-description: "Studying double-content examples before video-based analyses hindered student teachers' noticing and reasoning compared to studying without them"
+title: "Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not"
+description: "Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not"
 id: double-content-examples-hindered-noticing-reasoning
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Studying double-content examples before video-based analyses hindered student teachers' noticing and reasoning compared to studying without them
+# Student-teacher cohorts that studied double-content examples before video-based analyses gained less in noticing and reasoning than an earlier cohort that did not
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Student teachers studying without double-content examples showed significantly greater increases in noticing + reasoning than those studying with complete or faded double-content examples. [→ Jasmin Lilian Bauersfeld 2025](#jasmin-lilian-bauersfeld-2025)
+`q3 i2` In a comparison of three yearly cohorts (not randomised), student teachers studying without double-content examples showed significantly greater increases in noticing + reasoning than those studying with complete or faded double-content examples. [→ Jasmin Lilian Bauersfeld 2025](#jasmin-lilian-bauersfeld-2025)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Jasmin Lilian Bauersfeld, Bernadette Gold. (2025). Complete or faded double-cont
 
 `q3 · i2` · `causal · r2`
 
-Quasi-experimental pre-post study of N = 410 student teachers in online self-study seminars; one-way ANOVAs on residualized change scores showed a medium effect for noticing + reasoning, η² = .068, F(2,406) = 14.68, p < .001, with the control group outperforming both intervention groups.
+Quasi-experimental pre-post study of N = 410 student teachers in online self-study seminars, comparing successive cohorts (control 2020, n = 74; complete examples 2021, n = 200; faded examples 2022, n = 136); one-way ANOVAs on residualized change scores showed a medium effect for noticing + reasoning, η² = .068, F(2,406) = 14.68, p < .001, with the control group outperforming both intervention groups.
 
 > "One-way ANOV As showed significant differences between the groups for noticing + reasoning (with a medium effect), concepts of classroom management (with a large effect), and the focus on students (with a small effect)"
 

@@ -42,8 +42,7 @@ Games-Howell post-hoc comparisons following Welch ANOVA in the RCT. The SST and 
 > "In the TST, the CT group exhibited a non-significant trend toward greater improvement compared with the RFB (p = 0.065) and MT groups (p = 0.053)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: LF/HF is printed as two to three times the ratio of the printed LF and HF means (CT post-test 31.83 against 1646.86/168.63, about 9.8; RFB 23.47 against about 9.4), so the HRV ratio results cannot be right as printed; the shooting results are unaffected.
 
 ## Related Claims
-- [In the routine-instruction control group, total shooting score rose slightly but significantly from pre-test to post-test, while static, rapid, and tactical scores showed no significant pre–post change](control-group-no-task-specific-shooting-gains.md) — related
 - [All three interventions significantly improved static, rapid, and tactical shooting performance versus control, with large between-group effects and CT showing the greatest gains](psychological-skills-training-improves-shooting-performance.md) — a broader claim this one bears on

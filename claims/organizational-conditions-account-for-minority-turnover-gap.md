@@ -52,8 +52,4 @@ Supplementary combined-sample logistic regression with a minority-teacher predic
 
 ## Related Claims
 - [Minority teacher turnover rates have been significantly higher than nonminority turnover, and the gap widened after 2004](minority-teacher-turnover-significantly-higher.md) — related
-- From 1987 to 2012 the number of U.S. minority teachers more than doubled, growing faster than nonminority teachers and minority students — related
-- After controlling for teacher and school background, school demographic characteristics were not significantly related to minority teacher turnover — related
-- School organizational conditions—especially teacher classroom autonomy and faculty decision-making influence—are strongly related to minority teacher turnover — related
-- Teachers of color disproportionately enter through alternative certification pathways, which predict higher turnover — related
 - [Administrative support, student discipline, and faculty influence are associated with teacher turnover after controlling for teacher and school characteristics](organizational-conditions-predict-teacher-turnover.md) — related

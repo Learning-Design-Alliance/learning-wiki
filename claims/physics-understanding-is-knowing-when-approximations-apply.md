@@ -47,6 +47,6 @@ A theoretical argument (no data reported): the authors contrast the observant st
 ## Related Claims
 - [The book argues fluent physics-style mathematical thinking consists of translating thoughts into equations rather than applying memorized formula templates](physicists-translate-thoughts-into-equations.md) — a broader claim this one bears on
 - [In the classroom activity, students extended the parabolic motion model with a velocity-dependent drag force to accurately predict a kicked soccer ball's trajectory](soccer-ball-drag-computational-extension.md) — a narrower finding that bears on this claim
-- [Dynamic particle models with incorrect force values, juxtaposed against real video data, compel students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — related
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — related
+- [The authors argue that setting dynamic particle models with incorrect force values against real video data prompts students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — related
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — related
 - [Energy conservation plus the identity a = (1/2)d(v²)/dx yields the falling rope's velocity and acceleration in a form suitable for beginning students](rope-energy-method-beginning-students.md) — related

@@ -47,8 +47,8 @@ Repeated-measurement analysis (Wilcoxon signed-rank tests) of paired pre/post se
 
 ## Related Claims
 - [Biochemistry multiple-choice exam results do not differ between students who role-played with peers and those who role-played with standardised patients](no-exam-difference-peer-vs-sp.md) — related
-- [Students role-playing with standardised patients report larger learning gains in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related
-- [In peer role plays, students who play the parent show a higher learning gain in the Medical Expert role than those playing physician or observer](parent-role-higher-medical-expert-gain.md) — related
+- [Students role-playing with standardised patients report larger gains in self-rated competency in the CanMEDS roles Scholar and Professional than students role-playing with peers](sp-group-higher-scholar-professional-gains.md) — related
+- [In peer role plays, students who play the parent report a larger gain in self-rated Medical Expert competency than those playing physician or observer](parent-role-higher-medical-expert-gain.md) — related
 - [Students rate role plays with standardised patients as more realistic, more motivating and more beneficial than role plays with peers](sp-role-play-rated-more-realistic-motivating.md) — related
 - [Fourth-year medical students' OSCE tobacco-cessation counseling scores rose significantly from baseline to post-intervention within both the SP and peer role-play groups](sp-and-role-play-modules-increase-osce-counseling-scores.md) — related
 - [Studies of simulated patient-based CST report positive effects on trainee confidence and communication performance](sp-cst-positive-effects-confidence-performance.md) — related

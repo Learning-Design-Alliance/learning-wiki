@@ -42,7 +42,7 @@ Multivariate regression analysis of interaction-log-derived MII and LES measures
 > "Multisensory immersion and measures of engagement were shown to determine 62% of variance in post-test scores (R 2 0.62). This implies that combined sensory indicators were the strong predictors of cognitive gains in addition to the baseline academic performance."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article reports two different sets of results for the same outcomes: spatial gain 29.4% vs 9.8% (d = 0.91) in the Results and 31.6% vs 10.2% (d = 0.88) in the abstract and conclusion; perspective-taking 52.8 to 84.6 vs 54.3% to 82.7%; and the control gain G = 0.21 does not follow from its own means (0.24).
 
 ## Related Claims
 - [AI platform engagement was the strongest predictor of performance gain in a regression model accounting for 68% of variance](ai-engagement-strongest-predictor-opera-performance.md) — related

@@ -45,6 +45,5 @@ Group-wise correlation of median Flow with session number across the eight sessi
 
 
 ## Related Claims
-- The relationship between trial-wise Flow and performance deviation may be moderated by perceived task importance, but the interaction was not significant — related
 - [Trial-wise Flow self-reports track deviation of performance from the power-law learning curve prediction, not overall performance level](flow-tracks-deviation-from-learning-curve.md) — related
 - [Overall SARMS-rated anastomosis quality improved significantly across sessions, with the motion and speed categories showing the strongest significant gains](sarms-quality-improves-motion-speed-significant.md) — related

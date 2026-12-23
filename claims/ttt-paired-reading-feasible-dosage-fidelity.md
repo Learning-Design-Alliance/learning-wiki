@@ -66,5 +66,4 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 - [Grade 6 children in a high-poverty Chilean school gained more in reading comprehension with TTT-delivered Paired Reading than the previous year's cohort without it (d = +0.67)](ttt-paired-reading-chile-d-0-67.md) — related
-- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related
 - [Extended daily intervention of approximately two hours over 8-16 weeks produced dramatic gains for students with severe reading difficulties](extended-daily-sessions-dramatic-gains-severe-readers.md) — related

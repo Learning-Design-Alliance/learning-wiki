@@ -43,7 +43,7 @@ Machine-learning modeling on the same dataset (n = 91, 5-fold cross-validation, 
 > "The results revealed that the average AUC for the training set was 0.912 (0.843–0.980), while for the validation set, it was 0.889 (0.740–0.990). The AUC for the test set was 0.868 (0.731-1.000)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 3 cannot be right: the seven post-training subscale means sum to 256.88, not the printed total of 261.747 (the pre-training means do sum to 249.93), so the total gain would be about 6.9, not 11.813; the SDs of the changes do not match the printed confidence intervals and p values; the self-confidence interval (-3.891 to -0.131) excludes zero while p = 0.075.
 
 ## Related Claims
 - [Random forest algorithms yielded the best classification performance in K–8 MMLA studies comparing multiple machine learning models](mmla-k8-random-forest-best-performance.md) — a broader claim this one bears on

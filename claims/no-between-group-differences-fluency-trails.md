@@ -43,6 +43,5 @@ Adjusted mixed-effects analyses in the same exploratory trial: phonological flue
 
 
 ## Related Claims
-- [Baseline executive-function performance in this sample was uneven across ENFEN subtests, with very low fluency scores frequent and rings performance more often average](baseline-ef-uneven-across-enfen-subtests.md) — related
 - [A higher proportion of children gained verbal fluency (F1, F2) with athletics than with handball, and athletics exceeded controls on color-trails (S2) gains](athletics-verbal-fluency-gain-proportion-exceeds-handball.md) — reports the opposite
 - [Peruvian schoolchildren receiving the immersive VR game program showed a greater increase in Interference scores than the usual-activity control group](vr-game-program-improved-interference-scores.md) — related

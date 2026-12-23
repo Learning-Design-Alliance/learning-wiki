@@ -44,5 +44,4 @@ Interaction tests in the same ANCOVA model (Table 2: Treatment×Gender, ×Age, �
 
 
 ## Related Claims
-- Gender, age, school location, and socioeconomic background showed no significant main effects on post-test achievement — related
 - [Adjusted post-test means favoured TIBLEP over traditional instruction across all demographic categories (e.g. overall adjusted mean 79.81 vs 46.22)](tiblep-emm-subgroup-consistency.md) — related

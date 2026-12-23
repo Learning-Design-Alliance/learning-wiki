@@ -50,6 +50,5 @@ Wilcoxon signed-ranks tests on the immersion group (N=7) across one academic yea
 - [Listening comprehension does not improve after one year of EMI in either group, with slightly lower scores at post-test](emi-listening-no-improvement.md) — related
 - [Semi-immersion EMI students show a statistically significant gain in grammar over one academic year, while their cloze and listening gains are not significant](semi-immersion-emi-significant-grammar-gain.md) — related
 - [Comprehensible input alone is insufficient for acquisition of high levels of grammatical proficiency](comprehensible-input-insufficient-grammar-acquisition.md) — related
-- No difference in FLCA levels between immersion and non-immersion program students — related
 - [Learning gains did not change significantly over the study despite improved student buy-in](ibis-gains-not-improved-despite-buy-in.md) — related
 - [The experimental group's gains exceeded the control group's on each CAF measure — fluency, accuracy, and complexity (between-group d = 0.93, 0.94, and 0.96)](ai-flashcards-caf-gains-exceed-control.md) — related

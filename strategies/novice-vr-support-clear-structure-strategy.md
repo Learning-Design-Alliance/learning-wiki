@@ -17,7 +17,7 @@ sources:
 # Support novice users in VR heritage learning with clear structure, simple interaction patterns, and age-appropriate guidance
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 mixed) · 2 studies (2 causal), `q2` · 0 of 2 report an effect size
 
 ## Description
 The article recommends that immersive environments be made accessible to novice users through "clear structure, simple interaction patterns, and age-appropriate guidance," showing that prior technological familiarity is not necessary for meaningful participation when the experience is pedagogically and ergonomically well designed. Implementation also requires adequate equipment, stable connectivity, and teacher training, with teachers and research staff supervising sessions, supporting headset use, and managing transitions.
@@ -38,7 +38,6 @@ The article recommends that immersive environments be made accessible to novice 
 
 ## Claims
 
-- [Students had little prior VR experience in educational settings: no student had used VR in class or to learn history](../claims/limited-prior-vr-familiarity-primary-students.md) [+W]
 - [The VR experience showed no significant gender differences in perceptions, but grade differences appeared only in prior VR familiarity](../claims/gender-grade-differences-vr-perceptions.md) [~W]
 
 ## Related Strategies

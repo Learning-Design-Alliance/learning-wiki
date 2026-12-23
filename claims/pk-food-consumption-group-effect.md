@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time
-description: Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time
+title: "The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold"
+description: "The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold"
 id: pk-food-consumption-group-effect
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Food consumption subscale showed a significant main effect of group (η2p = 0.059) but no significant pairwise differences or change over time
+# The food consumption subscale showed no differential change over time between groups, and its main effect of group (p = 0.028, η2p = 0.059) did not meet the study's corrected significance threshold
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` For the Food Consumption subscale, mixed-design ANOVA revealed a significant main effect of group (F(2,119) = 3.702, p = 0.028, η2p = 0.059) without significant time or interaction effects. [→ Koyuncu SB 2026](#koyuncu-sb-2026)
+`q3 i2` For the Food Consumption subscale, mixed-design ANOVA gave a main effect of group (F(2,119) = 3.702, p = 0.028, η2p = 0.059) that did not meet the study's Bonferroni-corrected subscale threshold (p < 0.01), without significant time or interaction effects. [→ Koyuncu SB 2026](#koyuncu-sb-2026)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Subscale mixed-design ANOVA in the three-arm RCT on the Food Consumption subscal
 
 ## Related Claims
 - [Both Pecha Kucha and conventional presentation groups achieved significantly higher post-test carbon footprint awareness than the no-intervention control in a three-arm RCT](pk-both-groups-vs-control-cfs.md) — related
-- [Electricity utilization awareness showed a significant Group × Time interaction (η2p = 0.055) but no significant main effects](pk-electricity-gxtime.md) — related
+- [The Group × Time interaction for electricity utilization awareness (p = 0.036, η2p = 0.055) did not meet the study's corrected significance threshold for subscales](pk-electricity-gxtime.md) — related
 - [Transportation and fuel consumption subscales showed no significant group, time, or Group × Time effects across the study groups](pk-transportation-fuel-null.md) — related
 - [For grains consumption, the group main effect and group x time interaction were significant but the time main effect was not](grains-behavior-null-time-effect.md) — related
 - [The intervention changed dietary behaviors for fruits, vegetables, meats and 'other' foods, but not for dairy or grains](constructivist-nutrition-education-behavior-changes.md) — related

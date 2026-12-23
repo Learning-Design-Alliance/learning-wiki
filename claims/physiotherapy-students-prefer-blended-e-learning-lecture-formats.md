@@ -58,4 +58,4 @@ Inductive grounded-theory analysis of three focus groups with 23 physiotherapy s
 - [Interactive, student-centered online methods are suggested to be preferred over simple provision of online material for asynchronous fruition](interactive-methods-preferred-over-static-material.md) — related
 - [About half of students preferred a combination of synchronous and asynchronous delivery for fully online courses](half-preferred-blended-synchronous-asynchronous-delivery.md) — related
 - [Blended learning is the second most preferred CPD format, and most countries offer both e-learning and face-to-face lifelong learning formats](blended-and-elearning-formats-pharmacist-cpd.md) — related
-- [Flipped class effectiveness depended on delivery mode, instructional strategies, and learners' self-discipline and time management](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related
+- [Some students in flipped English classes struggled with the online component because they lacked self-discipline and time management skills](self-discipline-and-delivery-moderate-flipped-efficacy.md) — related

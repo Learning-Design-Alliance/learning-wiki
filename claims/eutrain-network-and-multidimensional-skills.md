@@ -45,7 +45,6 @@ Self-report survey of EUtrain fellows; respondents reported improved technical c
 
 
 ## Related Claims
-- Most EUtrain fellows did not consider themselves independent researchers or translational medicine professionals at the end of the three-year training — related
 - [EUtrain fellows surveyed at the end of the program reported that it enhanced their basic and translational knowledge and supported scientific and personal growth](eutrain-fellows-report-enhanced-knowledge-and-growth.md) — related
 - [Existing translational medicine educational programs provide foundational and functional skills training but remain limited in diffusion and long-term mentorship](existing-tm-programs-limited-diffusion-mentorship.md) — related
 - [Response competency is a multidimensional construct combining technical skills with psychological resilience, collaboration, leadership, communication, and professional identity](response-competency-multidimensional-construct.md) — related

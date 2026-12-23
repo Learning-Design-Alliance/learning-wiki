@@ -13,7 +13,7 @@ generated:
 # Culminating Event
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 10 claims (6 for, 2 mixed, 2 against) · 10 studies (7 design, 2 causal, 1 qualitative), `q1`–`q2` · 0 of 10 report an effect size · 9 claims rest on one study
+> **Evidence** · 8 claims (4 for, 2 mixed, 2 against) · 9 studies (7 design, 1 causal, 1 qualitative), `q1`–`q2` · 0 of 9 report an effect size · 7 claims rest on one study
 
 ## Description
 
@@ -44,7 +44,7 @@ It does two jobs. It is a performance point, where learners present or compete b
 
 - Learners who have worked in persisting teams or on a long project and have something to present or contest.
 - Learners in programs where public presentation is part of the goal, such as capstone, clinical-skills or competition settings.
-- Learners who benefit from a lower-stress, cooperative format, as in [student comments on a class tournament](../claims/students-positive-opinions-tournament-assessment.md) [+W].
+- Learners who benefit from a lower-stress, cooperative format, as in student comments on a class tournament [+W].
 
 ### Target Learning Goals
 
@@ -56,18 +56,18 @@ It does two jobs. It is a performance point, where learners present or compete b
 ### Affordances
 
 - **Authentic audience and closure.** A public event can give integrative work a real audience and renew energy and focus ([claim](../claims/public-capstone-epportfolio-showcase-audience-effect.md) [+W]). See [Public Display](../elements/public-display.md).
-- **Cooperative stakes.** A team tournament lets members consult and discuss with each other before answering, which students described positively ([claim](../claims/students-positive-opinions-tournament-assessment.md) [+W]). This fits [cooperative learning](../principles/cooperative-learning.md) and [collaborative learning](../principles/collaborative-learning.md).
+- **Cooperative stakes.** A team tournament lets members consult and discuss with each other before answering, which students described positively (claim [+W]). This fits [cooperative learning](../principles/cooperative-learning.md) and [collaborative learning](../principles/collaborative-learning.md).
 - **Summative capstone.** The event can double as the end-of-season [summative assessment](../principles/summative-assessment.md). In one case, tournament scores were [significantly higher than earlier individual test scores](../claims/tournament-scores-higher-than-former-tests.md) [+M], which the authors attribute to teamwork and cooperation.
-- **Positive participant experience.** Participants in a pharmacology tournament reported [very high satisfaction](../claims/pharmacotrophy-high-satisfaction.md) [+M], and competition respondents [rated the event highly](../claims/guanghua-cup-questionnaire-high-ratings-teamwork.md) [+M].
+- **Positive participant experience.** Participants in a pharmacology tournament reported very high satisfaction [+M], and competition respondents [rated the event highly](../claims/guanghua-cup-questionnaire-high-ratings-teamwork.md) [+M].
 - **Celebration reaches beyond finalists.** An online celebration with prize voting was [attended by roughly a quarter of a large cohort](../claims/microscopy-competition-low-entries-celebration-attended.md) [~M], so the closing event can involve more people than the competition itself.
 
 ### Claims
 
 - [Public capstone showcases gave students an authentic audience](../claims/public-capstone-epportfolio-showcase-audience-effect.md) [+W]: the main evidence for the showcase form, in both in-person and virtual versions.
-- [Pharmacotrophy satisfaction](../claims/pharmacotrophy-high-satisfaction.md) [+M]: participants were overwhelmingly satisfied with a tournament in both editions.
+- Pharmacotrophy satisfaction [+M]: participants were overwhelmingly satisfied with a tournament in both editions.
 - [Guanghua Cup questionnaire](../claims/guanghua-cup-questionnaire-high-ratings-teamwork.md) [+M]: respondents rated a national competition highly for collegiality, teamwork and clinical skills.
 - [Tournament scores above former tests](../claims/tournament-scores-higher-than-former-tests.md) [+M]: a class tournament used as assessment produced higher scores than earlier individual tests.
-- [Positive opinions of the tournament](../claims/students-positive-opinions-tournament-assessment.md) [+W]: students described it as a less stressful, cooperative form of assessment.
+- Positive opinions of the tournament [+W]: students described it as a less stressful, cooperative form of assessment.
 - [Physics show skills](../claims/physics-show-student-skills-development.md) [+W]: a student-performed show gives an early chance to apply knowledge and build presentation skills. This is a descriptive account, not a measured outcome.
 - [Microscopy competition and celebration](../claims/microscopy-competition-low-entries-celebration-attended.md) [~M]: few entries, but a well-attended celebration.
 - [Quantum hackathon participation](../claims/quantum-hackathon-competition-participation-performance.md) [-M]: attrition before the competition day and widely varying results.

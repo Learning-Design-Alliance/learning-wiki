@@ -24,7 +24,7 @@ GPT-4 is OpenAI's decoder-only generative large language model, accessed primari
 
 ### Claims
 - [Review reports personalized, interactive LLM content has the potential to improve student engagement, retention, and learning outcomes](../claims/llm-personalized-tutoring-engagement-outcomes.md) [+W]
-- [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](../claims/chatgpt-group-higher-orthopedics-test-score.md) [+M]
+- [Medical students who reviewed with ChatGPT for a week scored higher on an orthopedics examination than students who reviewed with the internet](../claims/chatgpt-group-higher-orthopedics-test-score.md) [+M]
 - [ChatGPT-4.0 answers orthopedics-related MCQs with 70.60% accuracy across 1051 questions](../claims/chatgpt-4-orthopedics-mcq-70-6-percent-accuracy.md) [+M]
 
 ## Related Products and Programmes

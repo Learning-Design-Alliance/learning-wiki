@@ -15,7 +15,7 @@ sources:
     title: "Chang SM, Smith JA, Wright AS, Rowe-Porter J, Shaw-Kelly K, Lopez-Boo F, Walker SP. (2026). Blended Delivery of a Primary Care Parenting Program for Child Development: A Randomized Clinical Trial. JAMA Network Open. https://doi.org/10.1001/jamanetworkopen.2025.56024"
     author: Chang SM, Smith JA, Wright AS, Rowe-Porter J, Shaw-Kelly K, Lopez-Boo F, Walker SP
     q: 3
-    i: 1
+    i: 0
     kind: causal
     rigour: 3
 ---
@@ -23,11 +23,11 @@ sources:
 # Blended delivery of the Reach Up program improved children's fine motor ability (effect size 0.19 SD)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q3` · `i1` small
+> **Evidence** · 1 study · causal `r3` · `q3` · `i0` negligible
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Fine motor ability scores were significantly higher in the intervention group than in controls, with a printed effect size of 0.19 SD. [→ Chang SM 2026](#chang-sm-2026)
+`q3 i0` Fine motor ability scores were significantly higher in the intervention group than in controls, with a printed effect size of 0.19 SD. [→ Chang SM 2026](#chang-sm-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Chang SM, Smith JA, Wright AS, Rowe-Porter J, Shaw-Kelly K, Lopez-Boo F, Walker SP. (2026). Blended Delivery of a Primary Care Parenting Program for Child Development: A Randomized Clinical Trial. JAMA Network Open. https://doi.org/10.1001/jamanetworkopen.2025.56024
 
-`q3 · i1` · `causal · r3`
+`q3 · i0` · `causal · r3`
 
 Intention-to-treat multivariate regression analysis with inverse probability weights in the same randomized clinical trial (491 children assessed at end line). The article reports a significant fine motor benefit with printed effect size ES = 0.19 SD (95% CI, 0.03-0.36 SD).
 

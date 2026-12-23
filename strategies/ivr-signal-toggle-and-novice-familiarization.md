@@ -41,7 +41,7 @@ Two implementable recommendations from the discussion. First, "VR designers coul
 - [Interviewed learners found object highlighting helpful for IVR operation, while some high-prior-knowledge learners reported text annotations interrupted their thinking](../claims/ivr-signal-qualitative-learner-views.md) [~W]
 - [The signaling × prior knowledge interaction is not significant for intrinsic motivation or learning performance in an IVR laboratory](../claims/ivr-signaling-interaction-null-motivation-performance.md) [~W]
 - [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learning performance in an IVR laboratory](../claims/ivr-signaling-no-main-effect.md) [~W]
-- [In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)](../claims/ivr-signaling-prior-knowledge-cognitive-load-interaction.md) [+W]
+- [In an IVR laboratory, signaling and prior knowledge interact on self-rated cognitive load: with signals, low-prior-knowledge learners rated their load lower and high-prior-knowledge learners rated it higher](../claims/ivr-signaling-prior-knowledge-cognitive-load-interaction.md) [+W]
 
 ## Related Strategies
 - 

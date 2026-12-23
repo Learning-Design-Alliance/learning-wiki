@@ -42,9 +42,9 @@ Linear mixed-effects model on CCQ scores across three timepoints from the cross-
 > "The primary analysis indicated that the interaction effect between teaching method and time was not statistically significant, demonstrating that the trajectory of change in CCQ scores over time did not meaningfully differ as a function of the teaching sequence"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 prints an adjusted T2 difference of 0.492 for CCQ3 while Table 1 gives nearly equal T2 means (3.68 vs 3.74) from nearly equal baselines; the two are hard to reconcile and the direction is not stated.
 
 ## Related Claims
 - [Self-perceived endoscopy-related competence (CCQ) improved significantly from baseline after the first teaching activity in both SIM-first and CON-first groups](sbme-360-video-ccq-improves-both-sequences.md) — related
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — related
-- [After baseline adjustment, the teaching method effect on CCQ at T2 was non-significant for most items except CCQ3, which favored the SIM-first group](t2-teaching-method-effect-nonsignificant-except-ccq3.md) — possibly the same claim (merge candidate)
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — related
+- [After baseline adjustment, teaching method had no significant effect on self-rated competence at T2 for four of five CCQ items; only CCQ3 differed, and the article does not say in which direction](t2-teaching-method-effect-nonsignificant-except-ccq3.md) — possibly the same claim (merge candidate)

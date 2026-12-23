@@ -45,10 +45,3 @@ Multilevel mixed-effects models with students nested in schools nested in countr
 
 
 ## Related Claims
-- GII mediates the relationship between economic inequality and academic achievement — related
-- Country-level gender inequality is significantly negatively correlated with academic achievement across three PISA cycles, regardless of gender and subject — related
-- Gender inequality has a significantly stronger association with academic achievement than economic inequality at the country level — related
-- In stepwise country-level regressions, GII is the only significant predictor of achievement and the Gini coefficient's association disappears — possibly the same claim (merge candidate)
-- Fixed-effects panel regressions show increases in GII significantly weaken achievement while Gini has no significant effect — related
-- Machine learning model selection shows GII outpredicts the Gini coefficient for student achievement in the 2018 PISA — related
-- Gender inequality in female reproductive health is associated with academic achievement for the 2015 and 2018 PISA — related

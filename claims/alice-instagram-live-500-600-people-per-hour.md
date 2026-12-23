@@ -46,5 +46,3 @@ Descriptive attendance figure printed for the ALICE Instagram LIVE series hosted
 
 ## Related Claims
 - [The outreach pipeline reached about 130 people in a messaging group, 36 live attendees at the preparatory remote class, and over 95 later video views](outreach-reach-messaging-group-remote-class.md) — related
-- Roughly 600 non-science-major students at Keio University performed the experiment with no problems and satisfactory results — related
-- The USPAS serves 300 to 350 students per year with 20 to 26 specialized graduate-level courses delivered in two intensive two-week in-person sessions annually — related

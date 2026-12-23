@@ -42,7 +42,7 @@ Mini-CEX practical assessment (9-point scale items) in the randomized study of 6
 > "the SBL group achieved significantly higher scores than the LBL group in patient positioning and handling, radiation protection and safety, equipment operation and image acquisition, image quality evaluation, organization and efficiency, and overall professional competence (Z = 4.920, 5.015, 5.110, 4.980, 4.855, and 4.950, respectively; all P < 0.001; r = 0.635, 0.647, 0.660, 0.643, 0.627, and 0.639, respectively)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1's final-exam t = 2.271, P = 0.027 and d = 0.586 cannot follow from the printed 90.01 ± 5.74 and 87.53 ± 4.57 with 30 per group, which give t of about 1.85 (P about 0.07) and d of about 0.48.
 
 ## Related Claims
 - [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related

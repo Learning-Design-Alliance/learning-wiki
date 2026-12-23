@@ -23,7 +23,7 @@ A longitudinal database built by WestEd for the Massachusetts Department of Elem
 - **Massachusetts early literacy screening assessment longitudinal database of grantee K–3 screening, SIMS, MCAS, and ACCESS data**: WestEd, on behalf of DESE, is building what the report calls "a longitudinal database of early literacy assessment scores" linking student-level early literacy universal screening data from state grantees with SIMS, MCAS, and ACCESS for ELLs records and publicly available school- and district-level data. For 2020/21 and 2021/22 it includes benchmark scores for just over 35,000 unique K–3 students from 43 districts and 159 schools, about 10 percent of the state's K–3 population, across 11 screening assessments. (Mariann Lemke et al. (2023))
 
 ### Claims
-- [Across beginning, middle, and end of year time periods, 52 percent of Massachusetts K–3 grantees' students were ever classified as at any level of reading risk, about 27 percent at the highest risk levels, and 12 to 18 percent as potentially at risk of dyslexia](../claims/massachusetts-k3-52-percent-ever-at-risk.md) [+M]
+- [In 2020/21 and 2021/22, 52 percent of Massachusetts K–3 grantees' literacy screening scores were below benchmark, and 64 percent of students were below benchmark at least once in a school year](../claims/massachusetts-k3-52-percent-ever-at-risk.md) [+M]
 
 ## Related Products and Programmes
 

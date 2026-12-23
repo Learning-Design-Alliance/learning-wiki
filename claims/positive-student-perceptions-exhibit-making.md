@@ -45,5 +45,4 @@ Post-intervention Likert-scale feedback questionnaire adapted from Ramsden's Cou
 
 
 ## Related Claims
-- Students strongly agreed the flipped classroom was enjoyable and enhanced problem-solving, analytical ability, teamwork, and work planning — related
 - [Undergraduate otolaryngology students taught with the BOPPPS model reported higher competency self-ratings and learning motivation than traditionally taught peers](boppps-higher-competency-self-ratings-otolaryngology.md) — related

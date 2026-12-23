@@ -1,7 +1,7 @@
 ---
 type: claim
-title: All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)
-description: All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)
+title: "Venous catheter performance rose significantly from pre-test to post-test in all three feedback groups, with the largest gain in the DEF group (dDEF = 2.75)"
+description: "Venous catheter performance rose significantly from pre-test to post-test in all three feedback groups, with the largest gain in the DEF group (dDEF = 2.75)"
 id: feedback-modalities-improve-venous-catheter-performance
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# All three feedback groups significantly improve venous catheter performance from pre-test to post-test, with DEF showing the largest effect size (dDEF = 2.75)
+# Venous catheter performance rose significantly from pre-test to post-test in all three feedback groups, with the largest gain in the DEF group (dDEF = 2.75)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large
@@ -47,7 +47,7 @@ Lukas B. Seifert, Carlos Herrera-Vizcaino, Philipp Herguth, Jasmina Sterz and Ro
 
 `q3 · i?` · `causal · r2`
 
-Randomized controlled study results for the venous catheter task: "significant performance improvement in all groups from T0 to T1 (p < 0.001)" with no significant between-group differences at T1 (p = 0.79).
+Randomized controlled study results for the venous catheter task: "significant performance improvement in all groups from T0 to T1 (p < 0.001)" with no significant between-group differences at T1 (p = 0.79). There was no group without feedback, so repetition of the task could explain the gains.
 
 > "the intergroup comparison showed no significant differences between the three groups at T1 (p = 0.79). However, the results showed a significant performance improvement in all groups from T0 to T1 (p < 0.001)."
 
@@ -62,12 +62,12 @@ In the catheter task results, "The highest effect size according to Cohen's d wa
 > "The highest effect size according to Cohen's d was found in the DEF group (dDEF = 2.75; dIVF = 2.22; dUVF = 1.34)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent for the venous catheter: the DEF group has the largest drop from post-test to OSCE (20.13 to 17.33, d = -1.55), yet only the smaller IVF and UVF drops are reported as significant; "no significant improvement between T1 and T2 in the UVF group (p > 0.9)" conflicts with the significant UVF deterioration T1-T2 (p = 0.042) and appears to mean T0-T2.
 
 ## Related Claims
 - [Execution time for the venous catheter improved significantly from pre-test to post-test in the DEF and UVF groups](catheter-execution-time-improved-def-uvf.md) — related
 - [Venous catheter scores at the six-week OSCE remained significantly above pre-test levels in the DEF and IVF groups, with no significant improvement reported for the UVF group](catheter-t0-t2-def-ivf-significant-uvf-not.md) — related
-- [All three feedback modalities (DEF, IVF, UVF) significantly improve interdental ligature performance from pre-test to post-test with no significant between-group differences at post-test](feedback-modalities-improve-interdental-ligature-performance.md) — related
+- [Interdental ligature performance rose significantly from pre-test to post-test in all three feedback groups (DEF, IVF, UVF), with no significant between-group differences at post-test](feedback-modalities-improve-interdental-ligature-performance.md) — related
 - [All groups showed good long-term retention of the interdental ligature, with no significant differences between post-test and six-week OSCE and significant pre-to-OSCE gains](long-term-retention-interdental-ligature-all-groups.md) — related
 - [IVF and UVF groups showed statistically significant deterioration in venous catheter performance from post-test to six-week OSCE](video-feedback-groups-deteriorate-catheter-at-osce.md) — related
 - [Third-year medical students' peripheral venous catheter insertion test scores rose from pre-test to post-test after a one-hour simulation-based mastery learning intervention, in one uncontrolled pre-post study](mastery-learning-increases-pvc-insertion-skills.md) — related

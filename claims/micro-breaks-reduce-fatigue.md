@@ -46,4 +46,4 @@ Random-effects meta-analysis pooling 9 samples (n = 803) on fatigue from experim
 - [Micro-breaks improve performance after clerical and creative tasks but not cognitively demanding tasks](antecedent-task-moderates-performance.md) — related
 - [Micro-breaks significantly but modestly increase vigor (d = .36)](micro-breaks-increase-vigor.md) — related
 - [Micro-breaks show no statistically significant effect on overall performance (d = .16)](micro-breaks-no-significant-overall-performance-effect.md) — related
-- [Classroom movement breaks increase vigour and concentration and decrease fatigue immediately after the break](cmb-vigour-concentration-fatigue.md) — related
+- [University students report more vigour and concentration and less fatigue right after an active classroom movement break than with no break](cmb-vigour-concentration-fatigue.md) — related

@@ -23,7 +23,7 @@ A researcher-developed generative-AI adaptive learning environment by Abu-Seif e
 
 ### Claims
 - [Ninth-grade students using the Neuro-Adapter generative AI environment significantly outperformed the control group in spatial imagination at post-test, with a very large effect size (η² = 0.86)](../claims/neuro-adapter-outperformed-control-posttest.md) [+M]
-- [Within the experimental group, the post-test difference between holistic-visual and sequential-analytical learners was non-significant (p = .067, d = 0.58), suggesting the pre-existing skill gap was reduced](../claims/experimental-group-cognitive-gap-nonsignificant.md) [+M]
+- [Within the Neuro-Adapter class, holistic-visual and sequential-analytical learners did not differ significantly at post-test (18.00 vs 17.45 of 20, p = .067), but with 11 students per group this does not show the gap had closed](../claims/experimental-group-cognitive-gap-nonsignificant.md) [+M]
 
 ## Related Products and Programmes
 -

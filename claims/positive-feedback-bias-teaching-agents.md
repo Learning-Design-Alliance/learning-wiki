@@ -65,5 +65,4 @@ Pilot study of 10 minutes of audio per game from a single demonstrator playing M
 
 ## Related Claims
 - [Teachers express prosody more strongly (higher energy and loudness) during negative feedback than positive feedback](stronger-prosody-negative-feedback.md) — related
-- Prosodic features of teacher feedback correlate with the advantage function at the individual level but not at the population level — related
 - [Teachers whose profession involves teaching or training others perform better as agent trainers](teaching-experience-better-agent-trainer.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: ER-VIPE increases near-miss prescription error reporting in the ED without significantly reducing harmful medication errors
-description: ER-VIPE increases near-miss prescription error reporting in the ED without significantly reducing harmful medication errors
+title: "Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors"
+description: "Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors"
 id: er-vipe-near-miss-reporting-increase
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# ER-VIPE increases near-miss prescription error reporting in the ED without significantly reducing harmful medication errors
+# Near-miss prescription error reports in one emergency department rose from 0.8% to 1.1% of visits after ER-VIPE training, with no significant change in harmful medication errors
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
@@ -46,7 +46,6 @@ Retrospective hospital-database comparison of medication error reports over 3-mo
 
 ## Related Claims
 - [In the real ED workplace, interprofessional performance scores showed a small but significant rise from pre-test to post-test 10 days to 2 months after ER-VIPE in one single-group pre-post study, with communication showing the greatest gain](er-vipe-ed-workplace-mtpot-gain.md) — related
-- [Simulation baseline mTPOT scores were higher than real-world workplace baselines, giving pharmacists more room to improve in the ED](er-vipe-baseline-simulation-vs-workplace.md) — related
 - [ER-VIPE with co-debriefing significantly increased DSSQ-engagement relative to computer-based SIMBIE without debriefing at 1-month follow-up](ervipe-engagement-increase-versus-control.md) — related
 - [ER-VIPE with co-debriefing significantly lowered burnout relative to computer-based SIMBIE without debriefing, while the VR-based ER-VIPE arm showed no significant burnout differences](ervipe-burnout-reduction-versus-control.md) — related
 - [Interprofessional TeamSTEPPS performance rose by +2.00 mTPOT points from pre-test to post-test after co-debriefed virtual SIMBIE simulation in one uncontrolled pre-post study, most for physicians](er-vipe-simulation-mtpot-gain.md) — related

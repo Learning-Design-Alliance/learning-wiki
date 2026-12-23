@@ -45,8 +45,6 @@ Descriptive analysis of category and item means from the 284-student questionnai
 
 
 ## Related Claims
-- Faculty focus groups on the PBL-FDP yielded five themes spanning self-insight, challenges, preparation, feedback, and workshop improvement — related
-- Tutors received high ratings across all ten facilitation behaviors (all items above 4.2), with the highest scores for professional preparation and open-ended questioning, and the lowest for fostering an inclusive climate. — related
 - [Tutors' performance rankings correlate positively with students' ratings of all five learning approaches](tutor-ranking-correlates-five-learning-approaches.md) — related
 - [Female students rated tutors' learning approaches more favorably than male students on four of five categories](female-students-rate-tutor-approaches-higher.md) — related
 - [Students rated PBL tutors' mean performance ranking above halfway on a 10-point scale, with most tutors ranked in the sufficient range](pbl-tutor-mean-performance-ranking-above-halfway.md) — related

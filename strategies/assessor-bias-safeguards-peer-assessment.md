@@ -39,7 +39,7 @@ A set of procedural safeguards for keeping student assessments objective when an
 ## Claims
 
 - [The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](../claims/peer-assessment-benefits-assessor.md) [+W]
-- [Online peer assessment shifts instructional assessment from teacher-controlled to a combination of teacher assessment and student peer assessment](../claims/online-peer-assessment-shifts-assessment-control-to-students.md) [+W]
+- [A 2007 report on online peer assisted learning asserts, without data, that online instruction has been shifting from teacher-controlled assessment to a combination of teacher and peer assessment](../claims/online-peer-assessment-shifts-assessment-control-to-students.md) [+W]
 
 ## Related Strategies
 

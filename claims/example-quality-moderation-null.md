@@ -43,7 +43,7 @@ Exploratory moderation analyses (16 total: example quality as moderator for bias
 > "When aggregated across the eight concepts, however, no statistically significant moderation effects were found. Jointly, these findings suggest that at least for the effects of expert example standards, example quality might be a potential moderator, though its effects likely are small and not consistent."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: One printed statistic does not fit: the interaction on bias is given as F(1, 122) = 5.46 with p = .044 and partial eta squared = .03; that F implies p of about .021 and .04. The result is significant either way.
 
 ## Related Claims
 - [Expert example standards improve university students' judgment accuracy (bias, absolute accuracy, and relative accuracy) when evaluating self-generated examples](expert-example-standards-improve-judgment-accuracy.md) — related

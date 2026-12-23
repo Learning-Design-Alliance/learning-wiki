@@ -46,7 +46,4 @@ One group of 150 postgraduate education students at King Faisal University, all 
 Problems in the article itself, found on checking this page against it: Table 4's means do not follow from its own response counts (item 3: 138 of 150 chose 4 and 12 chose 5, printed mean 5 and SD 0; item 4: same counts, printed mean 4.72), so the digital well-being figures cannot be right.
 
 ## Related Claims
-- The proposed model helps APA7 users prepare references faster, more easily, and with high accuracy — related
-- Using the positive-design referencing chatbot improved students' digital well-being — related
-- Postgraduate students writing dissertations show a lack of APA reference skills and frequent negative feelings — related
 - [Women postgraduates' scores on a chatbot-development knowledge test were slightly higher after an AI-based training programme, with no comparison group](ai-training-system-cognitive-achievement-chatbot-ethics.md) — related

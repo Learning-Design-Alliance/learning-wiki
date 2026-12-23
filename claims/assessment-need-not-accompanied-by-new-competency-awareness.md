@@ -46,8 +46,5 @@ The interview analysis reports that "the teachers' felt need for clear assessmen
 
 
 ## Related Claims
-- Teachers were aware that demanding planning was needed for successful CLE implementations — related
 - [Teachers' lack of explicit references to guiding strategies in the CLE classroom indicates a need for better understanding of guidance of student learning and classroom social structure](teachers-lack-references-to-guiding-strategies-in-cle-classroom.md) — related
-- Teachers in four European countries conceived web-based CLEs as environments with possibilities for initiating pedagogical innovation and enhancing personal professional development — related
 - [Teachers' positive conceptions of CLEs held even where national school culture differed greatly from the CLEs' design principles](cle-conceptions-robust-to-national-school-culture-differences.md) — related
-- Teachers' conceptions of CLEs varied across the different countries — related

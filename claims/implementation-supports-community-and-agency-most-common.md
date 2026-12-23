@@ -65,7 +65,5 @@ Interview coding of supports by method (Fig. 6). The article reports "Community 
 
 ## Related Claims
 - [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](method-specific-training-varies-scale-up-isle.md) — related
-- All interviewed named-method implementers received training on both evidence-based instructional practices generally and their named method specifically — related
-- Introductory physics instructors who implement named active learning methods are all engaged with the DBER community, and about half are DBER researchers themselves — related
 - [Instructor values play a crucial role in the decision to implement a named method across all four methods, but SCALE-UP is the only method where institutional factors were the most salient reason](instructor-values-drive-method-adoption-except-scale-up.md) — related
 - [Instructors first learn about named active learning methods most often through direct engagement and professional development, with the dominant avenue differing by method](initial-exposure-pathways-vary-by-method.md) — related

@@ -43,5 +43,4 @@ Survey of factors influencing soft-skills development in STEM-based instruction:
 
 
 ## Related Claims
-- Most students report positive attitudes toward STEM-based instruction for soft-skills development — related
 - [Soft-skill indicators correlate positively and significantly in STEM-based instruction (r = 0.472 to 0.581)](soft-skills-intercorrelations-stem-instruction.md) — related

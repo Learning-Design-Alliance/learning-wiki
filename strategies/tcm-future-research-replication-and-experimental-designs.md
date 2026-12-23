@@ -39,7 +39,7 @@ Based on the meta-analysis and review, the authors recommend that "future resear
 ## Claims
 
 - [Meta-analytic path analysis supports model hypotheses but shows substantial unexplained heterogeneity across studies](../claims/meta-analytic-path-analysis-supports-tcm-with-heterogeneity.md) [+M]
-- [PF students did not outperform DI students when learning social science research methods in two quasi-experimental studies with 10th graders, failing to replicate the STEM-domain PF effect](../claims/pf-effect-not-replicated-non-stem-research-methods.md) [~W]
+- [Productive Failure did not beat direct instruction for 10th graders learning social science research methods: direct instruction did better in one quasi-experimental study and the two did not differ in the other](../claims/pf-effect-not-replicated-non-stem-research-methods.md) [~W]
 
 ## Related Strategies
 

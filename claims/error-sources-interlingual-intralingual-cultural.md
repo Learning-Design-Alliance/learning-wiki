@@ -12,8 +12,8 @@ newest_evidence: 2007
 recheck_by: 2012
 sources:
   - id: xie-fang-2007
-    resource: "https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
-    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching"
+    resource: "https://eric.ed.gov/?id=ED502653"
+    title: "XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653"
     author: XIE Fang, JIANG Xue-mei
     q: 1
     i: "?"
@@ -31,13 +31,13 @@ sources:
 ## Subclaims
 `q1 i?` Early-stage errors stem largely from interlingual transfer from the native language, while intermediate-level errors stem from negative intralingual transfer or overgeneralization (developmental errors). [→ XIE Fang 2007](#xie-fang-2007)
 `q1 i?` Cultural interference can cause linguistic errors or contextual inappropriateness and sometimes hinders communication. [→ XIE Fang 2007](#xie-fang-2007)
-`q1 i?` Learners with insufficient linguistic knowledge use communicative strategies such as avoidance, language switch, and prefabricated patterns, which produce characteristic errors. [→ XIE Fang 2007](#xie-fang-2007)
+`q1 i?` Learners with insufficient linguistic knowledge use communicative strategies such as avoidance, language switch, and prefabricated patterns; these help learners express their ideas, but teachers need to attend to the errors that come with them. [→ XIE Fang 2007](#xie-fang-2007)
 
 ## Evidence
 
 ### XIE Fang 2007
 
-XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://scholar.google.com/scholar?q=Error+analysis+and+the+EFL+classroom+teaching
+XIE Fang, JIANG Xue-mei. (2007). Error analysis and the EFL classroom teaching. US-China Education Review. https://eric.ed.gov/?id=ED502653
 
 `q1 · i?` · `theoretical · r2`
 
@@ -50,13 +50,8 @@ Theoretical review section (§3) categorizing error sources. The article states 
 
 ## Related Claims
 - [Lack of confidence and inappropriate language use were observed obstacles to students' mathematical communication during the experiment](confidence-obstacles-math-communication.md) — related
-- Contrastive rhetoric overgeneralizes shared culture and ignores individual differences among L2 writers — related
-- Error analysis has stated limitations: overattention to errors, overstressing production data, failure to account for avoidance, and language-specific focus — related
-- Children follow a similar four-stage sequence in acquiring specific syntactic forms, from no usage through error-filled production to correct usage — related
 - [Errors should be distinguished from mistakes, and analysis proceeds through recognition, description, and explanation stages](error-versus-mistake-analysis-procedure.md) — related
-- Morphological and derivational interference in Polish-English deceptive pairs is unidirectional, operating only in translation from Polish into English — a narrower finding that bears on this claim
-- Children produce overgeneralized forms they have not heard, indicating they use rules rather than imitation — related
-- [Global errors hinder communication while local errors affect only a single sentence element, informing which errors to correct](global-versus-local-errors-correction.md) — related
+- [Global errors hinder communication while local errors affect only a single sentence element, and error treatment should differ by error type](global-versus-local-errors-correction.md) — related
 - [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](native-language-interference-shapes-pronunciation-errors.md) — a narrower finding that bears on this claim
 - [Instruction-tuning a student model on a single misconception overgeneralizes the error across problems and degrades correct-solving accuracy](student-model-misconception-overgeneralization-degrades-accuracy.md) — related
 - [The study's objective was to determine empirically whether feedback can help learners learn abstract constraints on an overgeneral rule, not merely surface forms.](feedback-abstract-constraints-overgeneral-rule-objective.md) — related

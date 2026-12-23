@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Early training produces neural and physiological adaptations that can be misattributed to innate talent
-description: Early training produces neural and physiological adaptations that can be misattributed to innate talent
+title: "A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent"
+description: "A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent"
 id: early-training-adaptations-misread-as-talent
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Early training produces neural and physiological adaptations that can be misattributed to innate talent
+# A review from the expert-performance perspective argues that early training produces neural and physiological adaptations that are mistaken for innate talent
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
@@ -28,7 +28,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Children aged 3–5 can acquire perfect pitch, and cortical mapping for string players' fingers correlates with training onset, explaining brain differences as training effects. [→ Ericsson 2005](#ericsson-2005)
+`q2 i?` Children aged 3–5 can acquire perfect pitch, and cortical mapping for string players' fingers correlates with training onset; the authors argue that such brain differences can be explained by early training rather than innate talent. [→ Ericsson 2005](#ericsson-2005)
 
 ## Evidence
 
@@ -53,4 +53,3 @@ Review of neuroimaging and developmental findings (Elbert et al., 1995; Schlaug 
 - [A review reports that relative-age effects tied to cohort cutoff dates bias selection into elite youth soccer and hockey](relative-age-effect-talent-selection-bias.md) — related
 - [Test scores measure accumulated knowledge at a moment in time, not innate student ability](test-scores-measure-opportunity-not-innate-ability.md) — a broader claim this one bears on
 - [Systemic barriers—rigid curricula, limited teacher training, and innate-creativity misconceptions—marginalize creativity in mainstream education](systemic-barriers-marginalize-creativity.md) — related
-- Most reviewed studies defending domain-generality are minimalist, and none treats creativity as an innate faculty — related

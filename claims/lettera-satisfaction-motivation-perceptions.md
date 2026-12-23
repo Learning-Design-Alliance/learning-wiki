@@ -81,4 +81,3 @@ Survey items on the platform's methodology and design; students reported that 'R
 - [Overall feedback on the storytelling activity was very positive, with 86.8% of students willing to participate again](positive-overall-feedback-willingness-participate-again.md) — related
 - [Most surveyed students reported that RiPPLE's creation, evaluation, open learner model, and recommendation features benefited their learning](ripple-student-perceptions-survey.md) — related
 - [Short stories as classroom tools improved motivation toward L2 reading for most but not all EFL students](short-stories-mixed-motivation-efl-reading.md) — related
-- An overwhelming majority (82 percent) of students who used iPads as e-readers would recommend them, citing e-reader features such as adjustable font, dictionary and pronunciation of unknown text — related

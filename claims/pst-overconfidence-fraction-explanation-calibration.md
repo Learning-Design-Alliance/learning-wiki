@@ -46,7 +46,7 @@ Calibration analysis comparing completeness scores to confidence ratings (1: Not
 
 
 ## Related Claims
-- [Correct exemplars supported greater detection and correction of errors and omissions in explanations than a list of steps focused on structural aspects](correct-exemplars-beat-defining-features-for-error-detection.md) — related
+- [Correct exemplars led preservice teachers to notice more omissions in their own explanations than a list of defining features did, though both supports improved the explanations equally](correct-exemplars-beat-defining-features-for-error-detection.md) — related
 - [A theoretical article, citing two simulation studies, reports that novice clinical learners overestimated their performance and that their confidence exceeded their accuracy](novice-metacognitive-calibration-deficits.md) — related
 - [In one 2×2 experiment with 120 undergraduates, an Assessment-Performance Calibration Activity (APCA) gave the most accurate self-assessment and least overconfidence, and adding a feedback-literacy script did not improve calibration further](apca-improves-self-assessment-accuracy-overconfidence.md) — related
 - [Prior Knowledge Needed For Accurate Self Assessment](prior-knowledge-needed-for-accurate-self-assessment.md) — a broader claim this one bears on
@@ -54,7 +54,6 @@ Calibration analysis comparing completeness scores to confidence ratings (1: Not
 - [Email-detection confidence judgments show good calibration but poor resolution, with aggregate overconfidence of 18%](phishing-metacognition-good-calibration-poor-resolution.md) — a narrower finding that bears on this claim
 - [Target strategy use did not vary by instructional support condition for any of the three fraction comparison tasks](target-strategy-use-did-not-vary-by-condition.md) — related
 - [Metacognitive monitoring bias and precision modulate when students stop studying relative to their goals](comsa-metacognitive-monitoring-stopping.md) — related
-- The comparison of decimal fractions undergoes developmental changes over the course of learning — related
 - [Students perceived greater writing improvements than evaluators confirmed](student-perceived-gains-exceed-evaluator-ratings.md) — related
 - [In Study 1 the treatment group's self-assessed meeting-deadlines skill decreased while the control group's increased, suggesting calibration of overconfidence](meeting-deadlines-self-assessment-calibration.md) — related
 - [First-year biology students enter university with modest metacognitive knowledge of effective study strategies, rating all strategies similarly (means 56–77 out of 100)](modest-metacognitive-knowledge-study-strategies-biology-entry.md) — related

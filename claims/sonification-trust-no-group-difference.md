@@ -50,4 +50,3 @@ Survey trust ratings (Fig. 7) for the prompt on whether the representation was f
 - [Adding sound to astronomical images enhanced the experience similarly for BLV and sighted participants](sound-enhances-experience-equally.md) — related
 - [A physics-education review reports one study (Ding et al. 2023) in which high-trust students agreed with ChatGPT's answers 100% of the time although those answers were 82% accurate](trust-not-equivalent-to-ai-accuracy.md) — related
 - [Socratic GenAI dialogue leaves faith and trust in technology largely unchanged](socratic-genai-no-change-trust-in-technology.md) — related
-- [Over 80% of pilot students agreed the AI proctor accurately understood their responses and scaffolded them appropriately](socratic-test-pilot-scaffolding-acceptance.md) — related

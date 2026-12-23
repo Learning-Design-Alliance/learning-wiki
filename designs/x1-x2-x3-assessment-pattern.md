@@ -17,7 +17,7 @@ sources:
 # The X1-X2-X3 three-part response structure for AI-integrated assessment
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 3 claims (1 for, 2 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 A three-part response structure for assessments that permit web and GenAI use. X1 requires a sourced extract with evidence: "a concise extract from the sourced answer, source identification, timestamp, and a mandatory full-screen screenshot". X2 requires the student's own answer plus an account of how it differs from the sourced answer. X3 requires a brief reflection on what was learned and a bounded quality rating of the sourced answer with justification. The pattern was stabilized across four deployments and scored with an 18-point rubric mapped across the three fields.
@@ -44,7 +44,6 @@ A three-part response structure for assessments that permit web and GenAI use. X
 
 - [X123 Made Ai Use Visible Assessable](../claims/x123-made-ai-use-visible-assessable.md) [+W]
 - [Only 44.0% of attempted practice-exam triads were substantively complete, and attempts declined across questions](../claims/practice-exam-triad-completion-44-percent.md) [~W]
-- [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](../claims/genai-coursework-descriptive-attainment.md) [~W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -22,7 +22,7 @@ A 35-item, five-point Likert teacher-report assessment developed by Agus Basuki 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools](../claims/sctc-improves-inclusive-school-climate.md) [+M]
+- [Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice](../claims/sctc-improves-inclusive-school-climate.md) [+M]
 
 ## Related Products and Programmes
 -

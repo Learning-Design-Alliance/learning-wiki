@@ -52,4 +52,4 @@ As the next phase of the research, the authors plan to "employ stakeholder analy
 -
 
 ## Key Sources
-- Ajayi Ekuase-Anwansedo, Susannah F. Craig, Jose Noguera. (2018). How to Survive a Learning Management System (LMS) Implementation? A Stakeholder Analysis Approach. https://scholar.google.com/scholar?q=How+to+Survive+a+Learning+Management+System+Implementation+A+Stakeholder+Analysis+Approach
+- Ajayi Ekuase-Anwansedo, Susannah F. Craig, Jose Noguera. (2018). How to Survive a Learning Management System (LMS) Implementation? A Stakeholder Analysis Approach. [doi:10.1145/3235715.3235735](https://doi.org/10.1145/3235715.3235735)

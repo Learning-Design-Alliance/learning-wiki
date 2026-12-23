@@ -38,9 +38,9 @@ The study's theoretical base is Fuller's Teacher Concerns Theory, which holds th
 
 ### Claims
 
-- [Teachers without mentors reached the impact level more often than mentored teachers, raising the question that mentoring may inhibit development](../claims/mentors-may-inhibit-concern-development.md) [~W]
+- [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](../claims/mentors-may-inhibit-concern-development.md) [~W]
 - [Teacher concern development is better characterized as progression and retreat than linear stage movement](../claims/teacher-concern-progression-and-retreat.md) [~W]
-- [First-year teachers without mentors declined in self and impact concerns but task concerns stayed at 50%](../claims/unmentored-first-year-task-concerns-flat.md) [+W]
+- [First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%](../claims/unmentored-first-year-task-concerns-flat.md) [+W]
 
 ## Related Theories
 

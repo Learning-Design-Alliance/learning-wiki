@@ -45,7 +45,6 @@ MANOVA between-subjects test in the Results section of the same quasi-experiment
 
 
 ## Related Claims
-- EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary — related
 - [Instagram feed-based vocabulary activities increased on-line engagement of intermediate EFL learners relative to control](instagram-feed-online-engagement-increase.md) — related
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
 - [The omnibus MANOVA showed a statistically significant overall difference between the Instagram and control groups across all four posttests](instagram-feed-manova-omnibus-group-difference.md) — related

@@ -46,7 +46,6 @@ This is a definitional claim from the literature review, citing Sharples et al. 
 
 
 ## Related Claims
-- [Class time in the flipped model was devoted to active learning activities rather than lecturing](flipped-class-time-active-learning-activities.md) — related
 - [Teachers controlled instructional content in large virtual classes by creating interactive environments through questioning, student presentations and out-of-class discussions, and by using learner-centred methods such as breakout rooms, flipped classroom and case study techniques](large-virtual-class-instructional-content-control.md) — related
 - [Students generally resisted learning topics on their own outside the classroom and preferred instructor-led learning in class](fc-student-resistance-self-learning.md) — related
 - [Flipped classroom design features — start-of-class quizzes, patient case discussion, and short pre-class videos — are each associated with advantages over traditional teaching](flipped-pharmacy-design-features-subgroups.md) — related
@@ -59,4 +58,3 @@ This is a definitional claim from the literature review, citing Sharples et al. 
 - [Flipped classroom techniques with video lectures were reported by one teacher to improve engagement and learning outcomes](flipped-classroom-video-lectures-report-improvement.md) — a narrower finding that bears on this claim
 - [A teaching process for cryogen-free superconducting magnets combining homemade videos, a flipped classroom and active learning was implemented in an electromagnetism class](superconducting-magnet-multidisciplinary-teaching-process.md) — a narrower finding that bears on this claim
 - [The module proved appropriate as a standalone resource when senior students self-taught chosen topics in a flipped classroom format](qc-module-standalone-flipped-classroom.md) — a narrower finding that bears on this claim
-- [Video-based pre-reading activities in Format B were interpreted by the authors as a powerful tool for activating students' schema and improving comprehension](video-prereading-schema-activation-interpretation.md) — related

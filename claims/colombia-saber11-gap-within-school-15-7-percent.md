@@ -65,7 +65,6 @@ Decomposition of the same census data under Approach 1: the within-school gap is
 
 
 ## Related Claims
-- For the White-Afrocolombian gap, Approach 3 attributes 83.9% to segregation via differential exposure to the same-group contextual effect and 10.6% to segregation via differential student intake — related
 - [Colombian achievement gaps differ substantially across ethnic groups: the White-Afrocolombian gap is 0.59 SD, the White-Indigenous gap 0.52 SD, and the White-Other gap 0.14 SD](colombia-gaps-differ-across-ethnic-groups.md) — related
 - [Within Colombian schools, Afrocolombian, Indigenous and other minority students score 0.09, 0.11 and 0.03 SD lower than White peers, while a ten percentage-point rise in a group's school share is linked to drops of 0.71, 0.67 and 0.17 SD](colombia-within-school-gaps-and-contextual-effects-by-group.md) — related
 - [Extending the decomposition to districts shows district segregation contributes as much to the Colombian gap as school segregation](district-segregation-components-colombia-gap-decomposition.md) — related

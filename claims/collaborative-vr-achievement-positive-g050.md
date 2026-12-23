@@ -42,7 +42,7 @@ The review reports this second-hand from Chen et al. (2026), a meta-analysis cov
 > "The collaborative-VR meta-analysis of Chen et al. (2026) included 25 studies, 46 comparisons, and 3,720 learners, reporting g = 0.50 (95% CI [0.29, 0.72]). But its sample was not limited to higher education and its intervention was a combination of immersion and collaboration."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The abstract gives g = 0.461 for the university science-laboratory experiment, while the body and Table 1 give presence d = 1.30 and poorer learning d = 0.80 for it.
 
 ## Related Claims
 - [Collaborative problem-solving significantly improves students' critical thinking overall (ES = 0.82)](collaborative-problem-solving-improves-critical-thinking-overall.md) — related

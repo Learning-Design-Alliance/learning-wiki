@@ -39,7 +39,7 @@ The article recommends that teachers help learners identify their reading strate
 
 ## Claims
 
-- [Explicit instruction in reading strategies was essential to bring about increased use of reading strategies by experimental-group learners](../claims/explicit-instruction-increases-reading-strategy-use.md) [+W]
+- [Grade 11 ESL learners given explicit reading strategy instruction reported using some reading strategies more often than control-group learners](../claims/explicit-instruction-increases-reading-strategy-use.md) [+W]
 - [Grade 11 ESL learners who received explicit reading strategy instruction achieved statistically and practically significantly higher reading comprehension scores than control-group learners](../claims/strategy-instruction-improves-grade11-esl-reading-comprehension.md) [+W]
 - [Perceived reading strategy use positively affected reading comprehension among Grade 11 ESL learners](../claims/strategy-use-positively-affects-comprehension-grade11-esl.md) [+W]
 

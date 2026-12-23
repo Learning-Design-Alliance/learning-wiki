@@ -42,7 +42,7 @@ Descriptive retention analysis of the 183 experimental-group students only, comp
 > "students taught with Gagne's instructional strategy achieved a posttest mean of M = 22.26 (SD = 5.35, N = 183) and a post-posttest mean of M = 22.92 (SD = 5.44, N = 183)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The test is described as 20 multiple-choice questions, yet the posttest means are 22.26 (SD 5.35) and 22.92; no scoring rule that allows more than 20 is given.
 
 ## Related Claims
 - [Both groups improved greatly from pretest to posttest and maintained performance from posttest to delayed posttest](both-groups-gained-and-maintained-over-time.md) — related

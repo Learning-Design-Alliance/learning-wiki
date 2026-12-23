@@ -46,9 +46,9 @@ Error-then-help analysis of the QUADRATIC logs (§3.6). The Low group made twice
 
 ## Related Claims
 - [Participants seek AI advice less frequently when accuracy carries monetary stakes](stakes-reduce-ai-advice-seeking.md) — related
-- [Participants seek help less often than they withhold answers when both strategies are available or compared across conditions](help-seeking-less-frequent-than-withholding.md) — related
+- [Participants sought help less often than they withheld answers in three of four question-answering experiments](help-seeking-less-frequent-than-withholding.md) — related
 - [Markov transition analysis of tutor logs showed Buggy examples produced error-loop struggle patterns while Guided examples redirected errors toward hint-seeking](markov-behavior-patterns-logic-tutor.md) — related
-- [Effective AI help-seeking is itself a skill unevenly distributed among students, and access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — related
+- [Preliminary evidence suggests effective AI help-seeking is itself a skill whose benefits may be unevenly distributed among students, so access to an assistant is not equivalent to effective help-seeking](ai-help-seeking-is-a-skill.md) — related
 - [Students at all performance levels sought peer feedback on their own, facilitated by prior knowledge of learning objectives, though lower performers preferred tutor feedback](feedback-seeking-objectives-and-tutor-preference.md) — related
 - [Learners with more prior algebra knowledge work faster through the contingent tutor, make fewer errors and request help less often](prior-knowledge-predicts-tutor-process-measures.md) — qualifies (a different rate: help after an error, not overall)
 - [Aptitude-process interactions: for low-knowledge learners (not high), errors predict worse outcomes and help seeking better ones](aptitude-process-interactions-help-seeking.md) — qualifies (a different measure: outcomes, not help-seeking rate)

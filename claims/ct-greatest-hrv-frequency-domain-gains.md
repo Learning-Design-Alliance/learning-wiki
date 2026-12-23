@@ -42,8 +42,8 @@ Welch ANOVA on HRV change scores (ΔLF, ΔHF, ΔLF/HF) in the four-group RCT, wi
 > "Between-group differences were highly significant for ΔLF, ΔHF, and ΔLF/HF [F(3, 34.638) = 1465.902; F(3, 40.239) = 147.396; F(3, 39.000) = 260.956; all p <0.001, ηp 2 = 0.992, 0.918, and 0.953, respectively]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally inconsistent: LF/HF is printed as two to three times the ratio of the printed LF and HF means (CT post-test 31.83 against 1646.86/168.63, about 9.8; RFB 23.47 against about 9.4), so the HRV ratio results cannot be right as printed; the shooting results are unaffected.
 
 ## Related Claims
-- [All three interventions (RFB, MT, CT) significantly reduced heart rate, with CT producing the greatest reduction relative to control in police cadets](psychological-skills-training-reduces-heart-rate-police-cadets.md) — related
+- [Combined breathing and mindfulness training reduced police cadets' resting heart rate more than routine instruction, while the falls after breathing or mindfulness training alone were within-group changes only](psychological-skills-training-reduces-heart-rate-police-cadets.md) — related
 - [The LF/HF heart rate variability ratio increases significantly when surgeons perform or train under stressful situations](lf-hf-ratio-increases-under-surgical-stress.md) — related

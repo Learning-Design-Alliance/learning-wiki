@@ -46,5 +46,4 @@ MANOVA over 75 students (23 humanities, 52 scientific) on five questionnaire dom
 
 ## Related Claims
 - [A 2×2 MANOVA shows a significant multivariate main effect of STEM selection on personality and behavioural measures (ES = .15) and of sex (ES = .13), with no sample-by-sex interaction](manova-sample-sex-main-effects-gifted-adolescents.md) — related
-- In a MANOVA on GPA and English proficiency, learning styles are significant while personality types reach only marginal significance after accounting for school and gender — related
 - [High-school students report that a storytelling monologue helped them learn new physics concepts and fostered their interest in gravitational-wave physics](storytelling-monologue-fosters-interest-learning-contemporary-physics.md) — related

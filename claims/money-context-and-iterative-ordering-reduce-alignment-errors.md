@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals
-description: Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals
+title: "Students made fewer digit alignment errors on decimal problems set in money contexts, and classes taught in iterative order made fewer at posttest than concepts-first classes"
+description: "Students made fewer digit alignment errors on decimal problems set in money contexts, and classes taught in iterative order made fewer at posttest than concepts-first classes"
 id: money-context-and-iterative-ordering-reduce-alignment-errors
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# Money contexts and iterative lesson ordering each reduced digit alignment errors when adding and subtracting decimals
+# Students made fewer digit alignment errors on decimal problems set in money contexts, and classes taught in iterative order made fewer at posttest than concepts-first classes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
@@ -45,7 +45,7 @@ sources:
 
 ## Subclaims
 `q2 i?` At pretest, money contexts reduced alignment errors when adding and subtracting (3% vs. 18% of relevant problems). [→ Rittle-Johnson 2002](#rittle-johnson-2002)
-`q2 i?` At posttest, iterative-condition students made alignment errors on 6% of relevant arithmetic problems, compared to 14% in the concepts-first condition. [→ Rittle-Johnson 2002 (2)](#rittle-johnson-2002-2)
+`q2 i?` At posttest, iterative-condition students made alignment errors on 6% of relevant arithmetic problems, compared to 14% in the concepts-first condition; whole classes were assigned and no significance test is reported. [→ Rittle-Johnson 2002 (2)](#rittle-johnson-2002-2)
 `q2 i?` On the item adding a two-digit whole number to a two-digit decimal (8.72 + 25), iterative-condition students made a 25% gain while concepts-first students made no gain. [→ Rittle-Johnson 2002 (3)](#rittle-johnson-2002-3)
 
 ## Evidence
@@ -66,7 +66,7 @@ Rittle-Johnson, Bethany; Koedinger, Kenneth R. (2002). Comparing Instructional S
 
 `q2 · i?` · `causal · r1`
 
-Posttest item-level comparison of the two lesson-ordering conditions (72 completers, equal per condition): iterative-condition students "only made alignment errors on 6% of relevant arithmetic problems at posttest, compared to 14% in the concepts-first condition".
+Posttest item-level comparison of the two lesson-ordering conditions (72 completers, equal per condition, assigned by class period): iterative-condition students "only made alignment errors on 6% of relevant arithmetic problems at posttest, compared to 14% in the concepts-first condition".
 
 > "students in the iterative con- dition only made alignment errors on 6% of relevant arithmetic problems at posttest, compared to 14% in the concepts-first condition."
 
@@ -89,4 +89,4 @@ Item-level gain comparison on the item where the align-numbers-on-the-right pre-
 ## Related Claims
 - [Iterating between concept and procedure lessons supported equivalent conceptual and greater procedural knowledge than a conceptual-then-procedural sequence](iterative-order-beats-concepts-then-procedures-decimals.md) — related
 - [Presenting decimal problems in money contexts improved sixth-graders' performance compared to presentation without context](money-context-improves-decimal-performance.md) — related
-- [During the intervention the conceptual task was novel and very challenging, and iterative-condition students outperformed concepts-first students on the later conceptual lessons](iterative-advantage-later-conceptual-lessons.md) — related
+- [Students taught in iterative order did somewhat better on the later conceptual lessons than concepts-first students, but the difference was not statistically reliable](iterative-advantage-later-conceptual-lessons.md) — related

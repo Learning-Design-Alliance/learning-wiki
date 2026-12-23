@@ -63,10 +63,10 @@ Same deployment, unfiltered sessions: the turn reduction "remains visible" but i
 > "While this reduction in conversational turns remains visible across the unfiltered dataset, the difference does not reach statistical significance (p= 0.63 ) due to the high variance from short, noisy interactions."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The p value for fewer turns in conversations of five or more turns is printed as 0.0073 in the text and 0.0057 in Appendix M.
 
 ## Related Claims
-- [A stochastic (exploration) router yields a higher exercise conversion rate than the static baseline, while the greedy router is comparable](stochastic-router-higher-conversion-rate.md) — related
+- [In a live A/B test, an adaptive prompt router did not significantly change exercise conversion against a static baseline; its exploration mode had a higher observed rate (28.1% vs. 19.6%)](stochastic-router-higher-conversion-rate.md) — related
 - [In simulation, an adaptive prompt router outperforms two static prompt baselines on pedagogical score across 390 scenarios](prompt-router-beats-static-baselines-simulation.md) — related
 - [In simulation the router matches the empirically optimal subject strategy in 8 of 13 subjects, but retreats to a safe strategy where gains are marginal](router-subject-strategy-alignment-simulation.md) — related
 - [Live feedback shifts the router's strategy from the Feynman prompt favored in simulation to the scaffolding Coach prompt, with superior live performance](sim-to-real-strategy-shift-feynman-to-coach.md) — related

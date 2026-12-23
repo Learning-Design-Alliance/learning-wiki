@@ -48,5 +48,3 @@ Comparison of procedure frequencies by academic qualification (Graduate vs Maste
 ## Related Claims
 - [Graduates and less experienced optometrists report greater training needs than Masters/PhDs and more experienced peers](graduates-less-experienced-greater-training-needs.md) — related
 - [Confidence in procedure performance rises with professional experience and with Masters/PhD qualifications](confidence-rises-with-experience-and-qualifications.md) — related
-- Optometrists with more years of professional practice perform Basic Binocular Vision procedures more frequently — related
-- Portuguese optometrists' most frequently performed procedures are a reductive view of the internationally stipulated scope of practice — related

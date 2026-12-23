@@ -45,6 +45,5 @@ Chi-square comparison of AOA/joint versus ACGME accredited programs within the C
 
 
 ## Related Claims
-- Among programs providing PE education, all describe methods to improve PS scores and 47% describe differences between PS surveys — related
 - [Only 27% of responding categorical EM residencies provide any patient satisfaction data to their residents](27-percent-em-residencies-provide-ps-data.md) — related
 - [PE curricula appear less consistently than other communication-related EM residency curricula such as handoffs and operations](pe-curriculum-less-common-than-other-communication-topics.md) — related

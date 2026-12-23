@@ -46,12 +46,12 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 
 
 ## Related Claims
-- [BOPPPS teaching advantage concentrates in single-choice questions with no significant differences in true/false or case-based essay sections](boppps-advantage-single-choice-only.md) — related
+- [In one nonrandomised study, a BOPPPS-based blended class outscored a lecture class on single-choice examination questions but not significantly on true/false or case-based essay questions](boppps-advantage-single-choice-only.md) — related
 - [Self-reported disaster nursing competency rose more in a BOPPPS-based blended disaster-nursing elective than with no disaster-nursing instruction, but not significantly more than in the same elective taught by lecture](boppps-blended-teaching-disaster-nursing-competency-gains.md) — related
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](boppps-higher-overall-course-scores.md) — related
 - [BOPPPS teaching significantly improves final examination scores compared with traditional teaching in undergraduate clinical and health education](boppps-improves-final-examination-scores.md) — a broader claim this one bears on
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
-- [The 5E+AI teaching model significantly improved medical students' medical knowledge test scores compared with lecture-based instruction](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
+- [Medical students taught with the 5E+AI model scored significantly higher on a medical knowledge test than the previous semester's lecture-taught cohort](5e-ai-model-improved-medical-knowledge-test-scores.md) — related
 - [MOOC-HFS blended internship improves academic performance across all assessments compared to traditional teaching](mooc-hfs-blended-improves-academic-performance.md) — related
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [Web-based learning with peer-facilitated discussion improves nursing students' knowledge of work-related biological exposure compared to traditional lectures](web-peer-discussion-improves-biological-exposure-knowledge.md) — related
@@ -93,7 +93,7 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [The integrated teaching methodology outperforms traditional academic lectures in large size classes, though the effect was negligible in the more difficult year](itm-beats-traditional-lectures-lsc.md) — related
 - [Sandwich teaching did not significantly improve final exam scores compared with traditional lecture teaching](sandwich-teaching-no-significant-exam-gain.md) — related
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
-- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students on total, objective and subjective question scores](fc-higher-final-exam-score-physiology.md) — related
+- [Flipped classroom students earned significantly higher final exam scores than traditional-lecture students, in total and on objective questions](fc-higher-final-exam-score-physiology.md) — related
 - [Online blended flipped case-study teaching achieved significantly higher academic performance than live broadcast teaching, while blended roleplay teaching did not differ significantly](online-blended-case-studies-outperform-live-broadcast-performance.md) — related
 - [Integrating a \"W + flipped classroom\" design with a \"B + BOPPPS\" model raised course scores, final-exam pass rate, and online learning engagement in Biological Separation Engineering](wfc-boppps-integration-improved-academic-performance.md) — related
 - [Exam gains under the integrated model concentrated in essay, calculation, case-study, and innovative/creative questions, while multiple-choice and fill-in-the-blank performance was significantly inferior](wfc-boppps-exam-question-type-mixed-effects.md) — a narrower finding that bears on this claim
@@ -105,7 +105,7 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](inverted-classroom-pathophysiology-scores-not-significant.md) — related
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — related
 - [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](boppps-peer-instruction-higher-physiology-exam-scores.md) — related
-- [OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class](obe-hybrid-higher-written-exam-scores.md) — related
+- [Three cohorts taught with OBE-based hybrid teaching each scored higher on the written environmental health examination than an earlier cohort taught traditionally](obe-hybrid-higher-written-exam-scores.md) — related
 - [Nursing students taught with BOPPPS scored higher on the final theoretical examination than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-improves-theoretical-exam-scores-blood-purification-nursing.md) — related
 - [Nursing students taught with BOPPPS reported higher overall learning engagement than an earlier cohort taught with traditional lectures, though vigor did not differ significantly](boppps-raises-learning-engagement-blood-purification-nursing.md) — related
 - [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

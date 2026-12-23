@@ -45,6 +45,3 @@ Null and trend findings from the randomized design experiment's pairwise analyse
 
 
 ## Related Claims
-- Editing + dialect awareness students significantly outperformed control students on the post-intervention editing task — related
-- Among NMAE-using 2nd–4th graders, intervention condition significantly affected performance across editing, DELV-S DVAR, and writing-task outcomes — a broader claim this one bears on
-- Editing + dialect awareness students showed marginally lower post-intervention DVAR than controls and significantly higher editing scores than editing-only students — related

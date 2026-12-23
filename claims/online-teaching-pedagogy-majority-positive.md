@@ -46,8 +46,6 @@ Qualitative interview analysis, pedagogical category (N=156, 33% of statements).
 
 ## Related Claims
 - [Teachers' concerns in online distance teaching fall into five categories — pedagogical, social, emotional, cognitive, and system support — identified from grounded-theory analysis of interviews.](five-categories-teacher-online-distance-concerns.md) — a broader claim this one bears on
-- Cognitive experiences of online teaching were mixed: 53% of statements reported workload and stimulus overload while 47% expressed a sense of self-efficacy. — related
 - [Emotional experiences in online distance teaching were dominated by negatives — frustration, sadness, and detachment driven by lack of student feedback and visual contact.](online-teaching-emotional-negatives-dominate.md) — related
-- System support was only marginally present in teachers' accounts, and most teachers who raised it felt they did not receive proper support. — related
 - [Teachers experience difficulties learning new online software and digital tools and maintaining proper power distance with students outside class](ngss-teacher-implementation-challenges.md) — related
 - [Students rated pandemic restrictions as most damaging to developing interaction and communication skills with students and families and to diversifying teaching methods, and as least damaging to their vocational reaffirmation](covid-pandemic-limited-interaction-communication-families.md) — related

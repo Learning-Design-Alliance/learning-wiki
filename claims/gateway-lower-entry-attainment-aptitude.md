@@ -48,7 +48,6 @@ Entry-profile comparison of 4340 students (560 gateway, 3785 SEMED) starting 200
 ## Related Claims
 - [Differences between gateway and SEMED students are smaller at graduation than on entry, providing modest evidence that gateway courses help students realise greater academic potential](gateway-exit-gap-smaller-than-entry.md) — related
 - [SEMED students score higher on EPM at graduation, and course type remains a significant predictor after controlling for entry attainment, though explained variance drops from 6.4% to 1.6%](gateway-lower-epm-outcomes.md) — related
-- The small SJT difference between SEMED and gateway students disappears after controlling for attainment and aptitude on entry — related
 - [Gateway students are significantly more likely than SEMED students to have demographic characteristics associated with low socioeconomic status and under-representation](gateway-students-more-underrepresented.md) — related
 - [SEMED students achieve higher PSA scores at graduation, and course type remains a significant predictor after controlling for entry measures, with explained variance falling from 5.3% to less than 1%](gateway-lower-psa-outcomes.md) — related
 - [When prior attainment (EPM) is added to the model, only male sex and higher medical school performance remain associated with passing MRCP Part 1; the minority-ethnic and gateway-programme effects are no longer significant](mrcp-part1-model2-prior-attainment-adjustment.md) — related

@@ -14,7 +14,7 @@ grain_size: lesson
 # Linked Multiple Representations
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (21 for, 6 mixed, 4 against) · 24 studies (10 design, 4 causal, 4 qualitative, 3 review, 2 theoretical, 1 associational), `q1`–`q3` · 4 of 24 report an effect size · 30 claims rest on one study
+> **Evidence** · 30 claims (20 for, 6 mixed, 4 against) · 23 studies (9 design, 4 causal, 4 qualitative, 3 review, 2 theoretical, 1 associational), `q1`–`q3` · 4 of 23 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -108,8 +108,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Students showed growth in representational competence and conceptual understanding of particle motion across an online sequence of representational challenges](../claims/online-rca-growth-particle-motion.md) [+W]
 - [Students rated the simulation's design features (colour scheme, bar graphs, height and speed indications) as helping them understand energy concepts](../claims/simulation-design-features-aid-energy-understanding.md) [+M]
 - [After a guided-inquiry lesson with the collision-carts simulation, students' self-reported knowledge of the physics increased and most rated the lesson enjoyable and valuable](../claims/collision-carts-simulation-lesson-positive-student-feedback.md) [+M]
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](../claims/students-report-simulation-lesson-fun-and-concept-figuring.md) [+W]
-- [Animation-supported instruction's effect was most pronounced on internal connections, especially connection among concepts (d = 1.70) and connection among representations (d = 1.45).](../claims/animation-largest-gains-concepts-representations.md) [+W] — attached 2026-12-23 from Kuzu O et al. (2026), which proposed "Use animation-supported instruction to strengthen mathematical connection skills when teaching abstract mathematical concepts"; tests this page's relationship.
+- [In the animation-supported group, pretest-to-posttest gains were largest for internal connections (d = 1.89), including connections among concepts (d = 1.70) and among representations (d = 1.45)](../claims/animation-largest-gains-concepts-representations.md) [+W] — attached 2026-12-23 from Kuzu O et al. (2026), which proposed "Use animation-supported instruction to strengthen mathematical connection skills when teaching abstract mathematical concepts"; tests this page's relationship.
 
 ## Related Patterns
 - [Develop Understanding](../patterns/develop-understanding.md) is a broader concept-building pattern; this one commits to a specific coordination of a world view with synchronized scientific representations and prediction across them.

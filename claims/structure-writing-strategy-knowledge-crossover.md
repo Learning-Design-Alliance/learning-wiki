@@ -49,7 +49,7 @@ Structure (Fig. 4) and writing-strategy knowledge (Fig. 9) results in the 3×4 m
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program](srsd-improves-written-expression-vs-control-not-comparison.md) — related
+- [Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint](srsd-improves-written-expression-vs-control-not-comparison.md) — related
 - [The integrated SRSD program improved reading-strategy knowledge relative to comparison and control groups, with gains maintained at six weeks](srsd-integrated-improves-reading-strategy-knowledge.md) — related
 - [The integrated program produced superior story organization relative to both comparison and control groups at every tested time point](srsd-integrated-improves-story-organization.md) — related
 - [Content, story length, and theme were the writing measures least responsive to the integrated program relative to the active comparison condition](content-length-theme-least-responsive.md) — related

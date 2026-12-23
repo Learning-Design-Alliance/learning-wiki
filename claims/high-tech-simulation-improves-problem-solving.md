@@ -50,4 +50,4 @@ Mann-Whitney comparison of PSI difference scores; lower PSI scores indicate bett
 - [High-tech simulations reduce OT students' technophobia more than low-tech simulations](high-tech-simulation-reduces-technophobia.md) — related
 - [Well-structured PS instruction improved learners' PS perceptions on PSI total, Problem Solving Confidence and Approach-Avoidance Style, but not Personal Control](ps-instruction-improved-psi-perceptions.md) — related
 - [Pre- and post-simulation technophobia correlate strongly in both groups, with the high-tech group showing a steeper reduction (slope 0.72 vs 0.97)](pre-post-technophobia-correlation-slope.md) — a narrower finding that bears on this claim
-- [Students in a technology-enhanced modeling physics class learned significantly more than students in an otherwise identical no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related
+- [Students in a technology-enhanced modeling physics class scored higher on the FCI than the previous year’s no-technology class](real-time-data-collection-increases-modeling-physics-learning.md) — related

@@ -42,10 +42,10 @@ Repeated-measures analysis of the n = 41 completers across pre, post and 6-month
 > "No improvement was observed in the attitude variable (F = 0.51; p = 0.60)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The attitude result is printed two ways: the text gives F = 0.51, p = 0.60 and Table 2 gives F = 0.86, p = 0.43. The table's footnote also prints its significance stars as p > 0.05, p > 0.005 and p > 0.001.
 
 ## Related Claims
 - [Self-rated attitudes towards communication did not change significantly from pre-test to post-test in one group after the SP simulation programme](sp-simulation-no-attitude-improvement.md) — possibly the same claim (merge candidate)
 - [The e-learning programme produced no change in attitudes towards supporting perinatal women](elearning-no-attitude-change.md) — related
 - [After standardised patient simulation, HP‐CSS perceived communication skills rose from pre-test to post-test and remained higher at 6 months in nursing students in a single-group pre-post study](sp-simulation-communication-skills-improved-maintained.md) — related
-- [Standardised patient simulation improved SE‐12 communication self-efficacy, maintained at 6 months](sp-simulation-self-efficacy-improved-maintained-6-months.md) — related
+- [After standardised patient simulation, nursing students' self-rated communication self-efficacy (SE‐12) rose from pre-test to post-test and remained higher at 6 months, in a single-group pre-post study](sp-simulation-self-efficacy-improved-maintained-6-months.md) — related

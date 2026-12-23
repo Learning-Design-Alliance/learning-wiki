@@ -66,7 +66,6 @@ Pearson correlations between VO2max and D2 scores in the 15-year-old subgroup of
 ## Related Claims
 - [Age category shows significant main effects on D2 attention scores, with older groups outperforming younger on TR, TA, TR+ and TR-](age-category-main-effect-d2-scores.md) — related
 - [BMI correlates with D2 attention scores in age-specific patterns, including a large positive correlation with omissions at ages 11–12](bmi-d2-age-specific-correlations.md) — related
-- Maximum oxygen consumption correlates positively, and sprint and change-of-direction times negatively, with d2 attention measures, while omissions, commissions and variation index relate to no fitness variable — related
 - [Cardiorespiratory fitness (VO2max) is the physical fitness measure most strongly correlated with cognitive functioning in adolescents](vo2max-best-correlated-cognition.md) — related
 - [Physical fitness measures correlate with selective attention and concentration in adolescents, with VO2max showing moderate correlations](fitness-correlates-attention-concentration-adolescents.md) — related
 - [VO2max is the main linear-regression predictor of attention and concentration, with strength also predictive in boys](vo2max-main-predictor-attention-concentration.md) — related

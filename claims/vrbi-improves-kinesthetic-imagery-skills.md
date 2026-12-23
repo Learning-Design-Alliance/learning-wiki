@@ -61,7 +61,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Imagery modalities differ: kinesthetic imagery scores are lower than internal and external visual imagery in anxious young adults](ki-lower-than-ivi-evi-miq3.md) — related
-- The imagery-training program and group assignment interacted significantly on muscle activation, indicating the training programs had different effects — related
 - [The VRBI imagery model produced significantly higher rectus femoris muscle activation than the VMBR+VM and control groups in bodybuilders and fitness athletes](vrbi-higher-muscle-activation-than-vmbr-vm.md) — related
 - [Average muscle activation peaked at week 7 in the VRBI group and week 8 in the VMBR+VM group, a timing difference that was not tested](vrbi-peak-activation-one-week-earlier.md) — related
 - [Rectus femoris activation rose over 12 weeks in athletes doing imagery training but did not change in the control group](weekly-activation-increase-during-imagery.md) — related

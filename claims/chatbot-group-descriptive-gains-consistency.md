@@ -68,11 +68,10 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
 - [Experimental students gained more in poetry writing quality than control students (means rising from 64.20 to 86.50 versus 63.80 to 72.10)](nbi-poetry-writing-gain-exceeds-control.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
 - [Post-test mean learning outcomes were 81.81 in the ChatGPT class versus 70.45 in the conventional class](chatgpt-experimental-mean-81-81-vs-control-70-45.md) — related
 - [Fourth-graders taught narrative writing with a deep learning-based chatbot had lower cognitive load scores than peers taught conventionally](chatbot-reduces-cognitive-load-narrative-writing.md) — related
-- The KANA-chatbot blended learning group's posttest mean (76.94) was substantially higher than the control group's posttest mean (54.05) — related
 - [The chatbot group showed the largest descriptive mean gain (ΔM = 25.70) versus the traditional group (5.88) and control (4.38)](chatbot-group-largest-descriptive-gain.md) — related
 - [Fifth graders taught with blended learning and the NAFA chatbot scored higher on a respiratory-system test than a class taught without it (86.88 vs 71.61)](nafa-chatbot-blended-learning-significant-effect.md) — related
 - [Fifth graders using NAFA chatbot-assisted blended learning rose from 53.44 to 86.88, while the control class rose from 47.74 to 71.61](nafa-experimental-class-gain-53-86.md) — related

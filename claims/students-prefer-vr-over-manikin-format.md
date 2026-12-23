@@ -45,7 +45,6 @@ Pilot survey asking all students which course format they would prefer in the fu
 
 
 ## Related Claims
-- Most students reported that the system's realistic simulation and unlimited practice helped them, and most preferred the offline haptic section for three-dimensional adjustment and real-time feedback — reports the opposite
 - [Most dental students judge VR and manikin training equally helpful for consolidating theoretical knowledge](both-methods-equal-knowledge-consolidation.md) — related
 - [Students rated the VR-based brain death course significantly higher than the manikin-based course in a randomized pilot](vr-brain-death-course-rated-higher-than-manikin.md) — related
 - [Dental students strongly prefer manikins for realistic clinical scenarios and report more confidence after manikin training](manikins-preferred-realism-confidence.md) — reports the opposite

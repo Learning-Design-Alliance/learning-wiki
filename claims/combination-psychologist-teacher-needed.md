@@ -11,8 +11,8 @@ evidence_strength: weak
 newest_evidence: 1911
 sources:
   - id: clayton-c-kohl-1911
-    resource: "https://www.google.com/search?q=%22Needed+Research+in+Method%22+Kohl"
-    title: "Clayton C. Kohl. (1911). Needed Research in Method. The Journal of Educational Psychology. https://www.google.com/search?q=%22Needed+Research+in+Method%22+Kohl"
+    resource: "https://doi.org/10.1037/h0074012"
+    title: "Clayton C. Kohl. (1911). Needed Research in Method. The Journal of Educational Psychology. [doi:10.1037/h0074012](https://doi.org/10.1037/h0074012)"
     author: Clayton C. Kohl
     q: 1
     i: "?"
@@ -33,7 +33,7 @@ sources:
 
 ### Clayton C. Kohl 1911
 
-Clayton C. Kohl. (1911). Needed Research in Method. The Journal of Educational Psychology. https://www.google.com/search?q=%22Needed+Research+in+Method%22+Kohl
+Clayton C. Kohl. (1911). Needed Research in Method. The Journal of Educational Psychology. [doi:10.1037/h0074012](https://doi.org/10.1037/h0074012)
 
 `q1 · i?` · `theoretical · r2`
 
@@ -46,4 +46,3 @@ Author's argument in the closing section of the article about who will carry out
 
 ## Related Claims
 - [Identifying copy-typed sessions requires combining product and process views, since neither view is sufficient alone](copy-typing-requires-combining-product-and-process-views.md) — possibly the same claim (merge candidate)
-- The article reports reasonable consensus that learning is a process, not a capacity or product — related

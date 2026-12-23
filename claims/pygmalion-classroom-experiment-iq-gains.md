@@ -45,7 +45,6 @@ The article's account of the Rosenthal and Jacobson (1968) 'Pygmalion in the cla
 
 
 ## Related Claims
-- A meta-analysis of leadership interventions found the Pygmalion effect had the largest impact on leadership improvement and follower job performance — related
 - [Teacher expectancy effects: seeded expectations led treated students to outperform peers (as reported by the review)](teacher-expectancy-self-fulfilling-prophecy.md) — possibly the same claim (merge candidate)
 - [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — related
 - [Using demographic variables as predictors risks reinforcing biases embedded in training labels, including self-fulfilling prophecies](demographic-predictors-reinforce-training-label-bias.md) — related

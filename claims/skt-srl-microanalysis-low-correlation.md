@@ -52,5 +52,5 @@ Validation Study 1 (N = 99) compared the offline SKT-SRL with an online microana
 - [The SKT-SRL correlates moderately with self-reported SRL strategy usage (convergent validity)](skt-srl-convergent-validity-questionnaire.md) — related
 - [Whether an SRL component correlates with GPA depends on how it is assessed: cognition via a strategy knowledge test, motivation via questionnaire, metacognition via an open-ended microanalytic question](different-methods-different-srl-components-achievement.md) — related
 - [SRL components show moderate correlations within one assessment level but no correlations across different assessment methods within one component](srl-monomethod-correlations-no-heteromethod.md) — a broader claim this one bears on
-- [SKT-SRL scores did not correlate significantly with high school GPA in the pilot and validation studies](skt-srl-no-gpa-correlation.md) — related
+- [SKT-SRL scores did not correlate significantly with high school GPA in the pilot and first validation study, and correlated only weakly in the larger second one (r = -.19, higher scores with better grades)](skt-srl-no-gpa-correlation.md) — related
 - [Measurement methods moderate SRL–EF correlations, with indirect measures correlating higher than direct measures](measurement-method-moderates-srl-ef-correlations.md) — related

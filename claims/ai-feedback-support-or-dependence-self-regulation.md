@@ -53,6 +53,5 @@ Conceptual argument in the section on human learning processes as the mediating 
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
 - [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](autonomy-supports-intrinsic-motivation.md) — related
 - [Motivation, affect, and learner beliefs shape whether AI evidence is accepted, resisted, or used in singing training](motivation-affect-beliefs-shape-ai-feedback-use.md) — related
-- Regulation in collaborative learning is layered: the portfolio of regulation layers needs itself to be regulated — related
 - [GenAI can support learner agency through self-regulated learning, self-efficacy, and feedback literacy under appropriate conditions](genai-agency-supportive-patterns.md) — related
 - [In one one-group study, students were reported to monitor problem-solving and correct irrelevant strategies by the end of a digital-literacy course that included self-evaluation sections; no pre-post result for self-regulation is reported](self-regulation-gains-from-self-evaluation-sections.md) — related

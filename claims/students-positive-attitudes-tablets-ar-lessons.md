@@ -45,6 +45,3 @@ Questionnaire of two open-ended and fifteen five-point Likert-type questions adm
 
 
 ## Related Claims
-- In interviews, 100% of experimental students said AR gave better understanding and 72% valued working with tablets, while 8% cited technical problems — possibly the same claim (merge candidate)
-- School administration viewed tablet and e-textbook teaching positively, citing ease of use and student motivation — related
-- [The multimedia tool was reported to motivate students and support positive attitudes toward the course](mbio-motivates-and-positive-attitudes.md) — related

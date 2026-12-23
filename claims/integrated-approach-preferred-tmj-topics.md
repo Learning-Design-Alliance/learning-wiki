@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most dental students prefer an integrated approach combining theoretical and practical teaching as both the most effective and ideal approach for TMJ topics
-description: Most dental students prefer an integrated approach combining theoretical and practical teaching as both the most effective and ideal approach for TMJ topics
+title: "Most dental students said they prefer an integrated approach combining theoretical and practical teaching for TMJ topics, though no integrated condition was tested"
+description: "Most dental students said they prefer an integrated approach combining theoretical and practical teaching for TMJ topics, though no integrated condition was tested"
 id: integrated-approach-preferred-tmj-topics
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Most dental students prefer an integrated approach combining theoretical and practical teaching as both the most effective and ideal approach for TMJ topics
+# Most dental students said they prefer an integrated approach combining theoretical and practical teaching for TMJ topics, though no integrated condition was tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
@@ -38,7 +38,7 @@ Beyza Betul Sencan, Tuba Bayat. (2026). Dental students’ perceptions and prefe
 
 `q3 · i3` · `causal · r2`
 
-One-sample chi-square goodness-of-fit tests against a 33.3%-per-option null among the same 83 students. Printed effect sizes Cohen’s w = 0.86 and w = 0.97, both above the article’s large threshold of 0.50; "the vast majority of participants indicated a strong preference for the integrated approach (73.5% and 78.3%, respectively)".
+One-sample chi-square goodness-of-fit tests against a 33.3%-per-option null among the same 83 students. Printed effect sizes Cohen’s w = 0.86 and w = 0.97, both above the article’s large threshold of 0.50; "the vast majority of participants indicated a strong preference for the integrated approach (73.5% and 78.3%, respectively)". An integrated condition was not evaluated, so this is a stated preference and not evidence of effectiveness.
 
 > "Significant differences in preference distributions were observed for both the most effective teaching method (χ² (2) = 61.40, p < 0.001, Cohen’s w = 0.86) and the ideal teaching approach ( χ² (2) = 77.37, p < 0.001, Cohen’s w = 0.97)."
 
@@ -47,5 +47,5 @@ One-sample chi-square goodness-of-fit tests against a 33.3%-per-option null amon
 
 ## Related Claims
 - [Dental students rate practical (model-assisted hands-on) teaching significantly higher than theoretical (slide-assisted) teaching for TMJ-related topics, a small-to-medium effect](practical-teaching-rated-higher-than-theoretical-tmj.md) — related
-- [No significant Method × Sequence interaction or main effects in a 2×2 mixed ANOVA of TMJ teaching evaluation scores](mixed-anova-method-sequence-interaction-null-tmj.md) — related
+- [Teaching TMJ topics theory-first or practice-first made no significant difference to dental students' ratings of the two teaching methods](mixed-anova-method-sequence-interaction-null-tmj.md) — related
 - [Most dental students judge VR and manikin training equally helpful for consolidating theoretical knowledge](both-methods-equal-knowledge-consolidation.md) — related

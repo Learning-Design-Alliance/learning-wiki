@@ -9,14 +9,13 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-23
 sources:
   - id: polanin-2024
     resource: "https://doi.org/10.1177/23328584241269866"
     title: "Polanin, J. R., Austin, M., Taylor, J. A., Steingut, R. R., Rodgers, M. A., & Williams, R. (2024). Effects of the 5E Instructional Model: A Systematic Review and Meta-Analysis. AERA Open. https://doi.org/10.1177/23328584241269866"
     author: "Polanin, J. R., Austin, M., Taylor, J. A., Steingut, R. R., Rodgers, M. A., & Williams, R."
     q: 3
-    i: "?"
+    i: 3
     kind: quant-synthesis
     rigour: 3
 ---
@@ -24,11 +23,11 @@ sources:
 # The 5E and related instructional models significantly improve pre-K–12 science achievement (g = 0.82)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
+> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across 61 RCTs, 5E and related models produced a significant positive average effect on science outcomes of g = 0.82 (95% CI [0.67, 0.97]). [→ Polanin 2024](#polanin-2024)
+`q3 i3` Across the 54 RCTs (of 61 in the review) that measured science, 5E and related models produced a significant positive average effect on science outcomes of g = 0.82 (95% CI [0.67, 0.97]). [→ Polanin 2024](#polanin-2024)
 
 ## Evidence
 
@@ -36,7 +35,7 @@ sources:
 
 Polanin, J. R., Austin, M., Taylor, J. A., Steingut, R. R., Rodgers, M. A., & Williams, R. (2024). Effects of the 5E Instructional Model: A Systematic Review and Meta-Analysis. AERA Open. https://doi.org/10.1177/23328584241269866
 
-`q3 · i?` · `quant-synthesis · r3`
+`q3 · i3` · `quant-synthesis · r3`
 
 Random-effects meta-analysis with robust variance estimation and a correlated-hierarchical effects model of 156 effect sizes from 61 RCTs, 70% meeting WWC standards. The science domain average was g = 0.82, SE = 0.08, 95% CI [0.67, 0.97], described as "a significant positive effect on all outcomes".
 

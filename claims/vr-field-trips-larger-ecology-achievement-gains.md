@@ -46,7 +46,6 @@ Quasi-experimental pre-test-post-test study of 180 SS II biology learners, 90 pe
 
 ## Related Claims
 - [Sixth-graders taught the Solar System through immersive VR attained significantly higher adjusted post-test achievement than students taught the same content traditionally, controlling for pre-test scores](vr-solar-system-higher-adjusted-achievement.md) — related
-- The study evaluated whether ecology learning extended beyond immediate recall through observation accuracy, environmental attitude, and delayed retention measures — related
 - [Seventh-grade students taught social studies via IVR field trips attained significantly higher academic achievement than students taught identical content conventionally](ivr-field-trip-higher-social-studies-achievement.md) — related
 - [Construction students learning via a virtual field trip scored higher on a one-week-delayed knowledge quiz than students learning via an actual field trip](vft-quiz-scores-higher-than-aft.md) — related
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — related

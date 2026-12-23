@@ -46,8 +46,6 @@ Authors' interpretation of the latent profile means shown in Figure 1, not a tes
 
 ## Related Claims
 - [Primary school mathematics students fall into three latent profiles of control, value and achievement emotions: Positive, Mixed and Negative](three-emotion-profiles-primary-maths.md) — related
-- Nonlinear CVT extensions show cubic control terms with negative coefficients for negative emotions in the full sample, but the coefficient's sign differs across latent profiles — related
-- Latent profile analysis of four learning-related achievement emotions yields a five-class solution: four academic-control gradient profiles plus a distinct high-boredom profile — related
 - [CVT's control–anxiety relation breaks down across latent emotional profiles, with unstandardized coefficients ranging from −0.292 to +0.024 including non-significant positive effects](control-anxiety-relation-fails-across-profiles.md) — related
 - [Explained variance of CVT emotion models falls below 15% within latent profiles versus a median above 30% in grouping analyses, beyond what variance restriction explains](explained-variance-declines-within-profiles.md) — related
 - [Including control and value variables substantially reduced the effects of student- and class-level achievement on enjoyment, consistent with control-value theory](control-value-variables-reduce-achievement-enjoyment-effects.md) — related

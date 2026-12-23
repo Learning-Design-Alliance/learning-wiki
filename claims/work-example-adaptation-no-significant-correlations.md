@@ -61,7 +61,7 @@ Experiment 2 correlation analyses between adaptation frequency and MAS measures 
 > "Likewise, for the domain-specific MAS the adaptation showed no significant correlation with the pre-test (r = 0.03, p = 0.89) nor the post-test (r = -0.08, p = 0.66)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 10's maximal and adaptable rows (coefficients and R2) are identical to Table 9's although the outcome differs, so one of the two tables is misprinted.
 
 ## Related Claims
 - [Learner-chosen adaptivity in a collaboration script was feasible as guidance design, but impacted regulatory actions only among students with more advanced self-regulation skills](learner-agency-adaptive-guidance-only-advanced-regulators.md) — related

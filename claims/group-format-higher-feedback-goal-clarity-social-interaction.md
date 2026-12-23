@@ -80,7 +80,7 @@ In the same two-way ANOVA, Social Interaction showed the largest format main eff
 > "and Social Interaction [F (1,138) /equals 23.573, p /equals 0.000, η2 /equals 0.146] than learning individually"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The prose reports the competitiveness effect on test scores as F(1,138) = 35.45, p = 0.01; Table 4 shows 35.45 is the sum of squares and F is 8.06.
 
 ## Related Claims
 - [Learning format and competitiveness of game-based learning interacted on the autonomy and goal clarity flow dimensions](format-competitiveness-interaction-autonomy-goal-clarity.md) — related

@@ -48,7 +48,7 @@ Between-group comparison using the abbreviated AttrakDiff questionnaire; IN-Tile
 ## Related Claims
 - [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](vr-forge-vs-in-tiles-comparison.md) — related
 - [Laymen authors rate the IN-Tiles immersive authoring toolkit significantly above neutral on all evaluation aspects, with a short familiarization time](in-tiles-laymen-ratings-above-neutral.md) — related
-- [Domain experts rated the VR Forge authoring tool positively, with all aspect means above the neutral value and significant differences from neutral](vr-forge-study-positive-ratings.md) — related
+- [Seventeen participants without VR expertise rated the VR Forge authoring tool above neutral on ease of use, workflow and efficiency](vr-forge-study-positive-ratings.md) — related
 - [Existing VR nugget authoring toolkits produce incompatible implementations because each relies on a different internal data structure](vr-nugget-toolkit-incompatibility.md) — related
 - [Linking callouts to points on a 3D object was the one authoring action not rated significantly above neutral, driving variance in ease of use](callout-linking-challenging-in-tiles.md) — related
 - [User studies of CoNMoD and ViNS Tiles indicate acceptance of both toolkits regarding their hedonic and pragmatic qualities, compared to existing VR nugget authoring tools](user-studies-toolkit-acceptance-hedonic-pragmatic.md) — related

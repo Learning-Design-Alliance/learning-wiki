@@ -45,4 +45,4 @@ Longitudinal mixed repeated-measures ANOVA of the competence subscale (Cronbach'
 
 ## Related Claims
 - [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](developmental-feedback-relatedness-latency-late-eruption.md) — related
-- [Developmental feedback activates autonomy need satisfaction immediately and sustains it over 16 weeks](developmental-feedback-immediate-autonomy-activation.md) — related
+- [Students in a class given developmental feedback reported higher autonomy need satisfaction than an evaluative-feedback class from Week 4 through Week 16, in a non-randomised comparison](developmental-feedback-immediate-autonomy-activation.md) — related

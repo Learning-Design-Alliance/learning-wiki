@@ -68,6 +68,5 @@ Group-by-Time effect for the exploratory 10-item STAI Positive Affect subscale i
 - [Improvements in self-reported mindfulness correlated with affect improvements in meditators but not controls](cams-r-affect-correlations-meditators-only.md) — related
 - [School meditation programmes foster small improvements in well-being, more consistently reducing negative outcomes than promoting positive ones](meditation-small-wellbeing-gains-negative-outcomes.md) — a broader claim this one bears on
 - [Across 15 school meditation studies, 61% of calculable effect sizes were statistically significant, with most effects small](school-meditation-61-percent-significant-effects.md) — a broader claim this one bears on
-- Youth meditation effect sizes are slightly smaller than those reported in adult samples, with both typically yielding small-to-medium effects — a broader claim this one bears on
 - [The Quiet Time Transcendental Meditation program reduced teacher-rated emotional and behavioral difficulties in primary school children compared to a waiting list condition](qt-meditation-reduces-sdq-difficulties.md) — related
 - [Classroom mindfulness meditation and a matched active control produced equally large reductions in sixth-graders' internalizing, externalizing, and attention problems](mindfulness-rct-ysr-improvements-both-groups.md) — related

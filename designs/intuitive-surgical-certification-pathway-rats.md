@@ -41,8 +41,8 @@ Before performing robot-assisted surgeries, all four surgeons in the study "rece
 ### Claims
 
 - [Dry lab training on the da Vinci Surgical System was the most common training modality in robotic surgery training studies](../claims/da-vinci-dry-lab-most-common-training-modality.md) [+W]
-- [In a non-randomized trial, surgeons trained to proficiency on the da Vinci Skills Simulator outperformed controls in operative time and estimated blood loss, with no significant difference in GOALS scores](../claims/culligan-simulator-training-outperformed-controls-time-ebl.md) [+W]
-- [Two randomized trials of dVSS or dV-Trainer training to proficiency found no significant differences between trained and control groups on operative performance](../claims/rcts-no-significant-difference-vr-trained-versus-controls.md) [-M]
+- [In a non-randomized trial, robot-naive surgeons trained on the da Vinci Skills Simulator and in a pig laboratory outperformed four robot-credentialed surgeons in operative time and estimated blood loss, with no significant difference in GOALS scores](../claims/culligan-simulator-training-outperformed-controls-time-ebl.md) [+W]
+- [Two randomized trials found no significant difference in operative performance between surgeons or students trained on a robotic VR simulator and controls, who had no further training in one trial and trained on the real robot in the other](../claims/rcts-no-significant-difference-vr-trained-versus-controls.md) [-M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

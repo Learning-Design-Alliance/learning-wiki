@@ -43,7 +43,7 @@ Meta-analysis of 19 included studies (1,141 BOPPPS vs 1,104 LBL students) using 
 > "In this meta-analysis, the CAS by a mean of 1.22 were signiﬁcantly improved in the BOPPPS teaching strategy group compared with that of the traditional LBL model (95%CI: 0.85–1.59; P < 0.00001)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives 2,305 BOPPPS students in all 41 studies, yet the knowledge analysis alone pools 2,568; Table 1 sums to 2,823, so the stated totals (2,305 and 5,042) omit the 518 in Liu et al. (34).
 
 ## Related Claims
 - [Blended BOPPPS teaching is associated with favorable subjective outcomes including autonomous learning, teamwork, and problem-solving ability](blended-boppps-favorable-subjective-outcomes.md) — related

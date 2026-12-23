@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance
-description: VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance
+title: "In three of the reviewed studies VR practice gave negative or only partial transfer to physical performance: temporarily disrupted putting in experts, lower dart accuracy, and partial transfer and retention of obstacle avoidance"
+description: "In three of the reviewed studies VR practice gave negative or only partial transfer to physical performance: temporarily disrupted putting in experts, lower dart accuracy, and partial transfer and retention of obstacle avoidance"
 id: vr-negative-partial-transfer
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# VR training produced negative or partial transfer to physical performance, including disrupted putting in experts, lower dart accuracy, and only partial transfer and retention of obstacle avoidance
+# In three of the reviewed studies VR practice gave negative or only partial transfer to physical performance: temporarily disrupted putting in experts, lower dart accuracy, and partial transfer and retention of obstacle avoidance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q3`

@@ -40,8 +40,8 @@ The authors recommend integrating the VPAR system "as a supplementary clinical r
 
 ## Claims
 
-- [Occupational therapy students taught with an AR-based virtual patient app were nearly four times more likely to answer diagnostic questions correctly than students receiving traditional lecture instruction](../claims/vpar-intervention-beats-lecture-nerve-diagnosis.md) [+M]
-- [Clinical decision-making accuracy rose more than sevenfold from pre-test to post-test among students, indicating improvement over the intervention period](../claims/vpar-pre-post-odds-gain-734.md) [+M]
+- [Occupational therapy students taught with an AR-based virtual patient app had higher odds of answering diagnostic questions correctly than lecture-taught students at another university (OR 3.75)](../claims/vpar-intervention-beats-lecture-nerve-diagnosis.md) [+M]
+- [The odds of a correct diagnostic answer rose from pre-test to post-test across both groups (OR 7.34), with a larger rise in mean accuracy in the AR virtual patient group](../claims/vpar-pre-post-odds-gain-734.md) [+M]
 - [The authors attribute VPAR's success to problem-based structure, immediate feedback, and clinical task specificity, contrasting studies where AR showed no learning gain](../claims/vpar-design-specificity-moderator.md) [+W]
 
 ## Related Strategies

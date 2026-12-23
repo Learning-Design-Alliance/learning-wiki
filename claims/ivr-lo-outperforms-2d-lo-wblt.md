@@ -49,7 +49,6 @@ Pilot study with 32 IT undergraduate participants who completed the skeleton tas
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](hmd-virtual-field-trip-better-delayed-retention.md) — related
 - [VR improves motivation and performance of civil engineering students in a concrete structures course compared with traditional 2D drawings](vr-improves-motivation-performance-concrete-structures.md) — related
-- High learning experience and engagement scores from WBLT questionnaire — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
-- [Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning](real-world-hmd-desktop-placement-error-ordering.md) — related
+- [Participants who learned object locations in the real room made the smallest placement errors, followed by those using a head-mounted display and then those using a desktop](real-world-hmd-desktop-placement-error-ordering.md) — related

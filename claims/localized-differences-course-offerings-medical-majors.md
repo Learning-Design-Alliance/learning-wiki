@@ -46,6 +46,4 @@ Descriptive analysis of course-offering data from 11 universities, visualized as
 
 
 ## Related Claims
-- Serious deficiency in laboratory or practical classes within medical advanced mathematics courses, nearly absent in Batch-2 universities — related
 - [The vast majority of residents perceive their undergraduate forensic medicine education as insufficient and call for more training](residents-perceive-undergraduate-forensic-education-insufficient.md) — related
-- Nutritional assessment learning objectives appear only in nursing and midwifery standards — related

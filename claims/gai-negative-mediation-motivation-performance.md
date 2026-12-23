@@ -48,4 +48,3 @@ Simple mediation analysis with percentile bootstrapping (10,000 samples) in the 
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
-- Instrumental motivation shows a small negative indirect association in the moderated model, contrary to the hypothesized positive pathway, with sign reversal across model specifications — related

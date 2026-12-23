@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2011
 sources:
-  - id: improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011
-    resource: "https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    title: "Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    author: "Improving word reading speed: individual differences interact with a training focus on successes or failures"
+  - id: steenbeek-planting-et-al-2011
+    resource: "https://doi.org/10.1007/s11145-011-9342-7"
+    title: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)"
+    author: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R."
     q: 3
     i: 3
     kind: causal
     rigour: 2
-  - id: improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011-2
-    resource: "https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    title: "Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures"
-    author: "Improving word reading speed: individual differences interact with a training focus on successes or failures"
+  - id: steenbeek-planting-et-al-2011-2
+    resource: "https://doi.org/10.1007/s11145-011-9342-7"
+    title: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)"
+    author: "Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R."
     q: 3
     i: "?"
     kind: causal
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` The Time by Focus by Initial Level interaction on reading speed was significant (η2p = .23). [→ Improving word reading speed: individual differences interact with a training focus on successes or failures 2011](#improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011)
-`q3 i?` A training on failures was most beneficial for HI children, while a training focused on successes was most beneficial for LI children. [→ Improving word reading speed: individual differences interact with a training focus on successes or failures 2011 (2)](#improving-word-reading-speed-individual-differences-interact-with-a-training-focus-on-successes-or-failures-2011-2)
+`q3 i3` The Time by Focus by Initial Level interaction on reading speed was significant (η2p = .23). [→ Steenbeek-Planting et al. 2011](#steenbeek-planting-et-al-2011)
+`q3 i?` A training on failures was most beneficial for HI children, while a training focused on successes was most beneficial for LI children. [→ Steenbeek-Planting et al. 2011 (2)](#steenbeek-planting-et-al-2011-2)
 
 ## Evidence
 
-### Improving word reading speed: individual differences interact with a training focus on successes or failures 2011
+### Steenbeek-Planting et al. 2011
 
-Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures
+Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)
 
 `q3 · i3` · `causal · r2`
 
@@ -50,9 +50,9 @@ Repeated-measures MANOVA of reading speed with Focus, Information and Initial Le
 
 > "Interestingly, the interaction of Time by Focus by Initial Level (F(7, 65) = 2.73, p < .05, η2p = .23) was significant."
 
-### Improving word reading speed: individual differences interact with a training focus on successes or failures 2011 (2)
+### Steenbeek-Planting et al. 2011 (2)
 
-Improving word reading speed: individual differences interact with a training focus on successes or failures. (2011). https://scholar.google.com/scholar?q=Improving+word+reading+speed+individual+differences+interact+with+a+training+focus+on+successes+or+failures
+Steenbeek-Planting, E. G., van Bon, W. H. J., & Schreuder, R. (2011). Improving word reading speed: individual differences interact with a training focus on successes or failures. *Reading and Writing, 25*(9), 2061-2089. [doi:10.1007/s11145-011-9342-7](https://doi.org/10.1007/s11145-011-9342-7)
 
 `q3 · i?` · `causal · r2`
 

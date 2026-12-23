@@ -45,4 +45,3 @@ A within-course pre/post survey on the T5 camera color correction tutorial, cond
 
 
 ## Related Claims
-- Over two-thirds of about 30 EECS students in the course reported that the interactive tutorials deepened their understanding of color science — a broader claim this one bears on

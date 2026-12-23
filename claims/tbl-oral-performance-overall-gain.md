@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: The four
 
 ## Related Claims
 - [All four oral performance competencies (strategic, interactional, discourse, paralinguistic) rose significantly from pre- to post-test in one uncontrolled pre-post study, with η² ranging from 0.910 to 0.937](tbl-four-competency-gains.md) — a narrower finding that bears on this claim
-- Blake's Modified Gain Ratio for overall oral performance equals 1.89, exceeding the 1.2 effectiveness threshold — a narrower finding that bears on this claim
 - [Speaking proficiency scores rose significantly from pretest to posttest among Egyptian EFL university students after self-regulated strategy instruction, in a one-group pre-posttest quasi-experiment](srl-strategy-instruction-improved-speaking-proficiency-egyptian-efl.md) — related
 - [Overall EFL pre-service teacher speaking performance rose from pre-test to post-test after MI-based instruction, in one group with no comparison group](mi-instruction-improves-efl-preservice-speaking-overall.md) — related
 - [Egyptian EFL students' listening comprehension scores rose from pre-test to post-test in a one-group pre-posttest study of the flipped classroom model](flipped-classroom-improves-efl-listening-comprehension.md) — related

@@ -53,6 +53,4 @@ Randomized controlled trial of three ICT interventions in Kisumu County, Kenya, 
 - [The impacts of the three PRIMR ICT interventions were not statistically significantly different from one another](primr-ict-intervention-impacts-not-different.md) — related
 - [The TAC tutor tablet intervention was by far the most cost-effective of the three PRIMR ICT interventions](tac-tutor-tablet-most-cost-effective.md) — related
 - [Frequency of TAC tutors' classroom visits was positively associated with learning outcomes, though the relationship is noncausal](tac-tutor-visit-frequency-associated-with-outcomes.md) — related
-- ICT-based instruction produces a significant main effect on the economics learning outcomes of students with hearing impairment — related
-- The PRIMR literacy intervention had a positive impact on Kenyan pupils' literacy outcomes, including letter sound identification fluency, oral reading fluency, reading comprehension, and the percentage of pupils reading at the Ministry of Education benchmark, though not on all combinations of language, grade, and school type. — related
 - [Pupils with hearing impairment taught reading with the embossed picture technique significantly outperformed pupils taught with the look-and-say method](embossed-picture-technique-beats-look-and-say-reading.md) — related

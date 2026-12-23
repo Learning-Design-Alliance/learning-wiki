@@ -50,4 +50,3 @@ Cross-sectional online survey of 1,099 medical students across 5 regions of Saud
 - [Attaching to students' study groups and attending self-development programs are associated with better self-esteem](study-groups-self-development-protective-self-esteem.md) — related
 - [Diagnosis with mental illness independently predicts low self-esteem among Saudi medical students](mental-illness-diagnosis-predicts-low-self-esteem.md) — related
 - [Low self-esteem is associated with significantly higher scores on maladaptive behaviors including procrastination, self-injury, and suicidal behaviors](low-self-esteem-linked-maladaptive-behaviors.md) — related
-- Higher GPA ratings are associated with lower odds of low self-esteem, though not at the highest GPA band — related

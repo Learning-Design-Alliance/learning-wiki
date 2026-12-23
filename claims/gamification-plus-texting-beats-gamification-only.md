@@ -51,8 +51,6 @@ Stage 2 of a SMART: before implementation, students were randomly assigned to th
 - [Parent-delivered READY4K! text messages improve preschool children's early literacy performance](ready4k-texts-improve-preschool-literacy.md) — related
 - [Text-message alerts to parents about incomplete middle-school homework raise student performance](parent-text-alerts-incomplete-homework-raise-performance.md) — related
 - [The Tips by Text intervention did not produce significant improvements in children's early reading-related skills (YARC) relative to control](tips-by-text-no-reading-improvement.md) — related
-- Texting parents about tests, homework and lesson content produced a small positive effect on maths attainment (ES 0.067) in a cluster RCT — related
-- Implementation of assigned communication was incomplete but high for weekly messages — related
 - [In Botswana piloting, a text message followed by a call yielded the highest pick-up rates, while about 70% answered calls alone and few replied to texts alone](text-then-call-highest-pickup-rates.md) — related
 - [Design principles for educational gamification significantly moderate effects: combining mechanics, dynamics, and esthetics yields the largest effect, while dynamics plus esthetics alone shows a negative effect](gamification-mda-design-principles-moderator.md) — related
 - [Few students, parents or school counselors opened the full course notification, although most eligible students had someone log in to the course planner](notification-tool-low-engagement-fidelity.md) — related

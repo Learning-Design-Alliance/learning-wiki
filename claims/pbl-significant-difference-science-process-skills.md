@@ -48,4 +48,3 @@ Same two-class comparison of 83 third-year science teaching students over 14 cla
 ## Related Claims
 - [Prospective science teachers taught solids through problem-based learning scored higher on a concept test than a traditionally taught class](pbl-more-effective-solids-concepts-prospective-teachers.md) — related
 - [Prospective science teachers taught through problem-based learning reported more positive attitudes towards chemistry than a traditionally taught class](pbl-significant-difference-attitudes-toward-chemistry.md) — related
-- Prospective science teachers hold favorable views of problem-based learning's role in academic success, science process skills, and the chemistry course — related

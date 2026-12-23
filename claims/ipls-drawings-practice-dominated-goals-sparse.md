@@ -65,7 +65,6 @@ Same whole-network analysis: goal elements averaged “2.3(2.0) goal-related ele
 
 ## Related Claims
 - [Identity groups invested indistinguishable amounts of detail in their IPLS drawings, with no significant differences in element counts](drawing-detail-insignificant-across-identity-groups.md) — related
-- The Whiteboard element is the most central node in students’ drawn networks of the IPLS studio, with the largest frequency and betweenness — related
 - [Asian, Hispanic, and White students’ IPLS drawings differ in which elements they depict most and least centrally, with large effect sizes](racial-differences-drawing-centrality.md) — related
 - [Continuing-generation and first-generation students’ IPLS drawings differ in element centrality with large effect sizes](generation-differences-drawing-centrality.md) — related
 - [Female and male students’ IPLS drawings differ in element centrality with large effect sizes: female drawings centralize self and group members, male drawings centralize the instructor](gender-differences-drawing-centrality.md) — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The overall number of errors did not decrease between v1.1 (103 group errors) and v1.2 (96 group errors), which the authors attribute to unsolved usability problems. [→ Cristancho-Lacroix V 2014](#cristancho-lacroix-v-2014)
+`q2 i?` The overall number of errors remained similar in the group testing v1.1 (103 errors, n=16) and the different group testing v1.2 (96 errors, n=15), which the authors attribute to unsolved usability problems. [→ Cristancho-Lacroix V 2014](#cristancho-lacroix-v-2014)
 
 ## Evidence
 
@@ -45,6 +45,5 @@ Behavioral analysis of the two usability tests (v1.1 n=16, v1.2 n=15) reported i
 
 
 ## Related Claims
-- [Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
-- [The initial website scored 63% overall on the Travis checklist, with the lowest category scores for Home Page, Task Orientation & Site Functionality, Page Layout & Visual Design, and Help, Feedback & Error Tolerance](initial-review-63-percent-lowest-categories.md) — related
+- [Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
 - [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related

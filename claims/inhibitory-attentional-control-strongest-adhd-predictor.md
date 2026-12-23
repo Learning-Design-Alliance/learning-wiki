@@ -49,7 +49,6 @@ Hierarchical regressions in a longitudinal sample of 131 preschoolers (96 at Tim
 - [Executive Function](../learner-variables/executive-function.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Delay aversion is only marginally associated with hyperactivity/impulsivity and does not predict inattention in preschoolers — related
 - [Total childhood ADHD symptoms predict longer adolescent SSRT, but neither symptom domain shows specificity and early precursors do not predict SSRT](ssrt-predicted-by-total-childhood-adhd-symptoms-only.md) — related
 - [Higher inattention symptoms throughout childhood uniquely predict reduced adolescent N2 amplitude during successful inhibition, beyond hyperactivity-impulsivity symptoms](childhood-inattention-predicts-reduced-adolescent-n2.md) — related
 - [Time discrimination predicts inattention at both time points and remains a unique predictor of ADHD symptoms at Time 2](time-discrimination-predicts-inattention.md) — related

@@ -48,7 +48,6 @@ Narrative review of observational studies comparing parental speech across SES g
 - [Household and community factors—parenting knowledge, stress, depression, and resource scarcity—may mediate or constrain SES-related differences in input and learning](household-community-factors-constrain-input.md) — related
 - [Input quantity at 18 months predicts child vocabulary at 30 months over and above SES and prior vocabulary skill](input-quantity-18-months-predicts-vocabulary-30-months.md) — a narrower finding that bears on this claim
 - [Parent education relates to input quantity and quality but not to narrative utterances](parent-education-relates-to-input-quantity-quality-not-narratives.md) — related
-- Proportions of rare words and decontextualized utterances in parent input increase linearly from 18 to 42 months — related
 - [Parent rare word use at 30 months predicts child PPVT at 42 months with quantity, SES, and prior vocabulary controlled](rare-word-use-30-months-predicts-vocabulary-42-months.md) — related
 - [Parent narrative utterances at 42 months predict child PPVT at 54 months with quantity, SES, and prior vocabulary controlled](narrative-utterances-42-months-predict-vocabulary-54-months.md) — a narrower finding that bears on this claim
 - [Within low-SES samples, quality of mother–child communication predicts children's later expressive language more strongly than input quantity](within-ses-quality-over-quantity.md) — a narrower finding that bears on this claim

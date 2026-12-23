@@ -47,7 +47,6 @@ Quasi-experimental comparison of two consecutive, nonrandomized cohorts (2024 le
 
 
 ## Related Claims
-- [Students reported high satisfaction with the interdisciplinary TBL session](high-satisfaction-interdisciplinary-tbl.md) — related
 - [RAT was preferred over PowerPoint-based lectures across all nine comparative pedagogical domains, ranging from 55.3% (self-paced learning) to 84.0% (curriculum integration)](rat-preferred-over-powerpoint-all-nine-domains.md) — related
 - [Year 1 medical students positively receive the ease of accessing learning resources, clearly defined ILOs, interactive sessions, team composition, facilitator support and real-world applicability of weekly themes in integrated TBL.](tbl-elements-positively-received-year1-medical.md) — related
 - [Student preference for CBL, PBL or TBL over traditional teaching was reported in 15 of 22 studies (68.1%), but only two studies used a controlled comparison with lecture](preference-over-lecture-15-studies-only-two-controlled.md) — related

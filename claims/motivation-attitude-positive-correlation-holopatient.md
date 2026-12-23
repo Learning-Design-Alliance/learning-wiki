@@ -45,7 +45,5 @@ Pearson correlation analysis in the same post-test survey (n = 100). The article
 
 
 ## Related Claims
-- Motivation and attitude after HoloPatient simulation differ by age, major satisfaction, GPA, and gender (exploratory subgroup comparisons) — related
 - [Nursing students report high learning motivation following HoloPatient-based simulation education (exploratory, one-group post-test)](holopatient-simulation-high-learning-motivation.md) — related
 - [Nursing students report positive learning attitudes following HoloPatient-based simulation education (exploratory, one-group post-test)](holopatient-simulation-positive-learning-attitude.md) — related
-- Nursing students' e-learning motivation and attitude were positively correlated after training, strongest in the control group — related

@@ -66,7 +66,6 @@ Lightweight descriptive coding audit of the archived practice-response export: w
 
 ## Related Claims
 - [Only 44.0% of attempted practice-exam triads were substantively complete, and attempts declined across questions](practice-exam-triad-completion-44-percent.md) — related
-- [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](genai-coursework-descriptive-attainment.md) — related
 - [Generic textbook-like questions were often too easy for contemporary GenAI systems, triggering AI-aware revision](generic-questions-too-easy-for-genai.md) — related
 - [AI-supported SQL questions averaged 11.50/18 versus 6.55/18 for database design, with the most conceptually demanding items most discriminating](ai-coursework-marks-spread-not-ceiling.md) — related
 - [Among Chinese higher vocational students, GenAI usage habits and usage contexts are positively associated with perceived learning outcomes while usage frequency is negatively associated, controlling for gender and grade](genai-usage-habits-positive-frequency-negative-predictors-vocational-outcomes.md) — related

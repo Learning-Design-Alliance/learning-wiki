@@ -46,8 +46,8 @@ Omnibus two-way ANOVA on the same post-test scores found a significant teaching 
 
 ## Related Claims
 - [Urban pre-service teachers achieved significantly higher English proficiency than rural peers overall](educational-background-main-effect-english-proficiency.md) — related
-- [Flipped classroom produced significantly higher English proficiency than traditional teacher-centered teaching in first-year Chinese pre-service teachers](flipped-classroom-main-effect-english-proficiency.md) — related
+- [First-year Chinese pre-service teachers in a flipped classroom scored significantly higher on an English proficiency post-test than those in a traditional teacher-centered classroom](flipped-classroom-main-effect-english-proficiency.md) — related
 - [Urban pre-service teachers significantly outperformed their urban peers in the traditional classroom under the flipped approach, while rural pre-service teachers showed no significant difference between approaches](urban-benefit-flipped-rural-no-difference.md) — a narrower finding that bears on this claim
 - [The Group by Major interaction on calculus achievement was not statistically significant](group-major-interaction-non-significant-flipped-calculus.md) — related
-- [Prior achievement level affects calculus conceptual understanding, and PTFC outperforms CFC across achievement levels, with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
+- [Calculus conceptual understanding differed by prior achievement level, and the peer-teaching flipped class scored higher than the conventional flipped class with no interaction](prior-achievement-affects-conceptual-understanding.md) — related
 - [Urban pre-service teachers significantly outperformed rural classmates in the flipped classroom, but no significant urban–rural difference emerged in the traditional classroom](urban-rural-gap-flipped-not-traditional.md) — related

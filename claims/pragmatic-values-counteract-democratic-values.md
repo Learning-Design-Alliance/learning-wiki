@@ -48,4 +48,4 @@ Author's interpretation of observation episodes in the unequal opportunities sec
 ## Related Claims
 - [Two gendered classroom cultures coexisted: rule-following vocal girls and disruptive boys receiving disproportionate time and space](two-gendered-classroom-cultures.md) — related
 - [Reading researcher field-notes acted as wake-up calls that made unreflective value-laden practices visible to teachers](field-notes-wake-up-calls.md) — related
-- [Teachers' spontaneous in-the-moment reactions draw on internalised earlier values rather than the curriculum's constitutive values](spontaneous-reactions-draw-on-internalised-values.md) — related
+- [One teacher said that in-the-moment reactions draw on deeply internalised values from upbringing rather than on professional learning, which the author reads as values of last resort](spontaneous-reactions-draw-on-internalised-values.md) — related

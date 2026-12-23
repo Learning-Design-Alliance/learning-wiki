@@ -42,7 +42,7 @@ Cognitive apprenticeship is an instructional paradigm that, per the article, mer
 ### Claims
 
 - [Cognitive Apprenticeship No Significant Exam Differences Technical Math](../claims/cognitive-apprenticeship-no-significant-exam-differences-technical-math.md) [+M]
-- [Cognitive apprenticeship students became more anxious about mathematics but reported gains in self-confidence, rapport, and enjoyment](../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) [~W]
+- [Cognitive apprenticeship students' mathematics anxiety rose slightly while controls' fell, a difference that was not significant; interviews and teacher logs suggested they enjoyed the approach and grew in confidence](../claims/cognitive-apprenticeship-attitude-anxiety-confidence-effects.md) [~W]
 
 ## Related Theories
 

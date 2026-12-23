@@ -53,7 +53,6 @@ Subgroup summary effects by outcome type from the RVE meta-analysis, compared us
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [In Torgesen et al. (2010), LiPS produced statistically significant positive effects on word accuracy/fluency, phonemic decoding, phonological awareness, and spelling versus a basal reading program](torgesen-2010-positive-alphabetics-effects.md) — related
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
-- Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - [Phonics instruction has a small but statistically confirmed effect for children with reading disabilities, while Orton-Gillingham structured-literacy programs show positive but non-significant effects](structured-literacy-interventions-help-struggling-readers.md) — related
 - [Morphological Instruction Improves Vocabulary](morphological-instruction-improves-vocabulary.md) — related
 - [Word-reading interventions yield significant positive effects on adolescent literacy outcomes overall (g = 0.30)](word-reading-interventions-significant-adolescent-literacy-g030.md) — related
@@ -61,4 +60,4 @@ Subgroup summary effects by outcome type from the RVE meta-analysis, compared us
 - [Computer-assisted word reading interventions yield an average effect size of 0.36 on word reading outcomes across program types and languages in primary grades](computer-word-reading-interventions-average-effect-036.md) — a broader claim this one bears on
 - [The grade-3 intervention produced significant immediate post-test effects on spelling, reading comprehension, reading speed and word decoding](immediate-posttest-effects-grade3.md) — a narrower finding that bears on this claim
 - [Reading interventions improve comprehension with a mean effect of 0.45 on all comprehension measures and 0.24 on standardized comprehension measures](comprehension-outcomes-mean-effects.md) — a broader claim this one bears on
-- [Effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills](meaning-focused-outcomes-smaller-effects.md) — related
+- [On standardized measures, effects of K-3 reading interventions are smaller for meaning-focused skills than for code-focused skills](meaning-focused-outcomes-smaller-effects.md) — related

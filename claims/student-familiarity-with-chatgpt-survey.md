@@ -46,5 +46,4 @@ Descriptive results from the first part of the survey on familiarity with ChatGP
 
 
 ## Related Claims
-- Among Arab university students aware of ChatGPT, 46.8% had heard of it and 52.6% of those had used it before the study — related
 - [Most German medical students surveyed had used ChatGPT for medical education, with significantly higher use during exam preparation periods](chatgpt-widely-used-german-medical-students-exam-periods.md) — related

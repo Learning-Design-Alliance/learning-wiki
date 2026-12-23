@@ -46,6 +46,5 @@ Focus-group theme analysis found TBL gave students, given their limited clinical
 
 ## Related Claims
 - [Novel clerkship students articulate established clinical reasoning strategies in TBL discussions without labelling them, but do not describe heuristics](students-articulate-clinical-reasoning-strategies-unlabelled.md) — related
-- [Students reported consensus-based decision-making, benefit from their partner's knowledge, and that their own contributions were essential during the team examination](whisper-exam-consensus-and-mutual-contribution.md) — related
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Instructor and peer feedback combined with inter-team comparison fostered reflective thinking and revision of program plans](feedback-comparison-fostered-reflective-thinking.md) — related

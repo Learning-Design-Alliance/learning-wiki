@@ -49,4 +49,3 @@ Secondary subgroup analysis of the anonymous questionnaire (n = 114) comparing m
 - [Students evaluate the audience response system eduVote very positively, reporting stronger engagement and motivation](ars-eduvote-positive-student-perception.md) — related
 - [Model-observer gender combination affects mental effort invested during example study: male students invest less effort with a male model, female students more effort with a male model](gender-interaction-mental-effort-example-study.md) — related
 - [Students who feel uncomfortable answering questions in front of others especially profit from an anonymous audience response system](ars-benefits-uncomfortable-students.md) — related
-- Motivation and attitude after HoloPatient simulation differ by age, major satisfaction, GPA, and gender (exploratory subgroup comparisons) — related

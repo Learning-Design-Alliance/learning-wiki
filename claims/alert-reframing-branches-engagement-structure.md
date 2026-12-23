@@ -49,7 +49,7 @@ Episode-based qualitative analysis of one case-study episode anchored in a Dash4
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Affective reinforcement after a negative alert coincided with stabilization of an ongoing engagement structure, producing a brief affective shift from confusion to reassurance that returned to confusion](affective-reinforcement-stabilizes-engagement-structure.md) — related
+- [Brief teacher affirmation after a negative alert coincided with stabilization of one student's ongoing engagement structure and a momentary shift from confusion to reassurance](affective-reinforcement-stabilizes-engagement-structure.md) — related
 - [Three simultaneous negative-emotion alerts prompted a collective reframing of the task that coincided with branching of multiple students' engagement structures at once](simultaneous-alerts-prompt-collective-branching.md) — related
 - [Repeated negative alerts for one student prompted the teacher to revisit her and shift from explanation to inquiry, and reorganization of her engagement occurred only after this second intervention](repeated-alerts-prompt-iterative-instructional-revision.md) — related
 - [Strategic non-intervention informed by class-level emotional trends coincided with stabilization of students' engagement structures without reorganization](class-level-trends-inform-strategic-non-intervention.md) — related

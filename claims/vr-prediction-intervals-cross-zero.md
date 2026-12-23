@@ -42,7 +42,7 @@ Prediction intervals computed from the pooled random-effects estimates and betwe
 > "For cognitive/knowledge outcomes, the pooled SMD was 0.43 (95% CI 0.20 to 0.66), with a 95% prediction interval of -0.21 to 1.07. For procedural/technical outcomes, the pooled SMD was 0.90 (95% CI 0.43 to 1.37), with a wider 95% prediction interval of -0.82 to 2.62"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The domain-difference test is printed as Q = 7.78, p = 0.005, but the two printed estimates (0.43, 95% CI 0.20 to 0.66; 0.90, 95% CI 0.43 to 1.37) give Q of about 3.1, p of about 0.08. Whether the procedural effect is significantly larger is therefore doubtful.
 
 ## Related Claims
 - [The pooled VR effect is significantly larger for procedural/technical outcomes than for cognitive/knowledge outcomes](vr-domain-difference-procedural-versus-knowledge.md) — related

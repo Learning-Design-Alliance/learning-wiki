@@ -58,7 +58,6 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [Teacher autonomy support predicts students' need satisfaction and self-determined motivation more strongly than parental autonomy support](teacher-autonomy-support-stronger-than-parental.md) — related
 - [Need satisfaction and autonomy support did not predict external regulation, and introjected associations did not hold in the full model](needs-autonomy-support-not-predict-external-regulation.md) — related
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — a narrower finding that bears on this claim
-- Self-determination theory grew incrementally by adding mini-theories as evidence accumulated — related
 - [Autonomous motivation is the strongest positive predictor of hedonic teacher wellbeing (ρ = .83)](autonomous-motivation-strongest-hedonic-predictor.md) — related
 - [In the AI motivation network with correlates, autonomy need satisfaction was strongly related to competence need satisfaction](autonomy-competence-satisfaction-strong-edge-ai.md) — related
 - [No significant association of regulation type, sex, age, or mentoring style with form completion or competence](no-association-regulation-mentoring-completion-competence.md) — related
@@ -90,6 +89,6 @@ Meta-analysis reported in the self-determination theory section "confirmed that 
 - [SDT-based interventions that support needs and autonomous motivation increase exercise behavior, though not all trials show between-group differences](sdt-based-interventions-increase-exercise.md) — a narrower finding that bears on this claim
 - [Basic psychological need satisfaction is negatively associated with academic motivation in this sample, contrary to the SDT-based hypothesis](bpn-satisfaction-negatively-predicts-academic-motivation.md) — reports the opposite
 - [External-load increases were dose–response associated with improved shooting/decision outcomes and with heightened psychological readiness (self-efficacy, cohesion)](external-load-dose-response-correlations.md) — related
-- [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](gen-ai-reading-sdt-needs-mechanisms.md) — a narrower finding that bears on this claim
+- [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — a narrower finding that bears on this claim
 - [Teacher feedback produced higher intrinsic motivation than AI-generated feedback, a difference statistically accounted for by perceived relatedness](teacher-feedback-higher-intrinsic-motivation-than-ai.md) — a narrower finding that bears on this claim
 - [Sex moderated the pre-post changes in task orientation, autonomy, relatedness, and intrinsic motivation, while project mark and prior transversal competences did not](sex-moderates-tbl-psychological-changes.md) — related

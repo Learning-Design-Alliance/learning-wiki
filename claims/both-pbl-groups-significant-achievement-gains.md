@@ -45,7 +45,6 @@ Paired-samples t-tests within each group of the quasi-experimental study (n=30 p
 
 
 ## Related Claims
-- Both groups showed statistically significant improvements in attitudes toward mathematics from pre-test to post-test — related
 - [Tenth-grade students in a PBL environment enriched with virtual manipulatives significantly outperformed students in a traditional PBL environment on an achievement test in Polynomials and Quadratic Equations](vm-enriched-pbl-outperformed-traditional-pbl-achievement.md) — related
 - [Attitudes toward mathematics did not differ significantly between the VM-enriched ePBL group and the traditional PBL group after the intervention](vm-enriched-pbl-no-attitude-difference.md) — related
 - [Interviewed students reported that VMs supported learning (understanding, quick feedback, correcting mistakes) and independence from the teacher, but also reported fatigue, stress, distraction, and repetitive examples](vm-interview-themes-positive-and-negative.md) — related

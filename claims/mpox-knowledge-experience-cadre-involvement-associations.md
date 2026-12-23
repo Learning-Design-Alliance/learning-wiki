@@ -50,4 +50,3 @@ In the survey's comparison of mean percentage knowledge scores across sociodemog
 - [Prior Mpox training and participants' age were not significantly associated with Mpox knowledge scores in this survey](mpox-training-and-age-not-significant-knowledge-association.md) — related
 - [Only 5.8% of surveyed primary care physicians in north-western Nigeria had good knowledge of Mpox, with 94.2% classified as having inadequate knowledge](mpox-good-knowledge-5-8-percent-nw-nigeria-physicians.md) — related
 - [North-western Nigerian primary care physicians showed large knowledge gaps in Mpox transmission, case fatality, rash progression, antiviral use, and vaccine availability](mpox-knowledge-gaps-transmission-rash-antivirals-vaccine.md) — related
-- All surveyed primary care physicians had heard of Mpox, with medical school lectures and social media each reported by 23.8% as information sources — related

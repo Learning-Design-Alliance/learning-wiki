@@ -47,7 +47,7 @@ Within-group moderator pooling by intervention duration (Appendix 8). Printed po
 ## Related Claims
 - [Pooled between-group MALL studies show a large overall effect size of 0.72 (Hedges's g)](mall-between-group-overall-es-0-72.md) — related
 - [Only institutional environment was a statistically significant moderator for between-group MALL studies; for within-group studies all moderators except duration were significant](mall-moderator-significance-patterns.md) — related
-- [Scaffold effects peak at 2–4 weeks of treatment and decrease dramatically for treatments lasting 9–24 weeks](treatment-duration-moderates-scaffold-effects.md) — related
+- [Effects of SRL scaffolds did not differ significantly by treatment duration, though 2–4 week studies had the largest mean effect](treatment-duration-moderates-scaffold-effects.md) — related
 - [Interventions shorter than one week showed the largest effect size (ES = 0.953), with no significant difference among intervention durations overall](short-intervention-duration-largest-effect.md) — related
 - [Intervention duration significantly moderates Gen-AI's effect on HOT, with the strongest effects at 8–16 weeks (ES = 0.759) and weaker effects for shorter (0.494) and longer (0.372) interventions](genai-intervention-duration-moderator.md) — reports the opposite
 - [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](creative-drama-effect-no-implementation-period-difference.md) — related

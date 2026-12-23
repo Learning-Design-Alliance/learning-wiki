@@ -72,11 +72,10 @@ The review's RQ2 synthesis reports that when mistakes happen, models "can provid
 - [Student participation in validating and iteratively refining AI-generated simulations promotes physics understanding and problem-solving skills](student-validation-of-ai-simulations-promotes-understanding.md) — related
 - [An internal program review found absence of a consistent pedagogical framework and need for active case-based materials](program-review-five-design-findings.md) — related
 - [LLM-based simulated students surpass rule-based systems in natural language generation and situational flexibility, but concerns about bias and evaluation reliability persist](llm-simulated-students-surpass-rule-based-systems.md) — related
-- [The closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a narrower finding that bears on this claim
+- [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) — a narrower finding that bears on this claim
 - [Training-data contamination motivates newly designed cases: models can reproduce popular tabular records that frequently appear in public notebooks](llm-tabular-data-contamination-motivation.md) — related
-- The article argues that widespread adoption of generative AI creates a viable means of addressing management education's memorization-centered challenges — a broader claim this one bears on
 - [Nursing students express needs for optimized VS technology and cases: more diverse scenarios, greater realism, multilingual support, flexible training content, and culturally contextualized cases](vs-student-needs-optimization.md) — related
-- [Clinical simulation improved pathophysiology learning with a significant grade shift toward higher marks](clinical-simulation-improves-pathophysiology-grades.md) — related
+- [Pathophysiology grades were higher in cohorts taught case studies through clinical simulation than in an earlier cohort](clinical-simulation-improves-pathophysiology-grades.md) — related
 - [Curricula predominantly featured interactive and experiential teaching methods such as simulation and project-based learning](mlm-curricula-interactive-experiential-methods.md) — related
 - [Proposed model course surpasses existing courses in duration and unique real-project feature](proposed-course-surpasses-existing-in-duration-and-real-project.md) — related
 - [HCD workshops with providers co-created context-specific solutions including laminated dosage charts and peer-led simulations](hcd-co-created-mgso4-solutions.md) — related

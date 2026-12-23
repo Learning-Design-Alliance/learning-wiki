@@ -45,4 +45,3 @@ Descriptive means from the same p x t x m G study of 186 students on Electric My
 
 
 ## Related Claims
-- The Roundhouse Diagram group also scored higher on the short-answer concept test posttest than the control group — related

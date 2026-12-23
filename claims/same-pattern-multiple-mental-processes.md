@@ -48,7 +48,6 @@ In the same stimulated recall case study, the pattern of looking back and forth 
 
 ## Related Claims
 - [The eye-mind hypothesis predominantly held in a geometry problem-solving case study, but even when it held, mental processes were not unambiguously inferable from eye movements](emh-predominantly-held-geometry-ambiguous.md) — a broader claim this one bears on
-- Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data — related
 - [The EMH did not hold when the student recalled information, planned ahead, mentally calculated, or was emotionally aroused; looking up left indicated off-task-sheet processing](emh-deviations-recall-arousal.md) — related
 - [Longer eye fixation time is ambiguous between processing difficulty and extra processing effort, so eye movement data should be validated with outcome measures](fixation-time-ambiguity-validation.md) — a broader claim this one bears on
 - [Neither self-report nor eye tracking can reliably distinguish strategic from habituated behavior in empirical practice](measurement-cannot-separate-strategic-from-habituated.md) — a broader claim this one bears on

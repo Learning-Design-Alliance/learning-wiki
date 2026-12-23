@@ -47,5 +47,5 @@ Unpaired t tests comparing classroom and clinical H-PEPSS dimension scores among
 ## Related Claims
 - [Nursing students report higher perceived patient safety competencies in clinical settings than in academic settings, with small effect sizes](nursing-students-higher-safety-competencies-clinical-than-academic.md) — possibly the same claim (merge candidate)
 - [Medical students' self-reported patient safety competence generally increases with years of training, with medium to large effects for some classroom dimensions](competence-increases-with-training-years.md) — related
-- [Manikin-based simulation produced equal or superior competency outcomes versus traditional clinical practice, except in the Patient Safety domain](manikin-simulation-competency-versus-clinical.md) — related
+- [Manikin-simulation students scored higher than a traditional clinical group in communication and several other competency domains, with no significant difference in Patient Safety](manikin-simulation-competency-versus-clinical.md) — related
 - [Postgraduate trainees report high confidence in clinically delivered patient safety competencies but low agreement on preceptor consistency and system-aspect coverage](postgraduate-trainees-clinical-confidence-low-system-coverage.md) — related

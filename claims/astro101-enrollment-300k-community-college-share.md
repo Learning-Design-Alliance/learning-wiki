@@ -46,5 +46,4 @@ The chapter's enrollment section synthesizes AIP and NCES statistics, estimating
 
 
 ## Related Claims
-- Only 23% of community college introductory astronomy instructors have degrees in astronomy (as reported by the chapter, citing Fraknoi 2004) — related
 - [Two-thirds or more of Astro 101 students report a non-STEM major or area of interest, and up to 40% of introductory science students plan to become licensed teachers](astro101-students-nonstem-majors-future-teachers.md) — related

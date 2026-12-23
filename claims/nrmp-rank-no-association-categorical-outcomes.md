@@ -46,5 +46,4 @@ Chi-square/Fisher's exact analyses of categorical outcomes in the 18-resident co
 
 ## Related Claims
 - [Better NRMP rank correlates with higher milestone evaluations among otolaryngology residents at a single institution](nrmp-rank-milestone-evaluation-correlation.md) — related
-- Prior otolaryngology studies of NRMP rank and residency performance yielded mixed results, consistent with this study's null findings on traditional metrics — related
 - [NRMP rank does not significantly correlate with in-service exam scores, research productivity, or total case logs](nrmp-rank-no-correlation-exam-research-caselogs.md) — related

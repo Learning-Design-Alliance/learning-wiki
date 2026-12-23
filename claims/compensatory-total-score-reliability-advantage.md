@@ -61,7 +61,7 @@ Rater consistency was computed as product-moment correlations between raters for
 > "Rater consistency for total scores was reasonably high, ranging from .542 to .730 with a median of .611. When we examined rater consistency for each trait, the coefficients were considerably lower, ranging from .362 to .671 with a median of .5025."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 
 ## Related Claims
 - [Score reliability of performance assessments tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — related
@@ -69,5 +69,5 @@ Rater consistency was computed as product-moment correlations between raters for
 - [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related
 - [A count of stations passed has lower reliability than a total test score, so the MNSP is best treated as a secondary hurdle employed only if reliable enough to add information](stations-passed-lower-reliability.md) — related
 - [Adding more tests moves overall passing rates in opposite directions depending on the decision rule](more-tests-passing-rates-vary-by-rule.md) — related
-- [Statistical adjustment for prompt choice and rater severity raised 8th-grade fail rates but lowered 10th-grade fail rates](score-adjustment-grade-divergent-fail-rates.md) — related
+- [Statistical adjustment for prompt choice and rater severity moved fail rates in opposite directions in grades 8 and 10](score-adjustment-grade-divergent-fail-rates.md) — related
 - [The current Dutch compensatory decision rule (rule 0) performed best on misclassification, sensitivity and positive predictive value but worst on specificity among six studied rules](rule0-best-misclassification-sensitivity-ppv-worst-specificity.md) — related

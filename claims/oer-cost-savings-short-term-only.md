@@ -45,7 +45,6 @@ Authors' argument in the Application section: because the cost of textbooks has 
 
 
 ## Related Claims
-- Simulation analysis shows failure to account for the access hypothesis likely prevents detecting any effect of OER adoption on student outcomes — related
 - [Open textbooks appear to offer financial benefits to students without decreasing learning outcomes in higher education](open-textbooks-financial-benefits-without-learning-decrease.md) — related
 - [Students achieve the same or better learning outcomes when using OER compared to commercial textbooks, while saving significant amounts of money.](oer-same-or-better-learning-outcomes-2015-2018.md) — related
 - [Students using OER save significant amounts of money compared to purchasing commercial textbooks.](oer-significant-cost-savings-students.md) — related
@@ -53,4 +52,3 @@ Authors' argument in the Application section: because the cost of textbooks has 
 - [Concerns about whether OER decrease the effectiveness of student learning remain unsolved](oer-effectiveness-concerns-unsolved.md) — reports the opposite
 - [Across 2002-2018, OER efficacy research consistently shows that OER does not harm student learning, with a small positive impact.](oer-does-not-harm-learning-aggregate.md) — related
 - [Relative advantage of OER alone will not lead to rapid adoption, especially if framed as cost savings](relative-advantage-alone-insufficient-for-oer-adoption.md) — related
-- Incorporating OER is widely accepted as sufficient to confer 'open' status on educational practice — related

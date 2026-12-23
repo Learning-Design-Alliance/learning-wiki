@@ -46,5 +46,4 @@ Problems in the article itself, found on checking this page against it: The Krus
 ## Related Claims
 - [No significant difference in academic performance between students who used Labster A and those who used Labster B](labster-a-b-equivalent-performance.md) — related
 - [Psychology students who chose to use Labster rose more from the first to the final exam than classmates who did not](labster-greater-learning-gain-control.md) — related
-- Labster users rated the platform positively on usability, academic relevance, and motivation/satisfaction in an 11-item survey — related
 - [Students who returned the optional multiple-choice homework gained 0.13 points between level test and final grade, while non-participants lost 0.02](sst-homework-participants-gain-013-nonparticipants-002.md) — related

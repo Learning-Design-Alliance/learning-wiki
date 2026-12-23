@@ -25,7 +25,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Intrinsic orientation (β = 2.287) and extrinsic orientation (β = 2.436) both have significant positive effects on the cognition component. [→ Chou C-P 2021](#chou-c-p-2021)
+`q2 i?` Intrinsic orientation (β = 2.287) and extrinsic orientation (β = 2.436) both significantly and positively predict the self-reported cognition component. [→ Chou C-P 2021](#chou-c-p-2021)
 
 ## Evidence
 
@@ -40,10 +40,9 @@ Regression analysis (Table 3) from the same 386-student study. The article repor
 > "the results of regression analysis reveal a notable eﬀect of intrinsic orientation (β = 2.287∗∗) and extrinsic orientation (β = 2.436∗∗) on the cognition component of learning attitude"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Regression statistics do not fit the stated sample: with 386 students and two predictors, R2 = 0.263 implies adjusted R2 of about 0.259 and F of about 68, not the printed 0.248 and 27.162; the other two models show the same mismatch.
 
 ## Related Claims
-- Learning motivation significantly and positively predicts the affection component of learning attitude — related
 - [Learning motivation significantly and positively predicts behavioral tendency, the attitude component it most strongly predicts in this study](motivation-predicts-behavioral-tendency.md) — related
 - [Autonomous or intrinsic motivation is positively associated with academic performance, while controlled or extrinsic motivation shows minimal or negative associations](autonomous-motivation-positive-controlled-motivation-not.md) — related
 - [Autonomous extrinsic motivation correlated positively with intrinsic motivation and CBT, with a general positive attitude toward computer-based testing among Iranian paramedical students](autonomous-extrinsic-motivation-positive-cbt-attitude.md) — related

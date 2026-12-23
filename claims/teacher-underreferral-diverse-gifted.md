@@ -45,6 +45,7 @@ The brief summarizes referral research showing "culturally and linguistically di
 > "Research on teacher referrals (Donovan & Cross 2002; Frasier, Garcia, & Passow, 1995; Frasier, Hunsaker, et al., 1995) indicates that teachers underrefer culturally and linguistically diverse students because of a number of factors:"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The brief compares groups' enrolment shares (17.8%, 17.1%) with 3.1-4.3% called shares of identified gifted students; these look like each group's own identification rate, so the size of the gap should be checked against NCES (2007) before it is quoted.
 
 ## Learner Variables
 - [Race and Ethnicity](../learner-variables/race-and-ethnicity.md) — predictor: outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
@@ -52,9 +53,8 @@ The brief summarizes referral research showing "culturally and linguistically di
 ## Related Claims
 
 - [Teacher expectation bias predicted Dutch secondary students' performance up to five years later, after controls for prior achievement, IQ and motivation, in one large correlational cohort study](teacher-expectation-effects-on-achievement.md) — the general claim this finding bears on, with the studies behind it
-- [Cultural and linguistic background influences measured learning and cognitive styles, and should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
-- [Culturally and linguistically diverse students are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
-- [The perception that language minority students bring language disadvantages and knowledge deficiencies from home has too often led to lowered academic expectations for them.](deficit-view-of-minority-households-lowers-academic-expectations.md) — related
+- [Measured cognitive styles differ between cultural groups, so cultural and linguistic background should be considered in style assessment](cultural-background-influences-learning-style-measurement.md) — related
+- [Culturally and linguistically diverse students, except Asian students, are underrepresented in gifted identification nationwide](gifted-underrepresentation-diverse-students.md) — related
 - [An essay extending sociocultural theory to gifted education, citing Ford (2003), attributes the underrepresentation of culturally and linguistically diverse students in gifted education to identification measures biased toward another cultural background](culturally-diverse-underrepresentation-biased-measures.md) — related
 - [Fewer than 18% of 136 examined SEL frameworks explicitly reference culture and diversity](fewer-than-18-percent-sel-frameworks-reference-culture.md) — related
 - [Implicit dominant-culture bias in teacher-generated assessments produced inequities in the reporting of learning skills for cultural minority students](implicit-bias-teacher-generated-learning-skills-reporting.md) — related

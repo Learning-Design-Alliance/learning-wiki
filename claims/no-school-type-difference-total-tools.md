@@ -45,8 +45,6 @@ Quantitative comparison across the five embedded case studies of learning arrang
 
 
 ## Related Claims
-- Numbers of computers per class differed between schools but not between school types — related
 - [Concept-guided development of technology use promoted integration of technology supporting different pedagogies, when integration is defined qualitatively](concept-guided-development-promotes-integration.md) — related
 - ['Innovative' schools used more different tools per learning arrangement than 'traditional' schools](innovative-schools-more-tools-per-arrangement.md) — related
-- Teachers at all five schools perceived the developed technology as common and indispensable, with no differences between school types — related
 - [Achieved technology integration at schools with different educational concepts does not necessarily differ when integration encompasses teachers' appreciation](integration-not-dependent-on-school-concept.md) — related

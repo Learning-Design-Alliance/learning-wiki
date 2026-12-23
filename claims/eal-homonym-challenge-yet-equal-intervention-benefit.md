@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Children with EAL started lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, yet both groups benefited equally from the intervention
-description: Children with EAL started lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, yet both groups benefited equally from the i...
+title: "Children with EAL scored lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, and no difference between the groups in benefit from the intervention was detected"
+description: "Children with EAL scored lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, and no difference between the groups in benefit from the intervention was detected"
 id: eal-homonym-challenge-yet-equal-intervention-benefit
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Children with EAL started lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, yet both groups benefited equally from the intervention
+# Children with EAL scored lower on homonym measures than EL1 peers, with receptive-knowledge and metacognitive deficits persisting after controlling for general vocabulary, and no difference between the groups in benefit from the intervention was detected
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i3` large

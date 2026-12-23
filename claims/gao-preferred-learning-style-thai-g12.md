@@ -47,5 +47,4 @@ Descriptive analysis of LSI responses from 1,088 of 1,358 Grade 12 Thai students
 
 ## Related Claims
 - [Personality types and learning styles are significantly associated in Grade 12 Thai EFL students](personality-learning-style-association-thai-g12.md) — related
-- Agreeableness is the dominant Big Five personality type among Grade 12 Thai EFL students, at 59.7% of respondents — related
 - [Student learning styles differ significantly by department, particularly on Concrete Experience and Abstract Conceptualization](student-learning-style-department-differences.md) — related

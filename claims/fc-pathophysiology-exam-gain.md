@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change
-description: Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change
+title: "Respiratory pathophysiology exam scores were higher in a flipped-classroom cohort than in the previous year's lecture cohort, while traditionally taught blood pathophysiology scores did not differ"
+description: "Respiratory pathophysiology exam scores were higher in a flipped-classroom cohort than in the previous year's lecture cohort, while traditionally taught blood pathophysiology scores did not differ"
 id: fc-pathophysiology-exam-gain
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Flipped classroom teaching of respiratory pathophysiology raised December exam scores relative to a historic lecture-taught cohort, while traditionally taught blood pathophysiology scores did not change
+# Respiratory pathophysiology exam scores were higher in a flipped-classroom cohort than in the previous year's lecture cohort, while traditionally taught blood pathophysiology scores did not differ
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -62,10 +62,10 @@ Same comparison, pass rates: the proportion scoring above the 60% pass mark in R
 > "The proportion of students that obtained a score above 60% (the minimum score to pass the December exam) in RP increased from 22% to 29% (P=0.077), and decreased from 33% to 31% in BP (P=0.757)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 7 prints the group sizes under the wrong ages (20-year-olds N=39 and 51, older students N=179 and 150), contradicting Table 2 (20-year-olds 190 and 150, older 39 and 51).
 
 ## Related Claims
-- [After the flipped classroom, 20-year-old students but not older students improved significantly in respiratory pathophysiology, with the maximum gain in male below-median 20-year-olds](fc-age-academic-delay-moderation.md) — related
-- [The flipped classroom benefit in respiratory pathophysiology was significant only for students scoring below the median in general pathology](fc-benefit-below-median-students.md) — a narrower finding that bears on this claim
-- [The flipped classroom improvement in respiratory pathophysiology was significant in male students but not in female students, and males outperformed females in 2018](fc-gender-difference-improvement.md) — a narrower finding that bears on this claim
+- [In the flipped-classroom year, 20-year-old but not older students scored significantly higher in respiratory pathophysiology than the previous year's lecture cohort, with the largest difference in male below-median 20-year-olds](fc-age-academic-delay-moderation.md) — related
+- [Only students below the median in general pathology scored significantly higher in respiratory pathophysiology in the flipped-classroom year than the previous year's lecture cohort](fc-benefit-below-median-students.md) — a narrower finding that bears on this claim
+- [Male but not female students scored significantly higher in respiratory pathophysiology in the flipped-classroom year than the previous year's lecture cohort, and males outscored females that year](fc-gender-difference-improvement.md) — a narrower finding that bears on this claim
 - [Assigning third-year students to write MCQ on Blood versus Respiratory pathophysiology did not significantly change exam performance on the four topics](mcq-topic-assignment-pathophysiology-null.md) — related

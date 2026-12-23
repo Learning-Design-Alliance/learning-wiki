@@ -46,4 +46,4 @@ Descriptive analysis (JASP 0.16.2) of GPT-3 classifications of 1081 student resp
 
 ## Related Claims
 - [GPT-3 classified students' open-ended responses about teaching practices with reliability similar to that of human coders](gpt3-coding-reliability-similar-to-humans.md) — related
-- [Each positive clarity move (keys, links, framing, focusing, examples) correlates positively with every concept achievement measure](positive-clarity-moves-correlate-achievement.md) — related
+- [The more positive clarity moves (keys, links, framing, focusing, examples) students perceived in a lesson, the higher their scores on nearly every concept achievement measure](positive-clarity-moves-correlate-achievement.md) — related

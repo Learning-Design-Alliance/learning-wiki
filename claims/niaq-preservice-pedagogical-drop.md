@@ -45,4 +45,3 @@ Pre/post questionnaire study of 41 pre-service teachers at HiOA enrolled in Phys
 
 
 ## Related Claims
-- Before treatment, pre-service science teachers' open-ended SUSSI responses were mostly Not Classifiable or Naïve, with few Transitional and no Informed Views — related

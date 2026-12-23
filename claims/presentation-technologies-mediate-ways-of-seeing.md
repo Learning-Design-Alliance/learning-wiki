@@ -45,4 +45,4 @@ Conversation analysis of design studio sessions in architectural education, whic
 
 
 ## Related Claims
-- [Sharing experiences in class discussion modifies learners' attitudes and interpretations](sharing-experiences-modifies-attitudes.md) — related
+- [Sharing experiences in discussion is argued to modify learners' attitudes and interpretations (Dewey, quoted in an essay on adult education)](sharing-experiences-modifies-attitudes.md) — related

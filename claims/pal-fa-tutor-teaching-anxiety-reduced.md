@@ -40,7 +40,7 @@ LMM pre–post analysis of the 33-item Teaching Anxiety Scale completed by the 1
 > "Teaching self-efficacy among peer tutors also increased significantly compared with the control group (F = 22.3, p < 0.001, η2 = 0.15), while teaching anxiety decreased markedly (F = 17.1, p < 0.001, η2 = 0.14)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed Cohen's d values for PES-TBL, Mini-CEX and DOPS (0.47, 0.42, 0.82) cannot come from the printed means, SDs and t(120) values, which give about 1.3, 1.7 and 2.0.
 
 ## Related Claims
 - [Integrating structured formative assessment into peer-assisted learning produced significant group × time interactions favoring the intervention group on all primary outcomes](pal-fa-group-time-interactions-all-outcomes.md) — a broader claim this one bears on

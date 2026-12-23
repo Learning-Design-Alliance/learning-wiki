@@ -42,7 +42,7 @@ Laboratory experiment with 60 undergraduates studying six five-item sublists, ea
 > "presenting items using the TTST method resulted in a higher proportion correct on cued recall (0.71) than did the pure ST method (0.66) [F(1,59) == 7.76, p < .01]."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Experiment 3's sign test is printed as z = 1.83 for 32 against 13 subjects, but those counts give about 2.7; 1.83 is also Experiment 2's Day 2 value, so it looks like a misprint. The conclusion (reliable) is unchanged.
 
 ## Related Claims
 - [The retrieval benefit occurs at the level of individual items, not through general practice at retrieval](retrieval-benefit-item-level.md) — related

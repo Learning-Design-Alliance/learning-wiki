@@ -46,5 +46,4 @@ Analysis of one- or two-sentence pitches recommending the course to a junior, fr
 
 
 ## Related Claims
-- The hands-on usability studies course fulfils a need in undergraduate education of moving students further along the classroom-to-professional world bridge — a broader claim this one bears on
 - [The emergent LLM coding pipeline reaches substantial agreement with expert human coding (Cohen's κ = 0.78, raw agreement 84%) on a stratified 10% sample](llm-discourse-coding-kappa-078-expert-agreement.md) — related

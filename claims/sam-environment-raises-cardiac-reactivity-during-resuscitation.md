@@ -66,8 +66,7 @@ In the same trial, the ratio of salivary alpha-amylase activity after resuscitat
 ## Related Claims
 - [The SAM environment significantly increases medical students' subjective stress during 5-minute lay resuscitation](sam-environment-raises-subjective-stress-during-resuscitation.md) — related
 - [No significant difference in overall resuscitation quality was found with the SAM environment, though fewer compressions had correct hand position and checklist errors rose](sam-stress-does-not-reduce-resuscitation-quality-overall.md) — related
-- [Brief didactic BTSF mental skills training did not change EM residents' objective stress measures (HRV, heart rate) during a simulated resuscitation](hrv-hr-no-difference-btsf-em-residents.md) — related
-- The SAM is perceived by students as contributing to a realistic environment with high satisfaction (pilot study) — related
+- [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Participation in neonatal simulation raises salivary cortisol, but the rise is not dependent on whether the manikin dies](cortisol-rise-simulation-not-scenario-dependent.md) — related
-- [A brief task-focusing stress-coping instruction significantly reduces perceived stress/overload during simulated CPR](task-focusing-instruction-reduces-cpr-stress.md) — related
+- [A brief task-focusing stress-coping instruction slightly lowers self-reported stress/overload averaged across a simulated CPR scenario, but not at the resuscitation itself](task-focusing-instruction-reduces-cpr-stress.md) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — related

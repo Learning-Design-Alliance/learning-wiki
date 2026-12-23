@@ -45,7 +45,6 @@ Observational analysis of UKMED data for graduates entering medical school in 20
 
 
 ## Related Claims
-- Graduate entrants to 4-year courses differ in profile from 5-year entrants: older, less likely to be from Asian communities, lower HESA tariff, higher UKCAT and GAMSAT scores — related
 - [Foundation Programme ARCP outcomes show very few unsatisfactory results and no significant association with type of medicine programme](arcp-outcomes-no-programme-type-association.md) — related
 - [Lower starting age, higher GAMSAT score, and BME ethnicity independently predict successful completion of medical school among graduate entrants](gamsat-age-bme-predict-completion.md) — related
 - [BME ethnicity is negatively related to EPM ranking while positively predicting completion, a disparity across success measures](bme-ethnicity-epm-completion-disparity.md) — related

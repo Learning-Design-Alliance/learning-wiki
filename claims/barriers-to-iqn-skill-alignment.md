@@ -84,9 +84,7 @@ Sub-theme 'competing demands limit time'. Managers said more time would have all
 
 
 ## Related Claims
-- Recruiting managers' perspectives on IQN specialty skill transfer resolve into three themes: right person right opportunity, barriers to skill alignment, and advancing opportunities — a broader claim this one bears on
 - [Management and clinical staff prioritise different aspects of ED simulation training](clinician-management-priority-split-sbt.md) — related
-- Managers view aligning IQN specialty skills to suitable positions as crucial, and mismatching prompts internal transfer or exit from the organisation — related
 - [Uncertainty about overseas training quality and bias or mistrust of international qualifications are key barriers to IQN specialty skill transfer](uncertainty-and-bias-barriers-iqn-skill-transfer.md) — related
 - [Managers call for centralised support systems to assess and recognise IQN specialty skills, and for early support programmes to build success](managers-call-centralised-assessment-and-early-support.md) — related
 - [Bias and discrimination, including country-of-origin perceptions of skill, hinder IQN skill alignment](racism-bias-hinder-iqn-skill-alignment.md) — related

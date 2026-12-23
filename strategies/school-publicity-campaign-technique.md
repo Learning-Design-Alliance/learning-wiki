@@ -45,4 +45,4 @@ The notice describes Alexander and Theisen's handbook for school superintendents
 -
 
 ## Key Sources
-- New Publications. (1921). The Journal of Educational Psychology. https://www.google.com/search?q=%22New+Publications%22+%22Journal+of+Educational+Psychology%22+1921
+- New Publications. (1921). The Journal of Educational Psychology.

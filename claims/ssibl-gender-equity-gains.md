@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys
-description: The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys
+title: "Girls' self-reported gains exceeded boys' on single scales in the grade 8 and grade 10 SSIBL classes but not in grade 11, while some BAU comparisons favored boys"
+description: "Girls' self-reported gains exceeded boys' on single scales in the grade 8 and grade 10 SSIBL classes but not in grade 11, while some BAU comparisons favored boys"
 id: ssibl-gender-equity-gains
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# The SSIBL redesign was more beneficial for girls than boys, while some BAU comparisons favored boys
+# Girls' self-reported gains exceeded boys' on single scales in the grade 8 and grade 10 SSIBL classes but not in grade 11, while some BAU comparisons favored boys
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the grade 8 SSIBL intervention, girls outperformed boys in scientific literacy gains. [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
+`q2 i?` In the grade 8 SSIBL intervention, girls reported larger gains than boys on one self-report scientific literacy scale (Ecological worldview/social and moral compassion). [→ Eleni A. Kyza and Yiannis Georgiou 2025](#eleni-a-kyza-and-yiannis-georgiou-2025)
 `q2 i?` In grade 10, SSIBL girls outperformed boys in Achievement goals motivation gains, while BAU boys outperformed girls in Science learning value gains. [→ Eleni A. Kyza and Yiannis Georgiou 2025 (2)](#eleni-a-kyza-and-yiannis-georgiou-2025-2)
 
 ## Evidence
@@ -68,5 +68,5 @@ Mann–Whitney U test of gender differences in motivational gains in grade 10 cl
 
 ## Related Claims
 - [SSIBL students' gains on a self-report scientific literacy questionnaire were larger than business-as-usual students' across all three chemistry groups](ssibl-outperformed-bau-scientific-literacy-gains.md) — related
-- [Redesigned SSIBL chemistry curricula produced statistically significant pre-to-post scientific literacy gains in all three learning modules](ssibl-curriculum-scientific-literacy-gains.md) — related
+- [Students' self-reported scientific literacy rose significantly from pretest to posttest in all three redesigned SSIBL chemistry modules](ssibl-curriculum-scientific-literacy-gains.md) — related
 - [Exploratory sub-group analyses suggested PAL worked better for girls than boys in literacy and numeracy, with small effects](pal-gender-subgroup-girls-benefit.md) — related

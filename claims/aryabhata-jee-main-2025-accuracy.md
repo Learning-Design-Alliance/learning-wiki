@@ -46,7 +46,5 @@ Evaluation on official JEE Main 2025 exam papers (January: 250 questions across 
 
 
 ## Related Claims
-- On JEE Main 2025, Aryabhata outperforms all compared open-weight and proprietary baselines in accuracy while remaining competitive in inference cost — related
-- Aryabhata 1.0 generalizes out of distribution, scoring 83.6 on MATH 500 and 94.8 on GSM8K and outperforming its base models on both — related
 - [Accuracy-cost value frontier: at $0.10 per million tokens, CDPK performance rose from 50% (April 2024) to 82% (June 2025)](cdpk-value-frontier-rapid-cost-performance-improvement.md) — related
 - [Grok XI improved from 90.7% to 92.7% and Gemini from 87.3% to 88.7% between the two testing sessions, while DeepSeek-V3 declined from 87.3% to 86.7%](grok-gemini-accuracy-shift-between-sessions.md) — related

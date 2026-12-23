@@ -44,4 +44,3 @@ Exploratory parallel-group controlled trial with individual random allocation in
 
 ## Related Claims
 - [Peruvian schoolchildren receiving the immersive VR game program showed a greater increase in Interference scores than the usual-activity control group](vr-game-program-improved-interference-scores.md) — related
-- [Baseline executive-function performance in this sample was uneven across ENFEN subtests, with very low fluency scores frequent and rings performance more often average](baseline-ef-uneven-across-enfen-subtests.md) — related

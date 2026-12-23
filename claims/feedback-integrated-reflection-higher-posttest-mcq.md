@@ -43,10 +43,9 @@ Between-group post-test comparison on day 7 in a randomized controlled trial of 
 > "The study group scored a mean of 20.88 ± 2.98 (69.32%), compared to the control group, which scored a mean of 15.29 ± 2.66 (51.00%). This difference was statistically significant (P = 0.0001, independent sample t-test)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed normalized learning gains (69.07% and 29.18%) cannot be right for the printed means on a 30-item test: (20.88-11.68)/(30-11.68) = 50% and (15.29-11.29)/(30-11.29) = 21%. The printed figures fit a maximum of about 25.
 
 ## Related Claims
 - [Structured reflective sessions significantly improve theoretical knowledge (MCQ) scores of operating room technology students compared with controls](reflective-sessions-improve-mcq-knowledge-or-students.md) — related
 - [Structured reflective sessions significantly improve procedural skills (DOPS) of operating room technology students](reflective-sessions-improve-dops-skills.md) — related
-- [Feedback-integrated reflection yielded higher percentage and normalized learning gains than reflection alone (78.77% vs 35.43%; NLG 69.07% vs 29.18%)](learning-gains-nlg-feedback-integrated-reflection.md) — related
-- [Scores in both the feedback-integrated reflection and reflection-alone groups were significantly higher at post-test than at pre-test](within-group-significant-improvement-both-groups.md) — related
+- [Feedback-integrated reflection yielded a larger percentage learning gain than reflection alone in final-year medical students (78.77% vs 35.43%)](learning-gains-nlg-feedback-integrated-reflection.md) — related

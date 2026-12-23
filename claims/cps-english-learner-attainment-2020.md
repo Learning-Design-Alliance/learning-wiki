@@ -67,7 +67,6 @@ Descriptive comparison of immediate college enrollment by EL status for spring 2
 - [English-Learner Status](../learner-variables/english-learner-status.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Students who began as English Learners graduated from CPS high school at a slightly higher rate (83.1%) than students never classified as English Learners (81.2%) — possibly the same claim (merge candidate)
 - [Students who began as ELs and demonstrated proficiency by eighth grade had academic outcomes similar to or higher than students never classified as ELs](proficient-by-eighth-grade-els-strong-outcomes.md) — related
 - [Publicly reported statistics based only on active ELs give a biased picture of EL performance because proficient students exit the subgroup](active-el-reporting-bias.md) — related
 - [Former English Learners graduated from CPS high school at a higher rate than never-English Learners, while active English Learners graduated at a slightly lower rate](cps-graduation-english-learner-status.md) — related
@@ -77,4 +76,3 @@ Descriptive comparison of immediate college enrollment by EL status for spring 2
 - [Former English Learners had higher Freshman OnTrack and graduation rates than the district average in Chicago Public Schools](former-els-outperform-district-average-high-school.md) — related
 - [All English Learners, including former English Learners, were more likely to enroll in two-year colleges than the district average](all-els-overrepresented-two-year-colleges.md) — related
 - [Students who began kindergarten as English Learners had similar achievement and growth, and higher attendance, compared to students never classified as ELs](began-as-els-similar-achievement-higher-attendance.md) — related
-- AI/AN students perform lower than other student subpopulations on common academic measures, per statistics the report cites from the Education Trust — related

@@ -68,7 +68,6 @@ Same focus group, psychological-impact theme. The article reports students "expr
 - [Students experience anxiety and nervousness during simulation but recognize emotional regulation as central to safe patient interaction](simulation-emotional-regulation-anxiety.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related
 - [Nursing students report emotional responses of inadequacy, low motivation, low self-confidence and fear during clinical practice](emotional-responses-inadequacy-low-motivation-fear.md) — related
-- Six major challenge themes faced by K-12 teachers during early COVID-19 online teaching emerged from thematic analysis — related
 - [Students' emotions evolve positively across simulation-based experience, from initial nervousness toward calm, control, and self-confidence](positive-emotional-evolution-across-simulation.md) — related
 - [Among female health college students during COVID-19, 28.2% reported high communication apprehension and interpersonal speaking showed the highest apprehension (mean 19.3)](high-communication-apprehension-female-health-students-covid.md) — related
 - [78% of post-pandemic freshmen say the pandemic impacted their social relationships, with greater impact reported by females, Italian students, more stressed students, and those using instrumental support or external regulation](pandemic-impact-social-relationships-freshmen-predictors.md) — related

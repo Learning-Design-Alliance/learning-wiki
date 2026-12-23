@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills
-description: Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills
+title: "Two reviewed Tier 2 RtI reading programmes reported higher word-reading scores after instruction, but one group already led at pretest and the other's gains were measured against its own pretest"
+description: "Two reviewed Tier 2 RtI reading programmes reported higher word-reading scores after instruction, but one group already led at pretest and the other's gains were measured against its own pretest"
 id: tier2-reading-interventions-effective
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Tier 2 RtI reading interventions produce statistically significant gains in word reading and related skills
+# Two reviewed Tier 2 RtI reading programmes reported higher word-reading scores after instruction, but one group already led at pretest and the other's gains were measured against its own pretest
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2` · `i1`–`i3`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i1` In a Tier 2 intervention for first-grade students with Down syndrome, a 20-week prescribed program produced statistically significant gains on single word reading (d = 0.23), letter-sound knowledge (d = 0.42), phoneme blending (d = 0.54) and taught expressive vocabulary (d = 0.47). [→ Arias-Gundín 2021](#arias-gundin-2021)
-`q2 i3` In a Tier 2 study, the first-grade treatment group outperformed an individually tutored control group on Letter-Word Identification post-test (η2 = 0.17, p = 0.05) with additional significant differences on Word Attack and Passage Comprehension. [→ Arias-Gundín 2021 (2)](#arias-gundin-2021-2)
+`q2 i3` In a Tier 2 study, the first-grade treatment group scored higher than an individually tutored control group on Letter-Word Identification post-test (η2 = 0.17, p = 0.05), having already scored higher at pre-test (η2 = 0.28, p = 0.05), with additional significant differences on Word Attack and Passage Comprehension. [→ Arias-Gundín 2021 (2)](#arias-gundin-2021-2)
 
 ## Evidence
 
@@ -56,7 +56,7 @@ Arias-Gundín, O.; García Llamazares, A. (2021). Efficacy of the RtI Model in t
 
 `q2 · i3` · `review · r2`
 
-Tier 2 study by Chambers et al. (Table 7): certified teachers delivered 45-min sessions four days/week for 13 weeks to groups of six students in grades 1–2, combining cooperative learning, computer-assisted instruction, multimedia and mentoring. Post-test differences favored the treatment group with the printed η2 values of 0.17, 0.21 and 0.15.
+Tier 2 study by Chambers et al. (Table 7): certified teachers delivered 45-min sessions four days/week for 13 weeks to groups of six students in grades 1–2, combining cooperative learning, computer-assisted instruction, multimedia and mentoring. Post-test differences favored the treatment group with the printed η2 values of 0.17, 0.21 and 0.15, but the first-grade treatment group had already outperformed the control group on the Letter-Word Identification pre-test (p = 0.05, η2 = 0.28).
 
 > "In the LWID post-test (η2 = 0.17, p = 0.05), WA (Word Attack) (η2 = 0.21, p = 0.04), and PC (Passage Comprehension) (η2 = 0.15, p = 0.05) statistically signiﬁcant differences were also obtained"
 

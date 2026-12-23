@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An eight-week inclusive children's literature and creative drama intervention significantly increased fourth-graders' overall empathic tendency compared with regular classroom practices"
-description: "An eight-week inclusive children's literature and creative drama intervention significantly increased fourth-graders' overall empathic tendency compared with regular classroom practices"
+title: "Fourth-graders in a class given an eight-week inclusive children's literature and creative drama program rated their overall empathic tendency higher at posttest than a comparison class with regular practices, after adjusting for pretest"
+description: "Fourth-graders in a class given an eight-week inclusive children's literature and creative drama program rated their overall empathic tendency higher at posttest than a comparison class with regular practices, after adjusting for pretest"
 id: drama-inclusive-literature-raises-overall-empathic-tendency
 status: review
 generated:
@@ -13,20 +13,20 @@ sources:
   - id: çoban-sural-ü-and-yaşar-sağlık-z-2026
     title: Çoban Sural Ü and Yaşar Sağlık Z 2026
     q: 2
-    i: "?"
+    i: 3
     kind: causal
     rigour: 1
 ---
 
-# An eight-week inclusive children's literature and creative drama intervention significantly increased fourth-graders' overall empathic tendency compared with regular classroom practices
+# Fourth-graders in a class given an eight-week inclusive children's literature and creative drama program rated their overall empathic tendency higher at posttest than a comparison class with regular practices, after adjusting for pretest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Çoban Sural Ü and Yaşar Sağlık Z 2026: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` After controlling for baseline scores, the experimental group demonstrated significantly higher posttest scores in overall empathic tendency compared to the control group, with a large effect size. [→ Çoban Sural Ü and Yaşar Sağlık Z 2026](#coban-sural-u-and-yasar-saglk-z-2026)
+`q2 i3` After controlling for baseline scores, the experimental group demonstrated significantly higher posttest self-ratings of overall empathic tendency than the control group, F(1, 54) = 12.29, p = 0.001, partial η² = 0.19. [→ Çoban Sural Ü and Yaşar Sağlık Z 2026](#coban-sural-u-and-yasar-saglk-z-2026)
 
 ## Evidence
 
@@ -34,9 +34,9 @@ sources:
 
 Çoban Sural Ü and Yaşar Sağlık Z (2026) Operationalizing inclusion through drama: the effects of inclusive children's literature on empathic tendencies. Front. Psychol. 17:1836003. https://doi.org/10.3389/fpsyg.2026.1836003
 
-`q2 · i?` · `causal · r1`
+`q2 · i3` · `causal · r1`
 
-Quasi-experimental pretest-posttest control group study with 57 fourth-grade students in one public primary school in Türkiye; ANCOVA controlling for pretest total scores. The abstract reports "significantly higher posttest scores in overall empathic tendency compared to the control group, with a large effect size"; the full Results section text was truncated, so no test statistic or numeric effect size was available for quotation.
+Quasi-experimental pretest-posttest control group study with 57 fourth-grade students in two intact classes (one per condition, each taught by its own teacher) in one public primary school in Türkiye; ANCOVA controlling for pretest total scores. The abstract reports "significantly higher posttest scores in overall empathic tendency compared to the control group, with a large effect size"; the Results print F(1, 54) = 12.29, p = 0.001, partial η² = 0.19 (about d = 0.97). Raw means rose from 3.05 to 3.28 in the experimental class and fell from 2.89 to 2.76 in the control class on a four-point self-report scale.
 
 > "The results revealed that, after controlling for baseline scores, the experimental group demonstrated significantly higher posttest scores in overall empathic tendency compared to the control group, with a large effect size."
 
@@ -44,4 +44,4 @@ Quasi-experimental pretest-posttest control group study with 57 fourth-grade stu
 
 
 ## Related Claims
-- [The intervention produced significant effects across all three empathy subdimensions, with moderate effects on cognitive empathy and large effects on emotional and behavioral empathy](drama-literature-empathy-subdimension-effects.md) — related
+- [Fourth-graders in a class given an inclusive-literature and drama program rated themselves higher than a comparison class on cognitive, emotional, and behavioral empathy, with a smaller difference on cognitive empathy](drama-literature-empathy-subdimension-effects.md) — related

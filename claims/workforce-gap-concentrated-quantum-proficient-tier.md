@@ -47,4 +47,3 @@ The review reports, citing the QED-C workforce assessment and CUbit roadmap, tha
 
 ## Related Claims
 - [Interviews with QISE company managers and employees identify job roles tiered by quantum requirement: awareness, conversational, proficient, and expert](quantum-job-roles-four-requirement-levels.md) — a broader claim this one bears on
-- Quantum companies report difficulty hiring quantum information theorists with application understanding (33%), engineers with analog electronics experience (29%), and experienced senior-level employees (19%) — related

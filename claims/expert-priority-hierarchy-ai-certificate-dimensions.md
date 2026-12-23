@@ -46,16 +46,11 @@ AHP analysis of structured pairwise comparisons from 18 domain experts across Ch
 
 ## Related Claims
 
-- Expert rating consistency passed all AHP thresholds, with the main dimension matrix CR = 0.0307 — related
 - [Student AI competency achievement and curriculum-AI frontier alignment dominate the indicator-level priority ranking](ai-competency-achievement-top-indicator.md) — related
 - [Expert perceptions reveal a developmental asymmetry in which content knowledge outweighs integrated pedagogical capacity in AI education](developmental-asymmetry-ck-over-tpack.md) — possibly the same claim (merge candidate)
 - [Monte Carlo simulation confirms weight and score stability of the expert-derived priorities under judgment perturbation](mc-simulation-robustness-ahp-fahp-weights.md) — related
 - [Faculty Professional Competence shows the largest gap between perceived importance and current satisfaction among the five dimensions](faculty-competence-largest-importance-performance-gap.md) — related
-- Experts rated the initial curriculum highest on AI/robotics integration and teamwork (both M=4.60) and lowest on communication (M=3.40) and assessment (M=3.60) — related
 - [AHP weighting ranks Communication and Health Education Skills highest (0.235) among the seven competency dimensions](ahp-weights-communication-highest-tb-educator-competency.md) — related
-- Adaptation and management (47.83%) is the most addressed intercultural competence dimension, with cultural adaptability the most frequent competence (n=7) — related
 - [Among the six first-level indicators, clinical nursing knowledge and skills received the highest importance score (5.00 ± 0.00)](clinical-nursing-knowledge-skills-highest-importance.md) — related
-- AHP weighting assigns the highest weight to professional theoretical knowledge (0.2168) and the lowest to professional development ability (0.1649), with consistency ratio 0.0013 — related
 - [Advisors ranked meeting requirements as the top course-recommendation priority but rated case-based analogy least important, and most would rarely or never use the system](advisors-prioritize-requirements-distrust-automated-system.md) — related
 - [AHP weighting ranked comprehensive abilities highest (0.387) among the four first-level competence dimensions](ahp-first-level-weights-maxillofacial-competence.md) — related
-- Students identified a shift from theory-oriented to application-oriented teaching content as the most important focus of environmental health teaching reform (40.66%) — related

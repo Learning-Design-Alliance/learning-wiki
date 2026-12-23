@@ -47,5 +47,4 @@ Quantitative questionnaire results from 89 respondents: "96.70% of students agre
 
 ## Related Claims
 - [Students rated the case-based VR simulation highly acceptable: 95% affirmed it simulated real-patient scenarios, and all 40 reported making real-life doctor decisions and finding it interesting and useful](vr-pelvic-trauma-student-acceptability-ratings.md) — related
-- Very high majorities of students rated high-fidelity simulation as enhancing learning, clinical reasoning, decision-making, and value — related
 - [Learning support from simulated patient cases correlates positively with dental student confidence (r s = 0.50, p < .001)](simulated-patient-cases-confidence-correlation.md) — related

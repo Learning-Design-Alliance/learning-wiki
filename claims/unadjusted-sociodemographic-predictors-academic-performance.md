@@ -65,7 +65,6 @@ Same unadjusted logistic regression models in the FLOURISH cohort (Table 2 print
 
 ## Related Claims
 - [The association between HIV exposure and lower overall academic performance is attenuated after adjustment, with male child sex the only significant predictor](adjusted-model-male-sex-only-significant-predictor.md) — related
-- Male sex predicted 0.60 more years of education and each 1 SD higher household economic status predicted 0.82 more years, with no sex-by-HES interaction in phenotypic regression — related
 - [School-aged children HIV-exposed uninfected have higher odds of lower academic performance in Science, Mathematics, English and overall than HIV-unexposed uninfected children in unadjusted analysis](heu-lower-academic-performance-unadjusted-botswana.md) — related
 - [Maternal HIV disease and treatment measures are not associated with lower overall academic performance among children HEU](maternal-hiv-measures-not-associated-academic-performance.md) — related
 - [Academic performance in Setswana did not differ significantly by HIV exposure status](setswana-performance-no-difference-by-hiv-exposure.md) — related

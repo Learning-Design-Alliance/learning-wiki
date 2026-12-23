@@ -46,5 +46,4 @@ Bivariate correlation analysis (Pearson's R) of the extended TPB measures in the
 
 ## Related Claims
 - [In an extended TPB model, past behaviour and normative beliefs are significant determinants of GP supervisors' intention to perform direct observations, with the model explaining 45% of variance in intention](tpb-past-behaviour-normative-beliefs-determine-supervisor-observation-intention.md) — related
-- Prior comparative evidence shows small intention–norm and intention–control associations and a TPB model significant in Thailand but not South Africa — related
 - [Changes in attitude, social norms, and intention were not significantly associated with changes in academic achievement](attitude-norms-intention-change-null-achievement.md) — related

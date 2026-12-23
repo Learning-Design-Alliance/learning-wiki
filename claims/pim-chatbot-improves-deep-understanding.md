@@ -52,7 +52,5 @@ Quasi-experimental pretest–posttest two-group study (32 experimental, 32 contr
 Problems in the article itself, found on checking this page against it: The reported Blake modified gain ratio of 3.45 is impossible: the ratio is the gain over the possible gain plus the gain over the maximum score, so it cannot exceed 2.
 
 ## Related Claims
-- The Blake modified gain ratio of 3.45 indicated substantial effectiveness of the PIM-plus-chatbot strategy in developing deep understanding — related
 - [Students taught with the Progressive Inquiry Model and a chatbot scored higher than a traditionally taught group on all four deep understanding dimensions, with 17% (application) to 44% (interpretation) of variance associated with group](pim-chatbot-dimension-effect-sizes.md) — related
-- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related
 - [An adaptive AI-based STEM instructional program produced statistically significant differences favoring the experimental group across all deep learning dimensions in sixth-grade science](adaptive-ai-stem-deep-learning-gains-sixth-grade.md) — related

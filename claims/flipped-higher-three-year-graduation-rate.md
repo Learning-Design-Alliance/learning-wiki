@@ -68,4 +68,3 @@ Supplemental grade-category analysis of 3-year graduation rates. The article rep
 - [Flipped-section students average significantly more correct answers on the 50 common comprehensive final exam questions than non-flipped students](flipped-higher-common-final-exam.md) — related
 - [Students in flipped active-learning sections score significantly higher on common exam questions in general biology, with the gap widening across the semester](flipped-sections-higher-common-exam-questions.md) — related
 - [Students from flipped sections earn significantly more A grades in subsequent biology courses taught in traditional format](flipped-more-a-grades-subsequent-courses.md) — related
-- SBP academic evaluations rely mainly on subsequent course performance, retention or graduation rates, and GPA, mostly short-term — a broader claim this one bears on

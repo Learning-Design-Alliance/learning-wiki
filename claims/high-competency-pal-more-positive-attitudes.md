@@ -42,7 +42,7 @@ Univariate ANOVA from the 2x2 experiment; attitudes toward the PAL were measured
 > "Students in the high-competency condition (M = 3.31, SD = 0.56) reported significantly more positive attitudes toward the PAL than students in the low-competency condition (M = 2.62, SD = 0.91). The standardized effect size for this difference was Cohen 's d = 0.91"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 

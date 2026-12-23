@@ -50,5 +50,4 @@ Descriptive analysis of science self-concept covariate means across profiles in 
 ## Related Claims
 - [A positive relation exists between the level of sophistication of epistemic belief profiles and understanding of the control-of-variables strategy](epistemic-profiles-cvs-positive-relation.md) — related
 - [Overlapping (nonlinear) epistemic belief profiles are a systematic phenomenon across grades and tracks, not limited to few students or specific contexts](overlapping-profiles-systematic-phenomenon.md) — a broader claim this one bears on
-- Four intermediate epistemic levels — late absolutist, early multiplist, late multiplist, and early evaluatist — emerged when students' forced-choice assumptions were triangulated with their written justifications — related
 - [Among students choosing multiplist and evaluatist assumptions, 11th-grade students were more likely than eighth-grade students to justify their views with pragmatic and evidential criteria of knowing](older-students-pragmatic-evidential-criteria-justification.md) — related

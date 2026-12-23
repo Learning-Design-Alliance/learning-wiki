@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program
-description: Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program
+title: "Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint"
+description: "Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint"
 id: srsd-improves-written-expression-vs-control-not-comparison
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Both SRSD conditions improved written expression over the control group, but the integrated program did not significantly exceed the writing-only comparison program
+# Both SRSD conditions improved written expression over the control group, and the integrated program's gains exceeded the writing-only program's at posttest and maintenance but not at midpoint
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -49,7 +49,7 @@ Written-expression contrasts in the multilevel analysis of 118 students with SLD
 - [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Reading-strategy knowledge and reading comprehension significantly predicted written-expression improvement in the integrated group](reading-strategy-knowledge-predicts-written-expression.md) — related
+- [Within the integrated group, midpoint reading-strategy knowledge and reading comprehension were moderately correlated with written-expression scores](reading-strategy-knowledge-predicts-written-expression.md) — related
 - [The integrated program produced superior story organization relative to both comparison and control groups at every tested time point](srsd-integrated-improves-story-organization.md) — related
 - [Integrated-program gains in story structure and writing-strategy knowledge held over the control group throughout but were matched or surpassed by the writing-only comparison group at posttest and maintenance](structure-writing-strategy-knowledge-crossover.md) — related
 - [Both SRSD interventions improved teacher-rated cognitive planning, working memory, and inhibition relative to wait list, but showed no group effect on regulation](srsd-groups-improved-executive-functions-vs-waitlist.md) — related

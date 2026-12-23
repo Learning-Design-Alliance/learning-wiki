@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The experimental group's average post-test score was approximately 24% higher than the control group's"
-description: "The experimental group's average post-test score was approximately 24% higher than the control group's"
+title: "Third graders taught with project-based inquiry averaged about 24% higher post-test scores than a non-randomised group taught by instructivist methods"
+description: "Third graders taught with project-based inquiry averaged about 24% higher post-test scores than a non-randomised group taught by instructivist methods"
 id: eg-posttest-24-percent-higher-than-cg
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# The experimental group's average post-test score was approximately 24% higher than the control group's
+# Third graders taught with project-based inquiry averaged about 24% higher post-test scores than a non-randomised group taught by instructivist methods
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` The EG's average post-test score was approximately 24% higher than the CG's. [→ Gerhátová 2021](#gerhatova-2021)
-`q2 i?` From pre-test to post-test, the CG improved by 12% and the EG by 25%. [→ Gerhátová 2021 (2)](#gerhatova-2021-2)
+`q2 i?` From pre-test to post-test, average scores rose by 12% in the CG and 25% in the EG; the two tests differed in questions and maximum score (45 and 30 points). [→ Gerhátová 2021 (2)](#gerhatova-2021-2)
 
 ## Evidence
 

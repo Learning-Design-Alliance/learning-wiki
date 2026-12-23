@@ -45,6 +45,5 @@ Technological Perception Scale given as pretest and posttest to both groups (25 
 
 
 ## Related Claims
-- [Flipped classroom instruction produced higher achievement posttest scores than traditional instruction in an instructional technologies course for pre-service mathematics teachers](flipped-classroom-higher-achievement-preservice-math.md) — related
-- [Flipped and traditional groups did not differ in basic technology competencies](flipped-classroom-no-technology-competency-difference.md) — related
+- [Pre-service mathematics teachers in a flipped instructional technologies course scored higher on the achievement posttest than a traditionally taught group, in a quasi-experiment](flipped-classroom-higher-achievement-preservice-math.md) — related
 - [The flipped IEP course did not produce a statistically significant improvement in pre-service teachers' IEP competency perceptions compared with traditional instruction](flipped-iep-course-no-competency-gain.md) — related

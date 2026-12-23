@@ -47,4 +47,4 @@ Partial correlation analysis, controlling for grade, related the heart-rate-deri
 ## Related Claims
 - [Time-on-task was significantly higher after F&V lessons than after regular control lessons (ES = 0.41), with effects emerging at the midway and end observations](fv-lessons-increase-time-on-task.md) — related
 - [The F&V intervention did not affect the time-on-task of SDC and non-SDC differently](fv-effect-not-different-for-sdc.md) — related
-- [Time-on-task of socially disadvantaged children was lower than that of non-SDC during regular classroom lessons at three of four observation moments](sdc-lower-time-on-task-than-nonsdc.md) — related
+- [Socially disadvantaged children were less on task than their peers in regular lessons in three of six observation sets, with no significant difference at the end of the programme](sdc-lower-time-on-task-than-nonsdc.md) — related

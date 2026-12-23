@@ -47,6 +47,6 @@ LMM on motor coordination outcomes: aiming/catching showed a significant Group �
 - [Among executive function and attention outcomes, only inhibition showed a differential effect of enriched vs traditional PE, favoring the enriched intervention](enriched-pe-differential-inhibition-effect.md) — related
 - [Enriched PE showed no differential effect on working memory updating or attention outcomes relative to traditional PE](no-differential-effect-working-memory-attention.md) — related
 - [Multisport enriched PE does not differentially improve cool executive functions (inhibition of routine thoughts, working memory) in fifth graders](multisport-enriched-pe-no-cool-executive-function-effects.md) — related
-- [EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)](epe-greater-health-behaviors-gains.md) — related
-- [EPE yields greater pre–post gains in sport morals than conventional PE (partial η² = 0.06)](epe-greater-sport-morals-gains.md) — related
-- [PE intervention type did not significantly affect motor skill or motor cognition outcomes](pe-type-no-effect-ms-mc.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)](epe-greater-health-behaviors-gains.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in sport morals than students at a school keeping conventional PE (partial η² = 0.06)](epe-greater-sport-morals-gains.md) — related
+- [PE program type did not significantly affect motor skill, and results for motor cognition were mixed](pe-type-no-effect-ms-mc.md) — related

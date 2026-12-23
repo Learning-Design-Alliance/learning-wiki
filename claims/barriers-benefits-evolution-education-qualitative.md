@@ -47,5 +47,4 @@ Qualitative coding of open-ended responses from 22 of 60 participants (33 commen
 ## Related Claims
 - [Programs cite lack of funding, limited simulation lab or equipment access, and lack of faculty expertise or availability as barriers to simulation implementation](simulation-barriers-funding-faculty-expertise.md) — related
 - [Key barriers to SBE implementation are lack of knowledge or training, lack of awareness of resources, limited time and resources, and limited institutional support](sbe-barriers-knowledge-time-institutional-support.md) — related
-- Reported coverage of evolutionary medicine topics in North American medical schools increased between 2003 and 2013, though the size of the increase is uncertain — related
 - [Deans rate model test questions, model curricula for existing courses, and case studies as the most useful resources for teaching evolution](most-useful-evolution-teaching-resources.md) — related

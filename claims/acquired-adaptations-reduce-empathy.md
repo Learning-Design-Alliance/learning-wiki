@@ -49,5 +49,4 @@ Analytical theme from the thematic synthesis of 16 qualitative studies (Table 3:
 ## Related Claims
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
 - [Lack of experience and limits on emotional capacity are reported as barriers to medical student empathy, though neither is inherent or insurmountable](capacity-limits-empathy-barriers.md) — related
-- US and Canadian graduate-entry students did not report that life experience and personal maturation impacted their ability to empathise, a noted source of heterogeneity — related
 - [The hidden curriculum — stressful organisational culture, prioritisation of biomedical knowledge, and poor role models — is reported as a cause of medical student empathy decline](hidden-curriculum-empathy-decline.md) — related

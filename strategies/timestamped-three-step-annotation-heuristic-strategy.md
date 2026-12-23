@@ -44,10 +44,10 @@ This strategy implements the article's practical blueprint for video-based refle
 ## Claims
 
 - [Analysis competence improved significantly from pretest to posttest across all three reflection formats](../claims/global-analysis-competence-gains-praxissemester.md) [+M]
-- [Mixed models corroborate robust overall growth and a trend-level advantage of roughly 2½ points for the annotation scaffold](../claims/lmm-corroborates-annotation-trend-advantage.md) [+M]
+- [Structured video annotation did not produce a significantly larger gain in analysis competence than text-only reflection, though the estimate favoured it by about 2½ points](../claims/lmm-corroborates-annotation-trend-advantage.md) [+M]
 - [The three instructional formats did not differ reliably in the size of their global gains](../claims/no-significant-between-condition-global-gains.md) [~M]
 - [Stage I analytic competence showed no significant change in any condition](../claims/stage1-noticing-ceiling-no-gains.md) [~M]
-- [Synthetic competence improved significantly in the annotation and text-only groups but not in the video-only group](../claims/stage2-synthesis-annotation-and-writing-gains-video-only-null.md) [+M]
+- [Gains in synthetic competence did not differ significantly between annotation, video-only and text-only reflection, although only the annotation and text-only groups improved significantly on their own](../claims/stage2-synthesis-annotation-and-writing-gains-video-only-null.md) [+M]
 - [Process competence grew significantly in both video conditions but not in the control group, with a trend-level interaction](../claims/stage3-process-video-gains-control-null-trend-interaction.md) [+M]
 
 ## Related Strategies

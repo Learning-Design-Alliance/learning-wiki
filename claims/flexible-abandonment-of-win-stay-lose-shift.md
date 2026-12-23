@@ -46,10 +46,5 @@ Authors' interpretation (Discussion) of the four-experiment series, in which par
 
 ## Related Claims
 - [In loss maximization, the pattern reverses: performance is more consistent following losses than wins](loss-maximization-consistency-following-losses.md) — a narrower finding that bears on this claim
-- Win-stay/lose-shift associations are not privileged: consistency sometimes favours win-shift, and reaction times show no outcome-by-action interaction — a narrower finding that bears on this claim
-- In win maximization, performance is more consistent following wins than losses in both repetition- and alternation-exploitable opponents — related
-- Behavioural consistency shows a double dissociation: actions following wins are more consistent during win maximization, and actions following losses are more consistent during loss maximization — a broader claim this one bears on
-- Win-calmness appears only against exploitable opponents; exploiting opponents instead reproduce the reversed pattern — related
-- Against unexploitable opponents, neither win-calmness nor loss-restlessness appears; calmness is instead lower after wins and restlessness lower after losses — related
 - [All groups, including individuals with Down, Fragile X, and Williams syndromes, adapted their choices based on deterministic feedback, staying with rewarded options and switching after losses](feedback-learning-intact-genetic-id-groups.md) — related
 - [Calmness against unexploitable opponents rises when they are played in the context of exploitable, but not exploiting, opponents](calmness-transfers-from-exploitable-context.md) — related

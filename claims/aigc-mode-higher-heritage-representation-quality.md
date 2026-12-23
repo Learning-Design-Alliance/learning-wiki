@@ -62,6 +62,5 @@ Follow-up two-way ANOVA on HRQ in the same quasi-experiment, with TP dichotomize
 
 ## Related Claims
 - [The AIGC-supported advantage in heritage representation quality was larger among low-TP students, narrowing the high-low TP gap present only in traditional digital learning](aigc-hrq-gap-larger-low-tp.md) — related
-- [Learning mode and technology proficiency showed significant multivariate main and interaction effects on creative, experiential, and motivational outcomes](multivariate-mode-tp-effects.md) — a broader claim this one bears on
 - [AIGC-supported instruction was associated with stronger sustainable heritage engagement intention than traditional digital learning, while technology proficiency showed no significant main effect on SHEI](aigc-mode-stronger-heritage-engagement-intention.md) — related
 - [In the pooled sample, heritage representation quality, flow experience, and engagement intention were intercorrelated, and technology proficiency correlated positively with HRQ and FLE but not with SHEI](pooled-correlations-hrq-fle-shei-tp.md) — related

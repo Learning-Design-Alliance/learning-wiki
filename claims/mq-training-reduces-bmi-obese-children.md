@@ -50,7 +50,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Boys and girls in an MQ training group both had lower BMI and faster shuttle runs after the programme, with other fitness changes differing by gender](mq-training-gender-specific-improvements.md) — a narrower finding that bears on this claim
 - [School-based exercise practices reduced obesity and overweight prevalence in 9-11 year old girls over 4 months, while the control group's change was not significant](sbep-reduced-obesity-overweight-prevalence.md) — related
 - [Four months of school-based exercise practices significantly reduced body weight and BMI in 9-11 year old girls compared with a control group](sbep-reduced-weight-bmi-girls.md) — related
-- BMI is strongly positively correlated with one-minute rope skipping and 20 m backward run performance in obese children — related
 - [MQ training improves cardiovascular endurance and core strength measures (shuttle run, plank, 20 m backward run) relative to control](mq-training-improves-endurance-core-strength.md) — related
 - [Among students overweight or obese at baseline who received both Get Fit and Prevention, BMI z-scores and overweight/obesity prevalence were reduced](healthy-harlem-bmi-reduction-baseline-overweight-get-fit-prevention.md) — related
 - [Benefits of PA programs for children with overweight or obesity are at least as great as for normal-weight children](pa-benefits-overweight-children-at-least-equal.md) — related

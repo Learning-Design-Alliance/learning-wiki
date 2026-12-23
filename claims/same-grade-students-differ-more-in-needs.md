@@ -50,4 +50,3 @@ Authors' interpretation of their distributional findings from the 8-million-stud
 - [Increased score variability was primarily driven by spreading out at the bottom end of the achievement distribution](variability-driven-by-bottom-of-distribution.md) — a narrower finding that bears on this claim
 - [Post-COVID classrooms show increased academic diversity, with more students off-track and further behind grade-level proficiency](post-covid-classrooms-academically-diverse-more-students-off-track.md) — possibly the same claim (merge candidate)
 - [Post-COVID classrooms show increased academic diversity in the composition and spread of student achievement levels](post-covid-classrooms-academically-diverse-achievement-spread.md) — a broader claim this one bears on
-- Pandemic-era findings support the theory that COVID-19 left students behind academically across the board while worsening existing educational inequities — a broader claim this one bears on

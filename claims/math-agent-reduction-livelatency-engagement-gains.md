@@ -62,7 +62,7 @@ Live experiment with two variations for skipping the Math Agent on non-math conv
 > "Time to first token Latency (P50) decreased by 6.91 ± .71% decreased by 5.98 ± .79% Time to full response Latency (P50) decreased by 6.92 ± .81% decreased by 6.12 ± .81% Behavioral engagement increased by 2.74 ± 2.01% increased by 2.63 ± 2.04%"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The problem-attempt-history results are listed as significant, but both printed 95% intervals include zero (3.37% ± 3.79%; 2.49% ± 2.69%).
 
 ## Related Claims
 - [Limiting verbose Math Agent guidance sharply reduced answer giveaway but decreased cognitive engagement](math-agent-guidance-limit-tradeoff.md) — related

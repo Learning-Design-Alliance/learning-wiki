@@ -46,7 +46,6 @@ Bootstrap mediation test with 5000 resamples and 95% confidence intervals on the
 
 ## Related Claims
 - [Academic self-efficacy mediates the relationship between mental health and academic achievement](self-efficacy-mediation-mental-health-achievement.md) — related
-- The standalone mediation path from mental health through learning adaptation to academic achievement is not significant — related
 - [Learning adaptation partially mediates the relationship between mental health and academic self-efficacy](learning-adaptation-partial-mediation-self-efficacy.md) — related
 - [Mental health, learning adaptation and academic self-efficacy show significant pairwise correlations among freshmen](correlations-mental-health-adaptation-self-efficacy.md) — related
 - [Among Chinese vocational-college freshmen, worse mental health (higher SCL-90) significantly negatively predicts academic achievement](mental-health-negatively-predicts-achievement-freshmen.md) — related

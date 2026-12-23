@@ -53,4 +53,4 @@ Based on its findings, the review forwards recommendations for future inquiry, "
 -
 
 ## Key Sources
-- Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. https://scholar.google.com/scholar?q=Leveraging+What+Students+Know+to+Make+Sense+of+Texts+Prior+Knowledge+Activation
+- Courtney Hattan, Patricia A. Alexander, and Sarah M. Lupo. (2023). Leveraging What Students Know to Make Sense of Texts: What the Research Says About Prior Knowledge Activation. Review of Educational Research. [doi:10.3102/00346543221148478](https://doi.org/10.3102/00346543221148478)

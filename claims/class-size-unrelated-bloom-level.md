@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Class size does not affect the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)
-description: Class size does not affect the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)
+title: "Class size was not correlated with the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)"
+description: "Class size was not correlated with the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)"
 id: class-size-unrelated-bloom-level
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Class size does not affect the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)
+# Class size was not correlated with the cognitive level of introductory biology assessments (r = −0.097, p = 0.47)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q3`

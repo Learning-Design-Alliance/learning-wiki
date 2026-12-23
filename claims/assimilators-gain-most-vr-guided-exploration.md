@@ -9,7 +9,6 @@ generated:
   at: 2026-10-07
 evidence_strength: moderate
 newest_evidence: 2005
-source_checked: 2026-12-23
 sources:
   - id: chwen-jen-chen-2005
     resource: "https://doi.org/10.1080/15391523.2005.10782453"
@@ -25,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2005 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Chwen Jen Chen 2005: the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -39,7 +38,7 @@ Chwen Jen Chen, Seong Chong Toh, & Wan Mohd Fauzy Wan Ismail. (2005). Are Learni
 
 `q3 · i3` · `causal · r2`
 
-One-way ANCOVA (pre-test as covariate) on gain scores of assimilator learners across the three learning modes in the experimental study. The article reports η2 = 0.284, "which in Cohen's (1988) terms would be considered a large eﬀect size", with adjusted means of 31.727 (guided VR), 14.807 (Non VR) and 12.455 (non-guided VR).
+One-way ANCOVA (pre-test as covariate) on gain scores of assimilator learners across the three learning modes, in a quasi-experiment with intact classes assigned to modes. The article reports η2 = 0.284, "which in Cohen's (1988) terms would be considered a large eﬀect size", with adjusted means of 31.727 (guided VR), 14.807 (Non VR) and 12.455 (non-guided VR).
 
 > "After adjusting for the pre-test scores, there was a signiﬁcant diﬀerence between the assimilator learners of the three learning modes on the gain scores, F(2, 96) = 19.017, p = 0.000."
 

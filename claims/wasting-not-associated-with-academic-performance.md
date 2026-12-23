@@ -45,5 +45,3 @@ Null finding from the same multivariable logistic regression of the 436-child cr
 
 
 ## Related Claims
-- In the adjusted model, height-for-age (HAZ) nutritional status did not statistically predict academic performance among urban primary school children in northern Ethiopia — related
-- Eating breakfast is associated with about four times better academic performance among Ethiopian first-cycle primary school students — related

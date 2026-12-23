@@ -45,8 +45,6 @@ Quasi-experimental pretest-posttest study with no control group; eighty (80) sen
 Problems in the article itself, found on checking this page against it: The abstract prints means of 15.6 and 21.4 but a mean difference of 6.00; the printed means differ by 5.8. Only the abstract was available.
 
 ## Related Claims
-- Students used ChatGPT for one hour per day over five consecutive days to answer subject-verb agreement exercise questions — possibly the same claim (merge candidate)
 - [Subject-verb agreement scores were significantly higher after five days of ChatGPT practice than before it, in one group with no comparison (Wilcoxon p < .001)](wilcoxon-significant-improvement-chatgpt-grammar.md) — possibly the same claim (merge candidate)
 - [CG-based form-focused instruction is at least moderately effective in fostering mostly explicit grammatical knowledge of the English present tense/progressive](cg-instruction-effective-explicit-grammar-knowledge.md) — related
-- [Wilcoxon Signed-Rank testing confirms a statistically significant positive median shift in theoretical scores after the WPMV module (p = 0.001)](wpmv-wilcoxon-median-shift-significant.md) — related
 - [EFL learners' oral-proficiency interview scores rose significantly from pretest to posttest within the flipped, unplugged, and textbook-based groups](all-three-instructions-improved-oral-proficiency.md) — related

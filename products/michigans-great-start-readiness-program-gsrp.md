@@ -28,4 +28,4 @@ A state-funded preschool programme operated by Michigan for four-year-old childr
 -
 
 ## Key Sources
-- Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. http://creativecommons.org/licenses/by-nc/4.0/
+- Wechsler, M., Kirp, D., Tinubu Ali, T., Gardner, M., Maier, A., Melnick, H., & Shields, P. (2016). The road to high-quality early learning: Lessons from the states. Palo Alto: Learning Policy Institute. https://eric.ed.gov/?id=ED606328

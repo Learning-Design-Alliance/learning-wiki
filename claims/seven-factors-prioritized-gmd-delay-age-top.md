@@ -62,8 +62,4 @@ Evaluation of the decision tree model on the 30% test set (Table 3); "The accura
 
 ## Related Claims
 - [The likelihood of gross motor developmental delay increased with age in multivariable regression (OR = 2.8 and OR = 6.635)](age-increases-gmd-delay-risk-or-6-635.md) — related
-- Approximately 1.43% of children under 3 years of age have delayed gross motor development in the Shenzhen cross-sectional sample — related
-- Instrumental delivery was associated with increased prevalence of gross motor developmental delay compared to natural delivery (OR = 3.65) — related
-- Providing supplementary food was associated with lower adjusted odds of gross motor developmental delay (OR = 0.238) — related
-- Children in backbone families had lower adjusted odds of gross motor developmental delay than children in nuclear families (OR = 0.594) — related
 - [More than 60 min of daily time spent interacting with children was associated with lower odds of gross motor developmental delay, marginal after adjustment (OR = 0.496, p = 0.0513)](child-interaction-time-gmd-delay-marginal-or-0-496.md) — related

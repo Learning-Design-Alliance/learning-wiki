@@ -49,7 +49,6 @@ Internal consistency analysis of consensus ratings from the 135-video psychometr
 - [ComOn check item-total correlations range from 0.31 to 0.78 among significant items, with item A1 not significantly associated and the global rating correlating 0.91 with the sum score](comon-check-item-total-correlations.md) — related
 - [ComOn check items A1 and A2 are uncorrelated with other subscales, while domains B, C, E, and item D correlate small to large, strongest between C and E (rho = 0.59)](comon-check-partially-independent-domains.md) — related
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
-- [The SKT-SRL shows acceptable-to-very good internal consistency across subscales](skt-srl-reliability.md) — related
 - [Questionnaire constructs showed acceptable to strong internal consistency (α = 0.740 to 0.945)](questionnaire-constructs-internal-consistency.md) — related
 - [The ICO-OCEX demonstrated high internal consistency with an overall Cronbach's alpha of 0.995](ico-ocex-internal-consistency-high-alpha.md) — related
 - [The FOI test shows high internal consistency reliability (Cronbach's α = 0.89)](foi-test-internal-consistency-cronbach-alpha-089.md) — related

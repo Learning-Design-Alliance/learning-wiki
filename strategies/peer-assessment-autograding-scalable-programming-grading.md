@@ -40,7 +40,7 @@ The course combined two grading channels for online programming assignments: "pr
 
 ## Claims
 
-- [In a large online class, peer grades correlated highly with staff-assigned grades, with median agreement of 42.9% within 5% and 65.5% within 10% of staff grades in the second iteration](../claims/peer-grades-correlate-highly-with-staff-grades-mooc.md) [+W]
+- [In a large online class, peer grades correlated highly with staff-assigned grades; in the second iteration 42.9% of students' grades were within 5% and 65.5% within 10% of the staff grade](../claims/peer-grades-correlate-highly-with-staff-grades-mooc.md) [+W]
 
 ## Related Strategies
 

@@ -45,7 +45,6 @@ Observational analysis of aggregate networks built from coded video for the clas
 
 
 ## Related Claims
-- Classrooms differ in network density and centrality, indicators of social cohesion — related
 - [Year 2 PBL collaboration networks are denser, more transitive, and have shorter average path lengths than Year 1 networks](year2-pbl-networks-denser-more-transitive-shorter-paths.md) — related
 - [3D VR co-creation forms a more connected, centralized, and reciprocal aggregate social network with fewer cliques than 2D digital co-creation](vr-cocreation-denser-more-centralized-networks.md) — related
 - [The course network was instructor-centered with low student-to-student density, as shown by sociogram visualization](instructor-centered-network-low-density-sociograms.md) — related

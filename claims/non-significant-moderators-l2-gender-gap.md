@@ -51,14 +51,12 @@ Omnibus moderator tests in the three-level mixed-effects models found no signifi
 ## Related Claims
 - [Sample characteristics (immigrant/minority status, L2 status, age) show no significant moderator effects, and several program and delivery features are also nonsignificant](flp-nonsignificant-moderators.md) — related
 - [Review findings are consistent across study design features; no moderator showed meaningful relationships](sble-findings-consistent-across-design-features.md) — related
-- No coded study characteristics moderated the emotion–political learning associations in Bayesian regularized meta-analysis — related
 - [Several candidate moderators show no reliable effects: retention interval, test type, presentation mode, and publication status](interleaving-null-moderators-retention-test-presentation.md) — related
 - [Age, gender, developmental status, SES, and sample region do not significantly moderate the inhibitory control–mathematical ability correlation](no-demographic-moderation-inhibitory-control-math.md) — related
 - [Population type significantly moderates the gender gap in L2 achievement, largest in secondary schools and smallest at university](population-type-moderates-l2-gender-gap.md) — related
 - [Samples with a majority of female students showed significantly smaller science effects than evenly distributed samples](majority-female-samples-smaller-5e-science-effects.md) — related
 - [The relationship between student characteristics and achievement does not differ significantly by academic area, cultural context, publication bias status, research quality, report type, or publication year](non-significant-moderators-characteristics-achievement.md) — related
 - [The PSU–achievement relationship is not significantly moderated by sex, region, age, year of publication, study quality, achievement indicator, PSU assessment format, or publication status](psu-achievement-link-robust-to-methodological-demographic-moderators.md) — related
-- Gender moderates only the attitude–intention relationship: higher male ratio strengthens the attitude–intention correlation — related
 - [Gender, age, and years of English learning show no significant effects on grit, well-being, or L2 achievement in this sample](demographics-null-effects-grit-wellbeing.md) — related
 - [Several hypothesized moderators show no significant effects: gender, sample origin, ethnicity, publication status, measurement time, achievement indicator, specificity, domain, and domain matching](null-moderators-self-handicapping-correlation.md) — related
 - [Sample characteristics moderate the gender difference: selectivity (d = +0.40 highly selective), age (peak d = +0.23 in high school), and ethnicity (d = +0.13 Whites, d = −0.05 minorities)](sample-moderators-selectivity-age-ethnicity.md) — related

@@ -47,7 +47,7 @@ The article describes a concrete implementation recipe: three days before class 
 ## Claims
 
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](../claims/boppps-pbl-course-experience-gains.md) [+W]
-- [BOPPPS-PBL produced large within-group gains in critical-thinking disposition, significantly larger than LBL for truthseeking, analysis ability and inquisitiveness](../claims/boppps-pbl-critical-thinking-gains.md) [+W]
+- [Self-rated critical-thinking disposition rose within the BOPPPS-PBL group, with small but significantly larger gains than lecture-based learning in truthseeking, analysis ability and inquisitiveness](../claims/boppps-pbl-critical-thinking-gains.md) [+W]
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](../claims/boppps-pbl-higher-order-score-advantages.md) [+W]
 - [BOPPPS-PBL students earned significantly higher total course scores than LBL students in clinical pharmacotherapeutics](../claims/boppps-pbl-higher-total-course-scores.md) [+W]
 - [Teachers in the BOPPPS-PBL group reported higher self-efficacy for questioning, assessment, alternative strategies and fostering critical thinking](../claims/boppps-pbl-teacher-self-efficacy.md) [+W]

@@ -48,6 +48,5 @@ Content comparison found clinical application "extensively required by all inclu
 ## Related Claims
 - [The NKLM Scholar role emphasises research and teaching while clinical application is comparatively less prominent than in international frameworks](nklm-scholar-role-emphasises-research-teaching.md) — possibly the same claim (merge candidate)
 - [Teaching and educating competencies are described in much greater extent in the NKLM than in comparable international frameworks](nklm-teaching-competencies-more-extensive.md) — related
-- The NKLM structures its Scholar role into four sub-roles totalling 47 learning objectives — related
 - [Research competencies occupy the largest share of the NKLM's Scholar-related objectives (57% of 93 assignable objectives)](nklm-scholar-research-57-percent-objectives.md) — related
 - [Trained students generated 207 reviewed MCQs covering 118 of 144 blueprint items, with shortfalls in Scientific Skills and partly Communication Skills competency areas](students-cover-118-of-144-blueprint-items.md) — related

@@ -51,7 +51,6 @@ For 2021-2022 (n=167) and 2022-2023 (n=148) cohorts admitted without MCAT, predi
 - [Including MCAT scores in admissions composites does not improve prediction of overall academic performance compared with composites excluding MCAT](mcat-no-incremental-validity-academic-performance.md) — related
 - [An ML ensemble model predicts MCAT scores with limited accuracy, explaining 36% of variance](ml-mcat-prediction-limited-accuracy.md) — related
 - [Using ML-predicted MCAT scores would have changed 6.3% to 9.4% of admission decisions despite strong rank agreement](predicted-mcat-changes-admission-decisions.md) — related
-- Baseline academic comparability of the two MD cohorts was established on MCAT scores, uGPA, and sGPA — related
 - [A failure to find a negative correlation between standardized test scores and subsequent success is evidence that the test has predictive validity](absent-negative-correlation-evidence-of-test-validity.md) — related
 - [Compared with published evidence on other admissions tests, BMAT seems less useful than comparable tools such as UCAT, UMAT, MCAT and GAMSAT](bmat-less-useful-than-comparable-admissions-tests.md) — related
 - [US medical school admission is highly competitive, with 53,029 applicants and 21,025 matriculants in 2016 (39.6% acceptance rate), and MCAT scores show limited predictive validity](us-admission-acceptance-rate-mcat-validity.md) — related

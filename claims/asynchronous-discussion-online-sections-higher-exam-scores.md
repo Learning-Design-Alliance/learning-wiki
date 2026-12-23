@@ -11,8 +11,8 @@ evidence_strength: moderate
 newest_evidence: 2011
 sources:
   - id: jorczak-and-dupuis-2011
-    resource: "https://scholar.google.com/scholar?q=Differences+in+Classroom+Versus+Online+Exam+Performance+Due+to+Asynchronous+Discussion"
-    title: "Robert L. Jorczak, Danielle N. Dupuis. (2011). Differences in Classroom Versus Online Exam Performance Due to Asynchronous Discussion. https://scholar.google.com/scholar?q=Differences+in+Classroom+Versus+Online+Exam+Performance+Due+to+Asynchronous+Discussion"
+    resource: "https://eric.ed.gov/?id=EJ1036271"
+    title: "Robert L. Jorczak, Danielle N. Dupuis. (2011). Differences in Classroom Versus Online Exam Performance Due to Asynchronous Discussion. https://eric.ed.gov/?id=EJ1036271"
     author: Robert L. Jorczak, Danielle N. Dupuis
     q: 2
     i: 2
@@ -33,7 +33,7 @@ sources:
 
 ### Jorczak and Dupuis 2011
 
-Robert L. Jorczak, Danielle N. Dupuis. (2011). Differences in Classroom Versus Online Exam Performance Due to Asynchronous Discussion. https://scholar.google.com/scholar?q=Differences+in+Classroom+Versus+Online+Exam+Performance+Due+to+Asynchronous+Discussion
+Robert L. Jorczak, Danielle N. Dupuis. (2011). Differences in Classroom Versus Online Exam Performance Due to Asynchronous Discussion. https://eric.ed.gov/?id=EJ1036271
 
 `q2 · i2` · `causal · r1`
 

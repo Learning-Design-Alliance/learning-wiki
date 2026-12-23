@@ -72,11 +72,9 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 
 ## Related Claims
 
-- Nearly half of STEM students experienced internet connectivity problems that interfered with course participation after the COVID shift to remote instruction — related
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — possibly the same claim (merge candidate)
 - [Large shares of students faced technology problems serious enough to impede course participation: 44 percent internet connectivity and 23 percent hardware/software issues](remote-covid-technology-access-problems-widespread.md) — a broader claim this one bears on
 - [High-poverty schools were overrepresented among New York charter schools that had not provided devices to students before building closure (86.8% of non-providers vs 79.3% of the sample)](device-provision-equity-high-poverty.md) — related
-- Students in low-income or minoritized settings are more likely to receive low-quality technology uses such as drill-and-practice — related
 - [Hispanic students reported higher frequencies of six of the seven non-technology challenges measured in the survey](hispanic-students-six-of-seven-challenges-higher.md) — related
 - [Four or more major challenges were more prevalent among women, Hispanic and minoritized students, and lower-income students](major-challenges-more-prevalent-women-minoritized-low-income.md) — related
 - [Despite more challenges, minoritized, female, and lower-income students were more likely to rate their online STEM experience as good as or better than in person](minoritized-female-low-income-rated-online-experience-equal-or-better.md) — related
@@ -84,20 +82,13 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [Motivation, internet connectivity, and hardware/software problems were widespread challenges in remote STEM courses](widespread-remote-stem-challenges-motivation-connectivity.md) — related
 - [Community college students hold concrete quality criteria for edtech, including evidence of claims, accessibility, and peer and faculty connection](ccc-students-concrete-edtech-quality-criteria.md) — related
 - [AI/AN youth dropout rates reach up to 50 percent, and college matriculation and retention rates remain very low compared to White peers](ai-an-dropout-and-college-retention-rates.md) — related
-- Low-income and multilingual parents report less welcoming school staff and more negative school experiences than higher-income and English-speaking parents — related
-- Students of color receive disparaging signals about belonging and ability that their White upper-middle-class peers are far less likely to receive — related
 - [AI in adult education risks reinforcing existing inequalities via the digital divide, particularly for rural, low-income, and marginalized learners](ai-digital-divide-reinforces-inequality.md) — related
 - [GenAI-mediated digital inequality in higher education extends beyond access to tool capability, skills, and pedagogical support](genai-digital-inequality-beyond-access.md) — related
 - [Distributing hardware without capable software produced no measurable effect on mathematics or language scores in a large randomized evaluation, as the article reports citing Cristia et al.](olpc-randomized-hardware-null-no-score-effect.md) — related
 - [Individual internet penetration in rural Bangladesh (36.5%) is about half the urban rate (71.4%), which one case-study preprint argues puts cloud-dependent AI tools out of reach for rural learners](rural-urban-connectivity-exclusion-bangladesh.md) — related
-- Global inclusion gaps persist despite large EdTech investment — related
 - [San Diego regional data show STEM access and pay remain inequitable by race, socioeconomic status, and gender](san-diego-stem-access-inequities.md) — related
-- Children with poorer parents suffer more, and children of high school educated parents experience the largest welfare losses — related
-- Internet connection rates in Canada differ sharply by income, with 97% of the highest income quartile connected versus 58% of the lowest — related
 - [Low-income households make significant sacrifices to maintain Internet access, which can account for almost 8% of monthly household expenses](low-income-households-sacrifice-internet.md) — related
-- The article asserts that excellent accountability management systems and digital transformation capabilities guarantee equal access to education for all students — reports the opposite
 - [Learning deficits are appreciably larger in middle-income countries than in high-income countries, with no evidence available from low-income countries](covid-deficits-larger-middle-income-countries.md) — related
-- Remote interventions were being considered as a means to support equity and inclusion during COVID disruptions — related
 - [The multilevel digital divide presents multiple challenges for parents in technology-integrated family–school partnerships](multilevel-digital-divide-challenges-parents-partnerships.md) — related
 - [The second-level digital divide (skills and usage gaps) limits the benefits of technology-integrated family–school partnerships for many parents](second-level-digital-divide-limits-partnership-benefits.md) — related
 - [Digital technology in family–school partnerships provides new opportunities but raises concerns for families with limited access or digital skills](digital-technology-opportunities-and-access-concerns.md) — related
@@ -123,7 +114,5 @@ Same national student survey (n = 1,008, weighted sample 23% Hispanic, 15% Black
 - [Minoritized race/ethnicity college students in the US were more likely to experience frequent internet connectivity problems than non-minoritized students during remote learning](minoritized-students-connectivity-problems-us-remote-learning.md) — possibly the same claim (merge candidate)
 - [The technology domain received the lowest Hybrid satisfaction rating, and Hybrid participants reported technological problems accessing videos due to limited internet](technology-barriers-dilute-hybrid-learning.md) — related
 - [In 16 of 17 comparable courses, the pandemic online cohort was equally or more likely to earn an A grade than the pre-pandemic face-to-face cohort](online-cohort-equivalent-or-better-a-grades-16-of-17.md) — related
-- The remote study recruited a lower frequency of white participants than in-lab comparison studies, another online study, and the 2020 US Census — related
 - [Digital inequality and student data privacy concerns pose significant barriers to technology adoption in physical education](digital-divide-data-privacy-barriers-pe-technology.md) — related
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
-- In Australia and the Caribbean, First Nations communities are the most marginalized in educational internet access due to lasting effects of colonialism — related

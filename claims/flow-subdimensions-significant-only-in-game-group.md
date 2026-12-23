@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both groups reported overall flow significantly above the scale median, but the experimental group was significantly above the median in action-awareness merging and time distortion while the control group was not
-description: Both groups reported overall flow significantly above the scale median, but the experimental group was significantly above the median in action-awareness merging and time distortion while the control group was not
+title: "Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion"
+description: "Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion"
 id: flow-subdimensions-significant-only-in-game-group
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 1
 ---
 
-# Both groups reported overall flow significantly above the scale median, but the experimental group was significantly above the median in action-awareness merging and time distortion while the control group was not
+# Both groups reported overall flow above the scale midpoint and did not differ from each other; only the game group was significantly above it on action-awareness merging and time distortion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2`
@@ -45,7 +45,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Overall flow status was significantly higher than the scale median of 3 in both groups. [→ Shu-Wei Liu 2025](#shu-wei-liu-2025)
-`q2 i?` The control group was not significantly higher than 3 in action-awareness merging and time distortion, which differed from the experimental group. [→ Shu-Wei Liu 2025 (2)](#shu-wei-liu-2025-2)
+`q2 i?` The experimental group was significantly above 3 in action-awareness merging and time distortion and the control group was not, but direct comparisons of the two groups found no significant difference on these or any other flow dimension (p = .327 and .307). [→ Shu-Wei Liu 2025 (2)](#shu-wei-liu-2025-2)
 `q2 i?` Neither group achieved a significant difference from 3 in loss of self-consciousness. [→ Shu-Wei Liu 2025 (3)](#shu-wei-liu-2025-3)
 
 ## Evidence
@@ -66,7 +66,7 @@ Shu-Wei Liu, Hung-Yu Chan, & Huei-Tse Hou. (2025). Role-playing monument explora
 
 `q2 · i?` · `causal · r1`
 
-Subdimension analysis of the flow scale: the experimental group was significantly above the median in action-awareness merging (M = 4.17, p = .006) and time distortion (M = 4.33, p = .002), while the control group was not (p = .119 and p = .088). The authors interpret this as deeper immersion in the game group.
+Subdimension analysis of the flow scale: the experimental group was significantly above the median in action-awareness merging (M = 4.17, p = .006) and time distortion (M = 4.33, p = .002), while the control group was not (p = .119 and p = .088). The authors interpret this as deeper immersion in the game group, although the Mann–Whitney tests found no significant difference between groups in flow.
 
 > "the control group was not significantly higher than 3 in the subdimensions of action-awareness merging and time distortion, which differed from the experimental group."
 

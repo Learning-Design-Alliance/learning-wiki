@@ -49,7 +49,6 @@ Qualitative analysis of setback episodes in the DbD activity. The article report
 - [Affect Regulation](../learner-variables/affect-regulation.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Students exhibited the five growth mindset practices in 231 instances across four case-study groups — a broader claim this one bears on
 - [Confusion+frustration and curiosity+engagement were the only affective state pairs co-occurring above chance, and within each pair one state was more likely to imply the other](affect-cooccurrence-confusion-frustration-curiosity-engagement.md) — related
 - [During novices' first programming lesson, engagement, confusion, frustration, boredom, and curiosity are the dominant affective states, collectively accounting for approximately 73% of affect judgments](novice-programming-affect-incidence-five-dominant-states.md) — related
 - [Peer praise and support centered on effort framed setbacks as aspects of learning overcome with persistence](peer-effort-praise-frames-setbacks-as-learning.md) — related

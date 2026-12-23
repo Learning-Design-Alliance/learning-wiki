@@ -47,7 +47,6 @@ The article's quality-control discussion of expert review states "Five members a
 
 ## Related Claims
 - [The CSL-LTS demonstrates adequate content validity with Aiken's V values exceeding 0.8 for all three assessed attributes](csl-lts-content-validity-aiken-v.md) — a narrower finding that bears on this claim
-- The validation panel comprised 12 health professionals with at least six years of experience, rating the scenario on six Pasquali criteria — a narrower finding that bears on this claim
 - [In expert validation with 11 experts, most items of a 20-item virtual simulation scenario for teaching Standard Precautions reached content validity indices above 0.80, while four item ratings were 0.73](virtual-simulation-scenario-standard-precautions-cvi-above-080.md) — a narrower finding that bears on this claim
 - [A constructed in-situ simulation scenario for pediatric emergency sedation obtained a Content Validity Index greater than 80% on all items in a 12-expert Delphi validation](pediatric-sedation-insitu-scenario-cvi-above-80.md) — a narrower finding that bears on this claim
 - [A three-round Delphi study with 17 experts from education, industry, and cultural expertise produced the SAIL AI literacy framework](sail-framework-produced-by-three-round-delphi-study.md) — a narrower finding that bears on this claim

@@ -13,7 +13,7 @@ generated:
 # SOPHIE 2.0
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 2 studies (1 causal, 1 design), `q2` · 1 of 2 report an effect size · 5 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 2 studies (2 causal), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 SOPHIE 2.0 is a browser-based platform developed by Masum Hasan and colleagues that uses audiovisual virtual patients, LLM-generated dialogue, and automated feedback to support clinical communication practice for healthcare learners.
@@ -28,7 +28,6 @@ SOPHIE 2.0 is a browser-based platform developed by Masum Hasan and colleagues t
 
 ### Claims
 - [An automated LLM assessor rates 3E clinical communication skills with agreement comparable to individual human raters](../claims/llm-assessor-agrees-with-human-raters-3e.md) [+M]
-- [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](../claims/sophie2-high-perceived-usability-and-value.md) [+M]
 - [HAL's text-based human-likeness advantage did not transfer to embodied audiovisual interaction, and measured 3E performance was virtually identical between models](../claims/hal-human-likeness-did-not-transfer-embodied.md) [~W]
 - [In a randomized controlled trial, SOPHIE training produced significantly greater pre-post gains in serious illness communication skills than a written reading module, with large effect sizes for the SOPHIE arm](../claims/sophie-rct-greater-sic-gains-than-reading-control.md) [+M]
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](../claims/sophie-qualitative-judgment-free-actionable-feedback.md) [+M]

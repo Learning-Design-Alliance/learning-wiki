@@ -47,8 +47,6 @@ Theoretical argument in the article's review of ITS authoring tool design tradeo
 ## Related Claims
 - [Users experienced a trade-off between conversational depth and interaction efficiency between the fine-tuned and baseline chatbots](depth-efficiency-tradeoff-instructional-chatbots.md) — related
 - [Adaptive hyperbooks can ameliorate discontinuous conceptual and narrative flow during flexible navigation](adaptive-hyperbooks-ameliorate-discontinuous-flow.md) — related
-- The increased efficiency effect confounds attempts to exploit the speed-ability trade-off central to many response-time models — related
 - [Faster rate of learning may be negatively related to long-term retention (efficiency-effectiveness trade-off)](learning-rate-retention-tradeoff.md) — related
 - [A tradeoff exists between OPRA system flexibility and ease of use](opra-flexibility-ease-of-use-tradeoff.md) — related
-- The programme reports an unanticipated trade-off between exploiting scale and becoming an exclusive monoculture — related
 - [Using the Bethe-Bloch-based tool, undergraduate students learn radiation-matter interaction, shielding trade-offs, scenario uncertainty, and the elevated dose magnitudes in space](students-learn-radiation-matter-interaction-via-dreadcode.md) — related

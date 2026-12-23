@@ -65,7 +65,7 @@ The review attributes to Elen a study using VR simulators to train clinical dent
 ## Related Claims
 - [VR/augmented-reality epidural anesthesia localization systems achieve higher positioning success rates than conventional palpation-based localization](vr-epidural-localization-85-percent-success.md) — related
 - [Immersive VR simulation increased self-efficacy and intrinsic motivation more than a conventional safety manual in laboratory safety training](immersive-vr-boosted-self-efficacy-intrinsic-motivation.md) — a broader claim this one bears on
-- [No significant differences between VR-based and conventional training in operational understanding, technical skills, or system usability](no-difference-operational-skills-usability.md) — reports the opposite
+- [Students' self-ratings of operational understanding, technical skills and system usability did not differ significantly between VR-based and conventional training](no-difference-operational-skills-usability.md) — reports the opposite
 - [Novice medical students' self-rated confidence across all measured aspects of ultrasound-guided femoral nerve block performance rose significantly from pre-training to post-training after brief simulation training with formalin-embalmed cadavers, in one uncontrolled pre-post study](cadaver-simulation-increases-fnb-confidence.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related

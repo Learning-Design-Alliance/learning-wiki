@@ -43,6 +43,7 @@ Documentary review of the risk-level and cut-score definitions of the 11 assessm
 > "These differences mean there is no truly common definition of risk across screening assessments."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: The report contradicts itself: its key findings say 52 percent of students were ever at any risk and about 27 percent at the highest risk, while its results say 52 percent of scores were below benchmark, 64 percent of students were ever at risk, 30 percent of scores were in the highest risk category and 39 percent of students were ever at significant risk.
 
 ## Related Claims
 

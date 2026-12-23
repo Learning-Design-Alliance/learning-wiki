@@ -45,5 +45,4 @@ Mid-course Likert questionnaire (N=30), descriptive. The article suggests "the g
 
 
 ## Related Claims
-- [Students reported high technological usability, engagement, knowledge retention, and reduced calculation-related stress after the intervention](perceived-usability-engagement-stress-reduction.md) — related
 - [QBI conditions showed significantly higher learning engagement, perceived interaction, and course satisfaction than the control, with large effect sizes and no differences between platforms](qbi-engagement-interaction-satisfaction-gains.md) — related

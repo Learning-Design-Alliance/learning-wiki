@@ -51,5 +51,5 @@ Class-randomized cross-over trial of 181 fifth graders using the Athletic Skill 
 - [Motor skill interventions show medium-to-large effects versus no treatment or academic instruction and small effects versus aerobic PA, with one comparison favoring traditional PE](motor-skill-interventions-effects-by-comparator.md) — a broader claim this one bears on
 - [Enriched PE centered on deliberate play produces larger improvements than traditional PE in manual dexterity, ball skills, and static/dynamic balance in children aged 5–10](enriched-pe-improves-all-motor-coordination.md) — related
 - [Multisport enriched PE improves peer-rated prosocial behavior (cooperation and empathy) relative to traditional PE in fifth graders](multisport-enriched-pe-improves-peer-rated-prosocial-behavior.md) — related
-- [EPE yields greater pre–post gains in health behaviors than conventional PE (partial η² = 0.05)](epe-greater-health-behaviors-gains.md) — related
+- [Students at a school offering elective PE reported larger pre-post gains in health behaviors than students at a school keeping conventional PE (partial η² = 0.05)](epe-greater-health-behaviors-gains.md) — related
 - [Sports skill instruction produced greater post-intervention motor ability than the other PE interventions in junior high students](sports-skill-pe-greater-motor-ability-gains.md) — related

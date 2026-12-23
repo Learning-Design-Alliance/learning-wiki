@@ -49,8 +49,6 @@ The review's narrative synthesis of 22 primary empirical studies, summarized des
 ## Related Claims
 
 - [Free ChatGPT use boosts originality on the assisted creative task but the advantage disappears when assistance is removed](chatgpt-free-use-originality-gains-vanish-unassisted.md) — the general claim this finding bears on, with the studies behind it
-- The evidence base on GenAI and children's creative thinking is dominated by small, short-term, exploratory studies with few controlled comparisons and no longitudinal designs — related
-- The review included 24 evidence sources: 22 primary empirical studies and two secondary syntheses used only for contextual interpretation — related
 - [Recurring benefits of GenAI in STEAM education include engagement, teacher productivity, and creativity when supported by sound pedagogy](genai-steam-benefits-engagement-productivity.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Higher divergent thinking, creative self-efficacy, creative self-concept, and task motivation predict more positive self-assessed creative performance](predictors-of-self-assessed-creative-performance.md) — related

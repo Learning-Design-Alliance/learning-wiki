@@ -42,7 +42,7 @@ Secondary analysis within the fMRI study comparing pre- and post-encoding hiraga
 > "the number of times a character was selected linearly predicted changes in preferences ratings in the choice (p < 0.001), but not fixed, condition (p = 0.35)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Two printed statistics cannot be right: the laterality x condition interaction is given as F(1) = 33.74 with p = 0.04 (that F implies p < 0.001 with about 20 participants), and the eye-tracking study of 16 participants reports paired tests with 19 degrees of freedom, the same as the fMRI study.
 
 ## Learner Variables
 - [Long-Term Memory](../learner-variables/long-term-memory.md) — outcome: measured as an outcome of the instruction studied

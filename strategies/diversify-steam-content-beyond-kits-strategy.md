@@ -39,9 +39,9 @@ In their suggestions, the authors recommend that future STEAM curricula move bey
 
 ## Claims
 
-- [Gear wheel science courses alone did not improve scientific creativity, but students who took STEAM courses first improved in both stages](../claims/gear-wheel-stage-no-gain-steam-first-persists.md) [+W]
+- [Scientific creativity scores did not rise after gear wheel science lessons taken first, but students who took STEAM lessons first scored higher after each of the two stages](../claims/gear-wheel-stage-no-gain-steam-first-persists.md) [+W]
 - [Junior high school students’ scientific creativity scores rose significantly from pre-test to post-test after the whole two-stage STEAM-based curriculum, in within-group pre-post comparisons regardless of stage sequence](../claims/steam-curriculum-improves-scientific-creativity.md) [+W]
-- [STEAM-based courses significantly improved scientific creativity whether taken as the first or the second stage](../claims/steam-stage-improves-creativity-either-sequence.md) [+W]
+- [Scientific creativity scores were significantly higher after STEAM-based courses than before, whether the courses came first or second](../claims/steam-stage-improves-creativity-either-sequence.md) [+W]
 
 ## Related Strategies
 

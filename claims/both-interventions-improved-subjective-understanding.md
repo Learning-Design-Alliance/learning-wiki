@@ -47,4 +47,3 @@ Quasi-experimental action research with 143 communication undergraduates split i
 ## Related Claims
 - [Both interventions significantly improved students' objective-section understanding of variable measurements](both-interventions-improved-objective-understanding.md) — related
 - ['Challenge the challenger' was more effective than 'group quiz' for the subjective section, but not for the objective section](ctc-more-effective-subjective-only.md) — related
-- The two intervention groups were not homogeneous on the subjective-section pre-test, with 'challenge the challenger' scoring lower — related

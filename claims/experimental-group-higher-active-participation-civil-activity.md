@@ -45,4 +45,3 @@ Post-experiment diagnostics comparing the experimental group (91 students) with 
 
 
 ## Related Claims
-- At the start of the experiment the experimental and control groups did not differ significantly in their stated desire to join extracurricular public work — related

@@ -45,5 +45,4 @@ Regression analysis with mean actions per trial as dependent variable and ANT ne
 
 
 ## Related Claims
-- Clustering n-gram flip sequences per task yields three distinct problem-solving strategy groups across the binary challenges — related
 - [None of the ANT network scores or neutral reaction times predicted significant variance in collapsed physics pre-test scores](ant-scores-no-variance-pre-test.md) — related

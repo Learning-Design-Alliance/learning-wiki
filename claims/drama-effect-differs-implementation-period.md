@@ -42,7 +42,7 @@ Mixed-effect moderator analysis of the 24 studies grouped into five implementati
 > "While the “not specified” group had the lowest effect size ( g=0.252), the “2-4 week” period had the highest one (g= 1.193)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text gives the pooled effect's z of 6.022 a p of 0.50, which cannot be right for that z; Table 2 suggests 0.50 is the p value of the homogeneity test.
 
 ## Related Claims
 - [Creative drama's effect on achievement does not significantly differ by implementation period (QB = 7.63, df = 4, p > .05), though the 9–18-week group showed the largest descriptive ES (2.55)](creative-drama-effect-no-implementation-period-difference.md) — related

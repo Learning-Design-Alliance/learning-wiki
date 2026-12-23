@@ -85,7 +85,7 @@ Same Stage III analysis: the control group registered "only a trivial, non-signi
 
 
 ## Related Claims
-- [Synthetic competence improved significantly in the annotation and text-only groups but not in the video-only group](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related
+- [Gains in synthetic competence did not differ significantly between annotation, video-only and text-only reflection, although only the annotation and text-only groups improved significantly on their own](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related
 - [Across the seven EF performance tasks, the omnibus MANOVA showed a large main effect of Time but no main effect of Treatment condition and only a non-significant trend toward a Treatment x Time interaction](bgb-performance-omnibus-time-effect.md) — a broader claim this one bears on
 - [Video tutorials produced large learning gains from pre-test to training test, with significant decline at later post-tests and no condition effect](video-tutorials-learning-gains-decline-no-condition-effect.md) — related
 - [Across all questions, final performance showed a main effect of learning condition and a large main effect of question type, with only a trend toward an interaction](omnibus-anova-condition-question-type-latimier.md) — related

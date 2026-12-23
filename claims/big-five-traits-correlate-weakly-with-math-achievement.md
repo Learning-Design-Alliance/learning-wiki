@@ -61,7 +61,6 @@ The authors place this alongside earlier cross-domain findings of a modest link 
 - [Conscientiousness correlates more strongly with grades than with standardized test scores, across both language and STEM domains](conscientiousness-grades-vs-test-scores.md) — related
 - [Conscientiousness shows the strongest links to SRL and robustly predicts academic performance even after accounting for cognitive ability](conscientiousness-predicts-achievement-srl-link.md) — related
 - [Extraversion correlates positively with achievement in language domains but not in STEM, a domain pattern driven by grades](extraversion-language-domain-pattern.md) — related
-- Funnel plot asymmetry for openness, extraversion, and neuroticism appears attributable to reasons other than publication bias — related
 - [Neuroticism correlates negatively with achievement overall, most strongly with STEM test scores](neuroticism-negative-achievement-association.md) — related
 - [Conscientiousness is robustly associated with academic performance across primary, secondary, and tertiary education, with openness the next strongest predictor](conscientiousness-predicts-academic-performance-review.md) — a broader claim this one bears on
 - [Most extracted associations are small: 219 of nearly 500 coefficients fall below a medium effect size, with conscientiousness–academic adjustment (.64) the largest](mostly-small-associations-conscientiousness-largest.md) — related
@@ -74,7 +73,6 @@ The authors place this alongside earlier cross-domain findings of a modest link 
 - [Gaze patterns during intelligence test completion are unrelated to Big Five personality traits, though several facets are linked to gaze](gaze-patterns-unrelated-to-big-five-traits.md) — related
 - [Extraversion is negatively correlated with the average number of annotation acts](extraversion-negatively-correlated-average-annotation-acts.md) — related
 - [Cognitive abilities show the strongest correlation with academic achievement among the student-characteristic domains examined](cognitive-abilities-strongest-correlate-academic-achievement.md) — related
-- Teaching type interacts with personality factors on academic achievement for all Big Five traits except neuroticism — related
 - [Academic achievement correlates positively with all five antecedent conditions in the sample](positive-correlations-five-antecedents-achievement.md) — related
 - [All five Big Five personality traits significantly predict academic achievement among medical master's students](big-five-traits-predict-achievement-medical-postgraduates.md) — reports the opposite
 - [Neuroticism, Conscientiousness, Agreeableness, and Extraversion did not significantly moderate the stress–achievement relationship](other-big-five-traits-no-moderation-stress-achievement.md) — related

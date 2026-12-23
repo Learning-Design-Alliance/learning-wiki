@@ -42,7 +42,7 @@ Narrative review synthesis across all four application themes. The review states
 > "However, widespread adoption remains constrained by hardware cost and form factor, usability, motion-related discomfort, accessibility, interoperability, privacy, limited institutional readiness, and insufficient longitudinal evidence"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related

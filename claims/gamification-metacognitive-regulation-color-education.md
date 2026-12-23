@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention
-description: Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention
+title: "Gamification has a small-to-medium effect on self-reported metacognitive regulation in undergraduate color education, measured four weeks post-intervention"
+description: "Gamification has a small-to-medium effect on self-reported metacognitive regulation in undergraduate color education, measured four weeks post-intervention"
 id: gamification-metacognitive-regulation-color-education
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention
+# Gamification has a small-to-medium effect on self-reported metacognitive regulation in undergraduate color education, measured four weeks post-intervention
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Arm C (gamification only) significantly outperformed Arm D (traditional instruction) on T3 metacognitive regulation, d = 0.34, p_Holm = 0.015. [→ Shao 2026](#shao-2026)
+`q3 i1` Arm C (gamification only) significantly outperformed Arm D (traditional instruction) on T3 self-reported metacognitive regulation (a six-item questionnaire subscale), d = 0.34, p_Holm = 0.015. [→ Shao 2026](#shao-2026)
 
 ## Evidence
 
@@ -48,6 +48,6 @@ Cluster-robust ANCOVA on T3 metacognitive regulation in the four-arm cluster RCT
 - [Metacognition](../learner-variables/metacognition.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone](process-feedback-increment-over-gamification-marginal.md) — related
+- [Adding process feedback to gamification yields a marginal, specification-sensitive increment in self-reported metacognitive regulation over gamification alone](process-feedback-increment-over-gamification-marginal.md) — related
 - [Four weeks post-intervention, midwifery students taught childbirth-protocol topics via gamification showed significantly higher knowledge scores than students taught the same topics by lecture](gamification-higher-childbirth-knowledge-four-weeks.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on

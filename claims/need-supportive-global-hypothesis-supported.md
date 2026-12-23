@@ -49,4 +49,4 @@ Multilevel analyses in the study of 1,193 8th grade students in 57 math classroo
 - [Specific imbalance factors in autonomy support, structure, and involvement contribute to some aspects of classroom-level engagement](need-supportive-specific-imbalance-factors-contribute.md) — related
 - [Greatest engagement benefits do not emerge in classrooms high on two or three need-supportive practices (synergistic hypothesis not supported)](need-supportive-synergistic-hypothesis-fails.md) — related
 - [Main effects and the interaction of classroom autonomy support and structure were tested on the three engagement components using multilevel analyses](multilevel-test-autonomy-structure-interaction-engagement.md) — related
-- [Both autonomy support and structure elevate students' motivation, engagement, and need satisfaction with moderate to large effect sizes](autonomy-structure-student-outcomes.md) — related
+- [Teacher autonomy support and structure are each positively correlated with students' motivation, engagement, and need satisfaction, with moderate to large correlations](autonomy-structure-student-outcomes.md) — related

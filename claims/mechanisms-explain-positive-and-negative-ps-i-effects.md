@@ -43,11 +43,11 @@ This is the article's concluding interpretive move (type e): the authors use the
 > "Finally, positive and negative effects of PS-I are explained using the suggested mechanisms."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [After accounting for publication bias, the estimated true effect favoring PS-I is strong (Hedge's g = 0.87)](publication-bias-corrected-psi-effect-strong.md) — related
 - [Accountability can produce positive or negative effects depending on type, decision context, and task nature](accountability-effects-depend-on-type-context-task.md) — a broader claim this one bears on
-- [PS-I effects vary by grade level: negative for 2nd–5th graders and increasing with age](psi-effect-increases-with-grade-level.md) — a narrower finding that bears on this claim
+- [PS-I effects vary by grade level: slightly negative for 2nd–5th graders (g = −0.09) and positive for older groups, though not rising steadily](psi-effect-increases-with-grade-level.md) — a narrower finding that bears on this claim
 - [PS-I fosters learning only if specific design features (contrasting cases or building instruction on student solutions) are implemented](ps-i-fosters-learning-only-with-contrasting-cases-or-student-solutions.md) — related
 - [Productive Failure Improves Conceptual Learning](productive-failure-improves-conceptual-learning.md) — related

@@ -67,4 +67,3 @@ School-specific contrasts showed contrary directions with high effect sizes: at 
 - [The Additives Abitur (AA) support program showed no significant effect on English test development, although student-athletes with AA scored higher at both measurements](additives-abitur-no-significant-english-development-effect.md) — related
 - [Students attending an Elite Sport School achieved worse English test development than non-student-athletes at comprehensive schools](ess-students-worse-english-development-than-comprehensive.md) — related
 - [Grade point development did not differ between ESS and non-student-athletes except worse development for student-athletes at ESS2/3](grade-point-development-ess-comprehensive-null.md) — related
-- Development of English test results and grade points differed among the six student groups over the Abitur phase — a broader claim this one bears on

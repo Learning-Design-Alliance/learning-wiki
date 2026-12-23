@@ -46,7 +46,5 @@ Prevention-knowledge items from the case-scenario questionnaire in the cross-sec
 
 
 ## Related Claims
-- Health facilities in Kinshasa show poor readiness to manage pre-eclampsia, with a median readiness score of 53.8% of 13 commodities — related
-- Only about 10% of providers would monitor magnesium sulfate toxicity, indicating inadequate use of the drug when given — related
 - [Providers diagnose severe pre-eclampsia well (91.4%) but far fewer would administer magnesium sulfate (43.9%), revealing a diagnosis–management knowledge gap](diagnosis-management-gap-severe-pre-eclampsia.md) — related
 - [Knowledge and use of magnesium sulphate among community health workers was sub-optimal, with diazepam repeatedly stated as the treatment of choice](mgso4-knowledge-suboptimal-diazepam-default.md) — related

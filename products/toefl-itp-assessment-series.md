@@ -23,7 +23,7 @@ The TOEFL ITP Assessment Series is an ETS-administered suite of institutional En
 - **TOEFL ITP1 Assessment Series reading tests with proficiency banding as pre- and post-test instrument**: The TOEFL ITP1 Assessment Series reading comprehension tests served as the study's outcome measure: "used to gauge participants' reading competency at the start of implementation and reading comprehension after each flipped class intervention." Two test forms (Test A and Test B) were piloted in language laboratories, and scores were banded into low, mid, and high proficiency levels using the ETS mapping of the TOEFL ITP tests onto the Common European Framework of Reference. (Fahmi A et al. (2024))
 
 ### Claims
-- [Format B's advantage over Format A held significantly for low and mid proficiency readers but was not statistically significant for high proficiency readers](../claims/proficiency-moderates-format-b-advantage.md) [+M]
+- [Format B readers had higher median scores than Format A readers at low, mid and high proficiency; the authors call the high-proficiency difference non-significant although its p-value was .013](../claims/proficiency-moderates-format-b-advantage.md) [+M]
 
 ## Related Products and Programmes
 

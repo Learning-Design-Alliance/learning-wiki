@@ -45,7 +45,6 @@ Experiment by Inglis and Mejia-Ramos with 190 research-active mathematicians rat
 
 
 ## Related Claims
-- Most interviewed mathematicians said the author of a deductive argument influences how they read it, and surveyed referees were split on trusting authoritative sources — related
 - [Knowing an argument was written by an expert mathematician increases reported persuasion for a heuristic argument among both students and researchers](authority-increases-persuasion-heuristic-argument.md) — related
 - [Authority figures do not increase persuasion for formal proofs, regardless of proof complexity or author eminence](no-authority-effect-formal-proofs.md) — related
 - [Authority effects on heuristic and visual arguments persist when instructions push participants toward evaluating conviction, ruling out an instruction-interpretation artifact](authority-effect-survives-conviction-instructions.md) — related

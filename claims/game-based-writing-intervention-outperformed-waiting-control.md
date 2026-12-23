@@ -67,5 +67,4 @@ Same post-intervention LD-i vs LD-w comparison across the writing and literacy-r
 ## Related Claims
 - [The LD-i group improved to a greater extent than the LD-w group in all tasks, while TD group scores remained very similar over the four weeks](ldi-greater-gains-than-waiting-control-td-stable.md) — a broader claim this one bears on
 - [Syllable stress awareness and spelling skills correlate with each other and with in-game training performance](stress-awareness-spelling-validity-correlations.md) — related
-- At pre-intervention, the two LD groups did not differ from each other, but children with LD scored significantly below TD peers in all performed tasks — related
 - [After the intervention, performance levels were equalized between children with LD and children with TD in several tasks](intervention-equalized-performance-with-td-peers.md) — related

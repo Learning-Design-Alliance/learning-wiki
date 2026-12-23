@@ -45,6 +45,5 @@ Methodological result from the bootstrap sampling analysis: ak distributions wer
 
 
 ## Related Claims
-- About 1% of the bootstrap analyses produce anomalous ak parameters about 2–5 units larger, but the authors exclude them and use the main 104,597 analyses — related
 - [A 2PL-NRM nested logit IRT model applied to over 7,000 students' FMCE responses yields a unique ak parameter for every incorrect response, enabling a quantitative ranking of incorrect answers](irt-nested-logit-ranks-incorrect-responses.md) — related
 - [Baseline equivalence held between conditions, but both groups scored far below the grade 8 proficiency cut score](assistments-baseline-equivalence-proficiency-gap.md) — related

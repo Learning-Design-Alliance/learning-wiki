@@ -49,4 +49,3 @@ Post-hoc division of the practical OSCE tasks into hard skills (factual knowledg
 - [The ward-based course's largest effect is on practical OSCE tasks involving patient interaction, rather than theoretical paper-case tasks](ward-based-course-largest-effect-practical-osce-tasks.md) — related
 - [Scenario simulation combined with case teaching improved doctor-patient communication skills more than traditional lecture-based training](scenario-simulation-improves-doctor-patient-communication.md) — related
 - [SRCC participation significantly improved clinical and soft skills (OSCE) of physicians and nurses](srcc-improved-osce-skills.md) — related
-- This is reported as the first study to prove VR's effectiveness in increasing medical students' communication skills in cancer truth-telling — a narrower finding that bears on this claim

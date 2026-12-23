@@ -45,4 +45,3 @@ Opinion survey of 35 senior and 36 junior surgical trainees with 100% questionna
 
 
 ## Related Claims
-- Residents overwhelmingly endorse simulation training sessions as part of the residency curriculum after the course — related

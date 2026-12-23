@@ -66,4 +66,3 @@ Cross-cohort comparison of Model 2 stratum interaction effects shows they are "r
 ## Related Claims
 - [Intersectional strata explain around 30% (age 11) and 25% (age 16) of the overall variance in London students' achievement](intersectional-strata-vpc-achievement-london.md) — related
 - [Additive main effects of the sociodemographic components explain almost all intersectional stratum variance in achievement (PCV approximately 97% at age 11 and 96% at age 16)](additive-main-effects-dominate-intersectional-variance.md) — related
-- Despite low overall interaction variance, many strata show significant interaction effects larger than 0.1 SD in the adjusted model — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Within the experimental group, teachers' self-rated progressivism scores increased significantly from pretest to posttest after the P4TEduP, with a large effect size"
-description: "Within the experimental group, teachers' self-rated progressivism scores increased significantly from pretest to posttest after the P4TEduP, with a large effect size"
+title: "Teachers' self-rated progressivism rose from pretest to posttest in the group that took the P4TEduP (d = −1.06 as printed), but did not differ from the control group after adjusting for pretest scores"
+description: "Teachers' self-rated progressivism rose from pretest to posttest in the group that took the P4TEduP (d = −1.06 as printed), but did not differ from the control group after adjusting for pretest scores"
 id: p4tedup-within-group-progressivism-increase
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Within the experimental group, teachers' self-rated progressivism scores increased significantly from pretest to posttest after the P4TEduP, with a large effect size
+# Teachers' self-rated progressivism rose from pretest to posttest in the group that took the P4TEduP (d = −1.06 as printed), but did not differ from the control group after adjusting for pretest scores
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Self-rated progressivism scores increased significantly from pretest to posttest in the experimental group (t(12) = -3.84, p = 0.002, d = -1.06); no other belief subscale changed significantly within either group. [→ Fatma Satiroglu Karaagac and Hulya Guvenc 2026](#fatma-satiroglu-karaagac-and-hulya-guvenc-2026)
+`q2 i3` Self-rated progressivism scores increased significantly from pretest to posttest in the experimental group (t(12) = -3.84, p = 0.002, d = -1.06); no other belief subscale changed significantly within either group, and the adjusted between-group difference in progressivism was not significant (p = 0.726). [→ Fatma Satiroglu Karaagac and Hulya Guvenc 2026](#fatma-satiroglu-karaagac-and-hulya-guvenc-2026)
 
 ## Evidence
 

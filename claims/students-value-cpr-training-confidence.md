@@ -49,5 +49,4 @@ Self-reported questionnaire directly after training in a cluster randomised tria
 - [Self-assessed theoretical knowledge, confidence and willingness to act in an OHCA situation did not differ between the BLS+WEB and BLS groups](web-education-no-difference-self-assessed-confidence.md) — related
 - [A preparatory web course before CPR training does not significantly increase willingness to act in a cardiac arrest situation, though willingness regarding a friend was marginally higher at 6 months](web-course-cpr-willingness-null.md) — related
 - [Self-reported confidence after film-based CPR training did not differ significantly by native language](no-confidence-difference-native-language-cpr.md) — related
-- Most future schoolteachers value first-aid training and are willing to include BLS content in lessons with their students — related
 - [A preparatory web course before CPR training does not improve 13-year-old students' practical CPR skills at 6 months or directly after training](web-course-before-cpr-no-skill-gain.md) — related

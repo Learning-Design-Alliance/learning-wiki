@@ -46,5 +46,3 @@ Quasi-experimental comparison of two groups of level-3 English students (n=108 t
 
 ## Related Claims
 - [Students taught using multiple intelligences scored 89% on the language test versus 44% for the traditional memorization group](mi-instruction-higher-language-test-scores.md) — related
-- Journal writing generated positive attitudes and intrinsic motivation for writing among EFL students — related
-- Review-reported study: locally produced videos enhanced Chilean EFL learners' English language skills and motivation — related

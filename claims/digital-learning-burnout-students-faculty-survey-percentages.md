@@ -68,5 +68,4 @@ Second-hand survey finding from the same section, attributed to Talidong and Toq
 - [Burnout affects up to 70% of residents and negatively affects clinical performance and decision-making](resident-burnout-up-to-70-percent-impairs-performance.md) — related
 - [ER difficulties are positively associated with each burnout dimension: cynicism, emotional exhaustion, and lack of efficacy](er-difficulties-burnout-dimensions.md) — related
 - [In the high-grade group, e-learning performance correlates negatively with self-efficacy and positively with monitoring studying and emotional exhaustion](high-grade-group-correlations.md) — related
-- Physicians' teaching-related self-efficacy did not correlate significantly with emotional exhaustion — related
 - [Health implications of innovative pedagogies span physical, psychological, and social-emotional domains and differ by educational stage, with faculty facing technostress and young children facing motor and language delays](health-implications-by-stage-three-domains.md) — a broader claim this one bears on

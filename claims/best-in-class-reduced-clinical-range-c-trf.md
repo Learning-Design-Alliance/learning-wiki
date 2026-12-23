@@ -47,7 +47,7 @@ Logistic regression analysis of posttest status from a multisite cluster-randomi
 ## Related Claims
 - [Substantial proportions of treated children with clinical or borderline pretest scores moved to the normal range at posttest](clinical-to-normal-range-movement.md) — a narrower finding that bears on this claim
 - [The treatment effect on social skills was moderated by a significant Condition × Pretest × State interaction, significant only in State A](social-skills-condition-pretest-state-interaction.md) — related
-- [PBIS implementation is associated with significant pre-to-post reductions in externalizing and total problem behaviors of students with ED in self-contained settings](pbis-reduces-externalizing-total-problems-ed-self-contained.md) — related
+- [Trained teachers rated students with ED in self-contained settings as having fewer externalizing and total problem behaviors at the end of PBIS training than at its start](pbis-reduces-externalizing-total-problems-ed-self-contained.md) — related
 - [First Step to Success has positive effects on external behavior for children at risk for emotional disturbance (average improvement index +28)](first-step-success-positive-external-behavior.md) — related
 - [First Step to Success shows potentially positive but not statistically significant effects on emotional/internal behavior (effect size 0.26)](first-step-success-internal-behavior-substantive-nonsig.md) — related
 - [Treatment reduced the percentage of children in the clinical or borderline range on the SSIS-RS Problem Behavior subscale (SRD = −.186)](best-in-class-reduced-ssis-problem-behavior.md) — related

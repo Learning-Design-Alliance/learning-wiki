@@ -149,11 +149,11 @@ This pattern is scoped to sharing a real decision with a group the existing proc
 
 ## Claims
 
-- [Perceived-desired discrepancies decreased for co-designers but often increased or decreased less for the rest of the class](../claims/pd-discrepancy-negative-for-rest-of-class.md) [~W]
-- [Teacher–student disagreement diminished for co-designers and, in most cases, for the rest of the class](../claims/pd-disagreement-decreased-codesigners.md) [~W]
+- [Perceived-desired discrepancies fell more than in controls for co-designers in one class, but for the rest of the class they rose more or fell less than in controls in four classes](../claims/pd-discrepancy-negative-for-rest-of-class.md) [~W]
+- [Teacher–student disagreement about instruction fell more, or rose less, for co-designers and the rest of the class than for controls on some scales in three of six classes](../claims/pd-disagreement-decreased-codesigners.md) [~W]
 - [Student awareness of improvement differed sharply by role: most co-designers noticed improvement, most control students noticed none](../claims/pd-student-change-question-differences.md) [+W]
 - [Centering teachers of color as leaders, designers, and implementers throughout design is the most broadly appreciated aspect of the Design Team process](../claims/centering-teacher-of-color-voice-distributed-leadership.md) [+W]
-- [Participatory redesign produced significantly more positive perception effects on instruction aspects relevant to the formulated improvements than on irrelevant ones](../claims/pd-relevant-scales-more-positive-effects.md) [+W]
+- [With participatory redesign, significant differences from controls were more often positive on the aspects of instruction targeted by the improvements than on other aspects](../claims/pd-relevant-scales-more-positive-effects.md) [+W]
 - [Power should be conceptualized as diffuse and structural, and as people's capacity to act under constraint](../claims/power-as-structural-and-capacity-to-act.md) [~W]
 - [A scaffolded participatory exercise in which students deliberated on and endorsed rules, proposed by an AI-generated assignment, governing the instructor's own AI use produced an accountability framework the instructor found more usable than institutional guidance](../claims/student-authored-instructor-ai-rules-accountability.md) [+W]
 - [Deliberative policy proposals center on inclusive decision making governed by nonrepression and nondiscrimination principles](../claims/deliberative-policy-nonrepression-nondiscrimination.md) [+W]

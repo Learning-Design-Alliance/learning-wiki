@@ -52,7 +52,7 @@ The review reports an intervention study in which students reflected on language
 - [Positive psychology interventions improve SL/FL learning performance, engagement and well-being](pp-interventions-improve-language-performance.md) — a broader claim this one bears on
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — a broader claim this one bears on
 - [Cyclic sighing buffers phase-level anxiety accumulation: controls' anxiety rose across the intervention while the breathwork group stayed near baseline](breathwork-buffers-phase-level-anxiety-accumulation.md) — related
-- [Using the ITS reduced executive state-math anxiety and improved algebra learning across conditions](its-reduces-executive-state-ma-improves-algebra.md) — related
+- [Executive state-math anxiety fell and algebra scores rose from before to after using an algebra tutoring system, in both versions and with no untreated comparison group](its-reduces-executive-state-ma-improves-algebra.md) — related
 - [The mindfulness interventions did not significantly change anticipatory or executive state-MA relative to cognitive support alone](no-condition-difference-state-ma.md) — related
 - [Anxiety relief from cyclic sighing is time-locked to learning-proximal moments, with lower anxiety at 11:00/13:00/15:00 prompts than at 20:00 during intervention](breathwork-anxiety-relief-time-locked-learning-proximal.md) — related
 - [XR gesture-simulation interventions reduce anxiety in most included midwifery and nursing education studies](xr-gesture-simulation-reduces-nursing-anxiety.md) — related

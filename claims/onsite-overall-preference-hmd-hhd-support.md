@@ -46,4 +46,4 @@ Post-study preference ratings in the on-site study (N=30): Friedman test rejecte
 
 ## Related Claims
 - [For the laboratory training task, on-site HHD and HMD were rated equivalent and both better than HHD & Articulated Support](hhd-hmd-equivalent-lab-training-onsite.md) — related
-- [For on-site collaborators, the Head-Mounted Display was perceived best for maintenance and learning tasks, closely followed by HHD & Articulated Support](hmd-best-onsite-maintenance-learning.md) — related
+- [For on-site collaborators, the Head-Mounted Display was rated best for boiler maintenance, while for laboratory training it was rated equal to a hand-held device](hmd-best-onsite-maintenance-learning.md) — related

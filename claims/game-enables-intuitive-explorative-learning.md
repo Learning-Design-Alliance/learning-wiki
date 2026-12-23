@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Thematic analysis found the game fostered intuitive, explorative learning of abstract photoelectric-effect concepts
-description: Thematic analysis found the game fostered intuitive, explorative learning of abstract photoelectric-effect concepts
+title: "Students described an educational game as supporting intuitive, explorative learning of abstract photoelectric-effect concepts"
+description: "Students described an educational game as supporting intuitive, explorative learning of abstract photoelectric-effect concepts"
 id: game-enables-intuitive-explorative-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Thematic analysis found the game fostered intuitive, explorative learning of abstract photoelectric-effect concepts
+# Students described an educational game as supporting intuitive, explorative learning of abstract photoelectric-effect concepts
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
@@ -46,7 +46,7 @@ Qualitative thematic analysis of open-ended reflections from both groups; the ga
 
 ## Related Claims
 - [The authors report that the RPG A Vingança de Newton may be effective for both student engagement and comprehension of Modern Physics concepts such as the photoelectric effect](rpg-newton-engagement-comprehension-preliminary.md) — related
-- [Thematic analysis found the simulation supported scientific, quantitative reasoning aligned with formal physics representations](simulation-supports-scientific-reasoning.md) — related
+- [Students described a photoelectric-effect simulation as supporting scientific, quantitative reasoning aligned with formal physics representations](simulation-supports-scientific-reasoning.md) — related
 - [Scaffolded play in Quantum Odyssey enables learners to intuitively work with established QIS topics without prior mathematics or physics exposure](visual-intuition-without-mathematics-quantum-concepts.md) — a broader claim this one bears on
 - [Physics faculty attribute student difficulty in quantum physics chiefly to its abstract, non-intuitive nature and, for some, to heavy mathematical demands](faculty-attribute-qp-difficulty-abstractness-math.md) — related
 - [In a modified photoelectric-effect problem, nearly a quarter of a calculus-based engineering physics class answered that electrons would be knocked out after a wavelength change that reduced photon energy, applying the photoelectric equation without its physical condition of use](photoelectric-equation-applied-without-physics-constraint.md) — related

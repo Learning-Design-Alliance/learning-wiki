@@ -49,6 +49,6 @@ Experiment with 156 active pilots divided at random into two groups (group sizes
 ## Related Claims
 - [Adding VR balance-perception training to standard training raised pilots' correct answers per second more than simulator training alone (p = 0.019)](vr-training-correct-rate-per-second-improvement.md) — related
 - [VIST gains partially persisted after training ceased: experimental group outperformed control on saccades, visual figure, DNFT, and balance after a period of non-training, while smooth pursuit VR scores degraded](vist-retention-after-non-training.md) — related
-- [VIST transferred to real-world clinical measures: significant improvements in cervical neuromotor control, endurance, isometric strength, standing balance, and inspection time versus control](vist-transfer-to-clinical-sensorimotor-measures.md) — related
+- [Collegiate soccer athletes given VIST gained more than a non-randomised control group in cervical neuromotor control, endurance, isometric strength, standing balance and inspection time](vist-transfer-to-clinical-sensorimotor-measures.md) — related
 - [Both the VR exergame and typical training programs reduce reaction time of correct answers on a selective attention test equally, with a large time effect and no significant difference between programs](vr-exergames-reduce-selective-attention-reaction-time.md) — related
 - [Brief reactivations significantly reduce recall reaction times, while controls show no RT change](reactivations-reduce-recall-reaction-times.md) — related

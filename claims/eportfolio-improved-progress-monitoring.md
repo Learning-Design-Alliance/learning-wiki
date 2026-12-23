@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Registrars and supervisors interacted more frequently throughout the year rather than only at year end, aided by the dashboard and availability of the portfolio. [→ De Swardt M 2019](#de-swardt-m-2019)
+`q2 i?` Interviewed registrars and supervisors reported interacting more frequently throughout the year rather than only at year end, aided by the dashboard and availability of the portfolio. [→ De Swardt M 2019](#de-swardt-m-2019)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ De Swardt M, Jenkins LS, Von Pressentin KB, Mash R. (2019). Implementing and eva
 
 `q2 · i?` · `design · r2`
 
-Second interview theme: monitoring of progress was easier because supervisors could view registrars' portfolios continuously and registrars could send electronic reminders. One supervisor described a "greatly improved rhythm" with registrars working throughout the year instead of presenting a big file at the deadline.
+Second interview theme: monitoring of progress was easier because supervisors could view registrars' portfolios continuously and registrars could send electronic reminders. One supervisor described a "greatly improved rhythm" with registrars working throughout the year instead of presenting a big file at the deadline. The logged entries differ: supervisors made significantly fewer portfolio entries in quarters 1 to 3 than with paper, and the registrars' increase was not significant.
 
 > "Registrars and supervisors reported that they inter-acted more frequently throughout the year and not just at the end of the year."
 

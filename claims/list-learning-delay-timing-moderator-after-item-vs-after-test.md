@@ -31,7 +31,7 @@ sources:
     title: "Kulik, J. A., & Kulik, C.-L. C. (1988). Timing of feedback and verbal learning. Review of Educational Research, 58(1), 79-97. https://doi.org/10.3102/00346543058001079"
     author: "Kulik, J. A., & Kulik, C.-L. C."
     q: 3
-    i: 3
+    i: "?"
     kind: quant-synthesis
     rigour: 2
 ---
@@ -39,13 +39,13 @@ sources:
 # In list-learning studies, immediate feedback helped when delayed feedback came after each item (ES 0.55) but not when delayed until after the whole list (ES -0.24)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i1`–`i3`
+> **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i1`–`i2`
 > **Currency** · newest study 1988 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` When delayed feedback was given after each item within seconds, the immediate-feedback group outperformed the delayed-feedback group by 0.55 standard deviations. [→ Kulik 1988](#kulik-1988)
 `q3 i1` When delayed feedback was postponed until the end of a whole list, the immediate-feedback group performed 0.24 standard deviations lower than the delayed-feedback group. [→ Kulik 1988 (2)](#kulik-1988-2)
-`q3 i3` A one-way analysis of variance showed the three timing-and-reexposure study types differed significantly in outcome. [→ Kulik 1988 (3)](#kulik-1988-3)
+`q3 i?` A one-way analysis of variance showed the three timing-and-reexposure study types differed significantly in outcome. [→ Kulik 1988 (3)](#kulik-1988-3)
 
 ## Evidence
 
@@ -73,7 +73,7 @@ Feature-outcome analysis of 7 list-learning studies with delayed feedback after 
 
 Kulik, J. A., & Kulik, C.-L. C. (1988). Timing of feedback and verbal learning. Review of Educational Research, 58(1), 79-97. https://doi.org/10.3102/00346543058001079
 
-`q3 · i3` · `quant-synthesis · r2`
+`q3 · i?` · `quant-synthesis · r2`
 
 Feature-outcome analysis of 27 list-learning studies: a one-way analysis of variance "showed a difference in result from the three study types F(2, 24) = 4.07, p \< .03"; the two features were correlated, r = .45, p \< .05, since all after-the-test studies involved stimulus reexposure.
 

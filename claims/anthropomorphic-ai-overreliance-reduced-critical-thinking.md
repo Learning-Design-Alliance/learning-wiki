@@ -42,7 +42,7 @@ The review's discussion section asserts this ethical risk; hedged with "may lead
 > "Human-like features may lead students to misinterpret AI as emotionally intelligent, resulting in over-reliance and reduced critical thinking."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The headline figures (retention up to 21%, grading time more than 30%) appear only in the abstract; no study or citation in the body supports them.
 
 ## Related Claims
 - [Overreliance on GenAI risks diminishing higher-order thinking skills and programming logic](genai-overreliance-risks-hots-programming-logic.md) — related

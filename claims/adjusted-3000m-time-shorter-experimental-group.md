@@ -40,8 +40,8 @@ ANCOVA analysis of the 3,000m cross-country test in the same quasi-experimental 
 > "Physical performance was associated with a modest improvement in the experimental group, with a slightly shorter adjusted 3,000m time (adjusted mean difference =−0.10min, 95% CI [−0.14, −0.07], p = 0.006)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics are inconsistent: F(1,30) = 7.24 gives p of about .012 and partial eta squared of .19, not p = 0.049 and 0.12, and F(1,30) = 4.12 gives p of about .051, not 0.012. The ANCOVA reports confusion-perplexity higher in the experimental group and no difference in anxiety-tension, self-kindness or self-judgment, but Table 3 post-test means show the experimental group lower on confusion (18.31 vs 21.63) and anxiety (25.00 vs 30.80) and clearly better on self-kindness and self-judgment from near-equal baselines.
 
 ## Related Claims
-- [The program produced a modest but significant greater improvement in 3,000m performance than regular training](3000m-performance-greater-improvement-experimental-group.md) — related
-- [An 8-week self-compassion-based mental preparation program improved mood states in cadet cross-country runners more than regular training alone](self-compassion-program-improves-mood-cadet-runners.md) — related
+- [Cadet runners in an 8-week self-compassion-based program improved their 3,000m time slightly more than runners in regular training, in a non-randomised comparison](3000m-performance-greater-improvement-experimental-group.md) — related
+- [Cadet cross-country runners in an 8-week self-compassion-based mental preparation program reported greater mood improvements than runners in regular training alone, in a non-randomised comparison](self-compassion-program-improves-mood-cadet-runners.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences
-description: Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences
+title: "Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences"
+description: "Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences"
 id: both-groups-improved-over-time-all-outcomes
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences
+# Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3`
@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q3 i?` Theoretical knowledge scores changed significantly over time in both groups (F = 106.96, P < 0.001). [→ Tao Liang 2026](#tao-liang-2026)
 `q3 i?` CTDI-CV critical-thinking disposition scores changed significantly over time (F = 14.12, P < 0.001). [→ Tao Liang 2026 (2)](#tao-liang-2026-2)
-`q3 i?` CIRN core-competence scores changed significantly over time (F = 4.38, P = 0.002). [→ Tao Liang 2026 (3)](#tao-liang-2026-3)
+`q3 i?` CIRN questionnaire scores for core competence changed significantly over time (F = 4.38, P = 0.002). [→ Tao Liang 2026 (3)](#tao-liang-2026-3)
 
 ## Evidence
 

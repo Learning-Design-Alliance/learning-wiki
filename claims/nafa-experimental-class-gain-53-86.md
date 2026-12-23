@@ -47,7 +47,6 @@ Quasi-experimental study of 63 fifth graders in two existing classes. The articl
 Problems in the article itself, found on checking this page against it: The printed Hedges' g of 4.2335 cannot be right: the article's own posttest means and SDs give about 1.1. Class sizes are also inconsistent: the text gives 31 experimental and 32 control students, the score totals fit 32 and 31.
 
 ## Related Claims
-- Control-class students in regular blended learning improved from pretest 47.74 to posttest 71.61 — related
 - [Fifth graders taught with blended learning and the NAFA chatbot scored higher on a respiratory-system test than a class taught without it (86.88 vs 71.61)](nafa-chatbot-blended-learning-significant-effect.md) — a broader claim this one bears on
 - [Fifth-grade science students in KANA-chatbot blended learning had higher posttest scores than a control class (76.94 vs 54.05), but had also started higher (45 vs 31.62)](kana-chatbot-blended-learning-significant-outcome-effect.md) — related
 - [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related

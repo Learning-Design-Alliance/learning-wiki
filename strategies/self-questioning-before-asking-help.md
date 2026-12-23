@@ -43,7 +43,7 @@ The author suggests that "an additional, intermediary element, that I call self-
 
 - [Fourth-graders show a better fit between self-evaluations and objective performances than 2nd-graders when solving tasks without help](../claims/awareness-need-help-age-correlation.md) [+W]
 - [High-achieving 4th-graders were the only group to achieve a significant positive correlation between self-evaluations and performances in tasks 2 and 3 of the first triad](../claims/high-achieving-fourth-graders-self-evaluation-correlation.md) [~W]
-- [Low-achieving 2nd-graders overestimated their abilities and did not seek help even when they objectively needed it](../claims/low-achievers-illusory-confidence-no-help-seeking.md) [+W]
+- [Some low-achieving 2nd-graders overestimated their abilities and did not always seek help even when they objectively needed it](../claims/low-achievers-illusory-confidence-no-help-seeking.md) [+W]
 
 ## Related Strategies
 

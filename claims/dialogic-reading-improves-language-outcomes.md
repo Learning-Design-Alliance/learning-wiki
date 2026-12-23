@@ -105,16 +105,12 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [Joint Book Reading Predicts Literacy Success](joint-book-reading-predicts-literacy-success.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — related
 - [Parent Coaching Outperforms Information Only](parent-coaching-outperforms-information-only.md) — related
-- Classroom interactional structures such as questions, recasts, and feedback influence students' processing of targeted content — related
-- A disadvantaged-child program with heavy oral language emphasis led all compared programs in cognitive gains — related
 - [Level of implementation moderates Dialogic Reading's effects on children's oral language](implementation-level-moderates-dialogic-reading-effects.md) — related
 - [Parent-implemented dialogic reading showed no statistically significant differences from a group story-time comparison on any language measure (Crain-Thoreson & Dale, 1999)](crain-thoreson-dale-1999-parent-led-null-effects.md) — reports the opposite
 - [Dialogic reading favored significant gains on lexical diversity during play and total utterances during book reading, but not on four other measures (Dale et al., 1996)](dale-1996-significant-lexical-diversity-play-total-utterances-book-reading.md) — a narrower finding that bears on this claim
 - [Language and print knowledge instructional features produced statistically comparable performance within their domains, leaving unclear which features are most effective](instructional-features-comparable-within-domains.md) — related
-- Reading development proceeds from oral language through decoding and fluency to comprehension, but as an interwoven lattice rather than a simple linear process — related
 - [Collaborative Learning Improves Outcomes](collaborative-learning-improves-outcomes.md) — like dialogic reading, structured interaction that increases learner talk is the active ingredient.
 - [Chunking Reduces Working Memory Load](chunking-reduces-working-memory-load.md) — relevant to why well-scaffolded prompts keep young children's language production within manageable demands.
-- Embedding literacy materials in play settings increases children's literacy engagement and environmental print reading — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
 - [Intervention dosage moderates child language outcomes: brief interventions under 60 minutes show no significant effect](book-sharing-dosage-moderates-language-outcomes.md) — related
 - [Child age, caregiver education and country income level do not moderate book-sharing intervention effects on child language](book-sharing-effects-invariant-age-education-income.md) — related
@@ -127,9 +123,6 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [AI-powered reading assistants enhanced student expression, personalized reading pathways and supported teacher feedback in literacy education](ai-reading-assistants-literacy-supportive-not-substitutive.md) — related
 - [In the I Can Read case, alignment with the Science of Reading was high for four of the five Big Ideas but low for Vocabulary, prompting revision of vocabulary activities](icanread-vocabulary-low-alignment-revision.md) — related
 - [Dosage and preintervention language skills showed little moderation of vocabulary treatment effects](moderation-dosage-celf-small.md) — related
-- Children whose parents received dialogic reading training acquire significantly more expressive vocabulary words from pre-test to post-test — related
-- Dialogic reading training increases ELL parents' access-giving and question-posing behaviors during shared reading more than traditional read-aloud — a narrower finding that bears on this claim
-- A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary — related
 - [Head Start teachers' education and book-reading practices are associated with children's vocabulary growth over the school year](head-start-teacher-education-book-reading-vocabulary-growth.md) — related
 - [Xbox Kinect motion-based games enhanced memory and vocabulary skills in primary-school children (review reports Kosmas et al., 2019)](kinect-games-memory-vocabulary-gains.md) — related
 - [Read-aloud interventions produce a positive effect on reading comprehension, with computer-assisted interventions showing stronger differentiation than dialogic reading](read-alouds-comprehension-computer-assisted-stronger.md) — related
@@ -143,4 +136,4 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related
 - [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — related
 - [Dialogic reading with a conversational agent replicates adult dialogic reading benefits in typically developing children aged 3 to 6](agent-dialogic-reading-replicates-adult-benefits.md) — a narrower finding that bears on this claim
-- [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](oral-language-dimension-gains-significant.md) — related
+- [In one uncontrolled pre-post study, scores on all six oral-language dimensions were significantly higher after a rhymes, chants, and tongue twisters intervention, with the largest rises in verbal fluency, phonological development, pragmatic skills, and vocabulary](oral-language-dimension-gains-significant.md) — related

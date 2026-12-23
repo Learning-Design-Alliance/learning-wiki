@@ -17,7 +17,7 @@ sources:
 # Assign group science projects with English oral presentations as CLIL implementation
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 4 claims rest on one study
+> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
 
 ## Description
 The article's procedure: form groups of 4-5 students after a pretest, assign each group a project in mathematics, physics, biology, or chemistry, have them "prepare a paper and power point for oral presentation," give a week for preparation, then hold group presentations with question-and-answer sessions and lecturer comments, all in English.
@@ -46,7 +46,6 @@ The article's procedure: form groups of 4-5 students after a pretest, assign eac
 
 - [In one group with no comparison group, vocabulary and pronunciation scores rose from pre-test to post-test after project-based CLIL, while grammar, fluency, and comprehensibility scores showed no significant pre-post difference](../claims/clil-gains-vocabulary-pronunciation-only.md) [+W]
 - [Observations showed most students worked very well in groups during project-based CLIL](../claims/clil-group-work-observation.md) [+W]
-- [Students responded very positively to project-based CLIL learning](../claims/clil-positive-student-perceptions.md) [+W]
 - [Mathematics students' written English competence scores rose slightly over one semester of project-based CLIL, but the study reports no valid test of the change](../claims/project-based-clil-improves-written-english-competence.md) [+W]
 
 ## Related Strategies

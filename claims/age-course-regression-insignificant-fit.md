@@ -47,4 +47,3 @@ Stepwise multiple linear regression with age and course as predictors and resist
 ## Related Claims
 - [Stepwise regression identified age and MSFT performance as predictors of graduation, and MSFT as a predictor of separation for personal reasons or physical training failures or injury, though explained variance was low](regression-age-msft-predict-group-inclusion.md) — related
 - [The combined regression model of physical activity, eating-disorder symptoms, depression, age, and specialty is significant but explains only 6.1% of GPA variance](regression-model-modest-gpa-variance.md) — related
-- Resistance correlates positively but only very moderately with teacher age and years of experience — reports the opposite

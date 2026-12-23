@@ -67,8 +67,6 @@ Mixed-model sensitivity analysis accommodating class clustering in the same stud
 ## Related Claims
 - [The posttest advantage of the experimental section remained significant when posttest scores were covaried against pretest scores](ancova-posttest-section-type-significant.md) — related
 - [After controlling for pretest achievement, Treatment students scored significantly higher on posttest mathematics achievement than Control students, with an adjusted mean difference of 5.15 points](cognitively-grounded-blended-math-higher-posttest.md) — related
-- The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — possibly the same claim (merge candidate)
-- [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related
-- The KANA-chatbot blended learning group's posttest mean (76.94) was substantially higher than the control group's posttest mean (54.05) — related
+- [Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62](project-aim-fraction-module-check-significant-advantage.md) — related
 - [After adjustment for pretest scores, the SSB group scored 4.49 points higher than the routine-instruction group in a non-randomised comparison](ssb-group-scored-4-49-points-higher-ancova.md) — related

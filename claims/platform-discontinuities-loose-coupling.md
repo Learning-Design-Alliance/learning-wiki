@@ -45,4 +45,3 @@ This is the author's retrospective account in the Re-Conceptualization and Lesso
 
 
 ## Related Claims
-- Intelligent solution analysis became more attractive than interactive problem solving support in the Web context due to its fit to the low-interactive HTTP protocol — related

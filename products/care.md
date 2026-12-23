@@ -24,7 +24,7 @@ CARE is a web-based psychotherapy-training platform developed by Ryan Louie et a
 ### Claims
 - [In a 5-week classroom MRT, AI feedback with utterance-level reflection raised perceived learning utility by +1.29 (p < 0.05) over the no-feedback, session-reflection baseline](../claims/ai-feedback-utterance-reflection-learning-utility-mrt.md) [+M]
 - [Utterance-level reflection conditions significantly increased reflection engagement, with completion rising about nine-fold over session-level reflections](../claims/utterance-reflection-engagement-increase.md) [+M]
-- [AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim](../claims/ai-feedback-hybrid-revision-patterns.md) [+M]
+- [With AI feedback, 15 of 17 utterance reflections (88%) revised the original response against 5 of 10 without it, and most revisions blended the student's words with the AI alternative rather than adopting it verbatim](../claims/ai-feedback-hybrid-revision-patterns.md) [+M]
 
 ## Related Products and Programmes
 -

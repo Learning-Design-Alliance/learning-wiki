@@ -46,7 +46,7 @@ Bootstrapped planned contrast from the RCT's ANCOVA analyses (Table 6) comparing
 
 ## Related Claims
 - [Parent-reported implementation did not moderate the condition effects on narrative outcomes](implementation-no-moderation-narrative.md) — related
-- [Total story quality showed a marginally significant benefit of RRR over the control condition at one-year follow-up](rrr-marginal-story-quality-benefit.md) — related
+- [Total story quality was not significantly higher in the RRR condition than in the control condition at one-year follow-up (p = 0.087)](rrr-marginal-story-quality-benefit.md) — related
 - [RRR showed no significant benefit for children's story comprehension at the one-year follow-up compared to either SSS or ABC](rrr-no-comprehension-benefit-one-year.md) — reports the opposite
 - [One year after the program, RRR children used more dialogue in their story retellings than control children (g = 0.68)](rrr-one-year-dialogue-quality-benefit.md) — related
-- [Girls showed weak-to-moderate advantages over boys on some story retelling quality measures at follow-up](gender-differences-story-retelling-quality.md) — related
+- [Girls and boys did not differ significantly in story retelling at one-year follow-up, though girls' total story quality was higher at a marginal level (g = 0.47)](gender-differences-story-retelling-quality.md) — related

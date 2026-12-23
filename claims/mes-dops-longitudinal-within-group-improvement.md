@@ -42,7 +42,7 @@ Longitudinal within-group descriptive analysis in the experimental group only (n
 > "we examined theoretical knowledge, practical performance, and DOPS scores at three time points: pre-rotation (baseline), mid-rotation (after Module 3), and post-rotation (after Module 6)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The control group's competency attainment (14/20, 70%) cannot be right: it required DOPS >= 4.0, practical >= 88 and theory >= 85, yet the control means are 3.2 (SD 0.4), 84.1 (SD 3.3) and 82.3 (SD 3.8). The article also reports control-group baseline-to-end changes in practical and DOPS scores while stating that these "could not be calculated".
 
 ## Related Claims
 - [In a randomised prosthodontics residency trial, residents in the integrated MES and DOPS programme scored higher on the end-of-rotation theoretical examination than those in traditional apprenticeship training](mes-dops-programme-higher-theoretical-examination-score.md) — related

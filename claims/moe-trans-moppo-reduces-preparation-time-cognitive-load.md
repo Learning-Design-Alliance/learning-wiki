@@ -43,7 +43,7 @@ Quasi-experiment comparing psychological efficiency indicators between groups (n
 > "Lesson plan writing duration (min) 24.5 ± 3.2 37.2 ± 5.8 -34.1% < 0.001***"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text cites Table 5 for a rise in safety compliance from 78.5% to 98.2% that Table 5 does not contain; it says a 0.4 load weight minimises prediction error, but Table 8 prints lower errors (2.15, 1.98) at 0.6 and 0.8; the study is called quasi-experimental although students were randomised.
 
 ## Related Claims
 - [The largest 8-week ability gain for experimental-group pre-service teachers is in exercise-load estimation (34.2% gain rate)](load-estimation-ability-gain-34-percent.md) — related

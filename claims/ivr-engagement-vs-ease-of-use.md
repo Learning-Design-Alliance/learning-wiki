@@ -46,6 +46,5 @@ Item-level WBLT analysis from the 32-participant pilot. The authors report that 
 
 ## Related Claims
 - [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — related
-- High learning experience and engagement scores from WBLT questionnaire — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Students reported higher engagement with the iVR Krebs cycle experience than with the video (total 4.60 vs 4.33), with most engagement items favoring iVR.](ivr-higher-engagement-than-video.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Blended learning or flipped classroom models may combine e-learning and traditional modalities
-description: Blended learning or flipped classroom models may combine e-learning and traditional modalities
+title: "A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education"
+description: "A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education"
 id: blended-flipped-classroom-anaesthesia
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-04
 sources:
   - id: blackwood-lachlan-2025
     resource: "https://doi.org/10.1186/s12909-025-07502-2"
@@ -21,11 +20,11 @@ sources:
     rigour: 3
 ---
 
-# Blended learning or flipped classroom models may combine e-learning and traditional modalities
+# A review suggests putting theory in self-paced e-learning before hands-on practical training in anaesthesia education
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The review suggests that blended learning or flipped classroom models may enable learners to process theoretical constructs using e-learning resources at their own pace before engaging in traditional practical skills learning. [→ Blackwood Lachlan 2025](#blackwood-lachlan-2025)
@@ -52,8 +51,6 @@ The review suggests that blended learning or flipped classroom models may enable
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — a narrower finding that bears on this claim
 - [In a low-certainty meta-analysis of 44 studies with very high heterogeneity (I² = 98%), undergraduate health professional students in flipped classes score higher than those in traditional classes (SMD = 0.57)](flipped-classroom-improves-academic-performance-hpe.md) — a narrower finding that bears on this claim
 - [Flipped classroom has a moderately positive effect on college students' academic performance (SMD = 0.66)](flipped-classroom-moderate-positive-effect-college.md) — related
-- [E-learning is an important adjunct to traditional learning methods in anaesthesia education](e-learning-adjunct-anaesthesia-education.md) — related
+- [A review of anaesthesia education calls e-learning an important adjunct to traditional methods, with no consistent advantage for either](e-learning-adjunct-anaesthesia-education.md) — related
 - [Electronic resources as adjuncts to in-person teaching were associated with increased attendance in three studies](electronic-resources-adjunct-increased-attendance.md) — a narrower finding that bears on this claim
-- The review reports that a blended learning model contributed more to high school students' biology achievement than traditional teaching methods — related
-- [Ahmad (2016) identified blended learning, student-centered learning, and active learning as theoretical foundations of the flipped classroom](flipped-classroom-theoretical-foundations.md) — related
 - [Meta-analyses of several active-learning methods (flipped classroom, team-based learning, simulation-based medical education with deliberate practice, problem-based learning) suggest improvement over traditional teaching](active-learning-meta-analyses-improvement.md) — related

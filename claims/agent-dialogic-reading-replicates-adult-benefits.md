@@ -51,4 +51,3 @@ The white paper reports this randomised factorial trial, attributing the finding
 - [Technology-enhanced stories (any digital addition, not multimedia alone) significantly improve expressive vocabulary for children disadvantaged by environmental factors such as low parental education](multimedia-expressive-vocabulary-environmentally-disadvantaged.md) — related
 - [Four-year-olds show no differences in story comprehension or vocabulary across live, video chat, and pseudo-contingent prerecorded book reading](no-format-differences-video-chat-live-prerecorded-reading.md) — related
 - [Animated e-books mediated preschool children's interactions with text similarly to adult facilitation, supporting group reading, collective anticipation, and peer social exchanges](ebooks-mediate-childrens-text-interactions.md) — related
-- No trials of dialogic reading with conversational agents in children with developmental language disorder have been found — related

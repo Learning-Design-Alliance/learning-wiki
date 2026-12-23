@@ -47,6 +47,5 @@ Frequency analysis of domain coverage across the 25 AIL constructs, reported in 
 
 ## Related Claims
 - [Iterative coding of 27 AIL sources yields seven dimensions, with technical, application and critical-thinking dimensions most frequent and legal/regulatory knowledge rarest](ail-seven-dimensions-coding-frequencies.md) — related
-- Legal and Regulatory Knowledge is the least represented AIL dimension in existing conceptualizations yet is framed as a core competency given evolving regulation — related
 - [Across 21 AI teaching competence constructs, Pedagogical Integration of AI is the most consistently represented teaching-specific domain (20 of 21), with assessment, ethics, teaching AI literacy, and critical evaluation forming a core profile.](aitc-core-profile-pedagogical-integration.md) — related
 - [A scoping review of 25 AI literacy constructs synthesizes eight recurring competency domains, from Foundational AI Knowledge to Reflective, Self-Regulated & Adaptive AI Engagement.](eight-ail-domains-synthesized.md) — a broader claim this one bears on

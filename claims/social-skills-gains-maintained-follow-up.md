@@ -50,10 +50,9 @@ Wilcoxon tests comparing post and follow-up SSS scores for the experimental grou
 
 ## Related Claims
 - [Experimental group's social skills scores improved significantly from pre- to post-test](pre-post-gains-social-skills-experimental-group.md) — related
-- Non-verbal communication gains persisted at a two-month follow-up, with no statistically significant decline from post-test — a narrower finding that bears on this claim
 - [Junctional tourniquet skill scores rose from 1.7 ± 2.1 to 10.8 ± 0.9 and were 10.4 ± 1.0 at two-month follow-up in one single-group pre-post study](junctional-tourniquet-skill-retention-two-months.md) — related
 - [Gains in teachers' social-emotional intelligence from training were maintained at follow-up](sel-training-gains-maintained-follow-up.md) — related
 - [Gains from the Values Education Programme in social skills, psycho-social development and social problem solving were maintained three months after the programme ended](values-education-gains-retained-three-months.md) — related
 - [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](montessori-social-skills-gains-maintained-six-weeks.md) — related
-- [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
+- [The experimental group's teacher-rated spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
 - [Gains from the basic skills program on quantitative reasoning and mathematical performance are maintained five weeks after the final session](basic-skills-program-gains-maintained-five-week-follow-up.md) — related

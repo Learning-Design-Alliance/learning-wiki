@@ -47,6 +47,5 @@ Pearson correlation analysis (N = 550) between the nine digital reading construc
 ## Related Claims
 - [Willingness to Sacrifice and Persistence subscales decline over training while Readiness to Start does not change significantly](willingness-sacrifice-persistence-decline-readiness-stable.md) — related
 - [Willingness to use digital resources and performance expectations positively predict medical school motivation](willingness-performance-expectations-predict-motivation.md) — related
-- Geographic location is consistently associated with differences in digital reading behaviors — related
 - [Composite strength of motivation for medical school declines significantly as students progress from early Phase 1 to the end of Phase 2](smms-r-composite-declines-over-training.md) — related
 - [Performance expectancy, effort expectancy, facilitating condition, hedonic motivation, and computer literacy each positively predict intention to use eLearning-based CPD](utaut2-positive-predictors-elcpd.md) — related

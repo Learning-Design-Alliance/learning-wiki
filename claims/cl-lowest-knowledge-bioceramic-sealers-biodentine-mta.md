@@ -66,5 +66,4 @@ Item analysis in the same survey found correct-response rates were "highest for 
 
 ## Related Claims
 - [After multiple-testing adjustment, only the Biodentine–MTA knowledge item remained significantly associated with clinical case experience](cl-biodentine-mta-item-significant-after-adjustment.md) — related
-- Fifth-year dental students achieved higher total knowledge scores of contemporary endodontic materials and techniques than fourth-year students — related
 - [Students rarely used magnification systems or rubber dam in clinical practice, with 96.3% non-use for both](cl-rubber-dam-magnification-non-use.md) — related

@@ -46,4 +46,3 @@ The essay reports, citing Safavi et al. (2013), a faculty survey (n = 237) in wh
 
 
 ## Related Claims
-- Students strongly accept instructional videos as supplementary learning material and desire more of them — related

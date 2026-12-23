@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop"
-description: "The two-week SCIS workshop shifted participants' concerns from lower-stage nonuser patterns toward higher-stage user patterns"
+title: "After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group"
+description: "After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group"
 id: workshop-shifts-concerns-toward-user-profile
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 1977
-source_checked: 2026-12-23
 sources:
   - id: loucks-1977
     resource: "https://eric.ed.gov/?id=ED250163"
@@ -29,11 +28,11 @@ sources:
     rigour: 1
 ---
 
-# After a two-week SCIS workshop, participants' concerns had moved from lower-stage nonuser patterns toward higher-stage user patterns; no group went without a workshop
+# After a two-week SCIS workshop, participants' concerns were lower at the early stages and higher at the later stages than before it, with no comparison group
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r1` · `q2`
-> **Currency** · newest study 1977 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1977 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -48,7 +47,7 @@ Loucks, Susan F. (1977). Concerns Expressed by Elementary School Teachers about 
 
 `q2 · i?` · `associational · r1`
 
-Before-and-after comparison of SoC profiles for the group completing the 1975 two-week workshop, contrasting May (pre) and September (post) data shown in Figure 7. The May profile was the typical nonuser profile, high on Stages 0 through 2.
+Before-and-after comparison, with no comparison group, of SoC profiles for the group completing the 1975 two-week workshop, contrasting May (pre) and September (post) data shown in Figure 7. The May profile was the typical nonuser profile, high on Stages 0 through 2.
 
 > "The dashed line, indicating the September data, illustrates the lowered Stage 0, 1, and 2 concerns, and the raised Stage 4, 5, and 6 concerns."
 

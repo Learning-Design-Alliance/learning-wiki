@@ -67,4 +67,3 @@ Authors' experiential report (type e) on audience reactions to the 20 solar-mass
 - [Design has not caught up with technology; creating for diverse audiences must be deliberate](design-has-not-caught-up-with-technology.md) — a broader claim this one bears on
 - [Musical culture shapes whether an educational sonification feels relatable and understandable to its audience](musical-culture-shapes-sonification-relatability.md) — a broader claim this one bears on
 - [Audiences perceived the original AUTSS sonifications as enjoyable and useful irrespective of their level of vision](autss-sonifications-enjoyable-useful-irrespective-of-vision.md) — related
-- Multi-parameter sonification of stellar evolution maps luminosity to frequency and temperature to vibrato rate, with vibrato proving efficient for discrimination — related

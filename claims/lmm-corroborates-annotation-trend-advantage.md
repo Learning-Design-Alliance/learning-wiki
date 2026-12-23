@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Mixed models corroborate robust overall growth and a trend-level advantage of roughly 2½ points for the annotation scaffold
-description: Mixed models corroborate robust overall growth and a trend-level advantage of roughly 2½ points for the annotation scaffold
+title: "Structured video annotation did not produce a significantly larger gain in analysis competence than text-only reflection, though the estimate favoured it by about 2½ points"
+description: "Structured video annotation did not produce a significantly larger gain in analysis competence than text-only reflection, though the estimate favoured it by about 2½ points"
 id: lmm-corroborates-annotation-trend-advantage
 status: review
 generated:
@@ -36,14 +36,14 @@ sources:
     rigour: 1
 ---
 
-# Mixed models corroborate robust overall growth and a trend-level advantage of roughly 2½ points for the annotation scaffold
+# Structured video annotation did not produce a significantly larger gain in analysis competence than text-only reflection, though the estimate favoured it by about 2½ points
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1`–`r2` · `q3`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Time was a robust positive predictor of global analysis competence (Estimate = 2.50, SE = 0.96, p = 0.012). [→ Rogge 2025](#rogge-2025)
+`q3 i?` Time was a significant positive predictor of global analysis competence: the text-only reference group gained about 2.5 points (SE = 0.96, p = 0.012). [→ Rogge 2025](#rogge-2025)
 `q3 i?` The Time × VG1 interaction was positive but narrowly missed conventional significance (Estimate = 2.50, SE = 1.41, p = 0.083). [→ Rogge 2025 (2)](#rogge-2025-2)
 `q3 i?` The Time × VG2 interaction was small and non-significant (Estimate = 0.85, SE = 1.41, p = 0.549). [→ Rogge 2025 (3)](#rogge-2025-3)
 
@@ -84,4 +84,4 @@ Same LMM: "The Time × VG2 interaction was small and non-significant, Estimate =
 
 ## Related Claims
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
-- [Synthetic competence improved significantly in the annotation and text-only groups but not in the video-only group](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related
+- [Gains in synthetic competence did not differ significantly between annotation, video-only and text-only reflection, although only the annotation and text-only groups improved significantly on their own](stage2-synthesis-annotation-and-writing-gains-video-only-null.md) — related

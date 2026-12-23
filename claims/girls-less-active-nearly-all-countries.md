@@ -53,4 +53,3 @@ Country-level estimates from the pooled analysis of 146 countries. A Results sen
 - [High-income Asia Pacific had the highest regional prevalence of insufficient activity for both boys and girls in 2016](regional-extremes-insufficient-activity-2016.md) — related
 - [In 2016, 81.0% of school-going adolescents aged 11–17 years worldwide were insufficiently physically active](81-percent-adolescents-insufficiently-active-2016.md) — related
 - [Adolescent insufficient activity prevalence shows no clear pattern by country income group](no-income-group-pattern-adolescent-activity.md) — related
-- Only about one in ten Chinese students met the WHO PA guideline, and meeting it declined with school grade while girls were less active than boys — related

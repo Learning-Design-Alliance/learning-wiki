@@ -48,4 +48,3 @@ Observational and interview data collected during the experimental classes at th
 - [Using the East Java poetry textbook produces significantly higher Literary History achievement than the previously common textbook](east-java-textbook-more-effective-than-common-textbook.md) — related
 - [Group discussion of locally relevant poetry built into the textbook stimulated engagement and motivation in Literary History lessons](group-discussion-local-poetry-stimulates-engagement.md) — a narrower finding that bears on this claim
 - [Students hold positive perceptions of the literary sociology learning model with CSQ approach, reporting the course as contextual, challenging and no longer boring](positive-student-perception-csq-literary-sociology.md) — related
-- [Students and teachers responded positively to automatically generated textbook videos, finding explanations easier to follow than plain text](generated-textbook-videos-easier-to-follow-than-plain-text.md) — related

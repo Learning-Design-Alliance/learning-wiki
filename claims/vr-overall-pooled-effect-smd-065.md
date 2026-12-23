@@ -42,7 +42,7 @@ Secondary random-effects synthesis pooling both outcome domains across 24 random
 > "As a secondary analysis, the 24 datasets were also pooled across both outcome domains (Supplementary Fig. 1). VR was associated with a statistically significant improvement in objectively assessed learning outcomes compared with traditional teaching methods (SMD = 0.65, 95% CI 0.40 to 0.90; p < 0.00001; I2 = 74%)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The domain-difference test is printed as Q = 7.78, p = 0.005, but the two printed estimates (0.43, 95% CI 0.20 to 0.66; 0.90, 95% CI 0.43 to 1.37) give Q of about 3.1, p of about 0.08. Whether the procedural effect is significantly larger is therefore doubtful.
 
 ## Related Claims
 - [VR-based instruction significantly improves cognitive/knowledge outcomes compared with traditional teaching (SMD = 0.43), a small-to-moderate effect with moderate-to-substantial heterogeneity](vr-cognitive-knowledge-outcomes-meta-analysis-smd-043.md) — a narrower finding that bears on this claim

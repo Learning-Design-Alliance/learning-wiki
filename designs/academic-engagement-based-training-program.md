@@ -17,7 +17,7 @@ sources:
 # Academic Engagement-Based Training Program: a nine-session manualized intervention for pre-service teachers
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 A sequential nine-session training protocol, with "individual sessions lasting 60–90 min" delivered over eight weeks to Kuwaiti pre-service teachers. Sessions address academic goal-setting, autonomy and motivation, self-efficacy, emotional regulation, belonging, communication, reflective learning, sustaining motivation, and long-term development planning, using guided discussion, role-play, mindfulness, cooperative group work, reflective writing, and SMART goal-setting (Table 4). The program was described as manualized and grounded in Self-Determination Theory, Self-Directed Learning, Bandura's Self-Efficacy Model, and cooperative learning.
@@ -41,7 +41,6 @@ A sequential nine-session training protocol, with "individual sessions lasting 6
 
 ### Claims
 - Engagement Program Lower Posttest Psychological Inertia [+M]
-- [Engagement Program Lower Posttest Academic Boredom](../claims/engagement-program-lower-posttest-academic-boredom.md) [+M]
 
 ## Related Designs
 - 

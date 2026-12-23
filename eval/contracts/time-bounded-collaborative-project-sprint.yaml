@@ -306,14 +306,6 @@ actions:
       anchor: Fitting the design to a situation
       quote: Add a team-management plan from the second event, and watch team ratings at each event
     evidence:
-    - claim: team-management-plan-perception
-      marker: ~M
-      anchor: Fitting the design to a situation
-      contrast: descriptive
-      scope:
-        slot: event_repeats
-        in:
-        - short-series
     - claim: team-property-trends-across-hackathon-events
       marker: ~M
       anchor: Fitting the design to a situation

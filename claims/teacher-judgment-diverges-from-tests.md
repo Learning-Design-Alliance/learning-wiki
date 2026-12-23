@@ -8,13 +8,13 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-24
 evidence_strength: weak
-newest_evidence: 1918
-recheck_by: 1921
+newest_evidence: 1920
+recheck_by: 1923
 sources:
-  - id: buford-johnson-1918
-    resource: "https://www.google.com/search?q=The+Use+of+Tests+in+the+Evaluation+of+Methods+of+Instruction+Johnson+1918"
-    title: "Buford Johnson. (1918). The Use of Tests in the Evaluation of Methods of Instruction. The Journal of Educational Psychology. https://www.google.com/search?q=The+Use+of+Tests+in+the+Evaluation+of+Methods+of+Instruction+Johnson+1918"
-    author: Buford Johnson
+  - id: johnson-1920
+    resource: "https://doi.org/10.1037/h0072681"
+    title: "Johnson, B. (1920). The use of tests in the evaluation of methods of instruction. *Journal of Educational Psychology, 11*(2), 78-88. [doi:10.1037/h0072681](https://doi.org/10.1037/h0072681)"
+    author: Johnson, B.
     q: 2
     i: "?"
     kind: associational
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 1918 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1921**: tool and model accuracy changes quickly
+> **Currency** · newest study 1920 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 1923**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The seven pupils making the highest grammar test scores, ranking above the standard score, were all marked deficient in English by their teachers. [→ Buford Johnson 1918](#buford-johnson-1918)
+`q2 i?` The seven pupils making the highest grammar test scores, ranking above the standard score, were all marked deficient in English by their teachers. [→ Johnson 1920](#johnson-1920)
 
 ## Evidence
 
-### Buford Johnson 1918
+### Johnson 1920
 
-Buford Johnson. (1918). The Use of Tests in the Evaluation of Methods of Instruction. The Journal of Educational Psychology. https://www.google.com/search?q=The+Use+of+Tests+in+the+Evaluation+of+Methods+of+Instruction+Johnson+1918
+Johnson, B. (1920). The use of tests in the evaluation of methods of instruction. *Journal of Educational Psychology, 11*(2), 78-88. [doi:10.1037/h0072681](https://doi.org/10.1037/h0072681)
 
 `q2 · i?` · `associational · r1`
 
@@ -46,9 +46,6 @@ Comparison of individual test records with teacher deficiency markings. The arti
 
 
 ## Related Claims
-- Standardized test results showed the greatest deficiency in grammar tests among summer-school pupils — related
-- Spelling test scores correlate highly with teachers' year-long marks (average coefficient .69 across grades 3–8) — related
-- Comparison with standard scores suggested three groupings of pupils with distinct instructional needs — related
 - [Whipple's Group Test for Grammar Grades is only tentatively standardized and its administration difficulties make its use somewhat unsatisfactory](whipple-grammar-grade-test-administration-difficulties.md) — related
 - [None of the English tests correlates markedly with teachers' English grades, the highest raw correlation being 0.49](english-tests-low-correlation-with-teacher-grades.md) — related
 - [The customary large-sample lumping method of standardizing tests produced complaints that whole classes were placed too high or too low and that rankings across tests diverged](lumped-norming-complaints-class-placement.md) — related

@@ -28,7 +28,7 @@ sources:
 > **Design limits** · Shruti Athavale 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q2 i?` Positive links between prior domain knowledge and learning outcomes (essay performance, domain-knowledge gain, transfer) were more consistent in the experimental group than in the control group. [→ Shruti Athavale 2026](#shruti-athavale-2026)
+`q2 i?` Positive links between prior domain knowledge and learning outcomes (essay performance ρ = .38, posttest domain knowledge ρ = .36, transfer ρ = .43) were all significant in the experimental group, but only transfer (ρ = .43) in the control group. [→ Shruti Athavale 2026](#shruti-athavale-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Shruti Athavale, Lyn Lim, Maria Bannert. (2026). Effects of a self-regulated lea
 
 `q2 · i?` · `causal · r2`
 
-Within-group Spearman rank-order correlations between PK and learning outcomes showed 'more consistent positive links between PK and learning outcomes in the EG' than in the control group; the supplied text prints no correlation coefficients for this finding.
+Within-group Spearman rank-order correlations between PK and learning outcomes showed 'more consistent positive links between PK and learning outcomes in the EG' than in the control group: ρ = .36 (posttest knowledge), .38 (essay) and .43 (transfer) in the experimental group, against transfer only (ρ = .43) in the control group. The difference between the groups' correlations was not tested.
 
 > "Within-group associations showed more consistent positive links between PK and learning outcomes in the EG."
 
@@ -46,5 +46,5 @@ Within-group Spearman rank-order correlations between PK and learning outcomes s
 
 
 ## Related Claims
-- [Prior domain knowledge moderated training effects on cognitive processes: rereading and writing frequencies decreased with increasing PK in the experimental group but increased slightly in the control group](pk-moderates-srl-training-cognitive-processes.md) — related
+- [Prior domain knowledge moderated SRL training effects on rereading and high-cognition writing only: both decreased with increasing prior knowledge in the trained group but rose slightly in the control group](pk-moderates-srl-training-cognitive-processes.md) — related
 - [Effects of collaboration scripts combined with heuristic worked examples on mathematical argumentation skills depend on prior knowledge and working-memory capacity, consistent with a Matthew Effect](script-worked-example-fading-matthew-effect.md) — related

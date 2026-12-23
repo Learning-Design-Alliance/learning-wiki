@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Definitions, checkpoints, and staged pacing improved conceptual clarity for novice programmers
-description: Definitions, checkpoints, and staged pacing improved conceptual clarity for novice programmers
+title: "Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms"
+description: "Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms"
 id: checkpoints-and-definitions-improved-clarity
 status: review
 generated:
@@ -18,14 +18,14 @@ sources:
     rigour: "?"
 ---
 
-# Definitions, checkpoints, and staged pacing improved conceptual clarity for novice programmers
+# Two novice programmers said an AI tutor became clearer once it added checkpoints and paused between ideas, and they asked for brief definitions of new terms
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q2`
 > **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Clarity decreased when new topics were introduced without defining key terms or checking understanding; later additions of checkpoints helped mitigate these issues. [→ clarity-1](#clarity-1)
+`q2 i?` Clarity decreased when new topics were introduced without defining key terms or checking understanding; both participants said later adjustments, especially checkpoints, helped mitigate these issues. [→ clarity-1](#clarity-1)
 
 ## Evidence
 
@@ -48,4 +48,3 @@ Qualitative thematic analysis of learner feedback in the participatory design st
 - [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](llm-participants-stage-goal-clarification.md) — related
 - [Advance organizers aided learning in a 1980 meta-analysis, but activating prior topic knowledge did not improve primary pupils' text comprehension in one experiment](activation-improves-learning.md) — related
 - [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on
-- Unexplicated definitions of key constructs introduce conceptual ambiguity that makes theory integration far less likely — related

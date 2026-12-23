@@ -12,7 +12,7 @@ generated:
 # Bayesian ability estimation with uncertain pretest item parameters
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 theoretical), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article describes a Bayesian method for measuring ability that "deals with the uncertainties of such items", where the items are ones whose parameters were estimated from a pretest rather than assumed known. Rather than conditioning on point estimates of item parameters, the approach carries their estimation uncertainty into the posterior mean and variance of ability, and the article sets it against the conventional method "based on items with assumed true parameter values obtained from a pretest".
@@ -23,7 +23,6 @@ The article describes a Bayesian method for measuring ability that "deals with t
 
 ### Claims
 - [Standard maximum likelihood or empirical Bayes scoring may seriously underestimate the uncertainty in estimated ability when the pretest sample is only moderately large](../claims/ml-eb-underestimate-ability-uncertainty-moderate-pretest.md) [+M]
-- [Computational expressions approximate the posterior mean and variance of ability under the three-parameter logistic (3PL) model](../claims/posterior-mean-variance-approximations-3pl.md) [+M]
 
 ## Related Research Methods
 -

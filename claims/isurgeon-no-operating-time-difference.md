@@ -42,13 +42,12 @@ Secondary endpoint of the randomized controlled study (n = 40). The authors expl
 > "The total operating time of all performed LCs did not differ between the iSurgeon and the control group (79.6 ± 25.7 vs. 84.5 ± 33.2 min, p = 0.087)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Control-group complication mean is printed three ways (3.6 abstract, 3.8 text, 3.7 Table 2), and the first-session control SD for task-specific GOALS is printed as 23 (4.4 ± 23), a misprint.
 
 ## Related Claims
 - [AR telestration reduces total laparoscopic training time by about 30% compared with verbal guidance only in novices](ar-telestration-faster-laparoscopic-training.md) — related
 - [AR telestration improves GOALS and OSATS performance and reduces complications in porcine laparoscopic cholecystectomy](ar-telestration-improves-lc-performance.md) — related
 - [AR telestration does not improve operation time in porcine laparoscopic cholecystectomy](ar-telestration-lc-time-not-improved.md) — possibly the same claim (merge candidate)
-- [Baseline laparoscopic performance is comparable between groups, but the iSurgeon group was faster only at baseline](isurgeon-baseline-comparable-faster-baseline-time.md) — related
 - [AR telestration guidance increases achievement of the critical view of safety and successful completion within the 90-minute limit despite more difficult livers](isurgeon-cvs-and-successful-completion.md) — related
 - [AR's effect on procedure and training time is mixed: large gains in discrete structured tasks but no difference for complex procedures](ar-effect-on-procedure-time-mixed.md) — related
 - [AR telestration guidance (iSurgeon) yields higher cumulative global and task-specific OSATS and GOALS scores than verbal-only guidance across ten repeated laparoscopic cholecystectomies](isurgeon-telestration-higher-osats-goals-scores.md) — related

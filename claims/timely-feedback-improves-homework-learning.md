@@ -94,4 +94,3 @@ The authors describe their own rigorous study of the ASSISTments platform, which
 - [E-learning platform use increased homework submission and attendance in a reviewed case study](e-learning-platform-homework-attendance-case-study.md) — related
 - [Human grading modestly increases the probability that students rate feedback as helpful](human-grading-raises-perceived-feedback-helpfulness.md) — related
 - [Earlier access to GPTutor was associated with higher homework scores but this benefit did not transfer to exam scores](gptutor-earlier-access-homework-not-exam.md) — related
-- Experimental-group students reported immediate answers to questions posted on the WeChat platform and found the tool portable and instantly accessible — a narrower finding that bears on this claim

@@ -62,14 +62,13 @@ Because baseline and end-of-rotation practical scores came from the same complet
 > "The change from baseline to end of rotation was significantly greater in the experimental group for both DOPS (+ 1.3 ± 0.4 vs. +0.3 ± 0.4; t = 7.90, P < 0.001; Cohen’s d = 2.50) and practical score (+ 7.5 ± 3.8 vs. −0.4 ± 3.9; t = 6.54, P < 0.001; Cohen’s d = 2.03)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The control group's competency attainment (14/20, 70%) cannot be right: it required DOPS >= 4.0, practical >= 88 and theory >= 85, yet the control means are 3.2 (SD 0.4), 84.1 (SD 3.3) and 82.3 (SD 3.8). The article also reports control-group baseline-to-end changes in practical and DOPS scores while stating that these "could not be calculated".
 
 ## Related Claims
 - [Within the experimental group, longitudinal assessments from baseline through mid-rotation to post-rotation showed progressive improvement across theoretical, practical, and DOPS scores](mes-dops-longitudinal-within-group-improvement.md) — related
 - [In a randomised prosthodontics residency trial, residents in the integrated MES and DOPS programme scored higher on the end-of-rotation theoretical examination than those in traditional apprenticeship training](mes-dops-programme-higher-theoretical-examination-score.md) — related
 - [Residents in the integrated programme scored higher on the end-of-rotation summative DOPS assessment and improved more from baseline DOPS than residents in traditional apprenticeship training](mes-dops-programme-higher-summative-dops-score.md) — related
 - [Experimental-group residents rated the largest satisfaction difference on feedback effectiveness, scoring DOPS feedback and radar charts favourably](mes-dops-feedback-effectiveness-satisfaction-advantage.md) — related
-- [The competency attainment rate was higher in the integrated MES and DOPS group (95.0% vs. 70.0%) than in the control group](mes-dops-competency-attainment-rate-95-versus-70.md) — related
 - [A structured microskill stepwise progression model improves end-of-rotation tooth extraction competence compared with traditional apprenticeship-based teaching.](microskill-stepwise-progression-improves-tooth-extraction-competence.md) — related
 - [Integrated micro-skills training-CPTM improves OSCE practical skill scores versus traditional teaching](microskills-cptm-higher-osce.md) — related
 - [Simulation-trained residents achieve significantly higher total live pediatric TEE performance scores than apprenticeship-trained residents one week after training](simulation-training-higher-live-tee-total-scores.md) — related

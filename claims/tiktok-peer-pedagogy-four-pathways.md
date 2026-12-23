@@ -47,4 +47,3 @@ Thematic analysis of the 57-video corpus identifies this counter-narrative of 'p
 ## Related Claims
 - [Insufficient volume and diversity of curated content limited the curation module's ability to spark exploration of new learning strategies](curation-module-insufficient-content-limited-exploration.md) — related
 - [Students' first choice for resolving learning problems in e-learning was searching the Internet, followed by asking peers and then asking teachers](exploration-internet-first-then-peers-then-teachers.md) — related
-- TikTok student creators portray A-level Physics as an intellectual antagonist defined by extreme difficulty, steep conceptual leaps from GCSE, and abstraction — related

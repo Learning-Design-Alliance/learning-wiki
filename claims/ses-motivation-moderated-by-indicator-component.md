@@ -37,7 +37,7 @@ Sarah Grünthal, Lena Keller, Julia Kretschmann, Hanna Dumont, and Martin Brunne
 
 `q3 · i?` · `quant-synthesis · r2`
 
-IPD meta-analysis moderator analyses across four SES indicators, eight motivation components, and four academic domains. The pooled comparison is stated without a printed effect size for the specific indicator contrast, so impact is coded i? (no magnitude reported; not a null effect).
+IPD meta-analysis moderator analyses across four SES indicators, eight motivation components, and four academic domains. Moderator-adjusted coefficients were β = .13 for number of books and for educational resources against .08 for parental education and for occupational status, and β = .19 for self-efficacy against .04 for instrumental motivation, the weakest component. The contrasts themselves have no printed effect size, so impact is coded i?.
 
 > "Educational home resources (e.g., books, educational materials) showed stronger associations with achievement motivation than parental education or occupational status, and self-efficacy exhibited the largest association among motivational components."
 

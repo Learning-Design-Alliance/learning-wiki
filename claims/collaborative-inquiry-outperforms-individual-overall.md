@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Collaborative inquiry learners obtain significantly higher post-test overall scores than individual learners
-description: Collaborative inquiry learners obtain significantly higher post-test overall scores than individual learners
+title: "Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment"
+description: "Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment"
 id: collaborative-inquiry-outperforms-individual-overall
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Collaborative inquiry learners obtain significantly higher post-test overall scores than individual learners
+# Collaborative inquiry learners had significantly higher overall post-test scores than individual learners from a separate experiment
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -37,7 +37,7 @@ Kolloffel, B., Eysink, T. H. S., & de Jong, T. (2011). Comparing the effects of 
 
 `q3 · i?` · `causal · r2`
 
-Between-subjects experiment with 61 dyads and 95 individuals in a simulation-based inquiry environment; ANCOVA with math grade and time-on-task as covariates showed "significantly higher post-test overall scores" for the collaborative setting, F(1,201)=17.33, p<.001.
+Comparison of two experiments run in different years at one school, one with 61 dyads and one with 95 individuals, in a simulation-based inquiry environment; students were randomly assigned to representational format, not to working together or alone; ANCOVA with math grade and time-on-task as covariates showed "significantly higher post-test overall scores" for the collaborative setting, F(1,201)=17.33, p<.001.
 
 > "It was found that students in the collaborative learning setting obtained significantly higher post-test overall scores ( F (1,201)=17.33, p<.001) compared to individual learners."
 
@@ -45,7 +45,7 @@ Between-subjects experiment with 61 dyads and 95 individuals in a simulation-bas
 
 
 ## Related Claims
-- [Collaborative learners outperform individuals on intuitive knowledge, indicating collaboration rather than representation construction drives the advantage](collaboration-enhances-intuitive-knowledge.md) — related
+- [Collaborative learners scored higher on intuitive knowledge than individual learners from a separate experiment, whether or not they constructed a representation](collaboration-enhances-intuitive-knowledge.md) — related
 - [Situational knowledge is fostered by collaboration, tool format, and tool-use, with arithmetical format outperforming textual](situational-knowledge-setting-format-tooluse.md) — related
 - [Collaboration format (individual vs. dyad) was experimentally manipulated alongside feedback format in simulation-based teacher learning](individual-versus-dyad-simulation-collaboration.md) — related
 - [Collaborative dyads marginally outperform individuals on hypervideo product quality](dyads-marginally-higher-hypervideo-quality.md) — related

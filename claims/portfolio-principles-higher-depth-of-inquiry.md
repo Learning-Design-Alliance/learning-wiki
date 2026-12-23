@@ -42,7 +42,7 @@ An overall weighted depth-of-inquiry score combining question quality and freque
 > "univariate analyses also showed differences on the weighted scores of depth of inquiry, F (2, 107) = 8.61, p < .001,)2 = .14."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: sample sizes do not agree: 119 students in four classes are reported, but the three Knowledge Forum classes alone total 111 and the four-class essay ANCOVA prints F(3, 145), which needs about 150 students
 
 ## Related Claims
 - [Collaborative analytics-supported reflective assessment helps PSTs develop collaborative inquiry competencies for community knowledge advancement in a knowledge building course](collab-analytics-reflective-assessment-developed-pst-collaborative-inquiry-competencies.md) — related

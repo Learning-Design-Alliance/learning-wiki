@@ -54,4 +54,3 @@ The article summarizes two meta-analyses by different research groups and a furt
 - [Initial working memory accuracy shows no reliable relation with fluid intelligence](initial-wm-accuracy-no-gf-relation.md) — related
 - [The focus of attention factor was the only significant predictor of both fluid reasoning and visual processing intelligence when all three working memory factors were entered](focus-of-attention-predicts-gf-gv-children.md) — related
 - [Updating ability strongly predicts fluid intelligence, while shifting and inhibition do not significantly predict it.](updating-predicts-fluid-intelligence-not-shifting-inhibition.md) — related
-- Synchronous observed-variable correlations between WMC and intelligence are modest (r = 0.17 to 0.40), lower than latent-variable correlations — related

@@ -64,4 +64,3 @@ Analytical derivation under CTT (equations 1.13–1.15) expressing the point-bis
 - [Item parameters of homework and online-exam items differ only insignificantly between resource-usage classes, and no performance quartile benefited or was harmed by online resource use](item-parameters-and-quartiles-null-usage-effects.md) — related
 - [Point biserial coefficients exceed the 0.2 criterion for 71 of 78 items in-person, with the below-threshold entropy items showing advanced students performing comparably to introductory students](stpfasllong-pbc-entropy-items-below-threshold.md) — related
 - [Mid-difficulty questions discriminate best between students, while very easy questions show attenuated discrimination](mid-difficulty-questions-discriminate-best.md) — related
-- [Knowledge-test items showed uneven discrimination, with one pre-test and two post-test items negatively discriminating](uneven-item-discrimination-echo-knowledge-tests.md) — related

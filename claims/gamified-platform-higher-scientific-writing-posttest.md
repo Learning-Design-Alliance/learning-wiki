@@ -66,6 +66,4 @@ Same quasi-experimental pre/post design with two intact section-based groups: "I
 
 ## Related Claims
 - [Post-test scientific-writing knowledge differences by gender and age were not statistically significant in the gamified platform study](no-gender-age-differences-writing-knowledge-gains.md) — related
-- [Experimental-group students expressed satisfaction with the gamified platform, with CSUQ item means ranging from 5.28 to 6.16 and similar factor means](csuq-satisfaction-gamified-writing-platform.md) — related
-- [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related
 - [Students reported in open-ended responses that the platform helps improve their scientific writing through real-article examples and a structured approach](open-ended-perceived-writing-improvement-platform.md) — related

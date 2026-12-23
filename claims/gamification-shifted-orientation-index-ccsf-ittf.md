@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gamification shifted educators' relative teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)"
-description: "Gamification shifted educators' relative teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)"
+title: "Gamification shifted educators' self-reported teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)"
+description: "Gamification shifted educators' self-reported teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)"
 id: gamification-shifted-orientation-index-ccsf-ittf
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Gamification shifted educators' relative teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)
+# Gamification shifted educators' self-reported teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

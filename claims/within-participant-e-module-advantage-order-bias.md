@@ -49,4 +49,3 @@ Within-participant paired comparison of 332 students each tested on one text-bas
 - [Mandatory e-module preparation was associated with sharply improved self-reported preparation and increased preparation time, but the causal ingredient remains open](mandatory-e-modules-preparation-behavior-motivation.md) — related
 - [Overall OSCE scores were significantly higher in the academic year in which more e-modules were available for skills training preparation](more-e-modules-year-higher-osce-average.md) — a broader claim this one bears on
 - [Within the 2012-2013 cohort, students scored significantly higher on OSCE stations prepared with e-modules than on stations with text-based preparation](within-cohort-e-module-stations-higher.md) — related
-- E-modules were developed for the more difficult skills, suggesting the observed improvement may underestimate the true effect — related

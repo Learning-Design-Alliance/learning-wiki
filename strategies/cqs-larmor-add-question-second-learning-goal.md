@@ -50,4 +50,4 @@ The article recommends improving the CQS by adding another question later in the
 -
 
 ## Key Sources
-- Paul Justice, Emily Marshman, and Chandralekha Singh. (2019). Development, validation and in-class evaluation of a sequence of clicker questions on Larmor precession of spin in quantum mechanics. https://scholar.google.com/scholar?q=Development+validation+and+in-class+evaluation+of+a+sequence+of+clicker+questions+on+Larmor+precession+of+spin+in+quantum+mechanics
+- Paul Justice, Emily Marshman, and Chandralekha Singh. (2019). Development, validation and in-class evaluation of a sequence of clicker questions on Larmor precession of spin in quantum mechanics. [doi:10.1119/perc.2019.pr.justice](https://doi.org/10.1119/perc.2019.pr.justice)

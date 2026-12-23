@@ -49,5 +49,4 @@ Manipulation check in the randomized experiment: post-video questionnaire scores
 - [Residents primed with negative emotions spend significantly less time studying a scientific text than controls](negative-emotions-reduce-resident-study-time.md) — related
 - [Positive pre-learning emotions induced by funny videos improved knowledge transfer but not knowledge retention in elementary students learning from a video lecture.](positive-pre-learning-emotion-improves-transfer-not-retention.md) — related
 - [Negative effects of mistreatment on learning extend to novice students who only witness the mistreatment of a more senior colleague](mistreatment-effect-extends-to-novice-observers.md) — related
-- The mistreatment priming video successfully triggered more negative emotions without differing in realism — possibly the same claim (merge candidate)
 - [Vicarious exposure to mistreatment lowers novice medical students' free recall of a scientific text](vicarious-mistreatment-lowers-novice-recall.md) — related

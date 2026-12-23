@@ -44,7 +44,6 @@ The review reports, citing Darvishi et al. (2024), a controlled study in which "
 
 
 ## Related Claims
-- Coaches cautioned that AI-generated feedback should be used formatively rather than for summative assessment because of AI's probabilistic nature — related
 - [Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](peer-assessment-improves-performance.md) — related
 - [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — related
 - [Developers who used AI assistance scored 17% lower on a subsequent comprehension assessment than developers who completed the same tasks without AI, per the cited controlled study](ai-assistance-lower-comprehension-17-percent.md) — related
@@ -66,4 +65,4 @@ The review reports, citing Darvishi et al. (2024), a controlled study in which "
 - [Students at all performance levels sought peer feedback on their own, facilitated by prior knowledge of learning objectives, though lower performers preferred tutor feedback](feedback-seeking-objectives-and-tutor-preference.md) — related
 - [Over-reliance on genAI led to false model assumptions, wasted time, and skipped learning of modeling fundamentals](genai-over-reliance-risks-modeling-fundamentals.md) — related
 - [GenAI assistance can create a performance paradox: it helps students perform better while supported, but removing the support significantly lowers their performance](genai-performance-paradox-removing-support-lowers-performance.md) — related
-- [Short-term 'learning by doing' without timely feedback was insufficient to promote significant critical thinking development](learning-by-doing-insufficient-without-feedback.md) — related
+- [Design students in a short workshop without AI tools showed no significant gain in self-rated critical thinking dispositions, which the authors read as a need for timely feedback](learning-by-doing-insufficient-without-feedback.md) — related

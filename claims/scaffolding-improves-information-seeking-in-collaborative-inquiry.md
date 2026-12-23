@@ -47,8 +47,7 @@ Qualitative discourse analysis of recorded discussions from two groups of three 
 
 ## Related Claims
 - [Scaffolded and unscaffolded groups showed few differences in knowledge of flu symptoms, home resources and self-care medicines during the Inquiry Stage](few-group-differences-inquiry-stage-knowledge.md) — related
-- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
+- [Self- and peer-assessment showed no big differences between groups, though the scaffolded group was rated higher on its inquiry process and its decision-making argumentation](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
 - [Both scaffolded and unscaffolded groups discussed and rated the reliability of the three given websites in the same way](website-reliability-evaluation-similar-across-groups.md) — related
-- Students who spent the longest time looking at the map found the least relevant information — related
 - [The scaffolded group gave more argumentation concerning flu treatment and prevention suggestions in the Decision-making Stage](structuring-supports-argumentation-decision-making-stage.md) — related
 - [A mobile real-case website increases students' design information searching and the quality of analysis-stage design information](mobile-website-increases-information-searching-and-analysis-quality.md) — related

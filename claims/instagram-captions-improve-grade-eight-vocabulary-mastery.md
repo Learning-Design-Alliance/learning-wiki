@@ -46,7 +46,6 @@ Quasi-experiment with a non-equivalent control group: all 44 grade eight student
 Problems in the article itself, found on checking this page against it: The article's Table 3 labels the mean of the squared gains as the variance, so its standard deviations (18.37 and 47.94) are not standard deviations of the gains; computed from the printed student scores they are about 11.0 and 11.2. The reported t of 9.53 is close to the value those give (about 9.4), so the group difference stands, but no effect size should be calculated from the printed standard deviations.
 
 ## Related Claims
-- Vocabulary mastery of the grade eight students differed significantly before and after the Instagram-caption intervention — possibly the same claim (merge candidate)
 - [Instagram feed-based activities improved English vocabulary posttest performance of intermediate EFL learners relative to webinar-only instruction](instagram-feed-vocabulary-ev-gain.md) — related
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
 - [Keyword captions significantly improved EFL learners' general listening comprehension from pre-test to post-test](keyword-captions-improve-listening-comprehension.md) — related

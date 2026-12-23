@@ -47,7 +47,7 @@ Repeated measures ANCOVA of NIH Toolbox Flanker scores in the same waitlist cont
 - [Executive Function](../learner-variables/executive-function.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [The intervention improved Stroop and flanker accuracy but not reaction speed, which improved in both groups](stroop-flanker-accuracy-improved-speed-did-not.md) — related
+- [Children in the game sessions gained more Stroop accuracy than children in regular physical education, but not more speed; the flanker accuracy difference fell just short of significance (p = 0.056)](stroop-flanker-accuracy-improved-speed-did-not.md) — related
 - [The Kindness Curriculum did not selectively improve inhibitory control on the Flanker task](kc-no-selective-inhibitory-control-improvement.md) — related
 - [Standing desk use shows no meaningful group or group × time effects on inhibitory control (Eriksen flanker task)](standing-desks-no-flanker-effect.md) — related
 - [A 20-week multi-faceted school-based physical activity intervention produced no significant improvement in flanker task accuracy or reaction time on congruent or incongruent trials in adolescents](school-pa-intervention-null-flanker-primary-outcomes.md) — related

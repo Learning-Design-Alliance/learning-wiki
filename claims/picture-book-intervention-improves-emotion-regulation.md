@@ -58,7 +58,7 @@ Post-intervention comparison in the Discussion section of the same cluster rando
 > "children in the experimental group showed an emotional recognition accuracy rate of 84.72%, which was significantly higher than the 68.54% observed in the control group"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed effect sizes do not match the printed means and SDs: emotion recognition 84.72 ± 5.36 vs 68.54 ± 6.72 gives d of about 2.7, not 1.86, and negative-emotion duration 4.32 ± 1.25 vs 7.86 ± 1.58 gives about 2.5, not 1.23; the within-group t values also do not follow from the printed change scores.
 
 ## Learner Variables
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: measured as an outcome of the instruction studied
@@ -68,9 +68,7 @@ Post-intervention comparison in the Discussion section of the same cluster rando
 - [Emotional regulation indicators correlate positively with cognitive function indicators in preschool children (association, not causation)](emotion-regulation-cognition-correlation-preschoolers.md) — related
 - [A structured picture-book intervention produced significantly greater gains in emotion-regulation ability than passive exposure in 4–5-year-old preschoolers](picture-book-intervention-ability-gain-advantage.md) — related
 - [The ability-gain advantage of the picture-book intervention held in all four emotion-regulation ability dimensions, with a significant dimensions × group interaction](picture-book-ability-dimension-group-interaction.md) — related
-- [Repeated-measures ANOVA shows significant time, group, and time × group interaction effects on emotional regulation and cognitive outcomes](time-group-interaction-picture-book-outcomes.md) — related
 - [The structured picture-book intervention reshaped the ability–negative-strategy link: significantly negative posttest correlation in the intervention group, significantly positive in the passive-exposure control group](ability-negative-strategy-correlation-reshaped.md) — related
-- The picture book intervention's long-term stability and generality are unestablished: regional convenience sample, no active control, and uncontrolled confounders — related
 - [The picture-book intervention increased positive emotion-regulation strategy use relative to control, while the negative-strategy between-group difference did not reach significance](picture-book-strategy-type-group-interaction.md) — related
 - [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
 - [Mixed ANOVA shows significant Group × Time interactions for the primary outcomes in the randomized controlled trial](soroban-intervention-group-time-interaction-primary-outcomes.md) — related

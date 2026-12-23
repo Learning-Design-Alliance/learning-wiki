@@ -46,7 +46,6 @@ Adjusted results of the multinomial logistic regression in the 1145-student cros
 
 ## Related Claims
 - [Students with any eye problems had significantly higher adjusted odds of high-level perceived e-learning stress](eye-problems-high-e-learning-stress.md) — related
-- Most surveyed Bangladeshi university students reported moderate perceived e-learning stress and sub-optimal e-learning readiness during COVID-19 closures — related
 - [Students who did not prefer e-learning had significantly higher adjusted odds of high-level perceived e-learning stress](non-preference-e-learning-high-stress.md) — related
 - [Sub-optimal e-learning readiness is significantly associated with higher odds of moderate and high perceived e-learning stress among Bangladeshi university students](sub-optimal-e-learning-readiness-higher-perceived-stress-bangladesh.md) — related
 - [Students outside Dhaka reported higher odds of moderate perceived e-learning stress than students in Dhaka](non-dhaka-residence-moderate-e-learning-stress.md) — related

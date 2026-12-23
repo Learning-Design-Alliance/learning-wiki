@@ -36,7 +36,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Fail rates were higher under the conjunctive strategy than under the two compensatory strategies, with differences ranging from about 10% to about 23%. [→ Haladyna and Hess 1999](#haladyna-and-hess-1999)
-`q2 i?` Agreement between conjunctive and compensatory pass-fail decisions (.699, .702, .706, .547) was lower than agreement between the two compensatory strategies (.905 and .940). [→ Haladyna and Hess 1999 (2)](#haladyna-and-hess-1999-2)
+`q2 i?` The conjunctive strategy agreed with a compensatory strategy on 76% to 86% of pass-fail decisions (summed from Table 10), less than the two compensatory strategies agreed with each other (90.5% and 94.0%). [→ Haladyna and Hess 1999 (2)](#haladyna-and-hess-1999-2)
 
 ## Evidence
 
@@ -56,17 +56,17 @@ Thomas Haladyna and Robert Hess (1999). An Evaluation of Conjunctive and Compens
 
 `q2 · i?` · `associational · r?`
 
-Consistent and inconsistent pass-fail decisions were tabulated for each pair of strategies at both grade levels (Table 10); the two compensatory strategies showed 'a higher proportion of agreement (.905 and .940)'.
+Consistent and inconsistent pass-fail decisions were tabulated for each pair of strategies at both grade levels (Table 10); the two compensatory strategies showed 'a higher proportion of agreement (.905 and .940)'. The article's text gives .699, .702, .706 and .547 for the conjunctive pairs, but these are not the proportions in Table 10, whose consistent decisions sum to 85.5% and 76.3% (grade 8) and 84.7% and 85.1% (grade 10), so the two sets of figures are not on one scale.
 
 > "For these two grade levels, the conjunctive strategy has less agreement with both compensatory strategies(.699,.702,.706,and.547)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says adjustment raised grade 8 and lowered grade 10 fail rates, but Tables 9 and 10 show the reverse (grade 8 52.2% to 42.6%, grade 10 44.5% to 50.5%); the text's conjunctive agreement figures (.699, .702, .706, .547) also do not match Table 10's proportions.
 
 ## Related Claims
 - [Total-score reliability and rater consistency were higher than trait-score values, favoring the compensatory strategy over conjunctive trait decisions](compensatory-total-score-reliability-advantage.md) — related
 - [Adding more tests moves overall passing rates in opposite directions depending on the decision rule](more-tests-passing-rates-vary-by-rule.md) — related
-- [Statistical adjustment for prompt choice and rater severity raised 8th-grade fail rates but lowered 10th-grade fail rates](score-adjustment-grade-divergent-fail-rates.md) — related
+- [Statistical adjustment for prompt choice and rater severity moved fail rates in opposite directions in grades 8 and 10](score-adjustment-grade-divergent-fail-rates.md) — related
 - [Borderline regression standard setting produced a pass-fail cut at which all senior trainees passed and 4 of 6 junior trainees failed](sim-assessment-borderline-regression-pass-fail.md) — related
 - [Measurement error can compound under conjunctive rules, so more information does not always increase decision accuracy](measurement-error-compounds-conjunctive-rules.md) — related
 - [Agreement between true and observed decisions changes in opposite directions for different rules and different agreement measures](agreement-patterns-vary-by-rule-and-measure.md) — related

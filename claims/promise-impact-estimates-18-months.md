@@ -46,7 +46,4 @@ Executive summary of the PROMISE interim services and impact report, prepared fo
 
 ## Related Claims
 - [The first-year APS Turnaround Strategy evaluation reports implementation and impact findings focused on High Impact Tutoring and PBS operation of Thomasville Heights Elementary](aps-turnaround-first-year-report-scope.md) — related
-- The PROMISE evaluation measured impacts on service receipt, education, employment, expectations, health insurance, income, self-determination, and public assistance at 18 months after enrollment — a broader claim this one bears on
-- The PROMISE interim evaluation measured impacts on primary outcomes at 18 months after enrollment — possibly the same claim (merge candidate)
-- Primary-outcome impacts in the PROMISE evaluation were measured at an 18-month follow-up point — possibly the same claim (merge candidate)
 - [The PROMISE interim report estimated impacts across seven outcome domains for youth and families](promise-interim-impact-outcome-domains.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Gibbs' reflective cycle training improves all three Caring Behavior Inventory dimensions (support and guarantee, knowledge and skills, respect and contact) relative to control"
-description: "Gibbs' reflective cycle training improves all three Caring Behavior Inventory dimensions (support and guarantee, knowledge and skills, respect and contact) relative to control"
+title: "Infectious disease nurses trained with Gibbs' reflective cycle rated their caring behaviors higher on all three Caring Behavior Inventory dimensions than a conventionally trained ward"
+description: "Infectious disease nurses trained with Gibbs' reflective cycle rated their caring behaviors higher on all three Caring Behavior Inventory dimensions than a conventionally trained ward"
 id: gibbs-cycle-training-improves-cbi-dimensions
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Gibbs' reflective cycle training improves all three Caring Behavior Inventory dimensions (support and guarantee, knowledge and skills, respect and contact) relative to control
+# Infectious disease nurses trained with Gibbs' reflective cycle rated their caring behaviors higher on all three Caring Behavior Inventory dimensions than a conventionally trained ward
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i2` medium
@@ -46,6 +46,6 @@ Table 3 dimension-level comparisons in the quasi-experiment: post-training betwe
 
 
 ## Related Claims
-- [Gibbs' reflective cycle training improves all three reflective ability dimensions (reviewing, reflecting, extending nursing practice) relative to control](gibbs-cycle-training-improves-reflective-dimensions.md) — related
-- [Gibbs' reflective cycle-based humanistic care training raises infectious disease nurses' total Caring Behavior Inventory scores more than conventional training (Cohen's d = 0.67)](gibbs-cycle-training-improves-cbi-total.md) — possibly the same claim (merge candidate)
-- [Gibbs' reflective cycle-based training raises infectious disease nurses' total reflective ability scores more than conventional training (Cohen's d = 0.72)](gibbs-cycle-training-improves-reflective-ability.md) — related
+- [Nurses trained with Gibbs' reflective cycle rated themselves higher than a conventionally trained ward on all three reflective ability dimensions (reviewing, reflecting on, and extending nursing practice)](gibbs-cycle-training-improves-reflective-dimensions.md) — related
+- [Infectious disease nurses trained with Gibbs' reflective cycle had higher self-rated Caring Behavior Inventory totals than a conventionally trained ward (Cohen's d = 0.67)](gibbs-cycle-training-improves-cbi-total.md) — possibly the same claim (merge candidate)
+- [Infectious disease nurses trained with Gibbs' reflective cycle rated their reflective ability higher than a conventionally trained ward (Cohen's d = 0.72)](gibbs-cycle-training-improves-reflective-ability.md) — related

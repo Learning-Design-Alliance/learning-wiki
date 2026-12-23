@@ -49,4 +49,4 @@ The authors argue a future Space Test Pilot School would have an outsized role i
 -
 
 ## Key Sources
-- Nayak, M., Straight, C., Kent, E., & Langhals, J. (2020). How to Train your Space Tester: Big Picture Challenges Facing Space Vehicle Test. https://scholar.google.com
+- Nayak, M., Straight, C., Kent, E., & Langhals, J. (2020). How to Train your Space Tester: Big Picture Challenges Facing Space Vehicle Test. [doi:10.48550/arXiv.2211.09316](https://doi.org/10.48550/arXiv.2211.09316)

@@ -40,11 +40,11 @@ Secondary exploratory SDQ behavioral problems outcome of the randomized controll
 > "Significant between-group differences were observed at post-intervention, t(80) = 3.424, p = 0.001, Hedges' g = 0.75, 95% CI [0.30, 1.19]"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article contradicts itself: Table 2 and the figure captions show lability/negativity rising in the intervention group while the discussion reports a reduction, and SDQ baseline gaps (emotional symptoms 6.41 ± 0.54 vs 5.43 ± 0.76) are too large to be plausible under individual randomisation.
 
 ## Related Claims
-- [The intervention reduces peer relationship problems (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related
-- [The intervention reduces emotional symptoms (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
+- [Teacher-rated peer relationship problems (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-peer-relationship-problems-sdq.md) — related
+- [Teacher-rated emotional symptoms (SDQ) fell more in the motor-games and soroban group than in controls but stayed higher at post-test (exploratory)](soroban-intervention-reduces-emotional-symptoms-sdq.md) — related
 - [The intervention reduces hyperactivity/inattention (SDQ) in an exploratory secondary analysis](soroban-intervention-reduces-hyperactivity-inattention-sdq.md) — related
 - [The karate intervention produced no significant benefits on total psychosocial difficulties or most SDQ subscales](karate-intervention-no-psychosocial-benefits.md) — reports the opposite
 - [The Tips by Text intervention did not produce significant improvements in children's socioemotional outcomes (SDQ) relative to control](tips-by-text-no-socioemotional-improvement.md) — related

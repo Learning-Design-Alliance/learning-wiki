@@ -45,8 +45,4 @@ The review reports a longitudinal intervention study that measured white matter 
 
 
 ## Related Claims
-- Children with developmental dyslexia have larger white matter volume in the left posterior thalamic radiation and ILF than typically developing children — related
 - [Structural abnormalities of the left perisylvian cortex and left arcuate fasciculus present before reading onset are candidate predictors of dyslexia](left-perisylvian-arcuate-precursors-predict-dyslexia.md) — related
-- Typical reading development is accompanied by gray matter decreases and increasing white matter integrity in left-hemispheric language tracts — related
-- Bayesian analyses support the null hypothesis of no training-related white matter change in the majority of tracts, including all reading-circuitry tracts — reports the opposite
-- Individual improvements in letter knowledge and decoding did not correlate with structural changes of the left arcuate or left ILF after multiple-comparison correction — reports the opposite

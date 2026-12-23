@@ -46,7 +46,4 @@ Null findings from the homework and tutoring comparisons in the LSAC breastfed-b
 
 ## Related Claims
 - [LBOTE children outperform ELB children on Grade 3 writing and spelling and Grade 5 spelling NAPLAN tests, and match them on the remaining assessments](lbote-outperform-elb-naplan-writing-spelling.md) — related
-- LBOTE children were breastfed for longer than ELB children — related
-- LBOTE children were disadvantaged demographically: lower family income, lower birthweight, and younger at Grade 3 NAPLAN testing — related
 - [NAPLAN non-completers came from families with lower maternal education and income, with a greater education difference among LBOTE children at Grade 5](naplan-noncompleters-lower-education-income.md) — related
-- Mothers of LBOTE children smoked fewer cigarettes during pregnancy and drank less alcohol on fewer occasions during pregnancy and while breastfeeding — related

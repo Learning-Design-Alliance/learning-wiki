@@ -61,12 +61,12 @@ Mock-up evaluation with seven end-users (six PwPD and one relative). "the font s
 > "Consequently, the font size was too small for some end-users."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: the text says 61% of participants had difficulty recovering from mistakes, but Table 5 shows 39% agree, 36% neutral, 25% disagree: neutral answers were counted as difficulty
 
 ## Related Claims
 - [International students successfully completed less than half of pre-defined tasks on the evaluated library website (mean completion 47.22%)](library-website-task-completion-47-percent.md) — reports the opposite
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Peer research coaches trained in library research still struggled with some usability tasks, and presenting these findings shocked staff into engaging with usability work](peer-coach-usability-findings-generated-staff-interest.md) — related
-- [Iterative usability improvements between website versions v1.1 and v1.2 reduced task completion time and requests for help among older adult users](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
+- [Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
 - [Total errors in the five-step usability task remained similar between website versions v1.1 and v1.2 despite other improvements](diapason-errors-remained-similar-across-versions.md) — related
 - [Students rated the graphical vector field tool as intuitive and user-friendly, with a usability and design scale mean of 0.76 (N = 125)](vector-field-tool-high-usability-ratings.md) — related

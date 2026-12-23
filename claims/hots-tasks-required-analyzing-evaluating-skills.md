@@ -45,4 +45,3 @@ Structured interviews with 10 students on whether the tasks made them thinking p
 
 
 ## Related Claims
-- About 60 percent of interviewed students understood what HOTS was, attributing this to being the first batch experiencing HOTS implementation — related

@@ -40,7 +40,7 @@ A blended online and offline implementation of the BOPPPS teaching model in whic
 ### Claims
 
 - [Wfc Boppps Integration Improved Academic Performance](../claims/wfc-boppps-integration-improved-academic-performance.md) [+M]
-- [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](../claims/boppps-higher-overall-course-scores.md) [+W]
+- [In one nonrandomised study, students in a BOPPPS-based blended class had significantly higher overall course scores than students in a traditional lecture-based class](../claims/boppps-higher-overall-course-scores.md) [+W]
 
 ## Patterns Used
 - [BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)](../patterns/boppps.md): organizes all teaching around the six BOPPPS modules — bridge-in, objectives, pre-assessment, participatory learning, post-assessment, summary — with the objective module prioritized before class

@@ -48,7 +48,5 @@ Level-1 analysis (Model 2) adding the six-item home possessions index to parent 
 - [Home Learning Environment](../learner-variables/home-learning-environment.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Slopes of the student-level predictors do not vary significantly between schools in Taiwan — related
 - [Mother's and father's education levels each significantly predict eighth-grade mathematics achievement in Taiwan](parent-education-predicts-math-achievement-taiwan.md) — related
-- About 21.5% of the variance in eighth-grade mathematics achievement in Taiwan lies between schools — related
 - [School computer resources predict only a very small amount of math achievement in Taiwan, inconsistent with previous findings](school-computers-small-coefficient-taiwan-math.md) — related

@@ -46,4 +46,4 @@ After generating a simulation from the four-element prompt, the teacher runs it,
 -
 
 ## Key Sources
-- Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. https://www.google.com/search?q=%22From+Prompt+to+Embodied+Simulation%22
+- Ofek Levy, Joshua Glazer, Noah D. Finkelstein, and Yossi Ben-Zion. (2026). From Prompt to Embodied Simulation: Using Generative AI to Create AR Physics Learning Tools. [doi:10.48550/arXiv.2607.24709](https://doi.org/10.48550/arXiv.2607.24709)

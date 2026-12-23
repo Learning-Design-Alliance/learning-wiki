@@ -65,5 +65,4 @@ Discussion-section analysis of persona-student-openness links: among the six par
 
 ## Related Claims
 - [Contextual information mediates between attention/noticing and cognitive empathy in faculty experiences of empathizing with students](contextual-information-mediates-noticing-cognitive-empathy.md) — related
-- None of the participating nursing faculty received institutionally structured training in soft skills pedagogy, leaving teaching dependent on individual initiative — related
 - [Physics faculty who were explicitly open about their identities reported students approaching them with personal issues (80% of those open about their identities).](identity-sharing-correlates-student-openness.md) — related

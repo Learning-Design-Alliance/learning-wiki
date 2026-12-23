@@ -51,4 +51,3 @@ Wilcoxon signed-rank comparison for the Oral Hygiene Education station in the si
 - [Learning Assistants showed no significant increase in CTSR scores, which the authors attribute to ceiling effects from selective recruitment](la-ctsr-no-significant-increase.md) — related
 - [Students without clinical experience showed more significant improvement than students with clinical experience, attributed to a ceiling effect](clinical-experience-subgroup-improvement-ceiling-effect.md) — related
 - [No between-group differences were observed in clinical management or communication with parents stations, with a ceiling effect in the communication station](no-group-differences-management-communication-stations.md) — related
-- No statistically significant differences were found between before and after the program on program expectations/evaluation, attributed to a ceiling effect — related

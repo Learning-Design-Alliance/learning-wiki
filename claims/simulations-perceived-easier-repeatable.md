@@ -48,9 +48,7 @@ Survey results (§3.3, Figures 3c–3d) on perceived simplicity and advantages o
 - [41.5% of surveyed teachers use ICT-based digital simulations, mostly at secondary level where experiments are more complex](ict-simulation-use-secondary-teachers-morocco.md) — related
 - [Students displayed cognitive computational literacy practices: modeling, visualization of abstract phenomena, and repeated simulation runs across parameter values](students-cognitive-computational-literacy-practices-visualization-iteration.md) — related
 - [In one qualitative study of interviews and open-ended questionnaires, science teachers report that AI tools let students experience risky or inaccessible phenomena and practise virtually before real lab work](ai-enables-authentic-contextualized-science-experiences.md) — related
-- Students most valued CHLS's repeatability and easy access, while difficulty concentrating and lack of relation to schoolwork were leading disadvantages — related
 - [Students reported that HVRS training improved their psychomotor skills and confidence, and cited unlimited repetitions and better visualization as main benefits](hvrs-perceived-skill-confidence-benefits.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Graduate SLP students perceive the learning mode of computer-based simulation as highly beneficial because it allows unlimited attempts without grade penalty](simucase-learning-mode-perceived-beneficial.md) — related
 - [Improvements in logical and visual thinking are observed with 3D-lab use](3dl-logical-visual-thinking-improvements.md) — related
 - [Most focus-group students wanted the electronic test repeated and suggested practice, prior explanation, and immediate final scores](students-favor-repeating-electronic-testing.md) — related

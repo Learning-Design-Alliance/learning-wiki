@@ -46,10 +46,8 @@ The brief describes its own evidence base: a nationwide survey "completed by 127
 
 
 ## Related Claims
-- Few studies of online instruction's operations and effects existed before the National Study of Online Charter Schools — a broader claim this one bears on
 - [Student-driven, independent study is the dominant mode of learning in online charter schools, with 33 percent offering only self-paced instruction](online-charters-dominant-independent-study-mode.md) — a narrower finding that bears on this claim
 - [Maintaining student engagement is the greatest challenge reported by online charter school principals, identified nearly three times as often as any other challenge](online-charters-engagement-greatest-challenge.md) — a narrower finding that bears on this claim
 - [About 200 online charter schools operate in the United States, serving about 200,000 students across elementary, middle, and high school grades](online-charter-schools-200-schools-200000-students.md) — a narrower finding that bears on this claim
 - [Online charter schools place significant expectations on parents, with 43, 56, and 78 percent at high school, middle, and elementary levels expecting active parental participation in instruction](online-charters-parent-participation-expectations.md) — a narrower finding that bears on this claim
 - [Online charter school students receive less live teacher contact time in a week than conventional-school students receive in a day](online-charters-low-live-teacher-contact-time.md) — a narrower finding that bears on this claim
-- The charter-school sector has grown to nearly 7,000 schools serving nearly 3 million students since 1992 — related

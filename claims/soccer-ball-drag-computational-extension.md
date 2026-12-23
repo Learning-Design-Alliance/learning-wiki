@@ -45,9 +45,9 @@ Classroom activity report from the 9th-grade course: students analyzed video of 
 
 
 ## Related Claims
-- [Dynamic particle models with incorrect force values, juxtaposed against real video data, compel students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — related
+- [The authors argue that setting dynamic particle models with incorrect force values against real video data prompts students to rethink their force assumptions in projectile motion](dynamic-particle-model-refutes-impetus-misconceptions.md) — related
 - [Integrating numerical computation into Modeling Instruction provides coherence among models, links representations, and extends the curriculum to real-world problems](numerical-computation-modeling-instruction-benefits.md) — a broader claim this one bears on
-- [Initial findings suggest video modeling pedagogy is suitable for active and deep learning through predicting, observing and explaining](video-modeling-suits-active-deep-learning.md) — a broader claim this one bears on
+- [A workshop paper argues, without reporting data, that video modeling with Tracker suits active and deep learning because students predict, observe and explain](video-modeling-suits-active-deep-learning.md) — a broader claim this one bears on
 - [Introductory physics students recognize air-resistance–velocity covariation but engage only incomplete function choosing](physics-students-incomplete-function-choosing.md) — related
 - [Many introductory physics textbooks assign projectile problems that neglect air resistance in situations where it dominates the dynamics](intro-textbooks-neglect-air-resistance-where-it-dominates.md) — related
 - [Teaching literature and calculus textbooks perpetuate the misconception that drag is linear in velocity, applicable only at Reynolds numbers around 3](linear-drag-misconception-in-calculus-texts.md) — related

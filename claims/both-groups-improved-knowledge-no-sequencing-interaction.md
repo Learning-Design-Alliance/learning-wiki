@@ -50,7 +50,7 @@ Mixed ANOVA on pre-post gain scores (12 items per test; KR-20 of .57 pre-test an
 - [Tutors showed significant pre-to-post gains in both conceptual knowledge and procedural skill after teaching with adaptive follow-up questioning](significant-prepost-gains-ckt-pst.md) — related
 - [Solomon four-group pilot found significant pre-post gains from EPIGAME play with no testing effects and no pretest-by-treatment interaction](study1-solomon-no-testing-effect.md) — related
 - [On the physics conceptual test, both teachers' students improved significantly, with a significant teacher-by-time interaction in which Mrs. Lewis's students overcame a lower pre-test disadvantage by post-test](physics-test-teacher-time-interaction-lewis-overcame-pretest-gap.md) — related
-- [Instructional design and preferences interacted in predicting knowledge: DI-PS assignment and DI-PS preference were negatively associated with conceptual knowledge gain](design-preference-interaction-knowledge-gains.md) — related
+- [Preference for DI-PS was negatively associated with conceptual knowledge gain while assignment to DI-PS had no significant effect; for procedural knowledge, design and preference interacted](design-preference-interaction-knowledge-gains.md) — related
 - [Both experimental and control groups improved significantly on all questions and conceptual questions from pre- to post-test after using PyKinetic](pykinetic-improves-python-learning.md) — related
 - [Playing MATHERIAL improved math achievement](matherial-improved-math-achievement.md) — related
 - [Improving procedural knowledge through practice can improve conceptual knowledge, but not all types of procedural practice do](practice-sequencing-supports-both-knowledge-types.md) — reports the opposite

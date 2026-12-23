@@ -40,7 +40,7 @@ Qualitative triangulation of the between-group null result through the post-test
 > "This numerical ﬁnding can be triangulated by the interview results, as eleven of the respondents in the experimental group complained that their EFL learning had not made them as conﬁdent in speaking English as the limited instruction in lexical chunks."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 2 is internally impossible: 10.05 (SD 1.9686) vs 12.021 (SD 1.3752), n=30 each, gives t of about 4.5 (p<.001), but t=1.9733 and p=0.3971 are printed (and t=1.97 with df 58 would itself be p of about .05). Table 1 prints df = 2 for 30 pairs.
 
 ## Related Claims
 - [Experimental group participants expressed favorable attitudes toward explicit lexical chunk training](favorable-attitudes-lexical-chunk-training.md) — related

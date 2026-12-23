@@ -17,7 +17,7 @@ sources:
 # Restructure LTT courses: add brief and debrief, restrict attendance to sufficiently experienced learners, and reserve LTT for objectives no alternative simulator can meet
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (2 design, 1 qualitative), `q2` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (1 qualitative, 1 design), `q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article's Table 5 sets out phase-by-phase recommendations (preparing, briefing, simulating, debriefing/reflecting, evaluating) combining simulation best practices, learning theory, and the study's own empirical themes. The three most significant are introducing a formal brief and debrief to the schedule, clarifying and restricting attendance to learners with sufficient technical experience, and using LTT only for complex procedures with no suitable alternative simulator, focusing on the animal as a patient and maximising contextual and clinical realism.
@@ -49,7 +49,6 @@ The article's Table 5 sets out phase-by-phase recommendations (preparing, briefi
 - [LTT is valued for practising rare technical skills, especially haemorrhage control, that learners are not otherwise exposed to in clinical practice](../claims/ltt-valued-rare-haemorrhage-skills.md) [+W]
 - [Framing the live animal as a patient rather than a model makes LTT delivery more like real-life surgical practice and shapes the learner's experience](../claims/animal-as-patient-framing.md) [+W]
 - [Learners experience LTT as highly realistic because of reactive physiology, real bleeding, and actions having consequences with instantaneous feedback](../claims/ltt-clinical-realism-reactive-physiology.md) [+W]
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](../claims/three-phase-debriefing-reflection-feedback.md) [+W]
 - [Group reflection and debriefing after VR simulation is perceived by students as the aspect providing the most learning benefits](../claims/group-reflection-debriefing-most-learning-benefit-students.md) [+W]
 
 ## Related Patterns

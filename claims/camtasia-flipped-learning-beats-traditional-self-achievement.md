@@ -41,8 +41,7 @@ Quasi-experimental two-group study of 66 female Educational Technology students 
 > "The results of the t-test in Table 2 showed that there was a statistically significant difference at the level of (0.05) between the average scores of the experimental and control groups in the post-measurement of the self-achievement questionnaire."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed effect (t = 55.304, eta squared 0.9795, d = 13.62 in Table 4 but 13.82 in the text) is implausible for a questionnaire, and the post-test mean differs between tables (121.76 and 121.67).
 
 ## Related Claims
-- [The reported effect of the Camtasia-supported flipped program on self-achievement was very large (η² = 0.9795, d = 13.62)](camtasia-flipped-eta-squared-effect-size.md) — possibly the same claim (merge candidate)
-- [Within the experimental group, self-achievement rose significantly from pre- to post-measurement under Camtasia-supported flipped learning](experimental-group-pre-post-self-achievement-gain.md) — related
+- [Within the experimental group, self-rated self-learning achievement rose from pre- to post-measurement under Camtasia-supported flipped learning](experimental-group-pre-post-self-achievement-gain.md) — related

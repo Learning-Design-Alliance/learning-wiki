@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Within this study's scope, VR without prior knowledge did not show automatic benefits for novice learners; baseline familiarity was equivalent across groups"
-description: "Within this study's scope, VR without prior knowledge did not show automatic benefits for novice learners; baseline familiarity was equivalent across groups"
+title: "Novices learning unfamiliar Mars content by VR video did no better than PC learners on any of four tests, and did worse on memory after a second viewing"
+description: "Novices learning unfamiliar Mars content by VR video did no better than PC learners on any of four tests, and did worse on memory after a second viewing"
 id: vr-not-automatically-beneficial-novices
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# Within this study's scope, VR without prior knowledge did not show automatic benefits for novice learners; baseline familiarity was equivalent across groups
+# Novices learning unfamiliar Mars content by VR video did no better than PC learners on any of four tests, and did worse on memory after a second viewing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`–`q3`
@@ -36,7 +36,7 @@ sources:
 > **Design limits** · Yang Liu 2026: the intervention came bundled with another change (read from the study by two models, 2026-12-23)
 
 ## Subclaims
-`q3 i?` Within the scope of this study, VR environments without prior knowledge negatively affected attention, meditation, and memory performance, providing preliminary evidence that VR is not automatically beneficial for novice learners. [→ Yang Liu 2026](#yang-liu-2026)
+`q3 i?` Among learners with little prior knowledge, the VR group had significantly lower second-session memory scores and headset meditation readings than the PC group; attention was lower but not significantly (p = 0.466), and no test favored VR. [→ Yang Liu 2026](#yang-liu-2026)
 `q3 i?` Baseline prior-knowledge screening scores did not differ significantly between groups (t = 0.752, p = 0.456). [→ Yang Liu 2026 (2)](#yang-liu-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Yang Liu, Youtao Gao, Bo Xu, Jiali Yao, Yanping Liu, Xin Li. (2026). Effects of 
 
 `q2 · i?` · `causal · r2`
 
-Abstract-level summary statement of the study's overall pattern of findings (second-session memory, meditation, theta and beta differences) from the 54-participant between-subjects experiment; the authors present it as preliminary evidence, "VR is not automatically beneficial for novice learners". No effect size is printed in this sentence.
+Abstract-level summary statement of the study's overall pattern of findings (second-session memory, meditation, theta and beta differences; the attention difference was not significant) from the 54-participant between-subjects experiment; the authors present it as preliminary evidence, "VR is not automatically beneficial for novice learners". No effect size is printed in this sentence.
 
 > "These findings suggest that, within the scope of this study, VR environments without prior knowledge may negatively affect attention, meditation, and memory performance, and provide preliminary evidence that VR is not automatically beneficial for novice learners."
 

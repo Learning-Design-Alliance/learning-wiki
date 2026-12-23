@@ -61,5 +61,4 @@ Bonferroni-adjusted comparison of mentor-discussion topics by URM status (S1 Tab
 
 
 ## Related Claims
-- No statistically significant differences in prior grant submission or award history by URM status for faculty or postdocs, or by gender except for K99/R00 applications — related
 - [Neither intervention factor significantly affected award or success outcomes for postdoctoral fellows](postdocs-no-intervention-effects.md) — related

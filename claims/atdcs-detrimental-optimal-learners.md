@@ -66,4 +66,3 @@ Pooled datasets result: "individuals in the high tier of optimal learners worsen
 ## Related Claims
 - [atDCS applied during motor training significantly improves first-day accuracy in suboptimal learners, with larger effects in the low tier, across both datasets](atdcs-benefits-suboptimal-learners-motor-accuracy.md) — related
 - [The differential effect of atDCS across learner tiers was replicated in an independent cohort of 40 middle-aged and older adults](atdcs-differential-effect-replicated-validation.md) — related
-- SICI modulation during movement preparation changed after training only in middle-aged verum participants, with no verum-placebo difference in older adults — related

@@ -42,10 +42,10 @@ Exploratory structural equation modeling analysis reported in the abstract; the 
 > "Exploratory SEM analysis showed that the immersion in VR could promote learning indirectly by decreasing the extraneous-load-related workload (β = −.54) and enhancing presence (β = . 71)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
-- [Higher perceived presence and realism are associated with lower extraneous cognitive load, which in turn relates to more aid use and more time spent in VR training](sem-presence-realism-lower-extraneous-load.md) — related
+- [Higher perceived presence and realism are associated with lower extraneous cognitive load in VR training, and higher extraneous load with more aid use and more time spent](sem-presence-realism-lower-extraneous-load.md) — related
 - [Flow negatively affects extraneous cognitive load in VR learning](flow-reduces-extraneous-cognitive-load.md) — related
 - [Refinements of CAMIL indicate immersion and interactivity independently shape VR learning outcomes, and poorly designed interactivity can increase cognitive load without improving learning](vr-immersion-interactivity-independent-poor-interactivity-load.md) — a broader claim this one bears on
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related

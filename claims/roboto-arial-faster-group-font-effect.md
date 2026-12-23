@@ -42,8 +42,8 @@ Linear mixed effects model of the ARF-C font test with a random intercept for st
 > "There was a significant effect of both Arial and Roboto on the reading speed for students in which both fonts had higher mean WPMs across the sample"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Sample size is inconsistent for the spacing results: the text says 36 participants, but the paired t test is reported with 38 degrees of freedom (39 children).
 
 ## Related Claims
-- [Individual students read significantly faster in their best fitting font than their font clash (101 WPM difference), and no font was more likely to be an individual fit or clash](individual-font-fit-clash-speed-gains.md) — related
+- [Children's fastest and slowest font passages differed by 101 words per minute on average, but no font was more likely to be a child's fastest or slowest](individual-font-fit-clash-speed-gains.md) — related
 - [Font type (serif vs. sans serif) has no significant effect on EFL learners' reading speed](font-type-no-effect-reading-speed-efl.md) — related

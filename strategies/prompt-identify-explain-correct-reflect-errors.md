@@ -44,8 +44,8 @@ The review finds that prompts requiring learners to engage actively with embedde
 ## Claims
 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+M]
-- [Learning with erroneous examples often imposed higher cognitive load than correct examples or problem-solving](../claims/errex-higher-cognitive-load.md) [~W]
-- [Erroneous examples show no general learning benefit over correct examples in most comparisons, but outperform them for negative knowledge in some studies](../claims/errexs-vs-correx-mixed-benefit.md) [~W]
+- [Erroneous examples generally imposed higher cognitive load than correct examples, while comparisons with problem-solving were contradictory](../claims/errex-higher-cognitive-load.md) [~W]
+- [Erroneous examples outperformed correct examples in 9 of 21 comparisons and did not differ in 11, with advantages for outcomes such as negative knowledge](../claims/errexs-vs-correx-mixed-benefit.md) [~W]
 
 ## Related Patterns
 - [Error-Embedded Simulation (Room of Horrors)](../patterns/error-embedded-simulation.md): carries out Hunt and document

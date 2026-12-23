@@ -64,7 +64,6 @@ Cluster-randomized trial comparing change (year 3 minus baseline) between interv
 
 
 ## Related Claims
-- [Baseline WIAT-III scores in math, reading, and spelling were significantly higher in A+PAAC schools than control schools](apaac-baseline-achievement-higher-intervention.md) — related
 - [In the prior PAAC trial, a secondary analysis showed significant improvements in reading, math and spelling for students in physically active lessons but not control students](paac-secondary-analysis-academic-gains.md) — related
 - [Student and teacher physical activity levels during lessons were higher in A+PAAC schools, and lesson intensity averaged 4.2 METs versus 1.9 in controls](apaac-sofit-and-intensity-higher-intervention.md) — related
 - [The earlier PAAC trial observed significantly greater academic improvement in intervention students, motivating the powered A+PAAC trial](paac-prior-trial-positive-achievement-exploratory.md) — related

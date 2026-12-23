@@ -31,7 +31,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2`–`r3` · `q3` · `i0` negligible
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
@@ -49,7 +49,7 @@ Sun DL, Harris N, Walther G, Baiocchi M (2015) Peer Assessment Enhances Student 
 
 `q3 · i0` · `causal · r2`
 
-Matched randomized crossover RCT in a large introductory statistics course; 299 students analyzed for quiz scores after excluding non-compliers. Peer assessment yielded "Cohen's d = .115, t(298) = 2.92, p = .002" versus control students graded by instructors. The authors call it a modest increase that "can be practically important" (about 2 to 3 percentage points on an exam in their course).
+Matched randomized crossover RCT in a large introductory statistics course; 299 students analyzed for quiz scores after excluding non-compliers. Peer assessment yielded "Cohen's d = .115, t(298) = 2.92, p = .002" versus control students graded by instructors. The authors say a modest increase in average score "can be practically important"; they translate the final-exam effect (d = .122) to about 2 to 3 percentage points in their course.
 
 > "The students who participated in peer assessment during a given unit performed significantly better on the unit quizzes (Cohen's d = .115, t(298) = 2.92, p = .002), as compared with students who did not."
 

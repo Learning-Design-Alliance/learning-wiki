@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Recruiting a student's relationship with biology into physics tasks engaged her in physics reasoning and increased her liking of physics"
-description: "Recruiting a student's relationship with biology into physics tasks engaged her in physics reasoning and increased her liking of physics"
+title: "In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections"
+description: "In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections"
 id: leveraging-biology-identity-engages-physics
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 3
 ---
 
-# Recruiting a student's relationship with biology into physics tasks engaged her in physics reasoning and increased her liking of physics
+# In a case study of one biology major, physics tasks that drew on her biology knowledge were ones she engaged with more, and she reported liking physics more once she saw the connections
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a DNA-as-a-spring problem-solving task, Violet's biology knowledge became a resource: she led the explanation at the chalkboard and reported that the physics "clicked so much more easier" for her. [→ Vashti Sawtelle & Chandra Turpen 2014](#vashti-sawtelle-chandra-turpen-2014)
+`q2 i?` In a DNA-as-a-spring problem-solving task, Violet's biology knowledge became a resource: she explained DNA structure to the TA at the chalkboard and said that this part "clicked so much more easier" for her, while physics came more naturally to others. [→ Vashti Sawtelle & Chandra Turpen 2014](#vashti-sawtelle-chandra-turpen-2014)
 `q2 i?` Violet reported that seeing connections between physics, biology, and chemistry made her like physics more. [→ Vashti Sawtelle & Chandra Turpen 2014 (2)](#vashti-sawtelle-chandra-turpen-2014-2)
 
 ## Evidence
@@ -69,5 +69,4 @@ Interview data (Clip 6, end of first semester) in which Violet contrasts a regul
 - [A student's outgoing epistemological stance toward physics expanded toward seeing physics knowledge as meaningful and consequential for biology and chemistry](outgoing-epistemological-stance-expansion.md) — related
 - [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](student-epistemology-shifts-interdisciplinary-biology.md) — a broader claim this one bears on
 - [Leveraging students' outside disciplinary expertise can productively change their affective stance toward physics (Violet case study)](leveraging-outside-expertise-changes-affect-violet.md) — a broader claim this one bears on
-- The original paper attributes to students a goal (forming a physics identity) for which no evidence is given that the students themselves hold it, conflating the profession's goals with students' own goals — related
 - [Neither program drew students for whom medicine was a primary interest, so different recruitment forms are needed to engage biology-interested students in QISE](qise-recruitment-needs-active-outreach.md) — related

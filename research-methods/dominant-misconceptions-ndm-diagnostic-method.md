@@ -30,5 +30,5 @@ A diagnostic method for FCI pre-test answers in which each question's largest in
 -
 
 ## Key Sources
-- Chrysostomou, A., Cornell, A. S., & Naylor, W. (2023). A three-year comparative study of dominant misconceptions among first-year physics students at a South African university. https://scholar.google.com/scholar?q=A+three-year+comparative+study+of+dominant+misconceptions+among+first-year+physics+students
+- Chrysostomou, A., Cornell, A. S., & Naylor, W. (2023). A three-year comparative study of dominant misconceptions among first-year physics students at a South African university. [doi:10.1088/1361-6552/ad14ea](https://doi.org/10.1088/1361-6552/ad14ea)
 - Anna Chrysostomou, Alan S. Cornell, and Wade Naylor. (2024). Dominant misconceptions and alluvial flows between Engineering and Physical Science students. https://orcid.org/0000-0003-2133-7924

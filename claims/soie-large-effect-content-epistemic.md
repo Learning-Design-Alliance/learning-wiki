@@ -48,5 +48,5 @@ Effect size analysis (Table 7) for the same quasi-experiment: Cohen's d = 1.601 
 - [Epistemic knowledge was the lowest-scoring chemical literacy aspect at posttest, with the highest posttest variability](epistemic-lowest-literacy-aspect.md) — related
 - [The SOIE strategy has a large effect on procedural knowledge, the largest of the three chemical literacy aspects](soie-large-effect-procedural-knowledge.md) — related
 - [The SSI-context-based SOIE strategy significantly improves university students' chemical literacy compared with expository teaching](soie-ssi-improves-chemical-literacy.md) — a broader claim this one bears on
-- [Within the experimental class, chemical literacy improved significantly from pre- to post-test (d = 1.85, effect 0.448, small-moderate)](chemical-literacy-prepost-gain-experimental-class.md) — related
+- [In the class taught by inquiry with socio-scientific issues, chemical literacy scores were significantly higher at post-test than at pre-test (printed d = 1.85)](chemical-literacy-prepost-gain-experimental-class.md) — related
 - [The two comparison groups did not differ in initial chemistry ability before the intervention](no-initial-ability-difference-groups.md) — related

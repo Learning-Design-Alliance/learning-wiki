@@ -42,7 +42,7 @@ Moderator analysis by experimental duration in the meta-analysis, comparing 3–
 > "The effect size differences for the duration of the experiment (3–8 week, 9–14 week, and 15–20 week) were considered. Similar effects were seen in these three classifications (d+ = 0. 60; d+ =0.68; and d+ = 0.75). The effect among the grades found no differences for the average effect among the groups (QB = 1.12; p = 0.77)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Attitude result is inconsistent: abstract and discussion give d = 0.16 'significant', the findings print 'ES = 0.6' with a 95% CI of -0.20 to 0.52, which includes zero. The publication-status test (QB = 3.97, two groups) is printed with p = 0.70, but Q = 3.97 on 1 df gives p of about .046.
 
 ## Related Claims
 - [In secondary-school research, cooperative learning beat frontal teaching in 68% of comparisons, with STAD most and Jigsaw least successful](secondary-cooperative-learning-newmann-thompson.md) — related

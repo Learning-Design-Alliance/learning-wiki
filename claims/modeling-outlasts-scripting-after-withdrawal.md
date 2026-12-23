@@ -49,7 +49,7 @@ The editorial describes the Rummel, Spada and Hauser experiment with dyads of a 
 
 ## Related Claims
 - [Neither the external collaboration script nor the reflection scaffold increased the quality of interaction in the subsequent (testing-phase) collaboration](no-script-or-reflection-effect-on-interaction-quality.md) — related
-- [Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than learners guided by an external collaboration script or unsupported learners](reflection-scaffold-beats-script-collaboration-knowledge.md) — related
+- [Learners who reflected collaboratively on their prior collaboration gained more knowledge about effective collaboration than unsupported learners; their gain did not differ significantly from that of learners guided by an external script](reflection-scaffold-beats-script-collaboration-knowledge.md) — related
 - [Evidence-based rubric scripting produced more high-quality discussion than future-thinking scripting in long-term small-group collaboration.](evidence-based-rubric-scripting-more-quality-discussion.md) — related
 - [Scripting collaboration via role-assigned interfaces produced little difference in learning outcomes compared with an unscripted self-organized condition in a semester-long course](scripting-little-difference-learning-outcomes.md) — related
 - [After working with the script, students improved their individual task representation of high-level tasks and their strategy reflection](post-script-improvement-task-representation-strategy-reflection.md) — related

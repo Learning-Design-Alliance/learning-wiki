@@ -14,7 +14,7 @@ grain_size: unit
 # Learner-Question-Driven Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 22 claims (11 for, 10 mixed, 1 against) · 26 studies (7 causal, 6 review, 4 qualitative, 4 design, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 4 of 26 report an effect size · 19 claims rest on one study
+> **Evidence** · 21 claims (10 for, 10 mixed, 1 against) · 25 studies (7 causal, 6 review, 4 qualitative, 3 design, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 4 of 25 report an effect size · 18 claims rest on one study
 
 ## Description and scope
 
@@ -105,7 +105,6 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Question prompts improve learning](../claims/question-prompts-improve-learning.md) [~S]
 - [Vicarious learners hearing deep-level questions before every content sentence outperformed interactive AutoTutor learners and other vicarious conditions](../claims/full-questions-vicarious-outperforms-interactive-autotutor.md) [~S]
 - [Instructor questions on ideas increased across the three iterations in both treatments, deepening the level of student inquiry](../claims/instructor-questions-on-ideas-increased.md) [+M]
-- [A Wheatstone bridge inquiry lab accomplished many of its learning goals and students seemed to enjoy it](../claims/circuit-design-inquiry-accomplished-learning-goals.md) [+W]
 - [Four reviewed studies examined student-related impacts of LA-supported IBL on learning perception, activity engagement, content knowledge acquisition, and productive discourse](../claims/la-supported-ibl-student-impact-four-studies.md) [+M]
 - [Students' question types shift from confusion-reporting toward procedural and task-oriented inquiry as tasks progress, though the session difference did not reach conventional significance](../claims/inquiry-types-shift-across-cs2-sessions.md) [~M]
 

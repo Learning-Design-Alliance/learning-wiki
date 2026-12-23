@@ -27,4 +27,4 @@ The survey organizes learning analytics research methods into seven categories: 
 -
 
 ## Key Sources
-- Mohammad Khalil, Martin Ebner. (2016). What is Learning Analytics about? A Survey of Different Methods Used in 2013-2015. https://scholar.google.com
+- Mohammad Khalil, Martin Ebner. (2016). What is Learning Analytics about? A Survey of Different Methods Used in 2013-2015. [doi:10.48550/arxiv.1606.02878](https://doi.org/10.48550/arxiv.1606.02878)

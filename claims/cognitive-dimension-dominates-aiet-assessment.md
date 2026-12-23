@@ -44,5 +44,4 @@ Thematic analysis of the review's 76-study corpus, manually categorized by compe
 
 ## Related Claims
 - [AIET models for engineering assessment achieve an average accuracy of about 80%](aiet-average-accuracy-80-percent.md) — related
-- AIET research reports multiple assessment forms: summative, formative, self-, and peer-assessment — related
 - [AIET assessment of engineering competency is fragmented, with meta-competency seriously lacking](fragmented-aiet-competency-assessment.md) — related

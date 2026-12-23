@@ -49,7 +49,7 @@ Random-effects moderator analysis of group size. Table 4 reports tetrad g = 0.81
 - [mCSCL effects are larger in mathematics and science than in social studies and specific abilities](mcscl-domain-subject-moderator.md) — related
 - [mCSCL outperforms individual learning and non-mobile collaborative learning, but shows no significant advantage over desktop CSCL](mcscl-vs-control-group-types.md) — related
 - [Structured and ill-structured mCSCL teaching methods show similar effects; competitive methods (TGT, STAD) were not significant](mcscl-teaching-method-moderator.md) — related
-- [Individual rewards yield significant mCSCL effects while group reward methods do not](mcscl-individual-rewards-significant.md) — related
+- [mCSCL effects were significant in studies using individual rewards but not in the few using group rewards, and the difference between reward methods was not significant](mcscl-individual-rewards-significant.md) — related
 - [mCSCL effects vary significantly by intervention duration, peaking at 1–4 weeks](mcscl-intervention-duration-moderator.md) — related
 - [mCSCL benefits learning achievement, learning attitude, and peer interaction, with the largest effect on achievement](mcscl-benefits-three-outcome-types.md) — related
 - [mCSCL produces a medium overall effect on learning performance (Hedges's g = 0.516)](mcscl-medium-overall-effect-0-516.md) — related

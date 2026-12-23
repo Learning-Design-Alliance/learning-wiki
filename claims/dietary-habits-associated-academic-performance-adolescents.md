@@ -46,7 +46,6 @@ Cross-sectional survey of 1745 Spanish 7th–8th grade students using a validate
 
 ## Related Claims
 - [High intake of lemonade, sugar-sweetened soft drinks and salty snacks is associated with decreased odds of high academic achievement, mainly in girls](unhealthy-beverage-snack-intake-associated-lower-achievement.md) — related
-- Breakfast, scheduled eating, snacks, fruit, mate, energy drinks, and vitamin C show no significant association with grades — reports the opposite
 - [Snacking on vegetables and fruits is associated with higher subjective academic achievement, though the association is weaker than other dietary factors](fruit-vegetable-snacks-higher-saas.md) — a narrower finding that bears on this claim
 - [Dietary patterns low in fish, fruits, and vegetables and high in fast food, sausages, and soft drinks are linked to poorer cognition and academic achievement in children and adolescents](unhealthy-dietary-patterns-poorer-cognition-children.md) — a broader claim this one bears on
 - [Regular breakfast consumption is associated with increased odds of high academic achievement in Norwegian adolescent girls and boys, most strongly in girls](regular-breakfast-associated-high-academic-achievement-norwegian-adolescents.md) — related

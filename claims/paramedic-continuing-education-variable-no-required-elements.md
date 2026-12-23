@@ -46,7 +46,5 @@ Authors' interpretive discussion (type e) of the policy context surrounding thei
 
 
 ## Related Claims
-- Half of surveyed paramedics able to recall reported receiving proficiency verification for cricothyrotomy within the past five years — related
-- Only 20% of surveyed ground paramedics had ever attempted cricothyrotomy, and 76% of those who had were providers with greater than 10 years of experience — related
 - [Cited meta-analytic success rates for prehospital cricothyrotomy (65.8% needle, 90.5% surgical) may not generalize to ground paramedics with variable training](cricothyrotomy-success-rates-meta-analysis-cited.md) — related
 - [Most surveyed paramedics (73%) did not report being well trained to perform cricothyrotomy, and only 40% felt confident they could correctly perform it on a first attempt](paramedics-self-perceived-cricothyrotomy-competency-low.md) — related

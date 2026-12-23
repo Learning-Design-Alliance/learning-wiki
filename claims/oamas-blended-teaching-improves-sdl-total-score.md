@@ -51,6 +51,6 @@ Self-controlled before-after trial of 76 second-year nursing undergraduates taug
 - [Total SDL ability scores increased after a pediatric nursing course taught with Tronclass combined with team-based learning](tronclass-tbl-increased-sdl-ability-pre-post.md) — related
 - [The blended group's total independent learning ability score and its learning motivation, learn-and-collaborate, and self-management dimensions were significantly higher than the control group's](independent-learning-ability-dimensions-higher-blended-group.md) — related
 - [Nurses' self-directed learning readiness increased significantly after the course, with the mean SDLRSNE score rising more than 5 points.](sdlrsne-readiness-increase-nurses.md) — related
-- [Blended teaching raised self-directed learning ability (SDLINS) overall and on all five dimensions](blended-teaching-raises-sdlins-self-directed-learning.md) — related
+- [Blended teaching raised nursing students' self-rated self-directed learning (SDLINS) overall and on all five dimensions](blended-teaching-raises-sdlins-self-directed-learning.md) — related
 - [Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)](blended-learning-self-directed-learning-nursing-interns.md) — related
 - [Eighth graders rated their self-directed learning higher after a platform-supported STEAM programme than before it, overall and on all five components (d = 0.76, one group)](overall-sdl-capabilities-improved.md) — related

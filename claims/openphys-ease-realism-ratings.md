@@ -68,4 +68,3 @@ Realism Likert item (1 = Not at all realistic, 5 = Very realistic) from the same
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related
 - [Qualitative responses indicated all participants had positive experiences, perceiving the simulation as realistic, and several reported feeling present in the scenario.](360-video-realism-presence-qualitative.md) — related
 - [Students most valued the realistic experimental interface, interactive parameter adjustment, and self-paced learning flexibility](openphys-most-valued-features.md) — related
-- Peer evaluators rated other groups' 360 virtual environments as highly usable, engaging and more authentic learning than other modes, with critical-thinking challenge rated slightly lower — related

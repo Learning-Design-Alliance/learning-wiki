@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` One-way ANOVA showed exit quiz scores differed across conditions; both intervention groups scored about 3.7 points higher than the control group. [→ Psathas 2023](#psathas-2023)
+`q3 i2` One-way ANOVA showed exit quiz scores differed across conditions; both intervention groups scored higher than control (3.00 and 3.25 points by the printed group means; the article's post hoc text prints 3.74 and 3.72). [→ Psathas 2023](#psathas-2023)
 
 ## Evidence
 
@@ -37,17 +37,16 @@ Psathas, G., Tegos, S., Demetriadis, S. N., & Tsiatsos, T. (2023). Exploring the
 
 `q3 · i2` · `causal · r2`
 
-One-way ANOVA on the 20-item course exit quiz across control (M = 8.46, SD = 7.666), general (M = 11.46, SD = 6.864), and personalized (M = 11.71, SD = 6.129) groups. Partial η² = 0.071; Tukey post hoc confirmed both intervention groups (mean increases 3.74 and 3.72) exceeded control (p < 0.01).
+One-way ANOVA on the 20-item course exit quiz across control (M = 8.46, SD = 7.666), general (M = 11.46, SD = 6.864), and personalized (M = 11.71, SD = 6.129) groups. Partial η² = 0.071; Tukey post hoc tests found both intervention groups above control (p < 0.01), with printed mean differences of 3.74 and 3.72 that do not match the printed group means (3.00 and 3.25).
 
 > "The score in the course exit quiz was statistically significantly different between the groups that received different interventions., F (2, 357) = 13.650, p < 0.01, partial η 2 = 0.071."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed exit-quiz statistics do not agree with each other: group means 8.46, 11.46 and 11.71 give differences of 3.00 and 3.25, but the Tukey differences are printed as 3.74 and 3.72, and those means and SDs with n=120 a group give F of about 8.2, not the printed 13.65. The ANOVA also counts all 360 students although 84 dropped out.
 
 ## Related Claims
-- [Personalized SRL email interventions increased post-course self-regulation scores relative to control in a MOOC, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
+- [Personalized SRL email interventions produced higher self-reported self-regulation after a MOOC than control, while the general intervention did not](personalized-srl-interventions-raised-srl-scores-mooc.md) — related
 - [SRL intervention groups had significantly lower dropout than control in a MOOC, with no difference between the two intervention modes](srl-interventions-reduced-mooc-dropout.md) — related
 - [Both general and personalized SRL interventions increased students' participation in chat-based collaborative activities compared to control](srl-interventions-increased-chat-activity-participation.md) — related
-- [The intervention did not increase students' SRL aptitude, yet supported higher course grades](regulatory-support-no-increase-srl-aptitude.md) — related
+- [Programming course groups given regulatory support had higher course grades than a no-support group, but showed no significant gain in self-reported SRL aptitude](regulatory-support-no-increase-srl-aptitude.md) — related
 - [Pre-course SRL level statistically significantly predicted participation in collaborative chat activities](pre-course-srl-predicts-collaborative-participation.md) — related
-- Learning mode had a statistically significant overall effect on achievement test scores in the three-treatment experiment — related

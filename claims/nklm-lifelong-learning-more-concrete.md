@@ -45,6 +45,5 @@ In the framework comparison, the authors report lifelong learning "described in 
 
 
 ## Related Claims
-- The NKLM structures its Scholar role into four sub-roles totalling 47 learning objectives — related
 - [Teaching and educating competencies are described in much greater extent in the NKLM than in comparable international frameworks](nklm-teaching-competencies-more-extensive.md) — related
 - [The NKLM Scholar role emphasises research and teaching while clinical application is comparatively less prominent than in international frameworks](nklm-scholar-role-emphasises-research-teaching.md) — related

@@ -35,4 +35,4 @@ Code.org is a nonprofit-developed online platform that teaches computer science 
 
 ## Key Sources
 - Fatih Saltan. (2017). The Impact of Online Algorithm Visualization on ICT Students' Achievements in Introduction to Programming Course. Journal of Education and Learning, 6(1). https://doi.org/10.5539/jel.v6n1p184
-- Wan Chong Choi & Iek Chong Choi. (2022). The Influence and Relationship between Computational Thinking, Learning Motivation, Attitude, and Achievement of Code.org in K-12 Programming Education. https://www.google.com/search?q=%22The+Influence+and+Relationship+between+Computational+Thinking%2C+Learning+Motivation%2C+Attitude%2C+and+Achievement+of+Code.org%22
+- Choi, W. C., & Choi, I. C. (2024). The Influence and Relationship between Computational Thinking, Learning Motivation, Attitude, and Achievement of Code.org in K-12 Programming Education. arXiv. [doi:10.48550/arXiv.2412.14180](https://doi.org/10.48550/arXiv.2412.14180)

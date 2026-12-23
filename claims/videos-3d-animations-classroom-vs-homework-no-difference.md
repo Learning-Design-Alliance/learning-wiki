@@ -42,14 +42,13 @@ Quasi-experimental pretest-posttest nonequivalent control group study with 34 te
 > "Also, independent t -test results indicated that there was no statistically significant difference between the mean post -test scores of the groups (t(32) =1.66, p= 0.10)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The pre-test comparison cannot be right as printed: means of 8.23 (SD 4.94, n = 15) and 8.18 (SD 4.79, n = 19) give t of about 0.03, not t(32) = 1.12, p = 0.14.
 
 ## Related Claims
-- [The quantity of videos and 3D animations was related to success in remedying misconceptions: where materials were quite limited, incorrect or partly true answers remained high](material-quantity-related-to-misconception-remediation.md) — related
-- Vocational high school students held various misconceptions about basic computer system units, including processor, main board, ethernet card, video card, sound card, memory, hard disk, optical disks, and monitor — related
+- [The authors judged that incorrect or partly true answers stayed high in units with few videos and 3D animations, but did not test the relationship](material-quantity-related-to-misconception-remediation.md) — related
 - [Students reported that videos and 3D animations facilitated conceptual understanding via concretization, pausing, slowing down, replaying, and enlarging features](video-animation-features-student-perspectives.md) — related
 - [Students who used videos and 3D animations in class or as homework gave fewer incorrect answers about basic computer units after instruction (descriptive pre-post counts, no untreated control)](videos-3d-animations-remedy-misconceptions.md) — related
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [Students performed as well on computational modeling homework as on analytic homework, with no statistical difference (84.6% vs. 85.8%).](analytic-vs-computational-homework-equal-success.md) — related
-- [In technical college Motor Vehicle Mechanics Work instruction, 3D computer animation and computer tutorial teaching produced a notable variation in students' interest mean scores, indicating the effectiveness of both teaching methods](3d-animation-and-computer-tutorial-vary-mvmw-interest.md) — related
+- [Technical college students taught Motor Vehicle Mechanics Work with 3D computer animation reported greater interest in the subject than intact classes taught with computer tutorials](3d-animation-and-computer-tutorial-vary-mvmw-interest.md) — related
 - [3D model-based instruction produces no significant overall improvement in total conceptual understanding of the Hershey-Chase lesson content when controlling for pre-test knowledge](ancova-no-overall-cognitive-effect-phage-model.md) — related

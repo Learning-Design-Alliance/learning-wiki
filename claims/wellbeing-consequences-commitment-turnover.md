@@ -51,7 +51,6 @@ Meta-analytic results on consequences (Table 2): "Overall wellbeing exhibited it
 - [Neuroticism and disengagement coping are the strongest negative predictors of teacher wellbeing](neuroticism-disengagement-coping-negative-predictors.md) — related
 - [Teacher-student relationships are the strongest interpersonal predictor of hedonic, occupational, and overall teacher wellbeing](teacher-student-relationships-strongest-interpersonal.md) — related
 - [Overall U.S. teacher turnover is about 16% annually, with about 8% leaving the profession and about 8% moving schools](teacher-turnover-16-percent-annual.md) — related
-- Teacher turnover costs districts billions annually and harms student achievement — related
 - [Autonomous motivation is the strongest positive predictor of hedonic teacher wellbeing (ρ = .83)](autonomous-motivation-strongest-hedonic-predictor.md) — related
 - [Across 38 studies, four factor groups were identified as impacting teachers' occupational wellbeing, with high self-efficacy for instruction and behavioural management critically significant](review-38-studies-four-factors-wellbeing.md) — related
 - [Autonomy is critical to teacher occupational wellbeing, increasing motivation and job satisfaction, while bureaucratic processes and unclear role expectations decrease autonomy](teacher-autonomy-wellbeing.md) — related

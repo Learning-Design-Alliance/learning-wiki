@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant
-description: VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant
+title: "HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level"
+description: "HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level"
 id: assessment-predicts-transfer-regardless-expertise
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Simen Hjellvik, Steven Mallam. (2024). Training transfer validity of virtual reality simulator assessment. Virtual Reality 28:165. https://doi.org/10.1007/s10055-024-01058-0"
     author: Simen Hjellvik, Steven Mallam
     q: 3
-    i: 3
+    i: "?"
     kind: causal
     rigour: 1
 ---
 
-# VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant
+# HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3` · `i3` large
+> **Evidence** · 1 study · causal `r1` · `q3`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q3 i3` With Expertise Level as independent variable the ANCOVA model was significant (ηp2 = 0.693) but the main effect of Expertise Level on Training Transfer Score was insignificant (F(1,12) = 3.293, p = 0.095, ηp2 = 0.215). [→ Simen Hjellvik 2024](#simen-hjellvik-2024)
+`q3 i?` With Expertise Level as independent variable the ANCOVA model was significant (ηp2 = 0.693) but the main effect of Expertise Level on Training Transfer Score was insignificant (F(1,12) = 3.293, p = 0.095, ηp2 = 0.215). [→ Simen Hjellvik 2024](#simen-hjellvik-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Simen Hjellvik, Steven Mallam. (2024). Training transfer validity of virtual reality simulator assessment. Virtual Reality 28:165. https://doi.org/10.1007/s10055-024-01058-0
 
-`q3 · i3` · `causal · r1`
+`q3 · i?` · `causal · r1`
 
-Control ANCOVA comparing the student HMD VR group with the expert control group; the printed ηp2 = 0.215 is large but the test was non-significant (p = 0.095), so the authors infer the HMD VR assessment can predict transfer regardless of expertise level.
+Control ANCOVA comparing the student HMD VR group with the expert control group; the printed ηp2 = 0.215 is large but the test was non-significant (p = 0.095), so the authors infer the HMD VR assessment can predict transfer regardless of expertise level. With 15 people, a non-significant expertise effect of this size does not show that expertise makes no difference.
 
 > "the main effect of Expertise Level on the Training Transfer Score was insignificant (F(1,12) = 3.293, p = 0.095, ηp 2 = 0.215)."
 

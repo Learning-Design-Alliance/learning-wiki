@@ -46,5 +46,4 @@ Descriptive aggregate count from the national survey's open interview question a
 
 
 ## Related Claims
-- Stakeholders worry administrative and managerial skills have been de-emphasized despite instructional leadership being a clear focus — related
 - [California administrator induction is rated effective by over 90% of completers, with at least 85% reporting strong preparation on every CPSEL leadership skill](induction-rated-effective-cpsel-preparation.md) — related

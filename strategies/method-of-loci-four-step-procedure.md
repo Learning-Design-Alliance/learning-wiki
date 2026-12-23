@@ -39,7 +39,7 @@ The method of loci (MoL), also known as memory palaces or historically as ars me
 
 ## Claims
 
-- [The method of loci shows strong evidence for a large effect on immediate serial recall compared with rehearsal in adult populations (pooled d = 0.88)](../claims/mol-large-effect-immediate-serial-recall-adults.md) [+M]
+- [A meta-analysis found a large pooled effect of the method of loci on immediate serial recall compared with rehearsal in adults (d = 0.88), but with strong publication bias and small-study effects](../claims/mol-large-effect-immediate-serial-recall-adults.md) [+M]
 - [Multiple cognitive mechanisms support MoL effectiveness, all of which align with the levels of processing framework](../claims/mol-mechanisms-levels-of-processing.md) [+W]
 - [Neuroimaging studies show consistent MoL activation of spatial-memory and navigation brain regions, and MoL training induces structural and functional brain changes](../claims/mol-neuroimaging-spatial-navigation-activation.md) [+W]
 - [Evidence for MoL effectiveness in older adults is rated very low certainty, with 55.6% of experiments at high and 44.4% at serious risk of bias](../claims/mol-older-adults-very-low-certainty.md) [~W]

@@ -49,6 +49,5 @@ Case study of one 18-year-old student solving a hexagon multiple-solution task w
 ## Related Claims
 - [The EMH did not hold when the student recalled information, planned ahead, mentally calculated, or was emotionally aroused; looking up left indicated off-task-sheet processing](emh-deviations-recall-arousal.md) — a narrower finding that bears on this claim
 - [When the EMH held in geometry, the same eye movement patterns corresponded to multiple different mental processes (e.g., looking back and forth between two corners)](same-pattern-multiple-mental-processes.md) — a narrower finding that bears on this claim
-- Eye-tracking offers opportunities for geometry education, including insights into the sensory/cognitive dichotomy and real-time supportive feedback based on eye movement data — related
 - [Neither self-report nor eye tracking can reliably distinguish strategic from habituated behavior in empirical practice](measurement-cannot-separate-strategic-from-habituated.md) — a broader claim this one bears on
 - [Longer eye fixation time is ambiguous between processing difficulty and extra processing effort, so eye movement data should be validated with outcome measures](fixation-time-ambiguity-validation.md) — a broader claim this one bears on

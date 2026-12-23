@@ -48,4 +48,3 @@ Focus group discussions with 17 medical trainees at three tertiary hospitals; th
 ## Related Claims
 - [Trainees propose five strategy areas for improving SDL: mindset, goal setting, teaching methods, communication and institutional support](trainee-proposed-sdl-improvement-strategies.md) — related
 - [TCM specialist nurses report inadequate engagement in EBP, and identify self-directed learning and practice-grounded expertise as ways they strengthen EBP competence](behavioral-enactment-ebp-tcm-specialist-nurses.md) — related
-- All participating trainees acknowledged the importance of SDL while most rated their own SDL competence as lacking — related

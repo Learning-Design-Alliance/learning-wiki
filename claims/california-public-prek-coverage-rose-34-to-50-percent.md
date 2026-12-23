@@ -45,10 +45,5 @@ Analysis combining TK, CSPP, and Head Start enrollment data (with Head Start red
 
 
 ## Related Claims
-- Including subsidized child care, California enrolled about 37% of all 4-year-olds in publicly funded early childhood programs in 2019–20 and 55% in 2023–24 — related
-- TK enrollment grew from 88,883 children in 2019–20 to 151,491 in 2023–24, while the share of eligible 4-year-olds enrolled declined to 59% — related
-- TK enrollment in California grew substantially during expansion while the share of eligible 4-year-olds enrolled declined from 65% to 55% — related
-- Transitional kindergarten enrollment in California doubled from about 75,465 in 2021–22 to 151,491 in 2023–24 as eligibility expanded toward all 4-year-olds — related
-- The proportion of eligible 4-year-olds enrolled in TK declined from 64% in 2021–22 to 59% in 2023–24 because eligibility grew faster than enrollment — related
 - [Many U.S. children lack access to early learning programs: only 54% of 3- and 4-year-olds attend any preschool and 35% of eligible children participate in Head Start](ece-access-gaps-preschool-head-start-participation.md) — related
 - [Preschool enrollment of four-year-olds in Georgia rose more steeply after Universal Pre-K's introduction than in other states, though crowd-out of private preschool may limit overall gains](georgia-preschool-enrollment-rose.md) — related

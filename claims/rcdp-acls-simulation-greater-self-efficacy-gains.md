@@ -1,7 +1,7 @@
 ---
 type: claim
-title: RCDP ACLS simulation with standardized prebriefing and video-based formative feedback produces greater ACLS self-efficacy gains than traditional simulation in nursing students
-description: RCDP ACLS simulation with standardized prebriefing and video-based formative feedback produces greater ACLS self-efficacy gains than traditional simulation in nursing students
+title: "Nursing students given RCDP ACLS simulation with standardized prebriefing and video-based formative feedback reported larger ACLS self-efficacy gains than a non-randomised group given traditional simulation"
+description: "Nursing students given RCDP ACLS simulation with standardized prebriefing and video-based formative feedback reported larger ACLS self-efficacy gains than a non-randomised group given traditional simulation"
 id: rcdp-acls-simulation-greater-self-efficacy-gains
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-06
 sources:
   - id: kang-kyungja-yu-mi-2025
     resource: "https://doi.org/10.1038/s41598-025-97222-w"
@@ -21,11 +20,11 @@ sources:
     rigour: 2
 ---
 
-# RCDP ACLS simulation with standardized prebriefing and video-based formative feedback produces greater ACLS self-efficacy gains than traditional simulation in nursing students
+# Nursing students given RCDP ACLS simulation with standardized prebriefing and video-based formative feedback reported larger ACLS self-efficacy gains than a non-randomised group given traditional simulation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Kang Kyungja; Yu Mi 2025: the intervention came bundled with another change (read from the study by two models, 2026-11-06)
 
 ## Subclaims
@@ -44,7 +43,7 @@ Nonequivalent control group pretest-posttest quasi-experiment with senior nursin
 > "the program effectiveness test showed that the increase for the experimental group was significantly greater than that for the control group (t = 2.95, p = 0.005), thus supporting Hypothesis 1"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Performance skill and team communication items are described as scored 0 to 2, but the printed second-simulation means are 2.59 and 2.71, above that maximum; the scale or the means are misreported.
 
 ## Related Claims
 - [RCDP ACLS simulation produces greater ACLS knowledge gains than traditional simulation, which showed no significant change](rcdp-acls-simulation-greater-knowledge-gains.md) — related

@@ -46,5 +46,5 @@ Multivariate Analysis of Variance tested differences in medical and physiotherap
 
 ## Related Claims
 - [Medical and physiotherapy students show no difference in pre-class (IRAT) quiz scores, indicating equivalent prior content knowledge](ip-tbl-equivalent-prior-knowledge-irat.md) — related
-- [Uneven team ratios and late integration of physiotherapy students into established medical teams hindered interprofessional contributions](uneven-team-ratio-hindered-physio-contribution.md) — related
+- [Students in an interprofessional TBL session said uneven team ratios and adding physiotherapy students to established medical teams made it harder for the physiotherapy students to contribute](uneven-team-ratio-hindered-physio-contribution.md) — related
 - [Team readiness assurance test (TRAT) scores are significantly higher than individual readiness assurance test (IRAT) scores in an interprofessional TBL session](tbl-trat-scores-significantly-higher-than-irat.md) — related

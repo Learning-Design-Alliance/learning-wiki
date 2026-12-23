@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Qualitative transcript analysis showed the KBD robot used Socratic questioning, slide-grounded sourced claims, and explained feedback far more often, while the control robot produced false statements and never cited sources
-description: Qualitative transcript analysis showed the KBD robot used Socratic questioning, slide-grounded sourced claims, and explained feedback far more often, while the control robot produced false statements and never cited s...
+title: "In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources"
+description: "In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources"
 id: kbd-manipulation-check-behavioral-differences-transcripts
 status: review
 generated:
@@ -37,11 +37,11 @@ sources:
     rigour: 2
 ---
 
-# Qualitative transcript analysis showed the KBD robot used Socratic questioning, slide-grounded sourced claims, and explained feedback far more often, while the control robot produced false statements and never cited sources
+# In three coded transcripts per condition, a robot tutor with knowledge-based design asked more Socratic questions and tied most claims to the slides, while the control robot made ten false statements and cited no sources
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Teachy Mini linked 81.5% of its claims to the lecture slides while the control robot never provided sources. [→ Stephan Vonschallen 2026](#stephan-vonschallen-2026)
@@ -56,7 +56,7 @@ Stephan Vonschallen, Karim Kaufmann, Dominique Oberle, Friederike Eyssel, Theres
 
 `q2 · i?` · `causal · r2`
 
-Qualitative content analysis of three KBD and three control interaction transcripts (655 coded segments; 164 KBD vs 163 control robot messages), coded by one researcher with consensus review by a second.
+Illustrative qualitative content analysis of three randomly selected KBD and three control interaction transcripts out of 24 sessions (655 coded segments; 164 KBD vs 163 control robot messages), coded by one researcher with consensus review by a second.
 
 > "In addition, while Teachy Mini explicitly linked 81.5% of its claims to the lecture slides, the robot in the control condition, which did not have this contextual information, never provided sources."
 

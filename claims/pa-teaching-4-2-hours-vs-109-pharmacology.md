@@ -67,4 +67,3 @@ In the discussion the authors compare the 4.2 hours of PA teaching with "the mea
 - [Five UK medical schools include no specific physical activity teaching while four teach PA in all five curriculum years](five-schools-no-pa-teaching-four-all-five-years.md) — related
 - [Only 15 of responding UK medical schools teach the current Chief Medical Officer guidance for physical activity](only-15-uk-medical-schools-teach-cmo-pa-guidance.md) — related
 - [Integrated curricula make physical activity teaching difficult to quantify, though some integrated schools can provide detailed breakdowns](integrated-curricula-pa-teaching-hard-to-quantify.md) — related
-- The modules containing physical activity teaching vary greatly between UK medical schools — related

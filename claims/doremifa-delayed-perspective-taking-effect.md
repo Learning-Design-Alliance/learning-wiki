@@ -57,4 +57,4 @@ Multilevel modeling analysis of C-IRI perspective-taking items in the same quasi
 - [Skill retention after simulation is rarely measured; at 2-month follow-up only the VR group maintained significant ISVS improvement](simulation-skill-retention-two-month-follow-up.md) — related
 - [The DoReMiFa program produced immediate and sustained enhancement of primary students' mental health knowledge relative to a control group](doremifa-sustained-mental-health-knowledge-gains.md) — related
 - [Philosophy for Children produces reasoning gains in primary students that persist at two-year follow-up while control scores deteriorate](p4c-reasoning-gains-maintained-follow-up.md) — related
-- [Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students](ai-simulation-higher-empathy-nursing-students.md) — related
+- [Undergraduate nursing students in multimodal AI-supported simulation had higher baseline-adjusted self-reported empathy than those in conventional role-play](ai-simulation-higher-empathy-nursing-students.md) — related

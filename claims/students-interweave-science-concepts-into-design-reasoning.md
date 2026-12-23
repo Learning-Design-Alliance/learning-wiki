@@ -45,7 +45,6 @@ Authors' interpretation of a week-06 brainstorming segment in which Team-03 prop
 
 
 ## Related Claims
-- Student groups in an ED-based physics lab generated a wide variety of solution approaches, with catapult/trebuchet launches most popular, followed by drones and ziplines — related
 - [Explicitly unfolding higher-order contributions into lower-order concept elements produces deeper conceptual learning opportunities than jumping directly to procedure](unfolding-knowledge-elements-produces-deeper-conceptual-learning-opportunities.md) — related
 - [Teachers can guide students' conceptual understanding of life skills concepts by building on the everyday experiences students invoke in classroom conversations.](teachers-build-on-everyday-experiences-in-life-skills-conversations.md) — related
 - [Interpreting unfamiliar code connected to a physical model demanded autonomy and conceptual integration, serving as an assessment of transfer](stage3-unfamiliar-code-transfer-assessment.md) — related

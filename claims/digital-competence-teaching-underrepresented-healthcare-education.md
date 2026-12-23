@@ -46,5 +46,4 @@ Background assertion in the review's rationale, cited to Han et al. (2019), Naze
 
 
 ## Related Claims
-- Educational level shows no significant effect on total clinical competence except a higher ensuring-quality score among master's-degree nurses — related
 - [Nurses with master's or doctoral degrees scored significantly lower in infectious disease emergency response competence than nurses with diploma or associate degrees](higher-degree-lower-competence.md) — related

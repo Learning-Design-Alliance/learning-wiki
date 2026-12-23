@@ -47,5 +47,4 @@ Maintenance sessions occurred two weeks after each intervention stage completed 
 ## Related Claims
 - [Behavioural Skills Training increased healthcare staff's correct use of task analysis and least-to-most prompting during activities of daily living, with across-cases effect sizes of d = 5.85, d = 5.17 and d = 9.44 for the three ADLs](bst-increases-staff-lm-prompting-adls.md) — related
 - [After BST on three care tasks, staff prompted correctly on 70% to 100% of steps in two untrained tasks (eating and putting on a jumper), with no pre-training measure of those tasks](bst-skills-generalise-untrained-adls.md) — related
-- Staff rated BST as socially valuable, reporting increased awareness of how to promote independence and willingness to recommend it, but mixed interest in future training and concern that time was an issue — related
 - [Visual analysis showed improvement in the intervention phase relative to baseline for all three participants across the ADLs, with no overlapping data (PND = 100%) for ADL1 and ADL3](visual-analysis-pnd-bst-adls.md) — related

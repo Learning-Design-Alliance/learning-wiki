@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` On deep learning strategies, the experimental group outperformed the control group in dedicating substantial out-of-class time to researching intriguing topics (2.961 ± 1.019). [→ Cai-Yun Chen 2024](#cai-yun-chen-2024)
+`q2 i?` On one deep-strategy questionnaire item, the experimental group reported dedicating more out-of-class time to researching topics than the control group (2.961 vs 2.531, P = 0.019); the deep-strategies subscale as a whole did not differ (P = 0.063). [→ Cai-Yun Chen 2024](#cai-yun-chen-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Cai-Yun Chen, Xiu-Wen Shi, Shu-Ying Yin, Nai-Yuan Fan, Tian-Yuan Zhang, Xue-Ning
 
 `q2 · i?` · `causal · r1`
 
-Item-level analysis of the same Biggs survey; the experimental group outperformed the control group by "researching intriguing topics discussed in class (2.961 ± 1.019)" with substantial out-of-class time.
+Item-level analysis of the same Biggs survey; the experimental group rated itself higher than the control group on one strategy item, "researching intriguing topics discussed in class (2.961 ± 1.019)" outside class. The deep-strategies subscale as a whole did not differ significantly (16.57 vs 15.41, P = 0.063).
 
 > "In terms of deep learning strategies, the experi- mental group outperformed the control group by dedi- cating substantial time outside of class to researching intriguing topics discussed in class (2.961 ± 1.019)."
 
@@ -47,4 +47,4 @@ Item-level analysis of the same Biggs survey; the experimental group outperforme
 ## Related Claims
 - [Blended teaching does not change total shallow learning scores but reduces shallow learning motivation](rg-uclass-shallow-learning-motivation-reduced.md) — related
 - [Blended teaching students achieve higher total deep learning and deep learning strategy scores on the Biggs questionnaire, with no difference in deep learning motivation](rg-uclass-higher-deep-learning-strategies.md) — reports the opposite
-- [BOPPPS combined with a virtual simulation platform produced significantly higher experimental report total and individual experiment scores than traditional teaching in preventive medicine undergraduates](boppps-virtual-simulation-higher-experimental-report-scores.md) — related
+- [Preventive medicine undergraduates taught with BOPPPS plus a virtual simulation platform had higher experimental report scores than a traditionally taught class](boppps-virtual-simulation-higher-experimental-report-scores.md) — related

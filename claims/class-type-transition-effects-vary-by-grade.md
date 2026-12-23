@@ -45,8 +45,5 @@ Interpretation of the estimated cluster intercepts affecting transition probabil
 
 
 ## Related Claims
-- BIC selects four class typologies and six math ability levels in the Lombardy application — related
-- Father's education raises student math ability but contributes less than class type — related
 - [Empirical score transitions show strong persistence in the same knowledge state rather than upward movement](empirical-transitions-show-state-persistence.md) — related
-- Classes of paritarie schools are concentrated in the most favourable (A) and a distinct (D) cluster typology — related
-- [The class-adjusted intervention difference did not vary across the five grade cohorts (Grades 2–6)](no-grade-cohort-moderation-effect.md) — related
+- [No evidence was found that the difference associated with a rhythm–coordination rope-skipping programme varied across Grades 2–6](no-grade-cohort-moderation-effect.md) — related

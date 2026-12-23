@@ -45,5 +45,4 @@ Meeting-report account of Haggerty's group work on typewriting habits, based on 
 
 
 ## Related Claims
-- Typewriting skill showed an average daily gain of eighty-five strokes on memory tests taken after a year and a half without practice, attributed to the disappearance of interfering associations rather than neural growth — related
 - [Grace E. Bird advanced the thesis that emphasizing speed rather than accuracy from the start yields the most effective learning, with generalization flagged as risky](rapid-drill-speed-emphasis-thesis.md) — related

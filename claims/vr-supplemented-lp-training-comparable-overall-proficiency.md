@@ -57,4 +57,4 @@ Randomized controlled trial of 88 medical students randomly assigned to CT (N=45
 - [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related
 - [Adding a passive-haptics VRTS practice session to video-based firefighting lessons improved trainees' procedural learning, motivation, and perceived quality of the learning experience](vrts-passive-haptics-improves-firefighting-procedural-learning.md) — related
 - [No statistically significant difference in OSCE lumbar puncture scores among medical students taught with 360° VR video, 2D video, or PowerPoint lecture](no-osce-score-difference-vr-2d-lecture-lp.md) — related
-- [VR instruction yielded more consistent (lower-variance) overall performance than lecture, though total scores did not differ significantly](vr-more-consistent-total-scores.md) — related
+- [Students taught in VR had less spread in overall scores than students taught by lecture, in groups that were not randomised, and total scores did not differ significantly](vr-more-consistent-total-scores.md) — related

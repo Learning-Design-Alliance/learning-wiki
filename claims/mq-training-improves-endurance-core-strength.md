@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [MQ training raises questionnaire-rated exercise behavior, while living labor scores are lower and several fitness and motor indicators show no significant between-group differences](mq-training-behavior-gains-and-null-indicators.md) — related
-- [A 12-month structured aerobic morning-run program significantly improves cardiorespiratory endurance in preschoolers beyond natural maturation (large effect)](aerobic-morning-run-improves-cardiorespiratory-endurance-preschoolers.md) — related
+- [Preschoolers in a kindergarten with a 12-month daily aerobic morning-run program gained more cardiorespiratory endurance than children in a comparison kindergarten (large difference)](aerobic-morning-run-improves-cardiorespiratory-endurance-preschoolers.md) — related
 - [No post-intervention between-group differences were found in jumping sideways, shifting platforms, or shuttle run performance](no-post-differences-jumping-sideways-shifting-platforms-shuttle-run.md) — related
 - [HPECM students showed significantly lower waist-to-hip ratio and significantly higher lung capacity, 20-meter shuttle run, grip strength, and standing long jump scores than control students](hpecm-improves-physical-fitness-mixed.md) — related
 - [The integrated program was associated with greater improvement in cardiorespiratory fitness and a reduction in resting heart rate, with no substantial change in body mass index](breakfast-morning-sport-improves-cardiorespiratory-fitness.md) — related

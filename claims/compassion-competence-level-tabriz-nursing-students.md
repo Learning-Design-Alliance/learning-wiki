@@ -50,7 +50,4 @@ Descriptive statistics from the cross-sectional survey of 200 nursing students s
 - [Compassion competence is positively and significantly correlated with professional commitment among nursing students (r = 0.41)](compassion-competence-professional-commitment-correlation-tabriz.md) — related
 - [The intervention improved all three compassion competence subscales—communication, sensitivity, and insight—with large effect sizes](compassion-competence-subscales-improved.md) — related
 - [Caring behaviours are positively and significantly correlated with professional commitment among nursing students (r = 0.48)](caring-behaviours-professional-commitment-correlation-tabriz.md) — related
-- Tabriz nursing students reported a high level of caring behaviours (mean 121.03 of a possible 144) — related
-- Tabriz nursing students reported a moderate-to-high level of professional commitment (mean 71.12 of a possible 104) — related
-- Compassion competence differed by work experience and grade point average but not by gender or age, and caring behaviours showed no sociodemographic differences except semester — related
 - [Compassion competence, caring behaviours, and professional commitment all differed significantly by academic semester, with third-semester students highest on compassion competence](academic-semester-differences-compassion-caring-commitment.md) — related

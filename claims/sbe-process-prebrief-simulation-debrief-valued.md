@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students valued the SBE process structure of pre-brief, simulation activity, and debrief, including feedback from supervisors and simulated patients
-description: Students valued the SBE process structure of pre-brief, simulation activity, and debrief, including feedback from supervisors and simulated patients
+title: "Postgraduate dental students valued the debrief step of simulation-based communication training for its feedback from supervisors and simulated patients and its group discussion"
+description: "Postgraduate dental students valued the debrief step of simulation-based communication training for its feedback from supervisors and simulated patients and its group discussion"
 id: sbe-process-prebrief-simulation-debrief-valued
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Students valued the SBE process structure of pre-brief, simulation activity, and debrief, including feedback from supervisors and simulated patients
+# Postgraduate dental students valued the debrief step of simulation-based communication training for its feedback from supervisors and simulated patients and its group discussion
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
@@ -47,6 +47,5 @@ Qualitative thematic analysis, process theme (debrief category), from focus grou
 ## Related Claims
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) — related
 - [Facilitator role and quality of structured debriefing are critical determinants of nursing students' satisfaction with simulation-based BLS training](simulation-bls-facilitator-debriefing-quality.md) — related
-- [Structured debriefings enabled all scenario participants to reflect on and discuss their performance with constructive instructor feedback](three-phase-debriefing-reflection-feedback.md) — related
 - [CHW trainees value structured preparation, pre-briefing, and immediate SP feedback in simulation-based MI training](chws-value-structure-preparation-and-feedback-in-mi-simulation-training.md) — related
 - [Five mechanisms supported learning in powerful SBE narratives: verisimilitude; feedback, debriefing and facilitation; observation of self and others; repetition of activities; and role-playing the patient](sbe-learning-mechanism-themes.md) — related

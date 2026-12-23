@@ -46,7 +46,7 @@ Lange, J. M., Schiefer, J., Garrecht, C., Kleinhansl, M., Seitz, S., Scholten, T
 
 `q4 · i1` · `causal · r2`
 
-In the same preregistered RCT (N = 98), the multiple regression model for the UNEX multiple-select score — ratings of the three justification statements (Items 2–4) of Osterhaus et al.'s (2015) instrument — showed "significantly better understanding of the quality criteria for an experimental design (B = 0.28, p = .009)"; because the treatment variable was z-standardized, the article's statement that its regression coefficient "can be interpreted as the effect size (Cohen's d)" makes this d = 0.28.
+In the same preregistered RCT (N = 98), the multiple regression model for the UNEX multiple-select score — ratings of the three justification statements (Items 2–4) of Osterhaus et al.'s (2015) instrument — showed "significantly better understanding of the quality criteria for an experimental design (B = 0.28, p = .009)"; because the outcome was z-standardized and treatment dummy-coded, the article's statement that the treatment coefficient "can be interpreted as the effect size (Cohen's d)" makes this d = 0.28.
 
 > "When students were asked to rate explanations about the quality of different experimental designs, students in the intervention group had developed a significantly better understanding of the quality criteria for an experimental design compared with students in the control group (B = 0.28, p = .009)."
 

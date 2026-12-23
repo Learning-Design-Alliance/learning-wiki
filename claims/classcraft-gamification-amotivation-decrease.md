@@ -46,7 +46,7 @@ Within-group Wilcoxon analysis of the gamified group (n = 35) in the results sec
 
 
 ## Related Claims
-- [A 5-week ClassCraft gamification programme significantly increased intrinsic motivation (IM) in university physical-activity students (ES = 0.431)](classcraft-gamification-intrinsic-motivation-increase.md) — related
+- [University physical-activity students' self-reported intrinsic motivation rose over a 5-week ClassCraft-gamified course (ES = 0.431), while the non-gamified group showed no significant change](classcraft-gamification-intrinsic-motivation-increase.md) — related
 - [Gamified exergaming shows no intrinsic-motivation harm: intrinsic motivation and amotivation changed adversely only in the control group, and external regulation fell only in the experimental group](gamified-exergaming-motivation-sdt-outcomes.md) — related
 - [Gamification did not change intrinsic motivation or amotivation in university PE students](gamification-no-intrinsic-motivation-amotivation-change.md) — reports the opposite
 - [In a one-group physiotherapy pretest–posttest study, students' self-reported amotivation decreased and external regulation increased from pretest to posttest after team-based learning](tbl-mixed-effect-amotivation-external-regulation.md) — related

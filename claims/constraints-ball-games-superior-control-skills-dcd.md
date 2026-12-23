@@ -64,6 +64,6 @@ Simple effects test for group at the 16-week follow-up in the same repeated meas
 
 
 ## Related Claims
-- [Both constraints-based and conventional ball games produced highly significant control-skill improvement over time in children with DCD](both-ball-game-types-improve-control-skills-dcd.md) — related
-- [The effect of ball-game type on control skills of children with DCD depended on time, with a highly significant group × time interaction favouring the constraints-based games](constraints-ball-games-group-time-interaction-dcd.md) — related
-- [In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant](constraints-gains-maintained-control-declined-dcd.md) — related
+- [Control skills of children with DCD rose significantly over time in both a constraints-based and a conventional ball-game group, with no untreated group for comparison](both-ball-game-types-improve-control-skills-dcd.md) — related
+- [Children with DCD in a constraints-based ball-game group gained more in control skills over time than those in a conventional ball-game group, in groups not reported as randomised (partial η² = 0.454)](constraints-ball-games-group-time-interaction-dcd.md) — related
+- [Children with DCD held their control-skill gains at the 16-week test after both constraints-based and conventional ball games, with no significant change in either group once the intervention ended](constraints-gains-maintained-control-declined-dcd.md) — related

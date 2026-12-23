@@ -47,5 +47,3 @@ Scale analysis in Results §5.1: the 14B model's higher capacity lets it better 
 ## Related Claims
 - [Distilled models use 10-60% fewer tokens than retrieval-augmented teachers while achieving higher success](distilled-models-fewer-tokens-than-rag.md) — related
 - [Distilled students achieve the highest task success without retrieval, exceeding base, RAG and SFT agents on ALFWorld and WebShop](distilled-students-highest-success-without-retrieval.md) — related
-- Retrieval depth k shows diminishing returns: large hint blocks become counterproductive, with a sharp drop at k=9 in ALFWorld and reduced scores at k=6 and 9 in WebShop — related
-- Injected conceptual hints consistently improve performance on logic and planning tasks across model sizes, with the largest gains in smaller models — a broader claim this one bears on

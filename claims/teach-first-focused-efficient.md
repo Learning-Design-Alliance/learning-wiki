@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning
-description: Teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning
+title: "One of three teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning"
+description: "One of three teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning"
 id: teach-first-focused-efficient
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 2
 ---
 
-# Teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning
+# One of three teachers perceived the Teach-First Approach as more focused and a more efficient approach to learning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Teachers perceived that beginning with the teacher-facilitated lesson produced more on-task behaviour and more efficient use of lesson time than beginning with the challenge. [→ Russo and Hopkins 2017](#russo-and-hopkins-2017)
+`q2 i?` One of the three teachers, Rachel, perceived that beginning with the teacher-facilitated lesson produced more on-task behaviour and more efficient use of lesson time than beginning with the challenge. [→ Russo and Hopkins 2017](#russo-and-hopkins-2017)
 
 ## Evidence
 
@@ -45,9 +45,5 @@ Rachel's interview comment from the Addition Unit; she also reported that under 
 
 
 ## Related Claims
-- Teachers perceived the Task-First Approach as providing an authentic assessment opportunity revealing student knowledge without scaffolding — reports the opposite
-- Teachers perceived the Task-First Approach as a highly engaging way to begin a mathematics lesson — reports the opposite
 - [Teachers perceived that beginning a lesson with a challenging task fosters more creative and empowered mathematical thinking in students](task-first-fosters-creativity-empowerment.md) — related
-- Teachers perceived the Teach-First Approach as better supporting less confident and lower-achieving students to be successful — related
-- Teachers perceived the Task-First Approach as building student persistence through productive uncertainty — related
 - [Positive Greetings At The Door Improve Engagement](positive-greetings-at-the-door-improve-engagement.md) — related

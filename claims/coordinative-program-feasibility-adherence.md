@@ -43,6 +43,5 @@ Feasibility reporting from the RCT (n = 60): "average adherence (attendance) to 
 
 
 ## Related Claims
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [The parent-mediated FMS intervention met feasibility benchmarks for recruitment, retention, attendance, and safety](fit-families-feasibility-recruitment-retention-attendance.md) — related
 - [A three-week ACP-SCT program achieved 100% recruitment, consent, and retention among hemodialysis nurses in a pilot study](acp-sct-pilot-full-recruitment-retention.md) — related

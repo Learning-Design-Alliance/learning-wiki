@@ -45,7 +45,6 @@ This is the article's discussion-level synthesis, attributed to its cited interv
 
 
 ## Related Claims
-- Podiatrists familiar with DCD are less likely than unfamiliar podiatrists to identify activities to promote coordination, despite that intervention being supported by evidence — related
 - [Most Australian podiatrists are willing to receive further education on DCD, preferring clinical guidelines, factsheets and online presentations](podiatrists-willing-further-dcd-education.md) — related
 - [Process-oriented (bottom-up) therapies for DCD show weak or null effects, while task-oriented approaches are effective in improving motor performance](process-oriented-weak-task-oriented-effective-dcd.md) — a broader claim this one bears on
 - [Motor skill interventions for DCD improve motor, cognitive, and emotional outcomes, with dose (duration and frequency) influencing treatment effects and interventions of at least 9 weeks tending to be more effective](dcd-motor-intervention-dose-response-yu-review.md) — a broader claim this one bears on

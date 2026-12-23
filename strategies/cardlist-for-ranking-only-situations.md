@@ -47,4 +47,4 @@ The article identifies application settings for the form: "There are still a gre
 -
 
 ## Key Sources
-- Stenquist, J. L. (1918). An Improved Form for Rating by the Order of Merit Method. The Journal of Educational Psychology. https://scholar.google.com/scholar?q=An+Improved+Form+for+Rating+by+the+Order+of+Merit+Method
+- Stenquist, J. L. (1920). An Improved Form for Rating by the Order of Merit Method. *Journal of Educational Psychology, 11*(9), 526-528. [doi:10.1037/h0075328](https://doi.org/10.1037/h0075328)

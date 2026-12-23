@@ -64,8 +64,8 @@ Authors' interpretation (type e) from the Discussion explaining why experienced 
 
 
 ## Related Claims
-- [Baseline holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
-- [Holistic care competence scores rose from pre-test to post-test across all four dimensions in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
+- [Baseline self-reported holistic care competence and therapeutic relationship skills differed significantly by years of experience (the >20-year group scored highest), with no significant differences by profession type](experience-graded-baseline-competence-no-profession-differences.md) — related
+- [Higher baseline self-rated therapeutic relationship skills predicted slightly larger self-reported gains in holistic care competence in one uncontrolled pre-post study](baseline-relational-skills-predict-learning-gains.md) — related
 - [Intervention-prompted behaviors explain a substantial share of endline score variance, led by quiz performance (43%), then daily readings (10%) and CME courses (3%)](variance-decomposition-intervention-prompted-behaviors.md) — related
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
 - [Professionals who rated their therapeutic relationship skills higher at baseline reported larger holistic care gains after online seminars, while those with higher baseline holistic care ratings gained less](baseline-relational-competence-predicts-learning-gains.md) — related

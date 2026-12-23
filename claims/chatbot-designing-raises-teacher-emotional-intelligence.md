@@ -66,9 +66,7 @@ Descriptive results from Table 1 on the same experiment: the experimental group'
 
 ## Related Claims
 - [Future teachers who designed didactic chatbots rated themselves higher in communicative tolerance afterwards than a control group doing other digital tasks (χ2 = 7.281; p < 0.05)](chatbot-design-develops-communicative-tolerance.md) — related
-- Before the intervention, the emotional-intelligence level distributions of the experimental and control groups did not differ statistically — related
-- Chatbot-design practice helped teachers improve emotional stability and coping with acute stressful situations, per the authors' interpretation — related
-- [The gamified intervention improved emotion recognition more than the active comparison condition](gamified-emotion-recognition-dhh.md) — related
+- [Deaf and hard-of-hearing children in classes using a gamified digital programme gained more in emotion recognition than children in active comparison classes](gamified-emotion-recognition-dhh.md) — related
 - [A 10-week SEL-oriented emotional intelligence training program significantly increased pre-service primary teachers' emotional intelligence scores relative to the existing program, with a large effect size](eq-training-sel-ancova-large-effect.md) — related
 - [In conversation with their instructor, future teachers who built didactic chatbots said the chatbots can change communication speed, argument emotionality and feedback intensity](chatbots-change-communication-style-features.md) — related
 - [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — related

@@ -45,5 +45,4 @@ Observational comparison of in-person evening EI session counts across subjects 
 
 
 ## Related Claims
-- EI Videos were widely utilized among cadets attending evening EI, with 94% of surveyed attendees watching at least one video and most watching ten or fewer — related
 - [Course-wide first-attempt pass rates on the Calculus 1 Algebra Fundamental Skills Exam rose from 53% to 63% after EI Videos were introduced, though the article attributes possible influence to other factors](ei-videos-fse-pass-rate-increase.md) — related

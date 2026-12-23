@@ -47,9 +47,7 @@ Theoretical argument in the discussion section, grounded in Pickering's account 
 ## Related Claims
 - [Students who learn about scientists who got wrong answers come to see scientific answers as elusive rather than found in the back of a book](wrong-answer-scientists-teach-answers-are-elusive.md) — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
-- Physics and life-science faculty in one college differed epistemologically over whether scientific theories require ongoing investigation — related
 - [The authors report that visitors to public computation spaces, many strangers to science, can engage creatively and authentically with scientific work](public-computation-visitors-engage-creatively-and-authentically.md) — related
 - [Data infrastructure, accessible data, and a culture of data use are necessary but not sufficient for data-driven decision making in education agencies](data-infrastructure-alone-insufficient-for-data-driven-decisions.md) — related
 - [Popular descriptions of particle physics are largely flawed and often simply wrong, and the inaccuracies extend through high school into university-level physics books](popular-particle-physics-accounts-largely-flawed.md) — related
 - [The authors argue the 'two cultures' divide can be addressed with cultural and social tools such as science popularisation books and school-research collaboration](asimov-prize-two-cultures-addressed.md) — related
-- Public trust in scientists is moderately high but below pre-pandemic levels, with partisan divides that engagement through IPE can help bridge — related

@@ -22,7 +22,7 @@ A 30-item, five-situational-task, observation-supported instrument developed by 
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)](../claims/criterion-level-differential-growth.md) [+M]
+- [In the AI-literacy course, scores rose by similar amounts on all three information culture criteria: 24.3 points on motivation and values, 22.2 on cognitive-operational skill and 20.5 on reflexive-creative skill](../claims/criterion-level-differential-growth.md) [+M]
 
 ## Related Products and Programmes
 -

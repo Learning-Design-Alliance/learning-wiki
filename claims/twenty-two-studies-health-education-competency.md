@@ -45,9 +45,5 @@ The scoping review's synthesis of health education skills reports that "Twenty-t
 
 
 ## Related Claims
-- Nurse-led telecare and telemedicine improve communication, self-management, and continuity of care in biologics therapy — related
-- Scoping review identified 24 eligible studies from 3,422 retrieved records — related
 - [Sixteen studies support clinical specialized knowledge as a core nurse competency for biologics management](sixteen-studies-clinical-specialized-knowledge-competency.md) — related
-- A systematic review of 13 articles found nurses achieved higher satisfaction in patient self-care and adherence than physicians — related
-- Nurse-led biologics practices improve monitoring, therapy appropriateness, and quality of life while reducing costs — related
 - [Nurse-led patient education improved participants' knowledge of gout causes and long-term effects, which fostered engagement with urate-lowering therapy](nurse-education-knowledge-fostered-ult-engagement.md) — related

@@ -22,7 +22,7 @@ A multicomponent Tier 2 fraction-intervention curriculum developed by Jihyun Lee
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [The Project AIM Fraction Module produced a statistically significant adjusted posttest advantage on the Fraction Module Check, with a Hedges' g difference-in-differences effect size of 0.62](../claims/project-aim-fraction-module-check-significant-advantage.md) [+M]
+- [Students in Project AIM Fraction Module classrooms had significantly higher adjusted posttest Fraction Module Check scores than a business-as-usual classroom, with a Hedges' g difference-in-differences effect size of 0.62](../claims/project-aim-fraction-module-check-significant-advantage.md) [+M]
 
 ## Related Products and Programmes
 -

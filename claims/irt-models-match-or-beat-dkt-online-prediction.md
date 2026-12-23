@@ -48,5 +48,4 @@ Evaluation of 1PO IRT, HIRT, TIRT, and DKT on three datasets with five-fold cros
 ## Related Claims
 - [Hierarchical IRT, which exploits item grouping structure, was the best-performing model across the board except on one metric](hirt-best-performing-item-grouping.md) — related
 - [Temporal IRT improved prediction only on the dataset with non-trivial temporal structure, while DKT lagged regardless](tirt-improves-only-with-temporal-structure.md) — related
-- A windowed percent-correct analysis shows an optimal window length only in the Knewton dataset, indicating nontrivial temporal structure there — related
 - [Under one standardised evaluation, most deep knowledge-tracing models published after the original DKT do not beat it, and a common KC-level evaluation shortcut inflates reported accuracy](newer-deep-kt-models-rarely-beat-dkt-standard-protocol.md) — related

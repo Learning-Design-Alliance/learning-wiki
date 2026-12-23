@@ -59,4 +59,4 @@ Under the neuroqueer embodied invention theme, the article recommends that educa
 -
 
 ## Key Sources
-- Oleynik, D. P., Fridley, K., & McDermott, L. G. (2025). Neuroqueer Literacies in a Physics Context: A Discussion on Changing the Physics Classroom Using a Neuroqueer Literacy Framework. https://scholar.google.com/scholar?q=Neuroqueer+Literacies+in+a+Physics+Context
+- Oleynik, D. P., Fridley, K., & McDermott, L. G. (2025). Neuroqueer Literacies in a Physics Context: A Discussion on Changing the Physics Classroom Using a Neuroqueer Literacy Framework. [doi:10.1119/5.0175766](https://doi.org/10.1119/5.0175766)

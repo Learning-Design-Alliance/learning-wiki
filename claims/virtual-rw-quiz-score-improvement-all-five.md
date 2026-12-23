@@ -61,7 +61,7 @@ Quiz results for all five workshops are summarized in the article's Table 2. The
 > "The greatest improvement in scores was shown in RW 3 (Data Collection, Entry and Analysis) with mean difference of 34.65% ± 24.49%."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: RW5 quiz gains by prior research experience (14.55% and 9.27%) are both below the printed overall RW5 gain (17.49%), which cannot be right if the two subgroups make up the sample.
 
 ## Related Claims
 - [Networking-skills workshop quiz gains were significantly higher for pre-clinical than clinical students and for students with prior research experience](rw5-networking-quiz-gains-moderators.md) — a narrower finding that bears on this claim

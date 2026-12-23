@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving
-description: Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving
+title: "About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance"
+description: "About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance"
 id: metacognitive-illusion-blocking-interleaving
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Learners overwhelmingly judge blocking more effective than interleaving even when their test performance favors interleaving
+# About two thirds of learners judged blocking more effective than interleaving, although blocking gave worse or no better test performance
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`

@@ -45,6 +45,5 @@ The review reports, citing Post et al. (2009), a review of 24 studies in which "
 
 
 ## Related Claims
-- Brazil has almost no formal residents-as-teachers experience, with only one identified study — related
 - [Scenario-based simulation ward rounds combined with video feedback improve teaching ward round assessment scores in gastroenterology residents](simulation-ward-rounds-video-feedback-improve-ward-round-performance.md) — a narrower finding that bears on this claim
 - [A 45-minute SNAPPS lecture significantly improves psychiatry residents' case-discussion teaching scores across outpatient, ward, and emergency settings](snapps-lecture-improves-resident-teaching-scores.md) — a narrower finding that bears on this claim

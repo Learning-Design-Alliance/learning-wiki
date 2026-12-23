@@ -74,4 +74,4 @@ Simple effects within the same experiment, with printed effect sizes d = 0.69 (g
 - [Girls started with lower interest in science than boys but gained significantly more, resulting in equal post-intervention interest](girls-lower-initial-interest-higher-gain.md) — related
 - [Role choice showed a gender bias: 62% of male students but only 40% of female students chose the doctor's role](gender-bias-in-role-choice.md) — related
 - [Students' recognition of the human-computer interaction teaching mode improved after the experiment, and boys showed higher recognition than girls](hci-teaching-recognition-gender-difference.md) — related
-- [Girls cited altruism and boys enjoyment as reasons for choosing role models](altruism-enjoyment-role-model-choice-gender.md) — related
+- [Girls cited altruistic reasons for choosing a role model far more often than boys, though enjoyment was the most common reason for both](altruism-enjoyment-role-model-choice-gender.md) — related

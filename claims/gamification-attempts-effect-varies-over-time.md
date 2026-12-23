@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The effect of gamification on attempts changed over time: moderate-to-large at time-points one and two, insignificant at three to five, small-to-moderate at six and seven"
-description: "The effect of gamification on attempts changed over time: moderate-to-large at time-points one and two, insignificant at three to five, small-to-moderate at six and seven"
+title: "Gamified cohorts' lead in problem attempts over an earlier non-gamified cohort changed over time: moderate to large at time-points one and two, not significant at three to five, small to moderate at six and seven"
+description: "Gamified cohorts' lead in problem attempts over an earlier non-gamified cohort changed over time: moderate to large at time-points one and two, not significant at three to five, small to moderate at six and seven"
 id: gamification-attempts-effect-varies-over-time
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# The effect of gamification on attempts changed over time: moderate-to-large at time-points one and two, insignificant at three to five, small-to-moderate at six and seven
+# Gamified cohorts' lead in problem attempts over an earlier non-gamified cohort changed over time: moderate to large at time-points one and two, not significant at three to five, small to moderate at six and seven
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
@@ -64,7 +64,7 @@ Yuen-Welch post-hoc tests comparing the gamified and non-gamified conditions at 
 
 
 ## Related Claims
-- [The effect of gamification on system access was large and statistically significant at all seven time-points, despite a decrease at time-point four](gamification-system-access-effect-varies-over-time.md) — related
-- [The effect of gamification on IDE usage was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five](gamification-ide-usage-effect-varies-over-time.md) — related
-- [Gamification had an overall positive effect on CS1 STEM students' behavioral outcomes and was not negative at any point in time](gamification-overall-positive-behavioral-outcomes.md) — related
+- [Gamified cohorts' lead in system access over an earlier non-gamified cohort was large and statistically significant at all seven time-points, despite a decrease at time-point four](gamification-system-access-effect-varies-over-time.md) — related
+- [Gamified cohorts' lead in IDE usage over an earlier non-gamified cohort was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five](gamification-ide-usage-effect-varies-over-time.md) — related
+- [CS1 STEM students in gamified cohorts attempted more problems, used the IDE more and accessed the system more over the semester than an earlier non-gamified cohort, which was not significantly ahead at any time-point](gamification-overall-positive-behavioral-outcomes.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on

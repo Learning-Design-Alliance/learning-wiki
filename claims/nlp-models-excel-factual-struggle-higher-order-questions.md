@@ -47,11 +47,8 @@ Classification evaluation across the three constructivist question roles. The ar
 
 ## Related Claims
 - [DeBERTa achieved the highest overall accuracy (86.36%) among the evaluated NLP models for classifying learner-generated questions, yet struggled with contextual nuances in complex queries](deberta-highest-accuracy-86-36-learner-question-classification.md) — related
-- Simple classifiers (Logistic Regression, Naive Bayes) outperformed tree-based models on this small dataset — related
-- Random Forest is the most commonly used NLP-supporting algorithm in LA, while deep learning models (LSTM, BERT) have been widely adopted since 2021 — related
 - [Teachers perceive their role shifting from knowledge transmitters to facilitators, co-investigators, and ethical supervisors of AI use](teacher-role-shift-facilitator-ethical-supervisor.md) — related
 - [Transitions among higher-order collaborative behaviors were observed from pre-test to post-test after role design in human-GAI collaboration, among 58 students in 16 teams with no comparison group](role-design-facilitates-higher-order-behavior-transitions.md) — related
 - [In Study 2, Question Autocompletion was widely adopted and the proportion of knowledge-based questions increased significantly across session stages](question-autocompletion-scaffolds-knowledge-based-questions.md) — related
-- Rose and Ferschke highlight links between NLP, AIED, and collaborative learning, proposing shifts to learning communities — related
 - [In an evaluation with eight experienced users, most utterances were correctly classified by the NLP components, with only certain utterance types always routed to the human supervisor](eight-user-evaluation-utterance-routing.md) — related
 - [Peer tutors reported adopting a teacher's viewpoint, enhancing comprehensive abilities, and facing higher pressure in the facilitator role](peer-tutor-role-transition-and-pressure.md) — related

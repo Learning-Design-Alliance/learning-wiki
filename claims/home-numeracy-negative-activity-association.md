@@ -48,8 +48,5 @@ Pre-registered whole-brain voxelwise regression on the Digits > Letters contrast
 - [Home Learning Environment](../learner-variables/home-learning-environment.md) — predictor: learners who differ on it differ in outcomes
 
 ## Related Claims
-- Five-year-olds show digit-specific activity in the left IPS and left Middle Frontal Gyrus during passive viewing of digits versus letters. — related
-- Number-specific brain activity is not significantly related to five-year-olds' numeracy skills anywhere in the brain. — related
-- Richer home numeracy experiences are associated with stronger number-specific functional connectivity between the left IPS and other regions. — reports the opposite
 - [Parental number talk measured in a lab free-play session shows no relation to five-year-olds' numeracy skills or brain measures.](number-talk-no-relation-skills-brain.md) — related
 - [Advanced formal home numeracy practices are positively associated with five-year-olds' transcoding and calculation skills.](advanced-formal-practices-transcoding-calculation.md) — related

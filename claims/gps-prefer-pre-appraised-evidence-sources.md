@@ -47,7 +47,6 @@ Cross-sectional survey data synthesised in the systematic review of GP engagemen
 ## Related Claims
 - [Search and critical-appraisal skills lacked credibility as core GP competencies in the systematic review](search-appraisal-skills-lack-credibility-gp-competencies.md) — related
 - [Direct observation found GPs rarely engaged in the traditional five-step EBM process, relying instead on 'mindlines'](gps-rely-on-mindlines-not-five-step-ebm.md) — related
-- Self-reported frequent engagement with traditional EBM steps is low among UK GPs — related
 - [Palestinian medical students rely heavily on medical books and general search engines while rarely using specialized evidence-based databases, with usage differing by EBM training](textbook-reliance-limited-specialized-database-use.md) — a narrower finding that bears on this claim
 - [Practical workshops are the most preferred EBM learning modality among Palestinian medical students, though preference does not differ significantly by training status](practical-workshops-preferred-ebm-modality.md) — related
 - [After the EBM-BOPPPS clerkship, clerks' preferred learning resources shifted toward evidence-based guidelines and away from general search engines](resource-preference-shift-evidence-based-guidelines.md) — a narrower finding that bears on this claim

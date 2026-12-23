@@ -47,4 +47,3 @@ Kruskal-Wallis comparison of graduating GPA across high school degrees in the re
 ## Related Claims
 - [Admission pathway predicts on-time graduation in a Jordanian medical school: national unified admission and university-employees-children students were more likely, and parallel and international students less likely, to graduate on time](admission-pathway-predicts-on-time-graduation-jordan-medical.md) — related
 - [High school admission grades correlated significantly with graduating GPA for IGCSE, JGSC, IB and Kuwaiti entrants but not for other degree types](high-school-grades-correlate-with-graduating-gpa-select-degrees.md) — related
-- Students admitted with Jordanian and IB high school degrees were more likely to graduate than the rest of the cohort — related

@@ -55,4 +55,4 @@ RCT with 88 five-year-olds in SG (n = 30), PCM (n = 30), and CG (n = 28); mixed 
 - [Twelve weeks of structured game education significantly improved pre-school children's running, ball throwing, ball catching, long jump and vertical jump, but not stopping](game-education-improves-preschool-motor-skills.md) — related
 - [Open physical games improve children's overall FMS more than closed games, but not stability skills](open-games-improve-fundamental-motor-skills.md) — related
 - [Structured/organized physical activity interventions improve total motor development and jumping but not running, hopping, catching, or kicking in one clustered RCT](structured-pa-motor-gains-limited-to-total-score-and-jumping.md) — related
-- [A 10-week gamified AR mobile app produces larger fundamental motor skill gains than standard kindergarten activities in 4–6-year-olds](gamified-ar-app-larger-fms-gains-than-standard-activities.md) — related
+- [Children aged 4–6 in classes using a 10-week gamified AR mobile app made larger fundamental motor skill gains than children in standard kindergarten activities](gamified-ar-app-larger-fms-gains-than-standard-activities.md) — related

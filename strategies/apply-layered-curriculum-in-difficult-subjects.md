@@ -41,7 +41,7 @@ When asked in which other courses Layered Curriculum could be used, interviewed 
 
 - [The existing Science and Technology curriculum produced no significant pre-to-post change in 6th graders' problem solving skills test scores](../claims/existing-curriculum-no-problem-solving-gain.md) [~W]
 - [Experimental group students significantly outperformed control group students on the post-test of problem solving skills](../claims/layered-curriculum-posttest-group-difference.md) [+W]
-- [Layered Curriculum activities produced a significant pre-to-post gain in experimental students' problem solving skills scores](../claims/layered-curriculum-prepost-gain.md) [+W]
+- [Problem solving skills scores of students taught with Layered Curriculum activities rose significantly from pre-test to post-test, while the control group's did not](../claims/layered-curriculum-prepost-gain.md) [+W]
 - [Students performing Layered Curriculum activities encountered problems particularly in the B and A layers, mainly in organizing and accessing information](../claims/layered-curriculum-problems-b-a-layers.md) [~W]
 - [When choosing Layered Curriculum activities, students prioritized enjoyable activities and activities they believed they could do](../claims/students-choose-enjoyable-feasible-activities.md) [~W]
 

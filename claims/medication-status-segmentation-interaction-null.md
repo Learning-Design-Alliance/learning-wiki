@@ -42,6 +42,7 @@ GLMM interaction results for the ADHD subgroup (N=68 observations, hesitations o
 > "Medicated (Yes) -0.71 0.34 -2.07 .039* Difficulty (Hard) 0.35 0.22 1.58 .115 Seg×Med 0.89 0.62 1.43 .153"
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Printed effect sizes are internally inconsistent: the paper sets rate ratios of 3.47 and 6.71 as the medium and large thresholds, yet Table 8 labels a hesitation ratio of 4.70 as d=1.14 (Large) and gives d=0.85 for the bigger error ratio of 7.75. The Medium/Hard dataset is given as N=104, but 27 participants x 4 tasks is 108.
 
 ## Related Claims
 

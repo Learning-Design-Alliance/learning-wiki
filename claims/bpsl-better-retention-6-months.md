@@ -37,12 +37,12 @@ Herrmann-Werner A, Nikendei C, Keifenheim K, Bosse HM, Lund F, Wagner R, Celebi 
 
 `q3 · i3` · `causal · r2`
 
-In the RCT’s 6-month arms, blinded video checklist scoring showed BPSL6M 89.0% vs TRAD6M 65.4% for NGT (“89.0% [86.9;91.1] 2.64 <0.0001”), and IVC 73.2% vs 51.5%, d = 2.07, p < 0.0001 (Table 2). The article states BPSL “resulted in an effect size (Cohen’s D) of…1.57/1.64 (NGT/IVC) after 3 and 6 months”.
+In the RCT’s 6-month arms, blinded video checklist scoring showed BPSL6M 89.0% vs TRAD6M 65.4% for NGT (“89.0% [86.9;91.1] 2.64 <0.0001”), and IVC 73.2% vs 51.5%, d = 2.07, p < 0.0001 (Table 2). Immediately after teaching the same arms had differed by d = 1.57 (NGT) and 1.64 (IVC).
 
 > "NGT 84.7% [81.3;88.1] 95.4% [93.1;97.7] 1.57 <0.0001 65.4% [60.4;70.4] 89.0% [86.9;91.1] 2.64 <0.0001"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The text says the d values 1.32/1.36 and 1.57/1.64 hold 'after 3 and 6 months', but Table 2 gives them for the assessment immediately after teaching; the follow-up values are 1.59/2.87 and 2.64/2.07.
 
 ## Related Claims
 - [BPSL-trained students show significantly better skill retention than TRAD students at 3-month follow-up](bpsl-better-retention-3-months.md) — related

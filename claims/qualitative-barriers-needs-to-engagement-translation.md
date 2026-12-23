@@ -43,6 +43,5 @@ Qualitative phase (RQ4–RQ5): extreme case sampling of eight students from the 
 
 
 ## Related Claims
-- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
 - [VR-based dialogue simulations revealed implicit learning outcomes such as courage, emotional resilience, and the ability to give and receive feedback](vr-simulation-implicit-hidden-learning-outcomes.md) — related
 - [Student-related barriers including resistance to PBL, work overload, dominance by a few students, high expectations of tutors, and insufficient communication skills hinder PBL implementation at Debre Berhan University medical school](dbu-pbl-student-related-barriers.md) — related

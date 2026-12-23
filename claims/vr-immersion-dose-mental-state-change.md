@@ -66,7 +66,6 @@ Problems in the article itself, found on checking this page against it: The abst
 
 ## Related Claims
 - [University students reported higher activation, tone and wellbeing immediately after working in didactic VR programs than before](didactic-vr-shifts-activation-tone-wellbeing.md) — related
-- Changes across multiple mental-state parameters after didactic VR are correlated and show large Cohen-effect magnitudes, indicating a systemic intellectual event — related
 - [Higher immersiveness of even short didactic VR programs promotes greater changes in creativity than less immersive presentation](higher-immersiveness-greater-creativity-change.md) — a broader claim this one bears on
 - [Working with the same didactic program on ordinary monitors produced reliable creativity changes only on Johnson and Torrance measures, not on Rorschach](monitor-control-partial-creativity-gains.md) — a narrower finding that bears on this claim
 - [In a low-immersion didactic VR environment, no statistically significant changes in tone, excitement or well-being were found](low-immersion-vr-no-mental-state-changes.md) — reports the opposite

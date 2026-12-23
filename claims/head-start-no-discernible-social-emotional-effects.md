@@ -53,14 +53,10 @@ In the DHHS ACF (2010) randomized controlled trial, three social-emotional outco
 - [The evidence base for Head Start's school-readiness effects is small: only one of 40 eligible studies met WWC group design standards](head-start-evidence-base-single-rct.md) — related
 - [Head Start shows no discernible effects on mathematics achievement for 4-year-old children](head-start-no-discernible-mathematics-effects.md) — related
 - [Supplemental analyses show statistically significant positive Head Start effects on one social-emotional subscale and two mothers' race/ethnicity subgroup comparisons for the 3-year-old cohort](head-start-supplemental-subgroup-subscale-effects.md) — related
-- The first trial also found social-emotional gains including increased attachment and initiative and reduced anxiety/withdrawal — related
 - [Preschool PATHS increases emotion knowledge and parent- and teacher-rated social competence in Head Start children](paths-preschool-improves-emotion-knowledge-social-competence.md) — related
 - [Head Start has potentially positive effects on general reading achievement for 3- and 4-year-old children, based on parent-rated emergent literacy](head-start-potentially-positive-reading-achievement.md) — related
-- Teacher-rated approaches to learning and math concepts and problem solving showed no differences between intervention and comparison children — related
-- Head Start impacts at the end of preschool were concentrated on language and literacy for 4-year-olds and on cognitive, social-emotional, health, and parenting outcomes for 3-year-olds, but faded by kindergarten and first grade — reports the opposite
-- The HSIS randomly assigned 2,559 3-year-olds and 2,108 4-year-olds from 84 grantee/delegate agencies to Head Start access or a control condition — related
 - [The REDI preschool SEL enrichment reduced high school behavior problems (d = 0.27) and emotional symptoms (d = 0.41) 14 years later in an RCT of Head Start classrooms.](redi-preschool-sel-reduced-high-school-symptoms.md) — related
 - [Early Head Start 3-year-olds were rated by their parents as lower in aggressive behavior than control children](ehs-age3-lower-aggressive-behavior.md) — related
 - [No significant post-test differences between intervention and control groups on total social skills or most problem-behavior measures](no-posttest-group-difference-social-skills.md) — related
-- [The AC1 program improved program-trained social-emotional skills in 3–4-year-olds, with high effects on emotion identification and expression, communication skills, sharing and helping, and problem-solving](ac1-trained-skills-improvement.md) — related
+- [Children in a preschool using AC1 scored higher than a comparison preschool on trained social-emotional skills, but had started higher, and gained significantly more only in communication and problem solving among these](ac1-trained-skills-improvement.md) — related
 - [TSIS social intelligence increased within the intervention group, with a significant between-group difference only on the Social Skills subscale](ct-course-social-intelligence-mixed-effects.md) — related

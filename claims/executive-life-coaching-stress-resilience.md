@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Executive/life coaching improved stress management self-efficacy and resilience in first-year medical students with high adherence and no adverse events
-description: Executive/life coaching improved stress management self-efficacy and resilience in first-year medical students with high adherence and no adverse events
+title: "First-year medical students reported higher self-efficacy for managing stress after executive/life coaching in a single-group study, while the single-item stress measure and most resilience factors did not change significantly"
+description: "First-year medical students reported higher self-efficacy for managing stress after executive/life coaching in a single-group study, while the single-item stress measure and most resilience factors did not change significantly"
 id: executive-life-coaching-stress-resilience
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Executive/life coaching improved stress management self-efficacy and resilience in first-year medical students with high adherence and no adverse events
+# First-year medical students reported higher self-efficacy for managing stress after executive/life coaching in a single-group study, while the single-item stress measure and most resilience factors did not change significantly
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Self-efficacy for managing stress was significantly improved after executive/life coaching. [→ Donaldson M 2025](#donaldson-m-2025)
+`q2 i?` In a single group with no comparison, students' self-reported self-efficacy for managing stress was significantly higher after executive/life coaching. [→ Donaldson M 2025](#donaldson-m-2025)
 `q2 i?` Some resilience and stress outcomes were non-significant. [→ Donaldson M 2025 (2)](#donaldson-m-2025-2)
 
 ## Evidence
@@ -56,7 +56,7 @@ Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswo
 
 `q2 · i?` · `review · r2`
 
-In the same study, "Time management skills and energy for personal relationships were non–significant." The Friedricksson-Larsson stress measure was also non-significant, with 40.6% reporting improved stress and the rest reporting no increase.
+In the same study, "Time management skills and energy for personal relationships were non–significant." The Friedricksson-Larsson stress measure was also non-significant, with 13 of 32 respondents (40.6%) reporting an improved stress level and 13 of 32 reporting no increase in stress.
 
 > "Time management skills and energy for personal relationships were non–significant."
 

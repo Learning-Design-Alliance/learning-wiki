@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect"
-description: "AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect"
+title: "Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect"
+description: "Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect"
 id: ampps-11-word-problem-improvements
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 1
 ---
 
-# AMPPS-1:1 improved word-problem-solving performance for four of five students, with a medium statistically significant collective NAP effect
+# Four of five students improved in word-problem solving during AMPPS-1:1, with a medium, statistically significant pooled NAP effect but only one significant individual effect
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`

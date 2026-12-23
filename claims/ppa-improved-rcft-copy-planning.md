@@ -42,10 +42,10 @@ Results of the 2×2 mixed ANOVA in the preschool RCT: RCFT copy interaction F(1,
 > "Scores increased from 14.05 ± 4.88 to 19.95 ± 1.39 in the experimental group (Δ = +41.9%) and decreased from 16.72 ± 4.12 to 15.76 ± 3.73 in the control group (Δ = −5.8%), with a large post-test effect (Hedges’ g = 1.36)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The BVMT-R memory results (eta squared 0.937, g = 5.14, exactly zero change in every control child) are called implausible by the authors themselves; no claim rests on them, except that the ANCOVA claim's 'every outcome' includes them.
 
 ## Related Claims
 - [RCFT construction-on-the-frame planning measure showed only a borderline non-significant Group × Time interaction](ppa-construction-on-frame-borderline-interaction.md) — related
-- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related
+- [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related
 - [UOT produced greater planning and organization gains than SS on BRIEF Plan/Organize ratings, but not on the treatment-blind Challenge Task](uot-brief-plan-organize-greater-gains.md) — related
 - [Game-based digital interventions show no significant effect on BRIEF-measured working memory, initiation, planning/organization, or organizing materials in children with ADHD](game-based-interventions-no-effect-brief-cognitive-subdomains-adhd.md) — related

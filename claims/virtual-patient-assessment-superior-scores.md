@@ -45,6 +45,5 @@ Kruskal-Wallis comparison of scores across the four evaluation methods (Table 3,
 
 
 ## Related Claims
-- In the active learning pharmaceutical care course no student failed and the overall average grade was 7.97 (SD 0.59) on a 0–10 scale — related
 - [Students' self-rated competency on all 25 evaluated competencies rose significantly from pre-test to post-test in a pharmaceutical care course using active learning methods, in one uncontrolled pre-post study](active-learning-pharmaceutical-care-competency-gains.md) — related
 - [Most students in the course preferred active learning methods over traditional methods and wanted them in other disciplines](students-prefer-active-learning-pharmacy-course.md) — related

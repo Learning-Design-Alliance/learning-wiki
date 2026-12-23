@@ -46,8 +46,8 @@ The article recommends that further examination of P4T-based workshops and semin
 
 - [After adjusting for pretest scores, no statistically significant between-group differences were found on any educational belief subscale](../claims/no-between-group-belief-differences.md) [~W]
 - [After adjusting for pretest scores, no statistically significant between-group difference was found in posttest need for cognition](../claims/no-between-group-nfc-difference.md) [~W]
-- [Within the experimental group, teachers' need for cognition increased significantly from pretest to posttest after the P4TEduP, with a large effect size](../claims/p4tedup-within-group-nfc-increase.md) [+W]
-- [Within the experimental group, teachers' self-rated progressivism scores increased significantly from pretest to posttest after the P4TEduP, with a large effect size](../claims/p4tedup-within-group-progressivism-increase.md) [+W]
+- [Teachers' self-rated need for cognition rose from pretest to posttest in the group that took the P4TEduP (d = −1.21 as printed), but did not differ from the control group after adjusting for pretest scores](../claims/p4tedup-within-group-nfc-increase.md) [+W]
+- [Teachers' self-rated progressivism rose from pretest to posttest in the group that took the P4TEduP (d = −1.06 as printed), but did not differ from the control group after adjusting for pretest scores](../claims/p4tedup-within-group-progressivism-increase.md) [+W]
 
 ## Related Strategies
 

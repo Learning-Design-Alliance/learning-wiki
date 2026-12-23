@@ -71,8 +71,6 @@ Results-section synthesis describing narrative medicine as an approach that "has
 
 ## Related Claims
 - [Communication skills training programs improve clinician patient-centeredness, but training approaches are variable and long-term retention is untested](cst-programs-improve-patient-centeredness-short-term.md) — related
-- Empathy is the most frequently studied soft skill in medical education literature (22 of 83 included studies) — related
-- Experiential knowledge from clinicians and patients is underrepresented in the obstetric emergency literature — related
 - [Students perceive that interacting with others in experiential learning fosters empathy and a sense of community by enhancing perspective-taking (beauty)](students-interaction-empathy-perspective-taking.md) — related
 - [Empathy and communication interventions show short-term gains but evidence on persistence over time is inconsistent](soft-skills-intervention-gains-not-sustained.md) — related
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](reflective-practice-enhances-cpr-retention.md) — related
@@ -82,7 +80,7 @@ Results-section synthesis describing narrative medicine as an approach that "has
 - [Student-centered innovative strategies (PBL, EBL, simulation, TBL, blended and online learning) showed positive effects in pharmaceutical care learning](innovative-strategies-positive-effects-pharmaceutical-care.md) — related
 - [Simulation increases participants' empathy, communication and interpersonal skills and decreases anxiety](simulation-increases-empathy-communication-skills.md) — a narrower finding that bears on this claim
 - [Virtual patient interventions improved medical students' empathy in all 19 included studies, with effects reported immediately after intervention in 17 studies](vp-interventions-empathy-improvements-all-19-studies.md) — a narrower finding that bears on this claim
-- [Clinical placement experiences, including early placement and patient interactions, enhance SDL](clinical-placement-enhances-sdl.md) — related
+- [A scoping review links clinical placement, including early placement and contact with patients, to stronger self-directed learning](clinical-placement-enhances-sdl.md) — related
 - [Demonstrating compassion in serious illness conversations is more challenging via telehealth because the whole person cannot be seen](sic-compassion-telehealth-challenge.md) — related
 - [Well-described qualitative evaluations of NM programmes reported positive impacts most frequently on relationship-building (15 programmes), empathy (10) and perspective-taking/reflection (10)](nm-qualitative-evaluations-competency-impacts.md) — a narrower finding that bears on this claim
 - [Adding an aging simulation suit experience to theoretical training improves clinical empathy (JSPE-HPS total) in long-term care professionals](aging-suit-improves-jspe-total-empathy.md) — a narrower finding that bears on this claim
@@ -96,7 +94,7 @@ Results-section synthesis describing narrative medicine as an approach that "has
 - [Students self-assessed all five targeted skills as significantly improved after the combined simulation and bedside course](self-assessed-competence-gains-pain-course.md) — a narrower finding that bears on this claim
 - [Core concepts such as active listening and respect emerge after the lecture curriculum but decrease in prominence after the clinical skills curriculum](active-listening-respect-not-instilled.md) — related
 - [Reflective writing interventions significantly changed student empathy in all analysed studies](reflective-writing-empathy-change.md) — a narrower finding that bears on this claim
-- [PBL curricula instill more confidence in social and communication skills among undergraduate medical students](pbl-confidence-social-communication-skills.md) — related
+- [Five studies suggest that undergraduate medical students taught with PBL feel more confident in their social and communication skills](pbl-confidence-social-communication-skills.md) — related
 - [A single professionalism conference before narrative writing produced predominantly higher-level reflections, while control students' narratives showed predominantly lower-level reflection](professionalism-conference-higher-reflection-levels.md) — a narrower finding that bears on this claim
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ communication skill scores over eight weeks, while control-group scores changed minimally and non-significantly](gibbs-narrative-writing-communication-increase.md) — a narrower finding that bears on this claim
 - [Narrative writing based on Gibbs’ reflective model significantly increased nursing students’ empathy scores over eight weeks, while control-group empathy did not change significantly](gibbs-narrative-writing-empathy-increase.md) — a narrower finding that bears on this claim

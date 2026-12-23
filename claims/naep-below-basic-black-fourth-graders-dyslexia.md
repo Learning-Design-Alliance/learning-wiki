@@ -67,7 +67,4 @@ Quote is from White and associates' examination of a nationally representative s
 ## Related Claims
 - [Sharing a dyslexia diagnosis with the child is associated with feeling empowered, while undiagnosed dyslexia is linked to poor self-view and the school-to-prison pipeline](dyslexia-diagnosis-empowerment-vs-undiagnosed-harms.md) — related
 - [Large shares of U.S. 4th and 8th graders read below the NAEP Basic level in reading comprehension](naep-2005-below-basic-reading.md) — related
-- Most U.S. 8th graders read below proficiency: 69 percent fall below the proficient level and 26 percent below the basic level on the 2007 NAEP reading assessment — related
 - [The authors argue that conventional reading classes with no strategies cannot improve reading performance](conventional-strategy-free-reading-classes-ineffective.md) — related
-- National writing assessment data show most US 8th graders perform below proficiency in writing — related
-- The 2013 NAEP reading assessment found 65% of fourth graders and 64% of eighth graders were not proficient readers, improving little from prior decades — a broader claim this one bears on

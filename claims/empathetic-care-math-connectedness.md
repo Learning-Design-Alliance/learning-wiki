@@ -49,6 +49,5 @@ Narrative review reporting Maloney and Matthews (2020), a mixed study with 12 ma
 
 ## Related Claims
 - [A racial school-climate gap exists: White and Asian students generally report higher safety, support, and connectedness than African American, American Indian, and Hispanic students](racial-school-climate-gap-students.md) — related
-- Youth-led action research found that many California high school students did not feel cared for by adults at school — related
 - [High implementation of trauma-engaged practices was associated with higher elementary students' caring-others perceptions](implementation-associated-elementary-caring-others.md) — related
 - [Teachers' provision of opportunities to belong predicts Black and Latine students' class engagement and overall school engagement](opportunities-to-belong-predict-engagement.md) — related

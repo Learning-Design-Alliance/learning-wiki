@@ -46,8 +46,4 @@ Ziad Mohammed Mahmoud Qabaja, Jamal Subhi Ismail Nafi’, Maisa’ Issa Khalil A
 
 ## Related Claims
 - [All training policies narrowed the prior-knowledge achievement gap from pretest to posttest, with BKT achieving the largest reduction (77.1%)](bkt-largest-achievement-gap-reduction.md) — a broader claim this one bears on
-- Three-way interaction of group, gender and pre-achievement favored high-achievement males in the experimental group — related
 - [DRL scaffolding significantly benefits high prior knowledge students while BKT does not, and condition-by-prior-knowledge interactions are not significant](drl-benefits-high-prior-knowledge-students.md) — related
-- Gender × pre-achievement interaction favored males in the high achievement group — related
-- High pre-achievement students significantly outscored low pre-achievement students in reading comprehension — related
-- The “SQP2RS via WTL” strategy produced significantly higher 10th-grade English reading comprehension scores than traditional teaching — related

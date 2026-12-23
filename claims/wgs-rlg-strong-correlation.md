@@ -51,4 +51,3 @@ Pearson correlation analysis between WGS and RLG scores across three µ calibrat
 - [The WGS yields interpretable results with very small sample sizes where Rasch-based approaches are not applicable](wgs-small-sample-advantage.md) — related
 - [Normalized gain g maps to a range of IRT-estimated gains roughly 1 logit wide for individual students, limiting g as an individual learning measure (r = 0.93 with Δθ)](delta-theta-vs-normalized-gain-individual.md) — related
 - [The three common methods for calculating normalized gain (g, gI, and c) are highly correlated at r of at least 0.93, so choice of method made little difference in this dataset](nissen-lasso-three-g-methods-correlated-r93.md) — related
-- [The three methods of calculating normalized gain (g, gI, and c) are highly correlated (r≥0.93), with the largest disagreements occurring when gI was much lower](normalized-gain-methods-correlations-nissen-2016.md) — related

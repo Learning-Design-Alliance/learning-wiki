@@ -47,6 +47,5 @@ Authors' interpretation of the main analysis results: "bridges between 3.9% and 
 
 ## Related Claims
 - [Initiating ADHD medication has a small positive average long-term effect on Norwegian grade eight national test scores in numeracy and reading, but not clearly in English](adhd-medication-initiation-small-positive-national-test-effect.md) — related
-- Estimated effects of ADHD medication initiation vary minimally across test domains, with numeracy showing a slightly more positive effect — related
 - [A third systematic review concluded ADHD medication reduced symptoms and impairments but found limited and inconsistent evidence for long-term medication effects on social functioning, academic achievement, employment status, and psychiatric comorbidity](adhd-medication-limited-long-term-functional-effects.md) — a broader claim this one bears on
 - [ADHD is associated with poor academic outcomes, including lower grade point average, increased grade retention, and lower rates of high-school graduation and post-secondary education](adhd-poor-academic-outcomes-longitudinal.md) — related

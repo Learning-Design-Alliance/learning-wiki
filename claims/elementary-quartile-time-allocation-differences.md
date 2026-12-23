@@ -46,9 +46,4 @@ Stoelinga, S. R., with Hart, H. and Schalliol, D. (2008). The Work of Chicago Pu
 
 
 ## Related Claims
-- CPS principals work about 60 hours per week and shifted time toward instructional activities from 1997 to 2007 — related
-- The same four roadblocks to school improvement topped principals' rankings across ten years of surveys, with subgroup contrasts in emphasis — related
-- Principals' email communication with teachers and parents expanded substantially by 2005, though most elementary principals still never emailed parents — related
 - [Teachers rate principal instructional leadership highly even in many bottom-quartile schools](principal-instructional-leadership-ratings-distribution.md) — related
-- Principals most commonly cited time for teacher planning, difficulty removing poor teachers, community social problems, apathetic parents, test-score pressure, and problem students as roadblocks — related
-- LSC parent and community members make a substantial time commitment to their schools, beyond formal council duties — related

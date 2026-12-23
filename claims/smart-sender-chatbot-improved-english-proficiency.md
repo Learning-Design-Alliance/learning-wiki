@@ -47,6 +47,6 @@ Between-group comparison in a non-equivalent control group pre-test-post-test de
 ## Related Claims
 - [Chatbot-driven e-classes enhanced student engagement within L2 e-classes](smart-sender-chatbot-enhanced-engagement.md) — related
 - [Chatbot-driven gamified e-classes on the Smart Sender platform increased student motivation in L2 e-classes](smart-sender-chatbot-increased-l2-motivation.md) — related
-- [Chatbot practice improved correctness mainly in comma, colon and period usage, with binomial effect sizes from d = 0.80 to d = 1.40](chatbot-gains-comma-colon-period-effect-sizes.md) — a narrower finding that bears on this claim
+- [After practice, the chatbot group used commas, colons and periods correctly more often than the paper-exercise group](chatbot-gains-comma-colon-period-effect-sizes.md) — a narrower finding that bears on this claim
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
 - [The Among us-based gamification group obtained significantly better post-test linguistic competence means than the transmission-model control group](amonglish-gamification-linguistic-competence-posttest.md) — related

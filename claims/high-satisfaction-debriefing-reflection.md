@@ -46,6 +46,5 @@ Descriptive analysis of the 18-item Satisfaction with Simulation Experience Scal
 
 ## Related Claims
 - [Students rate clinical reasoning skills and overall satisfaction highest among self-reported outcomes](cataract-vsim-highest-rated-outcomes.md) — related
-- [Nursing students report high satisfaction and self-confidence after hybrid simulation training](high-satisfaction-self-confidence-hybrid-simulation-nursing.md) — related
 - [Hybrid standardized patient simulation plus mobile application training produced higher clinical surgical nursing competence scores than a mobile-app-only hospital course](hybrid-sim-mobile-app-clinical-competence-gain.md) — related
 - [Cultural competence scores differed significantly between the hybrid simulation group and the control group](hybrid-sim-cultural-competence-gain.md) — related

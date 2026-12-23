@@ -47,7 +47,7 @@ The primer's social-and-cognitive-benefits section reports, citing Clarke et al.
 
 - [In the Tucson household ethnography, exchanges within households' social networks were often reciprocal and built mutual trust through shared practical activities.](household-exchange-networks-are-reciprocal-and-build-trust.md) — related
 - [Social trust predicts which urban schools improve, and trust is built by reducing staff vulnerability](social-trust-vulnerability-school-change.md) — related
-- [Using co-regulation strategies helped facilitators and youth build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
+- [Facilitators and youth reported that co-regulation strategies helped them build warm, trusting relationships](co-regulation-builds-warm-trusting-relationships.md) — related
 - [Relational trust shapes whether SWOT functions as organisational learning or superficial compliance](trust-determines-swot-diagnostic-quality.md) — related
 - [Quality of staff-student and staff-parent relationships most strongly defines safe schools, with disadvantaged high-relationship schools feeling safer than advantaged low-relationship schools](relationship-quality-defines-safe-schools.md) — related
 - [Participants reported that the trust-building collaborative environment enabled open and vulnerable sharing](trust-climate-enabled-open-sharing.md) — a narrower finding that bears on this claim
@@ -59,10 +59,8 @@ The primer's social-and-cognitive-benefits section reports, citing Clarke et al.
 - [Participation in dialogic-interaction interventions is associated with improved well-being, self-confidence and quality of life](dialogic-leadership-improves-wellbeing-self-confidence.md) — related
 - [Dialogic leadership is associated with increased social cohesion, including social unity, lasting friendships and greater community involvement](dialogic-leadership-increases-social-cohesion.md) — related
 - [Trust is a key enabler of knowledge sharing in online learning communities](trust-enables-knowledge-sharing-online.md) — related
-- One Life improves friendship development skills, particularly with the opposite sex — related
 - [Over time CBR workers occupied dual roles of expert and close friend for participants, converging with high 'Building trust' ENACT scores](cbr-workers-dual-roles-expert-and-close-friend.md) — a narrower finding that bears on this claim
 - [The decrease in off-task interactions suggests students built successful collaborations, consistent with off-task interaction serving student positioning within groups](off-task-decrease-suggests-collaborations-formed.md) — related
 - [Students in project-based lab teams most often described functional team dynamics, though self-formed friend teams were not always functional](project-team-dynamics-functional.md) — related
 - [Empathy is co-constructed through communication, a reciprocal dynamic the individual-faculty model does not capture](empathy-co-constructed-dynamic.md) — related
-- Communication skills and empathy are regarded as interpersonal skills that enable PSC implementation — related
-- [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](baskin-climate-transfer-other-subjects.md) — related
+- [Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects](baskin-climate-transfer-other-subjects.md) — related

@@ -41,7 +41,7 @@ The presentation situates intelligence augmentation within the field of computer
 
 - [Collaborative situations often fail to be productive in practice, so orchestrating collaboration is not simple](../claims/collaborative-situations-often-fail-productive.md) [-W]
 - [Well-structured collaborative learning is extremely effective, especially for learning concepts and complex problem solving](../claims/well-structured-collaborative-learning-effective.md) [+W]
-- [Computer-supported collaborative learning with simulation programs fostered conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
+- [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](../claims/cscl-simulation-conceptual-change-cognitive-engagement.md) [+W]
 
 ## Related Theories
 - [Ia Collaborative Learning Four Verbs](ia-collaborative-learning-four-verbs.md)

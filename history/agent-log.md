@@ -5,6 +5,19 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · Corrections to published claims; leftovers of removed claims cleared
+
+- **The agents' corrections to pages already published** (the last four rows of the table below): about 2,150 claims corrected and
+  648 removed, their labels on citing pages updated. On 55 principle and pattern pages 104 sentences or table rows had rested on a
+  removed claim; each was read and either rests on its other claims, says it is an untested default, or is gone.
+- **40,737 bullets on 24,047 pages still stated removed claims as plain text.** `remove_pages.py` dropped a bullet only when it was
+  nothing but the link; "- [title](link) - related" lost its link and kept its words, in every pruning since October. They are cleared
+  and the tool now drops the whole bullet unless it also links a page that stays.
+- **About 750 citation lines that linked to a search page or a licence** now carry the work's own DOI or address, looked up one by one.
+  Three sources have none to give (a federal slide deck, a 1921 notices column, a conference talk) and carry no link.
+- Two contract views lost their only direct evidence for one action (`summative-assessment` check-scorers, `stress-inoculation-training`
+  multi-week follow-up); their expected status is now `extrapolated`.
+
 ## 2026-12-23 · Claims checked against the full article by agents; two fetching errors fixed
 
 At the maintainer's request (agent quota to use by 2026-12-25), agents read the articles behind 12,392 claims in full or by

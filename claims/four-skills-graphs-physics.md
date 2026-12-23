@@ -46,10 +46,8 @@ The article's framing section enumerates four skills, stating that "Learning to 
 
 
 ## Related Claims
-- [Modelling with Modellus helped students distinguish and correctly interpret multiple representations such as trajectories versus coordinate graphs](modellus-multiple-representations-interpretation.md) — related
+- [Students reported that modelling with Modellus helped them distinguish and interpret multiple representations such as trajectories and coordinate graphs](modellus-multiple-representations-interpretation.md) — related
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
-- Michael's classroom talk shows a commitment to external coherence between intuitive physical explanation and mathematical/graphical representations — related
 - [Sensorimotor action supports learning when it makes concept-relevant relations easier to process](action-helps-when-concept-relevant-relations-easier.md) — related
-- Graphing difficulties cluster into graph construction, variable ordering, and data translation categories, with construction difficulties most frequent — related
 - [Preliminary informal-education experience indicates weather stations have strong potential for developing students' data collection, graphing, and interpretation skills](weather-station-preliminary-data-skills-potential.md) — related
 - [Professors planned and thought about data before graph construction, while most undergraduates relied on intuition and task data when reflecting](expert-novice-graph-reasoning-differences.md) — a narrower finding that bears on this claim

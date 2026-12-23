@@ -46,9 +46,6 @@ The interview analysis found teachers did not explicitly reference special guidi
 
 ## Related Claims
 - [Teachers' felt need for clear assessment of CLEs was mostly not accompanied by awareness of new student competencies in the CLE classroom](assessment-need-not-accompanied-by-new-competency-awareness.md) — related
-- Teachers' conceptions of CLEs varied across the different countries — related
-- Teachers were aware that demanding planning was needed for successful CLE implementations — related
-- Teachers in four European countries conceived web-based CLEs as environments with possibilities for initiating pedagogical innovation and enhancing personal professional development — related
 - [Minimal guidance is less effective for novices than explicit instruction](minimal-guidance-less-effective-for-novices.md) — related
 - [Teachers' positive conceptions of CLEs held even where national school culture differed greatly from the CLEs' design principles](cle-conceptions-robust-to-national-school-culture-differences.md) — related
 - [Lasting pedagogical change is more likely when teachers try out strategies, receive feedback, and iteratively improve across multiple workshops](iterative-follow-up-supports-lasting-change.md) — related

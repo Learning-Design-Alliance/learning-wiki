@@ -46,4 +46,3 @@ Categorised analysis of the 2011 video corpus; the authors describe the observed
 
 ## Related Claims
 - [Blinded video-based scoring showed acceptable inter-rater agreement for technical and non-technical performance](inter-rater-agreement-video-performance-scoring-shoulder-dystocia.md) — related
-- In the 2011 cohort, 35% of student videos had correct physics, 47% presented ideas clearly, 75% connected proposal to product and 87% had a logical sequence — related

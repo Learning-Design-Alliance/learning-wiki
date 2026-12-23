@@ -45,7 +45,6 @@ Comparison of average course grades by orientation group (Table IV; combined-sem
 
 
 ## Related Claims
-- Biology majors performed significantly better than health science majors in course grade in the S15 semester but not in S14, with a combined-semesters advantage for biology — related
 - [Male students score higher on average in mathematics achievement than females in both grades in descriptive comparisons](gender-descriptive-achievement-gap-grades-10-11.md) — related
 - [Male-instructed classes show a small performance gender gap in favor of males (0.20 SD), while female-instructed classes show no significant gap](male-instructed-classes-performance-gap.md) — related
 - [Framework-oriented students show borderline-significantly higher FCI gains than performance-oriented and vaguely-defined students in an IPLS course (g = +0.22 vs +0.13 and +0.04)](framework-oriented-higher-fci-gains-ipls.md) — related

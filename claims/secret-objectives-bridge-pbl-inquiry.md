@@ -46,4 +46,3 @@ Theoretical argument in the conclusions section: the authors position secret obj
 
 ## Related Claims
 - [Precisely scripted demonstration laboratories offer little learning value and may foster less-expert beliefs, while inquiry elements promote expert-like beliefs](scripted-labs-little-added-value-inquiry-promotes-expert-beliefs.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Genetics Tutor produced average pretest-to-posttest learning gains of about 18 percentage points across 45 single-unit evaluations.
-description: The Genetics Tutor produced average pretest-to-posttest learning gains of about 18 percentage points across 45 single-unit evaluations.
+title: "Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations"
+description: "Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations"
 id: genetics-tutor-18-percentage-point-gains
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# The Genetics Tutor produced average pretest-to-posttest learning gains of about 18 percentage points across 45 single-unit evaluations.
+# Students using the Genetics Tutor gained about 18 percentage points on average from pretest to posttest across 45 single-unit evaluations
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`

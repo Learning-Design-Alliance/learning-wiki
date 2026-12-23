@@ -84,7 +84,7 @@ Same segment-level binary re-analysis using the preferred controlled model: "a 9
 
 ## Related Claims
 - [MQI Coaching improved student-rated Ambitious Instruction in the implementation year, with no significant follow-up-year effect](mqi-coaching-ambitious-instruction-year1.md) — related
-- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year](mqi-coaching-increased-math-teaching-retention.md) — related
+- [Random assignment to MQI Coaching increased the likelihood that teachers taught math again in the follow-up year, an exploratory finding](mqi-coaching-increased-math-teaching-retention.md) — related
 - [MQI Coaching produced large follow-up-year effects on observed instruction across three MQI dimensions](mqi-coaching-mqi-dimension-effects-followup.md) — related
 - [In a randomized trial, MQI video-based coaching improved teachers' instruction on three MQI domains relative to control](mqi-coaching-randomized-trial-improved-instruction.md) — related
 - [The PD significantly improved the Richness of Mathematics dimension of instructional practice (23 percentile points) but not Student Participation or Errors and Imprecision in spring](pd-improved-richness-of-mathematics-practice.md) — related

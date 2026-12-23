@@ -42,9 +42,8 @@ Omnibus Friedman rank sum tests on eye-tracking data from the 33 participants as
 > "The results showed significant differences in both fixation duration (χ² = 73.8, df = 4, p < 0.001) and visit duration (χ² = 75.93, df = 4, p < 0.001) between AOIs."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Knowledge means of 6.0 to 7.0 are printed as the number of incorrect answers on a five-item test, which allows at most 5.
 
 ## Related Claims
 - [Upper quadrants of the graphical intervention attracted significantly longer fixation than lower quadrants, with the bottom text block among the least-fixated areas](upper-quadrants-longer-fixation-than-lower.md) — possibly the same claim (merge candidate)
 - [No statistically significant differences in mean fixation duration across areas of interest, despite large differences in total fixation duration](no-mean-fixation-duration-differences-aois.md) — related
-- Mean gaze duration shows no significant difference across interface interest areas — related

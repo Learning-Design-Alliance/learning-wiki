@@ -44,8 +44,7 @@ Quasi-experimental one-group pretest–posttest study of 47 Grade 11 EFL learner
 
 ## Related Claims
 - [Error rate per 100 words decreased from 7.84 to 4.12 after corpus consultation, in one group measured before and after with no comparison group](corpus-consultation-error-rate-halving.md) — related
-- [Corpus-based high-frequency word instruction produced gains across multiple writing subskills, largest in discourse coherence, cohesive device density, and collocational accuracy](corpus-intervention-multidimensional-subskill-gains.md) — a narrower finding that bears on this claim
+- [Scores on multiple writing subskills rose from pre-test to post-test during corpus-based high-frequency word instruction, notably in discourse coherence, cohesive device density, and collocational accuracy, in one group with no comparison group](corpus-intervention-multidimensional-subskill-gains.md) — a narrower finding that bears on this claim
 - [GBSRI significantly improved Thai undergraduates' overall English paragraph writing scores after eight weeks](gbsri-improves-thai-undergraduate-writing-scores.md) — related
-- [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
-- Overall academic writing performance improved significantly from pretest to posttest after the AI-assisted writing intervention — related

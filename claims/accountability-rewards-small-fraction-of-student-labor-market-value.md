@@ -42,7 +42,7 @@ The authors' concluding argument: "we conclude that accountability systems may b
 > "Nevertheless, we conclude that accountability systems may be worthwhile. Even in states with aggressive financial incentives, the marginal reward to schools for raising student performance is a small fraction of the potential labor market value for students."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: abstract only
 
 ## Related Claims
 - [Multiple non-academic competencies (leadership, sports-related skills, work habits, prosocial behavior, locus of control) appear to predict students' later success in higher education and the labor market](non-academic-competencies-predict-later-success.md) — related

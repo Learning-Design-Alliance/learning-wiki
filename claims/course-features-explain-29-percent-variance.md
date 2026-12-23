@@ -45,12 +45,9 @@ Variance decomposition from the unconditional HLM (Model 1) fit to the 4,365-stu
 
 
 ## Related Claims
-- Persistence varies both within and between students, warranting multilevel modeling, and level-1 predictors explained 18% of variance — related
 - [Classroom and institutional differences account for little variance in engagement; nearly all variance is between students](engagement-variance-mostly-student-level.md) — related
 - [Roughly 45% of variance in Chinese adolescents' achievement lies between schools, supporting multilevel modeling](between-school-variance-achievement-icc-pisa-china.md) — related
-- Teacher-level intraclass correlations indicated 11.7% of pre-test and 40.6% of post-test ability variance lay at the teacher level — related
 - [Between-class variance accounts for roughly a quarter of variance in students' system-thinking performance measures](between-class-variance-system-thinking.md) — related
 - [Approximately 13–14% of total variance in first-grade written composition is attributable to differences among classrooms](classroom-level-variance-written-composition-first-grade.md) — related
 - [Neighbourhood, district, and municipality variation contributes little to achievement (under 2% of variance collectively) and does not interact with student EA-PGI](residential-areas-small-effects-no-pgi-interaction.md) — related
 - [Content knowledge gains, but not research skills gains, varied significantly by course section (intraclass correlation 0.21).](pathways-over-time-section-variation-content-gains.md) — related
-- [Resident-to-resident variation explains about one-third of total variance in the complete dataset and more than 40% in the year-1 portfolio](resident-variance-proportion-wba-portfolio.md) — a narrower finding that bears on this claim

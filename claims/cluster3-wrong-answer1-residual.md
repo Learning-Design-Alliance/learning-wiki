@@ -46,7 +46,5 @@ Standardized residual analysis (Table 6) of hybrid cluster membership versus sel
 
 ## Related Claims
 - [Hybrid cluster membership is statistically significantly associated with students' multiple-choice answer selection on a physics quiz question](cluster-membership-associated-with-mc-answers.md) — a broader claim this one bears on
-- Students in Cluster 1 selected the correct multiple-choice answer far more often than expected, supporting its interpretation as a correct-strategy cluster — related
-- Cluster 4 favored Wrong Answer 2 more than by chance, while Cluster 2 showed no strong allegiance to any answer — related
 - [LLMs' generation probabilities for multiple-choice distractors correlate moderately with how often students choose them](llm-distractor-likelihood-moderately-tracks-student-choices.md) — related
 - [Processing fluency directs student attention to the most accessible cues (initial velocity, mass), which combine with associative activation to produce wrong comparisons](processing-fluency-accessible-cues-projectile.md) — related

@@ -47,7 +47,6 @@ Repeated-measures ANOVA in the overnight sleep lab experiment with 34 analyzed p
 ## Related Claims
 - [Social learning feedback transferred to speeded purchase choices overnight but not to implicit evaluation, with no TMR effects on either measure](feedback-transfers-to-speeded-choice-not-implicit.md) — related
 - [Social learning-induced evaluation updating enlarged after overnight sleep for both cued and uncued snacks, without a significant TMR cueing effect](sleep-enlarges-social-evaluation-updating.md) — related
-- Overnight N2 sleep spindle density predicted overnight evaluation updating for cued snacks — positively for higher and negatively for lower feedback — but not for uncued snacks — related
 - [Cue-elicited delta-theta EEG power during sleep predicted overnight evaluation updating for cued but not uncued snacks](delta-theta-power-predicts-cued-updating.md) — related
 - [TMR showed only a non-significant trend toward larger evaluation updating at 3-day delay, alongside a significant cueing-driven familiarity increase at that delay](delayed-tmr-familiarity-increase.md) — related
 - [Evaluation updating tracked memory for the feedback direction: only correct recall of peers' feedback direction produced following of peers' higher evaluations](subsequent-memory-moderates-evaluation-updating.md) — related

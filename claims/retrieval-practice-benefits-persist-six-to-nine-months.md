@@ -61,6 +61,7 @@ The chapter reports, citing Carpenter et al. (2009), research with middle-school
 > "In research with middle-school students, Carpenter et al. (2009) found that initial retrieval practice of history facts enhanced retention relative to repeated study on a ﬁnal test given 9 months after the initial learning session."
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
 
 ## Related Claims
 
@@ -70,5 +71,4 @@ The chapter reports, citing Carpenter et al. (2009), research with middle-school
 - [Most middle and high school students surveyed after classroom retrieval practice programs viewed them positively and said frequent retrieval practice helped them feel less nervous about exams](students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness.md) — related
 - [Test-enhanced learning generalizes across education levels, from elementary school (g = 0.328) through university/college (g = 0.486).](testing-effect-generalizes-education-levels.md) — related
 - [In the author's cited longitudinal classroom experiments, lessons with retrieval practice raised course grades from a C to an A level, and three spaced retrieval opportunities were optimal even nine months later](classroom-experiments-retrieval-grades-and-spacing.md) — related
-- [Retrieval practice has been implemented and studied in authentic middle school classrooms, with general recommendations for applied research](retrieval-practice-implementation-middle-school-classrooms.md) — related
 - [The review reports that repeated testing produced better long-term retention than repeated spaced study in a randomized controlled trial of residents, up to 6 months after a conference](repeated-testing-beats-spaced-study-residents-rct-reported.md) — related

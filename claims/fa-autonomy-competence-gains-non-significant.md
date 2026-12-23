@@ -47,4 +47,4 @@ Summary of the quasi-experimental ANCOVA results: FA produced "a robust positive
 ## Related Claims
 - [Fa Relatedness Only Significant Motivation Gain](fa-relatedness-only-significant-motivation-gain.md)
 - [Under formative assessment, autonomy was the strongest motivational predictor of EFL achievement (β = 0.19)](autonomy-strongest-achievement-predictor-under-fa.md) — related
-- [Formative assessment produced a significant multivariate effect on EFL students' motivation at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related
+- [EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related

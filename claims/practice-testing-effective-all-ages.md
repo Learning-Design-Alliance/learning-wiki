@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i2` Meta-analyses show practice testing benefits learning (0.50 SDs vs restudy; 0.60–0.70 SDs vs no-activity controls), with negligible differences across elementary, secondary, and postsecondary students. [→ Garvin Brod 2021](#garvin-brod-2021)
+`q3 i2` Meta-analyses show practice testing benefits learning (0.50 SDs vs restudy; 0.60–0.70 SDs in a meta-analysis that also included no-activity controls), with negligible differences across elementary, secondary, and postsecondary students. [→ Garvin Brod 2021](#garvin-brod-2021)
 
 ## Evidence
 

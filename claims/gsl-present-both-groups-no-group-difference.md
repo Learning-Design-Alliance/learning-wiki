@@ -46,7 +46,6 @@ Behavioral analysis of RT change on the SRT task across the two sessions in 17 D
 
 ## Related Claims
 - [Children with developmental dyslexia show lower implicit sequence learning than typically developing children at both sessions, with no group difference in learning change](dd-lower-isl-both-days-no-change-difference.md) — related
-- No correlations were detected between short-term GMV or WMV change and changes in implicit sequence learning or general visuomotor skill — related
 - [SRT training decreases white matter volume in right cerebellar lobule 8 in children regardless of dyslexia status](srt-training-decreases-right-cerebellar-wmv.md) — related
 - [Two SRT training sessions increase gray matter volume in right cerebellar lobule 8 in children regardless of dyslexia status](srt-training-increases-right-cerebellar-gmv-children.md) — related
 - [Visuomotor tracking accuracy improved across sessions similarly for both training groups](tracking-accuracy-gains-both-groups.md) — related

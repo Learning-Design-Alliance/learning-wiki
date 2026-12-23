@@ -46,4 +46,3 @@ Group administration of a Bullough-style color triangle preference test to 99 fr
 
 
 ## Related Claims
-- Students in different course groups (B.A., Education, Art and Music) differed in aesthetic judgment types and in test-class-average correlations — related

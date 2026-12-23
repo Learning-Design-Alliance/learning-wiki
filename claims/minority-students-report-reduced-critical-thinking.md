@@ -64,7 +64,6 @@ Survey question on perceived accuracy of ChatGPT's information about the studied
 
 
 ## Related Claims
-- Most surveyed students reported a positive or neutral impact of ChatGPT use on their motivation and active participation in the physics course — related
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
 - [Potential negative consequences of LLM use in nursing education include academic integrity concerns, inaccurate output, bias, and over-reliance](llm-nursing-education-negative-consequences.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training
-description: VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training
+title: "VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training"
+description: "VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training"
 id: vr-advantage-persists-phase2
 status: review
 generated:
@@ -28,7 +28,7 @@ sources:
     rigour: 2
 ---
 
-# VR-trained novices again scored significantly higher than standard-guide trainees in phase-II evaluation two weeks after training
+# VR-trained novices again scored significantly higher than standard-guide trainees in the phase-II evaluation two weeks later, after both groups repeated their training
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q3`
@@ -61,10 +61,10 @@ Phase-II Global Assessment in the same re-test: the VR group "again scored signi
 > "In phase-II participants in the VR group again scored significantly higher than those in the SG group in all categories on the Global Assessment 5-Point Rating Scale (Table 5)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 4 prints the mean checklist steps as VR 1.5 (63%) and SG 3.8 (25%); the two counts look swapped. The abstract calls the knowledge-of-instruments improvement significant (p,0.01) while Table 6 gives p = 0.03 and says it failed to reach significance.
 
 ## Related Claims
-- [VR trainees showed a larger knowledge-of-instruments improvement between phases, which the article reports inconsistently](knowledge-instruments-improvement-mixed-reporting.md) — related
+- [VR trainees' larger knowledge-of-instruments improvement between phases did not reach significance after Bonferroni correction](knowledge-instruments-improvement-mixed-reporting.md) — related
 - [Within-group improvement between phase I and phase II was not statistically significant for either the VR or the SG group](no-significant-within-group-gain-between-phases.md) — related
 - [VR-trained novices completed a significantly higher percentage of procedure-specific checklist steps correctly than standard-guide trainees](vr-more-checklist-steps-correct-phase1.md) — related
 - [VR-trained novices scored significantly higher than standard-guide trainees in all Global Assessment categories for a simulated tibial IMN procedure](vr-higher-global-assessment-scores-phase1.md) — related

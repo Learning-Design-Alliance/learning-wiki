@@ -50,9 +50,7 @@ Independent-samples t-test comparing post-test listening scores of the podcast g
 ## Related Claims
 - [Using podcasts as a motivational teaching strategy significantly increased Iranian EFL learners' motivation for listening (ELCMS)](podcasts-increase-listening-motivation-efl.md) — related
 - [The zero class hour group and the traditionally taught group made statistically similar listening gains after two months](zero-class-hour-equivalent-to-traditional-listening-gains.md) — related
-- Post-test comprehension scores did not differ significantly between the strategy-instruction and skill-based groups despite a higher experimental mean — related
 - [Mobile podcast-based listening practice reduces EFL learners' listening anxiety more than desktop computer-based practice](mobile-podcasts-reduce-listening-anxiety.md) — related
-- Guessing and making-inference strategy instruction in L1 significantly improves EFL listening comprehension — related
 - [EFL higher education students who created and listened to mobile podcasts outperformed a control group on a listening-comprehension and vocabulary proficiency test after a six-week treatment](podcast-listening-comprehension-gain-saudi-efl.md) — possibly the same claim (merge candidate)
 - [Podcasting produced a statistically significant motivation difference between experimental and control group students in Greek secondary ESL classes](podcasting-motivation-eg-cg-significant-greek-secondary-esl.md) — related
 - [No statistically significant difference between the experimental and control groups in final assessment scores after the podcasting intervention](podcasting-no-achievement-difference-greek-secondary-esl.md) — reports the opposite

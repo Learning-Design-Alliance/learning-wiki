@@ -47,4 +47,3 @@ Feasibility was assessed through administrative data from the mLearning system, 
 ## Related Claims
 - [Participants found the IVR mLearning course acceptable, with 90% reporting they learned the same or more than in a conventional course](participant-acceptance-ivr-mlearning.md) — related
 - [Participants engaged with the mobile course mostly outside working hours, suggesting no disruption to service delivery](mlearning-calls-outside-working-hours.md) — related
-- All IVR-assigned participants completed the planned intervention, supporting feasibility and acceptability of IVR with guided reflection in occupational therapy education — related

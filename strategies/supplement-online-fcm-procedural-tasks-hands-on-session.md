@@ -39,7 +39,7 @@ The authors recommend a practical application: "retain the online FCM structure 
 
 ## Claims
 
-- [An entirely online flipped classroom model produces higher adjusted post-test infection control knowledge scores than traditional online teacher-centered instruction in first-year nursing students](../claims/online-fcm-higher-infection-control-knowledge.md) [+M]
+- [First-year nursing students in an entirely online flipped classroom had higher adjusted post-test infection control knowledge scores than a matched, non-randomised group taught by traditional online teacher-centered instruction](../claims/online-fcm-higher-infection-control-knowledge.md) [+M]
 - [The online FCM group scored higher than the control group on hand hygiene and sterile glove donning/doffing, but neither difference remained significant after Bonferroni correction](../claims/online-fcm-hand-hygiene-glove-scores-preliminary.md) [+W]
 - [Post-intervention knowledge scores correlate weakly-to-moderately with psychomotor skill scores, suggesting theoretical understanding and procedural performance are related but distinct](../claims/knowledge-skill-correlation-infection-control.md) [+W]
 - [No significant between-group differences favoring the online FCM were observed for personal protective equipment use or sterile field preparation, with a negligible effect size for sterile field](../claims/online-fcm-no-difference-ppe-sterile-field.md) [-W]

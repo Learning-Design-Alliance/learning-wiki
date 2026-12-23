@@ -47,5 +47,5 @@ Exploratory fourth-quarter independent between-group comparison in the randomize
 
 ## Related Claims
 - [Exploratory Fourth Quarter Contrasts Favor Horos Group](exploratory-fourth-quarter-contrasts-favor-horos-group.md)
-- [Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — related
-- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — reports the opposite
+- [Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — related
+- [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge or their questionnaire-rated critical-thinking disposition and core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — reports the opposite

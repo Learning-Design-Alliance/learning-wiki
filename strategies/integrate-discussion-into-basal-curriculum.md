@@ -38,7 +38,7 @@ For teachers constrained to a basal reading program, the article recommends impl
 
 ## Claims
 
-- [One EFL study reports that discussion-based instruction improved transfer of reading comprehension to beyond-lesson texts, but its printed means favour the control group](../claims/discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) [~W]
+- [In one EFL study, students taught with discussion-based approaches scored higher than basal-instruction students on comprehension of texts beyond the lessons, though the printed basal mean appears to be a misprint](../claims/discussion-based-instruction-improves-beyond-lesson-transfer-efl.md) [~W]
 - [Discussion-based instruction improves interpretive comprehension over basal instruction in EFL college students](../claims/discussion-based-instruction-improves-interpretive-comprehension-efl.md) [+W]
 - [Discussion-based instruction improves theme-related essay performance over basal instruction](../claims/discussion-based-instruction-improves-theme-essays-efl.md) [+W]
 - [Discussion-based instruction does not improve factual comprehension relative to basal instruction](../claims/discussion-based-instruction-no-factual-comprehension-advantage.md) [-W]

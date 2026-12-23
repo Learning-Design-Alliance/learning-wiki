@@ -66,4 +66,3 @@ Final-release resolved dimension scores (Table 4, 0–1 scale) show the misconce
 
 ## Related Claims
 - [Synthetic spoken fixtures received final-release aggregate AI scores of 100, 62 and 8 out of 100, with the expected qualitative ordering in both runs](calliope-fixture-aggregate-scores-ordering.md) — related
-- Duplicate evaluation requests in the final release reported an already-submitted state without repeat evaluation in the exercised path — related

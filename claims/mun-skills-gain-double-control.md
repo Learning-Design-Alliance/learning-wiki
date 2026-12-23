@@ -41,8 +41,8 @@ Component-level pre-post comparison (Table 6) in the eight-week quasi-experiment
 > "Students who took part in the MUN programme improved from 55.0% at the pre-test to 77.5% at the post-test, a rise of 22.5 percentage points. The control group, in comparison, moved from 57.0% to 68.1%, a gain of 11.1 percentage points."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed scores do not agree: the overall pre-test means are 17.62 and 17.28 out of 20 (86-88%), while Table 6 gives pre-test component scores of 50-62%. The 20-item test has no affective dimension, so the source of the affective percentages is not explained, and the post-test t test and effect size the discussion relies on are never printed.
 
 ## Related Claims
-- [The largest educational effect of the MUN programme appeared in the affective component (gain 28.4 vs 15.7 percentage points)](mun-affective-gain-largest.md) — related
+- [Affective-component scores rose more in the MUN class than in the conventionally taught class (28.4 vs 15.7 percentage points), the largest gain of the three components](mun-affective-gain-largest.md) — related
 - [The cognitive component of geopolitical literacy improved more in the MUN group than in the control group (gain 16.3 vs 9.0 percentage points)](mun-cognitive-gain-larger-than-control.md) — related

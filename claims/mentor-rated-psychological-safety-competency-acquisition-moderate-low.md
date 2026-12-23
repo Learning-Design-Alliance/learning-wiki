@@ -50,6 +50,5 @@ Phase 1 web-based consensus conference: 173 mentors from 11 pan-European countri
 
 ## Related Claims
 - [Mentors rate psychological safety competencies as highly significant despite low trainee acquisition](high-significance-low-acquisition-gap.md) — related
-- Institutional interventions to promote psychological safety competencies are rated as barely implemented yet highly significant — related
 - [The lowest-acquired psychological safety competencies concern assertively warning professionals about unsafe behavior, managing their negative reaction, and supporting second victims](lowest-acquired-competencies-warning-and-second-victim-support.md) — a narrower finding that bears on this claim
 - [Mentors' improvement proposals concentrate on training, safety culture and climate, and individual attitudes](mentor-proposals-training-culture-attitudes-dominant.md) — related

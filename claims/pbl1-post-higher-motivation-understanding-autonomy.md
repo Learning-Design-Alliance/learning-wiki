@@ -46,7 +46,6 @@ Mann–Whitney U comparison of independent anonymous Pre-PBL1 (n = 149) and Post
 
 ## Related Claims
 - [After the first PBL case, students perceived task distribution within groups as less fair than at baseline](pbl1-lower-perceived-fair-task-distribution.md) — related
-- After the refined second PBL case, students rated contextualisation, ethical awareness, content understanding, nursing-practice alignment and teamwork above four on a five-point scale — related
 - [Students rated task distribution and timing in the refined second PBL case higher than an earlier sample had rated the first case for improving group-work ability (different survey items)](pbl2-higher-group-task-organisation-than-pbl1.md) — related
 - [Qualitative comments valued the additional time in PBL2, while PBL1 comments raised time and workload concerns and PBL2 comments were divided on teacher-assigned groups](pbl-qualitative-time-workload-group-composition.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related

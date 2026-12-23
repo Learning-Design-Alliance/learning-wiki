@@ -45,13 +45,10 @@ Historical cohort comparison of grade distributions before (2016–2017, 2020) v
 
 
 ## Related Claims
-- The grade-distribution shift remained significant after excluding the pandemic-affected year — a narrower finding that bears on this claim
 - [Student achievement at the start of the 2021-22 school year lagged pre-pandemic norms, especially in math](fall-2021-achievement-lagged-pre-pandemic-norms-especially-math.md) — related
 - [Pandemic-period gains from fall 2019 to fall 2021 fell short of pre-pandemic growth norms](pandemic-gains-fall-2019-fall-2021-below-norms.md) — related
 - [Pandemic-period growth varied by pre-pandemic achievement status: higher achievers' gains were more consistent with projected normative growth while lower achievers more often fell short](pandemic-growth-varied-by-pre-pandemic-achievement-status.md) — related
 - [Low achievers experienced larger initial pandemic impacts and less improvement during 2021-22](low-achievers-larger-impacts-less-improvement.md) — related
-- By the end of the course the experimental group's final grade distribution was markedly skewed toward higher grades and poor project presenters fell from 22% to 5%, versus 28% in the control group — related
 - [Hands-on model practice shifted the distribution of performance grades, with more excellent and fewer poor scores than video-and-literature training alone](model-practice-performance-grade-distribution.md) — related
 - [No shift was observed at the lower end of the diagnostic score distribution, where students from under-resourced schools typically score](no-lower-end-distribution-shift-2021.md) — related
-- Within the PBL cohorts the score distribution shifted between 2019 and 2020, with a higher proportion of Grade 2019 students in the 70–79 band and a higher proportion of Grade 2020 students in the 60–69 band — related
 - [Treatment students showed significantly larger and markedly less variable mathematics achievement gains than Control students over the academic year](cognitively-grounded-blended-math-greater-gain-scores.md) — related

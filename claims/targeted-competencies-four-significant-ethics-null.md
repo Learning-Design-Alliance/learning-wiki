@@ -66,4 +66,4 @@ Paired t-test on the ethics competency in the same pilot; no significant pre-pos
 ## Related Claims
 - [Students showed a significant pre-to-post increase in overall 21st-century competency scores (CCI-21) after the BE a Global Citizen program](be-global-citizen-cci21-gain.md) — a broader claim this one bears on
 - [Self-assessed competency increased significantly for four of five SDL component skills, but not for critical thinking](four-of-five-sdl-skills-significant-increase.md) — related
-- [Participating in game jams develops 4C skills (critical thinking, creativity, communication, collaboration) in adolescent students, though skill gains are difficult to verify](game-jams-develop-4c-skills.md) — related
+- [Adolescents in three game jams reported stronger critical thinking, creativity, communication and collaboration, though the gains are difficult to verify](game-jams-develop-4c-skills.md) — related

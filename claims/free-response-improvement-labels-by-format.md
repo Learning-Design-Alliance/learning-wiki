@@ -46,6 +46,5 @@ Qualitative coding (KJ method with LLM-assisted labeling, Cohen's κ = .952) of 
 
 
 ## Related Claims
-- Students most frequently attribute fluency and pronunciation gains to games — related
 - [Student–student and teacher–teacher dialogue formats elicited significantly higher ARCS motivation than the teacher–student format](ss-tt-higher-motivation-than-ts.md) — related
 - [The teacher–teacher format received a significantly lower overall evaluation than the teacher–student format despite raising motivation, with no significant learner-characteristic interactions](tt-lower-overall-evaluation-divergence.md) — related

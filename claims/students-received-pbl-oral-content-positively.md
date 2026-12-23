@@ -67,10 +67,8 @@ Qualitative content analysis (Mayring) of free-text answers on main insights; in
 ## Related Claims
 - [The intervention strengthened students' perceptions of the importance of dental-medical collaboration](pbl-case-strengthens-collaboration-perceptions.md) — related
 - [A PBL oral-health case significantly increased 5th-year medical students' periodontitis knowledge, albeit on a low level](pbl-oral-health-case-increases-knowledge.md) — related
-- Test-group students rated the mobile AR application very positively: 92% found it helpful for learning, 89% interactive, 86% positive about wider course use, and only 4% distracted — related
 - [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](lt-student-satisfaction-high-french-literature.md) — related
 - [European dental schools show large variation in gerodontology teaching, with many lacking clinical and outreach components](european-gerodontology-teaching-variation-gaps.md) — related
-- Most students endorse the service learning model and would recommend it for future students — related
 - [Most students wanted argumentation-based activities continued, mainly in science lessons](students-want-argumentation-activities-continued-science.md) — related
 - [First-year Biology students report high satisfaction with a QR-based active learning bioinformatics lesson, with 94.6% finding the lesson important and about 89% finding it effective for information-management skills](qr-gymkhana-bioinformatics-high-student-satisfaction.md) — related
 - [Students rate the interprofessional training's content and teaching methods as appropriate](ipe-content-method-satisfaction-ratings.md) — related

@@ -56,4 +56,4 @@ Secondary outcome in the RCT, assessed with a 5-point Likert scale measuring enj
 - [No significant difference between e-learning and video groups in satisfaction, perceived duration, or perceived difficulty](no-difference-satisfaction-duration-difficulty.md) — related
 - [Optional video feedback added no apparent benefit to satisfaction, confidence, preparedness or OSCE scores, with the video-feedback group achieving the lowest OSCE scores](optional-video-feedback-no-added-benefit.md) — related
 - [Students rated realness and satisfaction of the VRNET-supported SP scenario similar to the conventional SP scenario](vrnet-realness-satisfaction-no-difference.md) — related
-- [Video-selfie pedagogy arms significantly improved gerontological assessment skill levels over time while conventional didactic teaching showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related
+- [Observer-rated gerontological assessment skills rose over time in nursing students taught with video-selfie pedagogy, while students taught conventionally showed no significant change](vsp-training-improved-gerontological-assessment-skills.md) — related

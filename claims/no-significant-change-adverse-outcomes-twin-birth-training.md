@@ -52,4 +52,3 @@ Retrospective multicenter pre/post comparison of 278 twin pregnancies. Adverse m
 - [The overall Apgar<7 at 5 min rate increased during the study period, from 1.32% pre-intervention to 1.59% post-intervention](apgar-rate-increased-during-study.md) — related
 - [Maternal deaths related to PPH fell from seven to four after training, a non-significant reduction the authors interpret cautiously](pph-maternal-deaths-nonsignificant-reduction.md) — related
 - [Severe postpartum haemorrhage (≥1000 ml), maternal mortality, and neonatal mortality did not change after training](severe-pph-and-mortality-unchanged-after-training.md) — possibly the same claim (merge candidate)
-- [Three maternal deaths occurred in the post-intervention period and none preintervention](maternal-deaths-post-intervention-judged-unrelated.md) — related

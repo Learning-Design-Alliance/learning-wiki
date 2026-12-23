@@ -105,12 +105,8 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Morphological instruction improves word-level literacy outcomes (decoding, spelling, vocabulary, morphological knowledge) but shows no reliable effect on reading comprehension](morphological-instruction-improves-literacy.md) — related
 - [Cognitive Load Management](cognitive-load-management.md) — related
 - [Words higher in contextual diversity and semantic richness are processed more accurately and efficiently in lexical tasks](cd-semantic-richness-improves-lexical-processing.md) — related
-- Combined semantic and syntactic contextual information expedites word recognition compared with syntactic information alone — related
 - [Efficiency in phonological and orthographic processing contributes significantly to individual differences in adult ESL reading measures](phonological-orthographic-efficiency-predicts-esl-reading.md) — related
 - [Disadvantaged children may struggle with reading comprehension because they often lack general vocabulary and strategies for organizing information from text](disadvantaged-students-lack-vocabulary-and-comprehension-strategies.md) — related
-- Multisensory literacy strategies help students with low working memory become better at decoding — related
-- Students with lower Attention skills struggle to learn Alphabet Knowledge and Phonological Awareness, both important for Decoding — related
-- Reading development proceeds from oral language through decoding and fluency to comprehension, but as an interwoven lattice rather than a simple linear process — related
 - [Automated speech recognition tutoring supports early reading in three areas: word identification, attention to meaning, and motivation](asr-tutoring-supports-word-identification-attention-motivation.md) — related
 - [Word recognition fluency significantly predicted reading comprehension in grades 1-3, with rate becoming the stronger predictor by third grade](word-recognition-fluency-predicts-comprehension-grades-1-3.md) — related
 - [In a reservation-school literacy assessment study, fourth-grade AI/AN students were average or above in phonemic awareness, word recognition, vocabulary, and reading rate but low in comprehension](ai-an-fourth-grade-skills-comprehension-split.md) — related
@@ -118,14 +114,12 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Cognitive offloading to AI during early learning can stifle development of stable knowledge and skills](ai-offloading-stifles-early-development.md) — related
 - [AIxSpeed phoneme-level adaptive playback yields higher listenability ratings than constant-speed playback at matched average speed](aixspeed-adaptive-playback-higher-listenability.md) — related
 - [Disabled readers show working memory deficits at every age on the blocked listening span task](disabled-readers-lower-listening-span-all-ages.md) — a narrower finding that bears on this claim
-- Adults who completed supplemental basic-skills tutoring showed significant pre-to-post gains across a battery of decoding, word recognition, fluency, and comprehension measures — related
 - [Automaticity does not predict decoding or reading comprehension in middle-school students](automaticity-not-predict-decoding-comprehension.md) — related
 - [Attention is more strongly associated with reading and cognitive measures than hyperactivity, which correlates mainly with phonemic decoding and memory](attention-more-associated-reading-than-hyperactivity.md) — related
 - [Reading and writing are similar but not symmetric processes, with writing more demanding than reading](reading-writing-asymmetric-processes.md) — related
 - [Recording and listening to his own read-alouds helped the student read more accurately and comprehend more than following a teacher's read-aloud](self-recorded-reading-playback-improved-accuracy-case.md) — a narrower finding that bears on this claim
 - [Experts have reduced access to memory traces of their own cognitive processes due to automatization, and large domain knowledge can disadvantage performance on certain tasks](expert-automaticity-reduces-access-to-processes.md) — related
 - [Poor beginning readers overrely on a single information source rather than integrating all available cues](poor-readers-overrely-single-information-source.md) — related
-- Basic DCT mechanisms can be used to model diverse educational phenomena — related
 - [Automatization of the phonological component through pronunciation practice improves ESP students' reading comprehension more than traditional translation-based instruction](phonological-automatization-improves-esp-reading-comprehension.md) — a narrower finding that bears on this claim
 - [NWEA claims MAP Reading Fluency's mechanisms of change are hypothesized to lead to all students reading fluently with comprehension](map-rf-theory-action-overarching-goal.md) — related
 - [No evidence demonstrates unique, reliable, or EL-specific gains attributable to readers' theater alone](readers-theater-alone-no-unique-eb-gains-evidence.md) — related
@@ -134,7 +128,6 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [Meaning-based and prosody-focused corrective feedback benefited comprehension and multiple reading outcomes, while decoding-focused feedback mainly enhanced fluency](meaning-based-feedback-comprehension-prosody.md) — a narrower finding that bears on this claim
 - [A vocabulary instructional focus differentially benefits good readers at the expense of poor decoders and poor comprehenders over a school year](vocabulary-focus-differential-effect-good-readers.md) — related
 - [Decoding ability did not predict cognitive load directly or through interaction with modality, contradicting the hypothesis that weak decoding raises reading effort](decoding-no-cognitive-load-effect.md) — a narrower finding that bears on this claim
-- The reviewer concludes the advantage of a wide attention span should be made available to young readers through special training in the early grades — related
 - [Text reading is strongly related to reading comprehension overall (r = .61)](text-reading-comprehension-overall-relation-r61.md) — related
 - [Low-performing students struggle more with working memory demands at the inferring and mapping stages of relational reasoning](low-performers-working-memory-inferring-mapping.md) — related
 - [Fluency gains from rereading follow the power law: improvement occurs up to about the fourth reading and then diminishes](power-law-four-rereadings-limit.md) — related
@@ -148,7 +141,7 @@ either. Any design that rests on this claim is resting on a mechanism, and shoul
 - [The three-cueing approach to early word recognition conflicts with the evidence on orthographic mapping and impedes automatic word recognition](three-cueing-lacks-support.md) — a narrower finding that bears on this claim
 - [Better decoding and reading comprehension are associated with greater use of morphological cues in lexical inferencing](decoding-and-comprehension-moderate-morphological-cue-use.md) — related
 - [The contrasting pattern of significant speed fluency growth without lexical accuracy improvement lends some support to Skehan's Trade-off Hypothesis in ASR-enhanced task-based language learning](asr-tradeoff-hypothesis-support.md) — a narrower finding that bears on this claim
-- [Reading comprehension correlates with sustained attention in high-ability students and with cognitive load in low-load students](comprehension-attention-correlation-high-group.md) — related
+- [In mobile reading, comprehension correlated with sustained attention only in the highest-scoring 30% of students (r = 0.452) and with cognitive load only in the lowest-scoring 30% (r = 0.381), not in the whole sample](comprehension-attention-correlation-high-group.md) — related
 - [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](rr-moderators-criterion-text-difficulty.md) — related
 - [No RCT evidence exists for tutor-led one-to-one word recognition or decoding instruction, or for oral language comprehension intervention, at secondary level](secondary-reading-evidence-gaps-decoding-oral-language.md) — related
 - [Novices and experts show strikingly different speed-accuracy functions in sentence verification, with experts' use of the situation model requiring more processing time](novice-expert-speed-accuracy-sentence-verification.md) — related

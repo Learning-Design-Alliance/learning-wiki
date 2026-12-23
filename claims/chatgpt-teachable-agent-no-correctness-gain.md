@@ -43,7 +43,7 @@ ANCOVA on the correctness dimension of the pseudocode test found "no significant
 > "However, there was no significant difference in code correctness between the two groups (F = 2.98, p > 0.05, η2 = 0.19)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The printed eta squared values cannot be right: with 41 students in two groups, F = 35.54, 7.39, 4.32, 37.26 and 18.97 imply partial eta squared of about 0.48, 0.16, 0.10, 0.50 and 0.33, not the printed 0.74, 0.37, 0.26, 0.75 and 0.61.
 
 ## Related Claims
 - [Teaching a ChatGPT agent yields significantly higher code clearness and readability scores than learning from online videos, but not higher code correctness](chatgpt-teachable-agent-code-clearness-readability.md) — related

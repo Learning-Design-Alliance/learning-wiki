@@ -54,9 +54,6 @@ The authors' demonstration of LEAP on a Newton's cradle video task, with prompts
 - [More complex prompts tend to elicit superior results with advanced LLM versions (authors' observation)](complex-prompts-elicit-better-llm-results.md) — related
 - [Human-LLM agreement remains low across constructs (κ = 0.000 to 0.419), with self-efficacy showing the best alignment and Prior KSAs none](human-llm-agreement-low-construct-varying.md) — reports the opposite
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — related
-- [Instructor-scripted self-explanation prompts have limitations, motivating computer-generated prompts](computer-generated-self-explanation-prompts-recommendation.md) — related
 - [Dynamically generated natural-language feedback was not demonstrated to be superior to a non-NLP feedback condition that told students the answer](beetle-ii-elicit-vs-tell-no-superiority.md) — related
-- Research-validated improvements to Cognitive Tutors have been slow to be incorporated into fielded products — related
-- Adding 0-2 leading or trailing spaces to a prompt generates very different LLM documents even with prompt settings unchanged — related
 - [LLMs support HCXAI in education through natural-language explanations, interactive dialogues, and explained content generation](llms-provide-natural-language-explanations-dialogues-content.md) — a broader claim this one bears on
 - [GPT-2-based generation of narrative fragments integrated into learning paths showed excellent results in empirical research on learner engagement](gpt2-narrative-fragments-learning-path.md) — related

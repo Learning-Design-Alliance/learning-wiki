@@ -25,7 +25,7 @@ An instructor-delivered preschool physical-activity intervention that embeds exe
 ### Claims
 - [PPA program improved inhibitory control (Go/No-Go errors) more than regular physical education over 8 weeks](../claims/ppa-improved-gono-go-inhibition.md) [+M]
 - [PPA program improved RCFT copy score (visuospatial organization/planning) relative to control](../claims/ppa-improved-rcft-copy-planning.md) [+M]
-- [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](../claims/ppa-school-readiness-domain-gains.md) [+M]
+- [PPA program produced larger pre-to-post gains than regular physical education in curriculum-based mathematical and linguistic scores and in teacher-rated social competence (school readiness)](../claims/ppa-school-readiness-domain-gains.md) [+M]
 
 ## Related Products and Programmes
 -

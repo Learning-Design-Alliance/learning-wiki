@@ -62,7 +62,7 @@ Same artifact analysis, second dimension: creative problem-solving criteria. The
 > "12 experimental students (80.0%) met criteria for proposing alternative approaches to measuring circumference (e.g., using string, iterative folding), compared to 9 control students (60.0%; χ 2 = 2.14, p = 0.143)."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not agree with one another: posttest means 8.13 (1.19) vs 6.47 (1.60) with n = 15 per group give t = 3.2, not the printed 4.56 (d = 1.18 is consistent with the means); 12/15 vs 9/15 gives chi-square 1.4, not 2.14; and an SEM with 165 df on N = 30 with chi-square/df = 1.89 implies RMSEA of about 0.17, not the printed 0.038, so the SEM claim's fit cannot be right.
 
 ## Learner Variables
 - [Problem Solving](../learner-variables/problem-solving.md) — outcome: measured as an outcome of the instruction studied
