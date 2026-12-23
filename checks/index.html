@@ -13,7 +13,7 @@
         <link rel="canonical" href="https://wiki.learningdesignalliance.org/checks/">
       
       
-        <link rel="prev" href="../evidence/">
+        <link rel="prev" href="../pooled-estimates/">
       
       
         <link rel="next" href="../CLAUDE/">
@@ -868,6 +868,34 @@
                 
   
   
+  
+  
+    <li class="md-nav__item">
+      <a href="../pooled-estimates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Published Pooled Estimates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
     
   
   
@@ -1489,7 +1517,7 @@
 <h3 id="1-inclusion">1. Inclusion<a class="headerlink" href="#1-inclusion" title="Permanent link">&para;</a></h3>
 <p>Each source is screened against the published <a href="https://github.com/Learning-Design-Alliance/learning-wiki/blob/main/INCLUSION.md">inclusion criteria</a> before anything is extracted: opinion pieces, out-of-scope work, sources with nothing extractable and sources already covered are refused. Every decision, either way, is logged in <code>sources/manifest.ndjson</code>, so anyone can check whether a given article was reviewed.</p>
 <p><strong>Cannot catch.</strong> A source that is in scope and badly done. Inclusion is about what a source is, not how good it is.</p>
-<p><strong>Coverage.</strong> 29,181 sources reviewed: 24,961 ingested, 4,220 refused (out-of-scope 3,582, no-ingestable-content 292, validation-error 266, already-covered 31, uncoded 22, opinion-piece 17, parse-error 7, no-contributions-extracted 3).</p>
+<p><strong>Coverage.</strong> 29,371 sources reviewed: 24,961 ingested, 4,410 refused (out-of-scope 3,772, no-ingestable-content 292, validation-error 266, already-covered 31, uncoded 22, opinion-piece 17, parse-error 7, no-contributions-extracted 3).</p>
 <h3 id="2-extraction-and-structural-validation">2. Extraction and structural validation<a class="headerlink" href="#2-extraction-and-structural-validation" title="Permanent link">&para;</a></h3>
 <p>A model reads the article and writes claims with their evidence. A validator refuses any extraction whose structure is broken, whose citation does not match the article, or whose codes are out of range; a refused article contributes nothing.</p>
 <p><strong>Cannot catch.</strong> A well-formed claim that misreads its article (step 5 looks for that).</p>
