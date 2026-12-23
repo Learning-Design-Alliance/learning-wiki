@@ -13,7 +13,7 @@ generated:
 # Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (33 for, 17 mixed, 4 against) · 67 studies (30 causal, 13 quant-synthesis, 13 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 14 of 67 report an effect size · 40 claims rest on one study
+> **Evidence** · 54 claims (33 for, 17 mixed, 4 against) · 68 studies (31 causal, 13 quant-synthesis, 13 review, 5 theoretical, 3 associational, 2 design, 1 qualitative), `q1`–`q4` · 14 of 68 report an effect size · 40 claims rest on one study
 
 ## Description
 Practice asks learners to actively apply new knowledge or skills through structured activities rather than passively receiving information. It converts exposure into fluency and retention by requiring learners to generate responses, solve problems, or perform procedures under conditions that gradually approximate the target performance.

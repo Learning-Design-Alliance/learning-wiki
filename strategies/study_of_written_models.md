@@ -12,7 +12,7 @@ generated:
 # Study of Written Models
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 16 studies (8 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 16 report an effect size
+> **Evidence** · 4 claims (3 for, 1 mixed) · 17 studies (9 causal, 3 quant-synthesis, 3 review, 1 associational, 1 theoretical), `q1`–`q4` · 4 of 17 report an effect size
 
 ## Description
 Study of written models asks learners to closely examine exemplary texts — their formats, structures, tones, vocabulary, and sentence patterns — and then imitate or adapt those features in their own writing. The strategy treats expert writing as a [Demonstration](../elements/demonstration.md) in text form: the model makes visible what a successful product looks like, and guided analysis makes its reasoning and craft explicit. It is especially valuable for learners unfamiliar with a genre, who otherwise must infer its conventions from vague instructions alone.

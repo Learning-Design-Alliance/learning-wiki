@@ -13,7 +13,7 @@ generated:
 # Adaptive Mastery Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 35 studies (11 review, 9 causal, 7 quant-synthesis, 3 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 8 of 35 report an effect size · 21 claims rest on one study
+> **Evidence** · 25 claims (15 for, 9 mixed, 1 against) · 36 studies (11 review, 10 causal, 7 quant-synthesis, 3 qualitative, 3 theoretical, 2 design), `q1`–`q4` · 8 of 36 report an effect size · 21 claims rest on one study
 
 ## Description
 Adaptive mastery learning combines Bloom's mastery learning model — requiring demonstrated proficiency before advancing — with adaptive systems that adjust task difficulty, sequencing, and feedback to individual performance. The system continuously estimates what each learner knows and serves the next challenge at the frontier of their competence, advancing only when mastery criteria are met.

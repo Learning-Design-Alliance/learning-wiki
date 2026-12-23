@@ -55,7 +55,7 @@ sources:
 # Interleaving
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 66 claims (33 for, 30 mixed, 3 against) · 43 studies (23 causal, 9 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 23 of 43 report an effect size · 61 claims rest on one study
+> **Evidence** · 66 claims (33 for, 30 mixed, 3 against) · 44 studies (24 causal, 9 review, 5 quant-synthesis, 4 theoretical, 1 associational, 1 qualitative), `q1`–`q4` · 23 of 44 report an effect size · 61 claims rest on one study
 
 ## Conditional relationship
 

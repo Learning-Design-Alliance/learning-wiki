@@ -12,7 +12,7 @@ generated:
 # Worked Examples Types
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (3 for, 2 mixed) · 14 studies (6 causal, 6 review, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 0 of 14 report an effect size
+> **Evidence** · 5 claims (3 for, 2 mixed) · 15 studies (7 causal, 6 review, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 0 of 15 report an effect size
 
 ## Description
 Worked example types form a guidance continuum rather than a single technique. At the maximum-support end sit **fully worked examples** — a complete solution presented step by step, often with expert reasoning narrated. **Completion problems** (also called faded or fadeout examples) present a fully solved model followed by a partially solved problem the learner must finish. **Erroneous examples** present a flawed solution for learners to diagnose and correct, and **case-based examples** embed the worked solution in a rich, situated scenario. Selecting among these types is a decision about how much structure to provide at a given point in skill acquisition.

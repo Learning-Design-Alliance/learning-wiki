@@ -6,14 +6,14 @@ description: The expertise reversal effect is the idea that instructional guidan
 canonical: true
 status: review
 generated:
-  by: codex/unspecified
-  at: 2026-04-08
+  by: "process:article-ingest"
+  at: 2026-12-22
 ---
 
 # Expertise Reversal Effect
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 23 claims (18 for, 4 mixed, 1 against) · 23 studies (11 causal, 7 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 2 of 23 report an effect size · 19 claims rest on one study
+> **Evidence** · 24 claims (19 for, 4 mixed, 1 against) · 24 studies (12 causal, 7 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 2 of 24 report an effect size · 20 claims rest on one study
 
 ## Description
 The expertise reversal effect is the idea that instructional guidance that helps novices can become redundant or counterproductive as learner expertise increases.
@@ -43,6 +43,7 @@ The expertise reversal effect is the idea that instructional guidance that helps
 - [The expertise reversal for the redundancy principle also appears on transfer: additional text raises novices' transfer scores but lowers experts'](../claims/expertise-reversal-redundancy-transfer.md) [+M] — attached 2026-11-23 from Günter Daniel Rey (2011), which proposed "Expertise reversal effect within cognitive load theory"; tests this page's relationship.
 - [Transfer scores in Experiment 1 showed a significant disordinal Year by Instruction interaction, with format effects reversing between Year 5 novices and Year 6 students with prior knowledge](../claims/exp1-year-instruction-transfer-interaction.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Expertise reversal effect: the relative effectiveness of instructional techniques reverses as learner expertise increases"; tests this page's relationship.
 - [Experiment 2 replicated the expertise reversal pattern with the Light topic: Year 6 students were disadvantaged by the dual-mode presentation on transfer questions](../claims/exp2-light-year6-auditory-advantage-replication.md) [+W] — attached 2026-12-05 from Leslie et al. (2012), which proposed "Expertise reversal effect: the relative effectiveness of instructional techniques reverses as learner expertise increases"; tests this page's relationship.
+- [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [+M]
 
 ## The evidence by question
 - *For whom: does support that helps novices stop helping as task-specific expertise grows?* [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](../claims/expertise-reversal-effect.md) [+S]

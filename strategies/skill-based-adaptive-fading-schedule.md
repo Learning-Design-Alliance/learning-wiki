@@ -17,7 +17,7 @@ sources:
 # Use learner skill levels to determine when to transition from worked examples to problem solving in tutoring systems
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 7 studies (3 causal, 3 review, 1 theoretical), `q1`–`q3` · 0 of 7 report an effect size · 1 claim rests on one study
+> **Evidence** · 3 claims (3 for) · 8 studies (4 causal, 3 review, 1 theoretical), `q1`–`q3` · 0 of 8 report an effect size · 1 claim rests on one study
 
 ## Description
 The article reports that current skill levels, in terms of self-explanation performance while studying examples and problem solving performance, can be employed to determine appropriate learning conditions, informing adaptation schedules in intelligent tutoring systems. A fading approach adaptive to a learner's current skill level was expected to be more effective than a predetermined fading approach for structuring the transition from studying examples to problem solving.

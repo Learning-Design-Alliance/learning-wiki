@@ -8,8 +8,8 @@ description: "Contingent support that is withdrawn as the learner shows unaided 
 canonical: true
 status: review
 generated:
-  by: claude/unspecified
-  at: 2026-10-01
+  by: "process:article-ingest"
+  at: 2026-12-22
 sources:
   - id: wood-1976
     resource: "https://doi.org/10.1111/j.1469-7610.1976.tb00381.x"
@@ -47,7 +47,7 @@ sources:
 # Scaffolding and Fading
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 51 claims (24 for, 25 mixed, 2 against) · 51 studies (20 causal, 11 review, 8 theoretical, 4 associational, 4 qualitative, 3 quant-synthesis, 1 design), `q1`–`q4` · 8 of 51 report an effect size · 43 claims rest on one study
+> **Evidence** · 52 claims (24 for, 26 mixed, 2 against) · 52 studies (21 causal, 11 review, 8 theoretical, 4 associational, 4 qualitative, 3 quant-synthesis, 1 design), `q1`–`q4` · 8 of 52 report an effect size · 44 claims rest on one study
 
 ## Conditional relationship
 
@@ -163,6 +163,7 @@ Assisted performance, unassisted immediate performance, delayed retention, trans
 - [Tutor accuracy in applying the contingency rule showed no significant association with children's posttest outcome, efficiency, or autonomy, with near-zero correlations](../claims/tutor-accuracy-no-posttest-association.md) [~W]
 - [Body-to-body coupling between instructor and learner is greater during scaffolding than explanation instruction](../claims/btbc-greater-scaffolding-than-explanation.md) [+W]
 - [Graduated prompts training also increased the number of transformations children applied correctly, indicating progression in task-solving strategies](../claims/graduated-prompts-training-transformations.md) [+W]
+- [In one circuit-analysis lesson, learners with low prior knowledge did better on same-structure problems with slow fading of worked steps, and learners with high prior knowledge did better with fast fading or none](../claims/fading-pace-effect-depends-on-prior-knowledge.md) [~M]
 
 ## Related Principles
 - [Concreteness Fading](concreteness-fading.md)
