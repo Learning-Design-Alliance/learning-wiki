@@ -11,6 +11,7 @@ This file holds the current month. Earlier months are in `log/YYYY-MM.md`, moved
 ---
 
 ## 2026-12-23
+* **Update**: [Spaced learning](principles/spaced-learning.md), [Mastery learning](principles/mastery-learning.md) — two claims marked as evidence against are scope statements and now read as contextual: the interleaving benefit is not caused by spacing (changes no spacing choice), and lower completion belongs to self-pacing, not to mastery gating
 
 * **Ingest**: [strategies/ucd-wireframe-figma-sus-redesign-sequence](strategies/ucd-wireframe-figma-sus-redesign-sequence.md) — Ingested from oa-w4415463646 (ANALISA DESAIN UI/UX WEBSITE E-LEARNINGMTSN 33 JAKARTA MENGGUNAKAN METODE USER CENTERED DESIGN) via eval_harness.py + ingest_extractions.py
 * **Ingest**: [claims/ucd-redesign-sus-improvement-mtsn33-elearning](claims/ucd-redesign-sus-improvement-mtsn33-elearning.md) — Ingested from oa-w4415463646 (ANALISA DESAIN UI/UX WEBSITE E-LEARNINGMTSN 33 JAKARTA MENGGUNAKAN METODE USER CENTERED DESIGN) via eval_harness.py + ingest_extractions.py
