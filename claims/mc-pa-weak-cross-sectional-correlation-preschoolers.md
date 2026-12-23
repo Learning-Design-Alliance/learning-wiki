@@ -57,3 +57,4 @@ Baseline cross-sectional correlations from a latent variable cross-lagged panel 
 - [Longitudinal evidence links childhood object control skill to adolescent physical activity, but locomotor skill does not](childhood-object-control-predicts-adolescent-pa.md) — related
 - [Motor competence is positively associated with physical activity across childhood, with low to moderate associations](mc-positive-association-physical-activity-childhood.md) — a broader claim this one bears on
 - [Weekly physical education time showed no association with primary children's basic motor competencies after accounting for individual factors](weekly-pe-time-no-association-motor-competencies.md) — related
+- [Hispanic children aged 10–12 who felt more competent in ball skills reported more physical activity](perceived-ball-skill-competence-associated-with-reported-activity-hispanic-children.md) — related

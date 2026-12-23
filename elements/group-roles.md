@@ -13,7 +13,7 @@ generated:
 # Group Roles
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 7 claims (3 for, 4 mixed) · 10 studies (3 causal, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 3 of 10 report an effect size · 5 claims rest on one study
+> **Evidence** · 6 claims (3 for, 3 mixed) · 9 studies (2 causal, 2 review, 2 design, 1 quant-synthesis, 1 associational, 1 theoretical), `q2`–`q3` · 2 of 9 report an effect size · 4 claims rest on one study
 
 ## Description
 Group roles are assigned or negotiated responsibilities — such as facilitator, recorder, checker, or resource manager — that structure how members of a small group contribute to a shared task. Roles function as a form of procedural scaffolding: they specify who does what, reduce coordination overhead, and prevent the free-riding and status hierarchies that undermine collaborative work.
@@ -92,6 +92,7 @@ Roles improve the quality of collaboration when they distribute *cognitive* work
 - [Randomly rotate peer educator duties among all members of a small group rather than selecting educators](../strategies/randomly-rotate-peer-educator-duties.md)
 - [Assign students into groups of four with distinct roles during XR labs to reduce inactive waiting time](../strategies/xr-lab-group-roles-reduce-inactive-time.md)
 - [Use rotational role-based collaboration as a practical strategy for structuring student engagement in modelling-centred project-based learning](../strategies/rotational-roles-structuring-collaborative-modelling-strategy.md)
+- [Rotate coordinator, secretary, reporter and materials roles in STEM practicals](../strategies/rotate-four-team-roles-stem-practicals.md)
 
 ## Key Sources
 - Johnson, D. W., & Johnson, R. T. (2009). An educational psychology success story: Social interdependence theory and cooperative learning. *Educational Researcher, 38*(5), 365–379. [doi:10.3102/0013189X09339057](https://doi.org/10.3102/0013189X09339057)

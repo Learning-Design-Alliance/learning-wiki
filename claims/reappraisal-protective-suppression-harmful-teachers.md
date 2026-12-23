@@ -76,3 +76,4 @@ The review attributes to Aldrup et al. (2024) that "surface acting and suppressi
 - [Teacher burnout is linked to contextual and compositional elements of the school environment (as cited by the commentary from Shackleton et al., 2019)](teacher-burnout-school-environment-elements.md) — related
 - [Lifelong learning for personal growth and fulfillment may protect against physician burnout](lifelong-learning-fulfillment-burnout-protection.md) — related
 - [Professional development training was linked to lower emotional exhaustion among Syrian teachers, according to a narrative review](cpd-training-lowered-emotional-exhaustion-syria.md) — related
+- [Teachers who fake emotions (surface acting) report lower well-being, while expressing genuinely felt emotions goes with higher well-being](teacher-surface-acting-lower-well-being-genuine-emotion-higher.md) — related

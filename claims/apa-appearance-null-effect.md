@@ -66,3 +66,4 @@ Review reports Moreno et al.'s (2001) detailed comparison of two learning condit
 - [Audio feedback shows major effects on interest, understanding, and remembering, and is judged most suitable for remembering](audio-feedback-most-suitable-for-remembering.md) — related
 - [A VR-based avatar video does not produce significantly better retention scores than a schematic voice-over-slides video](vra-video-retention-no-difference.md) — related
 - [A VR-based avatar video leads to significantly better transfer scores on work-process problem solving than a schematic voice-over-slides video](vra-video-better-transfer-than-vos.md) — related
+- [Making a scripted VR instructor look human shows no significant difference in self-reported overall presence or in the other social presence scales](human-like-vr-agent-no-difference-overall-presence.md) — related

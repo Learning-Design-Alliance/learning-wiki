@@ -76,3 +76,4 @@ Repeated measures ANOVA showed a significant time-by-group effect on "attention"
 - [MAIC reduced total CSAI-2 competition anxiety scores in sprinters](maic-reduces-csai2-total-sprinters.md) — related
 - [Mindfulness meditation improves performance-relevant outcomes and psychological state in athletes, but not subjective wellbeing](mindfulness-meditation-improves-performance-relevant-outcomes-athletes.md) — a broader claim this one bears on
 - [Self-reported mindful attention scores rose after a single ten-minute VR meditation session but not after audio-only meditation](vr-meditation-improves-maas-over-audio-control.md) — related
+- [Among four eight-week psychological interventions for college student-athletes, attention training was followed by larger performance gains than cognitive restructuring, emotional regulation or goal setting](attention-training-largest-performance-gains-among-four-athlete-interventions.md) — related

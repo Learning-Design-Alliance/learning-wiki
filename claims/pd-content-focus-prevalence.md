@@ -38,7 +38,7 @@ Darling-Hammond, L., Hyler, M. E., Gardner, M. (2017). Effective Teacher Profess
 
 `q2 · i?` · `review · r2`
 
-Coding result from the report's review of 35 methodologically rigorous studies meeting experimental or comparison-group criteria. The report states "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model," with the remainder discipline-generic or insufficiently described.
+Coding result from the report's review of 35 methodologically rigorous studies, which used an experimental or comparison-group design or analysed student outcomes with statistical controls. The report states "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model." Of the other four, two focused on pedagogies that were not discipline specific, one on inquiry-based learning and technology for standards-based instruction, and one described its PD too thinly to tell.
 
 > "Thirty-one of the 35 studies we reviewed featured a specific content focus as part of the PD model."
 

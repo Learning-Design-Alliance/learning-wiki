@@ -57,3 +57,4 @@ Pre-post STEBI administration to students in the LA-supported 2009-2010 classes.
 - [Students evaluated the Learning Assistant role positively, with 88% agreeing LAs were valuable team members and 92% understanding and appreciating the role](positive-student-evaluations-of-las.md) — related
 - [Metacognitive strategies did not significantly change prospective teachers’ science teaching self efficacy belief](metacognitive-strategies-no-significant-science-teaching-self-efficacy-gain.md) — related
 - [SISTEM educators' retrospective ratings of science-teaching self-efficacy and beliefs significantly increased after participation, with one item only marginally significant](sistem-educator-science-self-efficacy-gains.md) — related
+- [Teachers’ self-efficacy is positively related to commitment to teaching, more so when self-efficacy is measured as Bandura defined it](teacher-self-efficacy-commitment-synthesis.md) — related

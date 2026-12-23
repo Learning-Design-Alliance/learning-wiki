@@ -13,7 +13,7 @@ generated:
 # Interest
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 367 claims (262 show a difference, 59 mixed, 46 no difference) · 255 studies (115 causal, 66 associational, 27 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 65 of 255 report an effect size · 360 claims rest on one study
+> **Evidence** · 369 claims (263 show a difference, 59 mixed, 47 no difference) · 257 studies (116 causal, 66 associational, 28 review, 21 design, 13 qualitative, 7 quant-synthesis, 6 theoretical), `q1`–`q4` · 65 of 257 report an effect size · 362 claims rest on one study
 
 ## Description
 Interest is a learner's attraction to a topic. Research separates individual interest, a lasting disposition a learner brings, from situational interest, which material or activity sparks in the moment and which can grow into individual interest over time. Interest is measured by self-report, choice and persistence. It predicts attention, depth of processing and course choice, it moderates the effect of materials (seductive details catch interest without helping learning), and it is an outcome of designs that show relevance or give learners choice. It is a narrower case of [motivation](motivation.md).
@@ -405,6 +405,10 @@ Interest is a learner's attraction to a topic. Research separates individual int
 - [Interest increases in AI-supported learning were concentrated among students in the middle and upper portions of the interest distribution; students with initially low interest showed no reliable change](../claims/ai-math-interest-quantile-differences.md) [~W] — an instructional effect differs with it
 - [Liking for school science over other subjects rose descriptively more in a comparison class than in a fifth-grade class taught scientific thinking, but the difference was not significant (p = 0.18)](../claims/control-greater-gain-school-science-liking.md) [-W] — measured as an outcome of the instruction studied
 - [Students' self-ratings of engagement, practical application, innovation and career relevance rose from the start to the end of an OBE-redesigned intelligent control course (one cohort, no comparison group)](../claims/obe-redesign-large-self-reported-gains-intelligent-control.md) [+M] — measured as an outcome of the instruction studied
+- [A video and writing task meant to raise control, value and enjoyment raises 7th graders' self-reported control but not their self-reported value or enjoyment](../claims/control-value-video-writing-manipulates-control-not-value.md) [-M] — measured as an outcome of the instruction studied
+- [Access to a RAG AI tutor makes no statistically significant difference to self-reported individual interest or self-efficacy in an undergraduate course](../claims/rag-ai-tutor-no-significant-self-reported-interest-self-efficacy.md) [-M] — measured as an outcome of the instruction studied
+- [Adolescents rated a session combining physical education, motor imagery and English as more enjoyable than any other combination, and motor imagery alone as least enjoyable](../claims/self-reported-enjoyment-highest-combined-pe-imagery-english-lowest-imagery-alone.md) [+M] — measured as an outcome of the instruction studied
+- [Readers with more personal interest in a topic represent more of a text's meaning and less of its exact wording](../claims/interested-readers-store-meaning-less-verbatim.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does seeing a task as interesting, important or useful raise the effort learners invest in it?* [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](../claims/task-value-increases-motivation-and-engagement.md) [+M]

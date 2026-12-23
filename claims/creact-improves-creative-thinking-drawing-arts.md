@@ -61,3 +61,4 @@ One group pretest-posttest study of twenty-three 5th graders in a Turkish public
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
 - [Widening (creative-thinking) scores held steady over nine weeks of ecological dynamics-based physical education but fell under prescriptive teaching, a significant difference in change](ecological-dynamics-pe-improves-widening-creativity.md) — related
 - [Nine students' self-rated productive thinking rose from a mean of 39.44 to 71.78 after an AI-based program, with no comparison group](ai-program-total-productive-thinking-gain-pilot.md) — related
+- [Creativity test scores did not change significantly over a school year in high-ability students with or without an online enrichment program](enrichment-program-high-ability-no-significant-creativity-change.md) — related

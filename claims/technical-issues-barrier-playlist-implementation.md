@@ -145,3 +145,4 @@ Observational and interview study of four after-school sites; educators reported
 - [DCI implementation faced barriers of unstable connectivity, device limitations, and an initial cognitive-load 'heaviness' requiring scaffolding](dci-implementation-barriers-friction-cognitive-load.md) — related
 - [Technical constraints and connectivity problems disrupted the Kahoot! session for some students and groups](kahoot-connectivity-technical-constraints-limited-implementation.md) — a narrower finding that bears on this claim
 - [TSCL implementation faced connectivity barriers, data access problems and uneven online participation, though most learners wanted continued exposure](tscl-connectivity-barriers.md) — a narrower finding that bears on this claim
+- [Browser and firewall problems were a main barrier to taking part in an online co-design process that required one specific browser](browser-firewall-barriers-online-codesign-participation.md) — related

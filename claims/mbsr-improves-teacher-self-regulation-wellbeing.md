@@ -89,3 +89,4 @@ Same study and self-report measures as above. Follow-up comparisons in Table 4 s
 - [Qualitative teacher reports corroborate quantitative findings, describing increased emotional awareness, reduced reactivity, and use of mindfulness practices in daily life](qualitative-teacher-reports-emotion-regulation.md) — related
 - [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](mbp-secondary-outcomes-versus-relaxation.md) — related
 - [Pre-service primary teachers who took the ERTL course reported less rumination afterwards, while a non-randomised comparison group showed no significant change](ertl-reduced-rumination.md) — related
+- [Mindfulness interventions reduce teachers' self-reported stress, but are not shown to work better than other kinds of support](mindfulness-interventions-reduce-teacher-stress-not-better-than-alternatives.md) — a broader claim this one bears on

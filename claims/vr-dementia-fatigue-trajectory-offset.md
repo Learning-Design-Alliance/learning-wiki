@@ -47,3 +47,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Medical students' time, number of movements and path length changed from the first to the tenth normal-anatomy laparoscopic cholecystectomy repetition, measured within one group before comparative testing](learning-effect-ten-normal-anatomy-repetitions.md) — related
 - [All evaluated performance criteria on the camera navigation exercise show high pairwise Pearson correlation, with p below 0.001 for all paired correlations](endotrainer-criteria-high-correlation.md) — related
+- [In VR protective-equipment training, trainees whose movement paths vary more take longer to finish](more-movement-in-vr-ppe-training-goes-with-longer-completion-time.md) — related

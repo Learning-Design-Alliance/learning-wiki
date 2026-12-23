@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2010 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Audiolingual-style mechanical drills are of limited use because they do not engage learners in the target behavior of conceptualizing a meaning and expressing it through linguistic means. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
+`q1 i?` Audiolingual-style mechanical drills are of limited use because they do not teach learners to engage in the target behavior of conceptualizing a meaning and expressing it through linguistic means. [→ Robert DeKeyser 2010](#robert-dekeyser-2010)
 
 ## Evidence
 

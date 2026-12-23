@@ -46,7 +46,7 @@ Primary evidence link: https://files.eric.ed.gov/fulltext/ED476964.pdf
 
 Alty, J. L. (2002). Dual Coding Theory and Computer Education: Some Media Experiments To Examine the Effects of Different Media on Learning. *ED-MEDIA 2002 World Conference on Educational Multimedia, Hypermedia & Telecommunications* (14th, Denver, CO). [https://files.eric.ed.gov/fulltext/ED476964.pdf](https://files.eric.ed.gov/fulltext/ED476964.pdf)
 
-`q3 · peer-reviewed conference experiment, not pre-registered` · `i? · no effect size printed for the learner-style comparison` · `n=37 postgraduate students analysed (59 initially; those who did not complete all sessions were excluded)` · `causal · r?`
+`q3 · conference-paper experiment, not pre-registered` · `i? · no effect size printed for the learner-style comparison` · `n=37 postgraduate students analysed (59 initially; those who did not complete all sessions were excluded)` · `causal · r?`
 
 In an extended experiment with a postgraduate Multimedia Interface Design class, comparing three presentation formats (text only, text plus diagrams, and voice-over plus diagrams) grounded in [dual coding theory](../theories/dual-coding-theory.md), the author reports: "Intuitive Learners tended to out-perform Sensing Learners in all presentations, although in certain experiments, Sensing Learners using Voice/Diagrams outperformed Intuitive Learners using Text-only." The study reports only these tendencies; it does not test whether a format compensates for a learner-preference disadvantage or whether presentation quality matters more than preference matching.
 

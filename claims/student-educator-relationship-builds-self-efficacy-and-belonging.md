@@ -59,3 +59,4 @@ A theoretical argument advanced in this discussion paper, not an empirical test:
 - [Secondary students mildly agreed (mean 2.61 of 4) that AI-generated responses supported their self-efficacy in solving quadratic equations, with no group comparison tested](ai-generated-responses-positive-self-efficacy.md) — related
 - [Students' sense of belonging predicts their contributions to classroom knowledge building at both student and teacher levels](belonging-predicts-knowledge-building-contributions.md) — related
 - [The teacher-student relationship has the strongest link with students' sense of belonging at school and mediates the link between egalitarianism and SOBAS](teacher-student-relationship-strongest-sobas-link.md) — related
+- [The review reports that inclusive environments built on good student-teacher and student-student relationships can prevent early dropout and build belonging](student-teacher-relationships-prevent-early-leaving-review-reports.md) — related

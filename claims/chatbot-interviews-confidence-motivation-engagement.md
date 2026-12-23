@@ -52,3 +52,4 @@ Qualitative phase of the sequential explanatory design: semi-structured intervie
 - [Easy access to AI-generated answers may reduce learners' motivation to engage deeply with material](ai-over-reliance-reduces-deep-engagement.md) — related
 - [University students held positive attitudes toward GAI in DST creation but expressed moderate concern about over-reliance and low concern about reduced social interaction](student-perceptions-gai-dst-mixed-attitudes.md) — related
 - [Potential negative consequences of LLM use in nursing education include academic integrity concerns, inaccurate output, bias, and over-reliance](llm-nursing-education-negative-consequences.md) — related
+- [University students use LLM chatbots to generate ideas, outlines and rephrasings with less mental effort, while half of those interviewed worry about over-reliance](students-use-llm-chatbots-for-ideation-and-outlining-while-half-fear-over-reliance.md) — related

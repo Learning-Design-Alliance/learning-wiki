@@ -55,3 +55,4 @@ Cross-lagged panel model results (Table 3; Figure 1) in the same 489-teacher two
 - [Students report peer support and distraction as effective coping, rarely self-regulation or professional help-seeking](students-prefer-peer-support-diversion-over-professional-help.md) — related
 - [Self-blame coping is positively associated with e-learning satisfaction](self-blame-coping-positive-e-learning-satisfaction.md) — related
 - [Emotion-focused coping strategies positively predict negative achievement emotions, while problem-focused coping strategies predict no type of emotion](emotion-focused-coping-predicts-negative-emotions.md) — related
+- [Pre-service teachers who ruminated more during an internship reported more emotional exhaustion and more insecurity about their professional behavior](rumination-higher-exhaustion-insecurity-teaching-internship.md) — related

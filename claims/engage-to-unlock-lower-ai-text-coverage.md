@@ -51,3 +51,4 @@ Paste telemetry and sequence matching (n≥8 words) across the three AI-assisted
 - [Text reproducers copied nearly all of their final text from ChatGPT with long verbatim sequences, while text integrators showed fragment-level micro-uptake](text-reproducers-near-verbatim-copying.md) — related
 - [AI-authored essays showed significantly richer vocabulary and longer average word length than human essays, but this did not yield higher scores](ai-essays-lexical-differences-no-score-advantage.md) — related
 - [Most higher education students now use generative AI in some form, with a minority incorporating AI-generated text directly into assignments](hepi-2025-nearly-all-students-use-ai.md) — related
+- [Students whose text stayed closest to an AI chatbot's wrote more, but with slightly less varied vocabulary, than students who borrowed moderately](moderate-similarity-range-ai-supported-think-pair-share.md) — related

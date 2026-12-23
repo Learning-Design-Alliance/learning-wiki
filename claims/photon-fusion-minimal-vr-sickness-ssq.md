@@ -95,3 +95,4 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
 - [In a VR task that asked for workload and fatigue ratings after every trial, simulator sickness did not rise significantly and presence ratings stayed high](repeated-subjective-measures-vr-presence-intact.md) — related
 - [Usability correlated positively with self-rated in-app performance and negatively with VR-induced symptoms](vr-usability-correlates-performance-symptoms.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related

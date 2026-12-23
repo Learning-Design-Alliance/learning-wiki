@@ -98,3 +98,4 @@ Problems in the article itself, found on checking this page against it: The prin
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related
 - [Students using the multisensory SV-IVR system reported significantly higher learning model satisfaction than students in the traditional teaching group](sv-ivr-higher-learning-model-satisfaction.md) — related
 - [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related
+- [Medical students taught otolaryngology with cases integrating ideological and political content report satisfaction more often than students taught by lecture](case-based-ideological-education-otolaryngology-satisfaction.md) — related

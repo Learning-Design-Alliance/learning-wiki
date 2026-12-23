@@ -65,3 +65,4 @@ The review's cross-study synthesis of the included literature found modality–o
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — a narrower finding that bears on this claim
 - [Clinical simulation improves student nurses' self-confidence in carrying out clinical tasks, per most studies in the review](simulation-improves-confidence-clinical-tasks.md) — related
 - [High-fidelity simulation is associated with improvements in self-confidence, self-efficacy, empathy and related affective outcomes in pediatric emergency training](hfs-affective-outcomes-narrative-synthesis.md) — related
+- [Senior medical students favour a timed diagnostic card game for reasoning practice, while first- and second-year students prefer morning rounds for foundational knowledge](diagnostic-reasoning-game-preferred-by-senior-not-junior-medical-students.md) — related

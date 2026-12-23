@@ -50,3 +50,5 @@ Results of fitting homogeneous and heterogeneous level-1 variance multilevel gro
 - [No statistically significant difference in writing quality between SRSD instruction alone and SRSD plus the SRL story-tool](srsd-vs-srsd-story-tool-null-h3.md) — related
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](srsd-improves-french-pupils-story-quality.md) — related
 - [PAL lesson plans delivered in a Tier 2 RtI model produced an accelerated rate of growth in writing skills for at-risk second graders](pal-tier2-accelerated-writing-growth.md) — related
+- [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related
+- [Combined debating and SRSD lessons show no significant advantage over regular lessons in the statistical test of ninth graders' argumentative text quality, though quality rises over time](debate-plus-srsd-no-significant-group-by-time-effect-on-writing.md) — related

@@ -57,3 +57,4 @@ Zero-order correlational analysis on the full sample (descriptive statistics in 
 - [No significant medium, context, or interaction effects on integration of information across complementary texts or videos](no-medium-context-effect-integration.md) — related
 - [Longer eye fixation time is ambiguous between processing difficulty and extra processing effort, so eye movement data should be validated with outcome measures](fixation-time-ambiguity-validation.md) — related
 - [Invested effort was positively associated with knowledge acquisition for research designs](invested-effort-knowledge-research-designs.md) — related
+- [7th graders who report more perceived control over learning a text also comprehend it better, a correlation that does not show cause](perceived-control-value-enjoyment-correlate-comprehension-grade-7.md) — a narrower finding that bears on this claim

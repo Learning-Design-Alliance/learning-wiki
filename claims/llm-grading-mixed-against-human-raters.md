@@ -109,3 +109,6 @@ The review's synthesis of 42 empirical studies reports the tally of grading comp
 - [Authorship effects do not inflate AI-marking validity estimates; if any bias operates it runs in the conservative direction](authorship-bias-conservative-direction.md) — related
 - [An LLM grader using a four-level explanation-quality rubric achieved substantial agreement with human consensus scores (quadratic-weighted κ=0.78).](llm-grader-substantial-agreement-human-consensus.md) — a narrower finding that bears on this claim
 - [Three AI chatbots scored 80.0% of available marks when answering grade-12 IT exam questions](ai-chatbots-80-percent-exam-marks.md) — related
+- [Averaging two or three GPT-4 grading attempts slightly raises overall agreement with human graders, but not consistently across score bands](averaging-gpt-4-grading-attempts-slightly-raises-agreement.md) — related
+- [GPT-4 agreement with human graders on pharmacy exam answers ranges from moderate to excellent depending on the item type](gpt-4-grading-agreement-varies-by-exam-item-type.md) — a narrower finding that bears on this claim
+- [GPT-4 makes score calculation errors when grading exam answers, most often on a dosage calculation item with many half-mark steps](gpt-4-score-calculation-errors-highest-on-dosage-item.md) — a narrower finding that bears on this claim

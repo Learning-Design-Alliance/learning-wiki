@@ -47,3 +47,4 @@ Linear mixed-effects analysis at the probe level of lab eye-tracking data from 8
 - [Attentive self-reports predict higher MultiMatch scanpath similarity, strongest for fixation-position similarity, but not for saccade length similarity](attentive-self-reports-higher-multimatch-similarity.md) — related
 - [Attentive learners show significantly greater gaze synchronization than less attentive learners during video lecture watching](gaze-synchrony-greater-among-attentive-learners.md) — possibly the same claim (merge candidate)
 - [Fixation state predicts participants' subjective impression state for dynamic AOIs with an average true-positive rate of 87%](fixation-state-predicts-impression-state-87-percent.md) — related
+- [Adults whose gaze stays more often within clusters of other viewers’ gazes report more mental effort while watching an instructional video](gaze-near-other-viewers-predicts-self-reported-mental-effort-video.md) — related

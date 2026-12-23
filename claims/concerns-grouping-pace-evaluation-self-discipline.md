@@ -50,3 +50,4 @@ Focus group theme Needing to be improved: interviewees suggested instructors “
 - [The self-paced design prompted students to reflect on their self-discipline](self-paced-design-self-discipline-reflection.md) — related
 - [Students in the computationally integrated course generally perceived the course as coherent, which assuaged concerns about its fast pace](course-coherence-assuaged-student-concerns.md) — related
 - [Kahoot's time limits created stress for many learners, an affective cost of the fast-paced format](kahoot-time-pressure-stress.md) — related
+- [Self-paced delivery of a wellbeing programme suits a self-directed student but leads others to put it off](self-paced-wellbeing-programme-suits-some-delays-others.md) — related

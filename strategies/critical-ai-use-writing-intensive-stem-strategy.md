@@ -45,6 +45,7 @@ Drawing on Tate et al.'s study of an AI-facilitated writing tool in writing-inte
 - [Ground AI integration in higher education on core principles of human agency, academic freedom, transparency, ethics, inclusivity, and critical thinking](core-principles-ai-integration-higher-education.md)
 - [Use a faculty-vetted, partially completed AI prompt aligned with TGAP to scale high-quality peer feedback in large classes](faculty-vetted-ai-prompt-peer-feedback-strategy.md)
 - [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
+- [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
 
 ## Examples
 -

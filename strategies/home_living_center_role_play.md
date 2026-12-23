@@ -67,6 +67,7 @@ Role play in a familiar, realistic setting lets learners externalize and rehears
 - [Acting-Role-Play](acting-role-play.md) — the broader strategy; the home living center is a themed, early-childhood instantiation of it
 - [Act It Out](act_it_out.md) — enactment of emotions or content in physical performance
 - [Pair JAS with student-centered models and strategies](jas-with-student-centered-models.md)
+- [Send dolls home for free play several times a week](send-dolls-home-for-free-play.md)
 
 ## Related Elements
 - [Act-It-Out](../elements/act-it-out.md) — the core enactment move

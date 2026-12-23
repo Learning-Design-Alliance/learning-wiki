@@ -52,6 +52,7 @@ The article's group-work design assigns students to 3-4 member groups via a Goog
 ## Related Strategies
 
 - [Refine group work by adding individual accountability: individual member work, re-implemented roles and rules, self or peer grading, and separated per-meeting tasks](group-work-individual-accountability-refinements.md)
+- [Rotate coordinator, secretary, reporter and materials roles in STEM practicals](rotate-four-team-roles-stem-practicals.md)
 
 ## Examples
 -

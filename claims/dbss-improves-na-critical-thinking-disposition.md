@@ -60,3 +60,4 @@ Online CCTDI-CV survey administered 1 week after each training phase to the same
 - [Overall critical thinking disposition of clinical nursing students rose from neutral to positive inclination after mind mapping training, in one uncontrolled pre-post study](mind-mapping-improves-critical-thinking-disposition-nursing.md) — related
 - [Critical thinking skills, measured by CTDI-CV, showed no statistically significant improvement after the flipped classroom](ctdi-cv-no-critical-thinking-improvement.md) — related
 - [Third-year medical students at Peking University showed a positive average critical thinking disposition (mean CTDI-CV 297.72)](positive-ct-disposition-medical-students.md) — related
+- [Critical thinking disposition rises from weak to positive on its scale in one group taking an ARCS-designed nursing course, with no comparison group](arcs-nursing-course-critical-thinking-disposition-rises-pre-to-post.md) — related

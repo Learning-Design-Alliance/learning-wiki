@@ -51,3 +51,4 @@ Cross-sectional questionnaire study; Table 11 reports 189 (47.6%) Bulgarian stud
 - [More than half of students reported not receiving an individualized educational approach, in contrast to academic staff perceptions](students-report-no-individualized-approach-staff-discrepancy.md) — related
 - [Most students reported that the organization of practical sessions met their expectations, although international students reported lower agreement than Bulgarian students](practical-lessons-meet-expectations-international-lower-agreement.md) — related
 - [Overall perceptions of alignment between examinations and course material were moderate to high across all respondent groups](moderate-high-perceived-exam-course-alignment.md) — related
+- [Dental educators in China favour discussion, reports and presentations over mid-term and final examinations for assessing a graduate oral biomaterials course](dental-educators-favour-qa-reports-presentations-over-exams.md) — related

@@ -58,3 +58,5 @@ Randomized Control Group Pretest-Posttest experiment with two randomly drawn cla
 - [The project-based learning group’s post-test attitudes towards English were significantly higher than the control group’s](pbl-post-test-attitude-exceeds-control.md) — related
 - [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related
 - [Sixth-graders in a Gen-AI integrated science reading class reported higher intrinsic reading motivation than a traditional reading class after adjusting for pretest (η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
+- [A vocational secondary class taught English vocabulary through Community of Inquiry based blended learning scored higher on the post-test than a class taught face to face](coi-blended-learning-higher-vocabulary-scores-vocational-efl.md) — related
+- [A vocational secondary class in Community of Inquiry based blended learning reported higher vocabulary learning motivation afterwards than a face-to-face class](coi-blended-learning-self-reported-vocabulary-motivation-vocational-efl.md) — related

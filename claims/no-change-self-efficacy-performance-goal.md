@@ -97,3 +97,4 @@ Wilcoxon signed-rank tests within each group (Tables 5-7); self-efficacy and per
 - The traditional-lecture group showed no significant gains on any of the three outcome measures — related
 - [Grade 9 students in the AI-supported virtual laboratory class reported higher overall and intrinsic physics learning motivation than the VL and PL classes, with no significant difference in extrinsic motivation](ai-vl-motivation-intrinsic-gain-extrinsic-null.md) — related
 - [The self-determination index showed no significant change and no differential response across instructional conditions](sd-index-no-differential-response.md) — related
+- [Nursing students' self-reported learning motivation rose over a cooperative learning course while their self-reported learning strategies did not change significantly, in one group with no comparison group](self-reported-motivation-rose-learning-strategies-unchanged-cooperative-nursing-course.md) — related

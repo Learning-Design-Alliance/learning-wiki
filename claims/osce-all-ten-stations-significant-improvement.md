@@ -47,3 +47,4 @@ Table 3 reports per-station paired comparisons of the 31 nurses' OSCE scores; th
 ## Related Claims
 - [Experimental-group OSCE scores rated by examiners rose significantly from pre-test to post-test for overall nutrition assessment (t = -9.87) and nutrition education (t = -13.942)](osce-examiner-scores-significant-gains.md) — a narrower finding that bears on this claim
 - [Nurses' total clinical competency measured by a ten-station OSCE rose from pre-test to post-test after web-based diabetes education, in one single-group pre-post study with no comparison group](web-based-diabetes-education-increased-nurse-osce-competency.md) — a broader claim this one bears on
+- [Nursing students' overall self-rated competence does not change significantly from before to after a ten-station OSCE, in one group with no comparison group](overall-self-rated-competence-unchanged-after-osce.md) — related

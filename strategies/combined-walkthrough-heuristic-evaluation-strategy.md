@@ -54,6 +54,7 @@ The authors recommend not relying on heuristic evaluation alone, since "it somet
 - [Use cognitive or task walkthroughs to assess user goal-seeking, navigation, and response to system initiatives in VR](vr-cognitive-task-walkthrough-strategy.md)
 - [Conduct heuristic evaluation of VR applications using expert judgment against Sutcliffe and Gault's 12 guidelines](vr-heuristic-evaluation-strategy.md)
 - [Evaluate children's mobile learning applications by observing children of different age groups as they respond to, comprehend, and independently use the applications.](observe-children-age-groups-independent-app-use.md)
+- [Combine a cognitive walkthrough with usability questionnaires before redesigning an AI learning assistant](cognitive-walkthrough-plus-usability-questionnaires-before-redesigning-ai-learning-assistant.md)
 
 ## Examples
 -

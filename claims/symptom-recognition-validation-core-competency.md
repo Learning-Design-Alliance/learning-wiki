@@ -53,3 +53,4 @@ Qualitative finding from the focus groups and matrix analysis: given the lack of
 - [Specific metaphor practices reduced effectiveness: stigmatizing prefaces, forced insertion, symptom-invalidating phrasing, and poor relatability or cultural fit](metaphor-use-challenges-contexts.md) — related
 - [School responses to CYP with Long Covid were mixed, with support experienced when staff believed the CYP and offered tailored, flexible adaptations](lc-mixed-school-responses-belief-flexibility.md) — related
 - [Discrepancies between stakeholder criteria required item-level review, e.g. infection-control challenging rated significant by leads but not useful by trainees](criteria-discrepancy-item-review.md) — related
+- [Patients who tried an early endometriosis education game wanted it to address not being believed by professionals, as well as more treatment information](endometriosis-game-patient-feedback-not-being-believed.md) — related

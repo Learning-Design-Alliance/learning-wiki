@@ -54,3 +54,4 @@ BCH-adjusted Wald tests of Time 3 distal outcomes across profiles, accounting fo
 - [Maladaptive motivational profiles are associated with less time on task and lower cognitive task achievement](maladaptive-profiles-less-time-on-task-lower-achievement.md) — related
 - [General self-efficacy is positively associated with membership of the moderate- and high-level competency profiles, with a particularly strong association for the high-level profile](self-efficacy-high-level-competency-profile-membership.md) — related
 - [Student characteristics such as race and gender identity were not strong predictors of resource-use profile membership; only two pairwise comparisons were significant.](few-demographic-predictors-resource-profiles.md) — related
+- [Teachers with higher self-efficacy report less burnout](teacher-self-efficacy-lower-burnout-synthesis-of-syntheses.md) — related

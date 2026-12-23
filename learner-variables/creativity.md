@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 247 claims (185 show a difference, 45 mixed, 17 no difference) · 141 studies (69 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 5 theoretical, 3 qualitative), `q1`–`q3` · 36 of 141 report an effect size · 241 claims rest on one study
+> **Evidence** · 245 claims (184 show a difference, 44 mixed, 17 no difference) · 140 studies (69 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 36 of 140 report an effect size · 239 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -286,6 +286,7 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [A proposed, untested theory holds that reflective engagement raises divergent- and convergent-thinking performance only under psychological safety and meaningful challenge (P2)](../claims/p2-reflective-engagement-creative-activation.md) [~W] — measured as an outcome of the instruction studied
 - [A proposed, untested theory holds that repeated, reflected creative activity in authentic professional tasks consolidates into durable creative competence (P3)](../claims/p3-professional-consolidation-retention-transfer.md) [+W] — measured as an outcome of the instruction studied
 - [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](../claims/text-ai-divergence-higher-divergent-performance.md) [+M] — measured as an outcome of the instruction studied
+- [Nursing students who report stronger creative thinking dispositions also report stronger self-regulated learning, before and after a cooperative learning course](../claims/creative-thinking-disposition-correlates-self-regulated-learning-nursing-students.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

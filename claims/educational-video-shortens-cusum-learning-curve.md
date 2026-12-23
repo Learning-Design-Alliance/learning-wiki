@@ -53,3 +53,4 @@ CUSUM analysis of pooled mean cumulative sums of differences in total time to co
 - [Operation time on the 3D-printed simulation model decreases across repeated training sessions and plateaus by the fifth session](repeated-3d-simulation-training-reduces-operation-time.md) — related
 - [The LASPME learning curve divides into three proficiency stages, with the preliminary stage ending around the 91st procedure and proficiency reached around the 125th](laspme-three-stage-learning-curve-91-125.md) — related
 - [Beginners' simulator procedure times shorten significantly with repeated trials](beginner-procedure-times-shorten-with-repetition.md) — a narrower finding that bears on this claim
+- [Interns taught echocardiography in graded stages reach the turning point of their examination-time learning curve after fewer cases than interns taught traditionally](staged-image-model-teaching-fewer-cases-to-proficiency-echocardiography.md) — related

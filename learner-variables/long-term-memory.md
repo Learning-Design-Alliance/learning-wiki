@@ -407,6 +407,7 @@ Long-term memory holds information, such as words, facts, events, concepts and p
 - [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](../claims/ivr-delayed-recall-transfer-advantage.md) [+M] — measured as an outcome of the instruction studied
 - [Students taught English without AI tools did best on short-term memory (83% above average) but trailed the AI-tool group on long-term memory (56% vs 95%) and speaking scores](../claims/ai-tools-short-term-memory-limited-communication.md) [+M] — measured as an outcome of the instruction studied
 - [Immersive involvement directly predicts perceived knowledge retention in AI-driven VR learning](../claims/immersive-involvement-direct-retention-ai-vr.md) [+M] — measured as an outcome of the instruction studied
+- [Dropping a word pair from practice after one correct recall following a delay leaves it often forgotten: such pairs were recalled 57% of the time at the final session](../claims/dropping-items-after-one-delayed-recall-57-percent-later-recall.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Wechsler Memory Scale (WMS)** (Wechsler, 2010): its logical memory subtest asks for details of a story heard once, as a measure of declarative memory.

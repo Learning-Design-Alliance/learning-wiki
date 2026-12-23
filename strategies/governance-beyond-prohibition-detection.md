@@ -119,6 +119,7 @@ The article recommends that effective institutional governance extend beyond pro
 - [Mandatory first-year AI-literacy modules plus universal AI disclosure policy and institutional licences for premium AI models](mandatory-first-year-ai-literacy-and-disclosure-policy.md)
 - [Orchestrate AI tools for initial exposure and motivation while retaining explicit dictionary strategy training for consolidation and productive vocabulary use](complementary-ai-dictionary-orchestration-strategy.md)
 - [Integrate teacher training, institutional rules, and process assessment for responsible GenAI use](integrated-training-governance-process-assessment.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

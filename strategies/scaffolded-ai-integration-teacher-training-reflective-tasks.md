@@ -73,6 +73,7 @@ The review recommends that Arab universities integrate AI tools into EL2 instruc
 - [Combine AI interventions with traditional pedagogical approaches to balance cognitive benefits against over-reliance](balance-ai-integration-with-traditional-pedagogy.md)
 - [Integrate AI formally into medical curricula with faculty training and hybrid learning models](formal-ai-integration-medical-curriculum-strategy.md)
 - [Integrate structured GenAI speaking practice as a supplementary tool alongside human interaction, with prompt templates and critical digital literacy training for teachers](genai-supplementary-speaking-practice-strategy.md)
+- [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
 
 ## Examples
 -

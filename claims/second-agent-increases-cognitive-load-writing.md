@@ -60,3 +60,4 @@ Post-task self-report perceptions in Experiment-2 (confidence, helpfulness, idea
 - [In open-ended writing, both single-generalist and role-specialized duo LLM assistance improved essay quality over no-AI control, with no significant difference between them](llm-writing-quality-single-and-duo-outperform-control.md) — related
 - [A standard single-agent LLM baseline produces high perceived understanding despite the lowest objective learning (an overconfidence effect)](baseline-llm-overconfidence-misalignment.md) — related
 - [No difference in cognitive load during experiments between groups with and without MDETs, and no evidence of distraction or overload](no-cognitive-load-difference-mdets.md) — related
+- [Working in cooperative triads on a complex writing task shows no significant difference from individual work in rated mental load or learning efficiency](triads-vs-individual-writing-mental-load-efficiency-no-difference.md) — related

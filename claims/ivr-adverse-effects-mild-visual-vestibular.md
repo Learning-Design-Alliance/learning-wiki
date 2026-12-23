@@ -84,3 +84,5 @@ Narrative synthesis of adverse-effect reporting across 7 included RCTs. The most
 - [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — related
 - [Cardiac surgery patients had a low mean VR sickness score after a virtual patient tour (12.5 ± 9.1), though more than half reported difficulty focusing or blurred vision](vpt-tolerable-low-vrsq.md) — a narrower finding that bears on this claim
 - [VR-induced symptoms were low during gamified VR ALS training and did not deter completion](vr-als-training-low-symptom-burden.md) — a narrower finding that bears on this claim
+- [Most healthy students report absent or slight sickness symptoms after about 30 minutes of seated VR memory tasks designed without self-motion](seated-vr-memory-tasks-without-self-motion-few-self-reported-sickness-symptoms.md) — a narrower finding that bears on this claim
+- [Many first-time VR users feel dizzy in a VR navigation lesson, most often in its smooth-movement and flying games](smooth-movement-and-flying-in-vr-navigation-lesson-dizziness-first-time-users.md) — a narrower finding that bears on this claim

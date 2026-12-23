@@ -55,3 +55,4 @@ Independent-samples t-test comparison at posttest (Table 3) in a quasi-experimen
 - [Dual n-back task training has a positive and significant effect on the expansion of phonological memory capacity in adult beginner-level EFL learners](dual-n-back-training-expands-pmc-adult-efl-beginners.md) — related
 - [A 4-week VWM intervention produced significantly greater verbal working memory capacity gains in students with SLD than no intervention](vwm-intervention-greater-vwm-capacity-gains-sld.md) — related
 - [EFL learners' open-ended responses described perceived effectiveness, increased motivation, engagement, growing confidence, and challenges after gesture-based instruction.](gesture-based-efl-qualitative-perceptions.md) — related
+- [Six weeks of working memory training did not produce a significant improvement in word-list memory](working-memory-training-no-word-recall-transfer.md) — related

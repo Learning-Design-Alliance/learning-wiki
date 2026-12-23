@@ -96,6 +96,7 @@ Role assignment converts loose cooperation into structured collaboration, which 
 - [Rotate defined group roles around a single shared telescope, including a skeptic-checker role](telescope-role-rotation-skeptic-checker.md)
 - [Assign defined roles in collaborative advanced-math tasks to channel engagement productively](assign-roles-collaborative-advanced-math-tasks.md)
 - [Structure preclinical collaborative learning with fixed teams, rotating functional roles, and interdependent case-based tasks to support professional identity formation](fixed-teams-rotating-roles-interdependent-tasks-strategy.md)
+- [Rotate coordinator, secretary, reporter and materials roles in STEM practicals](rotate-four-team-roles-stem-practicals.md)
 
 ## Examples
 - **[Complex Instruction](complex_instruction.md) (Cohen & Lotan, Stanford)** — role structures (facilitator, recorder/reporter, materials manager, understanding checker) combined with status treatments to equalize participation in heterogeneous classrooms. See https://cgi.stanford.edu/group/pci/cgi-bin/site.cgi

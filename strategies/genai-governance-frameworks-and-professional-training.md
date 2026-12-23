@@ -66,6 +66,7 @@ The article recommends institutional-level responses to staff survey findings: c
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

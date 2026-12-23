@@ -60,3 +60,4 @@ In the same interview study of 25 students, participants imbued interactions wit
 - [AI-mediated speaking practice increased willingness to initiate social interaction but did not itself create deeper social connection or belonging](ai-practice-willingness-not-belonging.md) — related
 - [AI chatbots used as substitutes for human social support are associated with isolation, reduced well-being, and diminished belonging](ai-chatbot-substitution-loneliness-belonging.md) — reports the opposite
 - [Chatbots can be perceived as safe conversation partners supporting reflection and confession, but may also promote isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related
+- [Students feel less related to a virtual teacher than to a human teacher and rate their own competence lower with the virtual one](students-feel-less-related-and-competent-with-virtual-than-human-teacher.md) — related

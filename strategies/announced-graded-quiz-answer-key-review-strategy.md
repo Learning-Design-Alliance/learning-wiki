@@ -50,6 +50,7 @@ The article's concrete quiz recipe: quizzes were announced in the syllabus and r
 - [Pre Reading Quizzes](pre-reading-quizzes.md)
 - [Announce assessment results with privacy protection and a bounded inquiry period](assessment-result-announcement-inquiry-strategy.md)
 - [Move from delayed toward real-time LLM feedback to improve argumentation across the semester](timely-llm-feedback-progression-strategy.md)
+- [Return to the syllabus in class through check-ins and syllabus quizzes](return-to-syllabus-with-weekly-check-ins-and-quizzes.md)
 
 ## Examples
 -

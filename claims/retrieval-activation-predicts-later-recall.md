@@ -52,3 +52,4 @@ ROI fMRI analysis contrasting Test 1 successful-recall activation for pairs agai
 - [Right PFC and right PPC predict subsequent memory during retrieval but not during encoding, whereas left PFC, left PPC and bilateral hippocampus show encoding subsequent-memory effects](right-pfc-ppc-retrieval-only-subsequent-memory.md) — related
 - [Behavioral accuracy improved from 37% on Test 1 to 57% on Test 2, with 36% of Test 1-correct pairs lost by Test 2](test1-to-test2-accuracy-gain.md) — related
 - [Overlearning shifted retrieval-related activity from hippocampus toward ventrolateral prefrontal and semantic-network cortex](overlearning-shifts-retrieval-activity-hippocampus-to-vlpfc.md) — related
+- [Larger training-period drops in brain activation during order recognition are associated with better word recall four months later](lower-order-recognition-activation-associated-four-month-recall.md) — related

@@ -83,3 +83,4 @@ Problems in the article itself, found on checking this page against it: Some pri
 - [Redundancy effect on comprehension: TP and TO conditions outperformed the TPO condition in a mobile learning experiment](redundancy-effect-comprehension-mobile-learning.md) — related
 - [Component-model pre-training improved problem-solving transfer from narrated animations in Experiments 1 and 2](pretraining-transfer-benefit-brakes-experiments-1-2.md) — related
 - [Students learning from an animation with concurrent narration outperform students learning with concurrent on-screen text on retention, transfer, and matching (Experiment 1)](narration-beats-on-screen-text-exp1.md) — related
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) — possibly the same claim (merge candidate)

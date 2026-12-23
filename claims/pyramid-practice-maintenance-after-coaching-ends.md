@@ -50,3 +50,4 @@ Maintenance data were intermittent checklist observations after intervention end
 - [Generalization of coached Pyramid Model practices to untrained activities was mixed across the three teachers](mixed-generalization-of-coached-practices.md) — related
 - [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](teachers-rate-pyramid-coaching-positively.md) — related
 - [Coaching on specific practices improved teachers' global fidelity of Pyramid Model implementation as measured by the TPOT](tpot-global-scores-improve-with-targeted-coaching.md) — related
+- [Head Start teachers given practice-based coaching and communities of practice show faster growth in observed Pyramid Model practices and faster decline in incongruent practices than waitlist teachers](pyramid-model-coaching-communities-of-practice-teaching-practices.md) — related

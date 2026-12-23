@@ -73,3 +73,4 @@ The Results section states there "was a large effect size for the intervention o
 - [The integrated group outperformed the conventional group on case-based problem-solving and transfer tasks but not on multiple-choice questions](integrated-better-transfer-not-mcq.md) — related
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related
 - [No statistically significant group differences on multiple-choice and calculation test items, while terminology translation, case analysis and documentation questions showed significant advantages for the experimental group](clil-reform-gains-higher-order-not-foundational-items.md) — reports the opposite
+- [Teaching with a pop culture case was not associated with better in-class essay scores than teaching with a traditional case](pop-culture-case-no-difference-in-class-essay-scores.md) — related

@@ -82,3 +82,4 @@ Correlation analysis (Table 3) showed "positive correlations between students' P
 - [Students report significantly higher positive emotions during ESL lessons, with no significant change in negative emotions or anxiety](esl-increases-student-positive-emotions.md) — related
 - [Perceived task challenge and error rate relate to lower positive and higher negative achievement emotions](task-challenge-error-rate-emotions-adolescents.md) — related
 - [First-year university students show strong positive competence-contingent enjoyment across six circuit activities](competence-contingent-enjoyment-first-year-circuits.md) — related
+- [Being in a high-achieving group lowers students' self-confidence and perceived control and worsens their achievement emotions](high-achieving-group-lowers-control-and-worsens-emotions.md) — related

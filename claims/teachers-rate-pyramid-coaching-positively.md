@@ -49,3 +49,4 @@ Social validity was assessed with a 6-point Likert-type questionnaire on usefuln
 - [Generalization of coached Pyramid Model practices to untrained activities was mixed across the three teachers](mixed-generalization-of-coached-practices.md) — related
 - [Teachers maintained Pyramid Model practices after coaching ended, with two of three teachers needing only brief reminders](pyramid-practice-maintenance-after-coaching-ends.md) — related
 - [Coaching on specific practices improved teachers' global fidelity of Pyramid Model implementation as measured by the TPOT](tpot-global-scores-improve-with-targeted-coaching.md) — related
+- [Head Start teachers given practice-based coaching and communities of practice show faster growth in observed Pyramid Model practices and faster decline in incongruent practices than waitlist teachers](pyramid-model-coaching-communities-of-practice-teaching-practices.md) — related

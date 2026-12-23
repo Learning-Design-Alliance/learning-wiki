@@ -60,6 +60,7 @@ The authors propose a three-stage instructional framework incorporating the virt
 - [Apply the jaw model prior to virtual reality in preclinical periodontal training](jaw-model-before-vr-periodontal-training-strategy.md)
 - [Hybrid teaching sequence: simulation to introduce concepts, real experiment to manipulate, then simulation to model and generalize](hybrid-simulation-real-experiment-sequence.md)
 - [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
+- [Teach the VR controls first, then turn practice to memorizing the procedure](teach-vr-controls-first-then-practise-memorizing-procedure-sequence.md)
 
 ## Examples
 -

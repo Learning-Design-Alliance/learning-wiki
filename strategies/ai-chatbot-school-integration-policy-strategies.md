@@ -60,6 +60,7 @@ The article's implications section recommends concrete steps for schools adoptin
 - [Deploy chatbots strategically as first-line support for factual course content while training teachers to integrate them into course design](strategic-chatbot-deployment-first-line-support.md)
 - [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 - [Integrate localized AI-supported chatbot interventions in schools to promote inclusive, scalable learning](integrate-localized-ai-chatbot-interventions.md)
+- [Introduce chatbots within an institutional framework that supports faculty and protects human teaching](institutional-framework-for-chatbot-integration-higher-education.md)
 
 ## Examples
 -

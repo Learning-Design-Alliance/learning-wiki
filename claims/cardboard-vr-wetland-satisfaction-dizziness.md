@@ -50,3 +50,4 @@ Satisfaction questionnaire (15 questions, three dimensions, Cronbach's α = 0.88
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a broader claim this one bears on
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
 - [Formative evaluation shows high technology acceptance for the virtual ecological system (mean 4.09, alpha 0.81)](formative-evaluation-high-acceptance-vr-frog-system.md) — related
+- [Many first-time VR users feel dizzy in a VR navigation lesson, most often in its smooth-movement and flying games](smooth-movement-and-flying-in-vr-navigation-lesson-dizziness-first-time-users.md) — related

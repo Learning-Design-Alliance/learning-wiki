@@ -89,6 +89,7 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Schedule 360° video observation before hands-on practice so classroom time is used for supervised practice and feedback (flipped learning)](flipped-360-video-before-hands-on-practice.md)
 - [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
 - [Deliver QI education as an interactive, hands-on workshop during clinical rotations](interactive-hands-on-qi-workshop-strategy.md)
+- [Brief before VR and scaffold inside it to support theory learning](brief-before-vr-flight-and-scaffold-inside.md)
 
 ## Examples
 -

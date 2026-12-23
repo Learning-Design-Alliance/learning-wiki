@@ -15,7 +15,7 @@ grain_size: course
 # Blended Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 162 claims (113 for, 46 mixed, 3 against) · 112 studies (65 causal, 17 quant-synthesis, 12 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 30 of 112 report an effect size · 155 claims rest on one study
+> **Evidence** · 165 claims (114 for, 48 mixed, 3 against) · 113 studies (66 causal, 17 quant-synthesis, 12 associational, 7 review, 4 qualitative, 4 design, 3 theoretical), `q1`–`q4` · 29 of 113 report an effect size · 158 claims rest on one study
 
 ## Description and scope
 
@@ -192,6 +192,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Objective test scores were higher under hybrid teaching overall, but the highest objective score occurred in the Class of 2019 rather than the best-performing Class of 2020](../claims/objective-scores-mixed-pattern-hybrid.md) [~W] — attached 2026-12-23 from Cai J et al. (2026), which proposed "Structure hybrid teaching as an OBE-guided online-offline cycle in which pre-class online learning informs targeted in-class discussion and post-class online assessment"; tests this page's relationship.
 - [Blended laboratory instruction improves laboratory skills scores versus traditional teaching in a biochemistry laboratory course](../claims/blended-lab-instruction-improves-biochemistry-laboratory-skills.md) [+M] — attached 2026-12-23 from Wenhu Chen et al. (2025), which proposed "Blended biochemistry laboratory model: pre-lab online preparation, three-station in-lab rotations, and post-lab reflection as a continuous learning loop"; tests this page's relationship.
 - [Blended laboratory instruction raises student-reported engagement, self-regulated learning, and satisfaction on 5-point Likert questionnaires](../claims/blended-lab-instruction-raises-engagement-srl-satisfaction.md) [+M] — attached 2026-12-23 from Wenhu Chen et al. (2025), which proposed "Blended biochemistry laboratory model: pre-lab online preparation, three-station in-lab rotations, and post-lab reflection as a continuous learning loop"; tests this page's relationship.
+- [Students in a hematology laboratory class that adds an online cell image library and in-class case discussion score higher on cell recognition tests than classes using microscopes and textbooks](../claims/online-cell-image-library-flipped-lab-higher-morphology-test-scores.md) [+W] — attached 2026-12-23 from Dan Li et al. (2025), which proposed "Laboratory class that pairs an online image library with microscope sessions and closing case discussion"; tests this page's relationship.
+- [Students in a blended hematology laboratory class rate their own learning higher than students in traditional laboratory classes](../claims/blended-hematology-lab-students-self-rated-learning-higher.md) [+W] — attached 2026-12-23 from Dan Li et al. (2025), which proposed "Laboratory class that pairs an online image library with microscope sessions and closing case discussion"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 

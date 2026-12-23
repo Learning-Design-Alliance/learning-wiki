@@ -42,6 +42,7 @@ When limited headsets produced high waiting times, the instructors divided stude
 - [Explicitly assign and rotate lab group roles, with reflection on role participation](assign-rotate-lab-group-roles.md)
 - [Structure and incentivize equitable collaboration in lab groups: rotating roles, regular re-grouping, individual tinkering time, and scaffolded task division with TA buy-in](equitable-collaboration-structuring-strategy.md)
 - [Assign complementary roles within small groups (prompt specialist, data analyst, group representative), with three members as the recommended maximum](nova-group-role-division-strategy.md)
+- [Running headset VR in small groups with a shared monitor](small-group-headset-vr-shared-monitor.md)
 
 ## Examples
 -

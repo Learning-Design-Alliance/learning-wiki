@@ -53,3 +53,4 @@ Within-group immediate pre-post comparison in the trained group of the pilot stu
 - [At 3 months, trait anxiety was lower in trained participants than controls but without reaching statistical significance](trait-anxiety-controls-vs-participants-3-months-not-significant.md) — related
 - [CPR self-efficacy significantly improved 3 months after simulation-based training among professional caregivers](cpr-self-efficacy-improved-3-months-after-simulation-training.md) — related
 - [Most participants with elevated pre-simulation anxiety scores fell below the elevated-anxiety cut-off at 3 months](elevated-anxiety-participants-below-cutoff-at-3-months.md) — related
+- [Online origami lessons were reported to lower elementary students' self-reported mathematics anxiety right after the program but not one year later](online-origami-lessons-self-reported-math-anxiety-immediate-not-one-year.md) — related

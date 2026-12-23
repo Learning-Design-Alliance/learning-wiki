@@ -48,3 +48,4 @@ Descriptive review of the 64 Tier 2 participants within the RCT (Figure 2) shows
 - [Students receiving the tier 2 help-card enhancement improved on-task behavior and reduced disruptions](cw-fit-help-cards-gains.md) — related
 - [Students unresponsive to class-wide CW-FIT improved further with the tier 2 self-management enhancement](cw-fit-tier2-self-management-gains.md) — related
 - [CW-FIT group contingency intervention significantly increases class-wide on-task behavior in elementary classrooms](cw-fit-increases-class-wide-on-task-behavior.md) — a broader claim this one bears on
+- [In a single-group pre-post study, peer initiations rose from pre-test to post-test after adding self-monitoring, self-evaluation and self-recruited praise beyond prompting and reinforcement in three preschoolers with autism](adding-self-management-further-raises-peer-initiations-preschoolers-asd.md) — related

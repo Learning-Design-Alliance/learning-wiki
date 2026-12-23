@@ -13,7 +13,7 @@ generated:
 # Decoding
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 223 claims (144 show a difference, 40 mixed, 39 no difference) · 148 studies (69 causal, 32 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 56 of 148 report an effect size · 214 claims rest on one study
+> **Evidence** · 226 claims (146 show a difference, 41 mixed, 39 no difference) · 150 studies (70 causal, 33 associational, 26 quant-synthesis, 15 review, 4 design, 2 theoretical), `q1`–`q4` · 57 of 150 report an effect size · 217 claims rest on one study
 
 ## Description
 Decoding is using knowledge of letters and their sounds to work out how an unfamiliar written word is pronounced, and so what it is. This page also covers the related word-level skills the LVN describes separately: sight recognition (knowing a word immediately, without sounding it out, which is necessary for common words that do not follow regular spelling patterns, such as *said* or *could*), orthographic processing (recognising, storing and retrieving the written form of words from memory), and, for adults, the foundational reading skills of phonics and decoding as a whole. Typical measures are reading pseudowords scored by phonics rules, timed word recognition, spelling tasks and lists of high-frequency words.
@@ -264,6 +264,10 @@ It builds on [phonological awareness](phonological-awareness.md) and [alphabet k
 - [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](../claims/gl-rime-added-value-letter-sound-knowledge.md) [+M] — measured as an outcome of the instruction studied
 - [Baseline decoding ability is negatively correlated with TTS comprehension gain (r = −0.47), so children with the weakest decoding benefit most](../claims/decoding-negatively-correlates-tts-gain.md) [+M] — learners who differ on it differ in outcomes
 - [Reading-profile subgroups with decoding difficulty show approximately 20-point TTS gains while subgroups without decoding difficulty gain only 5-7 points](../claims/tts-gain-varies-reading-profile-subgroups.md) [+M] — an instructional effect differs with it
+- [After word-level training, struggling Moroccan university learners respond more slowly to English words while a control group responds faster](../claims/english-word-reading-training-slower-responses-moroccan-efl.md) [+W] — measured as an outcome of the instruction studied
+- [As the word level that learners can recognise rises, their recognition of form, recall of meaning and recall of form lag progressively further behind](../claims/l2-vocabulary-growth-lags-from-recognition-to-form-recall.md) [+W] — learners who differ on it differ in outcomes
+- [Training in English sounds, spelling and word building is followed by larger gains in English word recognition accuracy than regular coursework among struggling Moroccan university learners](../claims/english-word-reading-training-accuracy-moroccan-university-efl.md) [+W] — measured as an outcome of the instruction studied
+- [Training in English word recognition shows limited and inconsistently reported transfer to Arabic first-language word recognition in Moroccan university students](../claims/foreign-language-word-training-limited-transfer-to-arabic-l1.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Woodcock Reading Mastery Test, Revised: Word Attack subtest** (Woodcock, 1998): reading pseudowords, scored by regular phonics rules.

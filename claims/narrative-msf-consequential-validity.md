@@ -49,3 +49,4 @@ Results summary of the postquestionnaire among 34 trainees; Table 2 prints 28 of
 - [Quality of written MSF feedback comments varies widely, with a substantial portion lacking actionable information and global judgements predominating](msf-written-comments-quality-varies-actionability-limited.md) — related
 - [Text-oriented MSF tools with large free-text boxes are perceived as more useful for feedback on communication and professionalism than numerical-scale tools](text-oriented-msf-tools-perceived-more-useful.md) — related
 - [Trainees and supervisors overwhelmingly prefer a purely narrative MSF to a numerical scale-based MSF](narrative-msf-preferred-over-numeric.md) — related
+- [Trainees in a VR leadership program say action planning and supervisor involvement would help them carry skills over to work](vr-leadership-trainees-ask-for-action-planning-and-supervisor-involvement-to-aid-transfer.md) — related

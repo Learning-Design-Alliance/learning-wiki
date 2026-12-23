@@ -58,3 +58,4 @@ Study 1, a three-cell randomized online experiment (N = 297) comparing lecture, 
 - [Course sections whose video lectures included lecturer-generated summaries scored higher on recall quizzes than sections without summaries](lecturer-generated-summaries-improve-video-recall.md) — related
 - [Access to voluntary multiple-choice questions accompanying lectures improves medical students' final examination grades and points](voluntary-mcq-access-improves-final-exam-performance.md) — related
 - [In the pilot, there was no difference in scores between open-ended and multiple-choice versions of the test](pilot-open-ended-mcq-no-difference.md) — related
+- [Once corrective feedback is given, children who first chose among six options recall more corrections than children given standard feedback alone](multiple-choice-second-guess-then-feedback-children-errors.md) — related

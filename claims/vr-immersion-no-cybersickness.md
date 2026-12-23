@@ -77,3 +77,6 @@ In the experimental group, the Simulator Sickness Questionnaire was completed be
 - [Simulator Sickness Questionnaire scores decreased significantly over 24 weekly VR sessions, with the largest decrease on the oculomotor subscale](ssq-simulator-sickness-decreases-repeated-vr-exposure.md) — related
 - [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — related
 - [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related
+- [Most healthy students report absent or slight sickness symptoms after about 30 minutes of seated VR memory tasks designed without self-motion](seated-vr-memory-tasks-without-self-motion-few-self-reported-sickness-symptoms.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related
+- [Self-reported simulator sickness does not differ between outdoor and indoor virtual wheelchair driving or between experienced and first-time users](wheelchair-simulator-sickness-no-difference-outdoor-indoor-or-experience.md) — related

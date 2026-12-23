@@ -51,3 +51,4 @@ Repeated-measures characterization study of ten police officers shooting in the 
 - [VR-based language learning significantly increases EFL learners' cognitive absorption measured by EEG alpha/beta ratio](vr-increases-efl-cognitive-absorption-eeg.md) — related
 - [VR learners showed significantly lower relative theta power and significantly higher relative beta power at Fp1 than PC learners](vr-theta-down-beta-up-fp1.md) — related
 - [Motor imagery temporal congruency (IMIP) remained stable across graded acute-stress conditions in trained police officers](motor-imagery-imip-stable-under-acute-stress-police.md) — related
+- [Athletes trained in combined breathing control and self-talk showed higher resting prefrontal theta power and lower frontal beta power than control athletes](breathing-self-talk-athletes-resting-eeg-prefrontal-theta-frontal-beta.md) — related

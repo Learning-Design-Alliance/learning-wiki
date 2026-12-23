@@ -118,3 +118,4 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Reviewed studies linked sustained engagement with nature and community in NbS-based learning to social-emotional competencies such as stewardship and care](nbs-social-emotional-competencies.md) — related
 - [In a review of 24 studies, learning environments built on nature-based solutions were associated with cognitive, social-emotional and behavioral sustainability competencies](nbs-support-three-competency-domains.md) — related
 - [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related
+- [Parents described structured summer day camps as giving children social learning, physical activity and stimulation they lacked at home](parents-perceive-summer-day-camp-social-learning-benefits.md) — related

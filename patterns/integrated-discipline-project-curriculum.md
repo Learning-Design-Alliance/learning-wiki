@@ -14,7 +14,7 @@ grain_size: unit
 # Integrated-Discipline Project Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (21 for, 9 mixed, 1 against) · 26 studies (9 causal, 5 design, 4 review, 4 qualitative, 2 associational, 1 quant-synthesis, 1 theoretical), `q1`–`q3` · 3 of 26 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (20 for, 10 mixed, 1 against) · 26 studies (8 causal, 5 design, 4 review, 4 qualitative, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 3 of 26 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -106,6 +106,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Integrated curricula make physical activity teaching difficult to quantify, though some integrated schools can provide detailed breakdowns](../claims/integrated-curricula-pa-teaching-hard-to-quantify.md) [~M]
 - [Students in the integrated PBL–STEAM–UDL condition achieved significantly greater physics learning gains than students in the ERCA-based UDL control condition](../claims/pbl-steam-udl-greater-physics-learning-gains.md) [+M] — attached 2026-12-23 from Jiménez-Gamboa D et al. (2026), which proposed "Integrated PBL–STEAM–UDL sequence for technical physics instruction".
 - [Pooled mean student APS development was 1.965 analytical code units under integrated instruction versus 1.059 under separate-subject instruction, a difference of +0.905](../claims/integrated-curriculum-greater-aps-development-pooled.md) [+W] — attached 2026-12-23 from Köpeczi-Bócz T (2026), which proposed "Low-demand integrated configuration: coordinate prerequisite timing across subjects and design joint application tasks within existing courses"; tests this page's relationship.
+- [Recent synthesis work, as reported in an opinion article on engineering education, finds no universal winner between subject-based and integrated curricula](../claims/no-universal-winner-integrated-versus-subject-based-curricula-engineering-review.md) [~W] — attached 2026-12-23 from Guerra et al. (2025), which proposed "Teach a shared basic science core and add discipline-specific projects in engineering programs".
 
 ## Related Patterns
 - [4C/ID (Four-Component Instructional Design)](../patterns/4cid-four-component-instructional-design.md) sequences whole tasks with supportive information and part-task practice across a course. This pattern is a single unit organised by discipline phases and a closing shared artifact.

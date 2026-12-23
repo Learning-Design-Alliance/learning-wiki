@@ -66,3 +66,4 @@ Same multinomial logistic regression (Results, Table 7): "Preventive Medicine ma
 ## Related Claims
 - [Lacking basic items predicts failure more strongly than possessing items predicts passing: the failing property is the greater contributor to odds ratios](failing-property-dominates-odds-ratios.md) — related
 - [Exposure to at least two senior science subjects is associated with higher first-year GPA and higher odds of passing all courses](any-two-sciences-first-year-outcomes.md) — related
+- [Time spent online correlates strongly with self-reported engagement among medical students in a knowledge graph-based blended course](online-study-time-correlates-with-engagement-knowledge-graph-course.md) — related

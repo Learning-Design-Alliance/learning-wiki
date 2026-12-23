@@ -18,7 +18,7 @@ sources:
 # Procedural Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 88 claims (60 for, 25 mixed, 3 against) · 95 studies (57 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 15 of 95 report an effect size · 78 claims rest on one study
+> **Evidence** · 87 claims (59 for, 25 mixed, 3 against) · 95 studies (57 causal, 14 review, 9 quant-synthesis, 7 theoretical, 5 associational, 2 design, 1 qualitative), `q1`–`q4` · 13 of 95 report an effect size · 77 claims rest on one study
 
 ## Conditional relationship
 
@@ -174,6 +174,7 @@ Claims that bear on procedural learning but are not part of the model above, eac
 - [After ten training procedures, the varied-model group outperformed the identical-model group on final-product performance (20.6 vs 18.2 points, P = .02), especially on sigmoid sinus and tegmen tympani items.](../claims/varied-models-higher-end-of-training-mastoidectomy-scores.md) [-W] — attached 2026-12-17 from Omari Adam et al. (2026), which proposed "Stage mastoidectomy training: repeated practice on anatomically identical models until basic proficiency is established, then introduce anatomical variation."; tests this page's relationship.
 - [Extended coaching outperformed extended modelling in interpreting dynamic sonographic imagery, a small-to-medium effect](../claims/extended-coaching-beats-modelling-dynamic-image-interpretation.md) [+W] — attached 2026-12-23 from Darici D et al. (2025), which proposed "When introducing new procedural skills, prioritise guided hands-on practice over lengthy demonstrations"; tests this page's relationship.
 - [Extended coaching produced faster ultrasound examination completion than extended modelling](../claims/extended-coaching-faster-examination-time-efficiency.md) [+W] — attached 2026-12-23 from Darici D et al. (2025), which proposed "When introducing new procedural skills, prioritise guided hands-on practice over lengthy demonstrations"; tests this page's relationship.
+- [In one uncontrolled pre-post study, one preservice special education teacher's implementation fidelity on four classroom procedures rose from near-baseline levels to averages of 88% or higher](../claims/behavioral-skills-training-raises-preservice-teacher-fidelity-four-procedures.md) [+W] — attached 2026-12-23 from Sawyer (2025), which proposed "Follow written procedures with modeling, role-play and feedback when training teachers on a new practice"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

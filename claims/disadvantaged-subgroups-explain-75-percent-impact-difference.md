@@ -52,3 +52,4 @@ Heterogeneity regression and decomposition analysis (Tables 7 and 8) pooling bot
 - [No significant difference in eyeglass effects between children with and without eyeglasses at baseline](no-significant-baseline-eyeglass-subgroup-difference.md) — related
 - [Partial compliance does not explain the between-province difference: the intervention raised eyeglass wearing similarly in both provinces](partial-compliance-not-explaining-province-difference.md) — related
 - [After a campus sports peer-model trial, children who had migrated within 2 years had lower anxiety and higher urban belonging than those there longer; gains were not compared](short-migration-duration-better-gains.md) — related
+- [The effect of a free preschool on Nigerian girls' school readiness does not vary significantly by baseline skills, age or household assets](montessori-preschool-nigeria-no-moderation-baseline-age-assets.md) — reports the opposite

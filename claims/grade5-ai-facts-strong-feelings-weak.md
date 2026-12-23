@@ -52,3 +52,4 @@ Same 4F content analysis, Grade 5 subgroup (n=7), paired t-tests on utterance co
 - [Despite longer AI-led sessions, the proportion of student-generated dialogue was markedly and significantly lower with the AI than with the teacher in both grades](ai-conversational-dominance-lower-student-contribution.md) — related
 - [Teacher-focused reflection instructions produced a greater proportion of teacher/content-oriented reflection extracts; no effect on student/learning-oriented extracts](reflection-instruction-teacher-content-extracts.md) — related
 - [Teaching a basic LLM tutee produced knowledge-telling rather than knowledge-building](basic-llm-tutee-yields-knowledge-telling.md) — related
+- [Interpreting students report setting goals and adjusting strategies after peer feedback, while fewer report feeling emotionally supported by peers](interpreting-students-report-goals-and-strategy-change-after-peer-feedback.md) — related

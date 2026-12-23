@@ -95,3 +95,4 @@ The commentary reports, citing Pouta et al. in the Special Issue, a mobile eye t
 - [Graduate students' inconsistent reasoning on quantum formalism mirrors Siegler's finding that children in an intermediate expertise state apply control of variables correctly on some tasks but not others](intermediate-expertise-inconsistency-analogy-siegler.md) — related
 - [Expert teachers do not necessarily outperform novices in noticing; effects depend on domain and cultural context](expert-novice-noticing-mixed-findings.md) — related
 - [Teachers' beliefs about where students look during math problems do not necessarily match students' actual gaze patterns](teacher-gaze-beliefs-mismatch-student-heatmaps.md) — related
+- [Eye-tracking findings from one medical task or context should be generalised to others only with caution](gaze-data-task-specific-not-sole-basis-for-judgement.md) — a broader claim this one bears on

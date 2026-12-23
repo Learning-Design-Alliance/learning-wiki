@@ -52,3 +52,4 @@ Results narrative of the GEE regression models on SETQ domain scores from the Du
 - [Emotional stability shows no relation with overall or domain-specific teaching performance of attending physicians](emotional-stability-no-teaching-performance-relation.md) — related
 - [Extraverted attending physicians receive higher resident-rated overall teaching performance scores](extraversion-higher-overall-teaching-performance-attendings.md) — related
 - [Teacher extraversion, conscientiousness, emotional stability, and openness are each positively associated with teacher effectiveness, while agreeableness is not a significant correlate](big-five-teacher-effectiveness-meta-analysis.md) — a broader claim this one bears on
+- [Teacher extraversion, conscientiousness, openness and emotional stability have small relations to teacher effectiveness, found mainly for evaluations of teaching](teacher-personality-small-relations-teaching-effectiveness-ratings.md) — related

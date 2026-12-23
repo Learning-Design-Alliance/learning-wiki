@@ -66,3 +66,4 @@ Authors' interpretation of the locomotion pooling: walking content showed the lo
 - [Older samples (mean age ≥35 years) scored significantly lower total SSQ means than younger samples, though based on a small evidence base](older-samples-lower-vr-sickness.md) — related
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related
 - [Simulator sickness onset tracked fast camera movement, beginning in the 4th minute and peaking in the 8th minute of the 360° video](ss-onset-tracks-fast-movement.md) — related
+- [Selecting items by walking on a floor chart in VR takes students longer than using a controller or a wall chart](walking-on-floor-chart-in-vr-takes-longer-than-controller-or-wall.md) — related

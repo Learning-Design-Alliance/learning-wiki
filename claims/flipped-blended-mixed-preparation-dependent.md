@@ -56,3 +56,4 @@ Synthesis of 4 flipped/blended studies in the review; direction-of-effect coding
 - [Blended learning effects on knowledge outcomes differ by health discipline: medicine SMD 0.91, nursing 0.75, dentistry 0.35](discipline-subgroup-effect-differences.md) — related
 - [Other blended learning technologies show mixed effects on theoretical knowledge acquisition across individual studies](blended-other-technologies-knowledge-mixed.md) — related
 - [Flipped classroom shows mixed effects on undergraduate nursing students' assessment performance, with several studies reporting improvement and others no influence](flipped-classroom-mixed-assessment-performance-nursing.md) — related
+- [Students find several modules of a digital health curriculum in one day too intense, and the unfamiliar group and hybrid format hard at first](immune-patrol-students-find-compressed-pacing-too-intense.md) — related

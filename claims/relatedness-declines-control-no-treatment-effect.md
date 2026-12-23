@@ -69,3 +69,4 @@ The same factorial analysis "did not reveal any interaction effect between time 
 ## Related Claims
 - [First-year sport sciences students in a gamified ORDER (drawing-based) anatomy program reported higher basic psychological needs satisfaction than students at another university taught conventionally](gamified-order-raises-bpns-sport-sciences.md) — a broader claim this one bears on
 - [Medical trainee interns given continued video iPod access to catheterization videos maintain skill competency over 3 months, while control-group competency declines](video-ipod-access-maintains-catheterization-competency.md) — related
+- [Seven weeks of drawing-based modelling with ClassDojo points shows no significant difference from lectures in anatomy students' self-reported autonomous regulation](gamified-drawing-anatomy-no-autonomous-regulation-difference.md) — related

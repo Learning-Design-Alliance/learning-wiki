@@ -70,3 +70,4 @@ Same theme cluster; one participant said it is important that the simulation ena
 - [VR game interviews showed learners adopting pro-environmental positions after encountering non-player-character perspectives](vr-game-npc-perspectives-foster-pro-environmental-positions.md) — related
 - [Health-related VR applications warrant greater usability testing focus than nonhealth applications because their user base is diverse and may have special needs](health-vr-needs-heightened-usability-testing.md) — related
 - [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related
+- [Coaches and lecturers want VR basketball training that makes players take match-like decisions rather than follow instructions passively](coaches-want-vr-drills-requiring-match-decisions.md) — related

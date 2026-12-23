@@ -308,6 +308,8 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [Students in schools that chose the Golden Triangle blended-learning program showed a larger estimated gain in receptive academic vocabulary than comparison students, but the difference was not significant once clustering in few schools was allowed for](../claims/golden-triangle-ravt-receptive-vocabulary-gain.md) [-M] — measured as an outcome of the instruction studied
 - [Teachers reported implementation difficulties alongside perceived gains in confidence, classroom organization, and student vocabulary and comprehension](../claims/golden-triangle-teacher-perceptions.md) [~W] — measured as an outcome of the instruction studied
 - [Turkish A1–A2 learners given high image-coherence words with pictures rated their word knowledge higher after four weeks than learners given a different, low-coherence textbook word list](../claims/clip-high-coherence-words-outperform-control-turkish-vocabulary.md) [+M] — measured as an outcome of the instruction studied
+- [Among four kinds of word knowledge, recalling a word's meaning explains the most variance in learners' English class grades](../claims/meaning-recall-best-predictor-english-class-grade.md) [+M] — learners who differ on it differ in outcomes
+- [Prompting GPT-4 through four writing phases yields essays with greater lexical diversity than a single holistic prompt](../claims/phase-guided-prompting-gives-lexically-more-diverse-gpt-4-essays.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

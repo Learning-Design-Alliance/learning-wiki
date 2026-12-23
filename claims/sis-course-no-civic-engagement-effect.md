@@ -57,3 +57,4 @@ Pre-posttest with control group using SFS civic engagement (N participants = 18,
 - [Seven of ten self-reported CSAS subscale scores showed no significant pre–post change after service-learning in one group with no comparison group](seven-csas-subscales-no-change-ceiling.md) — related
 - [Self-reported teamwork rose only among service-learning students, while self-reported leadership rose in both groups and civic-social competences show no between-group differences at posttest](sl-teamwork-gain-eg-only-leadership-both-groups.md) — related
 - [Learning model and assessment type interacted significantly on civic education learning outcomes](model-assessment-interaction-civic-outcomes.md) — related
+- [Self-rated internal political efficacy rose more among Maranao adults in barangays that had mobile civic education sessions than in matched comparison barangays](mobile-civic-sessions-higher-self-rated-political-efficacy.md) — related

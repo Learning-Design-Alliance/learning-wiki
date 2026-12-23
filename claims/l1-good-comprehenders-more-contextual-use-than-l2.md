@@ -50,3 +50,4 @@ Post-hoc test of the contextual-cue × language status × reading comprehension 
 - [Better reading comprehension is associated with greater use of contextual cues in lexical inferencing](reading-comprehension-moderates-contextual-cue-use.md) — a broader claim this one bears on
 - [L1 and L2 readers do not differ in their use of morphological information in lexical inferencing](no-l1-l2-difference-morphological-cue-use.md) — related
 - [Lexical inferencing from morphological or contextual cues shows no association with verbal working memory](no-working-memory-association-lexical-inferencing.md) — related
+- [Poor comprehenders did worse than average and good comprehenders on cloze and proof-reading tasks whether they worked on paper or on computer](poor-comprehenders-lower-scores-regardless-of-paper-or-computer.md) — related

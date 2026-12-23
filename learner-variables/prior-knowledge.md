@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 363 claims (217 show a difference, 95 mixed, 51 no difference) · 293 studies (108 causal, 59 associational, 43 review, 28 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 47 of 293 report an effect size · 343 claims rest on one study
+> **Evidence** · 362 claims (218 show a difference, 93 mixed, 51 no difference) · 292 studies (108 causal, 58 associational, 43 review, 28 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 49 of 292 report an effect size · 342 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -403,6 +403,9 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [In first grade, the intervention advantage in writing decreased as pretest score increased; the same pattern for vocabulary and sound counting was less certain](../claims/first-grade-condition-pretest-moderation-writing-sound-counting.md) [~M] — an instructional effect differs with it
 - [In Level 5, the intervention benefit for sound identification and letter knowledge decreased as pretest score increased but stayed significant at low, medium, and high levels](../claims/level5-letter-knowledge-sound-identification-pretest-moderation.md) [~M] — an instructional effect differs with it
 - [No significant differences between novice and experienced signers on any of the five usability items](../claims/sl-usability-novice-experienced-no-difference.md) [-M] — learners who differ on it differ in outcomes
+- [Occupational therapy students with more prior knowledge scored lower on the knowledge test after an online course, and prior knowledge was the only significant predictor in the final model](../claims/prior-knowledge-negatively-predicts-post-course-knowledge-ot-online.md) [+M] — learners who differ on it differ in outcomes
+- [The gain in self-reported feeling of learning from a large-group interactive session does not differ detectably by prior achievement](../claims/feeling-of-learning-gain-interactive-session-not-moderated-prior-achievement.md) [-M] — an instructional effect differs with it
+- [The test-score benefit of a large-group interactive session over lecture is larger for medical students in the lower half of prior achievement](../claims/large-group-interactive-benefit-larger-lower-prior-achievement-medical.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

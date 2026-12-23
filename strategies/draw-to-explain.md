@@ -66,6 +66,7 @@ Drawing is a generative learning activity: learners must construct external stru
 - [Three-step construction of lens ray diagrams from bundles of elemental images, with focal points redefined in terms of elemental images](elemental-image-ray-diagram-construction.md)
 - [Use sunray diagrams in undergraduate thermodynamics to clear up beginners' misconceptions about partial derivatives](sunray-undergraduate-misconception-strategy.md)
 - [Hand-drawn pictorial illustration sessions in which learners draw their ideas](hand-drawn-pictorial-illustration-attention-sessions.md)
+- [Draw the ECG from memory, then compare with the reference](draw-ecg-from-memory-compare-with-reference.md)
 
 ## Examples
 - **[Picturing to Learn](https://picturingtosolve.org)** (Harvard/MIT) — undergraduate science students create drawings to explain concepts to non-experts; the audience constraint improves selectivity and reveals misconceptions.

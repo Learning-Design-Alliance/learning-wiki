@@ -168,6 +168,7 @@ Speech comprehension in the room, use of new material, listening without print, 
 - [Use multisensory audio-visual games to train transversal skills alongside curricular content](../strategies/multisensory-audio-visual-games-transversal-skills.md)
 - [Adapt board game materials cognitively and sensorially for older adult learners: high-contrast boards, large bold fonts, one concept per card, dialect-supported wording, and short sessions](../strategies/cognitive-adaptations-board-game-older-adults.md)
 - [Offer sound in worked-example videos to compensate for reading-proficiency effects](../strategies/sound-in-worked-example-videos-strategy.md)
+- [Chatbot conversations as homework alongside an English course](../strategies/chatbot-conversation-homework-english-course.md)
 
 ## Key Sources
 - Schleppegrell, Mary. (1987). The Older Language Learner. ERIC Clearinghouse on Languages and Linguistics, Washington DC. https://eric.ed.gov/?id=ED287313

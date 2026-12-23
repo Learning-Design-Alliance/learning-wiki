@@ -52,3 +52,4 @@ A Welch's t-test on SSQ score change (before minus after simulation) compared di
 - [Across HMD studies, the highest pooled SSQ subscale score is disorientation, followed by oculomotor and nausea, differing from the motion-sickness symptom profile](vr-sickness-symptom-profile-disorientation-highest.md) — related
 - [Simulation sickness was positively correlated with subjective presence and speed reduction but not with head sways or collisions](sickness-correlations-presence-speed-reduction.md) — related
 - [Desktop delivery of SET-VR is rated significantly more usable than HMD delivery, though both formats rate highly on usability, authenticity, and acceptability](desktop-more-usable-than-hmd-setvr.md) — related
+- [Audio and visual format did not significantly change simulator sickness or most presence ratings in a virtual classroom; only experienced realism differed](virtual-classroom-format-presence-sickness-null.md) — related

@@ -49,3 +49,4 @@ Problems in the article itself, found on checking this page against it: The abst
 - [Interest gains appear across all five participating universities, including a sharp rise among European students with lower baseline interest](vr-interest-gains-consistent-across-universities.md) — a narrower finding that bears on this claim
 - [Most participants named more intangible cultural heritage items after a VR experience than before, in one single-group pre-post study that reports the share as both 84% and 64%](vr-knowledge-acquisition-ich-items.md) — related
 - [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](active-learning-willingness-rise-28-to-60.md) — related
+- [After a VR lesson, one class rated a heritage building as more exciting and more encouraging of discovery than before, with little change in rated present-day relevance](heritage-site-ratings-after-vr-exciting-discovery.md) — related

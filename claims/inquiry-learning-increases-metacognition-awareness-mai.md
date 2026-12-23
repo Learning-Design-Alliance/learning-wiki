@@ -76,3 +76,4 @@ Descriptive n-gain analysis of MAI scores across eight aspects (declarative, pro
 - [CirGI students' metacognitive skills increased on all indicators, with the largest gain in evaluation and the smallest in planning](cirgi-metacognitive-gains-evaluation-highest-planning-lowest.md) — related
 - [Metacognitive instruction increased students' declarative knowledge of the taught metacognitive skills](metacognitive-instruction-declarative-knowledge-gains.md) — related
 - [Fifteen of 19 studies showed statistically significant posttest differences favoring AI groups, with effect sizes ranging from g = –0.244 to g = 6.470](ai-effect-sizes-favor-experimental-groups-forest-plot.md) — related
+- [Self-reported metacognitive awareness differed significantly on only one of eight dimensions, conditional knowledge, between mentored and unmentored flipped jigsaw classes](peer-mentorship-added-to-flipped-jigsaw-self-reported-metacognition-conditional-only.md) — related

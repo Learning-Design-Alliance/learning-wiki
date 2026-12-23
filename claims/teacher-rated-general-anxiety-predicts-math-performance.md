@@ -54,3 +54,4 @@ Path analysis (Model 1a, bootstrapping with 1000 samples) in 146 third graders f
 - [Teacher-rated general anxiety is associated with lower verbal working memory performance](general-anxiety-undermines-wm.md) — related
 - [Working memory mediates the indirect effects of anxiety on math performance](wm-mediates-anxiety-effect-on-math.md) — related
 - [Observed anxiety expressions during challenging tasks predict lower teacher-rated work-related and self-regulation skills](observed-anxiety-predicts-lower-work-self-regulation.md) — related
+- [Parents' anxiety about their child's mathematics education predicts lower mathematics achievement in third graders, beyond parents' general and mathematics anxiety](parental-mathematics-education-anxiety-predicts-lower-child-achievement.md) — related

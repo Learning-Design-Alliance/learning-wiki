@@ -80,3 +80,4 @@ Post-task questionnaire with 25 items (21 Likert-scale) completed by 30 students
 - [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — a broader claim this one bears on
 - [Students in the chatbot-supported blended course achieved high academic performance, with an average score of 77.81 percent](chatbot-blended-course-high-achievement.md) — related
 - [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related
+- [Students rate an AI tutor as enjoyable and helpful in a course where the tutor produced no significant learning difference](favourable-ai-tutor-ratings-without-learning-gains.md) — related

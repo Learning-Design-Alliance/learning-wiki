@@ -50,6 +50,7 @@ Students should treat AI contributions as raw material to refine: "The act of ed
 
 - [Structure assignments in which students obtain an AI explanation and then critically dissect it in class](dissect-ai-explanations-strategy.md)
 - [Use LLMs to improve and proofread your own writing while keeping your voice, define prompts carefully, and treat all LLM output as a draft to edit critically](llm-assisted-proposal-writing-strategy.md)
+- [Submit AI-assisted lesson plans with prompts, raw output and justified edits](submit-ai-lesson-plans-with-prompts-output-justified-edits.md)
 
 ## Examples
 -

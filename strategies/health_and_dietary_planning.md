@@ -58,8 +58,10 @@ Planning a day's meals is an application task: learners must translate a general
 5. Peer or teacher review: does the plan meet the requirements? What trade-offs were made? Revise and share.
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](activating-prior-knowledge.md) — the opening step that grounds the task in learners' actual eating habits
 - [Action Planning](action_planning.md) — the same plan-then-commit structure applied to behavior change
+- [Share and critique real meals to practice nutrition counseling](share-and-critique-real-meals-nutrition-counseling-practice.md)
 
 ## Related Elements
 - [Application](../elements/application.md) — the core move: converting guidelines into a concrete plan

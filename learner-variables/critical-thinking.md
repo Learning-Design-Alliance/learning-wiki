@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 289 claims (214 show a difference, 42 mixed, 33 no difference) · 204 studies (115 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 10 theoretical, 8 qualitative), `q1`–`q3` · 45 of 204 report an effect size · 287 claims rest on one study
+> **Evidence** · 289 claims (215 show a difference, 42 mixed, 32 no difference) · 205 studies (116 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 10 theoretical, 8 qualitative), `q1`–`q3` · 46 of 205 report an effect size · 287 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -332,6 +332,10 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Dental students shown smart-glasses first-person-view video of a sinus lift reported larger gains in higher-order thinking than those shown fixed-camera video](../claims/fpv-video-greater-hots-gains-than-fixed-camera.md) [+W] — measured as an outcome of the instruction studied
 - [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](../claims/structured-ct-training-improves-dispositions.md) [+M] — measured as an outcome of the instruction studied
 - [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+W] — measured as an outcome of the instruction studied
+- [Having students evaluate evidence-based and pseudoscientific sensory products reinforces course concepts and fosters critical thinking, the author argues](../claims/evaluating-sensory-product-claims-critical-thinking-argument.md) [+W] — measured as an outcome of the instruction studied
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping had higher self-rated critical-thinking disposition than interns in routine ward rounds](../claims/boppps-empathy-mapping-ward-rounds-critical-thinking-disposition.md) [+M] — measured as an outcome of the instruction studied
+- [Nursing students who checked AI-written simulation scripts, enacted them and debriefed with structured prompts self-reported higher critical thinking disposition than lecture classes](../claims/ai-script-appraisal-simulation-3c-debriefing-self-reported-critical-thinking-disposition.md) [+M] — measured as an outcome of the instruction studied
+- [Critical thinking disposition rises from weak to positive on its scale in one group taking an ARCS-designed nursing course, with no comparison group](../claims/arcs-nursing-course-critical-thinking-disposition-rises-pre-to-post.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

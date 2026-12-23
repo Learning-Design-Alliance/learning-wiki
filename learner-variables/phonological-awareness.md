@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 168 claims (105 show a difference, 27 mixed, 36 no difference) · 109 studies (51 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 34 of 109 report an effect size · 163 claims rest on one study
+> **Evidence** · 168 claims (103 show a difference, 27 mixed, 38 no difference) · 110 studies (52 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 34 of 110 report an effect size · 163 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.
@@ -209,6 +209,10 @@ It sits within the wiki's broader [reading and language](reading-and-language.md
 - [Phoneme segmentation scores rose from 2.10 to 14.15 in the multisensory phonics class and from 2.05 to 11.40 in the textbook-taught class](../claims/multisensory-group-phoneme-segmentation-within-gain.md) [+M] — measured as an outcome of the instruction studied
 - [Thai first-grade EFL students taught with multisensory phonics instruction significantly outperformed control students on a phoneme identification post-test](../claims/multisensory-phonics-improves-phoneme-identification-thai-efl.md) [+M] — measured as an outcome of the instruction studied
 - [Thai first-grade EFL students taught with multisensory phonics instruction significantly outperformed control students on a phoneme segmentation post-test](../claims/multisensory-phonics-improves-phoneme-segmentation-thai-efl.md) [+M] — measured as an outcome of the instruction studied
+- [In a study of a six-week cursive letter programme, handwriting, tapping and control groups did not differ significantly over time in phonological awareness, capital letter knowledge, letter writing or fine motor skills](../claims/cursive-letter-programme-no-effect-phonological-awareness-writing-motor.md) [-M] — measured as an outcome of the instruction studied
+- [Jordanian kindergarteners taught with the Starfall platform scored higher on an English phonological awareness post-test than a teacher-led group](../claims/starfall-kindergarten-efl-phonological-awareness-higher-than-teacher-led.md) [+M] — measured as an outcome of the instruction studied
+- [Kindergarteners taught with Starfall did not differ significantly from a teacher-led group on English phoneme blending or phoneme substitution](../claims/starfall-kindergarten-phoneme-blending-substitution-no-significant-difference.md) [-M] — measured as an outcome of the instruction studied
+- [Kindergarteners taught with Starfall scored higher than a teacher-led group on initial phoneme identification, segmentation and deletion in English](../claims/starfall-kindergarten-initial-phoneme-segmentation-deletion-higher.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **The Phonological Awareness Test 2 (PAT 2)** (Robertson & Salter, 2007): covers rhyming and detecting and manipulating phonemes, ages 5 to 9.

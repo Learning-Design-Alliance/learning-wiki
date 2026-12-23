@@ -91,7 +91,7 @@ BOPPPS is a goal-oriented, student-centered teaching framework organized around 
 - [Undergraduate medical laboratory students taught with the BOPPPS-PBL model achieved significantly higher summative assessment scores than students taught with traditional methods](../claims/boppps-pbl-higher-summative-scores-hematology.md) [+M]
 - [BOPPPS teaching significantly improves final knowledge examination scores compared with LBL with a large effect (SMD 1.56)](../claims/boppps-improves-knowledge-examination-scores-vs-lbl.md) [+M]
 - [BOPPPS teaching significantly improves skill scores compared with lecture-based learning in Chinese medical education (SMD 1.15)](../claims/boppps-improves-skill-scores-vs-lbl.md) [+M]
-- [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](../claims/boppps-improves-comprehensive-ability-scores-vs-lbl.md) [+M]
+- [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)](../claims/boppps-improves-comprehensive-ability-scores-vs-lbl.md) [+M]
 - [BOPPPS teaching yields significantly higher teaching satisfaction than LBL (OR 3.64)](../claims/boppps-higher-teaching-satisfaction-vs-lbl.md) [+M]
 - [Clinical medicine interns taught with the BOPPPS model scored significantly higher on a written theoretical examination in thoracic surgery than interns taught with the traditional instructional approach](../claims/boppps-higher-theoretical-exam-scores-thoracic-surgery.md) [+M]
 - [Interns rated the BOPPPS model higher than traditional teaching on course satisfaction, student–teacher interaction, and four self-evaluated abilities](../claims/boppps-higher-questionnaire-ratings-thoracic-surgery.md) [+M]

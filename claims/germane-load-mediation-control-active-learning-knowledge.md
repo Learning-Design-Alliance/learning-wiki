@@ -50,3 +50,4 @@ Indirect-effects analysis in the SRL-group PLS-SEM model (Table 6): indirect eff
 - [Affect, motivation, and cognitive load did not mediate the relationship between error condition and CVS learning](no-mediation-affect-motivation-cognitive-load.md) — related
 - [Higher germane load and lower extraneous load mediate the effect of instructional guidance on conceptual knowledge](cognitive-load-mediates-guidance-effect.md) — related
 - [Self-regulated learning moderates the indirect effect of AI use on critical thinking through cognitive load](srl-moderates-indirect-ai-effect.md) — related
+- [Learners who report more learning-directed (germane) cognitive load in virtual reality score higher on content knowledge](ivr-germane-load-positively-related-to-semantic-knowledge.md) — related

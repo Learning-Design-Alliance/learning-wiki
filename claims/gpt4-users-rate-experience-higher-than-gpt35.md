@@ -50,3 +50,4 @@ Comparison of post-session ratings between participants assigned to ChatGPT V4 v
 - [ChatGPT performs poorly on health database SQL programming tasks, with the best AI version scoring 56% against a top student score of 100%](chatgpt-sql-programming-weak.md) — related
 - [Rubric-based GPT-4 prompting produced the strongest reflective assessment (80%), surpassing the top student submission (70%), though lacking personalization](chatgpt-reflective-assessment-strong-but-impersonal.md) — related
 - [Student perceptions showed no significant group differences in comfort with the assigned resource or perceived retention, while ChatGPT users reported high satisfaction but mixed confidence in AI reliability](student-perceptions-survey-mixed-confidence.md) — related
+- [Students rate an AI tutor as enjoyable and helpful in a course where the tutor produced no significant learning difference](favourable-ai-tutor-ratings-without-learning-gains.md) — related

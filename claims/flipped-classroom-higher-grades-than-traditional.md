@@ -93,3 +93,5 @@ Quasi-experimental non-equivalent groups comparison of grades in the course "Did
 - [Online feedback practice yielded higher average final exam scores than face-to-face practice in engineering laboratory courses](online-feedback-practice-higher-final-scores.md) — related
 - No significant differences in knowledge test scores were found between academic years — reports the opposite
 - [A class taught International Trade Practice with an AI-supported blended model (a resilient educational ecosystem) scored higher on the final exam than a conventionally taught class (d = 0.988)](resilient-ecosystem-clil-improves-total-performance.md) — related
+- [A medical student cohort taught pathology with a knowledge-graph flipped classroom scored slightly higher on the course exam than the previous lecture-taught cohort](knowledge-graph-flipped-pathology-slightly-higher-exam-scores.md) — related
+- [Graduate dental students in an online-supported oral biomaterials course receive higher course scores than a small earlier cohort taught in person, though the two were graded differently](online-oral-biomaterials-course-grades-vs-earlier-cohort.md) — related

@@ -51,3 +51,4 @@ The review reports, citing Bryce et al. 2023, that a study which "experimentally
 - [Memory metacognitive efficiency shows a non-significant negative relationship with age](memory-metacognitive-efficiency-nonsignificant-age-decline.md) — related
 - [Metacognitive regulation of learning imposes additional cognitive load (metacognitive load) on top of the load of actual learning](metacognitive-load-additional-load.md) — related
 - [In one group of children, monitoring accuracy was unaffected by WM load at Time 1 and was lower under high than low WM load at Time 2 (17 months later) in the Odd One Out task, in a single-group pre-post study with no comparison group](wm-monitoring-dependency-emerges-repeated-exposure.md) — a narrower finding that bears on this claim
+- [Errors on carrying additions under heavy memory load rise most in the highest math-anxious group, the review reports](math-anxiety-errors-rise-under-memory-load-carrying.md) — related

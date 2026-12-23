@@ -93,3 +93,4 @@ Focus group evidence: a biweekly 20-minute single-tool session was reported to y
 - [Perceived administrative workload is not significantly associated with competency integration despite being widely reported as a barrier](administrative-workload-no-association.md) — related
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
 - [Chinese faculty who do not use PBL most often cite habitual pedagogical dependence and insufficient instructional resources (each 76.19%) as reasons for not adopting it](teacher-non-adoption-barriers-pbl-china.md) — related
+- [Adopting chatbots often increases rather than reduces educators' workload at first, a review reports](chatbots-can-increase-educator-workload-early-review.md) — related

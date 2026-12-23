@@ -57,3 +57,4 @@ Comparative evaluation of baselines on the two question datasets with five-fold 
 - [A LightGBM model with knowledge-driven rule-based features outperforms fine-tuned BERT and an Attention-CNN baseline for hedge detection in peer-tutoring conversation](lightgbm-knowledge-driven-features-beat-bert-hedge-detection.md) — related
 - [Attributed review finding: hybrid models such as CNN–LSTM combinations have demonstrated consistently superior accuracy compared to traditional methods for eye-movement classification](hybrid-cnn-lstm-superior-accuracy-et.md) — related
 - [A DCRNN-plus-attention model recognized all 160 test samples of eight Korean Sign Language gestures, against 94.38% for an LSTM baseline](dcrnn-outperforms-lstm-sign-recognition.md) — related
+- [On one educational reading dataset, a Text CNN classified texts more accurately than BERT, LSTM, GRU, SVM and Naive Bayes models](text-cnn-vs-bert-lstm-reading-text-classification-accuracy.md) — related

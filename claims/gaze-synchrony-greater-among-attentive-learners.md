@@ -49,3 +49,4 @@ The dissertation reports an eye-tracking study of video lecture watching in whic
 - [Attentive self-reports predict higher MultiMatch scanpath similarity, strongest for fixation-position similarity, but not for saccade length similarity](attentive-self-reports-higher-multimatch-similarity.md) — related
 - [Attentive self-reports predict significantly lower Kullback-Leibler divergence between gaze density maps, indicating greater gaze synchrony](attentive-self-reports-lower-kld-gaze-synchrony.md) — related
 - [Fixation state predicts participants' subjective impression state for dynamic AOIs with an average true-positive rate of 87%](fixation-state-predicts-impression-state-87-percent.md) — related
+- [Adults whose gaze stays more often within clusters of other viewers’ gazes report more mental effort while watching an instructional video](gaze-near-other-viewers-predicts-self-reported-mental-effort-video.md) — related

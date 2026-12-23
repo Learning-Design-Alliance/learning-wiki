@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Ren 2025: the intervention came bundled with another change · Ren 2025 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -83,3 +83,4 @@ Problems in the article itself, found on checking this page against it: Table 3 
 - [Preservice teachers who learned instructional design through Google Classroom received high descriptive ratings on all five practical skill areas of their instructional design products](google-classroom-practical-id-competence-product-scores.md) — related
 - [Preservice teachers' lesson plan scores tended to cluster at higher levels than microteaching scores, especially in earlier program stages](planning-enactment-asymmetry-preservice.md) — related
 - [After structured ADDIE-based professional development, teachers' instructional design competency and their rated lesson plan quality were higher than before, with no control group](addie-pd-prepost-gains-tacs-rubric.md) — related
+- [Pre-service teachers' expert-rated lesson designs rise over eight weeks of weekly design and guided revision, in a study with no untrained comparison group](pre-service-lesson-design-scores-rise-over-eight-weeks-of-ai-or-teacher-guided-revision.md) — related

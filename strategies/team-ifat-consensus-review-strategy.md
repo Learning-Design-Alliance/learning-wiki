@@ -59,6 +59,8 @@ The article's implementable recipe: students first complete a multiple-choice te
 - [Use two-stage (group) exams and Calibrated Peer Review to make talking, writing, and collaboration manageable in large courses](two-stage-exams-and-calibrated-peer-review.md)
 - [Two-stage group exams with individual follow-up responses to provide collaboration with individual accountability](two-stage-group-exam-individual-accountability.md)
 - [Use two-stage quizzes and reflection-based exam remediation in introductory physics assessments](two-stage-quiz-and-reflection-assessment-strategy.md)
+- [4-S application exercises with simultaneous team reporting in large classes](4s-application-exercises-simultaneous-team-reporting-large-class.md)
+- [Team Who Wants to Be a Millionaire quiz with steals and lifelines](team-who-wants-to-be-a-millionaire-quiz-steals-lifelines.md)
 
 ## Examples
 -

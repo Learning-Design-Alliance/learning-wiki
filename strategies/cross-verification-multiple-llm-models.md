@@ -50,6 +50,7 @@ The article's conclusion recommends that "Expert supervision, critical appraisal
 - [Use LLMs cautiously as supplementary learning tools in dental education, with output verification and professional supervision](cautious-llm-supplementary-tools-dental-education.md)
 - [Use multi-model cross-verification with human adjudication of disagreements to raise LLM accuracy on medical examinations](multimodel-cross-verification-human-adjudication-strategy.md)
 - [Teach learners to critically evaluate AI-generated content by cross-referencing reliable sources, questioning plausibility, and recognising hallucination signs](critical-evaluation-of-ai-generated-content-strategy.md)
+- [Use the more stable AI models for dental exam review and practice, with supervised checking of their explanations](stable-ai-models-for-dental-exam-review-under-supervision.md)
 
 ## Examples
 -

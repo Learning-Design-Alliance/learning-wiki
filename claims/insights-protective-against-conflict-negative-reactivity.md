@@ -48,3 +48,4 @@ Three-level hierarchical regression results (Table 5, NR/Conflict model) from th
 - [The INSIGHTS intervention increases kindergarten teachers' perceived closeness with children in rural schools, regardless of child temperament](insights-increases-teacher-child-closeness-rural-kindergarten.md) — related
 - [INSIGHTS did not significantly reduce teacher–child conflict overall in rural kindergarten classrooms](insights-no-overall-conflict-reduction.md) — related
 - [Low self-regulation (inattention and impulsivity) at kindergarten entry predicts greater teacher-child conflict by kindergarten spring, and this effect persists into first grade](low-self-regulation-predicts-teacher-conflict-persisting.md) — related
+- [Teachers trained in emotional validation rate their relationships with preschoolers as less conflictual afterwards than untrained teachers do, in a non-randomised study](emotional-validation-teacher-training-rated-conflict-preschool.md) — related

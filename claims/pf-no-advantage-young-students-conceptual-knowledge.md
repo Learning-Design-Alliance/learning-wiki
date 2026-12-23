@@ -54,3 +54,4 @@ Two-factor ANOVA in a quasi-experimental classroom study of 228 fifth graders le
 - [Students observing high-diversity vicarious failure (VF-high) significantly outperform students in VF-low and DI conditions on conceptual knowledge](vf-high-outperforms-vf-low-and-di-conceptual.md) — related
 - [Productive failure before instruction outperforms instruction followed by problem-solving](productive-failure-before-instruction-strong-effect.md) — reports the opposite
 - [Productive failure instructional design in a seamless learning environment increased elementary students' collaborative problem-solving competency in science](productive-failure-seamless-collaborative-problem-solving.md) — related
+- [The advantage of learning goals over problem-solving goals before instruction appears for students with mid to high mastery-goal orientation](learning-goals-before-instruction-benefit-mastery-oriented-students.md) — related

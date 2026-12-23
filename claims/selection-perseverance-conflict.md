@@ -48,3 +48,4 @@ The review reports Metcalfe and Kornell's (2005) experiment with a 3x3 grid of E
 - [Younger and older adults select study items in an easy-to-difficult order, consistent with the region of proximal learning model](rpl-easy-to-difficult-selection-both-ages.md) — related
 - [Older adults allocate proportionally more study time to easy and medium items while younger adults allocate more to difficult items, yet older adults recall less despite studying more](age-differences-study-time-allocation-recall.md) — related
 - [Study time allocation becomes more strategic with age: older learners allocate relatively more time to difficult items, and the easy-difficult allocation gap is larger in the untimed condition](strategic-study-time-allocation-develops-with-age.md) — related
+- [Among items they do not yet know, learners choose easier items earlier and more often than difficult ones](learners-study-easiest-unknown-items-first.md) — related

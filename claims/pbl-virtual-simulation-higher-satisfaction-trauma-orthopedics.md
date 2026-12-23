@@ -117,3 +117,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Intervention students showed higher diagnostic accuracy (89.2% vs 72.5%), better antibiotic selection (91.6% vs 68.3%), and shorter decision time (8.2 vs 12.7 min) on simulated skills assessment](kg-cap-clinical-skills-performance.md) — related
 - [Interns taught CPR with case-based scenario simulation reported higher satisfaction with classroom interaction and teaching methods than lecture-based peers](case-scenario-simulation-higher-satisfaction.md) — related
 - [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related
+- [Pharmacy students who score higher on a virtual simulation test also score higher in the following hands-on laboratory assessments](virtual-simulation-test-score-predicts-hands-on-lab-performance.md) — related

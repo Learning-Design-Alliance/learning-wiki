@@ -68,3 +68,4 @@ Subgroup analysis by gender within the main RCT model with interaction terms; th
 - [The authors report different pathways from social skills training to concentration for boys and girls, but no between-gender difference in paths reached p < .05](gender-differences-sip-mediation.md) — related
 - [Perceptions of AI-supported learning were highly similar across genders (overall M = 3.25 for females, M = 3.22 for males)](ai-perceptions-similar-across-genders.md) — related
 - [In a small comparison of two fifth-grade classes, boys taught scientific thinking skills explicitly gained more than control boys in questioning, hypothesis and conclusions, while girls' overall gains were similar in both classes](sct-intervention-benefits-both-genders.md) — related
+- [In the soccer-based unit, girls showed a larger normalized gain than boys, while gains in the comparison group were similar](soccer-stem-unit-larger-normalized-gain-girls-than-boys.md) — reports the opposite

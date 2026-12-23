@@ -13,7 +13,7 @@ generated:
 # Simple-to-complex sequencing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 11 claims (9 for, 1 mixed, 1 against) · 14 studies (5 causal, 4 review, 2 theoretical, 1 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q3` · 1 of 14 report an effect size · 8 claims rest on one study
+> **Evidence** · 12 claims (10 for, 1 mixed, 1 against) · 14 studies (5 causal, 4 review, 2 theoretical, 1 quant-synthesis, 1 associational, 1 qualitative), `q2`–`q3` · 1 of 14 report an effect size · 9 claims rest on one study
 
 ## Description
 Simple-to-complex sequencing orders instruction so that learners first master basic, prerequisite concepts and skills before encountering more detailed, complex, or integrated ones. It is the default sequencing logic for subjects with cumulative knowledge structures — mathematics, languages, programming — where later content presupposes earlier content. The approach is central to [Elaboration Theory](../patterns/elaboration-theory.md), which prescribes starting with the simplest, most general representation of a topic (an "epitome") and progressively elaborating toward complexity.
@@ -110,6 +110,7 @@ Sequencing from simple to complex manages intrinsic cognitive load by ensuring t
 - [Introduce LLM concepts through hands-on Python activities that progress from simple examples to increasing complexity with physics-related tasks](../strategies/hands-on-python-llm-introduction-strategy.md)
 - [Scaffold computational activities from built-in functions toward student-written code within a physics course](../strategies/scaffolded-computational-activities-built-in-to-written-code.md)
 - [Adopt scaffolded, tiered IVR case design progressing from simple to complex CTG scenarios](../strategies/tiered-ivr-case-scaffolding-strategy.md)
+- [Replace recall-heavy tests in foundational sciences with tasks that reward reasoning](../strategies/replace-recall-heavy-tests-with-reasoning-tasks-foundational-sciences.md)
 
 ## Key Sources
 - Posner, G. J., & Strike, K. A. (1976). A categorization scheme for principles of sequencing content. *Educational Psychologist, 12*(1), 77–86. [doi:10.2307/1169945](https://doi.org/10.2307/1169945)

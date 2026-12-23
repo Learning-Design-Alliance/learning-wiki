@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Omani intermediate EFL learners who received extra chatbot practice through WhatsApp alongside normal classes performed significantly better in vocabulary knowledge than learners who only attended normal face-to-face classes. [→ Behnam Behforouz 2025](#behnam-behforouz-2025)
@@ -61,3 +61,4 @@ Four-week randomized experiment with sixty Omani learners of intermediate Englis
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot, on top of in-class instruction, scored higher on a punctuation posttest than learners given in-class instruction only](whatsapp-chatbot-improves-efl-punctuation.md) — related
 - [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
 - [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
+- [Undergraduates given staged chatbot speaking practice on top of English classes score higher on a speaking test than those with classes only](staged-chatbot-speaking-practice-added-to-class-raises-efl-speaking-scores-undergraduates.md) — related

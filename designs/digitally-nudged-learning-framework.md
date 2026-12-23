@@ -17,7 +17,7 @@ sources:
 # Digitally nudged learning: nudging students toward technology-enhanced learning tools as an intervention approach
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (1 for, 1 mixed) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 Digitally nudged learning combines two elements of technology enhanced learning named in the article: the digital nudge and gamified online learning. The intervention works by issuing a digitally nudged call to action that steers students toward a gamified online learning tool, aiming to improve quiz test performance through a fun motivating language learning game. In this study the approach was evaluated with a regression discontinuity design and follow-up survey at a Japanese university.

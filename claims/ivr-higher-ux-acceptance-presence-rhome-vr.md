@@ -79,3 +79,4 @@ In the same RHOME-VR between-subjects study, presence measured with Witmer and S
 - [Interviewed students described IVR as offering a richer sense of possible actions, and DVR as cognitively easier to control and more comfortable](ivr-possible-actions-dvr-comfort-qualitative.md) — related
 - [Semi-immersive group reported significantly higher spatial presence than the traditional classroom group on the ITC-SOPI](spatial-presence-higher-immersive-itc-sopi.md) — related
 - [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — related
+- [Interaction technique makes no significant difference to students’ reported presence, hedonic quality or errors when working with a chart in VR](vr-chart-interaction-technique-no-detected-difference-presence-hedonic-errors.md) — related

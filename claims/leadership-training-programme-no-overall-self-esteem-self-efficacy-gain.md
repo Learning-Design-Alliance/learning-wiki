@@ -51,3 +51,4 @@ Randomized controlled trial in one Hong Kong secondary school: 180 grade 4 stude
 - [The intervention did not significantly reduce anxiety symptoms, negative automatic thoughts, or improve self-esteem immediately or at 6 months](doremifa-no-anxiety-negative-thoughts-self-esteem-effect.md) — related
 - [The Web-based course produced no significant change in health care professionals' self-esteem](web-course-no-self-esteem-change.md) — related
 - [Anxiety moderated the programme's effect on self-esteem: low- and medium-anxiety adolescents improved, high-anxiety adolescents did not.](anxiety-moderates-emotic-self-esteem-effect.md) — related
+- [Student-teachers in a school-based service-learning project report lower self-efficacy for instruction and student engagement than peers in the standard programme](project-service-learning-lower-self-efficacy-instruction-engagement.md) — related

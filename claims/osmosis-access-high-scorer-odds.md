@@ -49,3 +49,4 @@ Logistic regression analysis of the quasi-experimental cohort data. The abstract
 - [Treatment-group students rated Osmosis above the textbook for information retention, concept learning, and test-score improvement](osmosis-rated-above-textbook-perceptions.md) — related
 - [Platform usage metrics showed a positive correlation with final grades, with quiz questions answered showing a moderate significant correlation (r = 0.279)](osmosis-usage-correlates-with-grades.md) — related
 - [Treatment-group students were almost twice as likely as control students to earn a B- or better on the final exam](treatment-nearly-twice-likely-b-or-better.md) — related
+- [A podiatric medical cohort assigned audiovisual mnemonic videos with quizzes before infectious disease lectures had higher final grades than the previous cohort without them](audiovisual-mnemonic-videos-podiatric-infectious-disease-grades.md) — related

@@ -50,3 +50,4 @@ Threshold difference-in-differences from linear probability models with HC1 erro
 - [Mark dispersion narrowed in the treated half alone, with the Part 2 standard deviation falling from 7.09 to 5.03 while Part 1's was unchanged](dispersion-narrowed-treated-half.md) — related
 - [Peers slightly under-mark their comrades' papers while self-assessors over-mark their own](peers-undermark-self-assessors-overmark.md) — related
 - [Gains from verified AI materials are concentrated in the bottom quintile, which accounts for roughly three-quarters of the average effect](gains-bottom-quintile-verified-ai.md) — related
+- [Fewer students fell below the passing mark in an e-commerce writing class using a VR and generative AI platform than in a conventionally taught class](vr-genai-writing-platform-lower-failure-rate-intact-classes.md) — related

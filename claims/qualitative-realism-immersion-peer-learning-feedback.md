@@ -92,3 +92,5 @@ Qualitative arm: written responses to open questions after training were coded a
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
 - [Learners in the peer-questioning VR condition reported higher engagement and perceived the presence of other students as making the classroom feel more realistic](vr-peer-questioning-engagement-realism.md) — related
 - [Students perceived OSCE-based dispute-prevention training as more realistic and confidence-building, and the single group interview precluded group-by-group attribution](osce-perceived-realism-confidence-themes.md) — related
+- [Master's students who presented to a disruptive simulated audience in VR rate the role-play as having helped them train communication skills](students-rate-vr-hostile-audience-role-play-helpful-for-communication-skills.md) — related
+- [Trainees who see VR leadership scenarios as more relevant also tend to see the training as more useful](vr-leadership-training-perceived-usefulness-correlates-with-scenario-relevance.md) — related

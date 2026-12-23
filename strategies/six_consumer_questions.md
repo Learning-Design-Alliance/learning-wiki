@@ -60,8 +60,10 @@ Structured evaluation routines improve students' ability to judge online informa
 8. **Debrief across stories** — compare answers on two contrasting stories so learners see how the questions discriminate ([Class Discussion](../elements/class-discussion.md))
 
 ## Related Strategies
+
 - [Lateral Reading](lateral-reading.md) — the investigative move that answers "who made this?" by leaving the page
 - [Civic Online Reasoning](civic-online-reasoning.md) — the broader curriculum family this strategy belongs to
+- [Group evaluation of consumer product claims in sensation and perception](group-evaluation-consumer-product-claims-sensation-perception.md)
 
 ## Examples
 - **Newseum (NewseumED)** — published the six questions as part of its "E.S.C.A.P.E. Junk News" classroom resources for evaluating news stories ([https://newseumed.org](https://newseumed.org))

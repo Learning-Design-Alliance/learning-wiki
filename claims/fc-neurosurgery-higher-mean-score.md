@@ -60,3 +60,4 @@ Quasi-experimental comparison of four teaching units in the 2021/2022 academic y
 - [A medical class taught physiology with a flipped classroom scored higher on the final exam than a comparison class taught with traditional lectures](fc-improves-physiology-exam-scores.md) — related
 - [Continuously reviewing learning objectives is associated with significantly higher grades in flipped classrooms](reviewing-learning-objectives-higher-grades.md) — related
 - [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](boppps-peer-instruction-higher-physiology-exam-scores.md) — related
+- [Adding meal-sharing activities to three chapters of a nutrition course made no detectable difference to nursing students' final exam or course grades](meal-sharing-blended-nutrition-teaching-no-difference-final-grades.md) — related

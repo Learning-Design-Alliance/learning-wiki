@@ -101,3 +101,4 @@ RQ3 thematic analysis of focus groups reports these output-quality concerns; par
 - [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
 - [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](chatbot-reliability-obstacle-high-academic-content.md) — related
 - [Teacher guidance remained essential to ensure the accuracy and appropriate use of AI-generated content](teacher-guidance-essential-ai-chatbot-content.md) — related
+- [Some university students using LLM chatbots for academic writing encounter fabricated citations that look real](students-encounter-fabricated-citations-from-llm-chatbots-in-academic-writing.md) — related

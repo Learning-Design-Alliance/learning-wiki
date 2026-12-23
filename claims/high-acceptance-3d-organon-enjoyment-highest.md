@@ -54,3 +54,4 @@ Descriptive analysis of GETAMEL feedback-questionnaire composite scores from 17 
 - [Students in all feedback groups reported more positive curriculum enjoyment than the control group, with the enjoyment boost most pronounced among younger students](feedback-groups-greater-enjoyment-and-skill-growth.md) — related
 - [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
 - [Students' acceptance rating was significantly higher for the VR-based modelling tool than for conventional 3D software](vr-modelling-higher-acceptance-rating.md) — related
+- [University students who used phone-based virtual reality at home and students who only watched a demonstration showed no significant difference in rated usefulness, ease of use, or habit and intention to use it](phone-vr-use-vs-demonstration-no-difference-usefulness-ease-habit.md) — related

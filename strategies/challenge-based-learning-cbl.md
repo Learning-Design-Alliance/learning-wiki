@@ -13,7 +13,7 @@ generated:
 # Challenge Based Learning (CBL)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 20 studies (9 review, 5 theoretical, 4 causal, 2 quant-synthesis), `q1`–`q4` · 3 of 20 report an effect size · 1 claim rests on one study
+> **Evidence** · 5 claims (4 for, 1 against) · 10 studies (5 review, 2 quant-synthesis, 2 theoretical, 1 causal), `q1`–`q4` · 2 of 10 report an effect size · 1 claim rests on one study
 
 ## Description
 Challenge Based Learning (CBL) is a collaborative, inquiry-driven framework in which learners identify a real-world challenge, investigate it through guided research, and act by developing and implementing evidence-based solutions. The framework moves through three interrelated phases — **Engage** (moving from a big idea to a concrete, learner-owned challenge), **Investigate** (guided and student-directed inquiry), and **Act** (designing, implementing, and evaluating solutions) — with documentation and reflection throughout. CBL was developed and piloted by Apple with educators and is documented in the *Challenge Based Learning White Paper* (Nichols & Cator, 2009; Apple Inc., 2011).
@@ -96,6 +96,7 @@ CBL situates learning in authentic problems, which raises perceived relevance an
 - [Implement CBL successfully by ensuring pre-class preparation, authentic progressive cases, dual-competence facilitators, adequate time, and process-plus-outcome assessment](cbl-implementation-success-conditions.md)
 - [Design group tasks that are complex and ill-structured, engage interest through relevant issues and authentic audiences, and align explicitly with shared learning goals.](complex-ill-structured-relevant-group-tasks.md)
 - [Use authentic sustainability contexts (water, energy, waste, transportation) to teach modelling in primary teacher education](authentic-sustainability-contexts-modelling-strategy.md)
+- [Formative research projects structured by Pólya's four phases](polya-structured-formative-research-projects.md)
 
 ## Related Elements
 - [Challenge Identification](../elements/challenge-identification.md) — the Engage-phase move that converts a big idea into a learner-owned challenge

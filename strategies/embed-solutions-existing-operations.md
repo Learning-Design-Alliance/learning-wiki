@@ -52,6 +52,7 @@ The article recommends routinizing a solution by attaching it to structures and 
 - [Embed new curricular content by replacing an existing clerkship activity rather than adding instructional time](replace-existing-clerkship-activity-strategy.md)
 - [Embed new skill practice in existing course time with in-class group discussion rather than adding class time](embed-skill-practice-in-existing-lab-discussion-time.md)
 - [Integrate low-effort reading racetracks with peer tutoring into inclusive classroom instruction and train teachers in their use](integrate-reading-racetracks-inclusive-classrooms.md)
+- [Attach stress management practice to students' existing religious and daily routines](attach-stress-practice-to-prayer-and-daily-routines.md)
 
 ## Examples
 -

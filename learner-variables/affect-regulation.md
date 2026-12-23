@@ -13,7 +13,7 @@ generated:
 # Affect Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 436 claims (298 show a difference, 88 mixed, 50 no difference) · 294 studies (107 associational, 93 causal, 36 review, 21 qualitative, 17 quant-synthesis, 10 design, 10 theoretical), `q1`–`q4` · 73 of 294 report an effect size · 423 claims rest on one study
+> **Evidence** · 447 claims (305 show a difference, 90 mixed, 52 no difference) · 301 studies (107 associational, 97 causal, 37 review, 21 qualitative, 18 quant-synthesis, 11 theoretical, 10 design), `q1`–`q4` · 76 of 301 report an effect size · 434 claims rest on one study
 
 ## Description
 What a learner does with frustration, anxiety and failure while the work is still in front of them. It decides whether a hard check needs a recoverable framing and how failure is surfaced. Anxiety is not only unpleasant — it consumes the same working memory the task needs, so it degrades performance through a mechanism entirely separate from motivation [-M]. Naming an emotion measurably reduces its grip, which is why the strategies here look unexpectedly linguistic.
@@ -472,6 +472,18 @@ What a learner does with frustration, anxiety and failure while the work is stil
 - [Socratic tutoring lowered perceived cost and frustration despite the extra time, contrary to the preregistered prediction](../claims/socratic-tutoring-lowers-cost-frustration.md) [+W] — measured as an outcome of the instruction studied
 - [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](../claims/trait-test-anxiety-negatively-predicts-stem-course-performance.md) [+M] — learners who differ on it differ in outcomes
 - [Adolescents with depressive and anxiety disorders reported higher total coping scores after a nurse-led psychosocial intervention than before it (single group, no control)](../claims/nursing-intervention-coping-score-improvement.md) [+W] — measured as an outcome of the instruction studied
+- [After a stress management course, perceived stress fell only among graduating high school students who had high peer support at the start](../claims/stress-course-perceived-stress-fell-only-with-high-peer-support.md) [~W] — measured as an outcome of the instruction studied
+- [Changes in self-reported stress and negative emotions do not differ significantly between a classroom yoga routine and an SEL module](../claims/yoga-and-sel-classes-no-significant-difference-in-stress-change.md) [-M] — measured as an outcome of the instruction studied
+- [Elite athletes given four weeks of combined breathing control and self-talk rated their coping with adversity and peaking under pressure higher than control athletes did](../claims/combined-breathing-self-talk-athletes-self-rated-coping-adversity-pressure.md) [+M] — measured as an outcome of the instruction studied
+- [Health science students who completed a four-week self-administered stress management programme reported lower stress than students given no programme, with no significant difference in anxiety](../claims/stress-program-health-students-lower-stress-not-anxiety.md) [~M] — measured as an outcome of the instruction studied
+- [Higher math anxiety is associated with taking fewer high school math courses and with lower intent to enrol in college math](../claims/math-anxiety-math-avoidance-enrollment.md) [+M] — learners who differ on it differ in outcomes
+- [In a comparison of psychological interventions for college student-athletes, women improved more than men in emotional regulation](../claims/women-athletes-larger-emotional-regulation-gains-psychological-interventions.md) [+M] — measured as an outcome of the instruction studied
+- [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](../claims/math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) [+M] — measured as an outcome of the instruction studied
+- [Interventions that combine mathematics skill work with anxiety regulation showed the largest reductions in mathematics anxiety in a meta-analysis reviewed in the paper](../claims/combined-math-skill-and-anxiety-regulation-largest-anxiety-reduction-review.md) [+M] — measured as an outcome of the instruction studied
+- [Perceived stress and overall burnout symptoms did not change significantly among graduating high school students after a two-day stress management course](../claims/stress-course-no-significant-change-perceived-stress-burnout.md) [-W] — measured as an outcome of the instruction studied
+- [Test anxiety correlates negatively with classroom test performance at every school level, most strongly in the middle grades](../claims/test-anxiety-classroom-test-performance-peaks-middle-grades-meta.md) [+M] — learners who differ on it differ in outcomes
+- [Test anxiety correlates negatively with grade point average and, more strongly, with university entrance exam performance](../claims/test-anxiety-gpa-standardized-exams-negative-meta.md) [+M] — learners who differ on it differ in outcomes
+- [The cognitive (worry) component of test anxiety correlates more strongly with academic performance than the affective or physiological component](../claims/worry-component-test-anxiety-stronger-than-physiological-meta.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

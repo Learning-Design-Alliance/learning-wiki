@@ -69,3 +69,4 @@ Figure 4 boxplots of duration by scenario, trial and trial order; the faster sec
 - [Time to complete the HMD ultrasound task did not differ significantly between expertise groups](osaus-hmd-task-time-no-group-differences.md) — related
 - [Participants completed the IVR skeleton-assembly task averaging 6 min 57 s, 2.5 uses of supplementary material, and 12.5 mistakes](ivr-task-performance-metrics.md) — related
 - [Expert ICSI operators complete microinjection significantly faster than novices and stably from the first trial](experts-faster-stable-icsi-task-times.md) — related
+- [Firefighters' confidence in their situational awareness during VR scenarios is not significantly correlated with their actual situational awareness](firefighters-perceived-situational-awareness-unrelated-to-actual-vr.md) — related

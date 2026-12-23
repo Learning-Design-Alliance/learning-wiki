@@ -72,3 +72,4 @@ Experiment 2 interim retention tests (first RMF trial of each relearning session
 - [Items needing relearning tended to be easier in lower-criterion than in higher-criterion conditions, which may partly account for the relearning-override effect](item-difficulty-lower-for-relearned-lower-criterion-items.md) — related
 - [The benefit of a higher initial learning criterion is substantially attenuated across successive relearning sessions (a relearning-override effect)](relearning-override-attenuates-initial-criterion-benefits.md) — related
 - [The number of relearning sessions had a marked effect on retention (ηp2 = .57 in Experiment 1; ηp2 = .71 in Experiment 2)](relearning-sessions-marked-retention-gains.md) — related
+- [Setting a practice schedule with prior estimates of item difficulty improves performance during learning but shows no effect on recall a week later](prior-item-difficulty-estimates-help-practice-not-one-week-recall.md) — related

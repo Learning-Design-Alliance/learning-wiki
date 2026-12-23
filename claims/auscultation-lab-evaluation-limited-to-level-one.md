@@ -54,3 +54,4 @@ Authors' stated limitation in the Limitations section: evaluations are based pri
 - [Self-assessed abilities are uncorrelated with actual performance measures, and Kirkpatrick level 1 is generally not recommended](self-assessment-uncorrelated-with-performance.md) — related
 - [Student evaluations of the cardiac auscultation lab improved after introduction of the auscultation manikin, with more students rating it very or extremely effective by 2018](manikin-lab-improved-student-evaluations.md) — related
 - [Skill retention, nonoperative technical skills, and delayed assessment are rarely evaluated in objective assessment of 3D cardiac model training](rare-evaluation-of-retention-and-nots-3d-cardiac-simulation.md) — related
+- [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — related

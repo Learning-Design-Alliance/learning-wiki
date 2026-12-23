@@ -55,3 +55,4 @@ Pre-post analysis of a 30-item multiple-choice knowledge test administered befor
 - [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related
 - [Communication-related knowledge test scores rose from pre-test to post-test after a 4-h TeamSTEPPS-based workshop, in a single-group pre-post study (Cohen's d_z = 0.39)](teamstepps-workshop-improved-knowledge-scores.md) — related
 - [Mean knowledge scores for medical students in the SEMc group rose from baseline to post-course; the within-group change was large and statistically significant (d = 2.23).](semc-within-group-knowledge-gain.md) — related
+- [Some courses in evidence-based practice show large effects on total test scores that combine knowledge and skills](ebp-teaching-large-effects-total-test-scores-some-studies.md) — related

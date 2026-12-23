@@ -81,3 +81,4 @@ Longitudinal ANOVA on true-false question CJs. Confidence in incorrect answers d
 - [Self-rated confidence rose more from pre- to post-discussion when partners agreed on correct answers than when they agreed on incorrect answers, in one uncontrolled pre-post study](confidence-gains-larger-for-agreed-correct-answers.md) — related
 - [Test-taking behaviour provides accurate self-monitoring cues: deferral, response time, flagging and answer changing relate to correctness](test-taking-behaviour-cues-accurate-monitoring.md) — related
 - [Subjective confidence rose more and declined less in the digital mnemonic group, converging descriptively with behavioral speed and accuracy measures](confidence-converges-with-retrieval-behavior.md) — related
+- [Children in Grades 3 to 6 judge accurately which of their general knowledge answers are correct](grade-3-6-children-confidence-tracks-answer-correctness.md) — related

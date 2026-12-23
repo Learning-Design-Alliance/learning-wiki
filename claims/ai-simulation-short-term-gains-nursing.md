@@ -114,3 +114,4 @@ Design-tier stratification of the review's included studies: 3 RCTs assessed wit
 - [VR-based emergency nursing training in RCTs is generally non-inferior or equivalent to traditional training, while quasi-experimental studies report larger outcome magnitudes](vr-emergency-nursing-rct-non-inferiority-design-gradient.md) — related
 - [AIAS and SPS showed no significant differences in anxiety, self-confidence, or satisfaction](no-group-differences-affect-outcomes.md) — related
 - [Medical students perceive AI as assisting treatment planning and reducing diagnostic uncertainty, though diagnostic accuracy and patient safety were not measured](ai-assisted-decision-making-perceived-only.md) — related
+- [Interviewed emergency nurses said virtual reality trauma training falls short on touch, for example in controlling force during hemostasis and bandaging](nurses-report-vr-trauma-training-lacks-tactile-feedback.md) — related

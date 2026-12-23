@@ -65,3 +65,4 @@ Pilot cluster-randomized controlled study (3 clusters; 32 experimental, 52 contr
 - [Remote MDT teaching raises theoretical knowledge scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-theoretical-knowledge-urology.md) — related
 - [Remote MDT teaching raises clinical decision-making scores in urology postgraduate trainees relative to conventional teaching](remote-mdt-higher-clinical-decision-making.md) — related
 - [Remote MDT teaching shows no significant difference in practical skills compared with conventional teaching](remote-mdt-no-practical-skills-gain.md) — related
+- [Interns taught through multidisciplinary case discussions did not differ significantly from traditionally taught interns in later choice of surgical or breast surgery master's programmes](multidisciplinary-teaching-no-significant-difference-specialty-choice.md) — related

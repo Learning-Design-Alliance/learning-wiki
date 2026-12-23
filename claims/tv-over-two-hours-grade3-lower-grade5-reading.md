@@ -58,3 +58,4 @@ Longitudinal analysis of the CATS cohort (1239 children, multiple imputation), u
 - [Sedentary behaviour for more than 2 hours per day is associated with unfavourable body composition, fitness, self-esteem, pro-social behaviour and academic achievement in youth aged 5-17](sedentary-over-2-hours-unfavourable-health-youth.md) — a broader claim this one bears on
 - [Sustained TV exposure of at least 2 hours per day is a significant risk factor for behavioural problems in children](tv-over-2-hours-behavioural-problems.md) — related
 - [Higher TV viewing is associated with less homework, studying and leisure reading, which may decrease academic achievement in children and youth](tv-viewing-homework-academic-achievement.md) — related
+- [Longer screen use and background television go with weaker child language skills, while educational programs and co-viewing go with stronger ones](screen-quality-coviewing-versus-duration-child-language.md) — related

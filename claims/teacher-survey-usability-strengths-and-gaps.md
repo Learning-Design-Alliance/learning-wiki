@@ -66,3 +66,4 @@ The same survey's areas for improvement included navigation and consistency (Q9,
 ## Related Claims
 - [CS/SE educators rate ANVIL analogies highly and animations as generally faithful, with disagreement concentrated in borderline and visual-clarity judgments](anvil-educator-ratings-analogy-animation-quality.md) — related
 - [Students testing an AI learning platform most often complained of small, hard-to-read text, a monotonous look, unclear navigation and features whose purpose they could not recognise](ue1-usability-issues-typography-navigation.md) — related
+- [A high task success rate can hide clarity and navigation problems in a first version of an AI learning assistant](early-ai-learning-assistant-users-complete-tasks-yet-struggle-with-clarity-and-navigation.md) — related

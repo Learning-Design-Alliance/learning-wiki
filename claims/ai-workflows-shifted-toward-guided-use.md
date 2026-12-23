@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In coded survey responses not matched across timepoints, reports of AI-guided step-by-step workflows nearly tripled (7 to 20), concept explanation requests more than doubled (12 to 28), and markers of sophistication — prompt constraint setting (8 to 15), explicit skepticism (4 to 11), and diagram-interpretation awareness (1 to 8) — all grew. [→ Shuang Geng 2026](#shuang-geng-2026)
@@ -57,3 +57,4 @@ Machine-coded free-text workflow responses (pre n=100, post n=99) from the adjud
 - [Complementary LLM use (asking for explanations) increases topic understanding but not overall learning outcomes](explanations-increase-topic-understanding.md) — related
 - [Students' expected uses of GenAI shifted from a single-purpose debugging tool toward a general programming helper, with debugging/correction expectations declining from 91.7% (2023) to 59.6% (2025)](debugging-expectations-decline-general-helper.md) — related
 - [Design students' self-rated aesthetic appreciation rose more in classes using a VSD-guided generative AI pipeline than in classes using traditional methods over a 12-week course](vsd-generative-ai-aesthetic-appreciation-gains.md) — related
+- [After a semester of Business English instruction, students' essay keywords shifted from concrete, procedural terms toward financial and systemic ones, in one group with no comparison group](business-english-keywords-shift-concrete-to-financial-after-course.md) — related

@@ -66,3 +66,4 @@ In the three-round Delphi study, Round 2 retained 124 items meeting consensus cr
 - [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related
 - [Expert panel reached consensus on nine dementia care core competencies and 46 indicators after two Delphi rounds](delphi-consensus-nine-dementia-competencies-46-indicators.md) — related
 - [Twelve descriptors of belonging reached consensus, including being accepted, included, connected, valued, respected, safe, cared about, and feeling that one matters](twelve-consensus-descriptors-of-belonging.md) — related
+- [In a three-round Delphi process, experts cut 24 candidate components of immersive learning to 15, merging overlapping ones and dropping motivation and academic quality](expert-panel-reduces-vr-learning-model-components-fifteen.md) — related

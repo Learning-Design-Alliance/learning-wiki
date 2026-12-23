@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r1` · `q2` · `i2` medium
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 3 of 3 entries) · not reviewed by a person
 > **Design limits** · Bansong 2023 (2): groups were assigned but students were analysed as independent · Bansong 2023 (3): groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-11)
 
 ## Subclaims
@@ -91,3 +91,4 @@ Between-group comparison in the receptive-test results of the quasi-experiment. 
 - [Receptive vocabulary scores rose significantly from pre-test to post-test within both paper-flashcard and digital-flashcard groups over 12 weeks](pf-df-significant-rv-gains.md) — related
 - [The self-learning website produced no significant learning-outcome advantage over regular instruction in a Grade 7 TLE-ICT quasi-experiment](no-significant-difference-website-vs-control.md) — related
 - [Both experimental and control groups of Grade 7 TLE-ICT students showed significant learning improvements from pre-test to post-test](both-groups-significant-learning-improvements-tle-ict.md) — related
+- [Thai first and second graders' English vocabulary scores rise from pre-test to post-test over 16 hours of multimodal lessons, in one group with no comparison group](multimodal-vocabulary-lessons-thai-grade-1-2-prepost.md) — related

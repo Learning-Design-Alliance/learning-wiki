@@ -47,7 +47,7 @@ Sinaga, P., Suhandi, A., & Liliasari. (2015). The Effectiveness of Scaffolding D
 
 `q1 · i?` · `causal · r1`
 
-Questionnaire and interview data gathered after the translation stage. 87% of students reported difficulty depending on concept understanding; 76% reported difficulty selecting an intermodal representation. These are self-report percentages, not effect sizes.
+Questionnaire and interview data about translating between modes of representation; the article does not say when these answers were collected. 87% of students reported difficulty depending on concept understanding; 76% reported difficulty selecting an intermodal representation. These are self-report percentages, not effect sizes.
 
 > "almost all students (87%) stated that they sometimes experienced difficulties depending on whether they understood the concepts contained in the initial representation mode given"
 

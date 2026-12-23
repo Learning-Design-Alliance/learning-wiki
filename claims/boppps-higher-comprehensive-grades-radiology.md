@@ -49,5 +49,5 @@ Retrospective comparative cohort study of 418 undergraduates (205 BOPPPS, 213 LB
 - [Medical cell biology students taught with PBL scored higher on comprehensive questions than students taught with lectures (pooled SMD 0.53, 3 studies)](pbl-comprehensive-question-scores-smd-053.md) — related
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) — related
 - [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
-- [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
+- [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students taught with LBL (SMD 1.22)](boppps-improves-comprehensive-ability-scores-vs-lbl.md) — related
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — a narrower finding that bears on this claim

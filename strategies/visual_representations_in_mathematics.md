@@ -71,6 +71,7 @@ Visual representations reduce working memory demands by holding intermediate qua
 - [Guide students to begin problem solving with qualitative reasoning and a diagram before formal mathematical manipulation](qualitative-first-diagram-before-formal-manipulation-strategy.md)
 - [Use the fishbone diagram as a structured problem-analysis routine before computation in algebra word-problem lessons](fishbone-before-computation-analysis-routine.md)
 - [Organize trigonometry lessons around problems that motivate trigonometric representation, explicit method-choice debate, multiple-solution comparison, and representation-symbol alignment](visual-genetic-lesson-organization-strategy.md)
+- [Teach word problems by mapping their quantities into one model equation](represent-word-problems-in-model-equation-comps-strategy.md)
 
 ## Examples
 - **Singapore Math / Math in Focus** — strip (bar) models are the central representation for word problems across grades K–8; students draw bars to represent known and unknown quantities before writing equations.

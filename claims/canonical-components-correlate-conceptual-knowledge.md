@@ -72,3 +72,4 @@ Secondary correlational analysis in the PF condition using the range of distinct
 - [Vicarious failure with high solution diversity is as effective as engaging in Productive Failure oneself for conceptual knowledge acquisition](vf-high-as-effective-as-pf.md) — related
 - [Diversity of student-generated representations and solution methods is significantly correlated with learning from PF](rsm-diversity-correlates-with-pf-learning.md) — reports the opposite
 - [Number of generated solution methods is the strongest measured predictor of posttest learning from Productive Failure in both topics](inventive-production-strongest-predictor-pf-learning.md) — related
+- [Students who generate more solution attempts, and more relevant ones, before instruction score higher on conceptual knowledge afterwards](quantity-relevance-solution-attempts-correlate-conceptual-knowledge.md) — related

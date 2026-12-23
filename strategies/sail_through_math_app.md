@@ -56,8 +56,10 @@ The app exemplifies game-framed [Practice](../elements/practice.md) for math fac
 5. Connect app practice to classroom instruction — discuss strategies (doubles, make-ten) so retrieval is anchored in understanding.
 
 ## Related Strategies
+
 - [Timed math fact drills](timed_math_fact_drills.md) — the non-digital counterpart; the app gamifies the same retrieval-practice mechanism
 - [Station rotation](station-rotation.md) — a common classroom structure for scheduling short app-based practice blocks
+- [Joint planning-and-building task for talk in pairs](pirate-ship-joint-construction-task-for-pair-talk.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — the core mechanism; the app is a delivery vehicle for distributed retrieval practice

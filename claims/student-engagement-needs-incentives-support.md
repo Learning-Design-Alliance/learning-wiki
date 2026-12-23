@@ -68,3 +68,4 @@ A study in which students used web-based adaptive tutorials in introductory phys
 - [Breakout rooms succeeded when structured, incentivized, and supported, but failed when group members did not participate](breakout-room-structure-incentive-support.md) — related
 - [Low-performing students tended to procrastinate more on graded problem-solving exercises and on video watching with formative MCQs](low-performers-procrastinated-exercises-and-videos.md) — related
 - [Passive high-school study habits such as cramming and attending class without active engagement are inadequate for learning college Physics](passive-learning-extension-of-high-school-fantasy.md) — related
+- [Students in an optional online wellbeing programme report using videos and quizzes far more than experiential exercises or live sessions](wellbeing-programme-videos-quizzes-used-more-than-exercises-live-sessions.md) — a narrower finding that bears on this claim

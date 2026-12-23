@@ -57,3 +57,4 @@ Test-retest consistency analysis of the two MCQ sessions using Cohen's kappa and
 - [DeepSeek-R1 shows high output stability and reproducibility across repeated NMLE test runs on different computer systems](deepseek-nmle-reproducibility-repeated-tests.md) — related
 - [DeepSeek-R1-0528 and DeepSeek-V3-0324 show no significant difference in annual average accuracy on the Chinese NMLE (91.2% vs 91.1%)](deepseek-r1-v3-nmle-no-accuracy-difference.md) — related
 - [DeepSeek-V3 assistance markedly reduced recurrent high-frequency errors in art history question answering](llm-assistance-reduces-high-frequency-errors.md) — related
+- [An AI model’s accuracy and its answer consistency do not always go together on a dentistry exam: Perplexity ranked second in accuracy but was the least consistent](ai-accuracy-and-consistency-diverge-dentistry-exam.md) — reports the opposite

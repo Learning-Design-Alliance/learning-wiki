@@ -58,3 +58,4 @@ Hierarchical regression results (N = 525) with the three goal orientations enter
 - [The Direct Solution strategy was negatively predicted by mastery avoidance goals and positively predicted by performance avoidance goals.](direct-solution-predicted-by-mastery-and-performance-avoidance.md) — related
 - [Social demonstration-avoid goals were not related to avoidant help seeking](social-demonstration-avoid-null-avoidant-help-seeking.md) — related
 - [Mastery-approach goals were the achievement-goal orientation most positively associated with gain in self-rated vocabulary knowledge (r = 0.48), while performance-avoidance goals were negatively associated (r = −0.24)](mastery-approach-goals-correlate-with-vocabulary-gain.md) — related
+- [Test anxiety is higher among students who use avoidance coping and hold performance-avoidance goals](avoidance-coping-and-avoidance-goals-higher-test-anxiety-meta.md) — related

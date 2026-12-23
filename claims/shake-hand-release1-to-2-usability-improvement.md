@@ -51,3 +51,4 @@ Usability testing of release 1 and release 2 with five faculty members and five 
 - [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — a broader claim this one bears on
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — related
 - [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related
+- [After a prototype redesign, more users of a food-waste learning platform completed tasks with the ideal number of steps, in one group with no comparison](more-users-completed-food-waste-platform-tasks-by-ideal-path-after-redesign.md) — related

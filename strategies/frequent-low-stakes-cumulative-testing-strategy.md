@@ -74,6 +74,7 @@ The commentary recommends that instructors "use frequent, low-stakes, cumulative
 - [Embed effective strategies in classroom routines: low-stakes review quizzes, cumulative exams, study planners, and mixed math problem sets](classroom-routines-embed-effective-strategies.md)
 - [Administer regular short-answer quizzes with corrective feedback instead of re-presenting target facts or multiple-choice quizzes](regular-sa-quizzes-with-feedback-strategy.md)
 - [Integrate structured digital formative multiple-choice resources as low-stakes complements that prompt repeated interaction without immediately disclosing correct answers](structured-formative-h5p-complement-strategy.md)
+- [Replace re-reading with recall: embedded questions, end-of-class quizzes and cumulative exams](embed-recall-questions-and-cumulative-exams-course-review.md)
 
 ## Examples
 -

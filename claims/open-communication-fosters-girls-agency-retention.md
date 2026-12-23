@@ -50,3 +50,4 @@ Qualitative narratives of the 20 regular attendees described supportive families
 - [Parental value placed on education differentiates regular school goers from frequently absent girls and dropouts among lower-caste adolescent girls in northern Karnataka](parental-value-education-differentiates-attendance.md) — related
 - [School dropout among lower-caste girls is a process of accumulating social-norm and household pressures rather than a one-off event](dropout-is-a-process-not-one-off-event.md) — related
 - [All participating girls reported parents helping them navigate school-based conflict, with parents advising silence or non-engagement as a protective strategy](parental-silence-advice-protective-school-conflict.md) — related
+- [Some parents in rural Nigeria say a free girls' preschool changed their plans from early marriage to further schooling for their daughters](parents-describe-new-aspirations-after-girls-preschool-nigeria.md) — related

@@ -46,6 +46,7 @@ The authors recommend two implementable variants for instructors unfamiliar with
 - [Train English language teachers to create and integrate graphic novels in vocabulary teaching](trainee-teacher-graphic-novel-curriculum-integration.md)
 - [Use art-based sharing, short reviews, interviews, and Book Wheels when students each read different books](individually-chosen-reading-group-activities.md)
 - [Choice Boards](choice_boards.md)
+- [Prepare students for a pop culture case before teaching with it](prepare-students-before-pop-culture-case.md)
 
 ## Examples
 -

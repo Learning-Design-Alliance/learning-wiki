@@ -51,3 +51,4 @@ Problems in the article itself, found on checking this page against it: Not retr
 - [VR improves motivation and performance of civil engineering students in a concrete structures course compared with traditional 2D drawings](vr-improves-motivation-performance-concrete-structures.md) — related
 - [VR-based anatomy teaching moderately improves learners' examination scores compared with traditional or 2D digital methods](vr-anatomy-teaching-improves-test-scores.md) — related
 - [University students reported high motivation in Second Life-based activities, with a statistically significant difference favouring VR over traditional teaching](second-life-higher-motivation.md) — related
+- [Vocational students report higher interest, motivation and learning attitude in Mechanical Drawing after well-being-oriented problem-based learning than after traditional teaching](perma-pbl-vs-traditional-self-rated-learning-interest-motivation.md) — related

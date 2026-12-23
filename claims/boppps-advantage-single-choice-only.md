@@ -55,3 +55,4 @@ Mann-Whitney U tests comparing final examination submodules between experimental
 - [BOPPPS-PBL advantages concentrated in comprehension, application and engagement measures, not basic factual recall](boppps-pbl-higher-order-score-advantages.md) — reports the opposite
 - [The jigsaw post-test advantage held for fill-in-the-blank and short-answer items but not for multiple-choice items](jigsaw-advantage-constructed-response-not-mcqs.md) — related
 - [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related
+- [Teaching with a pop culture case was not associated with better in-class essay scores than teaching with a traditional case](pop-culture-case-no-difference-in-class-essay-scores.md) — related

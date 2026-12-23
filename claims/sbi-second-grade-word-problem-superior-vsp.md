@@ -56,3 +56,4 @@ HLM analysis of posttest VSP scores with pretest as student-level covariate, fro
 - [Schema-based instruction outperformed general-strategy instruction on word-problem measures](schema-based-instruction-outperforms-general-strategy.md) — related
 - [Schema-broadening tutoring with mathematical equations improves word-problem outcomes for students at-risk for or with LD](schema-broadening-equations-tutoring.md) — related
 - [Schema-broadening instruction with explicit transfer-feature instruction improves word-problem transfer, with wider feature coverage aiding the most distant transfer](schema-broadening-transfer-features.md) — related
+- [A review reports that computer tutors built on conceptual model-based problem solving outperform schoolteachers' usual teaching of word problems for elementary students with mathematics difficulties](comps-computer-tutors-outperform-teacher-business-as-usual.md) — related

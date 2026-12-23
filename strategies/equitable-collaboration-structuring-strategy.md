@@ -51,6 +51,7 @@ The authors describe five approaches they have started to implement to address i
 - [Explicitly assign and rotate lab group roles, with reflection on role participation](assign-rotate-lab-group-roles.md)
 - [Promote gender equity in physics labs through structured role rotation, intentional group composition, instructor facilitation, and bias awareness training](equitable-physics-lab-engagement-strategies.md)
 - [Assign students into groups of four with distinct roles during XR labs to reduce inactive waiting time](xr-lab-group-roles-reduce-inactive-time.md)
+- [Rotate coordinator, secretary, reporter and materials roles in STEM practicals](rotate-four-team-roles-stem-practicals.md)
 
 ## Examples
 -

@@ -73,3 +73,4 @@ Descriptive result for motivation question Q8 in the same survey. The article re
 - [LPQs showed limited positive impact on studying outside class, and students attending LPQ lectures more often did not feel LPQs encouraged out-of-class study](lpq-limited-out-of-class-study-impact.md) — related
 - [Most students in a large numerical analysis class reported that clicker questions helped them better understand lecture material](clickers-improve-perceived-understanding-numerical-analysis.md) — related
 - In every active lecture spanning three instructors and three topics, 82–100% of graduate-student respondents reported that interactive segments helped them stay engaged and check their understanding — related
+- [Interpreting students describe the duty to assess peers as keeping them attentive when it is not their turn to perform](assessing-peers-keeps-interpreting-students-attentive-between-turns.md) — related

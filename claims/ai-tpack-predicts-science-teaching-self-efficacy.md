@@ -61,3 +61,4 @@ Same PLS-SEM survey study (n = 548); the structural path from AI-TPACK to scienc
 - [Pre-service teachers' science teaching efficacy beliefs improved on most STEBI items after instruction in LA-supported classes](stebi-gains-students-la-classes.md) — related
 - [Pre-service EFL teachers receiving structured triadic AI training reported significantly greater gains than controls across all four Intelligent-TPACK dimensions, with moderate to large effect sizes](structured-ai-training-intelligent-tpack-gains.md) — related
 - [TPACK (β = 0.35) and attitude (β = 0.57) significantly predicted pre-service teachers' self-efficacy for using digital incremental scaffolds](tpack-and-attitude-predict-scaffold-self-efficacy.md) — a narrower finding that bears on this claim
+- [Teachers’ self-efficacy is positively related to commitment to teaching, more so when self-efficacy is measured as Bandura defined it](teacher-self-efficacy-commitment-synthesis.md) — related

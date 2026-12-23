@@ -54,3 +54,4 @@ The review's synthesis of study settings: all remaining studies used bench or ca
 - [Experts fixate the perineal region significantly more often than novices, with no other ROI showing a group difference in fixation number](experts-fixate-perineal-region-more.md) — related
 - [The expert leader showed greater patient-directed fixation and balanced gaze transitions, whereas the resident leader showed prolonged fixation within nonspecific areas](fpa-expert-vs-resident-gaze-distribution.md) — related
 - [Eye-tracking feedback accelerated practitioner feedback and improved student procedure efficiency](eye-tracking-speeds-feedback-loop.md) — related
+- [Eye-tracking findings from one medical task or context should be generalised to others only with caution](gaze-data-task-specific-not-sole-basis-for-judgement.md) — a broader claim this one bears on

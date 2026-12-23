@@ -9,6 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-23
 sources:
   - id: debra-kamps-2015
     resource: "https://doi.org/10.1177/1098300714565244"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Teachers in CW-FIT classrooms implemented the intervention with high fidelity averaging 92.4%, while procedure use was low (1%-2%) during baseline conditions. [→ Debra Kamps 2015](#debra-kamps-2015)
@@ -49,3 +50,4 @@ Fidelity data from a 13-item procedural fidelity checklist collected 1 to 2 time
 - [Teachers and students report high social validity for CW-FIT](cw-fit-high-social-validity-ratings.md) — related
 - [CW-FIT improves general classroom management practices from about 50% to 84%](cw-fit-improves-classroom-management-practices.md) — related
 - [Teachers implemented CW-FIT with high fidelity averaging 92.4%, while comparison teachers used almost no CW-FIT procedures](cw-fit-implemented-high-fidelity.md) — possibly the same claim (merge candidate)
+- [Coaching with graphed performance feedback raised fidelity above 90% for the one procedure still below criterion after behavioral skills training](coaching-after-behavioral-skills-training-lifts-fidelity-below-criterion.md) — related

@@ -32,7 +32,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students provided with eight guiding questions while watching a video scored significantly higher on a later test than students watching without special instructions. [→ Brame Cynthia J 2016](#brame-cynthia-j-2016)
@@ -75,3 +75,4 @@ The essay reports, citing Zhang et al. (2006), a comparison of interactive and n
 - [Guiding questions provided while watching a video raise later test scores](guiding-questions-video-test-scores.md) — possibly the same claim (merge candidate)
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](interactive-video-control-improves-learning.md) — related
 - [There is some evidence, cited by the Guidelines, that students learn more from well-designed video demonstrations](well-designed-video-demonstrations-learning-advantage.md) — related
+- [Young adults who watched, summarized and questioned flossing videos in a gamified system scored higher on flossing knowledge than those who only watched the videos](gamified-watch-summarize-question-raises-flossing-knowledge-vs-video.md) — related

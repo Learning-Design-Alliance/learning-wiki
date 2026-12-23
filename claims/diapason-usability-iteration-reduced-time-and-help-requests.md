@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The group testing the improved v1.2 had a mean task completion time of 1042.40 seconds and 5 requests for help, against 1866.14 seconds and 36 requests in the different group that tested v1.1, while total errors remained similar. [→ Cristancho-Lacroix V 2014](#cristancho-lacroix-v-2014)
@@ -52,3 +52,4 @@ Behavioral video analysis (The Observer XT) of two usability tests with healthy 
 - [Health professionals reported no significant usability problems with the website mock-up while end-users encountered visual design issues](website-evaluation-professionals-endusers.md) — related
 - [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related
 - [Qualitative usability feedback highlighted clarity, motivational value, and educational potential, while older participants requested larger text and simplified controls, and motivational barriers persisted among low-adherence older adults](smartcloth-qualitative-usability-feedback.md) — related
+- [After a prototype redesign, more users of a food-waste learning platform completed tasks with the ideal number of steps, in one group with no comparison](more-users-completed-food-waste-platform-tasks-by-ideal-path-after-redesign.md) — related

@@ -58,9 +58,11 @@ The thermometer externalizes an internal state, converting a diffuse feeling int
 5. Coach in the moment: prompt ("Where are you on the thermometer?") only at low-to-moderate intensity, and debrief afterward to reinforce accurate self-assessment ([Coaching](../elements/coaching.md)).
 
 ## Related Strategies
+
 - [Check-ins](../principles/check-ins.md) — routine low-stakes state reporting that normalizes the thermometer's use
 - [Acting-Role-Play](acting-role-play.md) — rehearsal context for practicing zone-specific coping strategies before they are needed
 - [Achievable Micro-Goals](achievable_micro-goals.md) — coping actions at each zone can be framed as small, attainable behavioral goals
+- [Build emotion check-ins and coping prompts into a math game](emotion-check-ins-coping-prompts-in-math-game.md)
 
 ## Examples
 - **[Incredible Years](http://www.incredibleyears.com)** (Webster-Stratton) — the Dina School curriculum uses a "feelings thermometer" among visual tools to teach children with conduct problems to identify emotional arousal levels and select problem-solving responses [+M].

@@ -59,3 +59,4 @@ Qualitative content analysis of semi-structured interviews with eight third-year
 - [Teachers perceive flipped classroom implementation as beneficial for engagement, interaction and student-centered learning](fc-teacher-perceived-benefits.md) — related
 - [Interviewed students reported that CTCA pre-lesson indigenous-knowledge and video tasks gave them courage and aided understanding](students-perceive-ctca-prelesson-tasks-helpful.md) — related
 - [Interviewed blended-group students report three benefits: pre-lab micro-lectures aiding readiness, rotations deepening understanding, and clinical cases increasing motivation](blended-lab-interviews-readiness-rotations-cases.md) — related
+- [Interviewed graduate nursing students attribute gains in active learning and thinking to group tasks, discussion and evidence-based case work in an ARCS-designed course](nursing-students-credit-arcs-course-participation-and-case-tasks.md) — related

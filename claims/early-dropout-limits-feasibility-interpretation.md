@@ -48,3 +48,4 @@ Limitations section of the feasibility study: of 116 individuals who began regis
 - [A digital educational training on red flag screening is feasible for qualified physiotherapists, with a median FIM score of 5](digital-red-flag-training-feasible-physiotherapists.md) — related
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — related
 - [Monitoring drop-out rates at specific pages identified difficult text, and revising those pages lowered drop-out rates back to normal](dropout-monitoring-guided-text-revision.md) — related
+- [Most students drop out of a nine-week voluntary, ungraded serious game before the final survey](voluntary-ungraded-serious-game-high-attrition.md) — related

@@ -61,6 +61,7 @@ The article's three practical implications for AI-supported writing instruction.
 - [Prompt LLM chatbots for explicit justification and source-linked verification so learners use them as metacognitive scaffolds rather than answer keys](llm-scaffold-justification-verification-prompting.md)
 - [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
 - [Embed a four-week information ethics module with structured dilemma discussion, authorship practice, and privacy content into existing university courses](four-week-information-ethics-module-strategy.md)
+- [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
 
 ## Examples
 -

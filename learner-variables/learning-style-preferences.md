@@ -136,6 +136,7 @@ Learning-style preferences are learners' reported preferences for one mode or fo
 - [Individual differences in acoustic preference did not moderate the effect of auditory adjuncts in Experiment 1](../claims/acoustic-preference-no-moderation.md) [-W] — an effect differed by reported style in this study; matching to style is not supported overall
 - [Elaborate pedagogical-agent feedback outperformed simple feedback, while a politeness benefit for low-knowledge learners was not replicated](../claims/pa-feedback-style-moderators.md) [~M] — an effect differed by reported style in this study; matching to style is not supported overall
 - [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](../claims/vark-does-not-moderate-modality-effect.md) [-M] — an effect differed by reported style in this study; matching to style is not supported overall
+- [Students' learning-style, perceptual-channel and metacognitive-skill questionnaire scores are not significantly correlated with their general chemistry grades](../claims/learning-styles-metacognition-scores-uncorrelated-general-chemistry-grades.md) [-W] — learners reporting different styles differed here; not a test of matching instruction to style
 
 ## The evidence by question
 - *What should the adaptation be based on: responses, or learner styles and preferences?* [Learning Styles Matching Does Not Improve Learning](../claims/learning-styles-matching-does-not-improve-learning.md) [+S]

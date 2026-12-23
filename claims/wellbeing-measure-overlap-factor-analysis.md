@@ -47,3 +47,4 @@ Principal component analysis of 45 items from Time 1 data (192 students) examini
 
 ## Related Claims
 - [Higher loneliness scores were associated with higher odds of better standardized training grades](loneliness-associated-better-residency-grades.md) — related
+- [Undergraduates offered an online wellbeing programme report more flourishing afterwards than a waiting control group, in a small trial with heavy dropout](online-wellbeing-programme-higher-self-reported-flourishing-undergraduates.md) — related

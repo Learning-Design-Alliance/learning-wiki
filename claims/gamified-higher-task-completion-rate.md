@@ -48,3 +48,4 @@ Review conclusion comparing gamified and non-gamified conditions: "The level of 
 - [Behavioural engagement indicators such as platform interaction and task completion do not by themselves establish cognitive engagement with mathematical ideas](behavioural-engagement-not-cognitive-engagement.md) — related
 - [Gamification has small positive effects on cognitive, motivational and behavioral learning outcomes](gamification-has-small-positive-effects-on-learning-outcomes.md) — a broader claim this one bears on
 - [Introducing gamification in a biomedical engineering nanotechnology course is associated with a higher pass rate than the non-gamified control year (100% vs 70.6%)](gamification-nanotechnology-course-higher-pass-rate.md) — related
+- [Bonus-task participation in a gamified course fell across chapters when the tasks required moving to an external platform](bonus-task-participation-fell-with-external-platform-gamified-course.md) — related

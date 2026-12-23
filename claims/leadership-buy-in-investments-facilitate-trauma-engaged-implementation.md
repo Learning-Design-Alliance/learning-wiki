@@ -115,3 +115,4 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Experts identified six dimensions of sustainable university talent development, led by institutional vision and strategic sustainability](expert-six-dimensions-sustainable-talent-development.md) — related
 - [Administrators judged the model appropriate, feasible, correct, and useful, but flagged funding, staffing, bureaucracy, and long-term sustainability constraints](cipp-administrator-evaluation-constraints.md) — related
 - [Supportive administration and availability of hands-on materials are positively associated with teachers' attitudes toward learning through play in crisis-affected schools](school-supports-associated-ltp-attitudes.md) — related
+- [Policy-aligned practices, dedicated funding and school dental programs in community schools were associated with higher graduation rates](community-school-practices-funding-dental-programs-graduation.md) — related

@@ -52,3 +52,4 @@ Three-arm RCT (n = 95); both interventions improved emotional control, whether e
 - [Both training forms improved attention control in training and competition, with mixed effects on cognitive interference](shared-attention-control-improvement.md) — related
 - [Mindfulness training, but not psychological skills training, reduced experiential avoidance in athletes](mt-reduced-experiential-avoidance.md) — related
 - [Athletes and their coach reported in interviews that the PST program improved team cohesion and self-confidence and transferred to life beyond sport](pst-qualitative-athlete-coach-themes.md) — related
+- [The four randomised trials of mindfulness training in adult athletes identified by one protocol all report gains, but the evidence is thin and quality limited](mindfulness-trials-adult-athletes-all-report-gains-with-quality-limits.md) — a broader claim this one bears on

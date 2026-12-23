@@ -53,3 +53,5 @@ Mann-Whitney U comparison of retention scores collected 25 days after the post-t
 - [Subtitled-video viewing outperformed traditional instruction on long-term vocabulary retention at a three-week delay](subtitled-videos-better-long-term-vocabulary-retention.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
 - [Metaverse participants reported higher engagement, comfort and focus, and confidence in learning outcomes than traditional-classroom participants](metaverse-higher-engagement-comfort-confidence.md) — related
+- [Chinese middle school EFL learners in a metaverse group retained more vocabulary after one week than a slide-assisted group](metaverse-group-higher-one-week-vocabulary-retention-than-slides.md) — related
+- [Chinese middle school EFL learners in a metaverse group showed larger immediate vocabulary gains than a slide-assisted group learning the same words](metaverse-group-larger-immediate-vocabulary-gain-than-slides.md) — related

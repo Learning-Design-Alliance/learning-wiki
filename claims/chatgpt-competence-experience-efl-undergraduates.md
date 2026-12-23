@@ -23,7 +23,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students experienced greater competence handling English-language tasks, including essay writing with idea generation, editing and proofreading, conversational practice, and translation from Malay to English. [→ Annamalai N 2026](#annamalai-n-2026)
@@ -64,3 +64,4 @@ Thematic analysis of semi-structured interviews (30–45 min) with 25 Malaysian 
 - [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](ai-chatbots-improve-vocabulary-grammar-writing-efl.md) — related
 - [L2 learners use ChatGPT more during planning and idea generation than during grammar and text editing in writing tasks, per Hwang et al. (2025)](chatgpt-writing-stage-use-planning-over-editing.md) — related
 - A tool combination approach was used: Claude AI for writing proficiency, Write & Improve for English competencies, and Speak AI and Duolingo Max for conversational skills — related
+- [Korean college students who chat with an English chatbot report higher motivation, interest and confidence in vocabulary learning than students who do not](chatbot-chat-higher-self-reported-motivation-vocabulary-korean.md) — related

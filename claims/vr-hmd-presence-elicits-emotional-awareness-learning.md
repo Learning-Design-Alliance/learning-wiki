@@ -70,3 +70,4 @@ Focus-group and observational data from the theme 'Playful and emotionally affec
 - [The VR video was rewatched more often than the 2D video before the OSCE, suggesting greater appeal of the immersive format](vr-video-more-rewatches-than-2d.md) — related
 - [Physical church visits stimulate a more pronounced auratic experience than virtual church visits via head-mounted displays, with hardly any mystical experience measured in either condition](physical-church-visits-elicit-more-auratic-experience-than-virtual-hmd-visits.md) — related
 - [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — related
+- [Feeling immersed in a classroom video predicts self-reported emotional arousal, while perceived usefulness and observation experience do not](immersion-predicts-emotional-arousal-in-classroom-video-analysis.md) — related

@@ -57,3 +57,4 @@ Correlational analysis within the 21-child user study: familiarity with video ga
 - [Students found the video conferencing platform easier to use than the VR social platform, attributed to its familiarity and user-friendliness](vc-easier-to-use-than-vr.md) — related
 - [Prior video gaming experience predicted faster task completion in the VR fire drill simulator, with non-experienced gamers taking roughly double the time of experienced gamers](gaming-experience-predicts-vr-drill-speed.md) — related
 - [Completion times in a VR memory-matching game differed significantly between stylized line-art and standard rendering, though the report does not print which was faster](line-art-stylization-vr-memory-timing.md) — related
+- [In VR protective-equipment training, trainees whose movement paths vary more take longer to finish](more-movement-in-vr-ppe-training-goes-with-longer-completion-time.md) — related

@@ -48,3 +48,5 @@ ANOVA on a recall score (sum of five multiple-choice recognition items) in the r
 - [Both VR alone and VR with a congruent scent produced more creative tweet output (lower cosine similarity) than the plain 2D control video](vr-conditions-enhance-creativity.md) — related
 - [Olfactory stimulus combined with either VR or traditional 2D video prompted higher self-reported ratings of sensations and emotions related to immersion than plain 2D video](scent-conditions-higher-immersion-ratings.md) — related
 - [VR and video training produced similar step and sequence recall of the BESS shutdown procedure](vr-video-similar-sequence-recall.md) — related
+- [Background scents during a VR vocabulary task show no significant effect on immediate German vocabulary scores compared with no scent](background-scent-vr-no-immediate-vocabulary-effect.md) — related
+- [Neither the pleasantness nor the arousal level of a background scent significantly affects immediate vocabulary scores in VR](scent-pleasantness-arousal-no-vr-vocabulary-effect.md) — related

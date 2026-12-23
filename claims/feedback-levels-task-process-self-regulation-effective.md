@@ -134,3 +134,4 @@ Read from the abstract only. A meta-analysis of feedback interventions on task p
 - [When self-efficacy is low, repeated negative or diminishing peer-comparison feedback may worsen self-efficacy and lead toward goal abandonment](negative-feedback-may-worsen-low-self-efficacy.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — a narrower finding that bears on this claim
 - [Feedback is most effective at the task, process, and self-regulation levels and least effective as general praise](feedback-effective-task-process-self-regulation-levels.md) — possibly the same claim (merge candidate)
+- [Whether teacher feedback is positive or negative matters more for peer-rated acceptance when it addresses the person than when it addresses the task](person-focused-teacher-feedback-stronger-peer-acceptance-effect.md) — a narrower finding that bears on this claim

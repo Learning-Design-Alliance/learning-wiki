@@ -79,7 +79,7 @@ sources:
 # Productive Failure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 70 claims (33 for, 30 mixed, 7 against) · 44 studies (26 causal, 8 review, 5 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 14 of 44 report an effect size · 65 claims rest on one study
+> **Evidence** · 75 claims (35 for, 33 mixed, 7 against) · 44 studies (27 causal, 7 review, 5 theoretical, 2 quant-synthesis, 2 associational, 1 design), `q1`–`q4` · 16 of 44 report an effect size · 71 claims rest on one study
 
 ## Conditional relationship
 
@@ -214,6 +214,9 @@ Read 2026-10-19 (second pass, claims linked overnight); the others linked then m
 - [Solving unfamiliar problems before explicit instruction improves children's conceptual knowledge of mathematical equivalence at posttest and 2-week retention](../claims/solve-before-instruct-better-conceptual-knowledge.md) [+W] — attached 2026-11-26 from DeCaro et al. (2012), which proposed "Place brief exploratory problem solving with feedback before explicit instruction to prepare learners to learn from it"; tests this page's relationship.
 - [Exploration before instruction increased variety of incorrect strategies and improved encoding of problem structure at midtest](../claims/exploration-strategy-variability-encoding.md) [+W] — attached 2026-11-26 from DeCaro et al. (2012), which proposed "Place brief exploratory problem solving with feedback before explicit instruction to prepare learners to learn from it".
 - [Generating their own faulty variance formulas first helped students appreciate strengths and weaknesses of non-standard formulas, unlike directly taught students](../claims/generate-first-variance-appreciation.md) [+W] — attached 2026-11-29 from Bransford et al. (2001), which proposed "Engage learners in contrasting-case analysis and generating their own ideas before formal instruction to prepare them for future learning"; tests this page's relationship.
+- [In problem solving before instruction, a goal to find out and justify a method leads to better conceptual knowledge than a goal to find the answer](../claims/learning-goals-vs-problem-solving-goals-before-instruction-conceptual-knowledge.md) [+W] — attached 2026-12-23 from Charleen Brand et al. (2025), which proposed "Word the problem before instruction as a specified learning goal".
+- [Naming the target criterion in a problem before instruction makes students' solution attempts more relevant but does not directly raise their conceptual knowledge](../claims/specified-goals-raise-relevance-of-solution-attempts-before-instruction.md) [~W] — attached 2026-12-23 from Charleen Brand et al. (2025), which proposed "Word the problem before instruction as a specified learning goal".
+- [Learning goals in problem solving before instruction bring higher rated extraneous cognitive load than problem-solving goals](../claims/learning-goals-before-instruction-raise-rated-extraneous-load.md) [~M] — attached 2026-12-23 from Charleen Brand et al. (2025), which proposed "Word the problem before instruction as a specified learning goal".
 
 ## Objective and learner-valued goal
 

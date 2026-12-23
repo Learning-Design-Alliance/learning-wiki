@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thematic analysis of 97 open-ended responses identified realism as the most common theme, followed by simulation patients and interprofessional collaboration. [→ Liu Hsin-Liang 2026](#liu-hsin-liang-2026)
@@ -78,3 +78,4 @@ Thematic analysis of open-ended responses from 97 students (response rate 89.8%)
 - [Participants cited immersion, interactivity, and accessibility as engagement factors in post-test qualitative feedback](immersion-interactivity-accessibility-drivers.md) — related
 - [Thematic analysis of cadets' reflections yields three themes: theory–practice integration, confidence and professional readiness, and safety awareness and teamwork](onboard-training-reflections-three-themes.md) — related
 - [Students' free-text comments described presence, closer observation, instructor-supported interactivity, and standardization benefits, with minor technical and comfort issues](free-text-comments-benefits-and-minor-issues-immersive-video.md) — related
+- [Trainees who see VR leadership scenarios as more relevant also tend to see the training as more useful](vr-leadership-training-perceived-usefulness-correlates-with-scenario-relevance.md) — related

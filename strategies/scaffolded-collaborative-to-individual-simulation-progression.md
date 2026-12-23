@@ -72,6 +72,7 @@ The article recommends that collaborative simulation "should not be restricted t
 - [Implement PBL gradually, from prescriptive approaches in early courses to open-ended projects in later courses](gradual-pbl-implementation-prescriptive-to-open-ended.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
 - [Adopt scaffolded, tiered IVR case design progressing from simple to complex CTG scenarios](tiered-ivr-case-scaffolding-strategy.md)
+- [Practise medical interviews with an AI patient first, then move to human standardized patients](staged-medical-interview-practice-ai-patient-then-human-standardized-patient.md)
 
 ## Examples
 -

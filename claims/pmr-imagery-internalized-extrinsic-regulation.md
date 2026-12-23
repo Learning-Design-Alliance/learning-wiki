@@ -62,3 +62,4 @@ Problems in the article itself, found on checking this page against it: Several 
 
 ## Related Claims
 - [Cadet female handball players in a club given an 8-week PMR plus mental imagery program improved more on Y-Balance dynamic postural control than players in a comparison club doing regular training only](pmr-imagery-improves-ybt-lq-handball.md) — related
+- [Self-reported motives for studying shifted from getting a diploma toward knowledge and professional mastery among students using MOODLE for one month](moodle-group-study-motives-shift-from-diploma-to-knowledge.md) — related

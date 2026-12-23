@@ -105,6 +105,7 @@ Self-regulation instruction has consistent positive effects on academic performa
 - [Grounding metacognitive strategy training in authentic vocational tasks with teacher modeling and structured peer feedback](authentic-vocational-tasks-metacognitive-training-strategy.md)
 - [Embed multidimensional SDT-aligned motivation strategies (goal cards, reflective group sharing, visual progress monitoring) into regular course teaching](multidimensional-sdt-motivation-strategies-strategy.md)
 - [Teach deep, content-oriented revision explicitly rather than mechanical correction alone](prioritize-substantive-revision-instruction-strategy.md)
+- [Build metacognitive prompts into virtual simulations](add-metacognitive-prompts-to-virtual-simulation.md)
 
 ## Examples
 **Zimmerman & Campillo's cycle in writing instruction** — Students plan (set goals for audience and structure), draft with self-monitoring checklists, and revise after self-evaluation against criteria; the Self-Regulation Strategy Development model (SRSD) for writing has strong experimental support across grade levels.

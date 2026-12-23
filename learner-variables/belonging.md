@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 240 claims (166 show a difference, 51 mixed, 23 no difference) · 170 studies (46 causal, 35 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 21 of 170 report an effect size · 234 claims rest on one study
+> **Evidence** · 251 claims (174 show a difference, 54 mixed, 23 no difference) · 173 studies (47 causal, 37 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 22 of 173 report an effect size · 245 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].
@@ -276,6 +276,19 @@ Whether a learner expects to be treated as a full participant here — and how m
 - [Neurodiverse middle school EFL learners in a multimodal storytelling class had higher posttest engagement, social belonging and oral communication ratings than learners in a traditional literacy class](../claims/multimodal-storytelling-posttest-outcomes-neurodiverse.md) [+M] — measured as an outcome of the instruction studied
 - [Course rating was predicted by academic self-efficacy and social relatedness.](../claims/course-rating-predicted-self-efficacy-social-relatedness.md) [+M] — learners who differ on it differ in outcomes
 - [Time predicted negative trends of course rating and social relatedness over the semester.](../claims/time-negative-trends-course-rating-social-relatedness.md) [+M] — measured as an outcome of the instruction studied
+- [A twelve-week programme joining school subjects with community and arts activities raises students' sense of belonging to school more than traditional teaching](../claims/formal-non-formal-program-larger-rise-in-school-belonging.md) [+M] — measured as an outcome of the instruction studied
+- [Children reporting low relatedness to more of their social partners (parents, teachers, peers) show lower classroom engagement](../claims/low-relatedness-to-more-partners-lower-engagement.md) [+M] — learners who differ on it differ in outcomes
+- [Children with low relatedness to teachers are less engaged than children high with all partners, even when close to parents and peers](../claims/low-teacher-relatedness-not-offset-by-parents-and-peers.md) [+M] — learners who differ on it differ in outcomes
+- [Children’s relatedness in the fall predicts small changes in classroom engagement by spring, controlling for fall engagement](../claims/fall-relatedness-predicts-engagement-change-by-spring.md) [+M] — learners who differ on it differ in outcomes
+- [Children’s self-reported relatedness predicts classroom engagement over and above perceived control in grades 3 to 6](../claims/relatedness-predicts-engagement-beyond-perceived-control.md) [+M] — learners who differ on it differ in outcomes
+- [Middle school students who feel more belonging and support in a class report higher expectations of success in it](../claims/class-belonging-support-associated-expectancy-middle-school.md) [+M] — learners who differ on it differ in outcomes
+- [Relatedness to parents, to teachers and to peers each uniquely predict children’s classroom engagement, especially emotional engagement](../claims/parent-teacher-peer-relatedness-unique-engagement.md) [+M] — learners who differ on it differ in outcomes
+- [Relatedness to teachers is more strongly associated with classroom engagement for boys than for girls in grades 3 to 6](../claims/teacher-relatedness-engagement-link-stronger-for-boys.md) [~M] — learners who differ on it differ in outcomes
+- [Sixth graders report lower relatedness to teachers than fifth graders, yet its association with teacher-reported behavioral engagement is stronger for older students](../claims/teacher-relatedness-lower-grade-6-but-link-stronger.md) [~M] — learners who differ on it differ in outcomes
+- [Students report more relatedness with strategic mechanics plus direct reflection prompts than with random mechanics plus generic prompts](../claims/strategic-mechanics-direct-prompts-relatedness-finance-game.md) [+M] — measured as an outcome of the instruction studied
+- [Students’ personal sense of belonging in a class is more strongly related to motivation than their rating of the general class climate](../claims/personal-belonging-predicts-motivation-more-than-class-climate.md) [+M] — learners who differ on it differ in outcomes
+- [The association between children’s relatedness and their school grades is statistically accounted for by classroom engagement](../claims/engagement-mediates-relatedness-and-grades-elementary.md) [+M] — learners who differ on it differ in outcomes
+- [The association between class belonging and expectancy for success is weaker in eighth grade than in sixth grade](../claims/belonging-expectancy-correlation-weaker-by-grade-8.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Do brief interventions that address belonging uncertainty improve achievement and persistence, and for whom?* [Belonging Interventions Improve Outcomes](../claims/belonging-interventions-improve-outcomes.md) [+S]

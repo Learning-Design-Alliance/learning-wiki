@@ -50,3 +50,4 @@ Latent profile analysis of the whole sample (N = 517) on four indicator variable
 - [A vocabulary instructional focus differentially benefits good readers at the expense of poor decoders and poor comprehenders over a school year](vocabulary-focus-differential-effect-good-readers.md) — related
 - [Latent profiles moderated the effect of reading comprehension intervention: the Treatment by Profile interaction was statistically significant](latent-profile-moderates-intervention-effect.md) — related
 - [Latent profile analysis of word reading across three time points identified four response profiles rather than a binary response/no response among treated at-risk first-grade readers](four-response-profiles-latent-profile-analysis.md) — related
+- [The comprehension gap between poor and average comprehenders was smaller and not significant among older students](poor-average-comprehender-gap-not-significant-in-older-students.md) — related

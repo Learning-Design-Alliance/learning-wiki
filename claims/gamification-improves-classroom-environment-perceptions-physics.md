@@ -50,3 +50,4 @@ Quasi-experimental study of Croatian first-grade high school physics: one gamifi
 - [Control-group students, unlike gamified students, believed that only the best students could solve the classroom tasks](control-group-only-best-students-belief.md) — a narrower finding that bears on this claim
 - [Gamified students noticed that the gamification changes had a worse effect on some colleagues, leading to classroom tensions](gamification-tensions-some-students.md) — reports the opposite
 - [Metaverse participants reported higher engagement, comfort and focus, and confidence in learning outcomes than traditional-classroom participants](metaverse-higher-engagement-comfort-confidence.md) — related
+- [A class taught with a biosignal board and gamified missions answers more questions correctly on a short knowledge test than two traditionally taught classes](gamified-biosignal-stem-class-scores-higher-on-short-knowledge-test.md) — related

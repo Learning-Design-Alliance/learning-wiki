@@ -160,6 +160,7 @@ The authors recommend a sequenced implementation model: "It is recommended to ac
 - [Integrate remote MDT teaching with supervised hands-on procedural training rather than replacing it](remote-mdt-complementary-to-hands-on-training.md)
 - [Adopt interactive multi-guideline knowledge graph platforms with case simulations in CAP curricula, adding progressively complex cases](kg-platform-case-simulation-strategy.md)
 - [Adopt scaffolded, tiered IVR case design progressing from simple to complex CTG scenarios](tiered-ivr-case-scaffolding-strategy.md)
+- [Practise medical interviews with an AI patient first, then move to human standardized patients](staged-medical-interview-practice-ai-patient-then-human-standardized-patient.md)
 
 ## Examples
 -

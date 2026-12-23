@@ -53,3 +53,4 @@ Post-test comparison of the lowest-scoring band in the experimental class, repor
 - [After the programme, the share of students at the Initial achievement level fell from 95.3% to 1.6% and 65.6% reached the Achieved level](achievement-level-shift-initial-to-achieved.md) — related
 - [The post-test achievement distribution shifted upward in the VR group, with fewer students in weak/average bands and more reaching good or excellent performance levels](bio-vr-posttest-distribution-shift.md) — related
 - [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related
+- [Fewer students fell below the passing mark in an e-commerce writing class using a VR and generative AI platform than in a conventionally taught class](vr-genai-writing-platform-lower-failure-rate-intact-classes.md) — related

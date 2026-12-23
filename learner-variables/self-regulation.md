@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 325 claims (227 show a difference, 59 mixed, 39 no difference) · 244 studies (99 causal, 52 associational, 46 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 50 of 244 report an effect size · 313 claims rest on one study
+> **Evidence** · 327 claims (230 show a difference, 58 mixed, 39 no difference) · 246 studies (102 causal, 52 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 50 of 246 report an effect size · 315 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -363,6 +363,10 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [AI self-study rooms raised primary-school students' self-reported self-regulation relative to traditional self-study rooms over 10 weeks](../claims/ai-self-study-rooms-raise-self-regulation.md) [+M] — measured as an outcome of the instruction studied
 - [Flipped classroom environments support self-regulated learning when explicit guidance in planning, monitoring, and evaluation is provided](../claims/flipped-classroom-self-regulated-learning-scaffolds.md) [~W] — measured as an outcome of the instruction studied
 - [In non-randomised school volleyball classes, self-reported goal setting and time management rose with SGA plus explicit life skills teaching and ended higher than with direct instruction or control, while communication was only maintained](../claims/sga-ls-goal-setting-time-management-communication.md) [+M] — measured as an outcome of the instruction studied
+- [A freshman class taught a self-regulatory reading method scored higher on goal-setting and on reflecting and adjusting than a comparison class](../claims/self-regulatory-reading-class-higher-goal-setting-reflection-scores-yunnan.md) [+M] — measured as an outcome of the instruction studied
+- [Elite athletes trained in combined breathing control and self-talk rated their concentration, confidence and goal setting higher than control athletes one week before competition](../claims/breathing-self-talk-athletes-self-rated-concentration-confidence-goal-setting.md) [+M] — measured as an outcome of the instruction studied
+- [In college student-athletes, attention training and cognitive restructuring showed gains by week four, while goal setting and emotional regulation took until week six](../claims/attention-training-cognitive-restructuring-gains-by-week-four-athletes.md) [+M] — measured as an outcome of the instruction studied
+- [Students taught a large general education course with team-based learning reported slightly higher self-monitoring than a lecture-taught cohort, after adjusting for pre-test scores](../claims/team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

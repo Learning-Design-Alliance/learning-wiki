@@ -102,6 +102,7 @@ This pattern scopes a delivery structure for a fixed program. It does not design
 4. **Support and monitor** (sustain fidelity): [Formative Assessment](../elements/formative-assessment.md). Coordinators observe delivery, gather feedback, and support trainers across tiers to keep quality consistent.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Tiered training (diklat berjenjang) for PAUD teachers ran effectively, with independent assignments completed at very good and good ratings and improved teaching competence](../claims/diklat-berjenjang-effective-paud-teacher-competence.md) [+M]
 - [Evaluation of the tiered training indicated that PAUD teachers' understanding and competence increased over the course of the program](../claims/diklat-berjenjang-understanding-competence-increase.md) [+M]
@@ -114,6 +115,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The PITSTOP suicide cluster randomized trial is designed to test full-staff TtT-e training against implementation as usual across 43 departments and 936 professionals](../claims/pitstop-cluster-rct-design-43-departments.md) [~M]
 - [Enrollment in the tutor training program increased steadily across cohorts, with 27 graduates completing and 56 trainees enrolled](../claims/tutor-program-enrollment-increasing-cohorts.md) [+M]
 - [Method-specific training differs across named active learning methods: no SCALE-UP users had formal professional development, while all ISLE users trained through direct engagement with multiple training forms](../claims/method-specific-training-varies-scale-up-isle.md) [~M]
+- [Caregivers' use of taught techniques dropped when student coaches carried out techniques themselves and rose again after a short fidelity check-in](../claims/coaches-demonstrating-too-much-reduces-caregiver-practice-fidelity-check-in.md) [+M] — attached 2026-12-23 from Richelle McGuire et al. (2025), which proposed "Cascading Coaching with Bilingual Student Clinicians".
 
 ## Related Patterns
 - [Professional Development](../patterns/professional-development.md): the broader pattern for teacher or staff learning; the cascade is one way to deliver it at scale through trained peers, with the added concern of fidelity across tiers.

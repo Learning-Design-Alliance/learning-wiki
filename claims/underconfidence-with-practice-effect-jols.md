@@ -50,3 +50,4 @@ Narrative review attributing this to Koriat et al. (2002) on judgments of learni
 - [Calibration of JOLs shifts toward underconfidence across learning cycles for action phrases under both verbal and enactive encoding, without first-cycle overconfidence](uwp-underconfidence-shift-action-phrases.md) — related
 - [Self-assessment is often inaccurate: high performers underestimate and lower performers overestimate their performance](self-assessment-inaccuracy-high-low-performers.md) — related
 - [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — related
+- [Learners who saw hard word pairs once for one second chose them for restudy more often than learners in another experiment who saw them once for 2.5 seconds](less-prior-exposure-more-restudy-choice-hard-pairs.md) — related

@@ -60,6 +60,7 @@ The article's procedure: students receive explicit genre instruction, draft inde
 - [Position AI-generated feedback as a supplementary, preparatory tool before teacher evaluation rather than as a replacement for teacher feedback](ai-feedback-preparatory-tool-strategy.md)
 - [Guidance strategies for responsible, critical, and AI-literate student use of writing chatbots](responsible-ai-literacy-chatbot-strategies.md)
 - [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
+- [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
 
 ## Examples
 -

@@ -40,9 +40,9 @@ Emphasis cues such as underlining do not simply boost learning overall — they 
 
 ## Subclaims
 
-`q3 i3` Emphasizing high-relevant material produces higher scores on questions targeting that high-relevant material. [→ Nist 1985](#nist-1985)
+`q3 i3` Students given text with high-relevant material emphasized scored higher on questions about that material than students given text with low-relevant material emphasized. [→ Nist 1985](#nist-1985)
 
-`q3 i2` Emphasizing low-relevant material produces higher scores on questions targeting that low-relevant material. [→ Nist 1985 (2)](#nist-1985-2)
+`q3 i2` Students given text with low-relevant material emphasized scored higher on questions about that material than students given text with high-relevant material emphasized; neither differed significantly from a control group that did its own marking. [→ Nist 1985 (2)](#nist-1985-2)
 
 ## Evidence
 
@@ -62,7 +62,7 @@ Nist, S. L., & Hogrebe, M. C. (1985). The Effects of High and Low Relevant Text 
 
 `q3 · randomised experiment, conference paper (National Reading Conference 1985), not pre-registered` · `i2 · medium effect, η² = .12` · `n=67` · `causal · r?`
 
-In the same study, the main effect for relevancy was also significant for the low-relevant score, F = 6.98, p < .05 (the prose prints F(1, 40); Table 4 prints F(1, 49) = 6.9759), with eta-squared .12 (67% of the low-relevant group above the median on low-relevant questions against 33% of the high-relevant group). Learners scored higher on low-relevant questions when the low-relevant material was the emphasized content. Together with the high-relevant result, emphasis raised scores on whichever material was emphasized; that the effect is symmetric, of equal size regardless of the material's instructional importance, is not shown by the two F tests printed (unsourced on this page).
+In the same study, the main effect for relevancy was also significant for the low-relevant score, F = 6.98, p < .05 (the prose prints F(1, 40); Table 4 prints F(1, 49) = 6.9759), with eta-squared .12 (67% of the low-relevant group above the median on low-relevant questions against 33% of the high-relevant group). Learners scored higher on low-relevant questions when the low-relevant material was the emphasized content. Together with the high-relevant result, scores were higher on whichever material was emphasized than when the other material was. This is a contrast between the two kinds of emphasis, not a gain over no emphasis: the control group, who generated their own marking on unmarked text, did not differ significantly from the emphasis conditions on any score. That the effect is symmetric, of equal size regardless of the material's instructional importance, is not shown by the two F tests printed (unsourced on this page).
 
 ## Studies bearing on this claim
 

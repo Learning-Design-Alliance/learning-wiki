@@ -51,3 +51,4 @@ Multivariable linear regression using GEE on 250 SBA-trained nurses from the 201
 - [Nurses in facilities with 21 or more deliveries per month tended to fare worse on all three knowledge indices](high-caseload-worse-knowledge.md) — related
 - [Knowledge outcomes did not differ by district or by years since basic nursing training](no-district-or-experience-differences.md) — related
 - [A one-time FEP is not sufficient for retaining clinical skills and knowledge over time](one-time-fep-insufficient-retention.md) — a broader claim this one bears on
+- [Engineering students on training modules revised to add equipment, cases and mentoring are rated slightly higher on tool skills than students on the old modules](updated-workplace-modules-engineering-tool-skill-rating.md) — related

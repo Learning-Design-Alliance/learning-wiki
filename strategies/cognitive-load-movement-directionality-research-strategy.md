@@ -49,6 +49,7 @@ The article recommends that follow-up work move beyond cross-sectional correlati
 - [Future research should compare simple aerobic exercise with cognitively demanding physical activities and examine how intensity bouts are accumulated](future-research-cognitively-demanding-activity-bouts.md)
 - [Use cognitive-task indicators and experimental mindfulness-training trials instead of GPA-based performance measures](cognitive-tasks-and-experimental-mindfulness-trials-strategy.md)
 - [Future research and intervention design should examine what type of physical activity supports motor skill development in early childhood](examine-pa-type-for-motor-development-strategy.md)
+- [Add task-switching demands to motor games to target cognitive flexibility](task-switching-motor-games-cognitive-flexibility.md)
 
 ## Examples
 -

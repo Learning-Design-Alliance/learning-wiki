@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A narrative review reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without
-description: "A narrative review reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without"
+title: "A practice-oriented article reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without"
+description: "A practice-oriented article reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without"
 id: signaling-principle-increased-learning-outcomes
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# A narrative review reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without
+# A practice-oriented article reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q2`
@@ -41,7 +41,7 @@ Ceballos, M., & Nutta, J. W. (2022). Emergent bilinguals and multimedia instruct
 
 `q2 · i?` · `review · r1`
 
-Narrative review of signaling studies (Jian, 2019; Lin et al., 2017; Mason et al., 2013) attributed by the article: signaling groups outperformed no-signaling groups, and "learners spent time reading labeled text and studying the illustrations" (Mason et al., 2013). No effect sizes printed.
+A "practice to theory article" on designing multimedia for emergent bilinguals, not a review of signaling research; it cites signaling studies (Jian, 2019; Lin et al., 2017; Mason et al., 2013) and reports that signaling groups outperformed no-signaling groups, and "learners spent time reading labeled text and studying the illustrations" (Mason et al., 2013). No effect sizes printed.
 
 > "Studies on the signaling principle revealed increased learning outcomes for learners provided with multimedia that incorporated signaling (i.e., illustrations with labeled text) when compared to learners provided with multimedia that did not apply the signaling principle"
 

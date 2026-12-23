@@ -262,6 +262,9 @@ How much a learner can hold and manipulate at once. It is the best-evidenced dim
 - [Higher spatial working memory capacity is associated with longer reaction times in tennis players' offensive tactical decision-making](../claims/high-swm-slower-tactical-reaction-time.md) [+S] — learners who differ on it differ in outcomes
 - [Phonological and central executive working memory predicted elementary students' control-of-variables performance after pre-test scores were controlled; visuospatial working memory did not significantly predict it](../claims/working-memory-components-predict-cvs-performance.md) [+S] — learners who differ on it differ in outcomes
 - [Spatial working memory capacity has a negligible influence on tennis players' offensive tactical decision-making accuracy](../claims/swm-capacity-no-accuracy-effect-tennis.md) [-M] — learners who differ on it differ in outcomes
+- [Memory for a virtual environment correlates with visuospatial working memory but not with how immersed people felt](../claims/visuospatial-working-memory-not-immersion-correlates-with-memory-for-virtual-environments.md) [+M] — learners who differ on it differ in outcomes
+- [Repeated play stays enjoyable for people with dementia who have weaker short-term memory but becomes boring for those who remember the content](../claims/exergame-repetition-boring-when-dementia-players-remember.md) [~W] — an instructional effect differs with it
+- [Six weeks of working memory training did not produce a significant improvement in word-list memory](../claims/working-memory-training-no-word-recall-transfer.md) [-M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 

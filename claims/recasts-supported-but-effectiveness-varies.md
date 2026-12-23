@@ -48,7 +48,7 @@ Robert DeKeyser. (2010). Practice for Second Language Learning: Don't Throw out 
 
 `q2 · i?` · `review · r2`
 
-Narrative review of corrective-feedback research, citing multiple studies and meta-analyses (e.g. Li 2010; Lyster & Saito 2010; Russell & Spada 2006). The review reports recasts are supported overall but their "effectiveness of recasts varies" with language part and learner characteristics.
+An argumentative article on practice in second language learning, with a short passage on corrective feedback that cites other studies and meta-analyses (e.g. Li 2010; Lyster & Saito 2010; Russell & Spada 2006); it is not itself a review of that research. The article reports that recasts are supported overall but their "effectiveness of recasts varies" with language part and learner characteristics.
 
 > "Overall, the literature is supportive of recasts, because they  provide positive evidence at a time when the learner is maximally receptive to them (Long, 2009; Pica,  2009). The effectiveness of recasts varies, however, depending on the part of language th at is at issue, and the previous knowledge, willingness to focus on form, and aptitudes of  the students"
 

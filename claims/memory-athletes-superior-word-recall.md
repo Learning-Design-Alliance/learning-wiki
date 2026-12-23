@@ -48,3 +48,4 @@ fMRI word-learning comparison of 17 of the 23 top-50 memory athletes with contro
 - [Similarity with memory-athlete connectivity patterns predicts individual memory improvements up to four months after training](connectivity-similarity-predicts-memory-gains.md) — related
 - [Mnemonic training induces resting-state connectivity changes resembling the pattern distinguishing memory athletes from controls](mnemonic-training-connectivity-resembles-athletes.md) — related
 - [Superior memory is not driven by exceptional intellectual ability or structural brain differences](superior-memory-not-driven-by-intellect-or-brain-structure.md) — related
+- [Memory athletes who use the method of loci recall more words and recognise word order better than controls matched on age, sex and intelligence](memory-athletes-outperform-matched-controls-recall-order-recognition.md) — possibly the same claim (merge candidate)

@@ -49,6 +49,8 @@ A laboratory paradigm in which an action sequence (e.g., tennis serves) is filme
 ## Examples
 
 - [Design anticipation training around how the importance of cues evolves over the unfolding action](../strategies/anticipation-training-cue-evolution-design.md)
+- [Home occlusion-video decision training with rising difficulty and trial feedback](../strategies/home-occlusion-video-decision-training-with-trial-feedback.md)
+- [Train ball-landing prediction with first-person clips that show less flight as players succeed](../strategies/progressive-occlusion-first-person-corner-kick-video-training.md)
 
 ## Key Sources
 - Williams, A. M., Fawver, B., & Hodges, N. J. (2017). Using the 'expert performance approach' as a framework for examining and enhancing skill learning: Improving understanding of how experts learn. *Frontline Learning Research, 5*(3), 139–154. https://doi.org/10.14786/flr.v5i3.267

@@ -76,6 +76,7 @@ Drawing converts verbal/numeric problem statements into a second, visual represe
 - [Guide students to begin problem solving with qualitative reasoning and a diagram before formal mathematical manipulation](qualitative-first-diagram-before-formal-manipulation-strategy.md)
 - [Hand-drawn pictorial illustration sessions in which learners draw their ideas](hand-drawn-pictorial-illustration-attention-sessions.md)
 - [Use the fishbone diagram as a structured problem-analysis routine before computation in algebra word-problem lessons](fishbone-before-computation-analysis-routine.md)
+- [Teach word problems by mapping their quantities into one model equation](represent-word-problems-in-model-equation-comps-strategy.md)
 
 ## Examples
 - **Singapore Math bar models** — a national curriculum sequence in which students progress from concrete objects to standardized bar diagrams for word problems ([Thinking Blocks](https://www.mathplayground.com/thinkingblocks.html) offers an interactive version)

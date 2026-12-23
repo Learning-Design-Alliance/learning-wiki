@@ -58,3 +58,4 @@ Exploratory Mann-Whitney U subgroup comparisons in the same N=37 classroom study
 - [Exploratory player-type–agent-style matching showed a higher user-experience mean for matched participants, limited to UEQ](exploratory-player-type-matching-ueq-advantage.md) — related
 - [Imagery modalities differ: kinesthetic imagery scores are lower than internal and external visual imagery in anxious young adults](ki-lower-than-ivi-evi-miq3.md) — related
 - [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](vark-does-not-moderate-modality-effect.md) — related
+- [Students' learning-style, perceptual-channel and metacognitive-skill questionnaire scores are not significantly correlated with their general chemistry grades](learning-styles-metacognition-scores-uncorrelated-general-chemistry-grades.md) — reports the opposite

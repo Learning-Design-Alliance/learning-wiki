@@ -14,7 +14,7 @@ grain_size: unit
 # Gamified Team Competition
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (17 for, 9 mixed, 1 against) · 21 studies (12 causal, 3 review, 3 design, 2 associational, 1 qualitative), `q1`–`q3` · 2 of 21 report an effect size · 27 claims rest on one study
+> **Evidence** · 30 claims (19 for, 10 mixed, 1 against) · 22 studies (12 causal, 3 review, 3 design, 2 associational, 1 quant-synthesis, 1 qualitative), `q1`–`q3` · 2 of 22 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -109,6 +109,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [SonoGames: a competitive game-based simulation workshop for radiology residents](../designs/sonogames-workshop-format-element.md)
 - [CRUSH: team-based competition gamification layered over a conventional 2-day POCUS workshop](../designs/crush-team-competition-gamified-pocus-workshop.md)
 - [Three-round elevator-pitch team competition with multi-source formative assessment and immediate feedback](../strategies/three-round-pitch-competition-formative-assessment-strategy.md)
+- [Team Who Wants to Be a Millionaire quiz with steals and lifelines](../strategies/team-who-wants-to-be-a-millionaire-quiz-steals-lifelines.md)
 
 ## Key Sources
 - Kirsch J, Spreckelsen C. (2023). Caution with competitive gamification in medical education: unexpected results of a randomised cross-over study. BMC Medical Education 23:259. https://doi.org/10.1186/s12909-023-04258-5

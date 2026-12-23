@@ -71,3 +71,4 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [Overall NASA-TLX workload index did not differ significantly between VR and lecture groups](vr-overall-nasa-tlx-workload-null.md) — related
 - [Pacing, enjoyment, comprehension relative to traditional video, recommendation, intuition reliance, and simulator sickness did not differ significantly between conditions](vr-peer-questioning-secondary-null-outcomes.md) — related
 - [Usability, satisfaction, workload and sickness ratings did not differ significantly between VR cognitive training paired with lifestyle-education videos and the same training paired with non-health videos](lifestyle-education-addition-no-added-burden-ivr.md) — related
+- [Perceived task workload does not differ significantly between a VR protective-equipment game and an instructional video](no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md) — related

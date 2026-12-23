@@ -69,6 +69,7 @@ Anticipating emotional states supports self-regulated learning by giving learner
 - [Run a pre-class Scout ritual: identify 2-3 cognitive-emotional bottlenecks, prepare 1-2 interventions each, and anticipate logistical failures](pre-class-scout-ritual-proactive-emotional-scaffolding.md)
 - [Use short-horizon emotion forecasting to time timely, tailored learner support (e.g., pre-empting boredom-prone self-study, scaffolding before anxiety-prone speaking tasks)](forecast-informed-timely-learner-support.md)
 - [Administer SECEL before participation to assess and refine embodied learning activities](administer-secel-pre-participation-strategy.md)
+- [Build emotion check-ins and coping prompts into a math game](emotion-check-ins-coping-prompts-in-math-game.md)
 
 ## Related Elements
 - [Check-In](../elements/check-in.md) — the element that operationalizes emotion identification before and after activities

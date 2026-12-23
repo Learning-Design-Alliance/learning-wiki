@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../strategies/utility-value-writing-self-and-others-online-biology.md
+---
+
+# Revision history: [strategies/utility-value-writing-self-and-others-online-biology](../strategies/utility-value-writing-self-and-others-online-biology.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4413998695 (A utility value intervention to support student engagement in online upper-level undergraduate courses) via eval_harness.py + ingest_extractions.py

@@ -82,3 +82,4 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](ivr-delayed-recall-transfer-advantage.md) — related
 - [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related
 - [The literature identifies a video deficit: toddlers struggle to transfer knowledge from screens to real-world applications, particularly between 15 and 30 months](video-deficit-toddlers-screen-transfer.md) — related
+- [Distance students taught one session on Gestalt design principles in immersive virtual reality scored higher on the post-test than students taught the same content over Zoom](immersive-vr-session-higher-post-test-zoom-indonesia-distance-students.md) — related

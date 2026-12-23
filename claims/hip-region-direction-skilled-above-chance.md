@@ -70,3 +70,5 @@ In the correct-direction analysis, the less-skilled group's -160 ms hip-region s
 - [Skilled goalkeepers outperform less-skilled goalkeepers in anticipation accuracy across all spatial and temporal occlusion conditions](skilled-goalkeepers-outperform-less-skilled-anticipation.md) — related
 - [Later temporal occlusion points yield higher anticipation accuracy, but the effect is weaker for height judgements](temporal-occlusion-later-points-higher-accuracy.md) — related
 - [Semi-immersive VR elicited better goalkeeping responses than video simulation](semi-immersive-vr-better-than-video-goalkeeping.md) — related
+- [Professional women footballers who train on occluded corner-kick videos give higher confidence ratings for their predictions than untrained teammates](occluded-corner-kick-video-training-higher-confidence-ratings.md) — related
+- [Professional women footballers who train on occluded corner-kick videos predict the ball's landing zone more accurately than untrained teammates, and still do six months later](occluded-corner-kick-video-training-landing-zone-accuracy.md) — related

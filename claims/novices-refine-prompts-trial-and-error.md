@@ -57,3 +57,4 @@ Deductive coding of Dataset 1, five pair-produced reports from a home assignment
 - [Novice learners may struggle to identify ChatGPT errors or provide the prompt detail needed for high-quality output](novice-learners-struggle-to-spot-chatgpt-errors.md) — related
 - [A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results](facet-single-iteration-sufficient.md) — related
 - [Early prompt versions produced diagnostically unusable outputs through severe hallucinations (V0) and keyword-driven over-tagging (V1)](early-prompt-versions-hallucination-overtagging.md) — related
+- [Most of 12 Bangladeshi university students struggle to formulate prompts when using LLM chatbots for an academic outlining task and must rephrase to get relevant output](bangladeshi-students-struggle-to-formulate-prompts-llm-chatbots-academic-outline-task.md) — related

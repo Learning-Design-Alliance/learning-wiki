@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 236 claims (157 show a difference, 44 mixed, 35 no difference) · 174 studies (92 causal, 27 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 45 of 174 report an effect size · 231 claims rest on one study
+> **Evidence** · 235 claims (157 show a difference, 46 mixed, 32 no difference) · 175 studies (94 causal, 26 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 44 of 175 report an effect size · 232 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -283,6 +283,10 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Among Nigerian SSS II students, self-reported chemistry metacognitive regulation correlates strongly with chemistry achievement (r = 0.75), though authors regard this as possibly an inflated upper-bound estimate](../claims/cmq-correlates-chemistry-achievement-nigeria.md) [+M] — learners who differ on it differ in outcomes
 - [Male and female students do not differ significantly in chemistry achievement or metacognitive regulation, and gender does not moderate the regulation–achievement link](../claims/gender-null-metacognition-achievement.md) [-M] — learners who differ on it differ in outcomes
 - [Students report moderate chemistry-specific metacognitive regulation: 74.3% fall in the moderate band (composite M = 2.80), and the moderate band scored 20 CAT points below the high band](../claims/moderate-reported-regulation-level.md) [+M] — learners who differ on it differ in outcomes
+- [High school students who discuss and journal about emotionally intense fiction describe thinking more about their own emotions and how they cope](../claims/students-discussing-quignard-fiction-describe-reflecting-on-emotions.md) [+W] — measured as an outcome of the instruction studied
+- [Self-reported metacognition statistically mediates the link between virtual simulation scores and later knowledge and design scores, but not operation scores, in a pharmacy class](../claims/metacognition-statistically-mediates-simulation-score-lab-outcomes.md) [~M] — learners who differ on it differ in outcomes
+- [Self-reported metacognitive awareness differed significantly on only one of eight dimensions, conditional knowledge, between mentored and unmentored flipped jigsaw classes](../claims/peer-mentorship-added-to-flipped-jigsaw-self-reported-metacognition-conditional-only.md) [~M] — measured as an outcome of the instruction studied
+- [Students taught a large general education course with team-based learning reported slightly higher self-monitoring than a lecture-taught cohort, after adjusting for pre-test scores](../claims/team-based-learning-large-class-higher-self-reported-self-monitoring-than-lecture.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

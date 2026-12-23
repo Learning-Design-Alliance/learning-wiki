@@ -47,7 +47,8 @@ The article's pedagogical outlook proposes that, with affordable VR devices, "vo
 - [Effectiveness of pedagogical tools depends on learners' initial grasp of the object of learning (aptitude–treatment interaction)](../claims/tool-effectiveness-depends-initial-grasp.md) [+W]
 
 ## Related Strategies
-- 
+
+- [VR search-and-find task for foreign vocabulary](vr-search-and-find-foreign-vocabulary.md)
 
 ## Examples
 -

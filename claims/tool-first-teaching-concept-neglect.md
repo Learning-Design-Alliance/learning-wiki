@@ -47,3 +47,4 @@ The authors' interpretation drawn from their over thirty years of classroom expe
 ## Related Claims
 - [Students can apply procedural knowledge to solve integration problems but show limited understanding of basic integration concepts](procedural-strong-conceptual-limited-integral.md) — related
 - [In a modified photoelectric-effect problem, nearly a quarter of a calculus-based engineering physics class answered that electrons would be knocked out after a wavelength change that reduced photon energy, applying the photoelectric equation without its physical condition of use](photoelectric-equation-applied-without-physics-constraint.md) — related
+- [An opinion article argues that teaching mathematics, physics and chemistry as procedural exercises leaves engineering students without transferable problem-solving skills](simplified-procedural-basic-science-teaching-weakens-engineering-problem-solving-argument.md) — related

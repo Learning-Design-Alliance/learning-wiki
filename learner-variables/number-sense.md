@@ -227,6 +227,7 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Number-sense gains during a co-developed self-regulated learning programme were not found in every school: near zero in two schools and 1.2 to 2.0 points on a 12-point test in the other three](../claims/no-overall-knowledge-progression-srl-material.md) [~M] — measured as an outcome of the instruction studied
 - [Number-sense progress during a self-regulated learning programme differed significantly between schools, with School E progressing more than Schools A and B and School D more than School B](../claims/school-differences-knowledge-progression-srl.md) [~M] — measured as an outcome of the instruction studied
 - [Post-hoc analyses suggest, but do not establish, that early nonsymbolic skill predicted later symbolic skill more strongly in number-line-trained preschoolers than in controls (interaction p = 0.090)](../claims/stronger-ans-sns-pathway-in-trained-group.md) [~M] — learners who differ on it differ in outcomes
+- [One year after a three-month one-to-one numeracy programme, at-risk Swedish pupils still show better conceptual number knowledge than pupils taught as usual](../claims/numeracy-tutoring-conceptual-knowledge-advantage-lasts-one-year.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

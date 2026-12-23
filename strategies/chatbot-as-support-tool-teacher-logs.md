@@ -62,6 +62,7 @@ The article recommends that chatbot-based ICT methods aim "not to replace human 
 - [Deploy a gamified chatbot as a mobile cognitive content instructor to sustain motivation and alleviate teacher workload in certification-oriented education](gamified-chatbot-mobile-cognitive-content-instructor.md)
 - [Integrate chatbots as supplementary science instruction with teacher training and safeguards against overreliance](chatbot-supplementary-science-instruction-strategy.md)
 - [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
+- [Chatbot conversations as homework alongside an English course](chatbot-conversation-homework-english-course.md)
 
 ## Examples
 -

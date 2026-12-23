@@ -58,6 +58,7 @@ An implementable teaching activity in which educators run structured classroom d
 - [Explicit Discussion of Perspectives](explicit_discussion_of_perspectives.md)
 - [Debate for the Opposite Team](debate_for_the_opposite_team.md)
 - [Facilitating Difficult Dialogues](facilitating-difficult-dialogues.md)
+- [Learning, Asking, Thinking, Debating, Acting class sequence](learning-asking-thinking-debating-acting-class-sequence.md)
 
 ## Examples
 -

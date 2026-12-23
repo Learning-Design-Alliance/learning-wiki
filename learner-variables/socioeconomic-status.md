@@ -356,6 +356,7 @@ A learner's economic and social position: family income or poverty (often measur
 - [Academic and engagement gains were broadly similar across SES, IEP, and ELL subgroups in game-based Grade 1 instruction](../claims/game-based-gains-similar-across-demographics.md) [-M] — an instructional effect differs by group
 - [Socioeconomic status, multilingual background and immigrant background did not significantly predict fifth graders' mass-estimation scores in a strategy-instruction trial](../claims/equitable-gains-across-background-variables.md) [-M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
 - [First-generation and PEER students scored significantly lower on the first exam, with no performance differences by institution type or gender](../claims/fgc-peer-students-lower-first-exam-performance.md) [+M] — outcomes differ by group: a gap reflecting circumstances and treatment, not a cause
+- [The graduation advantage of New York community schools appeared for Black, Hispanic and economically disadvantaged students](../claims/community-schools-graduation-advantage-black-hispanic-disadvantaged.md) [+M] — an instructional effect differs by group
 
 ## The evidence by question
 - *Does family income predict achievement and attainment, how large are the gaps, and when do they open?* [School test score averages are strongly related to the income of the families a school serves](../claims/school-test-scores-strongly-related-to-family-income.md) [+M]

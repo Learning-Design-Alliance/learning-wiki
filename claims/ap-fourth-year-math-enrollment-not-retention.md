@@ -67,3 +67,4 @@ The same matched analysis examined two-year continuous enrollment in a four-year
 - [Among similarly qualified seniors, the high school attended largely determines coursetaking patterns](school-determines-senior-coursetaking.md) — related
 - [Most interviewed CPS seniors describe senior year as unchallenging and easier than previous years](seniors-describe-senior-year-unchallenging.md) — related
 - [Pipeline applied to HSLS:09 recovers that advanced mathematics coursework benefits students least likely to enroll in four-year college the most](ap-ib-math-benefits-lowest-college-likelihood-most-hsls.md) — related
+- [Higher math anxiety is associated with taking fewer high school math courses and with lower intent to enrol in college math](math-anxiety-math-avoidance-enrollment.md) — related

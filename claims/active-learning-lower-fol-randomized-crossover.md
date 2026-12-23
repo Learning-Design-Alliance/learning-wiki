@@ -52,3 +52,4 @@ Fixed-effects regression (model 1) predicting the composite feeling-of-learning 
 - [Students in active learning environments learned more but felt they learned less, mistaking mental effort for failure](active-learning-felt-learning-paradox.md) — a broader claim this one bears on
 - [Students in passive lectures agree more strongly that the class involved them as listeners](passive-lecture-rated-more-listener-focused.md) — related
 - [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related
+- [Medical students report a stronger feeling of learning after a large-group interactive session than after a passive lecture](medical-students-report-higher-feeling-of-learning-interactive-session.md) — reports the opposite

@@ -63,6 +63,7 @@ Model drawing externalizes the problem structure, offloading quantitative relati
 - [Teach prepositions by presenting the core spatial sense first, then deriving metaphoric senses, supported by diagrams and schemas](core-sense-first-diagram-preposition-teaching.md)
 - [Practical implementation sequence for instructors building a similar multi-tool introductory course](instructor-sequence-organize-access-to-faded-scaffold.md)
 - [Use the fishbone diagram as a structured problem-analysis routine before computation in algebra word-problem lessons](fishbone-before-computation-analysis-routine.md)
+- [Teach word problems by mapping their quantities into one model equation](represent-word-problems-in-model-equation-comps-strategy.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — the instructor models the read-to-draw translation explicitly

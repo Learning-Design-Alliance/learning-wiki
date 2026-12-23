@@ -48,3 +48,4 @@ Post-programme interviews with the two participating English teachers. The class
 - [Most attributes and practices of the five-factor mentoring model (30 of 34) provided input into a first-practicum mentee's classroom management, with no overt evidence on aims, curriculum, timetabling or assessment](five-factor-mentoring-30-of-34-practices-classroom-management.md) — related
 - [Teacher-led instruction significantly outperformed self-directed use of a phonics application using integrated picture cues in first-year letter-sound learning](tli-outperformed-integrated-cue-phonics-app.md) — related
 - [A key barrier to using MI Write is a lack of both curriculum integration and alignment](curriculum-integration-alignment-barrier-mi-write.md) — related
+- [Teachers integrating non-formal activities into school subjects report that fragmented timetables and extra planning work get in the way](timetables-and-workload-hinder-formal-non-formal-integration.md) — related

@@ -65,6 +65,7 @@ Mindfulness instruction works as skill training, not as a one-off activity: bene
 - [Teach an academic toolbox combining study strategies with self-regulation skills such as goal setting, time management, and anxiety coping techniques](academic-toolbox-strategy-instruction.md)
 - [Deep slow breathing (including the 4-7-8 method) as a pre-procedure stress-management technique for trainees performing time-critical procedures](deep-slow-breathing-attenuates-procedural-stress.md)
 - [Launch long-term school-based trauma support: teacher training in emotional-state recognition, arts-based mindfulness group activities, and rotating class cadre roles](yushu-long-term-school-trauma-support-strategy.md)
+- [Independent mandala coloring as a short after-class stress-relief activity](mandala-coloring-after-class-stress-relief-activity.md)
 
 ## Examples
 - **[MindUP](https://mindup.org)** — an evidence-informed curriculum in which classrooms begin with a daily "Brain Break" (three-minute breathing practice) followed by lessons on attention and emotion

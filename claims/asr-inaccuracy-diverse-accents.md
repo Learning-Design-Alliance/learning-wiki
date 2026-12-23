@@ -95,3 +95,4 @@ Participants described ASR benefits, including "a safe space to practice speakin
 - [Hello English covers all four language skills with voice recognition and mostly works offline, but is mobile-only](hello-english-four-skills-offline.md) — related
 - [A 2017 evaluation concluded that interaction relying only on children's speech was out of reach for speech recognition engines under realistic interaction conditions](child-speech-recognition-out-of-reach.md) — related
 - [EFL learners perceived Siri's clear pronunciation as supporting their pronunciation of difficult words](siri-pronunciation-practice-perception.md) — related
+- [AI assistive tools can reduce barriers to learning for students with disabilities by offering several forms of content and interaction, a literature review argues](ai-assistive-tools-reduce-learning-barriers-literature-argument.md) — related

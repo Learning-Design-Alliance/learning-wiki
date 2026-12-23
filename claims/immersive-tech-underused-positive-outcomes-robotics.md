@@ -97,3 +97,4 @@ Narrative synthesis of immersive-technology studies in Results §4.2.6, includin
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — related
 - [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
 - [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related
+- [Collaborative model-building in an immersive virtual world is reported to improve spatial abilities](collaborative-virtual-model-building-spatial-abilities-review.md) — a narrower finding that bears on this claim

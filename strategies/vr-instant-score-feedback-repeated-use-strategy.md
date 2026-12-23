@@ -45,6 +45,7 @@ The authors recommend that VR simulations aiming at self-regulated learning add 
 - [Extend reusable VR simulations with progress bars, awards, and social interaction across repeated runs](add-progress-awards-social-interaction-reusable-vr.md)
 - [Enhance digital training platforms with interactivity, supervision, and expanded content coverage](optimize-digital-platforms-engagement-supervision-content.md)
 - [Iterate the 3D training tool with fixed viewpoints, step animations, instant feedback, and profession-tailored delivery formats](iv-tool-iteration-strategy.md)
+- [Build metacognitive prompts into virtual simulations](add-metacognitive-prompts-to-virtual-simulation.md)
 
 ## Examples
 -

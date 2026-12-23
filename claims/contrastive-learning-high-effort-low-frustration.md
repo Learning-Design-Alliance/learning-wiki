@@ -69,3 +69,4 @@ Interaction log analysis across both tasks: contrastive-learning participants en
 - [The AI+Robot condition is associated with lower perceived workload than AI-Only on effort, frustration, temporal demand, physical demand, and Raw TLX](ai-robot-condition-lower-workload.md) — related
 - [Just-in-time coaching significantly lowered trainee cognitive load on the mental demand, temporal demand, effort, and frustration NASA-TLX domains](jit-coaching-lowers-cognitive-load-nasa-tlx.md) — related
 - [MetaRoundWorm reduced subjective mental, temporal and frustration workload relative to interactive slides](vr-condition-lower-mental-temporal-frustration-workload.md) — related
+- [Young adults rate seated immersive VR memory tasks as mentally demanding but low in frustration](seated-vr-memory-tasks-rated-mentally-demanding-but-not-frustrating.md) — related

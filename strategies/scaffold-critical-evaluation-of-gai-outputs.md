@@ -52,6 +52,7 @@ Because students in the study rarely questioned or critically evaluated AI-gener
 - [Embed AI in guided accept/reject/justify workflows, teach digital critical thinking explicitly, and integrate institutional authorship standards](embed-ai-guided-workflows-explicit-dct-instruction.md)
 - [Teach prompting as a five-part skill (role, task, audience, constraints, justification) with a structured ask-generate-evaluate cycle](five-part-prompt-framework-with-evaluation-cycle.md)
 - [Add collaborative tasks, peer discussion, and group problem-solving to VR-supported humanities lessons](add-collaborative-tasks-to-vr-humanities-instruction.md)
+- [Submit AI-assisted lesson plans with prompts, raw output and justified edits](submit-ai-lesson-plans-with-prompts-output-justified-edits.md)
 
 ## Examples
 -

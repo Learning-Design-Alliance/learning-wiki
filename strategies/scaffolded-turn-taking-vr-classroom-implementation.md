@@ -46,6 +46,7 @@ The article's implementation model for bringing VR into a regular elementary cla
 
 - [Deploy VR lab activities through a buddy system and reserve time for unscripted exploration](vr-buddy-system-and-unscripted-exploration-strategy.md)
 - [Deploy brief school-based VR nutrition education using inexpensive headsets to supplement health concepts](school-based-vr-nutrition-supplementation-strategy.md)
+- [Running headset VR in small groups with a shared monitor](small-group-headset-vr-shared-monitor.md)
 
 ## Examples
 -

@@ -77,3 +77,4 @@ Anonymous questionnaire completed by all 127 residents (100% response rate) afte
 - [Nursing students' self-reported communication ability did not rise significantly more after three TBL sessions than after lectures](tbl-no-communication-effect-three-sessions.md) — related
 - [More flipped-classroom students self-reported improved communication skills and clinical thinking, but not knowledge acquisition, presentations, or scientific thinking](flipped-classroom-communication-clinical-thinking-selfreport.md) — related
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
+- [Self-rated critical thinking, self-confidence, problem solving and willingness to serve older adults rose within a flipped, case-based gerontology cohort but not significantly within a lecture cohort](self-rated-caregiving-competence-rose-within-flipped-case-group.md) — related

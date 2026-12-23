@@ -62,3 +62,4 @@ Domain-specific synthesis in the review's quantitative analysis across five outc
 - [Two small pilot RCTs measuring resilience with validated scales reported significant improvement](pilot-rcts-significant-resilience-gains.md) — related
 - [Lower-performing students report poorer health-related quality of life in five of eight RAND-36 domains](lower-aps-poorer-rand36-domains.md) — related
 - [MBIs show nascent promise for reducing teachers' perceived stress, with the greatest proportion of significant findings for perceived-stress outcomes rather than distress symptoms](mbis-nascent-promise-teacher-perceived-stress.md) — related
+- [A third-grade class with short yoga sessions three times a week reports lower stress and negative emotions at post-test than a parallel class](classroom-yoga-class-lower-self-reported-stress-than-parallel-class.md) — a narrower finding that bears on this claim

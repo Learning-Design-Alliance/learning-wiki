@@ -75,3 +75,4 @@ Authors' stated limitations of the eight-week intervention. The article notes "s
 - [The positive achievement effect of interactive-whiteboard teaching may attenuate over time as novelty fades (authors' stated caution)](iwb-novelty-effect-may-decline-longitudinally.md) — related
 - [The novelty effect produces short-term motivational gains from gamification that decline with further exposure](gamification-novelty-effect-short-term-gains.md) — related
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — reports the opposite
+- [Early learning gains from chatbots may be inflated by novelty, and whether they last beyond the initial period is unclear, a review argues](chatbot-learning-gains-may-reflect-novelty-review.md) — possibly the same claim (merge candidate)

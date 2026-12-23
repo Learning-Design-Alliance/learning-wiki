@@ -50,3 +50,4 @@ Multilevel mediation models (Models 2-4) in both studies. Table 1 prints compete
 - [Gender predicts the discrepancy between trait and state math anxiety: girls show a greater trait-state gap than boys](gender-predicts-trait-state-anxiety-discrepancy.md) — related
 - [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](trait-state-anxiety-achievement-correlations.md) — related
 - [Boys rate their mathematics ability under challenge significantly higher than girls at every level of observed mathematics ability, including the highest (p < 0.001)](boys-higher-math-ability-beliefs-under-challenge-same-observed-ability.md) — related
+- [By year end, girls holding traditional gender beliefs had lower math achievement the more math-anxious their female teacher was, the review reports](teacher-math-anxiety-girls-stereotype-achievement.md) — related

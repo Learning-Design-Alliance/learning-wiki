@@ -258,6 +258,7 @@ Personality traits are relatively stable individual differences, most often meas
 - [Low-grit vocational students achieved significantly higher physical literacy in fitness-app-integrated PBL than in PBL without app support](../claims/low-grit-students-benefit-app-integrated-pbl.md) [+W] — an instructional effect differs with it
 - [Cooperation scores correlate positively with all five personality traits](../claims/cooperation-correlates-with-all-five-traits.md) [+W] — learners who differ on it differ in outcomes
 - [The five personality dimensions jointly predict self-reported academic dishonesty, academic integrity, and GPA after controlling for gender](../claims/big-five-predict-dishonesty-integrity-gpa.md) [+M] — learners who differ on it differ in outcomes
+- [A six-session grit program was followed by higher self-reported grit within the group, but grit did not differ from the comparison groups](../claims/six-session-grit-program-within-group-rise-no-between-group-difference.md) [~W] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

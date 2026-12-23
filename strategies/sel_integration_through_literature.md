@@ -61,9 +61,11 @@ Literature-based SEL works because narrative provides psychologically safe dista
 6. Close with personal reflection connecting the character's experience to students' own lives, framed as optional sharing to preserve safety.
 
 ## Related Strategies
+
 - [Activating Prior Knowledge](../strategies/activating-prior-knowledge.md) — the opening move that connects the text to students' experience
 - [Acting-Role-Play](../strategies/acting-role-play.md) — the rehearsal mechanism for practicing conflict resolution in character
 - [Active-Listening](../strategies/active-listening.md) — the discussion skill being both taught and modeled during literature conversations
+- [Pair emotionally rich literature with guided emotional reflection](pair-emotionally-rich-literature-with-guided-emotional-reflection.md)
 
 ## Related Elements
 - [Assigned Readings](../elements/assigned-readings.md) — the text selection and access step

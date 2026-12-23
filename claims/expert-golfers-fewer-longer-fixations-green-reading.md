@@ -56,3 +56,4 @@ Review reports the Campbell and Moran (2014) study using a 17-inch notebook with
 - [Expert tennis players gaze longer than novices at the torso, lower limbs and racket-holding arm, while gaze time on the ball and near-court player does not differ significantly](expert-novice-aoi-gaze-differences-tennis.md) — related
 - [Expert female collegiate basketball players make fewer fixations, with a shorter total fixation duration, before a three-point shot than general and novice players](expert-basketball-fewer-fixations-shorter-durations.md) — related
 - [Experts make fewer fixations and saccades than novices overall and in rotation, but fixate longer per fixation in puncture](expert-fewer-fixations-saccades-longer-fixation.md) — related
+- [Gaze-cued shooting practice reduces the number of fixations on hoop, backboard and net, while ordinary practice shows no significant change](gaze-cued-practice-reduces-fixation-count.md) — a narrower finding that bears on this claim

@@ -59,3 +59,4 @@ Thematic synthesis of the 48 included studies in the review's barriers section, 
 - [Implementation of immersive technologies in education faces challenges of high costs, technological literacy, and curricular integration](immersive-tech-implementation-challenges.md) — related
 - [Review identifies teacher training, cost and infrastructure, and student data privacy as the main challenges for VR in inclusive education](vr-inclusion-challenges-training-cost-privacy.md) — related
 - [Institutional presence functions as a conditional moderator of the relationship between learner presence and engagement outcomes (as reported by Zhang and Zhu, 2023)](institutional-presence-moderates-binding.md) — related
+- [Cost, unequal access, scarce local-language content and limited teacher training hinder AI and assistive technology in special needs schools, a review reports](barriers-ai-assistive-technology-special-schools-review.md) — related

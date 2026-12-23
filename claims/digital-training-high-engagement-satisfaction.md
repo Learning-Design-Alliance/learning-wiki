@@ -75,3 +75,5 @@ Descriptive posttraining evaluation survey in the enhanced arm only. "Most parti
 - [Lay health workers reported improved clinical skills — patient-provider relationships, patient education, follow-up — plus increased confidence and satisfaction with their work](lhw-reported-clinical-skill-gains-confidence.md) — related
 - Engagement with the formative H5P resource was high: a 96% completion rate and a mean of 7.4 attempts per student — related
 - [The intervention achieved high engagement, adherence, and fidelity in authentic school settings, with structured governance functioning as intended](intervention-engagement-fidelity-school-settings.md) — related
+- [Lay health workers in Malawi expect self-paced tablet lessons to help them learn because they can review and repeat difficult parts](lay-health-workers-value-self-paced-tablet-training-malawi.md) — related
+- [Lay health workers in Malawi want face-to-face sessions alongside tablet lessons for questions, practice and feedback](lay-health-workers-want-face-to-face-practice-feedback-malawi.md) — related

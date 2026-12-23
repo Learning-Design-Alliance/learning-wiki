@@ -13,7 +13,7 @@ generated:
 # Concrete Modeling
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 30 claims (19 for, 8 mixed, 3 against) · 21 studies (11 causal, 4 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 4 of 21 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (20 for, 8 mixed, 3 against) · 22 studies (12 causal, 4 review, 3 design, 2 quant-synthesis, 1 qualitative), `q1`–`q4` · 5 of 22 report an effect size · 31 claims rest on one study
 
 ## Description
 Concrete modeling is the element in which physical or tangible representations are used to make abstract relationships visible.
@@ -53,6 +53,7 @@ Concrete modeling is the element in which physical or tangible representations a
 - [Authors of a review argue that the physical objects of tangible user interfaces help learners move between physical and virtual representations](../claims/tui-manipulatives-physical-virtual-representation-passage.md) [+W] — attached 2026-12-22 from Istenic Starcic et al. (2015), which proposed "Tangible user interface with physical manipulatives on a shared tabletop device".
 - [Model-group students were significantly more likely to correctly identify phage structural components (protein shell + DNA core) than non-model students](../claims/q3-structural-component-identification-model-advantage.md) [+M] — attached 2026-12-23 from Xu Lele et al. (2026), which proposed "Disassemblable 3D-printed bacteriophage T4 model kit with E. coli host cell and DNA double-helix reference models"; tests this page's relationship.
 - [Students in a class taught with a hands-on 3D phage model reported higher lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need than students in a conventionally taught class](../claims/affective-gains-3d-phage-model.md) [+M] — attached 2026-12-23 from Xu Lele et al. (2026), which proposed "Disassemblable 3D-printed bacteriophage T4 model kit with E. coli host cell and DNA double-helix reference models".
+- [Undergraduates who built drawing robots scored higher on trochoid-curve exam tasks than those who only watched robot videos and did extra homework](../claims/hands-on-robot-building-vs-robot-video-trochoid-scores.md) [+M] — attached 2026-12-23 from Szilvia Szilágyi et al. (2025), which proposed "LEGO "hanging rail" trochoid drawing robot"; tests this page's relationship.
 
 ## Related Elements
 - [Conceptual Overviews](conceptual-overviews.md)

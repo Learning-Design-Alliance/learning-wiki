@@ -46,3 +46,4 @@ Post-course interviews with the cohort. Stella said she "found out... about all 
 
 ## Related Claims
 - [Students are largely unaware of what QISE industry roles exist, and articulating the variety of roles could help address this](students-unaware-of-qise-roles.md) — related
+- [Students in a gerontology course with activity leading and community visits say these gave them experience other courses did not](gerontology-students-value-activity-leading-community-visits.md) — related

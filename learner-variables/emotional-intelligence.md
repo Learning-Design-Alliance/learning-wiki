@@ -266,6 +266,9 @@ Emotional intelligence is the ability to perceive emotions accurately, use them 
 - [Follow-up levels of social competences and emotional intelligence are predicted more strongly by baseline (pre-test) levels than by post-workshop gains](../claims/baseline-predicts-followup-better-than-workshop-gain.md) [+M] — learners who differ on it differ in outcomes
 - [Physiotherapy students' self-rated social competences and emotional intelligence largely returned to pre-workshop levels about nine months after interpersonal skills workshops](../claims/workshop-gains-return-to-baseline-nine-months.md) [~M] — measured as an outcome of the instruction studied
 - [Physiotherapy students' self-rated social competences and emotional intelligence were higher immediately after interpersonal skills workshops than before them](../claims/workshops-increase-social-competences-immediately-physiotherapy.md) [+M] — measured as an outcome of the instruction studied
+- [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 expressing anger constructively, compared with control classes](../claims/sel-program-increases-teacher-observed-constructive-anger-expression-ages-5-9-poland.md) [+M] — measured as an outcome of the instruction studied
+- [A ten-lesson social and emotional learning program slightly increased how often teachers observed children aged 5–9 naming their own and others' feelings, compared with control classes](../claims/sel-program-increases-teacher-observed-emotion-recognition-ages-5-9-poland.md) [+M] — measured as an outcome of the instruction studied
+- [Occupational therapy students' self-reported emotional regulation and emotional intelligence were not significantly correlated with their knowledge after an online course](../claims/emotional-regulation-intelligence-unrelated-online-course-knowledge-ot.md) [-M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

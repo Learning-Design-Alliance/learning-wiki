@@ -171,6 +171,10 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Intervention-group students report higher self-directed learning than conventional-group students (Cohen's d = 1.15)](../claims/stamp-rally-higher-self-directed-learning.md) [+W] — attached 2026-12-23 from Umezaki Y et al. (2026), which proposed "Paper-based 'stamp rally' task sheet for an obstetrics and gynecology clerkship".
 - [Medical students rated their rhythm-analysis competence higher after gamified VR training (median 8.0) than they recalled it being before (5.0)](../claims/vr-als-training-self-rated-competence-gain.md) [~W] — attached 2026-12-23 from Ettl F et al. (2026), which proposed "Gamified VR rhythm-analysis application for ALS training (Pico 4)".
 - [Post-intervention physiotherapy students scored significantly higher on all five self-perceived physiotherapy-specific competencies after a curriculum-wide gamification programme](../claims/physiotherapy-olympic-games-specific-competency-gains.md) [+W] — attached 2026-12-23 from Arguisuelas MD et al. (2026), which proposed "Physiotherapy Olympic Games: a longitudinal curriculum-wide gamification programme for undergraduate physiotherapy students".
+- [A third-grade class that played a lunchtime nutrition game for two weeks gained more on a nutrition knowledge quiz than a class with no game](../claims/lunchtime-alternate-reality-game-nutrition-knowledge-gain.md) [+M] — attached 2026-12-23 from Ruobing Wang et al. (2025), which proposed "Happy Farm, Happy Meal alternate reality game"; tests this page's relationship.
+- [Children playing a lunchtime nutrition game wasted less food and were rated less picky at lunch than children in a class with no game](../claims/lunchtime-alternate-reality-game-less-food-waste-picky-eating.md) [+M] — attached 2026-12-23 from Ruobing Wang et al. (2025), which proposed "Happy Farm, Happy Meal alternate reality game"; tests this page's relationship.
+- [Meal duration at school lunch shortened more in a class playing a nutrition game than in a class with no game, although both shortened](../claims/lunchtime-alternate-reality-game-shorter-meal-duration.md) [+M] — attached 2026-12-23 from Ruobing Wang et al. (2025), which proposed "Happy Farm, Happy Meal alternate reality game"; tests this page's relationship.
+- [A gamified watch-summarize-question activity did not significantly change self-reported learning motivation compared with watching the same videos](../claims/gamified-watch-summarize-question-no-motivation-difference-vs-video.md) [~W] — attached 2026-12-23 from Chang et al. (2025), which proposed "Points, progress bars and skill unlocks tied to watching, summarizing and questioning".
 
 ## Examples
 
@@ -180,6 +184,7 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Use a gamified quiz platform (Kahoot!) as a playful learning check after the calculation tasks](../strategies/kahoot-quiz-learning-check-strategy.md)
 - [University students design and monitor gamified activities (escape room and Kahoot! quiz) to teach an SDG to secondary students](../strategies/escape-room-kahoot-sdg-strategy.md)
 - [Use a prepared Kahoot! quiz as a playful learning check with per-question and per-student answer visibility](../strategies/kahoot-quiz-learning-control.md)
+- [Gamified observe–reflect–draw–edit–repeat anatomy sessions](../strategies/gamified-observe-reflect-draw-edit-repeat-anatomy.md)
 
 ## Related Elements
 - [Adaptive Difficulty](adaptive-difficulty.md)
