@@ -28,6 +28,13 @@ class Effects(unittest.TestCase):
             self.assertTrue(e and e[0]["ci"], text)
 
     def test_unicode_minus_and_no_conversion(self):
+        e = bci.parse_effects("TBL SMD = 2.77; SBL (2.64, 95% CI 1.28–4.00)")
+        self.assertIsNone(e[0]["ci"])                    # the interval belongs to 2.64
+        e = bci.parse_effects("g = 0.50, k = 159, p < .001, 95% CI [0.42, 0.58]")
+        self.assertEqual(e[0]["ci"], [0.42, 0.58])
+        for text in ("d = 0.566, p < .001, with a 95% CI of 0.437 to 0.694", "g = 0.566 (95% CrI = 0.437 to 0.694)",
+                     "SMD 0.566, 95% CI 0.437-0.694; P = 0.08"):
+            self.assertEqual(bci.parse_effects(text)[0]["ci"], [0.437, 0.694], text)
         e = bci.parse_effects("d = −0.30")
         self.assertEqual(e[0]["value"], -0.3)        # the printed number, never converted
         self.assertEqual(e[0]["metric"], "d")

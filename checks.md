@@ -27,7 +27,7 @@ Each source is screened against the published [inclusion criteria](https://githu
 
 **Cannot catch.** A source that is in scope and badly done. Inclusion is about what a source is, not how good it is.
 
-**Coverage.** 29,181 sources reviewed: 24,961 ingested, 4,220 refused (out-of-scope 3,582, no-ingestable-content 292, validation-error 266, already-covered 31, uncoded 22, opinion-piece 17, parse-error 7, no-contributions-extracted 3).
+**Coverage.** 29,371 sources reviewed: 24,961 ingested, 4,410 refused (out-of-scope 3,772, no-ingestable-content 292, validation-error 266, already-covered 31, uncoded 22, opinion-piece 17, parse-error 7, no-contributions-extracted 3).
 
 ### 2. Extraction and structural validation
 

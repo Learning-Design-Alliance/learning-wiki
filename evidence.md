@@ -159,7 +159,9 @@ Each page that cites claims carries its own profile under its title. Summarised 
 | [products](products/index.md) | 6,917 | 4,530 | 1 | 0 |
 | [research-methods](research-methods/index.md) | 1,868 | 1,359 | 1 | 0 |
 
-## Toward pooled estimates
+## Published pooled estimates
 
-A standardised-mean-difference family can now form; pooling it is a separate analysis step that this page does not run.
+[Published Pooled Estimates](pooled-estimates.md) sets **959 pooled effects from 441 meta-analyses** side by side, by teaching approach, as each review prints them. 546 carry a confidence interval.
+
+The wiki does not pool effects itself. A pool needs studies chosen by a systematic search, and the wiki holds the ones it happens to have read; published reviews also overlap, so averaging them would count the same studies twice. The `i` codes are not a substitute either: they are bins, and averaging them would state a precision nobody measured.
 

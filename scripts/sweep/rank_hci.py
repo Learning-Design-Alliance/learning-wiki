@@ -3,9 +3,14 @@
 
 The openalex-hci-learning universe admits any usability study of a learning tool (INCLUSION.md), and about a
 third of the first batch was one-off usability testing of a single site. This asks two models what kind of
-evidence each queued source's abstract reports, and reorders the queue. It excludes nothing.
+evidence each queued source's abstract reports, and reorders the queue.
+
+--drop applies the maintainer's rule of 2026-12-23 (INCLUSION.md): a source neither model calls a synthesis, a
+learning study or a comparison is recorded in the manifest as out of scope, and leaves the queue. Run it on a
+refresh's queue too (--queue eval/runs/queues/sweep-refresh.ndjson): only this universe's sources are touched.
 
     python3 scripts/sweep/rank_hci.py            # classify what is not yet classified, then reorder the queue
+    python3 scripts/sweep/rank_hci.py --drop     # and turn away single-product and measuring-method sources
     python3 scripts/sweep/rank_hci.py --summary  # counts only
 """
 import argparse
@@ -58,12 +63,18 @@ def load():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--summary", action="store_true")
+    ap.add_argument("--drop", action="store_true")
+    ap.add_argument("--all", action="store_true", help="with --drop: every unsettled source left, whatever its kind")
+    ap.add_argument("--queue", type=Path, default=QUEUE)
     args = ap.parse_args()
-    queue = [json.loads(l) for l in QUEUE.read_text(encoding="utf-8").splitlines() if l.strip()]
+    whole = [json.loads(l) for l in args.queue.read_text(encoding="utf-8").splitlines() if l.strip()]
+    queue = [q for q in whole if q.get("topic_hint", "").startswith(f"screen:{NAME}")]
+    others = [q for q in whole if q not in queue]
     recs = load()
     if not args.summary:
         key = os.environ.get("OPENROUTER_API_KEY") or sys.exit("OPENROUTER_API_KEY is not set")
-        members = {m["id"]: m for m in ss.load_members(NAME)}
+        members = {m["id"]: m for p in sorted(ss.CACHE_DIR.glob(f"{NAME}*-abstracts.ndjson"))
+                   for m in map(json.loads, p.read_text(encoding="utf-8").splitlines())}
         todo = [q["id"] for q in queue if q["id"] in members and q["id"] not in recs]
 
         def one(i):
@@ -91,7 +102,29 @@ def main():
             v = recs.get(q["id"], {}).get("votes")
             return sum(RANK[k] for k in v.values()) / len(v) if v else 1.5
         queue.sort(key=rank)   # stable: the universe's own order inside a rank
-        QUEUE.write_text("".join(json.dumps(q, ensure_ascii=False) + "\n" for q in queue), encoding="utf-8")
+        if args.drop:
+            import okf_lib as ok
+            settled = {e["id"] for e in ok.load_manifest()}
+            # A source that could not be fetched keeps its place: it was never read, and an open copy may turn up.
+            failed = QUEUE.with_name("fetch-failed.ndjson")
+            if failed.exists():
+                settled |= {json.loads(l)["id"] for l in failed.read_text(encoding="utf-8").splitlines() if l.strip()}
+            keep = []
+            for q in queue:
+                kinds = set(recs.get(q["id"], {}).get("votes", {}).values())
+                if q["id"] in settled or not (args.all or kinds and kinds <= {"single-product", "measurement"}):
+                    keep.append(q)
+                    continue
+                ok.append_manifest_entry(
+                    source_id=q["id"], title=q["title"], doi=q.get("doi"), status="rejected", reason_code="out-of-scope",
+                    reason=("HCI sweep: not a learning study or a comparison of designs (INCLUSION.md, interface rule; "
+                            f"maintainer, 2026-12-23); abstract read as {' and '.join(sorted(kinds)) or 'unclassified'}")
+                    if kinds <= {"single-product", "measurement"} and kinds else
+                    ("HCI sweep: left unread at the end of the queue by the maintainer, 2026-12-23; the two models "
+                     f"read its abstract as {' and '.join(sorted(kinds)) or 'unclassified'}"))
+            print(f"turned away {len(queue) - len(keep)}")
+            queue = keep
+        args.queue.write_text("".join(json.dumps(q, ensure_ascii=False) + "\n" for q in others + queue), encoding="utf-8")
     pairs = collections.Counter(tuple(sorted(recs[q["id"]]["votes"].values())) for q in queue if q["id"] in recs)
     agree = sum(n for k, n in pairs.items() if k[0] == k[1])
     print(f"{sum(pairs.values())} of {len(queue)} classified, both models agree on {agree}")
