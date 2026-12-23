@@ -10,10 +10,10 @@ generated:
 evidence_strength: mixed
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-taiane-2024
+  - id: gan-et-al-2024
     resource: "https://doi.org/10.2196/57037"
-    title: "de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037"
-    author: de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi
+    title: "Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037"
+    author: "Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y."
     q: 3
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The ChatGPT group performed significantly better on A1 (P=.01), A2 (P=.047), and A3/4 (P=.002) questions, but scored lower on case analysis questions (mean –1.04, SD 0.72; P=.16), a non-significant difference. [→ de Azevedo Cardoso Taiane 2024](#de-azevedo-cardoso-taiane-2024)
+`q3 i?` The ChatGPT group performed significantly better on A1 (P=.01), A2 (P=.047), and A3/4 (P=.002) questions, but scored lower on case analysis questions (mean –1.04, SD 0.72; P=.16), a non-significant difference. [→ Gan et al. 2024](#gan-et-al-2024)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2024
+### Gan et al. 2024
 
-de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037
+Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037
 
 `q3 · i?` · `causal · r2`
 

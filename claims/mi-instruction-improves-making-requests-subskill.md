@@ -52,3 +52,4 @@ One-group pre-post quasi-experiment (n = 60). Making-requests pretest M = 10.20 
 - [Sixth-grade EFL students taught through multiple intelligences activities showed a statistically significant pre-test to post-test improvement in essay writing scores](mi-activities-significant-within-group-writing-gain.md) — related
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [The experimental group showed statistically significant pre-to-post achievement gains in the EFL teaching methods course after Blackboard-based instruction](blackboard-instruction-significant-prepost-gains-efl-methods.md) — related
+- [Pretest–posttest scores rose from 66.11 to 90.56 with N-gain 0.725 after one SIRKULASIKU session (Wilcoxon p < 0.001, r = 0.85)](sirkulasiku-prepost-learning-gain.md) — related

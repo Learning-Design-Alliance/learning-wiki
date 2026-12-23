@@ -60,4 +60,4 @@ The review recommends that future studies address the gaps its pooled analyses c
 -
 
 ## Key Sources
-- Marusic Ana, Gartmeier Martin, Dogas Varja, Vidak Marin, Bedard Chloe, Giordano Andrea, Kyaw Bhone Myint, Posadzki Pawel, Paddock Sophie, Car Josip, Campbell James, Tudor Car Lorainne. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967
+- Kyaw, B. M., Posadzki, P., Paddock, S., Car, J., Campbell, J., & Tudor Car, L. (2019). Effectiveness of Digital Education on Communication Skills Among Medical Students: Systematic Review and Meta-Analysis by the Digital Health Education Collaboration. Journal of Medical Internet Research. https://doi.org/10.2196/12967

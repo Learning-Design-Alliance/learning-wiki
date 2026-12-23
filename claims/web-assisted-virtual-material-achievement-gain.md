@@ -49,5 +49,5 @@ Quasi-experimental study of 70 6th graders (35 per group) in Samsun; experimenta
 - [Seventh-graders taught the 'Systems of the Human Body' unit with the simulation method scored significantly higher on the post-test than peers taught by traditional lecture](simulation-method-higher-posttest-human-body-unit.md) — related
 - [WebQuest-based instruction improves 7th-grade science achievement more than classical curriculum-based teaching](webquest-improves-science-achievement-grade-7.md) — related
 - Practical competencies-oriented teaching materials with supplementary local cases produce significantly better learning achievement than traditional lecture in a Human Resource Management unit — related
-- [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](vr-cell-topic-significant-achievement-effect.md) — related
-- [Achievement with VR teaching media on the human body organ system was higher than conventional learning](vr-achievement-higher-than-conventional.md) — related
+- [Sixth graders whose cell-topic lessons added a VR video scored higher on the cell achievement test than peers in classes taught without it](vr-cell-topic-significant-achievement-effect.md) — related
+- Fifth graders taught the human body organ systems with VR media scored higher than pupils in another province taught conventionally — related

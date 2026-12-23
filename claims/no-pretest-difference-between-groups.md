@@ -57,3 +57,4 @@ Pre-test administered to both groups on the same day to establish baseline equal
 - Before the intervention, the blended and traditional groups showed no statistically significant difference in CET4 scores — related
 - [ChatGPT-assisted students outperformed control students on content, organization, vocabulary, and mechanics, but the language use difference was insignificant](chatgpt-component-gains-ancova-content-organization-vocabulary-mechanics.md) — related
 - [Before the intervention, the control and experimental groups showed no significant difference in overall writing performance.](pretest-equivalence-whatsapp-writing-groups.md) — possibly the same claim (merge candidate)
+- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

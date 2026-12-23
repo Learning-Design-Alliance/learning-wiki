@@ -53,4 +53,4 @@ The study's qualitative data revealed a limitation of the VR condition: "VR part
 - [Domain-specific challenges and authentic environmental prompting in the VR simulation fostered both experiential and vicarious learning of teaching](vr-authentic-prompting-fosters-experiential-vicarious-learning.md) — related
 - Integrating immersive VR simulations in science classrooms introduces new challenges and there is a lack of learning designs to inform practice — related
 - [The authors report that CBPS enhanced prospective teachers' collaboration and motivation](cbps-collaboration-motivation-observation.md) — reports the opposite
-- [Learning engagement (emotional and cognitive) is higher in a VR-based teaching group than in a control group](vr-environment-higher-engagement.md) — related
+- [Engineering students taught in VR rated their emotional and cognitive engagement slightly higher than classmates taught with PowerPoint, with no significance test reported](vr-environment-higher-engagement.md) — related

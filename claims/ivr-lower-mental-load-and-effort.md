@@ -55,3 +55,5 @@ Subscale analysis of the cognitive-load questionnaire in the same quasi-experime
 - [Students in IVR-based social studies lessons reported high multimodal presence across physical, social, and self-presence dimensions](ivr-high-multimodal-presence-social-studies.md) — related
 - [The teachable agent reduced mental effort but not mental load: the groups did not differ significantly on mental load](chat-melody-mental-effort-not-mental-load.md) — related
 - [The VR tool reduced self-reported mental load compared with the multimedia lecture (d = 1.78)](vr-mpcp-reduced-mental-load.md) — related
+- [Students using interactive 3D history content perceived lower mental load than students using text-based materials](interactive-3d-lower-perceived-mental-load.md) — related
+- [Pupils in IVR-supported lessons reported higher mental effort and lower ease of use than pupils in conventional lessons, in a non-randomised comparison](ivr-cognitive-load-usability-costs.md) — reports the opposite

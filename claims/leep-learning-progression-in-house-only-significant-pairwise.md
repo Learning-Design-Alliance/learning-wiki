@@ -70,3 +70,4 @@ Pairwise Friedman comparisons within each simulator group in the student cohort.
 - [Blinded expert video assessment showed significantly higher checklist, GRS, and overall scores for the in-house simulator from the third attempt onward](blinded-video-assessment-favors-in-house-simulator.md) — related
 - [Within-group score changes across pre-test, post-test and retention test were significant in both pretested groups, with larger variance explained in the experimental group](7e-within-group-gains-anova.md) — a broader claim this one bears on
 - [Accuracy increased progressively across successive chatbot attempts, but the increase was not statistically significant for either model](chatbot-accuracy-increase-across-attempts-nonsignificant.md) — related
+- [All pairwise comparisons between successive steps of the faculty development program remained statistically significant after Bonferroni correction](pairwise-wilcoxon-stepwise-mcq-improvement.md) — related

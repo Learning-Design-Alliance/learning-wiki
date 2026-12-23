@@ -50,3 +50,4 @@ Three-way ANOVA comparing pre- and post-exposure SAM arousal across conditions i
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
 - [In the 2012 study, SAM calibration showed participants understood the emotion scale, with valence decreasing and arousal increasing across standardized images](sam-calibration-understood-2012-study.md) — related
 - [Heart rate decreased across the 20-minute VR learning session while blood pressure remained stable, indicating the session was well tolerated](hr-decreased-stable-bp-vr-session.md) — related
+- [Nursing students' mean heart rate fell and several heart rate variability measures changed during a short VR game or relaxation session, with no comparison group](ivr-ecg-hrv-relaxed-state.md) — related

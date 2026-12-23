@@ -59,3 +59,4 @@ Same randomized trial's live clinical assessment on pediatric patients aged 10�
 - [Time to complete the practical TEE examination decreased across successive tests in all groups](tee-practical-exam-time-decreased-across-tests.md) — related
 - [A randomized controlled trial protocol will test whether adding a psychotherapy apprenticeship to training-as-usual increases first-year clinical psychology students' Facilitative Interpersonal Skills more than training-as-usual alone](apprenticeship-rct-protocol-fis-outcome.md) — related
 - [Four of five studies testing transfer to real-patient procedures reported significant simulation-attributable gains, but transfer evidence is of very-low certainty](ir-simulation-clinical-transfer-limited.md) — a broader claim this one bears on
+- [Extended coaching produced faster ultrasound examination completion than extended modelling](extended-coaching-faster-examination-time-efficiency.md) — related

@@ -44,6 +44,7 @@ The article recommends strengthening how formative assessment is integrated into
 - [Use a structured multi-tool assessment toolkit combining workplace-based observation and standardised examination](etr2025-assessment-toolkit-strategy.md)
 - [Strengthen teachers' capacity to evaluate and foster SEL and increase communication among students, parents and teachers](teacher-sel-training-and-communication-strategy.md)
 - [Tailor SEL assessment and intervention programmes to the cultural context of Arab communities in Israel](culturally-tailored-sel-arab-communities.md)
+- [Combine student self-reports with parent and teacher ratings when assessing SEL outcomes](multi-informant-assessment-of-sel-outcomes.md)
 
 ## Examples
 -

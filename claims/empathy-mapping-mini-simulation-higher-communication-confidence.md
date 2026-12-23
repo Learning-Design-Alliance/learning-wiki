@@ -56,3 +56,4 @@ Prospective quasi-experimental study of 98 second-year nursing students (52 expe
 - [Fourth-year nursing students who received VR COVID-19 simulation education reported significantly higher learning satisfaction than lecture-educated controls](vr-covid19-simulation-higher-learning-satisfaction.md) — related
 - [After the intervention, the intervention group scored significantly higher than the control group on both empathy and communication skills](post-intervention-between-group-differences-empathy-communication.md) — related
 - [VR simulation practice produced significantly higher nursing skills confidence than control practice among second-year nursing students](vr-simulation-nursing-skills-confidence-increase.md) — related
+- [Medical students' self-rated communication confidence rose over time after in-person, VR and combined training, with no significant differences between groups](confidence-improved-all-groups-no-differences.md) — related

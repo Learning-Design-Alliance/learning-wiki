@@ -62,3 +62,4 @@ Anonymous paper questionnaire (modified course evaluation questionnaire, Kirkpat
 - [Clinical thinking improvement and learning pressure showed no significant difference between the SBS & CBL and LBL & CBL groups](clinical-thinking-no-group-difference.md) — related
 - [DPC group rated clinical thinking, satisfaction, and other questionnaire items higher than the traditional group](dpc-higher-self-evaluation-satisfaction.md) — related
 - [Students rated learning motivation, understanding, interaction, and clinical skills significantly higher in the PBL–CBL group than in the traditional group](pbl-cbl-higher-survey-ratings-than-lecture.md) — related
+- [Blended laboratory instruction raises student-reported engagement, self-regulated learning, and satisfaction on 5-point Likert questionnaires](blended-lab-instruction-raises-engagement-srl-satisfaction.md) — related

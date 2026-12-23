@@ -49,6 +49,7 @@ Based on converging correlational evidence that goal setting and strategic plann
 ## Related Strategies
 
 - [Diagnose self-regulation at semester start and provide scaffolding or self-regulation instruction for online learners](diagnose-scaffold-self-regulation-online.md)
+- [Scaffold the creation of high-quality if-then plans by providing examples and feedback](scaffold-plan-creation-with-examples-and-feedback.md)
 
 ## Examples
 -

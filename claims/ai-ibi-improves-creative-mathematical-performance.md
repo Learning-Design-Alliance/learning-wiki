@@ -61,3 +61,4 @@ Quasi-experimental study comparing an experimental group receiving AI-supported 
 - [Students gave positive feedback on both non-conventional activities, reporting greater interest, understanding and proactivity](positive-student-feedback-interventions.md) — related
 - [Problem solving strategy is more effective than the scientific approach for students' mathematical creativity](problem-solving-strategy-more-effective-creativity.md) — related
 - [Students show fear of solving problems outside taught methods, limiting creative thinking performance](student-fear-of-untaught-methods-limits-creativity.md) — reports the opposite
+- [Students receiving chatbot-assisted instruction achieved significantly higher mathematics performance than students receiving traditional instruction](chatbot-assisted-instruction-higher-math-performance.md) — related

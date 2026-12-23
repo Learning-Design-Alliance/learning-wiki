@@ -53,3 +53,4 @@ A 15-item multiple-choice knowledge test was administered before and after VR tr
 - [Modeling and Simulation Practices showed no measurable growth, attributed to a ceiling effect from students' high prior knowledge](msp-no-growth-ceiling-effect.md) — related
 - [Items on patient background and sustainable care showed only small pre-post changes, likely due to ceiling effects from high baseline ratings](small-changes-patient-background-sustainable-care-ceiling.md) — related
 - [No significant changes in self-efficacy for CPR or uterine balloon tamponade, likely reflecting high baseline confidence and a ceiling effect](no-significant-change-cpr-balloon-tamponade-ceiling-effect.md) — related
+- No statistically significant differences were found between before and after the program on program expectations/evaluation, attributed to a ceiling effect — related

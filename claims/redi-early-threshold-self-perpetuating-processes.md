@@ -54,3 +54,4 @@ Authors' interpretation offered in the Discussion without a direct test in this 
 - [Head Start REDI increased the likelihood of following the high-stable student-teacher closeness trajectory through third grade (OR = 1.72)](redi-student-teacher-closeness-high-stable-trajectory.md) — a narrower finding that bears on this claim
 - [Head Start REDI increased the likelihood of following the most optimal low-variable peer rejection trajectory through third grade (OR = 1.66)](redi-peer-rejection-low-variable-trajectory.md) — related
 - [One year after REDI, children showed sustained improvement in competent social problem-solving skills, amplified in higher-quality classrooms](redi-sustained-social-problem-solving-kindergarten.md) — related
+- [The authors interpret the caregiver-rated executive function improvements as mediated learning within structured social contexts, following Vygotsky](vygotskian-mediated-learning-interpretation-sel-ef.md) — related

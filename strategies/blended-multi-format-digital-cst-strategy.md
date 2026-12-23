@@ -57,6 +57,7 @@ Because users differed in interface preference, the authors recommend that "diff
 - [Iterate the 3D training tool with fixed viewpoints, step animations, instant feedback, and profession-tailored delivery formats](iv-tool-iteration-strategy.md)
 - [Offer CS1 course materials in multiple formats to accommodate different learner preferences](multiple-format-cs1-materials-strategy.md)
 - [Select the EITP delivery modality according to the resources and possibilities available in each situation](select-ei-training-modality-by-resources.md)
+- [Use chatbot-supported blended learning to increase students' active participation and learning outcomes instead of relying on traditional lecture and question-and-answer formats](chatbot-blended-learning-replaces-lecture-qa-strategy.md)
 
 ## Examples
 -

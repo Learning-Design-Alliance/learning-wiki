@@ -74,3 +74,4 @@ Empirical 95% pseudo-confidence bands for WD (Figure 10, design matrix 1, median
 - [Across 1.77M answer-pair comparisons, explicit contradiction is rare (0.06%) while compatible differences in detail dominate (57.3% complementary) among non-absent pairs](contradiction-rare-complementary-dominates.md) — related
 - [The system's generated practice trajectories align with learner skill levels at a peak cosine similarity of 0.962 ± 0.014 at the primary difficulty level](cmt-alignment-cosine-similarity-0962.md) — related
 - [Bayes factors on Gaussian-process trajectories show each behavioural cluster is statistically distinct from the others](gpr-bayes-factors-cluster-distinctness.md) — related
+- [At postintervention, intervention-arm teachers reported greater overlap between their usual SEL practice and Passport's lesson topics (74.2%) than control-arm teachers (57.3%)](passport-teacher-sel-practice-overlap-increased.md) — related

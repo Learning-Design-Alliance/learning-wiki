@@ -53,3 +53,4 @@ Random-effects panel regressions including weekly self-reported preparation vari
 - [Flipped learning using pre-session video is effective, but students report the pre-session video volume can cause cognitive overload](flipped-learning-video-overload-caution.md) — related
 - [Students primarily prepare for Clinical Skills Lab learning stations by watching instructional videos at home and concentrate on hands-on practice at the CSL](home-video-preparation-then-hands-on-csl.md) — related
 - [Chapter outline video usage showed a consistent negative correlation with E&M exam performance (β = -0.084 to -0.109)](outline-videos-negative-correlation.md) — related
+- [Whether nursing students had passed the first anatomy exam was not significantly associated with how much or when they later watched the course videos](video-usage-timing-no-significant-first-exam-association.md) — related

@@ -97,6 +97,10 @@ Qualitative thematic analysis of 30-minute semi-structured interviews with 10 ra
 - Interview themes also included challenges and limitations and the perceived value of gamification in language learning — related
 - [Hands-on AI tasks enhanced pre-service teachers' technical skills and growing sense of confidence](hands-on-ai-tasks-build-pst-confidence.md) — related
 - [Experimental-group students reported improved efficiency, reduced stress and stronger engagement with the integrated model](mcd-pbl-student-feedback-benefits.md) — related
-- [Metaverse-enhanced learning produced 110% more peer interactions and higher quality group projects](metaverse-110-percent-more-peer-interactions.md) — related
+- Metaverse-enhanced learning produced 110% more peer interactions and higher quality group projects — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — possibly the same claim (merge candidate)
 - [Faculty focus groups identified AI's benefits (personalised, multimodal, efficient learning) alongside concerns about credibility, overreliance, and limits in practical medical training](faculty-fgd-themes-ai-learning.md) — related
+- [The experimental group reported significantly higher CPS perception across all five dimensions, including learning and knowledge building](genai-chatbot-higher-perception-all-five-cps-dimensions.md) — related
+- [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — related
+- [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related
+- [Parents' self-reported open reflections after the intervention described six themes, including increased family interaction and better communication](parental-reflections-six-benefit-themes.md) — related

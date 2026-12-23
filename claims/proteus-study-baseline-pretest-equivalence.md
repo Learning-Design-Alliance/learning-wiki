@@ -54,3 +54,4 @@ Baseline check in the quasi-experiment (both groups, n = 31 each) using an indep
 - [The two groups did not differ significantly in listening ability at pretest, supporting group homogeneity](pretest-homogeneity-listening-groups.md) — related
 - [Experimental and control groups were equivalent in prior knowledge before the VR intervention](vr-groups-equivalent-prior-knowledge.md) — related
 - [Before the intervention, the experimental and control groups were statistically equivalent in entering cumulative GPA](equivalent-entering-gpa-blended-flipped-quasi-experiment.md) — related
+- Experimental and control groups were statistically equivalent on the deep understanding pretest before the intervention — related

@@ -11,10 +11,10 @@ evidence_strength: weak
 newest_evidence: 2024
 recheck_by: 2027
 sources:
-  - id: de-azevedo-cardoso-t-2024
+  - id: wu-et-al-2024
     resource: "https://doi.org/10.2196/52483"
-    title: "de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483"
-    author: de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A.
+    title: "Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483"
+    author: "Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A."
     q: 1
     i: "?"
     kind: theoretical
@@ -28,14 +28,14 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2027: tool and model accuracy changes quickly
 
 ## Subclaims
-`q1 i?` ChatGPT's answers can vary or contradict themselves across queries, impacting student learning. [→ de Azevedo Cardoso T 2024](#de-azevedo-cardoso-t-2024)
-`q1 i?` Overreliance on the technology may hinder critical thinking and hands-on learning, and reduce face-to-face interactions affecting communication skills. [→ de Azevedo Cardoso T 2024](#de-azevedo-cardoso-t-2024)
+`q1 i?` ChatGPT's answers can vary or contradict themselves across queries, impacting student learning. [→ Wu et al. 2024](#wu-et-al-2024)
+`q1 i?` Overreliance on the technology may hinder critical thinking and hands-on learning, and reduce face-to-face interactions affecting communication skills. [→ Wu et al. 2024](#wu-et-al-2024)
 
 ## Evidence
 
-### de Azevedo Cardoso T 2024
+### Wu et al. 2024
 
-de Azevedo Cardoso T, Chartash D, Zhang F, Hasnain M, Zhu L, McGowan B, Wu Y, Zheng Y, Feng B, Yang Y, Kang K, Zhao A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483
+Wu, Y., Zheng, Y., Feng, B., Yang, Y., Kang, K., & Zhao, A. (2024). Embracing ChatGPT for Medical Education: Exploring Its Impact on Doctors and Medical Students. JMIR Medical Education. https://doi.org/10.2196/52483
 
 `q1 · i?` · `theoretical · r2`
 
@@ -56,3 +56,4 @@ Viewpoint assertion from the Overreliance challenges section; the article also s
 - [Gen-AI hallucinates sources and values and produces convincing but incorrect explanations, risking student misinformation](genai-hallucination-convincing-incorrect-explanations.md) — related
 - [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related
 - [The article asserts that training with ChatGPT can enhance medical learners' clinical reasoning and decision-making capabilities](chatgpt-training-enhances-clinical-reasoning-assertion.md) — related
+- [Students identify over-reliance, hallucinated outputs, and cognitive dependency as key limitations of AI in medical training](ai-limitations-overreliance-hallucination-dependency.md) — a narrower finding that bears on this claim

@@ -52,3 +52,4 @@ Unannounced 3-month follow-up testing with the same theoretical and OSCE model; 
 - [The course's pedagogical impact was lagged: full superiority across assessment modalities emerged only at 16 months, which the authors interpret via script encapsulation theory](lagged-pedagogical-impact-script-encapsulation.md) — related
 - [Individual-level knowledge change follows a consistent pattern across students in both groups: large gain then smaller decline](individual-level-change-consistent-across-students.md) — related
 - [Theoretical and OSCE scores declined at the 2-month follow-up in both instruction groups, with no significant time-by-instruction-type interaction](scores-declined-2-months-no-time-type-interaction.md) — related
+- [TST-trained residents showed better 2-month skill retention, with smaller score declines between post-training and follow-up assessments](tst-better-two-month-retention.md) — related

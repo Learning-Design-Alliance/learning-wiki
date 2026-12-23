@@ -50,6 +50,7 @@ The article adopts Keller's ARCS model as both theoretical framework and measure
 - [Motivational Delivery Checklist](../elements/motivational-delivery-checklist.md)
 - [Instructional Materials Motivation Survey (IMMS)](../elements/instructional-materials-motivation-survey-imms.md)
 - [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](../strategies/rme-pbl-arcs-increase-math-self-efficacy.md)
+- [Structure a short virtual exchange as synchronized country lectures plus small multicultural group work with presentations, designed with the ARCS motivation model](../strategies/arcs-structured-lecture-groupwork-virtual-exchange.md)
 
 ## Key Sources
 - David Wenhao Huang, Hans Aagard, Heidi Diefes-Dux. (2004). Impact of Cognitive-based Instructional Intervention on Learning Motivation: The Implementation of Student-made Glossary in a Programming-oriented Engineering Problem-solving Course and Its Impact on Learning Motivation. https://eric.ed.gov/?id=ED485015

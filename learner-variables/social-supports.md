@@ -13,7 +13,7 @@ generated:
 # Social Supports
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 210 claims (157 show a difference, 38 mixed, 15 no difference) · 164 studies (58 associational, 32 qualitative, 28 causal, 22 review, 10 theoretical, 9 quant-synthesis, 5 design), `q1`–`q3` · 21 of 164 report an effect size · 209 claims rest on one study
+> **Evidence** · 211 claims (158 show a difference, 38 mixed, 15 no difference) · 165 studies (58 associational, 32 qualitative, 29 causal, 22 review, 10 theoretical, 9 quant-synthesis, 5 design), `q1`–`q3` · 21 of 165 report an effect size · 210 claims rest on one study
 
 ## Description
 Social supports are the people available to help a learner if needed, and the learner's perception that they are there: parents and family, friends and classmates, teachers and other school staff, and the wider community. The support they give can be emotional (care and compassion), appraisal (useful feedback), instrumental (time, money, resources) and informational (advice). The LVN stresses perception: feeling that support would be there, even if it is never called on, contributes to well-being and academic success, and help that is actually received can strengthen that perception and a learner's sense of efficacy. Effective support looks different across families and cultures and can be provided across income levels; what matters is what the people around a learner do. Supports can be eroded by family separation, bereavement, parental imprisonment, substance misuse or illness, by bullying and discrimination, and by moving schools, and a relationship with another trusted adult can partly make up for that. It is measured with perceived-support scales for children, adolescents and adults. It overlaps with [belonging](belonging.md) and with the [home learning environment](home-learning-environment.md).
@@ -259,6 +259,7 @@ Social supports are the people available to help a learner if needed, and the le
 - [Lack of social interaction and emotional support in digital environments hinders online learning](../claims/socio-communicative-limits-hinder-online-learning.md) [+M] — learners who differ on it differ in outcomes
 - [In the conventional PE control group, total resilience and the dimensions Emotion Control, Goal Focus, and Positive Cognition rose significantly from pre-test to post-test, while Interpersonal Assistance and Family Support did not change significantly](../claims/conventional-pe-also-improves-resilience.md) [-M] — measured as an outcome of the instruction studied
 - [In Study 1, changes in cooperation were relatively specific: most theoretically related organizational variables remained stable, and peer support slightly decreased.](../claims/cooperation-changes-specific-peer-support-decreased.md) [~W] — measured as an outcome of the instruction studied
+- [A remote social support program increases midwifery students' perceived social support more than no support during distance education](../claims/remote-support-raises-social-support-perception.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Social Support Questionnaire, Short Form** (Sarason et al., 1987): self-report of the number of supportive relationships an adult has and satisfaction with them.

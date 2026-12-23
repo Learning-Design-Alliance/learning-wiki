@@ -53,3 +53,4 @@ Cross-sectional study of final-year medical students; STAI-S measured at three t
 - [Anxiety scores fell significantly from pre-test to post-test after high-fidelity simulation in medical students in both of two consecutive sessions, in a single-group pre-post study](anxiety-decreases-after-high-fidelity-simulation.md) — related
 - [Anticipatory anxiety peaks shortly before an assessment and subsides as the assessment proceeds](anticipatory-anxiety-peaks-before-assessment.md) — related
 - [State anxiety followed a rise-then-fall trend across the OSCE preparation period, peaking one week before the exam](state-anxiety-rise-then-fall-peak-before-osce.md) — related
+- [State anxiety (STAI) after the heel prick scenario was significantly higher in high-fidelity simulation with a remote facilitator than in a simulation laboratory with a face-to-face facilitator, and rose from pre-test within the high-fidelity group](stai-anxiety-higher-high-fidelity.md) — related

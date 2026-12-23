@@ -54,3 +54,4 @@ Null finding from the same paired t test analysis of pre-post self-efficacy surv
 - [Resource limitations and lack of practice hinder uptake of uterine balloon tamponade despite simulation training](ubt-uptake-resource-barriers.md) — related
 - [Within the Simulation Group only the Importance subscale reached significance, with Interest and Usefulness non-significant, probably due to a ceiling effect](simulation-importance-subscale-significant-ceiling.md) — related
 - [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related
+- No statistically significant differences were found between before and after the program on program expectations/evaluation, attributed to a ceiling effect — related

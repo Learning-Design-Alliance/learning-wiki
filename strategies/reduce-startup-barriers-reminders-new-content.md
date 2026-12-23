@@ -51,6 +51,7 @@ The authors recommend making Web-based interventions as easy as possible to star
 - [Personal guidance of course participants by email or MMS, including discussion of real practice cases with photographs](email-mms-personal-guidance-cme.md)
 - [Use email reminders, with up to two reminders, to support completion in asynchronous Web-based e-learning studies](email-reminders-asynchronous-elearning-completion.md)
 - [Support at-home delivery of visual speed of processing training with automated weekly engagement reminders or a web-based platform](strategy-at-home-vsp-adherence-supports.md)
+- [Increase flashcard adherence by integrating use into formal assessment, adding gamification, reminders and clinical-relevance framing](integrate-flashcards-formal-assessment-gamification-strategy.md)
 
 ## Examples
 -

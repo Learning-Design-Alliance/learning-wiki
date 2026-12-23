@@ -70,3 +70,6 @@ Factor-analytic validity testing of the same ten-item questionnaire. It "perform
 - [The SE-12 is a unidimensional, reliable, and partially valid instrument for assessing clinicians' communication self-efficacy](se-12-reliable-partially-valid-instrument.md) — related
 - [Graduate TAs' total teaching self-efficacy declined significantly after completing the pre-job TA training program at Peking University](ta-training-decline-total-self-efficacy.md) — related
 - [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
+- The Persian self-assessment questionnaire of clinical leadership competencies showed high reliability in this residency sample (Cronbach’s alpha 0.956) — related
+- The Sustainability Achievement Test showed acceptable reliability and sampling adequacy (Cronbach's α = 0.866, KMO = 0.903) — related
+- All wireframe-outcome test items in the study were valid and reliable (Cronbach's Alpha > 0.60) — related

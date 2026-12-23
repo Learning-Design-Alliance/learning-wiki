@@ -45,3 +45,6 @@ Second MANOVA on ten 7-point Likert immersion/emotion items in the same randomiz
 ## Related Claims
 - [In a stereotypical learning context, 2D video bundled with a congruent scent was rated highest on perceived quality of the learning experience, with plain 2D video rated higher than VR conditions](congruent-scent-2d-video-highest-perceived-quality.md) — related
 - [In a stereotypical learning context, recall was significantly lower for VR with scent than for plain 2D video or 2D video with scent, so multisensory VR stimulation did not improve recall](vr-scent-lower-recall-than-2d.md) — related
+- [Olfactory stimulus in IVR significantly increased positive emotional valence and emotional arousal relative to the non-olfactory control](olfactory-ivr-increased-valence-and-arousal.md) — related
+- [Olfactory stimulus in IVR significantly increased sense of presence relative to the non-olfactory control, with a large effect](olfactory-ivr-increased-presence.md) — related
+- [Olfactory stimulus in IVR significantly reduced cognitive load relative to the non-olfactory control, with a medium effect](olfactory-ivr-reduced-cognitive-load.md) — related

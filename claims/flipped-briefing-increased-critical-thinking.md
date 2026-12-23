@@ -53,3 +53,4 @@ Same quasi-experiment (N = 65); critical thinking measured with Yoon's 27-item C
 - [Flipped-learning pre-simulation briefing did not change satisfaction with simulation practice relative to a general briefing](flipped-briefing-no-satisfaction-difference.md) — related
 - [S-PBL significantly improved nursing students' critical thinking, while the control group's critical thinking did not change](s-pbl-improves-critical-thinking-nursing.md) — related
 - [AI-assisted feedback and assessment significantly improved design students' critical thinking dispositions relative to a no-AI control after controlling for pre-test scores](ai-feedback-improves-design-students-critical-thinking.md) — related
+- [ANCOVA with pre-test covariate shows the Paired Reading group gained significantly more than the control despite the control scoring higher at pre-test](ttt-paired-reading-ancova-pretest-difference.md) — related

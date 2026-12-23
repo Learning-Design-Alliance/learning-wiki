@@ -51,5 +51,5 @@ Difference-in-differences analysis of propensity-score-matched cohorts in a 16-w
 - [Students rated ChatGPT highly for completing activities more quickly, among the highest-scoring survey items in both courses](chatgpt-rated-high-for-speed-of-completion.md) — related
 - Teachers rated ChatGPT as improving lesson-planning efficiency, especially reducing planning time (average 4.2 on a 5-point scale) — related
 - [No significant differences in quiz completion time among resource groups in either week, indicating no measurable efficiency advantage for ChatGPT](no-quiz-completion-time-differences.md) — reports the opposite
-- [Mobile AI-powered ChatGPT post-lesson review reduces students' cognitive load](chatgpt-mobile-review-cognitive-load-reduction.md) — related
+- [Whether reviewing lessons with ChatGPT lowers cognitive load is unclear in one small study, whose text reports lower load but whose table shows higher scores](chatgpt-mobile-review-cognitive-load-reduction.md) — related
 - [Compared with controls, the experimental group showed roughly 50% higher task-completion efficiency and a more than 50% higher diversity index for comprehensive-planning schemes](efficiency-and-diversity-gains-versus-control.md) — related

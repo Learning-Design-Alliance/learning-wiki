@@ -50,3 +50,4 @@ Authors' theoretical interpretation (type e) of the disconnect between TexDoC's 
 - [Reducing extraneous load can also remove affordances for germane processes](extraneous-load-reduction-may-remove-germane-affordances.md) — related
 - [Germane cognitive load is reformulated as redistributing working memory resources from extraneous to intrinsic processing rather than adding to total load](germane-load-redistributive-function-reformulation.md) — related
 - [Reducing extraneous cognitive load is not a significant moderator of drawing support effects on comprehension](extraneous-load-reduction-non-significant-moderator.md) — related
+- [Players with Companion or Friendly Mentor agents rated their cognitive load higher than players with no agent, while the Instructional agent's rating was level with no agent](agents-increased-cognitive-load-not-reduced.md) — related

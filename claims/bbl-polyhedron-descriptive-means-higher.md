@@ -51,3 +51,4 @@ Descriptive analysis of post-test scores in the same quasi-experiment (Table 1):
 - [Experimental-group students scored significantly higher than control students on the open-ended physics questionnaire](pbl-game-open-questionnaire-advantage.md) — related
 - [PBL-treated undergraduates produced higher-quality problem solutions than non-PBL controls](pbl-improves-solution-quality-malaysian-undergraduates.md) — related
 - Post-test scores were more consistent (lower standard deviation) in the teaching-aids groups than in the control groups on both measures — related
+- [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](pbl-perception-four-positive-one-decline.md) — related

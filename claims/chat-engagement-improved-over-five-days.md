@@ -47,3 +47,4 @@ Observational data from the five-day online treatment at two telelearning centre
 ## Related Claims
 - [Discussion forum questions posted by online learners rose steadily across the five days and were all answered by mentors](discussion-forum-questions-rose-all-answered.md) — related
 - [In-class chat engagement significantly predicts higher test scores in MAIC courses](chat-engagement-predicts-test-scores.md) — related
+- Students used ChatGPT for one hour per day over five consecutive days to answer subject-verb agreement exercise questions — related

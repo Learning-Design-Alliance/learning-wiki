@@ -51,3 +51,4 @@ Quasi-experimental pretest-posttest study; 40 students randomly assigned to expe
 - [ICT-based teaching of Astronomy and Space Physics produced higher scientific literacy scores than traditional teaching](ict-teaching-higher-scientific-literacy-scores.md) — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — related
 - [Blackboard-based blended teaching produced significantly higher academic achievement than traditional teaching, with η² = 0.75](blackboard-blended-teaching-achievement-eta-075.md) — related
+- [A flipped IEP course raises pre-service special education teachers' IEP academic achievement more than traditional instruction over a 10-week course](flipped-iep-course-academic-achievement-gain.md) — a narrower finding that bears on this claim

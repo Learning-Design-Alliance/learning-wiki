@@ -66,3 +66,4 @@ Quasi-experimental study (Omlor et al., 2022) summarized in the review's VR tabl
 - [IVR teaching produced learning outcomes similar to other teaching methods in undergraduate health care students, with 60% of studies showing no difference](ivr-learning-outcomes-similar-to-other-methods.md) — related
 - [VR-based emergency nursing training in RCTs is generally non-inferior or equivalent to traditional training, while quasi-experimental studies report larger outcome magnitudes](vr-emergency-nursing-rct-non-inferiority-design-gradient.md) — related
 - [Video-based and IVR training achieved similar Usefulness and Performance ratings, with no adjusted between-group difference](usefulness-performance-no-adjusted-difference.md) — related
+- [No significant difference in intention to help between immersive and non-immersive VR conditions](no-intention-to-help-difference-immersive-non-immersive-vr.md) — related

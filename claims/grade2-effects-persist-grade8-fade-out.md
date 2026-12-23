@@ -55,3 +55,4 @@ Medium-term outcomes from national grade-3 math tests (16–18 months post-inter
 - [PPTE responses become more likely to include solution-relevant terms after lecture coverage and exam studying, and the change persists](ppte-sensitive-to-course-coverage.md) — a narrower finding that bears on this claim
 - [Teacher-induced learning has low persistence, with three-quarters or more fading out within one year](teacher-induced-learning-low-persistence.md) — related
 - [Whether exercise-induced cognitive gains endure after training termination is unknown, with quantitative effects predicted to fade and qualitative strategy-based gains predicted to persist](endurance-of-exercise-cognitive-gains-unknown.md) — related
+- [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](preschool-language-intervention-effects-fade-by-fourth-grade.md) — related

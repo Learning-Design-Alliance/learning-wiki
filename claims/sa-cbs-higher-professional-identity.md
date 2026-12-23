@@ -69,3 +69,4 @@ Overall professional identity favored the observation group, while 'There was no
 ## Related Claims
 - [The correlation between professional identity and self-efficacy increased from before (r = .354) to after OSCE (r = .581)](pi-self-efficacy-correlation-increased-after-osce.md) — related
 - [Professional identity and self-efficacy were positively correlated before OSCE (r = .354)](pi-self-efficacy-correlation-before-osce.md) — related
+- [Nurses trained with the cloud-platform phased model rated their professional identity higher after one year than an earlier traditionally trained cohort](nephased-model-higher-professional-identity.md) — related

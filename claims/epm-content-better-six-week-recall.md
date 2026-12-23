@@ -73,3 +73,4 @@ The authors' interpretation of the narrowed EG–CG gap at follow-up (e.g., reco
 - [Meta-analysis of the twelve group comparisons shows a large pooled effect size of 1.05 favouring EPM-based content](epm-meta-analysis-large-effect-1-05.md) — a broader claim this one bears on
 - Delayed test five weeks after treatment showed no significant retention difference between SMS and paper groups — reports the opposite
 - [EPM-based content outperformed traditional content despite containing significantly more letters, with no syllable-count difference](epm-content-more-letters-still-better.md) — related
+- [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](ivr-delayed-recall-transfer-advantage.md) — related

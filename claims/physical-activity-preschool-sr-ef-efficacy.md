@@ -48,3 +48,4 @@ Synthesis of 12 cognitively injected physical activity studies (average sample 8
 - [Cognitive challenge, incrementally increased as children gain competence, was a feature of all the most efficacious interventions](cognitive-challenge-high-efficacy-interventions.md) — related
 - [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Most preschool SR/EF interventions report at least one significant outcome, but only about half of evaluated effects are significant](preschool-sr-ef-intervention-efficacy-overview.md) — a broader claim this one bears on
+- [The physical literacy intervention did not significantly impact behavioral self-regulation in preschoolers (IRR = 0.98, non-significant)](pl-intervention-null-behavioral-sr.md) — related

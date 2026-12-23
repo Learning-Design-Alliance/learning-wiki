@@ -63,5 +63,5 @@ Conventional content analysis (Hsieh and Shannon method) of the 60 included arti
 - Digital education carries stated potential advantages and disadvantages for health professions education — a broader claim this one bears on
 - [The authors report low-proficient learners benefited most from the self-paced BBCALL treatments](cl-low-proficient-learners-benefit-most-bbcall.md) — related
 - [Digital education characteristics believed to improve knowledge include flexible access, repeatable interactive lessons, and practice exercises with feedback](digital-education-characteristics-improve-knowledge.md) — related
-- [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related
+- [Articles on educational chatbots commonly credit them with personalization, better assessment and real-time feedback, but their effectiveness still needs evaluation](chatbot-benefits-personalization-self-learning-feedback.md) — related
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related

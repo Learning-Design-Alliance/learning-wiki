@@ -99,3 +99,4 @@ OSCE with five standardized stations, rated independently by three assessors per
 - [On CORE sub-station scores, the control group scored higher on physical examination findings but no sub-station difference was statistically significant](jigsaw-core-substations-null.md) — related
 - [FC combined with SNAPPS produced significantly higher Mini-CEX scores in history taking, physical examination, condition assessment, and clinical judgment](fc-snapps-higher-minicex-core-competencies.md) — related
 - [The summative OSCE advantage favors interaction-linked stations (history-taking, physical examination, behavioral skills), but not the complementary-investigations station](osce-advantage-station-specific-ra.md) — related
+- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related

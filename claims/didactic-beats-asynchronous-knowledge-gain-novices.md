@@ -55,3 +55,4 @@ Prospective observational quasi-experimental study of 44 fourth-year medical stu
 - [Medical students using the e-learning module scored significantly higher on the reproductive health knowledge questionnaire than students receiving traditional lectures only](e-learning-group-higher-knowledge-scores.md) — reports the opposite
 - [Students entered with significantly higher baseline knowledge of asynchronous topics than didactic topics](higher-pretest-asynchronous-topics.md) — related
 - [Knowledge retention over 10 weeks did not differ significantly between didactic and asynchronous instruction](similar-retention-didactic-asynchronous.md) — related
+- [CBPD-CM students outperformed didactic-lecture students on immediate posttests for both pathology topics (p < 0.0001)](cbpd-cm-outperformed-dl-posttest.md) — reports the opposite

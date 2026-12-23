@@ -56,3 +56,4 @@ The review reports this corpus-based collocation instruction study, attributing 
 - [Corpus-based instruction using COCA concordance lines improved EFL students' verb-noun collocation recognition more than traditional instruction](corpus-based-activities-improve-verb-noun-collocation-learning.md) — related
 - Corpus-based collocation findings align with prior concordancing and data-driven learning studies — related
 - [Corpus-based high-frequency word instruction produced gains across multiple writing subskills, largest in discourse coherence, cohesive device density, and collocational accuracy](corpus-intervention-multidimensional-subskill-gains.md) — related
+- [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — related

@@ -69,4 +69,4 @@ Multiple-baseline study (Decker & Buggey, 2014; N = 9 LD, grades 3–5) comparin
 ## Related Claims
 - [Accuracy gains from repeated reading generalize and maintain less well than rate and comprehension gains, and increasing rate may trade off against accuracy](rr-accuracy-generalization-tradeoff.md) — related
 - [Fluent Illusions Mislead Self Assessment](fluent-illusions-mislead-self-assessment.md) — related
-- [Performance criteria, easier-level text, and more repeated readings are associated with greater fluency gains, with stated limits on maintenance and generalization](rr-moderators-criterion-text-difficulty.md) — related
+- [Easier-level text and more repeated readings are associated with greater fluency gains, with stated limits on generalization; a performance criterion is recommended on thin evidence](rr-moderators-criterion-text-difficulty.md) — related

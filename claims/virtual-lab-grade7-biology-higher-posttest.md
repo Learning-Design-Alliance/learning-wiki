@@ -51,3 +51,4 @@ Quasi-experimental pre-test–post-test control-group study of 366 seventh grade
 - [Virtual laboratory training produced higher practical skill scores than traditional instruction, with a smaller effect size than for theoretical knowledge](virtual-lab-higher-skill-score-rct.md) — related
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related
+- [Experimental-group students using the inquiry laboratory manual scored significantly higher on the biology achievement post-test than control-group students using existing textbooks](inquiry-manual-improves-biology-achievement.md) — related

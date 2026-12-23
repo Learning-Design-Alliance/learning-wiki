@@ -52,3 +52,4 @@ Theoretical argument in the discussion section, citing Ericsson and Simon (1993)
 - Self-reported self-care may not reflect real practical behavior in older people, a stated limitation of the HAPA trial — possibly the same claim (merge candidate)
 - [The retrospective design without a control group or basal assessment cannot determine causality between Full Code use and knowledge acquisition](full-code-causality-not-established.md) — related
 - [Ebbinghaus found school order corresponded with all three of his tests, most of all with his new Combination Method](ebbinghaus-combination-method-school-order-correspondence.md) — related
+- [The article reports environmental distractions, limits in realism, and potential memory distortion as challenges to iVR-based heritage reconstruction warranting further study.](ivr-heritage-challenges-memory-distortion-limits.md) — related

@@ -55,6 +55,7 @@ The article's practical implications propose embedding Baskin systemically: "it 
 - [Mandatory pre-service SECD modules, curricular integration, and certification-based competency assessment for special education teachers](mandatory-preservice-secd-module-certification-strategy.md)
 - [Foster deep learning approaches in teacher education through problem-based learning, peer mentoring, and self-efficacy training](pbl-mentoring-selfefficacy-teacher-candidates-strategy.md)
 - [Allocate 10–15% of curriculum hours to structured soft skills training with mandatory modules and OSCE/portfolio assessment](soft-skills-curriculum-hours-allocation-strategy.md)
+- [Embedding physical literacy programming in early childhood education settings via provider training, curricular alignment and community partnerships](embedding-pl-programming-in-ece-settings-strategy.md)
 
 ## Examples
 -

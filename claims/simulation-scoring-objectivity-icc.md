@@ -56,3 +56,4 @@ Scoring analysis in the validation study: two raters independently coded 20% of 
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [A 10-item virtual case-based decision-making assessment tool shows good inter-rater agreement between two independent assessors (ICC 0.742)](virtual-case-tool-icc-0742.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
+- [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — related

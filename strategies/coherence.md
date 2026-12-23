@@ -56,9 +56,11 @@ Coherence directly counters the well-replicated finding that interesting-but-irr
 5. Pilot with novices and check whether any cut material was actually load-bearing for understanding; restore only what proves necessary.
 
 ## Related Strategies
+
 - [Signaling](signaling.md) — the complementary strategy: instead of removing material, cue attention to what matters
 - [Segmenting](segmenting.md) — pacing content in learner-controlled pieces to manage load
 - [Seductive Details Removal](seductive-details-removal.md) — the specific case of cutting interesting-but-irrelevant text
+- [Avoid task-irrelevant beeping and high-pitch audio cues in VR learning and training experiences](avoid-task-irrelevant-high-pitch-audio-vr.md)
 
 ## Examples
 - **Mayer's multimedia lessons** — In controlled experiments, versions of a lightning-formation and brakes lesson with added music, decorative video, and expanded text produced worse retention and transfer than the lean versions ([Mayer, 2021](https://doi.org/10.1017/9781316941355)).

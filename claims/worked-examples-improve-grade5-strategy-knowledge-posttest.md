@@ -69,3 +69,4 @@ In the same fifth-grade ANCOVA, the strategy knowledge treatment effect was not 
 - [Heuristic worked examples do not improve fifth graders' mathematical modeling competency](worked-examples-no-grade5-modeling-competency-effect.md) — related
 - [Adding self-explanation prompts to heuristic worked examples yields no additional benefit and impedes seventh graders' modeling competency](self-explanation-prompts-no-added-benefit.md) — related
 - [Two-week retention of epigenetics knowledge did not differ significantly between treatment and comparison conditions](epigenetics-retention-no-condition-difference.md) — related
+- [Two weeks after Merrill-based training most of the knowledge gain had faded, and the difference from conventional training was no longer statistically significant](merrill-group-two-week-retention-between-group-difference-nonsignificant.md) — related

@@ -52,3 +52,4 @@ Post-workshop Likert ratings in the randomized study: matched students "appeared
 - [Matching medical students' self-perceived learning style to instructor teaching style does not significantly improve IV catheter placement success or reduce attempts](learning-style-matching-no-procedural-benefit.md) — related
 - [Learning Styles Matching Does Not Improve Learning](learning-styles-matching-does-not-improve-learning.md) — a broader claim this one bears on
 - [Matched-sample PLIC scores are biased upward relative to unmatched respondents](plic-matched-sample-bias.md) — related
+- [Exploratory player-type–agent-style matching showed a higher user-experience mean for matched participants, limited to UEQ](exploratory-player-type-matching-ueq-advantage.md) — related

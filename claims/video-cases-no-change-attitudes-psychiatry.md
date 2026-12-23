@@ -66,3 +66,4 @@ In the same quasi-experimental study, the control group taught with text-based P
 ## Related Claims
 - Post-clerkship attitudes towards psychiatry were positively correlated with self-efficacy in patient-centredness in both groups — related
 - [Medical students given interactive video cases in preparatory lectures showed a significant within-group rise in self-efficacy in patient-centredness during a psychiatry clerkship, but did not end higher than a text-based group](video-cases-increase-patient-centredness-self-efficacy.md) — related
+- [Students learning Japanese history with interactive 3D content reported more positive attitudes toward Japanese history than students using text-based materials](interactive-3d-more-positive-history-attitudes.md) — related

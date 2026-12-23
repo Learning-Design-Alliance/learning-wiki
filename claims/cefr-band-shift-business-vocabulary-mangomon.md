@@ -54,3 +54,4 @@ Descriptive comparison of the same 21 participants' pre- and post-test scores ma
 - [Intervention students are more likely to move up one or more performance-level categories from pre-test to post-test than control students](ct-intervention-increases-category-mobility.md) — related
 - [CFQT proficiency levels are aligned with the EQF, linking level B2 to bachelor, C1 to master and C2 to doctoral programs, though the mapping is not one-to-one](cfqt-eqf-alignment-levels-to-degree-cycles.md) — related
 - [Students' CEFR level distribution shifted upward between pre-test and post-test, with fewer students at Pre-A1 to A2 and more at B1 to C1](youtube-efl-cefr-level-shifts-16-weeks.md) — related
+- [Thai high school students' UDRU-ET English scores rose from 28.36 to 34.33 out of 60 after a 16-hour gamified CEFR-aligned program, in a single group of 33 volunteers with no comparison group](gamified-cefr-program-significant-pretest-posttest-gain.md) — related

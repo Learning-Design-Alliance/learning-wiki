@@ -53,3 +53,6 @@ Spearman's correlation analysis of the 45-student questionnaire. Table 6 reports
 - [User trial participants rated the C3-IoC system positively for usability, with the Job roles map and Job roles overview the highest-rated components](c3-ioc-user-trial-usability-positive.md) — related
 - [Student satisfaction and preference ratings did not correlate significantly with post-test scores](satisfaction-posttest-correlation-null-dental-pilot.md) — related
 - [Outcome measures validated via learning curves and correlations with expert ratings and end-user satisfaction](intent-quality-measures-validated.md) — related
+- Non-computing students rated clarity of systematic terminology explanation and effectiveness of contextual assistance as the most important aspects of their chatbot learning experience. — related
+- [Students' positive perception of chatbot visual features correlated positively with their posttest learning outcomes (r = 0.69)](perception-posttest-correlation-069-visual-chatbot.md) — related
+- [Exploratory analysis found no significant link between usability and learning gain (Spearman's ρ = 0.22, p = 0.37)](sirkulasiku-usability-gain-no-significant-link.md) — reports the opposite

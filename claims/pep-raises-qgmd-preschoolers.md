@@ -49,3 +49,5 @@ Gain-score analysis in the non-randomized pilot trial found the IG QGMD gain "si
 - [The intervention produces significantly greater overall gross motor quotient gains than no intervention in young children with ASD](motor-intervention-improves-gross-quotient-asd.md) — related
 - [The HSDS intervention increases preschoolers' locomotor skill scores more than usual practice in childcare centres](hsds-increases-locomotor-skills-preschoolers.md) — related
 - [Physical activity interventions significantly increase motor development in infants and preschoolers in most randomized and non-randomized intervention studies](pa-interventions-improve-motor-development-early-years.md) — a broader claim this one bears on
+- At baseline, intervention-center boys scored lower than control boys on stationary, object manipulation and gross motor quotient, while final stationary and GMQ differences favored intervention girls — related
+- [The physical literacy intervention produced no significant effects on locomotor, object control, or total motor competency scores in preschoolers](pl-intervention-null-locomotor-object-motor.md) — related

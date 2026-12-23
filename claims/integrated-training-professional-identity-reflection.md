@@ -54,3 +54,4 @@ Secondary outcomes measured with the STPIS (Cronbach's α = 0.876) and revised T
 - [Preservice teachers must critically reflect on both the potential and limitations of technology in education, with research tasks and digital identity emerging as reflective strategies](reflective-practice-digital-identity-preservice-teachers.md) — related
 - [SRL support modules (progress dashboard and reflection prompts) in a flipped unit produced higher SRL skills, engagement, and learning performance than control](yoon-2021-srl-modules-fc-benefits.md) — related
 - Qualitative interviews identified three themes: distributed curriculum leadership awareness, empathetic communication patterns, and teaching competence with professional development — related
+- [Nurses trained with the cloud-platform phased model rated their professional identity higher after one year than an earlier traditionally trained cohort](nephased-model-higher-professional-identity.md) — related

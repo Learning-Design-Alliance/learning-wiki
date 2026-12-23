@@ -50,3 +50,4 @@ Descriptive results from the socio-demographic and VR-perception data in the sin
 - [ICU new nurses were satisfied with escape room training and mostly willing to repeat it](escape-room-satisfaction-willingness-icu-new-nurses.md) — related
 - [Nursing students rated the 360-degree video VR schizophrenia simulation as easy to use, with device-operation difficulty scored low (2.6 on a 0-10 scale).](vr-schizophrenia-simulation-usability-60-nursing-students.md) — related
 - [Total deltoid IM injection skill scores rose significantly from pre-test to a 2-month delayed post-test among nursing students in one single-group pre-post study with no comparison group after 360-degree immersive VR observation training](vr-video-deltoi-im-total-skill-increase-two-months.md) — related
+- [MRI completion was reported as 97.7% with VR preparation against 88.4%, with no significance test](vr-preparation-increases-mri-completion-rate.md) — related

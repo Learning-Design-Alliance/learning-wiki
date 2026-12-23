@@ -62,6 +62,7 @@ The authors recommend rebalancing CPR education away from theory-dominant format
 - [Involve students in real-life resuscitations and adopt competency-based assessments with regular practice rather than relying on course certifications](real-resuscitation-involvement-competency-assessment.md)
 - [Make certified, regularly repeated CPR training with practical skills practice a mandatory component of nursing and health-associated curricula](mandatory-certified-cpr-training-programs.md)
 - [Assign the psychomotor compression component of hospital life support training to an automated simulation station](assign-compressions-training-to-automated-station.md)
+- [Dual approach: strengthen CRM integration in ALS curricula and add longitudinal, simulation-based reinforcement with deliberate practice, debriefing, and periodic refresher sessions](simulation-crm-reinforcement-lmic-strategy.md)
 
 ## Examples
 -

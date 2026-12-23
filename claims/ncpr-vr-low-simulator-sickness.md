@@ -94,3 +94,5 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [Feasibility results motivate three practical safeguards for community VR deployment: motion-sensitivity prescreening, gradual exposure, and on-site support](three-safeguards-community-vr-deployment-older-adults.md) — related
 - [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related
+- [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related

@@ -70,3 +70,4 @@ Flavien Lebrun, Cassandre Simon, Assia Boukezzi, Samir Otmane, Amine Chellali. (
 - [Visual-haptic feedback lowers perceived workload on the physical demand, own performance, and effort dimensions of the NASA-TLX](visual-haptic-feedback-lowers-workload-dimensions.md) — related
 - [The haptic-feedback group showed a steeper learning slope in completion time across VR training sessions, despite remaining slower overall](haptic-group-steeper-learning-slope-completion-time.md) — related
 - [Both VR-trained groups significantly outperformed the no-training control group on physical-task completion time from pre-test to post-test and retention](vr-training-transfers-to-physical-task.md) — related
+- [Adding audio feedback to a haptic-visual MR pulse palpation environment significantly improves task performance on pulse-change sensitivity, pulse-rate error, and classification accuracy in novices](audio-feedback-improves-mr-pulse-palpation-performance.md) — related

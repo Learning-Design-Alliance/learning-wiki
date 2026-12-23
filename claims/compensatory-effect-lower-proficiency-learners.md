@@ -46,3 +46,4 @@ Growth-curve analysis of the cohort segmented into high achievers, mid-level, an
 - [Independent corpus usage rate rose from 32.45% to 76.18% as scaffolding was withdrawn, indicating a shift toward learner autonomy](independent-corpus-usage-autonomy-growth.md) — related
 - [Children with higher initial object control or executive function status showed slower subsequent growth rates](higher-initial-status-slower-skill-growth.md) — related
 - [Initial level and growth were negatively related within phonological awareness and letter-name knowledge, consistent with a compensatory pattern](negative-intercept-slope-within-code-related-skills.md) — related
+- [Low-achieving eighth graders reportedly gained most from simulation-integrated science lessons, though no subgroup results are printed](simulation-gains-largest-for-low-achievers.md) — related

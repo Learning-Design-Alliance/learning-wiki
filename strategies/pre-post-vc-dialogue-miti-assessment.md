@@ -47,6 +47,7 @@ The strategy is to evaluate course effectiveness by analysing "the users' inputt
 ## Related Strategies
 
 - [Reuse abstract MI 'recipes' across scenarios so new virtual client cases require only modification of lower-level rules](ontology-recipe-scenario-reuse.md)
+- [Assess course effectiveness on bridge movement by coding student reflective pitches with independent coders against a pre-judged success threshold](reflective-pitch-course-assessment-strategy.md)
 
 ## Examples
 -

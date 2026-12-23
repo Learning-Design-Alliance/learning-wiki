@@ -45,7 +45,8 @@ The article supports implementing an adapted, structured intervention program su
 - [Short-term ToM and SIP training sessions improve ToM and SIP performance in preschoolers with externalizing behavior](../claims/short-term-tom-sip-training-improves-preschoolers-eb.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Implement SIP-based social skills training for 8-10-year-olds to enhance cognitive concentration, with particular attention to boys](sip-based-social-skills-training-strategy.md)
 
 ## Examples
 -

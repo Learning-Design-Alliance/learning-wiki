@@ -64,3 +64,4 @@ T2 structural mediation model (N = 216) testing H5–H7; the article reports DE 
 - [Psychological resilience is positively correlated with, and positively predicts, positive academic emotions in urban primary school students](resilience-positively-predicts-positive-academic-emotions.md) — related
 - [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related
 - [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
+- [In the structural model, VR-supported training significantly and positively predicted motivation (β = 0.38) and engagement (β = 0.45), which in turn predicted learning outcomes (β = 0.29 and β = 0.31).](structural-model-direct-effects-vr-motivation-engagement.md) — related

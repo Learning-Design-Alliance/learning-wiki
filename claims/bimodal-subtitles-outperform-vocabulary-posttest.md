@@ -54,3 +54,4 @@ Three-group experiment with 60 intermediate Iranian EFL learners (20 per group) 
 - [Post-test ANOVA showed a significant difference among the three instruction groups after ten sessions](anova-posttest-significant-group-differences.md) — related
 - [Ten sessions of compensation and determination strategy instruction improved Iranian upper-intermediate EFL learners' vocabulary scores in both experimental groups](strategy-instruction-improves-efl-vocabulary-gains.md) — related
 - [The article's conclusion reports that the YouTube group outperformed the control group on post-test means and that the effect was more profound at the easy and advanced proficiency levels](youtube-efl-experimental-group-posttest-advantage-reported.md) — related
+- [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](captioned-film-clips-improve-incidental-collocation-learning.md) — related

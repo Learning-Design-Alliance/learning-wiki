@@ -58,3 +58,4 @@ Narrative review of intervention studies: the article reports, citing Lunn Brown
 - [Cross-validation evidence questions the usefulness of the EBI for properly addressing epistemic beliefs](ebi-insufficient-for-properly-epistemic-beliefs.md) — related
 - [Teachers' subject-matter beliefs may constrain them from adopting instructional practices that conflict with those beliefs.](subject-matter-beliefs-constrain-reform-practices.md) — related
 - [The intervention showed no effects on measures assessing epistemic beliefs and a number of motivational outcomes](cs-intervention-no-motivational-effects.md) — related
+- [Dental educators with formal education training said it helped them recognize conflicts between new information and their existing assessment beliefs](pedagogy-training-supports-conceptual-readiness.md) — a narrower finding that bears on this claim

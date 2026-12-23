@@ -57,3 +57,4 @@ Univariable chi-squared and rank tests in a retrospective longitudinal cohort of
 - Univariate analysis shows significant first-class degree gaps by ethnicity, gender, disability, SES, parental education, school type and duration — related
 - [Socio-demographic predictors of UMAT score change on re-sitting: gains predicted by male gender and NZ origin, and reduced by longer interval, older age and non-English language background](umat-score-change-predictors.md) — related
 - [Academic language proficiency significantly improved prediction of posttest conceptual understanding, whereas age, gender, immigrant background, multilingual background, and socioeconomic status added no significant prediction](language-proficiency-predicts-algebra-posttest.md) — reports the opposite
+- Sociodemographic characteristics were balanced across the two groups, with most students aged 21-22, high school graduates, unemployed, and voluntary midwifery entrants — related

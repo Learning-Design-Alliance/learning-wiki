@@ -57,3 +57,4 @@ Review reports Cappelletti and Price (2014) findings that DD adults' "longer res
 - [Adults with dyslexia execute both retrieval and procedural arithmetic strategies more slowly than controls](dyslexia-slower-strategy-execution.md) — related
 - [Adults with dyslexia without dyscalculia show no deficit in nonsymbolic numerical magnitude processing](dyslexia-without-dyscalculia-intact-magnitude-processing.md) — related
 - [Mathematical deficits among children with dyslexia are heterogeneous, spanning four distinct deficit profiles](four-math-deficit-subtypes-dyslexia.md) — related
+- [Under high cognitive load, unimpaired adults serialize the IVR shopping and 2-back tasks, recheck the shopping list more, and sometimes use finger-pointing strategies](task-serialization-and-list-rechecking-under-cognitive-load.md) — related

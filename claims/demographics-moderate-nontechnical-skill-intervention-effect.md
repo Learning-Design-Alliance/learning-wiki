@@ -77,3 +77,5 @@ Independent t-test and one-way ANOVA comparisons of difference median scores by 
 - Change patterns were associated with age and years of experience among ASHAs — related
 - [Age had a significant effect on total socio-emotional competence, with 11-year-olds scoring lower than younger participants](age-effect-total-sec-eleven-year-olds-lower.md) — related
 - [Experienced professionals reported significantly smaller spiritual-dimension gains than less experienced colleagues (d = −0.23), with the weakest experience gradient for the social dimension](spiritual-gains-experience-gradient.md) — a narrower finding that bears on this claim
+- [Older participants scored lower on the VR pursuit task before training but not after it, in both the VR and PC groups, on a test where nearly everyone scored close to the maximum](helix-age-predictor-baseline-not-post.md) — related
+- [After online holistic care training, the most experienced professionals reported smaller spiritual-care gains than less experienced colleagues, while social-care gains showed no significant link with experience](spiritual-dimension-experience-gradient-learning-gains.md) — related

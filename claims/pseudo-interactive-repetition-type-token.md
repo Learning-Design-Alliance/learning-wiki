@@ -51,3 +51,4 @@ Type-token ratio analysis of children's responses in the two question-receiving 
 - [Pseudo-interactive videos also outperformed non-interactive videos by 0.16 standard deviations on science learning](pseudo-interactive-beats-non-interactive.md) — related
 - [Contingent AI interaction increased children's likelihood of responding over time (OR = 1.026 per question), while pseudo-interactive interaction decreased it (OR = 0.96)](response-rate-trend-contingency.md) — related
 - The article's title asserts that artificial intelligence enhances children's science learning from television shows, though the supplied text contains no results supporting this assertion — related
+- [Dialogue quality, indexed by Type-Token Ratio, increases with the number of AI interaction rounds](ttr-increases-with-interaction-rounds.md) — related

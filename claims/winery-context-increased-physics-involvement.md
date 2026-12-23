@@ -51,3 +51,4 @@ Qualitative evaluation by direct observation during activities, teacher intervie
 - [A successor vocational-school path connecting physics measures to a professional instrument fully achieved its aim of increasing students' attention on physics](professional-instrument-connection-raised-vocational-students-attention.md) — possibly the same claim (merge candidate)
 - The author reports the model was successful in many contexts with great student involvement — a broader claim this one bears on
 - [PER in the US pays scant attention to high school physics students](per-undersamples-high-school-students.md) — related
+- [Observers rated grade VIII students' emotional involvement higher in a hybrid class built on emotional design than in a conventionally taught class (4.31 vs 3.12 out of 5)](emotional-design-hybrid-learning-engagement-observation.md) — related

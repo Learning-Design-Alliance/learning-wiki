@@ -74,3 +74,4 @@ Descriptive summarisation of usability and acceptability questionnaires complete
 - [Stressjam receives a high usability rating on the System Usability Scale](stressjam-high-sus-usability.md) — related
 - [VRADA achieved usability scores above the acceptability threshold and high acceptability in both students and older people with MCI](vrada-high-usability-acceptability.md) — related
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
+- Teacher satisfaction with the platform was high, with usability rated \"Excellent\" (M = 4.52) despite teachers averaging only 2.1 years of prior technology experience — related

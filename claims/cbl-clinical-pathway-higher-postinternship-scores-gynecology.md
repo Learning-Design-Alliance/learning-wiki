@@ -62,3 +62,4 @@ Randomized two-group comparison during a 4-week gynecological internship in Jiax
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
+- [Standardized-training nurses trained via the NECP-based phased model scored significantly higher in theoretical knowledge and operational skills than traditionally trained nurses after one year](nephased-model-higher-knowledge-skills-nurses.md) — related

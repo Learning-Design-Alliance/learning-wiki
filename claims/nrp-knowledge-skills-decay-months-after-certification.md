@@ -157,3 +157,4 @@ In the randomized controlled trial of booster modalities (N = 44 family medicine
 - [OSCE scores did not differ significantly between the two workshop dates held one month apart](no-workshop-date-osce-difference.md) — related
 - [After three months without practice, the varied-model group showed significant skill decay on both retention procedures while the identical-model group showed no decay.](varied-models-skill-decay-three-month-retention.md) — a narrower finding that bears on this claim
 - [Residents reported significantly greater self-confidence in performing the surgical technique at both initial training and six-month follow-up, with confidence declining for both techniques](greater-confidence-surgical-technique.md) — related
+- [CRM performance during simulated pediatric resuscitation shows no significant differences between providers assessed <6 months and >12 months after ALS training](no-crm-difference-time-since-als.md) — related

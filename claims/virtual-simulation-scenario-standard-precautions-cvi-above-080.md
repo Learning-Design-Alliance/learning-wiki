@@ -81,3 +81,4 @@ Expert validation study using a researcher-developed Likert-type questionnaire o
 - [Expert review panels for judging alignment need at least five members with content expertise, and substantial training to produce valid findings](expert-review-panel-minimum-five-members.md) — a broader claim this one bears on
 - [Expert judges rated all 12 evaluation questions on the gamified platform at the High level, with content and instructional-quality items scoring highest](expert-judgment-high-validation-gamified-platform.md) — related
 - [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related
+- Expert-judge validation found the online module's content and appearance acceptable (CVI and Kappa), while the problem situation's relevance items fell below the ideal standard and a second validation round could not be held — related

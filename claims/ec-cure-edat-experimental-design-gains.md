@@ -73,3 +73,4 @@ The mixed-factorial analysis of EDAT pre-post scores found a significant time-by
 - [Full-semester CURE students score higher on experimental design than control students, while module CURE students do not differ significantly from either group](ccure-edat-experimental-design-advantage.md) — related
 - [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related
 - [Students' experimental design skills improved significantly on the MV-EDAT transfer task after completing UED](ued-improves-mv-edat-transfer.md) — related
+- [Research design ability scores on the EDAT/E-EDAT rose from pre-test to post-test in one group with no comparison group](cure-edat-research-design-gains.md) — related

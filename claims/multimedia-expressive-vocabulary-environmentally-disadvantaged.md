@@ -61,3 +61,5 @@ Meta-analytic subgroup analysis of expressive vocabulary among disadvantaged chi
 - A comprehensive summer parent-involved book reading program improved receptive vocabulary but not expressive vocabulary — related
 - [Children read the storybook in any of the three formats outperformed a no-reading control group on most outcome measures](experimental-conditions-outperform-no-reading-control.md) — related
 - [Dialogic reading with a conversational agent replicates adult dialogic reading benefits in typically developing children aged 3 to 6](agent-dialogic-reading-replicates-adult-benefits.md) — related
+- [Kindergarten children taught with interactive story techniques for six weeks had higher total Arabic language-skill post-test scores than a group without that instruction](interactive-story-total-language-skills-gain.md) — related
+- [Kindergarten children taught with interactive story techniques scored higher than a group without that instruction on post-tests of listening, writing, speaking and reading in Arabic](interactive-story-subskill-posttest-gains.md) — related

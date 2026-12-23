@@ -76,3 +76,4 @@ Multi-cohort quasi-experiment with historical control (2023 LBL n=21; 2024/2025 
 - [AI-CAS-PBL students scored higher on post-test lipid metabolism knowledge and clinical application analysis than conventional PBL and LBL students](ai-cas-pbl-higher-post-test-knowledge-and-application.md) — related
 - [The integrated theory–practice group showed greater skill improvement than the conventional group after baseline adjustment in a non-randomized cohort of undergraduates](integrated-model-greater-skill-improvement-ancova.md) — related
 - [Simulation-based PBLS training is associated with higher adjusted post-test knowledge than lecture-demonstration among undergraduate nursing students](simulation-pbls-higher-post-test-knowledge-quasi-experimental.md) — related
+- [FC-CBL does not significantly improve several theoretical and skill subdomains, including clinical application, safety awareness, and dynamic parameter adjustment](fc-cbl-null-subdomains.md) — related

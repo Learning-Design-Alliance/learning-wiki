@@ -56,3 +56,5 @@ Students' feedback questionnaire administered to both experimental groups after 
 - [Student feedback on extra-credit creative physics projects was overwhelmingly positive, with students reporting enjoyment and deeper physics thinking](positive-feedback-extra-credit-physics-humanities-projects.md) — related
 - Most experimental-group third graders found the IBL temperature project interesting and half wanted more experiments — related
 - [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related
+- Social validity of the RR intervention was positive among teachers and mixed among students — related
+- Students evaluated both chatbot types positively, overwhelmingly recommending them for other courses despite perceiving them as no substitute for a teacher — related

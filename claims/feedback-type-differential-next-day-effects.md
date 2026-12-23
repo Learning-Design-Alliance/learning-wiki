@@ -65,3 +65,4 @@ Same exploratory next-day analyses: transformative motivational feedback on next
 - [AIGC feedback quality predicts satisfaction but not self-efficacy, and satisfaction does not predict self-regulated learning](feedback-quality-satisfaction-not-srl.md) — related
 - [Transformative feedback on planning improved next-day planning in exploratory analyses](transformative-planning-feedback-next-day-planning.md) — possibly the same claim (merge candidate)
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — related
+- [The effectiveness of planning prompts depended on plan quality: the higher the plan quality, the more likely children were to study the next day](plan-quality-moderates-prompt-effectiveness.md) — related

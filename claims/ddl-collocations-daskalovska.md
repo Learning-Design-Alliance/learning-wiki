@@ -56,3 +56,4 @@ The review reports this single comparison study of 46 first-year students in Mac
 - [Corpus-based DDL shows large effects on L2 learning outcomes in meta-analytic evidence](ddl-meta-analysis-large-effects.md) — related
 - [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — related
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](chatbot-srl-improves-collocation-knowledge.md) — related
+- [Students in a corpus-based (DCI) class reported moving from direct translation to checking sentence patterns and collocations in the corpus](dci-lexical-sensitivity-pattern-noticing.md) — related

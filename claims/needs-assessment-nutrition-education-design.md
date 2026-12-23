@@ -51,3 +51,4 @@ CMO configuration synthesis: assessment of needs identified gaps in learners' kn
 - [The STP was highly acceptable and satisfying: the online format was rated 9.12/10 and 69.2% of participants were very satisfied](stp-high-satisfaction-acceptability.md) — related
 - [Learners perceive the multimodal SimBIE curriculum as positively affecting satisfaction, engagement, knowledge, skills, attitudes, and confidence across Kirkpatrick levels 1-3](simbie-focus-group-kirkpatrick-positive-perceptions.md) — related
 - [Technology-based nutrition education addressed time, content and faculty constraints and yielded knowledge gains, positive attitudes, counselling skills and practice behaviour change](technology-based-nutrition-education-outcomes.md) — related
+- Participants reported high satisfaction with the virtual CPD program's content alignment, delivery, and facilities (Kirkpatrick Level 1) — related

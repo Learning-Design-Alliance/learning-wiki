@@ -51,3 +51,4 @@ Chi-square comparison of post-training satisfaction from a self-made questionnai
 - [Students trained with the virtual simulation platform report higher learning satisfaction than traditionally taught students](virtual-simulation-higher-learning-satisfaction.md) — related
 - Interns taught with an intelligent medical simulation system report significantly higher satisfaction with teaching than traditionally taught peers (94.0% vs 53.8%) — related
 - [Students using the multisensory SV-IVR system reported significantly higher learning model satisfaction than students in the traditional teaching group](sv-ivr-higher-learning-model-satisfaction.md) — related
+- Satisfaction with educational methods differed significantly across the ICU subjects taught — related

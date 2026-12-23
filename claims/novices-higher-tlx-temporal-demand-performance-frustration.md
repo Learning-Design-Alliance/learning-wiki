@@ -58,3 +58,4 @@ Welch ANOVA on NASA-TLX subscales in the same experiment; "significant differenc
 - [Helplessness effects transfer across situations, tasks, and motivational systems](helplessness-transfer-generality.md) — related
 - Perceived workload did not differ significantly between novice and expert firefighters, though the difference in mental demand approached significance with experts higher — reports the opposite
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
+- [Students using haptic immersive simulations rated their performance higher and their effort and frustration lower on the NASA-TLX than a visual-only group, though no significance test is printed](hvis-nasa-tlx-performance-effort-frustration.md) — related

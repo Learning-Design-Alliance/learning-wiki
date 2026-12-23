@@ -46,5 +46,5 @@ Comparison of SUS ratings between the 81 familiar and 81 unfamiliar user groups 
 
 
 ## Related Claims
-- [CodeSaya's SUS rating corresponds to grade B (Good), indicating the site meets usability criteria](codesaya-sus-grade-b-good-usability-criteria.md) — related
-- [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](codesaya-sus-scores-familiar-unfamiliar.md) — possibly the same claim (merge candidate)
+- CodeSaya's SUS rating corresponds to grade B (Good), indicating the site meets usability criteria — related
+- [Students who had used the CodeSaya programming site for two months rated its usability 72.1 on the SUS, and students who had used it for two weeks rated it 70](codesaya-sus-scores-familiar-unfamiliar.md) — possibly the same claim (merge candidate)

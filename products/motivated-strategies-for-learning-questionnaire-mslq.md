@@ -13,7 +13,7 @@ generated:
 # Motivated Strategies for Learning Questionnaire (MSLQ)
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (3 causal, 1 review), `q2`–`q3` · 1 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (3 causal, 1 review), `q2`–`q3` · 2 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 The MSLQ is Pintrich and colleagues' self-report assessment of students' motivation and learning-strategy use, comprising motivation and self-regulated-learning scales for college and high-school learners.
@@ -32,7 +32,7 @@ The MSLQ is Pintrich and colleagues' self-report assessment of students' motivat
 - [Across 20 studies using contemporary AGT/SDT constructs, PBL showed a near-zero effect (d = 0.022) on students' intrinsic or extrinsic motives for studying](../claims/pbl-near-zero-effect-contemporary-motivation-constructs.md) [+M]
 - [Postgraduate students using the Bashayer chatbot reported higher task value and self-efficacy for learning and performance than control-group peers in traditional instruction](../claims/bashayer-higher-task-value-self-efficacy.md) [+M]
 - [Postgraduate students using the Bashayer chatbot practiced more cognitive and metacognitive self-regulation learning strategies than control-group peers](../claims/bashayer-cognitive-metacognitive-strategies.md) [+M]
-- [Students in the CCM-FC group report significantly higher overall self-regulated learning strategy use than the conventional flipped classroom group](../claims/ccm-fc-higher-overall-srls.md) [+M]
+- [Students in a flipped class with collaborative concept mapping reported using self-regulated learning strategies more than a conventional flipped class did](../claims/ccm-fc-higher-overall-srls.md) [+M]
 
 ## Related Products and Programmes
 

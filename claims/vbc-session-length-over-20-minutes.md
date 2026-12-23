@@ -63,3 +63,4 @@ Narrative synthesis in the Discussion of session lengths across the included stu
 - [Evidence on optimal online lecture duration was lacking; the authors observed mini-lectures of about 20 minutes with intervening questions or exercises](mini-lectures-20-minutes-duration-evidence-lacking.md) — reports the opposite
 - [PBL effect sizes do not differ significantly by grade, intervention duration, session length, or weekly frequency.](pbl-moderators-no-significant-differences.md) — related
 - [Excessively short and long training durations obtain poorer empathy results, and the optimum training time remains undetermined](empathy-training-duration-middle-term.md) — related
+- [The authors report VR rehabilitation sessions 32% shorter than conventional ones, though the trial protocol set the same session length for both groups](vr-rehab-session-time-reduction.md) — related

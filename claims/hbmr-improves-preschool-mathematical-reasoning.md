@@ -72,3 +72,5 @@ Effect-size analysis (r = Z/√N) for the experimental group's pretest–posttes
 - [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
 - [The control group showed no statistically significant pre-test to post-test change in mathematical reasoning](hbmr-control-no-significant-change.md) — reports the opposite
 - [The experimental group's post-test mathematical reasoning scores were significantly higher than the control group's](hbmr-experimental-beats-control-posttest.md) — related
+- [A basic mathematical skills training program improves mathematical performance of preschool children at risk of mathematical disorder](basic-skills-program-improves-mathematical-performance-preschool.md) — related
+- [A basic mathematical skills training program improves quantitative reasoning of preschool children at risk of mathematical disorder](basic-skills-program-improves-quantitative-reasoning-preschool.md) — related

@@ -69,3 +69,5 @@ Narrative synthesis in the review's student-advantages section. The review repor
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — possibly the same claim (merge candidate)
 - [Educational chatbots provide targeted, immediate assistance and constant access to online STEM content at any time](chatbots-targeted-immediate-assessment-stem.md) — related
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — related
+- The chatbot provided broader, more flexible, personalized practice opportunities and instant feedback unavailable in conventional learning — possibly the same claim (merge candidate)

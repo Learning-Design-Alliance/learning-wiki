@@ -51,3 +51,4 @@ Paired-sample t-tests on the Intrinsic Motivation Inventory in the same single-g
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [Collaborative learning improves knowledge gain and retention of concise cultural heritage content in an immersive VR Edu-Metaverse](collaboration-improves-concise-content-knowledge-in-edu-metaverse.md) — related
 - [Media students' understanding of cultural content rose significantly from pre-test to post-test after a metaverse-based learning experience, in one uncontrolled pre-post study](metaverse-understanding-pre-post-improvement.md) — related
+- VR-enhanced instruction significantly increased students' intrinsic motivation measured with the Intrinsic Motivation Inventory — related

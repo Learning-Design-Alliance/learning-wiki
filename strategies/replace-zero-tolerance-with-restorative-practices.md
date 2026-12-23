@@ -52,6 +52,7 @@ The report recommends that states, districts, and schools replace zero tolerance
 - [Structural supports for restorative practices: funding, people, time, discipline policy, and equity](structural-supports-restorative-implementation.md)
 - [Restorative-justice-aligned discipline policies to reduce exclusionary discipline disparities](restorative-discipline-policies-reduce-exclusionary-disparities.md)
 - [Build safety and belonging by detracking, offering low-barrier extracurriculars, and implementing restorative approaches in place of exclusionary discipline](restorative-inclusive-safety-structures.md)
+- [Teachers should calibrate discipline to the student's specific circumstances and keep the purpose of punishment on the child's holistic development](calibrate-discipline-to-circumstances-strategy.md)
 
 ## Examples
 -

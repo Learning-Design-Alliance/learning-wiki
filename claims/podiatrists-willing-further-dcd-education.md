@@ -55,3 +55,4 @@ Survey section on education preferences (Table 3). The article reports "A strong
 - [Most medical students demand clinically integrated case teaching and prefer blended learning over traditional classroom instruction](student-demand-case-integrated-blended-statistics-teaching.md) — related
 - [Most nurses are willing to attend frailty training and prefer blended online-offline formats, short sessions, and practice-oriented content](nurses-frailty-training-preferences.md) — related
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
+- Most students were already familiar with gamification and were willing to integrate educational games into the teaching-learning process — related

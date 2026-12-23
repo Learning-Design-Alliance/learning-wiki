@@ -59,3 +59,5 @@ Linear mixed-effects model on check-in form responses from the six-week within-s
 - [No significant differences among chatbot conditions in engagement or perceived interruption](rr-no-engagement-interruption-differences.md) — related
 - [Adaptive empathetic feedback yields higher chatbot perceived affective support than fixed or no empathetic feedback in a preliminary user study](adaptive-empathetic-feedback-higher-chatbot-pas.md) — related
 - [Across four measurement times, self-efficacy showed significant main effects of self-identification condition and time and a significant condition × time interaction, with no long-term condition difference one week afterward](self-efficacy-condition-time-interaction-across-phases.md) — related
+- [Intention to use AI did not change, and the number of chatbot sessions was unrelated to attitude change on any of the 15 scales (Spearman ρ from −.10 to .19)](no-dose-response-intention-flat.md) — reports the opposite
+- [Engagement gains under chatbot assistance grow cumulatively, with growth accelerating after week 5 while control scores stay flat](chatbot-engagement-growth-accelerates-after-week-5.md) — related

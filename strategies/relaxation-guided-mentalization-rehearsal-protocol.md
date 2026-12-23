@@ -50,6 +50,7 @@ The article's MI intervention is a concrete implementable recipe: a 5-minute rel
 - [Use subvocal imagery and ideomotoric training, with novices rehearsing systematically and experts focusing on difficult steps](subvocal-ideomotoric-imagery-strategies.md)
 - [Facilitated 25-minute mental practice session with step-by-step textbook breakdown, optionally supported by an interactive 3D anatomical model, before simulated surgery](facilitated-mp-session-textbook-excerpt-3d-aid.md)
 - [Three-step motor imagery training sessions (external then internal imagery with video priming) after regular workouts](three-step-motor-imagery-session-protocol.md)
+- [Use abbreviated progressive relaxation training before motor imagery practice for anxious learners](aprt-before-motor-imagery-strategy.md)
 
 ## Examples
 -

@@ -66,3 +66,4 @@ Same 26-pupil post-test, Q2 on the fundamental phases of CHSH experiments. The a
 ## Related Claims
 - [Fifteen of 26 pupils correctly ordered the phases of the CHSH experiment chronologically (Q3)](fifteen-pupils-ordered-chsh-phases-correctly.md) — related
 - [Most pupils captured the meaning of hidden variables (17/26), but only 10/26 correctly answered the correlation-versus-causation question](hidden-variables-answered-better-than-correlation-causation.md) — related
+- [After crown preparation training most students answered bur, margin and cusp-reduction questions correctly, but only a third gave the correct finish line depth](crown-prep-knowledge-misconceptions.md) — related

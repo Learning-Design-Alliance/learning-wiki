@@ -71,3 +71,4 @@ The same systematic review of 26 studies. Across the four language skills, "chat
 - [AI chatbots support skills development in writing, problem-solving, and group discussion facilitation](chatbot-skills-development.md) — related
 - [Faculty testing of AI chatbots on real student homework found feedback quality uneven, prompting-dependent, and focused on surface features](ai-chatbot-homework-feedback-limits.md) — related
 - [TEPBLL promotes eight language skills and knowledge areas: speaking, listening, reading, writing, vocabulary, creative and critical thinking, intercultural awareness, and content knowledge](tepbll-eight-skills-knowledge-promoted.md) — related
+- [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — related

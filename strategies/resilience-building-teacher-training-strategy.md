@@ -68,6 +68,7 @@ The article recommends that teacher education programs incorporate resilience-bu
 - [Include intentional training on self-regulated learning strategies in distance-education courses for health professionals](self-regulation-training-for-distance-education-learners.md)
 - [Integrate emotional development programs that incorporate emerging technology into university curricula](integrate-emerging-technology-ei-programs-university-curricula.md)
 - [Integrate CBI stress-coping principles into university curricula and student support services](integrate-cbi-stress-coping-university-curriculum-policy.md)
+- [Support students' coping after disturbing episodes rather than asking them to suppress emotions](coping-support-after-disturbing-episodes.md)
 
 ## Examples
 -

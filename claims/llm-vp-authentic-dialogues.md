@@ -11,10 +11,10 @@ evidence_strength: moderate
 newest_evidence: 2025
 recheck_by: 2028
 sources:
-  - id: coristine-a-2025
+  - id: cook-et-al-2025
     resource: "https://doi.org/10.2196/68486"
-    title: "Coristine A, Li D, Foroutan DB, Ojo TF, Menon NP, Aditya I, Cook DA, Overgaard J, Pankratz VS, Del Fiol G, Aakre CA. (2025). Virtual Patients Using Large Language Models: Scalable, Contextualized Simulation of Clinician-Patient Dialogue With Feedback. Journal of Medical Internet Research. https://doi.org/10.2196/68486"
-    author: Coristine A, Li D, Foroutan DB, Ojo TF, Menon NP, Aditya I, Cook DA, Overgaard J, Pankratz VS, Del Fiol G, Aakre CA
+    title: "Cook, D. A., Overgaard, J., Pankratz, V. S., Del Fiol, G., & Aakre, C. A. (2025). Virtual Patients Using Large Language Models: Scalable, Contextualized Simulation of Clinician-Patient Dialogue With Feedback. Journal of Medical Internet Research. https://doi.org/10.2196/68486"
+    author: "Cook, D. A., Overgaard, J., Pankratz, V. S., Del Fiol, G., & Aakre, C. A."
     q: 2
     i: "?"
     kind: design
@@ -28,13 +28,13 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person · recheck by 2028: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Mean final dialogue authenticity ratings were 4.7 of 6, approaching a very good approximation of a real conversation. [→ Coristine A 2025](#coristine-a-2025)
+`q2 i?` Mean final dialogue authenticity ratings were 4.7 of 6, approaching a very good approximation of a real conversation. [→ Cook et al. 2025](#cook-et-al-2025)
 
 ## Evidence
 
-### Coristine A 2025
+### Cook et al. 2025
 
-Coristine A, Li D, Foroutan DB, Ojo TF, Menon NP, Aditya I, Cook DA, Overgaard J, Pankratz VS, Del Fiol G, Aakre CA. (2025). Virtual Patients Using Large Language Models: Scalable, Contextualized Simulation of Clinician-Patient Dialogue With Feedback. Journal of Medical Internet Research. https://doi.org/10.2196/68486
+Cook, D. A., Overgaard, J., Pankratz, V. S., Del Fiol, G., & Aakre, C. A. (2025). Virtual Patients Using Large Language Models: Scalable, Contextualized Simulation of Clinician-Patient Dialogue With Feedback. Journal of Medical Internet Research. https://doi.org/10.2196/68486
 
 `q2 · i?` · `design · r2`
 
@@ -57,3 +57,4 @@ Intrinsic evaluation of 60 VP-clinician conversations rated by 3 blinded physici
 - [Resident-persona dialogues rated higher than poor-medical-student persona for authenticity and experience](resident-persona-outperforms-poor-student-persona.md) — a narrower finding that bears on this claim
 - [Medical students perceive standardized patients as more authentic than virtual patients across realness, involvement, and spatial presence in performance-based assessment](sps-higher-perceived-authenticity-than-vps.md) — related
 - [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — related
+- [Character fidelity was rated moderately to highly across all versions and changed little (no more than 0.75), suggesting the model sustains a convincing persona without extensive design effort](character-fidelity-stable-across-versions.md) — related

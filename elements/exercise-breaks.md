@@ -13,7 +13,7 @@ generated:
 # Exercise Breaks
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 38 claims (19 for, 16 mixed, 3 against) · 24 studies (8 quant-synthesis, 7 causal, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 7 of 24 report an effect size · 36 claims rest on one study
+> **Evidence** · 40 claims (20 for, 17 mixed, 3 against) · 26 studies (9 causal, 8 quant-synthesis, 5 review, 2 design, 1 associational, 1 qualitative), `q1`–`q3` · 7 of 26 report an effect size · 37 claims rest on one study
 
 ## Description
 Exercise breaks are brief (typically 4–20 minute) episodes of moderate-to-vigorous physical activity — movement games, stretching, jumping, or walking — inserted between instructional segments. They function as attention-restoration and consolidation opportunities rather than as fitness interventions, though regular classroom physical activity also contributes to health outcomes.
@@ -91,6 +91,8 @@ Short aerobic activity reliably improves subsequent attention and on-task behavi
 - A 4-week daily classroom physical activity break intervention shows no significant intention-to-treat effects on middle school students' cardiovascular endurance, upper body strength, abdominal strength, or flexibility [-W] — attached 2026-11-23 from Yli-Piipari et al. (2016), which proposed "Xbox One Kinect-delivered 4-week classroom physical activity break program".
 - [Teachers preferred moderate-intensity over vigorous-intensity active breaks, which they considered disruptive](../claims/acti-break-moderate-intensity-preference.md) [+W] — attached 2026-12-13 from Watson et al. (2017), which proposed "ACTI-BREAK programme: 5-min moderate-intensity classroom active breaks delivered three times daily for 6 weeks".
 - The ERGUER protocol hypothesizes that both physically active lessons and physically active breaks will enhance schoolchildren's cognitive outcomes and academic performance compared with a control group. [+W] — attached 2026-12-17 from Gandarela Larissa et al. (2026), which proposed "Physically active breaks (PAB): short content-free movement breaks to interrupt sedentary behavior"; tests this page's relationship.
+- [Physical competence scores (CAMSA, plank, PACER) rose in children given active breaks, but did not differ significantly from control classes at post-test](../claims/active-breaks-improve-physical-competence-domain.md) [~W] — attached 2026-12-23 from Urbano-Mairena J et al. (2025), which proposed "7-week school-break active breaks program structured as active knowledge work plus progressively adjusted games".
+- [The active breaks program significantly improved the motivation and confidence domain within the experimental group and relative to control at post-test, except intrinsic motivation](../claims/active-breaks-improve-motivation-confidence.md) [+W] — attached 2026-12-23 from Urbano-Mairena J et al. (2025), which proposed "7-week school-break active breaks program structured as active knowledge work plus progressively adjusted games".
 
 ## Related Elements
 - [Attention](attention.md) — the resource exercise breaks restore; schedule breaks against attentional demand, not the clock alone

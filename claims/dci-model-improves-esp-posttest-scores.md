@@ -47,3 +47,7 @@ Independent-samples t-test on post-test scores in a quasi-experimental non-equiv
 - [Paired pre-to-post analysis showed a statistically significant overall gain with Cohen's d = 2.25, though the authors note gains were driven disproportionately by the experimental group](paired-within-group-gain-dci-study.md) — related
 - [Project-based ESP instruction improves tertiary ESP students' acquisition of specialization-related English vocabulary compared with conventional instruction](pbl-esp-vocabulary-gains-qassim.md) — related
 - [The DCI experimental group showed greater score homogeneity (lower coefficient of variation) than the control group, narrowing the gap between high and low achievers](dci-reduces-achievement-gap-cv.md) — related
+- [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — possibly the same claim (merge candidate)
+- [Post-test ESP scores were descriptively less spread out in a corpus-based (DCI) class than in a conventional class, but the variances did not differ significantly](dci-outcomes-more-homogeneous-lower-cv.md) — related
+- Within-group ESP scores rose significantly from pre-test to post-test across the six-week intervention — related
+- [Observers described students in a corpus-based (DCI) class as checking corpus data and debating it with peers, while a conventional class mostly took notes and answered prompts](dci-shift-passive-to-active-inquiry.md) — related

@@ -68,3 +68,4 @@ Multiple-group invariance tests in the longitudinal SEM compared constrained and
 - [Transition-path groups did not differ in gender composition or age distribution](no-gender-age-differences-transition-paths.md) — related
 - [The SEM-based intervention's effects did not differ between boys and girls on any study variable](sem-effects-similar-boys-girls.md) — a narrower finding that bears on this claim
 - [Childhood self-control's predictive implications were equally evident among boys and girls, though girls showed higher mean self-control](self-control-gender-similar-prediction.md) — related
+- [The digital game intervention's effects on creative expression showed no gender differences among children aged 4–6](digital-games-creative-expression-no-gender-difference.md) — related

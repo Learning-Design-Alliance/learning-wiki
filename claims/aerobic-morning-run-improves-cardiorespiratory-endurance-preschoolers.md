@@ -53,3 +53,4 @@ Quasi-experimental pre-test–post-test study of 60 preschool children (EG n = 3
 - [The integrated program was associated with greater improvement in cardiorespiratory fitness and a reduction in resting heart rate, with no substantial change in body mass index](breakfast-morning-sport-improves-cardiorespiratory-fitness.md) — related
 - [Cardiorespiratory endurance showed no significant pre-post change in either the control or the experimental group](cardiorespiratory-endurance-unchanged-both-groups.md) — related
 - [The aerobic program significantly increases preschoolers' perceived teacher acceptance beyond natural development (large effect)](aerobic-morning-run-increases-teacher-acceptance-preschoolers.md) — related
+- [MQ training improves cardiovascular endurance and core strength measures (shuttle run, plank, 20 m backward run) relative to control](mq-training-improves-endurance-core-strength.md) — related

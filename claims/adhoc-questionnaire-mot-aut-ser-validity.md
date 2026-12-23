@@ -52,3 +52,4 @@ The 16-item ad hoc questionnaire (5 MOT, 5 AUT, 6 SER items), validated by exper
 - [The MAKQ dimensions show acceptable internal consistency across both studies (alphas 0.77-0.93)](makq-reliability-alphas.md) — related
 - [Flipped Classroom and badge-based gamification in a nutrition didactic unit were followed by higher post-test scores in motivation, autonomy and self-regulation among sixth-grade primary students](flipped-gamification-nutrition-unit-post-test-gains.md) — related
 - [The ad hoc pre/post questionnaire on biosphere reserves shows good internal consistency, with a Cronbach's alpha of 0.838](br-questionnaire-cronbach-alpha-0-838.md) — related
+- The Sustainability Achievement Test showed acceptable reliability and sampling adequacy (Cronbach's α = 0.866, KMO = 0.903) — related

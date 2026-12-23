@@ -52,3 +52,4 @@ Interpretive comparison in the Discussion of the measured model accuracies again
 - [All three evaluated LLMs exceeded the 60% passing threshold on the Japanese National Examination for Registered Dietitians, with GPT-4o-RAG numerically highest but not significantly more accurate than GPT-4o](gpt4o-rag-exceeds-dietitian-exam-passing-threshold.md) — related
 - [Six of seven LLMs exceeded the CNMLE passing threshold under zero-shot settings, with Chinese-corpus model Baichuan achieving the highest accuracy (86.67%)](llm-cnmle-zero-shot-accuracy-baichuan-highest.md) — related
 - [Both DeepSeek models passed the Chinese NMLE with excellent scores across all 19 examination years (2004–2022)](deepseek-passes-nmle-all-years.md) — related
+- [All four evaluated LLMs surpassed the 60% passing threshold on the TMLSE, with accuracy improving across model generations](llms-surpass-tmlse-passing-threshold.md) — related

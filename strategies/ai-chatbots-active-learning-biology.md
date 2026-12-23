@@ -44,6 +44,7 @@ The review recommends that AI tools including chatbots be "strategically employe
 - [Introduce and promote PBL pedagogy in undergraduate pharmacology education](promote-pbl-undergraduate-pharmacology.md)
 - [Strengthen flipped pharmacy classrooms with interactive retrieval activities and patient-based case scenarios](flipped-pharmacy-interactive-retrieval-strategy.md)
 - [Use active, interactive learning strategies including case-based learning, simulation, scenarios, and AI-assisted activities in sustainability education](active-learning-strategies-sustainability-education.md)
+- [Use WhatsApp-based chatbot learning media to enhance virus-material understanding and strengthen the Pancasila student profile](whatsapp-chatbot-media-virus-profile-strategy.md)
 
 ## Examples
 -

@@ -81,6 +81,7 @@ The article describes a specific instructional sequence for caregiver emergency-
 - [Structure game-based simulation training as interactive lectures followed by timed competitive rounds with debriefing](competitive-game-based-simulation-strategy.md)
 - [Implement XR case simulations with a simulation checklist, fiction contract, structured debriefing, and a competence-oriented approach delivered by a competent simulation faculty](xr-simulation-checklist-fiction-contract-debriefing-strategy.md)
 - [Derive PBL problems and simulation scenarios from learners' pre-test performance and self-identified concerns, then deliver a low-resource simulation model without high-fidelity equipment](needs-driven-low-resource-pbl-simulation-strategy.md)
+- [Structure simulation sessions with prebriefing, a standard scripted scenario, and a debriefing to manage stress and convert it into learning](prebriefing-standard-scenario-debriefing-structure.md)
 
 ## Examples
 -

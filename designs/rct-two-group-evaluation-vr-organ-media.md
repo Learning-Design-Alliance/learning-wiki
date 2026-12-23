@@ -17,7 +17,7 @@ sources:
 # Randomized controlled trial evaluation design with experimental and control groups
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article evaluates its VR teaching media using a randomized controlled trial in which 42 fifth grade students from three schools were "divided into two groups: the experimental group and the control group". The experimental group used the VR media while the control group received conventional teaching, allowing comparison of satisfaction and achievement outcomes between the two conditions.
@@ -38,7 +38,6 @@ The article evaluates its VR teaching media using a randomized controlled trial 
 - Science learning on the human body organ system
 
 ### Claims
-- [Vr Achievement Higher Than Conventional](../claims/vr-achievement-higher-than-conventional.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

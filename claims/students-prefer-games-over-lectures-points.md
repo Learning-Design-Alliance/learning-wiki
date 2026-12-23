@@ -59,3 +59,4 @@ Survey of the same 30 gamer-group students; the statements compared the game for
 - [Students reported that COPT and its critical thinking questions motivated learning and were preferred over didactic lectures.](copt-student-feedback-preferred-over-lectures.md) — related
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — reports the opposite
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — a broader claim this one bears on
+- 72% of students preferred CBPD-CM over didactic lectures, with majorities reporting increased interest, satisfaction, and active learning — related

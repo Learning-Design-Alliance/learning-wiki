@@ -9,7 +9,7 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2016
-source_checked: 2026-12-06
+source_checked: 2026-12-23
 sources:
   - id: ahmad-2016
     resource: "https://doi.org/10.5539/elt.v9n9p166"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2016 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Third-year EFL students' listening comprehension scores rose from pre-test to post-test after a 12-week flipped classroom intervention, in a one-group pre-posttest study (t=11.341, p<0.05, effect size 1.30). [→ Ahmad 2016](#ahmad-2016)
@@ -56,3 +56,4 @@ A one-group pre-posttest quasi-experimental study with 34 third-year EFL majors 
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Flipped instruction produces significantly higher grammatical competence posttest scores than non-flipped instruction among basic EFL users (very large effect).](flipped-vs-nonflipped-grammar-posttest.md) — related
 - [Flipped classroom produced a statistically significant improvement in EFL listening comprehension where the non-flipped active-learning strategy did not](flipped-efl-listening-significant-gain.md) — related
+- [Theme-based blended learning is associated with a statistically significant pre/post gain in overall oral performance (η² = 0.960) among Egyptian EFL university students](tbl-oral-performance-overall-gain.md) — related

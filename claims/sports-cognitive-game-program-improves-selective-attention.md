@@ -54,3 +54,4 @@ A 2 × 2 mixed-design ANOVA on per-protocol data (n = 95; 45 experimental, 50 co
 - [Both experimental and control groups improved on D2 attention performance over time, with the greater gain in the experimental group once pretest levels were controlled](both-groups-improved-d2-gain-greater-experimental.md) — related
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
 - [Life Kinetik training significantly improves attention, concentration, psychomotor speed, and error rates on the d2 test relative to regular physical education](life-kinetik-d2-attention-improvements-mid.md) — related
+- [A fifth-grade class given a 12-week fancy rope-skipping program scored higher on attention allocation than a class in standard physical education](fancy-rope-skipping-improves-attention-allocation.md) — related

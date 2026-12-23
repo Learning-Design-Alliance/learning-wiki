@@ -29,7 +29,7 @@ sources:
 # Text-to-Speech
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 14 claims (3 for, 11 mixed) · 23 studies (8 review, 6 causal, 6 quant-synthesis, 3 theoretical), `q1`–`q4` · 6 of 23 report an effect size · 7 claims rest on one study
+> **Evidence** · 16 claims (5 for, 11 mixed) · 24 studies (8 review, 7 causal, 6 quant-synthesis, 3 theoretical), `q1`–`q4` · 7 of 24 report an effect size · 9 claims rest on one study
 
 ## Conditional relationship
 
@@ -135,6 +135,8 @@ Claims this page cited before it was rewritten as a conditional model. Neither t
 
 - [Chunking reduces working memory load by grouping information into fewer, more meaningful units.](../claims/chunking-reduces-working-memory-load.md) [~S] — two reviews and an experiment on how grouping items into chunks reduces what working memory must hold. The earlier page used it as an analogy (speech shifts part of the processing burden); it does not test listening or reading, and bears on this page only through the general working-memory account. Not checked against its sources (abstracts and entries only).
 - [Self-regulated learning models treat self-monitoring as a core process through which learners notice gaps and adjust strategy](../claims/self-monitoring-improves-self-regulation.md) [~M] — a synthesis and a theoretical review arguing that checking performance against a goal leads learners to adjust strategy. It is the general reason for the section-break check in the default design; it does not test that check with speech. Not checked against its sources (abstracts only).
+- [Baseline decoding ability is negatively correlated with TTS comprehension gain (r = −0.47), so children with the weakest decoding benefit most](../claims/decoding-negatively-correlates-tts-gain.md) [+M] — attached 2026-12-23 from Emer Ní Mhurchú et al. (2026), which proposed "Offer TTS as a standard accommodation to autistic learners whose reading difficulty includes a decoding component"; tests this page's relationship.
+- [Reading-profile subgroups with decoding difficulty show approximately 20-point TTS gains while subgroups without decoding difficulty gain only 5-7 points](../claims/tts-gain-varies-reading-profile-subgroups.md) [+M] — attached 2026-12-23 from Emer Ní Mhurchú et al. (2026), which proposed "Offer TTS as a standard accommodation to autistic learners whose reading difficulty includes a decoding component"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

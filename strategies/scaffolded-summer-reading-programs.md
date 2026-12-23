@@ -50,6 +50,7 @@ Based on its review of experimentally evaluated voluntary summer reading program
 - [Home Reading Programs](home-reading-programs.md)
 - [Home-Based Literacy Support](home-based_literacy_support.md)
 - [Family Literacy Engagement](family-literacy-engagement.md)
+- [Pair book distribution with structured parent–child conversation scaffolds and weekly family outreach to sustain summer reading](book-distribution-with-dialogic-scaffolds-strategy.md)
 
 ## Examples
 -

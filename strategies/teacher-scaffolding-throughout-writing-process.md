@@ -47,6 +47,7 @@ The teacher provides step-by-step guidance from the beginning until the end of t
 - [Use Templates and Tools That Allow for Scaffolding](use_templates_and_tools_that_allow_for_scaffolding.md)
 - [Process Writing Approach](process_writing_approach.md)
 - [Guide students to write Instagram captions through a process approach: draft, receive teacher feedback, edit and revise, then publish](instagram-caption-process-approach-strategy.md)
+- [Descriptive-writing task sequence: students post idol photos on Instagram with a class hashtag, draft captions, give peer feedback, and publish revised captions](instagram-caption-idol-task-sequence.md)
 
 ## Examples
 -

@@ -51,3 +51,4 @@ Quasi-experimental pre-test/post-test study of 50 international students from fi
 - [Self-reported willingness to actively learn more about Chinese culture rises from 28% pre-test to 60% post-test](active-learning-willingness-rise-28-to-60.md) — related
 - [Participants report cultural understanding gains, with 88% reporting deep or some understanding of cultural significance](vr-cultural-understanding-depth.md) — related
 - [VR engagement correlates with willingness to participate in offline cultural activities (78%) and to recommend the experience (86%)](vr-gateway-offline-participation-willingness.md) — related
+- Participants viewed the iVR experience as a strong starting point for renewed interest in the Jai-Alai as heritage, spectacle, and sport. — a narrower finding that bears on this claim

@@ -105,3 +105,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [Students and teachers perceived number talks as distinctive, engaging, instructive, stimulating, and enjoyable](students-view-number-talks-enjoyable.md) — related
 - [Most surveyed Grade 11 students preferred collaborative project-based learning and engineering-oriented activities](grade-11-students-prefer-collaborative-pbl.md) — related
 - Preschool children reported high interest in learning through the computer games (mean 4.18 on a 5-point scale) — related
+- Students evaluated both chatbot types positively, overwhelmingly recommending them for other courses despite perceiving them as no substitute for a teacher — related

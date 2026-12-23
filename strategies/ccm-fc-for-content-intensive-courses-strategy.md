@@ -17,7 +17,7 @@ sources:
 # Use collaborative concept mapping within flipped classrooms in content-intensive courses requiring structured knowledge organization and self-regulation support
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q3`–`q4` · 2 of 4 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 4 studies (2 causal, 2 quant-synthesis), `q2`–`q4` · 3 of 4 report an effect size · 4 claims rest on one study
 
 ## Description
 The article draws a design recommendation from its findings for courses with heavy content demands: its conclusion states the findings "offer practical implications for instructional design in similar content-intensive courses requiring structured knowledge organization and self-regulation support." The strategy is to integrate collaborative concept mapping into the flipped classroom so that pre-class preparation and in-class work are scaffolded by shared mapping, addressing the reported problem that students with underdeveloped self-regulated learning skills struggle with pre-class demands.
@@ -44,10 +44,10 @@ The article draws a design recommendation from its findings for courses with hea
 
 ## Claims
 
-- [CCM-FC raises cognitive and metacognitive strategy use but shows no significant group difference in resource management strategies](../claims/ccm-fc-cognitive-metacognitive-not-resource-management.md) [+W]
-- [Integrating collaborative concept mapping into flipped classroom instruction yields higher academic achievement than conventional flipped instruction after controlling for pre-test scores](../claims/ccm-fc-higher-academic-achievement.md) [+W]
-- [Students in the CCM-FC group report significantly higher overall self-regulated learning strategy use than the conventional flipped classroom group](../claims/ccm-fc-higher-overall-srls.md) [+W]
-- [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](../claims/ccm-fc-student-perceptions-qualitative.md) [+W]
+- [Students in a flipped class with collaborative concept mapping reported more cognitive and metacognitive strategy use than a conventional flipped class, but no more resource management](../claims/ccm-fc-cognitive-metacognitive-not-resource-management.md) [+W]
+- [A flipped class that also built collaborative concept maps scored higher on an educational psychology test than a conventional flipped class, after controlling for pre-test scores](../claims/ccm-fc-higher-academic-achievement.md) [+W]
+- [Students in a flipped class with collaborative concept mapping reported using self-regulated learning strategies more than a conventional flipped class did](../claims/ccm-fc-higher-overall-srls.md) [+W]
+- [About two thirds of students would use collaborative concept mapping in flipped classes again, while others cited workload and group arrangements](../claims/ccm-fc-student-perceptions-qualitative.md) [+W]
 - [Concept mapping improves learning over most comparison conditions by a moderate average amount, but not over time-matched retrieval practice](../claims/concept-mapping-improves-learning.md) [+W]
 
 ## Related Strategies

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-10
 evidence_strength: strong
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: greenberg-2023
     resource: "https://doi.org/10.54300/928.269"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q3` · `i1` small
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` Fostering social-emotional competencies facilitates positive prosocial behaviors (effect sizes 0.13 to 0.33) and SEL programs reduce disruptive behavior problems and emotional distress (effect sizes 0.13 to 0.33 and 0.10 to 0.31, respectively). [→ Greenberg 2023](#greenberg-2023)
@@ -60,3 +61,5 @@ Synthesis across the 12 meta-analyses reviewed in the report's evidence section,
 - [SEL programs improve students' engagement and academic performance, with an 11-percentile-point achievement gain in the Durlak meta-analysis](sel-programs-improve-academic-performance.md) — related
 - [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](japanese-sel-five-outcome-category-effects.md) — a narrower finding that bears on this claim
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — related
+- [A 12-session school-based social-emotional learning program reduces emotional dysregulation in female students with Specific Learning Disorders](sel-program-reduces-emotional-dysregulation-sld-female-students.md) — a narrower finding that bears on this claim
+- [A 12-session school-based social-emotional learning program reduces psychological distress in female students with Specific Learning Disorders](sel-program-reduces-psychological-distress-sld-female-students.md) — a narrower finding that bears on this claim

@@ -51,3 +51,4 @@ Content analysis of the nine reviewed studies surfaced three challenge themes. P
 - [Evidence base on chatbot-supported flipped learning is small and mostly self-reported, limiting generalizability](chatbot-flipped-learning-evidence-base-scarce.md) — related
 - [Integrating chatbots into flipped learning yields five reported benefits, led by immediate feedback and increased student-chatbot interaction](chatbot-flipped-learning-benefits-five.md) — related
 - [Flipped classroom implementation faces challenges of insufficient training, technology access, and teacher motivation linked to salary cuts](fc-implementation-challenges-palestine.md) — related
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — reports the opposite

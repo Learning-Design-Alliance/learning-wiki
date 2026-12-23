@@ -55,3 +55,4 @@ Pearson correlation analysis of questionnaire responses found r = .994 (p = 0.00
 - [Students trained in visualisation strategies show greater weekly improvement in words memorised than control students.](visualisation-strategies-improve-weekly-word-retention.md) — related
 - Perceived visualisation, understanding and self-assessment ratings of 3D IMs were strongly positively inter-correlated, while preference for physical models correlated weakly negatively — related
 - [Comparative feedback — perceiving online feedback as better than traditional feedback — strongly predicts perceived usefulness and enjoyment](comparative-feedback-predicts-usefulness-enjoyment.md) — related
+- [Students' positive perception of chatbot visual features correlated positively with their posttest learning outcomes (r = 0.69)](perception-posttest-correlation-069-visual-chatbot.md) — related

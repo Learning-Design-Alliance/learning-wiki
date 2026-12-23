@@ -38,5 +38,5 @@ AMTES is an LLM-based virtual-patient training and evaluation platform developed
 - [SOPHIE 2.0](sophie-20.md)
 
 ## Key Sources
-- de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
+- Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
 - Brini Stefano, Fukuzawa Fumitoshi, He Lingxiao, Liu Yang MM, Zhu Yiying MSc, Zhang Weishan MSc, Lu Xian BSc, Wu Liping Prof Dr, Yue Minghui MPH, Xia Oudong Prof Dr Med MD, Shi Chujun Prof Dr. (2026). Real-World Impact and Educational Effectiveness of an AI-Powered Medical History-Taking System: Retrospective Propensity Score-Matched Cohort Study. JMIR Medical Education. https://doi.org/10.2196/89367

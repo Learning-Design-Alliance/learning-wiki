@@ -48,6 +48,7 @@ The article reports that "a brief, interactive familiarisation or 'sandbox' phas
 - [Structure a remote AR simulation session as orientation, preparatory video, simulation, structured debriefing, and post-intervention questionnaires](remote-ar-session-structure-strategy.md)
 - [Structure remote MR tutorials as baseline assessment, metrics-based feedback and deliberate practice, preceded by device familiarisation training](hololens-familiarisation-plus-metrics-feedback-deliberate-practice.md)
 - [Manage VR exposure with scheduled breaks, gradual acclimatisation, and ergonomic optimisation](structured-vr-exposure-management-breaks-acclimatisation.md)
+- [Pair VR with brief orientation, low-stakes acclimatization, and structured debriefing for learners new to VR](orientation-acclimatization-debriefing-for-vr-naive-learners.md)
 
 ## Examples
 -

@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: sapci-a-hasan-2026
+  - id: qunaibi-et-al-2026
     resource: "https://doi.org/10.2196/75534"
-    title: "Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534"
-    author: Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K.
+    title: "Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534"
+    author: "Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Comparisons between groups A and B of precourse scores (P=.65), postcourse scores (P=.65), score differences (P=.15), and pass/fail by test set (pretest P=.31; posttest P=.19) were all non-significant. [→ Sapci A Hasan 2026](#sapci-a-hasan-2026)
+`q2 i?` Comparisons between groups A and B of precourse scores (P=.65), postcourse scores (P=.65), score differences (P=.15), and pass/fail by test set (pretest P=.31; posttest P=.19) were all non-significant. [→ Qunaibi et al. 2026](#qunaibi-et-al-2026)
 
 ## Evidence
 
-### Sapci A Hasan 2026
+### Qunaibi et al. 2026
 
-Sapci A Hasan, Gupta Gaurav Kumar, Tran Tu K, Vejdanihemmat Mohsen, Qunaibi Eyad A, Al-Qaaneh Ayman M, Ismail Baraa F, Muhidat Hussam I, Rageh Farhia S, Musallam Najwa A, Fawzy Alaa K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534
+Qunaibi, E. A., Al-Qaaneh, A. M., Ismail, B. F., Muhidat, H. I., Rageh, F. S., Musallam, N. A., & Fawzy, A. K. (2026). Effectiveness of Informed AI Use on Clinical Competence of General Practitioners and Internists: Pre-Post Intervention Study. JMIR Medical Education. https://doi.org/10.2196/75534
 
 `q2 · i?` · `causal · r1`
 

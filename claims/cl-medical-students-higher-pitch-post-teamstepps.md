@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: sarvestan-javad-2025
+  - id: jitwiriyanont-et-al-2025
     resource: "https://doi.org/10.2196/66988"
-    title: "Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988"
-    author: Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri
+    title: "Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988"
+    author: "Jitwiriyanont, S., Rawan, R., & Narajeenron, K."
     q: 2
     i: "?"
     kind: causal
@@ -28,13 +28,13 @@ sources:
 > **Design limits** · Sarvestan Javad 2025: the intervention came bundled with another change; groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-12)
 
 ## Subclaims
-`q2 i?` After TeamSTEPPS virtual simulation training, medical students showed significant pre-post differences in utterance duration and in maximum, minimum, mean, SD, and range of F0. [→ Sarvestan Javad 2025](#sarvestan-javad-2025)
+`q2 i?` After TeamSTEPPS virtual simulation training, medical students showed significant pre-post differences in utterance duration and in maximum, minimum, mean, SD, and range of F0. [→ Jitwiriyanont et al. 2025](#jitwiriyanont-et-al-2025)
 
 ## Evidence
 
-### Sarvestan Javad 2025
+### Jitwiriyanont et al. 2025
 
-Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
+Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
 
 `q2 · i?` · `causal · r1`
 

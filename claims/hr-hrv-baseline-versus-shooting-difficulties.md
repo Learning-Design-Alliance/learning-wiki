@@ -66,3 +66,4 @@ HRV analysis of time-domain (RMSSD) and frequency-domain (VLF) parameters in the
 - [Expert and beginner neurointerventionalists differ in HRV metrics during simulated cerebral angiographies, with experts showing decreased short-term HRV](experts-show-decreased-hrv-during-simulated-neuroangiography.md) — related
 - [Frequency-domain HRV features differ by course: Assembly shows high VLF and HF activation while PE has the lowest HF value](frequency-domain-hrv-course-differences.md) — related
 - [All three interventions (RFB, MT, CT) significantly reduced heart rate, with CT producing the greatest reduction relative to control in police cadets](psychological-skills-training-reduces-heart-rate-police-cadets.md) — related
+- [Heart rate rises significantly under mental low demand; the mental high effect fails Bonferroni correction, possibly masked by reduced physical activity](heart-rate-mental-demand-ivr-partially-masked.md) — related

@@ -82,3 +82,4 @@ A 2x2 mixed ANOVA on educational psychology interest (η2 = 0.084 time effect) s
 - [Equivalence across goal orientations holds except for a mastery-orientation-by-setting interaction on self-efficacy](mastery-orientation-self-efficacy-interaction-setting.md) — related
 - [Mastery-approach goals decrease and performance-avoidance goals increase over an exam sequence, while performance-approach goals show mean-level stability](mean-level-change-mastery-down-avoidance-up.md) — related
 - [MPOWER decreased adolescents’ performance-avoidance goal orientation compared to control](mpower-decreases-performance-avoidance-orientation.md) — related
+- [Students offered the summer program reported marginally higher mastery goal orientation than controls, with no difference in intrinsic motivation](summer-program-increased-mastery-goal-orientation.md) — related

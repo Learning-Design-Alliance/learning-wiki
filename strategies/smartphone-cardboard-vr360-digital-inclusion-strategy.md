@@ -48,6 +48,7 @@ To counter the digital divide faced by Indigenous schools with limited ICT acces
 
 - [Provide hands-on support for first-time low-cost VR use, or default to 360° videos without headsets](hands-on-support-or-headset-free-360-video.md)
 - [Deploy brief school-based VR nutrition education using inexpensive headsets to supplement health concepts](school-based-vr-nutrition-supplementation-strategy.md)
+- [Use low-cost immersive virtual reality to elicit oral history and support heritage education around lost or altered places](low-cost-ivr-oral-history-heritage-education-strategy.md)
 
 ## Examples
 -

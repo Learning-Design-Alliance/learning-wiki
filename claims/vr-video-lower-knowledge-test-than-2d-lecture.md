@@ -62,3 +62,4 @@ Post-video knowledge test in a randomized study of TalkTools clients: "19 profes
 - [In Phase 3 of the FireGuard program, contextual VR training achieved larger post-test learning gains than non-contextual VR training on the same hardware and facts](contextual-vr-larger-gains-noncontextual-fireguard.md) — related
 - [Immersive-video students outperformed non-immersive-video students on placement sub-items covering assessment planning, oromotor/cranial nerve procedures, swallow trials, and clinical reasoning, but not on the other five rated sub-items](immersive-video-placement-subitem-advantages.md) — related
 - [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — reports the opposite
+- [VR technology facilitates learning of navigation rules more than traditional lectures](vr-greater-navigation-rules-gains.md) — reports the opposite

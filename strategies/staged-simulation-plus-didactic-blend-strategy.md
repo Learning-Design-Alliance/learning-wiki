@@ -50,6 +50,7 @@ The article proposes that, because full-scale simulation is resource-intensive, 
 - [Use blended learning—combining lectures, digital modules, and limited in-person simulation—as a scalable compromise for communication training](blended-learning-scalable-communication-training.md)
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)
 - [Use virtual simulation games as a preliminary or complementary method to face-to-face simulation and clinical practice](vsg-as-preliminary-or-complementary-simulation.md)
+- [Use the v-OSCE as a complementary assessment method where in-person OSCEs are not feasible](vosce-complementary-assessment-strategy.md)
 
 ## Examples
 -

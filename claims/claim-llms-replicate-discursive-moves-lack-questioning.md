@@ -82,3 +82,4 @@ Qualitative comparison of AI-agent and human discursive moves. The authors find 
 - [Ontic and discursive relations progressively weaken from first year to Honours and postgraduate assessment](progressive-weakening-ontic-discursive-relations.md) — related
 - [AI responses reflect how physics is talked about while student responses reflect how physics is practiced](ai-talked-about-versus-students-practiced.md) — related
 - [Some pilot participants reported frustration with ChatGPT dialogues, sometimes becoming overly exhausting](chatgpt-dialogue-frustration-pilot.md) — related
+- Active-condition participants rated the virtual peer questions positively as attentional and metacognitive cues, but did not strongly view them as questions they would have asked — related

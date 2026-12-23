@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 104 claims (59 show a difference, 20 mixed, 25 no difference) · 64 studies (42 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 31 of 64 report an effect size · 101 claims rest on one study
+> **Evidence** · 106 claims (61 show a difference, 20 mixed, 25 no difference) · 65 studies (43 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 32 of 65 report an effect size · 103 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.
@@ -145,6 +145,8 @@ Both factors come from the LVN's PK-3 literacy area. They lead into [phonologica
 - [Preschool children used letters from their own names and significant others' names as anchors for analogical reasoning about spelling within peer discussion](../claims/name-letters-anchor-spelling-analogies.md) [+W] — learners who differ on it differ in outcomes
 - [Amount of attendance at teacher-led phonics instruction predicted intervention groups' paper-based letter sound knowledge gains](../claims/attendance-predicts-letter-sound-gains.md) [+M] — measured as an outcome of the instruction studied
 - [The Phonics+GL group improved more than the Phonics only group on paper-based letter sound knowledge and on all in-game measures](../claims/gl-rime-added-value-letter-sound-knowledge.md) [+M] — measured as an outcome of the instruction studied
+- [A two-week Letter training program improves preschoolers' letter knowledge and decoding, while a print-free Language training program does not](../claims/letter-training-improves-preschooler-letter-knowledge-decoding.md) [+M] — measured as an outcome of the instruction studied
+- [Only alphabet knowledge and decoding showed significant Training Type x Time interactions; phoneme matching, phoneme segmenting, vocabulary and narrative measures did not](../claims/null-interactions-other-behavioral-measures.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Concepts About Print (CAP)** (Clay, 2000): informal assessment of print awareness for kindergarten and first-grade children.

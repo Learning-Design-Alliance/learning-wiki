@@ -53,3 +53,4 @@ Self-controlled before-after trial of 76 second-year nursing undergraduates taug
 - [Nurses' self-directed learning readiness increased significantly after the course, with the mean SDLRSNE score rising more than 5 points.](sdlrsne-readiness-increase-nurses.md) — related
 - [Blended teaching raised self-directed learning ability (SDLINS) overall and on all five dimensions](blended-teaching-raises-sdlins-self-directed-learning.md) — related
 - [Blended online-offline teaching is associated with higher self-reported self-directed learning ability in nursing interns (Cohen's d = 0.46)](blended-learning-self-directed-learning-nursing-interns.md) — related
+- [Eighth graders rated their self-directed learning higher after a platform-supported STEAM programme than before it, overall and on all five components (d = 0.76, one group)](overall-sdl-capabilities-improved.md) — related

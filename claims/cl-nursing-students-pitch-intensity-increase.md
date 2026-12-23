@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2025
 sources:
-  - id: sarvestan-javad-2025
+  - id: jitwiriyanont-et-al-2025
     resource: "https://doi.org/10.2196/66988"
-    title: "Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988"
-    author: Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri
+    title: "Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988"
+    author: "Jitwiriyanont, S., Rawan, R., & Narajeenron, K."
     q: 2
     i: "?"
     kind: causal
     rigour: 1
-  - id: sarvestan-javad-2025-2
+  - id: jitwiriyanont-et-al-2025-2
     resource: "https://doi.org/10.2196/66988"
-    title: "Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988"
-    author: Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri
+    title: "Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988"
+    author: "Jitwiriyanont, S., Rawan, R., & Narajeenron, K."
     q: 2
     i: "?"
     kind: causal
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Nursing students showed a significant increase in speech pitch and loudness in the posttraining session. [→ Sarvestan Javad 2025](#sarvestan-javad-2025)
-`q2 i?` Nursing students' median mean intensity rose from 58.0569754 pretraining to 60.027715 posttraining. [→ Sarvestan Javad 2025 (2)](#sarvestan-javad-2025-2)
+`q2 i?` Nursing students showed a significant increase in speech pitch and loudness in the posttraining session. [→ Jitwiriyanont et al. 2025](#jitwiriyanont-et-al-2025)
+`q2 i?` Nursing students' median mean intensity rose from 58.0569754 pretraining to 60.027715 posttraining. [→ Jitwiriyanont et al. 2025 (2)](#jitwiriyanont-et-al-2025-2)
 
 ## Evidence
 
-### Sarvestan Javad 2025
+### Jitwiriyanont et al. 2025
 
-Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
+Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
 
 `q2 · i?` · `causal · r1`
 
@@ -50,9 +50,9 @@ Pre-post Wilcoxon comparison of nursing students' simulation recordings; the art
 
 > "Nursing students showed a significant increase in the pitch of their speech in the posttraining session; their loudness also significantly increased, as suggested by the data (Figure 3)."
 
-### Sarvestan Javad 2025 (2)
+### Jitwiriyanont et al. 2025 (2)
 
-Sarvestan Javad, Jung Sun-Young, Lee Chao-Yang, Jitwiriyanont Sujinat, Rawan Rattanasuwan, Narajeenron Khuansiri. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
+Jitwiriyanont, S., Rawan, R., & Narajeenron, K. (2025). Advancing Politeness and Assertive Communication Through Tone of Voice in Crisis Team Situations: Pre-Post Acoustic Analysis Study of TeamSTEPPS Virtual Simulation for Interprofessional Education in Health Care Undergraduate Students. Journal of Medical Internet Research. https://doi.org/10.2196/66988
 
 `q2 · i?` · `causal · r1`
 

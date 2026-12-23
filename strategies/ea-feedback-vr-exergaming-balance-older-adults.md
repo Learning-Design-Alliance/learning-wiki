@@ -51,6 +51,7 @@ The article recommends pairing EA visual feedback with balance-based exergaming:
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)
 - [Virtual Reality Simulations](virtual-reality-simulations.md)
+- [Combine motion capture, real-time feedback, and adaptive training protocols in an immersive VR rehabilitation environment](vr-motion-capture-feedback-adaptive-protocol-strategy.md)
 
 ## Examples
 -

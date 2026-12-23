@@ -72,3 +72,4 @@ Thematic coding of the Challenges and Barriers theme in the first two academic y
 - [Qualitative analysis found predominantly positive perceptions of iVR, with real-time feedback the most valued element and lack of realism the main concern](qualitative-ivr-perceptions-feedback-valued-realism-concern.md) — related
 - Perceived benefit of GenAI for learning was positive across all cohorts and by 2025 100% of respondents rated it positive or strongly positive — related
 - [Intervention students most often described the gamified activities as engaging, but 41.5% reported nervousness during gameplay](gamified-activities-engaging-but-nervousness-common.md) — related
+- [Qualitative comments valued the additional time in PBL2, while PBL1 comments raised time and workload concerns and PBL2 comments were divided on teacher-assigned groups](pbl-qualitative-time-workload-group-composition.md) — related

@@ -63,3 +63,4 @@ Mann–Whitney U comparison of post-intervention perception questionnaire scores
 - [Intention to receive additional feedback was the only perception dimension on which the AI-label group reported a higher mean](intention-higher-for-ai-label.md) — related
 - [Identical feedback labeled as teacher-generated is rated more favorably than when labeled AI-generated across all seven perception dimensions, though differences do not reach statistical significance](teacher-label-favorable-perceptions-non-significant.md) — related
 - [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related
+- [Students receiving AI-mediated formative feedback rated assessment higher on clarity, utility, accessibility, and equity than controls](ai-feedback-higher-perceived-clarity-utility-accessibility-equity.md) — related

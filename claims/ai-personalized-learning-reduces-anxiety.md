@@ -71,3 +71,4 @@ Stepwise regression analysis of the AI system's influence on anxiety. AI-driven 
 - [Mental-variable changes under AI-driven personalized learning unfold in phases after an adaptation period](ai-learning-phased-temporal-pattern.md) — related
 - [Pleasure and self-efficacy each mitigate anxiety in AI-driven personalized language learning](pleasure-and-self-efficacy-mitigate-anxiety.md) — related
 - [Telegram-mediated instruction reduced Iranian EFL learners' foreign language anxiety relative to traditional instruction](telegram-instruction-reduced-efl-anxiety.md) — related
+- [Chatbot use significantly reduces anxiety in language learning compared with traditional instruction](ai-chatbot-reduces-language-anxiety.md) — related

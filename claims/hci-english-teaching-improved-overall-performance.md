@@ -74,3 +74,4 @@ Score distributions before and after the semester (Figures 7 and 8) show the exp
 - [Cooperative learning produced significantly higher posttest listening scores than traditional teaching in this study](cl-posttest-higher-than-traditional-listening.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
 - [Self-reported English grade predicted performance improvement, with no grade-by-feedback interaction on performance](english-grade-main-effect-performance-improvement.md) — related
+- [Low-achieving Grade 6 students' English writing scores rose more over one semester in a class taught with technology integration than in a class taught traditionally](technology-integrated-teaching-improves-grade6-writing-achievement.md) — related

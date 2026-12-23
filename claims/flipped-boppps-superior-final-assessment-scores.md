@@ -51,3 +51,4 @@ End-of-rotation assessment of 68 trainees (control n = 35, experimental n = 33) 
 - [Flipped classroom residents score higher on clinical skills assessment than traditional classroom residents (89.23 ± 2.71 vs. 86.11 ± 3.59, p = 0.001)](fc-higher-clinical-skills-scores-gastroenterology.md) — related
 - [The “One Case to the End” model based on BOPPPS raises pediatric nursing students' academic performance compared with traditional teaching](one-case-boppps-improves-academic-performance.md) — related
 - [Semi-flipped classroom students achieved significantly higher weighted final-exam scores than traditional-course controls](sfc-improved-final-exam-scores-oral-medicine.md) — related
+- [Nursing students taught with BOPPPS scored higher on the final theoretical examination than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-improves-theoretical-exam-scores-blood-purification-nursing.md) — related

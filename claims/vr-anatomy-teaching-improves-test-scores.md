@@ -82,3 +82,4 @@ Meta-analysis of 15 randomized controlled trials with 816 learners (745 medical 
 - [VR is reported as more effective when applied as an alternative training method than traditional teaching methods in Türkiye](vr-more-effective-than-traditional-methods-turkiye.md) — related
 - [Second-year vocational students learning engineering drawing through design thinking and VR technology achieved significantly higher drawing ability than students learning through the traditional approach](design-thinking-vr-outperforms-traditional-drawing-ability.md) — related
 - [Prior VR biology research reports improved conceptual understanding and performance, but effectiveness compared to traditional teaching is mixed and depends on implementation](vr-biology-literature-mixed-effectiveness.md) — related
+- [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — reports the opposite

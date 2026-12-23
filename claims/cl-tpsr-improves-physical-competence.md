@@ -54,3 +54,4 @@ Physical competence dimension of the same quasi-experiment: repeated-measures AN
 - [A 12-week TPSR-based basketball program increases primary school students' total social responsibility more than usual physical education](cl-tpsr-improves-social-responsibility-total.md) — related
 - [A 12-week TPSR-based basketball program increases primary school students' total physical literacy more than usual physical education](cl-tpsr-improves-physical-literacy-total.md) — related
 - [TPSR-based basketball improves the Caring, Leadership, Self-direction, and Value responsibility subscales, but not Effort, Goal, Responsibility, or Respect](cl-tpsr-responsibility-subscales-mixed.md) — related
+- [Junior high students in a 12-week values-guided basketball program reported more prosocial behavior than a class in conventional physical education](basketball-intervention-improves-prosocial-behavior.md) — related

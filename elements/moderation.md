@@ -13,7 +13,7 @@ generated:
 # Moderation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 6 claims (4 for, 2 mixed) · 8 studies (4 causal, 2 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 1 of 8 report an effect size · 5 claims rest on one study
+> **Evidence** · 7 claims (5 for, 2 mixed) · 9 studies (5 causal, 2 quant-synthesis, 1 review, 1 associational), `q2`–`q4` · 1 of 9 report an effect size · 6 claims rest on one study
 
 ## Description
 Moderation is the active facilitation of discussion by an instructor or trained facilitator who shapes participation, keeps dialogue on task, and pushes learners toward deeper reasoning. The moderator does not lecture or supply answers but structures turn-taking, probes claims, surfaces disagreement, and ensures that conversational norms support knowledge building rather than social drift.
@@ -58,6 +58,7 @@ Well-moderated discussion converts unstructured peer talk into productive [Knowl
 - [Controlling for active contributions, intervention effects were more pronounced and professional identification was higher in the moderated WhatsApp condition](../claims/active-contributions-strengthen-mim-effects.md) [+W] — attached 2026-10-29 from Pimmer et al. (2019), which proposed "Six-month moderated WhatsApp group intervention for newly graduated nurses".
 - [Facilitation competencies for IPE include commitment, credibility, role modeling, understanding of interactive learning methods, group dynamics knowledge, flexibility with professional differences, and balancing individual and group needs](../claims/ipe-facilitation-competencies-seven-areas.md) [~W]
 - [Knowledge gains from web-based learning with peer-facilitated discussion hold across both bachelor-degree and associate-degree nursing students](../claims/web-peer-discussion-knowledge-gains-across-education-levels.md) [+W]
+- [A GPT-4 chatbot co-facilitator increased original posts per student on Day 1 of an Afghan online course RCT](../claims/gpt-facilitator-day1-more-posts-afghanistan.md) [+W] — attached 2026-12-23 from Jawad Ahmad HAQBEEN et al. (2026), which proposed "GPT-4-based discussion facilitator with a predefined 17-message library and three timed phases on the Hyper-Democracy platform".
 
 ## Related Elements
 - [Discussion Prompt](discussion-prompt.md) — the task that moderation operates on; prompt quality bounds what moderation can achieve

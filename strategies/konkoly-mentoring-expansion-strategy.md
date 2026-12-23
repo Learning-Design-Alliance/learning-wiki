@@ -53,6 +53,7 @@ Based on survey feedback, the authors recommend adding community programs and ed
 - [Collect pre- and post-surveys plus educator post-mortem sessions to evaluate and improve each training event](pre-post-surveys-and-educator-post-mortem-strategy.md)
 - [Build a voluntary mentor community in which participants become mentors and feedback into the training system](hep-participants-become-mentors-community.md)
 - [Community Involvement](community_involvement.md)
+- [Extend the brief session into a formal mentoring educational program to raise willingness to mentor](formal-mentoring-education-program-strategy.md)
 
 ## Examples
 -

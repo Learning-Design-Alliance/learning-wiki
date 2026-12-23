@@ -57,3 +57,4 @@ The article offers this as an author interpretation rather than a tested result:
 - [Higher interactivity in educational videos is associated with more time on-task and improved knowledge outcomes, but excessive interaction demands degrade learning](video-interactivity-time-on-task-mixed.md) — related
 - [Heavy use of resets instead of careful backtracking with unsets appears counterproductive for learning (board-clearers cluster)](resets-counterproductive-board-clearers.md) — a narrower finding that bears on this claim
 - [ChatGPT can engage EFL students in the writing classroom but its use can impose heavy cognitive demands](chatgpt-engagement-cognitive-load-tradeoff.md) — related
+- [Players with Companion or Friendly Mentor agents rated their cognitive load higher than players with no agent, while the Instructional agent's rating was level with no agent](agents-increased-cognitive-load-not-reduced.md) — related

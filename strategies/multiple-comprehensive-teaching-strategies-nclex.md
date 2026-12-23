@@ -50,6 +50,7 @@ The review's synthesis supports combining strategies — active learning (includ
 ## Related Strategies
 
 - [Adopt a flipped classroom combined with hybrid teaching methods as a suitable learning strategy for RN-to-BSN nursing programs](flipped-classroom-hybrid-rnbsn-strategy.md)
+- [Combine comprehensive content review, interactive teaching methods, and mock assessments mirroring the licensure exam to prepare students for licensure examinations](content-review-interactive-teaching-mock-exams-licensure-prep-strategy.md)
 
 ## Examples
 -

@@ -11,7 +11,8 @@ evidence_strength: weak
 newest_evidence: 2018
 sources:
   - id: widiastuti-2018
-    title: "Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education."
+    resource: "https://eric.ed.gov/?id=EJ1313777"
+    title: "Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education. https://eric.ed.gov/?id=EJ1313777"
     author: "Widiastuti, I. & Budiyanto, C. W."
     q: 1
     i: "?"
@@ -33,7 +34,7 @@ sources:
 
 ### Widiastuti 2018
 
-Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education.
+Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education. https://eric.ed.gov/?id=EJ1313777
 
 `q1 · i?` · `design · r1`
 

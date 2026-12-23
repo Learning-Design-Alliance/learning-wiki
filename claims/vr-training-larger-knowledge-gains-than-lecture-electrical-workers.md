@@ -54,3 +54,4 @@ Quasi-experiment with 50 electrical workers at PT.PLN ULP Bantul, randomly separ
 - [Tablet-based video training produced MCQ knowledge gains comparable to traditional in-person training among community health workers in rural Uganda](tablet-training-comparable-mcq-gains-chws.md) — related
 - [A short answer-explanation video significantly increases commercial divers' OSH knowledge scores immediately after viewing (mean correct answers 6.1 to 8.6, p < 0.0001)](correct-response-rate-46-6-to-66-3.md) — related
 - [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — related
+- [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related

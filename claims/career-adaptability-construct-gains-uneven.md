@@ -68,3 +68,4 @@ Post-intervention theme analysis. The article states confidence increased in Mth
 - [Participants in the comparison groups reported that standard Life Orientation lessons did not improve their career adaptability on any of the four constructs](life-orientation-lessons-no-adaptability-gains.md) — related
 - [Participants at the independent school reported negative experiences of the intervention, including frustration, confusion and difficulty completing tasks](intervention-negative-experiences-penryn.md) — related
 - [Participants at the independent school valued the intervention's non-judgmental stance and being positioned as experts of their own lives](nonjudgmental-expert-position-benefit.md) — related
+- [Students' self-rated career adaptability (CAAS) did not change significantly from before to after a CURE course](cure-no-career-adaptability-gains.md) — related

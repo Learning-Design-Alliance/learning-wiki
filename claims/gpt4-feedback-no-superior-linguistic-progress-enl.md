@@ -59,3 +59,5 @@ Six-week repeated-measures quasi-experiment: experimental group (n = 23) receive
 - [Students did not show a clear preference for writing hints with or without the GPT-4 scaffold](no-clear-preference-gpt4-scaffold.md) — related
 - [Middle-school students prefer science texts rewritten by GPT-4 to align with their learning-preference profile over generic texts](gpt4-aligned-texts-preferred-over-generic.md) — related
 - [AI-generated feedback improved overall critical writing scores more than instructor feedback over a four-week intervention](aigc-feedback-improves-overall-critical-writing-did.md) — reports the opposite
+- [University students given AI-mediated formative feedback gained more on assessment scores over eight weeks than a non-equivalent control group (19.8 versus 9.0 points)](ai-formative-feedback-raises-assessment-scores-quasi-experiment.md) — related
+- [Across tests over six weeks, students who practised with a neurological syndrome card game scored higher overall than students who practised with written case analysis](manova-time-group-interaction-effects.md) — related

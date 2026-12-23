@@ -61,3 +61,4 @@ Instrument development study reporting the validation outcome: the authors state
 - [The ICO-OCEX demonstrated high internal consistency with an overall Cronbach's alpha of 0.995](ico-ocex-internal-consistency-high-alpha.md) — related
 - [A pilot of the Slovak SSE translation in 168 first-year students showed satisfactory internal consistency (α = 0.911 overall)](slovak-sse-pilot-internal-consistency.md) — related
 - [The Spanish SCLS shows high internal consistency, with Cronbach's alpha of .885 for the total questionnaire and above .81 for both dimensions](scls-spanish-high-internal-consistency.md) — related
+- The deep understanding test showed acceptable reliability, with dimension coefficients of 0.71–0.81 and a total-score coefficient of 0.82 — related

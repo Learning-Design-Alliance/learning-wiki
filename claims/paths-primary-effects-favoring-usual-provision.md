@@ -68,3 +68,4 @@ The same ITT models of teacher-rated SDQ outcomes in the cluster RCT showed the 
 - [PATHS produced a primary effect increasing teacher-rated change in children's social–emotional competence (d = 0.47)](paths-primary-effect-teacher-rated-secchi.md) — related
 - [PATHS reduced teacher-rated emotional symptoms among children classified as at-risk at baseline](paths-secondary-emotional-symptoms-reduction-at-risk.md) — related
 - [PATHS showed no statistically significant primary effects on child-rated SSIS social skills or teacher-rated pro-social behavior](paths-no-primary-effects-child-rated-sec.md) — reports the opposite
+- [The universal SEL program Passport showed no statistically significant intention-to-treat effect on children's internalizing symptoms compared with the usual school curriculum](passport-no-effect-internalizing-symptoms.md) — related

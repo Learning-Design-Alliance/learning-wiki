@@ -75,3 +75,4 @@ Quasi-experiment with 29 seventh-grade male students randomly distributed into a
 - [Computer-Based Problem Solving produced significantly higher HOTS post-test scores than expository learning among prospective primary teachers](cbps-significant-hots-gain-prospective-teachers.md) — related
 - [The two-way ANOVA corrected model accounts for 45.2% of variance in critical thinking scores, which the authors attribute to the treatment](controversial-issues-45-percent-variance-critical-thinking.md) — related
 - [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — possibly the same claim (merge candidate)
+- [Post-test critical thinking scores differed significantly by group type with a large effect size favoring the workshop groups](anova-posttest-group-differences-large-effect.md) — related

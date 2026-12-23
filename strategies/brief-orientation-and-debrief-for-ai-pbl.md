@@ -51,6 +51,7 @@ Because simulated group-process behaviors varied across sessions, the article re
 - [Train faculty and orient students on PBL processes before and during PBL implementation](pbl-faculty-student-training-strategy.md)
 - [Pair TBL courses with faculty development sessions and student orientation on TBL objectives](faculty-development-and-orientation-for-tbl.md)
 - [Conduct virtual patient clinical reasoning training in dyads or small groups of two to three students rather than individually](vp-training-in-dyads-small-groups.md)
+- [Pair VR with brief orientation, low-stakes acclimatization, and structured debriefing for learners new to VR](orientation-acclimatization-debriefing-for-vr-naive-learners.md)
 
 ## Examples
 -

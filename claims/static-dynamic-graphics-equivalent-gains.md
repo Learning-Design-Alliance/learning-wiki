@@ -54,3 +54,4 @@ The ANCOVA on molecular properties gain scores found "no effect of Graphics Cond
 - [Dynamic slides did not improve knowledge acquisition compared to static slides](dynamic-slides-no-knowledge-benefit.md) — related
 - [The animation advantage is larger when animation is coupled with auditory commentary](animation-advantage-larger-auditory-commentary.md) — reports the opposite
 - [Intelligent tutoring systems and simulations such as dynamic mathematical tools are significantly more beneficial than hypermedia systems](its-simulations-beat-hypermedia.md) — related
+- [Movement condition made no significant difference to VR sketch quality overall; for one of three chair models, sketches made standing still were rated lower than those made while moving](static-condition-impairs-vr-sketch-quality-forced-motion-no-gain.md) — related

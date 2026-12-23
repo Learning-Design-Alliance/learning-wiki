@@ -78,3 +78,4 @@ Questionnaire study with 30 participants, all with prior STEM teaching experienc
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
 - Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related
+- [In a 20-participant usability study, 3D visualization items scored well above the neutral midpoint for clarity, intuitiveness, motivational value, and comparative efficiency](3d-visualization-usability-above-midpoint.md) — related

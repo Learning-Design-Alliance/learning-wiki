@@ -13,7 +13,7 @@ generated:
 # StrokEngine
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 design), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 A set of web-based, evidence-informed stroke assessment and intervention learning resources developed for rehabilitation clinicians by the StrokEngine team.
@@ -23,8 +23,7 @@ A set of web-based, evidence-informed stroke assessment and intervention learnin
 
 ### Claims
 
-- [All 14 tested clinicians were very or extremely satisfied with StrokEngine's layout/organization, content quality and clinical relevance, and stated they were likely to use it in the future](../claims/strokengine-clinician-satisfaction-future-use.md) [+M]
-- [Usability testing of StrokEngine with stroke rehabilitation clinicians identified five key facilitators and three key barriers to use](../claims/strokengine-usability-five-facilitators-three-barriers.md) [+W]
+- [Clinicians testing a stroke e-learning site were hindered by a hard-to-see link, content split across separate pages, and a broken search function](../claims/strokengine-usability-five-facilitators-three-barriers.md) [+W]
 
 ## Related Products and Programmes
 -

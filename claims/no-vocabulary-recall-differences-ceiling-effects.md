@@ -54,5 +54,6 @@ Vocabulary pre-test, immediate post-test, and 2-day delayed post-test (modeled a
 - [Captioning mode significantly affected listening comprehension, with full captions outperforming keyword captions and both outperforming no captions](caption-mode-anova-full-beats-keyword-beats-none.md) — related
 - [The keyword method group significantly outperformed the traditional group on a delayed recall posttest three weeks later](keyword-method-delayed-recall-advantage.md) — related
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
-- [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
-- [Vocabulary mastery of the grade eight students differed significantly before and after the Instagram-caption intervention](significant-pre-post-vocabulary-difference-instagram-captions.md) — related
+- [Eighth graders taught vocabulary with printed Instagram captions gained more on a vocabulary test than a traditionally taught group](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related
+- Vocabulary mastery of the grade eight students differed significantly before and after the Instagram-caption intervention — related
+- [Eighth graders who practised vocabulary with Instagram captions gained more on a vocabulary test than a class that did not](instagram-caption-improves-eighth-grade-vocabulary-mastery.md) — related

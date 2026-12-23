@@ -70,3 +70,4 @@ The review reports that "Children who developed dyslexia, already before reading
 - Typical reading development is accompanied by gray matter decreases and increasing white matter integrity in left-hemispheric language tracts — related
 - Compromised left-hemispheric tract integrity in children at risk for dyslexia may be compensated by higher integrity of homologous right-hemisphere tracts — related
 - [Prediction of dyslexia can be improved by adding neuroimaging measures to behavioral precursors, with infant auditory ERPs and pre-reading left vOT print sensitivity among the most consistent markers](neuroimaging-markers-improve-dyslexia-prediction.md) — a broader claim this one bears on
+- Individual improvements in letter knowledge and decoding did not correlate with structural changes of the left arcuate or left ILF after multiple-comparison correction — related

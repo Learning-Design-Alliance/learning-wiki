@@ -77,3 +77,4 @@ OLS regression comparing scaffolded novices to baseline LLM novices with a treat
 - [High teaching guidance in concept mapping yields larger effects than low guidance, though marginal after excluding influential studies](high-teaching-guidance-larger-concept-map-effects.md) — related
 - [Non-knowledge-mapping students reported concentrating more on identifying the author's argument during reading than knowledge-mapping students](non-mapping-students-concentrated-more-on-identification.md) — related
 - [Lower-performing students (bottom 20% on initial practice exams) showed a marginally non-significant trend favoring combined AI + textbook feedback over baseline](combined-feedback-trend-low-performing-students.md) — related
+- [The advantage of AI-mediated formative feedback was greater among students with low initial performance](ai-feedback-advantage-greater-low-initial-performance.md) — related

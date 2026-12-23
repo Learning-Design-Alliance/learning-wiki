@@ -58,3 +58,4 @@ Pearson correlation analysis of 30 two-person teams in a collaborative muscle-pa
 - [Unbalanced participation in dyads is negatively correlated with learning gains](unbalanced-participation-negative-learning-gains.md) — related
 - [No significant difference in JVA ratio or post-test scores by team gender composition](no-gender-composition-effect-jva-or-post-test.md) — related
 - [Educators and parents differ significantly on most interactive behaviors during a collaborative construction task, with educators encouraging exploration and joint work and parents demonstrating and directing](educators-parents-interactive-behavior-differences-tandem.md) — related
+- [Joint visual attention during training predicted practical and dynamic-image scores, and words spoken predicted dynamic-image scores, across both conditions; neither predicted static image interpretation](jva-and-words-spoken-predict-sonography-learning.md) — related

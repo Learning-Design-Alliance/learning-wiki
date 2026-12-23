@@ -56,4 +56,4 @@ Post-hoc individual comparisons in this pretest-posttest experiment with 96 firs
 - [Balanced conserver-non-conserver groups scored significantly higher than non-conserver-dominant groups on conservation at post-test](balanced-groups-beat-nd-conservation.md) — related
 - [Children improved significantly from pre- to post-test on both conservation (d = −0.52) and conflict resolution (d = −0.48)](significant-prepost-gains-both-outcomes.md) — related
 - [Peer discussion induced conservation in upward of 80% of nonconservers versus about 50% in training studies](tudge-murray-conservation-conflict-80-percent.md) — related
-- [Physical manipulatives provide assistance in all social modes of learning: individual, pairs, small groups and teacher up front](tui-manipulatives-assist-all-social-modes.md) — related
+- [Authors of a review argue that tangible user interfaces can support individual, pair, small-group and whole-class work, with displays built into the work surface suiting small groups and pairs](tui-manipulatives-assist-all-social-modes.md) — related

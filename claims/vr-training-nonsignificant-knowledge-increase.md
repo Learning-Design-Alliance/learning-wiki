@@ -47,3 +47,4 @@ One-group pretest-posttest knowledge test (20 multiple-choice questions, range 0
 ## Related Claims
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [Immersive VR local heritage learning produced a large knowledge gain from pretest to posttest in primary students](vr-local-heritage-knowledge-gain-primary.md) — related
+- [Knowledge scores in gynecological oncology were higher after a virtual CPD course than before it among 104 specialists and fellows, a small-to-moderate difference with no comparison group](virtual-cpd-gyn-onc-knowledge-gain.md) — reports the opposite

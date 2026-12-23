@@ -50,3 +50,5 @@ Descriptive comparison of post-test score dispersion from the quasi-experiment (
 - [Post-test scores of the supplementary-reading group were more homogeneous and covered a higher range than control-group scores](posttest-score-range-homogeneity.md) — related
 - [All training policies narrowed the prior-knowledge achievement gap from pretest to posttest, with BKT achieving the largest reduction (77.1%)](bkt-largest-achievement-gap-reduction.md) — related
 - [Lower-baseline students show larger OSCE gains after AISP practice, narrowing the performance gap](aisp-cortex-catch-up-effect-low-performers.md) — related
+- [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — related
+- [Post-test ESP scores were descriptively less spread out in a corpus-based (DCI) class than in a conventional class, but the variances did not differ significantly](dci-outcomes-more-homogeneous-lower-cv.md) — possibly the same claim (merge candidate)

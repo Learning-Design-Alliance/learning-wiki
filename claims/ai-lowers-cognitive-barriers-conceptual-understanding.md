@@ -54,3 +54,4 @@ Qualitative thematic analysis of interviews and open-ended questionnaires with f
 - Students reported that ChatGPT enhanced engagement, comprehension, problem-solving, and perceived relevance in Quantum Theory — related
 - [Transforming quantum-mechanics concepts into concrete computer representations is proposed as a route to deeper understanding than abstract representations allow](computer-representations-deeper-quantum-understanding.md) — related
 - Majorities of surveyed students reported that interacting with ChatGPT deepened their understanding of physics concepts and were satisfied with its adaptation to their knowledge level — related
+- [Medical students perceive AI as supporting clinical knowledge development through rapid access to updated information and conceptual integration](ai-supports-clinical-knowledge-development-perceived.md) — related

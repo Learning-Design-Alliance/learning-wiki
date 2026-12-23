@@ -90,3 +90,4 @@ Comparison of average scores across age categories under the two teaching method
 - Effects of pre-admission predictors on GPA are moderated by interactions, including age moderated by high school grade and aptitude score and conditional effects of gender, marital status, suspension, and English proficiency — related
 - [Balance tests showed no significant differences between treated and control groups in gender, age, mother's education, or parental status](edsi-covariate-balance-treatment-control.md) — related
 - [Child characteristics and group did not influence verbal comprehension change comparisons in regression models](no-covariate-effects-verbal-comprehension-gains.md) — related
+- [Satisfaction with educational methods did not differ significantly by gender](no-gender-difference-in-method-satisfaction.md) — related

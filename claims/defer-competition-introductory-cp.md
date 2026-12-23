@@ -50,3 +50,4 @@ Theoretical design argument in a retrospective curriculum design case, not an ef
 - [The redesigned CP1–CP3 sequence was implemented across nine offerings from Spring 2022 through Spring 2026, supporting feasibility rather than effectiveness](cp-sequence-nine-offerings-feasibility.md) — related
 - [Most motivational and self-regulation measures did not differ by competitive preference, though overall interest in educational psychology declined over the semester](no-competitiveness-differences-motivation-measures.md) — related
 - [Student-oriented mastery goals are also linked to increased emphasis on competition, an unexpected finding emerging only in the combined model](student-oriented-mastery-goals-competition-link.md) — related
+- [Students offered the summer program reported marginally higher mastery goal orientation than controls, with no difference in intrinsic motivation](summer-program-increased-mastery-goal-orientation.md) — related

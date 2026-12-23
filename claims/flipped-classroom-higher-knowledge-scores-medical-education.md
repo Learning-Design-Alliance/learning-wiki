@@ -11,10 +11,10 @@ evidence_strength: moderate
 newest_evidence: 2025
 source_checked: 2026-10-31
 sources:
-  - id: de-azevedo-cardoso-t-2025
+  - id: spaic-et-al-2025
     resource: "https://doi.org/10.2196/60757"
-    title: "de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
-    author: de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N.
+    title: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757"
+    author: "Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N."
     q: 3
     i: 3
     kind: quant-synthesis
@@ -28,13 +28,13 @@ sources:
 > **Currency** · newest study 2025 · checked against its sources 2026-10-31 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i3` Across 127 studies with 21,171 participants (90 observational, 37 RCTs), flipped classroom groups had significantly higher final knowledge scores than traditional-instruction groups (SMD 0.90, 95% CI 0.68-1.13, P<.001), a large difference, with substantial heterogeneity (I²=95.2%) and small-study effects; trim-and-fill attenuated it to SMD 0.30. [→ de Azevedo Cardoso T 2025](#de-azevedo-cardoso-t-2025)
+`q3 i3` Across 127 studies with 21,171 participants (90 observational, 37 RCTs), flipped classroom groups had significantly higher final knowledge scores than traditional-instruction groups (SMD 0.90, 95% CI 0.68-1.13, P<.001), a large difference, with substantial heterogeneity (I²=95.2%) and small-study effects; trim-and-fill attenuated it to SMD 0.30. [→ Spaic et al. 2025](#spaic-et-al-2025)
 
 ## Evidence
 
-### de Azevedo Cardoso T 2025
+### Spaic et al. 2025
 
-de Azevedo Cardoso T, Aung H H, Yeh W-Y, Ozdamli F, Ignjatovic A, Spaic D, Bukumiric Z, Rajovic N, Markovic K, Savic M, Milin-Lazovic J, Grubor N, Milic N, Stanisavljevic D, Despotovic A, Bokonjic D, Vladicic Masic J, Janicijevic V, Masic S, Milic N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
+Spaic, D., Bukumiric, Z., Rajovic, N., Markovic, K., Savic, M., Milin-Lazovic, J., Grubor, N., Milic, N., Stanisavljevic, D., Despotovic, A., Bokonjic, D., Vladicic Masic, J., Janicijevic, V., Masic, S., & Milic, N. (2025). The Flipped Classroom in Medical Education: Systematic Review and Meta-Analysis. Journal of Medical Internet Research. https://doi.org/10.2196/60757
 
 `q3 · i3` · `quant-synthesis · r3`
 

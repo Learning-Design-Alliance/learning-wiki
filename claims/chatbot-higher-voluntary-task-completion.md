@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: behforouz-2024
     resource: "https://doi.org/10.37237/150302"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Behforouz 2024: the intervention came bundled with another change (read from the study by two models, 2026-12-22)
 
 ## Subclaims
@@ -47,9 +48,13 @@ Task-completion counts reported for the four-week treatment with 25 students per
 
 ## Related Claims
 - [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related
-- [EFL learners using an interactive WhatsApp chatbot for three weeks outperformed control-group learners on reading comprehension post-test and delayed post-test](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
+- [EFL learners given three weeks of extra reading practice through a WhatsApp chatbot outscored learners with regular lessons only on immediate and delayed post-tests](whatsapp-chatbot-reading-comprehension-outperformed-control.md) — related
 - [Pre-intermediate EFL learners using an interactive WhatsApp chatbot alongside in-class grammar instruction made statistically significant greater posttest progress than learners receiving in-class instruction alone](whatsapp-chatbot-grammar-significant-posttest-gains.md) — related
 - [WhatsApp-delivered vocabulary instruction produced significantly higher post-test vocabulary scores than traditional classroom instruction among Iranian junior high school EFL learners](whatsapp-vocabulary-instruction-outperformed-traditional-classroom-instruction.md) — related
 - [Teaching vocabulary through TMM software produced significantly higher post-test vocabulary scores than conventional instruction in Iranian intermediate EFL learners](tmm-call-outperforms-conventional-vocabulary-instruction.md) — related
 - [Chatbot-supported blended learning increased students' assignment submissions (engagement) relative to a pre-treatment blended-learning baseline](chatbot-increased-assignment-submission-engagement.md) — related
 - [WETA was associated with markedly higher engagement activity counts than the control group, including among low-digital-literacy learners](weta-higher-engagement-equal-outcomes-across-digital-literacy.md) — related
+- [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot, on top of in-class instruction, scored higher on a punctuation posttest than learners given in-class instruction only](whatsapp-chatbot-improves-efl-punctuation.md) — related
+- [Vocational students using a WhatsApp-integrated Meta AI chatbot scored significantly higher on critical thinking than students receiving conventional instruction](whatsapp-meta-ai-chatbot-raises-vocational-critical-thinking.md) — related
+- [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot still scored higher than the control group on a delayed posttest](chatbot-punctuation-gains-retained-delayed-posttest.md) — related
+- [Students who used the chatbot three times a week more often progressed in forming constructions than those working only in lessons, and students with more trust in AI had better vocabulary and grammar results](chatbot-usage-frequency-trust-correlates-speech-activity.md) — related

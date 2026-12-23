@@ -88,3 +88,4 @@ Self-reported intent to change practice on the postmodule survey; 60 (87%) said 
 - [Students rated the ELPAS course as usable and were satisfied with all three modules](elpas-usability-satisfaction.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — related
 - [Most South Pacific participants viewed simulation favorably as a learning modality at 6 months and two-thirds reported applying course skills in clinical practice at 6 months](south-pacific-simulation-skills-applied-clinically.md) — related
+- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related

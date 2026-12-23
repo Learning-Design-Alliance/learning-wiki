@@ -63,3 +63,4 @@ Ethnographic case study of one participant (Malek) at the Digital Café over a y
 - [Unreliable internet connectivity, power outages, and outdated hardware disrupted AI-assisted ESL instruction in under-resourced schools](infrastructure-barriers-ai-esl-pakistan.md) — related
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related
 - In Australia and the Caribbean, First Nations communities are the most marginalized in educational internet access due to lasting effects of colonialism — a narrower finding that bears on this claim
+- Uneven devices and internet access were reported to make results of AI-supported history lessons inconsistent, with rural students said to gain comparably when tools were accessible — related

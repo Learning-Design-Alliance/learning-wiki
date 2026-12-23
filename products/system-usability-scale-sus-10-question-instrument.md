@@ -14,7 +14,7 @@ generated:
 # System Usability Scale (SUS) 10-question instrument
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 14 claims (12 for, 2 mixed) · 14 studies (8 design, 3 causal, 3 associational), `q2`–`q3` · 0 of 14 report an effect size · 13 claims rest on one study
+> **Evidence** · 13 claims (11 for, 2 mixed) · 13 studies (7 design, 3 causal, 3 associational), `q2`–`q3` · 0 of 13 report an effect size · 12 claims rest on one study
 
 ## Description
 A standardized 10-item questionnaire developed by John Brooke for measuring perceived usability of interactive systems and applications.
@@ -27,10 +27,9 @@ A standardized 10-item questionnaire developed by John Brooke for measuring perc
 - **System Usability Scale as the usability evaluation instrument for comparing old and new e-learning designs**: The System Usability Scale (SUS) was used to measure the usability of the e-learning system, comparing the old system with the new design. The article states that "Evaluation is conducted using the System Usability Scale (SUS) to measure the usability of the system, comparing the old system and the new design." SUS scores were mapped to acceptability categories and adjective ratings. (Aleandra Putra (2025))
 
 ### Claims
-- [The PENTAS examination application receives an average SUS score of 46.00, which falls into the Unacceptable category](../claims/pentas-sus-score-46-unacceptable.md) [+M]
-- [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](../claims/codesaya-sus-scores-familiar-unfamiliar.md) [+M]
-- [SUS is valid and reliable for evaluating the perceived usability of LMSs and remains robust even for small sample sizes](../claims/sus-valid-reliable-robust-small-samples-lms.md) [+M]
-- [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](../claims/lms-perceived-usability-satisfactory-mean-sus-76-27.md) [+M]
+- [Students who had used the CodeSaya programming site for two months rated its usability 72.1 on the SUS, and students who had used it for two weeks rated it 70](../claims/codesaya-sus-scores-familiar-unfamiliar.md) [+M]
+- [The System Usability Scale gives consistent scores for learning management systems, and samples of 6 to 14 students usually match the full-sample mean](../claims/sus-valid-reliable-robust-small-samples-lms.md) [+M]
+- [University students rated two learning management systems at a mean SUS score of 76, a benchmark for judging other systems](../claims/lms-perceived-usability-satisfactory-mean-sus-76-27.md) [+M]
 - [The mobile game prototype received a high subjective usability score on the System Usability Scale](../claims/mobile-game-high-sus-usability-score.md) [+M]
 - [First-version MR application scores 83.60% on the system usability scale and all participants report its visualizations helpful](../claims/mr-application-sus-83-6-visualizations-helpful.md) [+W]
 - [Learning Moment achieved high perceived usability, with a mean System Usability Scale score of 80.9 among medical and physician assistant students](../claims/lm-mean-sus-score-80-9.md) [+W]
@@ -67,10 +66,9 @@ A standardized 10-item questionnaire developed by John Brooke for measuring user
 - **System Usability Scale (SUS) questionnaire for perceived usability evaluation**: The System Usability Scale (SUS) is described by the article as "a well-researched and widely used questionnaire for perceived usability evaluation". In this article it is applied to evaluate the perceived usability of two learning management systems across eleven studies involving 769 students, yielding a mean SUS score of 76.27. The article demonstrates its validity and reliability for LMS evaluation and its robustness for small sample sizes. (Orfanou et al. (2015))
 
 ### Claims
-- [The PENTAS examination application receives an average SUS score of 46.00, which falls into the Unacceptable category](../claims/pentas-sus-score-46-unacceptable.md) [+M]
-- [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](../claims/codesaya-sus-scores-familiar-unfamiliar.md) [+M]
-- [SUS is valid and reliable for evaluating the perceived usability of LMSs and remains robust even for small sample sizes](../claims/sus-valid-reliable-robust-small-samples-lms.md) [+M]
-- [The perceived usability of the evaluated LMSs (eClass and Moodle) is at a satisfactory level, with a mean SUS score of 76.27](../claims/lms-perceived-usability-satisfactory-mean-sus-76-27.md) [+M]
+- [Students who had used the CodeSaya programming site for two months rated its usability 72.1 on the SUS, and students who had used it for two weeks rated it 70](../claims/codesaya-sus-scores-familiar-unfamiliar.md) [+M]
+- [The System Usability Scale gives consistent scores for learning management systems, and samples of 6 to 14 students usually match the full-sample mean](../claims/sus-valid-reliable-robust-small-samples-lms.md) [+M]
+- [University students rated two learning management systems at a mean SUS score of 76, a benchmark for judging other systems](../claims/lms-perceived-usability-satisfactory-mean-sus-76-27.md) [+M]
 
 ## Related Products and Programmes
 -

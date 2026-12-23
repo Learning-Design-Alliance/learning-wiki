@@ -23,7 +23,7 @@ sources:
 # Drill & Practice
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 9 claims (5 for, 2 mixed, 2 against) · 6 studies (4 causal, 2 theoretical), `q1`–`q3` · 1 of 6 report an effect size · 9 claims rest on one study
+> **Evidence** · 10 claims (5 for, 3 mixed, 2 against) · 7 studies (5 causal, 2 theoretical), `q1`–`q3` · 1 of 7 report an effect size · 10 claims rest on one study
 
 ## Description
 Drill and practice is the element in which learners repeatedly perform a focused skill or response pattern until it becomes more fluent or automatic. It is useful when subskills need rapid, accurate execution to support later complex performance.
@@ -58,6 +58,7 @@ Drill and practice is the element in which learners repeatedly perform a focused
 - [Typewriting practice focused on the most frequent letter combinations produced much more rapid improvement than the usual procedure](../claims/typewriting-practice-frequent-letter-combinations.md) [~W]
 - [Provisional practice requirements vary with bond difficulty and pupil ability, from twelve practices for easy bonds to hundreds for difficult ones](../claims/provisional-practice-amounts-by-difficulty.md) [~W]
 - [A class-wide peer-tutorial reading racetracks intervention with motivational components produced a significant Time × Group interaction in words read correctly (partial η2 = 0.76).](../claims/peer-tutorial-reading-racetracks-improve-sight-word-fluency.md) [+W] — attached 2026-12-10 from Anne Barwasser et al. (2022), which proposed "Reading racetracks: an educational board game for intense sight word practice".
+- [Eighth graders who practised pronunciation with a drill chatbot for three sessions gained about as little as a conventionally taught class (N-Gain 0.25 vs 0.21)](../claims/drill-practice-chatbot-improves-pronunciation-low-ngain.md) [~W] — attached 2026-12-23 from Iskandar et al. (2025), which proposed "Drill-and-practice pronunciation chatbot with interactive dialogue exercises"; tests this page's relationship.
 
 ## Related Elements
 - [Part-Task Practice](part-task-practice.md)

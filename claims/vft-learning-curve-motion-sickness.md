@@ -54,3 +54,4 @@ From the same 168-respondent Likert survey, the statement that understanding too
 - [Cybersickness remains a persistent practical challenge, affecting approximately 42% of VR users, and can occur in AR where symptoms may exceed those in VR](cybersickness-prevalence-vr-ar-immersive-learning.md) — related
 - [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related
 - [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — related
+- Participants agreed that the Merge headset added to the learning experience and aided critical thinking, though it provoked cybersickness in some — related

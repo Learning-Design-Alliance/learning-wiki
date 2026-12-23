@@ -66,3 +66,4 @@ The study is the standard citation for the view that children's misconceptions a
 - [Completing the EARTH-2 before versus after an interview made no significant difference to children's consistency with mental models](earth-interview-timing-no-consistency-effect.md) — related
 - [Older children give more consistent responses about the earth, supporting the fragmentation account's quantitative-growth view](earth2-age-predicts-consistency.md) — related
 - [Latent class analysis of children's EARTH responses finds no classes corresponding to Vosniadou and Brewer's initial or synthetic mental models of the earth](lca-refutes-vosniadou-earth-mental-models.md) — related
+- [Educators hold core assessment ideals that align with Vosniadou's naïve theories, including reliance on high-stakes stressful examinations](educator-core-ideals-as-naive-theories.md) — a narrower finding that bears on this claim

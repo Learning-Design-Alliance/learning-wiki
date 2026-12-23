@@ -73,3 +73,4 @@ Same 26-student pre/post evaluation, questions (b) and (c) on constructing matri
 - [Working through the Mach-Zehnder interferometer QuILT improved average performance from 48% to 83%, with all but one of 12 students earning perfect scores on three polarizer questions](quilt-mach-zehnder-pre-post-gain.md) — related
 - [QuILT work produces significant gains in correct quantum-mechanical reasoning that are retained, while classical reasoning shows no change or very small positive gain](quilt-larmor-quantum-reasoning-gains-retained.md) — a broader claim this one bears on
 - [The DPT QuILT significantly improved pretest-to-posttest performance for both undergraduates and graduate students](quilt-improves-dpt-prepost-scores.md) — related
+- [Pretest–posttest scores rose from 66.11 to 90.56 with N-gain 0.725 after one SIRKULASIKU session (Wilcoxon p < 0.001, r = 0.85)](sirkulasiku-prepost-learning-gain.md) — related

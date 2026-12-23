@@ -93,6 +93,8 @@ The authors recommend integrating well-designed VSGs into nursing education as p
 - [Use needs-based, leveled, personalized e-learning as a complementary tool for continuous training of operating room nurses](needs-based-elearning-complementary-continuous-education.md)
 - [Embed AR-based virtual patient tools as supplementary clinical reasoning modules within relevant courses](embed-vpar-supplementary-module-strategy.md)
 - [Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design](staged-simulation-plus-didactic-blend-strategy.md)
+- [Deploy metaverse-based clinical training where placement capacity is limited or access to high-risk units is restricted](metaverse-training-for-limited-clinical-placements.md)
+- [Deploy the serious video game as a scalable, preventive first step in a stepped-care approach for the general population aged 45 and older](stepped-care-video-game-first-step-strategy.md)
 
 ## Examples
 -

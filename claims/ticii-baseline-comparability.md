@@ -50,3 +50,4 @@ Pearson's chi-square baseline comparison of the two groups' level distributions 
 - [Chatbot and search engine classes showed no significant baseline differences in science learning ability and knowledge before the intervention](class-level-baseline-equivalence-chatbot-vs-search-engine.md) — related
 - Treatment and control groups were statistically equivalent at baseline on math scores, gender, and age — related
 - [The nine-module TICII-informed methodical system comprises eight types of methodical tasks, project-based activities, pedagogical simulations, and the EduAI platform, targeting seven functional competence criteria](ticii-methodical-system-components.md) — related
+- Before the intervention, the emotional-intelligence level distributions of the experimental and control groups did not differ statistically — related

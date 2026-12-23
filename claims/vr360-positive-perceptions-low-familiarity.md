@@ -51,3 +51,4 @@ Perception survey administered before the workshop to 169 participants using a s
 - [After training, 85%–92% of nurses self-reported agreeing or strongly agreeing that the VR materials achieved their purpose and that they would recommend them](nurses-positive-responses-vr-materials-85-92-percent.md) — related
 - [Despite generational familiarity with technology, students uniformly requested more familiarization with VR hardware and free exploration before managing a virtual patient](students-requested-vr-hardware-familiarization.md) — related
 - [Prior online learning experience (familiarity and perceived usefulness) is positively associated with medical students' evaluation of and satisfaction with ongoing formal online education](prior-experience-positive-perceptions-online-education.md) — related
+- Most students were already familiar with gamification and were willing to integrate educational games into the teaching-learning process — related

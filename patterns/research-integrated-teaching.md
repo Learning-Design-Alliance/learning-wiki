@@ -14,7 +14,7 @@ grain_size: course
 # Research-Integrated Teaching
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (21 for, 7 mixed, 2 against) · 22 studies (8 design, 7 causal, 4 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 22 report an effect size · 30 claims rest on one study
+> **Evidence** · 31 claims (22 for, 7 mixed, 2 against) · 23 studies (8 causal, 8 design, 4 qualitative, 1 quant-synthesis, 1 review, 1 associational), `q1`–`q3` · 2 of 23 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 
@@ -101,6 +101,7 @@ This pattern is scoped to a course that ends in a research artifact. It is not a
 4. **Report & feedback** (consolidate): [Formative Assessment](../elements/formative-assessment.md). Students write up or present the research artifact and receive feedback or credit on the research attempt.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After the experimental system of specialized courses, engineering students' research competency levels were high versus their levels at the initial stage](../claims/research-competency-higher-after-single-problem-course-system.md) [+M]
 - [Education students' self-reported research skills were significantly higher at post-test after applying the four-component systematization model](../claims/systematization-model-improves-research-skills.md) [+M]
@@ -109,6 +110,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Over 80% of RFPETM students gave positive evaluations of the model's teaching methods, learning experiences, and cultivation of innovative abilities](../claims/rfpetm-positive-student-evaluations-over-80-percent.md) [+M]
 - [Repeated practice and blended learning showed no advantage in RCR course effectiveness, failing to replicate prior review findings](../claims/rcr-repetition-blended-null-results.md) [~M]
 - [Developing curricular design knowledge enables small-scale responsive adaptations within a structured curriculum](../claims/curricular-knowledge-enables-responsive-instructional-moves.md) [~M]
+- [RTCi students published significantly more papers per student than OSBC students, across all three journal-quality categories](../claims/rtci-higher-publication-output-than-osbc.md) [+W] — attached 2026-12-23 from Lu Wang et al. (2025), which proposed "Medical education institutions could consider adopting the RTCi teaching method to enhance educational outcomes"; tests this page's relationship.
 
 ## Related Patterns
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md): organises a skill around expert modelling, coaching and fading within a domain, whereas this pattern fixes a course-level order that ends in an original artifact.

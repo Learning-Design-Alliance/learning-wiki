@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: alshehri-oao-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1830103"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Alshehri OAO 2026: groups were assigned but students were analysed as independent · Alshehri OAO 2026 (2): groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -86,3 +86,4 @@ Within-group paired-samples analyses reported descriptively in the same study. T
 - [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
 - [TikTok-based speaking tasks are associated with a very large pre/post improvement in speaking accuracy (Hedges g = 2.13), based on a single extractable study](tiktok-speaking-accuracy-hedges-g-2-13.md) — related
 - [The experimental class rated its critical thinking significantly higher than the control class on the final Critical Thinking Skills Scale (η² = 0.80)](experimental-outperformed-control-final-test.md) — related
+- [Undergraduate physics students taught with case-based learning plus an AI chatbot gained more in critical thinking than students taught with case-based learning alone (mean rise of 0.98 vs 0.52 points)](ai-cbl-higher-critical-thinking-gains.md) — related

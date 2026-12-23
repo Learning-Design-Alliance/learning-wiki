@@ -62,6 +62,7 @@ The article recommends moving beyond restrictive governance toward "a framework 
 - [Develop student AI literacy and institutional GenAI policies, guidelines and safeguards for responsible integration](genai-literacy-and-institutional-policy-strategy.md)
 - [Balance GenAI integration by permitting documented use while steering students toward deliberate engagement in user research and feedback analysis](balanced-genai-integration-hci-courses.md)
 - [Teach students AI literacy and critical evaluation skills for productive genAI use in STEM coursework](ai-literacy-critical-evaluation-genai-strategy.md)
+- [Use the proposed framework as a guideline for developing future inclusive educational technologies](assistive-framework-guideline-inclusive-tech-development.md)
 
 ## Examples
 -

@@ -35,4 +35,4 @@ ITEM is a 40-item multidomain self-report questionnaire developed by its origina
 
 ## Key Sources
 - Alblooshi AS, Almarzooqi FM, Almansoori TM, Punn A, Alameen MG, Kieu A, AlRadini FA. (2026). Refining the Immersive Technology Evaluation Measure for Virtual Reality Clinical Skills Among Native Arabic-Speaking Medical Students: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/95904
-- Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
+- Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301

@@ -53,3 +53,4 @@ Within-group paired t-tests before and after the class (Table 3). The PBL-FC gro
 - [First-year medical students' self-assessed SDL competency total scores increased significantly from midpoint to endpoint of a PBL-based CRE course (d = 0.44)](cre-course-significant-self-assessed-sdl-gain.md) — related
 - [PBL produces greater gains in self-directed learning ability than SDL in nursing students](pbl-greater-sdla-gains-than-sdl-nursing.md) — related
 - [TFC students showed significantly greater improvement in self-directed learning ability than lecture-based students on the SDLI](tfc-improves-self-directed-learning-ability.md) — related
+- [Teachers rated their competency in assessing self-directed learning higher after a STEAM platform-and-coaching programme than before it (d = 1.02, one group)](sdl-assessment-domain-large-gain.md) — related

@@ -59,4 +59,4 @@ ANOVA with Tukey's HSD on post-task Intrinsic Motivation Inventory responses fro
 - Control-group students showed no significant change in intrinsic motivation over the same semester — related
 - [AI-assisted adaptive pretesting increases interest and enjoyment relative to fixed pretesting on a complex exploratory task, but not other motivational dimensions](ai-pretesting-interest-enjoyment-gain.md) — related
 - [Students perceived ChatGPT as a knowledgeable instructor, a friendly learning-context creator, and a passionate learning motivator](ai-three-roles-instructor-context-motivator.md) — related
-- [Mobile AI-powered ChatGPT post-lesson review fosters increased motivation, perceived learning, and trust](chatgpt-mobile-review-motivation-trust.md) — related
+- [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices rated their motivation, perceived learning and trust higher than a class that reviewed with the teacher](chatgpt-mobile-review-motivation-trust.md) — related

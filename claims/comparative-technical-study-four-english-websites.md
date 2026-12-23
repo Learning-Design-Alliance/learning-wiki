@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A comparative functionality and usability study of four English learning websites identifies their strengths and weaknesses for self-directed learners
-description: A comparative functionality and usability study of four English learning websites identifies their strengths and weaknesses for self-directed learners
+title: "Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing"
+description: "Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing"
 id: comparative-technical-study-four-english-websites
 status: review
 generated:
@@ -14,20 +14,21 @@ sources:
     resource: "https://doi.org/10.25304/rlt.v28.2353"
     title: "Aguayo, N., & Ramírez, C. M. (2020). Does technical assessment matter? Functionality and usability testing of websites for ESL/EFL autonomous learners. Research in Learning Technology, 28. https://doi.org/10.25304/rlt.v28.2353"
     author: "Aguayo, N., & Ramírez, C. M."
-    q: 2
+    q: 1
     i: "?"
+    n: 4 websites
     kind: design
     rigour: "?"
 ---
 
-# A comparative functionality and usability study of four English learning websites identifies their strengths and weaknesses for self-directed learners
+# Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r?` · `q2`
+> **Evidence** · 1 study · design `r?` · `q1` · n=4 websites
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A comparative study of ESOLCourses, BBC, British Council and Cambridge English websites, analysed with a functionality and usability checklist, identifies the strengths and weaknesses of these language learning websites. [→ Aguayo 2020](#aguayo-2020)
+`q1 i?` British Council met 80.3% of checklist items, BBC 77% and ESOL Courses 57.4%; 17 of the 18 unmet functionality items concerned learning-specific technology such as saving progress and evaluating speaking and writing, while navigation was a strength. [→ Aguayo 2020](#aguayo-2020)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Aguayo, N., & Ramírez, C. M. (2020). Does technical assessment matter? Functionality and usability testing of websites for ESL/EFL autonomous learners. Research in Learning Technology, 28. https://doi.org/10.25304/rlt.v28.2353
 
-`q2 · i?` · `design · r?`
+`q1 · i? · n=4 websites` · `design · r?`
 
-Preliminary comparative study, described in the abstract, of four websites from the LinguApp corpus: "ESOLCourses, BBC, British Council and Cambridge English". The article text available here does not print the per-website results, so no effect sizes or rankings are reported.
+Two authors rated four free websites for self-directed learners ("ESOLCourses, BBC, British Council and Cambridge English") against their own draft checklist of functionality and usability, not yet externally validated. No learners took part and no learning was measured. Sites that ranked high on functionality did not always rank high on usability: BBC came first on one and third on the other.
 
 > "we offer a comparative study of four renowned websites from the LinguApp corpus: ESOLCourses, BBC, British Council and Cambridge English."
 
@@ -45,4 +46,4 @@ Preliminary comparative study, described in the abstract, of four websites from 
 
 
 ## Related Claims
-- [Preliminary checklist results indicate a need to strengthen web performance to reinforce autonomous language students' experience](web-performance-strengthens-autonomous-learner-experience.md) — possibly the same claim (merge candidate)
+- [Free English-learning websites lack the first-use guidance, interaction and task feedback that self-directed learners need, a checklist review of four sites suggests](web-performance-strengthens-autonomous-learner-experience.md) — possibly the same claim (merge candidate)

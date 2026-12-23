@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: kleopatra-mageira-2022
     resource: "https://doi.org/10.3390/app12073239"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` 91% of participants agreed a student can learn cultural content with a chatbot, 93% found the conversation engaging, 98% found it user-friendly, and 91% found the dialogue simple and understandable. [→ Kleopatra Mageira 2022](#kleopatra-mageira-2022)

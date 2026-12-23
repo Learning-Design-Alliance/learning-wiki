@@ -51,3 +51,4 @@ Authors' discussion of observed advantages during the study, citing Yildiz and A
 - [VR and physical simulation produced no significant difference in radiographic exposure-setting errors](vr-physical-simulation-no-exposure-error-difference.md) — related
 - [The blended UBE course was delivered at a fraction of typical commercial training cost](blended-ube-course-low-cost-efficiency.md) — related
 - [In operation-skill training, experimental group students correctly controlled the status of 47 facilities and equipment across working conditions while control group students made mistakes](experimental-group-correct-47-equipment-control.md) — related
+- [In a heavy-equipment case study, horticultural farmers trained in VR were reported to learn tractor and tillage operation faster and more safely than with training on physical equipment](vr-heavy-equipment-case-study-safer-faster.md) — related

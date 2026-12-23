@@ -55,3 +55,4 @@ Review synthesis of dosage parameters (Table 1): per-session durations from 7 mi
 - [Tier 2 dosage and scheduling findings are mixed: more frequent kindergarten sessions helped, but first-grade studies found no outcome differences across 16-hour and 32-hour schedules](tier2-dosage-scheduling-mixed-findings.md) — related
 - [VR interventions reduced anxiety or improved emotional state in six of seven CRC studies, with significant state-anxiety reductions in two RCTs](vr-reduces-anxiety-crc-patients.md) — related
 - [No overall dose-response association between modules completed and attendance outcomes; exploratory analyses suggest the emotional-divorce-content theme relates to partial absence](ses-nxt-dose-response-null-exploratory.md) — related
+- [The authors report VR rehabilitation sessions 32% shorter than conventional ones, though the trial protocol set the same session length for both groups](vr-rehab-session-time-reduction.md) — related

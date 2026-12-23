@@ -49,3 +49,6 @@ Authors' interpretation in the discussion, not a separately tested result: they 
 - [Extraneous load showed low internal consistency (α = 0.283), limiting its interpretability in this VR anatomy context](incarne-extraneous-load-poor-reliability.md) — related
 - [The authors attribute the absent additive effect to possible cognitive overload of novice learners exposed to multiple complex modalities simultaneously](cognitive-overload-explanation-dual-modality.md) — a broader claim this one bears on
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
+- [Olfactory stimulus in IVR significantly reduced cognitive load relative to the non-olfactory control, with a medium effect](olfactory-ivr-reduced-cognitive-load.md) — reports the opposite
+- [Adding olfactory stimulus to IVR fire safety training did not significantly improve learning performance relative to the non-olfactory control](olfactory-stimulus-no-learning-performance-gain.md) — related
+- [Olfactory stimulus in IVR significantly increased positive emotional valence and emotional arousal relative to the non-olfactory control](olfactory-ivr-increased-valence-and-arousal.md) — related

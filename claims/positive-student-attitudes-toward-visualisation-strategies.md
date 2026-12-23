@@ -56,3 +56,4 @@ A 15-item, 5-point Likert-scale questionnaire adapted from Mesmeh (2012) was adm
 - [Students held positive attitudes toward the DGE, rating it helpful for learning limit concepts (3.73/5) and interesting (4.4/5)](positive-student-attitudes-toward-dge-limit-activities.md) — related
 - [Omani students hold positive attitudes towards using the 3D-lab in teaching](3dl-positive-student-attitudes-oman.md) — related
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
+- Experimental-group students rated the card game highly for interest and memory value, with 93% saying card matching helps associate symptoms with memory — related

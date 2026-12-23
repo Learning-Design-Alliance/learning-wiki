@@ -55,3 +55,4 @@ Quasi-experimental pretest-treatment-posttest study of 30 Iranian EFL learners (
 - [Using a GBL role-playing game as an assessment tool did not affect EFL students' English test performance compared with a Google Forms test](gbl-assessment-no-performance-effect-efl.md) — reports the opposite
 - [AI chatbot use produced no significant difference in learning outcomes compared with traditional instruction in a higher education quasi-experiment](ai-chatbots-no-learning-outcome-difference.md) — reports the opposite
 - [Chatbot-assisted self-regulated vocabulary learning improves EFL learners' incidental vocabulary knowledge more than traditional instruction](chatbot-srl-improves-incidental-vocabulary.md) — related
+- [EFL learners in a game-based online class scored higher on end-of-term language achievement than a traditionally taught class in an 8-week quasi-experiment](gbl-improves-efl-language-achievement-quasi-experiment.md) — related

@@ -72,3 +72,4 @@ Combined-semester E-EDAT descriptive comparison between matched groups: CURE Pre
 - [Students in externally collaborative CUREs (ec-CUREs) show greater gains in experimental design ability than students in single-institution CUREs or no-CURE courses](ec-cure-edat-experimental-design-gains.md) — related
 - [Full-semester CURE students score higher on experimental design than control students, while module CURE students do not differ significantly from either group](ccure-edat-experimental-design-advantage.md) — related
 - [Students' experimental design skills improved significantly on the MV-EDAT transfer task after completing UED](ued-improves-mv-edat-transfer.md) — related
+- [Research design ability scores on the EDAT/E-EDAT rose from pre-test to post-test in one group with no comparison group](cure-edat-research-design-gains.md) — related

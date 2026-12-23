@@ -53,3 +53,4 @@ Multiple regression of competency scores on age, education, total work experienc
 - [Post-intervention EBP skills differed by age, workplace, and years of experience but not by sex](ebp-skills-age-workplace-experience-differences.md) — related
 - [The web-based EBP training program significantly improved nurses' self-reported EBP skills scores](web-based-ebp-training-improved-nurse-skills.md) — related
 - [Age, years since graduation, weekly service hours, and daily patient load are statistically associated with EBP questionnaire categories](demographics-associated-ebp-categories.md) — related
+- [Older participants scored lower on the VR pursuit task before training but not after it, in both the VR and PC groups, on a test where nearly everyone scored close to the maximum](helix-age-predictor-baseline-not-post.md) — related

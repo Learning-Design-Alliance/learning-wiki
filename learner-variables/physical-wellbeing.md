@@ -13,7 +13,7 @@ generated:
 # Physical Well-Being
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 291 claims (180 show a difference, 63 mixed, 48 no difference) · 166 studies (58 associational, 56 causal, 23 review, 19 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 45 of 166 report an effect size · 285 claims rest on one study
+> **Evidence** · 293 claims (181 show a difference, 64 mixed, 48 no difference) · 167 studies (58 associational, 57 causal, 23 review, 19 quant-synthesis, 7 qualitative, 2 design, 1 theoretical), `q1`–`q4` · 46 of 167 report an effect size · 287 claims rest on one study
 
 ## Description
 Physical well-being covers a learner's overall physical health: nutrition, regular physical activity and fitness, and good sleep. The LVN's case for it is that the benefits reach beyond the body: learners in good health benefit in cognitive skills, focus and mood, which can support academic performance, and in the early years it frames the same idea as physical fitness, with regular exercise strengthening cognitive skills. Exercise is described as particularly helpful for learners with ADHD. Physical activity tends to fall during adolescence, and for adults, education can itself improve health as health literacy grows and learners become better able to advocate for their needs. Body mass index is the one measure the LVN lists. It overlaps with [sleep](sleep.md), which is one of its components, and with [attention](attention.md) and [executive function](executive-function.md), which are among the outcomes exercise is linked to.
@@ -337,6 +337,8 @@ Physical well-being covers a learner's overall physical health: nutrition, regul
 - [A 12-month structured aerobic morning-run program significantly improves cardiorespiratory endurance in preschoolers beyond natural maturation (large effect)](../claims/aerobic-morning-run-improves-cardiorespiratory-endurance-preschoolers.md) [+M] — measured as an outcome of the instruction studied
 - [The aerobic intervention produced no additional gains beyond natural maturation in speed, strength, coordination, flexibility, balance, or body composition](../claims/aerobic-morning-run-null-effects-other-fitness-dimensions.md) [-M] — measured as an outcome of the instruction studied
 - [The three physical and emotional well-being indicators of the affective-motivational dimension showed no significant pre-test–post-test change in self-reported ratings in the experimental group](../claims/well-being-indicators-unchanged-experimental.md) [-M] — measured as an outcome of the instruction studied
+- [Adults aged 45+ given a video-game cognitive-behavioral active aging program reported better change than an online information group on 13 health, well-being, memory, diet and activity outcomes, partly because the control group's scores fell](../claims/video-game-cbt-active-aging-interaction-effects.md) [+M] — measured as an outcome of the instruction studied
+- [Within the video game group, self-reported health, well-being, memory, physical activity and sleep hygiene were better after the program than before; for memory satisfaction and sleep hygiene the change did not differ from the control group's](../claims/video-game-active-aging-within-group-gains.md) [~W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Body Mass Index (BMI)**: a measure of body fat calculated from height and weight.

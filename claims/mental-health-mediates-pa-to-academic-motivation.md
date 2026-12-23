@@ -57,3 +57,4 @@ Structural equation modeling with bootstrapping (5,000 resamples) on the three-w
 - [Physical and mental health significantly mediates the relationship between physical activity and academic achievement (indirect β = 0.052, 14.86%)](pmh-mediation-pa-aa.md) — related
 - [Mental health mediates the positive effect of physical activity on academic achievement at low and medium activity levels but not at high levels](mental-health-mediation-physical-activity-achievement.md) — related
 - [Self-motivation predicts both academic performance and regular participation in physical activity](self-motivation-predicts-performance-activity.md) — related
+- [Both groups rated motivation, teaching materials, and the course concept in similarly high ranges throughout the course](motivation-and-material-ratings-equivalent.md) — related

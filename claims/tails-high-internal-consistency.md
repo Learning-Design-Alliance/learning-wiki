@@ -110,3 +110,5 @@ The article's abstract reports the psychometric outcome across the validation sa
 - [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
 - [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
 - [The study's performance and engagement instruments showed high reliability and content validity](vr-study-instrument-reliability-validity.md) — related
+- The Persian self-assessment questionnaire of clinical leadership competencies showed high reliability in this residency sample (Cronbach’s alpha 0.956) — related
+- All wireframe-outcome test items in the study were valid and reliable (Cronbach's Alpha > 0.60) — related

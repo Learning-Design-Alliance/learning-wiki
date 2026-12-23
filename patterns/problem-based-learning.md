@@ -29,7 +29,7 @@ grain_size: unit
 # Problem-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 214 claims (101 for, 98 mixed, 15 against) · 121 studies (48 causal, 33 quant-synthesis, 14 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 31 of 121 report an effect size · 209 claims rest on one study
+> **Evidence** · 216 claims (103 for, 98 mixed, 15 against) · 122 studies (49 causal, 33 quant-synthesis, 14 review, 8 design, 8 theoretical, 7 qualitative, 3 associational), `q1`–`q4` · 30 of 122 report an effect size · 211 claims rest on one study
 
 ## Description and scope
 
@@ -194,6 +194,8 @@ The twelve claims listed here before that wave were read against the model on 20
 - [PBL students showed significantly greater post-test gains in conceptual understanding and problem-solving than lecture-based controls, with a very large effect size (Cohen's d = 1.85) versus a moderate one (d = 0.72)](../claims/pbl-physics-large-gains-conceptual-problem-solving.md) [+W] — attached 2026-12-12 from Wang C et al. (2025), which proposed "Four course design principles for PBL in university physics: realism and relevance, alignment with curriculum standards, operability and focus, and a supportive environment"; tests this page's relationship.
 - [PBL empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to a defined problem](../claims/pbl-empowers-research-theory-practice-integration.md) [+W] — attached 2026-12-14 from John R. Savery (2006), which proposed "PBL organized around developing a viable solution to a defined problem".
 - [Improved PBL advantages for rubber dam isolation concentrate in interpersonal domains, with no significant operational-capability difference](../claims/improved-pbl-rdi-interpersonal-advantages.md) [~M] — attached 2026-12-17 from Jiang Wen et al. (2026), which proposed "Improved PBL four-phase model integrating collaborative inquiry, instructor-guided synthesis, discussion, and immediate supervised clinical practice"; tests this page's relationship.
+- [PBL supported by QR codes raised sixth-graders' intellectual over-excitability on a situational test and a teacher observation card](../claims/pbl-qr-codes-raised-intellectual-over-excitability.md) [+W] — attached 2026-12-23 from Daha (2025), which proposed "Design learning situations around real problems supported by stimulating technological tools to activate over-excitability and creativity"; tests this page's relationship.
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](../claims/pbl-qr-codes-raised-creative-performance.md) [+W] — attached 2026-12-23 from Daha (2025), which proposed "Design learning situations around real problems supported by stimulating technological tools to activate over-excitability and creativity"; tests this page's relationship.
 
 ## Illustrative design instance and observation record
 
@@ -293,7 +295,7 @@ This pattern is scoped to problem-centred units in which an explicit consolidati
 - [Two aspects of the clinical PBL course drew relatively lower satisfaction: the self-directed-learning role required of students and the appropriateness of practice sites](../claims/lower-satisfaction-self-directed-role-and-practice-site.md) [~W]
 - [The review attributes to a meta-analysis that PBL pharmacy students performed better on midterm (OR = 1.46) and final examinations (OR = 1.60) than traditional-learning students, with no difference in subjective evaluations](../claims/meta-analysis-pbl-pharmacy-exam-performance-advantage.md) [+W]
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](../claims/bl-pbl-outperform-tlm-algebra.md) [+W]
-- [PBL in small groups supports creativity through openness to new ideas, handling problems from different angles, and imagining various solutions](../claims/pbl-small-group-creativity.md) [+W]
+- [Interviewed about small-group PBL, six pre-service teachers mentioned being open to new ideas, handling problems from different angles and imagining various solutions](../claims/pbl-small-group-creativity.md) [+W]
 - [PBL group pre-service teachers report higher self-confidence, self-efficacy, and intrinsic motivation than LBCC peers](../claims/pbl-affective-attainments-motivation.md) [+W]
 - [PBL group pre-service teachers report challenging, creative, cognitive, affective, and group-related positive learning keys](../claims/pbl-positive-learning-keys-qualitative.md) [+W]
 - [Among surveyed students, PBL students moderately out-performed non-PBL students on grade A achievement (chi-square p=0.065)](../claims/pbl-grade-a-chi-square-surveyed.md) [~W]

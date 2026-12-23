@@ -61,6 +61,7 @@ Based on nurses' feedback and the authors' recommendations, digital training pla
 - [Use a gamified web platform to teach pain neurophysiology in health science curricula](gamified-web-platform-pain-education-strategy.md)
 - [Strengthen metaverse-based teaching by adding gamified, simulation, and collaborative activities, extending exposure, and using objective assessments](matosh-future-enhancement-strategies.md)
 - [Extend PE learning beyond the classroom with short instructional videos on a collaborative social platform](extend-pe-learning-with-short-videos-social-platform.md)
+- [Add a Newcomer Guidance Module and offline technical training to mitigate the digital divide in platform-based nurse training](necp-newcomer-guidance-module-strategy.md)
 
 ## Examples
 -

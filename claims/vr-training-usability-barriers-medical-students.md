@@ -9,13 +9,13 @@ generated:
   at: 2026-11-05
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 recheck_by: 2029
 sources:
-  - id: chartash-david-2026
+  - id: sharma-et-al-2026
     resource: "https://doi.org/10.2196/74301"
-    title: "Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
-    author: Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris
+    title: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301"
+    author: "Sharma, V., Park, S., Voinescu, A., & Jacobs, C."
     q: 2
     i: "?"
     kind: qualitative
@@ -26,16 +26,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Medical students reported headset wearability discomfort, cost concerns, technical glitches, and a need for more scenario variability and familiarization time as usability barriers to VR training. [→ Chartash David 2026](#chartash-david-2026)
+`q2 i?` Medical students reported headset wearability discomfort, cost concerns, technical glitches, and a need for more scenario variability and familiarization time as usability barriers to VR training. [→ Sharma et al. 2026](#sharma-et-al-2026)
 
 ## Evidence
 
-### Chartash David 2026
+### Sharma et al. 2026
 
-Chartash David, Jones Geraint, Mergen Marvin, Sanverdi Mustafa, Sharma Vanshika, Park Sohee, Voinescu Alexandra, Jacobs Chris. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
+Sharma, V., Park, S., Voinescu, A., & Jacobs, C. (2026). Medical Students’ Experiences With Virtual Reality Simulation Training: Qualitative Study. JMIR Medical Education. https://doi.org/10.2196/74301
 
 `q2 · i?` · `qualitative · r3`
 

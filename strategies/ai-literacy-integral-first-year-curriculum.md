@@ -53,6 +53,7 @@ The article recommends that AI literacy education be built into first-year curri
 - [Embed resilience and coherence-strengthening interventions into existing curricular structures rather than standalone courses](embed-soc-interventions-existing-frameworks.md)
 - [Use student reflection on subject-related datasets and AI model behavior to address both common core standards and AI competencies](reflection-prompts-ai-integration.md)
 - [Embed project-based AI modules targeting both techno-mathematical literacy and AI self-efficacy in engineering curricula](project-based-ai-modules-tml-ai-self-efficacy.md)
+- [Add targeted instructional modules focused on AI responsibility and accountability frameworks](targeted-ai-accountability-training-modules-strategy.md)
 
 ## Examples
 -

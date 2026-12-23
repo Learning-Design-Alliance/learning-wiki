@@ -49,3 +49,4 @@ Instrument reliability analysis of the researcher-constructed Algebra Achievemen
 - [AEEGS scores show high absolute agreement with 12 human expert raters' scores on mathematical Economics essay items (average-measures ICC = 0.863)](aeegs-high-agreement-human-raters-icc-0863.md) — related
 - [The Basic Technology Achievement Test (BTAT) showed reliability coefficients of 0.84 (KR-21) and 0.88 (KR-20)](btat-reliability-coefficients.md) — related
 - [Assessment instruments for value attitudes and achievement showed acceptable internal consistency and scoring reliability](geogebra-study-assessment-instrument-reliability.md) — related
+- The 20-item science test used with the SSB achieved KR-20 = 0.746 in an independent pilot (n = 80) — related

@@ -65,3 +65,6 @@ Qualitative component of the concurrent mixed-methods design: semi-structured in
 - [Emphasizing scientific modeling as a shared practice helps students achieve an integrated understanding across physics and biology](modeling-shared-practice-bridges-physics-biology.md) — related
 - [All six scientific creativity indicators rose from pre-test to post-test in every group, with n-gains above 0.47 (medium category) and unusual use reaching high n-gain (0.72), in one uncontrolled pre-post study](ccl-phet-indicator-level-gains.md) — related
 - [The CCL model integrated with PhET simulation is practical, implemented in all five phases with very practical and reliable categories across all four groups](ccl-phet-practicality-all-phases.md) — related
+- Students were reported to ask more, and more complex, questions during history lessons that used AI chatbots — related
+- [Medical students perceive AI as supporting clinical knowledge development through rapid access to updated information and conceptual integration](ai-supports-clinical-knowledge-development-perceived.md) — related
+- [Students taught with the Progressive Inquiry Model and a chatbot scored higher than a traditionally taught group on all four deep understanding dimensions, with 17% (application) to 44% (interpretation) of variance associated with group](pim-chatbot-dimension-effect-sizes.md) — related

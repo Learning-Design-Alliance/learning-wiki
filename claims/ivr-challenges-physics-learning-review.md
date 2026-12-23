@@ -50,3 +50,4 @@ The review's thematic analysis of findings sections, coding each sentence's vale
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — a narrower finding that bears on this claim
 - [Most participants found first VR engagement exciting and easy to use, though a minority reported discomfort and initial difficulty](vtracs-excitement-with-minority-adverse-experiences.md) — a narrower finding that bears on this claim
 - [IVR supports physics learning through complementary visualizations, optimized cognitive load, haptic learning, time savings, and collaborative inquiry](ivr-opportunities-physics-learning-review.md) — related
+- [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — a narrower finding that bears on this claim

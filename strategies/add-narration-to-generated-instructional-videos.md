@@ -51,6 +51,7 @@ Based on participant feedback, the article recommends supplementing silent, acti
 - [Video Based Modeling](video-based-modeling.md)
 - [Multisensory Encoding](multisensory-encoding.md)
 - [Multi Sensory Learning](multi-sensory-learning.md)
+- [Add an embedded tutorial and optional voice narration when refining a children's visual novel learning game](sirkulasiku-embedded-tutorial-voice-narration-refinements.md)
 
 ## Examples
 -

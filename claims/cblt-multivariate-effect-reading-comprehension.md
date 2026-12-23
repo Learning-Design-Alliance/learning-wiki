@@ -58,3 +58,4 @@ One-way MANCOVA comparing posttest scores of 30 CBLT and 30 control first-year s
 - [Reading strategies training improves literal reading comprehension of elementary-proficiency EFL vocational students relative to conventional teaching](strategies-training-improves-literal-comprehension-efl.md) — related
 - [Reading strategies training also improves inferential reading comprehension of elementary-proficiency EFL vocational students](strategies-training-improves-inferential-comprehension-efl.md) — related
 - [The combined-training advantage is statistically significant on the omnibus multivariate comparison and grows rather than fades over one year](combined-training-omnibus-effect-persists-one-year.md) — related
+- [A Voscreen-taught EFL section outscored a traditionally taught section on literal, inferential and critical reading, with the largest differences at the inferential and critical levels](voscreen-reading-subskills-effects.md) — related

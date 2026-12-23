@@ -66,5 +66,5 @@ Independent t-test comparing quality of design information produced in the analy
 ## Related Claims
 - [Integrating mobile and CAD technology in the design process produces final architectural products rated significantly more creative than conventional method](mobile-cad-integration-higher-creative-final-product.md) — related
 - [Scaffolded student teachers were more effective in searching for information for their presentation, while the unscaffolded group had difficulties finding relevant information](scaffolding-improves-information-seeking-in-collaborative-inquiry.md) — related
-- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
+- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group](self-peer-assessment-inquiry-process-scaffolded-advantage.md) — related
 - [Both scaffolded and unscaffolded groups discussed and rated the reliability of the three given websites in the same way](website-reliability-evaluation-similar-across-groups.md) — related

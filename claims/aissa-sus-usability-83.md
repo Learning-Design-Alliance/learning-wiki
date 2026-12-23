@@ -69,3 +69,6 @@ Quantitative usability assessment in the UAM pilot: the SUS was administered to 
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](malinowskis-lens-sus-83.md) — related
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
 - [Users showed a good level of attitude toward the e-learning environment, indicating satisfaction](positive-attitudes-e-learning-satisfaction.md) — related
+- The AI-powered NLP digital assistant achieved a System Usability Scale score of 71.05, which the study interprets as good usability, among 100 Indonesian vocational school students. — related
+- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related
+- [A full-feature interface yields higher perceived usability than a minimal control interface in an AI-driven digital learning system](full-feature-interface-highest-sus-usability.md) — related

@@ -17,7 +17,7 @@ sources:
 # Virtual reality teaching media for the human body organ system
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article describes a designed and developed teaching medium on the human body organ system built with virtual reality technology for fifth-grade science learners. The authors report that the media "can make learners interested and learn faster", and it was evaluated for satisfaction and achievement against conventional teaching. It functions as the instructional artifact under study rather than a general platform.
@@ -37,8 +37,6 @@ The article describes a designed and developed teaching medium on the human body
 - Understanding the human body organ system
 
 ### Claims
-- [Vr Media High Satisfaction Fifth Grade](../claims/vr-media-high-satisfaction-fifth-grade.md) [+M]
-- [Vr Achievement Higher Than Conventional](../claims/vr-achievement-higher-than-conventional.md) [+M]
 
 ## Related Designs
 - 

@@ -76,6 +76,7 @@ Texting works because it lowers the cost of the school-to-family information flo
 - [Pair print texts with app-based digital activities and text-message nudges to parents to support at-home reading](pairing-print-and-digital-content-strategy.md)
 - [Use SMS as a low-requirement support tool in learning processes](sms-as-support-tool-strategy.md)
 - [Deploy randomized A/B comparisons of email reminders through the LMS as a low-cost embedded experimentation paradigm](ab-comparison-email-reminder-paradigm.md)
+- [Deliver single, timely WhatsApp reminders on e-tutorial session days as a low-cost scalable nudging intervention](whatsapp-session-day-reminder-strategy.md)
 
 ## Examples
 - **[TalkingPoints](https://www.talkingpts.org)** — two-way translated family messaging used widely in U.S. districts; families and teachers exchange texts in their own languages.

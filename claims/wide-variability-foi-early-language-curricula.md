@@ -120,3 +120,4 @@ Summary of adherence, dosage, and satisfaction data across the three Developing 
 - [Audiotaped fidelity checks showed near-complete implementation of essential lesson points at the distal Houston site](fuchs-2008-high-fidelity-distal-site.md) — related
 - [ASAP implementation and general classroom practices were low overall and highly variable across classrooms, with fidelity rarely reaching 75%](asap-implementation-low-variable.md) — a narrower finding that bears on this claim
 - [All seven syntaxes of the INSPIRE learning model were implemented as intended throughout the intervention, per two trained observers' fidelity monitoring](inspire-seven-syntaxes-implemented-as-intended.md) — related
+- [Implementation fidelity of dyslexia intervention lessons was equivalently high (>90% adherence) for teacher-led and technology-assisted delivery, with lesson quality marginally favouring traditional delivery](fidelity-equivalent-trad-tech.md) — related

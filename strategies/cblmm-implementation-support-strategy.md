@@ -58,6 +58,7 @@ The article's implementation-challenges section prescribes concrete supports for
 - [Provide sustained developer support (training, coaching, progress reports, and rapid technical help) when implementing ITSS](itss-implementation-support-strategy.md)
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
 - [Adopt multimodal teaching through faculty workshops, offline micro-lesson alternatives, and incremental pilot implementation](phased-implementation-multimodal-neurology-teaching.md)
+- [Add a Newcomer Guidance Module and offline technical training to mitigate the digital divide in platform-based nurse training](necp-newcomer-guidance-module-strategy.md)
 
 ## Examples
 -

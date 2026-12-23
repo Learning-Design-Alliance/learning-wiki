@@ -51,3 +51,4 @@ First-stage results (Table 3) of the randomized controlled trial in Code in Plac
 - [Students in the technology-enhanced learning group rate e-mail reminders significantly more important after experiencing the course than before it](tel-students-value-email-reminders-more-after-course.md) — related
 - [Email reminder messages increase average homework performance by about 4 percentage points](email-reminders-increase-homework-performance.md) — related
 - [Response to automated feedback is heterogeneous: returning and non-U.S. instructors increase uptake roughly three to four times more than their counterparts](heterogeneous-response-automated-teacher-feedback.md) — related
+- [Parent consent for a classroom study was 77% in two classrooms where teachers sent reminders and 40% in two classrooms without them](teacher-reminders-improve-parent-recruitment.md) — related

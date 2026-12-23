@@ -63,3 +63,4 @@ Post-course self-made eight-item satisfaction questionnaire (Cronbach's alpha 0.
 - [Most students credited FantasyClass with greater involvement and interest: 89.2% agreed it made them more involved and 80.0% disagreed that interest would have been the same without gamification](fantasyclass-items-engagement-motivation.md) — related
 - Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning — related
 - Class of 2018 students reported high satisfaction (94.51%) with the OBE-based hybrid teaching model, and 80.22% said it contributed to effective learning — related
+- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related

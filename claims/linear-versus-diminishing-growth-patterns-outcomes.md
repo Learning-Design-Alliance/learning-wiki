@@ -72,3 +72,4 @@ The same growth curve comparisons showed "A negative quadratic model best fitted
 - [A quadratic model provides the best characterization of age-related change in processing speed between 5 and 18 years of age](quadratic-model-best-describes-processing-speed-development.md) — related
 - [For Yao students, both metacognitive knowledge and vocabulary breadth were best described by linear growth models with significant intercepts and slopes](yao-linear-growth-mck-vk.md) — related
 - [No significant differences between Phonics + SfV and Phonics + Morphology on any outcome, including irregular word reading](no-condition-differences-sfv-versus-morphology.md) — related
+- [Grade-8 EFL learners' inflectional and derivational awareness rose over five weeks in all three morphological programs, with no significant group differences](morphological-programs-improve-inflectional-derivational-awareness.md) — related

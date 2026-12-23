@@ -52,4 +52,4 @@ Experiment with 80 graduate students randomly assigned to gamified (n = 44) or c
 - [Individual reviewed studies reported statistically significant knowledge and skill gains from e-learning interventions compared with controls](elearning-significant-gains-individual-studies.md) — a broader claim this one bears on
 - [Redesigning an ICT course with achievement- and socialization-based gamification yielded moderately higher course performance than the non-gamified version (d = 0.73)](ict-course-gamified-redesign-higher-exam-performance.md) — related
 - [The Among us-based gamification group obtained significantly better post-test linguistic competence means than the transmission-model control group](amonglish-gamification-linguistic-competence-posttest.md) — related
-- [Educational test simulators and gamified tasks serve as the means of monitoring the results of higher education students in online learning](test-simulators-gamified-tasks-monitor-results.md) — related
+- Educational test simulators and gamified tasks serve as the means of monitoring the results of higher education students in online learning — related

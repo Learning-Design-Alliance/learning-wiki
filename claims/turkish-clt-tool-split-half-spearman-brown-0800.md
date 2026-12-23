@@ -56,3 +56,4 @@ Split-half reliability analysis (odd versus even items) of the 101 students' res
 - [Split-half administration shows comparable performance on the 22 common items regardless of item order, supporting reliability](stpfasllong-split-half-reliability-common-items.md) — related
 - [The C-SCCS shows high internal consistency (Cronbach's alpha .93, .92, .89) and split-half reliability of .84](c-sccs-internal-consistency-alphas-split-half.md) — related
 - [The posttest instrument showed high reliability and validity coefficients (Pearson .987; Spearman-Brown .985)](yati-posttest-reliability-validity.md) — related
+- [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](vosce-split-half-reliability.md) — related

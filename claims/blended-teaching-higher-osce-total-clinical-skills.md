@@ -56,3 +56,5 @@ Prospective randomized controlled trial at WUST: 48 fifth-semester students rand
 - [Blended learning showed no benefit for practical clinical examination skills: OSCE scores did not differ between NESTOR users and non-users](osce-no-difference-nestor-users-nonusers.md) — reports the opposite
 - [Blended learning is associated with higher student satisfaction than traditional face-to-face teaching in basic medical courses (OR = 4.88)](blended-learning-higher-satisfaction-basic-medical.md) — related
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — reports the opposite
+- [Blended laboratory instruction improves laboratory skills scores versus traditional teaching in a biochemistry laboratory course](blended-lab-instruction-improves-biochemistry-laboratory-skills.md) — a narrower finding that bears on this claim
+- [Blended laboratory instruction improves laboratory report quality versus traditional teaching, especially discussion depth](blended-lab-instruction-improves-report-quality.md) — related

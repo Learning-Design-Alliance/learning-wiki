@@ -61,3 +61,4 @@ Independent samples t-test on subjective scores among 134 interns (83 female, 51
 - [Female students awarded tutors a significantly higher mean performance ranking than male students](female-students-higher-tutor-performance-ranking.md) — related
 - [Male students report more confidence in clinical situations than female students, with no gender difference in demonstrated knowledge](gender-confidence-knowledge-gap.md) — possibly the same claim (merge candidate)
 - [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

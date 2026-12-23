@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 231 claims (155 show a difference, 44 mixed, 32 no difference) · 171 studies (90 causal, 26 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 44 of 171 report an effect size · 228 claims rest on one study
+> **Evidence** · 232 claims (156 show a difference, 44 mixed, 32 no difference) · 172 studies (90 causal, 27 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 44 of 172 report an effect size · 229 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).
@@ -286,6 +286,7 @@ It overlaps heavily with [self-regulation](self-regulation.md), of which monitor
 - [Gamification produces a small-to-medium effect on metacognitive regulation in undergraduate color education, measured four weeks post-intervention](../claims/gamification-metacognitive-regulation-color-education.md) [+W] — measured as an outcome of the instruction studied
 - [T1 metacognitive regulation mediates the longitudinal intervention effect on T3 motivation and achievement in a four-wave design](../claims/metacognitive-regulation-longitudinal-mediation-t3.md) [+M] — learners who differ on it differ in outcomes
 - [The differences in children's self-reported metacognitive awareness and social–emotional learning after chess training persisted after adjusting for baseline age differences](../claims/chess-effects-persist-age-adjusted.md) [+M] — measured as an outcome of the instruction studied
+- [Successful learners of lexical collocations employed varied cognitive and metacognitive strategies, with notable emphasis on metacognitive strategies](../claims/successful-collocation-learners-use-metacognitive-strategies.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Behavior Rating Inventory of Executive Function (BRIEF)** (Gioia et al., 2000): parent and teacher questionnaires whose metacognition index covers ages 5 to 18.

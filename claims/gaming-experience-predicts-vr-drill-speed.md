@@ -53,3 +53,5 @@ Observation from the first experiment with 10 naval engineers, where only comple
 - [More experienced surgeons complete the training exercises faster, with specialists fastest, followed by senior residents and young residents](tes-training-experience-gradient-completion-time.md) — related
 - [Older, more experienced residents complete the synthetic-bone femoral exercise faster, while younger, less-experienced residents complete the VR module faster (exploratory)](age-experience-reverse-vr-speed-advantage.md) — related
 - [Novices take significantly longer to complete simulated WFWB procedures than intermediate and expert providers](novices-longer-completion-times-wfwb-simulation.md) — related
+- [The full-feature interface speeds task completion and lowers navigation entropy compared with the minimal control interface](interface-features-speed-completion-lower-entropy.md) — related
+- [Farmers who adapted to VR devices faster were reported to get better results from VR training than those who had difficulty adapting](technology-familiarity-moderates-vr-training-outcomes.md) — related

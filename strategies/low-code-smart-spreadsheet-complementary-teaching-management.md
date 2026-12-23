@@ -50,6 +50,7 @@ The article recommends exploring a low-cost, easy-to-deploy, rapidly adjustable 
 
 - [Integrate a Google Sites platform as a central learning support complementing tutorial sessions and portfolio monitoring](google-sites-central-complementary-learning-support.md)
 - [Deploy smartphone-based labs as flexible, low-cost complements to traditional labs across classroom, home, and remote settings](smartipl-flexible-low-cost-deployment-strategy.md)
+- [Use a cost-free, contextually adapted LMS with culturally responsive assessments as a scalable CPD model for LLMICs](scalable-llmic-cpd-model-strategy.md)
 
 ## Examples
 -

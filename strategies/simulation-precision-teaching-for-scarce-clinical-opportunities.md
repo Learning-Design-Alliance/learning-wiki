@@ -58,6 +58,7 @@ The authors argue that limited clinical opportunities to perform procedures just
 ## Related Strategies
 
 - [Integrate mannequin-based simulation into supervised lumbar puncture training during hospital rotations](mannequin-simulation-lp-training-strategy.md)
+- [Adopt segmented time-limited teaching (TST) for spinal puncture and similar complex procedural skills curricula](adopt-tst-procedural-skills-curricula.md)
 
 ## Examples
 -

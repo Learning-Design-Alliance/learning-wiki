@@ -66,3 +66,5 @@ Psychometric evaluation of the 72-item instrument administered via a digital tes
 - [A study-specific 15-item instructor satisfaction questionnaire showed high internal consistency (Cronbach's α = 0.982) and a one-component structure explaining 84.2% of variance](instructor-satisfaction-questionnaire-psychometrics.md) — related
 - [The administered instruments showed high internal consistency within the sample](nln-instrument-internal-consistency-sample.md) — related
 - [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
+- The Persian self-assessment questionnaire of clinical leadership competencies showed high reliability in this residency sample (Cronbach’s alpha 0.956) — related
+- The Sustainability Achievement Test showed acceptable reliability and sampling adequacy (Cronbach's α = 0.866, KMO = 0.903) — related

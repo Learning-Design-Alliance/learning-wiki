@@ -58,3 +58,4 @@ Structural equation modelling of survey data from 518 Chinese university student
 - [Emotional intelligence is positively associated with positive emotions, self-determined motivation, resilience, academic performance and intention to be physically active among PE students](ei-positive-associations-pe-outcomes.md) — related
 - [Resilience positively predicts self-motivation towards PE classes](resilience-predicts-self-motivation.md) — related
 - [Learning self-efficacy is positively related to academic achievement and predicts learning motivation and effectiveness](learning-self-efficacy-predicts-motivation-achievement.md) — related
+- [Students critiqued the tutorials for lacking practical resources and tangible strategies for building resilience and professionalism](tutorials-lacked-practical-tangible-strategies.md) — related

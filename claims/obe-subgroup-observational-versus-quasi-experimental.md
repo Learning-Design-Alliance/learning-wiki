@@ -67,3 +67,4 @@ Test of the sub-group interaction in the same meta-analysis. The review reports 
 - [Narrative synthesis: three studies found no significant exam-score difference between OBEs and CBEs, with differences emerging only under specific conditions](narrative-mixed-results-three-studies-no-difference.md) — related
 - [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related
 - [Contiguity effects are larger under one-on-one testing (d = .89) than under group testing (d = .65), but remain educationally significant in both](testing-format-moderates-contiguity-effect.md) — related
+- [A larger proportion of VR-group students (89%) than lecture-group students (62%) achieved good post-test knowledge (≥ 9/12)](vr-group-larger-proportion-good-knowledge-89-vs-62.md) — related

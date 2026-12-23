@@ -70,3 +70,4 @@ The same pilot session reported completion and tolerance only: "formal objective
 - [No significant safety issues arose in VR-IWS use; one young participant reported minor dizziness in one session only](vr-iws-no-significant-safety-issues.md) — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
+- [No participant abandoned the 6-month VR program and no adverse events or discomfort were reported](vr-program-high-adherence-no-adverse-events.md) — related

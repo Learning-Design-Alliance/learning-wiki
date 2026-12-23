@@ -51,3 +51,5 @@ Table 4 of the forming experiment reports final assessments in percentages for e
 - [Creative action increased in both experimental groups, with learners working creatively only fragmentally rising sharply](creative-action-increased-experimental-groups.md) — related
 - [Skill gains occurred in every experimental group but varied by institution, from 12.5 to 19.0 percentage points, attributed to implementation fidelity](institution-level-gain-variation-fidelity.md) — related
 - [Growth differed by formation criterion: motivational-axiological rose most (+24.3 points) and reflexive-creative least (+20.5 points)](criterion-level-differential-growth.md) — related
+- [Experimental students outperform control students by 35–40 percentage points on facet-based items probing comparison and operational manipulation of the sum](dmr-facet-item-itemlevel-advantage.md) — related
+- [The share of future teachers self-rated at the high communicative-tolerance level rose from 11% to 43% in a chatbot-design group and stayed at 14% in the control group](high-tolerance-level-gain-experimental-group.md) — related

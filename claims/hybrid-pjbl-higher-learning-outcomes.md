@@ -55,3 +55,5 @@ Nonrandomized control group pretest-posttest quasi-experiment with two classes o
 - [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Project-based learning showed no significant effect on empowering SciPreneur skills in the control class](pjbl-no-significant-scipreneur-effect.md) — related
 - [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related
+- [Science teacher candidates taught with hybrid ethnoscience project-based learning and virtual assistive technology scored higher on a critical thinking posttest than a traditionally taught group](hybrid-epjbl-enhanced-stc-critical-thinking.md) — related
+- [Thai Grade 9 students learning IoT with online lessons achieved significantly higher post-test scores than students learning with PjBL or conventional teaching](online-lessons-outperform-pjbl-conventional-iot-achievement.md) — related

@@ -56,3 +56,4 @@ The review's synthesis of 74 selected articles on secondary and lower undergradu
 - [Some upper-level students claimed photon polarization states cannot serve as basis vectors for a two state system because a photon can have any polarization](photon-polarization-basis-state-difficulty.md) — related
 - [Secondary students ascribe classical-like features to quantum observables and struggle to accept quantities having no definite value](secondary-students-classical-features-quantum-observables.md) — a narrower finding that bears on this claim
 - [Secondary students conflate the quantum state with a measurable physical quantity in polarization contexts](students-conflate-quantum-state-with-measurable-quantity.md) — a narrower finding that bears on this claim
+- A cluster-randomized field trial involving 181 students compared three inquiry-based, two-state approaches to teaching quantum measurement in secondary school — a narrower finding that bears on this claim

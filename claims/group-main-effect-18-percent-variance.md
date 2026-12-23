@@ -56,3 +56,4 @@ Primary effect test from the two-way ANOVA for mixed measures comparing the conc
 - [A training program based on mathematical problem-solving strategies produced significantly higher overall critical thinking post-test scores among seventh-grade male students](anova-confirms-posttest-difference.md) — related
 - [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related
 - [Critical thinking skills differed significantly among the inquiry, inquiry-creative, and traditional teaching groups (ANOVA)](anova-significant-ct-difference-three-groups.md) — related
+- [Post-test critical thinking scores differed significantly by group type with a large effect size favoring the workshop groups](anova-posttest-group-differences-large-effect.md) — related

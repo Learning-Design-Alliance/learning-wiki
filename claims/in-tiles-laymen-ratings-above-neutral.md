@@ -51,3 +51,4 @@ User study with 21 unpaid voluntary participants classified as VR laymen, using 
 - [User studies of CoNMoD and ViNS Tiles indicate acceptance of both toolkits regarding their hedonic and pragmatic qualities, compared to existing VR nugget authoring tools](user-studies-toolkit-acceptance-hedonic-pragmatic.md) — related
 - [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](vr-forge-vs-in-tiles-comparison.md) — related
 - [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](vr-forge-spatial-tasks-counter-intuitive.md) — related
+- [In a 20-participant usability study, 3D visualization items scored well above the neutral midpoint for clarity, intuitiveness, motivational value, and comparative efficiency](3d-visualization-usability-above-midpoint.md) — related

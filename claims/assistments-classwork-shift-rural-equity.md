@@ -75,3 +75,4 @@ Teacher instructional log data corroborated by system use data: teachers made AS
 - Lack of home computer and broadband access hinders FAFSA completion policy implementation, particularly in rural and low-income areas — related
 - [Most Digital Café participants had home Internet but no one to help with everyday computer learning needs](cafe-participants-home-internet-no-help.md) — related
 - Home internet access gaps and pupil independence were key challenges; schools used homework clubs, and an estimated 10–15% of pupils did not do home tasks — related
+- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — related

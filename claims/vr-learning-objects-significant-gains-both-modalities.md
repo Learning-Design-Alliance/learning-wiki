@@ -49,3 +49,4 @@ Experimento aleatorizado con pretest y postest en el que "336 estudiantes univer
 - [Existe una correlación positiva moderada entre usabilidad percibida y rendimiento académico](moderate-positive-correlation-usability-performance-vr.md) — related
 - [La usabilidad percibida (SUS) fue notable en ambos formatos de RV sin diferencias estadísticamente significativas, con ligera preferencia por la experiencia inmersiva](sus-usability-no-significant-difference-immersive-desktop.md) — related
 - [El grupo de escritorio obtuvo puntuaciones de rendimiento superiores al grupo inmersivo, con tamaños del efecto moderados](desktop-vr-higher-performance-than-immersive.md) — related
+- [Los estudiantes de cultura física entrenados con VR inmersiva mostraron mejoras significativas en precisión de tiro y tiempos de reacción en una comparación con entrenamiento tradicional](vr-training-improves-shooting-accuracy-reaction-time-basketball.md) — related

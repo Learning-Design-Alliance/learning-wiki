@@ -51,3 +51,4 @@ Post hoc Bonferroni-corrected comparisons of reaction times across the three sti
 - Neither muscle mass nor weekly training frequency is associated with reaction time across cue conditions in healthy male high-school students — related
 - [The spatial cueing task produced a small cueing validity effect on reaction times across stimulus categories](cueing-validity-effect-reaction-times.md) — related
 - [In an immersive VR dual-task search-and-learning environment, both a pedagogical agent cue and a light cue produced faster search times than no cueing](vr-agent-light-cues-reduce-search-time.md) — related
+- [VR pursuit training in the Helix-Arena produced a significantly greater pre-to-post reaction-time improvement than PC training on the TAP attention-shift invalid-instructor subtest in healthy adults](helix-vr-attention-shift-invalid-instructor-improvement.md) — related

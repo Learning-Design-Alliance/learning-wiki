@@ -60,3 +60,4 @@ Authors' interpretation of student feedback from the intervention group, reporte
 - [Most flipped-classroom students perceived improved knowledge acquisition and learning abilities after the physiology course](fc-student-perceived-gains-physiology.md) — related
 - [Students rated the semi-flipped chapters as helping them distinguish clinical features and extend textbook knowledge](sfc-chapter-ratings-oral-medicine.md) — related
 - [The review concludes that VR and AR captivate students' interest and facilitate deeper understanding and retention of complex material](vr-ar-interest-understanding-retention.md) — related
+- [Medical students perceive AI as supporting clinical knowledge development through rapid access to updated information and conceptual integration](ai-supports-clinical-knowledge-development-perceived.md) — related

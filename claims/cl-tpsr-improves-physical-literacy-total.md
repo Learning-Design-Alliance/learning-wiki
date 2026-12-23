@@ -53,3 +53,4 @@ Pretest–posttest quasi-experiment in a Macao primary school; 130 students (65 
 - [The TPSR-based basketball program did not significantly improve Knowledge and Understanding or Motivation and Confidence relative to usual physical education](cl-tpsr-null-knowledge-motivation.md) — related
 - [A 4-week recreational active-break program based on playful games improves overall physical literacy in schoolchildren aged 8–12 compared with a control group](active-breaks-improve-physical-literacy-schoolchildren.md) — related
 - [A 16-week TPSR-SEL program significantly raises students' emotional intelligence total scores relative to a control group](tpsr-sel-program-raises-emotional-intelligence.md) — related
+- [Junior high students in a 12-week values-guided basketball program reported more prosocial behavior than a class in conventional physical education](basketball-intervention-improves-prosocial-behavior.md) — related

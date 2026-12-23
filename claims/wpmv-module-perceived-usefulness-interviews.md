@@ -44,6 +44,6 @@ Qualitative post-implementation interviews with 2 instructors and 5 students, an
 
 
 ## Related Claims
-- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)](wpmv-module-large-within-group-knowledge-gain.md) — related
+- [Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)](wpmv-module-large-within-group-knowledge-gain.md) — related
 - [Instructor practice rose from pre-test during unstructured work-based training to post-test during the structured WPMV module, with a statistically significant positive median difference between assessment phases in a single-group pre-post study (p < 0.05)](instructor-practice-positive-shift-structured-module.md) — related
 - [Wilcoxon Signed-Rank testing confirms a statistically significant positive median shift in theoretical scores after the WPMV module (p = 0.001)](wpmv-wilcoxon-median-shift-significant.md) — related

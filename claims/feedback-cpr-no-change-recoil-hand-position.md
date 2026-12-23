@@ -62,3 +62,4 @@ Same 43-student randomized controlled trial, first-attempt comparison with and w
 - [No CPR quality metric differed significantly between the intervention and control groups](no-cpr-metric-difference-between-arms.md) — related
 - [One month after training, chest relaxation correctness was higher in the feedback group (86% vs 74%, p = 0.031)](realtime-feedback-chest-relaxation-one-month.md) — reports the opposite
 - [Hand position accuracy during chest compressions was significantly higher in the VR CPR group than in the BLS group](vr-cpr-higher-hand-position-accuracy.md) — reports the opposite
+- [No significant difference in overall resuscitation quality was found with the SAM environment, though fewer compressions had correct hand position and checklist errors rose](sam-stress-does-not-reduce-resuscitation-quality-overall.md) — related

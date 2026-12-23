@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)"
+title: "Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)"
 description: "Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)"
 id: wpmv-module-large-within-group-knowledge-gain
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: awangharun-s-2026
     title: Awangharun S 2026
@@ -18,14 +19,14 @@ sources:
     rigour: 1
 ---
 
-# Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, in one uncontrolled pre-post study (Cohen's d = 3.28)
+# Theoretical knowledge scores among CICU nurses rose from 52.89% to 90.53% after the WPMV pedagogical module, a within-group change not tested against a comparison group (Cohen's d = 3.28)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i3` Mean theoretical scores among CICU nurses rose from 52.89% (±SD 10.18) to 90.53% (±SD 7.97) after the WPMV pedagogical module, a mean difference of 37.63, in a single-group pre-post study with no comparison group; Cohen's d = 3.28. [→ Awangharun S 2026](#awangharun-s-2026)
+`q2 i3` Mean theoretical scores among CICU nurses rose from 52.89% (±SD 10.18) to 90.53% (±SD 7.97) after the WPMV pedagogical module, a mean difference of 37.63, with no statistical comparison to other nurses (a comparison cohort of five was only described); Cohen's d = 3.28. [→ Awangharun S 2026](#awangharun-s-2026)
 
 ## Evidence
 

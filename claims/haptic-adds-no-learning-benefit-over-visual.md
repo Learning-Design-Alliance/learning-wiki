@@ -50,3 +50,5 @@ Follow-up 2x2 ANOVAs with Bonferroni adjustment on pre-post DTW scores found the
 - [Visual-haptic feedback increases perceived behavioral interdependence with the expert compared to visual feedback alone](visual-haptic-raises-behavioral-interdependence.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — reports the opposite
 - [Rudimentary vibrotactile feedback from a commercial data glove does not significantly affect manipulation time compared with acoustic feedback](vibrotactile-feedback-irrelevant-cockpit-vr.md) — related
+- [Adding audio feedback to a haptic-visual MR pulse palpation environment significantly improves task performance on pulse-change sensitivity, pulse-rate error, and classification accuracy in novices](audio-feedback-improves-mr-pulse-palpation-performance.md) — related
+- [Adding audio feedback to a haptic-visual MR pulse palpation environment significantly increases users' sense of presence](audio-feedback-increases-presence-mr-pulse-training.md) — related

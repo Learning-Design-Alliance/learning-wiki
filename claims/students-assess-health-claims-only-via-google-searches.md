@@ -46,6 +46,6 @@ Unrecorded 1.5-hour Zoom discussion with 3 students from different Norwegian ins
 
 
 ## Related Claims
-- [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
+- [After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
 - [Online reading for academic purposes is a complex activity involving analysing task requirements, assessing information needs, accessing relevant contents, and evaluating relevance and reliability of information.](online-reading-academic-multicomponent-activity.md) — a broader claim this one bears on
 - [Poorly grounded GenAI self-study risks fabricated content, and in reviewed comparisons it did no better, and sometimes worse, than internet search, blended teaching, textbooks or video](genai-self-study-fabrication-curated-resources.md) — related

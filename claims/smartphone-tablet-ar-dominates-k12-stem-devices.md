@@ -60,4 +60,4 @@ Device categorization of the reviewed studies (Fig. 5). The review reports 96 no
 - [Learners rarely used the provided low-cost VR head-mounted displays, with discomfort and dizziness limiting immersive capability's role](low-cost-hmds-rarely-used-discomfort.md) — related
 - [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
 - [Prior studies using PC-connected VR glasses limited students to roughly 5-10 minutes of grouped use, which the smartphone-connected device avoids](pc-vr-glasses-limited-usage-time-grouping.md) — related
-- [Platforms not originally developed for education reduced learning effectiveness, especially in STEM](non-educational-platforms-reduced-stem-learning-effectiveness.md) — related
+- Platforms not originally developed for education reduced learning effectiveness, especially in STEM — related

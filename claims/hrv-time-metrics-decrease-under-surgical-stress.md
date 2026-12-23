@@ -55,3 +55,4 @@ Review synthesis of studies using HRV time-domain metrics (SDNN n = 9, RMSSD n =
 - [Warm-toned lighting biofeedback was followed by a small SDNN increase rather than the stress-typical decrease, which the authors attribute to deep-breathing self-regulation](warm-toned-biofeedback-sdnn-increase.md) — related
 - [Heart rate variability indexes (SDNN, RMSSD, LF/HF ratio) showed no statistically significant intra-group or inter-group differences during video learning](hrv-indexes-no-significant-differences.md) — related
 - [Positive performance changes during VR buzzwire training are linked to higher physiological arousal](arousal-performance-link-vr-motor-training.md) — related
+- [Heart-rate variability (SDNN and RMSSD) was lower with an immersive headset than with a desktop display, which the authors read as higher physiological stress](hrv-immersivity-sdnn-rmssd.md) — related

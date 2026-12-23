@@ -77,3 +77,4 @@ Thematic analysis of semi-structured interviews (N=6) in the third semester. The
 - [A minority of students saw gen-AI as capable of creativity, with one student humanizing AI as having prior experiences](student-humanizes-gen-ai-creative.md) — related
 - [Students' principal concerns about P-A.I.R. were mismatch between AI solutions and in-class methods, and AI accuracy and trust](pair-ai-alignment-accuracy-concerns.md) — related
 - [Interviews indicate GenAI use followed a stage-related cognitive-load pattern (initially higher effort, then reduced) and raised concerns about thinking depth and ownership](interviews-genai-load-pattern-ownership.md) — related
+- [Students in the AI-assisted model reported anxiety about loss of epistemic authority, heightened cognitive load, and difficulty interpreting chatbot responses](chatbot-cognitive-epistemic-concerns.md) — related

@@ -41,6 +41,7 @@ For extended training with kindergarteners, the article recommends varying the g
 - [Pace and vary gamified activities, and offer self-directed options, to mitigate learner fatigue](pace-and-vary-gamified-activities-to-mitigate-learner-fatigue.md)
 - [Break concentrated literacy teaching blocks into several short sessions distributed throughout the day](break-literacy-blocks-into-short-distributed-sessions.md)
 - [Adapt TPRS question techniques and prop use for very young learners' limited attention spans](tprs-adaptations-very-young-learners.md)
+- [Schedule three 30-minute open digital game sessions per week in kindergarten curricula and extend virtual creativity through parent–child story creation](three-30-min-weekly-creative-game-sessions.md)
 
 ## Examples
 -

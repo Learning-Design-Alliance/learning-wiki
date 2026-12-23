@@ -14,8 +14,9 @@ sources:
     resource: "https://doi.org/10.3991/ijet.v17i16.31647"
     title: "Bazhenova, E., Ozenbayev, M., Janabayev, K., Kurakbayeva, A., Sochin, S., & Galiyeva, G. (2022). The Impact of Virtual Reality on Post-Compulsory Students’ Learning Outcomes: A Review with Meta-Analysis. International Journal of Emerging Technologies in Learning (iJET), 17(16), pp. 209–221. https://doi.org/10.3991/ijet.v17i16.31647"
     author: "Bazhenova, E., Ozenbayev, M., Janabayev, K., Kurakbayeva, A., Sochin, S., & Galiyeva, G."
-    q: 3
-    i: "?"
+    q: 4
+    i: 1
+    n: 9 studies
     kind: quant-synthesis
     rigour: 1
 ---
@@ -23,11 +24,11 @@ sources:
 # Meta-analysis finds a low to moderate, statistically non-significant mean effect (Hedge's g = 0.31) of high-immersion VR activities on post-compulsory students' learning performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r1` · `q3`
+> **Evidence** · 1 study · quant-synthesis `r1` · `q4` · `i1` small · n=9 studies
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across nine empirical studies, the random-effects pooled effect size for high-immersion VR activities on learning performance was Hedge's g = 0.31 with a confidence interval crossing zero and p = 0.218, so no statistically significant effect was detected. [→ Bazhenova 2022](#bazhenova-2022)
+`q4 i1` Across nine empirical studies (499 students), the random-effects pooled effect size for high-immersion VR activities on learning performance was Hedge's g = 0.31 with a confidence interval crossing zero and p = 0.218, so no statistically significant effect was detected. [→ Bazhenova 2022](#bazhenova-2022)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Bazhenova, E., Ozenbayev, M., Janabayev, K., Kurakbayeva, A., Sochin, S., & Galiyeva, G. (2022). The Impact of Virtual Reality on Post-Compulsory Students’ Learning Outcomes: A Review with Meta-Analysis. International Journal of Emerging Technologies in Learning (iJET), 17(16), pp. 209–221. https://doi.org/10.3991/ijet.v17i16.31647
 
-`q3 · i?` · `quant-synthesis · r1`
+`q4 · i1 · small effect, g=0.31, not significant · n=9 studies` · `quant-synthesis · r1`
 
-Meta-analysis (random-effects model) of nine empirical studies screened against eligibility criteria on immersive interventions with post-compulsory students. The review reports "Hedge’s g = 0.31 [-0.27, 0.90], p = 0.218", a low to moderate mean effect whose interval includes zero; no effect-size-based impact magnitude beyond the printed g is asserted.
+Meta-analysis (random-effects model) of nine studies published 2017–2022 with 499 post-compulsory students, seven randomised and two quasi-experimental, comparing head-mounted VR with the same material taught in a more conventional way, on objective learning measures. Heterogeneity was high (I² = 85.94%). The review reports "Hedge’s g = 0.31 [-0.27, 0.90], p = 0.218", a low to moderate mean effect whose interval includes zero.
 
 > "Overall, there was a low to moderate mean effect size using a random-effects model (Hedge’s g = 0.31 [-0.27, 0.90], p = 0.218) for the application of high-immersion activities to education."
 

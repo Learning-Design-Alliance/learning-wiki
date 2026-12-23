@@ -53,6 +53,7 @@ The article recommends targeted interventions that strengthen clinical preparati
 - [Build supportive organizational structures — clear career pathways, mentorship programs, and leadership development — to enhance nurses' EBHC competence](organizational-structures-care-pathways-mentorship-leadership-ebhc.md)
 - [Support EBP education with mentorship, protected time, and continuity of initiatives rather than isolated courses](ebp-institutional-support-strategy.md)
 - [Integrate SBLE into nursing curricula to strengthen emotional resilience and prepare students for clinical psychological demands](integrate-sble-nursing-curricula-burnout-strategy.md)
+- [Integrate the BOPPPS model into clinical nursing residency teaching settings to enhance knowledge acquisition and practical readiness](boppps-integration-clinical-nursing-residency-strategy.md)
 
 ## Examples
 -

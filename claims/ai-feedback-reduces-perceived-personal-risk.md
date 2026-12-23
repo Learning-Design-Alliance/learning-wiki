@@ -74,3 +74,6 @@ A conceptual paper on feedback, care and trust in the age of GenAI, reporting no
 - [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
 - [Chatbots can be perceived as safe conversation partners supporting reflection and confession, while simultaneously fostering isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related
+- [More students practising with an AI chatbot than conventionally taught students reported increased motivation to learn a foreign language (78% vs 42%)](ai-chatbot-confidence-active-participation.md) — related
+- [Some students in a corpus-based (DCI) class said that having corpus data behind their word choices made them less afraid of errors and more confident](dci-corpus-data-reduces-anxiety-builds-agency.md) — related
+- [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — related

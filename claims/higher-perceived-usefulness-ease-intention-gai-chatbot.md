@@ -85,3 +85,5 @@ The t-test on intention to use showed the experimental group 'scoring significan
 ## Related Claims
 - [Practical creative problem-solving performance was significantly enhanced through interaction with the GAI chatbot](gai-chatbot-interaction-enhanced-cps-practical-performance.md) — related
 - [Students in secondary mathematics report high acceptance of the domain-specific AI chatbot ADA across all Technology Acceptance Model dimensions](ada-high-tam-acceptance-secondary-math.md) — related
+- [The experimental group reported significantly higher CPS perception across all five dimensions, including learning and knowledge building](genai-chatbot-higher-perception-all-five-cps-dimensions.md) — related
+- [Through chatbot interaction, students came to perceive AI as a useful tool for learning, career exploration, and everyday problem-solving, and expressed intentions to use AI in the future](chatbot-use-built-ai-perceptions-and-intentions.md) — related

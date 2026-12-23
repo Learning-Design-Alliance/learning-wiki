@@ -59,3 +59,4 @@ Content analysis of the eight interviews; Table 1 reports all three implementati
 - [Implementation challenges of K-12 flipped classrooms fall into three themes: student-related, faculty, and operational challenges](k12-flipped-challenges-three-themes.md) — a broader claim this one bears on
 - [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related
 - [No evidence of a difference between blended learning and online flipped classroom students in perceptions of workload, syllabus coverage or time given to learn](appropriate-workload-no-difference-blended-vs-ofc.md) — related
+- [Students in a short virtual exchange rated its pace slightly too demanding and asked for more lecturer support and a better internet connection](lower-satisfaction-support-schedule-pace.md) — related

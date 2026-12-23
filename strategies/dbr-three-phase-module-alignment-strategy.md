@@ -47,7 +47,8 @@ The article shows how DBR phases can drive module redesign: the preliminary phas
 - [Pre-service teachers most frequently viewed integrating 21st-century teaching methods into mathematics lessons as the learning outcome to achieve](../claims/mpts-view-21st-century-methods-top-outcome.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Concrete IVR implementation refinements: simplified controls, standardised fitting, stop rule, and stepwise mission prompts](ivr-cycle-refinement-strategy.md)
 
 ## Examples
 -

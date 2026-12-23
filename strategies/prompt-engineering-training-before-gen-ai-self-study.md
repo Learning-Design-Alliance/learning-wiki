@@ -56,6 +56,9 @@ The authors recommend training students on prompt engineering before deploying G
 - [Integrate principles of effective feedback into AI feedback design and incorporate prompt engineering instruction into introductory physics courses](integrate-effective-feedback-and-prompt-engineering-in-physics-courses.md)
 - [Teachers can apply prompting techniques such as the Persona Pattern to design personalized learning scenarios, inquiry-based physics activities, and tailored assessment questions](persona-pattern-personalized-scenarios-assessment-strategy.md)
 - [Develop specially designed, interaction-logging AI tools with prompt engineering rather than relying on free general-purpose tools like ChatGPT](custom-ai-tools-over-general-purpose-chatbots-strategy.md)
+- [Support abstract-concept science units with interactive chatbots containing inquiry sources and questions, and train science teachers in PIM stages](abstract-concept-chatbot-support-strategy.md)
+- [Integrate prompt-engineering instruction into AI-supported mathematics teaching in higher education.](prompt-engineering-instruction-ai-mathematics-teaching.md)
+- [Use structured prompt engineering, teacher-guided contextualization, and source-verification pathways when deploying AI historical personas](structured-prompt-verification-ai-history-strategy.md)
 
 ## Examples
 -

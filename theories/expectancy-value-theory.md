@@ -13,7 +13,7 @@ generated:
 # Expectancy-Value Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 78 claims (49 for, 28 mixed, 1 against) · 59 studies (27 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 18 of 59 report an effect size · 77 claims rest on one study
+> **Evidence** · 80 claims (50 for, 29 mixed, 1 against) · 61 studies (29 causal, 16 associational, 6 review, 4 qualitative, 3 quant-synthesis, 2 theoretical, 1 design), `q1`–`q4` · 19 of 61 report an effect size · 78 claims rest on one study
 
 ## Description
 Expectancy-Value Theory (Wigfield & Eccles, 2000) proposes that achievement behavior is most immediately predicted by two beliefs: **expectancy for success** (whether the learner believes they will do well on an upcoming task) and **task value** (why the learner believes the task is worth doing). Expectancy for success is conceptually distinct from present-tense **ability beliefs** — expectancy is about future potential, ability belief is about current competence — though the two are closely related in practice.
@@ -138,6 +138,8 @@ The theory is explicitly integrative — it is often used as the organizing fram
 - [Prosocial utility value is argued to be more personally meaningful and motivationally powerful for first-generation and URM students](../claims/prosocial-value-more-powerful-for-fg-urm-students-argument.md) [+W] — attached 2026-12-11 from Harackiewicz et al. (2023), which proposed "Prosocial utility value: a situational task-value construct within expectancy-value theory".
 - [Simulation-based learning significantly increased medical students' subjective task values, while the online lecture significantly decreased them](../claims/simulation-increased-subjective-task-values.md) [+W] — attached 2026-12-11 from Fei Gao et al. (2023), which proposed "Expectancy-value theory and the three-component subjective task values framework".
 - [Lecture-based instruction significantly decreased medical students' subjective task values on every subscale](../claims/lecture-decreased-subjective-task-values.md) [+W] — attached 2026-12-11 from Fei Gao et al. (2023), which proposed "Expectancy-value theory and the three-component subjective task values framework".
+- [Within the chatbot group, confidence, success expectancy, attainment value, social influence and relatedness rose significantly over six weeks (r = 0.42–0.64)](../claims/chatbot-group-within-group-belief-gains.md) [+W] — attached 2026-12-23 from Jun Wei Ng et al. (2026), which proposed "Three-framework framing (UTAUT, expectancy-value theory, self-determination theory) for why students adopt and keep using AI tools".
+- [After adjusting for pre-test scores, chatbot users and non-users differed only in attainment value (B = 0.45, p = 0.010), a difference that did not survive Holm correction for 15 outcomes](../claims/ancova-attainment-value-only-nonsurviving.md) [~W] — attached 2026-12-23 from Jun Wei Ng et al. (2026), which proposed "Three-framework framing (UTAUT, expectancy-value theory, self-determination theory) for why students adopt and keep using AI tools".
 
 ## Related Theories
 

@@ -94,3 +94,4 @@ tactical understanding to other domains.
 - [TGfU-SE improved game performance only in decision-making, while skill execution and support showed no significant difference from TGfU](tgfu-se-game-performance-decision-making-only.md) — related
 - [Cooperative Learning in physical education enhances game play intensity, motor skill replication, and tactical understanding, attributed to promotive face-to-face interaction](cl-pe-academic-learning-physical-cognitive.md) — related
 - [TGfU students outperform control students in intrinsic motivation, perceived equal treatment, decision-making, support, and game performance at post-test](tgfu-posttest-outperforms-control-psychosocial-game-performance.md) — related
+- [Text and graphic cue-based action observation improve novices' working-memory accuracy for badminton tactical decisions more than plain action observation or control](cued-action-observation-improves-working-memory-accuracy-novices.md) — related

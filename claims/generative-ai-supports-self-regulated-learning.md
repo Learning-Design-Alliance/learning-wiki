@@ -52,3 +52,4 @@ The essay reports, citing Ng et al. (2024), a pilot study in which "a generative
 - [Frequent generative AI use for essay writing can foster metacognitive laziness, reducing intrinsic motivation and learning autonomy](genai-metacognitive-laziness-and-autonomy.md) — related
 - [AI chatbots in VET show promising effects on self-regulation and task performance](ai-chatbots-vet-self-regulation-task-performance.md) — related
 - [GCLA does not bolster motivational aspects of SRL: traditional ChatGPT users showed higher intrinsic motivation and higher amotivation than GCLA users](gcla-no-motivation-advantage.md) — reports the opposite
+- AI chatbots foster active participation and motivation in entrepreneurship learning, acting as complementary tools alongside traditional instruction — related

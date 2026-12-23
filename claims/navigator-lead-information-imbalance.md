@@ -45,3 +45,4 @@ Qualitative study (Spring 2019, data from Fall 2018) of collaborative gameplay u
 ## Related Claims
 - [Role-based information asymmetry with infrared beaming encourages cross-team information exchange and collaborative discussion](role-asymmetry-beaming-promotes-cross-team-exchange.md) — related
 - [Interdisciplinary studio collaboration produced challenges including uneven workloads, vocabulary barriers, and difficulty giving cross-disciplinary feedback](interdisciplinary-collab-challenges-workload-vocabulary-feedback.md) — related
+- The evaluated VR barrier game is potentially suitable for creating additional practice opportunities for exchange of information in special schools — related

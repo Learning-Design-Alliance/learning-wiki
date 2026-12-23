@@ -46,7 +46,7 @@ Pre-post evaluation of information-seeking behaviors among final-year medical st
 
 ## Related Claims
 - [Exposure to a 14-session EBM intervention was associated with higher confidence in critical appraisal skills among medical students (M5 EBM 17.1 vs. M5 non-EBM 8.4, P<0.001)](ebm-exposure-higher-appraisal-confidence.md) — related
-- [A multifaceted information-skills elective produced pre-post gains across search-related tasks among medical students, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
+- [After a multifaceted information-skills elective, medical students scored higher on search-related tasks than before it, including assessing reliability/validity of web information (2.59 to 3.77)](information-skills-elective-task-gains.md) — related
 - [A two-hour single intervention on Medline searching led intervention students to have fewer search errors and higher quality searches than control students](medline-searching-intervention-fewer-errors.md) — related
 - [A multifaceted EBM course for pharmacy students significantly improved overall EBM test scores (11.4 vs. 12.6, P<0.0001)](pharmacy-ebm-workshop-test-score-gain.md) — related
 - [A multifaceted EBM course for medical students produced a mean pre-post Fresno test difference of 92.8 points (P<0.001)](barghouti-fresno-mean-difference-92-8.md) — related

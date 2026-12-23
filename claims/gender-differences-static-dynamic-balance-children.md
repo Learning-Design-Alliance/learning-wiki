@@ -66,3 +66,4 @@ Same gender comparison on the balance beam walking test after intervention. The 
 ## Related Claims
 - [Boys score higher on catching and throwing while girls score higher on static and dynamic balance](sex-differences-gmc-components-balance-object-control.md) — reports the opposite
 - [At baseline, preschool girls scored higher than boys on MABC-2 manual dexterity, balance and total scores, with no significant gender difference in aiming and catching](preschool-girls-outscored-boys-mabc2-baseline.md) — related
+- [A 12-week dance program of 2 × 35 min per week improves static balance (one-legged standing on a beam, eyes open) in preschool children more than standard physical education](dance-2x35-static-balance-improvement.md) — related

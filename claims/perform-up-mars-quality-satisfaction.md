@@ -85,3 +85,4 @@ Same ad hoc end-of-intervention evaluation of the 20 intervention participants; 
 ## Related Claims
 - [Nursing students reported high satisfaction and usability for the clinical-skills app, with all respondents satisfied and recommending it](nursing-app-high-satisfaction-usability.md) — related
 - [High global satisfaction with the mobile application among m-learning students](high-satisfaction-mobile-application.md) — related
+- [Primary-education student-teachers were less satisfied with the app than both Sport Science groups, and rated its usability and playfulness lower than one of them](primary-teachers-lower-app-usability-playfulness.md) — related

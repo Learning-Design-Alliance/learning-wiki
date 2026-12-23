@@ -67,3 +67,4 @@ Reliability analyses computed separately for cohort A (N = 243, robotic-telescop
 - [The APSE scale demonstrates high construct validity: mean scale scores differ significantly across levels of agreement with a related astronomy-understanding statement](apse-construct-validity-anova.md) — related
 - [APSE scores show no significant difference between students who have and have not used robotic telescopes in their astronomy course](apse-no-cohort-difference.md) — related
 - [The ISE scale strongly distinguishes students who have used robotic telescopes in their course from those who have not, with a very large effect size (Cohen's d = 2.28)](ise-distinguishes-telescope-users.md) — related
+- All wireframe-outcome test items in the study were valid and reliable (Cronbach's Alpha > 0.60) — related

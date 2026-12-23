@@ -44,3 +44,4 @@ Primary class fixed-effects ANCOVA of routine school records (1,156 children, 57
 
 ## Related Claims
 - [The standard deviation of 1-min rope-skipping performance decreased in both conditions from baseline to post-programme assessment](performance-sd-decreased-both-conditions.md) — related
+- BMI is strongly positively correlated with one-minute rope skipping and 20 m backward run performance in obese children — related

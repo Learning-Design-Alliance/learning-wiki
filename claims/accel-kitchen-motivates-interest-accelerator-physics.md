@@ -67,3 +67,4 @@ Post-workshop written feedback from a participant who later entered the Departme
 - [Student participants measured alpha-decay energy spectra with an SSD, identified Fr isotopes, and estimated a combined lifetime of 210Fr and 211Fr of τ = 272 ± 13 s](accel-kitchen-alpha-decay-lifetime-measurement.md) — related
 - [Student participants identified potassium, rubidium and gold ions produced at the gold target using the Wien filter at electrode voltages of 70, 45 and 31 V](accel-kitchen-wien-filter-ion-identification.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
+- [Interest in general international affairs was not necessarily why students joined a virtual exchange, and it did not change after the programme](general-international-affairs-interest-unchanged.md) — related

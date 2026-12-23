@@ -56,3 +56,4 @@ Qualitative Likert ratings (7-point scale) collected after each of the 20 interv
 - [Medical students rate the virtual patients as realistic and comprehensible, with face validity exceeding the acceptability threshold](vp-acceptable-face-validity.md) — related
 - [LLM-powered virtual patients generate authentic patient-clinician dialogues rated favorably by blinded physician raters](llm-vp-authentic-dialogues.md) — related
 - [LLM-powered virtual patients demonstrably represent intended patient preferences in dialogues](llm-vp-represent-patient-preferences.md) — related
+- [Character fidelity was rated moderately to highly across all versions and changed little (no more than 0.75), suggesting the model sustains a convincing persona without extensive design effort](character-fidelity-stable-across-versions.md) — related

@@ -57,3 +57,4 @@ Univariate behavioral genetic model of parent-rated learning motivation in the E
 - [The observed gene-by-environment pattern supports the diathesis-stress model over the bioecological model of G × E interaction on reading, in this sample of unrelated children](diathesis-stress-model-supported-reading-gxe.md) — related
 - [GPS-by-SES interaction is small and opposite in direction to the gene-by-environment amplification hypothesis](gps-ses-interaction-small-opposite-direction.md) — related
 - [The SES–achievement motivation association varies across SES indicators and motivational components, with educational home resources strongest and self-efficacy showing the largest association](ses-motivation-moderated-by-indicator-component.md) — related
+- VR effects on motivational profiles were moderated by socioeconomic status and disability status, while prior VR experience showed no significant effect — reports the opposite

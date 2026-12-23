@@ -49,3 +49,4 @@ Ordinal logistic regression of longitudinal attrition among UAB round-1 debut pl
 - [CatBoost achieved the best classification performance among tested algorithms for predicting course completion risk (F-measure .77, accuracy 78%, AUC .87)](catboost-best-performing-risk-classifier.md) — related
 - [Residents' correct responses on retested gamified questions improved by 11.9% (p<0.001), with larger gains for more recently introduced round 2 questions (17.4%) than round 1 questions (10.2%).](kaizen-im-knowledge-retention-gain.md) — related
 - [Weekly 'status of competition' notification emails were associated with significant increases in questions answered and player participation on notification days.](weekly-notification-emails-boost-participation.md) — related
+- Attrition differed sharply by group, with much larger survey non-completion among 'resilience first' participants — related

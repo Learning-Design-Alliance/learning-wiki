@@ -51,6 +51,9 @@ The review recommends that educational institutions implement preventative measu
 - [Train teachers through professional development to teach critical and scientific competencies with active, collaborative pedagogical tools](teacher-pd-critical-scientific-competencies.md)
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 - [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
+- [Integrate AI-based chatbots into curriculum gradually with teacher training as part of differentiated learning](gradual-chatbot-curriculum-integration-teacher-training.md)
+- [Deploy chatbots strategically as first-line support for factual course content while training teachers to integrate them into course design](strategic-chatbot-deployment-first-line-support.md)
+- [Adopt systematic AI-chatbot practice sessions combined with guided pedagogical practices and adequate minimum technological conditions](systematic-chatbot-sessions-oral-expression-strategy.md)
 
 ## Examples
 -

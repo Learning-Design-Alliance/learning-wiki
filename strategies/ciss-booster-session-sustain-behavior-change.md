@@ -49,6 +49,7 @@ Because the CISS's 6-month effects became nonsignificant, the authors recommend 
 - [Combine RCDP with additional reinforcement methods to sustain long-term skill retention](combine-rcdp-with-reinforcement-for-retention.md)
 - [Provide periodic contacts with older adults via service learning activities to sustain attitude change toward older adults](periodic-older-adult-contacts-sustain-attitudes.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
+- [Extend follow-up and add parental involvement and environmental reinforcement to sustain physical activity gains from health game interventions](parental-support-extended-followup-for-pa-games.md)
 
 ## Examples
 -

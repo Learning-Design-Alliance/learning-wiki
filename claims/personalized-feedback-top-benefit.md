@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: said-elnaffar-2026
     resource: "https://doi.org/10.26803/ijlter.25.1.1"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Instant, tailored feedback was the most frequently reported pedagogical benefit (44.83%, 26/58), with LLMs responding adaptively to individual queries, facilitating self-paced learning and increased student autonomy. [→ Said Elnaffar 2026](#said-elnaffar-2026)

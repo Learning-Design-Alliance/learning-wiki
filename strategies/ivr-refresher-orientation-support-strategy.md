@@ -46,6 +46,7 @@ The authors' recommendations for future IVR refresher implementations were to "p
 
 - [Use iVR refresher training before infrequently performed procedures to refresh skill and knowledge](ivr-refresher-before-rare-procedures-strategy.md)
 - [Provide VR user support, adjustable display settings, and built-in breaks when running virtual TBL sessions](vr-tbl-training-support-breaks.md)
+- [Deploy brief commercially available IVR sessions during clinical placement, with adequate play space and multiple devices, to support nursing students' anxiety and stress management](brief-ivr-clinical-anxiety-management-strategy.md)
 
 ## Examples
 -

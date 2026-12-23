@@ -130,3 +130,8 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Prior studies report statistically significant positive effects of chatbots on speaking skills and reduced anxiety](chatbots-positive-speaking-and-affective-effects-review.md) — a narrower finding that bears on this claim
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — possibly the same claim (merge candidate)
 - WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — a narrower finding that bears on this claim
+- [More students practising with an AI chatbot than conventionally taught students reported increased motivation to learn a foreign language (78% vs 42%)](ai-chatbot-confidence-active-participation.md) — a narrower finding that bears on this claim
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — related
+- Chatbot-assisted narrative writing increased student motivation and engagement and reduced affective barriers — a narrower finding that bears on this claim
+- Chatbot integration improves motivation, academic achievement, language skills, and reduces anxiety, per the study's stated conclusion — related
+- [Interviewed English students said voice chatbots let them practise speaking more, at their own pace and without fear of being judged](vbc-student-perceptions-interviews-explored.md) — a narrower finding that bears on this claim

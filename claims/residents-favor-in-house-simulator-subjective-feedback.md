@@ -50,3 +50,4 @@ Questionnaire study of 10 obstetrics and gynecology residents with prior LLETZ e
 - [Blinded expert video assessment showed significantly higher checklist, GRS, and overall scores for the in-house simulator from the third attempt onward](blinded-video-assessment-favors-in-house-simulator.md) — related
 - [Medical students training on the in-house 3D-printed LLETZ simulator achieved significantly better LEEP scores than those on the commercial simulator by the fifth attempt](in-house-lletz-simulator-better-leep-score-attempt-5.md) — related
 - [R0 resection rates were higher with the in-house simulator in the third and fourth attempts, but the difference did not reach statistical significance](r0-resection-rates-higher-in-house-not-significant.md) — related
+- [Health care workers' realism ratings did not differ significantly between a 3D-printed venipuncture arm and a commercial arm](3d-printed-arm-equal-perceived-realism.md) — related

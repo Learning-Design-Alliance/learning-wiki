@@ -46,3 +46,4 @@ Crosstabs chi-square tests comparing the experimental and control groups at the 
 
 ## Related Claims
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
+- [Item-level post-test performance favored the VR group across all 12 knowledge questions](vr-group-favored-all-12-item-posttest.md) — related

@@ -50,3 +50,4 @@ Spearman correlational analysis of the total sample (N = 106) at pre-test and po
 - [In one uncontrolled pre-post study, nurses' expressiveness scores rose significantly from pre-test to post-test after simulation-based ALS training](als-simulation-increased-nurses-expressiveness.md) — related
 - [Self-efficacy did not change significantly after the simulation training programme](als-simulation-self-efficacy-change-not-significant.md) — related
 - [After simulation-based ALS training, doctors significantly reduced impression manipulativeness in communication](als-simulation-reduced-doctors-impression-manipulativeness.md) — related
+- [The CSeS-MS correlates weakly and negatively with emotionality and weakly and positively with tolerance for ambiguity, in both samples](cses-ms-emotionality-ambiguity-tolerance-correlations.md) — related

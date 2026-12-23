@@ -44,6 +44,7 @@ In the discussion, the author recommends concrete classroom applications of prom
 
 - [Introduce prompt-engineering training before students use Gen AI for structured self-study techniques](prompt-engineering-training-before-gen-ai-self-study.md)
 - [Apply effective zero-shot prompting practices — CoT, label definitions, survey-question context, function calling, and persona — when using LLMs for survey analysis](zero-shot-llm-prompting-practices-for-survey-analysis.md)
+- [Use structured prompt engineering, teacher-guided contextualization, and source-verification pathways when deploying AI historical personas](structured-prompt-verification-ai-history-strategy.md)
 
 ## Examples
 -

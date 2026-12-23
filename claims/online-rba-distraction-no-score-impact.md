@@ -56,3 +56,4 @@ A study using browser focus data (how often and how long the assessment tab is h
 - [Phone-use behavior under hidden notifications is highly heterogeneous: about half of NH students abstained entirely, and most NR checks were brief glances](heterogeneous-phone-use-under-hidden-notifications.md) — related
 - [Printing of online RBA pages was rare (1.4% of respondents) and posed no detected security breach](online-rba-print-events-rare.md) — related
 - [Very few students (less than 1-2%) attempted to save online RBAs, but assessment security concerns grow as solutions become available online](online-rba-security-few-save-attempts.md) — related
+- [Electronic (tablet-based) data collection caused response loss and incomplete data, prompting a switch to paper forms.](electronic-data-collection-challenges-classroom.md) — related

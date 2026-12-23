@@ -53,3 +53,5 @@ Pilot randomised pretest-posttest control-group experiment with 30 junior second
 - [Concept mapping teaching produced significantly higher biology achievement than lecture method among Nigerian Senior Secondary II students](concept-mapping-beats-lecture-biology-achievement.md) — related
 - [Eighth-standard students taught mathematics through cooperative learning achieved higher gain scores than control-group students taught by lecture method](cooperative-learning-higher-math-gain-scores-eighth-standard.md) — related
 - [Pretest achievement significantly predicted posttest Basic Science achievement](pretest-predicts-posttest-basic-science.md) — related
+- [After adjustment for pretest scores, the SSB group scored 4.49 points higher than the routine-instruction group in a non-randomised comparison](ssb-group-scored-4-49-points-higher-ancova.md) — a narrower finding that bears on this claim
+- [Merrill's First Principles-based training significantly improved healthcare providers' adolescent nutrition knowledge post-test versus conventional training after adjusting for pretest](merrill-principles-training-improved-provider-nutrition-knowledge.md) — related

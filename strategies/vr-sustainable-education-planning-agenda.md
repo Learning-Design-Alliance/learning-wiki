@@ -49,6 +49,7 @@ For educational planners and policymakers, the review prescribes a three-part ag
 - [Invest in educator professional learning on experiential AI pedagogies using existing federal funding streams](fund-educator-ai-professional-learning.md)
 - [Prioritize scalable, low-cost simulation solutions and phased implementation so resource-limited settings can adopt the RT competency framework](scalable-low-cost-simulation-phased-implementation-rt.md)
 - [Select VR modality by pedagogical criteria and design for cognitive load management](modality-by-context-and-load-design-strategy.md)
+- [Prioritize scalable, offline-capable digital solutions and teacher training in self-directed pedagogies over high-cost hardware infrastructure in resource-constrained schools](offline-capable-frugal-steam-tech-strategy.md)
 
 ## Examples
 -

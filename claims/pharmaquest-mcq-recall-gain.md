@@ -49,3 +49,4 @@ Quasi-experimental controlled trial comparing 344 intervention students against 
 - [The gamified intervention yielded a 23.7% increase in pharmacology exam scores (Cohen's d = 1.2, 95% CI (1.0–1.5))](pharmaquest-237-percent-exam-increase.md) — related
 - [Gamified learning produced significantly higher cardiovascular pharmacology scores than traditional instruction across all four disciplines, with effect sizes d = 0.59–0.78](pharmaquest-discipline-ancova-gains.md) — related
 - [Students showed substantial behavioral engagement with PharmaQuest, averaging over 8 hours of app use and 92% level completion](pharmaquest-behavioral-engagement-analytics.md) — related
+- [Gamification-based teaching produced higher MCQ test scores than lecture-based teaching on infertility and abortion topics in a randomized trial of health professions students](gamification-higher-mcq-scores-than-lecture-infertility-abortion.md) — related

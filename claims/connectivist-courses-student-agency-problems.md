@@ -9,7 +9,7 @@ generated:
   at: 2026-09-25
 evidence_strength: weak
 newest_evidence: 2019
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: downes-2019
     resource: "https://www.eurodl.org/"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2019 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Studies of early connectivist courses found that not all students could autonomously direct their own learning and some experienced disconnection, demotivation and disturbance. [→ Downes 2019](#downes-2019)

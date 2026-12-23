@@ -48,3 +48,4 @@ Post-test-only comparison of a Duolingo-using experimental group and a non-using
 - [Duolingo users showed stronger fluency, vocabulary range and well-formed sentence production than non-users on the speaking post-test](duolingo-subskill-fluency-vocabulary-grammar-differences.md) — a narrower finding that bears on this claim
 - [The authors interpret Duolingo users' confident speaking as reflecting reduced anxiety from becoming accustomed to speaking English with natives](duolingo-anxiety-reduction-confidence.md) — related
 - [Post-test sentence-level fluency differed significantly between the AI-flashcard and control groups (t(58) = 9.63), with a between-group effect of d = 2.48](ai-flashcards-between-group-posttest-advantage.md) — related
+- [Flashcard application users showed no significant difference in 6-month infectiology test scores compared with slideshow-only controls](flashcards-no-significant-difference-6-month-infectiology.md) — related

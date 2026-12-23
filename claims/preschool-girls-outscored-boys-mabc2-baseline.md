@@ -49,3 +49,4 @@ Baseline gender comparison in the total sample of 152 children before the interv
 - [Boys score higher on catching and throwing while girls score higher on static and dynamic balance](sex-differences-gmc-components-balance-object-control.md) — related
 - [The effect of martial arts teaching on preschool children's motor skills shows no gender differences](no-gender-difference-martial-arts-motor-skills.md) — related
 - [Among children aged 3–6, girls showed better static balance while boys showed better dynamic balance (p < 0.05)](gender-differences-static-dynamic-balance-children.md) — related
+- Baseline differences between groups were non-significant on most measures, with small, practically limited differences in manual dexterity and running speed & agility — related

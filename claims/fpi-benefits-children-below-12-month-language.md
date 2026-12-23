@@ -90,3 +90,4 @@ Within the randomized trial, effect size estimates for the 24 children with base
 ## Related Claims
 - [Fpi No Main Effect Expressive Language](fpi-no-main-effect-expressive-language.md)
 - [Random assignment to Focused Playtime Intervention produced larger gains in responsive parental behaviors (maternal synchronization) than the control condition](fpi-increases-responsive-parental-behaviors.md) — related
+- [Baseline language skills moderate the intervention effect: children with poorer initial expressive language show stronger and more persistent effects](initial-language-skills-moderate-intervention-effect.md) — related

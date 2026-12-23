@@ -38,8 +38,8 @@ The article produces design recommendations for Web-based services aimed at libr
 
 ## Claims
 
-- [Special libraries within larger academic library settings have distinct Web site design implications](../claims/special-libraries-web-design-implications.md) [+W]
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](../claims/ucd-lis-site-iterative-redesign.md) [+W]
+- [Users of a specialised library website had trouble getting back when links took them to the differently designed main library site](../claims/special-libraries-web-design-implications.md) [+W]
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](../claims/ucd-lis-site-iterative-redesign.md) [+W]
 - [Usability tests with ten UNLV students found the library website was not as conducive to discovery of resources and services as hoped](../claims/unlv-student-usability-tests-site-hindered-discovery.md) [+W]
 - [A specialized three-participant test comparing the library website with Google for Special Collections tasks illustrated discovery difficulties including unfamiliar interfaces and library jargon](../claims/special-collections-usability-test-revealed-discovery-difficulties.md) [+W]
 

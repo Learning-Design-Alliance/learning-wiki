@@ -49,6 +49,7 @@ A forward-looking implementation strategy the authors state for scaling the blen
 - [Implementation recommendations for popularizing SPOC&TBL: teacher training, platform and course design optimization, mental-health support, and assessment reform](spoc-tbl-implementation-recommendations.md)
 - [Extend the CSP-CBL teaching model across broader learning modules and clinical medicine disciplines](extend-csp-cbl-other-disciplines-strategy.md)
 - [Extend PBL research and implementation to other student levels, larger samples, and longer assessment periods](extend-pbl-research-levels-samples-duration.md)
+- [Extend the SPOC + BOPPPS blended model to other nursing specialties and professional hierarchies](spoc-boppps-extend-other-specialties-strategy.md)
 
 ## Examples
 -

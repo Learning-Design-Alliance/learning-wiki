@@ -56,4 +56,4 @@ The authors propose that "Future implementations could explore embedding simple,
 -
 
 ## Key Sources
-- Alicia S, Tiffany L, Tehmina G, Cameron P, Yudong F, Ligang F, Xue L. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363
+- Fang, Y., Fang, L., & Lin, X. (2025). Impact of Learner Autonomy on the Performance in Voluntary Online Cardiac Auscultation Courses: Prospective Self-Controlled Study. JMIR Medical Education. https://doi.org/10.2196/78363

@@ -102,7 +102,7 @@ The pattern is scoped to a multi-module course with a shared question bank and s
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process in the scaffolded group](../claims/self-peer-assessment-inquiry-process-scaffolded-advantage.md) [~M]
+- [Self- and peer-assessment showed no big differences between groups except a more intensive inquiry process and better argumentation in the scaffolded group](../claims/self-peer-assessment-inquiry-process-scaffolded-advantage.md) [~M]
 - [Writing teaching scripts or textbook explanations improves university students' create-level research question generation more than writing study notes for their own learning](../claims/generating-for-others-beats-notetaking-question-generation.md) [~M]
 - [Teaching (writing a verbatim lecture script) produces better create question generation than explaining (writing a textbook explanation)](../claims/teaching-beats-explaining-question-generation.md) [~M]
 

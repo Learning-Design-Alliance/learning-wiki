@@ -70,3 +70,4 @@ The review's synthesis of comparative studies states "VR teaching was at least a
 - [A randomized controlled trial found VR and conventional 2D approaches both improved orthognathic diagnosis and treatment planning understanding with no significant difference between groups](vr-versus-conventional-orthognathic-planning-no-difference.md) — related
 - [Simulation training increased nursing students' confidence in cardiopulmonary physical examination skills more than traditional training (Tawalbeh et al. study)](simulation-confidence-cardiopulmonary-tawalbeh.md) — related
 - [VR, desktop simulation, and hands-on activities produced no significant differences in immediate post-test learning about Moon phases](no-learning-difference-vr-desktop-hands-on-moon-phases.md) — a broader claim this one bears on
+- [VR technology facilitates learning of navigation rules more than traditional lectures](vr-greater-navigation-rules-gains.md) — related

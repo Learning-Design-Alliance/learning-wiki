@@ -52,6 +52,7 @@ This strategy embeds an AI chatbot into writing courses so that learners receive
 - [Deliver real-time multi-dimensional AI scores with explanatory feedback during counselor practice on resistance moments](realtime-ai-feedback-counselor-resistance-practice.md)
 - [Embed AWE systems within comprehensive writing instruction programs providing ample writing practice](embed-awe-in-comprehensive-programs.md)
 - [Assign AI chatbot post-lesson review to provide immediate, on-demand academic support after class](ai-chatbot-post-lesson-review-strategy.md)
+- [Integrate chatbots into writing and research instruction with explicit pedagogical integration and academic integrity principles](chatbot-integration-writing-research-strategy.md)
 
 ## Examples
 -

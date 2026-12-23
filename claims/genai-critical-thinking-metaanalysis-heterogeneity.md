@@ -56,3 +56,4 @@ The review reports, citing Sun et al., a three-level meta-analysis of GenAI and 
 - [Effects of the 5E model on science outcomes are highly heterogeneous, with a 95% prediction interval spanning −0.38 to 1.92](5e-science-effect-heterogeneity.md) — a narrower finding that bears on this claim
 - [Effect sizes show substantial unexplained heterogeneity in both synergy and augmentation](human-ai-synergy-effect-heterogeneity-high.md) — related
 - [Instructional design conditions, not the technology itself, determine whether chatbots affect critical thinking positively or negatively](instructional-design-determines-chatbot-outcomes.md) — related
+- Chatbot use explained 18% of the variance in students' critical thinking performance — a narrower finding that bears on this claim

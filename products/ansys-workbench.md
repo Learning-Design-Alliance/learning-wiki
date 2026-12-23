@@ -34,7 +34,7 @@ ANSYS Workbench is an engineering simulation platform made by Ansys, Inc., used 
 -
 
 ## Key Sources
-- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education.
+- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education. https://eric.ed.gov/?id=EJ1313777
 
 <!-- merged 2026-10-10 from elements/ansys-workbench-heat-transfer-learning-aid ("ANSYS Workbench commercial FEA software as a learning aid for heat transfer concepts"), misfiled as a element and a duplicate of this page: its body as it stood. Its bullets this page lacked were added above.
 
@@ -75,5 +75,5 @@ ANSYS Workbench, a commercial finite element analysis software, was linked with 
 -
 
 ## Key Sources
-- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education.
+- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education. https://eric.ed.gov/?id=EJ1313777
 -->

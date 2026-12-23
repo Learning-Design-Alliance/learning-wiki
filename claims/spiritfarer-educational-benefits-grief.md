@@ -53,3 +53,4 @@ Findings from the LED analysis categorized into three educational themes: percep
 - [Overdose simulation stimulated introspective reflection and gave participants a new perspective, including the responder's vantage point](simulation-new-perspective-reflection-overdose.md) — related
 - [Two-thirds of attendees reflected on their attitudes towards dying, death and grief and about one in five changed their attitude because of the seminar](seminar-prompted-attitude-reflection-and-change-eolc.md) — related
 - [Experiential learning opportunities supported nursing students' clarification of their own values about death and dying and their respect for others' values](value-clarification-death-dying-experiential.md) — related
+- [Participants valued peer-to-peer discussion in the tutorials, reporting that peer exchange promoted reflection and engagement](peer-discussion-valued-in-ppi-tutorials.md) — related

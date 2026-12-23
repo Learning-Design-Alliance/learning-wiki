@@ -83,3 +83,4 @@ Narrative synthesis of adverse-effect reporting across 7 included RCTs. The most
 - [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — a narrower finding that bears on this claim
 - [Cybersickness is the most frequently reported human-centric factor affecting VR experience quality in nursing education, cited in 25 of 45 studies](cybersickness-prevalent-vr-nursing-quality.md) — related
 - [Discomfort such as dizziness or vertigo was reported more often in the immersive VR condition than in the desktop condition, though the difference was not statistically significant](vr-flight-sim-discomfort-nonsignificant.md) — a narrower finding that bears on this claim
+- [A minority of pupils permanently discontinued headset use because of discomfort in IVR lessons](ivr-discomfort-discontinuation.md) — related

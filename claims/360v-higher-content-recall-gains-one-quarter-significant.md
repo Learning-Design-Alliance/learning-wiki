@@ -56,3 +56,4 @@ Paired-sample t-tests per quarter in a switching-replications experiment with 18
 - [Participants in the 360° VR video condition report higher interest and enjoyment than those learning via traditional video or posters](360-vr-higher-interest-enjoyment.md) — related
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — related
 - [A majority of students (126 of 168, 75.4%) agreed that virtual field trips can be used as an alternative to actual field trips](students-endorse-vft-as-alternative.md) — related
+- [IVR-supported pupils performed better on delayed recall and transfer tests than the traditional-instruction group](ivr-delayed-recall-transfer-advantage.md) — related

@@ -68,5 +68,5 @@ Between-group ANOVA on change in mean learning-outcome scores (ΔMean = 13.1, 12
 - [The game condition received a descriptively higher System Usability Scale score than the video condition, with no statistically significant difference](gbl-sus-higher-not-significant.md) — related
 - [Perceived usability of the TARGET-tool improved from mid-term (SUS 57.3) to the end of the experimental phase (SUS 67.0), a medium effect that was not statistically significant](target-tool-sus-increase-nonsignificant.md) — related
 - [NCPR-VR showed moderate usability (median SUS 65.0) with midwives scoring lower than physicians and nurses](ncpr-vr-sus-moderate-usability.md) — related
-- [A UCD-driven redesign of a university academic information system's UI/UX produced a statistically significant improvement over the running system as measured by SUS questionnaires](ucd-redesign-significant-sus-improvement-ais.md) — related
+- [Students rated a user-centred redesign prototype of a university information system about 6 points more usable than the current system, though still below the acceptable level](ucd-redesign-significant-sus-improvement-ais.md) — related
 - [The redesign significantly improved task success rates, reduced time-on-task, and raised Net Promoter Scores across all participant groups](redesign-ux-metrics-improved-all-groups.md) — related

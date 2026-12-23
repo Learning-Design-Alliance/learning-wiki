@@ -86,3 +86,5 @@ Quasi-experimental control-group study: 31 experimental learners used TMM softwa
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
 - [Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction](chatbot-higher-voluntary-task-completion.md) — related
 - [Extra interactive chatbot practice via WhatsApp produces significantly better vocabulary gains than face-to-face classes alone for intermediate EFL learners](whatsapp-chatbot-extra-practice-better-vocabulary-gains.md) — related
+- [Second-year medical students who used AI chatbots improved more in Medical English vocabulary retention and contextual use than a conventionally taught control group](ai-chatbots-greater-vocabulary-retention-contextual-usage.md) — related
+- [In the experimental group, total words and unique words showed no significant pre-to-post difference after ChatGPT exposure](chatgpt-no-significant-vocabulary-gain-total-unique-words.md) — related

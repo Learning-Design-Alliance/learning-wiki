@@ -50,6 +50,9 @@ The article closes with concrete implementation recommendations for institutions
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
 - [Institutional adoption recipe: teacher training, content review, diverse-learner support and mixed evaluation](aigc-teacher-training-and-content-review-strategy.md)
 - [Strengthen implementation scaffolding for new edtech rollouts with routines, guided practice, and change management grounded in observed workflows](implementation-scaffolding-change-management.md)
+- [Integrate AI-based chatbots into curriculum gradually with teacher training as part of differentiated learning](gradual-chatbot-curriculum-integration-teacher-training.md)
+- [Adopt systematic AI-chatbot practice sessions combined with guided pedagogical practices and adequate minimum technological conditions](systematic-chatbot-sessions-oral-expression-strategy.md)
+- [Strengthen technological tool training, guide internet resource use, and optimize course difficulty based on student feedback](technology-integration-support-recommendations-writing.md)
 
 ## Examples
 -

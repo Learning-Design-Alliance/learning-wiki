@@ -76,3 +76,4 @@ CCTDI-CV subscale comparisons across the two phases for the same NAs; the articl
 - [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related
 - [Blended learning is associated with a slight increase in total critical thinking tendency, with open-mindedness the only subscale remaining significant after Holm correction](blended-learning-critical-thinking-tendency-open-mindedness.md) — related
 - [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](flipped-mini-cex-ctdi-subscale-limits.md) — related
+- Students' post-use self-rated confidence in critical thinking rose to an average of 4.1 out of 5, though 10% reported a drop — related

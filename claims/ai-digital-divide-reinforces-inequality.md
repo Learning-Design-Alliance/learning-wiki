@@ -127,3 +127,6 @@ This is a conceptual policy paper drawing on the literature and international po
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — a narrower finding that bears on this claim
 - [Digital inequity during online-only teaching risks widening gaps of inequality for less affluent students](digital-divide-widens-inequality-online-crisis.md) — related
 - Immersive technologies are positioned as a means of addressing STEM disparities caused by lack of laboratories and exposure in low-density schools — related
+- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — reports the opposite
+- Uneven devices and internet access were reported to make results of AI-supported history lessons inconsistent, with rural students said to gain comparably when tools were accessible — a narrower finding that bears on this claim
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — a narrower finding that bears on this claim

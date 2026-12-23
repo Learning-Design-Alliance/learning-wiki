@@ -46,6 +46,8 @@ Based on their findings, the authors recommend that future language learning app
 - [Analyse learner utilisation and engagement data from gamified educational software to identify modifiable engagement and attrition factors](metrics-driven-analysis-of-gamified-learning-use.md)
 - [Gamify prescribed rehabilitation movements in VR to sustain patient engagement and adherence](vr-gamified-rehabilitation-engagement-strategy.md)
 - [Future enhancements: proactive daily engagement features, gamified retention, and CEFR-aligned proficiency levels](langlingual-future-engagement-and-cefr-strategy.md)
+- [Deploy a gamified chatbot as a mobile cognitive content instructor to sustain motivation and alleviate teacher workload in certification-oriented education](gamified-chatbot-mobile-cognitive-content-instructor.md)
+- [Sustain gamified CEFR instruction by diversifying gamification strategies, integrating them with TBL/CLIL and embedding them in structured curricula](sustain-gamification-diversify-integrate-curriculum-strategy.md)
 
 ## Examples
 -

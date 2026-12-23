@@ -53,3 +53,4 @@ Psychometric analysis of checklist and global ratings from 27 third-year medical
 - [OSCEs used with physical therapy students show weak internal consistency, with a pooled Cronbach's alpha of 0.55 below the acceptable range](pt-osce-pooled-cronbach-alpha-weak.md) — related
 - [When station number varies widely, duration time per station is not a major factor affecting OSCE internal consistency](osce-duration-not-major-factor-when-station-number-varies.md) — related
 - [Across items within stations, Likert scales show higher mean alpha than checklist scales](osce-likert-higher-alpha-across-items.md) — related
+- [Total v-OSCE internal consistency via Cronbach's alpha is 0.66, and all stations except the electrocardiogram station correlate significantly with total score](vosce-cronbach-alpha-ecg-station-exception.md) — related

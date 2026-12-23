@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: de-azevedo-cardoso-taiane-2026
+  - id: zhang-et-al-2026
     resource: "https://doi.org/10.2196/109752"
-    title: "de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752"
-    author: de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun
+    title: "Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752"
+    author: "Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C."
     q: 2
     i: 2
     kind: associational
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` With a single cohort-wide cut-off before the first examination day, Spearman ρ decreased from 0.385 to 0.346 (paired difference −0.040, 95% CI −0.065 to −0.018) among the same 469 students, and the coefficient fell from 2.83 to 2.68 points per SD. [→ de Azevedo Cardoso Taiane 2026](#de-azevedo-cardoso-taiane-2026)
+`q2 i2` With a single cohort-wide cut-off before the first examination day, Spearman ρ decreased from 0.385 to 0.346 (paired difference −0.040, 95% CI −0.065 to −0.018) among the same 469 students, and the coefficient fell from 2.83 to 2.68 points per SD. [→ Zhang et al. 2026](#zhang-et-al-2026)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2026
+### Zhang et al. 2026
 
-de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
+Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
 
 `q2 · i2` · `associational · r2`
 

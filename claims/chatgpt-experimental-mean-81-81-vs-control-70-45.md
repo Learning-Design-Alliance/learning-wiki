@@ -67,3 +67,6 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
 - [ChatGPT-integrated reading instruction was associated with larger reading comprehension gains than traditional instruction in B1 EFL classes](chatgpt-integrated-reading-larger-comprehension-gains.md) — related
 - [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related
+- [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related
+- [The chatbot group showed the largest descriptive mean gain (ΔM = 25.70) versus the traditional group (5.88) and control (4.38)](chatbot-group-largest-descriptive-gain.md) — related
+- [Fifth-grade science students in KANA-chatbot blended learning had higher posttest scores than a control class (76.94 vs 54.05), but had also started higher (45 vs 31.62)](kana-chatbot-blended-learning-significant-outcome-effect.md) — related

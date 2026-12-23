@@ -68,3 +68,4 @@ Lag sequential analysis of behavior pathways (Tables 7–8, Figure 4) for the tw
 - [The digital game-based AI chatbot improved sixth-graders' IT academic performance more than a traditional AI chatbot](game-based-ai-chatbot-improves-it-academic-performance.md) — related
 - [EFL proficiency significantly shapes chatbot interaction: high-proficiency learners over-engage in dialogue while low-proficiency learners over-rely on feedback requests](proficiency-shapes-chatbot-interaction.md) — related
 - [Group behavior categories were significantly related to ability level and marginally to ethnic background, but not gender](group-behavior-related-to-ability-ethnicity.md) — related
+- [Chatbot-assisted students showed larger gains or engagement with more frequent interaction, instant feedback and more professional task contexts](three-moderators-chatbot-intervention-effect.md) — related

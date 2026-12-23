@@ -52,3 +52,4 @@ Flow map analysis of the experimental group identified "atomic microscope/telesc
 - [All students in the study held buoyancy misconceptions at pretest, and misconceptions were reduced or eliminated after instruction in both groups](buoyancy-misconceptions-prevalent-reduced.md) — related
 - [Grade 8 learners taught atomic and molecular structures through simulation-supported inquiry outperformed peers taught by traditional direct teaching on a conceptual post-test](simulation-inquiry-outperformed-direct-teaching-atomic-structures.md) — related
 - [Despite the large effect of error analysis-based learning, major conceptual errors in proportional reasoning persisted in students' test responses](conceptual-errors-persist-error-analysis.md) — a narrower finding that bears on this claim
+- [Common electrochemistry misconceptions persist after students use an interactive simulation](simulation-does-not-eliminate-misconceptions.md) — related

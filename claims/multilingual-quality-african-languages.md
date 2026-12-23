@@ -48,3 +48,4 @@ Multilingual quality assessment over authentic African educational datasets (KCS
 ## Related Claims
 - [Automatic text-similarity metrics do not correlate with manual evaluation for Socratic utterance generation](automatic-metrics-uncorrelated-socratic-manual-eval.md) — related
 - [A DPO-optimized Llama 2-7B model gives the best Rouge-L scores among all compared Socratic question generation methods, including GPT-3.5 and GPT-4 prompting baselines](dpo-llama2-best-rouge-l-socratic-question-generation.md) — related
+- [The Ukrainian-T5-based chatbot achieved high automated and human-evaluated response quality in deployed use](ukrainian-chatbot-high-response-quality.md) — related

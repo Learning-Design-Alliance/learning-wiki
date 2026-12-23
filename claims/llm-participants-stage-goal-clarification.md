@@ -74,3 +74,4 @@ Focus group interview data. Participants reported that "the agents' questions pr
 - [Group ethical discussion with multiple LLM agents significantly increases ethical sensitivity in STEM undergraduates](llm-ethics-discussion-ethical-sensitivity-gains.md) — related
 - [LLM coders replicate many human discursive moves but lack questioning, adaptive responsiveness, and emotional expressiveness](claim-llms-replicate-discursive-moves-lack-questioning.md) — related
 - [Students early in the transition to active learning may have a lower tolerance of uncertainty and need clarity at the end of a case](low-tolerance-uncertainty-cbl-clarity.md) — related
+- Active-condition participants rated the virtual peer questions positively as attentional and metacognitive cues, but did not strongly view them as questions they would have asked — related

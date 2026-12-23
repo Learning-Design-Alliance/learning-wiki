@@ -54,3 +54,4 @@ Between-subjects study with 52 participants comparing individual versus collabor
 - [A single-session Metaverse-based Lanna Dance learning environment significantly improved participants' knowledge acquisition](metaverse-lanna-knowledge-gains.md) — related
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — a broader claim this one bears on
 - [Immersive VR local heritage learning produced a large knowledge gain from pretest to posttest in primary students](vr-local-heritage-knowledge-gain-primary.md) — related
+- [Immersive metaverse interaction was associated with longer persistent knowledge retention and attention stability](immersive-metaverse-retention-attention-stability.md) — related

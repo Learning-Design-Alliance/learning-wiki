@@ -50,3 +50,4 @@ Meta-analysis of 23 single-subject design studies (78 participants, 140 observed
 - [Conducting maintenance and generalization phases was significantly associated with higher PND scores than treatment-only cases](maintenance-generalization-phases-associated-with-pnd.md) — related
 - [Employment of a mastery criterion was positively associated with PND scores (τ = .168, p = .023)](mastery-criterion-positive-association-pnd.md) — related
 - [Computer-based instruction and prompting strategies may help students with intellectual disabilities live more independently by increasing functional skills](computer-instruction-prompting-independent-living-hypothesis.md) — related
+- [Visual analysis showed improvement in the intervention phase relative to baseline for all three participants across the ADLs, with no overlapping data (PND = 100%) for ADL1 and ADL3](visual-analysis-pnd-bst-adls.md) — related

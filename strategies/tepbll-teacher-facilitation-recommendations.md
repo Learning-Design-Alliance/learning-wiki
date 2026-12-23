@@ -52,6 +52,7 @@ The review distills teacher-facilitation recommendations from the included studi
 - [Position the teacher as facilitator of discussion who lets students struggle with problems and gives individualized feedback](teacher-as-facilitator-individualized-feedback-clinical-pbl.md)
 - [Language educators should leverage technology capabilities for teaching writing and other language skills, without overstating technology's role](leverage-mobile-technology-across-language-skills.md)
 - [Design CBR courses with progressive checkpoints, small-group tutoring, community-based learning, and e-portfolio documentation](pbl-course-design-checkpoints-community-eportfolio-strategy.md)
+- [Train teachers to formulate discussion-provoking task assignments and provide dialogic feedback](train-teachers-dialogic-task-assignments.md)
 
 ## Examples
 -

@@ -52,3 +52,4 @@ Randomized four-week study with pretest to ensure group homogeneity, followed by
 - [Chatbot practice differentially favored receptive vocabulary while control instruction favored productive tasks](chatbot-receptive-control-productive-advantage.md) — related
 - [All three groups benefited from the instructional intervention, with both experimental groups benefiting the most](all-groups-benefited-experimental-most.md) — a broader claim this one bears on
 - [Using the Dialogflow AI chatbot significantly improves ESP vocabulary acquisition compared with instruction without the chatbot](dialogflow-chatbot-improves-esp-vocabulary.md) — related
+- [Students who used the chatbot three times a week more often progressed in forming constructions than those working only in lessons, and students with more trust in AI had better vocabulary and grammar results](chatbot-usage-frequency-trust-correlates-speech-activity.md) — related

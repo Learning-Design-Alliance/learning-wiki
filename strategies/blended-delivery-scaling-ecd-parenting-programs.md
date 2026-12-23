@@ -53,6 +53,7 @@ This strategy pairs alternating home visits with telephone calls so a government
 - [Utilize Text Messaging for Parent Engagement](utilize_text_messaging_for_parent_engagement.md)
 - [Nurse-led multi-session training combining a hospital session with repeated home visits and follow-up phone calls](nurse-led-hospital-home-visit-training-strategy.md)
 - [Seven-week parent training combining e-learning modules with supervised online sessions to increase metacognitive talk](seven-week-elearning-parent-metacognitive-talk-training.md)
+- [Deliver combined motor interventions through a kindergarten training plus home extension model with parental coaching](kindergarten-home-extension-combined-motor-intervention.md)
 
 ## Examples
 -

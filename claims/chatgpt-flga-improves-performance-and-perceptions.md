@@ -88,3 +88,6 @@ A quasi-experiment in a courseware project compared two intact classes: one (42 
 - [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related
 - [The digital game-based AI chatbot raised both intrinsic and extrinsic learning motivation more than the traditional AI chatbot](game-based-ai-chatbot-learning-motivation.md) — related
 - [Gen-AI integrated science reading activity significantly improves primary school students’ intrinsic reading motivation more than traditional reading activity (ANCOVA η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
+- Integrating a conversational chatbot into project-based learning enhances oral fluency and communicative self-efficacy in A1 students — related
+- [Vocational students whose humanities course added ChatGPT scored higher on behavioral, cognitive and affective engagement than a traditionally taught group in a 10-week quasi-experiment](chatbot-raises-three-engagement-dimensions-vocational-humanities.md) — related
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related

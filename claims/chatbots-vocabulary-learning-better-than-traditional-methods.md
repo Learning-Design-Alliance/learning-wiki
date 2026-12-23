@@ -52,3 +52,4 @@ The systematic review reports a comparative finding with no printed effect size:
 - [Students hold highly positive attitudes toward visualisation strategies for spelling.](positive-student-attitudes-toward-visualisation-strategies.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [63.3% of students would like to write more interactive stories in school versus 34.0% for traditional stories, a significant difference.](preference-interactive-stories.md) — related
+- [More students taught with chatbots than students taught traditionally reported interest, enjoyment, less fear of mistakes and confidence in their knowledge](chatbot-motivation-confidence-ukrainian-students.md) — related

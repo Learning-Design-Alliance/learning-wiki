@@ -93,3 +93,5 @@ SSQ administered after the lab session; Table I reports nausea 3.18 (SD 4.77), o
 - [VR interventions showed a favourable safety profile with only three mild motion sickness cases among 388 CRC participants](vr-safety-favorable-crc-review.md) — related
 - [Cybersickness was common but mostly mild after VR training, with different estimates from a global question versus the SSQ](vr-training-cybersickness-common-mild.md) — related
 - [Cybersickness was low among VR completers, but motion-sickness and technical exclusions were non-trivial and qualify the safety profile](vrsq-low-completers-attrition-limits-feasibility.md) — related
+- [Simulator Sickness Questionnaire scores decreased significantly over 24 weekly VR sessions, with the largest decrease on the oculomotor subscale](ssq-simulator-sickness-decreases-repeated-vr-exposure.md) — related
+- [Delivery of VR fire-safety training was feasible, with only two mild transient adverse-symptom reports and one minor technical issue](vr-fire-safety-delivery-feasible-mild-adverse-events.md) — related

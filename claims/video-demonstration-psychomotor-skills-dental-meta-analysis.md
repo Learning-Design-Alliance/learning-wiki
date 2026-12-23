@@ -50,3 +50,5 @@ Meta-analysis of seven studies of undergraduate dental students comparing video 
 - [Procedural grading scores favor live demonstration over video demonstration, but the difference is not statistically significant](ld-grading-nonsignificant-advantage-dental.md) — reports the opposite
 - [Student attitudes toward instructional multimedia and live demonstration do not significantly differ for psychomotor skill learning](no-attitude-difference-multimedia-vs-live-demo-pt-skills.md) — related
 - [Video-based teaching interventions significantly improved surgical knowledge or skills in 14 of 22 included studies](video-based-surgical-education-improves-skills-14-of-22.md) — related
+- [Swimming students taught with an AI-driven wearable model had higher psychomotor scores than a conventionally taught group in a quasi-experiment (8.8 vs. 7.1)](ai-wearable-model-higher-psychomotor-swimming-scores.md) — related
+- [Buccal canine retractor construction scores did not differ significantly between students shown a video demonstration and students shown the video followed by a live demonstration](video-and-combined-demonstration-equal-bcr-construction.md) — related

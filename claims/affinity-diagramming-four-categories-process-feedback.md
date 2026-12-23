@@ -48,3 +48,4 @@ Qualitative analysis of open-ended survey answers from 12 anonymized participant
 - [Qualitative content analysis of students' open responses identified five dimensions: operational aspects, emotional aspects, facilitation, debriefing development, and areas of improvement](maes-qualitative-five-dimensions.md) — related
 - [Learners reported valuing teamwork, confidence, and a safe learning space, while requesting improved debriefing content and more procedural skills training](simulation-survey-themes-nepal.md) — related
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](simulation-course-features-hands-on-debriefing-continuity.md) — related
+- [Student responses to the intervention fell into accepting, rejecting, and mixed categories, with 75% of coded responses accepting mentor perspectives](mixed-internalization-accepting-rejecting-mixed.md) — related

@@ -17,7 +17,7 @@ sources:
 # Apply rigorous usability testing during the design process of any e-learning resource
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 3 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article recommends applying its usability testing methodology during e-learning design: in-person sessions in which target users navigate the resource to answer domain questions while search patterns are observed and verbal/written feedback is collected, followed by content analysis into facilitators and barriers. The authors state "This rigorous methodology for usability testing can be applied during the design process of any e-learning resource."
@@ -40,9 +40,8 @@ The article recommends applying its usability testing methodology during e-learn
 
 ## Claims
 
-- [Usability testing of StrokEngine with stroke rehabilitation clinicians identified five key facilitators and three key barriers to use](../claims/strokengine-usability-five-facilitators-three-barriers.md) [+W]
+- [Clinicians testing a stroke e-learning site were hindered by a hard-to-see link, content split across separate pages, and a broken search function](../claims/strokengine-usability-five-facilitators-three-barriers.md) [+W]
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](../claims/pemt-revision-feedback-exit-help.md) [+W]
-- [All 14 tested clinicians were very or extremely satisfied with StrokEngine's layout/organization, content quality and clinical relevance, and stated they were likely to use it in the future](../claims/strokengine-clinician-satisfaction-future-use.md) [+W]
 
 ## Related Strategies
 

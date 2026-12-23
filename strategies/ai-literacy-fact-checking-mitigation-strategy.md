@@ -66,6 +66,7 @@ The perspective article proposes multifaceted risk-mitigation strategies for res
 - [Embed AI tools into disciplinary teaching to develop critical literacies and produce 'maximally intelligent users' rather than uncritical acceptors of AI output.](embed-ai-critical-literacy-disciplinary-context.md)
 - [Incorporate a module on the ethical use of AI in academic publishing into information-culture coursework](information-culture-module-ethical-ai.md)
 - [Establish communities of critical AI practice with ongoing institutional support for teachers](communities-of-critical-ai-practice.md)
+- [Add targeted instructional modules focused on AI responsibility and accountability frameworks](targeted-ai-accountability-training-modules-strategy.md)
 
 ## Examples
 -

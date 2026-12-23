@@ -56,3 +56,4 @@ Quasi-experiment with 48 first-year EFL students split into experimental and con
 - [Post-test speaking fluency did not differ significantly between the lexical-chunk experimental group and the control group](no-significant-posttest-fluency-difference.md) — reports the opposite
 - [Post-test sentence-level fluency differed significantly between the AI-flashcard and control groups (t(58) = 9.63), with a between-group effect of d = 2.48](ai-flashcards-between-group-posttest-advantage.md) — related
 - [GRS-VR outperforms C-VR on four of six English oral dimensions, not accuracy or comprehension](grs-vr-oral-dimension-differences.md) — related
+- [EFL students using AI-based chatbots show significantly greater improvement than control-group students, with post-test speaking scores increasing by approximately 18%](chatbot-efl-speaking-gains.md) — related

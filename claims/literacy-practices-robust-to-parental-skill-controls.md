@@ -50,3 +50,4 @@ Control analysis addressing the reverse-causality possibility that parents read 
 - [More frequent home literacy practices are associated with children's vocabulary skill but not with reading accuracy or speed](home-literacy-vocabulary-not-reading-fluency.md) — related
 - More frequent home literacy practices are associated with enhanced neural adaptation to printed words in children's left posterior inferior frontal sulcus (r = 0.322) — related
 - Children's vocabulary skill mediates the relation between home literacy practices and word adaptation in the left pIFs — related
+- [Parents perceive improved literacy skills in their children following the SST activity-book intervention](sst-activity-books-parent-perceived-literacy-gains.md) — related

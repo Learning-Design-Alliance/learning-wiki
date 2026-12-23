@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: de-azevedo-cardoso-taiane-2026
+  - id: zhang-et-al-2026
     resource: "https://doi.org/10.2196/109752"
-    title: "de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752"
-    author: de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun
+    title: "Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752"
+    author: "Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C."
     q: 2
     i: 3
     kind: associational
     rigour: 2
-  - id: de-azevedo-cardoso-taiane-2026-2
+  - id: zhang-et-al-2026-2
     resource: "https://doi.org/10.2196/109752"
-    title: "de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752"
-    author: de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun
+    title: "Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752"
+    author: "Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C."
     q: 2
     i: 3
     kind: associational
@@ -35,13 +35,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i3` The association persisted in the AMTES-unmatched low back/flank pain stratum (ρ=0.370, n=108) and with a leave-matched-case-out score (ρ=0.398 vs 0.370 for the full mean in the same 339 students). [→ de Azevedo Cardoso Taiane 2026](#de-azevedo-cardoso-taiane-2026)
+`q2 i3` The association persisted in the AMTES-unmatched low back/flank pain stratum (ρ=0.370, n=108) and with a leave-matched-case-out score (ρ=0.398 vs 0.370 for the full mean in the same 339 students). [→ Zhang et al. 2026](#zhang-et-al-2026)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2026
+### Zhang et al. 2026
 
-de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
+Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
 
 `q2 · i3` · `associational · r2`
 
@@ -49,9 +49,9 @@ Stratified observational analysis of the RQ2 supportive analyses: the OSCE case 
 
 > "Within the low back/flank pain OSCE stratum, whose presenting complaint had no match among the assigned AMTES cases, platform performance was associated with OSCE score (Spearman ρ=0.370; 95% CI 0.19-0.52; P<.001; n=108)."
 
-### de Azevedo Cardoso Taiane 2026 (2)
+### Zhang et al. 2026 (2)
 
-de Azevedo Cardoso Taiane, Depboylu Bengu, Ohira Yoshiyuki, Hudon Alexandre, Zhang Weishan, Liu Yang, Zhu Yiying, Lu Xian, Wu Liping, Yue Minghui, Hong Xiaolin, Xia Oudong, Shi Chujun. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
+Zhang, W., Liu, Y., Zhu, Y., Lu, X., Wu, L., Yue, M., Hong, X., Xia, O., & Shi, C. (2026). Association of Preexamination AI Virtual-Patient Trainer Scores With Scores on a Local Single-Station History-Taking Objective Structured Clinical Examination: Observational Cohort Study. JMIR Medical Education. https://doi.org/10.2196/109752
 
 `q2 · i3` · `associational · r2`
 

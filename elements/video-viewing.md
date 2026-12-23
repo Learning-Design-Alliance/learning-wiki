@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (12 for, 5 mixed, 1 against) · 14 studies (8 causal, 3 associational, 1 review, 1 qualitative, 1 design), `q1`–`q3` · 2 of 14 report an effect size · 18 claims rest on one study
+> **Evidence** · 20 claims (14 for, 5 mixed, 1 against) · 15 studies (9 causal, 3 associational, 1 review, 1 qualitative, 1 design), `q1`–`q3` · 2 of 15 report an effect size · 20 claims rest on one study
 
 ## Description
 
@@ -83,6 +83,8 @@ In practice, learners watch together in class or individually on their own devic
 - [Coverage declines after preview](../claims/coverage-declines-after-preview-reviews-beat-second-demos.md) [~M]: learners watched less of later videos (see Constraints).
 - [Students focus on concrete content](../claims/students-focus-on-concrete-assignment-content-in-videos.md) [~M]: attention within videos was uneven (see Constraints).
 - [Modeling example design affects training success](../claims/modeling-example-design-affects-training-success.md) [~M]: the form of the video example mattered (see Constraints).
+- [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](../claims/captioned-film-clips-improve-incidental-collocation-learning.md) [+M] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Captioned film clips as incidental collocation-learning input"; tests this page's relationship.
+- [Saudi female EFL students perceived captioned films as practical vocabulary-learning tools providing authentic language exposure and motivation](../claims/students-perceive-films-practical-authentic-motivating.md) [+W] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Captioned film clips as incidental collocation-learning input".
 
 ## Related Elements
 

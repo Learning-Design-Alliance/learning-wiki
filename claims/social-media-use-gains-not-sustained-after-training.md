@@ -54,3 +54,4 @@ Self-reported social media use among the 17 intervention participants across bas
 - [Maximum scores declined after primary intervention except in fluidity and speed, which rose significantly](max-scores-decline-except-fluidity-speed.md) — related
 - [MI competence gains after workshop training declined at four-month follow-up, and training enrichments did not add benefit](mi-competence-gains-decline-follow-up.md) — a narrower finding that bears on this claim
 - [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
+- [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — a narrower finding that bears on this claim

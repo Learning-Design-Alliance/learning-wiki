@@ -51,3 +51,4 @@ Separate analysis of 20 image-based items (clinical photographs, radiology, ECG,
 - [GPT-4o answered image-based USMLE sample items with 89.5% accuracy versus GPT-4's 73.4%, a numerically higher but not statistically significant difference](gpt4o-89-5-percent-image-usmle-accuracy.md) — related
 - [GPT-4o answered both image-based PNA questions correctly](gpt-4o-answered-image-questions-correctly.md) — related
 - [A sensitivity analysis excluding not-applicable answers (e.g., image-based items) yielded results similar to the main accuracy comparison](cineca-accuracy-sensitivity-analysis-similar-results.md) — related
+- [Image-based TMLSE items were more challenging than text-based items, with GPT-5.2 achieving the highest image-based accuracy of 73.3%](image-based-items-challenge-llms-gpt-5-2-best.md) — related

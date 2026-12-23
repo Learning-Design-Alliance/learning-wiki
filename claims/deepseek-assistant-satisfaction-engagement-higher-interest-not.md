@@ -73,3 +73,4 @@ The same Mann-Whitney U analysis of Likert-survey dimensions found no significan
 - [DeepSeek assistance does not significantly increase perceived engagement via interactive elements or confidence in learning](deepseek-pbl-null-interactive-engagement-confidence.md) — reports the opposite
 - [Training interest is higher with the 12-hole clock model, while confidence rises and satisfaction, acceptance, and difficulty ratings are comparable between models](clock-model-higher-interest-comparable-satisfaction.md) — related
 - [Teaching satisfaction did not differ significantly between O2O/PBL and LBT trainees across five surveyed aspects](o2o-pbl-teaching-satisfaction-no-difference-nephrology.md) — related
+- Students rated AI-assisted learning engagement at 4.3 out of 5, with 60% saying AI made tasks more interesting — related

@@ -68,3 +68,5 @@ Department-specific end-of-rotation examination with theoretical and practical c
 - [The intervention class achieved higher CPR performance scores than the control class, but the absolute difference was about 2 points on a 100-point scale](cdio-gamified-higher-cpr-performance-nursing.md) — related
 - [SPOC+TBL blended teaching raises IRAT, final exam and total scores versus lecture-based teaching in undergraduate ophthalmology](spoc-tbl-blended-higher-ophthalmology-test-scores.md) — related
 - [Medical students taught with SPOC+TBL blended teaching reported much higher independent learning ability than traditionally taught students (d = 3.50)](spoc-tbl-independent-learning-ability-gains.md) — related
+- [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a blinded practical skills test than nurses taught by traditional lectures (F = 17.257, P < 0.001)](spoc-boppps-higher-practical-skills-nicu-stoma.md) — related
+- [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a theoretical knowledge test than nurses taught by traditional lectures (F = 32.537, P < 0.001)](spoc-boppps-higher-theoretical-knowledge-nicu-stoma.md) — related

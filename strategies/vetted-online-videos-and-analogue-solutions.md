@@ -55,6 +55,7 @@ To serve more cadets with limited manpower, the author recommends compiling a ve
 - [Rich Library: Multimodal](rich_library-multimodal.md)
 - [Aim supplementary video pedagogy at the lowest quartile of students, with slower pacing and more detailed intermediate steps than classroom instruction](ei-video-pedagogy-aimed-lowest-quartile.md)
 - [Use an open on-line drill system as a supplement to in-class teaching, for remote learning, and as remedial material for students lacking prerequisites](open-drill-system-supplement-remedial-remote.md)
+- [Use digital cross-checking alongside manual navigation calculations in cadet coursework](digital-cross-checking-navigation-strategy.md)
 
 ## Examples
 -

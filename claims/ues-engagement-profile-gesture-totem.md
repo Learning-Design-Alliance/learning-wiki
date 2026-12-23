@@ -48,3 +48,4 @@ UES short-form questionnaire after interaction in the 25-participant study, cove
 - [Interaction with the VR gesture-learning totem produced a statistically significant short-term learning gain in gesture-meaning recognition (r = 0.81)](significant-learning-gain-gesture-meaning-recognition.md) — related
 - [Attentive-group participants reported higher overall engagement than non-attentive participants, with significant group differences on the focused attention and reward factor subscales but not on perceived usability or aesthetic elements](attentive-group-higher-engagement.md) — related
 - [Responses in the robotics group are less dispersed than in the control group, indicating greater agreement among experimental-group students](makey-makey-less-dispersion-experimental-group.md) — related
+- [Presence of an ambient background soundscape raises user engagement in VR cultural heritage experiences](soundscape-presence-raises-engagement-vr-heritage.md) — related

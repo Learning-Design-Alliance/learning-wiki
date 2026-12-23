@@ -55,3 +55,4 @@ Paired-samples t-tests within each group of the quasi-experimental study (n=30 p
 - [Explanatory writing scores rose with statistically significant pretest-to-posttest differences within both the GIL and PBL groups in a pre-post study](gil-pbl-prepost-significant-improvement-explanatory-writing.md) — related
 - [The astronomy curriculum improved scientific ability in both EG and CG, with larger gains in EG](astronomy-curriculum-improves-scientific-ability-both-groups.md) — related
 - [Pre-to-post score gains were significant in both groups but significantly greater in the STEM-PBL group (d ≈ 1.02) than in the control group](stem-pbl-greater-prepost-gain-than-traditional.md) — related
+- [Knowledge scores in gynecological oncology were higher after a virtual CPD course than before it among 104 specialists and fellows, a small-to-moderate difference with no comparison group](virtual-cpd-gyn-onc-knowledge-gain.md) — related

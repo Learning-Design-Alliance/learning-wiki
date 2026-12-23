@@ -61,3 +61,4 @@ The review's synthesis of affective-factor studies (narrative review attributing
 - CASTLE's interaction hypothesis states that social processes influence and are influenced by motivational, emotional, and metacognitive processes — related
 - [Emotional engagement positively influences active learning and mediates the effects of interactions and social presence](emotional-engagement-mediation-active-learning.md) — related
 - [AI-based learning tools demonstrate strong effectiveness in enhancing learning outcomes, personalizing instruction, and boosting student engagement in higher education (systematic review synthesis)](ai-lt-enhance-outcomes-engagement-review.md) — related
+- The article interprets its findings as showing short-term avatar-based narratives can support improvements in cognitive performance, motivation, and emotional bonding of virtual learning contexts — related

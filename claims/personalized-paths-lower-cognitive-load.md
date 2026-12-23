@@ -60,3 +60,6 @@ Between-group comparison on an adapted six-dimension NASA-TLX (mental demand, ti
 - [Cognitive load did not differ significantly between the C, SML, and SML+AI groups, though the SML+AI group's load decreased descriptively](chatgpt-virtual-manipulatives-cognitive-load-no-group-difference.md) — reports the opposite
 - [Perceived mental workload does not differ between 3D VR and 2D video acclimatisation groups](nasa-tlx-no-difference-3d-vr.md) — related
 - [Peer attention cues do not significantly change cognitive workload, and workload positively correlates with test accuracy](peer-attention-workload-null-and-positive-correlation.md) — related
+- [The NSCG group reported significantly lower cognitive load than the control group on the NASA-TLX total score and all six dimensions](nscg-lower-cognitive-load-nasa-tlx.md) — related
+- [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](ppt-dmr-lower-cognitive-load.md) — related
+- [Students using interactive 3D history content perceived lower mental load than students using text-based materials](interactive-3d-lower-perceived-mental-load.md) — related

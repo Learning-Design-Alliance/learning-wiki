@@ -46,6 +46,7 @@ Because integrating ICT effectively into teaching is not straightforward, the ar
 - [Teach conflict resolution experientially over an extended period with opportunities to practice skills](extended-experiential-conflict-training-strategy.md)
 - [Adopt brain-based learning methods and teacher workshops in chemistry and science teaching](adopt-bbl-methods-and-teacher-workshops.md)
 - [Support teacher adoption through compensated training workshops and focusing on one course stream initially](qc-module-teacher-training-workshop-strategy.md)
+- [Adopt PjB2L for outcome-oriented subjects with school support in facilities, teacher training, and student collaboration](implement-pjbl-with-facilities-and-teacher-training.md)
 
 ## Examples
 -

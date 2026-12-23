@@ -54,3 +54,4 @@ Two-way repeated measures ANOVA on total grammaticality judgment scores with tim
 - [Metalinguistic feedback outperforms recasts on the immediate post-test, but the two do not differ significantly on the delayed post-test](metalinguistic-beats-recasts-immediate-not-delayed.md) — related
 - [For each of the three physics questions, a two-way repeated-measures ANOVA shows significant main effects of presented response and assessment criterion plus a significant interaction on students' ratings](anova-response-and-criterion-main-effects-interaction.md) — related
 - [Two-way repeated measures ANOVA showed a significant method-by-time interaction for learning motivation favouring the VR group](anova-interaction-learning-motivation.md) — related
+- [Thermodynamics scores changed over time in favour of students whose immersive simulations included vibration feedback (time-by-group interaction, partial η² = 0.09)](rmanova-time-group-interaction-hvis.md) — related

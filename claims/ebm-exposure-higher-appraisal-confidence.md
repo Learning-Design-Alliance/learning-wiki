@@ -65,3 +65,4 @@ Controlled trial of 14 two-hour weekly EBM sessions for medical students (n=289)
 - [Course participants achieved EBM competence-test scores statistically comparable to trained undergraduate health sciences students](ebm-scores-comparable-to-students.md) — related
 - [Medical students' self-perceived competence in EBM correlates poorly with objectively measured EBM competence in the appraising domain (r = 0.24, p = 0.1)](poor-correlation-self-perceived-objective-ebm-appraising.md) — related
 - [Critical appraisal knowledge of the medical education literature rose significantly from before to after a medical education journal club in a single-group pre-post study](mejc-increases-critical-appraisal-knowledge.md) — related
+- [Students with AI-facilitated discussions reported significantly higher confidence in understanding the course material](gpt-facilitator-higher-learning-confidence.md) — related

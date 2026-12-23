@@ -55,6 +55,7 @@ The article recommends that a cost-effective intervention programme could enable
 - [Deliver dialogic book-sharing training in a group format with few sessions, integrated into other delivery platforms and delivered by local community workers, to enable scale-up in LMICs](bs-group-community-worker-delivery-strategy.md)
 - [Combine in-person and remote delivery to scale early childhood development parenting programs through government health systems](blended-delivery-scaling-ecd-parenting-programs.md)
 - [Deliver structured, play-based math activities at home with guided parental involvement](structured-home-based-math-with-parent-involvement.md)
+- [Deliver combined motor interventions through a kindergarten training plus home extension model with parental coaching](kindergarten-home-extension-combined-motor-intervention.md)
 
 ## Examples
 -

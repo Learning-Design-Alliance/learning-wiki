@@ -49,3 +49,4 @@ Quasi-experiment in a National K-12 Schoolteacher Online Training Project in Chi
 - [Cognitive engagement levels of replying postings were consistently higher in the feedback group than the control group](feedback-higher-cognitive-engagement-replying-postings.md) — related
 - [Facilitating feedback did not significantly change the quantity of discussion postings](feedback-no-significant-difference-posting-quantity.md) — related
 - [Very few postings in either group reached the top level of cognitive engagement](few-postings-reached-top-cognitive-level.md) — related
+- [A GPT-4 chatbot co-facilitator increased original posts per student on Day 1 of an Afghan online course RCT](gpt-facilitator-day1-more-posts-afghanistan.md) — related

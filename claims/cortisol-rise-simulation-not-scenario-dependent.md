@@ -57,3 +57,4 @@ Objective stress measurement in the Lizotte 2017 parallel-group randomised trial
 - [Perceived stress/overload rises significantly during the resuscitation period compared with periods before and after](stress-overload-peaks-during-resuscitation.md) — related
 - [Stress values stayed below the threshold of 50 throughout the monitored teaching period](stress-below-threshold-50-during-teaching.md) — related
 - [AR and manikin simulations produced no statistically significant differences in self-reported stress, negative affect, or emotion word use](ar-manikin-no-psychological-differences.md) — related
+- [The SAM environment significantly increases objective stress (cardiac reactivity) during 5-minute lay resuscitation](sam-environment-raises-cardiac-reactivity-during-resuscitation.md) — related

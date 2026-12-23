@@ -41,6 +41,8 @@ The trial supported digital inclusion "through supporting onboarding processes a
 
 - [Consider Socio-Cultural Factors](consider_socio-cultural_factors.md)
 - [Digital Literacy Instruction](digital_literacy_instruction.md)
+- [Include a progressive onboarding phase when deploying the algorithm-learning educational game](progressive-onboarding-phase-algorithm-game.md)
+- [Deploy the serious video game as a scalable, preventive first step in a stepped-care approach for the general population aged 45 and older](stepped-care-video-game-first-step-strategy.md)
 
 ## Examples
 -

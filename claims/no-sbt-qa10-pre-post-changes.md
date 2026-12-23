@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2024
 sources:
-  - id: lesselroth-blake-2024
+  - id: yamamoto-et-al-2024
     resource: "https://doi.org/10.2196/58753"
-    title: "Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
-    author: Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo
+    title: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753"
+    author: "Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H."
     q: 2
     i: "?"
     kind: causal
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` SBT-QA10 item scores did not change significantly from the first session to after the pre-CC OSCE (Wilcoxon test P values ranging from .13 to >.99), with medians between 4 and 5. [→ Lesselroth Blake 2024](#lesselroth-blake-2024)
+`q2 i?` SBT-QA10 item scores did not change significantly from the first session to after the pre-CC OSCE (Wilcoxon test P values ranging from .13 to >.99), with medians between 4 and 5. [→ Yamamoto et al. 2024](#yamamoto-et-al-2024)
 
 ## Evidence
 
-### Lesselroth Blake 2024
+### Yamamoto et al. 2024
 
-Lesselroth Blake, Berg Helen, Komasawa Nobuyasu, Hui Vanessa W, Leung Doris G, Lo Chi Ngai, Yamamoto Akira, Koda Masahide, Ogawa Hiroko, Miyoshi Tomoko, Maeda Yoshinobu, Otsuka Fumio, Ino Hideo. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
+Yamamoto, A., Koda, M., Ogawa, H., Miyoshi, T., Maeda, Y., Otsuka, F., & Ino, H. (2024). Enhancing Medical Interview Skills Through AI-Simulated Patient Interactions: Nonrandomized Controlled Trial. JMIR Medical Education. https://doi.org/10.2196/58753
 
 `q2 · i?` · `causal · r2`
 

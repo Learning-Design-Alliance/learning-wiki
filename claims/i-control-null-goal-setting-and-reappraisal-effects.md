@@ -52,3 +52,4 @@ In the Mplus pre–post pilot analysis, the I Control Goal Setting Questionnaire
 - [The intervention improves focus-related mindsets, self-efficacy, and (in Study 1) emotion regulation](focus-coach-mindset-self-efficacy-emotion-regulation-gains.md) — related
 - [Emotion regulation interventions increase lower-income students' reappraisal of test anxiety as enhancing rather than debilitating](emotion-regulation-increases-lower-income-anxiety-reappraisal.md) — related
 - [Self-reported emotional control showed no significant main effects of time or group across the four assessment moments](me-us-emotional-control-unchanged.md) — related
+- [No significant between-group differences on cognitive reappraisal, expressive suppression, or family social support in the FFF trial](football-fff-null-secondary-emotion-regulation.md) — related

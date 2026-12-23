@@ -76,3 +76,4 @@ A second ANOVA compared declarative knowledge after scaffolded guidance was intr
 - [In a static group comparison, classes taught with the media achieved higher geometry scores than control classes](media-experiment-beat-control-geometry-achievement.md) — related
 - [Fellows reported high acceptance of the VR curriculum and both groups rated it as meeting their needs](high-acceptance-vr-curriculum.md) — related
 - [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
+- [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — related

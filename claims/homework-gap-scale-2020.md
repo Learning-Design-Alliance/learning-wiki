@@ -78,3 +78,5 @@ The report cites the late-2020 Common Sense Media and Boston Consulting Group do
 - [The imposition of e-learning during confinement created disproportionate limitations for older students, students in rural areas, and those with work and family responsibilities or limited electronic resources](e-learning-disadvantages-older-rural-family-students.md) — related
 - [Under-connectivity limits educational internet use: children with mobile-only access use the internet for interest-driven learning less than those with desktop or laptop access](under-connectivity-limits-interest-driven-learning.md) — related
 - [Resource inequalities disadvantaged low-achieving students during virtual learning](resource-inequalities-la-students.md) — a narrower finding that bears on this claim
+- Uneven devices and internet access were reported to make results of AI-supported history lessons inconsistent, with rural students said to gain comparably when tools were accessible — related
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related

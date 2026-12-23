@@ -67,6 +67,7 @@ This was a prospective, single-centre, quasi-experimental crossover study with 1
 - [In one single-group pre-post study, children's nurses self-reported small rises in positive attitudes and empathy and small falls in negative attitudes towards CYP who self-harm from before to after e-learning training](rlo-elearning-small-attitude-empathy-gains.md) — related
 - [Registered children's nurses who completed the co-produced digital educational intervention showed a statistically significant increase in knowledge of self-harm in CYP (Cohen's d = 0.69 in completers)](coproduced-rlo-knowledge-gains-self-harm-nurses.md) — related
 - [VR training produces significantly larger self-assessed gains in empathy, active listening, and conflict handling than traditional training](vr-training-self-assessed-soft-skill-gains.md) — related
-- [Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention](empathy-mediation-immersion-retention.md) — related
+- Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention — related
 - [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
-- [VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education](vr-enhances-student-empathy.md) — related
+- [Students taught history with VR rated their empathy higher than a non-randomised group taught with text and lectures](vr-enhances-student-empathy.md) — related
+- [Immersive VR produces a significantly stronger long-term effect on empathy than non-immersive VR](immersive-vr-stronger-long-term-empathy-effect.md) — related

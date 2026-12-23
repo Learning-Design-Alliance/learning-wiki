@@ -57,3 +57,5 @@ Randomized controlled trial: 28 intervention vs 39 control fifth-semester medica
 - [Trait anxiety in the sample was elevated (mean 49.03 ± 12.05; 22.8% classified as high)](elevated-trait-anxiety-first-year-cohort.md) — related
 - [Medical students trained in a complex head and skull examination by teaching associates outperform instructor-led peer-trained controls immediately after training](ta-training-superior-immediate-clinical-skills.md) — related
 - [Immersive VR simulation of a clinical exam reduced state anxiety in OT students at the time point one week before the OSCE compared to controls](vr-reduces-state-anxiety-before-osce.md) — related
+- [Midwifery students reported lower trait anxiety after a peer-assisted episiotomy repair simulation than before it (44.79 to 41.33), in a study with no control group](peer-simulation-reduced-trait-anxiety-midwifery.md) — related
+- [Midwifery students reported lower state anxiety after a peer-assisted episiotomy repair simulation than before it (34.41 to 30.48), in a study with no control group](peer-simulation-reduced-state-anxiety-midwifery.md) — related

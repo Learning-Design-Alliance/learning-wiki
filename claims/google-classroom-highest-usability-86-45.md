@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The Google Classroom environment had the highest usability value (86.45) among the three Google cloud applications tested
-description: The Google Classroom environment had the highest usability value (86.45) among the three Google cloud applications tested
+title: "Students rated Google Classroom more usable (SUS 86.45) than other students rated Google Plus (80.35) or Google Drive (76.75)"
+description: "Students rated Google Classroom more usable (SUS 86.45) than other students rated Google Plus (80.35) or Google Drive (76.75)"
 id: google-classroom-highest-usability-86-45
 status: review
 generated:
@@ -14,20 +14,21 @@ sources:
     resource: "https://doi.org/10.3926/jotse.585"
     title: "Abdullah Alqahtani. (2019). Usability testing of Google cloud applications: students' perspective. Journal of Technology and Science Education. https://doi.org/10.3926/jotse.585"
     author: Abdullah Alqahtani
-    q: 2
+    q: 3
     i: "?"
+    n: 150 raters (50 per application)
     kind: causal
     rigour: "?"
 ---
 
-# The Google Classroom environment had the highest usability value (86.45) among the three Google cloud applications tested
+# Students rated Google Classroom more usable (SUS 86.45) than other students rated Google Plus (80.35) or Google Drive (76.75)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 1 study · causal `r?` · `q3` · n=150 raters (50 per application)
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Among Google Classroom, Google Plus and Google Drive, the Google Classroom environment attained the highest usability value, printed as 86.45. [→ Abdullah Alqahtani 2019](#abdullah-alqahtani-2019)
+`q3 i?` Google Classroom had the highest mean SUS score, 86.45, against 80.35 for Google Plus and 76.75 for Google Drive; the differences were not tested. [→ Abdullah Alqahtani 2019](#abdullah-alqahtani-2019)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Abdullah Alqahtani. (2019). Usability testing of Google cloud applications: students' perspective. Journal of Technology and Science Education. https://doi.org/10.3926/jotse.585
 
-`q2 · i?` · `causal · r?`
+`q3 · i?` · `n=150 raters (50 per application)` · `causal · r?`
 
-Usability testing of the three Google cloud applications with 200 university students identified Google Classroom as the environment with "the highest usability value (86.45)". No standardised effect size or comparison statistic is printed for this contrast.
+Students were randomly divided into groups of 50, each using one application in the same course and rating only that one on the System Usability Scale. Google Classroom's 86.45 was labelled best imaginable, Google Plus's 80.35 excellent and Google Drive's 76.75 good. The article prints no significance test or effect size for the differences.
 
 > "it was found that the environment of Google Classroom has the highest usability value (86.45)"
 
@@ -45,5 +46,5 @@ Usability testing of the three Google cloud applications with 200 university stu
 
 
 ## Related Claims
-- [The three Google cloud training environments (Google Classroom, Google Plus and Google Drive) showed convergence in usability as rated by students](google-cloud-environments-usability-convergence.md) — related
-- [Using Google Classroom in the educational process was associated with statistically significant differences in scholastic achievement](google-classroom-significant-achievement-differences.md) — related
+- [Students rated Google Classroom, Google Plus and Google Drive all as acceptably usable for a course, with mean SUS scores from 77 to 86](google-cloud-environments-usability-convergence.md) — related
+- [Students randomly assigned to use Google Classroom scored higher on a course test than a traditionally taught group, while Google Plus and Google Drive groups did not differ significantly from it](google-classroom-significant-achievement-differences.md) — related

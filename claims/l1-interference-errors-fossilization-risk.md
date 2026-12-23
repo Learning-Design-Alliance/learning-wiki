@@ -73,3 +73,4 @@ Diary-based argument about advanced learners who already have working grammar an
 - [Preselection of grammar points in proactive FOF reduced learners' repetition and fossilization of erroneous forms](proactive-fof-reduces-error-fossilization.md) — related
 - [The learner's first language influences target-language pronunciation and is a significant factor in foreign accents, causing errors in aspiration, intonation, and rhythm](native-language-interference-shapes-pronunciation-errors.md) — a broader claim this one bears on
 - [L1 serves academic functions such as explaining target-language aspects, facilitating comprehension, and scaffolding](l1-academic-functions-facilitate-comprehension.md) — related
+- [In one EFL class, students who practised fillers, circumlocution and paraphrasing were observed managing communication breakdowns and speaking more smoothly in spontaneous situations](tbl-strategic-filler-paraphrase-gains.md) — related

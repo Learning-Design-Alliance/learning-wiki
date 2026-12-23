@@ -55,3 +55,4 @@ Descriptive analysis of pre-test and post-test scores for both groups (N = 20 ea
 - [The experimental group's total score increased 510 points (32.58%) under CIRC versus 225 points (16.69%) for the control group](circ-larger-score-gain-than-classical-method.md) — related
 - [Nature of science understanding increased within the treatment group but showed no treatment-control difference for students with ECBD](nature-of-science-gain-treatment-only.md) — related
 - [Assisted active learning develops better comprehension than regular instruction, measured by score and concentration factor changes](active-learning-better-comprehension-concentration-factor.md) — related
+- [Engagement gains under chatbot assistance grow cumulatively, with growth accelerating after week 5 while control scores stay flat](chatbot-engagement-growth-accelerates-after-week-5.md) — related

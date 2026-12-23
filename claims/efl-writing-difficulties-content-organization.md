@@ -48,3 +48,4 @@ Pre-experiment questionnaire administered to the graduate EFL subjects; the arti
 ## Related Claims
 - [Learners in the task-based writing course reported progress on content, organization, vocabulary, fluency and logic](tbl-writing-learner-reported-progress.md) — related
 - Students reported rubric-driven gains in content awareness, paragraph organization, and vocabulary use, but mechanics received the least attention — related
+- [English teachers at one Indonesian Islamic senior high school reported that students struggled with generating ideas, organizing sentences and vocabulary in descriptive writing](indonesian-efs-students-descriptive-writing-difficulties.md) — related

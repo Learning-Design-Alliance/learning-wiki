@@ -55,3 +55,4 @@ Quasi-experiment with 60 fifth-grade female students randomly assigned to contro
 - [Elementary EFL learners taught through web-based instruction significantly outperform traditionally taught learners in reading comprehension](web-based-instruction-outperforms-traditional-reading.md) — related
 - [Vocational high school students taught with flipped teaching scored higher on the electronics post-test than traditionally taught controls (49.14 vs 29.67)](flipped-electronics-posttest-effectiveness.md) — related
 - [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related
+- [EFL learners in a game-based online class scored higher on end-of-term language achievement than a traditionally taught class in an 8-week quasi-experiment](gbl-improves-efl-language-achievement-quasi-experiment.md) — related

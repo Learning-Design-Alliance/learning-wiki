@@ -86,3 +86,4 @@ Descriptive questionnaire results in the same pilot; Table 2 prints Q3 means of 
 - [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related
 - [Patient and doctor satisfaction were extremely high in both education groups, with VR showing higher percentages of extremely satisfied ratings](vr-education-egd-satisfaction.md) — related
 - [Experts and VR students rated the module highly for technology acceptance and satisfaction, and the knowledge test received maximal content validity](high-acceptance-satisfaction-validity-vr-module.md) — related
+- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related

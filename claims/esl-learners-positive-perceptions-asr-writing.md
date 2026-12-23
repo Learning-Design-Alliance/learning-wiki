@@ -73,3 +73,5 @@ Mixed-methods one-shot study: 17 ESL students in a university EAP class trained 
 - [Students showed slightly positive acceptance of the hybrid model but neutral intention to use it, alongside distractibility and time problems](positive-acceptance-neutral-intention-distractibility.md) — related
 - [College EFL learners hold positive attitudes and high satisfaction toward ASR-based oral English training apps](positive-perceptions-asr-oral-training-apps.md) — related
 - [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — a narrower finding that bears on this claim
+- Student users reported high perceived usefulness (M = 4.54) and perceived ease of use (M = 4.52) for the website — related
+- [Students who used the AI-CreWLi writing app more also rated it more positively (R = 0.786)](aicrewli-perception-variance-explained.md) — related

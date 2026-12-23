@@ -62,6 +62,7 @@ Because both instructional groups showed significant competency decline at least
 - [Reconsider BLS recertification frequency in light of six-month knowledge decay](reconsider-bls-recertification-frequency.md)
 - [Spaced, low-dose high-frequency refresher sessions to strengthen long-term retention of BLS skills in paramedical staff](strategy-spaced-low-dose-high-frequency-bls-refresher.md)
 - [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
+- [Schedule periodic reinforcement after gamified teaching to counter learning decay](periodic-reinforcement-after-gamified-teaching.md)
 
 ## Examples
 -

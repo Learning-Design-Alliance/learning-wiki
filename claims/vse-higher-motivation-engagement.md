@@ -50,3 +50,4 @@ Self-report motivation was measured with a five-point Likert Learning Behavior E
 - [VSE students retained more theoretical knowledge than traditionally taught students, both immediately and two weeks after the course](vse-knowledge-retention-advantage.md) — related
 - [Students taught via CAS-based computer modeling showed increased motivation and higher self-estimated knowledge](cas-modeling-motivation-self-attestation.md) — related
 - [Students taught fractional curettage via online video reported greater confidence in performing the procedure than traditionally taught students](confidence-higher-online-video-fractional-curettage.md) — related
+- [TST participants reported higher proficiency, willingness, confidence, and teaching satisfaction than traditionally taught participants](tst-higher-subjective-effects-satisfaction.md) — related

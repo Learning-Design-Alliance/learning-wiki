@@ -59,6 +59,8 @@ The article proposes blended learning as a response to the logistical challenges
 - [Develop and use AI-supported virtual patients that combine communication and examination skills](ai-supported-vp-development-recommendation.md)
 - [Implement blended learning in clinical biochemistry practical courses by combining online modules with offline case discussions](blended-learning-clinical-biochemistry-recommendation.md)
 - [Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design](staged-simulation-plus-didactic-blend-strategy.md)
+- [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
+- [Use the v-OSCE as a complementary assessment method where in-person OSCEs are not feasible](vosce-complementary-assessment-strategy.md)
 
 ## Examples
 -

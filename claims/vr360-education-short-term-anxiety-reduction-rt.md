@@ -50,3 +50,6 @@ GEE group-by-time interaction analysis of HADS-A in the quasi-experimental study
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related
 - [Watching the 360° VR video did not reduce students' anxiety at their first in-person attendance of a caesarean section](vr-video-no-anxiety-reduction-first-cs.md) — reports the opposite
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
+- [Treatment-related anxiety reductions were greater but not statistically significant with the immersive education program versus standard of care](treatment-related-anxiety-nonsignificant-pilot.md) — related
+- [Adding an immersive-video education program to the usual consultation reduced radiation oncology patients' self-reported care plan anxiety more than the consultation alone in a small pilot](ipep-greater-care-plan-anxiety-reduction-pilot.md) — related
+- [Adding an immersive-video education program to the usual consultation raised patients' self-reported understanding of radiation therapy more than the consultation alone in a small pilot](ipep-greater-understanding-gain-pilot.md) — related

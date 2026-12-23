@@ -69,3 +69,4 @@ Survey analysis across the three study timeframes (Table 3) using Bonferroni-adj
 - [Learner confidence showed no association with passing rate at either baseline or post-curriculum assessment](sbml-slitalmp-confidence-passing-no-association.md) — related
 - [Digital interventions show sustained improvements in performance and retention, with confidence and diagnostic ability remaining elevated four months post-intervention in some studies](digital-learning-knowledge-retention-four-months.md) — a broader claim this one bears on
 - [Reliance on ophthalmology consultation did not change after the SBML curriculum](sbml-slitalmp-consultation-reliance-unchanged.md) — related
+- [Coping self-efficacy scores increased significantly within groups after the first tutorial (survey 2) and remained elevated at survey 3, with no carryover effect](single-tutorials-within-group-ceses-increase.md) — related

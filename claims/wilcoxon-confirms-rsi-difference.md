@@ -47,3 +47,4 @@ Non-parametric confirmation analysis on the same 38-subject pre/post RSI data; T
 ## Related Claims
 - [Post-test RSI distribution shifted upward relative to pre-test (median 0.28 vs 0.22), with nearly all post-test upper-quartile points above the pre-test upper whisker](rsi-post-test-distribution-shift-upward.md) — related
 - [Approximately 66% of participants had higher academic stress management RSI scores at post-test than at pre-test after the multicomponent program, in one uncontrolled pre-post study](sixty-six-percent-improved-stress-management.md) — related
+- [Nursing faculty's self-reported willingness to mentor was higher after a 30-minute online session on mentoring than before it (Wilcoxon p=0.013), with no comparison group](wilcoxon-supported-wtm-increase.md) — related

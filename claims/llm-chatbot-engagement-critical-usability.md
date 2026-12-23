@@ -50,3 +50,4 @@ Cross-cohort comparison of relative response frequencies (Tables 4–5). The aut
 - Students in both chatbot cohorts evaluated the chatbots positively, with over 90% recommending their use in other courses — related
 - [LLM-based chatbots receive significantly higher usability ratings than predefined chatbots in a VR cultural heritage game](llm-chatbot-higher-usability-vr-heritage.md) — reports the opposite
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
+- [More students agreed they could use a decision-tree chatbot without limitations such as screen size or connection (94%) than did students given an LLM chatbot in a later cohort (64%)](llm-chatbot-higher-engagement-more-critical-usability.md) — possibly the same claim (merge candidate)

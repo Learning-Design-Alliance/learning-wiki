@@ -52,3 +52,4 @@ Gender analysis of pre-post gains in the randomized three-treatment electric fie
 - [Smartphone stereoscopic VR, video, and static 2D image treatments produce no significantly different pre-post gains on electric field direction questions in freshman electrostatics](no-significant-gain-differences-vr-video-images.md) — related
 - [Men report higher computer self-efficacy, domain identification, knowledge, and motivation than women](gender-gaps-computer-self-efficacy-knowledge-motivation.md) — related
 - [Students rated the VR electrostatics intervention positively and equally across treatment groups](students-rate-vr-intervention-positively-equally.md) — related
+- [At post-test, video type interacted with tolerance: low-tolerance students' attitudes were more favorable after a positive than after a negative disability video, though they did not rise significantly from pre-test; gender did not interact](video-tolerance-interaction-posttest.md) — related

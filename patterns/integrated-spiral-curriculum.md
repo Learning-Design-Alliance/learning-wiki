@@ -101,7 +101,7 @@ This pattern is scoped to restructuring content across disciplines. It is not a 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Section-count distributions show (S) and (P) checkpoints interleaved throughout the application-heavy phase and across course parts](../claims/section-counts-show-interleaved-checkpoints.md) [~W]
-- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four required courses (by 2017), described as the foundation for fully integrating it into the curriculum](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [~W]
+- [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [~W]
 - [Most included ILS&T interventions were multidisciplinary, used guided inquiry or design, and lasted 20-50 hours](../claims/ilst-intervention-characteristics-descriptives.md) [~M]
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](../claims/gcc-teaching-themes-program-director-survey.md) [~M]
 - [Student satisfaction with pharmacology content on the AAMC Graduate Questionnaire showed an upward trend from 2015 that continued to increase after the 2017 curriculum redesign](../claims/gq-pharmacology-satisfaction-upward-trend.md) [+M]
@@ -119,6 +119,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [R-ISAM: a five-phase spiral framework for fully integrated anatomical sciences education](../designs/r-isam-five-phase-spiral-framework.md)
 - [Spiral curriculum theory: vertical and horizontal integration that revisits clinical themes at increasing depth](../designs/spiral-curriculum-vertical-horizontal-integration-theory.md)
 - [Offer the integrated flipped case-based pharmacology design as a transferable framework for programs considering curricular change](../designs/integrated-pharmacology-framework-road-map.md)
+- [Localized organ system-based curriculum (Nanshan Class model) for five-year undergraduate medical education](../designs/localized-osbc-nanshan-class-model.md)
 
 ## Key Sources
 - Boadum O, Wilson TD, Thompson K, Robertson EM, Notebaert A. (2026). Self-directed learning readiness in preclinical medical education: Patterns, variation, and academic outcomes from a mixed longitudinal and cross-sectional study. BMC Medical Education. https://doi.org/10.1186/s12909-026-09867-4

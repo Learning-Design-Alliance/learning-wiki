@@ -58,3 +58,4 @@ Pre- and post-simulation questionnaires on 5-point Likert scales compared with t
 - [Foundation doctors report low baseline confidence and little prior ultrasound teaching, and unanimously support including US-PIVC in the foundation curriculum](foundation-doctors-low-baseline-us-pivc-confidence.md) — related
 - [US-PIVC training significantly increases foundation doctors' self-reported confidence in performing PIVC on patients with difficult venous access, regardless of ultrasound use](us-pivc-training-increases-difficult-access-confidence.md) — related
 - [US-PIVC training significantly increases foundation doctors' confidence in performing ultrasound-guided PIVC itself](us-pivc-training-increases-us-pivc-confidence.md) — related
+- Simulated pre/post results indicate a significant increase in learning achievement from 63.4 to 77.5 (22.2% improvement) — related

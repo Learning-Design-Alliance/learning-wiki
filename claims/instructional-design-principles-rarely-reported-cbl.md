@@ -49,3 +49,4 @@ Prevalence analysis across the 251 abstracted articles, with instructional desig
 - [Design principle effects are larger in system-paced and in complex media, and learner prior knowledge was not a significant moderator (p = 0.14)](design-principle-effects-moderated-by-pacing-and-complexity.md) — related
 - [DHH students' feedback suggests the coherence principle is important to reduce visual distraction](dhh-coherence-principle-visual-distraction.md) — related
 - [Animations appear to pacify learners: static-picture groups navigated far more actively than the animation group](animations-pacify-learners-navigation-imbalance.md) — related
+- The authors argue usability is rarely treated as a precondition for instructional value in Indonesian IPAS research on circulatory-system media — a narrower finding that bears on this claim

@@ -54,3 +54,4 @@ Survey administration of the Kilic-Cakmak et al. Web Site Usability Scale (5-poi
 - [Students rated the ARCS-based Facebook Messenger chatbot's usability at a good level overall (4.20, S.D. = 0.32)](chatbot-usability-rated-good.md) — related
 - Students rated RhythmPath highly across six usability dimensions, with Ease of Use highest (4.56 ± 0.48) and Visual Design lowest (4.17 ± 0.80), and an overall satisfaction score of 4.45 ± 0.67 — related
 - [Pedagogical usability received the highest CAUSLT ratings, with technological usability lowest of the three domains](pedagogical-usability-highest-causlt.md) — related
+- Grade 9 students rated ChatGPT highly on usefulness, ease of use, ease of learning, and satisfaction in the USE questionnaire — related

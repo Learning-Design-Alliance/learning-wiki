@@ -75,3 +75,4 @@ One-way ANOVA comparing the two conditions after the study found the experimenta
 - [BFP students improved scientific writing from 62% to 83% between pre- and posttests, with significant gains in all six Scientific Writing Rubric categories](bfp-writing-gains-62-to-83.md) — related
 - [Simulation-based flipped instruction produced significantly greater progress in EFL written production than traditional instruction, regardless of pre-treatment level](simulation-instruction-greater-writing-progress.md) — related
 - [Scientific writing gains varied across rubric indicators: the PBSL group was higher on six indicators and the control group higher on two](pbsl-writing-indicator-differences.md) — related
+- [University students using the AI-CreWLi writing app rose from 73.91 to 85.59 in creative writing over eight weeks, and a conventionally taught group from 66.09 to 75.13](aicrewli-greater-creative-writing-gains.md) — related

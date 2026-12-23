@@ -60,3 +60,4 @@ A self-constructed 25-item teaching satisfaction questionnaire (5-point Likert s
 - [Students rate video-based feedback favourably: most in the VBF group wanted it extended to other wards and most controls regretted not receiving personalized debriefing](students-favour-vbf-perceptions.md) — related
 - CBL combined with scenario simulation showed favourable short-term acceptability among intervention-group interns — related
 - [Adding Horos-based cardiac visualization to routine ward-round training did not produce a significant additional overall longitudinal effect on nurses' theoretical knowledge, critical-thinking disposition, or core competence](horos-cardiac-visualization-no-additional-longitudinal-effect.md) — related
+- Students in the debriefing-based simulation group report high satisfaction, particularly for learning interest and doctor–patient communication — related

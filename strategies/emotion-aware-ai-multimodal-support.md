@@ -47,6 +47,7 @@ The article proposes emotion-aware AI systems, virtual mentors and chatbots at p
 
 - [AI chatbots to moderate feedback loops and reframe self-reflection away from success versus failure](ai-chatbot-feedback-reframing.md)
 - [Design AI-enhanced learning management systems that explicitly target engagement across cognitive, emotional, behavioral, and social domains](ai-enhanced-lms-four-engagement-domains.md)
+- [Use chatbots' identified didactic purposes (feedback collection, individual task selection, virtual consulting) when training teachers of gifted children](chatbot-didactic-purposes-strategy.md)
 
 ## Examples
 -

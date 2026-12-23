@@ -47,7 +47,8 @@ Because the meta-analysis found no significant difference between alphanumeric a
 - [Multi-Tier Prevention with Progress Monitoring](../patterns/multi-tier-prevention-with-progress-monitoring.md): carries out Universal Screening
 
 ## Related Strategies
-- 
+
+- [Provide timely intervention for preschool children at risk of mathematical disorder to prevent later mathematical problems](timely-preschool-math-intervention-at-risk-children-strategy.md)
 
 ## Examples
 -

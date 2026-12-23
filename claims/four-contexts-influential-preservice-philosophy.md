@@ -54,3 +54,4 @@ Case-study analysis drawing on Cooney's (1994) five suggested contexts, of which
 - [A preservice teacher's self-perceived confidence and success with traditional mathematics inhibited reinterpreting his understanding of mathematics](math-confidence-inhibits-philosophy-reinterpretation.md) — related
 - [The preservice teacher's philosophical evolution was so subtle that he did not recognize alternative philosophical views of mathematics or perceive his student teaching would have differed without the program](subtle-philosophy-evolution-unrecognized-by-teacher.md) — related
 - [Added interpretive support did not significantly affect the evolution of student teachers' educational beliefs](additional-support-no-significant-belief-impact.md) — related
+- [Educators' assessment beliefs changed spontaneously through experience, driven by four determinant factors: assessment, student, system, and educator factors](determinants-for-assessment-belief-change.md) — related

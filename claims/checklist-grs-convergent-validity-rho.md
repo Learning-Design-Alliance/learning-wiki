@@ -50,3 +50,4 @@ Convergent evidence analysis in the results section of the same 109-student OSCE
 - [Checklist and GRS scores correlate very strongly in a high-stakes undergraduate OSCE](checklist-grs-strong-correlation-osce.md) — related
 - [Rater reliability was good for the adapted checklist, and objective and subjective scores correlated strongly](adapted-checklist-irr-and-score-coherence.md) — related
 - [Checklists showed superior interrater reliability to global rating scales in a high-fidelity pediatric simulation assessment](checklists-superior-interrater-reliability-global-ratings.md) — related
+- Rubric-based task ratings correlated moderately-to-strongly with objective post-intervention test scores — related

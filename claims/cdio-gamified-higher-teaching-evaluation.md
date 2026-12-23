@@ -50,3 +50,4 @@ Post-course Welch's t tests on a self-developed 10-item teaching-evaluation ques
 - [Five-Step Model instruction is associated with higher academic performance in postgraduate nursing students (Hedges' g = 0.63)](five-step-model-higher-academic-performance.md) — related
 - [Five-Step Model instruction is associated with higher overall professional competency (Hedges' g = 1.20), with adjusted differences only in nursing care and medical/technical care domains](five-step-model-higher-professional-competency.md) — related
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
+- [Students reported higher engagement with the iVR Krebs cycle experience than with the video (total 4.60 vs 4.33), with most engagement items favoring iVR.](ivr-higher-engagement-than-video.md) — related

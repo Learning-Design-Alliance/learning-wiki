@@ -51,3 +51,4 @@ Delayed posttest scores from Table 1 of the two-group vocabulary study. The auth
 - [Most individual control-group learners' vocabulary scores declined from post-test to delayed post-test](control-group-individual-sharp-decline-delayed-posttest.md) — related
 - [Some vocabulary items were more challenging to acquire than others in one single-group pre-post study, and difficulty did not always correspond to frequency](tprs-item-difficulty-word-frequency.md) — related
 - [The study's vocabulary gains rest on limited exposure: only three exposures over three consecutive days, below the ten exposures prior work suggests](three-exposures-limitation-vocabulary-retention.md) — related
+- [In the experimental group, total words and unique words showed no significant pre-to-post difference after ChatGPT exposure](chatgpt-no-significant-vocabulary-gain-total-unique-words.md) — related

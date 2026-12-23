@@ -78,6 +78,8 @@ Field trips work as learning events when they are integrated into instruction ra
 - [Structure school excursions with preparation before, educational activities during, and evaluation after the trip](excursion-preparation-action-evaluation-cycle.md)
 - [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
 - [Use VR as a learning tool in several modes: virtual field trips, hands-on learning, interactive/role-playing learning, and collaborative learning](vr-learning-tool-modes.md)
+- [Prioritize a well-structured, information-rich initial field trip and start site visits early in the program](structured-initial-field-trip-strategy.md)
+- [Embed field interviews and Indigenous migration history in the virtual environment to add cultural authenticity to settlement learning](field-interviews-atayal-history-cultural-authenticity-strategy.md)
 
 ## Related Elements
 - [Activation](../elements/activation.md) — pre-visit preparation determines what learners can extract from the experience

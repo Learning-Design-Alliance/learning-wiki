@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Control-group EFL learners also improved significantly from pre-test to post-test and delayed post-test in reading comprehension
-description: Control-group EFL learners also improved significantly from pre-test to post-test and delayed post-test in reading comprehension
+title: "EFL learners with regular reading lessons only scored higher after three weeks than before, but most of the gain was gone two weeks later"
+description: "EFL learners with regular reading lessons only scored higher after three weeks than before, but most of the gain was gone two weeks later"
 id: control-group-significant-reading-gains
 status: review
 generated:
@@ -15,20 +15,21 @@ sources:
     resource: "https://doi.org/10.3991/ijep.v14i4.48461"
     title: "Behforouz, B., & Al Ghaithi, A. (2024). Investigating the Effect of an Interactive Educational Chatbot on Reading Comprehension Skills. International Journal of Engineering Pedagogy (iJEP), 14(4). https://doi.org/10.3991/ijep.v14i4.48461"
     author: "Behforouz, B., & Al Ghaithi, A."
-    q: 3
+    q: 1
     i: "?"
+    n: 30
     kind: causal
     rigour: 1
 ---
 
-# Control-group EFL learners also improved significantly from pre-test to post-test and delayed post-test in reading comprehension
+# EFL learners with regular reading lessons only scored higher after three weeks than before, but most of the gain was gone two weeks later
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q3`
+> **Evidence** · 1 study · causal `r1` · `q1` · n=30
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Within the control group, learners performed significantly differently in the post- and delayed post-tests (Wilcoxon Z = -4.80, -2.95, p < .05). [→ Behforouz 2024](#behforouz-2024)
+`q1 i?` Within the control group, mean scores were 4.60 before, 9.30 after and 5.90 two weeks later, out of 24; both later scores were significantly above the pre-test (Wilcoxon Z = -4.80, -2.95, p < .05). [→ Behforouz 2024](#behforouz-2024)
 
 ## Evidence
 
@@ -36,9 +37,9 @@ sources:
 
 Behforouz, B., & Al Ghaithi, A. (2024). Investigating the Effect of an Interactive Educational Chatbot on Reading Comprehension Skills. International Journal of Engineering Pedagogy (iJEP), 14(4). https://doi.org/10.3991/ijep.v14i4.48461
 
-`q3 · i?` · `causal · r1`
+`q1 · i?` · `n=30` · `causal · r1`
 
-Within-group Wilcoxon results for the control group, which received only curriculum-based reading instruction; the article reports learners "performed significantly differently in the post- and delayed post-tests". No effect size is printed.
+Within-group Wilcoxon results for the 30-learner control group, which received only curriculum-based reading instruction; the article reports learners "performed significantly differently in the post- and delayed post-tests". No effect size is printed.
 
 > "The interpretation of the test within the control group revealed that learners performed significantly differently in the post- and delayed post-tests (Z = -4.80, -2.95 < .05)"
 

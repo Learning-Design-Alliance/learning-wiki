@@ -52,3 +52,4 @@ Internal consistency analysis (IBM SPSS Statistics 29.0) of the ten-item rubric 
 - [The post-interaction reflection instrument showed satisfactory internal consistency (Cronbach's α = .863)](ai-reflection-instrument-alpha-863.md) — related
 - [The post-study survey instrument showed high internal consistency (alpha = 0.90)](cyberagents-survey-alpha-090.md) — related
 - [The FOI test shows high internal consistency reliability (Cronbach's α = 0.89)](foi-test-internal-consistency-cronbach-alpha-089.md) — related
+- All wireframe-outcome test items in the study were valid and reliable (Cronbach's Alpha > 0.60) — related

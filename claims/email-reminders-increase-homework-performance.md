@@ -49,3 +49,4 @@ Panel data regression aggregating weekly effects across weeks 5–8 of the rando
 - [LA-based personalized feedback increased the proportion of students attempting practice problems during the intervention phase compared to generic messages](la-personalized-feedback-increased-practice-attempt-proportion.md) — related
 - [Personalized email reminders raised the probability of being on time with online coursework by an estimated 14 percentage points (95% CI 3%-25%) compared with general reminders among adult professionals](personalized-reminders-increase-ontime-probability.md) — related
 - [Weekly email reminders roughly quadruple instructors’ likelihood of checking automated feedback in an online course](email-reminders-increase-checking-automated-teacher-feedback.md) — related
+- [Parent consent for a classroom study was 77% in two classrooms where teachers sent reminders and 40% in two classrooms without them](teacher-reminders-improve-parent-recruitment.md) — related

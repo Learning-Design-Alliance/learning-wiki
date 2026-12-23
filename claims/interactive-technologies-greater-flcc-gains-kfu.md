@@ -56,3 +56,4 @@ Re-testing at the end of the school year compared the experimental group taught 
 - [Culture-based activities improve EFL learners' communicative and linguistic competence](culture-based-activities-improve-communicative-linguistic-competence.md) — related
 - [Students in the online communication training reported a significantly larger pre/post gain in self-assessed communication skills than the face-to-face group](online-group-double-self-assessed-gain.md) — related
 - [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](chatbot-practice-improves-seven-speech-skills.md) — related
+- [Indonesian grade XI students who used an AI chatbot as a practice partner scored higher on a foreign language posttest than a conventionally taught group](ai-chatbot-interactive-companion-posttest-gain.md) — related

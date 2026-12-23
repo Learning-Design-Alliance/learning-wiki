@@ -52,3 +52,4 @@ Comparison of mean completion times and standard deviations for each level betwe
 - [Trainees' gaze concentrated on fire-drill task objects but rarely on signage or guiding text, indicating a need for highlighted interactive elements](low-gaze-on-signage-and-guiding-text.md) — related
 - [Haptic simulator trials more frequently show superior accuracy outcomes when force-feedback and structured guidance are included](haptic-simulator-force-feedback-accuracy-gains.md) — related
 - [Spatial audio cues with gaze-based selection and configurable contrast improve XR accessibility for visually impaired and neurodivergent learners (as reported by cited 2025 studies)](spatial-audio-gaze-configurable-contrast-xr-accessibility.md) — related
+- [The full-feature interface speeds task completion and lowers navigation entropy compared with the minimal control interface](interface-features-speed-completion-lower-entropy.md) — related

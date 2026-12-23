@@ -55,6 +55,7 @@ The article recommends enhancing asynchronous virtual care CPD modules by adding
 - [Design continuing professional development as interactive blended programmes with multiple teaching strategies and self-set quality improvement targets](interactive-blended-multiple-strategies-cpd.md)
 - [Intensify communication-skills training, including telephone- or internet-based physician-patient interaction, and integrate telemedicine via dedicated modules](intensify-communication-and-telemedicine-training.md)
 - [Improve online module delivery through earlier technology training, higher-quality lecture recordings and better annotation equipment](online-pbl-module-improvement-recommendations.md)
+- [Adopt Merrill-based problem-centered workshops and blended/MOOC delivery in continuing education for health providers](merrill-workshops-continuing-education-strategy.md)
 
 ## Examples
 -

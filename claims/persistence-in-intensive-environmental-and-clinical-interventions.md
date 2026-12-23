@@ -70,3 +70,4 @@ The review reports that clinical and school-based social-emotional interventions
 - [Personality changes achieved through digital VPC interventions persist, remaining sustained or amplified at three-month and one-year follow-ups](vpc-change-persistence-follow-ups.md) — related
 - [Longer-run effects of targeted secondary interventions are small and not statistically significant, with only seven studies providing follow-up evidence](long-run-effects-null-seven-studies.md) — related
 - [Intervention impacts on both social-emotional and cognitive skills demonstrate fadeout, especially for interventions that produced larger initial effects](fadeout-both-skill-types-larger-effects-fade-more.md) — related
+- [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](preschool-language-intervention-effects-fade-by-fourth-grade.md) — related

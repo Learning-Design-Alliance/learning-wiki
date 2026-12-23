@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: sich-2026
     resource: "https://doi.org/10.46502/issn.1856-7576/2026.20.02.15"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Participants receiving VR training obtained better results in situational awareness, speed of situation analysis, decision accuracy, and emotional self-regulation than the traditional scenario training group, with statistically significant between-group differences. [→ Sich 2026](#sich-2026)
@@ -49,3 +50,5 @@ Controlled training study with 300 participants divided into an experimental VR-
 - [Low- and high-fidelity simulation settings do not produce different results regarding situation awareness.](no-sa-difference-between-fidelity-settings.md) — reports the opposite
 - [All four ANTS domains (task management, team working, situation awareness, decision-making) correlate with technical performance under stressors but not under control conditions](all-ants-domains-correlate-under-stress.md) — related
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
+- [No hay diferencias significativas en carga cognitiva entre el entrenamiento en VR y el entrenamiento tradicional](vr-training-no-cognitive-load-difference-basketball.md) — related
+- [Los estudiantes de cultura física entrenados con VR inmersiva mostraron mejoras significativas en precisión de tiro y tiempos de reacción en una comparación con entrenamiento tradicional](vr-training-improves-shooting-accuracy-reaction-time-basketball.md) — related

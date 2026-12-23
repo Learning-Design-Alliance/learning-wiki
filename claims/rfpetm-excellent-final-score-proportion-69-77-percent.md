@@ -58,3 +58,4 @@ Distribution analysis of final scores across five evaluation levels for both gro
 - [A far larger share of simulation-cohort students reached the satisfactory skill category after training compared with the control cohort](skill-category-shift-simulation-vs-control.md) — related
 - [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related
 - [The three-step teaching cohort achieved higher clinical performance ratings across all five core pediatric dentistry procedures, with lower fail rates](three-step-clinical-skills-improved.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related

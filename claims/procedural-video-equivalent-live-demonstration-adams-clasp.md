@@ -48,3 +48,5 @@ Randomized experiment with 49 fourth-year male dental students assigned to live 
 - [Procedural grading scores favor live demonstration over video demonstration, but the difference is not statistically significant](ld-grading-nonsignificant-advantage-dental.md) — related
 - [Live demonstrations yield higher postdemonstration knowledge than prerecorded video demonstrations in first-year dental students learning a class II amalgam restoration](live-demo-beats-video-demo-postknowledge-dental.md) — related
 - [Student perceptions of the two demonstration methods do not differ significantly, though the video group tended to prefer its assigned method](no-perception-differences-ld-vd-survey.md) — related
+- [Live demonstration produces higher manual construction scores than video-recorded demonstration in orthodontic wire bending](live-demonstration-higher-bcr-construction-scores-than-video.md) — related
+- [Buccal canine retractor construction scores did not differ significantly between students shown a video demonstration and students shown the video followed by a live demonstration](video-and-combined-demonstration-equal-bcr-construction.md) — related

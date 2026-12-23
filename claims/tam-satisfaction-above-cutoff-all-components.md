@@ -53,3 +53,4 @@ Self-reported 21-item TAM questionnaire (5-point Likert scale) administered only
 - [Students rated the gamified board game very positively, with all survey items averaging above 4.21 out of 5](board-game-survey-items-above-4-21.md) — related
 - [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related
 - [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related
+- Students rated the usability of the gamified learning tool at a desirable level, well above the scale's cutoff point — related

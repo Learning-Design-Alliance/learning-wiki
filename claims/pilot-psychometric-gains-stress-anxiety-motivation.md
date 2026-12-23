@@ -69,3 +69,4 @@ Pre-post psychometric assessment at T0, T1, T2 during the 8-week pilot (N=45) us
 - [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
 - [The intervention group showed a greater decrease in distress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-distress-decrease.md) — related
 - [The intervention group showed a greater increase in eustress than the comparison group after Holm–Bonferroni correction within the pre-registered primary outcome domain](psychoeducational-program-greater-eustress-increase.md) — related
+- [Students who practised writing with the WriteMate chatbot had lower writing anxiety after the eight-week study than before, measured within the experimental group from pre-test to post-test](writemate-writing-anxiety-decreased.md) — related

@@ -50,3 +50,4 @@ Thematic analysis of focus group discussions (n = 25) with Malaysian receiver pa
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Trainees feel more ready to cascade MECC training when delivery fulfils their role and goals they helped set, and many attendees are not prepared to become trainers](preparedness-role-goals-mecc-cascade.md) — related
 - [Cultural differences affected knowledge transfer: receivers under-rated their own skills in self-assessment, and clan versus hierarchy organisational cultures required mutual accommodation](cultural-differences-self-assessment-knowledge-transfer.md) — related
+- TTT delivery was designed around a workshop-and-cascade model with standardised materials and sustained developer support to avoid dilution, quality loss and reduced quality control — related

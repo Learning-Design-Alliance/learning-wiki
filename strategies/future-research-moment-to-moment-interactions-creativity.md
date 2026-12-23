@@ -47,6 +47,7 @@ Building on their review finding that creativity is usually measured statically,
 - [Study learning dynamics through intensive, long-term, fine-grained repeated observation](intensive-longitudinal-complexity-inquiry.md)
 - [Decompose aggregate models of group learning using fine-grained behavioural observations](decompose-group-learning-models-fine-grained-observations.md)
 - [Integrate task- and movement-level assessments into procedure-level multilevel evaluation frameworks](multilevel-integrated-skill-assessment-frameworks.md)
+- [Shift from static, score-centric evaluation to multidimensional, developmental, process-based assessment frameworks in competency-based medical education](multidimensional-developmental-assessment-framework-strategy.md)
 
 ## Examples
 -

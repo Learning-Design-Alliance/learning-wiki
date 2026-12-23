@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 259 claims (168 show a difference, 47 mixed, 44 no difference) · 182 studies (91 causal, 32 associational, 30 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 60 of 182 report an effect size · 253 claims rest on one study
+> **Evidence** · 262 claims (168 show a difference, 49 mixed, 45 no difference) · 184 studies (93 causal, 32 associational, 30 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 62 of 184 report an effect size · 256 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -339,6 +339,9 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Global oral language scores increased significantly from 41.50 to 46.01 after a systematic rhymes, chants, and tongue twisters intervention in children aged 3–5](../claims/oral-language-global-gain-rhymes-chants-tongue-twisters.md) [+M] — measured as an outcome of the instruction studied
 - [Students with higher initial oral language abilities benefited more from Sentences on WIAT-4 Sentence Building](../claims/sentences-oral-language-moderation.md) [+M] — learners who differ on it differ in outcomes
 - [The same blending routine produced a smaller adjusted oral-blending effect in Lusoga-medium classrooms (g = 0.31), with a language-by-condition contrast of 1.4 points.](../claims/blending-routine-lusoga-smaller-oral-blending-effect.md) [+W] — measured as an outcome of the instruction studied
+- [Baseline language skills moderate the intervention effect: children with poorer initial expressive language show stronger and more persistent effects](../claims/initial-language-skills-moderate-intervention-effect.md) [~M] — an instructional effect differs with it
+- [Parents rated typically developing children higher on six of seven SES-DCD domains after the program than before, but not on language expression, with no control-group ratings](../claims/td-ses-dcd-language-expression-null.md) [-W] — measured as an outcome of the instruction studied
+- [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](../claims/preschool-language-intervention-effects-fade-by-fourth-grade.md) [~M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

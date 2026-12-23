@@ -97,3 +97,5 @@ Wilcoxon Signed-Ranks pre-post comparison of perceived likelihood of applying se
 - [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related
 - [A 12-week online self-regulation program significantly increased Flow State in performing musicians (d = 0.36)](hami-program-increased-flow-state-musicians.md) — related
 - [Among program completers, knowledge of psychodynamic theory and confidence to apply it in practice were reported as notably higher at program end than before the program in a single-group pre-post study.](participant-reported-knowledge-confidence-gains-cand.md) — related
+- [Within the chatbot group, confidence, success expectancy, attainment value, social influence and relatedness rose significantly over six weeks (r = 0.42–0.64)](chatbot-group-within-group-belief-gains.md) — related
+- [Women postgraduates' scores on a chatbot-development knowledge test were slightly higher after an AI-based training programme, with no comparison group](ai-training-system-cognitive-achievement-chatbot-ethics.md) — a narrower finding that bears on this claim

@@ -51,6 +51,7 @@ The article recommends that schools prevent erosion of teacher-student trust by 
 ## Related Strategies
 
 - [SEL Discussions on Ethical Dilemmas](sel_discussions_on_ethical_dilemmas.md)
+- [Teachers should calibrate discipline to the student's specific circumstances and keep the purpose of punishment on the child's holistic development](calibrate-discipline-to-circumstances-strategy.md)
 
 ## Examples
 -

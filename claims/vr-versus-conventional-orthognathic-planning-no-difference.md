@@ -88,3 +88,4 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [Prior VR biology research reports improved conceptual understanding and performance, but effectiveness compared to traditional teaching is mixed and depends on implementation](vr-biology-literature-mixed-effectiveness.md) — related
 - [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — related
 - [Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
+- [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — possibly the same claim (merge candidate)

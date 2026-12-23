@@ -50,3 +50,4 @@ Assessor-blinded randomized controlled trial with 32 sixth-semester nursing stud
 - [Simulation-based radiology training significantly improves procedural sequencing knowledge from pretest to posttest among medical technical assistant trainees](simulation-radiology-training-improves-procedural-sequencing.md) — related
 - [High-fidelity simulation improved pharmacology learning and retention compared to low-fidelity and sham groups](high-fidelity-simulation-improves-pharmacology-retention.md) — related
 - [Both E-book app and conventional lecture training significantly improved nurses' pressure-injury knowledge, attitudes, and confidence within groups](both-formats-improved-pi-outcomes.md) — related
+- [Theoretical knowledge and practical skills scores rose from pretest to posttest under both traditional teaching and debriefing-based simulation in bone marrow aspiration training](both-methods-improve-pre-post-bone-marrow.md) — related

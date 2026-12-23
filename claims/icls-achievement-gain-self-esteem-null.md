@@ -67,3 +67,4 @@ Null attitudinal result from the same two small experiments with undergraduates.
 - [The BFLPE is domain-specific: school-average achievement affects academic self-concept but not global self-esteem or non-academic self-concept](bflpe-domain-specificity-asc.md) — related
 - [Mastery learning has overall positive effects on student affect, with the exception of slightly lower grade expectations](mastery-positive-affective-effects.md) — related
 - [Students in the ICLS experiments were satisfied with the system and mostly found it useful for collaborating, but were concerned about its slowness](icls-students-satisfied-and-found-useful.md) — related
+- [Interest in general international affairs was not necessarily why students joined a virtual exchange, and it did not change after the programme](general-international-affairs-interest-unchanged.md) — related

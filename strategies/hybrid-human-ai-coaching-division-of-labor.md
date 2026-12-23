@@ -49,6 +49,7 @@ The review recommends hybrid coaching in which AI chatbots are introduced into h
 - [Integrate gamified AI assistance into the development environment to reduce the learning curve](gamified-ai-assistance-in-dev-environment.md)
 - [Integrate routine, supervised chatbot usage into regular EFL lesson cycles](routine-supervised-chatbot-lesson-cycle-integration.md)
 - [Recommendation to develop educational chatbots with high communication capacity and integrate them into learning environments through further theoretical and applied research](develop-high-communication-capacity-educational-chatbots.md)
+- [Human-computer collaborative teaching model for work-integrated learning with planning and reflecting modes](human-computer-collaborative-teaching-work-integrated-learning.md)
 
 ## Examples
 -

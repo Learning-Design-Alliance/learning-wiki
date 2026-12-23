@@ -99,3 +99,5 @@ The review reports Chen's (2013) examination of Tablet PC use for informal Engli
 - [Students report reduced language anxiety and higher confidence when practicing English with AI tools](ai-practice-reduced-language-anxiety-confidence.md) — related
 - [AR applications enhanced EFL academic achievement and fostered intrinsic motivation driven by the activity rather than the tool](ar-enhances-efl-achievement-and-intrinsic-motivation.md) — related
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — related
+- Chatbot-assisted narrative writing increased student motivation and engagement and reduced affective barriers — related
+- [Interviewed learners valued a dictionary app's native pronunciation models and self-recording, and a teacher's encouragement and feedback](laad-usefulness-and-teacher-impact-themes.md) — related

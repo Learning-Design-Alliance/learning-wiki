@@ -48,3 +48,4 @@ Quasi-experimental study of 194 higher education students in Ecuador and Chile u
 
 ## Related Claims
 - [ANCOVA controlling for pretest and age shows a modest, domain-specific advantage for service-learning on self-reported Civic Action and Interpersonal Skills](sl-ancova-modest-domain-specific-effect.md) — a broader claim this one bears on
+- The experimental group's selection of all interpersonal skills as necessary for a leader rose from 57.14% in the pretest to 85.71% in the post-test — related

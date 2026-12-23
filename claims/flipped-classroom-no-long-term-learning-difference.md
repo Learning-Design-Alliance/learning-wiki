@@ -51,3 +51,4 @@ Eight-month delayed retention test (ten questions, two per topic area) in the cl
 - [No significant differences between curricula on long-term retention of backup knowledge](no-curriculum-differences-backup-knowledge.md) — related
 - [Under a flipped learning strategy, university students with internal locus of control achieved significantly higher learning retention than students with external locus of control](flipped-retention-internal-outperforms-external.md) — related
 - [PB-ARS shows no statistically significant effect on long-term (10-week) retention of orthodontic knowledge](pb-ars-no-significant-long-term-retention.md) — related
+- [Five months after instruction, CBPD-CM showed better long-term retention for the hemolytic anemia topic but not for congestive cardiac failure](cbpd-cm-delayed-retention-topic-specific.md) — related

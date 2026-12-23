@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: lindo-2018
     resource: "https://doi.org/10.1080/10573569.2017.1357156"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Implementation fidelity across both semesters ranged from 84% to 100%, averaging 96.3%, despite tutors receiving only four 1-hour training sessions and no prior reading-instruction coursework. [→ Lindo 2018](#lindo-2018)

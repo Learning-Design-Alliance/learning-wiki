@@ -53,3 +53,4 @@ Comparison of grade categories in the RCT: observation group 25 excellent (73.53
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [A higher proportion of students reached the excellent performance level with the feedback-equipped device than without it](feedback-device-more-excellent-level-cpr.md) — related
 - [In a virtual-gallery philosophy course with an AI mediator, 80% of participating first-year students achieved a good or excellent grade on the final test, significantly above an assumed 50% chance baseline](virtual-gallery-ai-mediator-80-percent-good-excellent-grades.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related

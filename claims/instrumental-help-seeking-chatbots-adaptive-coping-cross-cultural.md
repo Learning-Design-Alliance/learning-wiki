@@ -89,3 +89,4 @@ Multi-group bootstrapped indirect effects (Table 3) show the instrumental help-s
 - [The correlates of self-disclosure preference with AI chatbots diverge culturally: positive with adaptive coping in HK but not the US, and positively associated with maladaptive coping in the US but negatively in HK](self-disclosure-chatbots-cultural-divergence.md) — related
 - [Mediation effects of self-disclosure preference on interpersonal behaviors are significant in HK adolescents but largely non-significant in US adolescents, where maladaptive coping mediates toward more bullying](self-disclosure-mediation-regional-differences.md) — related
 - [Emerging empirical studies report positive associations between generative AI use and international-student adaptation](ai-use-positive-adaptation-associations.md) — related
+- Chatbot-design practice helped teachers improve emotional stability and coping with acute stressful situations, per the authors' interpretation — related

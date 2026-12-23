@@ -51,6 +51,7 @@ The review's guidance for future multimodal sensing work is to prioritize minima
 - [Use wearable devices as an objective alternative to self-report for tracking student sleep in academic-performance research](wearable-devices-objective-sleep-tracking-strategy.md)
 - [Use biometric mood sensing with machine learning to adaptively personalize the learning experience](biometric-mood-adaptive-personalization.md)
 - [Enrich AI-based education systems with multimodal data, including physiological data, to better understand teaching and learning processes](multimodal-data-for-teacher-ai-systems.md)
+- [Modernize sports education through AI-driven biometric navigation as a scalable SoTL framework](ai-navigation-sotl-sports-education-strategy.md)
 
 ## Examples
 -

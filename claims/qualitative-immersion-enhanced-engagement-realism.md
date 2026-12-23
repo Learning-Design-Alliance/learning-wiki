@@ -116,7 +116,7 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Adaptability and resilience are identified as defining attributes enabling graduates to function beyond the structured academic environment](adaptability-resilience-preparedness-attribute.md) — related
 - [Existing delirium instruments assess isolated components rather than the integrated capability of comprehensive delirium management](existing-instruments-assess-isolated-delirium-components.md) — related
 - [Qualitative analysis identified four implementation themes for simulation-based interprofessional learning: realism in action, increased complexity, non-error-less learning, and feedback and re-run](four-ipe-simulation-implementation-themes.md) — related
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
+- VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education — a broader claim this one bears on
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
 - [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — related
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
@@ -129,7 +129,10 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Participant feedback favors the VR format for engagement and realism while noting discomfort, and favors 2D video for familiarity](participant-feedback-immersive-video-themes.md) — related
 - [Qualitative interviews attribute VR knowledge retention to embodied participation](qualitative-embodied-participation-retention.md) — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
-- [Interview evidence suggests VR instruction enhanced curiosity, collaborative inquiry, and perceived knowledge retention](vr-interview-curiosity-collaboration-retention.md) — related
+- Interview evidence suggests VR instruction enhanced curiosity, collaborative inquiry, and perceived knowledge retention — related
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
 - Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
 - VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Playing a VR barrier game on a headset rather than a laptop did not significantly change special education students' self-rated enjoyment, so the authors do not see immersion as key to engagement](immersion-not-key-factor-engagement-vr-barrier-game.md) — reports the opposite
+- [Thematic analysis showed olfactory-enhanced IVR was reported far more often as delivering an authentic immersive experience, while knowledge-processing comments were mixed and similar between groups](thematic-immersion-experience-olfactory-ivr.md) — related
+- [Adolescents' risk perception was higher after an immersive VR drive through extreme rainfall than before it, and willingness to modify behaviors (p=0.004) and reflection on safe decision-making (p=0.042) differed by gender](vr-driving-experience-increased-adolescent-risk-perception.md) — related

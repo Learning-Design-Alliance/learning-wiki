@@ -53,6 +53,7 @@ The review's implications section gives educators an implementable set of teachi
 - [Strategies for integrating GenAI in STEAM teaching: outcome-anchored lesson planning, differentiation, inquiry and project variants, assessment redesign, and integrity as pedagogy](genai-steam-integration-strategies.md)
 - [Implementation conditions for effective POL: early team formation, alternating experiential and project days, climate of trust, facilitator role, report and defence, continuous rubric-based evaluation](pol-implementation-conditions-strategy.md)
 - [Staged readiness strategy: establish policy clarity and faculty capacity-building before ambitious AI-enabled or online scale-up](staged-readiness-policy-clarity-before-scale-up.md)
+- [Integrate ChatGPT or Gemini AI chatbot sessions into secondary mathematics lessons under teacher supervision to build independence and critical thinking](chatbot-integrated-math-lessons-supervision-strategy.md)
 
 ## Examples
 -

@@ -117,3 +117,5 @@ SEM models including academic precursors (Figures 3 and 4) showed spelling and m
 - [Mathematics prior knowledge significantly predicted students' physics problem-solving competency](math-prior-knowledge-predicts-physics-problem-solving.md) — a narrower finding that bears on this claim
 - [Problem-solving achievement is the only significant predictor of both basic and conceptual knowledge and procedural knowledge; these two levels do not predict each other](problem-solving-only-predictor-conceptual-procedural.md) — related
 - [Better baseline skills predicted greater improvement, while intelligence did not determine treatment response](baseline-skills-predict-ef-intervention-response.md) — related
+- [Immersion in the metaverse accounted for 32.5% of performance variability after controlling for initial knowledge](immersion-explains-32-5-percent-performance-variability.md) — a narrower finding that bears on this claim
+- [The WM–change association was substantially attenuated after adjusting for baseline absolute IP](wm-change-association-attenuated-by-baseline-adjustment.md) — a narrower finding that bears on this claim

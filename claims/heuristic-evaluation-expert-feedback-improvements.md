@@ -52,7 +52,7 @@ First-phase heuristic evaluation with 8 health professionals recruited for nutri
 - [The extensive metadata schema presentation in OLabX's interface invited users to explore filtering of resources](olabx-metadata-schema-invites-filtering.md) — related
 - [Expert reviewers attributed OLabX usability weaknesses to standard ease-of-use provisions rather than core OLabX functionality](olabx-weaknesses-ease-of-use-not-core.md) — related
 - [The authors report that a user-friendly nano-visualization program can acquaint high-school students with nanotechnology](nano-visualization-acquaints-high-school-students.md) — related
-- [Heuristic evaluation identifies interactive learning, assessment and feedback, and quality of learning content as areas needing improvement in the e-learning system](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — related
+- [Evaluators rated a Nigerian university's Moodle-based e-learning system lowest on interactive learning, assessment and feedback, and flexibility of use](nigerian-elearning-weaknesses-interactive-assessment-feedback.md) — related
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](pemt-revision-feedback-exit-help.md) — related
 - [Heuristic evaluation was effective in the number and nature of problems identified in a web-based learning application by a complementary team of experienced experts](he-effective-wbl-problem-identification.md) — related
 - [Heuristic Evaluation by one usability expert identified 28 interface problems in the VULMS e-learning system](heuristic-evaluation-28-interface-problems-vulms.md) — related

@@ -50,3 +50,5 @@ In the same randomized trial (n = 101 analyzed for the secondary outcome), anxie
 ## Related Claims
 - [No statistically significant difference in OSCE lumbar puncture scores among medical students taught with 360° VR video, 2D video, or PowerPoint lecture](no-osce-score-difference-vr-2d-lecture-lp.md) — related
 - [Immersive VR simulation of a clinical exam reduced state anxiety in OT students at the time point one week before the OSCE compared to controls](vr-reduces-state-anxiety-before-osce.md) — related
+- [Immersive VR-based preoperative education lowers STAI-State anxiety one hour before lumbar laminectomy surgery compared with attention-matched in-person education](vr-preop-education-lower-stai-state-laminectomy.md) — related
+- [Self-reported anxiety before cardiac catheterization fell after an educational video in both formats, by about 11 points in VR and 5 points in 2D](vr-video-lowers-sai-scores-within-group.md) — related

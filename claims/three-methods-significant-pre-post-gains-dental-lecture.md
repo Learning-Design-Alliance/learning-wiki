@@ -59,3 +59,4 @@ Randomized trial of 156 fourth-year dental students, 52 per group, paired t-test
 - [Live lectures and videos produce similar learning outcomes in dental ergonomics, with no statistically significant difference between formats](live-lectures-videos-similar-ergonomics-outcomes.md) — related
 - [Both teaching methods significantly improved quiz scores from pre- to post-quiz within each group](both-methods-improve-quiz-scores-pre-to-post.md) — possibly the same claim (merge candidate)
 - [Knowledge scores rose significantly from pre-test to post-test within all three instructional groups](all-groups-significant-within-group-knowledge-gains-caf.md) — related
+- [Theoretical knowledge scores did not differ significantly across live, video and combined demonstration groups](theoretical-essay-scores-no-difference-three-groups.md) — related

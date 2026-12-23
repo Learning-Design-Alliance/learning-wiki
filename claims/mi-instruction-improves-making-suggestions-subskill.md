@@ -54,3 +54,4 @@ One-group pre-post quasi-experiment (n = 60). Making-suggestions pretest M = 8.4
 - [At post-test, the multiple intelligences group significantly outperformed the traditionally instructed control group on the writing test](mi-group-outperformed-control-post-test-writing.md) — related
 - [Overall basic writing skills test scores rose significantly from pre-test to post-test after a writing workshop-based program, in one uncontrolled pre-post study of prospective English teachers](writing-workshop-improves-basic-writing-skills-prospective-teachers.md) — related
 - [Replacing the Teach component with oral presentations shows no interaction effect on pre-service biology teachers' professional values](teach-component-no-effect-professional-values.md) — related
+- [Pretest–posttest scores rose from 66.11 to 90.56 with N-gain 0.725 after one SIRKULASIKU session (Wilcoxon p < 0.001, r = 0.85)](sirkulasiku-prepost-learning-gain.md) — related

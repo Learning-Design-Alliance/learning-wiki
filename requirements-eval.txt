@@ -1,3 +1,6 @@
+# The PyPI wheel of PyYAML carries the C parser (CSafeLoader); a distribution build may not, and the page-scanning
+# scripts are then several times slower.
+PyYAML>=6.0
 requests>=2.31
 beautifulsoup4>=4.12
 pypdf>=4.0

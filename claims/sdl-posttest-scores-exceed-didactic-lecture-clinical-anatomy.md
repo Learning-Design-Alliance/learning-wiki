@@ -72,3 +72,4 @@ On day 2 the batches crossed over: "MBBS Batch A (n = 62), SDL was 7.66 ± 0.95"
 - [SDL engagement showed no significant association with OSCE performance for most clinical skills except first-year basic life support](sdl-engagement-no-osce-difference-most-skills.md) — related
 - [A hands-on Gram stain workshop yields significantly higher overall quiz scores than discussion or lecture in first-year medical students](gram-stain-workshop-higher-quiz-score.md) — a narrower finding that bears on this claim
 - [Higher-order MCQ scores rose from pre-test to post-test after physical exhibit creation in physiology, in one single-group pre-post study](physical-exhibit-posttest-hocs-improvement.md) — related
+- [CBPD-CM students outperformed didactic-lecture students on immediate posttests for both pathology topics (p < 0.0001)](cbpd-cm-outperformed-dl-posttest.md) — related

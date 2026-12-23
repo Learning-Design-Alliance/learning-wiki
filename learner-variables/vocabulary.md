@@ -13,7 +13,7 @@ generated:
 # Vocabulary
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 257 claims (186 show a difference, 37 mixed, 34 no difference) · 179 studies (113 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 50 of 179 report an effect size · 249 claims rest on one study
+> **Evidence** · 258 claims (187 show a difference, 37 mixed, 34 no difference) · 180 studies (114 causal, 33 associational, 15 quant-synthesis, 13 review, 3 theoretical, 1 qualitative, 1 design), `q1`–`q4` · 50 of 180 report an effect size · 250 claims rest on one study
 
 ## Description
 Vocabulary is the store of words a learner understands (receptive vocabulary) and uses (expressive or productive vocabulary), together with the strategies they use to work out unfamiliar words. It is measured with picture-vocabulary tests, in which a learner picks the picture matching a spoken word, with language samples that count the number and variety of words used, and, for older students, with measures of academic language features in writing.
@@ -328,6 +328,7 @@ The page sits within the wiki's broader [reading and language](reading-and-langu
 - [The intervention produces large immediate gains in taught Welsh expressive vocabulary (d = 0.71) that persist at follow-up as a timing advantage (d = 0.44)](../claims/welsh-vocabulary-gains-rill.md) [+M] — measured as an outcome of the instruction studied
 - [All six oral-language dimensions improved significantly, with the largest gains in verbal fluency, phonological development, pragmatic skills, and receptive and expressive vocabulary](../claims/oral-language-dimension-gains-significant.md) [+M] — measured as an outcome of the instruction studied
 - [Prior vocabulary knowledge appears to moderate CD effects: greater vocabulary knowledge tends to benefit from contextually varied input, which may adversely affect lower-proficiency learners](../claims/prior-vocab-knowledge-moderates-cd-benefit.md) [~W] — an instructional effect differs with it
+- [Students learning Ukrainian with an AI chatbot scored higher on grammatical and lexical competence than students taught by traditional methods](../claims/chatbot-ukrainian-competence-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Peabody Picture Vocabulary Test, Fifth Edition (PPVT-5)** (Dunn, 2018): receptive vocabulary for learners of all ages (earlier edition: Dunn & Dunn, 2007).

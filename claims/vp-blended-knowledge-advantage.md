@@ -10,7 +10,7 @@ generated:
   at: 2026-10-17
 evidence_strength: weak
 newest_evidence: 2020
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: kononowicz-aa-2019
     resource: "https://doi.org/10.2196/14676"
@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (3 entries) · 2 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · checked against its sources 2026-12-22 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 

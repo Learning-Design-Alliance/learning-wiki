@@ -52,3 +52,4 @@ Independent-samples t-test on the mental load subscale (Hwang et al.-adapted sca
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
 - [Participants were more satisfied with the VR-based learning experience than with the multimedia lecture](vr-mpcp-higher-satisfaction-than-lecture.md) — related
 - [Students in the multi-sensory VR condition reported higher engagement than traditionally instructed students, without excessive cognitive load](vr-multisensory-engagement-cognitive-load.md) — related
+- [Pupils in IVR-supported lessons reported higher mental effort and lower ease of use than pupils in conventional lessons, in a non-randomised comparison](ivr-cognitive-load-usability-costs.md) — reports the opposite

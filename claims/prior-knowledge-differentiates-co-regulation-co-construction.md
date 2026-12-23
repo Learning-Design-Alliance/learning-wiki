@@ -72,3 +72,4 @@ Group-level LSA of behavioral transitions (Figures 7a and 7b) found more signifi
 - [Active completers split into two interaction subprofiles: active questioners dominated by questioning and negotiation, and responsive navigators dominated by responding and regulatory behaviors](questioners-versus-navigators-subclusters.md) — related
 - [Only the gamified AIER group exhibited significant competition, feedback-checking, and emotional behavior sequences during learning](gaier-unique-competition-feedback-emotion-behaviors.md) — related
 - [Social comparison feedback groups showed offer-to-negotiate and connected monitoring sequences, while control groups showed offer-to-support agreement sequences](scf-promotes-negotiation-and-monitoring-sequences.md) — related
+- [The control group without GenAI support showed significantly higher frequency of negotiating ideas, a more negotiation-centered CPS pattern](control-group-more-negotiation-centered-cps.md) — related

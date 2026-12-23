@@ -59,3 +59,4 @@ Quasi-experimental study of 115 sixth-semester medical students allocated by hos
 - [Structured LLM-generated feedback improves medical students' clinical decision-making performance across four AI-simulated history-taking scenarios](ai-feedback-improves-clinical-decision-making-rct.md) — related
 - [Students reported high satisfaction with Body Interact™ VPS training and rated it as bridging learning gaps, providing real feedback, and giving clinical simulation experience](high-satisfaction-body-interact-vps-training.md) — related
 - [A majority (54%) of entitled students voluntarily used the VP module, averaging 91 minutes total use](voluntary-vp-uptake-54-percent.md) — related
+- [University students given AI-mediated formative feedback gained more on assessment scores over eight weeks than a non-equivalent control group (19.8 versus 9.0 points)](ai-formative-feedback-raises-assessment-scores-quasi-experiment.md) — related

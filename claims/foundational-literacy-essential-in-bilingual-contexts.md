@@ -16,6 +16,7 @@ sources:
     author: "Oramas Sosa, I., & Zarzalejo, C."
     q: 1
     i: "?"
+    n: about 35 sources
     kind: review
     rigour: "?"
 ---
@@ -23,7 +24,7 @@ sources:
 # Foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q1`
+> **Evidence** · 1 study · review `r?` · `q1` · n=about 35 sources
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
@@ -35,9 +36,9 @@ sources:
 
 Oramas Sosa, I., & Zarzalejo, C. (2026). Accessibility meets the Science of Reading in Spanish English Dual language classrooms. Latin American Business and Sustainability Review, 3(1), 29–41. https://doi.org/10.70469/labsreview.v3i1.39
 
-`q1 · i?` · `review · r?`
+`q1 · i? · n=about 35 sources` · `review · r?`
 
-Integrative review synthesis across cognitive reading science and bilingual education. The article "establishes" this conditionally, coordinating literacy "across languages and supported by oral language development and cross-linguistic transfer".
+Integrative theoretical review of about 35 sources across reading science, bilingual education, sociocultural theory, accessibility and educational technology, built to support a conceptual framework for Spanish–English dual language classrooms. That coordinated instruction beats monolingual models is one of its propositions for future testing, not a result. The article "establishes" this conditionally, coordinating literacy "across languages and supported by oral language development and cross-linguistic transfer".
 
 > "the article establishes that foundational literacy components remain essential in bilingual contexts when coordinated across languages and supported by oral language development and cross-linguistic transfer"
 

@@ -47,3 +47,4 @@ Qualitative phase: framework analysis of in-depth interviews with 12 students (s
 ## Related Claims
 - [CTCA in face-to-face and blended modes lowered chemistry learning anxiety more than the traditional lecture method](ctca-reduces-chemistry-learning-anxiety.md) — related
 - [Saudi nursing students perceived pre-class assignments in flipped learning as deepening their understanding of course content](fl-preclass-assignments-deepened-understanding-nursing.md) — related
+- [Interviewed blended-group students report three benefits: pre-lab micro-lectures aiding readiness, rotations deepening understanding, and clinical cases increasing motivation](blended-lab-interviews-readiness-rotations-cases.md) — related

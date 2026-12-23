@@ -68,3 +68,5 @@ Randomized controlled trial arm; five medical students and five expert surgeons 
 - [Expert surgeons completed arthroscopic tasks faster than medical students on the 3D-printed shoulder simulator](cl-3dp-construct-validity-time.md) — related
 - [Expert surgeons completed arthroscopic tasks faster than medical students on the commercially available control simulator](cl-control-construct-validity-time.md) — related
 - [Medical students completed arthroscopic tasks faster on the 3D-printed simulator than on the control, with no time difference for expert surgeons](cl-students-faster-on-3dp-than-control.md) — related
+- [Health care workers' realism ratings did not differ significantly between a 3D-printed venipuncture arm and a commercial arm](3d-printed-arm-equal-perceived-realism.md) — related
+- [Training adequacy ratings did not differ significantly between the commercially available arm and the 3D-printed venipuncture arm](3d-printed-arm-equal-training-adequacy.md) — related

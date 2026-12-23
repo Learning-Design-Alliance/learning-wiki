@@ -53,3 +53,9 @@ Two-way repeated-measures ANOVA on RT of all correct answers across the three me
 - [The three groups did not differ significantly in selective attention performance at pre-test](no-pretest-selective-attention-group-differences.md) — related
 - [Both experimental programs significantly reduce reaction time on sport-relevant selective attention questions while the control group does not](vr-and-typical-training-reduce-rt-relevant-questions.md) — related
 - The review reports that immersive VR studies included trials of VR exergaming, reaction training, e-athlete attention training, and VR in cardiovascular rehabilitation affecting adherence, motivation and engagement — a broader claim this one bears on
+- The three-way interaction of group, test time and emotion type on attentional bias scores was not significant — related
+- [After six months of VR exergames, the Ruler Drop difference from controls was significant for the dominant hand only, and only on a one-tailed test](ruler-drop-dominant-hand-only-significant.md) — related
+- [Healthy adults had better processing speed, interference control and letter cancellation scores after eight weeks of either VR exergaming or matched stick-fight video training, with no untreated comparison group](vr-and-sfv-improve-stroop-processing-speed.md) — related
+- [Adding VR balance-perception training to standard training cut pilots' response time on a balance-perception test more than simulator training alone (p = 0.024)](vr-training-reaction-time-improvement-pilots.md) — related
+- [After six months of VR exergames, students had lower complex reaction time than controls (d = −0.60), significant only on a one-tailed test](vr-exergames-lower-complex-reaction-time-posttest.md) — related
+- [Adding VR balance-perception training to standard training raised pilots' correct answers per second more than simulator training alone (p = 0.019)](vr-training-correct-rate-per-second-improvement.md) — related

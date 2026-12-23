@@ -40,7 +40,7 @@ This strategy uses the Instagram posting workflow as the vehicle for process-app
 
 ## Claims
 
-- [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](../claims/instagram-caption-process-approach-writing-effect.md) [+W]
+- [Vocational high school students who wrote Instagram captions through a process approach scored higher on English recount writing than a comparison class](../claims/instagram-caption-process-approach-writing-effect.md) [+W]
 
 ## Related Strategies
 
@@ -49,6 +49,7 @@ This strategy uses the Instagram posting workflow as the vehicle for process-app
 - [Self- and Peer-Editing](self-_and_peer-editing.md)
 - [Provide teacher scaffolding throughout all stages of the writing process, giving feedback on drafts and gradually transferring responsibility to learners.](teacher-scaffolding-throughout-writing-process.md)
 - [Use Instagram captions as vocabulary-learning material in junior secondary EFL lessons](instagram-captions-vocabulary-strategy.md)
+- [Descriptive-writing task sequence: students post idol photos on Instagram with a class hashtag, draft captions, give peer feedback, and publish revised captions](instagram-caption-idol-task-sequence.md)
 
 ## Examples
 -

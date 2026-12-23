@@ -61,3 +61,4 @@ Pearson correlation analysis of treatment-group platform usage metrics (median 3
 - [In Physics 2, final-exam grades correlated positively with CAPA use, though the small number of non-CAPA students made statistical assessment weak](capa-use-positively-correlated-physics2-grades.md) — related
 - [Kahoot! scores correlate positively with theory test, image exam and final grade in neuroanatomy](kahoot-score-positive-correlation-neuroanatomy-exam-components.md) — related
 - [AI-platform process metrics show no statistically significant correlation with end-of-rotation assessment scores after FDR correction](platform-metrics-no-correlation-assessment-scores.md) — related
+- [Whether nursing students had passed the first anatomy exam was not significantly associated with how much or when they later watched the course videos](video-usage-timing-no-significant-first-exam-association.md) — related

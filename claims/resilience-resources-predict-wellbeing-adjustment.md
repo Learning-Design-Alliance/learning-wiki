@@ -48,3 +48,4 @@ Path analysis (Maximum Likelihood) in 306 undergraduates with Big 5 personality,
 - [Avoidant coping fully mediates the relationship between resilience resources and somatic health symptoms](avoidant-coping-fully-mediates-somatic-symptoms.md) — related
 - [Emotional intelligence is positively and significantly linked with self-efficacy, motivation, and resilience among both undergraduate and postgraduate students](ei-positive-links-self-efficacy-motivation-resilience.md) — related
 - [Self-efficacy, motivation, and resilience each mediate the relationship between emotional intelligence and psychological well-being](ei-wellbeing-mediation-three-traits.md) — related
+- [Students critiqued the tutorials for lacking practical resources and tangible strategies for building resilience and professionalism](tutorials-lacked-practical-tangible-strategies.md) — related

@@ -64,3 +64,4 @@ Two-way ANOVA on 115 randomly assigned children (360° VR n = 46, TV n = 28, Pos
 - [VR has a significant effect on long-term retention compared with traditional 2-D videos](vr-significant-long-term-retention.md) — reports the opposite
 - [360° VLE and traditional craft lessons produced no statistically significant differences in carving skill learning outcomes](360-vle-traditional-equal-craft-outcomes.md) — a narrower finding that bears on this claim
 - [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related
+- [Novices who learned an abdominal examination in collaborative 360° VR scored lower on an immediate checklist than both video groups, while reporting high engagement and willingness to use VR again](collaborative-vr-low-performance-high-engagement.md) — related

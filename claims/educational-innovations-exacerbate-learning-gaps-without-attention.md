@@ -61,3 +61,4 @@ The article asserts this in its scenario on supporting basic skills development,
 - [OER are a mixed blessing for equity: without purposeful use toward equity and justice they can reinforce inequities](oer-mixed-blessing-for-equity.md) — a narrower finding that bears on this claim
 - [The review finds digital environments produce disparate, even counterproductive effects during abrupt transitions and in low-resource communities](abrupt-transition-disparate-counterproductive-effects.md) — a narrower finding that bears on this claim
 - [GenAI-enabled relief from content delivery is argued to set off a chain reaction addressing resistance to change, insufficient resources, overreliance on standardized testing, and practitioner-expertise gaps](genai-chain-reaction-secondary-challenges.md) — related
+- AI chatbots improve student engagement in under-resourced rural schools, supporting equitable technology-enhanced learning — reports the opposite

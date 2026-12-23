@@ -53,6 +53,7 @@ The review recommends adapting pedagogy to meet the needs of Black and Latine ad
 
 - [Maintaining an Inclusive Curriculum](maintaining_an_inclusive_curriculum.md)
 - [Representation of Diverse Perspectives and Identities](representation_of_diverse_perspectives_and_identities.md)
+- [Implement culturally relevant, non-competitive school dance programs with SDT-aligned pedagogy to re-engage adolescent girls in physical activity](culturally-relevant-school-dance-strategy.md)
 
 ## Examples
 -

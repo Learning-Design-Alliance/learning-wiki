@@ -59,5 +59,6 @@ Figure 4 reports average UEQ-S ratings (normalized -3 to +3) per task from the i
 - [The PediAppRREST app received positive usability evaluations across all six UEQ scales in a simulation pilot with pediatric residents](pediaprrrest-positive-usability-ueq-pilot.md) — related
 - [Keyword-highlight caption variants were rated higher on hedonic quality than standard captions in a within-subject user study](keyword-highlights-higher-hedonic-quality.md) — related
 - [Adding pedagogy to the teacher and pragmatism to the learner increases learning efficiency of goal-conditioned agents across all tested modalities](pedagogy-pragmatism-increase-gc-agent-efficiency.md) — related
-- [Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting)](children-ux-pragmatic-hedonic-categorisation.md) — related
+- Children's UX descriptions with tablet and math application split into pragmatic aspects (functionality, technical, ease of use) and hedonic experiences (enjoyable, exciting, confusing, upsetting) — related
 - [IVR usability was rated around 9 out of 10, with slightly higher scores in primary care than the hospital](ivr-usability-around-nine-higher-primary-care.md) — related
+- Quality of Experience for the olfactory IVR system was high, with all dimensions above 4.0 except distraction — related

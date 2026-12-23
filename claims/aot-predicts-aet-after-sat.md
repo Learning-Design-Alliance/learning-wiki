@@ -70,3 +70,4 @@ Stepwise regression with the same variables; outcome bias entered third (1.7% ad
 - [A per-participant regression of argument evaluations on objective argument quality and prior belief yields wide individual differences in reliance on argument quality, with a mean standardized beta weight of .330](aet-beta-weight-individual-differences.md) — related
 - [Prior belief significantly biased argument evaluations, with a mean standardized prior-belief beta weight of .151 significantly different from zero](prior-belief-bias-aet.md) — related
 - [Participants more reliant on argument quality scored higher on actively open-minded thinking dispositions and lower on rigidity measures](hiarg-openminded-dispositions.md) — related
+- [Program participation predicted posttest performance overall and at each cognitive level, while pretest performance did not significantly predict posttest outcomes](pd-participation-predicts-posttest-regression.md) — related

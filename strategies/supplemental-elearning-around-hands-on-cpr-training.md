@@ -52,6 +52,8 @@ Because CPR is a psychomotor skill for which hands-on clinical training is more 
 - [Assign pre-session e-learning video viewing before hands-on procedural skills practice](pre-session-elearning-video-before-procedural-practice.md)
 - [Blend video-based instruction with hands-on skill demonstration in nursing skills education](blend-video-with-hands-on-demonstration.md)
 - [Integrate repeated, scheduled video viewing into preclinical curricula and add supervised hands-on practice for interdental brush sizing](repeated-video-viewing-curriculum-integration-strategy.md)
+- [Use e-learning preparation within a blended-learning flipped classroom, retaining hands-on training under direct instructor supervision](elearning-flipped-classroom-blended-strategy.md)
+- [Offer educators flexibility in choosing video, live demonstration, or hybrid methods for preclinical crown preparation training](flexible-choice-video-live-hybrid-crown-prep.md)
 
 ## Examples
 -

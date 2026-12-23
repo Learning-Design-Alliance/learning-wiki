@@ -57,3 +57,4 @@ Univariable chi-squared comparison of first-sitting pass rates by sex in the 604
 - [Univariate analyses show significant first-attempt pass-rate differences at MRCS by gender, ethnicity, age, graduate status and socioeconomic measures (all p < 0.05)](univariate-sociodemographic-associations-mrcs.md) — related
 - [Most first-year medical students (84.3%) pass all examinations at first attempt, with small fail, repeat and attrition groups](first-year-medical-outcome-distribution-ukcat12.md) — related
 - [Sex differences in performance vary by assessment stage: males did better at A-level and BMS and MRCP(UK) Part 1 but less well on clinical assessments](sex-differences-vary-by-assessment-stage.md) — related
+- [All 18 interns who completed the program passed the SLLE on the first attempt, exceeding the prior cohort's rate by 18 percentage points](slle-100-percent-first-attempt-pass-rate.md) — related

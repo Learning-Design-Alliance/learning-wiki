@@ -55,3 +55,6 @@ Paired comparisons in the quasi-experiment (n = 30, all completed the inventory)
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
 - [STAI trait anxiety scores differed between groups at baseline and follow-up, but were stable within both groups](trait-anxiety-stable-within-groups.md) — reports the opposite
 - [The experimental group showed significantly lower post-intervention trait anxiety than controls, the largest observed effect (partial η2 = 0.215)](pst-trait-anxiety-largest-effect.md) — related
+- [A comparison group watching a TV advertising clip showed no reliable change in trait or Beck anxiety and a smaller fall in state anxiety (57 to 52) than the VR group (50.5 to 31.5)](tv-clip-control-no-trait-anxiety-change.md) — related
+- [Young adults, mostly students, reported lower state, trait and Beck anxiety after a training VR session with EMDR elements ('Anxiety: Stop') than before it](vr-training-program-reduces-anxiety.md) — related
+- [Self-reported anxiety before cardiac catheterization fell after an educational video in both formats, by about 11 points in VR and 5 points in 2D](vr-video-lowers-sai-scores-within-group.md) — possibly the same claim (merge candidate)

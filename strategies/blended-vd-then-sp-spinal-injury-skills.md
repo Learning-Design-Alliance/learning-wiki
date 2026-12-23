@@ -50,4 +50,4 @@ The article recommends a sequential blended model in which "high-quality VD can 
 -
 
 ## Key Sources
-- Steenstra Ivan, Flanagan Octavia, Benni Jyoti M, Schreckenbach Teresa, Gayan Mondeep MS, Shrivastava Sandeep MS, Sonowal Kiran MS, Gogoi Amilee MD, Goswami Hrishikesh MS, Pathak Prasenjit MS, Kumar Bhawesh MS. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701
+- Gayan, M., Shrivastava, S., Sonowal, K., Gogoi, A., Goswami, H., Pathak, P., & Kumar, B. (2026). Standardized Patient vs Video Demonstration for Teaching Psychomotor Skills in Spinal Injury Management to Undergraduate Medical Students: Prospective Interventional Comparative Study. JMIR Formative Research. https://doi.org/10.2196/78701

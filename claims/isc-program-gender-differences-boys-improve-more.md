@@ -75,3 +75,4 @@ Authors' reported teacher perception in the discussion, attributed to the progra
 - [Moral-emotion gains from the intervention appeared in girls but not in boys](cpbl-moral-emotion-gains-girls-not-boys.md) — related
 - [Boys in the Emotional Literacy program improved self-perceived emotional competence at both post-tests, an effect not found for girls (significant group × gender × time interaction on the ESCQ-C)](el-boys-escq-c-posttest-improvement.md) — related
 - [Emotional perception showed the greatest pre–post development, followed by emotional understanding and finally emotional regulation](emotional-perception-greatest-programme-gain.md) — related
+- [The authors report different pathways from social skills training to concentration for boys and girls, but no between-gender difference in paths reached p < .05](gender-differences-sip-mediation.md) — related

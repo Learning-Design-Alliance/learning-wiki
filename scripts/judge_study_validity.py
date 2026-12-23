@@ -460,6 +460,11 @@ def main():
     # the second judge, on every entry the first flagged and it has not yet read
     judged, confirmed = load(OUT), load(CONFIRM)
     flagged = [j for j in jobs if j[8] in judged and problems(judged[j[8]]) and j[8] not in confirmed]
+    # STUDY_VALIDITY_SECOND=agents leaves the second read to agents, who judge from the full text and
+    # whose verdicts are appended to confirmed.ndjson under claude/unspecified (2026-12-23)
+    if flagged and os.environ.get("STUDY_VALIDITY_SECOND") == "agents":
+        print(f"{len(flagged)} flagged entries left for agents to read", file=sys.stderr)
+        flagged = []
     if flagged and spent < a.budget:
         print(f"second judge ({SECOND}) on {len(flagged)} flagged entries", file=sys.stderr)
         s2, n2 = run_pool(flagged, SECOND, CONFIRM, a.budget - spent, a.concurrency, key)

@@ -54,6 +54,7 @@ The article's closing recommendation for practice is to combine media rather tha
 - [Integrate e-learning as a supplement to rather than replacement of traditional teaching (blended learning)](blend-elearning-as-supplement-to-traditional-teaching.md)
 - [Integrate simulation technologies with traditional teaching through blended approaches tailored to specific clinical tasks](blended-simulation-integration-orthodontic-curricula.md)
 - [Use 3D game-based simulation in blended learning environments alongside traditional teaching](blended-use-of-3d-game-simulation-nursing.md)
+- [Adopt VR as a supplement and consolidation course alongside iCST, potentially blended with medium-sized iCST to reduce facilitator load](vr-supplement-consolidation-blended-strategy.md)
 
 ## Examples
 -

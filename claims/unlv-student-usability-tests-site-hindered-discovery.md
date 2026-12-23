@@ -47,8 +47,8 @@ Case-study report of two usability test series with five undergraduate and five 
 
 ## Related Claims
 - [A specialized three-participant test comparing the library website with Google for Special Collections tasks illustrated discovery difficulties including unfamiliar interfaces and library jargon](special-collections-usability-test-revealed-discovery-difficulties.md) — related
-- [Special libraries within larger academic library settings have distinct Web site design implications](special-libraries-web-design-implications.md) — related
-- [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
+- [Users of a specialised library website had trouble getting back when links took them to the differently designed main library site](special-libraries-web-design-implications.md) — related
+- [Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page](ucd-lis-site-iterative-redesign.md) — related
 - [Student usability tests identified specific website elements that undermined discoverability, including drop-down boxes, top tabs, and confusing label pairs](unlv-site-elements-undermined-discoverability.md) — a narrower finding that bears on this claim
 - [Subject searching using Library of Congress Subject Headings had a dismal 20% success rate](lcsh-subject-searching-low-success.md) — a narrower finding that bears on this claim
 - [International students successfully completed less than half of pre-defined tasks on the evaluated library website (mean completion 47.22%)](library-website-task-completion-47-percent.md) — related

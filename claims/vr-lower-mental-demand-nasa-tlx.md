@@ -51,3 +51,4 @@ Quasi-experimental pre-post control group study; 80 senior engineering learners 
 - [Just-in-time coaching significantly lowered trainee cognitive load on the mental demand, temporal demand, effort, and frustration NASA-TLX domains](jit-coaching-lowers-cognitive-load-nasa-tlx.md) — related
 - [LVG does not significantly reduce subjective cognitive workload (NASA-TLX) compared with 2D vision](lvg-nasa-tlx-no-difference.md) — related
 - [The VR tool reduced self-reported mental load compared with the multimedia lecture (d = 1.78)](vr-mpcp-reduced-mental-load.md) — related
+- [Students learning with theory-driven PowerPoint DMRs report significantly lower cognitive load than students receiving traditional instruction](ppt-dmr-lower-cognitive-load.md) — related

@@ -67,3 +67,4 @@ Same regression analysis of treatment children's play metrics. The article repor
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
 - [Over 16 weeks, Japanese seven- and eight-year-olds who used the ABCmouse English app improved significantly more than control children on an app-aligned listening and speaking test (d = 1.11).](abcmouse-english-app-test-gains-d-1-11.md) — related
 - [App users also improved significantly more than controls on the external Eiken Junior assessment (d = 0.56), and reached higher Eiken Junior levels by posttest.](abcmouse-english-eiken-junior-gains-d-0-56.md) — related
+- [Program participation predicted posttest performance overall and at each cognitive level, while pretest performance did not significantly predict posttest outcomes](pd-participation-predicts-posttest-regression.md) — related

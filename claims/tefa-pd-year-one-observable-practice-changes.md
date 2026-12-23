@@ -55,3 +55,4 @@ Observational analysis of classroom video from the first project site, comparing
 - [Three-year formative assessment training improved teachers' eliciting and interpreting skills, leading to better student learning](formative-assessment-training-improves-information-on-results.md) — related
 - [Professional development programs improve teachers' classroom assessment practices and skills](pdp-improves-teacher-assessment-practices.md) — a broader claim this one bears on
 - [Video-based professional development positively affects classroom interactions and assessment practices](vbpd-positive-effects-classroom-interactions.md) — a broader claim this one bears on
+- [Observed biology instruction among teachers in the experimental group changed from the first to the last video recording, with predominantly positive changes and declines in several interaction-related indicators](pd-changed-biology-instruction-tof.md) — related

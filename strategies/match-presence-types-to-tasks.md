@@ -45,7 +45,8 @@ The review recommends that designers tailor VR environments by selecting the pre
 
 
 ## Related Strategies
-- 
+
+- [Use a low-cost 180° simulation arena to tailor stress levels to participants' learning objectives through various parameters](low-cost-simulation-arena-tailor-stress-to-learning-objectives.md)
 
 ## Examples
 -

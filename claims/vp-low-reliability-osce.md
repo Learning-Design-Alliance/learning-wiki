@@ -53,3 +53,4 @@ Reliability study: a three-station OSCE (chest pain, urinary tract infection, ga
 - [Overall OSCE internal consistency is acceptable but varies widely across stations](osce-internal-consistency-varies-across-stations.md) — related
 - [A seven-station virtual OSCE showed Cronbach's alpha of 0.67 across stations, with no station deletion improving alpha](virtual-osce-cronbach-alpha-067.md) — related
 - [Internal consistency is acceptable for diagnostic accuracy and efficiency but low for information sharing skills](low-internal-consistency-information-sharing.md) — related
+- [Total v-OSCE internal consistency via Cronbach's alpha is 0.66, and all stations except the electrocardiogram station correlate significantly with total score](vosce-cronbach-alpha-ecg-station-exception.md) — related

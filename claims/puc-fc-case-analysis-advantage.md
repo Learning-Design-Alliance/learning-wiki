@@ -58,3 +58,4 @@ Three-group randomized trial of 120 undergraduates stratified by baseline scores
 - [The post-quiz advantage of the combined flipped classroom + PBL group is confined to clinical case analysis, with no significant difference in basic theoretical knowledge](flipped-pbl-advantage-clinical-case-analysis-only.md) — possibly the same claim (merge candidate)
 - [No significant difference between FC and LBL groups on multiple-choice question scores](fc-no-difference-multiple-choice-scores.md) — related
 - [No significant difference was observed between the collaborative and control groups on basic knowledge (memory and comprehension) exam questions](collaborative-model-basic-knowledge-no-difference.md) — related
+- [FC-CBL raises total theoretical assessment scores in ventilator management among non-anesthesiology undergraduates, driven by the basic knowledge module](fc-cbl-higher-theoretical-scores-ventilator.md) — related

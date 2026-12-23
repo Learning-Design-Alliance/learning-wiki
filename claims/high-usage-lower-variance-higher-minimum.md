@@ -71,3 +71,4 @@ Regression and descriptive comparison of students grouped by total utterances (b
 - [ChatGPT usage did not statistically significantly affect midterm exam results in the novice programming course](chatgpt-no-midterm-score-difference.md) — related
 - [Chatbot usage improves tenth-grade students' knowledge quality in physics self-study](chatbot-usage-improves-physics-knowledge-quality.md) — related
 - [Habitual everyday AI-chatbot use was positively associated with the number of exams taken and passed, but not with course grades](everyday-ai-use-more-exams-not-better-grades.md) — related
+- [Chatbot-assisted students showed larger gains or engagement with more frequent interaction, instant feedback and more professional task contexts](three-moderators-chatbot-intervention-effect.md) — related

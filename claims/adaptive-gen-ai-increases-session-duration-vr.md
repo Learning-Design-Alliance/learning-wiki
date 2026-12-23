@@ -52,3 +52,4 @@ Between-subjects experiment with 54 participants randomly assigned to No (M = 30
 - [Engage-to-Unlock redistributed effort across tasks: participants spent more time writing and less time evaluating, without increasing overall task duration](engage-to-unlock-redistributes-effort-across-tasks.md) — related
 - [Time-on-task rose from 31.8 minutes under traditional video to 54.5 minutes with the AI tutor (71.1%), measured sequentially within the same group](ai-tutor-increased-engagement-duration-71-percent.md) — related
 - [Delivered tutoring time differed by condition, with combined > the other three conditions](fuchs-2008-combined-tutoring-more-intervention-time.md) — related
+- [XR participants spent longer in the learning activity than Desktop participants (mean session time 723.7 s vs 578.5 s)](xr-longer-session-time-engagement.md) — related

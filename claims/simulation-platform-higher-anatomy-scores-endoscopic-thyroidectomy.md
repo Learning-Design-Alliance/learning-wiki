@@ -58,3 +58,5 @@ Randomized trial of 60 trainees (n = 30 per group) at one thyroid surgery depart
 - The simulation-system group outperformed the traditional-teaching group on theoretical, skill, and comprehensive ability assessments — related
 - [VR-enhanced anatomy training improves overall ultrasonography task performance in novice medical students](vr-anatomy-improves-ultrasound-task-performance.md) — related
 - [In a randomized controlled trial, residents trained on the virtual laboratory platform achieved higher total composite scores than residents receiving traditional instruction](virtual-lab-higher-total-score-rct.md) — related
+- [Immersive VR simulation significantly improves anatomy knowledge acquisition in nursing students compared with traditional instruction (η²=0.136)](vr-simulation-improves-anatomy-knowledge-nursing.md) — related
+- [Undergraduate sports-science students receiving VR-supported sports training achieved significantly higher post-test learning outcomes than control students receiving traditional instruction (d = 1.28).](vr-sports-training-higher-learning-outcomes.md) — related

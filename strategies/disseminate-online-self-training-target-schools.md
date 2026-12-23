@@ -41,7 +41,7 @@ The authors' forward-looking recommendation is that the validated innovation be 
 ## Claims
 
 - [Students in the target group obtained statistically significantly higher post-test than pre-test scores after the student development project](../claims/student-teamwork-posttest-gains-300.md) [+W]
-- [Teachers completing the online self-training modules achieved 90/90 post-test scores significantly higher than their pre-test scores](../claims/teacher-self-training-modules-posttest-gains.md) [+W]
+- [Teachers completing online self-training modules scored significantly higher after than before, meeting the 90/90 criterion as a group](../claims/teacher-self-training-modules-posttest-gains.md) [+W]
 
 ## Related Strategies
 

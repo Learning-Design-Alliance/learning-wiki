@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: ede-mo-2021
     resource: "https://doi.org/10.1097/MD.0000000000026876"
@@ -40,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q3` · `i3` large
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i3` At posttest, CBAET participants scored significantly higher on test construction skills than waitlist controls, with ηp2 = 0.323 (self-reported). [→ Ede MO 2021](#ede-mo-2021)

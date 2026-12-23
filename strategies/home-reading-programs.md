@@ -63,6 +63,7 @@ The core mechanism is volume of successful reading practice: programs that ensur
 - [Sustained Silent Reading](sustained-silent-reading.md) — the in-school complement for building voluntary reading volume
 - [Repeated Reading](repeated-reading.md) — a fluency technique families can be coached to use at home
 - [Summer reading programs should provide books matched to students' reading levels, encourage oral reading practice, and include scaffolding](scaffolded-summer-reading-programs.md)
+- [Pair book distribution with structured parent–child conversation scaffolds and weekly family outreach to sustain summer reading](book-distribution-with-dialogic-scaffolds-strategy.md)
 
 ## Examples
 - **Reading Is Fundamental (RIF)** — book distribution and family engagement programs ([https://www.rif.org](https://www.rif.org))

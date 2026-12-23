@@ -10,18 +10,18 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2024
 sources:
-  - id: de-azevedo-cardoso-taiane-2024
+  - id: wong-et-al-2024
     resource: "https://doi.org/10.2196/51908"
-    title: "de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
-    author: de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick
+    title: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
+    author: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P."
     q: 3
     i: "?"
     kind: causal
     rigour: 2
-  - id: de-azevedo-cardoso-taiane-2024-2
+  - id: wong-et-al-2024-2
     resource: "https://doi.org/10.2196/51908"
-    title: "de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
-    author: de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick
+    title: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908"
+    author: "Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P."
     q: 3
     i: "?"
     kind: causal
@@ -35,14 +35,14 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Intention-to-treat, per-protocol, and completer analyses found no meaningful variations between the intervention and control arms in mean outcome change at T2 or T3. [→ de Azevedo Cardoso Taiane 2024](#de-azevedo-cardoso-taiane-2024)
-`q3 i?` The group × time interaction was not statistically significant for any of the outcome measures. [→ de Azevedo Cardoso Taiane 2024 (2)](#de-azevedo-cardoso-taiane-2024-2)
+`q3 i?` Intention-to-treat, per-protocol, and completer analyses found no meaningful variations between the intervention and control arms in mean outcome change at T2 or T3. [→ Wong et al. 2024](#wong-et-al-2024)
+`q3 i?` The group × time interaction was not statistically significant for any of the outcome measures. [→ Wong et al. 2024 (2)](#wong-et-al-2024-2)
 
 ## Evidence
 
-### de Azevedo Cardoso Taiane 2024
+### Wong et al. 2024
 
-de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
+Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
 
 `q3 · i?` · `causal · r2`
 
@@ -50,9 +50,9 @@ Intention-to-treat analysis of the two-arm randomized trial (340 children; Safe 
 
 > "Overall, results showed that there were no meaningful variations between the groups in terms of mean change at T2 or T3, regardless of the method of analysis used."
 
-### de Azevedo Cardoso Taiane 2024 (2)
+### Wong et al. 2024 (2)
 
-de Azevedo Cardoso Taiane, Baranowski Tom, Chen Yanbing, Wong Rosa S, Tung Keith T S, Ho Frederick K W, Wong Wilfred H S, Chow Chun Bong, Chan Ko Ling, Fu King Wa, Ip Patrick. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
+Wong, R. S., Tung, K. T. S., Ho, F. K. W., Wong, W. H. S., Chow, C. B., Chan, K. L., Fu, K. W., & Ip, P. (2024). Effect of a Mobile Game–Based Intervention to Enhance Child Safety: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/51908
 
 `q3 · i?` · `causal · r2`
 

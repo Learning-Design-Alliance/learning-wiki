@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: tomlinson-2026
     resource: "https://doi.org/10.1038/s41598-026-52798-9"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q1`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` The 300 personalized videos received 17552 views across both quarters, but the first video set assigned in each week drew 909 views (week 1), 149 (week 5) and 41 (week 9). These are YouTube view counts, not unique student viewers. [→ Tomlinson 2026](#tomlinson-2026)
@@ -79,5 +79,5 @@ YouTube analytics across two course offerings (534 students). The article report
 - [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — related
 - [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](fc-treatment-steeper-attendance-decline.md) — related
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](anonymous-omp-response-rates-decline-with-overuse.md) — related
-- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](low-voluntary-gamified-participation.md) — related
+- [Few lower-scoring first-year students used optional gamified practice quizzes despite repeated email nudges](low-voluntary-gamified-participation.md) — related
 - [The VR video was rewatched more often than the 2D video before the OSCE, suggesting greater appeal of the immersive format](vr-video-more-rewatches-than-2d.md) — related

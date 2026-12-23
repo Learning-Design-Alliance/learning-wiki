@@ -119,3 +119,4 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
+- [Interactive support features reduce perceived cognitive load, with the full-feature interface lowest and the control highest on NASA-TLX](interface-features-reduce-cognitive-load-nasatlx.md) — a narrower finding that bears on this claim

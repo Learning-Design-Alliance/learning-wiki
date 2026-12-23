@@ -47,3 +47,4 @@ Study 2 results with 11 participants: Friedman's test showed a significant menta
 - [Combining tracing with imagining (tracing with closed eyes) reduced problem-solving times compared to no tracing and imagining in worked-example mathematics learning](tracing-imagining-combination-reduces-solving-times.md) — related
 - [Volumetric playback was faster than the avatar cue but slower than annotation and hand gesture cues for task completion time](volumetric-faster-than-avatar-slower-than-nonembodied.md) — related
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
+- [Avatar editing was the highest cognitive-load task (median 7 of 9), and case-solving cognitive load was significantly lower in the second year](avatar-editing-highest-cognitive-load.md) — related

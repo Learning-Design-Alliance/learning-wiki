@@ -48,4 +48,4 @@ Descriptive statistics from the within-subjects study (N=20) show "consistent pe
 - [In a CAVE-based VR sales simulation, condition had no significant effect on presence (IPQ) or social presence (SPQ)](cave-sales-vr-no-presence-condition-effect.md) — possibly the same claim (merge candidate)
 - [In a CAVE-based VR sales simulation, experimental condition (customer personality × environmental atmosphere) had no significant effect on user experience (UEQ-S pragmatic, hedonic, or total)](cave-sales-vr-no-ueq-condition-effect.md) — related
 - [Descriptive trends showed higher user-experience ratings in friendly-user conditions and the lowest ratings in the unfriendly-user, unfriendly-environment condition, though differences were not statistically tested as significant](friendly-conditions-descriptive-ux-trend.md) — related
-- [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — related
+- An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education — related

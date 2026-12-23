@@ -67,3 +67,5 @@ Random effects meta-analysis of Pearson correlations between OSCE station scores
 - [Mean reliability of overall OSCE scores is modest: alpha 0.66 across stations and 0.78 within stations](osce-mean-alpha-across-stations-0-66.md) — related
 - [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related
 - [Individual total scores from two peer-assessed OSCE stations are not reliable enough for consequential decisions about learners, regardless of agreement between examiners](two-station-osce-total-scores-insufficient-reliability.md) — a narrower finding that bears on this claim
+- [Total v-OSCE internal consistency via Cronbach's alpha is 0.66, and all stations except the electrocardiogram station correlate significantly with total score](vosce-cronbach-alpha-ecg-station-exception.md) — related
+- [Split-half reliability of the 12-station v-OSCE is acceptable, with even and odd station scores correlating significantly](vosce-split-half-reliability.md) — related

@@ -56,3 +56,5 @@ Post-shift 20-item STAI state-anxiety surveys were collected from 81 physicians 
 - [Anxiety-state levels increased significantly in the experimental group — an unexpected, unfavorable result](happy-12-16-anxiety-state-increase.md) — reports the opposite
 - [Brief didactic BTSF mental skills training did not change EM residents' subjective stress response (STAI-6) during a simulated resuscitation](stai6-change-no-difference-btsf-em-residents.md) — related
 - [The proportion of patients above the state-anxiety cut-off rose during the waiting period in controls but fell in the VR group](anxious-threshold-proportions-shift.md) — related
+- [VR-based MRI preparation reduces pre-scan state anxiety more than standard verbal briefing in a randomized trial](vr-preparation-reduces-mri-state-anxiety.md) — related
+- [The SAM environment significantly increases medical students' subjective stress during 5-minute lay resuscitation](sam-environment-raises-subjective-stress-during-resuscitation.md) — related

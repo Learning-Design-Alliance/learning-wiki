@@ -55,3 +55,4 @@ Quasi-experimental comparison of pre-to-post vocabulary mean gains: 43 control s
 - [Both intervention and control groups improved significantly from pre-test to post-test, with larger absolute and relative gains in the crossword group](crossword-group-larger-learning-gain.md) — related
 - [High school L2 learners reported an overall moderate engagement with the metaverse environment, with the Reward Factor dimension yielding a mean of 3.77](mblt-user-engagement-descriptive-profile.md) — related
 - [Six weeks of AI-generated contextual flashcards via Anki produced significantly larger within-group sentence-level fluency gains than traditional instruction](ai-flashcards-anki-larger-within-group-gains.md) — related
+- [Primary students taught science through avatar-based storytelling in a metaverse-type environment improved in learning and engagement over two weeks](avatar-storytelling-improved-learning-engagement-p001.md) — related

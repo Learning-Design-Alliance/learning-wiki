@@ -52,3 +52,4 @@ Semi-structured interviews with 16 EG participants in 40-minute sessions were tr
 - [The multimedia tool was reported to motivate students and support positive attitudes toward the course](mbio-motivates-and-positive-attitudes.md) — related
 - [Participants in the experimental group held positive attitudes toward contemplative and transformative L2 instruction](positive-attitudes-contemplative-instruction.md) — related
 - [Experimental-group students held positive attitudes toward the flipped classroom and agreed it enhanced communication with teacher and classmates](positive-attitudes-flipped-classroom-efl-communication.md) — related
+- [Students using a gamified chatbot reported less boredom and a better fit with their learning style than students using it without gamification, but did not like it significantly more](gamified-chatbot-satisfaction-reduced-boredom.md) — related

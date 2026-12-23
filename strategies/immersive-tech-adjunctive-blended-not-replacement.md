@@ -106,6 +106,7 @@ The review recommends a measured adoption strategy: immersive technologies and v
 - [Integrate VR technology into the higher-education renewable energy curriculum](integrate-vr-into-renewable-energy-curriculum.md)
 - [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
 - [Integrate VR and video-based materials into hybrid, self-directed medical procedural training rather than as stand-alone replacements](hybrid-vr-video-procedural-training-strategy.md)
+- [Deploy metaverse-based clinical training where placement capacity is limited or access to high-risk units is restricted](metaverse-training-for-limited-clinical-placements.md)
 
 ## Examples
 -

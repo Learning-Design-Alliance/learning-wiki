@@ -56,3 +56,4 @@ Invariance testing across gender groups in the 550-student sample; ΔSRMR and Δ
 - [SFAILQ shows scalar measurement invariance across adolescents, young adults, and middle-aged adults](sfailq-scalar-invariance-age-groups.md) — related
 - [Metacognitive strategies are positively associated with academic self-efficacy among STEM students of both genders](metacognitive-strategies-associated-self-efficacy-stem.md) — related
 - [Academic satisfaction is associated with self-efficacy and autonomy-supportive climate in the overall model, but metacognitive strategies show no association](satisfaction-associated-self-efficacy-climate-overall.md) — related
+- [Scale parameters of the CSeS-MS were confirmed in an independent second sample of 189 final-year students, including scalar invariance across samples](cses-ms-confirmed-second-sample-scalar-invariance.md) — related

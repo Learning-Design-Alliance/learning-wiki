@@ -51,3 +51,4 @@ Quasi-experimental three-group comparison (n=90) of perceived presence across th
 - [360° videos create a stronger positive affect than conventional 2D videos among higher education students](360-video-stronger-positive-affect-than-2d.md) — related
 - [Non-immersive 360° video viewed on computers shows no statistically significant difference from 2D video in comprehension and recall of news content](360-computer-video-no-recall-comprehension-deficit.md) — related
 - [High-immersion VR produced significantly higher enjoyment than video instruction, with a medium effect size](vr-higher-enjoyment-than-video.md) — related
+- [Pacing, enjoyment, comprehension relative to traditional video, recommendation, intuition reliance, and simulator sickness did not differ significantly between conditions](vr-peer-questioning-secondary-null-outcomes.md) — related

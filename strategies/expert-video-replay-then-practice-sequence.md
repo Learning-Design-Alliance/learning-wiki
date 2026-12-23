@@ -51,6 +51,7 @@ A three-phase training recipe implemented with the accelerated training system. 
 
 - [Structure simulation training in four sequential phases: video instruction, expert demonstration, supervised practice, and formative feedback](four-phase-ldsrs-simulation-training-protocol.md)
 - [Use asynchronous instructional videos as preparatory scaffolding before simulation-based workshops to enable more efficient use of supervised training time.](asynchronous-videos-as-preparatory-scaffolding.md)
+- [Use digital cross-checking alongside manual navigation calculations in cadet coursework](digital-cross-checking-navigation-strategy.md)
 
 ## Examples
 -

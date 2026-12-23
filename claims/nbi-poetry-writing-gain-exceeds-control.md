@@ -47,3 +47,4 @@ Pretest-posttest comparison in the quasi-experimental study: NBI group means ros
 ## Related Claims
 - [Qualitative findings indicate NBI fostered ecological agency, peer negotiation of meaning, and iterative draft refinement in networked poetry learning](nbi-ecological-agency-qualitative.md) — related
 - [The NBI model produced a statistically significant multivariate effect on poetry writing quality and 21st-century skills compared with conventional inquiry-based instruction](nbi-significant-multivariate-effect-poetry-4c.md) — a broader claim this one bears on
+- [Chatbot-assisted groups showed larger descriptive score gains and more consistent posttest performance than conventional-instruction groups](chatbot-group-descriptive-gains-consistency.md) — related

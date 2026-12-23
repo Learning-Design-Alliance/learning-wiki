@@ -92,3 +92,4 @@ Post-task questionnaire with 25 items (21 Likert-scale) completed by 30 students
 - Participants report positive perceptions of the AI-integrated VR FCT training experience — related
 - [Three elementary teachers rated the design principles maximally usable for lesson planning](usability-evaluation-teachers-rated-principles-helpful.md) — related
 - [Usability testing showed 80% knowledge accuracy, 100% module completion, and about 11.5 minutes mean lesson completion time](epst-knowledge-completion-efficiency.md) — related
+- Grade 9 students rated ChatGPT highly on usefulness, ease of use, ease of learning, and satisfaction in the USE questionnaire — related

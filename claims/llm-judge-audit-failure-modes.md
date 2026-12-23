@@ -54,3 +54,4 @@ Exploratory LLM-judge audit applying a human-authored rubric to 253 incorrect fr
 - [Perception Errors are the dominant LLM error type under optimized conditions, accounting for 43.06% of errors](perception-errors-dominant-llm-failures.md) — related
 - [Four of 10 frontier systems produce negative learning gains, and all systems with visual aid completeness below 80% produce negative gains](slate-negative-gains-low-visual-completeness.md) — related
 - The dominant bottleneck in LLM logical reasoning is semantic rather than syntactic, with recurring failure modes identified — related
+- [Informational errors account for more than 95% of LLM incorrect responses on the TMLSE, exceeding logical and statistical errors](informational-errors-dominant-llm-failure-mode.md) — related

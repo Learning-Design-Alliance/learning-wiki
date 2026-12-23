@@ -43,6 +43,7 @@ The authors describe an ongoing improvement cycle in which "each cycle would con
 - [Planned enhancements: multi-turn conversational follow-up, RAG-based personalization, and feedback analytics for AI-assisted instruction](planned-ai-instruction-enhancements-rag-multiturn.md)
 - [Integrate background grade-prediction models into early alert advising systems](grade-prediction-early-alert-integration.md)
 - [Iteratively improve a VR course through continuous evaluation and informal feedback](iterative-evaluation-driven-vr-course-improvement.md)
+- [Add Second Life handling training, offer technical fallbacks, and design future evaluations with control groups in real-world or 2D settings](sl-implementation-improvements-strategy.md)
 
 ## Examples
 -

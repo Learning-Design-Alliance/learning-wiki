@@ -17,7 +17,7 @@ sources:
 # Use virtual reality to teach abstract biological systems in online biology lessons where mastery of difficult or abstract content is required
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (2 causal, 1 review), `q2` · 2 of 3 report an effect size · 4 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 3 studies (2 causal, 1 review), `q1`–`q2` · 2 of 3 report an effect size · 4 claims rest on one study
 
 ## Description
 The article recommends VR as an instructional material for biology topics students perceive as difficult, abstract or interesting, on the grounds that VR helps students understand invisible conceptual worlds of science through animation, fostering more concrete understanding. It states VR "can increase students' motivation to learn and make learning interesting" and can make teaching more efficient by reducing instruction delivery time. In the study this strategy was enacted by teaching the circulatory and skeletal systems through VR in an online environment, which produced significant post-test and gain-score improvements.
@@ -45,7 +45,7 @@ The article recommends VR as an instructional material for biology topics studen
 - [Ninth-standard students taught the circulatory and skeletal systems through virtual reality scored significantly higher on the post-test than control-group peers](../claims/vr-biology-posttest-beats-control-ninth-standard.md) [+M]
 - [The experimental group showed significant gains from pre-test to post-test on both VR-in-biology and online-learning-environment scores](../claims/vr-experimental-group-significant-gains.md) [+M]
 - [Prior VR biology research reports improved conceptual understanding and performance, but effectiveness compared to traditional teaching is mixed and depends on implementation](../claims/vr-biology-literature-mixed-effectiveness.md) [~W]
-- [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' attitudes towards the course, per the authors' conclusion](../claims/vr-cell-topic-significant-attitude-effect.md) [+W]
+- [Sixth graders' self-reported attitudes towards science were more positive after VR-supported cell lessons than before, with no comparison group](../claims/vr-cell-topic-significant-attitude-effect.md) [+W]
 
 ## Related Strategies
 

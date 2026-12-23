@@ -53,3 +53,4 @@ Post-completion IMMS survey among 23 of the 28 residents (56% of participants) w
 - [Most students reacted positively to the VR experience and felt it contributed to their learning](vr-positive-student-reactions.md) — related
 - [Achievement groups differ significantly in Attention, Relevance, and Confidence but not Satisfaction on the IMMS](anova-imms-achievement-groups.md) — related
 - [Satisfaction and self-confidence scores do not differ significantly between MyDispense and traditional classroom groups](satisfaction-selfconfidence-no-between-group-difference.md) — related
+- [Patients receiving immersive VR preoperative education report higher satisfaction with the educational experience than those receiving attention-matched in-person education](vr-preop-education-higher-satisfaction.md) — related

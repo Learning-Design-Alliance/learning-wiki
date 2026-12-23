@@ -53,3 +53,4 @@ Paired-samples t tests on the control group, which took the regular Games and Ph
 - [Post-test motor performance differences between the game-education and control groups favoured the experimental group](game-education-outperforms-daily-activity-posttest.md) — related
 - On average, preschool children performed better on motor competence tests and were more physically active at one-year follow-up than at baseline — related
 - [An eight-month physical education program produced a statistically significant physical activity difference between experimental and control groups of primary school children](pe-program-increased-primary-pa.md) — related
+- The control group showed no significant pre-to-post change on any reaction time test during the 6-month study — related

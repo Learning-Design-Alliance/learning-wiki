@@ -58,3 +58,4 @@ Group RCT with 105 teachers and 1817 students (K–3) in nine urban schools; thr
 - [Prior trials of the Incredible Years TCM course alone detected changes in teacher behaviour but little evidence of change in teacher-rated child well-being](tcm-prior-trials-teacher-behaviour-change-limited-child-evidence.md) — reports the opposite
 - [A social skills training program reduced post-intervention disruptive behaviors for girls but not boys in child care centers](minipally-reduced-disruptive-behaviors-girls-only.md) — related
 - [Children's teacher-rated behavior problems decrease significantly after IY-TCM, with the smallest effect found (d = 0.18)](iy-tcm-behavior-problems-reduction.md) — related
+- [A 12-session school-based social-emotional learning program reduces emotional dysregulation in female students with Specific Learning Disorders](sel-program-reduces-emotional-dysregulation-sld-female-students.md) — related

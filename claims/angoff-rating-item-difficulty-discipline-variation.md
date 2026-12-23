@@ -73,3 +73,4 @@ Same rating-versus-difficulty analysis, discipline-level results. Prosthodontics
 - [Participation in the Guanghua Cup grew across its three years, reaching 24 schools and 228 undergraduate dental students from all geographical regions of China](guanghua-cup-participation-growth-24-schools.md) — related
 - [Clinical training was the educational experience most negatively affected by quarantine, with conservative dentistry the hardest-hit subspecialty](clinical-training-most-affected-conservative-dentistry.md) — related
 - [Publisher difficulty ratings are only weakly correlated with Deep-IRT difficulty estimates](publisher-difficulty-weakly-correlated-deep-irt.md) — a narrower finding that bears on this claim
+- In the total sample, Idea and Design correlate strongly with overall Rating (r > 0.75 reported), while Presentation and Feasibility correlate more weakly — related

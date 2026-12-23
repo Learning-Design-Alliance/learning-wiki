@@ -63,3 +63,4 @@ Three-way ANOVA with one repeated measure on pretest/posttest critical thinking 
 - [POPBLSTAD integration produced higher creative thinking scores than STAD, POPBL, and conventional learning](popblstad-higher-creative-thinking-lsd.md) — related
 - [Critical thinking skills differed significantly among the inquiry, inquiry-creative, and traditional teaching groups (ANOVA)](anova-significant-ct-difference-three-groups.md) — related
 - [Inquiry-creative learning produced substantially higher critical thinking skills than inquiry learning and traditional teaching among prospective STEM teachers](inquiry-creative-outperforms-inquiry-traditional-ct.md) — related
+- [Student-teachers whose university built the e-book into weekly lectures gained more physical literacy knowledge than those at universities using autonomous study or a mixed approach](curricular-integration-best-learning-gains.md) — related

@@ -13,7 +13,7 @@ generated:
 # Visual Processing
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 114 claims (73 show a difference, 23 mixed, 18 no difference) · 78 studies (38 causal, 13 associational, 12 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 18 of 78 report an effect size · 111 claims rest on one study
+> **Evidence** · 117 claims (73 show a difference, 24 mixed, 20 no difference) · 80 studies (40 causal, 13 associational, 12 review, 8 quant-synthesis, 3 design, 2 qualitative, 2 theoretical), `q1`–`q4` · 19 of 80 report an effect size · 114 claims rest on one study
 
 ## Description
 Visual processing is what the brain does with the input that comes through vision: recognising, ordering and interpreting visual information. It lets learners recognise letters, numbers and symbols, read quickly and accurately, copy and solve problems correctly, and work with diagrams, drawings and geometric shapes; visual-motor integration, the coordination of hand and eye, is part of it and supports handwriting. Learners with dyslexia or dyscalculia may process words and numbers visually in different ways, which the LVN traces in many cases to phonological difficulties that disrupt visual attention during reading. It is measured with visual discrimination and matching tasks, figure-copying and design-copying tests, block design and mental rotation tasks, and computer-based tasks that use non-linguistic symbols so language skills do not affect scores. It overlaps closely with [spatial ability](spatial-ability.md), and is distinct from eyesight itself, which [access](access.md) covers.
@@ -153,6 +153,9 @@ Visual processing is what the brain does with the input that comes through visio
 - [When visual discrimination is extremely difficult, learning first improves then declines with stimulus strength, and a stimulus nearer the threshold than harmful intensity is most favorable](../claims/difficult-discrimination-inverted-stimulus-relation.md) [~W] — an instructional effect differs with it
 - [Concise web page designs attract visual-style students' attention more, and students with more negative peer assessment attitudes show a significant negative correlation with design scores](../claims/concise-designs-attention-negative-attitude-correlation.md) [+M] — an instructional effect differs with it
 - [Training on a 3D videogame outperformed 2D training and no training on hippocampal-linked memory tasks but not on a visual task](../claims/3d-videogame-enrichment-improves-hippocampal-memory.md) [-W] — measured as an outcome of the instruction studied
+- [Group × time interactions were significant for all motor measures except visual-motor integration](../claims/chin-skip-interaction-all-measures-except-vmi.md) [-M] — measured as an outcome of the instruction studied
+- [Subjective competence rose continuously and significantly in both groups, with transducer handling, visual perception and spatial orientation improving only during the in-person phase](../claims/subjective-competence-increase-both-groups.md) [~M] — measured as an outcome of the instruction studied
+- [Visual-motor integration did not differ between CHIN-SKIP and control groups and showed no group × time interaction](../claims/chin-skip-no-vmi-group-effect.md) [-W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **NAB Visual Discrimination Task** (Stern & White, 2003): a match-to-sample task measuring adults' visual perception and visual-spatial skill.

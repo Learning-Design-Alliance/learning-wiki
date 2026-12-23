@@ -13,7 +13,7 @@ generated:
 # Physical Education
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 20 claims (12 for, 8 mixed) · 24 studies (11 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 6 of 24 report an effect size · 16 claims rest on one study
+> **Evidence** · 21 claims (13 for, 8 mixed) · 25 studies (12 causal, 6 review, 5 quant-synthesis, 1 associational, 1 qualitative), `q1`–`q4` · 7 of 25 report an effect size · 17 claims rest on one study
 
 ## Description
 Physical Education is a curricular domain in which the primary content is movement itself: motor skills, game tactics, physical fitness, and health-related dispositions. Because performance is embodied and immediate, PE relies on instructional elements — demonstration, practice, feedback, and game play — that operate in real time and in shared physical space, making it a distinctive context for applying learning design principles.
@@ -69,6 +69,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [A nine-month structured multisport program produced significant group-by-time interaction effects for the 4 × 10 m shuttle run, standing long jump, sit-ups, bent-arm hang, grip strength, and sit and reach tests in preschool children](../claims/multisport-program-fitness-interaction-effects-preschool.md) [+W] — attached 2026-12-04 from Popović et al. (2020), which proposed "Structured multisport exercise program for preschool children"; tests this page's relationship.
 - [In one single-group pre-post study with no comparison group, left-behind children's self-rated academic self-efficacy, self-esteem, and general self-efficacy scores rose significantly from pre-test to post-test after the Latino Dance intervention](../claims/cl-latino-dance-increases-lbc-self-efficacy.md) [+W] — attached 2026-12-11 from Zhou Z et al. (2023), which proposed "Latino Dance intervention program for left-behind children (Cha Cha Cha and Samba, 96 lessons over three semesters)".
 - [A 10-week fancy rope-skipping intervention improved total KTK motor coordination in children aged 7–9 years compared with a control group](../claims/rope-skipping-improves-ktk-total-coordination.md) [+M] — attached 2026-12-11 from Deng L et al. (2024), which proposed "Ten-week fancy rope-skipping after-school program for children aged 7–9"; tests this page's relationship.
+- [A fifth-grade class given a 12-week fancy rope-skipping program scored higher on attention allocation than a class in standard physical education](../claims/fancy-rope-skipping-improves-attention-allocation.md) [+W] — attached 2026-12-23 from Pan Li et al. (2025), which proposed "Structured 12-week fancy rope-skipping intervention: twice-weekly 40-minute sessions with monitored medium-high intensity".
 
 ## The evidence by question
 - *Does feedback improve physical and motor skill outcomes, and does letting learners decide when they receive it help?* [Feedback is more effective for cognitive and physical outcomes than for motivational and behavioral outcomes](../claims/feedback-outcome-measure-moderator-cognitive-physical.md) [+M]
@@ -96,6 +97,7 @@ Effective PE instruction sequences observation, guided practice, and application
 - [Supplement motor-skill learning for hearing-impaired students with captioned educational videos in inclusive health and physical education classes](../strategies/captioned-videos-inclusive-pe-motor-skills.md)
 - [GROW-model structured questioning (goal, reality, options, will/way forward) during game play](../strategies/grow-questioning-four-steps.md)
 - [Use expert video modeling to communicate tactical skills, scheduled particularly in the morning](../strategies/str-morning-video-modeling-tactical-skills.md)
+- [Integrate fancy rope-skipping into the standard physical education curriculum as a targeted activity for enhancing children's attention allocation](../strategies/integrate-fancy-rope-skipping-into-pe-curriculum.md)
 
 ## Key Sources
 - Bunker, D., & Thorpe, R. (1982). A model for the teaching of games in secondary schools. *Bulletin of Physical Education, 18*(1), 5–8.

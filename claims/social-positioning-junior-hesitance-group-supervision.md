@@ -61,3 +61,4 @@ Focus group finding interpreted through social positioning theory: balancing the
 - [Junior students feel insecure about deficient anatomical knowledge before clerkships, while senior students can put these feelings in perspective](student-insecurity-anatomical-knowledge.md) — related
 - [Primary school teachers often feel insecure about teaching science subjects because these are outside their training](primary-teachers-insecure-teaching-science.md) — related
 - [Formative interviews identified contribution anxiety, navigation barriers, material-connection difficulty, and unmet reflection needs in pre-class asynchronous discussion](pre-class-discussion-contribution-anxiety-challenges.md) — related
+- [Qualitative data indicate structured peer interactions supported students' shift from speaking hesitation to confidence in group discussions](tbl-qualitative-interactional-confidence.md) — related

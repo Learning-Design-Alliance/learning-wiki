@@ -56,3 +56,4 @@ Structural equation modeling across grades found decoding fluency made no unique
 - [Teacher-rated behavioral inattention was not uniquely predictive of any grade 1 math outcome despite significant zero-order correlations](behavioral-inattention-not-unique-predictor.md) — related
 - [Non-LEP students outperformed LEP-designated students on oral language, reading comprehension, and decoding fluency factors with large effect sizes in grades 5 and 7](lep-nonlep-factor-score-differences-large-effects.md) — related
 - [Specific syntax and vocabulary factors uniquely predicted reading comprehension in only one grade each (syntax in 4th, vocabulary in 7th)](specific-syntax-vocabulary-factors-unique-one-grade-each.md) — related
+- [Baseline decoding ability is negatively correlated with TTS comprehension gain (r = −0.47), so children with the weakest decoding benefit most](decoding-negatively-correlates-tts-gain.md) — related

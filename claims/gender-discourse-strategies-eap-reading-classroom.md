@@ -55,3 +55,4 @@ Qualitative discourse and conversation analysis of the videotaped interactions, 
 - [Students tend to assert dominance over a teachable robot positioned in a low-power role](students-assert-dominance-over-teachable-robot.md) — related
 - [No difference in discourse engagement level observed between female and male students in mixed-gender lab groups](no-gender-engagement-difference-mixed-groups.md) — reports the opposite
 - [Gender influences online peer feedback quality and comment tone, with mixed directions for performance](gender-differences-online-peer-feedback.md) — related
+- [All four oral performance competencies (strategic, interactional, discourse, paralinguistic) rose significantly from pre- to post-test in one uncontrolled pre-post study, with η² ranging from 0.910 to 0.937](tbl-four-competency-gains.md) — related

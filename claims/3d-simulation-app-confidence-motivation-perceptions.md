@@ -54,3 +54,4 @@ Descriptive Professional Development and Satisfaction results (Q10–Q12) from t
 - [Students reported feeling unprepared for dermatology by their required curriculum, and module users reported improved understanding and preparedness](student-survey-favorable-dermatology-e-module-perceptions.md) — related
 - [Most PediSepsisAR participants reported enhanced awareness of patient blood flow, while a minority found the app distracting](pedisepsisar-enhanced-perfusion-awareness-and-distraction.md) — related
 - [Parent-report data indicated perceived English gains from app use and children's self-initiated English use outside the app.](abcmouse-english-parent-reported-outcomes.md) — related
+- Participants rated the pseudo-hologram 3D visualization highest for learning motivation (Q10 mean 4.80) among the surveyed items — related

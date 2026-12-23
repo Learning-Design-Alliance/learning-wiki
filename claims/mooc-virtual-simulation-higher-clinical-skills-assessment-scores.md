@@ -63,3 +63,4 @@ Quasi-experimental comparison of blended (n = 60) vs. traditional (n = 79) group
 - [Blended learning students achieved higher final statistics scores than on-site students, with a medium effect size (d = 0.43)](blended-higher-final-statistics-score.md) — related
 - [Blended BOPPPS–SPOC training produced significantly shorter operation time than traditional teaching in simulated skills assessment](blended-boppps-spoc-shorter-operation-time.md) — related
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — reports the opposite
+- [NICU nurses trained in stoma care with SPOC + BOPPPS scored higher on a blinded practical skills test than nurses taught by traditional lectures (F = 17.257, P < 0.001)](spoc-boppps-higher-practical-skills-nicu-stoma.md) — related

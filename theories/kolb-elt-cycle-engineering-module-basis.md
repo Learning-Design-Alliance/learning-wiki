@@ -56,4 +56,4 @@ The article adopts Kolb's experiential learning theory (ELT) as the fundamental 
 - [Design online course structure and flow around the experiential learning cycle rather than one-off lecturing](../strategies/online-experiential-learning-cycle-design.md)
 
 ## Key Sources
-- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education.
+- Widiastuti, I. & Budiyanto, C. W. (2018). Applying an Experiential Learning Cycle with the Aid of Finite Element Analysis in Engineering Education. Journal of Turkish Science Education. https://eric.ed.gov/?id=EJ1313777

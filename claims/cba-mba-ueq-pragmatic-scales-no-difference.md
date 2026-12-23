@@ -51,3 +51,4 @@ UEQ analysis from the 110-student between-groups assessment experiment found no 
 - [Against the UEQ benchmark, attractiveness, novelty, perspicuity, and stimulation scored excellent and dependability and efficiency scored good](esnpnsd-ueq-benchmark-comparison.md) — related
 - [Nursing students rated the ESNPNSD positively on all six UEQ dimensions](esnpnsd-positive-ueq-scores-all-dimensions.md) — related
 - [User Experience Questionnaire evaluations did not differ significantly between the EyelearnMR and control groups](no-ueq-difference-between-arms.md) — related
+- [Undergraduates' ratings of efficiency and dependability did not differ significantly between a conversational and a minimalist chatbot design](no-design-difference-ueq-efficiency-dependability.md) — related

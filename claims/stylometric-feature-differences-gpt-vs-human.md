@@ -53,3 +53,4 @@ Paired t-tests and point-biserial correlations on document-level median feature 
 - [Elevated detector scores track long-token and Academic Word List density, with numeric and non-alphabetic token ratios correlating negatively](detector-scores-track-long-token-and-awl-density.md) — related
 - [LLM interfaces elicit learning inputs with significantly higher word count and lexical diversity (CTTR) than search interfaces](llm-richer-input-word-count-cttr.md) — related
 - [GAI-assisted academic writing significantly improves the quality of student texts, especially coherence, discursive organization, lexical richness, and argumentation, and strengthens self-editing autonomy](gai-assisted-writing-improves-text-quality-synthesis.md) — related
+- [Dialogue quality, indexed by Type-Token Ratio, increases with the number of AI interaction rounds](ttr-increases-with-interaction-rounds.md) — related

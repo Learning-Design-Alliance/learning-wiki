@@ -119,3 +119,4 @@ Independent samples t-test with Welch's correction on the survey's gender-based 
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — related
 - [Gendered patterns emerged in presence and agency measures during the VR library tour, with female participants reporting higher ecological validity and engagement and non-binary participants reporting the highest negative effects](gender-differences-vr-presence-agency.md) — related
+- [Male faculty reported higher baseline self-efficacy for designing a study than female faculty, with no other significant self-efficacy differences by gender or URM status](male-faculty-higher-study-design-self-efficacy.md) — related

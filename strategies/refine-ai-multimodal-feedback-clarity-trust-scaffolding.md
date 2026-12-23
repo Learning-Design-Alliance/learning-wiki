@@ -48,6 +48,7 @@ The authors propose four refinements for AI-facilitated multimodal feedback syst
 
 - [Planned enhancements: multi-turn conversational follow-up, RAG-based personalization, and feedback analytics for AI-assisted instruction](planned-ai-instruction-enhancements-rag-multiturn.md)
 - [Iterate real-time tutor feedback based on user questionnaires: add explanations, positive feedback, session summaries and pause warnings](cpr-tutor-questionnaire-driven-feature-improvements.md)
+- [Adapt learning-material difficulty to students' comprehension levels in an AI assistant](assistant-adapts-difficulty-to-comprehension.md)
 
 ## Examples
 -

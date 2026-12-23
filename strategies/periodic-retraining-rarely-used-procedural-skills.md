@@ -58,6 +58,7 @@ The article recommends that clinicians who do not routinely perform lung isolati
 - [Schedule refresher training at biannual intervals for complex procedural skills and annually for easier ones](biannual-refresher-complex-skills-strategy.md)
 - [Use quantified decay benchmarks to schedule refresher training before skill proficiency declines](refresher-training-decay-benchmarks.md)
 - [Schedule cricothyroidotomy retraining at intervals shorter than six months, such as one to three months or flash in-situ sessions](retraining-intervals-shorter-than-six-months-cricothyroidotomy.md)
+- [Schedule periodic reinforcement after gamified teaching to counter learning decay](periodic-reinforcement-after-gamified-teaching.md)
 
 ## Examples
 -

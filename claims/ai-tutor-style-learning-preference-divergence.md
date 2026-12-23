@@ -50,3 +50,4 @@ Thematic analysis of interviews showing contrasting preferences: eight participa
 - [NeuroChat elicited significantly higher EEG-measured engagement than a non-adaptive control chatbot when controlling for task order](neurochat-higher-eeg-engagement-than-control.md) — related
 - [Participants described NeuroChat as more engaging, human-like, and enjoyable than the control chatbot, supporting higher subjective engagement](neurochat-subjective-engagement-themes.md) — related
 - [Clinicians and patients/carers expressed divergent design preferences for the eTRIO modules: concise skimmable content versus empathetic conversational tone](etrio-divergent-user-group-preferences.md) — related
+- [Students using a gamified chatbot reported less boredom and a better fit with their learning style than students using it without gamification, but did not like it significantly more](gamified-chatbot-satisfaction-reduced-boredom.md) — related

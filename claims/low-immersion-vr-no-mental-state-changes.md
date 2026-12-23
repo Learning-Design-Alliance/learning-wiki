@@ -53,3 +53,5 @@ Study 2 (N = 46) used a didactic VR environment of low immersion with respondent
 - [Working with the same didactic program on ordinary monitors produced reliable creativity changes only on Johnson and Torrance measures, not on Rorschach](monitor-control-partial-creativity-gains.md) — related
 - [Immersive VR tracheostomy training reduced anxiety more than regular training at follow-up](vr-tracheostomy-training-reduced-anxiety.md) — related
 - [Immersive procedural training in VR shows a significant medium positive effect on learning outcomes compared to less immersive environments (Hedges' g = 0.58)](ivr-procedural-training-medium-positive-effect.md) — related
+- [University students reported higher activation, tone and wellbeing immediately after working in didactic VR programs than before](didactic-vr-shifts-activation-tone-wellbeing.md) — related
+- [Self-rated mental-state changes after didactic VR were smaller in separate groups using monitors than in the group using Vive headsets](vr-immersion-dose-mental-state-change.md) — reports the opposite

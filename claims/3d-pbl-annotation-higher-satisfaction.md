@@ -58,3 +58,5 @@ Satisfaction domain of the same 10-point questionnaire in the RCT. Table 3 shows
 - [PBL with 3D visualization raised spinal surgery trainees' learning interest, classroom atmosphere, interaction and teaching satisfaction compared with traditional teaching](pbl-3dv-higher-interest-interaction-satisfaction.md) — possibly the same claim (merge candidate)
 - [The combination of PBL with 3D visualization improved clinical trainee performance, learning efficiency, interest and clinical thinking in spinal surgery](pbl-3dv-overall-benefit-spinal-surgery-teaching.md) — related
 - [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
+- [Students using interactive 3D history content reported higher self-efficacy and satisfaction than the text-based control group](interactive-3d-higher-self-efficacy-satisfaction.md) — related
+- [Students using interactive 3D history content reported stronger motivation for further cultural exploration than students using text-based materials](interactive-3d-stronger-motivation-cultural-exploration.md) — related

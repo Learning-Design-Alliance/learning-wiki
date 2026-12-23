@@ -49,6 +49,7 @@ The article recommends using a portable, low-cost simulator such as SIMISGEST-VR
 - [Use low-cost finger tracking on a suturing simulator for independent, expert-free training and objective self-assessment of open suturing skills](low-cost-finger-tracking-independent-suturing-assessment-strategy.md)
 - [Use an affordable mobile box simulator with instrument tracking for accessible suturing practice and pre-operative warm-up](eosim-accessible-warmup-training-strategy.md)
 - [Scheduled simulation- or cadaver-based rehearsal at defined intervals plus brief preoperative warm-up before infrequently performed procedures](scheduled-rehearsal-preoperative-warm-up-strategy.md)
+- [Ask users to perform several sketching tasks before the main VR sketching task](several-practice-tasks-before-main-vr-sketch.md)
 
 ## Examples
 -

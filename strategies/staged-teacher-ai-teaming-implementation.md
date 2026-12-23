@@ -64,6 +64,7 @@ The chapter recommends institutions translate the teaming framework into practic
 - [Use the synthesized AIL/AITC domain mapping to structure faculty development pathways, curriculum review, and institutional AI governance in higher education](use-domain-mapping-faculty-development.md)
 - [Adopt multimodal teaching through faculty workshops, offline micro-lesson alternatives, and incremental pilot implementation](phased-implementation-multimodal-neurology-teaching.md)
 - [Teacher recommendations for scaling AI-mediated cultural storytelling: experiment time, shared prompt banks, data guidelines, and incremental start](ai-sbl-teacher-recommendations-strategy.md)
+- [Phased, multi-tiered implementation of CHIN-SKIP from teacher training through pilot testing to policy-level scaling](chin-skip-phased-implementation-strategy.md)
 
 ## Examples
 -

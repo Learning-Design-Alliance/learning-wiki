@@ -57,6 +57,8 @@ The article prescribes a concrete three-phase implementation recipe for each cas
 - [Run participatory learning as group case discussion with representative answers and teacher commentary](boppps-participatory-group-case-discussion.md)
 - [PBL-CBL session structure: pre-class preparation, in-class group case analysis, post-class independent learning](pbl-cbl-icd-encoding-classroom-process.md)
 - [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
+- [Run TBL case resolution through a four-phase individual preparation, evaluation, testing, and peer-feedback cycle](tbl-four-phase-case-resolution-strategy.md)
+- [QR-coded jigsaw session structure: split a real problem into five encoded parts, run expert groups, then recombine experts](qr-coded-jigsaw-pbl-session-structure.md)
 
 ## Examples
 -

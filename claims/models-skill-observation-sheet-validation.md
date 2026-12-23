@@ -48,3 +48,4 @@ Two-stage validation of the observation sheet by validators assessing whether fo
 ## Related Claims
 - [Two-stage revision raised the NGSS worksheet validation score from 2.6 (not yet feasible) to 3.36 (very good)](ngss-worksheet-validation-revision-gain.md) — related
 - [Two-stage expert validation raised the NGSS-oriented lesson plan assessment from 3.65 to 3.82, deeming it feasible](ngss-lesson-plan-two-stage-validation.md) — related
+- Expert validation rated the AI-CBL model as highly feasible, with an average validation score of 4.25 — related

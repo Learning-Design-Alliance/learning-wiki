@@ -46,3 +46,4 @@ Descriptive gender-stratified analysis within the quasi-experiment; the article 
 ## Related Claims
 - [Peer-led instruction produced greater improvement in 25-m breaststroke kick time than traditional teacher-centred instruction over a 12-week university swimming course (Cohen's d ≈ 0.57)](peer-led-instruction-greater-breaststroke-kick-improvement.md) — related
 - [Module benefit held for both male and female students, with no treatment × gender interaction](module-benefit-gender-uniform.md) — related
+- [Medical staff deployment was significantly associated with professional identity among female but not male medical students, with no test of the gender difference](prosocial-modelling-larger-effect-female-students.md) — related

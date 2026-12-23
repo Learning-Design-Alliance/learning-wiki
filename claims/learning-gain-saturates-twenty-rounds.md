@@ -45,4 +45,4 @@ Numerical result shown in Figure 3 (left) plotting Δ-NLG against number of dial
 
 
 ## Related Claims
--
+- [Dialogue quality, indexed by Type-Token Ratio, increases with the number of AI interaction rounds](ttr-increases-with-interaction-rounds.md) — a narrower finding that bears on this claim

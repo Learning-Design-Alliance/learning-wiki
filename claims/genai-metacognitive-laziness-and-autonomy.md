@@ -97,4 +97,9 @@ The article reports, citing Zhai et al., that frequent chatbot interaction for a
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — reports the opposite
 - [Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning](chatbot-writing-peers-mixed-writing-outcomes.md) — related
-- [Mobile AI-powered ChatGPT post-lesson review fosters increased motivation, perceived learning, and trust](chatgpt-mobile-review-motivation-trust.md) — related
+- [Pre-service teachers who reviewed lessons with ChatGPT on mobile devices rated their motivation, perceived learning and trust higher than a class that reviewed with the teacher](chatgpt-mobile-review-motivation-trust.md) — related
+- AI chatbots foster active participation and motivation in entrepreneurship learning, acting as complementary tools alongside traditional instruction — related
+- Chatbot-assisted narrative writing increased student motivation and engagement and reduced affective barriers — reports the opposite
+- [University students given chatbot-assisted support did moderately better on academic writing quality, organization and argument logic than a control group](chatbot-support-improves-academic-writing-quality.md) — related
+- [Students who wrote a timed essay with an AI chatbot scored well above students writing without one, after adjusting for pretest scores (partial η² = .435)](ai-chatbot-assistance-large-ancova-effect-writing.md) — related
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — reports the opposite

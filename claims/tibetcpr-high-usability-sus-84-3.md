@@ -73,3 +73,4 @@ Descriptive usability assessment using the System Usability Scale administered t
 - [VLEYE receives an average SUS score of about 85.67, corresponding to an adjective rating of about Excellent](vleye-sus-score-85-67-excellent.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [Guideline-based VR was rated more usable than commercial CPR VR content (SUS, r = 0.385, medium effect)](guideline-vr-higher-sus-usability.md) — related
+- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related

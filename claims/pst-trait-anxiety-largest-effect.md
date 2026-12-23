@@ -50,3 +50,5 @@ Baseline-adjusted ANCOVA in a non-randomized study of 123 young female athletes;
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
 - [Baseline anxiety and self-efficacy did not differ between the intervention and control groups before the intervention](sps-cbl-baseline-equivalence-observed.md) — related
 - [Within the VR group, state and trait anxiety decreased significantly from pre-test to post-test, while the control group showed no significant change](vr-group-within-group-anxiety-decrease-control-null.md) — related
+- [A comparison group watching a TV advertising clip showed no reliable change in trait or Beck anxiety and a smaller fall in state anxiety (57 to 52) than the VR group (50.5 to 31.5)](tv-clip-control-no-trait-anxiety-change.md) — related
+- [Young adults, mostly students, reported lower state, trait and Beck anxiety after a training VR session with EMDR elements ('Anxiety: Stop') than before it](vr-training-program-reduces-anxiety.md) — related

@@ -48,3 +48,4 @@ Pearson correlation analyses in the same cohort found "correlated positively wit
 - SPST pre-test and post-test scores show a moderate positive correlation — related
 - Pre- and post-test scores are positively correlated in the whole sample (r=0.63, p<0.01) and in the middle school subsample (r=0.63, p<0.01) — related
 - [Performance scores rose significantly from pre-test to post-test after peer instruction, in one uncontrolled pre-post study of first-year osteopathic medical students in a preclinical microbiology session.](pi-improves-short-term-performance-osteopathic-microbiology.md) — related
+- [Satisfaction scores correlated moderately positively with post-test knowledge scores](satisfaction-correlates-with-posttest-knowledge.md) — related

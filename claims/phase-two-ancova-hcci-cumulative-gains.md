@@ -67,3 +67,6 @@ Effect-size analysis of the Phase Two subsample using Cohen's d with pooled SD, 
 ## Related Claims
 - [Self-reported holistic care competence and therapeutic relationship skills rose from T1 to T2 after online dialogic seminars, in one group with no comparison group (N=337)](dialogic-seminars-improved-hcci-and-blri-t1-t2.md) — related
 - [EGCUS generic-competency scores increase over time, but because lower scores indicate higher perceived competence, the increases are not interpreted as improvements](egcus-score-increases-not-improvements.md) — related
+- [Oncology nursing professionals rated their holistic care competence higher again after an online simulation workshop that followed introductory seminars (n = 34)](phase-two-simulation-improved-holistic-competence.md) — possibly the same claim (merge candidate)
+- [Subjective competence rose continuously and significantly in both groups, with transducer handling, visual perception and spatial orientation improving only during the in-person phase](subjective-competence-increase-both-groups.md) — related
+- [Self-rated therapeutic relationship skills rose after online seminars, with no further significant rise after a simulation workshop](therapeutic-relationship-skills-phase-one-limited-gains.md) — related

@@ -49,3 +49,4 @@ Mixed-design repeated-measures ANOVAs in the randomized simulation study tested 
 - [Higher baseline SDNN heart rate variability weakly predicts better information recall during simulated pediatric CPR](baseline-sdnn-predicts-recall-cpr-simulation.md) — related
 - [SDNN and RMSSD are significantly associated with the interaction between VR module and training sequence](hrv-module-sequence-interaction-sdnn-rmssd.md) — related
 - [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related
+- [Heart-rate variability (SDNN and RMSSD) was lower with an immersive headset than with a desktop display, which the authors read as higher physiological stress](hrv-immersivity-sdnn-rmssd.md) — related

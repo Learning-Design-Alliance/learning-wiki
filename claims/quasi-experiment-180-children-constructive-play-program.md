@@ -62,3 +62,4 @@ Formative stage parameters as printed in the article's implementation descriptio
 
 ## Related Claims
 - [Post-intervention, the experimental group showed positive changes across all key parameters, with the most pronounced growth in cognitive interest and learning-behavioral engagement and more moderate executive regulation dynamics](constructive-play-intervention-positive-changes-experimental-group.md) — possibly the same claim (merge candidate)
+- [A 12-week dance program of 3 × 25 min per week improves dynamic balance (walking forward on a line) in preschool children more than standard physical education](dance-3x25-dynamic-balance-improvement.md) — related

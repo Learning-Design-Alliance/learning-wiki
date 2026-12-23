@@ -58,3 +58,4 @@ The review reports two recent within-person experimental studies (citing Breitwi
 - [The short-term effect of study reminders on same-day studying increased over the study period](reminder-effect-increases-over-time.md) — a narrower finding that bears on this claim
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction with the study day, and adherence to time schedule over 36 days](daily-feedback-improves-daily-srl-processes.md) — related
 - [Daily automated feedback improves university students' daily goal setting, planning, self-efficacy, satisfaction, and adherence to their time schedule](daily-feedback-improves-process-srl.md) — related
+- A micro-randomized trial tested the within-person effect of a mobile planning intervention on children's app engagement over 42 days — a narrower finding that bears on this claim

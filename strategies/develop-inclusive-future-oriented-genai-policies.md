@@ -58,6 +58,7 @@ The article recommends that higher education leadership move beyond widely embra
 - [Develop student AI literacy and institutional GenAI policies, guidelines and safeguards for responsible integration](genai-literacy-and-institutional-policy-strategy.md)
 - [Define institutional value from the bottom up, incorporating learning outcomes, community engagement, and career readiness beyond earnings thresholds](bottom-up-value-definition-beyond-earnings.md)
 - [Prioritize hybrid metaverse models that balance innovation with equity, supported by inclusive policies, faculty training, and robust ethical frameworks](hybrid-metaverse-models-equity-strategy.md)
+- [Use the proposed framework as a guideline for developing future inclusive educational technologies](assistive-framework-guideline-inclusive-tech-development.md)
 
 ## Examples
 -

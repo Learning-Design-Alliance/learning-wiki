@@ -52,3 +52,4 @@ Stage 1 five-participant within-subjects study collecting Raw NASA TLX scores af
 - [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — a broader claim this one bears on
 - [SUS usability scores do not differ significantly between VR controller and hand-tracking input in VR intubation training](sus-no-difference-controllers-hand-tracking-vr-intubation.md) — related
 - [No statistically significant difference in usability between the Oculus Quest controller and Oculus Quest hand tracking, despite a large printed effect size (Stage 2, n=13)](quest-controller-vs-hand-tracking-sus-null.md) — related
+- [On the time-to-movement ratio, tablet support is less demanding than all other supports in a Tower of London EF task](tablet-lowest-time-to-movement-ratio-tower-of-london.md) — related

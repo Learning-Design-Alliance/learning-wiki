@@ -53,3 +53,4 @@ Hierarchical regression (Model 2, REML mixed-effects) of 1,552 students nested i
 - [Racial/ethnic composition of classrooms and schools shapes Black and Latine students' sense of belonging in mathematics](racial-ethnic-composition-shapes-math-belonging.md) — related
 - Ingroup representation and racial/ethnic diversity are distinct constructs that are often conflated in school diversity research — related
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
+- [Students who attended an elementary community school had higher middle school GPAs over time, with a significant increase from sixth to eighth grade, than matched comparison students](community-school-gpa-gain-over-time.md) — related

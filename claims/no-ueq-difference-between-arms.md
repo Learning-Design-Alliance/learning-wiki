@@ -61,5 +61,6 @@ Between-group comparison of UEQ scale scores in the quasi-randomized study, usin
 - [Personalization did not improve Attractiveness ratings, and no significant effects were found on the Stimulation subscale](personalization-no-enjoyment-benefit.md) — related
 - [Reflection prompts produced no significant difference in perceived Stimulation between the interactive AI-generated podcast conditions](reflection-prompts-no-stimulation-difference-ai-podcasts.md) — related
 - [Students rated the mobile-based assessment significantly higher than the computer-based assessment on UEQ attractiveness](mba-higher-attractiveness-ueq.md) — reports the opposite
-- [mBRAILLE's teaching ability was evaluated positively by five real users in the second evaluation stage](mbraille-teaching-ability-positive.md) — related
+- [Five blind first-graders wrote more Braille letters correctly in the mBRAILLE app after an hour of training and two follow-up sessions than at first use, with no comparison group](mbraille-teaching-ability-positive.md) — related
 - [No significant differences between computer-based and mobile-based assessment on UEQ perspicuity, efficiency, dependability and stimulation](cba-mba-ueq-pragmatic-scales-no-difference.md) — related
+- [Undergraduates rated a conversational, feature-rich chatbot design higher than a formal, minimalist one on four UEQ dimensions: Attractiveness, Perspicuity, Stimulation, and Novelty](conversational-chatbot-design-ueq-four-dimensions.md) — reports the opposite

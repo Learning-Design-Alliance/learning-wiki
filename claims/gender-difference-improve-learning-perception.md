@@ -47,3 +47,4 @@ Gender-based analysis of post-session questionnaire data in the same 102-partici
 ## Related Claims
 - [Gender differences in AI perception scores appear only in the overall score and attitudes dimension, with males scoring higher](gender-differences-ai-perceptions-limited-dimensions.md) — related
 - [Gender, age and English proficiency show nuanced group differences in chatbot attitudes and concerns](gender-age-proficiency-chatbot-differences.md) — related
+- [Female students outperformed male students on post-test performance after using generative chatbots](chatbot-female-students-outperformed-males-post-test.md) — related

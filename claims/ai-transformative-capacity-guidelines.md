@@ -68,3 +68,4 @@ The review's C1 synthesis, citing Aberšek and Flogie (2021), Chaudhry and Kazim
 - [Technology-based assessment innovations, including digital question banks, machine learning-assisted systems, LMS-based assessments and game-based quizzes, are increasingly adopted in general chemistry assessment](digital-assessment-innovation-trend-general-chemistry.md) — related
 - [Integration of educational technology and digital tools enhances teaching and enables rapid feedback in virtual university environments](educational-technology-integration-enhances-teaching-feedback.md) — related
 - AI tools enhance administrative efficiency and sustainability in higher education by automating enrollment, scheduling, and student support — a narrower finding that bears on this claim
+- Chatbots and virtual assistants served as cognitive and methodological support for academic writing and research — a narrower finding that bears on this claim

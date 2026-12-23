@@ -85,3 +85,5 @@ Review synthesis of Maboe and Tomas's (2023) qualitative study (n = 17) in South
 - [Uneven access to electricity, internet connectivity, and affordable devices constrains generative AI adoption in LMIC education, as illustrated by reported Honduran school infrastructure deficits](lmic-infrastructure-deficits-constrain-ai-adoption.md) — related
 - [Personal device access is the strongest differentiator of digital reading behaviors](device-access-differentiates-digital-reading-behaviors.md) — related
 - [Metaverse implementation gaps reveal inequalities: developed-economy universities adopt advanced solutions while peripheral-region institutions face technical and training limitations](metaverse-digital-divide-higher-education.md) — a broader claim this one bears on
+- Uneven devices and internet access were reported to make results of AI-supported history lessons inconsistent, with rural students said to gain comparably when tools were accessible — related
+- [Rural participants attended 23% fewer live webinars than urban peers, indicating infrastructure-related inequity in virtual CPD access](rural-webinar-attendance-gap.md) — related

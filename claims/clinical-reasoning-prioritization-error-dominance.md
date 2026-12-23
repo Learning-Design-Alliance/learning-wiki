@@ -52,3 +52,4 @@ Qualitative thematic analysis of 1,440 incorrect responses from the five highest
 - [Four process-level error categories account for roughly nine in ten attributed failures in VCoT geometry solving](four-process-error-categories-dominate-failures.md) — related
 - [Top-performing LLMs achieved high accuracy on clinical reasoning topics such as pulp therapies and dental trauma, not just factual recall](top-llms-strong-clinical-reasoning-topics.md) — related
 - [LLMs performed better on the knowledge-oriented Professional Practice section than the application-oriented Practical Skills section](knowledge-application-section-gap-nnle.md) — related
+- [Informational errors account for more than 95% of LLM incorrect responses on the TMLSE, exceeding logical and statistical errors](informational-errors-dominant-llm-failure-mode.md) — related

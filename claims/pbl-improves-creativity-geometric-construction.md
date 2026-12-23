@@ -52,3 +52,4 @@ Quasi-experimental t-test comparison after the 15-week intervention; the control
 - [Senior high school students taught with generative AI-supported instruction scored significantly higher on geometric reasoning and proof construction than students taught conventionally](genai-instruction-higher-geometry-proof-scores.md) — related
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
 - [Experimental students far more often constructed accurately labeled circular cake models (93.3% vs 33.3%), while creative problem-solving differences did not reach significance](ai-sbl-artifact-model-construction.md) — related
+- [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related

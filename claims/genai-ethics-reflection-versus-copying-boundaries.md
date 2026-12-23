@@ -124,3 +124,4 @@ One student's account in the ethics theme of the same 25-student interview study
 - [Productive genAI use was associated with limiting it to small, well-understood steps and double-checking its output](productive-genai-use-small-steps-verification.md) — related
 - [The authors hypothesize that artifact-level GenAI guidance will increase students' sense of agency and engagement with their own learning](artifact-level-guidance-student-agency-hypothesis.md) — related
 - A majority of students demand involvement in their institutions' AI decision-making, but few believe the university actively seeks their feedback. — related
+- [The authors argue that measurable AI-assisted writing gains do not resolve, and may sharpen, academic-integrity questions about students' own intellectual contribution](writing-gains-sharpen-integrity-authorship-questions.md) — related

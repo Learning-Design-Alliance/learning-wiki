@@ -32,4 +32,4 @@ GPT-4 is OpenAI's decoder-only generative large language model, accessed primari
 
 ## Key Sources
 - Kavish Sanghvi, Aparna S. Sharma, Surbhi Hooda. (2026). A comparative review of modern large language model paradigms: GPT-4, BERT, Gemini, and DeepSeek. Computer Science and Information Technologies, 7(3). https://doi.org/10.11591/csit.v7i3.p404-418
-- de Azevedo Cardoso Taiane, Eysenbach Gunther, Liao Zhifeng, Tang Fu, Gan Wenyi, Ouyang Jianfeng, Li Hua, Xue Zhaowen, Zhang Yiming, Dong Qiu, Huang Jiadong, Zheng Xiaofei, Zhang Yiyi. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037
+- Gan, W., Ouyang, J., Li, H., Xue, Z., Zhang, Y., Dong, Q., Huang, J., Zheng, X., & Zhang, Y. (2024). Integrating ChatGPT in Orthopedic Education for Medical Undergraduates: Randomized Controlled Trial. Journal of Medical Internet Research. https://doi.org/10.2196/57037

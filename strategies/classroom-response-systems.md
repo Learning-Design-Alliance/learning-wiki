@@ -85,6 +85,7 @@ CRS operationalize [Active Learning](../principles/active-learning.md) at scale:
 - [Peer instruction with Concept Questions to surface and resolve conceptual confusions](peer-instruction-concept-questions.md)
 - [Archive clicker ConcepTest data across semesters to refine and build a core set of effective questions](clicker-data-archiving-refine-conceptests.md)
 - [Use two-way clicker displays to pair students holding different conceptions and strengthen peer discussion](clicker-display-pair-differing-conceptions.md)
+- [Embed an AI-based response dashboard in inquiry-based science lessons to give students immediate interactive feedback](embed-ai-dashboard-feedback-in-ibl-strategy.md)
 
 ## Examples
 - **Peer Instruction at Harvard** — Eric Mazur's physics course: ConcepTests polled via clickers, with peer discussion between votes; the model has been adopted across thousands of STEM courses ([Peer Instruction](https://peerinstruction4cs.org) resources).

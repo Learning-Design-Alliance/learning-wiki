@@ -48,3 +48,4 @@ Pearson correlations with Holm correction in the quasi-experimental two-group su
 - [Group-specific correlation patterns: Involvement negatively correlates with External Regulation and Amotivation only in the VR group, while VR sickness negatively correlates with Intrinsic Motivation and Usability only in the MR group](group-specific-correlation-patterns-vr-mr.md) — related
 - [Paramedic trainees in VR and MR team training report high intrinsic motivation, acceptable spatial presence, and near-acceptable usability](paramedic-vr-mr-high-motivation-presence-usability.md) — related
 - [Superiority of MR over VR for paramedic team training could not be shown by this study](mr-superiority-not-shown-over-vr.md) — related
+- [Students taught sailing with VR reported lower post-test external regulation and amotivation than lecture students, but the reductions over time did not differ significantly](vr-reduces-external-regulation-amotivation.md) — related

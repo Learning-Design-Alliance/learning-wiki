@@ -55,3 +55,4 @@ Fisher exact test on grade-band categories (Fail, Pass, Notable, Distinction) fo
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Kahoot! grades showed positive predictive values of 60.3% for passing, 96.0% for notable and 26.5% for outstanding final grades](kahoot-positive-predictive-values-final-grade-bands.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — related
+- [Grade distributions differed between nursing cohorts with and without short anatomy videos, with fewer very low grades and more grades of 6.1–8.0 in the video cohorts](grade-distribution-shift-educational-pills.md) — related

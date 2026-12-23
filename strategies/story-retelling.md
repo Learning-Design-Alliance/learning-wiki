@@ -68,6 +68,7 @@ Retelling forces learners to construct a coherent representation of a text rathe
 - [Reciprocal Teaching](../elements/reciprocal-teaching.md) — extends comprehension monitoring to expository text through structured dialogue
 - [Story retelling with familiar picture books to practice sequencing](story-retelling-sequencing-familiar-books.md)
 - [Use short reading passages from supplementary books as springboards for integrated skills practice (retelling, summarizing, role play)](supplementary-passages-integrated-skills-practice.md)
+- [Interactive story session procedure: predict from cover, read with picture-pointing, retell, dialogue questions, act out roles, draw events](interactive-story-session-procedure.md)
 
 ## Examples
 - **[Text Talk](text-talk.md) (Beck & McKeown)** — published K–1 program in which teachers read decontextualized storybook text, then lead discussion and retelling focused on story structure and vocabulary rather than pictures.

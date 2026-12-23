@@ -53,3 +53,4 @@ Independent-samples t-test on the posttest of 20 experimental and 20 control par
 - Judicious use of technology, video, film and TV with captions can support FL learning, but technology use for its own sake is not advantageous — related
 - Explicit instruction on academic formulaic sequences significantly improved EFL college learners' FS test performance from pretest to posttest. — related
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
+- [Saudi female EFL students taught with captioned film clips showed greater incidental learning of lexical collocations than a control group](captioned-film-clips-improve-incidental-collocation-learning.md) — related

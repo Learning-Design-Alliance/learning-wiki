@@ -48,3 +48,4 @@ Descriptive comparison of rubric-scored media-design ability shown in graph 7 of
 ## Related Claims
 - [Prospective-teacher students learning with an open-ended VBA-for-Excel approach created more creative interactive learning media than students taught by an expository VBA-based method](open-ended-vba-excel-creativity-better-than-expository.md) — related
 - [Using a disaster-management e-module with blended learning produced a significantly higher gain score in innovation in designing learning media than discussion and question-answer instruction](e-module-blended-learning-media-design-innovation-gain.md) — a broader claim this one bears on
+- [Student groups using SIMBBIOSIS made more varied types of virus-related educational media than control-class groups (five types vs two)](simbbiosis-creativity-more-varied-media.md) — related

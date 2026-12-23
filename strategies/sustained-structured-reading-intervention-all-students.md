@@ -49,6 +49,7 @@ The authors recommend establishing structured and strategic reading intervention
 ## Related Strategies
 
 - [Adapt screening administration for accessibility: extend or remove time limits and develop adaptive testing](screening-time-limit-adaptations-adaptive-testing.md)
+- [Teacher recommendations for conducting RR lessons with students with intellectual disability](rr-implementation-strategy-id.md)
 
 ## Examples
 -

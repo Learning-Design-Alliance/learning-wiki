@@ -46,6 +46,7 @@ The article recommends that teacher training program developers design scenarios
 ## Related Strategies
 
 - [Design training videos that utilize experts' ways of seeing and thinking to develop novices' professional vision](expert-viewpoint-training-videos-professional-vision.md)
+- [Select video vignettes with stronger emphasis on inclusive practices and heterogeneity-related classroom situations for professional vision research and training](select-inclusion-focused-video-vignettes.md)
 
 ## Examples
 -

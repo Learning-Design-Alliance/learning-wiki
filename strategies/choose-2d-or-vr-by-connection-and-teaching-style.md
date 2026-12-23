@@ -51,6 +51,7 @@ The article recommends that educators decide between 2D projected screening and 
 ## Related Strategies
 
 - [Offer AR training as the non-immersive alternative to VR headsets and deliver hand hygiene training as short, repeatable refresher sessions](ar-alternative-short-refresher-sessions.md)
+- [Offer both immersive VR and flattened 360° video delivery of educational content to improve implementation feasibility](flexible-vr-flattened-video-delivery-strategy.md)
 
 ## Examples
 -

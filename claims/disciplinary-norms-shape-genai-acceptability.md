@@ -55,3 +55,4 @@ RQ2 theme on protecting learning and critical thinking: the analysis reports tha
 - Evaluators view GenAI use in story writing as broadly acceptable but reject unacknowledged use and demand compensation for source creators — a narrower finding that bears on this claim
 - [Students and educators disagree on the acceptability of unacknowledged generative AI use across academic writing subtasks](student-educator-ai-acceptability-gaps.md) — a narrower finding that bears on this claim
 - [Students' willingness to use AI varies by task type: greater acceptance for research and idea generation, hesitation for writing and homework](ai-willingness-varies-by-task-type.md) — a narrower finding that bears on this claim
+- [The authors argue that measurable AI-assisted writing gains do not resolve, and may sharpen, academic-integrity questions about students' own intellectual contribution](writing-gains-sharpen-integrity-authorship-questions.md) — related

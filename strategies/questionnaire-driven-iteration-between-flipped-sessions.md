@@ -56,6 +56,7 @@ A concrete implementation recipe drawn from the article's test phase: administer
 - [Use post-experiment surveys each round to identify problems and revise the flipped design in the next iteration](post-experiment-survey-driven-flipped-redesign-strategy.md)
 - [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
 - [Use a questionnaire-based survey of actual student users to gather educational-website usability data](questionnaire-survey-usability-data-strategy.md)
+- [Enhance future mXR co-design iterations with choose-your-own-adventure decision points, reasoning scaffolds, reflective journals and scheduled check-ins](future-mxr-codesign-enhancements-strategy.md)
 
 ## Examples
 -

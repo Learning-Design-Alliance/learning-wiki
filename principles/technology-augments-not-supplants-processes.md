@@ -31,7 +31,7 @@ sources:
 # Technology should augment, not supplant, learning processes in student-centered environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 198 claims (129 for, 56 mixed, 13 against) · 164 studies (39 causal, 31 review, 31 qualitative, 31 theoretical, 18 design, 12 associational, 2 quant-synthesis), `q1`–`q4` · 10 of 164 report an effect size · 193 claims rest on one study
+> **Evidence** · 199 claims (130 for, 56 mixed, 13 against) · 165 studies (40 causal, 32 review, 31 qualitative, 31 theoretical, 18 design, 12 associational, 1 quant-synthesis), `q1`–`q4` · 10 of 165 report an effect size · 194 claims rest on one study
 
 ## Conditional relationship
 
@@ -290,8 +290,9 @@ Claims this page cited that the model above does not use. Each keeps its old mar
 - [Outsourcing too much thinking to AI risks bypassing the cognitive processes by which deep learning and scientific reasoning develop](../claims/ai-overreliance-bypasses-deep-learning.md) [+W] — attached 2026-12-12 from Küçükuncular A (2025), which proposed "Redefine the teacher's role as mentor and curator who provides what AI cannot and makes the final pedagogical judgment".
 - [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](../claims/socratic-ai-nurse-preferences.md) [+W] — attached 2026-12-17 from Zhang Hezi et al. (2026), which proposed "AI-supported education should prompt questioning and reflection rather than replace clinical judgment, with safeguards if extended to clinical use".
 - [When the AI assistant generated an incorrect answer, 92% of affected students accepted it, and 61% copied and pasted the erroneous response directly into the answer field](../claims/students-accept-incorrect-ai-answers-92-percent.md) [+W] — attached 2026-12-22 from Gökhan Akçapınar (2024), which proposed "Integrate AI tools into learning environments carefully, because students tend to accept AI-generated content as correct without questioning it".
-- [Some included studies caution against over-reliance on AI chatbots in EFL learning](../claims/studies-caution-against-chatbot-over-reliance-efl.md) [+W] — attached 2026-12-23 from Syaifulloh et al. (2025), which proposed "Integrate AI chatbots in EFL learning as supplemental tools, thoughtfully and ethically".
+- [Some reviewed EFL studies warn that heavy reliance on AI chatbots might hold back interpersonal communication and pragmatic language use](../claims/studies-caution-against-chatbot-over-reliance-efl.md) [+W] — attached 2026-12-23 from Syaifulloh et al. (2025), which proposed "Integrate AI chatbots in EFL learning as supplemental tools, thoughtfully and ethically".
 - [Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers](../claims/spontaneous-chatbot-use-reduces-independent-activity.md) [+W] — attached 2026-12-23 from Hamroyev (2026), which proposed "A chatbot develops rather than replaces thinking when use is subordinated to course outcomes, bounded by a teacher-written instruction, and paired with student-produced intellectual products"; tests this page's relationship.
+- [Eleventh graders who learned with AI chatbots under Socratic prompting rules scored higher on a mathematical critical thinking test than a conventionally taught class (posttest M=82.67 vs 68.90)](../claims/ai-chatbots-increase-math-critical-thinking-grade-11.md) [+W] — attached 2026-12-23 from Muhamad Ruslan Layn (2026), which proposed "Use AI chatbots as a scaffolding tool for self-directed learning and critical thinking, not as a replacement for thinking".
 
 ## Objective and learner-valued goal
 

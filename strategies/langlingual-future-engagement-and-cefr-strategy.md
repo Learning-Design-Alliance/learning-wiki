@@ -47,6 +47,7 @@ In the conclusion the authors recommend evolving LangLingual "from a reactive as
 
 - [Add interactive features — quizzes, gamified modules, and simulated clinical scenarios — to future versions of skills-training software](future-interactive-features-quizzes-gamification-scenarios.md)
 - [Incorporate game elements that promote interest and enjoyment to support autonomous, sustainable mobile language learning](add-enjoyment-elements-to-gamified-language-apps.md)
+- [Sustain gamified CEFR instruction by diversifying gamification strategies, integrating them with TBL/CLIL and embedding them in structured curricula](sustain-gamification-diversify-integrate-curriculum-strategy.md)
 
 ## Examples
 -

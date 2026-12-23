@@ -13,7 +13,7 @@ generated:
 # Multimedia Instruction
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 114 claims (66 for, 43 mixed, 5 against) · 99 studies (71 causal, 10 quant-synthesis, 10 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 27 of 99 report an effect size · 108 claims rest on one study
+> **Evidence** · 117 claims (69 for, 43 mixed, 5 against) · 101 studies (73 causal, 10 quant-synthesis, 10 review, 3 theoretical, 2 associational, 2 qualitative, 1 design), `q1`–`q4` · 27 of 101 report an effect size · 111 claims rest on one study
 
 ## Description
 Multimedia instruction is the element in which teaching combines spoken or written language with visuals, diagrams, animation, or other media in a coordinated instructional sequence. It is useful when multiple representations clarify explanation and support comprehension.
@@ -169,6 +169,9 @@ Multimedia instruction is the element in which teaching combines spoken or writt
 - [Immersive 180° video-based VR instruction yields higher learning satisfaction than conventional 2D video instruction in undergraduate physical therapy students](../claims/vr-180-video-higher-learning-satisfaction-vs-2d-video.md) [+W] — attached 2026-12-23 from Yoon Hyoshil (2026), which proposed "Custom-produced immersive 180° video-based VR instructional module on four musculoskeletal special tests delivered via head-mounted display".
 - [Immersive 180° VR video instruction shows no significant advantage over 2D video on quiz-based learning achievement in a single-day trial](../claims/vr-180-video-quiz-achievement-no-difference.md) [~W] — attached 2026-12-23 from Yoon Hyoshil (2026), which proposed "Custom-produced immersive 180° video-based VR instructional module on four musculoskeletal special tests delivered via head-mounted display".
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](../claims/vr360-education-no-knowledge-advantage-radiation-therapy.md) [-W] — attached 2026-12-23 from Yu-Chia Chang et al. (2026), which proposed "VR-360 patient education module for first-time radiation therapy patients".
+- [Primary students taught science through avatar-based storytelling in a metaverse-type environment improved in learning and engagement over two weeks](../claims/avatar-storytelling-improved-learning-engagement-p001.md) [+W] — attached 2026-12-23 from Mehboob et al. (2025), which proposed "Avatar-based storytelling intervention with interactive science scripts in a metaverse-type environment"; tests this page's relationship.
+- [Adding an immersive-video education program to the usual consultation reduced radiation oncology patients' self-reported care plan anxiety more than the consultation alone in a small pilot](../claims/ipep-greater-care-plan-anxiety-reduction-pilot.md) [+M] — attached 2026-12-23 from Lash S et al. (2026), which proposed "Immersive patient education program (IPEP) for radiation oncology with flexible VR and flattened 360° video delivery".
+- [Adding an immersive-video education program to the usual consultation raised patients' self-reported understanding of radiation therapy more than the consultation alone in a small pilot](../claims/ipep-greater-understanding-gain-pilot.md) [+M] — attached 2026-12-23 from Lash S et al. (2026), which proposed "Immersive patient education program (IPEP) for radiation oncology with flexible VR and flattened 360° video delivery".
 
 ## The evidence by question
 - *Do words with a relevant picture beat words alone?* [Multimedia Principle Improves Learning](../claims/multimedia-principle-improves-learning.md) [+S]

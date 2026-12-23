@@ -50,3 +50,5 @@ Same quasi-experimental pretest-posttest study (n = 30 per group), motivation me
 - [HMD-based VR simulation increases nursing students' satisfaction with self-practice more than handout self-learning](hmd-vrp-increases-self-practice-satisfaction.md) — related
 - [VRS teaching produced significantly higher posttest learning attention than traditional teaching, with no between-group differences in overall motivation or relevance and satisfaction](vrs-higher-learning-attention-posttest.md) — related
 - [Each of the four ARCS motivational components (attention, relevance, confidence, satisfaction) was rated significantly higher in the e-learning group](arcs-components-all-higher-ecme.md) — related
+- The smallest group difference across IMMS domains was in attention (d = .118) and the largest in satisfaction (d = .282), with all four effects small — related
+- [Learners rated a VR-based avatar video higher on attention, relevance and satisfaction than a schematic voice-over-slides video](vra-video-higher-attention-relevance-satisfaction.md) — related

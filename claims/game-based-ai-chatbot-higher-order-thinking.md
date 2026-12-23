@@ -78,3 +78,4 @@ Mann–Whitney U tests on computational thinking (α 0.880, significant post-tes
 - [AI applications contributed to STEM students' higher-order thinking, including problem-solving, computational thinking, and self-regulated learning](ai-stem-higher-order-thinking-effects.md) — a broader claim this one bears on
 - [Relative to traditional PBL, the AI-IVE-PBL model improves vocational students' design ability and creative ability](ai-ive-pbl-improves-design-creativity.md) — related
 - [The digital game-based AI chatbot improved sixth-graders' IT academic performance more than a traditional AI chatbot](game-based-ai-chatbot-improves-it-academic-performance.md) — related
+- [Qualitative observations indicated experimental-group children produced personalized creative extensions and more adaptive problem-solving than control-group children](qualitative-creative-extension-and-problem-solving.md) — related

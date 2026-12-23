@@ -51,3 +51,4 @@ Related-samples t-test comparing post and follow-up measurements on the experime
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — related
 - [Zlotos study found confidence gains at post-test and 6-month follow-up, with knowledge peaking immediately then declining but staying above pretest](zlotos-confidence-knowledge-trajectory.md) — related
 - [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
+- [Gains from the basic skills program on quantitative reasoning and mathematical performance are maintained five weeks after the final session](basic-skills-program-gains-maintained-five-week-follow-up.md) — related

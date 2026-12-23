@@ -13,7 +13,7 @@ generated:
 # Academic Anxiety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 399 claims (261 show a difference, 72 mixed, 66 no difference) · 259 studies (96 causal, 87 associational, 33 review, 16 quant-synthesis, 10 design, 9 qualitative, 8 theoretical), `q1`–`q4` · 63 of 259 report an effect size · 386 claims rest on one study
+> **Evidence** · 401 claims (263 show a difference, 72 mixed, 66 no difference) · 261 studies (98 causal, 87 associational, 33 review, 16 quant-synthesis, 10 design, 9 qualitative, 8 theoretical), `q1`–`q4` · 65 of 261 report an effect size · 388 claims rest on one study
 
 ## Description
 Academic anxiety is fear or tension aroused by a subject or by being evaluated in it. The research mostly studies three forms: mathematics anxiety, test anxiety and foreign-language anxiety, each measured with self-report scales. Anxiety predicts lower performance, partly because worry takes up [working memory](working-memory.md); it moderates instructional effects (timed or high-stakes formats hurt anxious learners more); and it is an outcome that some designs reduce, such as low-stakes practice testing and expressive writing before an exam. It is a narrower case of [affect regulation](affect-regulation.md).
@@ -454,6 +454,8 @@ Academic anxiety is fear or tension aroused by a subject or by being evaluated i
 - [The workshop did not significantly reduce OSCE2 exam-related state anxiety, with numerically higher anxiety in the intervention group](../claims/osce-tutoring-anxiety-not-reduced.md) [-M] — measured as an outcome of the instruction studied
 - [Training in Wolters' motivational regulation strategies significantly reduces posttest test anxiety among undergraduate students after adjustment for pretest scores](../claims/motivational-regulation-training-reduces-test-anxiety.md) [+M] — measured as an outcome of the instruction studied
 - [Within-group changes differed between groups: the Kahoot group reduced test anxiety, state anxiety, trait anxiety, and total CSI scores, while the paper-based group reduced only test anxiety](../claims/kahoot-within-group-changes-versus-paper.md) [~M] — measured as an outcome of the instruction studied
+- [Chatbot use significantly reduces anxiety in language learning compared with traditional instruction](../claims/ai-chatbot-reduces-language-anxiety.md) [+M] — measured as an outcome of the instruction studied
+- [Students learning Ukrainian with an AI chatbot reported more interest in the language and less anxiety than students taught by traditional methods](../claims/chatbot-motivation-anxiety-shifts.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Do learners with higher anxiety about a subject or a test achieve less in it?* [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](../claims/math-anxiety-degrades-performance.md) [+M]

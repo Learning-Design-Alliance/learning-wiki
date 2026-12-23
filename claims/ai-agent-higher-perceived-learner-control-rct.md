@@ -50,3 +50,4 @@ Randomized controlled trial in which 140 undergraduates were randomly assigned t
 - [Students taught by the AI instructional agent achieved significantly higher post-test scores than the human teacher and MOOC groups](ai-agent-higher-posttest-scores-rct.md) — related
 - [AI agent students interacted more frequently with the system and completed the learning task in less time than the other groups](ai-agent-higher-interaction-shorter-duration.md) — related
 - [The three instructional conditions did not differ significantly in cognitive, emotional, or behavioral engagement](no-group-differences-engagement.md) — related
+- [The chatbot group scored significantly higher than both the traditional group and the control group, while the traditional group did not differ significantly from the control group](chatbot-beats-traditional-and-control-tukey.md) — related

@@ -45,7 +45,7 @@ Independent-samples t-test on the cognitive-load scale (mental effort and mental
 
 
 ## Related Claims
-- [Learning engagement (emotional and cognitive) is higher in a VR-based teaching group than in a control group](vr-environment-higher-engagement.md) — related
+- [Engineering students taught in VR rated their emotional and cognitive engagement slightly higher than classmates taught with PowerPoint, with no significance test reported](vr-environment-higher-engagement.md) — related
 - [The VR advantage in reduced cognitive load is stronger for mental load than for mental effort](vr-mental-load-reduction-stronger-than-mental-effort.md) — a narrower finding that bears on this claim
 - [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — related
 - [VR training produced lower learning anxiety and cognitive load than computerized APT](vr-lower-anxiety-cognitive-load-than-apt.md) — related

@@ -56,3 +56,4 @@ Subjective Likert-scale questionnaire administered to all completers after the l
 - Participant satisfaction with the short course was high, with all 36 participants willing to recommend it — related
 - [E-learning participants report higher satisfaction and are more likely to recommend the course than video participants](e-learning-higher-satisfaction-and-recommendation-nihss.md) — possibly the same claim (merge candidate)
 - [Paramedics who used the e-learning module were more likely to recommend the course to a colleague than those who used the video](elearning-higher-recommendation-nihss-paramedics.md) — related
+- [Undergraduate/graduate participants learning neural networks in an XR headset report higher user satisfaction and are more likely to recommend the system than desktop users](xr-higher-satisfaction-and-recommendation-than-desktop.md) — related

@@ -74,3 +74,4 @@ Qualitative findings: gesture misinterpretation during glove donning or cannula 
 - [Prolonged remote flipped learning produced initial disorientation, then fatigue, isolation, and a desire to return to campus](prolonged-remote-learning-fatigue-isolation.md) — related
 - [RiNeo MR is a proof-of-concept whose effectiveness for learning outcomes has not yet been validated against manikin-based training](rineo-proof-of-concept-effectiveness-untested.md) — related
 - [Student and teacher focus groups identified two themes beyond the Regmi and Jones framework: mental wellbeing and technical issues](focus-groups-extend-regmi-jones-framework-wellbeing-technical.md) — related
+- [VR-trained farmers faced mainly technical adaptation challenges while conventionally trained farmers perceived lack of interaction and time restrictions as their main obstacles](vr-vs-conventional-training-challenge-profiles.md) — related

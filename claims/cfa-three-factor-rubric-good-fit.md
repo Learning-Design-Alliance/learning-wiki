@@ -54,3 +54,4 @@ CFA on N = 190 ratings (KMO = 0.746; Bartlett's χ2 = 142.34, df = 15, p = 0.001
 - [Confirmatory factor analysis supports STRICT's construct validity with acceptable fit indices](strict-cfa-acceptable-fit.md) — related
 - [Confirmatory factor analysis supports the two-dimensional structure of the Spanish SCLS with good fit indices](scls-spanish-cfa-two-dimensional-fit.md) — related
 - [Confirmatory factor analysis supported the five-factor structure of the 20-item competency survey, with all factor loadings between 0.72 and 0.88](ipbl-competency-survey-cfa-validation.md) — related
+- Confirmatory factor analysis validated a unidimensional structure for the oral expression rubric, with excellent fit indices and loadings from 0.562 to 0.707 — related

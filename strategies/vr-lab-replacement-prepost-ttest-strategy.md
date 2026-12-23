@@ -17,7 +17,7 @@ sources:
 # Replace traditional physics lab activities with VR virtual experiments and evaluate with pre/post-tests
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's implementable recipe: assign students to conduct virtual experiments using VR simulations instead of traditional lab activities, then collect pre- and post-test data and analyze with independent t-tests and G*Power to assess statistical significance. This gives instructors a concrete procedure for modernizing a physics laboratory unit with VR.
@@ -40,9 +40,7 @@ The article's implementable recipe: assign students to conduct virtual experimen
 
 ## Claims
 
-- [VR-enhanced physics instruction increased student engagement and conceptual understanding of body acceleration](../claims/vr-instruction-engagement-conceptual-understanding.md) [+W]
 - [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](../claims/vr-simulations-improve-body-acceleration-outcomes.md) [+W]
-- [The authors conclude VR technology holds significant potential for improving cognitive outcomes and motivation in STEM education](../claims/vr-potential-stem-cognitive-outcomes-motivation.md) [+W]
 
 ## Related Strategies
 

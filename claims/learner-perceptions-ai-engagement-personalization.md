@@ -70,3 +70,8 @@ Qualitative thematic analysis of semi-structured interviews with 14 purposively 
 - [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — related
 - [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
 - [Thematic analysis of student interviews identified five themes covering empathy awareness, emotional immersion, communication confidence, multimodal feedback, and adaptation to AI-mediated interaction](five-themes-ai-empathy-simulation-interviews.md) — related
+- [Qualitative findings indicated increased student motivation, interest, and interaction during AI-chatbot-supported English learning activities](ai-chatbot-motivation-interest-interaction.md) — related
+- [Qualitative findings indicate AI chatbots facilitated immediate feedback, contextualized practice, and enhanced learner engagement](ai-chatbot-qualitative-benefits-medical-english.md) — related
+- [Students using AI-based chatbots report higher motivation, confidence, and classroom engagement, attributed to interactive and immediate feedback](chatbot-efl-motivation-engagement.md) — related
+- Chatbot-assisted narrative writing increased student motivation and engagement and reduced affective barriers — a narrower finding that bears on this claim
+- [Students using the chatbot reported interactive, personalized, and clarifying instructional experiences across four interview themes](students-report-chatbot-engagement-personalization-clarity.md) — related

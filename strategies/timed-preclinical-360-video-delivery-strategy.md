@@ -57,6 +57,7 @@ The article's findings indicate that 360-video and VR resources should be introd
 - [Use the VR application programme as orientation material before clinical preceptorship](vr-app-preclinical-orientation-strategy.md)
 - [Use simulation as anticipatory rehearsal to prepare trainees for under-resourced clinical environments](anticipatory-rehearsal-before-under-resourced-rotations.md)
 - [Provide hands-on support for first-time low-cost VR use, or default to 360° videos without headsets](hands-on-support-or-headset-free-360-video.md)
+- [Offer both immersive VR and flattened 360° video delivery of educational content to improve implementation feasibility](flexible-vr-flattened-video-delivery-strategy.md)
 
 ## Examples
 -

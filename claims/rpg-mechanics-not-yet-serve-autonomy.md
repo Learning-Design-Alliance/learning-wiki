@@ -73,3 +73,4 @@ Authors' interpretation of the questionnaire data: the lowest-ranked items were 
 - [Game mechanics mismatched with the learning goal produce worse vocabulary learning than observing the same gameplay](mechanic-goal-mismatch-worse-vocabulary-learning.md) — related
 - [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related
 - [Interest/enjoyment was the most common intrinsic-motivation subscale associated with learning in the corpus's experimental studies](interest-enjoyment-most-common-subscale-learning.md) — related
+- Students held very positive perceptions of the gamified CEFR-aligned program, with an overall mean of 4.50 on a 5-point scale — related

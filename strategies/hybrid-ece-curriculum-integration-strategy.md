@@ -67,6 +67,7 @@ The review recommends that curriculum integration of ECE proceed "through hybrid
 - [Use simulated patients in the early study period and integrate real patients gradually as communication skills develop](sp-early-rp-gradual-integration-strategy.md)
 - [Hybrid teaching sequence: simulation to introduce concepts, real experiment to manipulate, then simulation to model and generalize](hybrid-simulation-real-experiment-sequence.md)
 - [Combine VSP for daily practice with traditional SP for periodic assessment and empathy cultivation](vsp-daily-practice-sp-periodic-assessment.md)
+- [Integrate AI formally into medical curricula with faculty training and hybrid learning models](formal-ai-integration-medical-curriculum-strategy.md)
 
 ## Examples
 -

@@ -85,6 +85,7 @@ The article recommends weaving EI training into existing courses with objectives
 - [Redesign pressure injury prevention curricula around active learning, simulation and experiential training integrated with theory](strat-simulation-experiential-pi-curriculum.md)
 - [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 - [Integrate VR empathy experiences designed around clinician-perspective-taking into nursing curricula, starting with affordable solutions and pilot programs](vr-clinician-perspective-empathy-curriculum-strategy.md)
+- [Integrate clinical simulations with double debriefing (oral plus VAD) into mental health nursing training programs](double-debriefing-oral-plus-vad-strategy.md)
 
 ## Examples
 -

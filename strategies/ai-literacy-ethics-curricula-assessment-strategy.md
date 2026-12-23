@@ -67,6 +67,7 @@ The article recommends that institutions fund AI literacy initiatives that embed
 - [Future directions: formalized AI-literacy curricula, collaboration, research, and advocacy for CMFT](future-directions-ai-cmft-training-and-collaboration.md)
 - [Differentiate GenAI training by students' likely work function and integrate GenAI literacy across courses with faculty development](differentiated-genai-training-by-function.md)
 - [Incorporate a module on the ethical use of AI in academic publishing into information-culture coursework](information-culture-module-ethical-ai.md)
+- [Integrate AI formally into medical curricula with faculty training and hybrid learning models](formal-ai-integration-medical-curriculum-strategy.md)
 
 ## Examples
 -

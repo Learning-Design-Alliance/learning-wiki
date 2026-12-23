@@ -46,6 +46,7 @@ The article reports that Durlak, Weissberg, and Pachan (2010) "recommended four 
 
 - [PE teachers should design programs that develop emotional recognition, relationships and interpersonal communication alongside physical skills](pe-programs-emotion-focused-design.md)
 - [Design SEL interventions following the CASEL features of sequenced, active, focused and explicit activities](casel-sequenced-active-focused-explicit-design.md)
+- [Implement SIP-based social skills training for 8-10-year-olds to enhance cognitive concentration, with particular attention to boys](sip-based-social-skills-training-strategy.md)
 
 ## Examples
 -

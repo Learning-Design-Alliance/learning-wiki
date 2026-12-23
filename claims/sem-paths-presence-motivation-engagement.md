@@ -71,3 +71,4 @@ SEM path analysis found "Intrinsic motivation significantly and positively influ
 - [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
 - [Teacher-student interaction positively influences active learning directly and via emotional engagement](teacher-student-interaction-active-learning.md) — related
 - [Interaction modality significantly affects intrinsic motivation, with scores increasing with interaction complexity](vr-interaction-intrinsic-motivation-anova.md) — a narrower finding that bears on this claim
+- [In the structural model, VR-supported training significantly and positively predicted motivation (β = 0.38) and engagement (β = 0.45), which in turn predicted learning outcomes (β = 0.29 and β = 0.31).](structural-model-direct-effects-vr-motivation-engagement.md) — related

@@ -54,6 +54,7 @@ Because newly acquired ECG interpretation skills are rapidly lost without repeti
 - [Use e-learning as a low-dose, high-frequency skill maintenance tool after an initial blended learning course to counter skill decay](e-learning-low-dose-high-frequency-maintenance-strategy.md)
 - [Schedule deliberate practice with repetitive reinforcement sessions to sustain NTS knowledge and behaviors over time](deliberate-practice-reinforcement-nts-retention.md)
 - [Produce and maintain free, on-demand targeted MOOCs at the undergraduate level for AS&E education and recruiting](targeted-asande-moocs-strategy.md)
+- [Schedule periodic reinforcement after gamified teaching to counter learning decay](periodic-reinforcement-after-gamified-teaching.md)
 
 ## Examples
 -

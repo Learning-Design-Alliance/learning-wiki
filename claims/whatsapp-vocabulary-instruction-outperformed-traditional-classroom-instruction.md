@@ -54,3 +54,5 @@ Study the authors call a true experimental design, with 60 elementary-level Iran
 - [Experimental group significantly outperformed control group on post-test vocabulary test score](experimental-group-outperformed-control-vocabulary-posttest.md) — related
 - EFL students using Web 2.0 learner-created content scored significantly higher on a vocabulary post-test than a lecture-based control group — related
 - [Omani EFL students receiving instruction through an interactive WhatsApp chatbot completed more voluntary assignments than students receiving face-to-face instruction](chatbot-higher-voluntary-task-completion.md) — related
+- [Grade XI students given a chatbot with visual features scored higher on a post-test than students taught conventionally (82.5 vs. 74.2) in a two-week quasi-experiment](ai-chatbot-visual-learners-posttest-outperformed-control.md) — a narrower finding that bears on this claim
+- [Omani EFL learners given extra punctuation practice through a WhatsApp chatbot, on top of in-class instruction, scored higher on a punctuation posttest than learners given in-class instruction only](whatsapp-chatbot-improves-efl-punctuation.md) — related

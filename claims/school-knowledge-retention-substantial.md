@@ -54,3 +54,4 @@ Descriptive synthesis of 56 articles (96 entries) summarized in Table 1, with re
 - [Vocabulary knowledge gained from eight encounters persisted over two weeks, with no significant immediate-to-delayed test differences](vocabulary-gains-persist-two-weeks.md) — related
 - [Viewing either learning material produced statistically significant knowledge gains from pretest to post-test, and knowledge was retained at one-week delay without significant loss](learning-material-significant-pretest-posttest-gain-retained-at-delay.md) — related
 - [Recognition tests yield higher word-learning effect sizes than recall tests](recognition-tests-higher-effect-sizes-than-recall.md) — related
+- [Recall decayed significantly between immediate and one-month delayed testing](recall-decay-immediate-to-delayed.md) — related

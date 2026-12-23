@@ -43,7 +43,8 @@ The article derives recommendations for successful chatbot deployment in higher 
 - [Teachers value sustainability, officiality, horizontality and familiarity in messaging platforms, and reject official training, pluggability, unidirectionality and synchrony](../claims/valued-messaging-platform-features.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate AI chatbots through widely used communication platforms such as WhatsApp to support critical thinking in vocational education](whatsapp-chatbot-integration-strategy-vocational.md)
 
 ## Examples
 -

@@ -56,3 +56,4 @@ Between-group independent-samples t-tests on the Sport Motivation Scale in the q
 - [Within the Sport Education Model group, skills, sport motivation, and social adaptation all improved significantly from pretest to posttest](sem-within-group-gains-all-outcomes.md) — related
 - [Two studies comparing hybridizations of several MsBP showed a weighted effect size of d = 0.344](msbp-hybridization-pooled-effect-size.md) — related
 - [Perceived motivation did not show direct effects on learning outcomes, contrary to the expectations of the CAMIL model](vr-motivation-no-direct-learning-effect.md) — related
+- [The three self-reported intrinsic motivation dimensions and perceived audiovisual material competence did not change significantly from pre-test to post-test after the TBL intervention, in one group with no comparison group](tbl-no-change-intrinsic-motivation-audiovisual-competence.md) — related

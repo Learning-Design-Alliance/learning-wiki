@@ -57,3 +57,4 @@ Cohort analysis of first-time ninth-graders at Collins Academy and of NLCI eight
 - CPS students' core GPAs continue to decline between eighth and ninth grade despite steady improvement in both eighth- and ninth-grade grades — related
 - [After two years, fewer graduates attended career academies and neighborhood high schools and more attended charter schools; these shifts were no different from comparison schools](success-project-high-school-enrollment-shifts.md) — related
 - [High student mobility limited the vertical-integration strategy: only about one-third of the 2014-15 NLCI pre-k cohort remained at NLCI schools by second grade](nlci-student-mobility-limits-vertical-integration-gains.md) — related
+- [Students who attended an elementary community school had higher middle school GPAs over time, with a significant increase from sixth to eighth grade, than matched comparison students](community-school-gpa-gain-over-time.md) — related

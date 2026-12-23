@@ -96,3 +96,5 @@ Reliability analysis in Study One (N = 293) using Cronbach's alpha on the finali
 - [The CASQ shows acceptable overall reliability and sampling adequacy in this sample, but the Diversity dimension is psychometrically weak and factors overlap](casq-reliability-diversity-dimension-weak.md) — related
 - [The belonging and self-efficacy scales and the four-domain composite dropout risk index showed acceptable reliability and coherence](dropout-risk-index-reliability-properties.md) — related
 - [The five-dimension VR teaching questionnaire shows good overall reliability and construct validity](vr-questionnaire-reliability-validity.md) — related
+- The deep understanding test showed acceptable reliability, with dimension coefficients of 0.71–0.81 and a total-score coefficient of 0.82 — related
+- The Persian self-assessment questionnaire of clinical leadership competencies showed high reliability in this residency sample (Cronbach’s alpha 0.956) — related

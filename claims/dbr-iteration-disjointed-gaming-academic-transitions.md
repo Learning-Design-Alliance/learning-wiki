@@ -9,6 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: mørch-2024
     resource: "https://doi.org/10.1007/s11412-024-09432-5"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Student teachers reported that the transitions between gaming and academic work in the first iteration were disjointed and should be smoother, leading the team to add a domain-knowledge-acquisition step and an excursion to a historical site in iteration 2. [→ Mørch 2024](#mrch-2024)

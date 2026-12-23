@@ -52,3 +52,4 @@ Post-intervention comparison in an experimental study where both groups' teacher
 - [The intervention group's advantage in answering intra- and intertextual inferential questions was maintained at follow-up two months after the intervention ended](inferential-question-advantage-maintained-two-month-followup.md) — related
 - [Question-generation strategy significantly improves Iranian male EFL learners' reading comprehension](question-generation-improves-male-efl-reading-comprehension.md) — related
 - [Question-generation strategy significantly improves Iranian female EFL learners' reading comprehension](question-generation-improves-female-efl-reading-comprehension.md) — related
+- [Eighth graders' science test scores nearly doubled from before to after a year of platform-supported STEAM units (d = 3.04), in one group with no control](student-achievement-gains-d3-04.md) — related

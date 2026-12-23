@@ -59,3 +59,4 @@ The review authors' synthesis of the 31 included studies, stated in the Conclusi
 - [Learners showed overall positive attitudes toward TEPBLL and satisfactory learning outcomes](tepbll-positive-learner-attitudes.md) — related
 - [Students highly valued the sharing stage for practicing listening, speaking, and writing skills](rsa-sharing-practice-skills.md) — related
 - [Chatbots facilitate speaking, reading, writing, vocabulary, and grammar learning, but are rarely used for listening practice and limited to argumentative writing](chatbots-facilitate-language-tasks-limited-listening-writing.md) — related
+- [English students in one listening and speaking class rated their own critical thinking higher after voice-chatbot speaking tasks than before](vbc-significant-prepost-critical-thinking-gain.md) — related

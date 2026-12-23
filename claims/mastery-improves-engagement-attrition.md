@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 1985
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: guskey-1985
     resource: "https://eric.ed.gov/?id=ED262088"
@@ -33,13 +33,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r?` · `q2`–`q3` · `i2`–`i3`
-> **Currency** · newest study 1985 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 1985 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 7 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence; no entry mentions PSI): Group-based mastery learning raises time-on-task and lowers course attrition, in contrast to PSI findings -->
 
 ## Subclaims
 `q3 i2` Five studies that measured time-on-task by classroom observation yielded an average time-on-task effect size of .68 favoring mastery classes. [→ Guskey 1985](#guskey-1985)
-`q2 i3` In one evaluation (Guskey & Monsaas 1979, an eight-campus community college system, over 7000 students in 77 sections), course attrition rates were lower in mastery-taught classes in seven of eight disciplines, with an average effect size of .85. [→ Guskey 1985 (2)](#guskey-1985-2)
+`q2 i3` In one evaluation (Guskey & Monsaas 1979, an eight-campus community college system, over 7000 students in 77 sections), course attrition rates were lower in mastery-taught classes in seven of eight disciplines, with an average effect size printed as −.85 (negative because fewer students left). [→ Guskey 1985 (2)](#guskey-1985-2)
 
 ## Evidence
 
@@ -57,9 +57,9 @@ Synthesis of time-related variables: five studies gathering time-on-task data th
 
 Guskey, Thomas R.; Gates, Sally L. (1985). A Synthesis of Research on Group-Based Mastery Learning Programs. Paper presented at the Annual Meeting of the American Educational Research Association, Chicago, IL. https://eric.ed.gov/?id=ED262088
 
-`q2 · single programme evaluation, reported second-hand in a synthesis` · `i3 · average effect size .85` · `causal · r?`
+`q2 · single programme evaluation, reported second-hand in a synthesis` · `i3 · average effect size −.85 (lower attrition)` · `causal · r?`
 
-Evaluation by Guskey and Monsaas (1979) of a mastery learning program in an eight-campus community college system involving over 7000 students in seventy-seven class sections; the printed effect size of .85 is the average effect size for lower attrition in mastery-taught classes, a printed effect size with its value.
+Evaluation by Guskey and Monsaas (1979) of a mastery learning program in an eight-campus community college system involving over 7000 students in seventy-seven class sections; the printed average effect size is −.85, the sign showing lower attrition in the mastery-taught classes.
 
 > "In seven of eight academiclisciplines, attrition rates were lower in classes taught by mastery learning, with an average effect site of_:-.85."
 

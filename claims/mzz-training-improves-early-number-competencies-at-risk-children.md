@@ -48,3 +48,5 @@ Small-sample pretest-posttest waiting control study: four children received the 
 - [The former waiting control group's scores rose from pre-test to post-test after a shortened 18-session MZZ program, in a pre-post comparison within that group (d = 2.5)](shortened-mzz-replicates-effect-waiting-controls.md) — related
 - [The ANOVA showed no statistically significant main effect of group on EMBI performance (F(1,6) = 5.55, p > .05)](mzz-no-main-effect-of-group.md) — related
 - [A significant group x measurement point interaction confirms the training effect in the main evaluation (F(1,6) = 21.55, p < .01)](mzz-group-by-time-interaction-significant.md) — related
+- [A basic mathematical skills training program improves mathematical performance of preschool children at risk of mathematical disorder](basic-skills-program-improves-mathematical-performance-preschool.md) — related
+- [A basic mathematical skills training program improves quantitative reasoning of preschool children at risk of mathematical disorder](basic-skills-program-improves-quantitative-reasoning-preschool.md) — related

@@ -47,3 +47,4 @@ The review reports this attributed result from a prior randomized trial in its D
 ## Related Claims
 - [Variable practice group reaches proficiency on basic laparoscopic skills faster than the self-directed group during the intervention phase](variable-practice-faster-basic-skills-acquisition.md) — related
 - [Proctoring significantly enhanced surgical skills and reduced operating times in robot-assisted laparoscopic gynecology](proctoring-enhanced-skills-reduced-operating-times.md) — related
+- [VR-only trainees reached welding competency about 27% faster than traditionally trained trainees (6.4 vs 8.8 hours)](vr-training-competency-time-efficiency.md) — related

@@ -46,3 +46,4 @@ Two-way mixed model ANOVAs on retrieval-phase eye-tracking metrics; the article 
 - [Retrieval of the learned sequence was comparable between stress-trained and control-trained firefighters in both routine and stress retrieval conditions](vr-stress-retrieval-comparable.md) — related
 - [Stress-trained firefighters exhibited larger pupil dilation and constriction than control-trained firefighters during familiarization, mainly in the first two trials](stress-training-greater-pupil-response.md) — related
 - [Stress-trained firefighters showed lower stationary gaze entropy than control-trained firefighters during familiarization, especially in initial trials](stress-training-lower-gaze-entropy.md) — related
+- [Neither distractor modality nor condition altered pupil-dilation-based cognitive alertness in the VR cup-stacking task](pupil-dilation-alertness-unaffected-by-distractors.md) — related

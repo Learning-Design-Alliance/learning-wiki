@@ -84,3 +84,4 @@ Questionnaire survey of all 109 students (100% response rate, Cronbach's alpha 0
 - [PBL is associated with improved communication, discussion, and teamwork skills in pharmacy students](pbl-strengthens-communication-teamwork-pharmacy.md) — related
 - [BOPPPS-PBL students reported better course experience on problem-solving, analytic skills, teamwork and motivation](boppps-pbl-course-experience-gains.md) — related
 - [SPOC+TBL students perceive larger gains in teamwork, communication, creativity, critical thinking and clinical practice skills](spoc-tbl-perceived-skill-improvements.md) — related
+- [Content knowledge scores and self-rated competence in scientific search and academic content dissemination were higher after a 12-week TBL course than before it, with no control group](tbl-improves-knowledge-and-transversal-competences.md) — related

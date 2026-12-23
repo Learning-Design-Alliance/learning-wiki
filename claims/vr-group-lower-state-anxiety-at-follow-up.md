@@ -53,3 +53,7 @@ Between-group comparison in the same randomized trial (25 VR vs 25 control patie
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — reports the opposite
 - [STAI trait anxiety scores differed between groups at baseline and follow-up, but were stable within both groups](trait-anxiety-stable-within-groups.md) — related
 - [VR-based preoperative education lowers trait anxiety in hemodialysis patients before invasive surgical procedures compared with routine training](vr-preoperative-education-lowers-trait-anxiety-hemodialysis.md) — related
+- [Immersive VR-based preoperative education lowers STAI-State anxiety one hour before lumbar laminectomy surgery compared with attention-matched in-person education](vr-preop-education-lower-stai-state-laminectomy.md) — related
+- [VR-based MRI preparation reduces pre-scan state anxiety more than standard verbal briefing in a randomized trial](vr-preparation-reduces-mri-state-anxiety.md) — related
+- [Self-reported anxiety before cardiac catheterization fell after an educational video in both formats, by about 11 points in VR and 5 points in 2D](vr-video-lowers-sai-scores-within-group.md) — related
+- [Patients awaiting coronary angiography who watched an educational video in VR reported lower anxiety afterwards than patients who watched it in 2D on a tablet](vr-video-reduces-pre-cag-anxiety-more-than-2d-video.md) — related

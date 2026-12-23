@@ -96,3 +96,6 @@ Narrative synthesis: generative AI and chatbot-based virtual patients "more comm
 - [Recent systematic reviews suggest positive potential for learning, engagement, competence development, and skill training in AR/VR-based learning](arvr-systematic-reviews-positive-learning-potential.md) — related
 - [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — related
 - [A confidence–competence mismatch was observed after VR training, with perceived abilities exceeding objective performance in some domains](vr-bess-confidence-competence-mismatch.md) — related
+- The AI-driven model enhances evaluation objectivity and motor adaptation speed compared to conventional methods — a narrower finding that bears on this claim
+- VR adoption in education differs across Bulgaria, Ukraine, and Thailand, with Thailand showing the most active implementation and strongest outcomes — related
+- [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — a narrower finding that bears on this claim

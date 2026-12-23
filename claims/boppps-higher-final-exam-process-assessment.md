@@ -9,12 +9,12 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
-  - id: li-p-2026
+  - id: pei-et-al-2026
     resource: "https://doi.org/10.2196/77728"
-    title: "Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
-    author: Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D.
+    title: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728"
+    author: "Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H."
     q: 2
     i: "?"
     kind: causal
@@ -25,16 +25,16 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group scored significantly higher on the final examination (88.00 vs 80.00, z=3.107, P=.002) and on process assessment (91.60 vs 88.20, z=1.969, P=.049). [→ Li P 2026](#li-p-2026)
+`q2 i?` The experimental group scored significantly higher on the final examination (88.00 vs 80.00, z=3.107, P=.002) and on process assessment (91.60 vs 88.20, z=1.969, P=.049). [→ Pei et al. 2026](#pei-et-al-2026)
 
 ## Evidence
 
-### Li P 2026
+### Pei et al. 2026
 
-Li P, Taoyu J, Yaxin L, Xiao-li P, Muzi L, Haoying D. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
+Pei, L., Jia, T., Liu, Y., Pang, X.-l., Li, M., & Dou, H. (2026). Evaluation of the Bridge-in, Objective, Preassessment, Participatory Learning, Postassessment, and Summary–Based Instructional Model in Disaster Nursing: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/77728
 
 `q2 · i?` · `causal · r1`
 
@@ -106,3 +106,6 @@ Mann-Whitney U tests comparing process assessment and final examination scores b
 - [Blended learning produced no significant difference in practical skills scores or teaching satisfaction versus traditional teaching](blended-learning-no-difference-practical-skills-satisfaction.md) — related
 - [A BOPPPS-based peer instruction approach was associated with higher final physiology examination scores than lecture-based teaching in a class-based quasi-experiment](boppps-peer-instruction-higher-physiology-exam-scores.md) — related
 - [OBE-based hybrid teaching produced substantially higher written examination scores than traditional instruction, with all three reform classes outperforming the control class](obe-hybrid-higher-written-exam-scores.md) — related
+- [Nursing students taught with BOPPPS scored higher on the final theoretical examination than an earlier cohort taught with traditional lectures in a blood purification nursing course](boppps-improves-theoretical-exam-scores-blood-purification-nursing.md) — related
+- [Nursing students taught with BOPPPS reported higher overall learning engagement than an earlier cohort taught with traditional lectures, though vigor did not differ significantly](boppps-raises-learning-engagement-blood-purification-nursing.md) — related
+- [The two classes scored comparably on the pre-graduation theoretical final examination](osbc-theory-exam-no-difference.md) — related

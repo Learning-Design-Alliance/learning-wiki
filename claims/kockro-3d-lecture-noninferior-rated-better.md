@@ -165,3 +165,9 @@ Randomised study of 169 second-year medical students comparing a stereoscopicall
 - [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
 - [Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
+- [VR technology facilitates learning of navigation rules more than traditional lectures](vr-greater-navigation-rules-gains.md) — related
+- [Embodied interactive VR produced no significant difference in factual knowledge gain compared with lecture-style informational video, though all four conditions showed significant pre–post knowledge gains](vr-no-medium-knowledge-gain.md) — related
+- [Preference for lectures in this VR format was higher in the peer-questioning condition, while the difference in perceived new learning did not reach significance](vr-peer-questioning-preference-learned-null.md) — related
+- [Pacing, enjoyment, comprehension relative to traditional video, recommendation, intuition reliance, and simulator sickness did not differ significantly between conditions](vr-peer-questioning-secondary-null-outcomes.md) — related
+- [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — related
+- [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — related

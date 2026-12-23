@@ -65,3 +65,4 @@ Post-workshop satisfaction survey of the 53 participants (Table 4). The article 
 - [Staff reported universally high satisfaction with the tele-education program](high-staff-satisfaction-tele-education.md) — related
 - [Participant feedback on ASP2022 was generally positive, with most participants satisfied and willing to recommend ASP to colleagues](asp2022-feedback-generally-positive.md) — related
 - [Participants rate the AR childbirth simulator favorably on usability and educational value](positive-perception-ar-birth-simulator.md) — a narrower finding that bears on this claim
+- Teachers responded positively to TTT training and delivery, with three of four reporting they would continue and recommend the programme — related

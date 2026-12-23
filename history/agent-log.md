@@ -5,6 +5,43 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · Claims checked against the full article by agents; two fetching errors fixed
+
+At the maintainer's request (agent quota to use by 2026-12-25), agents read the articles behind 12,392 claims in full or by
+section and gave each claim a verdict: faithful, correct it, or remove it. `scripts/check_claims_with_agents.py` makes the
+packets, applies the verdicts and imports their study-validity reads; every correction is made only where the quoted text is
+found in one unambiguous place. Agents are recorded as `claude/unspecified`. A long source was often read by section and
+search, not end to end.
+
+| Set | Articles | Claims | Faithful | Corrected | Removed |
+|---|---|---|---|---|---|
+| New in this refresh, written by the rented extractor (batches b, c, d) | 901 | 4,220 | 46% | 39% | 16% |
+| New in this refresh, written by agents (batch e, a sample) | 20 | 91 | 78% | 22% | 0 |
+| Published earlier this month (batches 1 to 4 and a) | 474 | 2,215 | 58% | 31% | 10% |
+| Behind principle and pattern pages, text in the container | 521 | 2,426 | 64% | 28% | 9% |
+| From the articles those pages cite most, refetched | 913 | 3,305 | 71% | 24% | 5% |
+| Read again after being written from an abstract page | 50 | 135 | 1% | 67% | 33% |
+
+The usual corrections: a before-after change in one group, or a difference between groups that were not randomised, written as
+an effect; a rating written as a tested skill; an effect size on the wrong contrast; an impact code with no printed effect
+size. The usual removals: baseline checks, participant counts, satisfaction with no comparison. **The batch's own judges had
+passed most of these**, so the check now runs between ingest and `--post-only`. An agent's note that an article's printed
+statistics cannot be right goes to `eval/source-validity/reader-notes.ndjson` and into the claim's Discussion; studies whose
+main result cannot stand were taken out.
+
+- **The fetcher read landing pages as articles.** On an OJS journal it followed the viewer link (`/article/view/12/34`), got
+  HTML, and kept the abstract page. It now follows the PDF the journal declares (`citation_pdf_url`). About 135 texts of the
+  219 suspects in this container were refetched in full. Older batches' texts are gone with their containers, so how many earlier sources were read this
+  way is unknown; an article whose quotations all come from its abstract is a suspect.
+- **JMIR's editors and reviewers were cited as authors** (25 articles, 160 pages): its PMC text lists them above the authors.
+  Those lines are now labelled, and the registry's authors are on every affected page.
+- **A container restart moved the proxy** at 17:30 and three batches failed every model call for half an hour while reporting
+  progress. After a restart, compare a batch's `HTTPS_PROXY` with the shell's (CLAUDE.md, Batches).
+- Batches ran side by side in git worktrees, one branch each, merged with `merge_main.py --ref`.
+- **Landing order.** Batch j-r2612-b (291 sources) lands with this entry; batches c, d and e, and the corrections to pages published
+  earlier, follow in their own pull requests. Of the 58 failures the load-bearing judge raised in b, 37 were page errors, now
+  corrected, and 21 were the judge's (a registry's authors or year it did not know, or another version of the text), dismissed with a reason.
+
 ## 2026-12-23 · First Tier B pruning; study-validity second reads by agents
 
 - **5,032 claims removed** (`prune_tier_b.py --apply`): one study at q2 or below, cited by no design-side page, and two

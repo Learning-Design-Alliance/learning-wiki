@@ -62,3 +62,4 @@ Quasi-experimental study of 145 10th-grade students in three Turkish high school
 - [Students taught via CAS-based computer modeling showed increased motivation and higher self-estimated knowledge](cas-modeling-motivation-self-attestation.md) — related
 - [Computer assisted and traditional project-based instruction did not differ significantly on seventh-grade computer course achievement](no-ca-pbi-computer-achievement-difference.md) — related
 - [A four-stage STEAM model for cycloidal curves produced significantly better post-test results than traditional frontal teaching in engineering mathematics](mann-whitney-experimental-outperformed-control-cycloidal-curves.md) — related
+- [Students receiving chatbot-assisted instruction achieved significantly higher mathematics performance than students receiving traditional instruction](chatbot-assisted-instruction-higher-math-performance.md) — related

@@ -48,6 +48,7 @@ The review recommends that researchers and admissions bodies consider interviewe
 
 - [Prioritize the specifics of selection interviews — question content, phrasing, interviewer characteristics, and how reports are used — over the panel-versus-MMI format choice](prioritize-interview-content-over-format-in-selection.md)
 - [Use MMI station type composition to influence expected gender differences in admissions scores](station-type-composition-gender-effect-strategy.md)
+- [Institutions should establish local MMI validity and reliability before presenting institution-specific predictive-utility data](establish-local-mmi-validity-before-predictive-claims.md)
 
 ## Examples
 -

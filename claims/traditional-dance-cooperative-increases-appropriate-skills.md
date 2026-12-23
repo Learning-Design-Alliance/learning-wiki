@@ -49,3 +49,4 @@ Repeated measures ANOVA on the Appropriate/Appropriate factor of the Greek MESSY
 - [An eight-week Greek traditional dance program taught with the team-cooperative method significantly reduced hostile social skills in elementary pupils compared with order-style teaching](traditional-dance-cooperative-reduces-hostile-skills.md) — related
 - [The dance intervention's effect on social skills was similar for boys and girls in the experimental group](dance-intervention-effect-similar-boys-girls.md) — related
 - [At pretest the experimental and control groups did not differ significantly on any of the three social-skills factors](pretest-equivalence-experimental-control-groups.md) — related
+- [Enjoyment of physical activity increased significantly more in the dance group than in controls](hiphop-dance-enjoyment-increase.md) — related

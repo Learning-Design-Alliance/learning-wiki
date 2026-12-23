@@ -50,3 +50,4 @@ Meta-analysis of 13 studies (1,861 healthcare students) using the Dementia Attit
 - Pooled effects are robust in sensitivity analyses, but 10 of 13 studies carry serious risk of bias and publication bias is indicated — related
 - [Face-to-face and non-face-to-face formats both improve attitudes, but virtual formats show inconsistent outcomes](virtual-dementia-learning-inconsistent-outcomes.md) — a narrower finding that bears on this claim
 - [Meta-regression identifies percentage of female participants, sample size, and interdisciplinary participation as moderators of effect size](meta-regression-moderators-dementia-attitudes.md) — related
+- [Unregulated care providers' dementia attitude scores (DAS) were slightly higher (2.8 points of 140) after the web-based Dementia Foundations Program than before it, in a study with no control group](dementia-foundations-program-small-das-attitude-gain.md) — related

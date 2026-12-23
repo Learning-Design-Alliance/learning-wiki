@@ -47,6 +47,7 @@ To stimulate and sustain motivation, the guidelines propose an interview-style c
 - [Gamified Practice](gamified-practice.md)
 - [Gamified team point system with public tracking and a final excellence award](gamified-team-points-excellence-award.md)
 - [Proficiency-tailored scaffolding and negotiation cues during chatbot interaction](proficiency-tailored-scaffolding-negotiation-cues.md)
+- [Deploy a gamified chatbot as a mobile cognitive content instructor to sustain motivation and alleviate teacher workload in certification-oriented education](gamified-chatbot-mobile-cognitive-content-instructor.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Quasiexperimental nonrandomized control-group pretest-posttest study in GEOG 102
 - [The incentivized group showed a large effect size (Cohen's d = 1.01) in pretest to posttest improvement](large-effect-size-incentivized-group-pre-post-improvement.md) — related
 - [The treatment group improved significantly from pre- to post-test while the control group did not show a significant effect](tg-significant-gain-cg-not-significant-htce.md) — related
 - [Accuracy rose significantly and reaction times accelerated significantly from pretest to retest across all three treatment conditions in one uncontrolled pre-post study](all-treatments-significant-gains.md) — related
+- [High school students who used an interactive simulation gained slightly more on an electrochemistry test than students doing paper exercises](simulation-improves-electrochemistry-gains.md) — a narrower finding that bears on this claim

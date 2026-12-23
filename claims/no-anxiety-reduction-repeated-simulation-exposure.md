@@ -56,3 +56,4 @@ Longitudinal comparison of first versus last responses among 21 students who sub
 - [State anxiety before simulation did not correlate significantly with self-reported simulation effectiveness in fifth-year medical students](no-significant-correlation-stai-simulation-effectiveness.md) — related
 - [Students' first exposure to simulation elicits higher post-scenario state-anxiety than their second exposure](first-simulation-exposure-higher-state-anxiety.md) — reports the opposite
 - [Self-reported simulation stress was lower on the second simulation day, suggesting desensitization with repeated exposure](stress-decreases-second-simulation.md) — reports the opposite
+- [Midwifery students reported lower state anxiety after a peer-assisted episiotomy repair simulation than before it (34.41 to 30.48), in a study with no control group](peer-simulation-reduced-state-anxiety-midwifery.md) — related

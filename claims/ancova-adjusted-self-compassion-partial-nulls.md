@@ -47,3 +47,4 @@ ANCOVA with baseline covariates in the same sample. The same section reports sig
 - [Cognitive mental skills improved more in the mindfulness group than controls after baseline-adjusted analysis, but controls also improved substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
 - [An 8-week self-compassion-based mental preparation program improved mood states in cadet cross-country runners more than regular training alone](self-compassion-program-improves-mood-cadet-runners.md) — related
+- Self-efficacy showed a significant baseline difference between groups, and the ANCOVA-adjusted post-test difference was not significant — related

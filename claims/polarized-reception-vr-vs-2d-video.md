@@ -55,3 +55,5 @@ Opinion-test portion of the same randomized survey (6 Likert and diagnostic item
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — reports the opposite
 - [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — reports the opposite
 - [MAR n-back training did not produce significantly higher immersion than traditional 2D n-back training on the modified IEQ](mar-nback-no-immersion-advantage-over-2d.md) — related
+- [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — related
+- [VR technology facilitates learning of navigation rules more than traditional lectures](vr-greater-navigation-rules-gains.md) — related

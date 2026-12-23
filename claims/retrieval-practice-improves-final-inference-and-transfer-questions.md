@@ -48,7 +48,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler (2010, Experiment 1), that practicing retrieval enhanced performance on new final inference questions relative to restudying, and variable tests were no better than same tests. [→ Karpicke 2017](#karpicke-2017)
@@ -124,3 +124,4 @@ The chapter reports Eglington and Kang (2016), who reused Tran et al.'s material
 - [In Experiment 1, retrieval practice enhanced children's performance on a transfer final test more than study alone (26% vs. 11%)](testing-effect-transfer-final-test-experiment-1.md) — possibly the same claim (merge candidate)
 - [Increased retrieval practice use did not translate into better final exam performance; no significant condition differences on key concept or transfer scores](no-performance-effect-delayed-test.md) — reports the opposite
 - [The brief inference intervention did not transfer to inference with novel words in Study 2](study2-no-transfer-novel-word-inference.md) — related
+- [TTS gains are largest for literal recall and vocabulary questions and smallest for inferential questions, with no significant group × condition interaction for inference items](tts-gain-question-type-pattern.md) — related

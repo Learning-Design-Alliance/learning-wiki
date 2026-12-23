@@ -58,3 +58,4 @@ Within the highest-achieving 25% of schools the enrolment increase was 4 percent
 - [The growth mindset intervention did not significantly increase non-low achievers' GPA across schools](no-gpa-effect-non-low-achievers.md) — related
 - [The growth mindset intervention significantly increased low-achieving 9th graders' GPA by 0.213 grade points in the population of schools, with significant between-school variation in the impact](nslm-gpa-gain-low-achievers-0-213.md) — related
 - [The NSLM online growth mindset intervention improved grades for lower-achieving 9th graders and increased advanced math course-taking](nslm-intervention-lower-achievers-grades.md) — related
+- [T1 effects on planning and scheduling advanced courses were significantly larger among students with higher prior ELA and math course grades, while the T2 rostering effect was smaller for higher prior math grades](notification-tool-heterogeneity-prior-grades.md) — related

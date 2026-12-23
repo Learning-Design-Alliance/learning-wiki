@@ -50,3 +50,4 @@ Cross-unit comparison of first-attempt pass rates for the same cohort in the 22/
 - [Introducing case-study-focused PBL unit design improved student feedback ratings, with gains in 2021/22 maintained or further improved in 2022/23](pbl-redesign-improved-blood-science-feedback.md) — related
 - [Quiz-level first-attempt performance analysis across cohorts identifies persistently challenging topics in online biomedical science courses](quiz-level-cross-cohort-analysis-identifies-persistent-challenging-topics.md) — related
 - [Theoretical examination performance varied less across cohorts than practical performance, with a mixed pattern of per-unit increases and decreases](theoretical-scores-varied-less-than-practical.md) — related
+- [All 18 interns who completed the program passed the SLLE on the first attempt, exceeding the prior cohort's rate by 18 percentage points](slle-100-percent-first-attempt-pass-rate.md) — related

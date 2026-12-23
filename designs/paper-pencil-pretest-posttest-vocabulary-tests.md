@@ -17,7 +17,7 @@ sources:
 # Paper-and-pencil pretest-posttest vocabulary tests
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The measurement instrument of the study: vocabulary tests administered on paper before and after the intervention. The article states that "the paper-and-pencil method with tests (pretest and posttest) was used" to collect data from the 44 students. This element pairs a baseline measure with a post-intervention measure so that change in vocabulary mastery can be tested statistically.
@@ -38,7 +38,6 @@ The measurement instrument of the study: vocabulary tests administered on paper 
 - Measuring growth in English vocabulary mastery
 
 ### Claims
-- [Significant Pre Post Vocabulary Difference Instagram Captions](../claims/significant-pre-post-vocabulary-difference-instagram-captions.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

@@ -61,3 +61,4 @@ A systematic review of systematic reviews, reporting a meta-analysis by Melby-Le
 - [Decoding fluency did not uniquely predict reading comprehension in any grade 4–10, though it correlated moderately with comprehension (.47–.74)](decoding-fluency-no-unique-prediction-grades-4-10.md) — reports the opposite
 - [Age strongly predicts complexity level up to age 18, but the relation is weak in adulthood](age-complexity-strong-childhood-weak-adulthood.md) — related
 - [Age moderates the SL–language correlation, which is significantly stronger for adults than children](age-moderates-sl-language-correlation.md) — related
+- [Baseline decoding ability is negatively correlated with TTS comprehension gain (r = −0.47), so children with the weakest decoding benefit most](decoding-negatively-correlates-tts-gain.md) — related

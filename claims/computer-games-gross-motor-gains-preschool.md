@@ -54,3 +54,4 @@ Analysis of covariance in a quasi-experiment assigning 61 preschoolers by intact
 - [Locomotor skill gains plateau after about 4 weeks of the high-dosage intervention, while object control gains continue between weeks 4 and 8](motor-intervention-dosage-plateau-pattern.md) — related
 - [The 4-week game intervention did not significantly improve total social interaction development compared with the standard curriculum](game-intervention-no-social-interaction-gains.md) — related
 - [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
+- [CHIN-SKIP intervention produced greater improvement than standard activities in total motor quotient in 5–6-year-old preschoolers](chin-skip-tmq-greater-gains.md) — related

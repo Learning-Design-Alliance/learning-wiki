@@ -50,6 +50,8 @@ The article recommends a delivery approach in which sessions are run by trained 
 - [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 - [Provide comprehensive professional development and ongoing coaching when implementing a structured literacy program](spellread-professional-development-support.md)
 - [Brief initial training with extensive follow-up coaching and on-site facilitation for whole-school program implementation](brief-initial-training-extensive-coaching-facilitation.md)
+- [Use active breaks during school recess as a delivery setting for physical literacy development](active-breaks-recess-delivery-strategy.md)
+- [Coach supervision and dual-rater fidelity ratings to safeguard intervention integrity in youth sports programs](coach-supervision-fidelity-rating-strategy.md)
 
 ## Examples
 -

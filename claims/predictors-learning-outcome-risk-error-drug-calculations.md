@@ -53,3 +53,4 @@ Linear regression with all participant characteristics (n=183, table 4): pretest
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related
 - [Motivational pedagogical agents did not significantly improve posttest scores or error rates in an adaptive algebra system after controlling for pretest](motivational-pa-null-conceptual-gains.md) — related
 - [Risk of error in drug dose calculations decreases after the course with no difference between e-learning and classroom groups](risk-of-error-decreased-no-method-difference.md) — related
+- [Program participation predicted posttest performance overall and at each cognitive level, while pretest performance did not significantly predict posttest outcomes](pd-participation-predicts-posttest-regression.md) — reports the opposite

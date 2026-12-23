@@ -60,3 +60,4 @@ One-way ANOVA across the five academic years in the cross-sectional survey; firs
 - [No significant differences in performance or ratings between lower-year (first and second) and higher-year (third and fourth) medical students](no-year-level-differences-performance-ratings.md) — related
 - [Total motivation scores are lower among more advanced academic-year groups in cross-sectional comparison](motivation-lower-advanced-academic-years.md) — related
 - [Third-year rehabilitation students reported higher perceived knowledge but lower motivation than first-year students](third-year-higher-knowledge-lower-motivation.md) — related
+- [Course Learning Outcome grades differed significantly across seniority levels, with first-year students scoring lowest and seniors highest in both courses](clo-grades-vary-by-seniority.md) — related

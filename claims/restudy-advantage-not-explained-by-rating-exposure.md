@@ -45,4 +45,4 @@ Exploratory one-way between-subjects ANOVA on rating reaction times in Experimen
 
 
 ## Related Claims
--
+- [XR participants spent longer in the learning activity than Desktop participants (mean session time 723.7 s vs 578.5 s)](xr-longer-session-time-engagement.md) — related

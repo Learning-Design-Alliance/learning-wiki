@@ -60,3 +60,4 @@ Qualitative findings from the 41-instructor user study, drawn from surveys and 1
 - [A feedback session presenting modelling outcomes deepened students' understanding of trade-offs, prompted reconsideration of some choices, and addressed misconceptions](feedback-session-deepens-understanding-trade-offs.md) — related
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — related
 - [GenAI-DBT conversations had more user turns and longer active duration than the general-purpose chatbot](genai-dbt-more-turns-longer-conversations.md) — related
+- [In conversation with their instructor, future teachers who built didactic chatbots said the chatbots can change communication speed, argument emotionality and feedback intensity](chatbots-change-communication-style-features.md) — related

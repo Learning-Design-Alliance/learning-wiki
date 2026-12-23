@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 352 claims (177 for, 160 mixed, 15 against) · 265 studies (85 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 66 of 265 report an effect size · 331 claims rest on one study
+> **Evidence** · 354 claims (179 for, 160 mixed, 15 against) · 267 studies (86 causal, 78 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 66 of 267 report an effect size · 333 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -400,6 +400,8 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](../claims/chatbot-srl-improves-collocation-knowledge.md) [+W] — attached 2026-12-22 from Mahmoud Omar Jalambo et al. (2025), which proposed "Integrated Theoretical Framework for AI Chatbot-Assisted Vocabulary Learning".
 - [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](../claims/mlp-srl-increases-self-regulation.md) [+W] — attached 2026-12-23 from Rukiye Aydoğan (2026), which proposed "Zimmerman's cyclical self-regulated learning model as the organizing framework for mathematics instruction".
 - [Adding process feedback to gamification yields a marginal, specification-sensitive increment over gamification alone](../claims/process-feedback-increment-over-gamification-marginal.md) [+W] — attached 2026-12-23 from Shao et al. (2026), which proposed "SDT–SRL integration framework extended to AI-by-gamification hybrid interventions".
+- [Successful learners of lexical collocations employed varied cognitive and metacognitive strategies, with notable emphasis on metacognitive strategies](../claims/successful-collocation-learners-use-metacognitive-strategies.md) [+W] — attached 2026-12-23 from Maha F. Alfahad (2025), which proposed "Cognitive and metacognitive strategy framework for successful lexical collocation learning".
+- [The effectiveness of planning prompts depended on plan quality: the higher the plan quality, the more likely children were to study the next day](../claims/plan-quality-moderates-prompt-effectiveness.md) [+W] — attached 2026-12-23 from Schaaf et al. (2025), which proposed "If-then plans as a metacognitive strategy for planning study sessions".
 
 ## The evidence by question
 

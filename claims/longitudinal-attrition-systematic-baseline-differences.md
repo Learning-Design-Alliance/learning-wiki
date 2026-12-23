@@ -57,3 +57,4 @@ The commentary cites Watkins and Hattie (1985), who surveyed Australian tertiary
 - [Students in different dropout trajectories differed significantly on lack of regulation and analysing scores but not on memorizing](dropout-groups-differ-on-lack-of-regulation-and-analysing.md) — related
 - [Attrition before follow-up was significantly more likely in the game condition than the control condition](higher-attrition-game-condition.md) — a narrower finding that bears on this claim
 - [Only 27.6% of the intervention group reported actual use of Balance It, and dropouts were older and more likely to have a non-Dutch background](balance-it-low-uptake-27-6-percent.md) — related
+- Attrition differed sharply by group, with much larger survey non-completion among 'resilience first' participants — a narrower finding that bears on this claim

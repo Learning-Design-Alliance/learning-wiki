@@ -106,3 +106,6 @@ Age ANOVA on concern about being accused of breaching academic integrity (F = 2.
 - [An AI chatbot-based language learning companion (Ellie) was associated with significant improvements in English proficiency among Korean high school students](ellie-chatbot-english-proficiency-gains.md) — related
 - [Male and female students did not differ significantly in any of the questions about students' views towards early clinical exposure](ece-attitudes-no-gender-differences.md) — reports the opposite
 - [Female students reported positive attitudes toward online active learning strategies across cognitive, emotional, and behavioral dimensions](positive-attitudes-online-active-strategies-pe.md) — related
+- [Female students outperformed male students on post-test performance after using generative chatbots](chatbot-female-students-outperformed-males-post-test.md) — related
+- [High school students rated their attitudes toward AI more positively after a six-lesson AI chatbot-integrated unit than before it, most of all on the behavioral dimension (d = 1.08), with no control group](chatbot-instruction-improved-attitudes-toward-ai.md) — related
+- Gender and usage frequency affected vocabulary diversity only: male students and once-a-day-or-more users used more unique words, with no differences in the other parameters — related

@@ -48,3 +48,4 @@ The authors analyze the limitation of SHAP and LIME local explanations using the
 ## Related Claims
 - [SHAP and LIME agree on which factors are influential in individual predictions and on their direction of effect.](shap-lime-agree-on-local-explanations.md) — reports the opposite
 - [Individualized Shapley values decompose a learner's predicted score into actionable per-feature contributions](individualized-shapley-score-breakup.md) — reports the opposite
+- [In a machine-learning model of self-rated user experience, conversational agents and adaptive feedback together contributed more than the sum of each alone](ml-ca-af-synergy-ux-prediction.md) — related

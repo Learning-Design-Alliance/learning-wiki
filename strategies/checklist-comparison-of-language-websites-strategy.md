@@ -39,8 +39,8 @@ A concrete procedure drawn from the study: design a checklist covering functiona
 
 ## Claims
 
-- [A comparative functionality and usability study of four English learning websites identifies their strengths and weaknesses for self-directed learners](../claims/comparative-technical-study-four-english-websites.md) [+M]
-- [Preliminary checklist results indicate a need to strengthen web performance to reinforce autonomous language students' experience](../claims/web-performance-strengthens-autonomous-learner-experience.md) [~W]
+- [Four free English-learning websites did worst on a functionality checklist at tracking learners' progress and assessing their speaking and writing](../claims/comparative-technical-study-four-english-websites.md) [+M]
+- [Free English-learning websites lack the first-use guidance, interaction and task feedback that self-directed learners need, a checklist review of four sites suggests](../claims/web-performance-strengthens-autonomous-learner-experience.md) [~W]
 
 ## Related Strategies
 

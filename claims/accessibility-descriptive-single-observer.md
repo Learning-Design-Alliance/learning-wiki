@@ -44,3 +44,4 @@ Structured classroom observation by the school inspector using a 12-item matrix 
 
 ## Related Claims
 - [Descriptive perception-scale results indicated more favorable student engagement in the PBL–STEAM–UDL condition across emotional engagement, cognitive persistence, and emotional regulation](descriptive-engagement-favorable-pbl-steam-udl.md) — related
+- [Observational and checklist evidence descriptively suggested fewer accessibility barriers in the PBL–STEAM–UDL condition](accessibility-barriers-descriptive-fewer-experimental.md) — possibly the same claim (merge candidate)

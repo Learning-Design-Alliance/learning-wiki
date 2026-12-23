@@ -55,3 +55,4 @@ Overview column asserting a PER research finding, citing Hake's interactive-enga
 - [Teaching data science and machine learning courses helps instructors understand the material at a deeper level and benefits their HEP research](teaching-dsml-deepens-instructor-understanding.md) — related
 - [Many workshop participants could articulate new scientific concepts post-workshop, often grounded in visual or embodied understanding](workshop-learning-gains-embodied-understanding.md) — related
 - [The conceptual ex-nihilo obstacle lies beyond what an average physics teacher is equipped to address, per the article's assessment](ex-nihilo-conceptual-obstacle-beyond-teacher-training.md) — related
+- Traditional teaching models were seen as ineffective for training critical thinking in science teacher candidates — related

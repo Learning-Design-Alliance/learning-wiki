@@ -51,3 +51,4 @@ Authors' own stated limitations in the Discussion: the design was a retrospectiv
 - [For the second trainee, surgical time and other outcomes showed no significant differences from pre-test to post-test after DST introduction, in one uncontrolled pre-post study](dsts2-no-significant-phase-differences.md) — related
 - [Robotic distal gastrectomy induction-phase performance did not differ significantly between a DST-experienced surgeon and conventionally trained, ESSQS-qualified surgeons](rdg-induction-no-dst-difference.md) — related
 - [Self-report bias is a stated limitation for younger students' usage data](self-report-bias-younger-students-limitation.md) — related
+- The evidence for interactive story techniques is limited to one small quasi-experiment in a single geographical area — related

@@ -51,3 +51,4 @@ Narrative review attribution: the article reports, citing Tanner-Smith et al. (2
 - [SEL programs implemented well show positive impacts on targeted skills and academic outcomes, including meta-analytic support](sel-programs-academic-outcomes.md) — related
 - [Universal school-based mental health promotion programs show varied positive outcomes in 27 of 29 reviewed studies](school-mental-health-promotion-varied-positive-outcomes.md) — a narrower finding that bears on this claim
 - AI literacy training produced a statistically significant outcome for university students, per the cited study — related
+- [The study's effect size (d = 0.26) exceeds the average reported for comparable professional development programs in recent meta-analyses but is smaller than some other benchmarks](pd-effect-size-above-meta-analytic-averages.md) — related

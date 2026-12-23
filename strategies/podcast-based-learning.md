@@ -70,6 +70,7 @@ Audio-only delivery imposes distinct cognitive demands: without visual support, 
 - [Support blind students' real-time code learning with flipped-classroom pacing, differentiated audio streams, and pre-course technical onboarding](flipped-onboarding-differentiated-audio-strategy.md)
 - [Use WhatsApp-mediated flipped pre-class podcast summarization with in-class collaborative discussion](whatsapp-podcast-flipped-preclass-strategy.md)
 - [Seven literature-based solutions for difficulties in podcast-based listening training](podcast-listening-difficulty-solutions.md)
+- [Integrate educational podcasts into commuting, reinforcing key concepts with periodic recaps and structured review](podcast-commuting-integration-strategy.md)
 
 ## Examples
 - **[BBC Bitesize](https://www.bbc.co.uk/bitesize)** — short curriculum-aligned audio segments embedded in structured lessons.

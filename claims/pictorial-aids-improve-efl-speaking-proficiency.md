@@ -51,3 +51,4 @@ Independent-samples t-test on post-test scores of 20 experimental and 20 control
 - [Control group showed only slight speaking gains from pre-test to post-test](control-group-slight-speaking-gain.md) — related
 - Traditional speaking activities increase EFL learners' speaking achievement — related
 - [NCS students showed a descriptive improvement in learning proficiency of 20.59% after using LiveBo, not statistically significant](livebo-proficiency-gain-20-percent-nonsignificant.md) — related
+- [EFL students using AI-based chatbots show significantly greater improvement than control-group students, with post-test speaking scores increasing by approximately 18%](chatbot-efl-speaking-gains.md) — related

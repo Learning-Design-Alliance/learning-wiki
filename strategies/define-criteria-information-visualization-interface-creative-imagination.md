@@ -17,7 +17,7 @@ sources:
 # Analyze, select, and define specific design criteria for an information visualization interface supporting children's creative imagination
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 quant-synthesis), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 review), `q3` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The article's methodological strategy is to analyze and select design criteria from reviewed publications and then define specific criteria that can guide the design of one artifact. As the abstract states, "The purpose was to analyze, select, and define specific criteria for designing an information visualization interface to support activities related to children's creative imagination." The strategy chains review-based analysis to concrete interface design decisions.
@@ -41,7 +41,7 @@ The article's methodological strategy is to analyze and select design criteria f
 
 ## Claims
 
-- [A systematic review of recently published works identified guidelines and principles for designing digital interfaces for children in creative educational contexts](../claims/systematic-review-children-interface-design-guidelines-creative-contexts.md) [+W]
+- [A review of 30 publications recommends simple navigation, basic gestures, clear feedback and familiar visual metaphors in creative digital interfaces for children aged 7 to 11](../claims/systematic-review-children-interface-design-guidelines-creative-contexts.md) [+W]
 
 ## Related Strategies
 

@@ -60,3 +60,4 @@ Descriptive analysis of a 22-item IMI questionnaire completed by the 21 particip
 - [Students whose vote did not select the winning topic report the same intrinsic motivation as students whose choice was received](non-received-choice-no-motivation-deficit.md) — related
 - [Pre-service educators' overall game playing competency was sufficient, with preparation strongest and evaluation weakest](preparation-strong-evaluation-weak.md) — related
 - [Students' perceptions of gamification as a facilitator of vocabulary training significantly decreased after the intervention](quizizz-training-perceptions-significant-decrease.md) — related
+- Students held very positive perceptions of the gamified CEFR-aligned program, with an overall mean of 4.50 on a 5-point scale — related

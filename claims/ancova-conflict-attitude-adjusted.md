@@ -52,3 +52,4 @@ ANCOVA on post-test scores adjusted for pre-test in the RCT; Table 4 reports F =
 - [Within the intervention group, attitude increased significantly on total score, subscale 1 and subscale 2, but not on subscale 3](within-group-intervention-attitude-change.md) — related
 - [Attitude-component learning effectiveness differed significantly by instructional strategy after covariate adjustment, favoring competence-oriented instruction](ancova-attitude-component-competence-oriented-significant.md) — related
 - [Control-group residents showed no significant change in total attitude or total skill scores under routine training](routine-training-no-change-medical-law-reasoning.md) — related
+- [After adjusting for pre-test scores, students in VR-supported sports training still had higher test scores and self-reported motivation and engagement than traditionally taught students (p < .001)](ancova-vr-training-significant-controlling-pretest.md) — related

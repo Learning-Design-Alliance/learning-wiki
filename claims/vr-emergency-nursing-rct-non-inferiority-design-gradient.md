@@ -53,3 +53,5 @@ The review's synthesis of 17 included studies (six RCTs, nine quasi-experimental
 - [RCT evidence comparing cadaveric with low-fidelity simulation is mixed: two RCTs favour cadaveric, one shows equivalence, one favours the bench model](cadaveric-vs-low-fidelity-simulation-mixed.md) — related
 - [Self-practicing ISBAR in desktop VR produced a superior learning outcome on sorting patient information compared with traditional paper-based simulation](desktop-vr-isbar-superior-sorting-outcome.md) — related
 - [Immersive and non-immersive VR video formats showed no significant difference in learning success for clinical procedures, though immersive VR was rated more positively](immersive-vs-non-immersive-vr-no-learning-difference.md) — related
+- [No significant difference in intention to help between immersive and non-immersive VR conditions](no-intention-to-help-difference-immersive-non-immersive-vr.md) — a narrower finding that bears on this claim
+- [VR-based learning produces larger gains in sailing-skill knowledge than traditional lectures](vr-greater-sailing-skills-knowledge-gains.md) — related

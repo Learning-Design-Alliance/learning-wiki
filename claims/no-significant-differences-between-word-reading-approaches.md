@@ -62,3 +62,4 @@ Meta-regression moderator analysis across the 37 interventions, which were coded
 - [No significant differences between Phonics + SfV and Phonics + Morphology on any outcome, including irregular word reading](no-condition-differences-sfv-versus-morphology.md) — a narrower finding that bears on this claim
 - [In Burt and Lewis's 1946 randomized experiments comparing reading methods, the visual/whole-word approach produced larger gains than phonics](burt-lewis-1946-visual-approach-larger-gains-than-phonics.md) — related
 - [Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — reports the opposite
+- [Grade-8 EFL learners' English word reading rose over five weeks in all three morphological programs, with no significant difference among groups](morphological-programs-improve-word-reading-equally.md) — related

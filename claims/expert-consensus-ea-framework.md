@@ -59,3 +59,4 @@ Expert consultation procedure: a synchronous Zoom meeting (~60 min) with seven e
 - [Charms Department faculty showed high readiness for the cultural change process, with twelve of thirteen survey respondents interested and a unanimous faculty vote to participate](charms-readiness-faculty-vote.md) — related
 - [Only 2 of 47 mathematics teaching quality instruments present an integrated IUA framework, and 35 have no IUA components](few-math-teaching-instruments-integrated-iua.md) — related
 - [An international Delphi panel of 18 experts, recruited from 27 contacts across medicine, veterinary medicine, epidemiology, nursing and public health, reached consensus on the tool components](axis-delphi-panel-18-experts.md) — related
+- Experts identify the ethical awareness skills postgraduate students should possess, grouped into seven AI ethics principles — related

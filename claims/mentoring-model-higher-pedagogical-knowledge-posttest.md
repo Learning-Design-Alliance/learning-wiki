@@ -48,3 +48,4 @@ Quasi-experimental pretest-posttest nonequivalent control group study with 60 st
 - [The lecturing-based learning process in the Biology Education program showed low student involvement and did not build pedagogical knowledge.](lecturing-low-involvement-pedagogical-gap.md) — related
 - [The mentoring and conventional groups did not differ significantly in pedagogical knowledge at pretest.](mentoring-pretest-no-significant-difference.md) — related
 - [Mentored simulation training with a 3D-printed coronary simulator produced higher procedural efficacy scores than conventional video training in final-year medical students](simulation-training-higher-ica-efficacy-score.md) — related
+- [Students taught by teachers who participated in the online video-based professional development program scored significantly higher on the biology posttest than control students (d = 0.26)](pd-program-higher-biology-posttest.md) — related

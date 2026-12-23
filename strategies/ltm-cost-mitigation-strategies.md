@@ -56,6 +56,7 @@ Because "the high cost of LTM equipment limits scalability in low-income areas",
 - [Curated repository of vetted QISE curricula plus multi-mechanism access to laboratory equipment](qise-curriculum-repository-and-equipment-access-strategy.md)
 - [Provide low-cost VR hardware and software accessible via personal computers and mobiles, and use educational video games more widely](low-cost-accessible-vr-dental-strategy.md)
 - [Use asymmetric VR-plus-desktop collaboration to involve more learners with the same number of VR kits](asymmetric-vr-desktop-more-learners-fewer-kits.md)
+- [Prioritize scalable, offline-capable digital solutions and teacher training in self-directed pedagogies over high-cost hardware infrastructure in resource-constrained schools](offline-capable-frugal-steam-tech-strategy.md)
 
 ## Examples
 -

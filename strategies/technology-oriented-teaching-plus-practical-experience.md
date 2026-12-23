@@ -17,7 +17,7 @@ sources:
 # Prepare students for changing working life through technology-oriented teaching and learning combined with practical experience
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · no claims cited
 
 ## Description
 The article recommends that, to prepare students for changing working-life requirements, "a technological-oriented teaching and learning process as well as gaining practical experience is crucial for students". It implements this strategy in higher education by using VR-based immersive virtual learning environments, which provide new opportunities for practical experience and more immersive, engaging involvement in the learning process.
@@ -42,9 +42,6 @@ The article recommends that, to prepare students for changing working-life requi
 
 ## Claims
 
-- [Changing, digitalised working life requires new and modified competences that education must respond to](../claims/industry-4-0-competence-requirements-education.md) [+W]
-- [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](../claims/ux-user-study-immersive-vle.md) [+W]
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](../claims/vr-intensifies-immersive-engaging-learning.md) [+W]
 
 ## Related Strategies
 

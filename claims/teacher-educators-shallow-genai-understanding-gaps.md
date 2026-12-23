@@ -62,4 +62,4 @@ Narrative synthesis finding from the review's professional knowledge gaps theme,
 - [Barriers to seamless GenAI integration include limited accessibility, insufficient bias mitigation, and tool availability prioritized over curriculum alignment](genai-integration-barriers-accessibility-bias-alignment.md) — related
 - [Digital literacy reduced to instrumental and technical training is inadequate; authentic digital literacy requires critical understanding of techno-media languages](digital-literacy-beyond-instrumental-training.md) — related
 - [TPACK-framed studies report teacher concerns, beliefs, attitudes and training effectiveness as factors, and curriculum, infrastructure and ineffective professional development as barriers, to ICT integration](tpack-studies-factors-barriers-ict-integration.md) — related
-- [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related
+- [Assistive technology extends access to biliteracy instruction when aligned with instructional goals, while evidence for AI tools is still preliminary](assistive-ai-technology-extends-access.md) — related

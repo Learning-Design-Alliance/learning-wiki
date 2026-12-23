@@ -54,3 +54,4 @@ Secondary outcome measured post-semester with the 17-item Learning Engagement Sc
 - [BOPPPS with virtual simulation yields significantly higher total internship performance scores than traditional teaching (d = 3.12)](boppps-virtual-simulation-higher-internship-performance.md) — related
 - [BOPPPS-based blended teaching produces significantly higher overall course scores than traditional lecture-based teaching](boppps-higher-overall-course-scores.md) — related
 - [Blended BOPPPS teaching is associated with higher total scores than lecture-based learning in Chinese medical undergraduates](blended-boppps-higher-total-scores.md) — related
+- [Nursing students taught with BOPPPS reported higher overall learning engagement than an earlier cohort taught with traditional lectures, though vigor did not differ significantly](boppps-raises-learning-engagement-blood-purification-nursing.md) — reports the opposite

@@ -71,3 +71,4 @@ Qualitative analysis of open-ended satisfaction items. Students also noted "inte
 - [Students showed high satisfaction with and acceptance of the blended learning concept and NESTOR](high-student-acceptance-blended-learning-nestor.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Participants report high satisfaction with the e-learning program, with most willing to recommend it to colleagues](elearning-abuse-program-high-satisfaction.md) — related
+- [Overall satisfaction and satisfaction with knowledge- and skill-oriented objectives did not differ between the blended and traditional courses](satisfaction-no-difference-blended-traditional.md) — related

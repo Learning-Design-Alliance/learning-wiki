@@ -47,6 +47,7 @@ The authors state that future work will concentrate on "refining and promoting t
 ## Related Strategies
 
 - [Two consecutive implementation-and-evaluation cycles informed by Comprehensive Dynamic Trials](comprehensive-dynamic-trial-iterative-cycles.md)
+- [Iteratively refine the inquiry manual and replicate on a broader participant scope](refine-inquiry-manual-videos-and-broader-replication.md)
 
 ## Examples
 -

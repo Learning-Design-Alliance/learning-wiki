@@ -45,6 +45,7 @@ The article's intervention gives all classes weekly TIPS interactive homework re
 ## Related Strategies
 
 - [Connect with Parents Early in the School Year](connect_with_parents_early_in_the_school_year.md)
+- [Consult school boards early and use phone calls plus teacher-sent reminders to recruit schools and parents for classroom research.](school-board-consultation-recruitment-strategy.md)
 
 ## Examples
 -

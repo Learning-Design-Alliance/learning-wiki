@@ -1,7 +1,7 @@
 ---
 type: claim
-title: VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction
-description: VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction
+title: "Secondary physics students in a class using VR simulations reported higher motivation than a class doing conventional laboratory work"
+description: "Secondary physics students in a class using VR simulations reported higher motivation than a class doing conventional laboratory work"
 id: vr-instruction-higher-learner-motivation
 status: review
 generated:
@@ -16,18 +16,19 @@ sources:
     author: "Enǎchescu, V. A., Vulpe, M.-I., & Băltărețu, C."
     q: 2
     i: "?"
+    n: 94
     kind: causal
     rigour: 1
 ---
 
-# VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction
+# Secondary physics students in a class using VR simulations reported higher motivation than a class doing conventional laboratory work
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · n=94
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students in the VR-supported instruction group reported significantly higher learner motivation than students in the conventional laboratory control group. [→ Enǎchescu 2026](#enachescu-2026)
+`q2 i?` Students in the VR-supported instruction group reported higher motivation than students in the conventional laboratory class (4.48 vs 3.56 on a 5-point scale). [→ Enǎchescu 2026](#enachescu-2026)
 
 ## Evidence
 
@@ -35,9 +36,9 @@ sources:
 
 Enǎchescu, V. A., Vulpe, M.-I., & Băltărețu, C. (2026). Immersive Virtual Reality as a Pedagogical Catalyst for Experiential Learning and Conceptual Development in Secondary STEM Education. International Journal of Education, Leadership, Artificial Intelligence, Computing, Business, Life Sciences, and Society, 5(1), 130-143. https://doi.org/10.65222/VIRAL.2026.2.15.35
 
-`q2 · i?` · `causal · r1`
+`q2 · i?` · `n=94` · `causal · r1`
 
-In the same quasi-experimental study of 94 secondary students, motivational and affective responses were captured through validated self-report instruments. The article reports significantly higher "learner motivation among students exposed to VR-supported instruction" than controls.
+In the same quasi-experimental study of 94 secondary students, in two intact classes of 47, motivation was measured once, after the unit, with a self-report questionnaire. The VR class averaged 4.48 (SD 0.26) and the laboratory class 3.56 (SD 0.29). The article calls the difference significant but prints no test of it and no effect size.
 
 > "Findings indicate significantly higher levels of conceptual comprehension and learner motivation among students exposed to VR-supported instruction."
 
@@ -50,4 +51,4 @@ In the same quasi-experimental study of 94 secondary students, motivational and 
 - [Review syntheses: VR/AR most often improved academic achievement and motivation, but sometimes performed no better than conventional technologies](vr-ar-advantages-achievement-motivation-with-null-contrast.md) — a broader claim this one bears on
 - [VR and conventional teaching produce equivalent short-term learning success in a quasi-randomized field experiment](vr-unit-equivalent-short-term-learning-success.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — related
-- [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related
+- [Secondary physics students in a class using VR simulations scored higher on a conceptual post-test than a class doing conventional laboratory work](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — related

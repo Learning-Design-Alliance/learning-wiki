@@ -51,3 +51,4 @@ Three naturalistic viewing fMRI studies (Studies 1–3) showing right IPS number
 - [Boys and girls show no gender difference in overall early math achievement on the TEMA-3](no-gender-difference-tema3-overall-math-achievement.md) — related
 - [Within the number processing network, girls and boys show statistical equivalence in neural maturity and no variance differences](number-network-roi-gender-equivalence.md) — a broader claim this one bears on
 - [Math ability predicts neural maturity in the same brain regions for boys and girls, with no gender-by-ability interaction](math-ability-predicts-neural-maturity-no-gender-interaction.md) — related
+- [The intervention effect did not differ between girls and boys at the 7-month follow-up](no-sex-difference-in-language-intervention-effect.md) — related

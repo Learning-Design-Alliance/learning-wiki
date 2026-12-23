@@ -54,3 +54,5 @@ Four-week follow-up in the quasi-experimental study: participants retook the kno
 - [The VR group's four-week retention advantage over traditional instruction was smaller but statistically significant after baseline adjustment](vr-four-week-retention-advantage-fidic.md) — related
 - [VR group showed higher one-week knowledge retention than lecture group (d = 1.53)](vr-higher-one-week-retention.md) — related
 - [Knowledge retention remains at 85.2% four weeks after VR-based weaving training, versus 69.4% for controls](vr-weaving-knowledge-retention-four-weeks.md) — related
+- [Novices trained in welding only in VR still outperformed traditionally trained peers on physical equipment four weeks later](vr-welding-retention-four-week.md) — related
+- [VR-only training produced superior virtual-to-real skill transfer on a physical welding post-test versus traditional training in novice trainees](vr-only-welding-superior-physical-skill-transfer.md) — related

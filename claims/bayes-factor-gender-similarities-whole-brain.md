@@ -55,3 +55,4 @@ Whole-brain Bayes Factor analysis with a Cauchy prior width of 0.707, complement
 - [Children engaged number-selective neural responses in the intraparietal sulci during educational videos, and boys and girls did so equally](ips-number-selectivity-equivalent-genders.md) — related
 - [Within the number processing network, girls and boys show statistical equivalence in neural maturity and no variance differences](number-network-roi-gender-equivalence.md) — a narrower finding that bears on this claim
 - [In one small right posterior parietal region, girls showed greater neural variance than boys at equal mean activation](girls-greater-variance-right-posterior-parietal.md) — related
+- [The intervention effect did not differ between girls and boys at the 7-month follow-up](no-sex-difference-in-language-intervention-effect.md) — a narrower finding that bears on this claim

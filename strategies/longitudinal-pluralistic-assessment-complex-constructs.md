@@ -55,6 +55,7 @@ The article recommends that investigating relationships between reflection and c
 - [Advance AI-motivation research through theory-driven, pedagogically explicit, longitudinal designs covering broader motivational constructs](future-ai-motivation-research-recommendations.md)
 - [Future CT-in-ELT research should prioritise inclusive, data-driven, longitudinal approaches integrating pedagogical experimentation and sociocultural perspectives](ct-elt-future-research-recommendations.md)
 - [Evaluate simulation training with pre- and post-simulation objective tests and delayed retention assessment](pre-post-osats-retention-evaluation-strategy.md)
+- [Shift from static, score-centric evaluation to multidimensional, developmental, process-based assessment frameworks in competency-based medical education](multidimensional-developmental-assessment-framework-strategy.md)
 
 ## Examples
 -

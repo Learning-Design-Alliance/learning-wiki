@@ -51,3 +51,4 @@ Meta-analysis of 4 pre-post contrast studies (N = 120) without control groups. T
 - [Extensive reading benefits vocabulary learning across all age groups, with the largest effect for children (d = 5.18), though most subgroup estimates rest on very few studies](extensive-reading-vocabulary-across-age-groups.md) — related
 - [Incidental vocabulary exposure produces reliable learning, but learners pick up only a small share of the unknown words they meet](incidental-vocabulary-exposure-limited.md) — related
 - [Extensive reading has a very large positive effect on English vocabulary learning in between-group comparisons (d = 1.32)](extensive-reading-large-effect-vocabulary-group-contrasts.md) — related
+- [In the experimental group, total words and unique words showed no significant pre-to-post difference after ChatGPT exposure](chatgpt-no-significant-vocabulary-gain-total-unique-words.md) — related

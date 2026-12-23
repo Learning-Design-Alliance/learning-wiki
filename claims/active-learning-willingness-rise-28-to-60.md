@@ -49,3 +49,4 @@ Behavioral-intention measure comparing pre-test and post-test survey responses i
 - [Most nurses (91.19%) are willing to undertake further infectious disease emergency training, and willingness is associated with competence scores](willingness-further-training-competence.md) — related
 - [BLS and ALS knowledge scores rose significantly from pre-test to post-test after KSS training in one uncontrolled pre-post study, with BLS rising 15 points](kss-training-improves-bls-als-scores.md) — related
 - [VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)](vr-increases-foreign-student-interest-in-chinese-ich.md) — related
+- Participants viewed the iVR experience as a strong starting point for renewed interest in the Jai-Alai as heritage, spectacle, and sport. — a narrower finding that bears on this claim

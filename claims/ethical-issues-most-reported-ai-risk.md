@@ -116,3 +116,5 @@ Content analysis of risks/limitations across the 18 included studies, coded into
 - [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — related
 - [A systematic review found 92% of GenAI tools used for supporting learning are transparent only to AI experts, not to educators, students, or other stakeholders](92-percent-genai-learning-tools-transparent-only-to-experts.md) — related
 - [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — related
+- Classroom observations document algorithmic bias and oversimplified AI interpretations of contested historical events, creating teachable moments for algorithm awareness — related
+- Experts identify the ethical awareness skills postgraduate students should possess, grouped into seven AI ethics principles — related

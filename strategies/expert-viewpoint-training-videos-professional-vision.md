@@ -62,6 +62,7 @@ The article recommends that, given the visual nature of classroom events, teache
 - [Combine video-based reflection on one’s own teaching with reappraisal and mindfulness-based strategies to foster professional vision and well-being.](reflection-reappraisal-mindfulness-combination.md)
 - [Strengthen teachers' capacity to evaluate and foster SEL and increase communication among students, parents and teachers](teacher-sel-training-and-communication-strategy.md)
 - [Use wearable eye-trackers and gaze-based feedback to develop teachers' professional vision](gaze-feedback-teacher-professional-vision-strategy.md)
+- [Select video vignettes with stronger emphasis on inclusive practices and heterogeneity-related classroom situations for professional vision research and training](select-inclusion-focused-video-vignettes.md)
 
 ## Examples
 -

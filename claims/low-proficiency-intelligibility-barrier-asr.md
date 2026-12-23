@@ -55,3 +55,4 @@ From the interview analysis in the Results and discussion section: some particip
 - [ASR recognition accuracy is degraded by testing environment and network conditions, per learner reports](asr-recognition-environment-network-limits.md) — related
 - [Learners perceive ASR scoring as more objective and fair than teacher assessment](asr-scoring-perceived-objectivity.md) — related
 - [Participants valued collaboration across training levels and did not perceive English-language cases as a major barrier](ccd-oncology-cross-level-collaboration-language.md) — related
+- [Interviewed learners valued a dictionary app's native pronunciation models and self-recording, and a teacher's encouragement and feedback](laad-usefulness-and-teacher-impact-themes.md) — related

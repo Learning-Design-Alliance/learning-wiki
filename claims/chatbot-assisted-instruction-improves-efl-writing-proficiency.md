@@ -52,3 +52,6 @@ Quasi-experimental comparison of 40 EFL students at IAIN Curup split into a cont
 - [Flipped classroom instruction produced significantly better post-test writing scores than traditional instruction among Iraqi EFL sophomores](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [ChatBot-assisted instruction raised EFL students' writing self-efficacy, with scores increasing from 20.46 to 30.38](chatbot-instruction-raises-efl-writing-self-efficacy.md) — related
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](decision-tree-chatbot-no-significant-achievement-gain.md) — related
+- [Essays that students wrote with AI chatbot assistance scored significantly higher than essays by students writing without it](ai-assisted-students-higher-posttest-than-unassisted.md) — related
+- The AI chatbot group's N-Gain of 0.72 (high category) exceeded the control group's 0.38 (middle category) — related
+- [EFL students using AI-based chatbots improved more in writing than a traditionally taught group, with their post-test scores rising by approximately 15%](chatbot-efl-writing-gains.md) — related

@@ -47,6 +47,7 @@ Drawing on the pilot study's observed individual variability, the article recomm
 
 - [For young learners, adapt instructional support level rather than only task difficulty, and investigate adaptive features in isolation](adapt-support-not-just-difficulty-young-learners.md)
 - [Develop adaptive LLM learning-by-teaching systems that dynamically adjust to a learner's input style and cognitive capacity](st-adaptive-llm-lbt-input-style-adjustment.md)
+- [Integrate extended reality into fire safety education programs for all age groups](xr-fire-safety-education-integration-strategy.md)
 
 ## Examples
 -

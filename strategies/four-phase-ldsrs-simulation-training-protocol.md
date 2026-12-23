@@ -81,6 +81,7 @@ The article describes a standardized simulation-based training protocol structur
 - [Lead caregiver skills training with an expert-demonstration video before booklet and bedside practice](video-first-caregiver-skills-training-strategy.md)
 - [Teach a procedure face-to-face using the four Peyton steps: demonstration, demonstration with explanation, learner-guided demonstration, learner performance with feedback](peyton-4step-doffing-workshop-strategy.md)
 - [Guided-then-unassisted three-attempt simulation protocol with expert reference postures for hands-on procedural skills](guided-unassisted-three-attempt-protocol.md)
+- [Deliver Behavioural Skills Training as a six-step sequence: describe the skill, provide a written description, demonstrate, have the trainee practise, give feedback during practice, and repeat practice and feedback to mastery](bst-six-step-staff-training.md)
 
 ## Examples
 -

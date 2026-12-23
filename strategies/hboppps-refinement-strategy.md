@@ -63,6 +63,8 @@ The authors recommend specific refinements to improve HBOPPPS efficiency while r
 - [Extend the integrated \"W + flipped classroom\" and \"B + BOPPPS\" model to other engineering courses while continuously optimizing design and teacher skills](wfc-boppps-application-to-engineering-courses.md)
 - [Design refinements to reduce time burden of Socratic AI study tools](socratic-ai-time-burden-reduction-strategy.md)
 - [Student-proposed refinements for inverted classroom implementation: coordinate timing, extend discussion, and use social media groups](inverted-classroom-student-suggested-refinements.md)
+- [Iteratively refine the inquiry manual and replicate on a broader participant scope](refine-inquiry-manual-videos-and-broader-replication.md)
+- [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
 
 ## Examples
 -

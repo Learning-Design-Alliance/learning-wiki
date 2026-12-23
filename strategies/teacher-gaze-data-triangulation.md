@@ -41,6 +41,7 @@ Because gaze data alone do not reveal why teachers draw their attention to speci
 - [Triangulate eye-tracking data with other methods (thinking aloud, recall interviews) rather than interpreting ET data alone](triangulate-et-with-recall-methods.md)
 - [Triangulate implicit gaze-proportion measures of teacher priority with established explicit self-report measures in future research](triangulate-gaze-proportions-explicit-priority-measures.md)
 - [Future research should measure both explicit stereotypes and implicit bias toward students with learning problems](measure-explicit-and-implicit-teacher-bias.md)
+- [Use multi-method triangulation combining eye-tracking, verbal data, and questionnaires to assess professional vision](multi-method-triangulation-professional-vision.md)
 
 ## Examples
 -

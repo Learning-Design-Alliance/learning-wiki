@@ -57,3 +57,4 @@ Within-subject comparison of System Usability Scale scores across the two naviga
 - [Training time and path length did not differ significantly between treadmill and gamepad navigation](no-significant-training-time-or-path-length-difference.md) — related
 - [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — possibly the same claim (merge candidate)
 - [The VR education system scores statistically significantly higher on the System Usability Scale than traditional paper-based education, though the total is only average](vr-system-usability-scale-superior-but-average.md) — related
+- Adolescent athletes rated the VR-EBTM application usable, with SUS scores reported as (89.70 / 84.20) out of 100 — related

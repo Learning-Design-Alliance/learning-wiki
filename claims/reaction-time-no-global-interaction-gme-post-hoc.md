@@ -50,3 +50,4 @@ Reaction time for correct 'b'/'d' responses was analyzed in the same mixed-model
 - [Fine motor-enriched 'b'/'d' training improved first-grade children's letter recognition accuracy more than non-motor training, immediately and at one-day retention](fine-motor-enriched-letter-recognition-better-than-control.md) — related
 - [A significant global group-time interaction was found for 'b'/'d' recognition accuracy across the three training groups](global-group-time-interaction-bd-accuracy.md) — related
 - [Both motor-enriched groups reported higher intrinsic motivation than the control group, with no difference between them and no correlation with accuracy](motor-enriched-higher-intrinsic-motivation.md) — related
+- [Both training groups were faster on the critical trials of a visual scanning test after training than before, with no difference between VR and PC training and no untrained group](visual-scanning-time-effect-whole-sample.md) — related

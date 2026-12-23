@@ -52,6 +52,7 @@ The authors recommend incorporating simulation-based procedural workshops into c
 ## Related Strategies
 
 - [Practice frame assembly outside the operating room to mitigate prolonged procedure times for trainees](prior-frame-assembly-practice-mitigates-prolonged-times.md)
+- [Adopt segmented time-limited teaching (TST) for spinal puncture and similar complex procedural skills curricula](adopt-tst-procedural-skills-curricula.md)
 
 ## Examples
 -

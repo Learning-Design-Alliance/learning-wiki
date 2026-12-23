@@ -48,3 +48,4 @@ ANOVA on the qualitative rating items in the user study found significant advant
 - [Comprehension and transfer did not differ significantly between exploRNN and text, though transfer descriptively favored exploRNN](explornn-comprehension-transfer-null.md) — related
 - [Participants liked the co-created stories (mean likability 8.61) and perceived them as coherent (mean coherence 8.28) on a 1-10 scale](icub-stories-liked-and-coherent-ratings.md) — related
 - [Learners using a text-based environment showed significantly better recall of RNN terminology than learners using exploRNN](text-group-better-recall-than-explornn.md) — related
+- [Undergraduate/graduate participants learning neural networks in an XR headset report higher user satisfaction and are more likely to recommend the system than desktop users](xr-higher-satisfaction-and-recommendation-than-desktop.md) — related

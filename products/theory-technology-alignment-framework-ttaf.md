@@ -28,4 +28,4 @@ A framework proposed by Marusic et al. for health-professions educators and digi
 -
 
 ## Key Sources
-- Marusic Ana, Gallagher Steve, Haldane Victoria, Buljan Ivan, Bajpai Shweta, Semwal Monika, Bajpai Ram, Car Josip, Ho Andy Hau Yan. (2019). Health Professions' Digital Education: Review of Learning Theories in Randomized Controlled Trials by the Digital Health Education Collaboration. J Med Internet Res. https://doi.org/10.2196/12912
+- Bajpai, S., Semwal, M., Bajpai, R., Car, J., & Ho, A. H. Y. (2019). Health Professions' Digital Education: Review of Learning Theories in Randomized Controlled Trials by the Digital Health Education Collaboration. J Med Internet Res. https://doi.org/10.2196/12912

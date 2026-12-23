@@ -10,10 +10,10 @@ generated:
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
-  - id: rauf-a-2026
+  - id: aliyev-et-al-2026
     resource: "https://doi.org/10.2196/75516"
-    title: "Rauf A, Backhaus J, Hammer S, König S. (2026). Comparing the Weighted Gain Score and a Rasch-Based Approach for Estimating Learning Outcomes in Medical Education: Quantitative Study. JMIR Medical Education. https://doi.org/10.2196/75516"
-    author: Rauf A, Backhaus J, Hammer S, König S.
+    title: "Aliyev, R., Backhaus, J., Hammer, S., & König, S. (2026). Comparing the Weighted Gain Score and a Rasch-Based Approach for Estimating Learning Outcomes in Medical Education: Quantitative Study. JMIR Medical Education. https://doi.org/10.2196/75516"
+    author: "Aliyev, R., Backhaus, J., Hammer, S., & König, S."
     q: 3
     i: "?"
     kind: associational
@@ -27,13 +27,13 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Pearson correlations between WGS and RLG were r=0.93 (empirical) and r=0.92 (simulated), both P<.001, and identical across µ=30, 50, 70. [→ Rauf A 2026](#rauf-a-2026)
+`q3 i?` Pearson correlations between WGS and RLG were r=0.93 (empirical) and r=0.92 (simulated), both P<.001, and identical across µ=30, 50, 70. [→ Aliyev et al. 2026](#aliyev-et-al-2026)
 
 ## Evidence
 
-### Rauf A 2026
+### Aliyev et al. 2026
 
-Rauf A, Backhaus J, Hammer S, König S. (2026). Comparing the Weighted Gain Score and a Rasch-Based Approach for Estimating Learning Outcomes in Medical Education: Quantitative Study. JMIR Medical Education. https://doi.org/10.2196/75516
+Aliyev, R., Backhaus, J., Hammer, S., & König, S. (2026). Comparing the Weighted Gain Score and a Rasch-Based Approach for Estimating Learning Outcomes in Medical Education: Quantitative Study. JMIR Medical Education. https://doi.org/10.2196/75516
 
 `q3 · i?` · `associational · r2`
 

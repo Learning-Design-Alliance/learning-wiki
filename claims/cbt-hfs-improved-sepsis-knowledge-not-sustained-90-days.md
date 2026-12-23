@@ -53,3 +53,5 @@ One-group pretest-posttest QI study with 36 nurses at pretest, 29 at posttest an
 - [The empathy-score gains of operating room nursing students after role-playing training persist at 1 month, with no significant change between the immediate and 1-month posttests](empathy-gains-persist-one-month-role-playing.md) — related
 - [STI knowledge scores rose by 3.846 points from pre-test to post-test 2 at the 15-day follow-up in one group with no comparison group (p < 0.001)](previna-sti-knowledge-gain-retained-15-days.md) — related
 - [Empathy gains after training can decline over time, and most studies lack follow-up](empathy-decline-over-time-weak-follow-up.md) — related
+- [Employees trained with the VRICA virtual reality programme retained more IP knowledge at 90 days than matched e-learning employees, while the article contradicts itself on blended training](vrica-superior-90-day-retention-with-decay.md) — related
+- [Employees trained with the VRICA virtual reality programme reported higher engagement than matched employees given e-learning, while the article contradicts itself on blended training](vrica-post-training-engagement-higher.md) — related

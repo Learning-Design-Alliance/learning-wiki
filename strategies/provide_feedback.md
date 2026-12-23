@@ -66,6 +66,7 @@ Feedback is among the most powerful influences on learning, but its effects are 
 - [Prioritize teacher-provided, content-specific feedback in K-12 settings, and build students' capacity to give peer feedback](prioritize-teacher-content-specific-feedback-k12.md)
 - [Provide peer process feedback earlier in the curriculum, when students are still developing their tutorial behavior](peer-feedback-early-in-curriculum.md)
 - [Design assessment so students can act on feedback and close the performance gap](closing-the-gap-resubmission-strategies.md)
+- [Use AI feedback for immediate revision tasks and reserve instructor feedback for building durable accessibility understanding](ai-for-immediate-instructor-for-durable-accessibility-learning.md)
 
 ## Examples
 - **ASSISTments** ([https://www.assistments.org](https://www.assistments.org)) — math homework platform delivering immediate, step-level feedback to students and error reports to teachers.

@@ -53,3 +53,5 @@ Weighted OLS regression on the megastudy's primary outcome (average Zearn Math l
 - [Forecasts of intervention efficacy by scientists, platform staff, and teachers were overly optimistic by a factor of 30 or more, though rank orders correlated across forecasters](nudge-efficacy-forecasts-overly-optimistic.md) — related
 - [Weekly 'status of competition' notification emails were associated with significant increases in questions answered and player participation on notification days.](weekly-notification-emails-boost-participation.md) — related
 - [Personalised nudge emails after missed tutorials produced a large and significant attendance increase, per the quasi-natural experiment the article cites](nudge-emails-increase-attendance.md) — related
+- [Classroom observations recorded nudging-responsive engagement behaviors in the Voscreen group](voscreen-engagement-observation-patterns.md) — related
+- [Open distance learners sent WhatsApp reminders attended more e-tutorials than a non-randomised comparison group with standard notifications only (3.63 vs 1.39 of eight sessions)](whatsapp-nudges-increase-etutorial-attendance-odl.md) — related
