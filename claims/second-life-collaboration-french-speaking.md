@@ -50,3 +50,4 @@ Hsiao, Yang, and Chu's study with 23 college students learning French in Second 
 ## Related Claims
 - [Speaking practice opportunities and teacher support reduced classroom anxiety and increased self-efficacy for one learner](speaking-practice-reduced-flca-increased-self-efficacy.md) — related
 - [Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course](intensive-esl-quebec-corpus-study-design.md) — related
+- [Foreign language knowledge influences attention and engagement in digital collaborative environments](foreign-language-knowledge-engagement.md) — related

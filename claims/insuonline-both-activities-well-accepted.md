@@ -60,3 +60,4 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [The board game was feasible and acceptable: most preschool children rated Gem Heroes as very fun and easy to understand across both studies](gem-heroes-feasibility-ratings.md) — related
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
 - [The Happy Teeth gamified app was highly acceptable, with 87% of children reporting they liked it and 68% of surveyed parents agreeing they would recommend it to other parents](happy-teeth-high-child-parent-acceptability.md) — related
+- [Children rated the VR experience significantly more acceptable than an active video/mobile-game control in a pilot RCT](vr-higher-child-acceptability-than-active-control.md) — related

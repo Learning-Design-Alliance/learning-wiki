@@ -121,3 +121,4 @@ Second-hand attribution: the article reports that Gegner et al. (2009) found pre
 - [Twenty of 36 reviewed articles tested or recommended Mayer's multimedia learning principles, which the review treats as the foundation of the content domain](mayer-principles-foundation-content-domain-postgraduate-me.md) — related
 - [The proposed system's content model treats concepts as the smallest indivisible parts of a topic that are transferred to the knowledge base for relocation](concept-as-smallest-indivisible-knowledge-unit.md) — related
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — related
+- [The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition](ivr-lesson-minimal-design-mayer-principles.md) — related

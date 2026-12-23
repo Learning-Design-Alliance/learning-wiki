@@ -52,3 +52,4 @@ Independent t-test on speed scores with line spacing manipulated within subjects
 - [Reading speed (legibility) is more sensitive to typographical factors than comprehension and recall](legibility-more-sensitive-than-comprehension-recall.md) — reports the opposite
 - [Font type, font size, and line spacing have no significant effect on EFL learners' reading comprehension](typography-no-effect-comprehension-efl.md) — a broader claim this one bears on
 - [None of the typographical factors (font type, font size, line spacing) significantly affects EFL learners' delayed recalling](typography-no-effect-recalling-efl.md) — related
+- [Text presentation has a significant effect on reading and comprehension for people with dyslexia](text-presentation-significant-effect-dyslexia.md) — related

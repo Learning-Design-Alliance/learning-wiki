@@ -77,6 +77,7 @@ The article recommends adopting RCDP in nursing education because it provides im
 - [Half-day repetition training sessions with new scenarios and raised performance expectations](half-day-repetition-training-sessions-strategy.md)
 - [Provide three kinds of feedback during simulation-based skill acquisition: automatic simulator feedback, instructor feedback during training, and post-session debriefing](three-source-feedback-simulation-skill-acquisition.md)
 - [Use structured debriefing sessions that connect skill performance to Bjørk's model concepts](structured-debriefing-bjork-model-reflection.md)
+- [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
 
 ## Examples
 -

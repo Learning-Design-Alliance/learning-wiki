@@ -86,3 +86,4 @@ AttrakDiff questionnaire administered post-session; the VR condition "significan
 - [Participants in the VR condition showed more physical engagement, exploration and sharing behavior than slides participants](vr-condition-greater-physical-engagement-and-exploration.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Afternoon sessions show higher oral temperature and more disturbed mood states than morning sessions across all three treatments](cl-afternoon-mood-disturbance-higher-oral-temperature.md) — related
+- [Positive affect was higher and negative affect lower with dynamic wayfinding cues, with significant group differences on both GEQ measures](wayfinding-cues-affect-vr.md) — related

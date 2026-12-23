@@ -50,3 +50,4 @@ Paired t-test on the 100-point computer-based theoretical examination (A1–A4 a
 - [Theoretical and practical examination scores rose from pre-intervention to post-intervention in one uncontrolled pre-post study after checklist-based core competency training](checklist-competency-training-exam-scores-improved.md) — related
 - [A dermatology E-learning programme produced a significant pre-to-post knowledge gain in GP residents (Cohen's d = 0.51)](elearning-significant-prepost-knowledge-gain-gp-residents.md) — related
 - [Only the SGRQ total score improved significantly after the home programme (mean change −6.53, p = 0.04), indicating a probable clinically significant effect](sgrq-total-improvement-home-rehab.md) — related
+- [VR-related knowledge improved substantially, with 81.1% of students reaching satisfactory knowledge two months after a program in which 100% started unsatisfactory (Cohen's d = 1.15)](vr-knowledge-improvement-large-effect.md) — related

@@ -87,3 +87,5 @@ Neither group differed significantly from the median on loss of self-consciousne
 - [No significant between-group difference was found in overall flow status, flow antecedents, or flow experience](no-between-group-flow-difference.md) — reports the opposite
 - [A gamified exergaming intervention improves the time transformation and autotelic experience flow dimensions, but not overall dispositional flow](gamified-exergaming-flow-dimensions-time-transformation-autotelic.md) — related
 - [Flow experience does not differ between feedback and control groups in simulated laparoscopy](flow-no-group-difference-laparoscopy.md) — related
+- [VR simulation did not significantly increase overall learning flow, but did increase the action-awareness merging subdomain](vr-simulation-learning-flow-null-action-awareness-significant.md) — related
+- [Flow experience increased significantly with VRAM, but the flow dimension altered sense of time did not](vram-flow-increased-altered-time-did-not.md) — related

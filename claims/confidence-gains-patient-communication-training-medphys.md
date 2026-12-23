@@ -51,3 +51,4 @@ Paired pre- and posttraining confidence surveys were analyzed on a per-question 
 - [A four-module POCUS education programme significantly increased haemodialysis nurses' perceived confidence in ultrasound-based vascular access assessment (n = 15)](pocus-training-increases-nurse-cannulation-confidence.md) — related
 - [Small-group, communication-focused SP simulations increase pre-licensure nursing students' comfort and confidence in therapeutic communication](sp-simulation-increases-therapeutic-communication-comfort.md) — related
 - [Post-graduate dental students perceived increased confidence and self-efficacy in handling communication situations similar to those experienced in SBE sessions](sbe-perceived-confidence-dental-postgraduates.md) — related
+- [VR training produces significantly larger self-assessed gains in empathy, active listening, and conflict handling than traditional training](vr-training-self-assessed-soft-skill-gains.md) — related

@@ -47,6 +47,8 @@ As future work, the authors propose replacing the premade script with large lang
 - [Future direction: integrate large language models into branching virtual simulations for realistic dialogue generation and adaptive feedback](llm-integration-branching-simulation-future-strategy.md)
 - [Replace Wizard of Oz facilitation with generative AI chatbots and automated AI-driven assessment in future simulator iterations](generative-ai-replacement-for-woz-simulation-strategy.md)
 - [Use AI-controlled agents to replace human-controlled avatars for scalable virtual reality team training](ai-agents-replace-human-avatars-scalability.md)
+- [Three-stage API prompt engineering separating session context, decision-tree state, and user utterance to control LLM-driven training dialogue](three-stage-api-prompting-llm-training-dialogue.md)
+- [Have the child avatar respond vaguely to leading questions as implicit negative feedback](vague-reply-to-leading-questions-strategy.md)
 
 ## Examples
 -

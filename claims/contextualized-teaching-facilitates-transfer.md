@@ -195,3 +195,4 @@ Facilitator subtheme from interviews; participants reported that case-based teac
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — a narrower finding that bears on this claim
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — a narrower finding that bears on this claim
+- [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related

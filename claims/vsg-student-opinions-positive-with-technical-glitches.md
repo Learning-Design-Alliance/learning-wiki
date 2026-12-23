@@ -53,3 +53,4 @@ Secondary outcome: VSG-group students (n = 38) completed an evaluation form afte
 - [All three teachers expressed positive opinions about the CLE and reciprocal peer teaching treatment](cle-peer-teaching-positive-teacher-opinions.md) — related
 - [Trial games with voluntary physics students showed considerably improved understanding of quantum operations and positive feedback](endless-fun-trial-games-improved-understanding.md) — related
 - [Students experienced the serious game as fun, interesting, and educational](students-experienced-health-claims-game-as-educational-and-fun.md) — related
+- [Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues](c-ival-positive-feedback-themes.md) — related

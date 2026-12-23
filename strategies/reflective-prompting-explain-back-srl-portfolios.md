@@ -48,6 +48,7 @@ The article names explicit metacognitive scaffolding as the link between AI use 
 ## Related Strategies
 
 - [Promoting Self-Directed Learning Strategies](promoting_self-directed_learning_strategies.md)
+- [Structure chatbot vocabulary sessions around explicit self-regulated learning strategies](chatbot-srl-session-structure-strategy.md)
 
 ## Examples
 -

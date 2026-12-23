@@ -80,3 +80,4 @@ Survey of all 72 students with a 100% response rate, rated on five-point Likert 
 - [Learning satisfaction is significantly higher under ChatGPT-supported personalized adaptive learning than under traditional teaching](chatgpt-pal-learning-satisfaction-gain.md) — related
 - [GPT-group students reported greater self-directed learning, enthusiasm, communication-feedback gains, and interview logical reasoning, and lower interview anxiety, than control students](gpt-group-higher-engagement-lower-anxiety.md) — related
 - [Participant feedback scores do not differ significantly across experience groups and are uniformly favorable](simulator-feedback-favorable-no-group-difference.md) — related
+- [VR-arm students score higher on self-assessment statements about the pharmacist role, skills, and responsibilities than traditional-visit students](vr-higher-self-assessment-pharmacist-role.md) — related

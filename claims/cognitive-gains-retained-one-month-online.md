@@ -51,3 +51,4 @@ Bonferroni post-hoc pairwise comparisons following the repeated-measures ANOVA. 
 - [In the web-based workshop group, knowledge scores declined from posttest to 3-month follow-up in a within-group pre-post comparison](web-based-dlw-knowledge-decline-follow-up.md) — reports the opposite
 - [ICU nurses' MDRO infection control knowledge scores rose from baseline to 2 weeks and remained elevated at 3 months in a one-group pre-post study of repeated education](repeated-education-increased-mdro-knowledge-icu-nurses.md) — related
 - [Knowledge gains from both Jigsaw and traditional teaching persist to three months, with a small decline from post-intervention](knowledge-retention-three-months-both-methods.md) — related
+- [Knowledge scores decrease significantly four weeks after VR training but remain significantly higher than before training across all knowledge categories](vr-lv-knowledge-retention-four-weeks.md) — related

@@ -47,3 +47,4 @@ Authors' interpretation in the Discussion, not a tested result: designing and re
 - [Over 96% of flipped classroom residents express satisfaction, but 32.1% report increased time demands and 28.6% report greater self-presentation pressure](fc-satisfaction-and-implementation-challenges.md) — related
 - [Students reported implementation challenges with flipped learning: technical difficulties, workload, and deadlines](fl-implementation-challenges-technical-workload-deadlines.md) — related
 - [Students reported higher pre-class burden with FC+CBL but no increase in in-class pressure relative to LBC](fc-cbl-pre-class-burden-not-in-class-pressure.md) — related
+- [Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students](inverted-classroom-increased-learning-burden.md) — related

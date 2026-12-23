@@ -51,3 +51,4 @@ Repeated measures ANOVA in a 2x2 mixed-subjects experiment with 30 gardener appr
 - [Design-mode time and objects placed were significantly higher when IVR followed paper sketching, helping explain the higher design grades](design-effort-higher-after-paper.md) — related
 - [Design quality correlated positively with percentage of time in Design mode when IVR followed paper, and negatively with simulation use when IVR came first](ivr-behavior-correlations-design-quality.md) — related
 - [Learners' design quality did not significantly change from the first to the second activity in any criterion in a single-group pre-post comparison](no-iteration-improvement-design-grades.md) — related
+- [Test performance developed more favorably over time in the IVR group (significant time × group interaction)](time-group-interaction-favors-ivr.md) — related

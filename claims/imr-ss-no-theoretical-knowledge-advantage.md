@@ -54,3 +54,4 @@ In the RCT's assessment session, both groups completed a 12-item multiple-choice
 - [VR simulator training improves overall pedicle screw placement success relative to traditional training](vr-training-higher-overall-screw-placement-success.md) — related
 - [VR-trained trainees show shorter screw penetration distances and fewer displaced screws per resident](vr-training-shorter-penetration-fewer-displaced-screws.md) — related
 - [Video-platform students made significantly fewer incorrect exam choices than textbook-prepared students](video-group-fewer-incorrect-choices.md) — reports the opposite
+- [VR's knowledge advantage concentrates in risk factors, symptoms, home blood pressure monitoring, and complications, not definition or medication use](vr-advantage-varies-by-topic.md) — related

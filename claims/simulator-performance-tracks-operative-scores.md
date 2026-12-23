@@ -48,3 +48,4 @@ Comparison of simulator rankings with blinded video-assessment rankings within t
 ## Related Claims
 - [Operative time on the 3D Stapes Trainer did not correlate with overall OSATS score, with the fastest surgeon receiving the lowest scores](3dst-operative-time-not-correlated-with-osats.md) — related
 - [Residents with the weakest simulator starting levels elevated their skill levels more during training than the best performers, but did not reach the best performers' final level](low-starting-levels-greater-simulator-skill-elevation.md) — related
+- [Virtual surgery training achieves the highest operational accuracy (89.5%) and technical adaptability (94.5%) among VR learning scenarios, while programming scenarios show the weakest performance](virtual-surgery-highest-accuracy-adaptability.md) — related

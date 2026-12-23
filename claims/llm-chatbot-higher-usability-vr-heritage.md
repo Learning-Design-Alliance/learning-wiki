@@ -48,3 +48,4 @@ Between-subjects user study with 36 participants randomly assigned to ChatGPT (n
 - [LLM chatbot condition shows significantly higher engagement: more prompts and longer playtime than predefined chatbot](llm-chatbot-higher-engagement-vr-heritage.md) — related
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
 - [Students rate the AISP chatbot highly usable, with robotic conversational style the most common concern](aisp-cortex-usability-cuq-findings.md) — related
+- [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related

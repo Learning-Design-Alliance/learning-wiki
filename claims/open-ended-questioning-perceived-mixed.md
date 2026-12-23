@@ -50,3 +50,4 @@ Questionnaire survey of 153 students; frequency analysis. Table 2 shows 81 (52.9
 - [Students identified hands-on learning, debriefing and facilitator continuity as the key beneficial features of the pre-foundation simulation course](simulation-course-features-hands-on-debriefing-continuity.md) — related
 - [Trainers stimulate collaborative learning and reflection by asking questions, promoting dialog, and encouraging thinking aloud](sbl-collaborative-learning-reflection-questioning.md) — a broader claim this one bears on
 - [Students perceive peer-led debriefing as good practice, though a minority disagree](peer-led-debriefing-perceived-positive.md) — related
+- [CPS professionals ask a higher proportion of open-ended questions than non-professionals, and interview quality does not differ across training environments](cps-professionals-higher-open-ended-questions.md) — related

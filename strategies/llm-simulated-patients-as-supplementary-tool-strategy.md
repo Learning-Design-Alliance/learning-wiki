@@ -55,6 +55,7 @@ The article recommends that LLM-based medical interview simulation training serv
 - [Deploy LLM-driven virtual patients for scalable, standardized deliberate practice of psychiatric interviews](llm-virtual-patients-scalable-deliberate-practice.md)
 - [Use virtual patient tools to complement face-to-face teaching, especially when face-to-face opportunities are limited](vp-complement-face-to-face-teaching-strategy.md)
 - [Use AISPs as a supplementary self-directed learning resource where direct patient contact is limited](aisp-supplementary-sdl-strategy.md)
+- [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 
 ## Examples
 -

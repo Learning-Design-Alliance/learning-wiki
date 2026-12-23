@@ -63,3 +63,4 @@ Conceptual synthesis in the technical foundation section of the review, arguing 
 - [The authors report that game-based activities develop students' visual thinking and visualization skills in physics](games-develop-visual-thinking-skills.md) — related
 - [Primary studies show no consensus on the definition of immersive learning, splitting between pedagogical/subjective and technological viewpoints](no-consensus-immersive-learning-definition.md) — related
 - [VR/XR enables psychological assessment combining ecological validity with full experimental control](vr-xr-assessment-ecological-validity-with-control.md) — related
+- [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related

@@ -83,6 +83,9 @@ VR's core pedagogical value is safe, repeatable practice of procedural and spati
 - [Use interactive VR molecular manipulation to generate seeds for automated sampling searches and to let experts express 3d biomolecular intuition collaboratively](vr-seeds-for-automated-molecular-sampling.md)
 - [Use accurate simulations as tools for students to actively explore variable–outcome relationships with repeated testing and immediate feedback, rather than single prescribed runs](simulation-active-exploration-immediate-feedback-strategy.md)
 - [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
+- [Use natural, embodied interaction (HMDs and joysticks) in elementary 3D modeling instruction to reduce mental transitions and cognitive load](embodied-interaction-elementary-3d-modeling-strategy.md)
+- [Use immersive VR experiences as experiential learning to bridge moral development theory and pedagogy](vr-experiential-moral-development-pedagogy.md)
+- [Use VR as a learning tool in several modes: virtual field trips, hands-on learning, interactive/role-playing learning, and collaborative learning](vr-learning-tool-modes.md)
 
 ## Examples
 - **Osso VR** (https://ossovr.com) — surgical rehearsal platform; randomized studies showed orthopedic trainees using it outperformed conventionally trained peers on assessed procedure performance [+M]

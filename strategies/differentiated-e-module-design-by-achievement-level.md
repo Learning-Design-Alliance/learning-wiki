@@ -59,6 +59,7 @@ Based on the subgroup findings, the authors recommend tailoring future e-modules
 - [Adapt GPP scaffolding intensity to individual student proficiency](adaptive-gpp-scaffolding-strategy.md)
 - [Differentiate module pathways by programme so future clinicians practise critical consumption rather than implementation](programme-differentiated-module-pathways.md)
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
+- [Provide differentiated scaffolding in chatbot-supported game-based learning: challenging open tasks for high achievers, specific cues and engaging videos for low achievers](differentiated-scaffolding-chatbot-game-learning.md)
 
 ## Examples
 -

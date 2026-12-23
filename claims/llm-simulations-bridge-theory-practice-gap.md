@@ -94,3 +94,4 @@ The review's RQ2 synthesis reports that when mistakes happen, models "can provid
 - [PBL empowers learners to conduct research, integrate theory and practice, and apply knowledge and skills to a defined problem](pbl-empowers-research-theory-practice-integration.md) — related
 - [Competent and proficient nurses report a theory–practice gap and advocate contextualized interactive teaching based on real clinical cases](competent-nurses-contextualized-interactive-teaching.md) — related
 - [Experimental-group students' reflective journals associate case-based discussions and situational simulations with understanding humanistic care and professional ethics](7e-ipe-ent-reflective-feedback-values.md) — related
+- [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related

@@ -60,3 +60,5 @@ Secondary outcome measured with the unweighted NASA-TLX completed immediately af
 - [Contrastive learning imposes the highest mental demand of all conditions while maintaining high trust and the lowest reported frustration](contrastive-learning-high-effort-low-frustration.md) — related
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related
 - [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related
+- [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
+- [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related

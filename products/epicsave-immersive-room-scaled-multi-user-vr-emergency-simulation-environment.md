@@ -27,7 +27,8 @@ A room-scaled, multi-user virtual-reality emergency simulation environment devel
 - [Emergency physicians' experience of presence in immersive VR correlates strongly with their perceived training effectiveness (r=.53)](../claims/presence-correlates-perceived-training-effectiveness-vr.md) [+W]
 
 ## Related Products and Programmes
--
+
+- [ViTAWiN (Virtually augmented training for education and training in interprofessional emergency care)](vitawin-virtually-augmented-training-for-education-and-training-in-interprofessional-emerg.md)
 
 ## Key Sources
 - Lerner D, Mohr S, Schild J, Göring M, Luiz T. (2020). An Immersive Multi-User Virtual Reality for Emergency Simulation Training: Usability Study. JMIR Serious Games. https://doi.org/10.2196/18822

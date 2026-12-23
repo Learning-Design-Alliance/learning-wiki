@@ -77,3 +77,4 @@ Interview coding of heatmap rationales: most teachers reported finding the heatm
 - [Most elementary school teachers chose an e-textbook because of familiarity with its printed version or authors](teachers-choose-familiar-printed-textbook-content.md) — related
 - [Students disagree that ABCD-based assessment tools are easy to use, with overall Perceived Ease of Use below the agreement threshold](peou-overall-disagreement-abcd-tools.md) — related
 - [Students' perceived ease in generating explanations reflects disciplinary knowledge, agency to customize explanations, and personal attributes](themes-perceived-ease-analogy-generation.md) — related
+- [Students found the video conferencing platform easier to use than the VR social platform, attributed to its familiarity and user-friendliness](vc-easier-to-use-than-vr.md) — related

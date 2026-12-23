@@ -55,3 +55,4 @@ Safety observation in the same randomized trial during live hands-on training an
 - [During 28-day follow-up, GPs initiated follow-up in 40.4% of patients and hospitalisations and complications occurred only in patients prescribed antibiotics at index consultation](28-day-clinical-course-after-flus-general-practice.md) — related
 - [Mila-Learn training was safe: 39 adverse events were declared for 29 children, and only one was related to the study protocol, occurring in the placebo group](mila-learn-training-safety-adverse-events.md) — related
 - [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — related
+- [No adverse events were reported for either VR or physician-led education in the trial](no-adverse-events-vr-education.md) — related

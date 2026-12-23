@@ -51,3 +51,4 @@ The introduction reports, citing Dever et al. (this issue), an experiment in whi
 - [Personalized scaffolds increased frequencies of high cognition and monitoring relative to control, but learning outcomes did not differ between conditions.](scaffolds-changed-srl-processes-not-outcomes.md) — related
 - [Pedagogical interventions and scaffolds increase learners' use of self-regulated reading strategies](pedagogy-increases-self-regulated-reading-strategies.md) — related
 - [Computer-based metacognitive scaffolding shows limited evidence of long-term retention or transfer of the scaffolded skills](limited-evidence-long-term-metacognitive-retention.md) — related
+- [Metacognitive support delivered via a pedagogical agent in a flipped classroom produces statistically significantly higher self-regulation skills than no such support](pedagogical-agent-metacognitive-support-raises-self-regulation.md) — related

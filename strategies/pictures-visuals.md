@@ -67,6 +67,7 @@ Visuals work by directing attention to essential content, making abstract or inv
 - [Demonstrate the step-by-step process of constructing free-body diagrams rather than presenting already completed diagrams](demonstrate-fbd-construction-step-by-step.md)
 - [Incorporate word clouds into online discussions to stimulate critical thinking and engagement](word-clouds-online-discussions-strategy.md)
 - [Frame illustration research as which kinds of illustrations affect which cognitive processes for which students reading which text types](which-illustrations-which-processes-research-question.md)
+- [Design e-magazine articles with succinct, relevant information at the outset and visual and textual elements in close proximity](e-magazine-frontload-and-proximity-strategy.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — visuals that model a process step by step

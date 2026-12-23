@@ -52,3 +52,4 @@ From the same prospective comparison of 400 surgeries by 20 novice surgeons, mea
 - [Specific phacoemulsification steps — capsulorhexis completion, instrument insertion, nucleus sculpting, irrigation and aspiration, eye central position, and spatial awareness — score significantly higher on the 3D system.](3d-hud-step-level-competency-differences.md) — related
 - [Lack of simulation-training facilities prevented a majority of surveyed ophthalmology residents from performing cataract surgery during the pandemic](simulation-facility-access-barrier-pandemic.md) — related
 - [3D display reduces overall Parkour performance time compared to 4K across all experience levels in a randomized cross-over training trial](3d-display-shorter-parkour-time-than-4k.md) — related
+- [Task completion time was significantly shorter with VR-based 3D modelling than with conventional 3D software](vr-modelling-faster-task-completion.md) — related

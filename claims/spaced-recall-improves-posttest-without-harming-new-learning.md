@@ -77,3 +77,4 @@ Comparison of quarter three final exam (open response, group-graded) scores betw
 - [The retention benefit of additional retrieval practice is time-limited: it improves within-semester but not across-semester retention of precalculus knowledge](practice-amount-effect-time-limited-precalc.md) — related
 - [Increasing the spacing of retrieval practice improves within-semester retention of precalculus knowledge on the final exam](spacing-retrieval-practice-within-semester-precalc.md) — related
 - [Secondary classes with weekly quizzes scored better on final exams than classes with only one or two quizzes](rosenshine-weekly-quizzes-better-final-exams.md) — related
+- [The redesign significantly improved learning outcomes, with mean quiz and assignment scores rising from 72.4 to 85.3](redesign-learning-outcomes-improved.md) — related

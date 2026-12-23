@@ -52,3 +52,4 @@ Post-interventional acceptance questionnaires rated on six-point Likert scales c
 - [The vast majority of nursing students report positive emotional experiences in virtual simulation teaching, including excitement, reduced psychological burden, and boosted confidence](vs-positive-emotional-experiences.md) — related
 - [Skills laboratory training of IV cannulation yields better video-assessed clinical performance than bedside teaching in first-year medical students](skills-lab-iv-cannulation-transfer-superior-video-ratings.md) — related
 - [The formative assessment intervention raised students' self-efficacy regarding a forthcoming test](fa-intervention-raises-self-efficacy.md) — related
+- [The WebVR group reported significantly higher motivation than the video-based learning group](webvr-higher-motivation-video-instruction.md) — related

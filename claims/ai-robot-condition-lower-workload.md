@@ -84,3 +84,5 @@ Frustration violated normality, so medians and a Wilcoxon signed-rank test were 
 - [Mental demand, temporal demand, and effort were significantly lower with the AI teammate, while frustration did not differ significantly](ai-teammate-lower-workload-except-frustration.md) — related
 - [Contrastive learning imposes the highest mental demand of all conditions while maintaining high trust and the lowest reported frustration](contrastive-learning-high-effort-low-frustration.md) — related
 - [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related
+- [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
+- [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related

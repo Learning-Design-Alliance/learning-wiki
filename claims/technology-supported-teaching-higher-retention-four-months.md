@@ -86,3 +86,4 @@ Single-factor repeated-measures ANOVA for the control group; printed means pre-t
 - [In both groups, knowledge post-test and persistence test scores rose significantly above pre-test, and persistence scores exceeded post-test scores](intragroup-knowledge-gains-both-groups.md) — related
 - [Asynchronous-group retention scores fell significantly below their pre-test scores](asynchronous-retention-below-pretest.md) — related
 - [Environmental knowledge scores did not change significantly from post-test to the four-month retention measurement in either group](outdoor-pe-knowledge-retention-four-months.md) — related
+- [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — reports the opposite

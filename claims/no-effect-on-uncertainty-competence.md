@@ -51,3 +51,4 @@ Null finding from the pretest-posttest control group study (n art-based = 10, n 
 - [Neither intervention produced significant changes in stress perception or general teacher self-efficacy compared to control](no-significant-effects-stress-self-efficacy.md) — related
 - [VR-based nurse-physician communication team training produced communication performance and interprofessional-attitude gains similar to live simulation](vr-noninferior-live-simulation-team-communication.md) — related
 - [A virtual art-based training program significantly increased project managers' attention to their environment (medium effect)](virtual-art-based-training-increased-attention-to-environment.md) — related
+- [Mood and attention improve significantly after both interventions, while impulses and anxiety do not change significantly](mood-attention-improve-impulses-anxiety-do-not.md) — related

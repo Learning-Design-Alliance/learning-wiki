@@ -51,3 +51,4 @@ Social validity assessment via open-ended questions to the 11 student teachers a
 - [Peer observation and feedback increased student participation, interest and sense of responsibility in technical seminar presentations](peer-observation-increases-participation.md) — related
 - PBL students experienced the dynamic interplay of lecture and group work as providing security and comfort, and highlighted realistic project tasks as motivating — related
 - [Participants reported VR assessment environments may reduce anxiety compared with physical assessment settings](vr-assessment-reduces-performance-anxiety.md) — related
+- [Teachers noted occasional technical issues and a lack of personal connection as limitations of AIvaluate compared with face-to-face assessment](aivaluate-teacher-noted-limitations.md) — related

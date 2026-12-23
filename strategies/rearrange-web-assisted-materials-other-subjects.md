@@ -53,6 +53,7 @@ The author recommends that the developed materials be adapted beyond the origina
 - [Extend sequencing activities with AI-generated personalized puzzles to other subjects and higher-order skills](extend-sequencing-activities-beyond-programming-strategy.md)
 - [Use multimedia assisted teaching activities when teaching science subjects learners find difficult](multimedia-assisted-teaching-activities-strategy.md)
 - [Extend the MOOC+flipped classroom mode to the teaching of different sports, with teachers improving their information literacy](mooc-flipped-other-sports-application.md)
+- [Reuse the defect-identification teaching material across VET schools, professions, and post-compulsory contexts](reuse-defect-tour-material-across-vet-contexts.md)
 
 ## Examples
 -

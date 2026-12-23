@@ -56,6 +56,7 @@ The report's discussion offers eight recommendations for education decision-make
 - [Strengthen BEES training with integrated STEM courses, workshops, and technology-pedagogy integration](bees-stem-training-strengthening-strategy.md)
 - [Provide continuing education in ICT so teachers can integrate simulations appropriately into science teaching](ict-continuing-education-for-science-teachers.md)
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
+- [Organize in-service teacher training seminars to increase classroom use of VR as a training tool](vr-in-service-teacher-training-seminars.md)
 
 ## Examples
 -

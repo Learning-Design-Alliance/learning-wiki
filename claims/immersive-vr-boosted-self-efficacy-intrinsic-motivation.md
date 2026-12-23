@@ -82,3 +82,6 @@ The review reports, citing Makransky et al. (2019), a comparison of three learni
 - [The authors hypothesize, without reported evidence, that VR techniques significantly increase students' level of understanding of mathematics](vr-hypothesis-increases-math-understanding.md) — related
 - [Nearly all students reported increased disciplinary self-efficacy, describing greater confidence, curiosity and motivation to engage with advanced physics](disciplinary-self-efficacy-gain-quantum-course.md) — related
 - [Meta-thematic analysis identified affective effects of immersive VR: sense of presence, motivation, excitement, satisfaction, interest, and increased self-confidence](immersive-vr-meta-thematic-affective-effects.md) — a broader claim this one bears on
+- [VR and AR interventions in higher education science programs span the academic crossing, from introductory courses to advanced laboratory work](vr-ar-applied-across-academic-stages.md) — a broader claim this one bears on
+- [Flow positively affects intrinsic motivation, situational interest, and self-efficacy in VR nursing training](flow-boosts-motivation-interest-self-efficacy.md) — related
+- [Highly immersive didactic VR significantly improves mental states in young adulthood, raising activation, excitement, tone and euphoria and reducing asthenia](high-immersion-vr-improves-mental-states.md) — related

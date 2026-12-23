@@ -58,3 +58,4 @@ Within-group pre-post comparison in the scenario-based group (n = 60) using the 
 - [Complete novices rate VR-based mastoidectomy training higher than traditional book-based training, especially for 3D perception](vr-training-higher-satisfaction-mastoidectomy-novices.md) — related
 - [Four questionnaire items showed no statistically significant change from pre-test to post-test in one group](four-items-no-significant-difference-scenarios.md) — related
 - [CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)](pedagogical-prompting-intervention-improves-prompt-writing.md) — related
+- [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related

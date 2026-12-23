@@ -97,3 +97,5 @@ Narrative synthesis of immersive-technology studies in Results §4.2.6, includin
 - [Personalized gamification can enhance student cognition in programming courses by improving motivation, engagement, and learning outcomes](personalized-gamification-enhances-cognition-programming-courses.md) — related
 - [Learners rarely used the provided low-cost VR head-mounted displays, with discomfort and dizziness limiting immersive capability's role](low-cost-hmds-rarely-used-discomfort.md) — related
 - [Gaming and gamified approaches in vocational and computer-supported learning show potential for promoting motivation, engagement, and performance](gamification-motivation-engagement-performance-potential.md) — related
+- [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related
+- [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related

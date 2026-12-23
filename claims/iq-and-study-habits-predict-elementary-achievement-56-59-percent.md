@@ -70,3 +70,4 @@ Same regression procedure on 4th-grade grades (N=72 after two pupils left). The 
 - [Threshold theory is not supported: correlations below and above IQ 120 do not differ significantly, and the threshold variable does not explain variance in the correlation](threshold-theory-not-supported-iq-120.md) — related
 - [Executive functions and intelligence quotient show similar predictive capacity for primary-school performance](ef-and-iq-similar-predictive-capacity.md) — related
 - [IQ, motivational starting position and intervention type significantly predict intrinsic motivation, while gender and age do not](iq-starting-motivation-intervention-type-predict-motivation.md) — related
+- [Age negatively predicts VR emotion recognition accuracy, while sex and education predict accuracy in none of the three tasks](age-predicts-vr-emotion-accuracy.md) — reports the opposite

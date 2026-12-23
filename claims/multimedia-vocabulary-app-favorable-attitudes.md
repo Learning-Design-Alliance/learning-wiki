@@ -59,3 +59,4 @@ Questionnaire data from the experimental study of 80 freshmen using the multimed
 - [Junior high EFL students held both positive and negative attitudes toward multimodal input in vocabulary learning](efl-students-mixed-attitudes-multimodal-input.md) — related
 - [EFL learners held positive attitudes toward using social media, including Instagram, to support learning](positive-attitudes-social-media-efl-learning.md) — related
 - [EFL learners held favorable views towards Instagram feed-based tasks for learning vocabulary](efl-favorable-views-instagram-feed-tasks.md) — related
+- [Perceived ease of use, perceived usefulness, joy, and control shape EFL learners' acceptance of VR-based language learning in the HMSAM](hmsam-paths-vr-efl-acceptance.md) — related

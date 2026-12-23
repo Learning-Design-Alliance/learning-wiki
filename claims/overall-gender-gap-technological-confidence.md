@@ -118,3 +118,4 @@ Independent samples t-test with Welch's correction on the survey's gender-based 
 - [Most students, and significantly more females than males, did not enjoy calculations, while both genders strongly preferred activity-based learning](students-dislike-calculations-prefer-activities.md) — related
 - [No gender, ethnicity, or major differences emerged in pre-post self-efficacy scores in the MI courses](no-gender-ethnicity-major-self-efficacy-differences.md) — related
 - [No overall gender differences in belonging or sportspersonship development, with a small sportspersonship increase favoring male students](gender-no-overall-difference-tcg-outcomes.md) — related
+- [Gendered patterns emerged in presence and agency measures during the VR library tour, with female participants reporting higher ecological validity and engagement and non-binary participants reporting the highest negative effects](gender-differences-vr-presence-agency.md) — related

@@ -120,7 +120,11 @@ def identity_mismatch(key: str, record: dict):
     authors = [a for a in (record.get("authors") or []) if a]
     editors = [a for a in (record.get("editors") or []) if a]
     names = authors or editors
+    # The registry year nearest the cited one: Checa et al., online 2021 and in print 2023, lost a
+    # correct DOI when only the print year was compared (10.1007/s10055-021-00607-1, 2026-12-22).
     ryear = record.get("year")
+    if year and record.get("years"):
+        ryear = min((int(y) for y in record["years"]), key=lambda y: abs(y - year))
     if surname and names and not same_surname(surname, names[0]):
         anywhere = any(same_surname(surname, n) for n in authors + editors)
         # The cited author further down the list, in the same year, is the page

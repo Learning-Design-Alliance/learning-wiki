@@ -61,6 +61,7 @@ The article recommends that educational institutions prioritise transparency in 
 - [Design AI-mediated cognitive supports with transparency, clear boundaries, and teacher evaluation](ai-supports-transparency-boundaries-evaluation.md)
 - [Tailor active methodologies to the specific educational context and subject matter](tailor-active-methods-to-context-dentistry.md)
 - [Use AI in healthcare training through educational applications, personalized learning activities, automated assessment, and decision-support tools](ai-recommendations-healthcare-training.md)
+- [Design educational chatbots as solutions to specific educational problems rather than one-size-fits-all tools](chatbot-for-specific-educational-problem.md)
 
 ## Examples
 -

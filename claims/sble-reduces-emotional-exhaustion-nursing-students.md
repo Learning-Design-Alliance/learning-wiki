@@ -58,3 +58,5 @@ Paired t-test in the intervention group (n = 133) of the experimental study, com
 - [In Study 2, attending a reflection-oriented seminar accompanying an internship was related to a decrease in perceived emotional exhaustion at the end of the semester](reflective-seminar-lowered-emotional-exhaustion.md) — related
 - [The training program decreases emotional exhaustion and depersonalization and increases personal accomplishment on the MBI](teacher-training-decreases-burnout-mbi.md) — related
 - [Burnout (exhaustion and cynicism) decreased in both the intervened group and the stressed control group, but not the healthy control group](burnout-decreased-in-intervened-and-stressed-controls.md) — related
+- [VR-based preoperative education is associated with statistically significant decreases in emotional exhaustion and increases in personal accomplishment among new nurses](vr-education-reduces-emotional-exhaustion-improves-accomplishment.md) — related
+- [VR-based preoperative education shows no statistically significant change in depersonalization](vr-education-depersonalization-unchanged.md) — related

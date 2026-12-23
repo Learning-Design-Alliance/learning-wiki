@@ -52,6 +52,8 @@ The authors recommend adapting the correlated gaze-based network metrics to acti
 - [Use eye-tracking feedback and gradually increasing case complexity to train targeted visual search and cognitive-load management in ECG education](eye-tracking-feedback-ecg-visual-strategy-training.md)
 - [Embed the eye-tracking reading-ability model in online learning systems to route learners to materials by aptitude](embed-reading-model-in-online-systems.md)
 - [Use differences in visual behavior to identify potential ECG interpretation failures and feed them back to practitioners in training scenarios](eye-tracking-feedback-ecg-training-scenarios.md)
+- [Use real-time eye-tracking in adaptive learning systems to personalize feedback and pacing](real-time-eye-tracking-adaptive-learning-strategy.md)
+- [Use k-mer gaze patterns to assess a trainee's current stage of expertise during skill training](gaze-pattern-expertise-stage-assessment.md)
 
 ## Examples
 -

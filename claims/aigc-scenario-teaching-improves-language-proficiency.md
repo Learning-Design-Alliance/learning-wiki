@@ -46,3 +46,4 @@ Younas M, Ismayil I, El-Dakhs DAS, Anwar B and Noor U (2025) Evaluating the effe
 - [Aigc Scenario Teaching Raises Interest And Satisfaction](aigc-scenario-teaching-raises-interest-and-satisfaction.md)
 - [Integrating AIGC instruction surfaced challenges of inconsistent content quality, limited emotional depth, technical adaptability and overreliance on technology](aigc-implementation-challenges-content-emotion-dependence.md) — related
 - [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — a broader claim this one bears on
+- [Differentiated teaching of English grammar via educational interaction with a generative-AI chatbot outperformed traditional instruction in a controlled experiment with technical-university students](chatbot-differentiated-grammar-teaching-effective.md) — related

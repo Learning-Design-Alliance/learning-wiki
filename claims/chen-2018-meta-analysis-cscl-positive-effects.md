@@ -54,3 +54,4 @@ A meta-analysis of three types of (quasi-)experimental CSCL studies, reported by
 - [Whether a CSCL script prompts transactive activities does not significantly moderate its effects on domain-specific knowledge, and for collaboration skills the difference runs opposite to the expected direction](transactivity-moderator-not-significant.md) — related
 - [CSCL scripts have a small significant positive effect on domain learning compared to unstructured collaborative learning](cscl-scripts-small-positive-domain-learning-effect.md) — related
 - [The effect of CSCL scripts on collaboration skills is significantly greater than their effect on domain-specific knowledge](cscl-scripts-effect-larger-for-skills-than-knowledge.md) — related
+- [Asymmetric collaborative learning in VR has positive effects on acquisition of theoretical knowledge compared to individual VR learning](asymmetric-cl-vr-positive-theoretical-knowledge.md) — a narrower finding that bears on this claim

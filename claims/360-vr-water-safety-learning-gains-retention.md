@@ -62,3 +62,5 @@ Two-way ANOVA on 115 randomly assigned children (360° VR n = 46, TV n = 28, Pos
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [VR and 2-D videos have similar effects on short-term retention, with VR providing no extra retention performance](vr-2d-video-similar-short-term-retention.md) — related
 - [VR has a significant effect on long-term retention compared with traditional 2-D videos](vr-significant-long-term-retention.md) — reports the opposite
+- [360° VLE and traditional craft lessons produced no statistically significant differences in carving skill learning outcomes](360-vle-traditional-equal-craft-outcomes.md) — a narrower finding that bears on this claim
+- [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related

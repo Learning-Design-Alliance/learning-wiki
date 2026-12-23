@@ -61,3 +61,4 @@ The review reports this randomized pretest-posttest trial of 56 nursing students
 - [Anxiety scores of children's nurses showed a small increase after the e-learning programme, with mixed results across NASC-CDM items](rlo-elearning-small-anxiety-increase.md) — related
 - [Nearly all respondents agreed the simulator class increased theoretical knowledge and problem-solving ability, and 29 of 31 reported decreased anxiety or stress](simulator-class-knowledge-anxiety-likert-results.md) — related
 - [More than half of midwifery students in clinical learning report severe perceived stress](midwifery-students-severe-clinical-stress.md) — related
+- [VR training produced lower learning anxiety and cognitive load than computerized APT](vr-lower-anxiety-cognitive-load-than-apt.md) — reports the opposite

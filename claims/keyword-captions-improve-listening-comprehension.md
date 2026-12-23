@@ -61,3 +61,4 @@ Paired sample t-test on the keyword-captions group's PET listening pre- and post
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](captions-improve-l2-listening-comprehension-across-genres.md) — a narrower finding that bears on this claim
 - [Same-language (English) captions yield better second-language recall than native-language (Japanese) captions](same-language-captions-beat-native-language-captions-l2-recall.md) — related
+- [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — related

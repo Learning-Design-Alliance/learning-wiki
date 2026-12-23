@@ -43,6 +43,7 @@ The article recommends that simulation precede real clinical practice: the major
 
 - [Use repeated practice sessions with structured feedback to develop preclinical rest seat preparation skills](repeated-practice-sessions-rest-seat-skills.md)
 - [Deliver a three-day simulation workshop on normal vaginal birth before formal clinical education](pre-clinical-vaginal-birth-simulation-workshop-strategy.md)
+- [Introduce VR-based preparation before physical lab sessions to build procedural familiarity and reduce errors](vr-prelab-preparation-before-physical-lab.md)
 
 ## Examples
 -

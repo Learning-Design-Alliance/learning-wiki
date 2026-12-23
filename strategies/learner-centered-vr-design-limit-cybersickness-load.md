@@ -55,6 +55,7 @@ The article recommends designing VR educational experiences around human- and le
 - [Use teleportation locomotion in VR training to minimise cybersickness and keep frames per second steady](teleportation-locomotion-reduce-cybersickness-strategy.md)
 - [Allow free hand movements with a wearable tracking module instead of stiff hand-held controllers when designing VR for elderly users with cognitive impairment](free-hand-movement-vr-design-strategy.md)
 - [Use VR-based cognitive training to improve adherence and interest in elderly people with cognitive impairment, with more naturalistic target-selection interfaces](vr-training-adherence-cognitive-impairment.md)
+- [Use hand tracking as user input for VR medical training where natural free-hand gestures benefit self-learning](hand-tracking-input-vr-medical-training-strategy.md)
 
 ## Examples
 -

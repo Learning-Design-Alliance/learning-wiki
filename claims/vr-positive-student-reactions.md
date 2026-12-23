@@ -53,3 +53,5 @@ Self-report survey using Likert-scale and freeform questions adapted from Keller
 - [Students' own bodily responses to the VR film became resources in reflective dialogue for characterizing emotional reactions and reinterpreting prior experiences](students-own-bodily-responses-vr.md) — related
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — related
 - [Students reacted positively to PowerPoint-enhanced listening lessons, reporting benefits for comprehension and motivation](positive-student-reactions-powerpoint-listening-lessons.md) — related
+- [Graduate students reported positive user experience and usability of VR for OSH learning, with most adapting quickly](positive-ux-usability-vr-graduate-students.md) — related
+- [VR use in education in Türkiye contributes to students' academic achievement, motivation, permanent learning, class attitude, participation, positive thought, thinking skills and encouragement](vr-turkiye-learning-benefits.md) — a broader claim this one bears on

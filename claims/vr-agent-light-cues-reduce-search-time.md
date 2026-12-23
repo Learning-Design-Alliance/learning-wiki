@@ -53,3 +53,5 @@ Pre-registered between-subjects laboratory experiment with 91 German-speaking pa
 - [Reaction times differ significantly across all three cue conditions, with fastest RT for valid cues and slowest for no-cue stimuli](rt-differs-across-cue-conditions.md) — related
 - [Immersive media environments enable higher visual and behavioral realism of pedagogical agents than non-immersive formats](xr-higher-agent-realism-than-non-immersive.md) — related
 - [N-back response time increases and accuracy decreases with cognitive load, and Posner cue conditions differ in speed and accuracy trade-offs](cognitive-load-dose-response-nback-posner.md) — related
+- [Wayfinding cues showed no significant effects on competence, flow, or immersion in a VR flood-evacuation serious game](wayfinding-no-effect-competence-flow-immersion.md) — related
+- [Heart rate during a VR flood-evacuation serious game is significantly higher for participants without wayfinding cues than for those with static or dynamic wayfinding cues](wayfinding-cues-lower-hr-vr-evacuation.md) — related

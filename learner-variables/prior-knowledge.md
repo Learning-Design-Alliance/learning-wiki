@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 351 claims (212 show a difference, 91 mixed, 48 no difference) · 281 studies (99 causal, 58 associational, 43 review, 27 theoretical, 26 design, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 45 of 281 report an effect size · 332 claims rest on one study
+> **Evidence** · 354 claims (213 show a difference, 92 mixed, 49 no difference) · 284 studies (101 causal, 58 associational, 43 review, 27 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 47 of 284 report an effect size · 335 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -421,6 +421,9 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](../claims/expertise-reversal-support-should-fade.md) [+M] — an instructional effect differs with it
 - [Instructional support effective for low prior knowledge learners can be less effective or detrimental for high prior knowledge learners (expertise reversal)](../claims/expertise-reversal-prior-knowledge-simulation-support.md) [+M] — an instructional effect differs with it
 - [Across multiple expertise levels, increasing expertise correlates with reduced fixation counts and fewer diversions of vision away from the ultrasound screen during block performance](../claims/expertise-gradient-reduced-fixation-counts.md) [+M] — learners who differ on it differ in outcomes
+- [Background knowledge in biology was associated with greater improvement in cell and translation drawings](../claims/background-knowledge-moderates-vr-learning.md) [+M] — learners who differ on it differ in outcomes
+- [In an IVR laboratory, signaling and prior knowledge interact significantly on cognitive load, with signals reducing load for low-prior-knowledge learners and increasing it for high-prior-knowledge learners (expertise reversal)](../claims/ivr-signaling-prior-knowledge-cognitive-load-interaction.md) [~M] — an instructional effect differs with it
+- [VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant](../claims/assessment-predicts-transfer-regardless-expertise.md) [-M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

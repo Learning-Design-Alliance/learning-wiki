@@ -49,3 +49,4 @@ Narrative review attributing this warning to Post et al. (2013), Ruiter et al. (
 - [Cognitive Load Reduction Improves Learning](cognitive-load-reduction-improves-learning.md) — related
 - [Redundant and decorative elements, including emotional design embellishments, can enhance learning despite constituting potential extraneous load](emotional-design-redundancy-enhance-learning.md) — related
 - [Extraneous cognitive load arising from limited scope and high distance in the rule-based game pushed the facilitator toward first- and second-order interventions instead of the third-order interventions the learning goal required](extraneous-load-shifts-facilitator-to-fol-interventions.md) — related
+- [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — related

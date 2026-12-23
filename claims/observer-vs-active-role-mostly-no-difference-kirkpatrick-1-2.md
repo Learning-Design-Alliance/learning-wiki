@@ -57,3 +57,4 @@ Systematic review (PROSPERO CRD42024611988) searching five databases for January
 - [Pharmacy students reported strong engagement and positive reactions to the campaign as an experiential learning activity.](pharmacy-students-strong-engagement-experiential-campaign.md) — related
 - [Rotating roles has no effect statistically distinguishable from zero on any attitudinal outcome](rotating-roles-null-effect.md) — related
 - [At Kirkpatrick's reaction level, the concept map group rated program objectives and relevance higher than the lecture group, but engagement did not differ significantly](kirkpatrick-reaction-subscales-concept-map-mixed.md) — related
+- [Participants' Kirkpatrick Reaction and Learning ratings of the training did not differ significantly across the RH-RW, VH-VR, and VH-MR conditions](training-experience-reaction-learning-no-group-differences.md) — a narrower finding that bears on this claim

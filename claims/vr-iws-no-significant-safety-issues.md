@@ -72,3 +72,6 @@ Safety evaluation in the multisite trial used exclusion criteria (seizures, migr
 - [Virtual reality sickness remained low and unchanged across the MR session, indicating the MR application was well tolerated](mr-vrsq-low-well-tolerated.md) — related
 - [The mixed reality device was well tolerated, with most participants reporting no symptoms](mr-device-well-tolerated-few-adverse-events.md) — related
 - [No participants reported headaches, dizziness, or other motion sickness after the fully immersive VR session](vr-session-no-motion-sickness-reported.md) — related
+- [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
+- [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — reports the opposite
+- [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related

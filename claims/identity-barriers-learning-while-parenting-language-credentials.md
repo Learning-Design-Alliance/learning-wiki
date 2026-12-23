@@ -72,3 +72,4 @@ Focus-group thematic analysis found 'Many immigrant participants find that their
 - [Service providers credited TECTA's support network and resources with enabling their access to higher education and degree completion](tecta-support-network-enabled-degree-access.md) — related
 - [Negative prior experiences with educational institutions and less exposure to formal schooling are barriers to ELL parental involvement](ell-parent-schooling-history-barrier.md) — related
 - Language barriers were the biggest concern for Chinese international students, who reported tripling their reading time in English — related
+- [In Spain, as typical of many European nations, the immigrant population encounters the greatest obstacles to educational access](immigrant-educational-access-barriers-spain.md) — related

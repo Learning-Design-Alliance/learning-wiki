@@ -48,6 +48,8 @@ The article's evaluation method combines two activities in sequence: "users' obs
 - [Use a questionnaire-based survey of actual student users to gather educational-website usability data](questionnaire-survey-usability-data-strategy.md)
 - [Four-stage usability testing procedure: initiation, pre-user testing and post-user testing](four-stage-nau-usability-testing-procedure.md)
 - [Apply rigorous usability testing during the design process of any e-learning resource](usability-testing-during-e-learning-design.md)
+- [Redesign an e-learning interface through a UCD sequence of needs identification, wireframe, high-fidelity prototype, and SUS evaluation](ucd-wireframe-figma-sus-redesign-sequence.md)
+- [Use webuse to measure website interface design, and complement it with other usability testing methods in future interface planning research](webuse-measurement-plus-other-usability-methods.md)
 
 ## Examples
 -

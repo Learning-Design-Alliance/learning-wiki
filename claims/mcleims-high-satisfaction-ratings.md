@@ -88,3 +88,4 @@ Descriptive analysis of a locally developed 23-item five-point Likert questionna
 - [Students positively perceived MDSL on acceptance, effectiveness, and comparison with TDSL, with mean Likert scores above 4](mdsl-positive-student-perceptions.md) — related
 - [Students, teachers, and one parent rated CICO highly acceptable, with an overall mean of 5.6 out of 6](cico-high-social-validity.md) — related
 - [Learner satisfaction was uniformly high across all IPO domains (item means 4.92–4.99 of 5.00), with phantom fidelity the only meaningfully lower endorsement](pharmacopuncture-osce-satisfaction-ceiling.md) — related
+- [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related

@@ -13,7 +13,7 @@ generated:
 # Hands-on Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 47 claims (41 for, 6 mixed) · 39 studies (19 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 theoretical), `q1`–`q4` · 3 of 39 report an effect size · 46 claims rest on one study
+> **Evidence** · 48 claims (42 for, 6 mixed) · 40 studies (19 causal, 12 design, 3 review, 2 quant-synthesis, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 3 of 40 report an effect size · 47 claims rest on one study
 
 ## Description
 Hands-on learning is the element in which learners manipulate materials, tools, or environments directly while applying ideas in practice. It is useful when understanding depends on doing, making, testing, or experiencing rather than only discussing.
@@ -87,6 +87,7 @@ Hands-on learning is the element in which learners manipulate materials, tools, 
 - [Smartphone-based experimental exercises yield significantly higher learning achievement than paper–pencil tests for the dynamics of rigid bodies topic, with a medium effect size of d = 0.42](../claims/smartphone-exercises-rigid-bodies-learning-gain.md) [+M] — attached 2026-12-11 from A Kaps et al. (2022), which proposed "Smart physics lab (SPL): smartphone-based experimental homework exercises in an introductory university mechanics course".
 - [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](../claims/smartphone-exercises-lower-extrinsic-load.md) [~W] — attached 2026-12-11 from A Kaps et al. (2022), which proposed "Smart physics lab (SPL): smartphone-based experimental homework exercises in an introductory university mechanics course".
 - [Among Ethiopian grade 12 students, SLI-SRL laboratory instruction produced significantly higher post-test conceptual understanding of acid–base and solution chemistry than regular instruction.](../claims/sli-srl-higher-posttest-conceptual-understanding.md) [+W] — attached 2026-12-11 from Mirtachew T. Ali et al. (2023), which proposed "Two low-cost SLI-adapted chemistry experiments: water hardness test and unknown concentration determination with a homemade Lego colorimeter".
+- [Students reported an overall positive learning experience with high presence, enjoyment, idea generation confidence, and appreciation for IVR's flexible, reusable hands-on activities](../claims/ivr-elm-positive-learning-experience.md) [+W] — attached 2026-12-22 from Liu et al. (2025), which proposed "IVR flexible, reusable hands-on activities in middle-school Arts lessons".
 
 ## The evidence by question
 - *Does a concrete stage help at all over abstract symbols alone?* [Manipulatives Improve Math Learning](../claims/manipulatives-improve-math-learning.md) [+M]

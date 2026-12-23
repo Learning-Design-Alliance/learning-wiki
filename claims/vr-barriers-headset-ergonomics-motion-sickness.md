@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: ito-t-2026
     resource: "https://doi.org/10.1002/ase.70277"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students reported barriers including headset ergonomics and occasional motion sickness; the article notes cybersickness can constrain usability and session duration. [→ Ito T 2026](#ito-t-2026)
@@ -52,3 +53,4 @@ Perceived disadvantages reported in the VR cohort's structured feedback and opti
 - [Remote AR headset use imposes minimal reported ergonomic burden and no adverse events in neonatal resuscitation simulation](remote-ar-simulation-ergonomics-adverse-events.md) — related
 - [Mobile phone VR welding training produced cybersickness levels close to the high-end Oculus Quest](mobile-vr-cybersickness-comparable-oculus-quest.md) — related
 - [External factors including usability, cyber sickness, prior experience, and individual differences moderate IVR learning](external-factors-moderate-ivr-learning.md) — a broader claim this one bears on
+- [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related

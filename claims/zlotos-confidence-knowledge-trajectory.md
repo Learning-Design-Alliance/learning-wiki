@@ -139,3 +139,4 @@ One-group pre-test/post-test study of 106 preregistration pharmacist trainees us
 - [No consistent pattern links the timing of case-orientation calibration to subsequent scoring outcomes, though one-month follow-ups showed sustained improvements](calibration-timing-no-consistent-pattern.md) — related
 - [Confidence gains from the simulation course remained significantly above baseline at 6 months for all five procedures](ohns-simulation-confidence-sustained-6-months.md) — related
 - [In one single-group pre-post study, self-rated confidence in all five taught procedures rose significantly from before to immediately after a one-day regional OHNS simulation course](simulation-course-immediate-confidence-gains-ohns.md) — related
+- [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related

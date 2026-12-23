@@ -56,3 +56,4 @@ Results section of the multispecialty RCT; Table 1 lists clinical medicine with 
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
 - [ChatGPT-assisted students score higher than controls on the orthopedics examination after a 2-week intervention](chatgpt-group-higher-orthopedics-test-score.md) — related
 - [The largest difference between teaching arms was in the laparoscopic procedural assessment, where the ChatGPT-supported arm scored 13.43 points higher](laparoscopic-procedural-assessment-largest-difference.md) — related
+- [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related

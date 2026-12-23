@@ -50,3 +50,4 @@ Within-subject user study with 16 DHH participants comparing original and revise
 - [DHH learners perceive motion-driven designs as more helpful for focusing on essential information and fostering text-image connection than for reducing irrelevant information](lcd-main-effect-essential-connection-over-irrelevant.md) — related
 - [D-Slowdown produced no significant changes in any TLX dimension, despite participants elsewhere calling for slower visuals](d-slowdown-null-tlx-effect.md) — related
 - [D-Illustrate is rated best among the four design ideas for supporting multimedia learning cognitive demands](d-illustrate-best-lcd-ratings.md) — related
+- [The redesign significantly improved task success rates, reduced time-on-task, and raised Net Promoter Scores across all participant groups](redesign-ux-metrics-improved-all-groups.md) — related

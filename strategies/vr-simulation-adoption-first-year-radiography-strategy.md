@@ -50,6 +50,7 @@ Based on their results, the authors recommend that "widespread adoption of VR si
 ## Related Strategies
 
 - [Incorporate immersive VR simulation into radiography education to build clinical preparedness](immersive-vr-simulation-radiography-education-strategy.md)
+- [Introduce VR-based preparation before physical lab sessions to build procedural familiarity and reduce errors](vr-prelab-preparation-before-physical-lab.md)
 
 ## Examples
 -

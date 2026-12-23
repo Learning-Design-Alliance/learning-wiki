@@ -55,3 +55,5 @@ Heuristic Evaluation phase of the study: one usability expert (the only one appr
 - [Learners rated the VULMS interface below satisfaction on effectiveness and satisfaction, with about 55% disagreeing](vulms-survey-effectiveness-satisfaction-dissatisfaction.md) — related
 - [Expert heuristic evaluation identified interface and content improvements before the student pilot](heuristic-evaluation-expert-feedback-improvements.md) — related
 - [Match between system and real world and consistency and standards were the two most frequently violated heuristics, together accounting for 57% of violations](pemt-most-violated-heuristics-match-consistency.md) — related
+- [Five evaluators are generally accepted to identify about 85% of usability issues, and four evaluators are optimal for small projects by cost-benefit](five-evaluators-85-percent-usability-issues.md) — related
+- [Expert heuristic inspection finds that the user interfaces of FluentU, Duolingo, Livemocha, and Hello English adhere to most usability heuristics](four-language-apps-adhere-most-heuristics.md) — related

@@ -48,3 +48,4 @@ Observational comparison of grade distributions on the first in-class exam, plot
 - [Students who completed a voluntary mini-practice exam before the second in-class exam show a different grade distribution on that exam than students who did not](mini-practice-exam-second-exam-grade-distribution.md) — related
 - [Engagement with online quizzes is associated with higher practical exam scores](quiz-engagement-linked-to-practical-exam.md) — related
 - [Benefits of testing extend to classroom settings, including daily exams, online quizzes, and end-of-lecture recall (review-reported)](testing-benefits-extend-to-classroom.md) — a broader claim this one bears on
+- [Score-segment distributions did not differ significantly between groups, though the inverted class had a higher proportion of top scores (90-100) on the quiz](inverted-classroom-score-segment-distribution.md) — related

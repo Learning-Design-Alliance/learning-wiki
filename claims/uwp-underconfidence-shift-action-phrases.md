@@ -53,3 +53,4 @@ Controlled lab experiment with 59 undergraduates learning 36 action phrases over
 - [Resolution of JOLs increases across study–test cycles, improving between Cycles 1 and 2 but not from Cycle 2 to Cycle 3](jol-resolution-increases-across-cycles.md) — related
 - [Underconfidence-with-practice effect: learners overestimate learning after one study trial but underestimate it after repeated restudying](underconfidence-with-practice-effect-jols.md) — related
 - [Physically enacting action phrases produces a large memory benefit over comparison encoding tasks, with the largest benefit over simple reading](enactment-large-pooled-memory-benefit.md) — related
+- [Interaction mode shifts metacognitive calibration: voice command users show overconfidence and VR controller users underconfidence](interaction-mode-confidence-bias-voice-overconfidence.md) — related

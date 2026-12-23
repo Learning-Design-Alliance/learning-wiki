@@ -66,3 +66,4 @@ The same analysis evaluated significance of classification against class-label s
 - [EEG classification of classroom design conditions is robust only during short-term memory encoding tasks, strongest in the Visual Memory Test](eeg-design-classification-limited-to-memory-tasks.md) — a narrower finding that bears on this claim
 - [Machine learning models classify the three learning stages from EEG features with over 80% test accuracy, SVM highest at 82.6%](eeg-stage-classification-over-80.md) — related
 - [Isolated changes in classroom window placement and room width in a virtual classroom produce no significant differences in cognitive test performance](no-behavioral-differences-vr-classroom-window-room-width.md) — related
+- [Windowed virtual environments increase fast alpha brainwave activity, indicating relaxed alertness](windows-increase-fast-alpha-relaxed-alertness.md) — a narrower finding that bears on this claim

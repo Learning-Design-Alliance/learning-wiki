@@ -64,3 +64,9 @@ Summative content analysis of open-ended questionnaire answers on physical sympt
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related
 - [No participants reported headaches, dizziness, or other motion sickness after the fully immersive VR session](vr-session-no-motion-sickness-reported.md) — related
+- [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
+- [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
+- [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related
+- [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — reports the opposite
+- [Perceived adverse effects of the VRADA dual-task VR training were minimal, indicating satisfactory tolerability](vrada-tolerability-minimal-adverse-effects.md) — reports the opposite
+- [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related

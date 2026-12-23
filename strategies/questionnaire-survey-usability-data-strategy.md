@@ -49,6 +49,8 @@ A concrete, implementable evaluation recipe drawn from the study: develop a ques
 - [Use questionnaire-driven iteration between flipped sessions to adjust difficulty and teacher scaffolding](questionnaire-driven-iteration-between-flipped-sessions.md)
 - [Four-stage usability testing procedure: initiation, pre-user testing and post-user testing](four-stage-nau-usability-testing-procedure.md)
 - [Five-step iterative co-design process for developing edtech evaluation criteria with learners and vendors](five-step-codesign-badge-development-process.md)
+- [Use a designed checklist to compare multiple language learning websites qualitatively and quantitatively before adopting them for autonomous learning](checklist-comparison-of-language-websites-strategy.md)
+- [Evaluate children's mobile learning applications by observing children of different age groups as they respond to, comprehend, and independently use the applications.](observe-children-age-groups-independent-app-use.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ The review recommends that IVR learning tools be developed with a focus on IVR's
 ## Related Strategies
 
 - [Design balanced IVR learning environments that incorporate SRL elements, explicit metacognitive instruction, and adaptive scaffolds](balanced-ivr-srl-design-strategy.md)
+- [Use natural, embodied interaction (HMDs and joysticks) in elementary 3D modeling instruction to reduce mental transitions and cognitive load](embodied-interaction-elementary-3d-modeling-strategy.md)
 
 ## Examples
 -

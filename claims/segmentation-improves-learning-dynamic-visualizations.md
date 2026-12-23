@@ -84,3 +84,4 @@ The review reports Hasler et al.'s (2007) comparison of four versions of materia
 - [Students' focus on solution-finding segments suggests they may not attend to conceptual video elements any more than in a passive lecture](conceptual-attention-like-passive-lecture.md) — related
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — a narrower finding that bears on this claim
+- [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — reports the opposite

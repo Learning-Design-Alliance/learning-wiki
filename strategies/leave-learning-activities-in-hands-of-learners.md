@@ -49,6 +49,7 @@ A forward-looking recommendation drawn from the findings: as machines increasing
 - [Add structured role assignments to inquiry-lab group work while preserving student decision-making agency](structured-roles-inquiry-lab-group-work.md)
 - [Use deliberate concealment (e.g. hiding the blow dryer) to make a demonstration's observation seem impossible, then devote class time to debunking the trick](concealed-mechanism-deception-demos.md)
 - [Support teacher-trainees to actively experiment with eye-tracking technology to observe student reading behaviour](trainee-active-experimentation-eye-tracking-strategy.md)
+- [Student-run group experiments: prepare design variants, state hypotheses, and verify them by eye-tracking tests on fellow students](student-designed-eye-tracking-experiments-strategy.md)
 
 ## Examples
 -

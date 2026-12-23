@@ -76,6 +76,8 @@ Field trips work as learning events when they are integrated into instruction ra
 - [Run a school-group contest with a real telescope as the award](school-contest-telescope-award.md)
 - [Improve future ASP editions by expanding hands-on activities, pre-distributing course summaries, and adding practical sessions, group projects, and field trips](asp2024-future-improvement-strategy.md)
 - [Structure school excursions with preparation before, educational activities during, and evaluation after the trip](excursion-preparation-action-evaluation-cycle.md)
+- [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
+- [Use VR as a learning tool in several modes: virtual field trips, hands-on learning, interactive/role-playing learning, and collaborative learning](vr-learning-tool-modes.md)
 
 ## Related Elements
 - [Activation](../elements/activation.md) — pre-visit preparation determines what learners can extract from the experience

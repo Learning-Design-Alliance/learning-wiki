@@ -96,3 +96,4 @@ Same randomized study; Table 2 shows critical thinking self-confidence d = 0.21,
 - [Critical thinking gains concentrated in seeking truth, open-mindedness, confidence, curiosity, and cognitive maturity, with no significant gains in analytical skills or systematic capabilities](wfc-boppps-critical-thinking-dimensions-mixed.md) — related
 - [TFC improved critical thinking disposition on the CTDI, with no significant improvement on the systematicity subscale](tfc-improves-critical-thinking-disposition.md) — related
 - [All evaluated critical-thinking disposition domains and the total score were higher in the CBL-SS group and remained significant after FDR correction](cbl-ss-critical-thinking-disposition-higher.md) — related
+- [Immediately after the program, 52.1% of students exhibited truth-seeking behaviors while only 10.5% demonstrated open-mindedness among the critical thinking disposition subdimensions](ctd-subdimension-distribution-posttest.md) — related

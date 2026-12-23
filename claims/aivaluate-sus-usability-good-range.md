@@ -55,3 +55,6 @@ SUS questionnaires with four bespoke experience items were completed immediately
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — related
 - [The scale is quickly completed, averaging 4 min, which the authors report as good acceptability](gp-depression-scale-acceptability-4-min-completion.md) — related
+- [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
+- [Teachers issued significantly higher grades to students in AIvaluate-supported oral PBAs than in face-to-face assessments (p = 0.033)](aivaluate-higher-grades-pba.md) — related
+- [AIvaluate achieved an overall SUS score in the acceptable usability range, surpassing the face-to-face assessment format](aivaluate-sus-acceptable-usability.md) — related

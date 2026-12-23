@@ -80,3 +80,4 @@ Subgroup analysis by subject area (Table 4): mathematics (4 effect quantities, E
 - [STEM subject area significantly moderates game-based learning effects: very large for computer courses (g = 1.077), small for mathematics (g = 0.179) and engineering (g = 0.271)](moderator-subject-area-meta1.md) — related
 - [Science and engineering are the two main pillars for iSTEM problem formulation, with mathematics primarily serving as a tool](science-engineering-lead-problem-formulation-math-tool.md) — related
 - [Educational discipline significantly moderates gamification effects, with science showing the strongest effect and business the weakest](gamification-discipline-moderator.md) — related
+- [Most reviewed immersive learning experiences used VR (57.1%), with AR next (33.3%) and MR rare (4.8%), concentrated in STEM fields](ile-review-vr-dominant-stem.md) — related

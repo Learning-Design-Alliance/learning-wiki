@@ -87,3 +87,4 @@ Meta-regression and subgroup analyses on M1 tested child gender, parent gender, 
 - [Intervention efficacy did not differ by child sex or age, while camp residence showed mixed subgroup patterns](wlr-subgroup-sex-age-null-camp-mixed.md) — related
 - [No program characteristics significantly moderated gender differences in behavior and mental health impacts, including an explicit behavior-improvement goal](no-moderators-of-gender-differences-behavior-outcomes.md) — related
 - [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related
+- [Null findings: no gender differences in training indicators, no correlations among personal characteristics, and no factor correlated with objective improvement](individual-difference-null-findings-vr-reflection.md) — related

@@ -52,3 +52,5 @@ The authors' narrative review of existing instruments in the psychometric limita
 - [Prior to this work, no psychometrically valid instrument existed to test claims that digital learning increases task authenticity](no-valid-authenticity-instrument-existed.md) — a narrower finding that bears on this claim
 - [Scale-based feedback questionnaires tend to outperform single-item instruments in effectiveness](scale-constructs-higher-effect-than-single-items.md) — related
 - [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](naive-rating-v2-useful-reliable.md) — a narrower finding that bears on this claim
+- [The two cognitive load instrument pairs (Leppink et al. 2014 vs. Klepsch et al. 2017) correlate positively for all three CL types](cl-instrument-pairs-correlate-positively.md) — related
+- [Germane Cognitive Load was rated higher in 2D video conditions than in HMD VR conditions on both CL scales](gcl-higher-2d-video-than-vr.md) — related

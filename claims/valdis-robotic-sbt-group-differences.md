@@ -70,3 +70,5 @@ Randomized controlled trial reported in the review: 40 surgical trainees with fe
 - [VR training on the Da Vinci Skills Simulator improved trainees' robotic surgical skills and reduced operator workload relative to control](dvss-vr-training-improves-skills-reduces-workload.md) — related
 - [Fixed-time curricula favor dry lab over VR for technical performance, whereas proficiency-based progression shows no significant difference](fixed-time-curricula-favor-dl-over-vr.md) — related
 - [Task completion time is similar between VR- and dry lab-trained participants](vr-dl-similar-task-completion-time.md) — related
+- [Virtual surgery training achieves the highest operational accuracy (89.5%) and technical adaptability (94.5%) among VR learning scenarios, while programming scenarios show the weakest performance](virtual-surgery-highest-accuracy-adaptability.md) — related
+- [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — reports the opposite

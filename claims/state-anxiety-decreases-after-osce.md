@@ -63,3 +63,4 @@ Descriptive within-cohort comparison of STAI-SA before and after the OSCE in bot
 - [A high proportion of physical therapy students showed high trait anxiety before an OSCE, with trait anxiety scores significantly elevated above normative values](osce-students-high-trait-anxiety-elevated.md) — related
 - [Self-reported test anxiety is higher before oral than before written exams in second-year medical students](test-anxiety-higher-before-oral-than-written-exams.md) — related
 - [An anxiety coping program before an OSCE substantially reduced pre- to post-exam anxiety scores among first-year nursing students](anxiety-coping-program-reduced-osce-anxiety.md) — related
+- [A significant time-by-phase interaction in state anxiety: the VR group avoided the pre-OSCE rise, but the reduction was not retained after the exam](vr-state-anxiety-time-phase-interaction.md) — related

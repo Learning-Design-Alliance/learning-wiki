@@ -46,6 +46,7 @@ The authors recommend that AI Socratic tutoring be embedded alongside human inst
 - [Treat AI as a guided support tool and explicitly build verification and skepticism into learning goals](ai-as-guided-support-tool-build-verification.md)
 - [Balance AI assistance with human tutoring to optimize learning outcomes](balance-ai-assistance-human-tutoring.md)
 - [Deploy AI-assisted systems in surgical education as a complement to, not a replacement for, expert human instruction](ai-as-complement-not-replacement-surgical-training.md)
+- [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 
 ## Examples
 -

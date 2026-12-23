@@ -48,3 +48,4 @@ Mann-Whitney U comparison of skills between 64 experimental and 64 comparison nu
 - [Mobile-based learning produces greater post-test knowledge gains than conventional education in nursing students learning operating theatre procedures](mbl-greater-knowledge-gains-than-conventional-ot-procedures.md) — related
 - [Within the mobile-based learning group, skill scores rose significantly from pre-test to post-test on all four operating theatre procedures](mbl-within-group-skill-gains-pre-post.md) — related
 - [Nursing students exposed to mobile-based learning rate it highly satisfactory](mbl-high-satisfaction-nursing-students.md) — related
+- [Interaction time per procedure does not differ significantly between controller and hand-tracking input across all seven VR intubation procedures](interaction-time-no-difference-vr-procedures.md) — related

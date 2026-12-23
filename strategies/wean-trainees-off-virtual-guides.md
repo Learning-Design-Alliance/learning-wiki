@@ -45,6 +45,7 @@ The article observes that students progressed in adopting the right drilling ang
 
 - [Provide real-time multimodal feedback during early training, then withdraw guidance for unassisted assessment to prevent over-reliance](guided-practice-then-unassisted-assessment.md)
 - [Integrate mastery learning principles into fixed-sequence simulation courses so trainees master earlier modules before progressing](integrate-mastery-learning-into-sim-course.md)
+- [Provide visual cues or guiding audio to support trainees during immersive emergency drill training](visual-cues-or-guiding-audio-for-drill-training.md)
 
 ## Examples
 -

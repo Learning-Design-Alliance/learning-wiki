@@ -50,3 +50,4 @@ Five-fold cross-validation on the CogTutor BUG steps (3,318 steps with the 24-la
 - [Tree embedding-based encoding with a classifier performs best at classifying feedback types for incorrect steps, reaching 78.71% accuracy across 24 feedback types](tree-embedding-best-feedback-type-classification.md) — reports the opposite
 - [Pre-training on synthetic data before fine-tuning on limited real data improves math operation classification accuracy, with the largest gains when real data is extremely limited](synthetic-pretraining-finetuning-limited-real-data.md) — related
 - [Among tested LLMs, only BERT beats the baseline; GPT-2, MathBERT and XLM-RoBERTa underperform both baselines](only-bert-beats-error-classification-baseline.md) — related
+- [The TextRCNN model with randomly initialized word embeddings achieved the highest classification accuracy of 78.77% among seven deep learning models tested](rcnn-highest-accuracy-78-77-kano-text-classification.md) — related

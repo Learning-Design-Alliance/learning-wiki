@@ -54,3 +54,4 @@ True experimental pretest-posttest control group design with 24 students (12 per
 - The tablet e-textbook experimental group significantly outperformed the traditionally taught control group on the post-test — related
 - [Students taught with the developed exposition-text learning material scored higher on a Bahasa Indonesia achievement post-test than students taught with the ordinary book](exposition-material-higher-achievement-posttest.md) — related
 - [AI-generated corpus instruction improved EFL learners' grammatical knowledge more than traditional textbook instruction](aidc-improved-grammar-knowledge.md) — related
+- [Learning special relativity with a VR space-exploration system yields higher achievement than learning with physics textbooks](vr-spacecraft-relativity-higher-achievement-than-textbook.md) — a narrower finding that bears on this claim

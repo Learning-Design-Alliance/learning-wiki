@@ -111,3 +111,5 @@ Reliability analysis of the post-study Likert survey administered to undergradua
 - [The gamified course showed significant pre-post changes on 21 of 22 questionnaire items, which the authors contrast with a prior non-gamified administration of the same course](gamified-vs-nongamified-cohort-contrast.md) — related
 - [The TA self-efficacy questionnaire showed high internal consistency and validity (Cronbach's alpha 0.906; KMO 0.903; two-factor solution explaining 65.57% of variance)](ta-self-efficacy-questionnaire-reliability-validity.md) — related
 - [Cronbach's alpha does not provide evidence of scale unidimensionality, and overall alpha for multi-scale instruments can exceed the alphas of their component scales](alpha-not-unidimensionality-evidence.md) — related
+- [Formative evaluation shows high technology acceptance for the virtual ecological system (mean 4.09, alpha 0.81)](formative-evaluation-high-acceptance-vr-frog-system.md) — related
+- [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related

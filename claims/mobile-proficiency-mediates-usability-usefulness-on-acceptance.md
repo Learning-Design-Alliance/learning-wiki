@@ -55,3 +55,4 @@ In the SEM results for the 892-student adoption model, the results section repor
 - [Perceived usefulness and perceived usability of m-learning have a dominant effect on learners' intention to accept and implement m-learning](usefulness-usability-dominate-mlearning-acceptance-intention.md) — related
 - [Perceived usefulness partially mediates the effect of perceived ease of use on behavioral intention to use m-learning apps](pu-partially-mediates-peou-bi.md) — related
 - [Perceived usefulness and perceived ease of use both significantly predict behavioral intention to use m-learning apps outside the classroom](pu-peou-predict-behavioral-intention.md) — related
+- [Usability aspects of gamification features generally significantly influence continuance usage intention in language learning apps](usability-aspects-influence-cui.md) — related

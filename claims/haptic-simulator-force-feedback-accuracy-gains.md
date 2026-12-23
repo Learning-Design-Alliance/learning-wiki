@@ -83,3 +83,5 @@ Descriptive direction-of-effect synthesis across haptic simulator RCTs; the revi
 - [Undergraduate physics students using a visuo-haptic Coriolis simulation scored 15% higher on a quiz than a reading-and-video group](visuo-haptic-coriolis-15-percent-quiz-gain.md) — a narrower finding that bears on this claim
 - [Haptic technology with force feedback efficiently trained hand-eye coordination and spatial reasoning in junior dental students](haptic-technology-force-feedback-dental-training.md) — related
 - [Virtual reality showed significant benefits in most endodontics studies, especially with haptic simulators and augmented kinematic feedback](vr-endodontics-significant-benefits.md) — a narrower finding that bears on this claim
+- [Adding haptic feedback to visual feedback does not significantly improve VR skill learning compared to visual feedback alone](haptic-adds-no-learning-benefit-over-visual.md) — reports the opposite
+- [Mean completion times in a VR fire drill simulator were 14.18% to 32.72% lower after a redesign that added visual navigation cues and task feedback](visual-cues-reduce-vr-fire-drill-completion-times.md) — related

@@ -53,6 +53,7 @@ From its findings the article recommends that science teachers integrate technol
 - [Pair technology access with targeted investments in infrastructure, staffing, and support, and pilot initiatives with dedicated budgets](pair-access-with-infrastructure-investment.md)
 - [Provide teacher-centered implementation support: training, clear student instructions, and inclusive materials](teacher-centered-implementation-support-strategy.md)
 - [Provide professional development to equip educators with gamification implementation skills](professional-development-for-gamification-implementation.md)
+- [Provide professional IVR technology training to pre- and in-service teachers before classroom IVR deployment](ivr-teacher-professional-training-strategy.md)
 
 ## Examples
 -

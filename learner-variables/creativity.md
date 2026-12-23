@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 239 claims (181 show a difference, 42 mixed, 16 no difference) · 134 studies (65 causal, 26 associational, 18 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 34 of 134 report an effect size · 233 claims rest on one study
+> **Evidence** · 242 claims (183 show a difference, 43 mixed, 16 no difference) · 137 studies (67 causal, 26 associational, 19 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 35 of 137 report an effect size · 236 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -278,6 +278,9 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Chronic aerobic training studies (at least 6 weeks, two-plus sessions weekly) show some utility for adult and childhood creativity, but with weak designs](../claims/chronic-aerobic-training-creativity-weak-designs.md) [+W] — measured as an outcome of the instruction studied
 - [QMT increased creativity, with change in creativity negatively correlated with change in proNGF in adults and children](../claims/qmt-creativity-prongf-negative-correlation.md) [+W] — measured as an outcome of the instruction studied
 - [Walking increases divergent thinking performance on the AUT but decreases convergent RAT performance (Oppezzo & Schwartz, 2014, as reviewed)](../claims/walking-increases-aut-decreases-rat.md) [+W] — measured as an outcome of the instruction studied
+- [IVR-based 3D modeling significantly enhanced elementary students' overall creative thinking compared with CVR-based 3D modeling](../claims/ivr-3d-modeling-enhances-creative-thinking.md) [+M] — measured as an outcome of the instruction studied
+- [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](../claims/vr-raises-creative-thinking-disposition-chemistry.md) [+M] — measured as an outcome of the instruction studied
+- [Students' eye-tracking experiment hypotheses were only partly verified, and the most creative phase was test preparation and discussion rather than data collection](../claims/student-hypotheses-partially-verified.md) [~M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

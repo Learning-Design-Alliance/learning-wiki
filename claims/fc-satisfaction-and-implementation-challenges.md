@@ -77,3 +77,4 @@ Post-intervention five-point Likert questionnaire completed by all 56 FC partici
 - [The micro-video flipped classroom model imposes substantially increased preparation time and pressure on both teachers and students](micro-video-flipped-classroom-preparation-burden.md) — related
 - [Flipped-classroom students showed no greater satisfaction, preference, or interest in ocular trauma than lecture-based students](flipped-classroom-no-satisfaction-preference-interest-gain.md) — related
 - [Medical students in undergraduate medical education generally express strong satisfaction with flipped classroom applications, especially pre-class online resources and interactive small-group activities](medical-students-strong-satisfaction-flipped-classroom.md) — related
+- [Pre-class self-study in the inverted classroom increased the learning burden for a substantial minority of students](inverted-classroom-increased-learning-burden.md) — related

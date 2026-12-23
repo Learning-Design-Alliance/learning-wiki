@@ -47,3 +47,4 @@ McNemar's tests on vignette recognition in the pilot RCT found no change in eith
 ## Related Claims
 - [Intervention completers' mental health knowledge scores rose from baseline to post-course on the embedded course quiz in one uncontrolled pre-post study](mhfa-elearning-improves-course-quiz-knowledge.md) — related
 - [The MHFA eLearning course decreased UK medical students' stigmatising attitudes (ITT)](mhfa-elearning-reduces-personal-stigma-itt.md) — related
+- [VR dangerous goods training produced no significant pre- to post-training knowledge gain, likely due to a ceiling effect from participants' already high pre-training knowledge](vr-training-no-knowledge-gain-ceiling.md) — related

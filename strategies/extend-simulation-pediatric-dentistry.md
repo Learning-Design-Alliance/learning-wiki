@@ -51,6 +51,7 @@ The authors recommend extending the approach beyond special care dentistry: "fut
 - [Adapt the 5CardsGame format to other healthcare education contexts, including digital versions for remote and self-paced practice](5cardsgame-adaptation-strategy.md)
 - [Adapt the CONSULT-BP bias-mitigation training model to other clinical domains where bias affects decisions](consult-bp-model-adaptability-strategy.md)
 - [Adapt and extend the SRCC curriculum to other healthcare provider categories and other chronic conditions](extend-srcc-to-other-hcps-and-conditions.md)
+- [Extend VR social prediction training to other neurodevelopmental disorders with social perception deficits and to tele-rehabilitation delivery](vr-spirit-extension-strategy.md)
 
 ## Examples
 -

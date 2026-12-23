@@ -83,3 +83,4 @@ Independent-samples t-test on pre-test essay scores of both groups (N = 25 each)
 - [Scenario-based reading and writing education yields a small significant positive effect on VET students' text quality over one semester](scenario-based-reading-writing-improves-vet-text-quality.md) — related
 - [All nine components of creative writing skills improved significantly in the experimental group, which was the only group to record significant improvement at post-test](creative-writing-nine-components-improved.md) — related
 - [Fourth-grade students in the experimental group significantly improved their overall creative writing skills from pre-test to post-test after the educational program](creative-writing-program-overall-gain.md) — related
+- [IVR-based instruction yields a significantly larger increase in domain-specific knowledge than paper-based instruction in retail vocational apprenticeship](ivr-larger-knowledge-gain-retail-vet.md) — related

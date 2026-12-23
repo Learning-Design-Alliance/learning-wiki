@@ -48,6 +48,7 @@ The authors recommend scaling the CSP-CBL model beyond colorectal cancer educati
 
 - [Structure MDT-CBL as three modules: preparatory self-study, traditional CBL application, and consolidation by a specialist team](three-module-mdt-cbl-structure.md)
 - [Use chatbot standardised patients combined with CBL to address limitations of traditional SP approaches.](chatbot-sp-cbl-strategy.md)
+- [Reuse the defect-identification teaching material across VET schools, professions, and post-compulsory contexts](reuse-defect-tour-material-across-vet-contexts.md)
 
 ## Examples
 -

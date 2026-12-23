@@ -13,7 +13,7 @@ generated:
 # Scenario-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 18 claims (13 for, 5 mixed) · 14 studies (8 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 14 report an effect size · 18 claims rest on one study
+> **Evidence** · 19 claims (14 for, 5 mixed) · 15 studies (9 causal, 3 qualitative, 1 review, 1 associational, 1 design), `q2`–`q3` · 0 of 15 report an effect size · 19 claims rest on one study
 
 ## Description
 Scenario-based learning is the element in which instruction is organized around a realistic situation, case, or mission that requires learners to interpret information and make decisions in context. It is useful when the goal is application, transfer, and judgment under conditions that resemble real use.
@@ -61,6 +61,7 @@ Scenario-based learning is the element in which instruction is organized around 
 - [Medical students given interactive video cases in preparatory lectures showed a significant within-group rise in self-efficacy in patient-centredness during a psychiatry clerkship, but did not end higher than a text-based group](../claims/video-cases-increase-patient-centredness-self-efficacy.md) [+W] — attached 2026-12-02 from Pedersen Kamilla et al. (2019), which proposed "Interactive video case teaching format for the psychiatric diagnostic interview".
 - [Scenario-based training produced higher post-test BLS knowledge scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-knowledge-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
 - [Scenario-based training produced higher post-test BLS skill scores than video training and control in nurse anesthesia students](../claims/sg-posttest-bls-skill-exceeds-vg-cg.md) [+W] — attached 2026-12-11 from Saidkhani V et al. (2024), which proposed "Two-hour scenario-based BLS training session with group scenario work on a mannequin, peer presentation, and coach feedback"; tests this page's relationship.
+- [SVVR training significantly improves inexperienced drug-use-prevention volunteers' problem-solving skills compared with no training](../claims/svvr-improves-volunteer-problem-solving.md) [+M] — attached 2026-12-22 from Chiang C-H et al. (2021), which proposed "Five-scenario SVVR training program for novice drug-use-prevention volunteers".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

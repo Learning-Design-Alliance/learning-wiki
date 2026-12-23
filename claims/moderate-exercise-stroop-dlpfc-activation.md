@@ -89,3 +89,5 @@ fNIRS repetition of the young-adult study in older individuals, showing bilatera
 - [Only one study found acute inhibition benefits from a cognitively engaged 20-min active break, with effects lasting less than 40 minutes](acute-inhibition-benefit-transient-cognitively-engaged.md) — related
 - [All five executive function measures improved significantly from pre-test to post-test across conditions, with small effect sizes except a medium one for inhibitory control](ef-measures-improved-pre-post-all-conditions.md) — related
 - [Children with ADHD show significantly lower right prefrontal activation than TD children in the reverse Stroop task, while Stroop task results across studies are mixed](adhd-reverse-stroop-lower-right-prefrontal-activation.md) — related
+- [The full 6-week 1PP virtual intervention increases left dorsolateral prefrontal cortex activation during the Stroop task](ldlpfc-activation-increased-after-vhie-intervention.md) — related
+- [Six weeks of 1PP virtual exercise reduces Stroop interference response times in the elderly, with no acute effect after the first session](stroop-interference-reduced-after-6week-1pp-vhie.md) — related

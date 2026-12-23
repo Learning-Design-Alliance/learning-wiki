@@ -67,3 +67,4 @@ Frequencies of correct answers on the nephrotoxic-medication items of the questi
 ## Related Claims
 - [Healthcare providers in Rwandan district hospitals have uniformly low knowledge of pediatric AKI, with a mean score of 2.1/5.0 (42%) and only 3.6% achieving adequate performance.](rwandan-provider-pediatric-aki-knowledge-low.md) — related
 - [Only 1.2% of surveyed non-nephrology doctors had good knowledge of AKI, with 69.2% fair and 29.6% poor](aki-knowledge-mostly-fair-or-poor-ondo-doctors.md) — related
+- [VR's knowledge advantage concentrates in risk factors, symptoms, home blood pressure monitoring, and complications, not definition or medication use](vr-advantage-varies-by-topic.md) — related

@@ -50,3 +50,4 @@ Quasi-experiment (non-equivalent control group, non-synchronized pretest-posttes
 - [A single VR mechanical ventilation session does not yield a significant group-by-time interaction effect on knowledge of mechanical ventilation nursing](vr-ventilation-knowledge-no-interaction-effect.md) — related
 - [Nursing students who experienced the VR mechanical ventilation program reported higher learning satisfaction than the video-lecture-only control group](vr-ventilation-higher-learning-satisfaction.md) — related
 - [Learning self-efficacy and confidence in nursing skills improved significantly in both groups with no significant between-group differences](vr-cpr-self-efficacy-confidence-gains-equal.md) — reports the opposite
+- [VR simulation practice produced significantly higher nursing skills confidence than control practice among second-year nursing students](vr-simulation-nursing-skills-confidence-increase.md) — related

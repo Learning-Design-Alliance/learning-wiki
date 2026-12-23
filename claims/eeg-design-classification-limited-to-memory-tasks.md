@@ -68,3 +68,4 @@ In the same machine-learning analysis the VMT was the most robust test: all thre
 - [EEG features classify which virtual classroom design a participant is experiencing significantly above scrambled-data chance levels](eeg-classifies-virtual-classroom-design-conditions.md) — a broader claim this one bears on
 - [Executive-control tasks discriminate old performance groups while speed, attention and memory tests show less consistent or no differences](executive-control-tasks-discriminate-old-groups.md) — reports the opposite
 - [A common attentional component is needed for feature binding, running digit span, and visual short-term memory tasks, while phonological storage is separate](common-attentional-component-binding-running-span-visual-stm.md) — related
+- [No significant differences in Stroop task performance across virtual classroom window conditions](stroop-null-across-window-conditions.md) — related

@@ -86,6 +86,7 @@ The article conceptualizes asynchronous videos not merely as supplementary resou
 - [Use pre-class procedure videos with repeated viewing to build clinical skill and self-efficacy](preclass-procedure-videos-repeated-viewing-strategy.md)
 - [Nursing educators should build their own online micro-video resources matched to their teaching content and learners](educator-built-online-microvideo-resources.md)
 - [Add structured theoretical summaries and targeted moderator training to case-discussion courses](ccd-improvements-summaries-moderator-training.md)
+- [Schedule 360° video observation before hands-on practice so classroom time is used for supervised practice and feedback (flipped learning)](flipped-360-video-before-hands-on-practice.md)
 
 ## Examples
 -

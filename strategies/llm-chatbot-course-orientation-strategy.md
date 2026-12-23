@@ -51,6 +51,7 @@ The article recommends that faculty embrace LLM-based tools for course orientati
 
 - [Add user instructions or interactive tips to the homepage for first-time users of an integrated learning system](add-user-instructions-first-time-users.md)
 - [Deploy a minimal baseline chatbot to bootstrap its own annotated evaluation corpus and improve incrementally](bootstrapping-baseline-annotated-corpus.md)
+- [Deploy AI chatbots across general language learning and specific ESP courses](deploy-chatbots-in-esp-and-language-courses.md)
 
 ## Examples
 -

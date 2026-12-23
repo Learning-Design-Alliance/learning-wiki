@@ -47,3 +47,4 @@ Multi-dimensional annotation quality analysis (Table 1) of 10,845 dataset entrie
 ## Related Claims
 - [Category and difficulty annotations are strongly correlated (Cramér's V = 0.596), while Bloom's level is only weakly associated with other dimensions (0.166–0.172)](anveshanai-cross-dimensional-correlations.md) — related
 - [Gradient-based token importance analysis shows the fine-tuned model assigns high importance to semantically meaningful tokens such as explanation, research-quality, and Bloom](anveshanai-xai-token-importance.md) — related
+- [Adding short textual annotations to a VR learning environment does not significantly improve learning outcome on any level of Bloom's taxonomy](annotations-no-significant-main-effect-vrle.md) — related

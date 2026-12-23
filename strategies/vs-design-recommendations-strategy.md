@@ -89,6 +89,10 @@ The review's forward-looking recommendations for VS teaching design: future devi
 - [Develop and use AI-supported virtual patients that combine communication and examination skills](ai-supported-vp-development-recommendation.md)
 - [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
 - [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
+- [Next step: add interaction with the trained tool inside the virtual environment and link it to the ongoing story](add-in-vr-tool-interaction-to-story-training.md)
+- [Improve VR safety training tools by increasing scenario realism, tool interaction quality, pre-task instruction, and difficulty progression based on trainee feedback](vr-training-improvements-from-firefighter-feedback.md)
+- [Address language-specific speech recognition accuracy before deploying voice interfaces in VR-based training modules](optimize-ai-voice-recognition-language-accuracy-strategy.md)
+- [Use commercial off-the-shelf VR as a complementary practice device for safety-critical control training, prioritizing interaction design for complex controls over adding vibrotactile feedback](vr-complementary-practice-safety-critical-controls.md)
 
 ## Examples
 -

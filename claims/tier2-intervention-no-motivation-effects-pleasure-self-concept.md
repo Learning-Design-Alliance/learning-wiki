@@ -87,3 +87,4 @@ Mixed ANOVA comparing the intervention group with typically reading peers on sel
 - [A Tier-2 multicomponent fluency intervention improved word reading accuracy more than delayed intervention in Grade 3 at-risk readers](tier2-intervention-improves-word-reading-accuracy-grade3.md) — related
 - [The intervention narrowed the word reading accuracy gap between at-risk readers and typically reading peers](tier2-intervention-accuracy-gap-narrowed-typical-readers.md) — related
 - [At-risk readers who received the intervention narrowed the fluency gap with typically reading peers only marginally](tier2-intervention-fluency-gap-narrowed-typical-readers.md) — related
+- [Mood (pleasure and arousal) did not differ between groups before or after sessions, though both declined across the intervention](tdms-mood-no-group-differences-vhie.md) — related

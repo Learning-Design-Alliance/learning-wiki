@@ -52,3 +52,4 @@ Randomized comparison reported in the review, attributed to Wuang et al.: 105 ch
 - [Post-training balance, coordination and flexibility were significantly better in the ASD group than in the DS group](asd-outperformed-ds-post-training.md) — related
 - [VRG training improved self- and socio-emotional awareness in people with ASD across eight reviewed studies](vrg-asd-socio-emotional-awareness-gains.md) — related
 - [MAST improves vestibular, tactile, and proprioceptive function in preschool children, with significant group × time interactions](mast-improves-sensory-integration.md) — related
+- [A brief VR drawing experience significantly improves subsequent learner behavior in young adults with Down syndrome, with a large effect](vr-drawing-improves-learner-behavior-down-syndrome.md) — related

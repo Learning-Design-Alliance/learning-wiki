@@ -52,3 +52,5 @@ Survey after four weeks with the validated Kids Game Experience Questionnaire pl
 - [Adolescents in the non-tailored exergame condition showed significantly longer total play time than those in the dynamically tailored condition](non-tailored-longer-play-time-exergame.md) — related
 - [No differences between adaptive and nonadaptive conditions in transfer test performance or game engagement](no-transfer-engagement-differences-adaptive-scaffolding.md) — related
 - [Adolescents in both conditions felt the game lacked activity variety, was visually unattractive, had technical problems, took too long to play, and lacked social interaction](exergame-improvement-themes-adolescents.md) — related
+- [Positive affect was higher and negative affect lower with dynamic wayfinding cues, with significant group differences on both GEQ measures](wayfinding-cues-affect-vr.md) — related
+- [Wayfinding cues showed no significant effects on competence, flow, or immersion in a VR flood-evacuation serious game](wayfinding-no-effect-competence-flow-immersion.md) — related

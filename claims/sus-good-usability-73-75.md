@@ -51,3 +51,4 @@ SUS administered at the end of the 20-participant experiment to assess usability
 - [The Ethics Quarter e-learning intervention achieves good usability among nurse managers (mean SUS 85.40)](ethics-quarter-good-usability-sus-85.md) — related
 - [Students rated Orthotrainer as usable (mean SUS 77.62) and reported high online learning readiness](orthotrainer-sus-and-olrs-favourable.md) — related
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
+- [The VR MVF system achieves above-average usability and a substantial level of presence](vr-mvf-system-usability-presence-ratings.md) — related

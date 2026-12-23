@@ -56,6 +56,7 @@ The article recommends that virtual simulation complement physical training for 
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
 - [Combine immersive VR simulation with existing traditional teaching resources for venipuncture training](combine-vr-with-traditional-venipuncture-teaching.md)
 - [Move instrument practice onto the Internet with 3D simulation and group discussion](online-3d-instrument-practice-strategy.md)
+- [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
 
 ## Examples
 -

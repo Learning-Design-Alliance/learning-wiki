@@ -78,3 +78,5 @@ SUS questionnaire administered after the one-hour lab session with 10 participan
 - [Usability testing with the System Usability Scale rated Termbot at an average score of 83.25, which the authors interpret as user satisfaction](termbot-sus-usability-83-25.md) — related
 - [CodeSaya's SUS rating corresponds to grade B (Good), indicating the site meets usability criteria](codesaya-sus-grade-b-good-usability-criteria.md) — related
 - [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](codesaya-sus-scores-familiar-unfamiliar.md) — related
+- [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
+- [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related

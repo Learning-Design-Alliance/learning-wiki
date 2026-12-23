@@ -9,6 +9,7 @@ generated:
   at: 2026-11-04
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-22
 sources:
   - id: amari-shoichiro-2026
     resource: "https://doi.org/10.1007/s10916-026-02423-z"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Median SSQ was 1.9 (IQR 0.0–11.2); three participants had scores above 20 with mild symptoms resolving within about 10 minutes. [→ Amari Shoichiro 2026](#amari-shoichiro-2026)
@@ -73,3 +74,17 @@ Safety outcome from the feasibility study (n = 32), with SSQ administered before
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related
 - [VR firearms training was generally well tolerated, though several officers exceeded simulator sickness thresholds](simulator-sickness-ssq-thresholds-exceeded.md) — related
 - [VR sickness was minimal and unchanged by training (pretest and posttest means both 0.44)](vr-sickness-minimal-unchanged.md) — related
+- [Mild simulator sickness occurred in 36% of medical students during 360° VR learning and was accompanied by larger VLF and total power HRV during the dynamic segment](mild-ss-36-percent-larger-vlf-tp-360vr.md) — related
+- [IVR-based lessons produce moderate motion sickness symptoms, with means below the scale midpoint across three measurement points](moderate-motion-sickness-ivr-lessons.md) — related
+- [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
+- [Simulator sickness onset tracked fast camera movement, beginning in the 4th minute and peaking in the 8th minute of the 360° video](ss-onset-tracks-fast-movement.md) — related
+- [Cybersickness decreased significantly over time for novice firefighters but not for experts, and individual susceptibility to cybersickness varied widely, with one participant terminating participation](vr-cybersickness-novice-decrease-expert-increase.md) — related
+- [Patients with M-NCD report moderate-to-high satisfaction with non-immersive VRT and report no adverse events](vrt-satisfaction-moderate-high-mncd.md) — related
+- [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related
+- [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
+- [Median SSQ Total Severity after VR exposure remained below the problematical threshold (TS < 20) for all three groups](median-ts-below-concern-threshold.md) — related
+- [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
+- [Post-exposure simulation sickness scores were in an acceptable range and not significantly different from participants' prior simulation sickness scores](vr-ssq-acceptable-range.md) — related
+- [The VRTS receives acceptable usability (SUS above 70 in both groups), tolerable cybersickness (SSQ 43.5) and high presence (PQ 180.3)](vrts-acceptable-usability-cybersickness-presence.md) — related
+- [Immersive VR is highly feasible for young adults with Down syndrome, with mild and short-lived cybersickness](vr-feasibility-down-syndrome-mild-cybersickness.md) — related
+- [VR sickness symptoms at a 'significant' level (SSQ total score 11.43) occur after VR/MR paramedic team training](vr-sickness-significant-ssq-paramedic-training.md) — reports the opposite

@@ -54,3 +54,4 @@ Analysis of open-ended question responses from the experiment found that "most o
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
 - [Both writing-based and AI-based alternative-ending activities motivated students, though with distinct concerns in each group](alternative-ending-tasks-motivated-both-groups.md) — related
 - [A peer assessment-based game development approach improved elementary science students' deep learning status in in-depth thinking, creativity and motivation](peer-assessment-game-deep-learning-gains.md) — possibly the same claim (merge candidate)
+- [The digital game-based AI chatbot fostered problem-solving tendency and computational thinking more than the traditional chatbot, but not creativity tendency](game-based-ai-chatbot-higher-order-thinking.md) — related

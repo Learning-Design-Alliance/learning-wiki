@@ -59,6 +59,7 @@ The article recommends that institutions use persona profiles as the basis for d
 - [Tailor feedback resources: full feedback devices for healthcare professionals, simpler tools and instructional design for lay persons](tailor-cpr-feedback-to-trainee-population.md)
 - [Adopt a Cluster-First approach: use AI to target dynamic subgroups rather than attempting one-to-one personalization](cluster-first-ai-subgroup-scalability.md)
 - [Tailor institutional AI support strategies to educators' perceived support profiles](tailored-institutional-support-strategies-ai-teaching.md)
+- [Design educational chatbots as solutions to specific educational problems rather than one-size-fits-all tools](chatbot-for-specific-educational-problem.md)
 
 ## Examples
 -

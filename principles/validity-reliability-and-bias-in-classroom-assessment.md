@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 572 claims (321 for, 221 mixed, 30 against) · 430 studies (134 associational, 104 design, 77 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 43 of 430 report an effect size · 560 claims rest on one study
+> **Evidence** · 574 claims (322 for, 222 mixed, 30 against) · 431 studies (134 associational, 104 design, 78 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 44 of 431 report an effect size · 562 claims rest on one study
 
 ## Conditional relationship
 
@@ -416,6 +416,8 @@ Claims linked to this page that do not bear on its relationship, a step or a sit
 - [Construct congruence between the CR‐SJT and the outcome measure moderates validity: more congruent outcomes yield roughly twice the pooled correlation of less congruent outcomes](../claims/cr-sjt-construct-congruence-moderator.md) [+W] — attached 2026-12-17 from MacIntosh Alexander et al. (2026), which proposed "Align downstream training evaluation with CR‐SJT constructs through deliberate, curriculum‐embedded assessment"; tests this page's relationship.
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](../claims/covid19-validity-evidence-limited.md) [+W] — attached 2026-12-17 from McGrath Harry et al. (2026), which proposed "Validate pandemic-adapted assessments psychometrically before permanent adoption and retain in-person assessment of physical examination skills".
 - [Physical examination and procedural skills could not be adequately assessed virtually, a fundamental validity threat identified across all included studies](../claims/covid19-physical-exam-unassessable-virtually.md) [+W] — attached 2026-12-17 from McGrath Harry et al. (2026), which proposed "Validate pandemic-adapted assessments psychometrically before permanent adoption and retain in-person assessment of physical examination skills".
+- [VR simulator assessment scores significantly predict real-life training transfer performance in marine engineering (R2 adj = 0.436)](../claims/vr-assessment-predicts-real-life-transfer.md) [+W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment"; tests this page's relationship.
+- [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](../claims/hmd-vs-desktop-vr-transfer-validity-null.md) [~W] — attached 2026-12-22 from Simen Hjellvik (2024), which proposed "Use VR simulator assessment as a concurrent-validity predictor of real-life competency before operating actual equipment".
 
 ## Objective and learner-valued goal
 

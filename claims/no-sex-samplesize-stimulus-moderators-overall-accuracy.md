@@ -69,3 +69,4 @@ Null stimulus-related moderator tests in the overall meta-analysis: "Omnibus tes
 - [Children's average vocal emotion recognition performance is significantly below the adult group's average](children-adolescent-below-adult-vocal-emotion-accuracy.md) — related
 - [Timing condition significantly moderates sex differences: timed tasks show larger male advantages than untimed tasks, but in verbal-instruction tasks timed conditions produced a female advantage](timing-moderates-navigation-sex-differences.md) — related
 - [Overall emotion recognition accuracy varies significantly with children's age and region of study](overall-emotion-recognition-accuracy-varies-with-age-and-region.md) — related
+- [Age negatively predicts VR emotion recognition accuracy, while sex and education predict accuracy in none of the three tasks](age-predicts-vr-emotion-accuracy.md) — related

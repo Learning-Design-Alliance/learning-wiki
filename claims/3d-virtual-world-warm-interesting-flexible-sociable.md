@@ -49,3 +49,4 @@ Qualitative component of the mixed-methods study, in which users' opinions conce
 - [Pupils felt comfortable carrying out discussion tasks in the 3D virtual environment and did not prefer to carry them out face-to-face, despite technological problems with sound](tila-opensim-comfort-despite-sound-problems.md) — related
 - [Meta events of familiarising with the environment, getting organised and sorting out problems provide participants with constant opportunities for learning in virtual worlds](tila-meta-events-opportunities-for-learning.md) — related
 - [Most participants found first VR engagement exciting and easy to use, though a minority reported discomfort and initial difficulty](vtracs-excitement-with-minority-adverse-experiences.md) — related
+- [Undergraduates in 3D VR-based synchronous distance courses report higher perceived sociability than those in web-based synchronous courses](vr-synchronous-courses-higher-perceived-sociability.md) — related

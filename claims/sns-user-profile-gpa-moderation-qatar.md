@@ -55,3 +55,4 @@ Cross-sectional Qatari study (n = 273) using the SNS-adapted CIAS. Among addicte
 - [The relapse and mood-modification addiction symptoms show significant negative associations with adolescent GPA](relapse-mood-modification-symptoms-lower-gpa.md) — related
 - [The review attributes harm to academic achievement via academic procrastination, academic stress, and lower classroom concentration among heavy social network users](academic-procrastination-stress-mechanism-addiction-achievement.md) — related
 - [Social media addiction shows a small negative pooled correlation with university students' academic achievement across 16 studies](social-media-addiction-negative-pooled-correlation-academic-performance.md) — related
+- [Positive affective user experiences of videos correlate with social media sharing intentions](positive-affect-correlates-social-sharing-intention.md) — related

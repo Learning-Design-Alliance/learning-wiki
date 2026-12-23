@@ -55,3 +55,4 @@ The review's psychosocial-outcome synthesis reports that "10/45 studies (30.3%) 
 - [Students perceive diversity in learning—varied content, outdoor and technology-supported approaches, and physical activity—as essential to fun in learning](diversity-in-learning-fun-element.md) — related
 - [Students perceive a low-stress climate—supportive teacher behavior and an undistressed social environment—as a critical condition for fun in learning](low-stress-climate-fun-element.md) — related
 - [Girls experience more boredom, less fun, less physical activity practice and higher academic performance than boys, with no gender difference in alcohol consumption](gender-differences-boredom-fun-pa-grades.md) — related
+- [Students experienced increased fun, awe and interest, along with reduced boredom, when using the VR social platform](vr-increased-positive-emotions-reduced-boredom.md) — related

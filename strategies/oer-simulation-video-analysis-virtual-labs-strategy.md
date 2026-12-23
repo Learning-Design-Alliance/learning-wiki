@@ -53,6 +53,7 @@ The manual's core strategy is to replace physical lab equipment with open educat
 - [Pair student-collected video datasets from physical home-buildable apparatus with PhET and/or oPhysics simulations in online labs](video-dataset-labs-plus-simulations-online-em.md)
 - [Use simulations, provided or student-directed data collection, and open-ended projects to preserve lab learning goals when hands-on equipment is unavailable](remote-lab-adaptation-strategies-simulations-data-projects.md)
 - [Scaffolded simulation-based hypothesis testing in virtual astronomy labs](scaffolded-simulation-hypothesis-testing-strategy.md)
+- [Replace traditional physics lab activities with VR virtual experiments and evaluate with pre/post-tests](vr-lab-replacement-prepost-ttest-strategy.md)
 
 ## Examples
 -

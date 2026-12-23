@@ -72,3 +72,4 @@ Mixed-methods one-shot study: 17 ESL students in a university EAP class trained 
 - [Students with general anxiety reported lower perceived usefulness, ease of use, attitude, and continuance intention toward e-learning than non-anxious students](anxiety-group-lower-tam-perceptions.md) — related
 - [Students showed slightly positive acceptance of the hybrid model but neutral intention to use it, alongside distractibility and time problems](positive-acceptance-neutral-intention-distractibility.md) — related
 - [College EFL learners hold positive attitudes and high satisfaction toward ASR-based oral English training apps](positive-perceptions-asr-oral-training-apps.md) — related
+- [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — a narrower finding that bears on this claim

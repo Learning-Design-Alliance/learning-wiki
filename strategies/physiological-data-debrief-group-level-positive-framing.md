@@ -55,7 +55,8 @@ The educators proposed concrete ways to integrate physiological indicators into 
 - [Prebrief-Enact-Debrief Simulation Session](../patterns/prebrief-enact-debrief-simulation-session.md): carries out Debrief
 
 ## Related Strategies
-- 
+
+- [Use arousal and training performance data to design adaptive VR training systems](arousal-performance-data-adaptive-vr-training.md)
 
 ## Examples
 -

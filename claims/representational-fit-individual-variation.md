@@ -72,3 +72,5 @@ Qualitative theme from interview accounts in the same study: some students found
 - [Students reported the concrete, visual nature of the simulation as helpful for learning relativity](rtr-visual-nature-helpful.md) — related
 - [Viewing indicator visualizations may help students learn to understand and improve their own interaction, but risks misinterpretation and added cognitive load](indicator-displays-self-diagnosis-benefits-risks.md) — related
 - [Initial observations of three learner profiles show the student with special educational needs relied heavily on concrete materials, visual representations, and individualized scaffolding](learner-profile-numeracy-observation-differences.md) — related
+- [Interviewed learners found object highlighting helpful for IVR operation, while some high-prior-knowledge learners reported text annotations interrupted their thinking](ivr-signal-qualitative-learner-views.md) — related
+- [VR art appreciation literature shows trends in application forms across knowledge types, art-specific interaction design, and cognitive load solutions](vr-art-appreciation-trends-knowledge-types-interaction-cognitive-load.md) — related

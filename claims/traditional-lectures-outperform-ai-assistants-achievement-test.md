@@ -50,3 +50,4 @@ Post-test comparison reported in section 3.1.2 and Table 4: the traditionally ta
 - [Students taught through traditional lecture-based instruction reported significantly higher engagement than students learning with AI assistants](traditional-lecture-students-show-higher-engagement.md) — related
 - [Both the ChatGPT-assisted and the conventionally taught groups improved significantly from pre-test to post-test](significant-prepost-writing-gains-both-groups.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](chatbot-assisted-instruction-improves-efl-writing-proficiency.md) — reports the opposite

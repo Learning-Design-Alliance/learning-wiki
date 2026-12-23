@@ -70,3 +70,4 @@ Correlational analysis across 123 participants relating relevance ratings to tea
 - [Participants rated the EBP course highly on materials, methods, relevance, clarity and applicability, with course duration rated lowest](ebp-course-high-satisfaction-ratings.md) — related
 - [Residents rated the EBM workshop very positively and reported perceived knowledge gains, but these perceptions were not associated with measured skill increases](workshop-satisfaction-not-linked-to-gains.md) — related
 - [A one-week EBM training course for patient and consumer representatives is feasible and accepted, with 156 of 161 participants finishing](ebm-course-feasible-patient-representatives.md) — related
+- [Content relevance, visual quality, animation realism, learning-material quality, text clarity and transversal-skill development correlate with learners' intention to adopt VR training](correlates-of-vr-adoption-intention.md) — related

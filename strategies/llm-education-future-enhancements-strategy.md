@@ -48,6 +48,7 @@ The review's education section recommends future directions including "Interacti
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
 - [Future course evolution: multimodal integration, agent-based systems, responsible AI, and industry partnerships](future-directions-multimodal-agents-responsible-ai.md)
 - [Prioritise longitudinal validation, pedagogical grounding, governed adoption of agent infrastructures, and ethics with human oversight in educational agentic AI research](agentic-ai-education-future-priorities.md)
+- [Future Metaverse heritage platforms should add voice interaction, collaborative multi-user modes, longitudinal assessment, and broader intangible heritage content](metaverse-heritage-future-improvements.md)
 
 ## Examples
 -

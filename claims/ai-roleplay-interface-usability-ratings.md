@@ -48,3 +48,4 @@ Same usability survey of 14 final-year students. The article reports "All studen
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — a broader claim this one bears on
 - [Participants rated SOPHIE 2.0 as engaging, easy to use, and clinically relevant in a self-service format](sophie2-high-perceived-usability-and-value.md) — related
 - [Users rate chatbots easy to use with clear, relevant, largely accurate responses, but the intrusive pop-up design is the largest annoyance](chatbot-ux-clear-relevant-popup-annoyance.md) — related
+- [Students rated the chatbot highly for cultural content learning, engagement and usability, but only 48% were positive about using it for foreign-language learning](chatbot-learner-experience-ratings.md) — related

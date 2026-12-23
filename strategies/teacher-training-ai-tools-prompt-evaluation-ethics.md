@@ -75,6 +75,7 @@ For policymakers incorporating AI tools such as ChatGPT into the English languag
 - [Train pre-service teachers in epistemic verification protocols for AI-generated content](epistemic-verification-protocols-strategy.md)
 - [Train language instructors in L2 digital literacy within pre- and in-service teacher education](instructor-l2-digital-literacy-training.md)
 - [Integrate GAI tools like ChatGPT with technical support, pedagogical balance, and instructor guidance](strategy-gai-classroom-integration-support-balance.md)
+- [Develop strategies to prevent over-reliance on AI ChatBots so students maintain creativity and critical thinking](strategies-avoid-chatbot-over-reliance-creativity.md)
 
 ## Examples
 -

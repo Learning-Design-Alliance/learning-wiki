@@ -49,3 +49,4 @@ Randomized experiment with 51 low-skilled PE students assigned to internal (G1),
 - [In the post-test, the distal external focus group (targets) scored higher than the internal focus group, with no significant difference between the internal and proximal external focus groups](distal-beats-internal-posttest-table-tennis.md) — related
 - [In the 24-hour delayed retention test, proximal and distal external focus were similarly effective: the distal group outperformed the internal group, but the two external focus groups did not differ](proximal-distal-similar-delayed-retention.md) — related
 - [A significant group × training-period interaction on stroke accuracy, with no main effect of group, in low-skilled table tennis players](group-period-interaction-stroke-accuracy.md) — related
+- [Six sessions of immersive VR training improve forehand and backhand return performance in novice table tennis players](vr-training-improves-forehand-backhand-novices.md) — related

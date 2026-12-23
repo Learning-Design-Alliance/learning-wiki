@@ -56,3 +56,4 @@ The report's executive summary states an exception to the challenges-satisfactio
 - [Students experiencing more major challenges reported lower satisfaction with their post-COVID STEM course and learning](more-challenges-lower-post-covid-satisfaction.md) — related
 - Female students give a higher average global satisfaction rating to e-learning courses than male students — related
 - [Male students and students from rural areas give lower evaluations of and are less satisfied with ongoing online education than female and urban students](gender-area-gaps-online-education-perceptions.md) — related
+- [Low knowledge responders are more often older and female, but report equal satisfaction](older-women-low-responders.md) — related

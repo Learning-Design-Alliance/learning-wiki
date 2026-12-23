@@ -49,3 +49,4 @@ Exploratory analysis in the 18-climber experiment computing conditional gaze ent
 - [Gaze time on task-irrelevant areas relates to poorer retention performance and higher movement entropy](irrelevant-gaze-related-poorer-retention.md) — related
 - [A less eyes-focused pattern and lower eye movement consistency jointly predict poorer recognition beyond age and cognitive abilities](eye-movement-pattern-consistency-predict-recognition-beyond-age.md) — related
 - [Lower eye movement consistency (higher C3 entropy) is associated with poorer selective attention and inhibitory control](c3-entropy-linked-selective-attention-inhibitory-control.md) — related
+- [Stress-trained firefighters showed lower stationary gaze entropy than control-trained firefighters during familiarization, especially in initial trials](stress-training-lower-gaze-entropy.md) — related

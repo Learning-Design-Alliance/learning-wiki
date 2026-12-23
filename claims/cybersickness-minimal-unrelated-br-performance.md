@@ -53,3 +53,5 @@ Post-exam Simulation Sickness Questionnaire administered after the mock bellring
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
 - [Cognitive load and cybersickness correlate negatively with sense of relevance and confidence in VR anatomy learning, though cybersickness was rare in this cohort](vr-cognitive-load-cybersickness-negative-correlations.md) — related
 - [Cybersickness screening showed no concern for any student before or after MHW exposure](mhw-cybersickness-no-concern.md) — related
+- [Post-exposure simulation sickness scores were in an acceptable range and not significantly different from participants' prior simulation sickness scores](vr-ssq-acceptable-range.md) — related
+- [Cybersickness in the simulator is low and acceptable across all three circuits](cybersickness-low-acceptable-simulator.md) — related

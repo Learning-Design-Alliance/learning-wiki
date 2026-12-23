@@ -70,3 +70,4 @@ Systematic review of 22 studies of AI in undergraduate higher education, coded w
 - [Use of pre-existing domain-specific technology applications facilitates higher teaching quality than generic applications requiring teacher integration](domain-specific-materials-support-quality.md) — related
 - [Most reviewed AI learning tools fall within the SAMR model's Modification and Redefinition levels, reshaping instructional practices and learner experiences](ai-lts-samr-modification-redefinition.md) — reports the opposite
 - [AI intervention effectiveness does not differ significantly between SAMR Substitution and Augmentation levels, and no included study applied AI at the Modification or Redefinition levels](samr-level-no-effect-difference-ai-preservice.md) — reports the opposite
+- [Immersive learning experiences most often sit at the SAMR augmentation level (38.1%), with reliable double-rated classification](ile-review-samr-augmentation-most-common.md) — related

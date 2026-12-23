@@ -83,3 +83,4 @@ Cross-sectional multimodal study of 62 medical residents in 19 teams completing 
 - [Electrodermal activity during learning events shows no robust association with post-event emotional valence](eda-not-robustly-associated-with-post-event-valence.md) — related
 - [Instructional roles of group members can be deduced from machine-inferable factors, and presence or absence of roles indicates learning effectiveness](instructional-roles-deduced-from-collaboration-factors.md) — related
 - [Ventilator waveform patterns distinguish resistive from elastic load faults](ventilator-waveform-resistive-elastic-distinction.md) — related
+- [Participants showed more exploratory behavior in the Introduction segment than in the main content segments](more-exploration-introduction-segment.md) — related

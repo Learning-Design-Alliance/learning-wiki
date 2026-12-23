@@ -58,3 +58,4 @@ Randomized controlled comparison on the dVSS simulator after proficiency-based V
 - [Any VR training (procedural or basic) yields significantly higher GEARS scores than no training in novices transferring robotic skills to a cadaveric RARP task](any-vr-training-higher-gears-than-no-training.md) — related
 - [Procedural VR training is more effective than both basic VR training and no training for robotic surgical skill transfer](procedural-vr-more-effective-than-basic-vr.md) — a narrower finding that bears on this claim
 - [In one RCT of skills transfer, the simulator-trained experimental group outperformed controls on overall GEARS score (p = 0.012) for urethrovesical anastomosis on an inanimate model](rct-skills-transfer-gears-anastomosis.md) — related
+- [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — a narrower finding that bears on this claim

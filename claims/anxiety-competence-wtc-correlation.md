@@ -54,3 +54,5 @@ The article's literature review reports, citing Clément et al. 2003 and Compton
 - [Motivation correlates positively and significantly with L2 willingness to communicate among Turkish EFL preparatory students](motivation-correlates-with-l2-wtc-turkish-efl.md) — related
 - [Gameplay increased participants' willingness to communicate in English](gameplay-increased-willingness-to-communicate.md) — related
 - [English anxiety is negatively related to self-efficacy](english-anxiety-negatively-related-to-self-efficacy.md) — related
+- [Participants with greater public speaking anxiety were less willing to use avatar-on-monitor playback (condition 2), a condition-specific negative correlation](anxiety-willingness-negative-correlation-avatar-monitor.md) — related
+- [Participants with negative self-bias (lower self-assessment than evaluators) reduce more anxiety when reflecting with an avatar (conditions 2 and 3)](negative-self-bias-avatar-anxiety-reduction.md) — related

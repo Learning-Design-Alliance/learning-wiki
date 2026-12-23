@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-23
 recheck_by: 2023
 sources:
   - id: mirchi-n-2020
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
+> **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · **overdue for a recheck since 2023**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Two safety metrics (Max Force w/ Bipolar, Rate of Bleeding) and two movement metrics (Instrument Tip Distance, Acceleration w/ Bipolar) were selected, each carrying a negative weight. [→ Mirchi N 2020](#mirchi-n-2020)
@@ -47,3 +48,4 @@ Metric generation and selection from simulator-recorded data in the framework va
 
 ## Related Claims
 - [Feedback on 4 AI-selected metrics improved 3 trained metrics and generalized to 8 of 16 untrained ICEMS performance metrics](voa-metric-feedback-extended-effect-untrained-metrics.md) — related
+- [PCA-derived weights for the composite UX metric favor effectiveness most heavily, with efficiency weighted negatively](pca-weights-favor-effectiveness.md) — related

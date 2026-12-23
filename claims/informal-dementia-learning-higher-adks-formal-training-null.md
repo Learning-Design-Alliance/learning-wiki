@@ -72,3 +72,4 @@ Same cross-sectional survey (N = 231): the 24 participants with dementia trainin
 - [Dementia-specific training is associated with higher dementia knowledge, independent of demographics and personal experience](dementia-training-associated-higher-knowledge.md) — reports the opposite
 - [Health care staff in a regional Australian health district show moderate overall dementia knowledge, averaging 79% correct on the ADKS](health-staff-moderate-dementia-knowledge-adks-79.md) — related
 - [Self-rated dementia knowledge correlates positively with measured ADKS performance](self-rated-knowledge-correlates-adks.md) — related
+- [Dementia knowledge (DKS) was not improved by the online clinical practice intervention](dks-knowledge-not-improved-online-practice.md) — related

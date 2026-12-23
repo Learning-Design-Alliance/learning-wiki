@@ -83,3 +83,4 @@ Narrative account of the Klepsch et al. (2017) validation using informed and na�
 - [First-version naïve rating questionnaire reliable for ICL and ECL but invalid for GCL because learners failed to differentiate germane load levels](naive-rating-v1-gcl-invalid.md) — a narrower finding that bears on this claim
 - [The improved naïve rating questionnaire is a useful, feasible, and reliable instrument for differentiated cognitive load measurement](naive-rating-v2-useful-reliable.md) — related
 - [Pilot study identified three redesigned germane-load items that discriminate high from low GCL tasks with large effect sizes](pilot-gcl-items-discriminate.md) — related
+- [Germane Cognitive Load was rated higher in 2D video conditions than in HMD VR conditions on both CL scales](gcl-higher-2d-video-than-vr.md) — related

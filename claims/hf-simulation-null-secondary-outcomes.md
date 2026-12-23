@@ -95,3 +95,4 @@ Retention analysis of four RCTs measuring knowledge three months after training.
 - [Learning self-efficacy and confidence in nursing skills improved significantly in both groups with no significant between-group differences](vr-cpr-self-efficacy-confidence-gains-equal.md) — a narrower finding that bears on this claim
 - [High-fidelity simulation improves pediatric emergency knowledge scores over traditional teaching, with substantial heterogeneity across studies](hfs-knowledge-meta-analysis-pediatric-emergency.md) — related
 - [VR has a significant effect on long-term retention compared with traditional 2-D videos](vr-significant-long-term-retention.md) — related
+- [SVVR training does not significantly improve teamwork among inexperienced volunteers compared with no training](svvr-no-teamwork-improvement.md) — related

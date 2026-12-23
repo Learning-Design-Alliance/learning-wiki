@@ -47,3 +47,4 @@ Quantitative SUS administration with 10 PE teachers at mid-term and end of a 4�
 
 ## Related Claims
 - [The system receives a good average usability rating (SUS 69.7, grade B) but with wide individual variation, which the authors take to suggest UI consistency issues](photon-fusion-sus-good-but-variable-usability.md) — related
+- [Redesign improvements in SUS scores and learning outcomes did not differ significantly across student, educator, and professional groups](redesign-gains-equal-across-groups-null.md) — related

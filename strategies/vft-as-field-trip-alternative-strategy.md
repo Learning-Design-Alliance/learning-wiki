@@ -45,6 +45,7 @@ The article recommends that when teachers cannot take students on a real field t
 - [Field Trips](field_trips.md)
 - [Use field trips to promote active engagement, self-motivation, discovery learning and learning by experience in practical subjects](field-trip-active-engagement-strategy.md)
 - [Place an immersive virtual field trip as the introductory experience of an instructional module](immersive-field-trip-as-module-introduction-strategy.md)
+- [Use virtual field trips as a substitute for actual field trips when time, cost, or safety constraints prevent site visits, pairing them with real visits where possible](vft-substitute-when-constrained.md)
 
 ## Examples
 -

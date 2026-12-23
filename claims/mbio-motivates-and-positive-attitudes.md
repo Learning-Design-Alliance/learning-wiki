@@ -65,3 +65,4 @@ Affective sub-theme of the multimedia-group interview analysis: "'motivating tow
 - [Digital tool use shows predominantly positive effects on student attitudes toward the subject](digital-tools-positive-attitude-effects.md) — a broader claim this one bears on
 - [Students most often cited fun among the flipped classroom's effects on their attitudes towards the English course](attitudes-qualitative-themes-fun-f52.md) — related
 - [Teachers show an open stance toward new technologies, rejecting claims that ICT gives poor results or relegates the educator](teachers-open-stance-new-technologies.md) — related
+- [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related

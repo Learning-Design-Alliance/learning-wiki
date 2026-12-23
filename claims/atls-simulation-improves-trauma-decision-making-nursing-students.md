@@ -75,3 +75,4 @@ Results section of the same repeated measures ANOVA: "both time and group had si
 - [Communication self-confidence improved significantly over time in both groups, with a significant group-by-time interaction favoring the experimental group](communication-confidence-time-effect-and-interaction.md) — related
 - [Self-efficacy in clinical performance showed a statistically significant group-by-time interaction favoring the hybrid simulation training group](hybrid-sim-self-efficacy-interaction.md) — related
 - [A significant time-by-group interaction in repeated-measures ANOVA indicated the AI group improved more substantially than the control group](ai-grammar-anova-time-group-interaction.md) — related
+- [Test performance developed more favorably over time in the IVR group (significant time × group interaction)](time-group-interaction-favors-ivr.md) — related

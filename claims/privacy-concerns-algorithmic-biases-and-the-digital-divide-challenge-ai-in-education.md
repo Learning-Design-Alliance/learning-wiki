@@ -51,3 +51,4 @@ The article's abstract flags that "privacy concerns, algorithmic biases, and the
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
 - [Institutional inequity and data governance gaps may widen existing disparities and compromise privacy without explicit safeguards](ai-formative-assessment-equity-data-governance-risk.md) — related
 - [Data-based recording of educational processes risks narrowing education to quantifiable output indicators and raises data sovereignty and algorithmic ethics issues](datafication-risks-narrowing-educational-processes.md) — related
+- [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — possibly the same claim (merge candidate)

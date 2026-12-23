@@ -47,7 +47,7 @@ sources:
 # Collaborative Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 124 claims (59 for, 59 mixed, 6 against) · 116 studies (38 causal, 16 review, 16 theoretical, 14 associational, 13 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 21 of 116 report an effect size · 118 claims rest on one study
+> **Evidence** · 125 claims (60 for, 59 mixed, 6 against) · 117 studies (39 causal, 16 review, 16 theoretical, 14 associational, 13 quant-synthesis, 13 qualitative, 6 design), `q1`–`q4` · 22 of 117 report an effect size · 119 claims rest on one study
 
 ## Conditional relationship
 
@@ -191,6 +191,7 @@ Claims this page cites that do not change the model above. Each was read against
 - [Dense, complex, open, and relevant group tasks that require students to create something new contribute to effective collaboration](../claims/challenging-open-complex-tasks-collaboration.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
 - [Small groups of three or four students were perceived as optimal for collaboration because of the level of responsibility felt](../claims/small-group-size-three-or-four-responsibility.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
 - [Team and task regulation, including self-set deadlines, task division, and frequent face-to-face meetings, was the most frequently mentioned process factor](../claims/team-task-regulation-self-regulation.md) [+W] — attached 2026-12-13 from Scager K et al. (2016), which proposed "Design collaborative learning in higher education with challenging, relevant tasks that build shared ownership with students".
+- [Collaborative learning of geography in immersive virtual reality significantly increases test score but not solving speed](../claims/collaborative-ivr-learning-increases-score-not-speed.md) [+W] — attached 2026-12-22 from Sedlák M et al. (2022), which proposed "Design collaborative iVR tasks and scaffolding to lead collaborators toward convergence while managing collaboration load"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

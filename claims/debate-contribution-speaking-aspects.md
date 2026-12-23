@@ -52,3 +52,4 @@ Stepwise regression analysis on the study's SOLOM-based speaking data (Table 5, 
 - The Small Group Activity group outperformed the Individual Activity group on all five measured speaking aspects (vocabulary, fluency, grammar, pronunciation, comprehension) — related
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Among students, fluency, pronunciation, and language practice rose significantly from pre-test to post-test after debating via Zoom in one group with no comparison group, while topic definition and vocabulary usage showed no significant change](dvz-improves-speaking-skills.md) — related
+- [GRS-VR outperforms C-VR on four of six English oral dimensions, not accuracy or comprehension](grs-vr-oral-dimension-differences.md) — related

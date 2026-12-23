@@ -42,6 +42,7 @@ The article proposes an incremental methodology in which a minimal deterministic
 - [Evaluate AI systems before deploying them with students](evaluate-ai-before-deployment-with-students.md)
 - [Deploy an LLM-based chatbot trained on course materials to support course orientation and onboarding, particularly for ESL students](llm-chatbot-course-orientation-strategy.md)
 - [Replace Wizard of Oz facilitation with generative AI chatbots and automated AI-driven assessment in future simulator iterations](generative-ai-replacement-for-woz-simulation-strategy.md)
+- [Five-step process for educators to construct chatbots supporting student self-learning](five-step-chatbot-construction-process.md)
 
 ## Examples
 -

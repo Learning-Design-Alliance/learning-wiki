@@ -64,6 +64,8 @@ The article recommends immersive VR simulation as a strategy for settings where 
 - [Use immersive VR headset training as a feasible, accessible option for robotic set-up training in resource-limited settings](ivr-resource-limited-robotic-setup-training-strategy.md)
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
 - [Use metaverse-based simulation as a partial supplement replacing limited clinical psychiatric practice](metaverse-simulation-partial-clinical-practice-replacement.md)
+- [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
+- [Capitalize on VR's benefits for self-reflection within interpersonal settings, and carefully validate gamified translations of neurocognitive tasks before implementation](vr-self-reflection-and-validate-gamified-translation.md)
 
 ## Examples
 -

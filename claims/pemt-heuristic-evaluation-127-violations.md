@@ -51,3 +51,5 @@ Expert inspection study: three usability experts independently reviewed the PEMT
 - [Severity ratings were highest for help and documentation (median 4) and error recovery heuristics (median 3), with several heuristics showing majority-major violations](pemt-severity-help-documentation-highest.md) — related
 - [Interface changes based on the heuristic evaluation added user feedback, an exit option, and a help mechanism](pemt-revision-feedback-exit-help.md) — related
 - [Match between system and real world and consistency and standards were the two most frequently violated heuristics, together accounting for 57% of violations](pemt-most-violated-heuristics-match-consistency.md) — related
+- [Heuristic evaluation identified severe usability issues, with the Consistency and Standards heuristic violated most often (45% average violation rate)](consistency-standards-heuristic-most-violated.md) — related
+- [Expert heuristic inspection finds that the user interfaces of FluentU, Duolingo, Livemocha, and Hello English adhere to most usability heuristics](four-language-apps-adhere-most-heuristics.md) — related

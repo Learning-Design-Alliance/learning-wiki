@@ -52,3 +52,4 @@ Subgroup analysis of skills demonstration outcomes by immersive experience: noni
 - [Virtual simulation is more effective for patient management content than for clinical procedural skills content](virtual-simulation-patient-management-content-more-effective.md) — related
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Less-immersive VR is more effective than fully immersive VR for knowledge outcomes (g = 0.87 vs −0.13)](less-immersive-vr-better-for-knowledge.md) — related
+- [Immersive environments such as virtual and augmented reality enhance knowledge retention in practical disciplines, particularly through surgical simulations and 3D prototyping](immersive-vr-ar-enhance-retention-practical-disciplines.md) — related

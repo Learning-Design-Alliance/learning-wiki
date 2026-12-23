@@ -115,3 +115,4 @@ Qualitative theme from student interviews mirroring the faculty structure. Stude
 - [All evaluated models violate universal criteria (appropriacy, CEFR level, cultural sensitivity, resource awareness, data privacy)](l2-bench-universal-criteria-violations-all-models.md) — related
 - [Educator concerns about AI feedback center on data privacy, algorithmic bias, relational erosion, and insufficient professional development, with relational erosion also documented in longitudinal designs](ai-feedback-concerns-cluster-perception-and-longitudinal.md) — related
 - [Reviewed studies flag deskilling, plagiarism, and erosion of human agency as risks of AI in creative education](ai-creativity-deskilling-plagiarism-risks.md) — a broader claim this one bears on
+- [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — related

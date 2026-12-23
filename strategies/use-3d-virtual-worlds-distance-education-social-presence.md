@@ -46,6 +46,8 @@ The article recommends deploying 3D virtual worlds in educational settings for d
 ## Related Strategies
 
 - [Improve VR simulation realism by adding dynamic elements, animated avatars, and improved rendering](vr-realism-dynamic-avatars-rendering-strategy.md)
+- [Use interactive online tools (interactive video lectures, virtual laboratories, AR/VR, chatbots, forums, online conferences) to provide education access in remote regions](interactive-tools-strategy-remote-access.md)
+- [Use non-immersive 3D VR environments for synchronous distance lessons to support motivation and sociability](non-immersive-3d-vr-synchronous-distance-lessons.md)
 
 ## Examples
 -

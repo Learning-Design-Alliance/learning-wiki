@@ -54,3 +54,4 @@ K-means clustering (k=4, chosen by elbow method and silhouette analysis) of norm
 - [Normalized change in exam scores was higher for focal students than control students across all pairs of exams in both semesters](normalized-change-higher-focal-students.md) — related
 - [Final project performance was on par with homework and exam grades, with students strongest on physics, model, and working code and weakest on evaluating outcomes and synthesis](final-project-rubric-performance-pattern.md) — related
 - [K-means cluster analysis of 66 research-based physics activities from eleven curricula yields three design clusters](three-clusters-physics-activities-kmeans.md) — related
+- [K-means clustering found inconsistent relationships between attention/engagement levels and score improvement, with lower attention or engagement sometimes associated with larger gains](kmeans-attention-engagement-improvement-inconsistent.md) — related

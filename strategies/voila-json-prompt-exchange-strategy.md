@@ -42,6 +42,7 @@ Because collaborative GenAI assistants required subscriptions and ChatGPT deprec
 
 - [Sequence CSCL research on human-AI knowledge construction from exploratory observation to experimental variable manipulation](human-ai-research-program-sequence.md)
 - [Focus collaborative diagnosis on initially unshared information through a cycle of eliciting and sharing](focus-on-unshared-information-cycle-eliciting-sharing.md)
+- [Develop specially designed, interaction-logging AI tools with prompt engineering rather than relying on free general-purpose tools like ChatGPT](custom-ai-tools-over-general-purpose-chatbots-strategy.md)
 
 ## Examples
 -

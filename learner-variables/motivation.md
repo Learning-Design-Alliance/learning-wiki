@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 533 claims (338 show a difference, 138 mixed, 57 no difference) · 387 studies (145 associational, 126 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 102 of 387 report an effect size · 520 claims rest on one study
+> **Evidence** · 538 claims (342 show a difference, 139 mixed, 57 no difference) · 392 studies (145 associational, 131 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 103 of 392 report an effect size · 525 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -609,6 +609,11 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [Directly communicated utility value benefits students with well-developed interests, while self-generated utility value is more effective for students initially low in interest](../claims/direct-versus-self-generated-utility-value-moderation.md) [~M] — an instructional effect differs with it
 - [TBL's effect on student motivation is context-dependent: high motivation in one study, no significant change in motivation toward science learning in another](../claims/tbl-iran-motivation-effects-context-dependent.md) [~W] — measured as an outcome of the instruction studied
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](../claims/vr-training-increased-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [A virtual tour of a manufacturing plant increased students' intrinsic motivation compared to a slide-based control condition](../claims/vt-increases-intrinsic-motivation-business-production.md) [+M] — measured as an outcome of the instruction studied
+- [VR learning produced higher reported intrinsic motivation than textbook learning](../claims/vr-higher-intrinsic-motivation-firefighter-training.md) [+M] — measured as an outcome of the instruction studied
+- [VR-based learning significantly raises intrinsic motivation of librarian students on all three IMI subscales compared to text-based learning](../claims/vr-raises-intrinsic-motivation-librarian-students.md) [+M] — measured as an outcome of the instruction studied
+- [Interest, motivation, general self-efficacy, embodiment and self-regulation correlate with transfer-related self-efficacy in IVR teaching](../claims/camil-factors-transfer-self-efficacy.md) [+M] — learners who differ on it differ in outcomes
+- [The moderating effect of motivation on assessment–transfer validity diminishes at higher motivation levels, losing significance above a motivation level of 5.040](../claims/motivation-moderation-threshold-johnson-neyman.md) [~M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

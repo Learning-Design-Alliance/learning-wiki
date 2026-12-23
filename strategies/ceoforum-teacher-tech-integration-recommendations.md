@@ -65,6 +65,7 @@ The report issues a set of dated recommendations directed at educators, administ
 - [Provide continuing education in ICT so teachers can integrate simulations appropriately into science teaching](ict-continuing-education-for-science-teachers.md)
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
 - [Evaluate students' technology knowledge and provide training before implementing blog-based instruction](assess-tech-knowledge-train-before-blog-instruction.md)
+- [Provide professional IVR technology training to pre- and in-service teachers before classroom IVR deployment](ivr-teacher-professional-training-strategy.md)
 
 ## Examples
 -

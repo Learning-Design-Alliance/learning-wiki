@@ -52,6 +52,7 @@ The article recommends leveraging peer attention modelling in adaptive online le
 
 - [Use gaze tracking as a feedback tool to alert students and instructors to key moments in simulation learning](gaze-tracking-feedback-simulation-debriefing.md)
 - [Integrate AOI-dependent eye-tracking and motion metrics into training sessions for real-time formative feedback and personalized training](eye-tracking-real-time-formative-feedback-laparoscopic-training.md)
+- [Use real-time eye-tracking in adaptive learning systems to personalize feedback and pacing](real-time-eye-tracking-adaptive-learning-strategy.md)
 
 ## Examples
 -

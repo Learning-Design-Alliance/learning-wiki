@@ -50,3 +50,4 @@ Perceived-usability outcome measured with the validated Norwegian System Usabili
 - [Nursing students liked practicing ISBAR in desktop VR more than traditional paper-based simulation](desktop-vr-more-likable-practice-method.md) — related
 - [Nursing students rate the VR oral health learning system as a good experience, and satisfaction does not differ by prior VR game experience](vr-system-satisfaction-sus.md) — related
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
+- [New nurses report statistically higher satisfaction after giving VR-based preoperative education than after traditional verbal education](vr-preoperative-education-higher-nurse-satisfaction.md) — related

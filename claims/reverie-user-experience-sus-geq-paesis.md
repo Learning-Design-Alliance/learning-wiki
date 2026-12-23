@@ -97,3 +97,8 @@ The author-designed PAESIS, treated as a temporary unvalidated questionnaire, sh
 - [Class immersion (Flow Short Scale) did not differ significantly between the VR CPR and BLS groups, with the control group scoring higher](vr-cpr-flow-immersion-no-difference.md) — related
 - [Midwives reported high perceived immersion in the ViRGiD system across all four LISCS dimensions, with means at 81.3%–95.7% of maximum possible scores](virgid-high-liscs-immersion-four-dimensions.md) — related
 - [Skill influences flow, which influences emotion; skill also influences experience consequence and usability](skill-flow-emotion-usability-relations.md) — related
+- [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related
+- [Usability testing with five child-caregiver dyads showed high usability, immersion, and willingness to eat healthier](vr-usability-study-high-immersion-children.md) — related
+- [Positive affect was higher and negative affect lower with dynamic wayfinding cues, with significant group differences on both GEQ measures](wayfinding-cues-affect-vr.md) — related
+- [Wayfinding cues showed no significant effects on competence, flow, or immersion in a VR flood-evacuation serious game](wayfinding-no-effect-competence-flow-immersion.md) — related
+- [Educators and children with SpLD showed high technology acceptance of the five serious games across two interview sessions](spld-serious-games-high-tam-acceptance.md) — related

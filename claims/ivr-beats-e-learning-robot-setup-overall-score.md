@@ -51,3 +51,4 @@ Single-blinded randomized controlled trial of 23 robot-naive medical students (1
 - [Prior robotic surgical experience is the main driver of better baseline performance and skills progression](prior-robotic-experience-driver-transfer.md) — related
 - [Prior laparoscopic and robotic experience transferred to the Versius platform, enabling proficiency in fewer than 40 cases under structured proctoring](skill-transfer-prior-experience-versius.md) — related
 - [Randomized controlled trials show improved trainee performance with iVR relative to control in analogous operating room assessments, but skill-translation evidence was previously limited to surrogate operating rooms](ivr-rct-evidence-improved-trainee-performance.md) — related
+- [Adaptive IVR training produced no better performance or self-efficacy outcomes than fixed IVR training in a preregistered experiment](adaptive-ivr-training-no-better-than-fixed.md) — related

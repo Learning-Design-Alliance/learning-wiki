@@ -52,3 +52,4 @@ Meta-regression covariate result across kstudies = 34, kES = 188, with mean age 
 - [Pretend play is positively related to social competence in children aged 3–8, with a small overall effect size](pretend-play-positive-relation-social-competence.md) — related
 - [Studies measuring the amount of pretend play yield lower correlations with social competence than studies measuring the quality of pretend play](pretend-play-amount-lower-correlations-than-quality.md) — related
 - [The pretend play–social competence relation does not differ significantly across types of social competence measures or between intervention and non-intervention studies](no-difference-by-competence-measure-or-design.md) — related
+- [Age does not predict negative affect change in a sample of 18–40-year-olds](age-no-negative-affect-change-relation.md) — related

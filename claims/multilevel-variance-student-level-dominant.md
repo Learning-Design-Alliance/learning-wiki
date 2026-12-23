@@ -48,3 +48,4 @@ Random intercept null model for contribution from the multilevel analysis of the
 ## Related Claims
 - [In knowledge-construction content analysis data from discussion groups, the largest share of variance lies at the message level, with only small between-group and between-student variance.](message-level-variance-dominates-knowledge-construction.md) — related
 - [Group membership accounts for a substantial portion of variance in collaboration performance satisfaction](group-membership-variance-collaboration-satisfaction.md) — related
+- [Combined VR experience and sustainability attitudes account for 45% of variation in learning outcomes in the multilevel model](mlm-combined-effects-45-percent-variance.md) — related

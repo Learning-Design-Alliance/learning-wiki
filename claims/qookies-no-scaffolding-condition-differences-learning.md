@@ -48,3 +48,4 @@ Repeated measures ANOVA interaction test in the same randomized between-groups e
 - [All scaffolding conditions show significant pre-to-post learning gains in quantum technology concepts in the serious game Qookies](qookies-significant-learning-gains-all-groups.md) — related
 - [Combining a video experiment with a virtual experiment does not foster conceptual understanding more than a virtual experiment alone during remote schooling](video-virtual-combination-no-advantage-over-virtual-only.md) — related
 - [Interacting with Clair had no significant effect on secondary-school students' post-test knowledge acquisition](clair-no-effect-knowledge-acquisition.md) — related
+- [Emotionally designed animated scaffolding agents do not improve conceptual fraction learning more than emotionally neutral mathematical notation scaffolds in a fraction game](emotional-design-scaffolds-no-learning-difference.md) — a narrower finding that bears on this claim

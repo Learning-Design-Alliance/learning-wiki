@@ -59,6 +59,7 @@ The pilot activity asked pre-service teachers to engage with ChatGPT as part of 
 - [Use a Socratic-type prompting script that asks the AI to provoke reflection rather than deliver ready-made answers](socratic-agent-to-think-with-prompting-strategy.md)
 - [Reflection Prompts](reflection_prompts.md)
 - [Configure ChatGPT prompts to act as a teacher who guides students toward correct answers without revealing them](chatgpt-teacher-guidance-prompting-strategy.md)
+- [Have the child avatar respond vaguely to leading questions as implicit negative feedback](vague-reply-to-leading-questions-strategy.md)
 
 ## Examples
 -

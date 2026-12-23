@@ -1,0 +1,49 @@
+---
+type: claim
+title: The WebVR group reported significantly higher motivation than the video-based learning group
+description: The WebVR group reported significantly higher motivation than the video-based learning group
+id: webvr-higher-motivation-video-instruction
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-22
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: bhatt-mw-2025
+    resource: "https://doi.org/10.1007/s43621-025-01436-x"
+    title: "Bhatt MW, Veeramanickam MRM, Ruffner JR, Navarro C, Mia MS, Kaur G, Soni M. (2025). Enhancing engineering student engagement and learning outcomes through WebVR and wearable sensor integration with immersive learning. Discover Sustainability. https://doi.org/10.1007/s43621-025-01436-x"
+    author: Bhatt MW, Veeramanickam MRM, Ruffner JR, Navarro C, Mia MS, Kaur G, Soni M.
+    q: 3
+    i: 3
+    kind: causal
+    rigour: 2
+---
+
+# The WebVR group reported significantly higher motivation than the video-based learning group
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q3 i3` On a 5-point scale the WebVR group reported M = 4.10 (SD = 0.58) versus M = 3.20 (SD = 0.64) for video-based learning, a significant difference with a large effect. [→ Bhatt MW 2025](#bhatt-mw-2025)
+
+## Evidence
+
+### Bhatt MW 2025
+
+Bhatt MW, Veeramanickam MRM, Ruffner JR, Navarro C, Mia MS, Kaur G, Soni M. (2025). Enhancing engineering student engagement and learning outcomes through WebVR and wearable sensor integration with immersive learning. Discover Sustainability. https://doi.org/10.1007/s43621-025-01436-x
+
+`q3 · i3` · `causal · r2`
+
+In the same randomized experiment, motivation was measured with an 8-item Intrinsic Motivation Inventory questionnaire on a 5-point Likert scale. The article reports "M = 4.10 (SD = 0.58) versus M = 3.20 (SD = 0.64)" with t = 6.02, p < 0.001, d = 1.24.
+
+> "On a 5-point scale, the WebVR group reported M = 4.10 (SD = 0.58) versus M = 3.20 (SD = 0.64) for video-based learning (t = 6.02, p < 0.001, d = 1.24)"
+
+## Discussion
+
+
+## Related Claims
+- [WebVR with wearable-sensor motion tracking produced significantly greater conceptual learning gains than video-based instruction in engineering safety education](webvr-sensor-greater-learning-gains-video.md) — related
+- [Skills laboratory students report higher confidence, motivation, and perceived feedback benefit after training than bedside teaching students](skills-lab-higher-acceptance-confidence-motivation.md) — related

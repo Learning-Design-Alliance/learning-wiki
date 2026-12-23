@@ -47,3 +47,5 @@ The review reports, citing Sedlák et al. (2022), a study of collaborative geogr
 ## Related Claims
 - [The editorial reports that immersive VR became a resource for collaborative meaning making through 'emancipatory immersion' (Silseth et al.)](vr-collaborative-meaning-making-emancipatory-immersion.md) — related
 - [Two science studies found I-VR produced significantly poorer test scores than non-immersive alternatives, attributed to increased cognitive load](ivr-detrimental-cognitive-load-studies.md) — related
+- [Collaborative iVR learning produces significantly higher use of cognitive resources than individual iVR learning](collaborative-ivr-higher-use-of-cognitive-resources.md) — possibly the same claim (merge candidate)
+- [Individual learning of geography in immersive virtual reality: hypsography test score and solving speed rose from pre-test to post-test in one uncontrolled pre-post study](individual-ivr-learning-increases-geo-score-and-speed.md) — related

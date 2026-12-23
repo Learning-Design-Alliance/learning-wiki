@@ -50,3 +50,6 @@ Pairwise meta-analysis of studies comparing ChatGPT 3.5 and Bard 1.0 found "no s
 - [ChatGPT-4.0 outperformed ChatGPT-3.5 and Bard on the AAMC SJT in both raw and adjusted accuracy](chatgpt-4-outperforms-3-5-and-bard-aamc-sjt.md) — related
 - [No significant difference in item discrimination index or point biserial correlation between ChatGPT 3.5 and human-generated MCQs](chatgpt-35-human-item-discrimination-no-difference.md) — related
 - [Chat-GPT generated more valid physiology MCQs than Bard and Bing, but at a lower difficulty level](chatgpt-more-valid-lower-difficulty-than-bard-bing.md) — reports the opposite
+- [Pairwise Mann-Whitney tests found a significant accuracy difference only between Google Bard and Microsoft Bing, with a medium effect](bard-bing-accuracy-difference-medium-effect.md) — related
+- [Microsoft Bing ranked first among the three chatbots in correct answers, followed by ChatGPT and Google Bard](bing-ranked-first-accuracy.md) — related
+- [Kruskal-Wallis tests revealed significant differences in completeness and accuracy among ChatGPT, Google Bard, and Microsoft Bing](kruskal-wallis-difference-among-chatbots.md) — related

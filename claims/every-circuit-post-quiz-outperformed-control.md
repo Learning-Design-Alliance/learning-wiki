@@ -54,3 +54,4 @@ Small randomised comparison in an all-female high school physics class of approx
 - Initial physics ability differed between the two experimental groups before treatment — related
 - [Eight ADHD elementary students who built battery circuits and a quiz board for a science fair demonstrated solid knowledge of energy storage and transformation when explaining to the public](adhd-students-science-fair-solid-energy-knowledge.md) — related
 - [Control group students began the study with significantly higher pre-test scores than intervention group students (28.4 vs 23.6, p = 0.004)](control-group-higher-pretest-scores.md) — related
+- [Concept quiz scores increased for both virtual-lab groups (MV 7.69%, VM 23.1%) while the control group's scores decreased (-28.6%)](virtual-lab-quiz-gains-over-control.md) — related

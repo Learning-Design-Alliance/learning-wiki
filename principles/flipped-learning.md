@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 266 claims (170 for, 90 mixed, 6 against) · 172 studies (112 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 172 report an effect size · 254 claims rest on one study
+> **Evidence** · 268 claims (171 for, 91 mixed, 6 against) · 173 studies (113 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 173 report an effect size · 256 claims rest on one study
 
 ## Conditional relationship
 
@@ -307,6 +307,8 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](../claims/flipped-classroom-motivation-understanding-exam-prep.md) [+M] — attached 2026-12-13 from Tang Fen et al. (2017), which proposed "Ophthalmology flipped classroom pattern: pre-class video and materials with team presentations and facilitated in-class discussion"; tests this page's relationship.
 - [Preventive medicine undergraduates in a MOOC-based flipped classroom cohort achieved higher mean final examination scores than the lecture-based cohort](../claims/mooc-flipped-higher-mean-exam-score.md) [+M] — attached 2026-12-17 from Ding Haofeng et al. (2026), which proposed "Three-phase MOOC-based flipped classroom model: knowledge transfer before class, internalization during class, expansion after class"; tests this page's relationship.
 - [The pass rate (score ≥ 60) was significantly higher in the MOOC-based flipped classroom group than in the lecture-based group](../claims/mooc-flipped-higher-pass-rate.md) [+W] — attached 2026-12-17 from Ding Haofeng et al. (2026), which proposed "Three-phase MOOC-based flipped classroom model: knowledge transfer before class, internalization during class, expansion after class"; tests this page's relationship.
+- [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](../claims/inverted-classroom-pathophysiology-scores-not-significant.md) [~W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion"; tests this page's relationship.
+- [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](../claims/inverted-classroom-improves-motivation-self-learning.md) [+W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion".
 
 ## Objective and learner-valued goal
 

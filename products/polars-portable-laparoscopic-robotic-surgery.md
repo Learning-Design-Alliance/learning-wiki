@@ -27,7 +27,8 @@ PoLaRS is a Unity-based portable virtual-reality robotic-surgery training system
 - [PoLaRS achieved face validity with an average questionnaire score of 6.9 (SD 1.2) on a 1–10 Likert scale](../claims/polars-face-validity-questionnaire-6-9.md) [+M]
 
 ## Related Products and Programmes
--
+
+- [Portable stand-alone VR-based mirror visual feedback system with behavioral performance monitoring](portable-stand-alone-vr-based-mirror-visual-feedback-system-with-behavioral-performance-mo.md)
 
 ## Key Sources
 - Hardon Sem F., Kooijmans Anton, Horeman Roel, van der Elst Maarten, Bloemendaal Alexander L. A., Horeman Tim. (2022). Validation of the portable virtual reality training system for robotic surgery (PoLaRS): a randomized controlled trial. Surgical Endoscopy. https://doi.org/10.1007/s00464-021-08906-z

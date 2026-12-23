@@ -55,3 +55,4 @@ This is the authors' interpretation offered in the Discussion, not a tested resu
 - [The authors interpret that information overload and retroactive interference from the compressed 2.5-day intervention may explain the null training effect](overload-retroactive-interference-ontology-training.md) — related
 - [Linguistic and numerical complexity may draw on shared working memory resources, producing overadditive difficulty](shared-working-memory-overadditive-wp-difficulty.md) — related
 - [The authors attribute the null knowledge effect to split-attention between two simultaneous information sources and to the immersive format increasing cognitive workload](split-attention-explanation-vr-null-effect.md) — related
+- [The recall disadvantage of multisensory VR is attributed to undesired cognitive load from manually handling low-cost VR goggles and the olfactory stimulus](vr-goggle-handling-undesired-cognitive-load.md) — a narrower finding that bears on this claim

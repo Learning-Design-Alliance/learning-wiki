@@ -48,3 +48,4 @@ Thematic analysis under the ITEM cognitive load domain of 11 interviews. Partici
 - [Medical students reported system usability barriers to VR training involving headset accessibility, technical issues, and limited scenario variability](vr-training-usability-barriers-medical-students.md) — possibly the same claim (merge candidate)
 - [Teachers identified cost, bulky headsets, Wi-Fi connectivity, and technical issues as key challenges to integrating VR into ML2 teaching](vr-challenges-cost-headsets-wifi.md) — related
 - [CLT-aligned e-learning modules improved cognitive load profiles and OSCE performance in simulation-based medical training (review-attributed to Gutierrez et al., 2023)](clt-aligned-e-learning-modules-improve-osce-performance.md) — related
+- [No significant difference between VR and APT training effectiveness on divided attention](no-group-difference-divided-attention.md) — related

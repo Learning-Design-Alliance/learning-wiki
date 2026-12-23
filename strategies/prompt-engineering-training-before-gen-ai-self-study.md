@@ -55,6 +55,7 @@ The authors recommend training students on prompt engineering before deploying G
 - [Use LLM chatbots as interactive tutors for mechanics concepts while verifying reliability and addressing ethics and bias](llm-chatbot-tutors-mechanics-with-verification-caveats.md)
 - [Integrate principles of effective feedback into AI feedback design and incorporate prompt engineering instruction into introductory physics courses](integrate-effective-feedback-and-prompt-engineering-in-physics-courses.md)
 - [Teachers can apply prompting techniques such as the Persona Pattern to design personalized learning scenarios, inquiry-based physics activities, and tailored assessment questions](persona-pattern-personalized-scenarios-assessment-strategy.md)
+- [Develop specially designed, interaction-logging AI tools with prompt engineering rather than relying on free general-purpose tools like ChatGPT](custom-ai-tools-over-general-purpose-chatbots-strategy.md)
 
 ## Examples
 -

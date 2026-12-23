@@ -53,3 +53,7 @@ The review reports Parong and Mayer (2018) comparing an immersive VR lesson with
 - [IVR shows tentative advantages over practical hands-on exercises for conveying procedural knowledge, with medium to high effects](ivr-advantage-practical-exercise-procedural.md) — related
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — a narrower finding that bears on this claim
 - [Value-added studies combining IVR with generative learning strategies (learning-by-teaching, enactment) found particular benefits, suggesting theoretically driven design elements maximize the medium's affordances](gls-value-added-benefits.md) — related
+- [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related
+- [Textbook learning outperformed VR on both factual and conceptual knowledge gains in vegetation-fire training](textbook-beats-vr-factual-conceptual-knowledge.md) — related
+- [Review reports VR simulations improved secondary students' conceptual understanding of complex and abstract physics topics](vr-improved-physics-conceptual-understanding.md) — related
+- [The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition](ivr-lesson-minimal-design-mayer-principles.md) — related

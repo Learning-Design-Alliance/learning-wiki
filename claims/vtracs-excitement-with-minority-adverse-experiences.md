@@ -61,3 +61,5 @@ Theme 1 (expression of excitement) in the results: participants without prior VR
 - [Most students found the teaching mode combining virtual simulation experiments with Icourse useful, though a small number experienced discomfort](virtual-simulation-acceptance-clinical-biochemistry.md) — related
 - [PEMT showed high user acceptance in clinical deployments, with 95% of users finding the program easy to use](pemt-high-user-acceptance-clinical-deployments.md) — related
 - [Users described the 3D virtual world as warm, interesting and flexible, and felt active and sociable within it](3d-virtual-world-warm-interesting-flexible-sociable.md) — related
+- [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
+- [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — possibly the same claim (merge candidate)

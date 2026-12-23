@@ -47,3 +47,5 @@ NASA-TLX administered in the 20-participant experiment comparing with-system and
 - [LVG does not significantly reduce subjective cognitive workload (NASA-TLX) compared with 2D vision](lvg-nasa-tlx-no-difference.md) — related
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [MetaRoundWorm reduced subjective mental, temporal and frustration workload relative to interactive slides](vr-condition-lower-mental-temporal-frustration-workload.md) — related
+- [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
+- [The text classification tool produced significantly lower workload than the affinity diagram method on NASA-TLX overall and all six dimensions](tool-lower-nasa-tlx-workload-than-affinity-diagram.md) — related

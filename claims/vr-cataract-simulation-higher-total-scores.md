@@ -66,3 +66,5 @@ Prospective quasi-experimental study of 71 undergraduates: experimental group (n
 - [Game-based instruction outperformed traditional teaching on OSCE surgical-set performance](game-based-outperformed-traditional-osce-performance.md) — related
 - [The experimental group earned significantly higher grades in all four clinical skills tested in the OSCE than the control group](formative-assessment-osce-score-advantage.md) — related
 - [The experimental group demonstrated superior laboratory skill performance, with pronounced advantages in aseptic technique and dilution accuracy](ai-virtual-lab-skill-development-advantage.md) — related
+- [VR-assisted pelvic movement training added to conventional classes produces superior practical examination performance compared with conventional classes alone](vr-assisted-pelvic-training-superior-practical-performance.md) — related
+- [VR-based laboratory simulations of body acceleration improved university students' physics learning outcomes compared with traditional lab activities](vr-simulations-improve-body-acceleration-outcomes.md) — a narrower finding that bears on this claim

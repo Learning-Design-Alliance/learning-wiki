@@ -65,3 +65,4 @@ Simple-effects analyses within each group across pre-training, post-training, an
 - [Memory of digits improved over time for both trained groups with no group difference or interaction](mt-memory-of-digits-time-effect.md) — related
 - [The lecture-only control group's cognitive achievement declined significantly one month after online lecturing ended](control-group-lecture-only-decline-one-month.md) — reports the opposite
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
+- [Eye–hand coordination gains from the eight-day VR training were sustained at 31-day follow-up, while TPED gains were not](vr-ehc-gains-sustained-followup.md) — related

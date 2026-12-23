@@ -50,3 +50,4 @@ Descriptive time-on-task measure reported across the four practical examinations
 - [Simulation-trained residents complete the 11-view pediatric TEE protocol significantly faster than apprenticeship-trained residents](simulation-training-shorter-tee-examination-duration.md) — related
 - [Random probe movements for ante/retroflexion fell from Test 1 to Test 2, while probe rotation showed a non-significant trend overall and fell in selected views, in one single-group pre-post study](tee-simulator-training-reduces-random-probe-movements.md) — related
 - [The AI group reduced test completion time by 5.3 minutes versus 2.7 minutes in the control group](ai-grammar-completion-time-reduction.md) — related
+- [Task completion time on the line-following task decreases across repeated trials regardless of avatar condition](line-following-duration-decreases-over-trials.md) — related

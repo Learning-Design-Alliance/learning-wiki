@@ -59,3 +59,4 @@ Multimodal analysis of 108 episodes of video from three groups of in-service tea
 - [In shared VR, teacher-learners showed a recurring multimodal sequence of discussion before embodied action on virtual objects](vr-discussion-before-embodied-action.md) — related
 - [Interacting with geometric abstract concepts during VR precedent exploration was associated with faster assemblage and higher reported understanding and motivation than building geometry alone](abstract-concepts-vr-precedent-faster-assemblage.md) — related
 - [A three-week Cabri 3D Plus workshop affected pre-service elementary mathematics teachers' drawing of three-dimensional geometric shapes](cabri-3d-workshop-effect-3d-shape-drawing.md) — related
+- [A collaborative VR feature lets faculty mark corrections directly on student 3D models and view them at 1:1 scale](vr-collab-faculty-feedback-overlay.md) — related

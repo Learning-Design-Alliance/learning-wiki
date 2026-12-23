@@ -41,7 +41,8 @@ An online design studio for animation design education, built "based on the trad
 - [Online Studio Projects Expert Rated](../claims/online-studio-projects-expert-rated.md) [+M]
 
 ## Related Designs
-- 
+
+- [TESLA custom instructional design model for deep meaningful learning built on Assure, TPACK and Kirkpatrick](tesla-instructional-design-model-vr.md)
 
 ## Examples
 -

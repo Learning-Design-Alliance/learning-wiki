@@ -65,3 +65,4 @@ Unconditional two-level HLM models on the full PISA 2018 Chinese sample. The art
 - [Classroom nesting within schools shows no significant school-level effects on end-of-year achievement in this trial](mtp-s-no-school-level-effects.md) — related
 - [About 19.4% of variance in self-assessed dementia care competence lies between LTC institutions](institution-clustering-scids-icc.md) — related
 - [Teachers' years of teaching experience predicted students' reading skills at Time 2](teacher-experience-predicts-reading-gains.md) — related
+- [Combined VR experience and sustainability attitudes account for 45% of variation in learning outcomes in the multilevel model](mlm-combined-effects-45-percent-variance.md) — related

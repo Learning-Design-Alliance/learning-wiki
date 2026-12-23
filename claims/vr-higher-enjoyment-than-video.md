@@ -67,3 +67,16 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [Mobile HMD VR gives higher presence than screen-based alternatives, which the authors link to higher learning effect](hmd-presence-higher-than-screen-based-vr.md) — related
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
+- [Both video modules produced significantly positive learning experiences on all AttrakDiff2 scales, with no significant differences between the 360° VR and 2D video groups](attrakdiff2-positive-experience-both-modules.md) — related
+- [No significant differences among DC, DR, VI, and VE conditions on engagement, enjoyment, user experience, or memory performance](no-significant-differences-four-cvr-control-conditions.md) — reports the opposite
+- [VR learning produced higher reported situational interest than textbook learning](vr-higher-situational-interest-firefighter-training.md) — related
+- [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](interactive-vr-outperforms-video-on-experience-emotion.md) — related
+- [Students reported higher perceived enjoyment in the minimalistic VR environment than in the authentic environment, with no difference in perceived value](minimalistic-vr-higher-enjoyment.md) — related
+- [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related
+- [Immersive VR instruction produces significantly higher academic achievement than PhET-simulation-and-video instruction in 11th-grade chemistry](vr-raises-academic-achievement-reaction-rates.md) — related
+- [MAR n-back training did not produce significantly higher immersion than traditional 2D n-back training on the modified IEQ](mar-nback-no-immersion-advantage-over-2d.md) — related
+- [VR creates significantly higher presence than 2D and audio environments, but not than text, in child avatar interview training](vr-higher-presence-than-2d-audio.md) — related
+- [VR simulation produces larger increments in triggered interest in classroom management than a video viewing task among student teachers](vr-higher-triggered-interest-than-video-classroom-management.md) — related
+- [Learning with the VRAM 3D VR app significantly improved the overall composite of flow experience, learning motivation, learning interaction, self-efficacy, and presence over a two-week quasi-experiment](vram-improves-five-perceived-learning-measures.md) — related
+- [No significant difference in overall quality of experience ratings across VR, 2D, audio, and text environments](no-qoe-difference-across-environments.md) — related
+- [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](vr-higher-self-efficacy-than-video-classroom-management.md) — related

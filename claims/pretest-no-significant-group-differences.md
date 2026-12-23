@@ -47,3 +47,4 @@ One-way ANOVA on pre-test scores in the three-group experiment (Table 3). "This 
 ## Related Claims
 - [Pre-school children practicing English vocabulary pronunciation with a mobile app (with or without hologram) scored significantly higher on the post-test than children using traditional image-based methods, with the holographic group highest](holographic-app-outperforms-traditional-pronunciation-practice.md) — related
 - [One-way ANOVAs found no differences among the ASR, Non-ASR and Control groups on pretest or posttest in either /y/ production or perception](anova-no-group-differences-pre-post.md) — possibly the same claim (merge candidate)
+- [The IVR and control groups showed equivalent social studies prior knowledge before the intervention, with no significant pre-test difference](ivr-pretest-equivalent-prior-knowledge.md) — related

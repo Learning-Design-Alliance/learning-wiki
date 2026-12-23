@@ -56,6 +56,7 @@ The article describes an iterative prompt engineering process that mirrors human
 - [Stepwise prompt-dialogue workflow: start with a comprehensive prompt, then refine through focused interactive dialogue](stepwise-mllm-prompt-dialogue-analysis.md)
 - [Six-step human-LLM collaborative annotation framework for large-scale emotion dataset construction](human-llm-collaborative-annotation-framework-t-med.md)
 - [Decomposed coding with a GPT-polished few-shot prompt for reliable LLM text classification](polished-few-shot-decomposed-coding-strategy.md)
+- [Three-stage API prompt engineering separating session context, decision-tree state, and user utterance to control LLM-driven training dialogue](three-stage-api-prompting-llm-training-dialogue.md)
 
 ## Examples
 -

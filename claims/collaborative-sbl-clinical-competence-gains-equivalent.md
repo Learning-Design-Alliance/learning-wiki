@@ -72,3 +72,4 @@ Same mixed ANOVA: the group × time interaction (the primary test of differentia
 - [Knowledge scores improved over time in both groups, with a stronger overall effect in the collaborative learning group](knowledge-gains-over-time-both-groups-collaborative-stronger.md) — related
 - [No significant differences between the CR, PBL and control groups and no group-by-time interaction were detected in any clinical competence dimension](no-between-group-differences-or-interaction.md) — related
 - [Physical literacy scores showed a significant time-by-condition interaction favouring the intervention, though post-hoc within-group changes did not reach significance](plus-physical-literacy-interaction.md) — related
+- [Mixed-design ANOVA on FCT acquisition shows large main effects of time and treatment and a large time-by-group interaction favoring differential change](vr-fct-anova-interaction-effect.md) — related

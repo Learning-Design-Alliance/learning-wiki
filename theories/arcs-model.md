@@ -13,7 +13,7 @@ generated:
 # ARCS Model of Motivational Design
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 16 claims (10 for, 5 mixed, 1 against) · 10 studies (6 causal, 1 review, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q3` · 1 of 10 report an effect size · 16 claims rest on one study
+> **Evidence** · 17 claims (11 for, 5 mixed, 1 against) · 11 studies (6 causal, 2 qualitative, 1 review, 1 associational, 1 theoretical), `q1`–`q3` · 1 of 11 report an effect size · 17 claims rest on one study
 
 ## Description
 The ARCS model (Keller, 1987, 2010) is the most widely used motivational-design framework within instructional design and technology. It names four conditions that must all be met for motivation to be sustained — **Attention**, **Relevance**, **Confidence**, **Satisfaction** — and treats designing for motivation as a systematic process, structurally parallel to the traditional instructional design process, rather than an afterthought bolted onto content that was designed for other reasons ([Park, 2018](https://edtechbooks.org/lidtfoundations/motivation_theories_and_instructional_design)).
@@ -73,6 +73,7 @@ ARCS is explicitly integrative: Keller built it by synthesizing constructs from 
 - [After using the game-based learning system, students report positive motivation, with about 80% satisfaction and 83% confidence](../claims/arcs-questionnaire-positive-motivation-satisfaction-confidence.md) [+W] — attached 2026-11-03 from Su et al. (2013), which proposed "ARCS motivation model (Attention, Relevance, Confidence, Satisfaction) as the design and assessment framework for the game-based learning system".
 - [Pupils reported high satisfaction with the children-literature program](../claims/pupil-satisfaction-children-literature-program.md) [+W]
 - [The ARCS + BOPPPS blended learning model significantly enhances student learning motivation across all four ARCS dimensions in Endodontics education](../claims/arcs-boppps-blended-model-enhances-learning-motivation.md) [+W] — attached 2026-11-04 from Hou Yepo et al. (2026), which proposed "The ARCS + BOPPPS integrated blended teaching model combining motivational design with structured instructional phases".
+- [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](../claims/xr-labs-reflections-arcs-enhanced.md) [+W] — attached 2026-12-23 from Tunur T et al. (2021), which proposed "Keller's ARCS model of motivation to learn (attention, relevance, confidence, satisfaction)".
 
 ## The evidence by question
 
@@ -98,6 +99,7 @@ ARCS is explicitly integrative: Keller built it by synthesizing constructs from 
 - [Verify S-PBL effectiveness across health profession courses using ARCS motivational strategies and lecture comparisons](../strategies/verify-spbl-effects-arcs-motivational-strategies.md)
 - [Adopt learning models reported to raise self-efficacy: realistic mathematics education, Problem-Based Learning, or the ARCS model](../strategies/rme-pbl-arcs-increase-math-self-efficacy.md)
 - [Five-phase design process for gamified AIER instruction](../strategies/five-phase-gamified-aier-design-process.md)
+- [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](../strategies/chatbot-interest-sustaining-tactics.md)
 
 ## Key Sources
 - Keller, J. M. (1987). Development and use of the ARCS model of instructional design. *Journal of Instructional Development, 10*(3), 2–10. [doi:10.1007/bf02905780](https://doi.org/10.1007/bf02905780)

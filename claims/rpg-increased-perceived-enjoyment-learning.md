@@ -51,3 +51,4 @@ Paired-samples t-test in the same quasi-experiment. Mean perceived enjoyment in 
 - [Students' perceived ability to perform actual information systems auditing tasks rose from pretest to posttest in one uncontrolled pre-post study of a role-playing game](rpg-increased-perceived-ability-perform-audit-tasks.md) — related
 - [A role-playing game with lecturer involvement increased graduate accounting students' perceived knowledgeability of information systems audit from pretest to posttest](rpg-increased-perceived-knowledgeability-is-audit.md) — related
 - [TGT produced significant positive shifts on two of sixteen mathematics-attitude statements in the experimental group](tgt-attitude-shifts-two-statements.md) — related
+- [The serious mini-game platform increased adolescents' flow experience more than an informational booklet, which in turn raised enjoyment and perceived learning](mini-game-platform-raises-flow-enjoyment-perceived-learning.md) — related

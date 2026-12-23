@@ -48,3 +48,4 @@ Conceptual comparison in the Results section between 360-degree video, limited t
 ## Related Claims
 - [VolumetricOR lets trainees experience surgical action and workflows three-dimensionally, from any perspective and in real scale](cl-volumetricor-3d-any-perspective-real-scale.md) — related
 - [The virtual learning resource was feasible and perceived as more engaging than traditional teaching in a 12-student pilot](vr-resource-feasibility-pilot-engagement.md) — related
+- [Participants tended to prefer 360° videos as future visual training support, citing free perspective choice](tendency-toward-360-video-future-preference.md) — related

@@ -48,3 +48,4 @@ Score-range distribution in the same quasi-experimental cohort, compared with th
 - [The BOPPPS score advantage concentrated in the 80–89 band, with more control students in the 70–79 band, in a post-hoc reading of the score distribution](boppps-score-range-80-89-gain-pattern.md) — related
 - [BOPPPS-flipped classroom reform is linked to significantly higher final examination scores and a distribution shift toward higher grade intervals](boppps-flipped-higher-final-exam-scores.md) — related
 - [After the BOPPPS-PBL reform, the proportion of high-scoring students in the final evaluation significantly increased compared with the control group](boppps-pbl-high-scorer-proportion-increased.md) — related
+- [Score-segment distributions did not differ significantly between groups, though the inverted class had a higher proportion of top scores (90-100) on the quiz](inverted-classroom-score-segment-distribution.md) — related

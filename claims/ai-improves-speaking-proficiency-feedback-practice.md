@@ -57,3 +57,4 @@ Thematic synthesis of the communicative capacity pathway codes 28 studies to spe
 - [Virtual simulation teaching enhances learning outcomes and deepens professional cognition through repeated practice, trial-and-error, and error-correction feedback](vs-advantages-learning-outcomes.md) — related
 - [A review of 220 articles on personalized language learning identifies seven AI-supported benefits, including multimodal feedback, chatbot speaking practice, and real-time personalized feedback](seven-ai-benefits-personalized-language-learning.md) — related
 - [Educators in the reviewed studies identify enhanced personalized instruction as the most emphasized benefit of AI-automated feedback in higher education](personalization-most-emphasized-ai-feedback-benefit.md) — related
+- [Prior studies report statistically significant positive effects of chatbots on speaking skills and reduced anxiety](chatbots-positive-speaking-and-affective-effects-review.md) — related

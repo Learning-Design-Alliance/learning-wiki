@@ -84,3 +84,5 @@ Secondary-outcome synthesis of barriers for VR/AR and metaverse interventions, a
 - [Course implementation faced four challenge types, each addressed with targeted pedagogical solutions](implementation-challenges-heterogeneous-backgrounds-resources.md) — related
 - [Rigorous research is still needed on the educational impact, scalability, cost-effectiveness, and fitness-to-practice effects of blending simulation and e-learning](blended-simulation-elearning-research-gap.md) — related
 - [Participants most frequently cited missing nonverbal cues and occasionally unrealistic patient responses as platform limitations](cbt-trainer-limitations-nonverbal-cues-unrealistic-responses.md) — related
+- [IVR in higher education improves student learning and behaviours, while presenting challenges of technology issues, learning-inhibiting behaviours, and learning to use IVR](ivr-higher-ed-benefits-and-challenges-overview.md) — related
+- [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related

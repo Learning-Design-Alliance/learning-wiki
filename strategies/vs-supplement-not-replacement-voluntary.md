@@ -49,6 +49,7 @@ The review recommends that VS simulators "act as only part of the medical compre
 - [Use VR simulation as a supplement to, not a replacement for, traditional audiology training](vr-as-supplement-to-traditional-audiology-training.md)
 - [Use repeatable virtual standardized patient practice with real-time feedback as a low-cost supplement to bedside and standardized patient teaching](vsp-repeatable-practice-strategy.md)
 - [Use AISPs as a supplementary self-directed learning resource where direct patient contact is limited](aisp-supplementary-sdl-strategy.md)
+- [Adopt VR simulation as a supplement to nursing skills practice education to raise skills confidence and performance](vr-simulation-supplement-nursing-skills-practice-strategy.md)
 
 ## Examples
 -

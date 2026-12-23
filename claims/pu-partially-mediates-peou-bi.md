@@ -56,3 +56,4 @@ Mediation analysis within the SEM decomposed the total PEOU→BI effect (0.701) 
 - [Sophisticated mobile proficiency mediates the effect of perceived usability and usefulness on intention to accept m-learning](mobile-proficiency-mediates-usability-usefulness-on-acceptance.md) — related
 - [Perceived usefulness and perceived ease of use are the key TAM factors for technology acceptance, with personal innovativeness raising both](tam-usefulness-ease-of-use-key-factors.md) — related
 - [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — related
+- [Usability aspects of gamification features generally significantly influence continuance usage intention in language learning apps](usability-aspects-influence-cui.md) — related

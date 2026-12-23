@@ -47,3 +47,5 @@ Independent-samples t-test comparing the frequency difference between groups in 
 ## Related Claims
 - [Lexical simplification (high-frequency target words) substantially reduces word-level processing times in adult sentence reading](lexical-simplification-reduces-target-word-processing.md) — a broader claim this one bears on
 - [Non-university adults are slower at sentence processing than university adults](non-university-adults-slower-sentence-processing.md) — related
+- [People with dyslexia read texts containing infrequent or very long words with more difficulty](infrequent-long-words-harder-dyslexia.md) — related
+- [Automatic lexical substitution of synonyms did not make texts more legible or comprehensible for people with dyslexia than original texts](automatic-substitution-not-more-legible-dyslexia.md) — related

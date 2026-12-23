@@ -50,3 +50,4 @@ Thematic analysis of post-study structured interviews (46 of 51 participants com
 - [CHW trainees value real-time SP feedback and debriefing for refining MI techniques and deepening learning](chws-value-sp-feedback-and-debriefing-in-mi-simulation-training.md) — related
 - [Qualitative analysis identifies realism, usability, technical performance, social presence, and engagement as key experience themes with the VP system](qualitative-vp-experience-themes.md) — related
 - [Interviews identified AR's real-time guidance as improving accessibility and confidence, while noting visual overload and game-like distance as trade-offs](ar-interview-accessibility-confidence-tradeoffs.md) — related
+- [Learners strongly preferred VR training, citing hazard-free practice, repeatability, and embedded step-by-step guidance](learner-preference-vr-hazard-free-repeatable.md) — related

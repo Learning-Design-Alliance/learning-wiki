@@ -71,3 +71,4 @@ Self-reported cognitive demand "trended higher with AIfred (3.4/5 vs. 2.9/5;p=.0
 - [AIfred is faster for early image-generation modifications but ChatGPT becomes faster at four modifications, with no overall significant time difference](aifred-image-generation-completion-time.md) — related
 - [AI assistance reduces subjective mental effort across all tasks even when it does not reduce completion time, dissociating time and effort](ai-effort-reduction-time-effort-dissociation.md) — related
 - [Robotic projected AI assistance yields 60% higher short-term learning transfer than screen-based ChatGPT once assistance is withdrawn](aifred-higher-short-term-learning-transfer.md) — related
+- [Personal innovativeness was unrelated to acceptance, usability, and preference in students, suggesting VR training may appeal to less innovation-seeking users](innovativeness-unrelated-acceptance-students.md) — related

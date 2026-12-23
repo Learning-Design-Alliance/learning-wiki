@@ -50,3 +50,4 @@ Questionnaire measures of ease of use and simulator sickness in the N=30 crossov
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [VR simulation users reported higher self-confidence in specific NRP skills: proper mask placement and newborn response evaluation](vr-nrp-higher-confidence-nrp-skills.md) — related
 - [The VR simulation produced a significantly increased feeling of presence compared with 360-degree NRP video](vr-nrp-higher-presence-than-360-video.md) — related
+- [360° videos and conventional videos show no significant difference in perceived ease of use as visual training support](360-video-conventional-video-no-ease-of-use-difference.md) — related

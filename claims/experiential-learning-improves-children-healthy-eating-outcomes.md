@@ -1,6 +1,6 @@
 ---
 type: claim
-title: "Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating"
+title: "A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed"
 description: "Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating"
 id: experiential-learning-improves-children-healthy-eating-outcomes
 status: review
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: varman-sumantla-d-2021
     resource: "https://doi.org/10.3390/ijerph182010824"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Experiential learning activities improve children's knowledge, attitudes, and behaviors towards healthy eating
+# A review concludes that experiential learning is a useful strategy for children's healthy-eating knowledge, attitudes, and behaviors, though results across its trials are mixed
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Across 25 included RCTs and CRCTs, experiential learning interventions improved nutrition-related knowledge, attitudes, and behaviors in children aged 0–12 years. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)
+`q3 i?` Across 25 included RCTs and CRCTs, experiential learning interventions mostly favoured nutrition-related knowledge, attitudes, and behaviors in children (mean age up to 12 years), but results varied by outcome and age, some studies found no difference or lower outcomes, and most had a high risk of bias. [→ Varman Sumantla D. 2021](#varman-sumantla-d-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Varman Sumantla D., Cliff Dylan P., Jones Rachel A., Hammersley Megan L., Zhang 
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Systematic review (PROSPERO CRD42018103629) of 25 RCTs/CRCTs in children 0–12 years, with Cohen's d calculated per outcome. The review concludes that "Experiential learning activities are a useful strategy to improve children’s knowledge, attitudes, and behaviors towards healthy eating." No pooled effect size is reported.
+Systematic review (PROSPERO CRD42018103629) of 25 RCTs/CRCTs in children with a mean age of 0–12 years, with Cohen's d calculated per outcome where the studies printed enough data. The review concludes that "Experiential learning activities are a useful strategy to improve children’s knowledge, attitudes, and behaviors towards healthy eating." No pooled effect size is reported.
 
 > "Experiential learning activities are a useful strategy to improve children’s knowledge, attitudes, and behaviors towards healthy eating."
 
@@ -62,3 +63,4 @@ Systematic review (PROSPERO CRD42018103629) of 25 RCTs/CRCTs in children 0–12 
 - [Children were highly engaged in and enjoyed the HL activities, with participation increasing in 60% of observed sessions](hl-activities-engagement-enjoyment.md) — a narrower finding that bears on this claim
 - [Interactive Food and Nutrition Literacy protected against unhealthy eating behaviors and Food Choice Literacy predicted healthy eating behaviors, fully mediating demographic factors](ifnl-fcl-skill-subscale-effects-eating-behavior.md) — related
 - [Thematic synthesis of eight studies of children's views of healthy eating produced six main issues](children-views-healthy-eating-six-issues.md) — related
+- [Children in the VR condition showed greater pre-to-post gains in attitudes toward healthy eating than control children](vr-greater-attitude-change-healthy-eating.md) — a narrower finding that bears on this claim

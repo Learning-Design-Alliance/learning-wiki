@@ -80,3 +80,4 @@ Sentiment analysis of open-ended survey responses conducted by ChatGPT4, which t
 - [A minority of survey respondents were indifferent (13.7%) or negative (5.7%) about the formative assessment course](minority-indifferent-negative-survey-responses.md) — related
 - [Students trained with formative assessment reported positive course experiences, with 81.4% of open-ended responses expressing positive sentiment](positive-student-satisfaction-formative-assessment-course.md) — related
 - [Most AI-student conversation comments were lexically positive, suggesting generally positive engagement with the simulator](sentiment-majority-positive-ai-conversations.md) — related
+- [Post-session feedback on C-IVAL was predominantly positive, with 48 of 65 students expressing satisfaction and constructive feedback focused on technical issues](c-ival-positive-feedback-themes.md) — related

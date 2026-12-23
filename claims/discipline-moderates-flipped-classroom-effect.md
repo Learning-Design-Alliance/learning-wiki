@@ -72,3 +72,4 @@ Meta-regression with discipline, preparation testing, social activity, group equ
 - [The social nature of learning activities shows no detectable moderating effect on flipped classroom learning gains](social-activity-no-moderating-effect-flipped.md) — related
 - Publication year significantly moderates flipped classroom effect sizes in meta-regression — related
 - [LCQ achievements differ statistically between students of natural sciences or technology and students of social sciences or humanities](lcq-field-of-study-difference.md) — related
+- [The STEM-focused metaverse approach marginalizes humanities and social sciences, where in-person interaction remains crucial](metaverse-stem-focus-marginalizes-humanities.md) — related

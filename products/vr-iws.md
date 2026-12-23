@@ -28,7 +28,8 @@ VR-IWS is a wireless Meta Quest 2 application developed by Herrera et al. that i
 - [Autistic children with intellectual disability scored significantly lower on task feasibility than children without intellectual disability](../claims/vr-iws-intellectual-disability-lower-feasibility.md) [~M]
 
 ## Related Products and Programmes
--
+
+- [Portable stand-alone VR-based mirror visual feedback system with behavioral performance monitoring](portable-stand-alone-vr-based-mirror-visual-feedback-system-with-behavioral-performance-mo.md)
 
 ## Key Sources
 - Herrera, G., Vera, L., Pérez-Fuster, P., López-Fernández, A., López, Á., Savaş-Taşkesen, Ü., & Newbutt, N. (2024). Multisite usability and safety trial of an immersive virtual reality implementation of a work organization system for autistic learners: implications for technology design. Education Tech Research Dev. https://doi.org/10.1007/s11423-024-10422-5

@@ -8,20 +8,20 @@ generated:
   by: "process:wiki-ingest"
   at: 2026-10-16
 evidence_strength: moderate
-newest_evidence: 2005
-recheck_by: 2008
+newest_evidence: 2006
+recheck_by: 2009
 sources:
-  - id: christina-merten-and-cristina-conati-2005
+  - id: christina-merten-and-cristina-conati-2006
     resource: "https://doi.org/10.1145/1111449.1111465"
-    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)"
+    title: "Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)"
     author: Christina Merten and Cristina Conati
     q: 2
     i: "?"
     kind: design
     rigour: 2
-  - id: christina-merten-and-cristina-conati-2005-2
-    resource: "https://www.cs.ubc.ca"
-    title: "Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca"
+  - id: christina-merten-and-cristina-conati-2006-2
+    resource: "https://doi.org/10.1145/1111449.1111465"
+    title: "Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)"
     author: Christina Merten and Cristina Conati
     q: 2
     i: "?"
@@ -33,17 +33,17 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
-> **Currency** · newest study 2005 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2008**: tool and model accuracy changes quickly
+> **Currency** · newest study 2006 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2009**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` For implicitSE assessment, time alone gave 67.9% sensitivity versus 62.3% for gaze shifts alone, while gaze shifts gave higher specificity (67.8% vs 64.8%); the combined predictor outperformed either on its own (73.0% combined). [→ Christina Merten and Cristina Conati 2005](#christina-merten-and-cristina-conati-2005)
-`q2 i?` The same complementary pattern held for exploration assessment, with the combined predictor yielding the highest accuracy for each measure (75.1% combined). [→ Christina Merten and Cristina Conati 2005 (2)](#christina-merten-and-cristina-conati-2005-2)
+`q2 i?` For implicitSE assessment, time alone gave 67.9% sensitivity versus 62.3% for gaze shifts alone, while gaze shifts gave higher specificity (67.8% vs 64.8%); the combined predictor outperformed either on its own (73.0% combined). [→ Christina Merten and Cristina Conati 2006](#christina-merten-and-cristina-conati-2006)
+`q2 i?` The same complementary pattern held for exploration assessment, with the combined predictor yielding the highest accuracy for each measure (75.1% combined). [→ Christina Merten and Cristina Conati 2006 (2)](#christina-merten-and-cristina-conati-2006-2)
 
 ## Evidence
 
-### Christina Merten and Cristina Conati 2005
+### Christina Merten and Cristina Conati 2006
 
-Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)
+Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)
 
 `q2 · i?` · `design · r2`
 
@@ -51,9 +51,9 @@ Model 3 log files from the new study were rerun twice, once withholding eye-trac
 
 > "information on time alone generates higher sensitivity than information on gaze shifts alone, while the latter generates higher specificity"
 
-### Christina Merten and Cristina Conati 2005 (2)
+### Christina Merten and Cristina Conati 2006 (2)
 
-Christina Merten and Cristina Conati. (2005). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca
+Christina Merten and Cristina Conati. (2006). Eye-Tracking to Model and Adapt to User Meta-cognition in Intelligent Learning Environments. https://www.cs.ubc.ca [doi:10.1145/1111449.1111465](https://doi.org/10.1145/1111449.1111465)
 
 `q2 · i?` · `design · r2`
 

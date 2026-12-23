@@ -56,3 +56,4 @@ IMI perceived choice subscale comparison between randomized groups; the webinar 
 - [The most valued motivational item was autonomy or freedom of choice of the skills to acquire (M = 8.33)](maes-autonomy-choice-main-motivational-stimulus.md) — related
 - [Intrinsic motivation one week after training does not differ between in situ and off-site simulation participants](iss-oss-motivation-no-difference.md) — related
 - [The SDT-based course concept gave students a greater sense of choice after the course](sdt-course-increased-perceived-choice.md) — related
+- [Subjectively experienced autonomy does not significantly differ between an open chatbot and a constrained chat system](subjective-autonomy-no-difference-chat-systems.md) — related

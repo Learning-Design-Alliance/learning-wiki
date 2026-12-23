@@ -49,3 +49,4 @@ Qualitative account of the PIRATE observing sessions in SXPA288 and S382, where 
 - [Moderation of synchronous computer-mediated interaction differs from face-to-face or asynchronous moderation](moderation-synchronous-cmc-differs-from-other-modes.md) — a broader claim this one bears on
 - [Task execution dominates social interactions in synchronous online collaborative learning, mirroring face-to-face and asynchronous findings](task-execution-dominates-synchronous-cscl-interactions.md) — related
 - [Live webinars foster greater intrinsic motivation than recorded lectures, an effect fully mediated by perceived choice](webinar-intrinsic-motivation-mediated-by-perceived-choice.md) — related
+- [VR environments significantly affected students' motivation and perceived sociability compared to Web-based environments in distance learning (Çoban & Göksu, 2022, as reported by the review)](vr-distance-learning-motivation-sociability.md) — related

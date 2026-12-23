@@ -56,3 +56,5 @@ Counterbalanced quasi-experimental within-subjects study in which each of 35 stu
 - [AI-assisted pair programming significantly reduced programming anxiety compared to individual programming](ai-assisted-pair-programming-reduces-programming-anxiety.md) — related
 - [In a Spring 2026 pilot (N=98), 52% of students reported lower stress during the AI-mediated Socratic Test than in traditional exams](socratic-test-pilot-lower-stress.md) — related
 - [Voice recording during DA sessions was stressful for learners and affected their performance, especially in initial sessions](voice-recording-stress-mediation-problem-da.md) — related
+- [Teachers issued significantly higher grades to students in AIvaluate-supported oral PBAs than in face-to-face assessments (p = 0.033)](aivaluate-higher-grades-pba.md) — related
+- [Teachers noted occasional technical issues and a lack of personal connection as limitations of AIvaluate compared with face-to-face assessment](aivaluate-teacher-noted-limitations.md) — related

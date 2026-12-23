@@ -88,3 +88,4 @@ The review reports, citing Yu (2023), a mixed-methods study of university studen
 - [A gamified VR learning system based on self-regulation outperformed conventional VR and gamified VR systems for vocabulary and related outcomes](gamified-self-regulation-vr-outperforms-conventional-vr-vocabulary.md) — related
 - [Gamified VR environments enhance extrinsic motivation while AR fosters intrinsic and socially supported motivation in ESL learners](gamified-vr-extrinsic-ar-intrinsic-motivation-esl.md) — related
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related
+- [Immersion enhances learning effectiveness through dual-path synergistic effects of flow state and intrinsic motivation in VR gamification teaching](immersion-dual-path-flow-intrinsic-motivation-vr.md) — related

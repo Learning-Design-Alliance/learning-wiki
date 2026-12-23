@@ -64,3 +64,4 @@ Correlational analysis in study 2 (N = 72 university students) after a 2×2 spli
 - [Correlations among cognitive load types partially contradict theory-based assumptions of the additivity hypothesis](load-type-correlations-partially-contradict-clt.md) — a broader claim this one bears on
 - [Germane load measurement is problematic: GCL-outcome correlations and item understanding show weaknesses across instruments](germane-load-measurement-problems.md) — related
 - [In study 1, prompting raised GCL unexpectedly only in its absence, and the passive item showed an interaction not matching ICL or ECL patterns](study1-prompting-gcl-passive-interaction.md) — related
+- [The two cognitive load instrument pairs (Leppink et al. 2014 vs. Klepsch et al. 2017) correlate positively for all three CL types](cl-instrument-pairs-correlate-positively.md) — related

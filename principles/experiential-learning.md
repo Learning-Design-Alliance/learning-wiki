@@ -35,7 +35,7 @@ sources:
 # Experiential Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 62 claims (47 for, 15 mixed) · 64 studies (18 causal, 12 review, 12 qualitative, 11 quant-synthesis, 5 theoretical, 3 associational, 3 design), `q1`–`q4` · 10 of 64 report an effect size · 55 claims rest on one study
+> **Evidence** · 63 claims (48 for, 15 mixed) · 65 studies (19 causal, 12 review, 12 qualitative, 11 quant-synthesis, 5 theoretical, 3 associational, 3 design), `q1`–`q4` · 10 of 65 report an effect size · 56 claims rest on one study
 
 ## Conditional relationship
 
@@ -155,6 +155,7 @@ Claims this page cited before the 2026-10-02 rewrite. They are evidence about th
 - [SciFabLab delivered 172 hands-on STEM workshops for primary school years 1–5 during the 2023/24 academic year, spanning ages 6 to 11](../claims/scifablab-172-primary-workshops-2023-24.md) [+M] — attached 2026-11-20 from Fior et al. (2025), which proposed "FabLab-based tangible and visual STEM learning".
 - [The attitude 'promotion of academic competencies' increased significantly only in IG 2, the group combining theory with practical inclusive teaching experiences](../claims/promotion-academic-competencies-increased-only-ig2.md) [+W] — attached 2026-12-10 from Grimminger-Seidensticker E et al. (2022), which proposed "Combine theoretical input on inclusive PE with practical teaching experiences that pre-service teachers plan and conduct themselves, followed by structured reflection"; tests this page's relationship.
 - [Training methods involving actual patient interactions and video recording of interviews with feedback had the highest curriculum success rate (100%)](../claims/real-patient-and-video-feedback-methods-highest-success.md) [+W] — attached 2026-12-13 from Patel S et al. (2019), which proposed "In addition to didactic lectures, incorporate opportunities for physicians to practice learned empathy and compassion skills, ideally with real patients and feedback".
+- [IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons](../claims/ivr-elm-higher-retention-creativity-engagement.md) [+W] — attached 2026-12-22 from Liu et al. (2025), which proposed "Integrate IVR into lessons through a theoretically grounded experiential learning model rather than as an unstructured add-on"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

@@ -52,3 +52,5 @@ Study 1 experimental comparison with 97 students randomly assigned to informed (
 - [The Turkish-adapted tool shows good total internal consistency (Cronbach's α = 0.822) but low reliability for the extraneous load subdimension (α = 0.572)](turkish-clt-tool-total-alpha-0822.md) — related
 - [Adaptive training reduces extraneous load but increases intrinsic load, so cognitive-load effects diverge by subscale](adaptive-training-load-subscales-diverge.md) — related
 - [Self-reported germane cognitive load correlates positively with interest (QCM) among college students solving algebra problems](germane-cognitive-load-correlates-positively-with-interest.md) — related
+- [The two cognitive load instrument pairs (Leppink et al. 2014 vs. Klepsch et al. 2017) correlate positively for all three CL types](cl-instrument-pairs-correlate-positively.md) — related
+- [Germane Cognitive Load was rated higher in 2D video conditions than in HMD VR conditions on both CL scales](gcl-higher-2d-video-than-vr.md) — related

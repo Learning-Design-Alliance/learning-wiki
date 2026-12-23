@@ -50,3 +50,4 @@ Stepwise linear regression on data from 50 participants with corrected reward ra
 - [Exploitation (inverse temperature) and information utilization (learning rate) correlate with reward acquisition under both WM loads](inverse-temperature-learning-rate-correlate-reward.md) — related
 - [Participants earned higher corrected reward rates under low WM load than high WM load in a two-stage RL task](low-wm-load-higher-corrected-reward-rate.md) — related
 - [Model-based strategy use partially mediates the effect of WM load on RL learning performance](model-based-strategy-mediation-wm-load-performance.md) — related
+- [In VR labs, cognitive load negatively predicts academic performance: performance improves as cognitive load decreases](cognitive-load-negatively-predicts-vr-performance.md) — related
