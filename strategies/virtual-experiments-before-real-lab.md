@@ -48,6 +48,8 @@ In the electrical engineering technology module, students build a circuit at a c
 - [Alternate pen-and-paper predictions with IBM Q runs so students test their own circuit calculations](predict-then-test-pen-paper-ibm-q.md)
 - [Assign a pre-experiment spreadsheet calculation comparing instrument readouts under ideal versus real internal impedance.](pre-experiment-ideal-vs-real-instrument-assignment.md)
 - [Use simulation combined with varied evidence-based activities as a pragmatic solution to laboratory infrastructure limitations in vocational schools](simulation-package-strategy-lab-infrastructure-gaps.md)
+- [Replace routine pre-laboratory preview with a virtual simulation of the procedure](replace-pre-lab-preview-with-virtual-simulation.md)
+- [Teacher-operated circuit simulation alongside students' physical builds](teacher-operated-circuit-simulation-alongside-physical-builds.md)
 
 ## Examples
 -

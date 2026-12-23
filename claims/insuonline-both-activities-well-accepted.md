@@ -61,3 +61,4 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [The Happy Teeth gamified app was highly acceptable, with 87% of children reporting they liked it and 68% of surveyed parents agreeing they would recommend it to other parents](happy-teeth-high-child-parent-acceptability.md) — related
 - [Children rated the VR experience significantly more acceptable than an active video/mobile-game control in a pilot RCT](vr-higher-child-acceptability-than-active-control.md) — related
 - [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related
+- [Students without environment-specific VR training report more distraction from interface barriers during VR assessment, while enjoyment and acceptance ratings are similar across groups](interface-barriers-distraction-vr-assessment.md) — related

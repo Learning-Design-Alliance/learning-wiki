@@ -55,3 +55,4 @@ Systematic review of 12 stigma studies (936 participants; 52 correlation coeffic
 - [Stigma and stereotype threat effects appear in middle childhood, with no discernible age pattern emerging in the reviewed studies](sld-stigma-effects-middle-childhood-no-age-pattern.md) — a narrower finding that bears on this claim
 - [Greater SLD stigma is generally associated with less optimal psychological adjustment, though most outcomes could not be meta-analyzed](sld-stigma-psychological-adjustment-heterogeneous.md) — possibly the same claim (merge candidate)
 - [Better coping is associated with less perceived depression consequences of dyslexia, but not with perceived anxiety or academic consequences](coping-reduces-perceived-depression-consequences-only.md) — related
+- [Students with higher self-esteem and self-efficacy report lower test anxiety](self-esteem-self-efficacy-inverse-test-anxiety-meta.md) — related

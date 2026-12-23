@@ -48,3 +48,4 @@ Hierarchical multiple regression (Table 3, n = 385) with gender, age, and ethnic
 - [Bedtime mobile phone use is significantly negatively correlated with academic performance in undergraduates](bmpu-negatively-correlated-academic-performance.md) — related
 - [Bedtime mobile phone use did not significantly predict attention or verbal memory](bmpu-null-cognitive-functioning.md) — related
 - [High mobile-phone-use students show lower academic performance than low- and medium-use students](high-mobile-use-lower-academic-performance.md) — related
+- [AI use uniquely predicts learning motivation beyond demographic and academic background variables](ai-use-unique-predictor-motivation-regression.md) — related

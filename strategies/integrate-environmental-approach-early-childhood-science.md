@@ -47,7 +47,8 @@ The article's recommendations call for schools to "incorporate environmental lea
 - [Experimental and control groups did not differ significantly on pre-test science process skills or cognitive achievement scores](../claims/pretest-equivalence-environmental-approach-study.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate science concepts with environmental activities in contextual early-childhood learning](integrate-science-environmental-contextual-activities-ecd.md)
 
 ## Examples
 -

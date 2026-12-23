@@ -73,3 +73,5 @@ Omnibus Type III tests from the theoretical-knowledge mixed-effects model (Table
 - [Personalised video-assisted feedback does not significantly improve theoretical knowledge scores compared to structured self-debriefing](personalised-video-feedback-knowledge-not-significant.md) — related
 - [AI-enabled personalized teaching raised overall critical thinking disposition (CTDI-CV total score) above the positive-disposition threshold](ai-teaching-ctdi-cv-total-score-higher.md) — related
 - [Scenario-based simulation ward rounds combined with video feedback increase teaching satisfaction among gastroenterology residents](simulation-ward-rounds-video-feedback-increase-teaching-satisfaction.md) — related
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping had higher self-rated critical-thinking disposition than interns in routine ward rounds](boppps-empathy-mapping-ward-rounds-critical-thinking-disposition.md) — related
+- [Nursing interns taught with BOPPPS ward rounds and empathy mapping reported higher self-directed learning than interns in routine ward rounds](boppps-empathy-mapping-ward-rounds-self-directed-learning.md) — related

@@ -51,3 +51,5 @@ Second Delphi round in which all 15 experts rated 39 attributes on a 10-point Li
 - [Expert engagement was strong: effective recovery rates were 90% and 100% across the two rounds and the expert authority coefficient was 0.930](delphi-recovery-rates-90-100-authority-0930.md) — related
 - [Indicator retention criteria were a mean importance score of at least 4.00, full score rate of at least 20% and coefficient of variation of at most 0.25](delphi-retention-criteria-importance-full-score-cv.md) — related
 - [Expert consensus above 90.2% was achieved on admission and development criteria of teaching resource for nursing undergraduates comprising 6 domains and 43 items](nursing-teaching-resource-criteria-consent-902.md) — related
+- [A two-round Delphi process retained four assessment dimensions with good expert consistency, and AHP weighting assigned 0.52 to post-test score](delphi-ahp-four-dimension-framework.md) — related
+- [In a three-round Delphi process, experts cut 24 candidate components of immersive learning to 15, merging overlapping ones and dropping motivation and academic quality](expert-panel-reduces-vr-learning-model-components-fifteen.md) — related

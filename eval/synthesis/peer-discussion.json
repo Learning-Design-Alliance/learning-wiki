@@ -71,10 +71,6 @@
           "~"
         ],
         [
-          "semester-cohort-difference-hocs-exams",
-          "~"
-        ],
-        [
           "students-perceive-clicker-levels-equally-helpful",
           "~"
         ],
@@ -203,7 +199,7 @@
       ]
     },
     {
-      "hub": "clickers-perceived-learning-benefit",
+      "hub": "clickers-and-lecture-rated-above-textbook",
       "question": "How do learners receive vote-and-discuss routines?",
       "members": [
         [

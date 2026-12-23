@@ -70,3 +70,4 @@ Same proportion-of-gaming analysis comparing high and low gamers. The article al
 - [High-level hints were the most frequently gamed feature in Andes, gamed on 58.6% of the time when provided](high-level-hints-most-gamed-feature.md) — related
 - [Copying occurs on average about 12% of initial submissions nearly independent of ability, while low-ability students guess more than high-ability students](copying-12-percent-guessing-ability-dependent.md) — related
 - [When students generated a correct entry after a bottom-out hint, they were successful in about 90% of instances](bottom-out-hint-eventual-success-90-percent.md) — related
+- [Direct academic disruption from gaming is rare: 92.2% of surveyed students never skipped class because of gaming](gaming-rarely-disrupts-class-attendance.md) — related

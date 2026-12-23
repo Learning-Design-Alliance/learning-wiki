@@ -61,3 +61,4 @@ Independent-samples T tests on the three creative-thinking subskills in the same
 - [Explicit instructions raise originality scores, with no significant effects on fluency or flexibility](explicit-instructions-originality-only.md) — related
 - [QR-supported PBL improved flexibility and originality sub-skills of creative thinking but not fluency, details, or overall CT](pbl-qr-codes-flexibility-originality-only.md) — related
 - [Students taught with QR-supported PBL produced higher expert-rated creative performance on an individual task](pbl-qr-codes-raised-creative-performance.md) — related
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

@@ -61,6 +61,7 @@ The article proposes blended learning as a response to the logistical challenges
 - [Combine targeted formative OSCE simulation with complementary didactic and active-learning activities in a staged blended design](staged-simulation-plus-didactic-blend-strategy.md)
 - [Extend the blended laboratory model (micro-lectures, quizzes, station rotations, case discussions, reflections) to other foundational medical courses](extend-blended-lab-model-other-medical-courses-strategy.md)
 - [Use the v-OSCE as a complementary assessment method where in-person OSCEs are not feasible](vosce-complementary-assessment-strategy.md)
+- [Embed formative OSCE-based communication modules in professionalism curricula with format-matched control comparators, faculty development, and exploration of virtual/tele-simulation adjuncts](formative-osce-dispute-prevention-curricular-strategy.md)
 
 ## Examples
 -

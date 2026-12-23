@@ -47,6 +47,7 @@ To gather anticipated barriers and enablers for implementing the new instrument 
 ## Related Strategies
 
 - [Use pilot qualitative work with teachers and pupils to surface barriers and facilitators before large-scale physically active lesson interventions](qualitative-pilot-before-pa-intervention.md)
+- [Engage students, teachers, curriculum specialists, and technology specialists in a four-stage framework-development process before intervention design](four-stage-stakeholder-framework-development-strategy.md)
 
 ## Examples
 -

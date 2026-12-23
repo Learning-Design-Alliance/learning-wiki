@@ -71,3 +71,4 @@ Same RCT; an unexpected shared effect: MT (and PST) also improved use of goal se
 - [Non-reactive and non-judging mindfulness facets show no association with GPA among Saudi nursing students](nonreactive-nonjudging-facets-no-gpa-association.md) — related
 - [High-GPA nursing students score significantly higher on total mindfulness and on observing, awareness, and describing facets than average/low-GPA students](high-gpa-students-higher-mindfulness-scores.md) — related
 - [PST increased athletes' use of mental techniques compared with wait-list control](pst-increased-use-of-mental-techniques.md) — related
+- [The four randomised trials of mindfulness training in adult athletes identified by one protocol all report gains, but the evidence is thin and quality limited](mindfulness-trials-adult-athletes-all-report-gains-with-quality-limits.md) — a broader claim this one bears on

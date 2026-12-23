@@ -80,3 +80,4 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 - [Surveys of FCT knowledge and confidence did not favor the VR-trained group over controls](vr-fct-knowledge-confidence-no-group-advantage.md) — related
 - [Teaching sequence (simulation-first vs. conventional-first) was not associated with self-perceived endoscopy-related competence](endoscopy-sbme-sequence-not-associated-competence.md) — related
 - [Secondary physics students in a class using VR simulations scored higher on a conceptual post-test than a class doing conventional laboratory work](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — reports the opposite
+- [Perceived usability of the VR system (SUS) is higher in the VR-first sequence than in the traditional-first sequence](vr-first-sequence-higher-sus-usability.md) — related

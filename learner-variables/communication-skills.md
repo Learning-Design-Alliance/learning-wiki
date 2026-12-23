@@ -13,7 +13,7 @@ generated:
 # Communication Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 238 claims (162 show a difference, 45 mixed, 31 no difference) · 189 studies (78 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), `q1`–`q4` · 32 of 189 report an effect size · 234 claims rest on one study
+> **Evidence** · 243 claims (166 show a difference, 46 mixed, 31 no difference) · 192 studies (81 causal, 32 review, 26 associational, 21 quant-synthesis, 15 design, 10 qualitative, 7 theoretical), `q1`–`q4` · 34 of 192 report an effect size · 239 claims rest on one study
 
 ## Description
 Communication is expressing one's thoughts, ideas and emotions and understanding those of others. Language is its main medium (spoken and signed language, reading and writing, listening), but it also includes gesture, drawing, numbers and technology, and the use of more than one language. Using several modes, and mixing languages when a learner's vocabularies do not overlap, is described as extending thinking and making ideas easier for others to engage with. It is measured through vocabulary and language tests, self-assessments of oral competence, and, in mathematics, by coding the detail and soundness of students' spoken explanations and their participation in discussion.
@@ -279,6 +279,11 @@ It overlaps with [reading and language](reading-and-language.md) and [English-le
 - [Parents rated typically developing children higher on six of seven SES-DCD domains after the program than before, but not on language expression, with no control-group ratings](../claims/td-ses-dcd-language-expression-null.md) [-W] — measured as an outcome of the instruction studied
 - [Preschool language-intervention effects on expressive language persist at a 7-month follow-up (d = 0.493) but fade completely by 4 years (d = 0.100)](../claims/preschool-language-intervention-effects-fade-by-fourth-grade.md) [~M] — measured as an outcome of the instruction studied
 - [Third-level EFL students who practiced with AI chatbots scored significantly higher than control students on post-test oral expression across fluency, lexical variety, pronunciation, and communicative interaction](../claims/chatbot-raises-efl-oral-expression-posttest.md) [+M] — measured as an outcome of the instruction studied
+- [Experimental-group students showed large pre-to-post gains in clarity, accuracy, and appropriateness of expression and a moderate gain in disciplinary language, while controls showed no significant change](../claims/frequency-tracking-large-gains-clarity-accuracy-appropriateness.md) [+W] — measured as an outcome of the instruction studied
+- [Expressive vocabulary showed no overall intervention effect, but the effect differed by language background, with bilingual students in the dictionary-based condition showing the largest gains](../claims/expressive-bilingual-dictionary-interaction.md) [~M] — measured as an outcome of the instruction studied
+- [Neurodiverse EFL learners in a traditional literacy class also gained from pretest to posttest on engagement, social belonging and oral communication, by less than learners in a multimodal storytelling class](../claims/traditional-literacy-control-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Neurodiverse EFL learners in the multimodal storytelling experimental group showed large, statistically significant pretest-to-posttest gains on all three outcome measures](../claims/multimodal-storytelling-within-group-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Neurodiverse middle school EFL learners in a multimodal storytelling class had higher posttest engagement, social belonging and oral communication ratings than learners in a traditional literacy class](../claims/multimodal-storytelling-posttest-outcomes-neurodiverse.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Expressive One-Word Picture Vocabulary Test, Fourth Edition (EOWPVT-4)** (Martin & Brownell, 2011): expressive vocabulary across all age groups.

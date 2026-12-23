@@ -88,3 +88,4 @@ Independent-samples t-test on post-test MSLQ motivation responses found "a stati
 - [Postgraduate students using the Bashayer chatbot practiced more cognitive and metacognitive self-regulation learning strategies than control-group peers](bashayer-cognitive-metacognitive-strategies.md) — related
 - [Experimental and control groups were equivalent at pre-test on all motivation dimensions except test anxiety](grid-model-pretest-equivalence-except-anxiety.md) — related
 - [Positive feedback produces higher self-efficacy for learning and performance than negative feedback.](positive-feedback-higher-self-efficacy.md) — related
+- [Chatbot-based instruction produced higher post-test scientific passion than traditional instruction, including its harmonious and obsessive subscales, with large effect sizes](chatbot-instruction-improves-scientific-passion.md) — related

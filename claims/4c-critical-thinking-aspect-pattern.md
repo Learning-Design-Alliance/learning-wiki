@@ -56,3 +56,4 @@ Problems in the article itself, found on checking this page against it: The abst
 - [CCTDI scale scores improved more in the experimental group than in the control group across the scales reported in Table 2](cctdi-scale-gains-larger-experimental-group.md) — related
 - [The scientific-approach book group outscored the lecturing group on five scientific-writing aspects but the control group scored higher on the linguistics aspect](scientific-approach-book-aspect-level-writing-gains.md) — related
 - [After debating via Zoom, secondary students outscored non-randomised comparison classes on every tested critical thinking dimension](dvz-improves-critical-thinking-post-test.md) — related
+- [Scores on all six critical thinking indicators (analysis, interpretation, conclusion, evaluation, explanation, self-regulation) were higher after a STEM-AR/VR unit than before it, by small to medium amounts](stem-arvr-gains-all-six-ct-indicators.md) — related

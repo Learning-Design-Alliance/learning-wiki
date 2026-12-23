@@ -27,7 +27,7 @@ sources:
 # Personalization
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 132 claims (79 for, 43 mixed, 10 against) · 134 studies (42 causal, 35 review, 13 theoretical, 12 associational, 12 qualitative, 11 design, 9 quant-synthesis), `q1`–`q4` · 10 of 134 report an effect size · 124 claims rest on one study
+> **Evidence** · 133 claims (80 for, 43 mixed, 10 against) · 135 studies (43 causal, 35 review, 13 theoretical, 12 associational, 12 qualitative, 11 design, 9 quant-synthesis), `q1`–`q4` · 11 of 135 report an effect size · 125 claims rest on one study
 
 ## Conditional relationship
 
@@ -197,6 +197,7 @@ Claims this page cited that were re-read against the model (on 2026-10-15, and a
 - [Post-test self-reported empowered learning scores were significantly higher in the differentiated instruction group than in the control group, which had also scored lower at pre-test](../claims/di-post-test-empowered-learning-exceeds-control.md) [+W] — attached 2026-12-12 from Titus (2025), which proposed "Integrate differentiated instructional strategies into teacher education curricula so teachers can plan individualised differentiation"; tests this page's relationship.
 - [Personalized math problems increase effort and performance, with the largest benefits for struggling students and those low in individual interest](../claims/personalized-math-problems-improve-performance.md) [+W] — attached 2026-12-13 from Harackiewicz Judith M. et al. (2016), which proposed "Personalization interventions vary along three design dimensions: depth, grain size, and ownership"; tests this page's relationship.
 - [Exploratory aptitude-treatment interaction: benefits of high-intensity AMTES practice appear concentrated among students with higher baseline ability](../claims/ati-baseline-ability-moderates-amtes-intensity-benefit.md) [+W] — attached 2026-12-23 from Brini Stefano et al. (2026), which proposed "Align AI-supported practice design (case diversity, adaptive difficulty, feedback scaffolding) with learners' baseline competence for precision education"; tests this page's relationship.
+- [Student-athletes with higher baseline anxiety benefited more from attention training, and those with lower initial self-efficacy benefited more from goal setting](../claims/baseline-anxiety-self-efficacy-moderate-athlete-intervention-benefit.md) [+W] — attached 2026-12-23 from Zhang W et al. (2025), which proposed "Choose psychological skills training for athletes by the performance goal and the time available"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

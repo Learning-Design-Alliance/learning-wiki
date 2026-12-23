@@ -46,6 +46,7 @@ The article's design recommendation is that integrating GenAI in higher educatio
 - [Differentiate AI-integration support by learner profile rather than applying a uniform approach](profile-differentiated-ai-integration-strategies.md)
 - [Tailor professional development to demographic subgroups of teachers (gender, education level, school level)](demographic-tailored-pd-programs.md)
 - [Differentiate AI integration guidance by educational level (primary, secondary, undergraduate, graduate)](caiaf-educational-level-differentiation.md)
+- [Pair AI-supported mathematics instruction with differentiated teacher support, scaffolding for lower achievers, and structured onboarding and technological support](differentiated-teacher-support-ai-onboarding.md)
 
 ## Examples
 -

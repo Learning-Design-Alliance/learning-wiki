@@ -98,3 +98,4 @@ The validity sample comprised principal ratings linked to value-added indicators
 - [Higher FFL scores associate with larger value-added for middle school principals but not for elementary or high school principals](ffl-middle-school-only-value-added-association.md) — related
 - [PD programs with larger impacts on teacher-level outcomes tended to have significantly larger mean impacts on student achievement](pd-teacher-impacts-predict-student-impacts.md) — related
 - [Exploratory analyses found classroom practice positively associated with student achievement, but no association between the leadership measures and achievement](practice-achievement-association-exploratory.md) — related
+- [Teachers who reported larger gains in competence after a professional development course also showed larger gains in expert-rated lesson quality](self-assessed-competence-gain-correlates-with-expert-rated-lesson-gain.md) — related

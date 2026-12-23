@@ -48,3 +48,4 @@ Experiment 2 correlation analysis among 705 simulated agents without real data, 
 ## Related Claims
 - [Integrating cognitive prior knowledge into LLM prompts improves simulation of student gaze behaviors, cognitive states, and question answering](cognitive-priors-improve-llm-student-simulation.md) — related
 - [Virtual students generated without real data exhibit persona-behavior correlations consistent with cognitive-science findings](virtual-students-echo-cognitive-science-correlations.md) — related
+- [Students who see a virtual teacher as a social agent answer it more accurately than students who see it as a tool](seeing-virtual-teacher-as-social-agent-goes-with-more-accurate-answers.md) — related

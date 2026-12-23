@@ -53,3 +53,4 @@ Chi-square test on excellence rates (scores ≥ 80) in the randomized experiment
 - [PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses](pbl-higher-excellence-rates-chinese-medical-courses.md) — related
 - [Combining PBL with traditional teaching was associated with significantly higher excellent rates and pass rates on the Immunochemistry final exam than the traditional expository model alone](pbl-combination-higher-excellent-pass-rates-immunochemistry.md) — related
 - [Integrating the Medical Cloud Dictionary with PBL yielded significantly higher overall module scores than traditional PBL](mcd-pbl-higher-overall-scores.md) — related
+- [PBL produced higher student feedback ratings than traditional teaching on 10 of 11 course-evaluation items among Chinese master's students](pbl-higher-student-feedback-graduate-course-china.md) — related

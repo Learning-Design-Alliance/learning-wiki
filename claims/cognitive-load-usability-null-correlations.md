@@ -55,3 +55,4 @@ Spearman rank correlation analysis in the secondary analysis (n = 22). The artic
 - [Informed rating after CLT training differentiated intrinsic, extraneous and germane cognitive load across learning scenarios as the designs intended, evidence that it seems to be a valid measure](informed-rating-valid-differentiated-load.md) — related
 - [Perceived usability problems produced relatively high extraneous cognitive load, reducing the positive effect of presence on training effectiveness](usability-problems-high-extraneous-cognitive-load.md) — reports the opposite
 - [Exploratory analysis found no significant link between usability and learning gain (Spearman's ρ = 0.22, p = 0.37)](sirkulasiku-usability-gain-no-significant-link.md) — related
+- [Learners who report more learning-directed (germane) cognitive load in virtual reality score higher on content knowledge](ivr-germane-load-positively-related-to-semantic-knowledge.md) — reports the opposite

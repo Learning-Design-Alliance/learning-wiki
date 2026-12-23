@@ -51,3 +51,4 @@ One-way MANOVA testing the joint effect on independence and writing competence; 
 - [MANOVA shows a significant multivariate class effect favoring the video group on SPS and concept mastery combined](manova-significant-class-effect-sps-cm.md) — related
 - [Problem-based learning together with problem-solving skills significantly influences students' scientific writing skills](pbl-and-problem-solving-influence-scientific-writing.md) — related
 - [EFL students' self-reported motivation differed significantly between formative-assessment and conventional classes at Time 3 but not at Time 2](fa-motivation-multivariate-effect-time3-not-time2.md) — related
+- [One-way MANOVA shows the integrated instructional approach has a simultaneous, statistically significant effect on both critical thinking and literary appreciation](manova-joint-effect-reflective-collaborative.md) — related

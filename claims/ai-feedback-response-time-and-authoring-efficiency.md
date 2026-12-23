@@ -80,3 +80,4 @@ A proxy comparison of word counts: the prompt template contained 356 words versu
 - [MCQ-only practice takes significantly less completion time than open-response-only or combined practice, with roughly 29–35% practice-time reductions](mcq-only-faster-completion-time.md) — related
 - [Once trained, the ML models annotate student responses far faster than manual application of the measurement scheme (under 1 minute versus about 5 hours per ~100 responses for one problem)](ml-annotation-faster-than-manual-coding.md) — related
 - [Response times for LMQs and OEQs do not differ significantly, but both take longer than MCQs even when MCQs are more difficult](lmq-oeq-response-times-longer-than-mcq.md) — related
+- [Edhivo's automated evaluation is projected to save over 8 hours of open-ended grading for a 200-student assessment, assuming 5 minutes per student by hand](edhivo-grading-latency-reduction.md) — related

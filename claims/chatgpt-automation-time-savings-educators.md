@@ -55,3 +55,4 @@ The review reports, citing Terwiesch (2023), a Wharton professor's account that 
 - [GenAI as a labor-saving device: all professors discussed time-saving potential, but literature-review assistance proved unsatisfactory while creating visuals was found very useful](genai-labor-saving-literature-review-unsatisfactory.md) — related
 - [AI-assisted question generation with expert review saved 84.4% of development time relative to lecturers' retrospective manual estimates](ai-assessment-generation-84-percent-time-savings.md) — related
 - [Teacher-AI co-design of the storytelling lesson took approximately 4 h, less than the 8–10 h the teacher estimated for creating a digital story from scratch](ai-sbl-codesign-time-efficiency.md) — a narrower finding that bears on this claim
+- [Edhivo is estimated to cut assessment authoring from 30 minutes to about 5.2 minutes including human review](edhivo-authoring-time-savings.md) — related

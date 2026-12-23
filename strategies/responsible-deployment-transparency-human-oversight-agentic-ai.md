@@ -65,6 +65,8 @@ The review recommends that deployment of agentic AI in education be governed by 
 - [Safeguards for equitable and unbiased educational GAI deployment: access subsidies, bias testing, and diverse training datasets](gai-education-equity-bias-safeguards.md)
 - [Teach AI ethics through real-life case studies covering bias, privacy, consent, transparency, and automation bias](ai-ethics-case-based-curriculum-topics.md)
 - [Develop ethical guidelines addressing data privacy, algorithmic biases, and responsible AI use in education](develop-ethical-guidelines-for-responsible-ai-use-in-education.md)
+- [Proportional human oversight: human-on-the-loop for routine operations, human-in-the-loop for decisions substantially affecting a student](proportional-human-oversight-ai-agent.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

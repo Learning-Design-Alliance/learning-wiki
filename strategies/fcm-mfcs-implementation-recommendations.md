@@ -52,6 +52,7 @@ Drawing on their teaching experience with the model, the authors give educators 
 - [Recommendations for implementing non-conventional instruction: FCM for lower-confidence speakers, structured lesson plans for unplugged teaching](nonconventional-implementation-recommendations.md)
 - [Use flipped classrooms in hazardous areas or where multi-shift schooling reduces class time](flipped-classroom-for-multi-shift-hazardous-areas-strategy.md)
 - [Adjust teaching content based on virtual simulation platform results and give struggling and high-achieving students targeted follow-up](adjust-teaching-per-platform-results-strategy.md)
+- [Adapt the experiential networking cycle to flipped and blended designs by moving theoretical explanation to pre-class materials and combining virtual and physical practice](flipped-blended-experiential-networking-strategy.md)
 
 ## Examples
 -

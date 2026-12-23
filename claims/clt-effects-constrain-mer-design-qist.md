@@ -56,3 +56,4 @@ The article summarises psychology research within Cognitive Load Theory as repor
 - [Adherence to the Redundancy and Spatial Contiguity principles shows small negative effects on quiz performance in this physics seminar context](redundancy-spatial-contiguity-negative-effects.md) — a narrower finding that bears on this claim
 - [Simultaneous multiple representations in educational technologies are associated with improved conceptual understanding](multiple-representations-improve-conceptual-understanding.md) — related
 - [Multimedia task design features and computer-based testing selectively disadvantage learners with lower working memory capacity](cbt-disadvantages-lower-wmc.md) — related
+- [The advantage of spoken text with pictures cannot be derived from the Penney or Baddeley theories of memory usually cited for it](modality-effect-not-derivable-from-penney-or-baddeley-theories.md) — related

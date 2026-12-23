@@ -13,7 +13,7 @@ generated:
 # Algebraic Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 114 claims (69 show a difference, 30 mixed, 15 no difference) · 79 studies (42 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 15 of 79 report an effect size · 110 claims rest on one study
+> **Evidence** · 120 claims (75 show a difference, 30 mixed, 15 no difference) · 86 studies (48 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 19 of 86 report an effect size · 115 claims rest on one study
 
 ## Description
 Algebraic thinking is the ability to generalise, represent, justify and reason with abstract mathematical structures and relationships: noticing that a pattern holds for all numbers, writing it with symbols, and arguing why it holds. The Learner Variability Navigator stresses that it is not only a secondary-school subject: in the primary grades it deepens understanding of arithmetic, for example by making the properties of operations explicit, and it helps students connect separate parts of their early mathematics. It is assessed with written early-algebra assessments and with researcher-designed measures that separate conceptual knowledge, procedural knowledge and flexibility in solving equations.
@@ -151,6 +151,12 @@ LVN follows it from grade 3 to grade 10. It links forward to [geometric reasonin
 - [WEI4S significantly improves far transfer to a dissimilar algebra word problem relative to a problem-solving control group](../claims/wei4s-improves-far-transfer-algebra-performance.md) [+M] — measured as an outcome of the instruction studied
 - [WEI4S significantly improves novice seventh-graders' conceptual algebra performance (AAT-CK) relative to a problem-solving control group](../claims/wei4s-improves-conceptual-algebra-performance.md) [+M] — measured as an outcome of the instruction studied
 - [WEI4S significantly improves novice seventh-graders' procedural algebra performance (AAT-PK) relative to a problem-solving control group](../claims/wei4s-improves-procedural-algebra-performance.md) [+M] — measured as an outcome of the instruction studied
+- [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualization-based worked example group after controlling for pretest scores (η² = 0.147)](../claims/visualization-worked-examples-ancova-algebra-effect.md) [+M] — measured as an outcome of the instruction studied
+- [Directed content analysis of classroom data revealed a consistent representational progression from role-play through tree diagrams to symbolic generalization](../claims/directed-content-analysis-representational-progression.md) [+W] — measured as an outcome of the instruction studied
+- [Students in history-integrated lessons report expansion of their strategy repertoire for solving cubic equations](../claims/history-lessons-expand-strategy-repertoire.md) [+W] — measured as an outcome of the instruction studied
+- [Tenth-graders in STEM-based algebra and analysis classes with digital tools scored higher on the post-test than those in traditionally taught classes](../claims/digital-stem-algebra-analysis-quasi-experiment-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Grade 7 students' algebraic expression scores improved significantly after using the SOLO–CoI online tutoring program (mean 7.92% to 29.25%, p = 0.00).](../claims/otp-algebraic-expression-significant-gain.md) [+W] — measured as an outcome of the instruction studied
+- [Senior high school students taught algebraic word problems with the Fishbone Diagram Strategy achieved significantly higher adjusted post-test scores than students taught conventionally](../claims/fishbone-strategy-higher-algebra-word-problem-achievement.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Early algebra assessment** (Blanton et al., 2015): Written assessment to measure students' understanding of core algebraic concepts and practices.

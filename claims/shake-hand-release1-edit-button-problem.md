@@ -49,3 +49,4 @@ Analysis of release 1 usability results from five faculty members and five stude
 - [By release 3, unacceptable task results dropped to zero (100% decrease from release 2) and 73% of participants rated Shake Hand as very easy](shake-hand-release3-usability-outcomes.md) — related
 - [Older adults testing a website version revised after usability testing completed tasks faster and asked for help less than a separate group testing the earlier version](diapason-usability-iteration-reduced-time-and-help-requests.md) — related
 - [Library website users who took long on tasks or quit them were hindered, in the authors' account, by its complex design](design-complexity-increases-task-time-and-quit.md) — related
+- [A high task success rate can hide clarity and navigation problems in a first version of an AI learning assistant](early-ai-learning-assistant-users-complete-tasks-yet-struggle-with-clarity-and-navigation.md) — related

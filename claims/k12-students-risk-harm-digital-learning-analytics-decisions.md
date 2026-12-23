@@ -46,3 +46,4 @@ Theoretical argument in a K-12-perspective response article; the author offers t
 
 ## Related Claims
 - [The Covid-19 pandemic's rapid shift of US K-12 schools to digital learning produced a wealth of digital learning analytics available for improving student learning outcomes](covid-shift-digital-produced-wealth-learning-analytics.md) — related
+- [Restorative processes are appropriate only when harm, affected parties, voluntary participation, responsibility, repair, and reintegration are substantively addressed](restorative-processes-conditional-on-six-requirements.md) — related

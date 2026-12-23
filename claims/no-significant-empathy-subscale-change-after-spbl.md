@@ -55,3 +55,4 @@ Same one-group pretest–posttest quasi-experimental study; t-tests on the Inter
 - [Simulation problem-based learning significantly increased health profession undergraduates' attitudes toward the elderly](spbl-increased-attitudes-toward-elderly.md) — related
 - [Simulation problem-based learning significantly increased health profession undergraduates' team efficacy](spbl-increased-team-efficacy.md) — related
 - [No difference in empathy towards the virtual dog between tutorial and perspective-taking participants](no-empathy-difference-toward-virtual-dog.md) — related
+- The two systemic-technique groups differed in self-reported empathic concern and personal distress before adjustment — related

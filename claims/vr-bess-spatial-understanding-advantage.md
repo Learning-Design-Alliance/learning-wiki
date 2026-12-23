@@ -52,3 +52,4 @@ Randomized between-subjects experiment (VR n=30, video n=30) with MANCOVA follow
 - [After a delayed post-test, IVR experience of a complex building yields significantly higher spatial recall of correctly placed features than real-world field trip or video walkthrough experience](ivr-outperforms-real-world-video-spatial-recall.md) — a broader claim this one bears on
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
 - [Neither VR nor video training adequately conveyed the underlying safety rationale behind the BESS shutdown procedure](vr-video-inadequate-safety-rationale.md) — related
+- [Collaborative model-building in an immersive virtual world is reported to improve spatial abilities](collaborative-virtual-model-building-spatial-abilities-review.md) — related

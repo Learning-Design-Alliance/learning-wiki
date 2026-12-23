@@ -65,6 +65,7 @@ The article's implementable procedure: students draft an essay, submit it to Cha
 - [Deploy AI writing assistants as supplementary formative feedback between instructor evaluations](aigc-supplementary-formative-feedback-strategy.md)
 - [Weekly AI-writing reflection portfolio combining a draft, a ChatGPT-informed revision, and a reflective log](weekly-ai-writing-reflection-portfolio.md)
 - [Draft-first hybrid feedback protocol: unassisted initial draft, guided Copilot interaction, then teacher evaluation](draft-first-copilot-feedback-protocol.md)
+- [Design rubric-aligned LLM feedback for time-limited classroom revision: criterion headings, capped length, and actionable suggestions](rubric-aligned-llm-feedback-design-strategy.md)
 
 ## Examples
 -

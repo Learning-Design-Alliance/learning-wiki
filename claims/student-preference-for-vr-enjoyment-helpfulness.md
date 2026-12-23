@@ -62,3 +62,7 @@ Attitudinal questions administered to the same randomized treatment groups in th
 - [In a stereotypical learning context, 2D video bundled with a congruent scent was rated highest on perceived quality of the learning experience, with plain 2D video rated higher than VR conditions](congruent-scent-2d-video-highest-perceived-quality.md) — reports the opposite
 - [Industrial design students enjoyed VR-based 3D modelling significantly more than conventional 3D modelling software](vr-3d-modelling-higher-enjoyment.md) — related
 - [Engagement did not differ significantly between conventional 3D software and VR-based 3D modelling](no-engagement-difference-conventional-vs-vr-modelling.md) — related
+- [Participants reported higher attentional allocation in the VR-based geoscience class than with static images and videos](vr-geoscience-higher-attentional-allocation.md) — related
+- [Participants reported higher satisfaction with the VR condition than with static images and videos](vr-geoscience-higher-satisfaction.md) — related
+- [Participants reported lower mental effort in the VR condition than with static images and videos](vr-geoscience-lower-mental-effort.md) — related
+- [No significant difference between the VR and traditional conditions in perceived information understanding](vr-geoscience-no-difference-perceived-understanding.md) — related

@@ -66,3 +66,4 @@ Descriptive survey results on motivations. The article reports "Approximately 80
 
 ## Related Claims
 - [Girls show less confidence and interest in math and science from early adolescence, and a strong math/science self-concept predicts course choice and performance for both genders](girls-confidence-interest-gap-self-concept-predicts-choices.md) — related
+- [Self-reported cognitive, creative and informative motives for choosing a profession rose among students using MOODLE for one month, while other career motives did not](moodle-group-cognitive-creative-informative-career-motives-rise.md) — related

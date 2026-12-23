@@ -14,7 +14,7 @@ grain_size: lesson
 # Educational Escape Room
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 24 claims (17 for, 6 mixed, 1 against) · 12 studies (5 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3` · 4 of 12 report an effect size · 24 claims rest on one study
+> **Evidence** · 27 claims (19 for, 7 mixed, 1 against) · 13 studies (6 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3` · 5 of 13 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 
@@ -92,12 +92,16 @@ This pattern fits a bounded session for applying and integrating content that ha
 4. **Debrief and assessment** (consolidate): [Formative Assessment](../elements/formative-assessment.md). A post-activity knowledge check and reflection survey connect the game experience to the learning goals.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [After a physics escape room, on average about 0.44 ± 0.15 of the answers students had not known beforehand were correct at posttest (0.47 ± 0.13 without the heat-engine efficiency question)](../claims/eerp-normalized-knowledge-increase-means.md) [+M]
 - [A research-based escape room was rated 3.7 ± 0.31 out of 5 for overall experience by health professions student participants](../claims/morad-escape-overall-experience-rating.md) [+M]
 - [Prisma residents rated the escape room as significantly more attention-holding than the lecture, while UCI ratings did not differ](../claims/escape-room-attention-holding-prisma-only.md) [~M]
 - [EM residents' knowledge rose after a virtual escape room but not significantly after a lecture on the same topics, and motivation favoured the escape room at only one of two sites](../claims/virtual-escape-room-versus-lecture-resident-knowledge.md) [+M]
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](../claims/escape-room-qualitative-motivation-cohesion-engagement.md) [+W]
+- [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](../claims/escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) [+M] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time"; tests this page's relationship.
+- [In an escape room on Earth history, students linked their recall to the themed rooms that represented geological eras](../claims/students-attribute-recall-to-era-themed-rooms-escape-room.md) [+W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".
+- [Students in an Earth history escape room reported that the time available was too short to complete the challenges well](../claims/students-report-too-little-time-in-earth-history-escape-room.md) [~W] — attached 2026-12-23 from Alicia Giner-Baixauli et al. (2025), which proposed "Era-by-era escape room for geological time".
 
 ## Related Patterns
 - [Game-Based Mastery Learning](game-based-mastery-learning.md): gates progress on mastery over a game structure; the escape room is a single time-boxed run with one chain and a shared end.
@@ -118,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Sequential educational escape room structure for a digital learning unit](../designs/sequential-educational-escape-room-dlu.md)
 - [Sequential-room adventure structure: tutorial room, concept rooms in progression, and a final debriefing room](../designs/sequential-room-rpg-adventure-structure.md)
 - [Use a digital escape room as a supplementary strategy for reinforcing pediatric medication administration content, paired with a structured debriefing](../strategies/digital-escape-room-supplementary-pediatric-strategy.md)
+- [Sequence each weekly escape-game set as six puzzles rising from basic recall through conceptual understanding and situational application to integrative reasoning, with hints that guide rather than answer](../strategies/eeg-six-puzzle-difficulty-hierarchy-strategy.md)
 
 ## Key Sources
 - Aldo Gordillo and Daniel López-Fernández. (2024). Are Educational Escape Rooms More Effective Than Traditional Lectures for Teaching Software Engineering? A Randomized Controlled Trial. IEEE Transactions on Education. https://doi.org/10.1109/TE.2024.3403913

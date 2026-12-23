@@ -67,3 +67,4 @@ Bootstrapped specific indirect effects (5,000 samples) in the PLS-SEM model of 5
 - [Post-training AI literacy exerted a positive significant effect on pre-service physics teachers' intention to utilize AI-integrated solutions](ai-literacy-predicts-intention-utilize-ai-solutions.md) — related
 - [Perceived usefulness partially mediated the relationship between AI literacy and behavioral intention toward AI](perceived-usefulness-partially-mediates-literacy-intention.md) — related
 - [In a statistical model, self-reported motivation and engagement partially mediated the link between VR-supported sports training and learning outcomes](motivation-engagement-partial-mediation-vr-outcomes.md) — a narrower finding that bears on this claim
+- [Immersive involvement relates to perceived retention indirectly through gamified motivation and through the serial engagement-to-motivation pathway](serial-mediation-motivation-retention-ai-vr.md) — related

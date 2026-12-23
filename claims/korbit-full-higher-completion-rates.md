@@ -70,6 +70,6 @@ Significance tests on completion rates: "p = 0.082 for Korbit (full) (n = 66 ) v
 - [MOOC and Korbit (no feedback) showed very similar raw learning gains (11.25–11.35)](mooc-korbit-no-feedback-similar-raw-gains.md) — related
 - [Korbit (full) learning gains were around 92% higher than Korbit (no feedback) on raw gains, while the normalized-gain difference was smaller and not statistically significant](korbit-full-vs-no-feedback-raw-gains.md) — related
 - [Open-ended planning prompts at the start of a MOOC increase course completion by 29%](planning-prompts-increase-mooc-completion.md) — related
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
 - [Planning prompts increase payment for certificates in MOOCs by 40%](planning-prompts-increase-certificate-payment.md) — related
 - [The planning-prompt effect on MOOC completion is largest for students enrolled in traditional schools](planning-prompt-effect-larger-traditional-school-students.md) — related

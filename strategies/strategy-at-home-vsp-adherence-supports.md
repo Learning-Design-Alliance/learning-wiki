@@ -48,6 +48,7 @@ The authors recommend two remedies for the lower adherence observed in at-home t
 - [Lower the barriers to first use and stimulate adherence with new content, reminders, and explicit usage expectations](reduce-startup-barriers-reminders-new-content.md)
 - [Provide frequent deadline reminders, easy instructor access, and technical support to ease undergraduate transition to hybrid/online learning](support-strategies-hybrid-online-transition.md)
 - [Increase flashcard adherence by integrating use into formal assessment, adding gamification, reminders and clinical-relevance framing](integrate-flashcards-formal-assessment-gamification-strategy.md)
+- [Weekly telephone follow-up and WhatsApp peer-support groups to maintain engagement between sessions](weekly-phone-whatsapp-follow-up-strategy.md)
 
 ## Examples
 -

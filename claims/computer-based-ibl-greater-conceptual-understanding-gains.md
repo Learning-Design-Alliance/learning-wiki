@@ -57,3 +57,4 @@ Quasi-experimental pretest-posttest study of 306 seventh-graders in 12 classes a
 - [Neither group showed a statistically significant pre-to-post change in Force and Motion misconceptions over the five-week unit](no-significant-prepost-fmct-change-either-group.md) — related
 - [Students taught with computer-assisted instruction significantly outperformed students taught with inquiry-based learning in Science and Technology](cai-outperforms-ibl-science-technology.md) — reports the opposite
 - [Interactive explorations preceded by prediction, using motion sensors on air tracks, greatly improve student understanding of force and motion concepts](predict-then-explore-air-track-improves-understanding.md) — related
+- [Regular student work with the platforms' interactive tools directly correlates with competence development](regular-platform-activity-correlates-competence-development.md) — related

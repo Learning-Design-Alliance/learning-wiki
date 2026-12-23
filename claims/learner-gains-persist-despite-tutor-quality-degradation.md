@@ -77,3 +77,4 @@ Decoupling analysis (§5.3) using Pearson correlations between learner-side and 
 - [AI's role in shaping interaction, epistemic agency, and shared regulation in collaborative learning remains under-theorized](ai-role-collaborative-learning-undertheorized.md) — related
 - [Trained students engage in more conversational turns with the GenAI tool](trained-students-more-conversational-turns.md) — related
 - [Exploratory correlations showed moderate to strong descriptive associations between selected user experience and cognitive load dimensions](incarne-ux-cognitive-load-correlations.md) — related
+- [Interest remains related to text learning when readers are told to learn the text or to expect a test](interest-text-learning-relation-holds-under-test-instructions.md) — related

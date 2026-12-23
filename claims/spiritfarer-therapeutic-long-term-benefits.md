@@ -52,3 +52,4 @@ Therapeutic themes from the LED analysis were addressing personal loss, emotiona
 - [Players formed personal connections with Spiritfarer characters, often because spirits reminded them of real loved ones](spiritfarer-personal-connection-characters.md) — related
 - [Players typically had strong emotional responses to Spiritfarer, often describing catharsis, though some found responses too strong and stopped playing](spiritfarer-strong-emotional-responses.md) — related
 - [Students' conceptualization of spirituality after simulation centers on life, peace, freedom, love, and self-knowledge](student-spirituality-themes-peace-freedom-love.md) — related
+- [Some children became upset during Passport discussions of grief and loss, and how teachers managed that upset shaped children's experience of the content](passport-grief-content-upset-teacher-management.md) — related

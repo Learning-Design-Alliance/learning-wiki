@@ -60,3 +60,4 @@ Subgroup analysis of the knowledge-acquisition meta-analysis by assessment timin
 - [Clinical virtual simulation improves nursing students' knowledge retention and clinical reasoning immediately after a lesson and 2 months later](cvs-improves-knowledge-retention-nursing.md) — related
 - [Game jam learning was associated with higher transcultural self-efficacy immediately after the intervention, but the between-group difference was not sustained six months later](game-jam-higher-transcultural-self-efficacy-immediately.md) — related
 - [Self-efficacy gains from VR-based emergency nursing training were no longer significant at three weeks in one quasi-experimental study](vr-affective-gain-attenuation-follow-up.md) — related
+- [BOPPPS advantages were expressed through psychological and engagement processes rather than immediate assessed performance, with session-specific rather than sustained effects](boppps-session-specific-psychological-effects-thesis.md) — related

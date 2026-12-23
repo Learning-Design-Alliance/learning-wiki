@@ -91,3 +91,4 @@ The review reports boundary cases: "interleaving did not help high school studen
 - [Interleaved practice produces higher mathematics test scores than blocked practice in a classroom experiment](interleaved-practice-higher-math-test-scores.md) — a narrower finding that bears on this claim
 - [Learners Misjudge Spacing Benefits](learners-misjudge-spacing-benefits.md) — related
 - [No discernible test-score benefit has been found from working long blocks of similar practice problems in immediate succession](no-discernible-benefit-long-blocks-similar-problems.md) — related
+- [Students who fully implemented PIPES scored substantially higher than same-school comparison groups who omitted interleaved practice and independent problem-solving](pipes-full-implementation-beats-comparison-groups.md) — a narrower finding that bears on this claim

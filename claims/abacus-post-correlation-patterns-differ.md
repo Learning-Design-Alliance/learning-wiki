@@ -49,3 +49,4 @@ Secondary correlation analysis of post-intervention scores in the trial: "the Nu
 - [Eight weeks of soroban abacus training improved concentration but not selective attention in primary school children](abacus-concentration-improved-attention-not.md) — related
 - [Difference perception improved after abacus training while the control group worsened](abacus-difference-perception-improved.md) — related
 - [Creativity improved in the abacus group while the control group worsened](abacus-creativity-improved-eg.md) — related
+- [Primary school children with four months of abacus training gained slightly more on a combined working memory score than children at schools without the training](abacus-training-children-slightly-larger-working-memory-gains.md) — related

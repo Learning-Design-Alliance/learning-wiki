@@ -45,7 +45,8 @@ The manufacturer tested LSM prototypes across three user groups between 2017 and
 - [A 2015 survey of five physicians at the Academy of Breastfeeding Medicine conference rated a breastfeeding simulator as valuable and defined its desired form and function](../claims/user-requirement-survey-2015-simulator-value.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Simulate hardware in an interactive web prototype to test with users before building the physical device](web-simulation-before-physical-hardware-testing.md)
 
 ## Examples
 -

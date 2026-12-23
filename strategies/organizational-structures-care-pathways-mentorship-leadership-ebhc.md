@@ -62,6 +62,7 @@ In its conclusions, the review recommends that "healthcare organizations and edu
 - [Promote standardized training pathways and ongoing professional development for APNs to support skill standardization](standardize-apn-training-pathways-strategy.md)
 - [Improve leadership skills of nurse coordinators to foster an evidence-based practice culture in primary health care](nurse-coordinator-leadership-training-ebcp-strategy.md)
 - [Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model](peer-mentoring-supplementary-strategy-resource-constrained-perioperative.md)
+- [Build a sustained peer learning community and mentorship network to support professional development beyond the formal program](peer-learning-community-sustains-cpd.md)
 
 ## Examples
 -

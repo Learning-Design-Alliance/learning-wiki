@@ -81,4 +81,3 @@ A self-report questionnaire study of adolescents aged 12-18 (N=70) cited by the 
 - [High-intensity digital users show lower EF and reappraisal than moderate and low users, suggesting a threshold rather than linear dose-response pattern](digital-use-threshold-pattern-ef-er.md) — related
 - [Recess quality is associated with adaptive classroom behavior, resilience, and lower externalizing problems](recess-quality-associated-behavior-resilience.md) — related
 - [Reappraisal of arousal improved math but not verbal performance, a section-specific effect the authors attribute to executive-resource demands](reappraisal-effect-limited-to-math-section.md) — related
-- [Social self-efficacy correlated strongly with social support and significantly with cognitive reappraisal, but not with expressive suppression](football-fff-correlates-social-self-efficacy.md) — related

@@ -58,3 +58,4 @@ Cross-sectional correlational analysis of 304 teacher candidates at İnönü Uni
 - [Curriculum engagement was strongly positively correlated with competency development (r = 0.76)](engagement-competency-correlation-r076.md) — related
 - [Universities affected by earthquakes and hurricanes used e-learning tools to continue teaching after disasters](disaster-case-studies-elearning-continuity.md) — related
 - [Critical thinking showed a negative bivariate correlation with clinical decision-making but a strong positive independent predictive effect in the regression model](ctpps-negative-bivariate-positive-regression-predictor.md) — related
+- [Secondary school students' critical reading self-efficacy correlates strongly and positively with their reading culture (r = 0.630)](reading-culture-correlates-critical-reading-self-efficacy.md) — related

@@ -63,3 +63,4 @@ Repeated measures ANOVA in a two-arm randomized controlled trial of 41 trainee t
 - [Immediate and specific feedback in immersive VR significantly improved EFL learners' performance compared to no such feedback](immediate-specific-feedback-immersive-vr-improves-performance.md) — related
 - [Greater training extent and receiving training were associated with better self-rated preparation, but not with self-efficacy or teaching-skills preparation](training-extent-preparation-associations.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
+- [Student pilots who rehearse in a 45-minute instructor-led VR session receive higher marks on their first real flight than those given a classroom session](vr-rehearsal-higher-first-real-flight-marks-than-classroom.md) — related

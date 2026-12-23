@@ -13,7 +13,7 @@ generated:
 # Passport: Skills for Life
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 mixed, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A universal, teacher-delivered social and emotional learning curriculum for children aged 9–11, developed by Professor Brian Mishara and brought to England by the Partnership for Children.
@@ -31,3 +31,5 @@ A universal, teacher-delivered social and emotional learning curriculum for chil
 
 ## Key Sources
 - Neil Humphrey, Jan R. Boehnke, Joao Santos, Melek Alemdar, Margarita Panayiotou, Annie O'Brien, Lauren Burke, Suzanne Hamilton, Pamela Qualter, Ola Demkowicz, Yizhuo Lu, and Alexander Thompson (2025). The Effect of a Universal, School-Based Social and Emotional Learning Intervention (Passport: Skills for Life) on Internalizing Symptoms and Related Outcomes During the Transition From Childhood to Adolescence: A Cluster-Randomized Controlled Trial. Journal of Educational Psychology. https://doi.org/10.1037/edu0000963
+- [Children and teachers reported improved emotional literacy and a wider repertoire of coping strategies following Passport, including use outside school](../claims/passport-emotional-literacy-coping-gains.md) [+M]
+- [Passport was not differentiated for children with SEND, lower attainment or EAL, and where activities were not adaptable pupils could not participate fully](../claims/passport-limited-differentiation-send-eal.md) [-M]

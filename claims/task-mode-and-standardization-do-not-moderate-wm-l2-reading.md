@@ -70,3 +70,4 @@ Moderator analysis grouping correlations by reading comprehension test standardi
 - [Reading span scoring method is not a significant moderator, though Recall + Processing Accuracy yields the largest descriptive correlation](reading-span-scoring-methods-recall-processing-accuracy.md) — related
 - [Working memory capacity shows a small pooled correlation with L2 reading (r = .300)](wm-l2-reading-pooled-correlation-small.md) — related
 - [The WM–L2 reading correlation is larger when WM span task reliability is not reported than when it is](wm-span-reliability-nonreporting-larger-correlation.md) — related
+- [Italian primary and lower secondary students scored similarly on comprehension tasks about short narrative texts on paper and on computer](short-narrative-comprehension-scores-paper-vs-computer-no-difference.md) — related

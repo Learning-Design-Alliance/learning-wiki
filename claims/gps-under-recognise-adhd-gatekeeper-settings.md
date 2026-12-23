@@ -52,3 +52,4 @@ Thematic narrative synthesis of the review's included surveys, reporting GP self
 - [Only a small minority of GPs had received formal ADHD training, and GPs commonly relied on media as an information source](gp-adhd-training-paucity-media-sources.md) — related
 - [GPs attribute ADHD to parenting and family factors as strongly as or more strongly than to biological factors](gps-attribute-adhd-to-parenting-over-biology.md) — related
 - [Students readily recognized most in-game characters as unwell and expressed willingness to help with common disorders, but recognition and helping dropped for bipolar disorder and schizophrenia](stigma-stop-character-recognition-patterns.md) — related
+- [In a voluntary survey, general practitioners give the lowest and mental health professionals the highest mean ratings to a module on the GP's role in ADHD care](gps-rate-gp-role-adhd-module-lower-than-mental-health-professionals.md) — related

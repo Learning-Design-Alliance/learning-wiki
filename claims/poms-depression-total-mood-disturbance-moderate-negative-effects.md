@@ -45,3 +45,4 @@ The review's analysis of the 24 negative-direction effects identifies the two la
 ## Related Claims
 - [Sport psychology constructs hypothesized to be detrimental to performance show a small pooled negative effect (d = -0.21)](sport-psychology-negative-constructs-small-negative-effect.md) — a broader claim this one bears on
 - [Depression among students during COVID-19 has a significant negative effect on their academic performance](covid-depression-negative-academic-performance.md) — related
+- [Boys with obesity report more vigour and less overall mood disturbance after passing games with verbal encouragement, but no significant difference in single negative moods](verbal-encouragement-passing-games-vigor-mood-obese-boys.md) — related

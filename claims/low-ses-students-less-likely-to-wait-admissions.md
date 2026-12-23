@@ -52,3 +52,4 @@ Pre-registered observational analysis of the full APB national admission databas
 - [Socioeconomic status does not affect the likelihood of being admitted into a pending program, so the waiting gap is not correct anticipation of rejection](no-ses-difference-pending-admission-likelihood.md) — related
 - [The waiting gap replicates using parental occupational category as the socioeconomic status proxy](waiting-gap-replicates-parental-occupation.md) — related
 - [Low-SES students' lower waiting leads them to enroll in less preferred and less prestigious programs, deepening educational inequality](lower-waiting-leads-less-preferred-less-prestigious-enrollment.md) — related
+- [A hypothetical offer of financial aid makes racially minoritized graduates more likely to choose full-time over part-time graduate study](hypothetical-aid-offer-raises-stated-full-time-graduate-study-choice.md) — related

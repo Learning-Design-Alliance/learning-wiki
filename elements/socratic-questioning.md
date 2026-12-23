@@ -18,7 +18,7 @@ sources:
 # Socratic Questioning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 15 claims (8 for, 4 mixed, 3 against) · 10 studies (6 causal, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 10 report an effect size · 15 claims rest on one study
+> **Evidence** · 18 claims (9 for, 6 mixed, 3 against) · 13 studies (8 causal, 2 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q3` · 3 of 13 report an effect size · 18 claims rest on one study
 
 ## Description
 Socratic questioning is the element in which prompts are used to probe assumptions, clarify reasoning, test evidence, and extend implications. It is useful when the goal is not simply to elicit an answer, but to strengthen the quality of explanation and judgment behind the answer.
@@ -61,6 +61,9 @@ Socratic questioning is the element in which prompts are used to probe assumptio
 - [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](../claims/llm-participants-stage-goal-clarification.md) [+W]
 - [Within-domain Socratic GenAI dialogue yields higher self-assessed critical thinking than outside-domain dialogue across all participants](../claims/within-domain-socratic-genai-raises-critical-thinking.md) [+W] — attached 2026-10-29 from Aleksandra Bereznikova et al. (2026), which proposed "Two-phase Socratic GenAI workshop activity with outside-domain and within-domain prompts".
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](../claims/disha-socratic-hints-foster-independent-thinking.md) [+M] — attached 2026-11-21 from Raj Gupta et al. (2025), which proposed "Sakshm AI platform with Disha Socratic AI chatbot".
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](../claims/socratic-agent-ct-test-improvement.md) [+W] — attached 2026-12-23 from Sihan SUN et al. (2026), which proposed "CT-SQAI Agent: a Socratic Questioning AI agent that withholds direct answers"; tests this page's relationship.
+- [AI-based Socratic scaffolding outperformed traditional digital tools only under metacognitive training, not under placebo training](../claims/ai-socratic-advantage-only-with-metacognitive-training.md) [~W] — attached 2026-12-23 from Zhang WL et al. (2026), which proposed "AI-based Socratic reflection system (configured DeepSeek V3 web interface)".
+- [Access to a Socratic AI conversational agent was associated with higher self-reported behavioural, cognitive, agentic and emotional engagement over a semester among Chinese undergraduates](../claims/edubot-socratic-agent-higher-engagement-all-dimensions.md) [~M] — attached 2026-12-23 from Chen Y et al. (2026), which proposed "EduBot, a Socratic-dialogue AI conversational agent embedded in the learning management system".
 
 ## The evidence by question
 - *Does a tutor that answers with guiding questions, rather than giving answers or explanations, produce more learning?* [In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)](../claims/unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive.md) [-M]

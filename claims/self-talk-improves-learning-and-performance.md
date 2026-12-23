@@ -95,3 +95,5 @@ Open questions include how durable the effects are beyond immediate performance,
 - [Process-oriented (bottom-up) therapies for DCD show weak or null effects, while task-oriented approaches are effective in improving motor performance](process-oriented-weak-task-oriented-effective-dcd.md) — related
 - [Teachers and young people saw self-talk activities as most effective when grounded in authentic, realistic modelling, and young people rejected exaggerated positivity](self-talk-authentic-modelling.md) — related
 - [Evidence on verbal cues during observational learning in PE is conflicting: presence of cues improved skills in three studies and absence of cues was more effective in three others](verbal-cues-conflicting-evidence-pe.md) — related
+- [Self-regulation techniques can impair performance when misapplied, including paralysis by analysis and under-arousal](self-regulation-pitfalls-misapplied-techniques.md) — related
+- [Self-talk training improves sport performance, most effectively for fine and novel tasks](self-talk-training-improves-sport-performance.md) — possibly the same claim (merge candidate)

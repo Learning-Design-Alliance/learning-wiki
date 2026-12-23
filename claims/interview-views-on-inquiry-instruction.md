@@ -55,3 +55,4 @@ Semi-structured interviews with all 12 experimental-group participants in week 1
 - [The inquiry-based instruction group scored significantly higher than the traditional-approach group on the post-test of laboratory usage self-efficacy](inquiry-group-higher-post-test-lusps.md) — related
 - [Students' views on the animated 5E activities clustered around active learning, motivation and enjoyment, with time demands as the main disadvantage](student-views-animated-5e-advantages.md) — related
 - [Students reported practical barriers including discomfort photographing in public, difficulty photographing children, unequal group participation, and time management difficulties](photovoice-tbl-practical-barriers.md) — a narrower finding that bears on this claim
+- [Using an anatomy VR application prompts some pre-service teachers to rethink how they want to teach](using-anatomy-vr-prompts-pre-service-teachers-to-rethink-their-teaching.md) — related

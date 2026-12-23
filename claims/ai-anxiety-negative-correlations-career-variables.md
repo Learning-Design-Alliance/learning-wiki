@@ -57,3 +57,4 @@ Pearson correlation analysis (Table 2) in the 315-student sample, where mean AI 
 - [Career adapt-abilities significantly and negatively predict AI anxiety among English majors](career-adapt-abilities-negatively-predict-ai-anxiety-english-majors.md) — related
 - [AI anxiety is positively and significantly correlated with job search anxiety among health sciences students](ai-anxiety-correlates-job-search-anxiety-health-students.md) — related
 - [Perceived employability negatively predicts career decision-making anxiety among Chinese college students](perceived-employability-negatively-predicts-career-anxiety.md) — related
+- [Self-rated GenAI literacy and employment anxiety are significantly and negatively correlated among Chinese pre-service L2 teachers](genai-literacy-employment-anxiety-negative-correlation.md) — related

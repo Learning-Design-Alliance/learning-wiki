@@ -9,6 +9,7 @@ generated:
   at: 2026-11-06
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: kellylaubscher-róisín-2025
     resource: "https://doi.org/10.1002/prp2.70116"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Alignment between module learning outcome verbs and summative assessment verbs was good for Remember, Understand, Apply and Analyze (100%, 82%, 70%, 78%). [→ Kelly‐Laubscher Róisín 2025](#kellylaubscher-roisin-2025)
@@ -71,3 +72,4 @@ Same learning-outcome-to-assessment mapping; "less alignment" was found for Eval
 - [Exercise use by Bloom's taxonomy level differs by subject: languages emphasize remember/understand, societal subjects analyze/evaluate, science shows little use of higher levels](bloom-level-use-varies-by-subject.md) — related
 - [Most learning outcomes in Miami University's cybersecurity curriculum sit at the low Bloom's Taxonomy levels of Remember, Understand, and Apply](cybersec-curriculum-los-low-bloom-distribution.md) — related
 - [The curriculum is pitched roughly a full Bloom level below market demand across the portfolio, a deficit significant in nine of eleven domains](portfolio-cognitive-depth-deficit.md) — related
+- On Bloom's-mapped post-test items, students scored highest on Analyze (88.89% ± 19.60), with the Create item showing a ceiling effect (100.00% ± 0.00) — related

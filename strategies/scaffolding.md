@@ -70,6 +70,7 @@ Scaffolding works because it keeps task demands within working memory limits whi
 - [Scaffold reflection prompts in assessment tasks early, then remove the scaffolding to promote autonomy](scaffold-reflection-prompts-assessment-tasks.md)
 - [Adapt worked example scaffolding to learner expertise: structured guidance for novices, debugging practice for advanced learners](adapt-worked-example-scaffolding-to-expertise.md)
 - [Gradually fade worked examples into question prompts in primary scientific argumentation instruction](fade-worked-examples-into-question-prompts.md)
+- [Fade visual guidance as movement accuracy rises and add support where a learner struggles](fade-vr-movement-guidance-as-accuracy-rises.md)
 
 ## Related Elements
 - [Coaching](../elements/coaching.md) — the interactive, contingent form of scaffolding during performance

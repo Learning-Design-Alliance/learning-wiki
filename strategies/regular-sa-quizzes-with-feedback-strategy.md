@@ -55,6 +55,7 @@ The article's pedagogical recommendation, drawn from its abstract and discussion
 ## Related Strategies
 
 - [Use frequent, low-stakes, cumulative tests in varied formats, including pretests, and encourage student self-testing](frequent-low-stakes-cumulative-testing-strategy.md)
+- [Integrate structured digital formative multiple-choice resources as low-stakes complements that prompt repeated interaction without immediately disclosing correct answers](structured-formative-h5p-complement-strategy.md)
 
 ## Examples
 -

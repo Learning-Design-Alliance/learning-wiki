@@ -76,3 +76,6 @@ The authors explicitly frame this as an extreme case chosen to illustrate a *pos
 - [A sixth-grade student's depiction of the decibel scale's factor-ten increase, absent from textbook and instruction, suggests cognitive transfer from mathematics class](decibel-scale-cognitive-transfer-math-class.md) — related
 - [Students found the fractal drum project challenging but motivating, and reported that its scope and difficulty improved their confidence in their own coding abilities](fractal-drum-project-student-confidence-motivation.md) — related
 - [Students' confidence and autonomy with digital tools improved steadily across the intervention lessons](tablet-autonomy-improved-across-lessons.md) — related
+- [Students agreed least that multimedia lessons encouraged them to learn outside class (M = 3.36 of 5)](multimedia-did-not-produce-independent-learning-habits.md) — related
+- [In end-of-course reflections, students said the narrative raised the stakes of their projects, describing work to satisfy their client and represent their company](narrative-raised-stakes-motivation-engagement.md) — related
+- [Improved LMS perception without changed engagement suggests behavioral change requires addressing workload, infrastructure, and the learning environment](perception-engagement-discrepancy-requires-external-factors.md) — related

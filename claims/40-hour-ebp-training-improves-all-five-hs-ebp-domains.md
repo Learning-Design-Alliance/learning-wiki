@@ -58,3 +58,4 @@ Posttest analysis of the quasi-experimental study with 80 clinical nurses (40 ex
 - [An EBP educational program produces a statistically significant intervention-by-time interaction on undergraduate nursing students' EBP knowledge and skills](ebp-program-interaction-ebp-knowledge-skills.md) — related
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — related
 - [Reading-skill gains after WM training were not attributable to group differences in motivation or attitude](wm-training-gains-not-motivation-artifact.md) — related
+- [Belief-alignment gains arise only in the experimental group, shown by a significant group × time interaction](group-time-interaction-belief-alignment-gains.md) — related

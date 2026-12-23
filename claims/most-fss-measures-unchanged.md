@@ -50,3 +50,4 @@ Item-level comparison across the two HFS courses in the same 43 practitioners. T
 - [No significant difference between AR-based and web-based groups in perceived balance between ability level and challenge](no-difference-challenge-skill-balance-ar-web.md) — related
 - [Collaborative and individual iVR learning show no statistically significant difference in performance motivation (flow)](no-motivation-difference-collaborative-individual-ivr.md) — related
 - [VR simulation did not significantly increase overall learning flow, but did increase the action-awareness merging subdomain](vr-simulation-learning-flow-null-action-awareness-significant.md) — related
+- [Students report higher perceived flow in a VR lesson than in a content-aligned traditional lesson in a crossover design](vr-lesson-higher-perceived-flow-crossover.md) — related

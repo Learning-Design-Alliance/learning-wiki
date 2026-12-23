@@ -59,3 +59,4 @@ Qualitative arm of the mixed-methods sequential explanatory design: semi-structu
 - [Participants identified fidelity limitations of the simulation: the prompted pain experience lacked credibility and interns' prior medical knowledge may have colored the experience](simulation-fidelity-limitations-pain-prior-knowledge.md) — related
 - [Students identify diverse reasons why representation in STEM matters, spanning nine common themes](notecard-activity-representation-themes.md) — related
 - [Focus group participants described the hybrid training's effectiveness through three themes: educational achievement, dynamic learning experiences, and satisfaction and suggestion](qualitative-three-theme-effectiveness.md) — related
+- [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related

@@ -54,3 +54,4 @@ User study finding from 23 parent-child dyads. The role separation allowed child
 - [Parent-facing actionable guidance helped parents recover from uncertainty and avoid repeated explanation loops during tutoring](parent-facing-guidance-reduces-breakdowns.md) — related
 - [Visual grounding in ParaTutor increased children's reasoning turns during math word problem tutoring compared to conventional and general LLM conditions](visual-grounding-increases-child-reasoning-turns.md) — related
 - [Three recurring challenges disrupt parent-child math tutoring: cognitive misalignment, emotional escalation, and method mismatch](three-challenges-parent-child-math-tutoring.md) — related
+- [Thematic analysis of observations identified structured scaffolding, explicit role distribution, and a required final product as conditions supporting digital-skill development](pbl-scaffolding-roles-final-product-conditions.md) — related

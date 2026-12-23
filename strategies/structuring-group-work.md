@@ -71,6 +71,7 @@ Group work improves outcomes when it creates genuine interdependence and individ
 - [Teach sourcing across all online inquiry phases with explicit instruction, controversial tasks, prompts, and collaborative group work](sourcing-across-inquiry-phases-intervention-design.md)
 - [Rotate students’ written questions among peers so they assess and discuss them to feed the dialogue](peer-rotation-written-questions-dialogue.md)
 - [Use active-learning activities — peer interaction, interactive engagement, writing tasks, and student-tutor dialogue videos — to teach quantum concepts](active-learning-activities-quantum-concepts-strategy.md)
+- [Assign defined roles in collaborative advanced-math tasks to channel engagement productively](assign-roles-collaborative-advanced-math-tasks.md)
 
 ## Examples
 - **Jigsaw classroom (Aronson)** — students become experts on one segment in "expert groups," then teach it in mixed "jigsaw groups"; the structure makes each member's contribution indispensable. [https://www.jigsaw.org](https://www.jigsaw.org)

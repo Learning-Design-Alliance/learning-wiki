@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: mahmoud-omar-jalambo-2025
     resource: "https://doi.org/10.1007/s44217-025-00977-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` The chatbot group significantly outperformed the control group on a receptive collocation posttest, with the group effect accounting for 6% of variance. [→ Mahmoud Omar Jalambo 2025](#mahmoud-omar-jalambo-2025)
@@ -55,3 +56,4 @@ ANCOVA on collocation posttest scores in the same 187-learner quasi-experiment; 
 - [Corpus-based DDL activities outperformed traditional activities for learning verb-adverb collocations in a Macedonian university study](ddl-collocations-daskalovska.md) — related
 - [Input flood treatment improves EFL learners' collocation knowledge relative to regular instruction in both immediate and delayed post-tests](input-flood-improves-collocation-knowledge-short-and-long-term.md) — related
 - [Students taught with chatbots showed larger gains in grammatical correctness and weekly vocabulary learning than students taught traditionally](chatbot-gains-grammar-vocabulary-ukrainian.md) — related
+- [In engineering students who added daily chatbot practice, productive phrasal-verb skills rose more from entry to final test than receptive ones](chatbot-group-productive-phrasal-verb-gains-exceed-receptive.md) — related

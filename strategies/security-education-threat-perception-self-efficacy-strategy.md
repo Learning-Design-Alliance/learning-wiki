@@ -51,6 +51,7 @@ The article recommends that IT security awareness, education and training progra
 ## Related Strategies
 
 - [Minimise efficacy burden and foster trust elements such as data security and privacy to support AI adoption](minimise-efficacy-burden-foster-trust-ai-adoption.md)
+- [Build confidence and lower the perceived cost of study time within self-regulated learning training](srl-training-target-self-efficacy-and-opportunity-cost.md)
 
 ## Examples
 -

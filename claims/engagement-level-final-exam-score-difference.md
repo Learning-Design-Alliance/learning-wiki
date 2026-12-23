@@ -69,3 +69,4 @@ Post hoc Tukey HSD tests compared all possible pairs of engagement-group means o
 - [In logistic regression, high aiPlato engagement showed a large but statistically non-significant odds ratio for earning a high course grade](logistic-regression-high-engagement-grade-nonsignificant.md) — related
 - [Students rated aiPlato favorably, with stepwise feedback the most agreed-with item and AI Tutor Chat helpfulness the most disagreed-with item](survey-positive-reception-aiplato.md) — related
 - [Adding detailed feedback to app-based formative testing does not further improve final exam scores](detailed-feedback-no-exam-score-benefit.md) — related
+- [Cumulative formative milestone completion showed a stepwise association with overall semester performance, with participation tier membership accounting for 14.1% of variance (η² = 0.1409)](participation-tier-14-percent-variance.md) — related

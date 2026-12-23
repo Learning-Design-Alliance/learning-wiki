@@ -80,3 +80,4 @@ Stepwise backward model selection on exam points retained only treatment, test a
 - [Pre-exam emotion regulation interventions show no benefit for higher-income students on any primary outcome](no-emotion-regulation-benefit-higher-income-students.md) — related
 - [Reappraisal of arousal improved math but not verbal performance, a section-specific effect the authors attribute to executive-resource demands](reappraisal-effect-limited-to-math-section.md) — related
 - [The reappraisal manipulation persisted subjectively: participants later reported arousal helped performance more and felt less unsure of themselves during the actual GRE](reappraisal-persists-subjective-experience.md) — related
+- [The cognitive reappraisal intervention failed to reduce test anxiety or improve performance relative to placebo across institutions](reappraisal-intervention-failed-replication.md) — related

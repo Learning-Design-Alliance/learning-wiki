@@ -47,6 +47,7 @@ When scaffolding a quantitative problem with PI, the instructor presents the pro
 
 - [Identify PI question targets by finding steps in a solution that require genuine thought rather than routine procedure](pi-targets-steps-requiring-genuine-thought.md)
 - [Use complex problems in class and target PI questions at the key decision points of the solution pathway](complex-problems-with-pi-at-decision-points.md)
+- [Facilitate active-learning episodes with reference material kept visible, clear questions, brief episodes at ten-minute intervals, enough circulating helpers, and a supportive tone when receiving answers](episode-facilitation-supportive-practical-tips.md)
 
 ## Examples
 -

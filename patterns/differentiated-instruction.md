@@ -122,6 +122,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [Individualized intensive reading intervention class: 50 minutes daily in groups of two to four, data-driven clinical teaching with weekly time allocations per component](../designs/grade8-individualized-small-group-reading-intervention-class.md)
 - [A subject-based differentiation approach for teaching mathematics to gifted students built on project-based learning, multiple intelligences, and enrichment.](../designs/subject-based-differentiation-approach-gifted-math.md)
+- [UDL-based differentiated lesson architecture: hierarchical integration of UDL, differentiated instruction, and formative assessment](../designs/udl-differentiated-lesson-architecture-framework.md)
 
 ## Key Sources
 - Kopatz, M., Wagner, W., Neuendorf, C., Trautwein, U., Nagengast, B., and Bardach, L. (2025). Class Composition Effects in Achievement and Interest and the Role of the Learning Environment Revisited: A Conceptual Replication and Extension of Lavrijsen et al. (2022). Preprint. https://osf.io/n5xur/?view_only=48daea427ab44c9abd13b21b1e2b42f6. [doi:10.31234/osf.io/zkg9r_v1](https://doi.org/10.31234/osf.io/zkg9r_v1)

@@ -175,6 +175,7 @@ Doing a routine with the tutor beside them, doing it unaided at the end of a ses
 - Small-group digital-skills labs where learners practice the same routine repeatedly with support nearby
 - [Support digital inclusion through onboarding processes, device lending and technical support when deploying digital learning programmes with older adults](../strategies/digital-inclusion-onboarding-device-lending.md)
 - [Use a graded in-VR onboarding tutorial starting from a single basic action before task instruction](../strategies/graded-vr-onboarding-tutorial-strategy.md)
+- [Use a chatbot as an onboarding guide before introducing a new learning platform](../strategies/chatbot-onboarding-guide-for-new-learning-platforms.md)
 
 ## Key Sources
 - Chaffin, A. J., & Harlow, S. D. (2005). Cognitive learning applied to older adult learners and technology. *Educational Gerontology, 31*(4), 301-329. [doi:10.1080/03601270590916803](https://doi.org/10.1080/03601270590916803)

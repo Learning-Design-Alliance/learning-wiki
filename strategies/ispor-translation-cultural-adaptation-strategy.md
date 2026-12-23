@@ -50,6 +50,7 @@ The article reports a concrete translation workflow for adapting the Dutch MAAS 
 - [Adapt translated assessments to the target jurisdiction's linguistic and cultural characteristics, and revise administration scripts and timing to fit test-takers unfamiliar with the format.](adapt-translated-assessment-translation-and-administration.md)
 - [Follow a staged cross-cultural adaptation process with translation, synthesis, back-translation, and pilot testing when adapting a scale to a new language](beaton-cross-cultural-adaptation-process.md)
 - [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
+- [Five-phase child-centered cross-cultural adaptation process combining translation, expert review, focus group, pilot testing, and psychometric analysis](five-phase-cross-cultural-adaptation-process.md)
 
 ## Examples
 -

@@ -83,6 +83,8 @@ Dashboards are only as effective as the self-regulatory behavior they trigger; d
 - [Use automated cohesion assessment dashboards with actionable indicators to support student self-regulated learning](cohesion-dashboard-actionable-indicators-srl.md)
 - [Design recommendations for student-focused dashboards: theory-grounded affordances, multiple data sources, and analytics beyond description](student-focused-lad-design-recommendations.md)
 - [Apply four visualization-guidance techniques for teacher-facing dashboards grounded in teachers' Visual Literacy](visual-literacy-dashboard-guidance-strategy.md)
+- [Train pre-service and practicing teachers to use Bloom-aligned analytics dashboards for formative assessment](bloom-analytics-teacher-training-strategy.md)
+- [Embed multidimensional SDT-aligned motivation strategies (goal cards, reflective group sharing, visual progress monitoring) into regular course teaching](multidimensional-sdt-motivation-strategies-strategy.md)
 
 ## Examples
 - **[Open University, UK — "Student Progress Dashboard"](https://www.open.ac.uk)** — self-referenced progress indicators shown to distance learners; evaluated studies found effects depended on students' prior attainment.

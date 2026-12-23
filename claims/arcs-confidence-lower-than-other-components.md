@@ -49,3 +49,4 @@ Optional postprogram ARCS survey completed by 76 (64.4%) of the 118 participants
 - [Learning-motivation subdimensions each positively predict creativity](motivation-subdimensions-predict-creativity.md) — related
 - [Participants rated a case-based antibiotic-prescribing e-learning module highly on the IMMS, with a median overall score of 71%](elearning-antibiotics-imms-ratings.md) — reports the opposite
 - [Self-rated learning motivation scores across all four ARCS dimensions rose significantly from pre-test to post-test in one uncontrolled pre-post study of Code.org instruction](codeorg-imms-motivation-gains.md) — related
+- [AI-GAME students reported significantly higher confidence than GAME students, with a smaller effect than other ARCS dimensions](ai-game-higher-confidence-arcs.md) — related

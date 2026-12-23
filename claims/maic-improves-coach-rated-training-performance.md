@@ -68,3 +68,4 @@ Post hoc t-tests indicated "significantly higher coach-rating performance scores
 - [A 7-week MAIC mindfulness training program raises attention (MAAS) in male college basketball athletes](mindfulness-training-raises-attention-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program did not significantly reduce sport competition anxiety (SCAT) in male college basketball athletes](mindfulness-training-no-scat-anxiety-reduction-college-basketball.md) — related
 - [A 7-week MAIC mindfulness training program improves free-throw shooting performance in male college basketball athletes](mindfulness-training-improves-free-throw-shooting-college-basketball.md) — related
+- [Eight-week mindfulness training significantly increased CUBA athletes' self-efficacy in sports training relative to control](mindfulness-training-increases-sports-training-self-efficacy.md) — related

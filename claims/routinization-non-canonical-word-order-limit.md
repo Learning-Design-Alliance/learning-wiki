@@ -51,3 +51,4 @@ The article reports this comparison from its recent study comparing typical chil
 - [Social-cognitive regions show quadratic activation patterns with age, with adolescents showing lower reactivity-related but higher reappraisal-related activation](social-cognitive-regions-quadratic-adolescent-pattern.md) — related
 - [Left ventrolateral prefrontal cortex activation shows linear age-related increases during reappraisal](left-vlpfc-linear-age-increase-reappraisal.md) — related
 - [Autistic children receiving no training show no significant improvement in on-focus expansion of f0, duration or intensity](asd-control-no-improvement-focus-marking.md) — related
+- [Autistic children who had trouble with clitic pronouns in structured elicitation tasks did produce them in narratives, so the task used shapes what a language assessment shows](autistic-children-produce-clitics-in-narratives-not-structured-elicitation.md) — related

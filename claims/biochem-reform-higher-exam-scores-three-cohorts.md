@@ -89,3 +89,4 @@ Xu Shuzi, Chen Yiyang, and Wu Juanjuan. (2025). Practical Exploration of Medical
 - [Cohorts exposed to integrated teaching models performed significantly better than traditional teaching cohorts on theoretical knowledge exams and clinical case analyses (P < 0.05)](integrated-teaching-outperforms-traditional-neurology.md) — related
 - [Engineering students under an intensive learning model achieved significantly higher final grades in mathematics courses than students under the traditional parallel-course model](intensive-model-higher-final-grades.md) — related
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
+- [Overall course scores, which include process components, were higher in the reformed cohort](smart-reform-higher-overall-course-score.md) — related

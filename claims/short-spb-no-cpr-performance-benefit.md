@@ -51,3 +51,4 @@ Randomized comparison of 3 min SPB (inhale 4 s, hold 1 s, exhale 5 s) versus an 
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — related
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — related
 - [An augmented-reality CPR training application did not improve CPR quality compared with a standard audio-visual feedback manikin](ar-cpr-training-no-improvement-over-manikin.md) — related
+- [Slow paced breathing and breath holding relate to improved sport performance only in longer-term interventions](slow-paced-breathing-long-term-improves-sport-performance.md) — related

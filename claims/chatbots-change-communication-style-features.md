@@ -47,7 +47,6 @@ This is the authors' discussion-section interpretation, drawn from "conversation
 
 ## Related Claims
 - [Future teachers who designed didactic chatbots rated themselves higher in communicative tolerance afterwards than a control group doing other digital tasks (χ2 = 7.281; p < 0.05)](chatbot-design-develops-communicative-tolerance.md) — related
-- [Students using the chatbot reported interactive, personalized, and clarifying instructional experiences across four interview themes](students-report-chatbot-engagement-personalization-clarity.md) — related
 - [Users experienced a trade-off between conversational depth and interaction efficiency between the fine-tuned and baseline chatbots](depth-efficiency-tradeoff-instructional-chatbots.md) — related
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — related
 - [Chatbots facilitate argumentative writing as writing peers, but logical-fallacy training may reduce writing self-efficacy and is less effective than website learning](chatbot-writing-peers-mixed-writing-outcomes.md) — related

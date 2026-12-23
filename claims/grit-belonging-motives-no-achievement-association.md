@@ -64,3 +64,4 @@ Supplementary linear regressions on the same sample; Table 6 prints non-signific
 - [Academic motivation significantly and positively predicts sustainable learning (β = 0.205)](acm-positive-predicts-sustainable-learning.md) — related
 - [Profiles predicted 12th-grade science and English scores, with low grit significantly correlated with both](profiles-predict-grade12-science-english.md) — related
 - [Reflective goal-setting produced no significant growth in self-regulated learning, grit, resilience, engagement, or well-being, and did not mediate the performance effects](no-mediation-srl-grit-resilience-engagement.md) — related
+- [Engagement shows the strongest pooled correlation with college persistence among belonging, self-efficacy, and engagement (r = 0.396)](engagement-strongest-pooled-correlation-persistence.md) — related

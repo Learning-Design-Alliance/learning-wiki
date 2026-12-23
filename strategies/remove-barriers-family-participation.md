@@ -51,6 +51,7 @@ The article describes a set of concrete barrier-removal practices: flexible even
 - [Targeted and Specific Communication with Families](targeted_and_specific_communication_with_families.md)
 - [Zoom Family Hours](zoom_family_hours.md)
 - [Organize community education events with participation-driven and voice-oriented settings covering time, location, hybrid access, transportation, and feedback channels](participation-driven-voice-oriented-event-settings.md)
+- [Investigate and add access supports such as language interpretation, service navigation, and transportation to improve EI participation for underserved families](ei-access-supports-interpretation-navigation-transportation.md)
 
 ## Examples
 -

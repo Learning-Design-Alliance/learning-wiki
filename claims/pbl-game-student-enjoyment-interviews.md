@@ -91,3 +91,4 @@ Qualitative interviews with experimental-group participants. Student C said "The
 - [A 14-week structural gamification course improved preservice primary teachers' attitudes and motivation towards physics and chemistry across the past, present and future dimensions](gamified-course-improved-attitudes-motivation.md) — related
 - [Students were more enjoyable and performed better learning vocabulary with chatbots than with traditional learning methods](chatbots-vocabulary-learning-better-than-traditional-methods.md) — related
 - [Students taught with AIGC digital scenarios reported higher learning interest and satisfaction than traditionally taught peers](aigc-scenario-teaching-raises-interest-and-satisfaction.md) — related
+- [Students in history-integrated lessons report increased interest, enjoyment, engagement and confidence](history-lessons-motivational-dispositions.md) — related

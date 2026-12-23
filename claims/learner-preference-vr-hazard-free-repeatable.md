@@ -51,3 +51,4 @@ Inductive thematic analysis (NVivo 12) of approximately 10-minute semi-structure
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](sophie-qualitative-judgment-free-actionable-feedback.md) — related
 - [Students qualitatively preferred the VR experience over the traditional lecture as more engaging, tangible, and confidence-building](students-preferred-vr-immersive-career-exploration.md) — related
 - [Interviews highlighted the value of tangible materials, repeatable instructions, and teacher guidance in the SSB](ssb-interviews-tangible-repeatable-guidance.md) — related
+- [Qualitative analysis identified three hypothesised mechanisms: a judgment-free interaction space, scaffolded persistence and temporal flexibility](edubot-three-hypothesised-mechanisms.md) — related

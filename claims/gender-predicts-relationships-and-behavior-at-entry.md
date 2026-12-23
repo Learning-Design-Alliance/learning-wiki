@@ -51,3 +51,4 @@ In the best-fitting path model (Model 3), gender predicted child behaviors and r
 - [Bivariate correlations between social functioning and academic development are in the predicted direction but modest in strength](bivariate-social-academic-correlations-modest.md) — related
 - [Child gender predicts self-regulation trajectory membership, with girls more likely to be earlier developers](gender-predicts-self-regulation-trajectory.md) — related
 - [Benefits of practical life exercises for attention emerge for girls but not boys](practical-life-attention-gender-effect.md) — related
+- [Relatedness to teachers is more strongly associated with classroom engagement for boys than for girls in grades 3 to 6](teacher-relatedness-engagement-link-stronger-for-boys.md) — related

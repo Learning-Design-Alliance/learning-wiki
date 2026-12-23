@@ -55,3 +55,4 @@ Retrospective cohort comparison of 115 trainees (56 control, 59 PBL) at a single
 - [ChatGPT-guided PBL residents scored significantly higher on a nephrology theoretical exam than traditionally taught residents](chatgpt-pbl-higher-theoretical-exam-nephrology.md) — related
 - [O2O/PBL trainees scored higher on practical skills examination (urinary catheterization proficiency) than LBT trainees](o2o-pbl-higher-practical-skills-scores-nephrology.md) — related
 - [Nephrology residency trainees taught with O2O/PBL scored higher on theoretical knowledge examinations than trainees taught with lecture-based teaching](o2o-pbl-higher-theory-scores-nephrology-residency.md) — related
+- [HPTM residents scored higher on theoretical knowledge than traditionally trained residents in the 3-month rotation](hptm-higher-theoretical-knowledge-scores.md) — related

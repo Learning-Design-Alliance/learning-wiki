@@ -86,6 +86,7 @@ Multisensory instruction is best understood as explicit, systematic phonics inst
 - [Four-step tactile reading lesson sequence: matching, finger spelling, word reading, sentence reading](four-step-tactile-reading-lesson-sequence.md)
 - [Use colourful, attractive, and purposeful multisensory materials at the pre-reading phase to draw students' attention to the reading text.](multisensory-materials-pre-reading-phase.md)
 - [Pre-distribute all lecture materials with a Book of Diagrams of tactile diagrams before class sessions](pre-distributed-lecture-materials-tactile-diagrams.md)
+- [Pair spoken sounds with gestures and visual cues and use positive reinforcement and shaping in early phonics teaching](multisensory-phonics-implementation-strategy-thai-efl.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — the teacher models sound production and letter formation before learners attempt it

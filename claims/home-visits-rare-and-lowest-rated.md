@@ -67,3 +67,4 @@ Survey 2 subgroup comparison reported alongside Figure 2, which breaks down help
 
 - [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher home visits slightly improved student attendance in the following school year (95.28% vs 94.93%; ES = +0.02 in the Evidence for ESSA summary)](pthv-home-visits-improve-attendance-slightly.md) — related
+- [Assessment validity concerns arose in 2020 and 2021 as teachers suspected student work was done by parents or others](assessment-authenticity-doubts-2020-2021.md) — related

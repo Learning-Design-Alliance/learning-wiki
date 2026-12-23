@@ -13,7 +13,7 @@ generated:
 # Quizzes
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 22 claims (15 for, 7 mixed) · 29 studies (14 causal, 7 quant-synthesis, 4 review, 2 associational, 2 design), `q2`–`q4` · 11 of 29 report an effect size · 18 claims rest on one study
+> **Evidence** · 24 claims (17 for, 7 mixed) · 31 studies (15 causal, 7 quant-synthesis, 4 review, 2 associational, 2 design, 1 qualitative), `q1`–`q4` · 12 of 31 report an effect size · 20 claims rest on one study
 
 ## Description
 Quizzes are short, low-stakes assessments used during learning rather than at its end. Their primary function is not measurement but learning: answering questions forces retrieval from memory, and the feedback that follows corrects and consolidates what was retrieved.
@@ -71,6 +71,8 @@ Quizzes are one of the most robustly supported instructional elements: testing i
 - [Performance on daily SMS quizzes is the strongest predictor of endline medical knowledge scores among HIV clinicians in an mCME intervention](../claims/sms-quiz-performance-predicts-endline-knowledge.md) [+W] — attached 2026-11-09 from Nofal MR et al. (2018), which proposed "mCME version 2.0 intervention: daily SMS quizzes, hyperlinked daily readings, and online CME courses for HIV clinicians in Vietnam".
 - [Students in terms with online, open-book preclass reading quizzes earned 4.9% more exam points than control-term students with equivalent non-biology GPA](../claims/reading-quizzes-raise-community-college-exam-scores.md) [+W] — attached 2026-11-09 from Pape-Lindstrom et al. (2018), which proposed "Daily preclass online, open-book reading quizzes in introductory biology"; tests this page's relationship.
 - [Students who completed the AMES mathematics quizzes before the first in-class exam show a different, higher grade distribution on that exam than students who did not](../claims/ames-completion-first-exam-grade-distribution.md) [+M] — attached 2026-11-22 from David Toback et al. (2004), which proposed "Automated Mathematics Evaluation System (AMES)"; tests this page's relationship.
+- [Students with access to a structured multiple-choice H5P resource for two months obtained significantly higher summative exam scores than a historical control cohort](../claims/h5p-mcq-intervention-higher-summative-scores-motor-control.md) [+W] — attached 2026-12-23 from Montoro-Bombú et al. (2026), which proposed "A structured 60-item multiple-choice H5P formative resource with no immediate feedback, delivered via Moodle"; tests this page's relationship.
+- [The class teacher perceived Kahoot! as valuable for real-time formative assessment and reported improved student attention and collaboration](../claims/teacher-perceived-kahoot-formative-assessment-benefits.md) [+W] — attached 2026-12-23 from Lopes R et al. (2026), which proposed "Kahoot! quiz-mode classroom session as an alternative to a traditional Mathematics assessment worksheet".
 
 ## The evidence by question
 

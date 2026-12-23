@@ -48,3 +48,4 @@ Narrative synthesis of before–after studies of virtual-classroom labor monitor
 - [Midwifery educators' mean knowledge scores in Kenya rose from 60.3% before to 88.3% after a four-day EmONC capacity strengthening workshop in one uncontrolled pre-post study](emonc-workshop-improved-educator-knowledge.md) — related
 - [The workshop significantly improved educators' EmONC practical skills, with the largest gain in newborn resuscitation](emonc-workshop-improved-educator-skills.md) — related
 - [Post-intervention knowledge and skill scores rise 20–50% over pre-intervention scores in reviewed SBL studies](sbl-post-intervention-gains-20-50-percent.md) — a broader claim this one bears on
+- [The gap between undergraduates' labor knowledge and labor skills scale scores was smaller after the TPLEL lectures (0.02) than before (0.18)](tpdel-narrowed-knowledge-skills-gap.md) — related

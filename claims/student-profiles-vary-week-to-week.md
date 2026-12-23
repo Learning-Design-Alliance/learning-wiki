@@ -53,3 +53,4 @@ Secondary analysis within the observational study: because each student has one 
 - [Students who worked most during the semester appeared to have the best exam performances (observational, untested)](usage-during-semester-associated-with-exam-performance.md) — related
 - [Inquiry labs showed substantially greater task division within groups than traditional labs, with comparable division across group gender compositions](inquiry-labs-greater-task-division.md) — related
 - [Removing pedagogical structure in labs opened a wider range of available roles, with only 14% of inquiry-lab groups having all members in the same cluster versus 43% in traditional labs](reduced-structure-wider-roles.md) — related
+- [The identified temporal profiles were sensitive to sample perturbation and temporal granularity, so individual profile assignments should not be treated as stable](temporal-srl-profiles-sensitive-to-granularity.md) — a narrower finding that bears on this claim

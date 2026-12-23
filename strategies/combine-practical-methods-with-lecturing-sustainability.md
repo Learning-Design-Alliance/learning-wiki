@@ -47,6 +47,7 @@ The review concludes that "Combining practical, experiential methods with tradit
 
 - [Integrate all sustainability competencies holistically across dietetics curricula rather than emphasising isolated aspects](holistic-curriculum-integration-sustainability-competencies.md)
 - [When implementing experiential school nutrition programs, secure sufficient duration, curriculum integration, teacher involvement, and supporting resources](secure-duration-integration-teacher-resources-for-nutrition-programs.md)
+- [Integrate experiential, participatory, place-based, and interdisciplinary learning strategies into formal curricula through NbS implementation](nbs-integrate-experiential-participatory-place-based-interdisciplinary.md)
 
 ## Examples
 -

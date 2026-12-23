@@ -46,6 +46,8 @@ The report recommends that future research broaden scope to include detailed des
 - [Future research agenda: detailed implementation data, qualitative study, and cross-setting comparison](future-research-life-wide-learning-agenda.md)
 - [Use a blended programme structure with regular meetings and social events, and evaluate with a longitudinal mixed-methods quasi-experimental design](blended-structure-mixed-methods-evaluation-strategy.md)
 - [Combine multiple-case studies with single-case quasi-experimental designs and broaden research perspectives (teacher guidance, digital technology, computing thinking)](future-research-single-case-quasi-experimental-designs.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
+- [Transition ESD higher-education research toward longitudinal and experimental designs, Global South visibility, simulation-pedagogy theorization, and cross-institutional consortia](esd-he-research-agenda-strategy.md)
 
 ## Examples
 -

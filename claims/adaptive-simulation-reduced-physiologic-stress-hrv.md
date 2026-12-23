@@ -53,3 +53,4 @@ Randomized controlled trial of 81 emergency physicians across 324 shifts at two 
 - [No significant difference in EM residents' heart rate variability or heart rate during a simulated resuscitation after brief didactic BTSF mental skills training](hrv-hr-no-difference-btsf-em-residents.md) — related
 - [Heart rate variability showed greater descriptive variation across simulation phases in the experimental group, treated as exploratory](hrv-phase-variation-exploratory.md) — related
 - [Heart-rate variability (SDNN and RMSSD) was lower with an immersive headset than with a desktop display, which the authors read as higher physiological stress](hrv-immersivity-sdnn-rmssd.md) — related
+- [GenAI users showed higher RMSSD during writing, indicating lower stress-related physiological arousal than search-engine users](genai-lower-stress-arousal-rmssd.md) — related

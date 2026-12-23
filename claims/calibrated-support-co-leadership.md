@@ -135,3 +135,4 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
 - [Collaboration among team members and faculty support were the primary enabling factors reported by students](collaboration-faculty-support-enabling-factors.md) — related
 - [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](four-phase-collaboration-process.md) — related
+- [Thematic analysis of observations identified structured scaffolding, explicit role distribution, and a required final product as conditions supporting digital-skill development](pbl-scaffolding-roles-final-product-conditions.md) — related

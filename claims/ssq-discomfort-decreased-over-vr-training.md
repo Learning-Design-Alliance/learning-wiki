@@ -55,3 +55,4 @@ Simulation Sickness Questionnaire ratings collected at baseline, after trial 1 a
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Immersive VR treadmill training shows no heart-rate increase, low simulator sickness, and high usability (SUS ≈ 83) in both groups](immersive-vr-low-side-effects-high-usability.md) — related
 - [Simulator motion cues at the tested levels induced minimal motion sickness, with 95% of participants scoring low on the MISC scale](minimal-motion-sickness-motion-cues.md) — related
+- [In a VR task that asked for workload and fatigue ratings after every trial, simulator sickness did not rise significantly and presence ratings stayed high](repeated-subjective-measures-vr-presence-intact.md) — related

@@ -75,3 +75,4 @@ Twelve separate multiple regressions testing whether school belonging, centralit
 - [Students with a stronger sense of belonging tend to show more academic self-confidence, motivation, engagement and achievement (review reports Pedler et al.)](stronger-belonging-linked-engagement-achievement.md) — related
 - [Dominican children report higher school belonging than all other ethnic groups, and all ethnic-minority groups report higher centrality than European Americans](ethnic-differences-school-belonging-centrality.md) — related
 - [The association between public regard and intrinsic motivation differs by gender, and between status and motivation differs by ethnicity](stigma-motivation-moderation-gender-ethnicity.md) — related
+- [Secondary students who report more well-being and school belonging also report more intrinsic motivation](school-belonging-well-being-and-motivation-correlate-in-adolescents.md) — possibly the same claim (merge candidate)

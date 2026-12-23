@@ -52,3 +52,5 @@ Mechanism analysis using bert-base-uncased classifiers fine-tuned on dataset-spe
 - [On the finer-grained per-question label, Process-BERT slightly outperforms CKT with and without response status, with lower AUC than the score label](per-question-label-prediction.md) — related
 - [Few-shot LLaMA significantly underperforms even the traditional bag of words approach for skill classification](few-shot-llama-underperforms-trained-models.md) — related
 - [In the full-data setting, no validation-selected semantic configuration exceeds baseline DKT test AUC on any evaluated dataset](semantic-initialization-no-fulldata-auc-gain.md) — reports the opposite
+- [Initializing Deep Knowledge Tracing with pretrained semantic representations does not consistently improve performance over standard sparse baselines.](dkt-semantic-initialization-no-benefit.md) — reports the opposite
+- [Using text embeddings to redefine the knowledge-component space improves downstream DKT on ASSISTments 2012 and 2017 but not on ASSISTments 2009.](embedding-derived-kc-reorganization-improves-dkt.md) — related

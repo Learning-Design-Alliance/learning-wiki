@@ -50,3 +50,4 @@ Baseline and post-session surveys in the crossover study. Willingness to train e
 - [Nontechnical decision-making and communication scores are similar between VR and HFS, but situational awareness scores are lower in VR](vr-nontechnical-scores-mixed-versus-hfs.md) — related
 - [Most students perceived VR positively for medical education despite low prior familiarity and experience with it](vr360-positive-perceptions-low-familiarity.md) — related
 - [Treatment satisfaction was higher with the VR adjunct at 3 months but not at 6 months, and willingness to recommend did not differ](vr-adjunct-satisfaction-three-months-only.md) — related
+- [In a preliminary survey (n = 221), visitors' willingness to use AR and VR in museums was associated with their prior experience with such technologies](museum-survey-ar-vr-prior-experience.md) — reports the opposite

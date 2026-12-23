@@ -68,7 +68,7 @@ A meta-analysis of 57 independent effect sizes from 33 experimental reports, mos
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Without a competing picture, do the same words spoken and written help or hurt, and for whom?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does presenting the same words twice (spoken and written) hurt or help, and for whom?* This table gathers the studies behind this claim and the 13 narrower claims that bear on it: **8 distinct studies** (3 causal, 2 quant-synthesis, 2 review, 1 theoretical), `q1`–`q4`, 3 of 8 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -77,7 +77,7 @@ A meta-analysis of 57 independent effect sizes from 33 experimental reports, mos
 | [Noetel 2022](https://doi.org/10.3102/00346543211052329) | q3 · quant-synthesis · r3 | i3 | [Captioning second-language videos produces large benefits for comprehension and vocabulary](captioning-second-language-videos-large-benefits.md) (qualifies) |
 | [Trypke et al. 2023](https://doi.org/10.3389/fpsyg.2023.1148035) | q3 · review · r? | i? | [Redundant on-screen text impairs learning when it competes with a visualization, though wr](redundancy-principle.md) (supports) |
 | Kutbay 2020 | q2 · causal · r2 | i? | [In one middle-school quasi-experiment, adding written text to spoken narration makes no si](redundancy-effect-not-significant-middle-school.md) (qualifies) |
-| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
+| [Clinton 2016](https://doi.org/10.1080/00220973.2015.1048847) | q3 · causal · r2 | i? | [Repeating a diagram's frequency information in the lesson text made no statistically signi](redundant-text-no-effect-posterior-probability-lesson.md) (qualifies) |
 | [Richard E. Mayer 2008](https://doi.org/10.1037/0003-066x.63.8.760) | q3 · review · r2 | i2 | [Redundancy principle: animation plus narration beats animation, narration, and on-screen t](redundancy-principle-mayer-2008.md) (supports) |
 | [Darcy 2018](https://doi.org/10.5070/b5.35963) | q1 · theoretical · r3 | i? | [Bimodal captioned input improved L2 listening skills, generalizing to unfamiliar sentences](bimodal-captioned-input-improves-segmentation.md) (supports) |
 <!-- synthesis:end -->
@@ -158,3 +158,5 @@ A meta-analysis of 57 independent effect sizes from 33 experimental reports, mos
 - [Modality principle made a minor contribution to retention outcomes in this review, conflicting with prior reviews](modality-minor-retention-contribution.md) — related
 - [Redundancy principle showed conflicting effects: it did not enhance learning in more than half of reviewed studies](redundancy-principle-conflicting-effects.md) — related
 - [Presentation order of sequential verbal and visual materials does not affect learning (Experiment 2)](no-order-effect-sequential-exp2.md) — related
+- [The advantage of spoken text is smaller when pictures already contain written labels](modality-effect-smaller-with-written-picture-labels.md) — related
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) — reports the opposite

@@ -92,3 +92,5 @@ This is a single-case ethnography; every finding here describes one student's tr
 - [The transition from high school to undergraduate quantum education is a critical bottleneck where learners often disengage](hs-to-undergrad-quantum-transition-bottleneck.md) — related
 - [Training on conservation is predicted to benefit only transitional children, confounding training studies](training-benefits-only-transitional-children.md) — related
 - [During enactment of the Lego® simulation, students asked questions at both lower (entities) and higher (interactions, purpose) levels of mechanistic reasoning](lego-simulation-questions-mechanistic-levels.md) — related
+- [Master's students in teacher education developed mentoring, analytical, and project-based research competencies through observing and supporting the school projects](masters-student-mentoring-competencies.md) — related
+- [Directed content analysis of classroom data revealed a consistent representational progression from role-play through tree diagrams to symbolic generalization](directed-content-analysis-representational-progression.md) — related

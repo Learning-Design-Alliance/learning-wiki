@@ -126,3 +126,4 @@ The review compiles zero-order correlations from published meta-analyses (each w
 - [Mathematics anxiety correlates negatively with mathematics performance, plausibly through avoidance and working-memory overload](math-anxiety-negative-performance-working-memory.md) — a narrower finding that bears on this claim
 - [Math self-concept correlates more strongly with school grades than with test scores](msc-grades-correlate-more-than-test-scores.md) — related
 - [Trait math anxiety correlates negatively with achievement and competence beliefs, while state math anxiety shows no significant correlation with achievement](trait-state-anxiety-achievement-correlations.md) — a narrower finding that bears on this claim
+- [The relation between personal interest and learning from text is largely independent of prior knowledge and cognitive ability](interest-text-learning-independent-of-prior-knowledge-ability.md) — related

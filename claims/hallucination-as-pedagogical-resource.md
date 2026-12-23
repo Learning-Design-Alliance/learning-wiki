@@ -58,3 +58,4 @@ Theoretical argument in the Confabulations section: learners lack the background
 - [Cultivating AI intuition safeguards against technological overreliance and erosion of critical thinking (theoretical argument)](ai-intuition-safeguard-against-overreliance.md) — related
 - [Retrieval-augmented generation reduces but does not eliminate hallucinations in AI-assisted verification](rag-reduces-not-eliminates-hallucinations.md) — related
 - [Classroom verification norm is predicted to show threshold behavior and hysteresis rather than a smooth response to teacher-set requirements](verification-norm-threshold-hysteresis-prediction.md) — a narrower finding that bears on this claim
+- AI-assisted inductive thematic synthesis of 442 ESD abstracts yielded five consolidated themes with a 92.0% verification alignment score and 37 audited hallucination flags — related

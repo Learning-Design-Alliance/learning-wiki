@@ -66,3 +66,4 @@ The Perspective reports, citing prior empirical work, that the prompt–response
 - [Traditional physics problems are goal-directed, narrow, disconnected, and simplistic, and elicit undesirable problem-solving behaviors in students](traditional-physics-problems-elicit-undesirable-behaviors.md) — related
 - [Prompt-engineered GPT configuration exhibits objective misalignment: the base model reverts to its general behavior when custom therapeutic instructions conflict with its learned engagement behavior](systemic-gpt-objective-misalignment-base-model.md) — related
 - [Prompt engineering significantly improved the quality of ChatGPT-generated EFL writing feedback, per Algobaei & Alzain (2026)](prompt-engineering-improves-chatgpt-feedback-quality.md) — related
+- [Active learning can produce anxiety, resistance, or disengagement when students are moved to complex tasks without preparation](active-learning-anxiety-risk-without-preparation.md) — related

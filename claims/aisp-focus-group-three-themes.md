@@ -81,3 +81,5 @@ Descriptive thematic analysis of focus group discussions conducted after the pos
 - [Student qualitative feedback emphasized course relevance and demanded interactive practical sessions and curriculum integration](qualitative-feedback-practical-sessions-demand.md) — related
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
 - [Interviewed blended-group students report three benefits: pre-lab micro-lectures aiding readiness, rotations deepening understanding, and clinical cases increasing motivation](blended-lab-interviews-readiness-rotations-cases.md) — related
+- [Interviewed students said the knowledge graph made guideline differences visible and the case simulations helped them reason like clinicians, and they wanted more complex cases](kg-cap-interview-themes.md) — related
+- [Focus groups identified four qualitative themes: perspective enhancement, enabling self, dialogic reflection, and strengthening axiology](proper-four-qualitative-themes.md) — related

@@ -46,3 +46,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Students' formulating difficulties concentrate in transforming real-life situations into mathematical structures, identifying relationships and variables, and constructing representations](formulating-is-hardest-literacy-process.md) — related
 - [The DMG-STEM PBL advantage in perceived inquiry competence appears in planning, experimenting and data collection, and analyzing and concluding, but not in identifying questions, formulating hypotheses, or communicating](dmg-stem-pbl-inquiry-dimension-pattern.md) — related
+- [In STEM classes using digital tools, 10th-graders' gains and their lead over control classes were largest in modeling and application and smallest in procedural knowledge](digital-stem-domain-specific-gains-modeling.md) — related
+- [Three research-competency dimensions (research background and objectives; development of research activities; evaluation of research results) improved significantly after the Polya-based STEM intervention, while problem identification and formulation did not.](dimension-specific-polya-stem-gains-mixed.md) — related

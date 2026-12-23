@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 101 claims (68 show a difference, 14 mixed, 19 no difference) · 77 studies (47 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 8 of 77 report an effect size · 98 claims rest on one study
+> **Evidence** · 107 claims (72 show a difference, 15 mixed, 20 no difference) · 83 studies (53 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 10 of 83 report an effect size · 104 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.
@@ -138,6 +138,12 @@ Syntactic knowledge starts to develop in early childhood and keeps growing throu
 - [Pre-intermediate EFL learners using an interactive WhatsApp chatbot alongside in-class grammar instruction made statistically significant greater posttest progress than learners receiving in-class instruction alone](../claims/whatsapp-chatbot-grammar-significant-posttest-gains.md) [+M] — measured as an outcome of the instruction studied
 - [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](../claims/ai-chatbots-improve-vocabulary-grammar-writing-efl.md) [+M] — measured as an outcome of the instruction studied
 - [Students learning Ukrainian with an AI chatbot scored higher on grammatical and lexical competence than students taught by traditional methods](../claims/chatbot-ukrainian-competence-gains.md) [+M] — measured as an outcome of the instruction studied
+- [In a semester-long quasi-experiment, an instructional package with automated syntactic feedback was associated with more syntactically complex student writing than delayed teacher comments (ANCOVA F(1,183) = 24.67, p < 0.001, ηp² = 0.119)](../claims/automated-feedback-instructional-package-writing-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Preschoolers receiving picture-book read-alouds with visual design and story grammar instruction scored significantly higher on the Story Grammar Composite than BAU peers](../claims/visual-narrative-intervention-sgc-gains.md) [+M] — measured as an outcome of the instruction studied
+- [Recurring error patterns in past simple habitual expressions were consistently fewer in the experimental group than the control group](../claims/error-patterns-fewer-in-experimental-group.md) [+M] — measured as an outcome of the instruction studied
+- [Within the board-game group, an exploratory mediation analysis was consistent with anxiety reduction relating to grammar gains through increased motivation, with modest evidence](../claims/mediation-anxiety-to-grammar-gains-via-motivation.md) [~M] — measured as an outcome of the instruction studied
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](../claims/genai-lexical-diversity-complexity-no-difference.md) [-M] — measured as an outcome of the instruction studied
+- [First graders with developmental language disorder spoke in slightly longer sentences when paired with a typically developing classmate](../claims/dld-children-longer-sentences-in-mixed-pairs.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measures of syntactic complexity** (Beers & Nagy, 2007): Student writing samples are coded to identify how many words per clause and clauses per T-units (sentences) students use.

@@ -48,3 +48,4 @@ Modified Delphi consensus survey conducted November 2015–March 2016 with 28 pa
 ## Related Claims
 - [Expert consensus placed greater emphasis on airway and breathing skills for laypersons than previous PBLS checklists did](airway-breathing-emphasis-layperson-pbls.md) — a narrower finding that bears on this claim
 - [Experts de-emphasised guideline-specific algorithm steps and specific tasks, favouring general PBLS principles for layperson assessment](experts-favour-general-principles-over-algorithm-steps.md) — related
+- [Expert interviews identified patient assessment and prioritization, basic and advanced resuscitation, and injury management as the priority content for a mobile trauma-education tool](trauma-education-needs-three-domains.md) — related

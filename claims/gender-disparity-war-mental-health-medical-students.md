@@ -55,3 +55,4 @@ Chi-square comparison of DASS-21 severity levels between 180 male and 596 female
 - [Oral case presentations are a major source of anxiety for medical students, with baseline state anxiety comparable to that of burn-injury and pre-surgical patients](oral-presentation-major-anxiety-source.md) — related
 - [Female medical students tend to experience higher assessment stress or anxiety, but the gender effect is inconsistent across studies](gender-effect-assessment-anxiety-inconsistent.md) — a broader claim this one bears on
 - [No statistically significant difference in anxiety prevalence between female and male medical students](medical-student-anxiety-gender-no-significant-difference.md) — reports the opposite
+- [Female teachers in conflict-affected settings show high prevalence of PTSD (22–35%), burnout (40–70%) and severe stress (over 70% in Ukraine)](female-teachers-conflict-ptsd-burnout-prevalence.md) — related

@@ -66,3 +66,4 @@ True experimental pre-test–post-test control group study; 49 pre-service teach
 - [Implementing controversial religious issues in learning improves students' critical thinking skills in higher education](controversial-religious-issues-improve-critical-thinking.md) — related
 - [A specifically designed university course significantly improves pre-service teachers' cognitive dispositions of adaptive intervention competence over one semester, with gains more pronounced than in the control group.](university-course-improves-adaptive-intervention-knowledge.md) — related
 - [Critical thinking disposition scores increased significantly from pre-test to post-test across both groups over the semester](critical-thinking-disposition-time-main-effect.md) — related
+- [Civic dispositions showed no significant short-term change from pre-test to post-test after the intervention, in one single-group pre-post study](civic-dispositions-limited-short-term-change.md) — related

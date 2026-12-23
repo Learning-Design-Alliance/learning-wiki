@@ -76,3 +76,4 @@ Discussion comparison of the two trials: the Oregon study found no significant N
 - [Sixth graders in the RAVE vocabulary intervention recognised taught bound roots far better than control students](large-treatment-effect-root-recognition-grade-6.md) — related
 - [ROOTS participants demonstrated positive intervention effects on proximal and distal mathematics measures across two cohorts](roots-positive-effects-two-cohorts.md) — related
 - [An 8-week small-group number sense intervention produces significantly higher Number Sense Brief scores than business-as-usual at posttest and delayed posttest in low-income kindergartners](number-sense-intervention-nsb-gains-low-income-kindergarten.md) — related
+- [Kindergarteners taught with the revised 10 embodied mathematics teaching modules scored significantly higher in overall TEMA-SF mathematics at post-test than children taught with traditional modules](embodied-math-modules-posttest-total-score-advantage.md) — related

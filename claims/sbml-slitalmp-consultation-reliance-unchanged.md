@@ -47,3 +47,4 @@ Survey analysis of consultation habits across the three timeframes using Bonferr
 ## Related Claims
 - [Emergency physicians' slit-lamp exam checklist scores increased significantly from pre- to post-SBML curriculum (median 12.0 to 19.0)](sbml-slitalmp-checklist-score-increase.md) — related
 - [Self-reported confidence in performing and teaching the slit-lamp exam increased significantly after the SBML curriculum and remained elevated at two months](sbml-slitalmp-confidence-increase.md) — related
+- [Students' self-reported reliance on the Socratic agent did not change significantly over eight weeks, while their trust rose without reaching significance](socratic-agent-trust-without-reliance-increase.md) — related

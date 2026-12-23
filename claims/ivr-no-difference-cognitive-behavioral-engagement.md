@@ -48,3 +48,4 @@ ANCOVA of post-engagement scores in the same 40-student quasi-experiment (20 per
 - [Seventh-grade students learning a STREAM religious-studies lesson through IVR show significantly higher emotional engagement than students using desktop VR](ivr-higher-emotional-engagement-stream.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersive lessons show a small effect size advantage over less immersive technology, but increased presence does not necessarily lead to more learning](immersive-lessons-small-advantage-presence-not-sufficient.md) — related
+- [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — reports the opposite

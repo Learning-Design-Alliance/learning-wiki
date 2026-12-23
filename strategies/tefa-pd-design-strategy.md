@@ -56,6 +56,7 @@ The project's professional development program embeds known best practices from 
 - [Sustained university–school partnership PD with material provision and peer support to shift teachers toward open-ended labs](ipass-partnership-cop-pd-program.md)
 - [Future practice-team training projects should offer more skills training, less theoretical content and more intensive on-site coaching](more-skills-training-less-theory-strategy.md)
 - [Peer coach model for building educator capacity to deliver a center-based physical activity program](ael-peer-coach-model.md)
+- [Context-responsive teacher recommendations: tailor supports to classroom conditions and learner needs, use deliberate peer-focused social strategies for autistic students, and embed students' intense interests to support engagement](context-responsive-teacher-inclusion-strategies.md)
 
 ## Examples
 -

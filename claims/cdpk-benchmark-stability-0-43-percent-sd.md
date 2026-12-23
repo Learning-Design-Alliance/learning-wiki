@@ -55,3 +55,4 @@ Stability experiment in which the 899 CDPK questions were run 20 times on a subs
 - [Autograder accuracy on individual exams fluctuates around the expected performance, and strong deviations can be reliably detected by validation](per-exam-accuracy-fluctuates-validation-detects-deviations.md) — related
 - [GPT-2 generates different text for the same prompt across repeated runs, demonstrating its stochastic output](gpt2-stochastic-output-varies-across-runs.md) — related
 - [Re-sampling the same question against a fixed interaction history produces diverging LLM answers, revealing stochastic flips and trajectory bifurcation](llm-resampling-reveals-stochastic-flips.md) — related
+- [Prompt refinement reduced affective-generation variability, with mean generation standard deviation falling from 0.307 to 0.238 on held-out dialogues](prompt-refinement-reduces-affective-generation-variability.md) — related

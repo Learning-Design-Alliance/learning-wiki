@@ -47,3 +47,4 @@ ANOVA comparing post-test binary conversion scores across the three teaching-met
 - [Most students in the game-based groups reported the digital game approach was fun, effective, interesting, and confidence-building, with EG2 students citing peer interaction and competition](student-perceptions-dgbl-interviews.md) — related
 - [The structural model differs by group: in the game-only group (EG1) the emotional state–social support path is supported while social support–self-efficacy is not, unlike the other groups](group-differences-sct-paths-eg1.md) — related
 - [The three groups did not differ in prior achievement before the Force and Motion intervention](pretest-homogeneity-writing-groups.md) — related
+- [Adjusted post-test scores were significantly higher in experimental group EG2 than in the control group, with no significant differences between CG and EG1 or between the two experimental groups.](tukey-eg2-beats-control-physics-posttest.md) — related

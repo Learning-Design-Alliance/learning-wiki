@@ -53,3 +53,4 @@ Independent t-tests comparing male and female students' scores across all attitu
 - [Attitudinal changes after service-learning did not differ significantly by sex or prior community service experience](attitude-change-no-sex-or-experience-differences.md) — related
 - [Pre-service teachers' attitudes toward integrated STEM education do not differ significantly by gender](stem-attitudes-no-gender-difference-bees.md) — related
 - [Skill acquisition in the experimental group did not differ significantly by sex, academic year, or university major](no-demographic-differences-skill-acquisition.md) — related
+- Gender differences in social competences observed in the general population are less pronounced among physiotherapy students — related

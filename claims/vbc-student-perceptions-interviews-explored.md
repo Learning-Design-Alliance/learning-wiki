@@ -48,7 +48,6 @@ Interviews with five of the 32 students in the same study, grouped into six them
 
 ## Related Claims
 - [English students in one listening and speaking class rated their own critical thinking higher after voice-chatbot speaking tasks than before](vbc-significant-prepost-critical-thinking-gain.md) — related
-- [Through chatbot interaction, students came to perceive AI as a useful tool for learning, career exploration, and everyday problem-solving, and expressed intentions to use AI in the future](chatbot-use-built-ai-perceptions-and-intentions.md) — related
 - [Users report that Disha's Socratic hint-based guidance fosters independent thinking and critical problem-solving](disha-socratic-hints-foster-independent-thinking.md) — related
 - [Interviews revealed six themes: enhanced efficiency, improved quality, facilitated reflection, increased interaction, improved collaboration, and concerns about over-reliance](gai-dst-interview-six-themes.md) — related
 - [More students practising with an AI chatbot than conventionally taught students reported increased motivation to learn a foreign language (78% vs 42%)](ai-chatbot-confidence-active-participation.md) — related

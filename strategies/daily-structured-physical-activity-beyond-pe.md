@@ -51,6 +51,7 @@ The article recommends that educators and policymakers "prioritize daily opportu
 - [Use integrative motor–cognitive exercise programs as a non-pharmacological strategy to support motor and cognitive development in adolescents with mild intellectual disability](motor-cognitive-integrated-exercise-strategy-mid.md)
 - [Use active breaks during school recess as a delivery setting for physical literacy development](active-breaks-recess-delivery-strategy.md)
 - [Implement culturally relevant, non-competitive school dance programs with SDT-aligned pedagogy to re-engage adolescent girls in physical activity](culturally-relevant-school-dance-strategy.md)
+- [School-based strategies providing regular motor stimulation and physical activity opportunities in early childhood](school-based-regular-motor-stimulation-strategy.md)
 
 ## Examples
 -

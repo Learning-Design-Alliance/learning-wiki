@@ -47,3 +47,4 @@ Self-report item on the 39-student questionnaire asking about skipping sessions 
 ## Related Claims
 - [Recorded lectures are a controversial accessibility strategy: faculty cite decimated attendance and poorer grades, while acknowledging benefits for some student groups](recorded-lectures-controversial-accessibility-strategy.md) — reports the opposite
 - [Reflective summaries reported both merits (improved access, self-paced study) and risks (skipping content, distractibility, competing priorities) of online training](online-training-merits-and-risks-self-reported.md) — reports the opposite
+- [Direct academic disruption from gaming is rare: 92.2% of surveyed students never skipped class because of gaming](gaming-rarely-disrupts-class-attendance.md) — related

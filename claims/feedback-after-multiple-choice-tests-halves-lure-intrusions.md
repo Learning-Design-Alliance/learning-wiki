@@ -82,3 +82,4 @@ Problems in the article itself, found on checking this page against it: src_001.
 - [Delayed feedback outperforms immediate feedback on delayed final tests of facts](delayed-feedback-better-than-immediate.md) — reports the opposite
 - [Correct-answer feedback after errors greatly improves later recall, but feedback after correct responses makes essentially no difference](feedback-essential-only-after-errors.md) — related
 - [Forced guessing when completely unsure does not impair learning as long as feedback is eventually provided](forced-guessing-harmless-with-feedback.md) — related
+- [Telling children the correct answer after an error leads to better recall on the next test than asking them to guess again or choose from options without feedback](corrective-feedback-beats-second-guess-children-errors.md) — related

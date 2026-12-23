@@ -56,6 +56,7 @@ The article's implementable recipe: divide students into teams of 5–7 with tra
 - [Flipped-classroom session structure: platform questions, group case discussion, problem-solving consolidation, and a brief self-administered test](micro-course-fc-classroom-session-structure.md)
 - [Flipped case-preparation protocol: distribute case and protocol a week ahead, then discuss in timed phases](flipped-case-preparation-seminar-protocol.md)
 - [Structure a short virtual exchange as synchronized country lectures plus small multicultural group work with presentations, designed with the ARCS motivation model](arcs-structured-lecture-groupwork-virtual-exchange.md)
+- [Implement PBL in hybrid modality through five sequential phases articulating face-to-face sessions with autonomous virtual work](five-phase-hybrid-pbl-sequence-strategy.md)
 
 ## Examples
 -

@@ -90,3 +90,4 @@ For clinical application analysis (21.56 ± 4.53 vs 18.75 ± 5.39 vs 14.59 ± 9.
 - [Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](emerging-methods-improve-dental-exam-scores.md) — a broader claim this one bears on
 - [BOPPPS-CBL instruction is associated with significantly higher adjusted post-test knowledge scores than lecture-based learning in undergraduate HAI education](boppps-cbl-higher-adjusted-posttest-hai-knowledge.md) — related
 - [BOPPPS/FC-CBL group achieves significantly higher theory test scores than LBL group in general practice residency training](boppps-fc-cbl-higher-theory-test-scores-than-lbl.md) — related
+- [CBL students answered disease-metabolism examination items at much higher rates than controls (91.4% vs 62.5% on one item)](cbl-item-level-metabolism-understanding-advantage.md) — related

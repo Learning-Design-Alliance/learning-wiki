@@ -62,3 +62,4 @@ The guide's introduction asserts, without presenting new data, that whole-person
 - [Integrated student supports are associated with improvements in attendance, behavior, social functioning, and academic achievement](integrated-student-supports-positive-outcomes.md) — related
 - [Diet and nutrition education within dental and dental hygiene schools is often fragmented and incomplete](diet-nutrition-education-fragmented-incomplete.md) — a narrower finding that bears on this claim
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — a narrower finding that bears on this claim
+- [Centralized gifted education achieves institutional coherence but standardized testing may narrow the operational definition of giftedness](centralized-model-coherence-testing-constraint.md) — related

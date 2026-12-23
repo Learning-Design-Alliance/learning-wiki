@@ -52,3 +52,5 @@ Generalised linear model (gamma distribution, log link) on the 4110-nurse survey
 - [Nurses in Hunan province, China show a medium level of PICC maintenance knowledge, with a mean score of 72.86±14.86](picc-maintenance-knowledge-medium-level-hunan-nurses.md) — related
 - [Nurses who previously received PICC maintenance training scored significantly higher on PICC maintenance knowledge than those who had not](prior-picc-training-associated-higher-knowledge.md) — related
 - [Knowledge gains from the DVD were larger for county-hospital clinicians than provincial-hospital clinicians, with no moderation by other personal or job variables](subgroup-moderation-knowledge-gains.md) — related
+- [After adjustment for sociodemographic factors, training group is no longer independently associated with CHW knowledge score](training-group-not-associated-after-adjustment.md) — related
+- [Work experience positively and age negatively predict CHW knowledge scores after adjustment](experience-positive-age-negative-chw-knowledge.md) — related

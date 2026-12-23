@@ -66,3 +66,4 @@ The formulation section, citing Tables 5, 6, and 7, states that the effort expec
 ## Related Claims
 - [In an extended TPB model, past behaviour and normative beliefs are significant determinants of GP supervisors' intention to perform direct observations, with the model explaining 45% of variance in intention](tpb-past-behaviour-normative-beliefs-determine-supervisor-observation-intention.md) — related
 - [Perceived behavioral control became a significant direct determinant of use over and above intention with increasing experience (at T3)](pbc-direct-determinant-use-increasing-experience.md) — related
+- [Students' stated willingness to use chatbots exceeds their sustained use, a review of higher education studies reports](chatbot-acceptance-intentions-exceed-sustained-use-review.md) — related

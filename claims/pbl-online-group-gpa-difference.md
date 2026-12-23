@@ -66,3 +66,5 @@ Descriptive demographic comparison of 68 respondents reported in Table 1: grade 
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
 - [During a 4-week colorectal surgery internship, interns taught with a faculty-supervised ChatGPT-supported blended model scored about 10 points higher on the overall course assessment than conventionally taught interns in the student-level analysis](chatgpt-blended-teaching-higher-overall-course-score.md) — related
 - [GPA was significantly higher in the video lectures cohort, a baseline difference limiting causal interpretation](gpa-higher-video-lectures-cohort.md) — related
+- [Overall course scores, which include process components, were higher in the reformed cohort](smart-reform-higher-overall-course-score.md) — related
+- [Graduate dental students in an online-supported oral biomaterials course receive higher course scores than a small earlier cohort taught in person, though the two were graded differently](online-oral-biomaterials-course-grades-vs-earlier-cohort.md) — related

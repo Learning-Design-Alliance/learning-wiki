@@ -53,3 +53,4 @@ Pooled meta-analytic correlation between negative indicators of affective TSRs (
 - [Teachers rate their dyadic TSRs with students with EBPs as significantly poorer than with TD students, with larger effect sizes than in student ratings](teachers-rate-ebp-tsr-poorer-larger-effects.md) — related
 - [Relationship-enhancing interventions appear to be effective for students with EBPs](relationship-enhancing-interventions-effective-ebp.md) — related
 - [Teacher Treatment improves teachers' perceived teacher-student relationships but shows minimal effect on students' perceived relationships](teacher-treatment-improves-teacher-perceived-tsr-not-student.md) — related
+- [Quality of instructional practices is strongly associated with teacher-student relationships in crisis-affected schools](instructional-quality-associated-teacher-student-relationships.md) — related

@@ -39,7 +39,7 @@ Reza Farzi. (2026). Human–AI Collaboration in Academic Writing Instruction: Ca
 
 Perception data from the mixed-methods study of 30 first-year EAP students, analyzed as part of the comparison of instructor and ChatGPT-3.5 feedback on their essays. In the thematic analysis of the 30 students' survey responses, "preference for combined human and AI feedback" appeared 24 times; most students "preferred receiving both types of feedback", using ChatGPT for technical corrections and the instructor for in-depth guidance. No effect size is printed for the preference finding (the study's one printed effect size, Cohen's d = 0.27, is for the non-significant difference between instructor and ChatGPT essay scores).
 
-> "Students expressed a clear preference for a hybrid feedback model that combines the immediacy of AI-generated comments with the pedagogical value of instructor feedback."
+> "Student responses indicated a clear preference for a hybrid feedback model, which combines the immediacy of AI-generated comments with the depth and pedagogical value of instructor feedback."
 
 ## Discussion
 Problems in the article itself, found on checking this page against it: abstract only

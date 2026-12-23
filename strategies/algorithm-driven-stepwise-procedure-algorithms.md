@@ -52,6 +52,7 @@ The article recommends embedding carefully elaborated learning algorithms in sim
 - [Use Peyton's 4-step teaching approach during the guided teaching phase of skills practice](peytons-4-step-approach-in-laparoscopic-teaching-phase.md)
 - [Structure simulation training in four sequential phases: video instruction, expert demonstration, supervised practice, and formative feedback](four-phase-ldsrs-simulation-training-protocol.md)
 - [Structure a simulation-based mastery learning program as sequential steps: video tutorial, MCQ with feedback, supervised practice, then repeated self-directed practice with video-based assessment](sbml-sequential-training-protocol-probing.md)
+- [Teach catching and passing in FunEball through stepwise task breakdown into manageable steps](funeball-stepwise-motor-skill-breakdown.md)
 
 ## Examples
 -

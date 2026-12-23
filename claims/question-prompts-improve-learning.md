@@ -106,3 +106,4 @@ This paper synthesizes meta-analytic evidence on learning strategies into a mode
 - [Higher-level quiz questions engage learners in generative activities as well as retrieval](higher-level-quiz-questions-engage-generative-activities.md) — related
 - [Self-explanation prompts placed before instruction are more effective than those embedded during or placed after instruction](self-explanation-prompts-before-instruction-most-effective.md) — related
 - [Higher-level formative assessment questions lead to greater learning gains than lower-order questions](higher-level-questions-greater-gains-than-lower-order.md) — related
+- [Literature students' lower-order outcomes such as factual recall rose from pre-test to post-test, while higher-order analytical skills showed minimal growth, in the control group receiving traditional lectures](lecture-gains-limited-lower-order-outcomes.md) — related

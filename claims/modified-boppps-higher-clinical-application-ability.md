@@ -70,3 +70,4 @@ Multiple linear regression on the primary endpoint controlling for three covaria
 - [The teaching quality advantage remained significant after covariate adjustment, intention-to-treat, and mixed-effects sensitivity analyses](patient-in-classroom-sensitivity-analyses.md) — related
 - [The modified BOPPPS model showed no significant post-course difference in basic theoretical knowledge (P = 0.263) but a statistically significant greater score improvement (P = 0.049)](modified-boppps-theoretical-knowledge-null-postcourse-gain.md) — related
 - [BOPPPS teaching model improves self-learning ability scores in Fundamentals of Nursing compared with traditional teaching](boppps-improves-self-learning-ability-scores.md) — related
+- [The group effect on exam scores remained significant after adjusting for baseline diagnostic performance, which itself did not predict performance](h5p-group-effect-significant-adjusted-for-baseline.md) — a narrower finding that bears on this claim

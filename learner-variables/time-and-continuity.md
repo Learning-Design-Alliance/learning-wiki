@@ -13,7 +13,7 @@ generated:
 # Time and Continuity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 311 claims (197 show a difference, 76 mixed, 38 no difference) · 263 studies (114 causal, 64 associational, 27 review, 22 quant-synthesis, 17 design, 12 qualitative, 7 theoretical), `q1`–`q4` · 48 of 263 report an effect size · 306 claims rest on one study
+> **Evidence** · 316 claims (200 show a difference, 76 mixed, 40 no difference) · 268 studies (117 causal, 65 associational, 27 review, 22 quant-synthesis, 17 design, 12 qualitative, 8 theoretical), `q1`–`q4` · 48 of 268 report an effect size · 311 claims rest on one study
 
 ## Description
 How much uninterrupted time a learner actually gets, and whether progress survives the gap to the next session. It sets page length, whether a task finishes in one sitting, and whether a multi-week deliverable survives a bad month. The awkward part is that the schedule which produces the best retention is the one learners reliably judge worst: spacing feels harder and less effective while producing more durable learning [~S], so this dimension cannot be designed by learner preference.
@@ -347,6 +347,11 @@ How much uninterrupted time a learner actually gets, and whether progress surviv
 - [The redesign significantly improved task success rates, reduced time-on-task, and raised Net Promoter Scores across all participant groups](../claims/redesign-ux-metrics-improved-all-groups.md) [+M] — measured as an outcome of the instruction studied
 - [Learning to Lead student Leaders spent significantly more time on-task in observed classroom lessons (d = 0.14)](../claims/l2l-leader-time-on-task-improved.md) [+W] — measured as an outcome of the instruction studied
 - [The intervention is associated with lower chronic absenteeism but not with a statistically significant retention difference](../claims/synergistic-intervention-absenteeism-retention-vocational.md) [~W] — measured as an outcome of the instruction studied
+- [Attendance was positively associated with achievement among treated students (0.041 SD per additional session), but attendance was not randomized so the association is not causal](../claims/attendance-achievement-association-generative-tutoring.md) [+M] — learners who differ on it differ in outcomes
+- [Between-condition differences in learning gains were not attributable to instructional time-on-task alone](../claims/prompting-gains-not-attributable-to-time-on-task.md) [-M] — learners who differ on it differ in outcomes
+- [Among New York community schools, offering a school-based health center was associated with lower high school chronic absenteeism](../claims/school-based-health-centers-lower-high-school-chronic-absenteeism.md) [+M] — measured as an outcome of the instruction studied
+- [Over a series of learning tasks, time on task rises for students given extra time and help to mastery and falls for students given none](../claims/mastery-learning-time-on-task-rises-conventional-falls.md) [+M] — measured as an outcome of the instruction studied
+- [Presence, gaming experience and task time show no significant correlation with vocabulary scores in a VR language task](../claims/presence-gaming-task-time-unrelated-to-vr-vocabulary.md) [-M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

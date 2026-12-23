@@ -70,3 +70,4 @@ Independent t-test comparing writing pretest scores of the two groups, using the
 - [The three intact classes were equivalent in general proficiency before treatment, supporting comparability of groups](pretest-homogeneity-three-intact-classes.md) — related
 - [The experimental and control groups did not differ in motivation or grammar at pretest](groups-equivalent-at-pretest.md) — a narrower finding that bears on this claim
 - [A pretest was used to measure grammatical knowledge and ensure homogeneity of the two groups before the chatbot treatment](grammar-pretest-homogeneity-check.md) — related
+- Baseline equivalence held across the two intact classes on all pretest measures — related

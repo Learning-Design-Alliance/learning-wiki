@@ -52,3 +52,4 @@ Pooled correlational analysis across both experiments comparing the paradigm's a
 - [Rated enjoyment of a synopsis predicts readers' willingness to take on a temporal cost (waiting for more book information) in both experiments](enjoyment-predicts-willingness-to-wait.md) — related
 - [Trait motivation (AMRS) and reading engagement do not significantly correlate with wait decisions or task comprehension](trait-motivation-uncorrelated-with-waiting.md) — related
 - [Higher synopsis enjoyment predicts better comprehension of that synopsis, even controlling for reading ability in Experiment 1](enjoyment-predicts-synopsis-comprehension.md) — related
+- [Readers' personal interest in a topic is modestly related to how much they learn from a text about it](personal-topic-interest-text-learning-correlation-27.md) — related

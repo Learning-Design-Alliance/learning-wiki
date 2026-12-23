@@ -58,3 +58,4 @@ Quasi-experiment with availability (non-random) sampling: 62 Iranian EFL student
 - [CDA-based reading instruction does not differ significantly between male and female EFL students](cda-instruction-no-gender-difference.md) — related
 - [Reading comprehension gains differed across course-gender groups, with flipped-course females outperforming all other groups](cl-rc-gender-course-interaction.md) — related
 - [Vocabulary gains differed across course-gender groups, with flipped-course males improving most while within-group gender differences were not significant](cl-voc-gender-course-interaction.md) — related
+- [In a quasi-experiment, female learners practising with ChatGPT gained slightly more oral proficiency than male learners (2.50 vs. 2.20 points), with a reported gender interaction](gender-moderates-chatgpt-speaking-gains.md) — related

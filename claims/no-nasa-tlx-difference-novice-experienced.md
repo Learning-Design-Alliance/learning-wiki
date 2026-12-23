@@ -73,3 +73,4 @@ NASA Task Load Index questionnaire administered after the simulated procedure. T
 - [Mental load is higher in the VR simulator than in real conditions on all three circuits, and does not increase with circuit difficulty](mental-load-higher-vr-all-circuits.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
+- [Students rehearsing an oral assessment report a higher workload with a virtual teacher in VR than with a human teacher or alone](virtual-teacher-oral-rehearsal-higher-self-reported-workload-than-human.md) — related

@@ -50,3 +50,4 @@ Welch t tests with FDR correction on the 14-item GEQ core module in the single-s
 - [Positive affect was higher and negative affect lower with dynamic wayfinding cues, with significant group differences on both GEQ measures](wayfinding-cues-affect-vr.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Immersive VR did not produce higher short-term Tai Chi movement-encoding knowledge than content-matched video instruction in older adults after adjusting for pretest and age](vr-no-advantage-tai-chi-movement-encoding-older-adults.md) — related
+- [Positive affect correlated positively with competence, immersion, and flow; competence correlated with better accuracy, less time spent, and lower cybersickness](competence-correlates-positive-affect-accuracy-low-vrsq.md) — related

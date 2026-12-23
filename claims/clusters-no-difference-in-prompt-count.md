@@ -52,3 +52,4 @@ Null result from the n=131 study testing whether prompt frequency explained upta
 - [Affinity for technology interaction differed across clusters, with text reproducers highest and integrators scoring higher than reconstructors (d = 0.59)](ati-differs-across-uptake-clusters.md) — related
 - [ChatGPT-generated step-by-step instructions enabled successful trial use of ImageJ for counting objects in images during a hackathon demonstration](chatgpt-instructions-enable-imagej-trial-use.md) — related
 - [Clusters did not differ significantly in argumentation quality](no-cluster-differences-argumentation-quality.md) — related
+- [Higher LLM knowledge was weakly associated with greater preference for context-rich prompting, and with no other style or prompt count](llm-knowledge-context-rich-prompting-association.md) — related

@@ -86,3 +86,4 @@ Electrodermal activity recorded around three events in study 2 showed "significa
 - [Visuo-motor synchrony manipulation produced the largest effects on body ownership, while visual asynchrony was the most influential negative manipulation on agency](visuo-motor-synchrony-body-ownership-agency.md) — related
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — related
 - [Effortful regulation is maximized at moderate levels of emotional and physiological reactivity and declines at very low or very high levels](inverted-u-arousal-executive-function.md) — related
+- [Interviewed students described IVR as offering a richer sense of possible actions, and DVR as cognitively easier to control and more comfortable](ivr-possible-actions-dvr-comfort-qualitative.md) — related

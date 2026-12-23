@@ -57,3 +57,4 @@ The article attributes this to a prior single-blind randomized controlled trial 
 - [Procedural VR training is more effective than both basic VR training and no training for robotic surgical skill transfer](procedural-vr-more-effective-than-basic-vr.md) — related
 - [Basic-skills pre-training in a VR vitreoretinal simulator showed no positive skill transfer to procedure-specific modules](vr-basic-skills-pretraining-no-transfer-vitreoretinal.md) — related
 - [Emerging evidence supports transfer of VR-acquired skills to intraoperative and cadaveric performance, though it remains limited](emerging-transfer-evidence-vr-skills-clinical.md) — reports the opposite
+- [Procedural efficiency on untrained tasks moderates clinical performance in VR assessment: low standardized procedural time predicts higher performance](untrained-task-efficiency-moderates-vr-performance.md) — related

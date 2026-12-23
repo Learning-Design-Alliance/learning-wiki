@@ -59,3 +59,4 @@ Baseline equivalency test of grade 6 EOG math scores between randomized groups. 
 - [Baseline demographic balance held except computer gaming history, where the control group had a significantly greater proportion with a gaming history](baseline-balance-gaming-history-imbalance.md) — related
 - [Hedges' g thresholds classify ak parameter comparisons: g < 0.5 means responses are equally correct, g ≥ 1.3 means they represent different levels of understanding, and values between are inconclusive](hedges-g-thresholds-ak-comparisons.md) — related
 - [Intervention schools started with lower perceived collective efficacy than control schools (Hedges g = −0.67 overall; −1.19 in primary, −0.08 in secondary)](baseline-collective-efficacy-gap-intervention-schools.md) — reports the opposite
+- Baseline equivalence held across the two intact classes on all pretest measures — related

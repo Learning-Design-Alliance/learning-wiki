@@ -49,6 +49,7 @@ The article recommends moving beyond knowledge‐transfer training toward interv
 ## Related Strategies
 
 - [Design intervention programs building academic self-efficacy (vicarious learning, progressive mastery, positive feedback) before and alongside AI integration for students with motor disabilities](self-efficacy-interventions-alongside-ai-integration.md)
+- [Design gradual, experiential research training that builds academic self-efficacy through mastery experiences, focused feedback, and guided research support](gradual-experiential-research-training-self-efficacy.md)
 
 ## Examples
 -

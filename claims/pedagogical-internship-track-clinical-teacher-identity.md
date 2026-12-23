@@ -54,3 +54,4 @@ Interview quote from Respondent 9 in Theme 3, linking early involvement in the t
 - [Participants reported acquiring a pedagogical toolbox of simulation, feedback, and teaching-orchestration skills through the internship track.](pedagogical-internship-track-toolbox-theme.md) — related
 - [Early research involvement integrated a former student into the physics community and supported her path to a research career](fp-vignette-community-and-career-integration.md) — related
 - [All four included studies demonstrated reciprocal learning for both mentors and mentees, extending beyond knowledge acquisition to leadership and professional identity development](reverse-mentoring-reciprocal-learning-both-parties.md) — related
+- [Internships' employability link is mediated by practical skill development, professional network expansion, and professional identity creation](internship-employability-mediators-skill-network-identity.md) — related

@@ -51,3 +51,4 @@ The article's synthesis of highly cited education studies (Sperling et al., 2024
 - [High-level feedback on reasoning and synthesis should remain a human responsibility for the foreseeable future](high-level-feedback-remains-human-responsibility.md) — a narrower finding that bears on this claim
 - [Surveyed professionals show strong technical AI awareness but limited ethical and governance readiness](strong-technical-awareness-limited-ethical-governance-readiness.md) — related
 - [Human judgement is central to accurate and ethical human-AI knowledge building](human-judgement-central-ai-knowledge-building.md) — possibly the same claim (merge candidate)
+- [AI literacy supports judgement but cannot neutralize strategic misconduct](ai-literacy-necessary-not-sufficient-for-integrity.md) — related

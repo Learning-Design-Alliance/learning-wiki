@@ -54,6 +54,7 @@ The article's discussion recommends instructional supports targeting students' b
 - [Use brief social-psychological classroom interventions (e.g., belonging and mindset interventions) to raise women's belonging, self-efficacy, confidence and interest in physics](brief-belonging-mindset-interventions-physics.md)
 - [Tailor calibration interventions to whether a student is over- or under-confident](tailor-calibration-interventions-to-confidence-direction.md)
 - [Implement interventions improving students' beliefs about their subject-specific mastery skills](interventions-improving-ability-beliefs.md)
+- [Design gradual, experiential research training that builds academic self-efficacy through mastery experiences, focused feedback, and guided research support](gradual-experiential-research-training-self-efficacy.md)
 
 ## Examples
 -

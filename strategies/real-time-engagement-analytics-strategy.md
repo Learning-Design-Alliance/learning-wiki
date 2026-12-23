@@ -51,6 +51,7 @@ The article recommends that instructors leverage in-class behavioral data collec
 - [Repurpose a clinical chronic disease management platform as an interactive learning environment in residency training](repurpose-clinical-platform-as-learning-environment.md)
 - [Graphical DM dashboard of FCI pre-test results for rapid formative feedback in large cohorts](graphical-dm-dashboard-pretest-feedback.md)
 - [Use learning analytics from VLE logs rather than student feedback alone to detect low engagement with pre-class work](learning-analytics-detect-hidden-disengagement.md)
+- [Use platform-recorded learning behaviors (cases completed, reports written) as formative engagement indicators in case-based clinical courses](platform-behavior-data-formative-strategy.md)
 
 ## Examples
 -

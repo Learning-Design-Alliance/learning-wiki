@@ -68,6 +68,8 @@ The review recommends a research agenda for strengthening the evidence base on A
 - [Future DGBL research agenda: RCTs, learning-dynamics comparisons, broader outcome areas, and traditional-teaching comparisons](dgbl-future-research-agenda-strategy.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Use the review's practical implications and future research agenda to guide VR-based instruction design and research](vr-art-appreciation-practical-implications-agenda.md)
+- [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
+- [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
 
 ## Examples
 -

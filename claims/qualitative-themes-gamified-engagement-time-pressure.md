@@ -68,3 +68,6 @@ Thematic analysis of the same 657 open-ended responses; "some students noted cha
 - [Intervention students most often described the gamified activities as engaging, but 41.5% reported nervousness during gameplay](gamified-activities-engaging-but-nervousness-common.md) — related
 - [Thematic analysis of open-ended feedback supported adaptive gamification while flagging abrupt difficulty transitions and technical lag](qualitative-themes-adaptive-gamification.md) — related
 - [Qualitative thematic analysis yielded three categories — motivation, group cohesion, and engagement — linked to the escape-room experience](escape-room-qualitative-motivation-cohesion-engagement.md) — related
+- [Students in a gamified Moodle-based ESP course reported significantly higher engagement and enjoyment than students in a non-gamified format](gamified-esp-higher-engagement-enjoyment.md) — related
+- [Intervention residents valued the case-based format, peer teaching, and the gamified Escape the OR activity, but described the material as dense and requested more time](qualitative-feedback-jigsaw-workshop.md) — related
+- [Students in a gamified Moodle-based ESP course reported significantly stronger motivation to participate in all course activities than control-group students](gamified-esp-motivation-participate.md) — related

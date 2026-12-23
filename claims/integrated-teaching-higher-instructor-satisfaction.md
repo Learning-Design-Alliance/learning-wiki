@@ -69,3 +69,4 @@ Subdomain analysis of the same instructor-evaluation survey found significant di
 - [Residents in the modified Peyton group report higher teaching satisfaction across all surveyed dimensions](modified-peyton-higher-satisfaction.md) — related
 - [PBL-trained kidney transplantation trainees report higher satisfaction with training than traditionally trained trainees](pbl-higher-trainee-satisfaction-kidney-transplant.md) — related
 - [No significant difference between groups in satisfaction with instructors and daily educational activities](no-satisfaction-difference-instructors-daily-activities.md) — reports the opposite
+- [HPTM residents reported higher overall training satisfaction than traditionally trained residents](hptm-higher-resident-satisfaction.md) — related

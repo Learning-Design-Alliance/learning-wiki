@@ -73,3 +73,5 @@ The review reports, citing Schwartz et al. (2021), that "the percentage of notes
 - [Open inquiry affects students' motivation, though one reviewed study found no significant difference in collaborative attitudes](open-inquiry-student-motivation.md) — related
 - [The scaffolded group gave more argumentation concerning flu treatment and prevention suggestions in the Decision-making Stage](structuring-supports-argumentation-decision-making-stage.md) — a narrower finding that bears on this claim
 - [Active learning based science camp activities improved students' psychomotor skills towards scientific views on environmental issues](science-camp-improved-psychomotor-skills.md) — a narrower finding that bears on this claim
+- [Teacher-rated science literacy is positively associated with teacher-rated environmental literacy (β = 0.517)](science-literacy-associated-environmental-literacy.md) — related
+- [Teachers' perceptions of PIL-SMART are positively associated with teacher-rated environmental literacy (β = 0.266), though the discussion contradicts this direct path](pil-smart-perceptions-associated-environmental-literacy.md) — related

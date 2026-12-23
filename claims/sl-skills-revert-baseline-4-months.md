@@ -70,3 +70,4 @@ The article states the reversion to baseline was apparent for all 9 TOSLS skill 
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [The automatic reassessment and relearning intervention previously raised student learning](arrs-intervention-raised-student-learning.md) — related
 - [CURE duration shows no significant effect on scientific literacy, self-reported learning gains, one-year GPA, or one-year retention](cure-duration-null-learning-outcomes.md) — related
+- [Six months after a plant taxonomy course, the flipped cohort scored higher on a field practical assessment than the previous year's lecture cohort (d = 0.35), but not on specimen collection](flipped-classroom-six-month-skill-retention.md) — related

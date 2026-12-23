@@ -47,3 +47,4 @@ Qualitative thematic analysis following Braun and Clarke's six-step framework, a
 ## Related Claims
 - [Self-directed engagement with LLM-generated skill content fosters positive, engaged responses, including preference for content that leaves room for autonomous thinking](self-direction-fosters-engaged-responses.md) — related
 - [Student experiences with GenAI in design thinking fall into four themes: perceived benefits, ethical concerns, hesitance and acceptance, and critical validation](genai-design-thinking-four-themes.md) — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

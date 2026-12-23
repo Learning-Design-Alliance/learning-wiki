@@ -50,3 +50,4 @@ The review reports the Iyengar and Lepper (1999) experiments, in which children 
 - [In Experiment 2, assessment condition differentially affected pupils' anagram difficulty choice, with easier anagrams chosen under grading conditions](assessment-condition-affects-anagram-choice.md) — related
 - [Highly motivated subjects perform worse than moderately motivated subjects on anagram solving](overmotivation-worse-anagram-performance.md) — related
 - [Offering choice over instructionally incidental features increased children's liking of the activity](cordova-lepper-1996-choice-liking.md) — a narrower finding that bears on this claim
+- [Elementary students given tasks set in their own interests reported more interest in the learning content than students given magnetism tasks, a difference accounted for by interest in the task context](context-personalization-increases-interest-learning-content.md) — related

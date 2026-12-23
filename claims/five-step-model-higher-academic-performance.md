@@ -53,3 +53,4 @@ Non-synchronous controlled trial comparing consecutive cohorts (experimental n=4
 - [Acceptance and satisfaction favored the Five-Step Model group but were not statistically significant after Holm correction; completion showed no significant difference](five-step-model-acceptability-not-significant.md) — related
 - [The intervention class achieved higher CPR performance scores than the control class, but the absolute difference was about 2 points on a 100-point scale](cdio-gamified-higher-cpr-performance-nursing.md) — related
 - [The intervention class rated teaching more favorably than the control class, with seven of ten individual items significant after adjustment](cdio-gamified-higher-teaching-evaluation.md) — related
+- [The novel integrated digital learning process yields higher academic performance than traditional learning, averaging about 18 points on a 100-point scale](integrated-digital-process-higher-academic-performance.md) — related

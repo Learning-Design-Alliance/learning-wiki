@@ -122,6 +122,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Grade 3 SRSD + attention program (SETA and 2P2EAcaba! mnemonics with daily breathing meditation)](../designs/srsd-attention-program-breathing-meditation.md)
 - [Genre-teaching routine combining memorable experiences with SRSD elements including the IPEELL mnemonic](../designs/srsd-memorable-experiences-genre-routine.md)
 - [Grade 3 SRSD + transcription program (SETA and 2P2EAcaba! mnemonics with implicit-spelling copying activities)](../designs/srsd-transcription-program-seta-2p2eacaba.md)
+- [Genre-based strategy instruction (Strategy for Teaching Strategies, STS) as an organizing framework for yearlong writing curricula](../designs/sts-genre-based-strategy-instruction-framework.md)
+- [Linked debating and SRSD argument-writing units](../designs/linked-debate-and-srsd-argument-writing-units.md)
 
 ## Key Sources
 - Dignath, C., & Büttner, G. (2008). Components of fostering self-regulated learning among students. A meta-analysis on intervention studies at primary and secondary school level. *Metacognition and Learning, 3*(3), 231–264. [doi:10.1007/s11409-008-9029-x](https://doi.org/10.1007/s11409-008-9029-x)

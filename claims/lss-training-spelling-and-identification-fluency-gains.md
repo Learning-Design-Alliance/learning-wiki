@@ -48,3 +48,4 @@ ANCOVA on secondary outcome measures (Table 3): spelling accuracy F = 10.48, p =
 - [Letter-speech sound integration training produced large gains in total word reading fluency in dyslexic children relative to waiting-list controls](lss-training-large-fluency-gains-dyslexia.md) — related
 - [Poorer baseline letter-speech sound mapping fluency predicts lower reading fluency gains in untrained dyslexics, but not in trained dyslexics](baseline-mapping-fluency-predicts-gains-untrained-only.md) — related
 - [Trained dyslexic children improved in word reading at a faster rate than typical readers, while untrained dyslexics did not](trained-dyslexics-faster-rate-than-typical-readers.md) — related
+- [Single-letter identification threshold showed no differential improvement between intervention and control groups](slit-no-differential-improvement.md) — related

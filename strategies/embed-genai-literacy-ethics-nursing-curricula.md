@@ -65,6 +65,7 @@ Under Theme Three, participants argued GenAI should be addressed deliberately in
 - [Embed AI tools into disciplinary teaching to develop critical literacies and produce 'maximally intelligent users' rather than uncritical acceptors of AI output.](embed-ai-critical-literacy-disciplinary-context.md)
 - [Integrate AI literacy into curricula with clear expectations to guide ethical engagement across the usage continuum](ai-literacy-integration-clear-expectations-strategy.md)
 - [Embed teacher-guided, verification-focused AI routines into blended PBL nursing courses](teacher-guided-verification-ai-pbl-nursing.md)
+- [Embed a four-week information ethics module with structured dilemma discussion, authorship practice, and privacy content into existing university courses](four-week-information-ethics-module-strategy.md)
 
 ## Examples
 -

@@ -60,6 +60,7 @@ The article recommends deploying automatic reflection-level classifiers as assis
 - [Implement automated XR performance scoring as hybrid formative feedback with limited expert review](hybrid-xr-automated-formative-feedback-pocus.md)
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 - [Deploy AI as a prior-trust-aware process-feedback generator within a multi-component hybrid intervention](prior-trust-aware-ai-process-feedback-strategy.md)
+- [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
 
 ## Examples
 -

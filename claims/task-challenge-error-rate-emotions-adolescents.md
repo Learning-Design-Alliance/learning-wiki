@@ -89,3 +89,4 @@ Between-person results of the same models: "High perceived task challenge, in tu
 - [Value of success relates to higher enjoyment and hope but not to negative emotions](success-value-promotes-enjoyment-hope.md) — related
 - [While working on the assignment, positive learning-related emotions (enjoyment, hope, pride) were negatively correlated with perceived stress, and anger, anxiety, shame and hopelessness were positively correlated (P < 0.05), with no relationship for boredom](stress-emotion-correlations-assignment.md) — related
 - [Higher intrinsic cognitive load is associated with lower enjoyment and hope and higher hopelessness during physics problem solving](intrinsic-load-negative-affect-correlations-physics.md) — related
+- [Being in a high-achieving group lowers students' self-confidence and perceived control and worsens their achievement emotions](high-achieving-group-lowers-control-and-worsens-emotions.md) — related

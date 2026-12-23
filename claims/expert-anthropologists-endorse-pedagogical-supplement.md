@@ -49,3 +49,4 @@ Study 2 with four senior anthropologists who teach at European universities, usi
 - [Gameplay generated curiosity about the source text, with seven of ten general users expressing a desire to read 'Argonauts of the Western Pacific'](gameplay-gateway-curiosity-source-text.md) — related
 - [Malinowski's Lens received an overall SUS score of 83/100, in the 'excellent' usability range](malinowskis-lens-sus-83.md) — related
 - [Non-specialist players of Malinowski's Lens scored an average of 7.5/10 on a post-gameplay knowledge quiz](malinowskis-lens-quiz-mean-7-5.md) — related
+- [Several teachers and senior leaders were open to continuing Passport, but staff generally wanted a more immersed, integrated version rather than a standalone fixed-term intervention](passport-sustainability-openness-embedded-preference.md) — related

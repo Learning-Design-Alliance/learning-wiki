@@ -49,3 +49,4 @@ Subgroup and meta-regression analyses comparing teacher self-reports with extern
 - [Teachers' job satisfaction is positively associated with students' motivation (r = 0.29) and achievement (r = 0.10)](job-satisfaction-positive-student-outcomes.md) — a narrower finding that bears on this claim
 - [Teachers' job satisfaction is positively associated with the quality of teacher-student interactions, with the largest pooled correlation for general interactions (r = 0.28)](job-satisfaction-positive-teacher-student-interactions.md) — related
 - [Teachers' job satisfaction is negatively associated with turnover intentions (pooled r = −0.46)](job-satisfaction-negative-turnover-intentions.md) — related
+- [Teachers’ self-efficacy has a very small relation to student achievement and a larger one to external ratings of teaching](teacher-self-efficacy-small-relation-achievement-larger-ratings.md) — related

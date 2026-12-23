@@ -68,3 +68,4 @@ Same survey sample; left-behind students showed significantly lower positive aro
 - [Commuting-time effects are larger for left-behind children and children of less-educated parents, with no significant heterogeneity by household wealth.](commuting-time-left-behind-parental-education-heterogeneity.md) — related
 - [Fifth-grade students showed higher post-intervention motivation to learn science than sixth-grade students](fifth-grade-higher-science-motivation.md) — related
 - [Psychological resilience is positively correlated with, and positively predicts, positive academic emotions in urban primary school students](resilience-positively-predicts-positive-academic-emotions.md) — related
+- [Sixth graders report lower relatedness to teachers than fifth graders, yet its association with teacher-reported behavioral engagement is stronger for older students](teacher-relatedness-lower-grade-6-but-link-stronger.md) — related

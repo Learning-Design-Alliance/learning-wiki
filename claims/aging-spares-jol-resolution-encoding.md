@@ -82,3 +82,4 @@ The review summarises the authors' separate cross-sectional study (Hertzog, Sinc
 - [Metacognitive resolution between confidence and accuracy rose from pre-discussion to post-discussion after peer discussion, in one uncontrolled pre-post study](peer-discussion-improves-metacognitive-resolution.md) — related
 - [Older adults who used memory strategies during testing performed significantly worse on classic memory tasks than those who did not](memory-strategy-use-worse-classic-memory.md) — related
 - [Category-learning judgments track differences in classification difficulty across families, and self-paced study eliminates age differences in classification](clj-difficulty-sensitivity-and-no-age-differences.md) — related
+- [Children's relative monitoring accuracy did not significantly improve with age or testing time in these abstract cognitive tasks](monitoring-accuracy-no-age-improvement-abstract-tasks.md) — related

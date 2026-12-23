@@ -50,6 +50,7 @@ To guarantee a positive learning situation around manikin death, the article des
 
 - [Offer unexpected death simulation training as a regular part of health professional curricula](unexpected-death-simulation-regular-curriculum-strategy.md)
 - [Provide nonpunitive safety error analysis training and fault-tolerant simulation scenarios for novice nurses high in avoidance of failure](nonpunitive-error-analysis-fault-tolerant-simulation.md)
+- [Protect simulated parents' wellbeing by using lower-acuity bad-news scenarios instead of death notifications](sp-wellbeing-lower-acuity-scenario-strategy.md)
 
 ## Examples
 -

@@ -158,6 +158,7 @@ This pattern is scoped to learning one profession's way of deciding through a gu
 - [Statecraft X](../products/statecraft-x.md)
 - [Collaborative expert-role design combining experiments, simulations and theory around a research game](../designs/eqm-collaborative-expert-role-design.md)
 - [Amnesia](../products/amnesia.md)
+- [Adopt three low-resource moves from ENGR128: explicit team roles, sequenced fictional-to-real clients, and narrative layered onto existing project-based and community-based structures](../strategies/narrative-pedagogy-practitioner-recommendations.md)
 
 ## Key Sources
 - Shaffer, D. W., Squire, K. R., Halverson, R., & Gee, J. P. (2005). Video games and the future of learning. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/video_games_and_the_future_of_learning](https://edtechbooks.org/lidtfoundations/video_games_and_the_future_of_learning)

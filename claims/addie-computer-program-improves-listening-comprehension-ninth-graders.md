@@ -53,3 +53,5 @@ Non-equivalent groups pre-post study with 70 ninth-grade male students in two se
 - [Teaching ninth-grade English reading texts with electronic mind maps (IMindMap) produced significantly higher reading comprehension posttest scores than the traditional method](emindmap-improves-reading-comprehension-jordan-grade9.md) — related
 - [The experimental class taught with OTIL lessons in Moodle scored significantly higher on the listening post-test than the control class](otil-moodle-significant-posttest-advantage.md) — related
 - [Instructional design using the MIND model produced significantly higher post-test learning outcomes than design using the ADDIE model](mind-model-outperforms-addie-learning-outcomes.md) — related
+- [After structured ADDIE-based professional development, teachers' instructional design competency and their rated lesson plan quality were higher than before, with no control group](addie-pd-prepost-gains-tacs-rubric.md) — related
+- [Fifth-graders taught with P4C gained more in listening comprehension over six weeks than a matched class taught from the textbook](p4c-improves-listening-comprehension-gains.md) — related

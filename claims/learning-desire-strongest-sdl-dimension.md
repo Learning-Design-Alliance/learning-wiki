@@ -48,3 +48,4 @@ Spearman correlation analysis of the 408-lecturer survey data. The article repor
 - [Psychological capital significantly and positively predicts competency in interdisciplinary teaching, with self-efficacy the most influential dimension](psycap-predicts-cit-self-efficacy.md) — related
 - [Self-directed learning strongly predicts psychological capital among university STEM lecturers](sdl-predicts-psycap.md) — related
 - [PsyCap partially and complementarily mediates the relationship between SDL and competency in interdisciplinary teaching](psycap-complementary-mediation-sdl-cit.md) — related
+- [Secondary school students' critical reading self-efficacy correlates strongly and positively with their reading culture (r = 0.630)](reading-culture-correlates-critical-reading-self-efficacy.md) — related

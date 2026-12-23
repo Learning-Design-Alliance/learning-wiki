@@ -73,3 +73,4 @@ Pairwise comparisons show mild ID and other SEN groups overlap substantially; me
 - [Grade level differences in screening performance among students with intellectual disabilities appear only in sentence reading (test 4)](grade-level-differences-only-test4.md) — related
 - [Children and adolescents with mild reading disabilities show more improvement in literacy skills than more severely impaired participants](mild-reading-disability-greater-improvement.md) — related
 - [Flash reading display duration influences item difficulty, and the subtest shows a ceiling effect except for students with moderate intellectual disabilities](flash-reading-duration-ceiling-moderate-id.md) — related
+- Children with the most severe disabilities may be exempted from third-grade testing, so the study's findings are most relevant for students with mild to moderate disabilities — related

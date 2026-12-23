@@ -47,3 +47,4 @@ Qualitative formative assessment using observational rubrics completed during le
 ## Related Claims
 - [Teachers taught for social cohesion through inclusive environments, culturally inclusive pedagogies, heterogeneous cooperative groupings, and developing personal and social responsibility](teaching-social-cohesion-hpe-practices.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related
+- [Observers and teachers described more participation, persistence and inclusive collaboration while students worked on culturally contextualized tasks with AR and GeoGebra](bugis-steam-observations-engagement-persistence.md) — related

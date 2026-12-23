@@ -47,3 +47,4 @@ Weighted independent-samples t-tests (FDR-corrected) on creativity task ratings 
 ## Related Claims
 - [Design majors outperform matched peers on divergent thinking, though AUT originality shows no significant difference](design-majors-divergent-thinking-advantage.md) — related
 - [Students' quiz scores are positively correlated with their relevant knowledge base](vr-quiz-scores-correlate-with-knowledge-base.md) — related
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

@@ -53,3 +53,4 @@ Descriptive log analysis of platform participation over six weeks (Figs. 4 and 5
 - [A University of Pennsylvania study found only about half of MOOC registrants viewed a lecture and only about four percent finished a course entirely](mooc-completion-four-percent.md) — a broader claim this one bears on
 - [Only 23.1% of registrants attended all four sessions, with a 26.6% dropout rate](low-completion-voluntary-course.md) — a broader claim this one bears on
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](anonymous-omp-response-rates-decline-with-overuse.md) — related
+- [Students in an optional online wellbeing programme report using videos and quizzes far more than experiential exercises or live sessions](wellbeing-programme-videos-quizzes-used-more-than-exercises-live-sessions.md) — related

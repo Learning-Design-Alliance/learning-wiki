@@ -47,6 +47,7 @@ The guide defines a genre as "a form of writing with specific features that prov
 - [Guide students to select, match, and adapt writing strategies to situations](match-writing-strategies-to-situations-wall-chart.md)
 - [Direct Instruction: Genre-specific Writing Strategies](direct_instruction-genre-specific_writing_strategies.md)
 - [Genre Study](genre_study.md)
+- [Use FTAAP rhetorical analysis (Form, Topic, Audience, Author, Purpose) to support critical reading, note-taking, and genre identification](ftaap-rhetorical-analysis-reading-writing-strategy.md)
 
 ## Examples
 -

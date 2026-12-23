@@ -46,3 +46,4 @@ Manifest path model analysis (Mplus) of longitudinal data from the generation co
 - [A generation effect on CVS retention appears only among students with high self-generation success, and only after a one-week delay](generation-effect-only-high-success-one-week.md) — related
 - [CVS skill is the strongest predictor of performing valid (unconfounded) experiments in simulation-based inquiry](cvs-predicts-proportion-valid-experiments.md) — related
 - [Retention and transfer knowledge decreased significantly between the immediate posttest and the test one week later across conditions and groups](retention-transfer-decrease-over-one-week.md) — related
+- [Primary students who had received inquiry-based physics lessons knew more physics about two years later, and a short CVS training raised control-of-variables skills more than a control training did](three-trainings-manipulation-checks-effective.md) — related

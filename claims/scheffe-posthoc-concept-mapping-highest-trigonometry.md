@@ -57,3 +57,4 @@ Scheffe's post-hoc analysis (Table 3) of the three-group quasi-experiment. The a
 - [Concept map teaching significantly raised Form Two students' overall History achievement compared with conventional teaching](concept-maps-raise-overall-history-achievement.md) — related
 - [Concept map teaching significantly raised Form Two students' structured-question History scores compared with conventional teaching](concept-maps-raise-structured-question-history-scores.md) — related
 - [Students taught with the stratified cognitive apprenticeship module (SCTM) had the highest post-test mathematics scores, followed by the CAM group and then the conventional group](sctm-post-test-overall-performance.md) — possibly the same claim (merge candidate)
+- [Before adjustment, NGO-supported Group A outscored Groups B and C while B and C did not differ; after adjustment no group difference was significant](posthoc-group-a-higher-b-c-equal.md) — related

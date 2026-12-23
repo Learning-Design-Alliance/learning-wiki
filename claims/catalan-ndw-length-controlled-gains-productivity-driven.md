@@ -50,3 +50,4 @@ Model C added Catalan TNW as a covariate in the cluster-randomized trial: "the r
 - [A nine-session multimodal narrative intervention delivered in Catalan significantly increased preschoolers' Catalan language productivity (TNW) relative to controls](catalan-tnw-gains-mmn-narrative-intervention.md) — related
 - [The intervention significantly increased raw counts of different words (NDW) in Catalan pre-to-post, with an uncertain medium effect](catalan-ndw-raw-counts-increase.md) — related
 - [The Maas index changed differentially in the direction indicating lower lexical diversity in the chatbot group, diverging from the MTLD and HD-D results](maas-index-lower-lexical-diversity-divergence.md) — related
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](genai-lexical-diversity-complexity-no-difference.md) — related

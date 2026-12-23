@@ -90,3 +90,4 @@ The review reports the Weber-Wulff et al. independent evaluation across "multipl
 - [Detection tools show a main bias towards classifying output as human-written rather than detecting AI-generated content](ai-detectors-bias-toward-human-classification.md) — possibly the same claim (merge candidate)
 - [Detection tools for AI-generated text are neither accurate nor reliable, with all tested tools scoring below 80% accuracy](ai-text-detectors-below-80-percent-accuracy.md) — possibly the same claim (merge candidate)
 - [Machine translation of human-written text lowers detection accuracy relative to original human-written text](machine-translation-reduces-ai-detector-accuracy.md) — related
+- [Automated integrity indicators require corroboration, competent human review, reasons, and appeal; a detector score alone cannot establish authorship or intent](automated-indicators-require-corroboration-and-review.md) — related

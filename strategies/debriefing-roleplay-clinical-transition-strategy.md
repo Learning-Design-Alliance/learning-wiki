@@ -50,6 +50,7 @@ The authors argue that role-play with standardized patients and guided debriefin
 - [Use role-playing as a teaching method for clinical-skills training of operating room nursing students and revise the curriculum to include empathy](role-playing-teaching-method-or-nursing-curriculum.md)
 - [Standardized-patient simulation sessions with demonstration, practice, self-evaluation, teacher evaluation, and reflection diaries](sp-simulation-session-structure-nursing.md)
 - [Structure simulated clinical sessions with a dedicated post-session supervision and accompaniment phase](simulated-session-supervision-accompaniment-phase-strategy.md)
+- [Single-station simulated-patient conversation with structured feedback for psychology undergraduates](single-station-simulated-patient-conversation-psychology.md)
 
 ## Examples
 -

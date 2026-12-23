@@ -47,3 +47,4 @@ Component coding of Re-sketches and Fi-sketches in the experiment, in which part
 ## Related Claims
 - [Sketches scored significantly higher on originality and usefulness after AI use, though the authors judge the improvement minimal](ai-improves-sketch-originality-usefulness-minimally.md) — related
 - [High-impact participants used the adaptation relationship between Re-sketches and Fi-sketches significantly more frequently than low-impact participants](high-impact-participants-more-adaptation-relationships.md) — related
+- [Students' satisfaction with their group's ideas was nearly identical with and without generative AI (4.24 vs 4.22 out of 5)](ai-group-slightly-higher-idea-satisfaction.md) — related

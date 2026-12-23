@@ -57,3 +57,4 @@ Randomized controlled trial of 118 Paris Descartes medical students randomized t
 - [Experts judge the web-based simulator superior or equivalent to atlas/lecture-based otoscopy teaching across four domains](ototrain-superior-to-atlas-lecture-expert-ratings.md) — related
 - [Theoretical knowledge test scores did not differ significantly among the three training groups](theoretical-knowledge-no-group-differences.md) — reports the opposite
 - [Virtual laboratory training produced higher theoretical knowledge scores than traditional instruction in the randomized trial](virtual-lab-higher-theory-score-rct.md) — related
+- [Medical laboratory technologists using the RZX platform achieved significantly higher posttest morphology scores than those using conventional textbook- and atlas-based self-directed learning](rzx-higher-posttest-morphology-scores.md) — related

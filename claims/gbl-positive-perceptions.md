@@ -65,3 +65,4 @@ Self-report perception survey of intervention-group participants in the pilot RC
 - [Medical students reported high satisfaction with the Chatprogress chatbot game and asked for more games and pedagogical comments](chatprogress-high-satisfaction-survey.md) — related
 - [Self-rated knowledge of GbL is low among instructors and students, yet willingness to adopt it is high](low-gbl-knowledge-high-willingness.md) — related
 - [76.2% of intervention students reported positive perceptions of the puzzle-based GBL experience](positive-perceptions-puzzle-gbl-cardiology.md) — related
+- Learners reported high satisfaction with the course activities, ranging from 92.4% to 95.3% — related

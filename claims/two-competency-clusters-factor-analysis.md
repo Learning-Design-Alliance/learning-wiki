@@ -51,3 +51,4 @@ Exploratory factor analysis with orthogonal rotation of the five competency dime
 - [Principal component analysis finds the E-CLASS does not exhibit strong factors, consistent with its design targeting many distinct learning goals](eclass-pca-no-strong-factors.md) — related
 - [PLIC is not a single-construct assessment: PCA requires six components and Cronbach's α is low](plic-multidimensional-structure.md) — related
 - [Exploratory factor analysis supports a five-factor GAA-LS structure explaining 67.82% of variance](gaa-ls-five-factor-efa-structure.md) — related
+- [Student teachers' spatial communication scores rose over seven weeks with an AI-based digital textbook (r = 0.86, no comparison group), most on spatial argumentation (r = 0.82)](ai-textbook-communication-gains.md) — related

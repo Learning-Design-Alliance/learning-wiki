@@ -65,6 +65,7 @@ Generating a question requires learners to identify the main ideas, gaps, and re
 - [Self-Questioning](../strategies/self-questioning.md) — the private, individual version of the same generative act
 - [Peer Instruction](../strategies/peer-instruction.md) — a different reciprocity structure built around conceptual questions
 - [Use reciprocal teaching having students summarize, predict, and clarify learned content](reciprocal-teaching-summarize-predict-clarify.md)
+- [Watch, summarize and question a skills video in a gamified space](watch-summarize-question-skills-video-gamified-space.md)
 
 ## Examples
 - **Palincsar & Brown's reciprocal teaching trials (1984):** seventh-grade poor comprehenders trained to lead small-group dialogues using questioning, clarifying, summarizing, and predicting; comprehension gains of roughly 30 percentile points over ~20 sessions.

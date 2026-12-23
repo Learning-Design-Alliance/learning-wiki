@@ -47,3 +47,4 @@ Independent-samples t test comparing control (mean 7.4000) and experimental (mea
 ## Related Claims
 - [Cognitive-linguistic approach fosters learner autonomy and motivation in phrasal-verb learning](cognitive-linguistics-fosters-autonomy-motivation.md) — related
 - [Cognitive-linguistic instruction transfers to unexposed phrasal verbs with the same particles](cognitive-linguistics-transfer-unexposed-pvs.md) — related
+- [First-year engineering students who practised with chatbots daily outside class ended with higher phrasal-verb skills than classmates who had lessons only](daily-chatbot-practice-higher-phrasal-verb-skills-engineering.md) — related

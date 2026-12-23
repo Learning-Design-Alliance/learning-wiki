@@ -74,3 +74,4 @@ Same lottery-based study, older cohort: the review reports significant Montessor
 - [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
 - [Montessori preschool children show steeper theory-of-mind growth than lottery-loser controls](montessori-preschool-theory-of-mind-growth.md) — a narrower finding that bears on this claim
 - [Montessori shows positive effects on executive function (g = 0.36) and creativity (g = 0.26) with moderate-quality evidence, and on inner experience of school (g = 0.41) and social skills (g = 0.23) with low-quality evidence](montessori-executive-function-creativity-effects.md) — related
+- [A year of Montessori-based preschool raises marginalised Nigerian girls' executive function, fine motor skills and rated approach to learning](montessori-preschool-nigeria-executive-function-motor-approaches.md) — related

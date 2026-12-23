@@ -48,3 +48,4 @@ Stepwise linear regression on the same pre/post sample; controlling for pretest 
 - [Across the 16-week CHAMP mastery-climate intervention, preschool children's posttest locomotor, ball skill, and total TGMD-3 scores were higher than pretest scores](champ-improves-tgmd-locomotor-ball-total.md) — related
 - [Perceived physical competence did not significantly predict posttest ball skill scores across the CHAMP intervention](ppc-does-not-predict-posttest-ball-skills.md) — related
 - [Controlling for pretest skills and sex, preschoolers' perceived physical competence significantly predicted posttest locomotor skills across the CHAMP intervention](ppc-predicts-posttest-locomotor-champ.md) — related
+- [Replacing routine physical education with skill-focused lessons in a mastery-oriented environment improved children's locomotor and ball skills while routine lessons produced no significant change](skill-focused-lessons-improve-fms-mastery-oriented.md) — related

@@ -72,3 +72,4 @@ Overall performance of the grading system on the same exam: "high pre- cision in
 - [LLM handwriting recognition of scanned physics solutions is decent but not sufficiently reliable for grading real exam papers](llm-handwriting-recognition-unreliable-for-grading.md) — related
 - [Graphical GenAI systems failed to produce reliable scientific illustrations for college-level content, with error rates approaching 100%](image-genai-error-rates-approaching-100-percent.md) — related
 - [LLM grading of handwritten physics is reliable for fully correct scripts but substantially less accurate for imperfect scripts requiring partial credit](handwritten-partial-credit-remains-hard.md) — related
+- [The largest improvement in AI–TA agreement occurred for the graphical task, with R2 rising from 0.003 in 2024 to 0.803 in 2026](ai-scoring-graphical-task-largest-improvement.md) — a narrower finding that bears on this claim

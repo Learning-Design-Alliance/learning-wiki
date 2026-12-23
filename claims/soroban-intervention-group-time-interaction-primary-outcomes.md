@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [A 12-week traditional culture picture book intervention improves preschool children's emotional regulation indicators versus routine teaching](picture-book-intervention-improves-emotion-regulation.md) — related
 - [The intervention's effect on psychological resilience significantly interacted with group membership, indicating effectiveness varied between the CBGC and control groups](cbgc-resilience-intervention-group-interaction.md) — related
 - [Anxiety trajectories diverge over time between VR and control groups, with a significant group × time interaction and immediate, sustained VR-group reduction](mrmr-group-time-interaction-anxiety-trajectory.md) — a narrower finding that bears on this claim
+- [Children's emotion regulation did not significantly differ between intervention and control groups after RoR.](ror-no-effect-children-emotion-regulation.md) — reports the opposite

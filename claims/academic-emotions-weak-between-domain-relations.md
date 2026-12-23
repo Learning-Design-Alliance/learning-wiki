@@ -56,3 +56,5 @@ Structural equation modeling of multi-item scales (4 items per emotion per domai
 - Between-domain relation strength varies modestly by emotion type: enjoyment and anxiety show the weakest and pride the strongest between-domain relations at both grade levels — related
 - [Emotions and achievement correlate most strongly within the same academic domain, supporting convergent and discriminant validity of domain-specific emotion measures](emotions-achievement-same-domain-convergent-validity.md) — related
 - [Correlations between different reading and mathematics competencies are generally smaller than within-domain correlations](cross-domain-reading-math-correlations-smaller-than-within-domain.md) — related
+- [Domain-specific gain magnitudes were weakly and non-significantly correlated, qualifying the multidomain interpretation](weak-cross-domain-gain-correlations.md) — related
+- [A student's enjoyment or anxiety in one school subject says little about the same emotion in another subject](achievement-emotions-domain-specific-across-school-subjects.md) — possibly the same claim (merge candidate)

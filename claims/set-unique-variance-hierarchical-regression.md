@@ -45,3 +45,4 @@ Hierarchical multiple regression on 453 class-group means: prior achievement ent
 ## Related Claims
 - [Class-group mean SET ratings correlate significantly with class-group mean final academic achievement (r = 0.28)](set-group-mean-correlates-achievement.md) — related
 - [Trait conscientiousness positively predicts academic performance, explaining additional variance beyond gender, age and total GMV](conscientiousness-predicts-academic-performance.md) — related
+- [AI use uniquely predicts learning motivation beyond demographic and academic background variables](ai-use-unique-predictor-motivation-regression.md) — related

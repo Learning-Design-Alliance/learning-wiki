@@ -70,3 +70,4 @@ PLS-SEM analysis in the 434-teacher sample testing H1–H4. PU→AOU (β = 0.178
 - [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — related
 - [Attitude and subjective norm, but not self-efficacy or TPACK, significantly predicted pre-service teachers' behavioral intention to use digital incremental scaffolds](attitude-and-subjective-norm-predict-scaffold-intention.md) — related
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

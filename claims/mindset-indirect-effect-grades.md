@@ -55,3 +55,4 @@ Grades analysis in the RCT using 183 participants' 9th- and 10th-grade course gr
 - [An online growth mindset intervention significantly increased rural adolescent girls' growth mindsets at immediate posttest relative to an attention-matched control](growth-mindset-intervention-posttest-shift-rural-girls.md) — related
 - [The mindset shift from the online intervention persisted at four-month follow-up](growth-mindset-shift-persisted-four-months.md) — related
 - [Fixed mindset correlates negatively with GPA among U.S. 9th-grade students (average r = −.22) in a nationally representative sample](fixed-mindset-gpa-correlation-national-sample.md) — related
+- [Growth mindset was indirectly associated with lower exam cheating through the mindset meaning system](mindset-meaning-system-indirect-pathway-cheating.md) — related

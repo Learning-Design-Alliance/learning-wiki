@@ -89,3 +89,4 @@ Same 62-student pre–post analysis on the legal reasoning dimension; the articl
 ## Related Claims
 - [The ARDESOS v.2 program significantly improved pre-to-post performance on the PENCRISAL critical thinking test across the whole scale and all factors except decision making](ardesos-v2-significant-pre-post-gains-except-decision-making.md) — related
 - [The module's largest critical-thinking gains occur in the argument-assessment and deduction subtests](largest-gains-argument-deduction-subtests.md) — related
+- [Among three self-rated historical critical thinking dimensions, ratings for synthesizing historical arguments rose most in the FPBL group](fpbl-synthesis-largest-hct-gain.md) — related

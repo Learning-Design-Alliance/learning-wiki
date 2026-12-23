@@ -51,4 +51,4 @@ Because intuitions act below consciousness, the chapter argues teachers cannot d
 -
 
 ## Key Sources
-- Schutz, B. (2020). Intuition in Einsteinian Physics. https://arxiv.org/abs/2106.01820
+- Schutz, B. (2020). Intuition in Einsteinian Physics. https://arxiv.org/abs/2106.01820. [doi:10.4324/9781003161721-2](https://doi.org/10.4324/9781003161721-2)

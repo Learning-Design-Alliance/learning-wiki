@@ -53,3 +53,4 @@ Wilcoxon signed-ranks tests on paired pre/post scores in each group of the rando
 - [Students who completed the escape room achieved higher academic performance than controls, with a small-medium effect](escape-room-academic-performance-advantage.md) — related
 - [The escape room intervention produced no significant difference in science academic achievement between groups, though both groups improved significantly](escape-room-no-achievement-difference.md) — related
 - [Each analysed Escape Room platform produced significant pre-to-post improvements with large effect sizes](per-platform-er-improvements.md) — related
+- [A high school class that learned the history of Earth and life through an escape room gained more on a knowledge test than a class taught by lecture](escape-room-vs-lecture-high-school-earth-history-knowledge-gains.md) — related

@@ -49,3 +49,4 @@ Cross-tabulation of the eight major themes against methodological tiers (Table 3
 - [Ethical and governance dimensions of AI were less prominent in teachers' narratives than pedagogical opportunities](ai-ethics-less-prominent-teacher-visions.md) — related
 - [GenAI raises privacy, transparency, bias and accuracy concerns in group work, though empirical evidence remains limited](genai-privacy-bias-accuracy-concerns-limited-evidence.md) — related
 - [Optimism about AI feedback is largely perception-driven: 70% of included studies are Tier C/D designs while Tier A/B designs yield more cautious, mixed evidence](perception-driven-optimism-evidence-imbalance.md) — related
+- [Instructors reported mixed preparedness to assess AI-assisted work and prominent fairness, transparency, and bias concerns](instructor-preparedness-fairness-concerns-ai-assessment.md) — related

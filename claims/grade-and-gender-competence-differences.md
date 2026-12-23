@@ -60,3 +60,4 @@ Grade two	116.04, 22.29"
 - [Female physicians rate all six competency domains higher than male physicians](female-physicians-higher-competency-domain-scores.md) — related
 - [The effect of raising the Year-1 standard on pass rates was greater for male than for female students](standard-raising-effect-stronger-male-students.md) — related
 - [Male physicians report higher achalasia knowledge and diagnostic recognition, while female physicians report more self-perceived deficiencies](gender-differences-achalasia-knowledge-turkiye.md) — related
+- [Female medical students initially self-assess dermatological knowledge and diagnostic skills significantly lower than male students despite comparable objective performance](female-students-initially-lower-dermatology-self-assessment.md) — related

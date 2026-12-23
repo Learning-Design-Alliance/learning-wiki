@@ -58,3 +58,4 @@ Problems in the article itself, found on checking this page against it: One prin
 - [Instruction method had a significant multivariate effect on creative thinking across the four TTCT metrics](stem-treatment-omnibus-manova-creative-thinking.md) — a narrower finding that bears on this claim
 - [A STEM-based physics curriculum produced significantly higher TTCT fluency, flexibility, and originality than a traditional curriculum in UAE high-school students](stem-curriculum-higher-fluency-flexibility-originality.md) — related
 - [IVR-based 3D modeling significantly enhanced elementary students' overall creative thinking compared with CVR-based 3D modeling](ivr-3d-modeling-enhances-creative-thinking.md) — related
+- [Primary pupils taught with podcast-integrated English lessons gained on all four creative speech parameters from pre-test to post-test (d = 0.96–1.37), while the control group stayed stable](podcasts-improve-creative-speech-primary-efl.md) — related

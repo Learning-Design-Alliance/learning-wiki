@@ -53,3 +53,4 @@ In-lab experimental session with 83 participants (from an initial 288 who comple
 - [Math anxiety has a small-to-moderate negative correlation with math achievement (r = −.28) in a meta-analysis of correlations from 223 studies](math-anxiety-degrades-performance.md) — a broader claim this one bears on
 - [Math anxiety relates more strongly to Mathematical Reasoning than to Numerical Operations in second and third graders](math-anxiety-stronger-mathematical-reasoning-than-numerical-operations.md) — related
 - [Mathematics anxiety is negatively correlated with learning engagement and mathematics achievement among high school students.](math-anxiety-negative-correlation-engagement-achievement.md) — related
+- [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — a broader claim this one bears on

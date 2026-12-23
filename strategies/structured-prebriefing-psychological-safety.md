@@ -53,6 +53,7 @@ The prebriefing prepares participants for the scenario: participants previously 
 - [Two-stage prebriefing strategy: advance written communication plus a short in-person prebrief on the day of the simulation](two-stage-prebriefing-in-situ-simulation-strategy.md)
 - [Present a clinical case in class as a live theatrical performance with actors as an alternative to video projection](live-theatrical-clinical-case-presentation-strategy.md)
 - [Structure simulation sessions with prebriefing, a standard scripted scenario, and a debriefing to manage stress and convert it into learning](prebriefing-standard-scenario-debriefing-structure.md)
+- [Structured whiteboard rehearsal activities before role-playing projects](whiteboard-rehearsal-before-role-play.md)
 
 ## Examples
 -

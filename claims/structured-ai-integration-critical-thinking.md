@@ -74,3 +74,4 @@ Same synthesis (Section 4.6.3), covering 21 studies on ethical implications and 
 - [Scholars raise three main concerns about AI chatbots in education: reliability and accuracy, fair assessment, and ethical issues](chatbot-concerns-reliability-assessment-ethics.md) — related
 - [GenAI feedback limitations require students to exercise evaluative judgement](genai-limitations-require-evaluative-judgement.md) — related
 - [Undergraduates using ChatGPT worried about lost human connection and unclear academic-integrity rules, and a few said checking its output made them more critical](ai-ethics-dilemmas-metacognitive-fact-checking.md) — related
+- [In students' open-ended comments, non-AI case work was linked to autonomous ethical deliberation and AI-mediated work to critical judgement of AI proposals](ethics-framework-reanalysis-dual-ethical-deliberation.md) — a narrower finding that bears on this claim

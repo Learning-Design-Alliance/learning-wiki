@@ -68,3 +68,4 @@ For the complex cholecystectomy dissection task, significant day-1 correlations 
 - [Men outperform women on the basic camera-navigation task on day 1, but differences disappear during training](sex-differences-day1-sor-disappear.md) — related
 - [Structured VR simulator training significantly increases visual spatial ability scores compared with no training](vr-training-increases-vsa-scores.md) — related
 - [VSA predicts training progress in VR simulator tasks, particularly at the beginning of the learning phase](vsa-predicts-training-progress.md) — possibly the same claim (merge candidate)
+- [Spatial ability is not significantly correlated with VR inspection completion time](spatial-ability-unrelated-to-inspection-time.md) — related

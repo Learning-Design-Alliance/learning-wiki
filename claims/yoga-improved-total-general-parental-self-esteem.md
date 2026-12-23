@@ -52,3 +52,4 @@ Post-pre within-group comparison in the yoga group of the randomized controlled 
 - [Three months of yoga or physical exercise improved Stroop word, color and color-word scores in both groups, with altered interference scores in the physical exercise group](stroop-improvement-both-groups-interference-physical-exercise.md) — related
 - [Self-esteem, measured by the BASE scale, improved significantly more in the intervention group than controls](steps-for-life-self-esteem-improvement.md) — related
 - [Student academic self-efficacy is significantly and positively correlated with self-esteem and general self-efficacy among left-behind children](cl-ase-correlated-self-esteem-gse.md) — related
+- [Adolescents with excess body weight report higher self-efficacy, self-esteem and well-being after eight weeks of extra VR or in-person sports classes than after regular physical education alone](extra-sports-classes-self-reported-self-efficacy-adolescents.md) — related

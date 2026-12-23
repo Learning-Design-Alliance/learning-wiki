@@ -57,3 +57,4 @@ Real-life randomized experiment (N=75) measuring behavioral engagement via syste
 - [The effect of gamification on involvement and flow was mediated by specific positive emotions (interest, enthusiasm, inspiration, attentiveness)](positive-emotions-mediate-gamification-engagement.md) — related
 - [CS1 STEM students in gamified cohorts attempted more problems, used the IDE more and accessed the system more over the semester than an earlier non-gamified cohort, which was not significantly ahead at any time-point](gamification-overall-positive-behavioral-outcomes.md) — related
 - [Gamification boosts participant motivation and engagement, and gamelike training tasks can increase training trial completion and accuracy in children with ADHD](gamification-increases-motivation-and-engagement.md) — reports the opposite
+- [Most MEEGA+ dimensions showed no statistically significant difference between the two games](meega-most-dimensions-no-significant-difference.md) — related

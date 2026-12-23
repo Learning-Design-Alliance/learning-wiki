@@ -53,3 +53,4 @@ Same survey (N = 2520) on future preferences after experiencing e-learning. "the
 - [First-year EAP students prefer a hybrid feedback model combining AI-generated comments with instructor feedback over either source alone](students-prefer-hybrid-ai-instructor-feedback.md) — related
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related
 - [Only 18% of the 1011 students chose to follow lectures exclusively online in the binding ex ante survey AS2](eighteen-percent-students-chose-exclusively-online-as2.md) — related
+- [After taking both lessons, most engineering students said they would prefer a blend of VR and traditional instruction over VR alone](students-prefer-blended-vr-traditional-instruction.md) — related

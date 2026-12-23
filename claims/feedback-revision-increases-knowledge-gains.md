@@ -47,3 +47,4 @@ Before-and-after comparison of average score change (posttest minus pretest) on 
 ## Related Claims
 - [Incorporating learner feedback into curricular revision was associated with increased learner satisfaction with the instructive value of an online curriculum, from 3.8 to 4.1 on a 5-point scale](feedback-revision-increases-instructive-value-rating.md) — related
 - [Gen-Equip e-learning modules significantly improve primary care professionals' pre/post knowledge and skills test scores (overall 66.7% to 89.9%, p < 0.001)](gen-equip-prepost-knowledge-skills-gain.md) — related
+- [Engineering students on training modules revised to add equipment, cases and mentoring are rated slightly higher on tool skills than students on the old modules](updated-workplace-modules-engineering-tool-skill-rating.md) — related

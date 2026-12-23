@@ -60,3 +60,4 @@ Survey of all first-year hybrid students (n = 15 eligible, 80% response rate) ad
 - [Breakout rooms succeeded when structured, incentivized, and supported, but failed when group members did not participate](breakout-room-structure-incentive-support.md) — related
 - [Classroom response systems, employed wisely, can transform one-way lectures into dynamic discussions even in very large classes](classroom-response-systems-transform-lecture.md) — related
 - [Blackboard Collaborate breakout groups produced higher cognitive achievement of physical education teaching styles than online lectures alone](blackboard-breakout-groups-superior-cognitive-achievement.md) — related
+- [Pharmacy students rate teamwork lower in an online discussion seminar with breakout rooms than in an in-person team quiz game](online-breakout-seminar-teamwork-rated-lower-than-in-person-game.md) — related

@@ -46,3 +46,4 @@ Authors' interpretation of ATI scores from 93 educators in the quantitative phas
 
 
 ## Related Claims
+- [An adaptive approach, oriented to transmission of pre-established ideological content, is least present (10.8%) and concentrated in China and Cuba](adaptive-approach-least-present-china-cuba.md) — related

@@ -53,3 +53,4 @@ Comparison of final exam scores in three basic medical courses in the semester a
 - [Flipped classroom students achieved significantly higher mean pharmacology exam grades than traditional classroom students](fc-higher-mean-exam-grade-dental-pharmacology.md) — related
 - [Mid-term exam scores favored the experimental group (79.8 ± 7.0 vs 71.5 ± 7.3, mean difference 8.3, P < 0.001) with baseline prerequisite scores equivalent between groups](ai-kg-midterm-and-baseline-equivalence.md) — related
 - [Previous academic performance in General Pathology is independently associated with passing the pathophysiology end-of-semester exam](previous-gp-performance-predicts-pathophysiology-passing.md) — related
+- [A medical student cohort taught pathology with a knowledge-graph flipped classroom scored slightly higher on the course exam than the previous lecture-taught cohort](knowledge-graph-flipped-pathology-slightly-higher-exam-scores.md) — related

@@ -50,6 +50,7 @@ Based on the mediation findings, the authors recommend that interventions addres
 - [Interventions for bullied students should address the psychological difficulties that follow victimization, not only prevent bullying](interventions-remediate-post-bullying-psychological-difficulties.md)
 - [Pair school obesity-prevention programs with anti-bullying programs targeting weight-related bias, particularly for girls](anti-bullying-weight-bias-alongside-obesity-prevention.md)
 - [Implement school-wide bullying interventions involving the entire school community](school-wide-bullying-intervention-strategy.md)
+- [Prioritize efficacy-building instruction, anxiety-sensitive homework design, and anti-bullying policy in MENA intervention research](efficacy-homework-antibullying-priorities-mena.md)
 
 ## Examples
 -

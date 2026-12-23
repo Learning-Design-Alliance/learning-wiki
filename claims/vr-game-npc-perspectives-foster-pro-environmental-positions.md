@@ -48,3 +48,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Nursing students want VR-based simulation to offer difficulty-phased scenarios, immediate game-like feedback, emergency and rare cases, and communication practice](student-needs-vr-simulation-scenarios-feedback-communication.md) — related
 - [Teachers reported that role-plays and the discussions after them fostered pupils' empathy and knowledge about bullying](role-play-discussion-built-knowledge-empathy.md) — related
 - [Web-group students engaged in rational, policy-level and pluralistic deliberation about environmental issues](web-group-rational-policy-deliberation.md) — related
+- [In interviews, most kindergarten children who took part in project-based environmental STEM learning described caring about the environment and everyday sustainable practices](interviews-internalized-environmental-values.md) — related

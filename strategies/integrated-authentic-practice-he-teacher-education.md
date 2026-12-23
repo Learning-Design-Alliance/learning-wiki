@@ -55,6 +55,7 @@ The article recommends that health education teacher education avoid developing 
 - [Sustain doctoral methodological competence through continued practice, feedback, and authentic application rather than isolated short courses](sustained-practice-for-doctoral-methodological-skills.md)
 - [Embed personal-ethical and personal-professional competencies across subjects, planned experiences and incidental teachable moments](tdc-integration-across-subjects-strategy.md)
 - [Integrate EI into health sciences curricula through structured experiential methods such as reflective journaling, simulation, peer mentoring, and structured debriefing](ei-experiential-curriculum-integration-strategy.md)
+- [Embed social-emotional learning within problem-based learning rather than implementing it as a stand-alone programme](embed-sel-within-pbl-strategy.md)
 
 ## Examples
 -

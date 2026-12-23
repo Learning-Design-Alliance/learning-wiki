@@ -54,3 +54,4 @@ Quasi-experimental pretest-posttest control group study; 38 seventh graders (18 
 - [Computer assisted and traditional project-based instruction did not differ significantly on seventh-grade computer course achievement](no-ca-pbi-computer-achievement-difference.md) — related
 - [No statistically significant pairwise differences between IBL and traditional, PBL and traditional, or IBL and PBL learning outcomes](no-pairwise-differences-ibl-pbl-traditional.md) — a broader claim this one bears on
 - [A vocational class taught wireframing with project-based blended learning scored higher than a conventionally taught class, but it already had higher wireframe scores beforehand](pjbl-improves-wireframe-learning-outcomes.md) — related
+- [In the seventh-grade girls' aerobics cohort, final performance scores did not differ significantly between PBL and teacher-led classes](pbl-aerobics-final-performance-null.md) — related

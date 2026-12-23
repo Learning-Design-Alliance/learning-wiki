@@ -69,3 +69,4 @@ The protocol reports a subsequent RCT involving 12 classes (16 teachers) from 11
 - [IY TCM teachers implement higher rates of proactive classroom management strategies over time than control teachers](iytcm-teachers-more-proactive-strategies.md) — a narrower finding that bears on this claim
 - [The IY TCM program showed no significant effects on disruptive behavior or concentration problems in schools already implementing PBIS](iy-tcm-no-effect-disruptive-concentration.md) — related
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](iy-tcm-reduced-emotional-dysregulation.md) — reports the opposite
+- [Teachers delivering Papilio-6to9 rate pupils' emotional and behavioural problems slightly lower after the programme, but not three months later](papilio-6to9-lower-teacher-rated-problems-not-sustained.md) — related

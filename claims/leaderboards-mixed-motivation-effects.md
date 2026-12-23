@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: mixed
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: xu-et-al-2021
     resource: "https://doi.org/10.21203/rs.3.rs-607400/v1"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Leaderboard integration demonstrated an increase in student motivation (n = 32 studies). [→ Xu et al. 2021](#xu-et-al-2021)

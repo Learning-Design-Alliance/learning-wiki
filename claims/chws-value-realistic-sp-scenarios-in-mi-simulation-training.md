@@ -89,3 +89,5 @@ Problems in the article itself, found on checking this page against it: The inte
 - [SP scenarios with video reflection improve empathy and caring behaviors, but gaps persist between students' intended and observed behaviors](sp-empathy-caring-intent-observation-gap.md) — related
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — related
 - [Realism and validity ratings correlated positively with self-reported learning and engagement within both scenarios](realism-correlations-learning-engagement-vp-scenarios.md) — related
+- [Students perceived OSCE-based dispute-prevention training as more realistic and confidence-building, and the single group interview precluded group-by-group attribution](osce-perceived-realism-confidence-themes.md) — related
+- [Students reported increased preparedness for real-world engineering challenges, though a small minority expressed skepticism about the narrative's value](preparedness-gains-with-minority-skepticism.md) — related

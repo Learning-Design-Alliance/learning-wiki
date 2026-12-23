@@ -62,7 +62,7 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does an innovation's adoption and effect depend on the rest of the system it enters, beyond the innovation itself?* This table gathers the studies behind this claim and the 20 narrower claims that bear on it: **18 distinct studies** (5 qualitative, 5 theoretical, 4 review, 2 design, 1 causal, 1 associational), `q1`–`q2`, 2 of 18 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does an innovation's adoption and effect depend on the rest of the system it enters, beyond the innovation itself?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **17 distinct studies** (5 qualitative, 5 theoretical, 4 review, 1 causal, 1 design, 1 associational), `q1`–`q2`, 2 of 17 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
@@ -78,7 +78,6 @@ A public-domain ERIC digest from 2000, drawn from Ellsworth's book *Surviving Ch
 | Wiles 1986 | q1 · theoretical · r2 | i? | [A standing committee structure sustains middle school change despite personnel turnover](committee-structure-sustains-change-despite-turnover.md) (supports) |
 | [barrier-themes](https://doi.org/10.51388/20.500.12265/214) | q2 · qualitative · r2 | i? | [Core Teams identified communication challenges, school and district leadership turnover, a](inclusive-innovation-implementation-barriers.md) (qualifies) |
 | Hall 1978 | q2 · theoretical · r2 | i? | [Follow-up or post-implementation contact by change agents relates most strongly to adoptio](follow-up-contact-strongest-adoption-success-factor.md) (qualifies) |
-| [Rienties 2026](https://doi.org/10.1016/j.caeai.2026.100607) | q2 · design · r3 | i? | A pilot AIDA-supported induction course reached 354 new students and supported early-stage (qualifies) |
 | Trout 2021 | q1 · theoretical · r2 | i? | [Technical restorative practices implementation falls short when the adaptive components of](adaptive-shift-precedes-technical-restorative-success.md) (supports); [Relational elements — trust, voice and agency, and equity — are preconditions for restorat](relational-elements-precede-technical-restorative-results.md) (supports) |
 | [Roschelle 2021](https://doi.org/10.4324/9781315685779-7) | q1 · review · r3 | i? | [Inquiry environments are hard to scale because they are ambitious learning activity system](inquiry-environments-ambitious-systems-hard-to-scale.md) (supports) |
 | [Stoll 2006](https://doi.org/10.1007/s10833-006-0001-8) | q2 · review · r? | i? | [Educational reform's progress depends on teachers' individual and collective capacity and ](reform-progress-depends-on-teacher-and-school-capacity.md) (supports) |

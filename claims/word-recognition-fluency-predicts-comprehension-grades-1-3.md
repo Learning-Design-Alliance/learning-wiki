@@ -74,3 +74,4 @@ The paper reports, citing LRRC (2015), a grade-level moderator: accuracy predict
 - [Automatic word recognition frees resources for comprehension](automatic-word-recognition-frees-resources-for-comprehension.md) — related
 - [End-of-Grade-1 oral reading fluency status predicts later reading comprehension better than growth slope, though slope added to first-grade screening accuracy in one study](orf-status-beats-slope-for-prediction.md) — related
 - [NWEA claims MAP Reading Fluency's mechanisms of change are hypothesized to lead to all students reading fluently with comprehension](map-rf-theory-action-overarching-goal.md) — related
+- [Phonics-based curricula targeting decoding and fluency may be necessary beyond grades K-2 for third graders with word-recognition difficulties](phonics-beyond-k2-for-third-grade-struggling-readers.md) — related

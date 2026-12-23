@@ -48,3 +48,4 @@ Phase 1 of a within-subject experiment in which 58 third- and fourth-year univer
 - [Audio feedback shows major effects on interest, understanding, and remembering, and is judged most suitable for remembering](audio-feedback-most-suitable-for-remembering.md) — related
 - [Scale-transformation (breathing animation) visual feedback significantly raises perceived interest and preference compared with no feedback, but not understanding or remembering](scale-transformation-feedback-interest-preference-significant.md) — related
 - [Immersive VR conditions outperform 2D video on knowledge retention, and Game-VR yields the highest overall preparedness](game-vr-highest-preparedness.md) — related
+- [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — related

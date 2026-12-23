@@ -48,3 +48,4 @@ Spearman correlation analysis of subjective measures in the crossover trial: sub
 - [Knowledge gains and stress-marker responses did not differ significantly across gender, academic semester, or prior emergency-medicine, 3D, and VR experience](no-demographic-differences-vr-learning-outcomes.md) — related
 - [Baseline-corrected physiological stress markers during the learning phase showed weak, nonsignificant negative correlations with knowledge gains](weak-negative-correlation-eda-knowledge-gains.md) — related
 - [Students rated the VR format as significantly more effective for learning than the video seminar](vr-higher-estimated-learning-success-ratings.md) — related
+- [Self-reported academic stress and study habits show no significant correlation with physiological stress markers in final-year medical students during procedural simulation](self-reported-academic-stress-not-correlated-with-physiological-stress-simulation.md) — related

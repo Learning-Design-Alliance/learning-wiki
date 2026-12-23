@@ -129,3 +129,5 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [No effect of publication year on the math anxiety-performance link across 2000-2018](publication-year-no-moderation-math-anxiety-performance.md) — related
 - [Mathematics anxiety correlates negatively with mathematics performance, plausibly through avoidance and working-memory overload](math-anxiety-negative-performance-working-memory.md) — possibly the same claim (merge candidate)
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related
+- [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — a narrower finding that bears on this claim
+- [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) — related

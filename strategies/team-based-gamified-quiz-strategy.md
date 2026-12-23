@@ -64,6 +64,8 @@ The article recommends integrating gamification platforms such as Kahoot® into 
 - [Phase gamified activities from simple knowledge-retrieval games to complex platform-integrated tasks](phased-gamified-activity-progression.md)
 - [Integrate gamified approaches such as Kahoot! into nursing curricula and ongoing professional development](integrate-gamification-cme-recommendation.md)
 - [Use gamification as a complement alongside lecture-based teaching in health professions courses](gamification-complement-to-conventional-teaching-strategy.md)
+- [Use gamified clinical case resolution with immediate feedback videos as a complementary tool for reinforcing previously acquired knowledge](gamified-clinical-case-feedback-video-strategy.md)
+- [Blend gamified and worksheet activities: use Kahoot to spark motivation and worksheets for sustained text interaction](blended-gamified-worksheet-reading-strategy.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Within-group Sign Test for the 22 experimental students' pre-to-post change unde
 - Cl 002
 - [Students taught with GeoGebra®-based dynamic visualization achieved significantly higher post-test mastery of circle theorems than students taught with conventional instruction](geogebra-dynamic-visualization-higher-circle-theorem-posttest.md) — related
 - [Students perceived GeoGebra®-based dynamic visualization as enhancing conceptual understanding, reasoning, problem-solving and engagement in circle theorems](students-perceive-geogebra-enhances-circle-theorem-understanding-engagement.md) — related
+- [Senior high students' parabolic-functions performance rose significantly from pre-test to post-test after GeoGebra-supported instruction, with a large reported effect size, in one uncontrolled pre-post study](geogebra-parabolic-functions-pretest-posttest-gain.md) — related

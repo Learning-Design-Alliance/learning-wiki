@@ -56,3 +56,4 @@ Systematic review of 85 studies (12,595 children aged 3–6) following PRISMA me
 - [Digitalised task training shows highly inconsistent evidence, appearing particularly suited to improving working memory](digitalised-task-training-inconsistent-wm.md) — a narrower finding that bears on this claim
 - [Preschoolers' participation in physical activity during the day is associated with better self-regulation and inhibitory control](physical-activity-associated-self-regulation-preschoolers.md) — related
 - [The physical literacy intervention did not significantly impact behavioral self-regulation in preschoolers (IRR = 0.98, non-significant)](pl-intervention-null-behavioral-sr.md) — related
+- [Preschool children with more active outdoor play show better self-regulation, which is in turn associated with better academic achievement](active-outdoor-play-associated-self-regulation-preschool.md) — related

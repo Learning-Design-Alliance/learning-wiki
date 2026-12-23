@@ -76,6 +76,7 @@ Kagan structures operationalize [Active Learning](../principles/active-learning.
 - [Gallery walk with seller-buyer role play for product communication](gallery-walk-seller-buyer-product-communication.md)
 - [Small-group sharing discussions in heterogeneous teams to build communication skills and confidence](small-group-sharing-discussion-strategy.md)
 - [Implementation considerations for effective Think–Pair–Share](tps-effective-implementation-considerations.md)
+- [Assign defined roles in collaborative advanced-math tasks to channel engagement productively](assign-roles-collaborative-advanced-math-tasks.md)
 
 ## Examples
 - **Kagan Publishing & Professional Development** (https://www.kaganonline.com) — the source catalog of structures with training materials.

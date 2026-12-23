@@ -69,3 +69,4 @@ PLS-SEM structural model with the three psychological needs, measured after the 
 - [The P4C intervention showed no significant effect on competence, relatedness, or total need satisfaction](p4c-no-effect-competence-relatedness-need-satisfaction.md) — related
 - [Satisfaction of the need for competence does not incrementally predict work engagement beyond autonomy and relatedness](competence-no-incremental-engagement.md) — related
 - [Basic psychological need effects appeared in 46.6% of reviewed interventions, spanning satisfaction, thwarting, and support of competence, autonomy, and relatedness](bpn-effects-school-pa-interventions.md) — related
+- [Basic psychological need satisfaction predicted intrinsic motivation in AI-mediated vocabulary learning, with competence the strongest predictor](sdt-needs-predict-intrinsic-motivation-ai-vocabulary.md) — related

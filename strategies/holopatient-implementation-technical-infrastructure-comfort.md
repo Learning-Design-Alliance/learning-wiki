@@ -52,6 +52,7 @@ The article recommends that successful implementation of HoloPatient-based simul
 - [Design simulation tasks and equipment setup to keep virtual content in the comfort zone and minimize user discomfort](optimize-simulation-setup-for-hololens-comfort-zone.md)
 - [Visual-axis interactive instructional guidance via wireless AR/MR video-conferencing with educator-inserted 3D visual cues](visual-axis-interactive-instructional-guidance-strategy.md)
 - [Integrate VR into online education with user-friendly technology and training to maximize its educational benefits](vr-integration-user-friendly-training-strategy.md)
+- [Before MR-supported CPR practice, provide brief familiarization, calibration and headset-stability checks, accessible instructor guidance, and a fallback pathway for unstable MR overlay](mr-cpr-familiarization-and-fallback-strategy.md)
 
 ## Examples
 -

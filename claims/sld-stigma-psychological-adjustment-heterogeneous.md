@@ -55,3 +55,4 @@ Systematic review synthesis of 12 stigma studies (936 participants; 52 correlati
 - [SLD stigma effects on psychological adjustment appear in middle childhood as well as adolescence, and no discernible age pattern emerged across the reviewed studies](sld-stigma-effects-not-age-limited.md) — related
 - [Experimental stereotype threat effects in SLD samples are heterogeneous (Hedges's g 0.06–1.16), with effects more robust for motivation-related psychological outcomes than for cognitive or academic performance outcomes](sld-stereotype-threat-heterogeneous-effects.md) — related
 - [Stigma awareness is associated with higher academic anxiety and lower intrinsic motivation among elementary-age children](stigma-awareness-academic-anxiety-intrinsic-motivation-children.md) — related
+- [Students with higher self-esteem and self-efficacy report lower test anxiety](self-esteem-self-efficacy-inverse-test-anxiety-meta.md) — related

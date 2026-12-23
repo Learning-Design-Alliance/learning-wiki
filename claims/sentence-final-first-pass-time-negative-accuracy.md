@@ -52,3 +52,4 @@ GLMM analysis of sentence-final word measures in the eye-tracking experiment wit
 - [Reanalysis of the pre-target text (rereading time and revisit frequency) interacted significantly with consistency condition in predicting consistency judgement accuracy](pre-target-reanalysis-condition-interaction.md)
 - [Students who did not report the discrepancy in peer feedback showed longer first-pass reading times](non-reporters-longer-first-pass-reading-times.md) — related
 - [Reading for study produced a main memory advantage over reading for comprehension for target sentences](study-goal-memory-advantage.md) — related
+- [Longer time spent looking at new words in the first learning phase had only a very weak negative link with later meaning accuracy](early-fixation-time-weakly-negatively-correlated-with-word-meaning-accuracy.md) — related

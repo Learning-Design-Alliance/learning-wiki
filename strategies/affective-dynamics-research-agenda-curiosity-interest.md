@@ -53,6 +53,7 @@ The article recommends three methodological advances: complement self-report wit
 - [Combine subjective and objective multimodal measurement (self-report, facial expression, physiological data) to capture academic emotions during learning](multimodal-academic-emotion-measurement.md)
 - [Adopt multi-level, multimodal and observational research designs to study integrated regulation of learning](multimodal-ethnographic-regulation-research-strategy.md)
 - [Use motivation and study-strategy instruments specific to clinical practice when investigating clerkship learning](clinical-practice-motivation-questionnaire.md)
+- [Monitor professional identity and interdependence longitudinally with validated instruments at three points during the semester](longitudinal-piq-socs-monitoring-strategy.md)
 
 ## Examples
 -

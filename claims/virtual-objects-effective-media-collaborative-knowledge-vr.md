@@ -53,3 +53,4 @@ In the multimodal analysis of the three groups' collaborative VR geometry sessio
 - [Collaborative speech strongly co-occurs with actions on virtual objects and virtual hand gestures in shared VR geometry tasks](speech-co-occurs-with-actions-and-gestures-shared-vr.md) — related
 - [Physically or imaginatively manipulating objects during reading improves children's reading comprehension](moved-by-reading-object-manipulation-comprehension.md) — related
 - [A social collaborative VR-based construction safety education system enhances experiential safety learning](social-collaborative-vr-enhances-safety-learning.md) — related
+- [Story-based imaginative tasks prompted students to reason about physical and ecological constraints, engaging in basic hypothesis generation and causal reasoning](narrative-tasks-emerging-scientific-reasoning.md) — related

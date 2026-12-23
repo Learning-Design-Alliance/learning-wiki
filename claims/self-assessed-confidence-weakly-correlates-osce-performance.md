@@ -71,3 +71,4 @@ Multiple linear regression on the 27-student pilot sample comparing standardised
 - [Only about a third of students correctly estimated their OSCE performance, and self-assessment correlated only weakly with actual score (r=0.26)](self-assessment-overestimation-osce-r-026.md) — related
 - [Lecture-only students significantly overestimate their future catheterisation confidence, unlike simulator-practice and observer students](didactic-students-overestimate-future-confidence.md) — related
 - [Confidence in performing catheterisation rose significantly from pre-test to post-test in all teaching groups in a study reporting within-group changes without a comparison group](osce-examination-raises-procedural-confidence.md) — related
+- [Nursing students' self-rated competence correlates weakly with OSCE scores before the examination and moderately after it](self-rated-competence-osce-correlation-stronger-after-exam.md) — related

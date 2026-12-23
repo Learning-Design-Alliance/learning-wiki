@@ -70,3 +70,5 @@ Pre/post test-score analysis for the control group taught traditionally; the art
 - [Experimental students’ knowledge of professional cloud services for collaborative project work expanded after the experiment (2.36 to 3.72)](cl-pbl-cloud-services-knowledge-gains.md) — related
 - [Self-rated teamwork skills increased far more in the experimental group (2.04 to 3.4) than in the control group (2.0 to 2.14)](cl-pbl-cloud-teamwork-self-assessment-gains.md) — related
 - [The autonomy-supportive intervention program increased students' classroom engagement and decreased their disengagement over the semester](asip-improved-engagement-disengagement.md) — related
+- [Broadcasting and hosting students in a project-based class produced cross-platform content rated higher than that of students in a lecture-based class, after controlling for pretest scores](pbl-improves-cross-platform-content-creation.md) — related
+- [IT students in a project-based course averaged 83.4% on the course post-test, up from 67.0%, against 69.6%, up from 65.9%, for traditionally taught students](pjbl-academic-performance-gain-it-students.md) — related

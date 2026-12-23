@@ -54,3 +54,4 @@ This is the review's own methodological-limitation argument, offered without emp
 - [Machine learning models trained on homogenous Western datasets risk algorithmic bias and epistemological dissonance when deployed in nursing education in Asia and Africa](algorithmic-bias-western-trained-health-ai.md) — related
 - [AI writing platforms frequently misflag locally appropriate Pakistani English expressions as errors](ai-flags-pakistani-english-as-errors.md) — related
 - [Generative AI models trained predominantly on Western corpora risk reproducing and amplifying cultural biases in LMIC educational settings](western-corpora-cultural-bias-risk-lmic-ai.md) — possibly the same claim (merge candidate)
+- [AI speaking assessment trained mainly on certain varieties of English may disadvantage learners with other accents, a review argues](speech-scoring-may-disadvantage-underrepresented-english-accents.md) — related

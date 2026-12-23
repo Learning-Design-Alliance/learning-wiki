@@ -55,3 +55,4 @@ Primary-outcome analysis in a prospective, single-center randomized study of 89 
 - [Residents in the modified Peyton group report higher teaching satisfaction across all surveyed dimensions](modified-peyton-higher-satisfaction.md) — related
 - [Median OSCE total scores did not differ between multimodal-training and conventional-training residents](osce-median-scores-no-difference.md) — related
 - [Self-rated CVC competence increased across all 8 domains after technology-enhanced multimodal training (within-resident, uncontrolled)](self-rated-cvc-competence-increased-multimodal-training.md) — related
+- [Adding a flipped classroom to ECG drawing shows no significant difference in residents' ECG test scores compared with drawing alone](adding-flipped-classroom-to-ecg-drawing-no-significant-difference.md) — a narrower finding that bears on this claim

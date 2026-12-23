@@ -52,3 +52,4 @@ Four-wave autoregressive mediation model (T0 → T1 → T3, Cole–Maxwell frame
 - [Within-person change in perceived fairness mediates the longitudinal association between trust and learning motivation](within-person-fairness-mediates-trust-motivation.md) — related
 - [Time management partially mediates the relationship between self-regulation and academic self-efficacy (standardized indirect effect β = 0.44, bias-corrected 95% CI (0.17, 0.41))](tm-partial-mediation-sr-ase.md) — related
 - [Learning engagement partially mediates the relationship between social support and academic performance](learning-engagement-partial-mediation-social-support-academic.md) — related
+- [In a path model of college student-athletes, self-regulation statistically mediated the link between psychological interventions and academic performance](self-regulation-mediates-athlete-psychological-training-academic-performance.md) — related

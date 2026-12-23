@@ -62,3 +62,4 @@ Cross-sectional online survey of Ukrainian university students conducted Septemb
 - [Preexisting PTSD, perceived stress, and depression did not moderate physiological stress responses to AR simulation](preexisting-traits-no-moderation-ar.md) — related
 - [University students experienced elevated depression and anxiety symptoms during the COVID-19 pandemic, with elevated rates persisting at least 12 months beyond the acute phase](pandemic-elevated-depression-anxiety-university-students.md) — related
 - [Medical students show substantially higher anxiety prevalence than the general population across screening instruments](medical-student-anxiety-higher-than-general-population.md) — related
+- [Female teachers in conflict-affected settings show high prevalence of PTSD (22–35%), burnout (40–70%) and severe stress (over 70% in Ukraine)](female-teachers-conflict-ptsd-burnout-prevalence.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-23
 sources:
   - id: federico-izraelevitch-2016
     resource: "https://doi.org/10.22323/1.282.0342"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Several visited institutions organized their own outreach and training sessions with the donated detectors, most groups began interacting to share and analyze data, and unvisited universities built detectors from the Escaramujo design. [→ Federico Izraelevitch 2016](#federico-izraelevitch-2016)

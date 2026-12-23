@@ -65,7 +65,7 @@ Same penalized regression models. "SRL skills were substantially higher dup to 0
 
 
 ## Related Claims
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
 - [Elaboration was not correlated with goal attainment in MOOCs](elaboration-not-correlated-goal-attainment.md) — related
 - [SRL training programs targeting older students and students with lower prior academic achievement show larger effects on resource management strategies](student-characteristics-moderate-resource-management-effects.md) — related
 - [The four profiles differ in academic self-efficacy, time/study management, and effort regulation, with HL highest, but not in help seeking](profiles-differ-in-self-regulatory-resources-except-help-seeking.md) — related

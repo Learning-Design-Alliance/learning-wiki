@@ -54,3 +54,4 @@ The review reports, citing Voss et al. (2010), that evidence for domain-generic 
 - [Expert teachers' fixations are significantly more focused (less dispersed) than novices' when viewing classroom scenes, irrespective of video type](expert-fixations-more-focused-than-novices.md) — related
 - [Novices risk practicing motor skills incorrectly with mental simulation, while experts benefit across task types](ms-novice-expertise-risk.md) — related
 - [A motor skill learned from one point of view is best performed when the viewpoint during performance is the same](same-viewpoint-performance-film-motor-skill.md) — related
+- [Decision-making tests separate higher from lower skilled athletes better than tests of basic or higher general cognitive functions](decision-making-tests-differentiate-athlete-skill-better-than-general-cognition.md) — related

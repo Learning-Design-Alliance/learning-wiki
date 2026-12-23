@@ -78,3 +78,4 @@ Moderation analyses within the two randomized cohorts of the Strategic Resource 
 - [There seems to be no need to differentiate between female and male students in TSR research and interventions](tsr-outcome-links-similar-female-male-students.md) — related
 - [Treatment effects show limited heterogeneity by student gender, grade and baseline school exam performance](limited-heterogeneity-treatment-effects.md) — possibly the same claim (merge candidate)
 - [Exploratory analyses suggested the intervention effect was broadly consistent across gender, race/ethnicity, parental education, lunch status, and living arrangement, with caution urged because of unequal subgroup sizes](intervention-effect-consistent-across-demographics.md) — related
+- [The effect of the reappraisal intervention did not vary by institution type, gender, generation in college, or PEER status](reappraisal-effect-no-demographic-moderation.md) — related

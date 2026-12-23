@@ -48,3 +48,4 @@ Authors' summary comparison in the Discussion of the internet VWM study. The art
 - [The proportion of unbound features in VWM declines across childhood and increases across adulthood](unbound-features-decline-in-childhood-increase-in-adulthood.md) — related
 - [VWM performance improves from age 8 to a peak around age 20 and then declines steadily across adulthood](vwm-peaks-age-20-declines-across-adulthood.md) — related
 - [Higher education is associated with higher VWM ability but does not completely temper age-related memory decline](education-associated-with-vwm-but-not-tempering-decline.md) — related
+- [In a 10-minute adaptive VR object-location task, the share of young adults completing each level falls as the number of objects to remember rises](fewer-young-adults-complete-vr-object-location-levels-as-object-number-rises.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: olivia-de-los-santos-2025
     resource: "https://doi.org/10.3390/educsci15091174"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i2` medium
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i2` The omnibus linear model showed the residual critical thinking score was affected by the experimental group (F = 4.06, p = 0.04, η2 = 0.06). [→ Olivia de los Santos 2025](#olivia-de-los-santos-2025)
@@ -66,3 +67,6 @@ Post hoc Tukey contrast in the same quasi-experiment: the experimental group's m
 ## Related Claims
 - [The scientific-method-structured workshop also produced higher residual scientific thinking scores than the control workshop](scientific-thinking-workshop-higher-scientific-thinking-residual.md) — related
 - [Boys' residual critical thinking scores were higher than girls' across both workshop groups](boys-higher-critical-thinking-residual-than-girls.md) — related
+- [A fifth-grade class taught scientific thinking skills explicitly gained more in total critical thinking score than a class taught as usual](sct-intervention-improves-critical-thinking-total.md) — related
+- [A fifth-grade class taught five scientific thinking skills explicitly for 14 weeks scored higher on scientific thinking afterwards than a class taught as usual, but its larger gain was not statistically significant](explicit-sct-instruction-large-gains-primary.md) — related
+- [A fifth-grade class taught scientific thinking skills explicitly gained more than a class taught as usual mainly in questioning, with very small extra gains in hypothesis, experimentation and conclusions and none in observation](sct-gains-largest-questioning-hypothesis-conclusions.md) — related

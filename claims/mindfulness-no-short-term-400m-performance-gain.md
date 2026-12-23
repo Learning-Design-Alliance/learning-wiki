@@ -67,3 +67,5 @@ Problems in the article itself, found on checking this page against it: The arti
 - [A three-week pre-swim mindfulness program was followed by larger gains in self-reported basic and psychosomatic mental skills than standard training in youth swimmers](mindfulness-gains-basic-psychosomatic-skills-swimmers.md) — related
 - [The mindfulness group showed higher mean HRpeak and RPE across training sessions but markedly lower intra-subject and inter-session variability than controls](mindfulness-lower-internal-load-variability-swimmers.md) — related
 - [Self-rated cognitive mental skills were higher in the mindfulness group than in controls after adjusting for a large baseline difference, but controls' ratings also rose substantially](mindfulness-cognitive-skills-ancova-swimmers.md) — related
+- [Exploratory sex-based subgroup analyses found no significant group × sex interactions for any outcome](sex-subgroup-analyses-non-significant.md) — related
+- [200-m freestyle performance improved in both groups over 10 weeks, with no significant group × time interaction attributable to the intervention](swim-performance-both-groups-no-interaction.md) — related

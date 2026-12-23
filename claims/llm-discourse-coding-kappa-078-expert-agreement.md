@@ -63,3 +63,4 @@ Reliability validation of the LLM coding pipeline: an expert independently coded
 - [A multimodal LLM achieves 84% exact agreement with human consensus in detecting 20 binary computational-thinking sub-practices in student essays](llm-84-percent-agreement-ct-subpractices.md) — related
 - [The LLM-as-a-judge production scorer achieves substantial agreement with human rater majority vote (Cohen's kappa = 0.746, accuracy 92.3%)](l2-bench-judge-validation-kappa-0746.md) — related
 - [Coders judged that 78.6% of students' short pitches for a hands-on usability studies course pointed directly or indirectly to moving toward professional practice](reflective-pitches-78-6-percent-exceed-67-percent-threshold.md) — related
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

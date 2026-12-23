@@ -88,3 +88,4 @@ Frustration violated normality, so medians and a Wilcoxon signed-rank test were 
 - [Participants required approximately 36% perceived work effort (NASA TLX) to perform the VR scenario activities, with performance the highest-weighted subscale](nasa-tlx-36-percent-workload.md) — related
 - [Interactive support features reduce perceived cognitive load, with the full-feature interface lowest and the control highest on NASA-TLX](interface-features-reduce-cognitive-load-nasatlx.md) — related
 - [Avatar editing was the highest cognitive-load task (median 7 of 9), and case-solving cognitive load was significantly lower in the second year](avatar-editing-highest-cognitive-load.md) — related
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](mw-adaptive-vr-reduces-mental-workload.md) — related

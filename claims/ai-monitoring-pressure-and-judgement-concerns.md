@@ -64,3 +64,4 @@ Teacher quote (T3, 4 years of teaching, Help-Seeking/Giving Control) from the AI
 - [Students trust and respect teachers who support them as learners through clear lessons, monitoring, feedback, and individualized support, not teachers who act as buddies](students-want-teachers-supporting-as-learners.md) — related
 - [Controlling instructional practices undermine students' motivation, whereas supportive practices are associated with better adjustment and engagement](controlling-practices-undermine-motivation.md) — a broader claim this one bears on
 - [Some students found the greater freedom and reduced teacher direction unhelpful, preferring structure, planning time or their own judgement](some-students-found-greater-writing-freedom-unhelpful.md) — related
+- [Errors by an AI tutor make some eighth graders anxious and unsure whether the mistake is theirs or the tool's](ai-tutor-errors-student-anxiety-algebra-interviews.md) — related

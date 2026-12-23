@@ -71,6 +71,7 @@ Portfolios operationalize process-oriented writing instruction, which meta-analy
 - [Use formative quizzes, writing portfolios, and peer-feedback rubrics rather than relying only on a final examination](formative-assessment-toolkit-strategy.md)
 - [Use computational essays as semester-long projects with revision, portfolio-based assessment, or as a stepping stone to programming integration](computational-essays-teaching-and-assessment-uses.md)
 - [Weekly AI-writing reflection portfolio combining a draft, a ChatGPT-informed revision, and a reflective log](weekly-ai-writing-reflection-portfolio.md)
+- [Process-oriented evaluation requiring documented AI-work trails (prompts, outlines, drafts) to reduce shortcutting](process-oriented-ai-work-trail-strategy.md)
 
 ## Examples
 - **National Writing Project classrooms** — teachers routinely use working portfolios with revision memos and reflective letters as the core assessment of writing units ([nwp.org](https://www.nwp.org))

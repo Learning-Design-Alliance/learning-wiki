@@ -100,3 +100,4 @@ either alone](pairing-contextual-encounters-with-explicit-instruction-produces-s
 - [Quizizz-based gamification improved word memorization over traditional methods for intermediate learners](quizizz-gamification-better-memorization.md) — related
 - [A WWC practice guide rests its recommendation to teach academic vocabulary intensively across several days on six studies meeting WWC standards (five RCTs, one quasi-experiment)](academic-vocabulary-intensive-instruction-strong-evidence.md) — related
 - [Moderate learner agency in game-based learning yields better outcomes than no agency or high agency](moderate-agency-better-learning-outcomes.md) — related
+- [A strategy-embedded collaborative board game produced larger short-term grammar gains and more favourable motivation and anxiety changes than individual textbook self-study among international L2 English students](strategy-embedded-board-game-beats-textbook-grammar-self-study.md) — related

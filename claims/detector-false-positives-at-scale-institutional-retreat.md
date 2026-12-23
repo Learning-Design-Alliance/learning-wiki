@@ -87,3 +87,5 @@ Survey evidence the review cites for persistence in grading practice: instructor
 - [AI in accountability-oriented policy risks automated decision-making replacing human judgment and poor-quality data driving high-stakes decisions](aied-policy-automated-accountability-risks.md) — a broader claim this one bears on
 - [The author argues false negatives are potentially more damaging than false positives in promotion decisions](false-negatives-more-damaging-promotion.md) — related
 - [Nearly all tested tools misclassify at least some unmodified AI-generated text as human-written, and none detects all obfuscated AI-generated text](ai-detector-false-negatives-undetected-cases.md) — related
+- [Video-based authentication of written assignments assesses ownership of thinking more equitably than detector-led judgment, per the author's practice](video-authentication-assesses-ownership-not-conformity.md) — related
+- [Automated integrity indicators require corroboration, competent human review, reasons, and appeal; a detector score alone cannot establish authorship or intent](automated-indicators-require-corroboration-and-review.md) — related

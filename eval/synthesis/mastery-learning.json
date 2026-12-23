@@ -167,10 +167,6 @@
           "+"
         ],
         [
-          "engineering-rubric-low-scoring-reliability",
-          "+"
-        ],
-        [
           "explicit-rubric-conditions-reduce-ai-disagreement",
           "~"
         ],

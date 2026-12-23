@@ -64,3 +64,4 @@ Reliability/agreement analysis reported in the statistical analysis and Table II
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
 - [Inter-rater agreement across the four practical v-OSCE stations is good to excellent (ICC 0.83–0.93)](vosce-inter-rater-agreement-practical-stations.md) — related
+- The study's simulation-based assessment scales showed strong inter-rater reliability (kappa 0.977 pre, 0.952 post) — related

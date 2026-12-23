@@ -74,3 +74,4 @@ The synthesis's own strength-of-knowledge judgment in the section on the source 
 - [Existing STEM PLC research is methodologically weak by Standards of Evidence review, with no studies rated adequate, but collectively builds a supportive case for valued PLC effects](stem-plc-research-methodological-rigor-weak.md) — related
 - [Sociocultural contexts—school, professional community, policy, and society—shape teachers' motivational beliefs about TSRs](sociocultural-contexts-shape-tsr-beliefs.md) — related
 - [Participants reported learning outcomes of awareness of performance, improved attitudes towards the guideline, and increased self-efficacy beliefs](pa-learning-outcomes-awareness-attitudes-self-efficacy.md) — related
+- University students' participation in school-based STEM lessons — conducting observations, methodological analysis and digital tool practice — strengthened their pedagogical continuity and professional confidence as future teachers — related

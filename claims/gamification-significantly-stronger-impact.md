@@ -49,3 +49,4 @@ Moderator analysis of the gamification variable in the meta-analysis; Table 6 re
 - [Badges were the strongest predictor of learning outcomes among gamification elements (β = 0.54)](badges-strongest-predictor-hijaiyah-outcomes.md) — related
 - [Dialogue-based CALL practice has a significant medium effect on L2 proficiency development (d = 0.59)](dialogue-based-call-medium-overall-effect.md) — related
 - [Effects of gamification on task performance are mixed: minimal motivational features produced the greatest training effect in WMTrainer, and sound effects impaired visual search performance](mixed-effects-gamification-task-performance.md) — reports the opposite
+- [Learners using an app's learning-pal feature logged more vocabulary learning days than learners in a class without it](learning-pal-gamification-increases-vocabulary-learning-grit.md) — related

@@ -69,3 +69,4 @@ Pairwise comparisons within the repeated-measures MANOVA of 90 experimental and 
 - [Traditional classroom teaching showed no significant improvement in students' critical thinking ability over the same period](traditional-teaching-no-critical-thinking-gain.md) — related
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - [A teacher-implemented SRL narrative intervention increases elementary students' perceived competence relative to a comparison group, with a small effect size](srl-narrative-intervention-increases-perceived-competence.md) — related
+- Control-group students showed no statistically significant change in attitudes toward poetry over the intervention period — related

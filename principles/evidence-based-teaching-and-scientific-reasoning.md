@@ -23,7 +23,7 @@ sources:
 # Evidence-Based Teaching and Scientific Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 54 claims (31 for, 20 mixed, 3 against) · 51 studies (12 causal, 12 review, 10 theoretical, 8 associational, 4 qualitative, 4 design, 1 quant-synthesis), `q1`–`q4` · 1 of 51 report an effect size · 52 claims rest on one study
+> **Evidence** · 55 claims (31 for, 21 mixed, 3 against) · 52 studies (13 causal, 12 review, 10 theoretical, 8 associational, 4 qualitative, 4 design, 1 quant-synthesis), `q1`–`q4` · 2 of 52 report an effect size · 53 claims rest on one study
 
 ## Conditional relationship
 
@@ -172,6 +172,7 @@ Claims the earlier page cited, or that bear on the decision, that are used above
 - [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](../claims/elearning-breast-imaging-knowledge-gain.md) [+W] — attached 2026-12-02 from Moreira IC et al. (2015), which proposed "Use randomized controlled trials with pre- and post-knowledge tests to evaluate e-learning systems".
 - [Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer](../claims/package-anova-differences-no-top-performer.md) [~M] — attached 2026-12-02 from Jenkins et al. (2019), which proposed "Use empirically derived curricula guidance to improve preschool program consistency and effectiveness".
 - [In HSIS grantee fixed-effects models, children in Scholastic and HighScope classrooms outperformed children in Creative Curriculum classrooms on some academic subtests, while High Reach children scored worse on receptive vocabulary](../claims/hsis-grantee-fe-curricular-package-outcomes.md) [+M] — attached 2026-12-02 from Jenkins et al. (2019), which proposed "Use empirically derived curricula guidance to improve preschool program consistency and effectiveness".
+- [The one-on-one mentorship cohort scored significantly lower on the end-of-clerkship theoretical examination than the historical cohort-rotation cohort (mean difference −7.6, d = 0.93)](../claims/mentorship-cohort-lower-theoretical-exam-scores.md) [~W] — attached 2026-12-23 from Qian Liu (2026), which proposed "Future clerkship-model comparisons should employ concurrent controls and symmetrical outcome measures rather than single-cohort descriptive data".
 
 ## Objective and learner-valued goal
 
@@ -303,7 +304,7 @@ Philosopher Karl Popper proposed the criterion that separates scientific from un
 # Implement pedagogy based on research and data rather than untested theories that fit a favored philosophy
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 2 claims (2 for) · 3 studies (2 review, 1 causal), `q2`–`q3` · 0 of 3 report an effect size · 1 claim rests on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 The review's concluding recommendation is that the education field should choose pedagogy on the basis of research and data rather than adopting untested theories because they fit a romantic or progressive philosophy. It concludes the field "might be better off if we called Gardner's MI theory, multiple talents," and quotes Willingham's conclusion that "educators would likely do well to turn their time and attention elsewhere."

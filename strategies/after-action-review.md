@@ -74,6 +74,7 @@ AARs work because they force comparison between expected and observed outcomes, 
 - [Guide iteration with diagnostic questioning after failed tests](diagnostic-questioning-after-failed-tests.md)
 - [Run structured debrief sessions after each lesson module during teacher camps so teachers can reflect, adapt lessons, and surface needed adjustments](qcamp-teacher-debrief-sessions-strategy.md)
 - [Use structured reflection with guided question cues for observing, processing and future action](structured-reflection-question-cues.md)
+- [What, so what, now what guiding questions for clinical reflection](what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Examples
 - **U.S. Army training doctrine** — the original AAR format, run at soldier, team, and unit levels after every training exercise, with lessons rolled into the next iteration ([Army field guidance](https://armypubs.army.mil)).

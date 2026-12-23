@@ -49,3 +49,4 @@ Rank-aligned one-way ANOVA comparing main-test scores between the ChatGPT condit
 - [ChatGPT users showed a non-significant trend toward worse overall informal learning outcomes than Google Search users over 8 days](chatgpt-worse-informal-learning-outcome-trend.md) — related
 - [Brain connectivity during essay writing systematically scales down with the amount of external support, with Brain-only strongest, Search Engine intermediate, and LLM weakest](brain-connectivity-scales-down-with-external-support-essay-writing.md) — related
 - [ChatGPT condition had no main effect on collaborative interdisciplinary problem-solving or engagement](chatgpt-condition-no-main-effect.md) — related
+- [The search-engine group significantly outperformed the GenAI group on writing novelty](genai-novelty-gain-smaller.md) — related

@@ -53,6 +53,7 @@ This strategy responds to the finding that restrictive laboratory hours block se
 - [Schedule flexible online learning with weekend and evening sessions to support participation alongside clinical training](flexible-online-scheduling-weekend-evening-sessions.md)
 - [Use simulation technologies and skills labs to accelerate learning when operative exposure is reduced](simulation-skills-labs-reduced-operative-exposure.md)
 - [Schedule online events on weekends, evenings or holidays to avoid clashes with participants' own online sessions](schedule-online-events-weekends-evenings-holidays.md)
+- [Use an online appointment and self-service reservation system to extend skills practice beyond class hours](online-appointment-laboratory-practice-strategy.md)
 
 ## Examples
 -

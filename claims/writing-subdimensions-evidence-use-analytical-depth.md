@@ -68,3 +68,4 @@ Same subdimensional ANCOVA set; argument structure and coherence effects still s
 - [Posttest academic writing quality differed across multimodal GenAI, text-based GenAI and no-GenAI classes, with a larger multimodal-over-text difference for writing quality (d = 0.46) than for self-reported CT dispositions (d = 0.34)](multimodal-genai-writing-quality-main-effect.md) — a broader claim this one bears on
 - [Multi-modal instruction within ABSI improved both multi-modal representation coherence and argument quality scores](absi-multimodal-improves-coherence-and-argument-quality.md) — related
 - [Multi-modal representation coherence scores strongly correlate with argument quality scores](multimodal-coherence-correlates-argument-quality.md) — related
+- [Classes given structured GenAI guidance scored higher on the second assignment, most clearly on analytical depth, as a descriptive contrast](structured-guidance-higher-second-assignment-descriptive.md) — related

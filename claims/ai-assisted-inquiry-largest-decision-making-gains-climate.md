@@ -56,3 +56,4 @@ Quasi-experimental three-group pretest-posttest study with 270 secondary student
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
 - [Both instructional groups improved significantly from pre-test to post-test, with larger gains in the generative AI-supported group](genai-geometry-within-group-gains.md) — related
+- [Students with an LMS-embedded intelligent learning assistant scored higher at post-test on visual literacy, infographic interpretation and decision-making than students in intact classes without it](smart-assistant-post-test-group-differences.md) — related

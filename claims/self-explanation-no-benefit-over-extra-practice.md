@@ -58,3 +58,4 @@ Order × Explanation Condition interaction (Fs < 1), indicating that self-explan
 - [Adding diagram application explanations to practice showed no additive learning benefits over diagram interaction alone](diagram-application-explanations-no-additive-benefit.md) — related
 - [Incorrect solutions in worked examples did not affect near transfer in either experiment](incorrect-solutions-no-near-transfer-effect.md) — related
 - [No reliable main effects or interaction on the chapter exam, with a marginal LSD advantage for complete self-explanation over complete paraphrase](hausmann-vanlehn-se-exam-null-marginal-lsd.md) — related
+- [Between-condition differences in learning gains were not attributable to instructional time-on-task alone](prompting-gains-not-attributable-to-time-on-task.md) — related

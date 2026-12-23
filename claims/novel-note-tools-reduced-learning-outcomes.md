@@ -54,3 +54,5 @@ Between-subjects experiment in which participants studied an online Causal and S
 - [Paste-only note-taking was the most learning-efficient tool in the study](paste-most-learning-efficient-note-tool.md) — related
 - [The click-select interface received higher user satisfaction ratings than the recommendation and unrestricted interfaces](click-select-highest-user-satisfaction.md) — related
 - [The note-taking treatment showed no significant effect on test performance, with review benefiting only the click-select and unrestricted conditions](no-learning-advantage-note-taking-treatments.md) — related
+- [Allowing copy-paste in an online note-taking tool is associated with greater forgetting on free-response questions over one week](copy-paste-notes-greater-one-week-free-response-forgetting.md) — related
+- [Paper, a typed note tool and a typed tool with copy-paste do not differ significantly on any single multiple-choice or free-response test of an online module](note-taking-medium-no-difference-individual-tests-online-module.md) — related

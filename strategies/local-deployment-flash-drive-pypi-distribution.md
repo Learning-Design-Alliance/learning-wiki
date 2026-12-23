@@ -49,6 +49,7 @@ To make the materials accessible where internet is slow or geographically limite
 - [Platform Agnostic Design](platform_agnostic_design.md)
 - [Use board games rather than web-based games for health promotion in communities with limited internet or computer access.](board-games-for-low-connectivity-health-promotion.md)
 - [Adapt teacher digital-literacy training to low-connectivity contexts using offline or hybrid modalities and expand to new regions and levels](offline-hybrid-adaptation-rural-teacher-training.md)
+- [Scale low-bandwidth, flexible hybrid and digital CPD programs for displaced female teachers](hybrid-digital-cpd-displaced-female-teachers-strategy.md)
 
 ## Examples
 -

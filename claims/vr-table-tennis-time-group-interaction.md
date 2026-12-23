@@ -57,3 +57,4 @@ Mixed ANOVA with time (pre/post) as within-subjects and group (VR vs control) as
 - [VR tennis training produces a smaller but significant pre-to-post gain in flow experience than traditional training (g = 0.45)](vr-tennis-training-greater-flow-gains.md) — related
 - [Mixed ANOVA found no significant interaction between serious game and session and no significant main effects for session or group](no-interaction-or-main-effects-serious-game-session.md) — related
 - [VR tennis training produces larger pre-to-post gains in intention to use than traditional training (g = 0.61)](vr-tennis-training-greater-intention-to-use-gains.md) — related
+- [Concentration performance improves significantly over time in both table tennis and control groups, but not differentially between them](table-tennis-concentration-time-effect-no-interaction.md) — related

@@ -59,3 +59,4 @@ Multiple regression on pooled data from 17 students; VIF values for both predict
 - [Attitude and enjoyment are the most important factors influencing students' usage intention of online mathematical assessments, while perceived usefulness has no direct effect on intention](attitude-enjoyment-predict-usage-intention-maths-eassessment.md) — related
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — a narrower finding that bears on this claim
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related
+- [Perceived usefulness and perceived ease of use predicted attitudes toward IRS whereas prior technological experience did not](tam-predictors-irs-attitudes-efl.md) — related

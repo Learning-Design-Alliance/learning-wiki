@@ -54,6 +54,7 @@ The article's recommendation is that "GeoGebra software is recommended for teach
 - [Use GeoGebra-supported pair work with teacher-as-facilitator scaffolding in circle lessons](geogebra-pairwork-facilitator-strategy.md)
 - [Use dynamic mathematics software with guided discovery for math topics students find difficult](dynamic-software-guided-discovery-difficult-topics.md)
 - [Equip classrooms with visualization software such as CAS and DGS so students construct their own knowledge of hard concepts](cas-visualization-classrooms-for-hard-concepts.md)
+- [Adopt dynamic visualization tools like GeoGebra for parabolic and algebraic topics with teacher training, learner-centered group work, and adequate ICT facilities](integrate-geogebra-dynamic-visualization-mathematics-strategy.md)
 
 ## Examples
 -

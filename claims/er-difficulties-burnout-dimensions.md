@@ -63,3 +63,5 @@ Pooled random-effects correlations between ER difficulties and the three burnout
 - [Reported effect sizes for students in a cognitive-behavioral anxiety programme were medium for self-efficacy, burnout, vigor and performance and small for dedication, in a non-randomised study](pooled-effect-sizes-034-to-068.md) — related
 - [A 12-week IBSR program reduces teacher emotional exhaustion more than a passive control over the same period](ibsr-reduces-teacher-emotional-exhaustion.md) — related
 - [Emotional burnout and atychiphobia are each negatively correlated with clinical skill performance among nursing students](burnout-atychiphobia-negatively-correlated-clinical-skill.md) — related
+- [Pre-service teachers who used more positive self-instruction during an internship reported less emotional exhaustion and more engagement](positive-self-instruction-lower-exhaustion-higher-engagement-internship.md) — related
+- [Teachers with higher self-efficacy report less burnout](teacher-self-efficacy-lower-burnout-synthesis-of-syntheses.md) — related

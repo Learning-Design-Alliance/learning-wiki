@@ -63,9 +63,12 @@ Well-scaffolded PBL consistently outperforms unscaffolded inquiry and often matc
 - [Motivational Scaffolding](../patterns/motivational-scaffolding.md): carries out Scaffold the task
 
 ## Related Strategies
+
 - [Case-Based Learning](../patterns/case-based-learning.md) — a scaffolded variant of PBL using structured cases instead of open problems
 - [Direct Instruction](../patterns/direct-instruction.md) — the comparison condition; scaffolding in PBL borrows its explicitness for the inquiry process itself
 - [Cognitive Apprenticeship](../patterns/cognitive-apprenticeship.md) — supplies the modeling–coaching–fading arc that PBL scaffolds implement
+- [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](explicit-reflective-scaffolded-inquiry-historical-experiment.md)
+- [Scaffold inquiry tasks by breaking them into small sequential subtasks embedded with CT fire-up questions, and support self-assessment with modelling and guidance](ct-fire-up-question-scaffolding-strategy.md)
 
 ## Examples
 - **[PBL at Maastricht University](https://www.maastrichtuniversity.nl)** — the seven-step Maastricht method structures every tutorial session (clarify terms, define problems, brainstorm, structure learning goals, self-study, synthesize), with a trained facilitator fading over the curriculum.

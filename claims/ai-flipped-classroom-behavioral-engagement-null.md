@@ -57,3 +57,6 @@ The review reports, citing Hava (2021), that "behavioral engagement showed no si
 - [PBL and flipped classrooms frequently show better post-test performance and knowledge retention than traditional methods](pbl-flipped-better-post-test-performance.md) — related
 - [A little-and-often assessment approach enhances learner engagement and achievement in flipped classrooms](little-and-often-assessment-enhances-engagement-achievement.md) — related
 - [Students given AI-assisted microlearning reported higher cognitive, behavioral, emotional and social engagement than students given traditional online materials](ai-microlearning-engagement-components.md) — related
+- [In interviews, students taught Chinese with AI support described more active, reflective and relaxed participation than students in a traditionally taught class described](ai-classroom-engagement-experience-themes.md) — related
+- [No significant difference in students' cognitive engagement between the OQFC and CFC models](oqfc-cognitive-engagement-no-difference.md) — related
+- [An online quiz-based flipped classroom model increased students' behavioural, agentic, and emotional engagement compared with a conventional flipped classroom over an 8-week ICT class experiment](oqfc-increased-behavioural-agentic-emotional-engagement.md) — related

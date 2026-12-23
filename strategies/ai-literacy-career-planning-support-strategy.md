@@ -57,6 +57,7 @@ Based on its findings, the article recommends that universities offer programs t
 - [Integrate AI assistance into structured radiology residency curricula to enhance diagnostic proficiency and accelerate skill acquisition](ai-into-radiology-residency-curricula.md)
 - [Integrate emotional development programs that incorporate emerging technology into university curricula](integrate-emerging-technology-ei-programs-university-curricula.md)
 - [Universities support career planning through dedicated courses, industry internships, and resource support](university-career-planning-course-internship-resources.md)
+- [Recommendations for the AI-EFL field: teacher training on digital literacy, investigation of learner obstacles, and management and supervision of AI integration](ai-efl-teacher-training-supervision-recommendations.md)
 
 ## Examples
 -

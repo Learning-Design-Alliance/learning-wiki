@@ -55,6 +55,7 @@ The article recommends that teacher-education programs use generative AI to auto
 - [Implement GenAI literacy in teacher education through a scaffolded four-step approach](scaffolded-genai-literacy-implementation-strategy.md)
 - [A teacher-enactment protocol of generating, checking and revoicing AI material before and during lessons, keeping mathematical work with learners](teacher-mediated-ai-enactment-protocol.md)
 - [Combine AI interventions with traditional pedagogical approaches to balance cognitive benefits against over-reliance](balance-ai-integration-with-traditional-pedagogy.md)
+- [Integrate AI tools through structured pre-class, in-class, and after-class workflows while keeping the teacher in a filtering and adaptation role](structured-ai-workflow-teacher-filtering-strategy.md)
 
 ## Examples
 -

@@ -48,3 +48,4 @@ In the pilot RCT, the trained groups' modified OSATS checklist scores more than 
 - [Remote MTU training produced procedural performance gains comparable to face-to-face training, with no significant difference between the two delivery modes](mtu-remote-training-comparable-shows-how.md) — related
 - [Skill retention one week after training did not differ significantly between remote, face-to-face, and control groups](no-retention-difference-three-groups.md) — related
 - [Classic procedural assessment indicators (global rating scale, checklist, execution time) show no intergroup difference despite process-level gains from process-oriented feedback](classic-indicators-miss-process-level-gains.md) — related
+- [Immediately trained learners outperform waitlisted untrained learners at posttest, and skills are sustained one month after training](immediate-training-outperforms-waitlist-at-posttest.md) — related

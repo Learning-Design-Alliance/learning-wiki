@@ -63,6 +63,7 @@ Focused-attention practices improve the attentional conditions for learning rath
 - Check-ins — a related brief routine that surfaces emotional state rather than training attention
 - Chunking — the complementary load-side intervention: focused attention manages the learner's arousal, chunking manages the material's demand
 - [Use exhale-dominant and inhale-dominant breathing to tune alertness to the calm-alert range for learning](breathing-techniques-tune-alertness.md)
+- [Fifteen-minute paced breathing with exhaled cue words before competition](paced-breathing-exhaled-cue-words-pre-competition-athletes.md)
 
 ## Examples
 - **[MindUP](https://mindup.org)** — Published K–8 curriculum built around a daily 3-minute "Core Practice" of breath and listening anchoring before academic lessons.

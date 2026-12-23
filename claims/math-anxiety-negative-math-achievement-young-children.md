@@ -58,3 +58,5 @@ Cross-sectional correlational study of 162 second and third graders using hierar
 - [Math anxiety predicts mathematics achievement in linear regression (R2=.357)](math-anxiety-predicts-achievement-regression.md) — related
 - [Math anxiety negatively correlates with math performance, controlling for general anxiety and word task performance](math-anxiety-underperformance-partial-correlation-daker-2023.md) — related
 - [The affective dimension of mathematics anxiety is more strongly negatively correlated with mathematics achievement than the cognitive dimension in school students](affective-dimension-more-negative-achievement-correlation.md) — related
+- [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — related
+- [Parents' anxiety about their child's mathematics education predicts lower mathematics achievement in third graders, beyond parents' general and mathematics anxiety](parental-mathematics-education-anxiety-predicts-lower-child-achievement.md) — related

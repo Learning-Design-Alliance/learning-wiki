@@ -47,3 +47,4 @@ Finding from the qualitative process evaluation of six intervention schools. In 
 ## Related Claims
 - [Mixed-ability groups generated a broader range of RSMs than all-low and all-high ability groups, relating to better uptake of the canonical formula](mixed-ability-groups-broader-rsm-range.md) — reports the opposite
 - [Whether individual or peer practice works better with ASR-based pronunciation training is unsettled: one study found individual work best, a meta-analysis found peer practice gave larger effects](individual-work-best-asr-pronunciation-training.md) — related
+- [A third-grade reading intervention taught in groups of three to four raised reading scores for students near the cutoff, though group size itself was not tested](small-group-3-4-intervention-effective-third-grade.md) — related

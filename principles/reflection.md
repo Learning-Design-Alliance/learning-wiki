@@ -190,6 +190,7 @@ Better reflections, higher course exams, changed practice, and delayed or transf
 - [5P reflection model for the GenAI era](../designs/5p-reflection-model-genai-era.md) — a five-stage iterative reflection cycle for students working with GenAI tools
 - [Use AI coach prompts for structured reflection and premortems to build metacognition](../strategies/ai-coach-reflection-premortem-strategy.md)
 - [Design future interventions that nudge students toward exploratory, reflective practice behaviors (many sets/unsets with deliberate pacing) in open-ended tasks](../strategies/nudge-toward-reflective-exploration-behaviors.md)
+- [What, so what, now what guiding questions for clinical reflection](../strategies/what-so-what-now-what-guiding-questions-clinical-reflection.md)
 
 ## Key Sources
 - Schon, D. A. (1983). *The reflective practitioner*. Basic Books.

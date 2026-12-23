@@ -67,3 +67,4 @@ HRV analysis of time-domain (RMSSD) and frequency-domain (VLF) parameters in the
 - [Frequency-domain HRV features differ by course: Assembly shows high VLF and HF activation while PE has the lowest HF value](frequency-domain-hrv-course-differences.md) — related
 - [Combined breathing and mindfulness training reduced police cadets' resting heart rate more than routine instruction, while the falls after breathing or mindfulness training alone were within-group changes only](psychological-skills-training-reduces-heart-rate-police-cadets.md) — related
 - [Heart rate rises significantly under mental low demand; the mental high effect fails Bonferroni correction, possibly masked by reduced physical activity](heart-rate-mental-demand-ivr-partially-masked.md) — related
+- [Motor imagery temporal congruency (IMIP) remained stable across graded acute-stress conditions in trained police officers](motor-imagery-imip-stable-under-acute-stress-police.md) — related

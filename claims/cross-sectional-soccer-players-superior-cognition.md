@@ -66,3 +66,4 @@ The review's report of between-sport comparisons, attributed to cited studies. I
 ## Related Claims
 - [A 10-week cognitive-motor training protocol produced better planning and visual search than motor training alone in young soccer players](cognitive-motor-training-beats-motor-alone.md) — a narrower finding that bears on this claim
 - [Sport-specific disciplines relate to distinct executive functions: tennis and football with inhibitory control and working memory, with a larger tennis association in males](sport-disciplines-executive-functions-tennis-football.md) — related
+- [VR table tennis or soccer classes with an AI coach are followed by greater gains in 2-back working-memory accuracy than the same sports in person, in adolescents with excess body weight](vr-sports-classes-2-back-accuracy-versus-physical-sports.md) — related

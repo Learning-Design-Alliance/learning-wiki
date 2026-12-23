@@ -49,6 +49,7 @@ Based on the finding that students revise more actively with AI-attributed feedb
 - [Implement AI in assessment as a hybrid support tool for low-stakes, formative stages while humans retain final grading authority](hybrid-ai-human-assessment-implementation.md)
 - [Help learners develop an informed understanding of AI feedback affordances and limitations, and moderate feedback quantity and tone](address-ai-feedback-attitudes-strategy.md)
 - [Integrate AI feedback as a supportive resource within process-oriented drafting cycles, with explicit guidance on critical evaluation](ai-feedback-process-writing-integration-strategy.md)
+- [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
 
 ## Examples
 -

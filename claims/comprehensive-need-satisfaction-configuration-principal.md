@@ -56,3 +56,4 @@ Sufficiency analysis in the fsQCA identified three configurations for high learn
 - [In EERs, autonomy, competence, and relatedness are each supported by specific design features per self-determination theory](eer-sdt-needs-design-features.md) — related
 - [The autonomy-supportive physics unit fostered need satisfaction, positive achievement emotions, and learning behaviors, and reduced negative emotions](autonomy-support-fosters-need-satisfaction-emotions-behaviors.md) — related
 - [Student online engagement (cognitive, emotional, behavioral) positively predicts learning performance and satisfaction](online-engagement-predicts-performance-satisfaction.md) — related
+- [Basic psychological need satisfaction predicted intrinsic motivation in AI-mediated vocabulary learning, with competence the strongest predictor](sdt-needs-predict-intrinsic-motivation-ai-vocabulary.md) — related

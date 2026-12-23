@@ -52,3 +52,4 @@ IES-R survey of 491 students; "44.2% (р = 0.001) of all medical students had hi
 - [In multiple regression, GPA was negatively associated with stress but positively associated with hyperarousal, anxiety, and depression, while intrusion and avoidance showed no significant influence](regression-stress-negative-hyperarousal-positive-gpa.md) — related
 - [PTSD symptoms showed the least negative association with academic performance among the mental health problems measured](ptsd-least-academic-association.md) — related
 - [After 18 months of war, a majority of Ukrainian medical students in rear areas self-reported signs of stress, anxiety, and depression on the DASS-21](war-stress-anxiety-depression-prevalence-ukrainian-medical-students.md) — related
+- [Female teachers in conflict-affected settings show high prevalence of PTSD (22–35%), burnout (40–70%) and severe stress (over 70% in Ukraine)](female-teachers-conflict-ptsd-burnout-prevalence.md) — related

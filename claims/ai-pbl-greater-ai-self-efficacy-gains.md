@@ -51,3 +51,5 @@ Secondary-outcome analysis of the randomized trial using the 22-item AI Self-Eff
 - [Reading motivation improved in both groups after the intervention, with a larger (non-significant) gain in the AI-PBL group](arms-both-groups-improved-no-between-group-difference.md) — related
 - [PBL with professional cloud tools produced significantly higher post-test programming scores than traditional instruction](cl-pbl-cloud-posttest-significant.md) — related
 - [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related
+- [Vocational entrepreneurship students taught with AI-enhanced instruction made larger business-plan score gains than students in non-randomised comparison classes (d = 0.50)](ai-enhanced-larger-business-plan-gains-vocational.md) — related
+- [Malaysian university students in a Chinese class using generative AI tools reported larger gains in self-efficacy over three months than students in a class taught traditionally](ai-supported-instruction-self-efficacy-gains-cfl.md) — related

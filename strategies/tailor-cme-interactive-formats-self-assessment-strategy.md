@@ -59,6 +59,7 @@ Based on the observed subgroup preferences, the authors recommend adapting CME/C
 - [Keep communication skills training flexible and responsive to each physician's evolving learning goals and prior skills](flexible-training-individual-learning-goals.md)
 - [Include oral health care topics in physicians' CME programs and medical curricula to promote oral health](include-ohc-topics-in-cme-and-curricula.md)
 - [Adapt case report formats to the learner's clinical experience level](experience-adapted-case-report-formats.md)
+- [Improve eLearning uptake and completion via profession-tailored module assignment, CPD-aligned certificates, and targeting early-career transition points](cpd-certificates-and-tailored-assignment-strategies.md)
 
 ## Examples
 -

@@ -58,3 +58,4 @@ Experimental study of 4th-year medical students at KSAU-HS Jeddah assigned by PB
 - [VR group outperformed lecture group on MCQ learning performance (d = 1.00)](vr-outperformed-mcq-learning.md) — related
 - [VR-360 education did not produce greater RT knowledge gains than conventional nurse-led education when guideline-based structured education was already provided](vr360-education-no-knowledge-advantage-radiation-therapy.md) — related
 - [Video instruction plus facilitated peer discussion outperformed collaborative 360° VR on immediate abdominal-examination checklist performance](video-discussion-outperforms-collaborative-vr-checklist.md) — related
+- [Nursing students in classes using AI-script simulation with structured debriefing scored modestly higher on a theory knowledge test than lecture classes](ai-script-simulation-3c-debriefing-nursing-knowledge-test-modestly-higher.md) — related

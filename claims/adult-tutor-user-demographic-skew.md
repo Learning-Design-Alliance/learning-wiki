@@ -52,3 +52,4 @@ Descriptive demographic comparison of tutor users versus non-users among 3,510 s
 - [240 voluntary participants completed the full app session, predominantly female and mostly aged 21-30](240-participants-completed-app-session.md) — related
 - [Newly developed digital learning tools increase student motivation, enjoyment and engagement, but participation is usually voluntary and skewed toward senior students](digital-tools-increase-motivation-engagement-voluntary-participation.md) — related
 - [LLM learners are younger, more likely male, and score higher on technology affinity than non-learners](llm-learners-younger-male-higher-tech-affinity.md) — reports the opposite
+- The MUPWAM sample is predominantly female (about 60%), with mean age 21.4 years, drawn across academic years and four discipline clusters — related

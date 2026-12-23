@@ -52,3 +52,4 @@ Friedman's Two-way ANOVA on the individual learning group's pretest and posttest
 - [Collaborative and individual iVR learning show no statistically significant difference in learning gain or speed gain](no-significant-difference-collaborative-individual-ivr-gains.md) — related
 - [Students learning collaboratively in iVR reported higher use of cognitive resources than students learning individually in iVR](collaborative-ivr-higher-use-of-cognitive-resources.md) — related
 - [Collaborative learning in immersive VR produced significantly higher use of cognitive resources than individual learning in a geography study](collaborative-vr-higher-cognitive-resources.md) — related
+- [Distance students' test scores rose from pre-test to post-test after a session in immersive virtual reality and after a session on Zoom](distance-students-knowledge-rose-both-vr-and-zoom-sessions.md) — a narrower finding that bears on this claim

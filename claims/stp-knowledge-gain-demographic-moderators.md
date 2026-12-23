@@ -56,3 +56,5 @@ Secondary demographic analysis (Mann-Whitney and Kruskal-Wallis tests) of knowle
 - [Intervention effectiveness is moderated by demographics: younger, less experienced, female, and Bachelor's-degree nurses improved more](demographics-moderate-nontechnical-skill-intervention-effect.md) — related
 - [Female medical undergraduates had higher total EI scores than males](females-higher-ei-scores-medical-undergraduates.md) — related
 - [Male students scored significantly lower than female students on assignment scores](male-students-lower-assignment-scores.md) — related
+- [After a blended stroke rehabilitation CPD programme, physiotherapists rated their knowledge and skills higher than before, particularly for interventions requiring minimal or no equipment](blended-cpd-improved-self-perceived-knowledge-low-equipment-interventions.md) — related
+- [Self-perceived knowledge of stroke assessment scales and outcome measures rose significantly from pre- to post-in-person training](stroke-assessment-scales-knowledge-gains-myanmar.md) — related

@@ -14,7 +14,7 @@ grain_size: course
 # Integrated Spiral Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (10 for, 12 mixed, 7 against) · 26 studies (7 causal, 7 design, 6 associational, 5 qualitative, 1 review), `q1`–`q3` · 2 of 26 report an effect size · 29 claims rest on one study
+> **Evidence** · 30 claims (11 for, 12 mixed, 7 against) · 27 studies (8 causal, 7 design, 6 associational, 5 qualitative, 1 review), `q1`–`q3` · 3 of 27 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 
@@ -99,12 +99,14 @@ This pattern is scoped to restructuring content across disciplines. It is not a 
 5. **Integrate assessment** (Certify): [Summative Assessment](../elements/summative-assessment.md). Assesses learners on combined, cross-disciplinary performance rather than isolated subject exams.
 
 ## Further evidence, not yet read against this model
+
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [Section-count distributions show (S) and (P) checkpoints interleaved throughout the application-heavy phase and across course parts](../claims/section-counts-show-interleaved-checkpoints.md) [~W]
 - [Philanthropic Studies case: ePortfolio moved from a capstone-only final project (2013) to four courses (by 2017), described as the foundation for fully integrating it into the curriculum](../claims/philanthropic-studies-epportfolio-curricular-integration.md) [~W]
 - [Thematic analysis of program director comments yields four themes, with many directors identifying formal goals of care teaching as a curricular gap](../claims/gcc-teaching-themes-program-director-survey.md) [~M]
 - [Student satisfaction with pharmacology content on the AAMC Graduate Questionnaire showed an upward trend from 2015 that continued to increase after the 2017 curriculum redesign](../claims/gq-pharmacology-satisfaction-upward-trend.md) [+M]
 - [First-year students exposed to a new curriculum outperformed old-curriculum counterparts in basic sciences on pooled pretested Progress Test items](../claims/new-curriculum-basic-sciences-pooled-superiority.md) [~M]
+- [After the course, SEMc students scored higher than non-randomised controls on a knowledge test (d = 2.15) and rated their own skills (d = 2.66) and confidence (d = 1.42) higher](../claims/semc-post-test-between-group-superiority.md) [+W] — attached 2026-12-23 from Liu Guochun et al. (2026), which proposed "Embed SEM competencies as an integrated thread within existing curricula rather than adding a standalone block".
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): organizes learning around problems for small groups. This pattern restructures the whole sequence of disciplines and adds spiral revisits and integrated assessment, and may use problem-based cases as its delivery.

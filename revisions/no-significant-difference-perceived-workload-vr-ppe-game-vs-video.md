@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md
+---
+
+# Revision history: [claims/no-significant-difference-perceived-workload-vr-ppe-game-vs-video](../claims/no-significant-difference-perceived-workload-vr-ppe-game-vs-video.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4407770659 (Personal Protection Equipment Training as a Virtual Reality Game in Immersive Environments: Development Study and Pilot Randomized Controlled Trial) via eval_harness.py + ingest_extractions.py

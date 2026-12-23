@@ -65,3 +65,4 @@ Preliminary intra-class correlation analysis of the one-week lesson-to-lesson da
 - [Academic measures show more within-day variance than non-academic measures, which instead show more between-student variance](academic-more-intraday-variance-than-nonacademic.md) — related
 - [Variability in motivation and engagement between school days, and between weeks, is small](minimal-between-day-between-week-variance.md) — related
 - [Emotional engagement differed significantly across academic majors, while behavioral and cognitive engagement did not](emotional-engagement-major-differences.md) — related
+- [Erica's engagement fluctuated sharply within lessons, spiking off-task (33%) during extended whole-class segments while remaining actively engaged during the small-group portion](within-lesson-engagement-fluctuation-by-setting.md) — a narrower finding that bears on this claim

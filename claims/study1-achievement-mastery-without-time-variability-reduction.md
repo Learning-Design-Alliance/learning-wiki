@@ -89,3 +89,6 @@ In the days 1-10 analyses the article reports that "the linear trend was not sig
 - [Approximately 75 percent of students needing extra help were repeaters who needed extra time on 7 of 10 lessons](study1-repeaters-need-extra-time-consistently.md) — related
 - [Remedial time needs reappeared on the cumulative review lesson, averaging 30 minutes in all four classrooms](study1-review-lesson-remedial-time-reappeared.md) — related
 - [Across four years of school arithmetic mastery learning, the slowest 25 percent of students took increasingly longer relative to the fastest 25 percent](study2-slow-fast-time-ratio-increased.md) — related
+- [Under mastery learning, aptitude and intelligence scores predict the time and help students need in early units but not in later units](aptitude-tests-stop-predicting-time-needed-under-mastery-learning.md) — related
+- [About 80% of students under mastery learning conditions reach the level attained by the top 20% under conventional conditions, at a cost of roughly 20% extra time and help](mastery-learning-80-percent-reach-top-20-percent-level-extra-time.md) — related
+- [Under mastery learning, differences among students in the time needed to reach criterion shrink over successive sequential units](mastery-learning-narrows-variation-in-time-to-criterion.md) — reports the opposite

@@ -68,6 +68,7 @@ When learners must read text and simultaneously view an animation, both compete 
 - [Coherence](../strategies/coherence.md) — removes extraneous material that competes for the freed channel
 - [Accompany animated instructional material with guide flyers or booklets explaining its functioning principles](guide-booklets-accompany-animated-materials.md)
 - [Integrate animated video education into pre-procedural patient education](animated-video-preprocedural-education-strategy.md)
+- [Delaying the verbal explanation after images and text appear in instructional vocabulary videos](delayed-explanation-after-visuals-strategy.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — narrated problem-solving videos with handwritten-style visuals; words are spoken, not displayed as paragraphs.

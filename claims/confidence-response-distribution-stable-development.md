@@ -69,3 +69,4 @@ Mixed ANOVA on confidence response proportions comparing Grade 5 and adults; the
 - [Adults showed an advantage in metacognitive sensitivity for nonword foils, whereas Grade 5 children showed little evidence of such sensitivity](adult-metacognitive-sensitivity-nonword-foils.md) — related
 - [Within childhood, Grade 5 children outperformed Grades 1 and 3 for nonword foils while partword foil performance remained stable](grade5-nonword-foil-advantage-childhood.md) — related
 - [Know responses in the remember/know procedure underestimate familiarity; an independence correction is required](know-responses-underestimate-familiarity.md) — related
+- [The cognitive advantage of higher skilled athletes does not differ significantly between late childhood, adolescence and adulthood](athlete-cognitive-skill-difference-no-significant-age-group-moderation.md) — related

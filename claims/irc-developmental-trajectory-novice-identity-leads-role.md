@@ -63,3 +63,4 @@ The review's model holds that after the novice phase, 'teachers' practical compe
 ## Related Claims
 - [Teachers experienced a responsibility-capacity paradox: they view emotional support as core to their role yet feel structurally limited by workload, low mental health literacy and lack of training](responsibility-capacity-paradox-teachers.md) — related
 - [Boundary-crossing mechanisms unfold sequentially across levels, and broker centrality creates an involvement paradox](boundary-crossing-mechanisms-unfold-sequentially-and-brokers-face-an-involvement-paradox.md) — related
+- [Preservice teachers' lesson plan scores tended to cluster at higher levels than microteaching scores, especially in earlier program stages](planning-enactment-asymmetry-preservice.md) — a narrower finding that bears on this claim

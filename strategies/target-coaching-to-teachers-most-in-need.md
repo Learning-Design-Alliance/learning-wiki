@@ -47,6 +47,7 @@ In the policy discussion, the authors recommend that given the tens of billions 
 ## Related Strategies
 
 - [Pair intervention evaluation with cost-effectiveness analysis to guide scaling to all students](cost-effectiveness-analysis-for-scaling-stem-interventions.md)
+- [Test specific coaching functions and delivery conditions with larger, longer component evaluations before allocating coaching selectively](component-evaluation-of-coaching-functions.md)
 
 ## Examples
 -

@@ -53,6 +53,7 @@ The guide recommends working closely with users during development through itera
 - [Meaningfully engage end-users and experts as partners throughout e-learning co-development and evaluation using the IKT Guiding Principles](ikt-partner-engagement-elearning-codevelopment-strategy.md)
 - [Publish bridge program descriptions, goals, outcomes, and lessons from unsuccessful iterations using design-based research](publish-bridge-program-details-recommendation.md)
 - [Iterative teacher–researcher focus-group co-design of progress-monitoring tools](iterative-teacher-researcher-focus-group-co-design.md)
+- [Participatory AI design with educators as co-designers of scenarios, training data, and revisions](participatory-ai-design-educators-co-designers.md)
 
 ## Examples
 -

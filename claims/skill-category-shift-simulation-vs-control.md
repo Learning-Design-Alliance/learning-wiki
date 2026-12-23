@@ -50,3 +50,4 @@ Descriptive category distribution (Table 4) of the 15-item OSCE score in the 168
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [A higher proportion of students reached the excellent performance level with the feedback-equipped device than without it](feedback-device-more-excellent-level-cpr.md) — related
 - [Twenty of 30 integrated-arm residents reached the 'excellent' clinical-skills threshold versus one and zero in the other arms](excellent-clinical-skills-threshold-integrated-arm.md) — related
+- [By final assessment, 80.86% of experimental-group students reached a high adaptation level versus 9.62% in the control group](high-adaptation-level-eg-80-86-percent-vs-cg.md) — related

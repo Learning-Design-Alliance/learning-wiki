@@ -52,3 +52,4 @@ ANOVAs across grades on the experimental group's posttest scores; the null effec
 - [The interdisciplinary dance program significantly reduces cognitive anxiety in 8th-grade students](interdisciplinary-dance-reduces-cognitive-anxiety.md) — related
 - [Reciprocal peer tutoring reduces mathematics evaluation anxiety with a moderate effect (Hedges' g = 0.42)](peer-tutoring-evaluation-anxiety-moderate-effect.md) — related
 - [Reciprocal peer tutoring reduces middle school students' mathematics learning anxiety with a large effect (Hedges' g = 0.84)](peer-tutoring-learning-anxiety-large-effect.md) — related
+- [Reading culture differs significantly by grade level (8th > 7th, d = 0.42), while critical reading self-efficacy does not differ by grade](reading-culture-grade-difference-crse-null.md) — related

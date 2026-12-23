@@ -39,6 +39,7 @@ The article recommends that program coordinators use the identified standards-ba
 ## Related Strategies
 
 - [Use CT profiles and behavioural metrics to differentiate pre-service teacher instruction and design a learning analytics dashboard](ct-profile-differentiated-teacher-training-dashboard.md)
+- [Train pre-service and practicing teachers to use Bloom-aligned analytics dashboards for formative assessment](bloom-analytics-teacher-training-strategy.md)
 
 ## Examples
 -

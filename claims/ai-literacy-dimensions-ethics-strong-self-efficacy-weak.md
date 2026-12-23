@@ -47,3 +47,4 @@ Descriptive analysis of six self-report AI-literacy questions (adapted from AILQ
 
 ## Related Claims
 - [Teachers' self-reported AI literacy correlates only weakly with their objectively measured performance (r = 0.07–0.24)](weak-sr-ob-correlation-ai-literacy.md) — related
+- [Daily internet usage time relates only to the usage and ethics dimensions of self-rated AI literacy, not overall scores](internet-time-usage-ethics-dimensions.md) — related

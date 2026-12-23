@@ -57,3 +57,4 @@ The author's commentary synthesis of the Special Issue studies, which combined s
 - [Combining eye tracking with other process measures such as machine vision features provides useful information about student engagement](multimodal-engagement-measurement.md) — a narrower finding that bears on this claim
 - [Laboratory-identified behavioural markers of states such as confusion can, with care, indicate the same state in real online learning environments](lab-behavioural-markers-transfer-online.md) — a narrower finding that bears on this claim
 - [Eye tracking methodology can provide useful insights into the amount of attention given to targeted structures in focus on form activities.](eye-tracking-useful-for-focus-on-form-attention.md) — a narrower finding that bears on this claim
+- [Eye-tracking findings from one medical task or context should be generalised to others only with caution](gaze-data-task-specific-not-sole-basis-for-judgement.md) — related

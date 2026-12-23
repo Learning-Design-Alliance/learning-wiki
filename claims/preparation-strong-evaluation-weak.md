@@ -50,3 +50,4 @@ Descriptive statistics from expert scoring of 40 pre-service educators (24 PET, 
 - [Pre-service teachers' innovative competence is at a medium-to-high level, with innovation practice the lowest subdimension](preservice-innovative-competence-medium-high-practice-lowest.md) — related
 - [IMI motivation ratings after four weeks of Mangomon play were moderate (all sub-scale means below 4.00), highest for effort/importance and lowest for perceived choice](moderate-motivation-imi-mangomon.md) — related
 - [Both CE and PET candidates show shared deficiencies in higher-order tactical intervention and reflective evaluation regardless of programme](shared-tactical-reflective-deficits.md) — related
+- [Teachers in East Nusa Tenggara, Indonesia, rate their own instructional design (ADDIE) competency moderate to low, lowest in Evaluation and Analysis and highest in Implementation](ntt-teachers-lowest-addie-competency-analysis-evaluation.md) — related

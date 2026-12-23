@@ -52,3 +52,4 @@ A 2x2x2 ANOVA on SAQ social scores in a classroom experiment with 416 adolescent
 - [Imagined contact improves academic behavioural intentions towards a hypothetical peer with Asperger syndrome, especially when combined with combined information](imagined-contact-improves-academic-intentions-as-peer.md) — related
 - [Imagined contact shows no effect on recreational intentions towards a hypothetical peer with Asperger syndrome](imagined-contact-no-effect-recreational-intentions.md) — related
 - [Imagined contact does not generalize to improved attitudes towards young people with Asperger syndrome in general](imagined-contact-no-generalization-as-attitudes.md) — related
+- [Structured peer-mediated interventions substantially enhance social participation of students with disabilities and improve typically developing peers' attitudes, whereas unstructured contact does not guarantee acceptance](peer-mediated-interventions-improve-social-participation.md) — related

@@ -56,3 +56,4 @@ Reliability analysis of the QCGE-SAS in the validation study (N = 246), covering
 - [The final 20-item PHLCS shows high internal consistency and discriminant validity](phlcs-reliability-and-discriminant-validity.md) — related
 - [The SUN-modified STEBI-A shows acceptable reliability overall and for the PSTE subscale, but the STOE subscale falls below the accepted threshold](sun-modified-stebi-a-reliability.md) — related
 - [The social presence scale showed unacceptable internal reliability in the instructor-absent group (Cronbach's alpha 0.24)](social-presence-scale-unreliable-instructor-absent-group.md) — related
+- Cognitive engagement subscale reliability was initially low and only became acceptable at the third administration — related

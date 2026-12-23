@@ -67,6 +67,8 @@ The article's implementable session recipe: an orientation introducing the study
 - [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
 - [Wrap the VR video observation in a structured 10-minute pre-briefing and 15-minute reflective debriefing following simulation standards](vr-prebriefing-debriefing-structure-strategy.md)
 - [Small-group turn-taking IVR session structure with post-activity worksheet discussion](small-group-turn-taking-ivr-session-strategy.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
+- [Before MR-supported CPR practice, provide brief familiarization, calibration and headset-stability checks, accessible instructor guidance, and a fallback pathway for unstable MR overlay](mr-cpr-familiarization-and-fallback-strategy.md)
 
 ## Examples
 -

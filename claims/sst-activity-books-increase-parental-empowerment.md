@@ -45,6 +45,5 @@ Single-arm quasi-experimental study (no control group) of 55 parents, recruited 
 
 ## Related Claims
 - [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — related
-- [Parents' self-reported open reflections after the intervention described six themes, including increased family interaction and better communication](parental-reflections-six-benefit-themes.md) — related
 - [Parents perceive improved cognitive development in their children following the SST activity-book intervention, rising further from week 3 to week 6](sst-activity-books-parent-perceived-cognitive-gains.md) — related
 - [Parents perceive improved literacy skills in their children following the SST activity-book intervention](sst-activity-books-parent-perceived-literacy-gains.md) — related

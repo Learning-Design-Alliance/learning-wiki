@@ -50,3 +50,5 @@ Mann Whitney U-test comparison of understanding-the-problem step scores in the p
 - [Visuals improved fourth graders' scores on the looking-back step](visuals-improve-looking-back-step.md) — related
 - [Visuals improved fourth graders' scores on the suggesting-a-problem step](visuals-improve-suggesting-a-problem-step.md) — related
 - [Visuals improved fourth graders' scores on the devising-a-plan step](visuals-improve-devising-a-plan-step.md) — related
+- [The visualization-based worked-example group's scores held up better than the control group's on understanding the problem and planning strategies](understanding-problem-indicator-largest-gain.md) — possibly the same claim (merge candidate)
+- [The control group declined on every problem-solving indicator while the worked-example group rose slightly on three of four and did not change on planning, with the largest control decrease in carrying out the plan (4.16 points)](control-group-declined-all-indicators.md) — related

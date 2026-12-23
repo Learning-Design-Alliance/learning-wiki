@@ -71,3 +71,4 @@ Descriptive survey of technology capacities in New York charter schools immediat
 - [Students reported negative experiences when the flipped classroom lacked adequate infrastructure such as internet connection](flipped-classroom-internet-infrastructure-difficulty.md) — related
 - [Substantial minorities of faculty and students lacked access to hardware, software and reliable internet during the Spring 2020 online transition](logistical-access-challenges-online-transition.md) — related
 - [About a quarter of surveyed NAC students lacked the technology needed for study or school-related work during 2020, prompting laptop shipping and coding boot camps](nac-students-lacked-remote-technology-access.md) — related
+- [Teachers using an international digital health curriculum find their own guidance essential and struggle where technical help and equipment are lacking](immune-patrol-teachers-guidance-essential-technical-support-needed.md) — related

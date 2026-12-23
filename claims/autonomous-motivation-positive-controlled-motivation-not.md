@@ -78,3 +78,4 @@ Review synthesis of seven studies evaluating motivational variables among medica
 - [Autonomous motivation is positively associated with academic performance, engagement, and deep study strategies](autonomous-motivation-behavioural-outcomes.md) — possibly the same claim (merge candidate)
 - [Self-determined motivation is positively associated with cognitive outcomes including reflection and psychosocial beliefs](autonomous-motivation-cognitive-outcomes.md) — related
 - [In regressions, extrinsic self-oriented motives for going to college are negative predictors of meaningfulness of schoolwork and academic self-regulation](extrinsic-motives-negative-predictors.md) — a narrower finding that bears on this claim
+- [AI use correlates similarly with intrinsic motivation (r = 0.38) and with extrinsic motivation and self-efficacy (r = 0.39)](ai-use-both-motivation-dimensions-similarly.md) — related

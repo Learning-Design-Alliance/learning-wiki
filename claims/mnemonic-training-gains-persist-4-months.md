@@ -49,3 +49,6 @@ Follow-up ANOVA in the same training arm on change from pre-training 20-min reca
 - [Mnemonic training yields limited far-transfer: only the number-noun pairs measure improved, persisting at 4-month follow-up](mnemonic-training-limited-transfer-number-noun-pairs.md) — related
 - [Six weeks of method-of-loci training improves 20-minute free recall more than active and passive control conditions](mnemonic-training-improves-20min-recall.md) — related
 - [Six weeks of method-of-loci training improves 24-hour delayed free recall more than active and passive control conditions](mnemonic-training-improves-24h-recall.md) — related
+- [Six weeks of method of loci training did not significantly improve recognition of word order relative to control groups](method-of-loci-training-no-significant-order-recognition-gain.md) — related
+- [Free recall gains after six weeks of method of loci training remain larger than those of control groups four months later](method-of-loci-training-recall-gain-persists-four-months.md) — possibly the same claim (merge candidate)
+- [Six weeks of working memory training did not produce a significant improvement in word-list memory](working-memory-training-no-word-recall-transfer.md) — related

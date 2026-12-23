@@ -51,3 +51,4 @@ Pupillometry analysis (exploratory time-window definition, preregistered contras
 - [Higher curiosity is associated with better memory for the correct answer](curiosity-associated-with-better-memory.md) — related
 - [Generating a prediction enhances pupil dilation both during anticipation of the answer and in response to seeing it](prediction-enhances-pupil-dilation-anticipation-and-surprise.md) — related
 - [Generating a prediction before seeing the answer leads more facts to receive high-curiosity ratings than generating a relevant example](prediction-condition-more-high-curiosity-facts.md) — related
+- [Neither high-scope nor low-scope errors increase cognitive effort (pupil dilation) during text assessment](errors-no-effect-pupil-dilation.md) — related

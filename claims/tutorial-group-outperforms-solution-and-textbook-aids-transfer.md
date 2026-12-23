@@ -72,3 +72,4 @@ In the same case study, the comparison groups' paired-problem performance is rep
 - [A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial](engineering-tutorial-reduces-engineering-errors.md) — related
 - [Problem-solving strategy maps were unsuccessful with introductory physics students and judged not developmentally appropriate](strategy-maps-unsuccessful-intro-physics.md) — related
 - [Tutorial instruction improves performance on the quantitative Explosions question (about 60% introductory and 70% advanced correct, versus 45% and 30% after traditional instruction)](tutorials-improve-quantitative-explosions-question.md) — related
+- [Learners who solve practice problems themselves do marginally better on the step that far transfer changes than learners given the solutions](self-solved-practice-marginal-advantage-critical-far-transfer-step.md) — related

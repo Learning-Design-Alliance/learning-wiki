@@ -49,3 +49,4 @@ Intent-to-treat mixed effects regression analysis of the 2:1 RCT (394 enrolled; 
 - [Economic confidence and security trajectories differed significantly between intervention and control participants at 12 months follow-up](abg-economic-confidence-security-12-month-between-group.md) — related
 - [Personal finance/business planning knowledge improved in both study groups with no significant between-group trajectory differences](abg-personal-finance-knowledge-no-between-group-difference.md) — related
 - [Program participants differ significantly in entrepreneurial mindset and business competences, but not in entrepreneurship's relationship with the labor market](cesq-anova-mindset-skills-significant-labor-market-not.md) — related
+- [Vocational entrepreneurship students taught with AI-enhanced instruction made larger business-plan score gains than students in non-randomised comparison classes (d = 0.50)](ai-enhanced-larger-business-plan-gains-vocational.md) — related

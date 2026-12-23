@@ -75,3 +75,4 @@ Within the intervention group, free throws made increased significantly from bas
 - [MAIC training improved coach-rated sport training performance relative to control at post-training and follow-up](maic-improves-coach-rated-training-performance.md) — related
 - [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
 - [MAIC training improved self-rated sport training performance relative to control at post-training and follow-up](maic-improves-self-rated-training-performance.md) — related
+- [Mindfulness meditation improves performance-relevant outcomes and psychological state in athletes, but not subjective wellbeing](mindfulness-meditation-improves-performance-relevant-outcomes-athletes.md) — a broader claim this one bears on

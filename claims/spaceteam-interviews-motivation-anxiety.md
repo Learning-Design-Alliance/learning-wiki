@@ -58,3 +58,4 @@ Interview comments from participants in a small study of Spaceteam ESL as a clas
 - [Registered game-play data showed goal accomplishment was more likely when players were motivated and less likely when they lacked time or experienced location as a barrier](balance-it-goal-accomplishment-predictors.md) — related
 - [Students reported feeling less stressed and more involved in the assisted active learning sequence, and suggested complementing it with regular instruction](student-interviews-less-stress-more-involved.md) — related
 - [Foreign language knowledge influences attention and engagement in digital collaborative environments](foreign-language-knowledge-engagement.md) — related
+- [Learners perceived the Siri and CAPE integration as motivating and an effective tool for speaking development](siri-cape-learners-perceive-motivation-speaking-gains.md) — related

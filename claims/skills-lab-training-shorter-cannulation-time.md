@@ -68,3 +68,4 @@ In the same video-rating outcome analysis, the number of successful attempts was
 - [Skills laboratory training of IV cannulation yields better video-assessed clinical performance than bedside teaching in first-year medical students](skills-lab-iv-cannulation-transfer-superior-video-ratings.md) — related
 - [Skills lab training shows transfer of procedural skills to clinical practice, though transfer evidence is limited](skills-lab-transfer-to-clinical-practice.md) — related
 - [The training program showed no statistically significant impact on clinical-setting outcomes: first attempt success, procedural time, IV team calls, or PIVC inventory](no-significant-clinical-setting-impact.md) — related
+- [Specific IC training shortened standardized procedural time on the trained intravenous cannulation task, with a large group effect](trained-procedure-spt-group-effect.md) — related

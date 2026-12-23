@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Approximately half of students' analysed texts showed collaborative learning meeting co-regulation and co-construction descriptors"
-description: "Approximately half of students' analysed texts showed collaborative learning meeting co-regulation and co-construction descriptors"
+title: "About half of students' analysed assignment texts on problem-based learning showed collaborative learning, but only a quarter of their final journal reflections did"
+description: "About half of students' analysed assignment texts on problem-based learning showed collaborative learning, but only a quarter of their final journal reflections did"
 id: half-of-texts-showed-collaborative-learning
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2013
-source_checked: 2026-12-23
 sources:
   - id: murray-harvey-2013
     resource: "https://eric.ed.gov/?id=EJ1108330"
@@ -21,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Approximately half of students' analysed texts showed collaborative learning meeting co-regulation and co-construction descriptors
+# About half of students' analysed assignment texts on problem-based learning showed collaborative learning, but only a quarter of their final journal reflections did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2013 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Using Summers and Volet's co-regulation and co-construction descriptors, roughly half of the analysed texts provided evidence of collaborative learning rather than mere group work. [→ Murray-Harvey 2013](#murray-harvey-2013)
+`q2 i?` Analysed with Summers and Volet's co-regulation and co-construction descriptors, 32 of 58 Assignment 1 texts and 24 of 46 Assignment 2 texts showed evidence of collaborative learning, against 17 of 67 final journal reflections. [→ Murray-Harvey 2013](#murray-harvey-2013)
 
 ## Evidence
 
@@ -39,7 +38,7 @@ Murray-Harvey, R., Pourshafie, T., & Santos Reyes, W. (2013). What teacher educa
 
 `q2 · i?` · `qualitative · r2`
 
-Document analysis of students' written texts coded for co-regulation (shared interaction, negotiation) and co-construction (high-level cognitive-metacognitive activity). The results section prints the counts: "For Assignment 1, 18 of the 28 postgraduate and 14 o f the 30 undergraduate texts analyzed conveyed that students’ group work experience involved collaboration."
+Document analysis of students' written texts coded for co-regulation (shared interaction, negotiation) and co-construction (high-level cognitive-metacognitive activity). A text counted if it showed collaboration, not only if it met both sets of descriptors. For the final journal reflection the article gives eight postgraduates and nine undergraduates of 67 students. The results section prints the counts: "For Assignment 1, 18 of the 28 postgraduate and 14 o f the 30 undergraduate texts analyzed conveyed that students’ group work experience involved collaboration."
 
 > "For Assignment 1, 18 of the 28 postgraduate and 14 o f the 30 undergraduate texts analyzed conveyed that students’ group work experience involved collaboration. For assignment 2, collaborative learning was evident in nine of 17 postgraduate, and 15 of 29 undergraduate, students’ texts."
 

@@ -51,3 +51,4 @@ t tests on inverted midterm math grades in both studies; Table 1 prints d = 0.06
 - [No significant gender difference in math word problem performance was observed after the intervention in either grade](no-gender-difference-posttest-math-word-problems.md) — possibly the same claim (merge candidate)
 - [Teacher-rated grades show girls rated slightly higher than boys, but gender is unrelated to test performance](gender-grades-not-test-performance.md) — related
 - [Boys outperform girls on algebra word problems, function mapping, equation memory, and arithmetic fluency, with no sex differences on other mathematics measures](sex-differences-specific-math-measures-geary-2023.md) — reports the opposite
+- [Girls reported using more of the taught self-regulated learning strategies in mathematics than boys, while knowledge progression showed no significant gender difference](girls-report-more-strategy-use-than-boys.md) — related

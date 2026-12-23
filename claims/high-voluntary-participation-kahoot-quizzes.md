@@ -53,3 +53,4 @@ Observational participation outcome from the 2018 quasi-experimental cohort. The
 - [Voluntary use of StudentResearcher was retained well as the exam approached, with weekly badge counts dropping only 30% from week one to the last week](studentresearcher-badge-retention-high.md) — related
 - [Kahoot! quizzes during synchronous online lessons engaged nearly the whole class, including shy students](kahoot-engagement-whole-class-online-lessons.md) — related
 - [Kahoot!-based formative assessment in a Romanian pre-university college fostered motivation and class participation during the pandemic](kahoot-formative-assessment-motivation-romania.md) — related
+- [At-risk engineering students who volunteer to use a gamified unit-conversion kit have higher chemistry grades than at-risk students who do not take part](gamified-unit-conversion-kit-at-risk-chemistry-higher-grades.md) — related

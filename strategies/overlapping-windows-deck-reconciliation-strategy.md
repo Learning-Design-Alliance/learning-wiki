@@ -43,6 +43,7 @@ The article recommends processing slide decks with a sliding-window chunking str
 
 - [Before learners see a generated lecture video, run a short instructor review pass targeting voice timing, slide–narration sync, and slide rendering](instructor-review-pass-voice-reveal-rendering.md)
 - [Deploy LLM-based slide feedback dashboards before oral presentations so students can iteratively revise slides when teacher feedback is infeasible at scale](deploy-llm-slide-feedback-before-presentations.md)
+- [Generate and modify in-class physics simulations by typing one sentence to an LLM, with the result placed on the slide in repositionable, click-revealed pieces](livelier-llm-sentence-simulation-strategy.md)
 
 ## Examples
 -

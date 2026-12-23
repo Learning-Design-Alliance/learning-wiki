@@ -67,3 +67,4 @@ Item-level analysis of the satisfaction questionnaire in section 4.3 (Table 3): 
 ## Related Claims
 - [Students expressed high overall satisfaction with the podcast repetition intervention, averaging 4.50 on a 5-point scale](high-satisfaction-podcast-repetition-intervention.md) — related
 - [Experimental-group students rated satisfaction, learning enthusiasm, comprehension, interaction, and interest in nephrology more favorably than control students](boppps-rain-classroom-favorable-student-evaluations.md) — related
+- Grade 11 students reported overall satisfaction with the GPAS 5-Step learning approach at the highest level — related

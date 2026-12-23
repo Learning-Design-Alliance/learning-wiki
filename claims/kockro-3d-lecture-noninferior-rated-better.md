@@ -167,3 +167,4 @@ Randomised study of 169 second-year medical students comparing a stereoscopicall
 - [Pacing, enjoyment, comprehension relative to traditional video, recommendation, intuition reliance, and simulator sickness did not differ significantly between conditions](vr-peer-questioning-secondary-null-outcomes.md) — related
 - [Skill-test results correlated positively with satisfaction and engagement, with more involved VR participants showing better learning outcomes](engagement-satisfaction-correlate-with-vr-skill-gains.md) — related
 - [VR shows no advantage over traditional lectures for learning sailboat structure](vr-no-advantage-sailboat-structure.md) — related
+- [No significant difference between the VR and traditional conditions in perceived information understanding](vr-geoscience-no-difference-perceived-understanding.md) — related

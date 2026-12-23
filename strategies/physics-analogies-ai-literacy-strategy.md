@@ -45,7 +45,8 @@ The activity's educational payload is delivered by mapping observed LLM behavior
 - [Preliminary workshops with in-service teachers reveal a persistent \"Hidden Variable\" misconception that the activity is designed to challenge](../claims/hidden-variable-misconception-llm-game.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Demystify LLM mechanisms within existing computing courses to support students' understanding and prompting](demystify-llm-mechanisms-in-course.md)
 
 ## Examples
 -

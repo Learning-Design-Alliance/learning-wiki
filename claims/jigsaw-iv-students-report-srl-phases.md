@@ -54,3 +54,4 @@ Qualitative descriptive analysis of semi-structured interviews with 6 randomly s
 - [Growth mindset is positively associated with SRL strategies across all three phases of Zimmerman's cycle, with pooled correlations of r = 0.55 (forethought), r = 0.49 (performance), and r = 0.52 (self-reflection)](growth-mindset-positive-across-srl-phases.md) — related
 - [SRL outcomes co-occur with pathway: Path B studies report enhanced codes on every dimension](srl-outcomes-by-pathway.md) — related
 - [Experimental-group self-regulation journals showed changes in learner actions from the first meeting to the last meeting](journal-actions-changed-across-meetings.md) — related
+- [Qualitative data from interviews and observations indicated learners developed increased agency, goal setting, self-monitoring and independent learning during the TSCL intervention](tscl-qualitative-agency-emergence.md) — related

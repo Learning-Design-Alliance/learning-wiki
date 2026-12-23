@@ -93,6 +93,7 @@ The authors recommend that advanced simulation-based scenarios be embedded into 
 - [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 - [Embed prosocial behaviour in medical curricula and train faculty to model it, prioritising disadvantaged students](embed-prosocial-modelling-curricula-strategy.md)
 - [Dual approach: strengthen CRM integration in ALS curricula and add longitudinal, simulation-based reinforcement with deliberate practice, debriefing, and periodic refresher sessions](simulation-crm-reinforcement-lmic-strategy.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

@@ -47,6 +47,7 @@ The guide recommends assigning a "navigator" to each family, particularly for st
 - [Combine socioeconomic opportunity improvements, immigrant family mental-health support, and school-based support for immigrant children to narrow the performance gap](multi-level-support-second-generation-immigrant-students.md)
 - [Support basic psychological needs and mindfulness through family education sessions and school conditions](family-education-sessions-needs-mindfulness.md)
 - [Assign one consistent contact per family, use pre-drafted templates, and employ bilingual staff to support retention in remote intervention studies](individualized-communication-remote-intervention-strategy.md)
+- [Investigate and add access supports such as language interpretation, service navigation, and transportation to improve EI participation for underserved families](ei-access-supports-interpretation-navigation-transportation.md)
 
 ## Examples
 -

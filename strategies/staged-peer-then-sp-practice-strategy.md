@@ -58,6 +58,7 @@ The article recommends sequencing clinical skills practice so students first wor
 - [Use role-playing and simulation practice as teaching strategies for musculoskeletal disorders in physiotherapy training](combine-lbp-reasoning-training-with-simulation-scenarios.md)
 - [Use virtual patients as the first rung in escalating simulations from computer-based to live SP to actual clinical encounters](escalating-simulations-vp-to-sp-to-clinical.md)
 - [Use culturally adapted, blinded standardised-patient assessment to evaluate communication competence in sensitive clinical topics](culturally-adapted-sp-assessment-sensitive-topics.md)
+- [Practise medical interviews with an AI patient first, then move to human standardized patients](staged-medical-interview-practice-ai-patient-then-human-standardized-patient.md)
 
 ## Examples
 -

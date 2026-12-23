@@ -70,3 +70,4 @@ Third macro-transformation reported in Section 4.3, drawing on distributed cogni
 - [ChatGPT interactions shifted some groups' awareness of critical aspects of acoustic levitation, sometimes toward unproductive foci](chatgpt-shifts-student-structure-of-awareness.md) — a narrower finding that bears on this claim
 - [Using GenAI as a dialogic agent in secondary school poetry tasks engendered critical thinking and creativity, with students verifying ChatGPT responses through follow-up research](dialogic-genai-engenders-critical-thinking.md) — related
 - [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related
+- [In reflection journals, design students described shifting from drafters to cultural curators and engaging closely with heritage sources under value-driven AI constraints, though some found the constraints fatiguing](algorithmic-friction-curator-shift-themes.md) — related

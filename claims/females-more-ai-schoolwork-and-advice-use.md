@@ -60,3 +60,4 @@ Pre-workshop logistic regression controlling for year level and school on the ba
 - [Male respondents were significantly more likely than non-male respondents to have no concern about their labour being used for military purposes](gender-difference-military-labour-concern.md) — related
 - [Gender, computer experience and computer attitudes each significantly predict classroom computer use](gender-experience-attitudes-predict-computer-use.md) — related
 - [Preservice teachers' social skills differ significantly by gender on some SSES items, favouring male preservice teachers](sses-gender-difference-favouring-males.md) — related
+- [Undergraduate calculus students report widespread AI tool use, with most using AI for graded schoolwork](widespread-student-ai-use-graded-coursework.md) — related

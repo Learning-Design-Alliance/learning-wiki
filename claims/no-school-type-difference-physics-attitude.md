@@ -50,3 +50,4 @@ Mann-Whitney U tests across school type (pre-test p = 0.866, post-test p = 0.078
 - [VASS attitude classifications can be grouped into folk, transitional, and expert profiles using percent expert-like response](vass-three-profile-classification.md) — related
 - [No significant difference in physics classroom practices between Government and Private schools](no-school-ownership-difference-rtop-uganda.md) — related
 - [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — related
+- [Positive descriptive change appeared under both active conditions in both government and private schools, with no uniform advantage for either ownership category](ownership-descriptive-no-uniform-advantage.md) — related

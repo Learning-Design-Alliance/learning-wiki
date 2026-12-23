@@ -45,6 +45,7 @@ A key SEERNet learning is the benefit of an extended feasibility process involvi
 - [Use design-based implementation research with educator co-design and iterative pre-post testing cycles to develop a usable, feasible classroom intervention.](dbir-iterative-co-design-process.md)
 - [Workshop model for running the IDR methodology with the wider community](idr-workshop-model-wider-community.md)
 - [Collect second-hand smartphones and involve students in planning to improve applicability of exergaming interventions](second-hand-smartphones-student-planning-strategy.md)
+- [Review the experiment plan before collecting data](review-experiment-plan-before-collecting-data.md)
 
 ## Examples
 -

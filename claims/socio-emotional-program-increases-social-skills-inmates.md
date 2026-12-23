@@ -72,3 +72,4 @@ Intragroup pre–post contrasts for the 29 program participants showed significa
 - [A school-based social-emotional skills program produced significant pre-post gains in interpersonal relationships and defining goals, while a waiting-list group showed no significant change](isc-program-improves-interpersonal-relationships-and-goal-definition.md) — related
 - [Preschool PATHS increased observer-rated prosocial skills during play relative to wait-list control](paths-preschool-prosocial-play-gain.md) — related
 - [Loose parts play and relaxation programs each increase preschoolers' positive emotion expression relative to a waitlist control over 12 weeks](lpp-relaxation-increase-positive-emotion-expression.md) — related
+- [Physiotherapy students' self-rated social competences and emotional intelligence were higher immediately after interpersonal skills workshops than before them](workshops-increase-social-competences-immediately-physiotherapy.md) — related

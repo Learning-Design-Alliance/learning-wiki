@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-23
 sources:
   - id: maciej-lachowicz-2024
     resource: "https://doi.org/10.3390/brainsci14111104"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Within the experimental group, reaction time showed no significant change (p = 0.376, η²p = 0.039). [→ Maciej Lachowicz 2024](#maciej-lachowicz-2024)
@@ -69,3 +70,4 @@ Same within-group ANOVA for the experimental group's motor time outcome. The pri
 - [Eye–hand coordination gains from the eight-day VR training were sustained at 31-day follow-up, while TPED gains were not](vr-ehc-gains-sustained-followup.md) — related
 - [Five weeks of VR reaction training shortens sprint reaction time in young healthy adults](vrrt-improves-sprint-reaction-time.md) — related
 - [Five weeks of VR reaction training shortens cognitive-task response time in young healthy adults](vrrt-improves-cognitive-response-time.md) — related
+- [Five days of virtual-reality rhythm-game play shorten right-hand reaction distance on a ruler-drop test compared with no activity](vr-rhythm-game-right-hand-ruler-drop-reaction.md) — reports the opposite

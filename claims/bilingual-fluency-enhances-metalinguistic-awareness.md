@@ -81,3 +81,4 @@ This claim links a specific bilingual cognitive advantage to the broader constru
 - [DLL preschoolers may show a metalinguistic advantage over monolingual peers in grammatical awareness as their language abilities develop](dll-metalinguistic-advantage.md) — related
 - [Bilingual learners may fail to notice even obvious cross-language cognates unless explicitly trained in language similarity awareness](bilinguals-miss-cognates-without-awareness-training.md) — a narrower finding that bears on this claim
 - [The most convincing wider benefit of FL learning is enhanced metalinguistic awareness, which underpins developing literacy skills](fl-learning-metalinguistic-awareness-benefit.md) — a broader claim this one bears on
+- [In some mixed-language groups the bilingual student who interprets for others scores lowest on the test](bilingual-student-interpreting-can-cost-own-test-score.md) — related

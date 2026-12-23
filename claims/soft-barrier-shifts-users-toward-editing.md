@@ -52,3 +52,4 @@ Exploratory behavioral pilot with 18 participants using GPT-5.2 in a browser-bas
 - [Novices use AI code generators in varied patterns including copying task descriptions and submitting generated code unmodified](codex-usage-patterns-novices.md) — related
 - [Participants judge ChatGPT-generated code hard for novices to understand, yet expect non-proficient students to use it, suggesting reconfirmation of submissions](chatgpt-code-novice-comprehension-versus-expected-use.md) — related
 - [Participants' main strategy for using ChatGPT on programming tasks is copying the assignment's textual description into the tool and then adapting the retrieved code](chatgpt-copy-paste-assignment-description-strategy.md) — related
+- [Experimental-group students revised far more often (4.7 vs 1.8 iterations per assignment) and 67.3% of revisions addressed syntactic features highlighted by the automated feedback](revision-behavior-automated-feedback-engagement.md) — related

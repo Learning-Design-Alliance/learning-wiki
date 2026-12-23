@@ -53,6 +53,7 @@ The article recommends pairing prevalent online continuing medical education wit
 ## Related Strategies
 
 - [Use experiential learning cycles to structure continuing health education for chronic disease management](experiential-learning-cycle-continuing-health-education.md)
+- [Adopt gamified narrative role-play as a supplement to standardized residency training, validated with larger multi-center trials and standardized assessment tools](script-killing-supplement-residency-strategy.md)
 
 ## Examples
 -

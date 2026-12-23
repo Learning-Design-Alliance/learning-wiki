@@ -69,3 +69,4 @@ Series of t-tests comparing lower-income Montessori children (lower-half subsamp
 - [Montessori preschool children show greater mastery orientation by the latter half of preschool](montessori-preschool-mastery-orientation.md) — related
 - [Exploratory moderator analyses suggest Montessori effects were stronger among lower-income children and boys](montessori-effects-stronger-lower-income-boys.md) — related
 - [Montessori Education produces a large, statistically significant improvement in children's academic achievement compared with other pedagogical approaches](montessori-large-effect-academic-achievement.md) — related
+- [A free Montessori-based preschool for marginalised girls in rural northern Nigeria raises assessed school readiness by more than one standard deviation compared with no preschool programme](montessori-preschool-marginalized-girls-nigeria-school-readiness.md) — related

@@ -52,3 +52,4 @@ Exploratory qualitative case study combining content analysis, thematic analysis
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — related
 - [Students' generative AI use may function either as a scaffold supporting thinking or as a shortcut bypassing essential cognitive processes](ai-scaffold-or-shortcut-pathways.md) — related
 - [In TBLT, teachers perceive scaffolding collapse, a shortcut paradox, invisible inequity, and task realism corrosion](tblt-four-ethical-tensions.md) — related
+- [Thematic analysis of observations identified structured scaffolding, explicit role distribution, and a required final product as conditions supporting digital-skill development](pbl-scaffolding-roles-final-product-conditions.md) — related

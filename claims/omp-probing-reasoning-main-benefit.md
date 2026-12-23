@@ -50,3 +50,4 @@ In the qualitative interview analysis, "Being reminded to encourage students to 
 - [OMP preceptor training improves preceptors' teaching behaviors, self-confidence, and willingness to precept](omp-training-improves-preceptor-confidence-willingness.md) — related
 - [After an OMP workshop, tutors' self-rated tutoring competence and frequency of giving feedback on what was not done well increased significantly](omp-workshop-increases-self-rated-competence.md) — related
 - [An OMP-based preceptor education program produced no statistically significant change in preceptor nurses' clinical core competency (CCCP) or communication competence (GICC-15) scores](omp-pep-no-significant-cccp-gicc-change.md) — related
+- [Automated post-session feedback on talk moves increased volunteer tutors' eliciting of learner ideas, uptake of learner contributions, and learner reasoning by 8–15% in small-group SAT tutoring](tutor-feedback-raises-eliciting-uptake-reasoning.md) — related

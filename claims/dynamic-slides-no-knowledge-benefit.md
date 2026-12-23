@@ -54,3 +54,4 @@ In the between-subjects experiment with 238 preservice teachers, hierarchical mu
 - [Static and dynamic graphics produce equivalent learning gains for children learning from a multimedia science lesson](static-dynamic-graphics-equivalent-gains.md) — related
 - [Students strongly prefer short, single-topic voiceovers with embedded formative quizzes and a provided script](voiceover-design-preferences.md) — related
 - [The dynamic-over-static advantage appears when both formats are presented on the same medium (computers), and reverses when media differ between formats](media-comparison-moderates-dynamic-static-effect.md) — related
+- [Spoken text helps more with dynamic pictures than with static ones](modality-effect-larger-dynamic-than-static-pictures.md) — reports the opposite

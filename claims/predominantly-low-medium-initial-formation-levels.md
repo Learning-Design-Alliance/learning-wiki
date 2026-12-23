@@ -53,3 +53,4 @@ Verifying experiment at M. Auezov South-Kazakhstan State University and H.A. Yas
 - [Students entering the experiment showed low informational-technological and subject-pedagogical competency formation alongside sufficient mathematical competencies](cocalc-ascertaining-low-initial-competencies.md) — related
 - [Using the CoCalc cloud service in pre-service mathematics teacher training produced statistically significant differences in professional-competency levels between experimental and control groups](cocalc-method-significant-competency-gains.md) — related
 - [A CoCalc-based method increased professional competency levels of pre-service mathematics teachers relative to traditional instruction in a 2017 pedagogical experiment](cocalc-method-raises-math-teacher-competency-levels.md) — related
+- 86.4% of experimental students reached medium or high levels of operational research skills during modeling tasks — related

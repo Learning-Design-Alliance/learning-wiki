@@ -79,3 +79,4 @@ Same correlational analyses for intrinsic motivation. The article reports "Only 
 - [SLD stigma effects on psychological adjustment appear in middle childhood as well as adolescence, and no discernible age pattern emerged across the reviewed studies](sld-stigma-effects-not-age-limited.md) — related
 - [Stigma and stereotype threat effects appear in middle childhood, with no discernible age pattern emerging in the reviewed studies](sld-stigma-effects-middle-childhood-no-age-pattern.md) — related
 - [Greater SLD stigma is generally associated with less optimal psychological adjustment, though most outcomes could not be meta-analyzed](sld-stigma-psychological-adjustment-heterogeneous.md) — related
+- [Among young adults of Chinese descent, identifying with the ethnic group's achievements correlates with most kinds of motivation to learn Chinese](identification-with-chinese-achievements-correlates-with-motivation-to-learn-chinese.md) — related

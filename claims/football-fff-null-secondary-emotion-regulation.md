@@ -45,6 +45,5 @@ Post-test between-group comparisons for the FFF RCT secondary outcomes. Table 5 
 ## Related Claims
 - [In the FFF football trial, the control group rated their perceived competence higher than the intervention group at post-test, but it was already higher at pre-test and neither group changed significantly](football-fff-control-higher-perceived-competence.md) — related
 - [In the FFF football RCT, the control group reported better social self-efficacy at post-test than the intervention group (lower READ scores), a significant group effect](football-fff-control-higher-social-self-efficacy.md) — related
-- [Social self-efficacy correlated strongly with social support and significantly with cognitive reappraisal, but not with expressive suppression](football-fff-correlates-social-self-efficacy.md) — related
 - [I Control showed no significant effects on student-reported goal-setting abilities (ICGS) or on the ERQ-CA reappraisal and suppression scales](i-control-null-goal-setting-and-reappraisal-effects.md) — related
 - [Within-group change: expressive suppression rose in the control group while interest/enjoyment declined in the intervention group over the 4-month trial](football-fff-within-group-time-changes.md) — related

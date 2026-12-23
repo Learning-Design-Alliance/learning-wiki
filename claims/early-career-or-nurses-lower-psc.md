@@ -51,3 +51,4 @@ Primary linear mixed-effects model with hospital as random intercept among 443 o
 - [Higher safety attitudes are the most consistent psychosocial correlate of patient safety competency](safety-attitudes-psc-association.md) — related
 - [Systems thinking and personal accomplishment show model-dependent positive associations with patient safety competency](systems-thinking-pa-model-dependent-psc.md) — related
 - [Emotional exhaustion and depersonalization show no significant bivariate correlation with patient safety competency](burnout-dimensions-null-bivariate-psc.md) — related
+- [Operating room staff may be trained to use fluoroscopy without specific training in radiation safety](operating-room-staff-trained-in-fluoroscopy-often-lack-radiation-safety-training.md) — related

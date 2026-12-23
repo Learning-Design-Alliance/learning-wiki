@@ -75,3 +75,4 @@ The paper, a conceptual discussion of adult education policy drawing on literatu
 - [Review warns excessive dependence on AI-generated feedback may reduce opportunities for critical thinking and independent problem solving](llm-feedback-overreliance-critical-thinking.md) — related
 - [Referring to \"using\" simulated participants dehumanizes them and may place them in physical and psychological danger, so the simulation community should adopt \"working with\" language](sp-use-language-dehumanizes.md) — related
 - [Chatbots can be perceived as safe conversation partners supporting reflection and confession, but may also promote isolation, emotional dependence and deterioration of interpersonal relationships](chatbot-safe-confidant-but-isolation-dependence.md) — related
+- [No assessment format is inherently AI-proof; process-rich methods each introduce new risks](no-assessment-format-inherently-ai-proof.md) — related

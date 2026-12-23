@@ -37,7 +37,7 @@ Yow, W. Q., & Priyashri, S. (2019). Computerized Electronic Features Direct Chil
 
 `q3 · i2` · `causal · r1`
 
-Study 1 phase analysis of the enhanced English condition: English text retained significantly higher PLT "in both the animation phase and the post-animation phase," though Mandarin looking rose significantly after animation ended (d = 0.45).
+Study 1 phase analysis of the enhanced English condition: English text retained significantly higher PLT "in both the animation phase and the post-animation phase," though Mandarin looking rose significantly after animation ended (d = 0.45); the mean share of looking at English was 0.86 during the animation and 0.76 after it.
 
 > "This is qualified by a significant interaction effect between Text Language and Phase, F(1, 30) = 7.18, p = .012, partial η 2 = .19. Further analyses revealed that PLT to the target (English) text was significantly higher than PLT to the Mandarin text in both the animation phase and the post-animation phase"
 

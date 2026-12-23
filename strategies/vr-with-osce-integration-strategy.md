@@ -59,6 +59,7 @@ The authors recommend that emergency-medicine training programs pair fully immer
 - [Run brief low-cost gamified tabletop MCI sessions with structured debriefing, limiting group size to 10–15 and considering role rotation](low-cost-tabletop-mci-session-strategy.md)
 - [Integrate extended reality into fire safety education programs for all age groups](xr-fire-safety-education-integration-strategy.md)
 - [Use the v-OSCE as a complementary assessment method where in-person OSCEs are not feasible](vosce-complementary-assessment-strategy.md)
+- [Embed formative OSCE-based communication modules in professionalism curricula with format-matched control comparators, faculty development, and exploration of virtual/tele-simulation adjuncts](formative-osce-dispute-prevention-curricular-strategy.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Social validity questionnaire with six 4-point Likert-type items read aloud plus
 - [Tutor Mode's adaptive responsiveness was overestimated by simulation: only 3/8 pilot participants agreed LEA adapted appropriately when they expressed uncertainty](simulation-overestimated-tutor-adaptiveness.md) — related
 - [About half of surveyed students agreed Ecree was easy to use and helped improve their writing](about-half-of-students-found-ecree-easy-and-helpful.md) — related
 - [Participants rated the CCC note-taking strategy highly acceptable on a social validity survey](ccc-social-validity-high-acceptability.md) — related
+- [All six instructors perceived the active-learning episodes as productive and would use them again, but only two found implementation straightforward](instructors-productive-intend-reuse-not-straightforward.md) — related

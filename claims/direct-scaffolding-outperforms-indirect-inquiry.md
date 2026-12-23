@@ -49,3 +49,4 @@ Wu, H.-L., Weng, H.-L., & She, H.-C. (2016). Effects of scaffolds and scientific
 - [Inquiry Based Teaching Improves Science Achievement](inquiry-based-teaching-improves-science-achievement.md) — a broader claim this one bears on
 - [Teacher Guided Inquiry Outperforms Student Led](teacher-guided-inquiry-outperforms-student-led.md) — a broader claim this one bears on
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
+- [Following the TLS, students showed more sophisticated understanding of the role of research questions in guiding experimental design and a richer conception of scientific hypotheses.](post-tls-research-questions-hypotheses-understanding.md) — related

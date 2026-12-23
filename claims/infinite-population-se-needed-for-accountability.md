@@ -45,4 +45,4 @@ Analytical contrast in the Choosing the Population for Generalization section, i
 
 
 ## Related Claims
--
+- [The article reports that pooling balance data across multiple balancers inflates the standard error and artificially depresses the t' value](multiple-balancers-inflate-standard-error-depress-t-prime.md) — related

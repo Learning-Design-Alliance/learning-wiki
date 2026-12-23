@@ -130,3 +130,4 @@ Two further open questions for the evidence base: (1) durability — most rubric
 - [Worked examples combined with practice writing improved clinical note checklist scores more than worked examples alone](worked-examples-plus-practice-improve-note-scores.md) — related
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [Coupling self-assessment with external feedback and explicit benchmarks improves learners' self-assessment accuracy and dialogue quality](sa-feedback-benchmarks-improve-accuracy.md) — related
+- [Medical students who engaged with exemplars and self-assessment (Condition 3) had modestly and borderline higher odds of demonstrating patient-centered communication behaviors than controls at Time 1](condition3-exemplar-self-evaluation-higher-odds-time1.md) — related

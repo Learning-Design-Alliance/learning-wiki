@@ -53,3 +53,4 @@ SUS usability scale administered as part of the survey; the modified 10-item SUS
 - [93% of students rated usability and control as important to their learning](usability-and-control-rated-important-by-93-percent.md) — related
 - [OLabX received modest System Usability Scale scores across two independent evaluation events (60.8 at ULAC, 65.83 at AUTH)](olabx-sus-scores-two-workshops.md) — related
 - [Students rate teacher support highly, above outreach benchmarks, but teachers alone could not have sustained the projects](prise-teacher-support-and-external-mentoring.md) — related
+- Students using Vantage reported high self-reported critical thinking engagement and usability, but were divided on enjoyment and on the quality of AI teammates — related

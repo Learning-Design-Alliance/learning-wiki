@@ -74,3 +74,4 @@ Exploratory subgroup breakdown (Benjamini–Hochberg corrected) over six school-
 - [School type significantly predicted change in environmental-protection attitudes, with academic-track students changing more than combined-school students](school-type-predicts-uss-attitude-change.md) — related
 - [Immersive technologies such as virtual reality should reinforce, not substitute, the original educational action](vr-reinforcement-not-substitute.md) — related
 - [Differential coaching effects across academic tracks were examined by sampling German Hauptschule and Gymnasium students](pisa-coaching-track-differential-hauptschule-gymnasium.md) — related
+- [Interest in VR correlates with self-reported engagement more in a VR lesson than in a traditional lesson, while general openness to technology correlates with engagement in both](technology-dispositions-correlate-more-in-vr-condition.md) — related

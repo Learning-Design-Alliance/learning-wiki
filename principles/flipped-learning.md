@@ -28,7 +28,7 @@ sources:
 # Flipped Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 262 claims (168 for, 88 mixed, 6 against) · 174 studies (114 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 50 of 174 report an effect size · 250 claims rest on one study
+> **Evidence** · 266 claims (171 for, 89 mixed, 6 against) · 178 studies (118 causal, 24 quant-synthesis, 13 review, 12 design, 6 associational, 3 theoretical, 2 qualitative), `q1`–`q4` · 53 of 178 report an effect size · 254 claims rest on one study
 
 ## Conditional relationship
 
@@ -309,6 +309,10 @@ Claims from the calculus study behind a core claim, read on 2026-10-15 and left 
 - [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](../claims/inverted-classroom-pathophysiology-scores-not-significant.md) [~W] — attached 2026-12-22 from Hui Lin et al. (2021), which proposed "Inverted classroom pattern for pathophysiology: pre-class videos and team presentations followed by in-class discussion"; tests this page's relationship.
 - [FC-CBL raises total theoretical assessment scores in ventilator management among non-anesthesiology undergraduates, driven by the basic knowledge module](../claims/fc-cbl-higher-theoretical-scores-ventilator.md) [+W] — attached 2026-12-23 from Su-Mei Liu et al. (2026), which proposed "Shift foundational knowledge to pre-class self-study and devote in-class time to case-based application with immediate feedback"; tests this page's relationship.
 - [FC-CBL raises total ventilator operational skill scores, specifically safety verification and mode selection, with no differences in other skill items](../claims/fc-cbl-higher-operational-skills-safety-mode-selection.md) [+W] — attached 2026-12-23 from Su-Mei Liu et al. (2026), which proposed "Shift foundational knowledge to pre-class self-study and devote in-class time to case-based application with immediate feedback"; tests this page's relationship.
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](../claims/knowledge-gain-only-flipped-classroom.md) [+W] — attached 2026-12-23 from Marie Guinat et al. (2026), which proposed "Use a flipped classroom with a short low-fidelity simulation to teach junior doctors low-frequency, high-stakes critical events"; tests this page's relationship.
+- [Chinese non-English-major undergraduates in a flipped pronunciation class scored higher on a pronunciation post-test than a class taught by lecture](../claims/flipped-pronunciation-module-higher-posttest-than-lecture-class.md) [+W] — attached 2026-12-23 from Zhang et al. (2025), which proposed "Flipped classroom module for English pronunciation"; tests this page's relationship.
+- [Self-rated critical thinking, self-confidence, problem solving and willingness to serve older adults rose within a flipped, case-based gerontology cohort but not significantly within a lecture cohort](../claims/self-rated-caregiving-competence-rose-within-flipped-case-group.md) [+M] — attached 2026-12-23 from Shang-Yu Yang et al. (2025), which proposed "Flipped gerontology course with case discussion, expert lecture and activity leading"; tests this page's relationship.
+- [Adding a flipped classroom to ECG drawing shows no significant difference in residents' ECG test scores compared with drawing alone](../claims/adding-flipped-classroom-to-ecg-drawing-no-significant-difference.md) [~W] — attached 2026-12-23 from Sung Heng-You et al. (2025), which proposed "Flipped ECG session built on microvideos and pre-submitted questions"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

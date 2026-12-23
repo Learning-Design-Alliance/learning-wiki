@@ -63,7 +63,7 @@ sources:
 # Active Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 118 claims (74 for, 40 mixed, 4 against) · 93 studies (52 causal, 11 quant-synthesis, 9 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 19 of 93 report an effect size · 110 claims rest on one study
+> **Evidence** · 121 claims (75 for, 42 mixed, 4 against) · 94 studies (52 causal, 11 quant-synthesis, 10 review, 8 associational, 6 theoretical, 4 design, 3 qualitative), `q1`–`q4` · 19 of 94 report an effect size · 113 claims rest on one study
 
 ## Conditional relationship
 
@@ -200,6 +200,9 @@ Claims read against the model on 2026-10-19 that do not change it. Each says why
 - [Active learning produced greater short-term knowledge gains than Passive instruction (Cohen's d = 0.61)](../claims/active-gains-exceed-passive-short-term.md) [+M] — attached 2026-12-17 from Dalman Mark M (2026), which proposed "Align instructional activities with course objectives and give students opportunities to apply, explain, and receive feedback"; tests this page's relationship.
 - [Jigsaw-based education did not significantly increase diabetic foot risk assessment knowledge compared with traditional teaching](../claims/jigsaw-core-knowledge-null.md) [~M] — attached 2026-12-23 from Tok Özen Aslı; Çetin Yasin (2026), which proposed "Prefer active learning processes over passive lectures, using the Jigsaw Technique with attention to group dynamics"; tests this page's relationship.
 - [An eight-stage active-learning intervention is associated with improved total prescription-writing quality among undergraduate medical students, with partial retention at 15 days](../claims/active-learning-improves-prescription-quality-medical-students.md) [+W] — attached 2026-12-23 from Marcus Vinicius Dutra dos Santos et al. (2026), which proposed "Embed prescription-writing training in undergraduate health curricula through structured active-learning interventions rather than isolated exercises".
+- [Meta-analytic evidence indicates project-based learning improves achievement, attitudes, and thinking skills, with effects conditional on design factors](../claims/pbl-meta-analytic-gains-conditional.md) [+W] — attached 2026-12-23 from Méndez Reyes J et al. (2026), which proposed "Implement active pedagogy as a designed, scaffolded, assessed, and institutionally supported pedagogical meta-framework, not as isolated techniques"; tests this page's relationship.
+- [Active methodologies can increase inequality when students differ substantially in digital access, prior knowledge, language competence, or study time](../claims/active-methods-inequality-risk-unequal-students.md) [~W] — attached 2026-12-23 from Méndez Reyes J et al. (2026), which proposed "Implement active pedagogy as a designed, scaffolded, assessed, and institutionally supported pedagogical meta-framework, not as isolated techniques".
+- [Active learning can produce anxiety, resistance, or disengagement when students are moved to complex tasks without preparation](../claims/active-learning-anxiety-risk-without-preparation.md) [~W] — attached 2026-12-23 from Méndez Reyes J et al. (2026), which proposed "Implement active pedagogy as a designed, scaffolded, assessed, and institutionally supported pedagogical meta-framework, not as isolated techniques".
 
 ## Objective and learner-valued goal
 
@@ -332,7 +335,7 @@ The effect size for active learning in STEM is unusually large and consistent fo
 # Organize education around the child's response to material rather than the material provided by elders
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 3 claims (3 for) · 1 study (1 theoretical), `q1` · 0 of 1 report an effect size · 3 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 design), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 In the reconstructed lectures Mead contrasts old education, which he argues neglected and even wiped out the attitude of the child, with an approach centered on the learner's response. The article quotes Mead's claim that "the whole of the technique of the process...does not turn on the material provided by elders, but falls around the response of the child to this material". This follows from Mead's goal-seeking account of action, in which the stimulus does not force the reaction but is a stimulus for it, and in which children are trained to choose the stimuli for their own acts.

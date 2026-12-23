@@ -48,3 +48,4 @@ Independent-sample t-test on the stress recognition part of the posttest compari
 - [Music-based song instruction improves Iranian children's intonation more than teacher-read song instruction](music-improves-children-intonation.md) — related
 - [Music-based song instruction improves Iranian children's segmental pronunciation (vowels, consonants, diphthongs, triphthongs) more than teacher-read song instruction](music-improves-children-segmental-pronunciation.md) — related
 - [Third-grade students receiving music-mathematics integrated lessons scored significantly higher on posttest mathematics achievement than non-music control students](music-math-lessons-posttest-achievement-advantage.md) — related
+- [Baseline-adjusted condition associations were significant for all three phonetic test sections, with the largest estimate for the mixed diphthong-word-stress section](section-level-ancova-largest-mixed-diphthong-word-stress.md) — related

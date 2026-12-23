@@ -54,3 +54,4 @@ In the March 1993 lead story, the authors state this instructional challenge as 
 - [International students wanted more global cases and closer connections between case analyses and their local work contexts](lack-of-global-cases-local-relevance.md) — related
 - [Choice-based personalization increased self-reported understanding of local climate issues without reducing understanding of global issues](choice-personalization-local-understanding-gain.md) — a narrower finding that bears on this claim
 - [Intervention students' essays conveyed personal voice and agency, while control students tended to reproduce textbook content](intervention-essays-personal-voice-vs-textbook.md) — related
+- [After a unit on local and global communities, first graders' retellings connected mostly to their own community and showed limited understanding of global communities](first-graders-connect-community-unit-to-local-more-than-global-community.md) — related

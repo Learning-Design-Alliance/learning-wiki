@@ -49,3 +49,4 @@ Cross-sectional questionnaire study of 275 undergraduate medical and nursing stu
 - [Academic achievement correlated inversely with depression, anxiety, stress, and hyperarousal, most strongly with stress (r = −0.632)](inverse-correlation-mental-health-gpa-wartime-students.md) — a narrower finding that bears on this claim
 - [Depressive symptomatology is significantly inversely correlated with students' overall evaluation of the distance education experience](depression-negatively-correlated-de-evaluation.md) — related
 - [Psychological distress, particularly depression, consistently predicted poorer academic outcomes among university students across the reviewed literature](distress-predicts-poorer-academic-outcomes-university-students.md) — a broader claim this one bears on
+- [Peer mutual-aid sections reported lower T2 negative emotional contagion and academic loneliness than standard lecture sections](peer-mutual-aid-lower-contagion-loneliness.md) — related

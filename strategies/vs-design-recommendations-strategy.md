@@ -99,6 +99,7 @@ The review's forward-looking recommendations for VS teaching design: future devi
 - [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
 - [Combine motion capture, real-time feedback, and adaptive training protocols in an immersive VR rehabilitation environment](vr-motion-capture-feedback-adaptive-protocol-strategy.md)
 - [Surround immersive VR anatomy sessions with pre-briefing on equipment and content plus an end-of-intervention debriefing](prebrief-debrief-around-vr-anatomy-sessions.md)
+- [Improvement set for immersive evacuation-training systems: simpler interactions, navigation support, onboarding, and reduced simulation effects](immersive-evacuation-improvement-set.md)
 
 ## Examples
 -

@@ -55,3 +55,4 @@ Retrospective AI grading of 10,364 scanned pages from 520 handwritten submission
 - [Round two NAF scores correlated very strongly (r = 0.97) with the final round-three KOL consensus rankings](strong-correlation-naf-scores-final-consensus.md) — a narrower finding that bears on this claim
 - [GPT-4 rubric grades of written physics solutions correlate positively with manual grading, with R² ≈ 0.83 for total scores](gpt4-total-score-correlation-manual-grading.md) — related
 - [AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load](ai-grading-accuracy-workload-tradeoff.md) — related
+- [The 2026 direct-PDF scoring workflow showed substantially stronger agreement with TA scores for the analytical and numerical selected parts, with R2 rising to 0.888 and 0.743](ai-scoring-agreement-2026-analytical-numerical-parts.md) — related

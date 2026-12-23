@@ -9,6 +9,7 @@ generated:
   at: 2026-11-08
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-23
 sources:
   - id: guilding-c-2021
     resource: "https://doi.org/10.1002/prp2.833"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Categorization of a random sample of 100 questions from the 2015 cohort found 13% knowledge, 28% comprehension, 18% application, 18% analysis, 12% evaluation, and 11% creation. [→ Guilding C 2021](#guilding-c-2021)

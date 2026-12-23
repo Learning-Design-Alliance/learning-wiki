@@ -70,3 +70,4 @@ Endpoint simple effect on the combined acceptance and adaptation subscale; the p
 - [Virtual exchange participation develops student teachers' intercultural competence](virtual-exchange-develops-intercultural-competence-student-teachers.md) — reports the opposite
 - [Traditionally taught control students showed no significant pre-to-post gains in patient preparation or drug preparation skills](control-group-limited-skill-gains.md) — related
 - [Simple multicultural contact in mixed PBL groups did not enhance students' intercultural sensitivity](multicultural-contact-did-not-enhance-intercultural-sensitivity.md) — possibly the same claim (merge candidate)
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom scored significantly higher than a control group on the Intercultural Sensitivity Scale](online-platforms-raise-intercultural-competence-scores.md) — related

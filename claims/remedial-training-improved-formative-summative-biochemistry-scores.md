@@ -47,3 +47,4 @@ Single-group pre-post study of underperforming first-year medical undergraduates
 ## Related Claims
 - [Third formative assessment scores rose from pre-test to post-test, with no significant difference from summative examination scores after remediation, in one single-group pre-post study](post-remediation-gains-sustained-third-fa-to-sa.md) — related
 - [Analytics-informed bespoke interventions among the bottom 50 students increased semester performance by 20%, improved summative exam marks by 5%, and reduced exam failure rate by 41% without inflating whole-cohort attainment.](tbl-analytics-bespoke-intervention-improves-performance.md) — a broader claim this one bears on
+- [Medical students' scores on a biochemistry multiple-choice test rose from the first to the last day of a two-week elective, in one cohort with no comparison group](biochemistry-elective-mcq-scores-rose-pre-post-one-cohort.md) — related

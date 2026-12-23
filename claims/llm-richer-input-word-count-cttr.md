@@ -66,3 +66,5 @@ Descriptive distributions of the same input measures reported in the results tex
 ## Related Claims
 - [GPT-assisted writing shows higher lexical diversity, richness, and noun/non-stopword ratios, while independently authored writing shows higher adverb ratio and sentence-length variability](stylometric-feature-differences-gpt-vs-human.md) — related
 - [Post-learning essays show no significant difference in text complexity or structural measures between LLM and search conditions](no-essay-text-difference-llm-search.md) — related
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](genai-lexical-diversity-complexity-no-difference.md) — related
+- [Prompting GPT-4 through four writing phases yields essays with greater lexical diversity than a single holistic prompt](phase-guided-prompting-gives-lexically-more-diverse-gpt-4-essays.md) — related

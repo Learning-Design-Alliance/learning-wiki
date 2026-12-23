@@ -53,3 +53,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Students and teachers reported a better classroom climate during a Baskin programme, and several students said it carried over to other subjects](baskin-climate-transfer-other-subjects.md) — related
 - [Students in a Baskin programme with differentiated roles described coming to see disability and diversity as a resource for the group rather than an obstacle](baskin-revalues-diversity-as-resource.md) — related
 - [Teachers in schools running a 12-week structured counselor–teacher collaboration program rated inclusive school climate higher than teachers in matched schools with routine practice](sctc-improves-inclusive-school-climate.md) — related
+- [Secondary students at risk of educational exclusion reported higher intrinsic motivation after a twelve-week accessible playful-experiences program (η² = .31)](accessible-play-experiences-intrinsic-motivation-gains.md) — related

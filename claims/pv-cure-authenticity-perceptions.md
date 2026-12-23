@@ -51,3 +51,5 @@ Qualitative thematic analysis of the 108 student reports using an authenticity f
 - [In the first implementation of the photovoltaics CURE, students described experiences with all five CURE components, with scientific practices appearing in 87% of reports and coding the most commonly mentioned practice at 72%](pv-cure-students-report-all-five-components.md) — related
 - [Working with statistically messy authentic data in citizen science gave middle school students a window into scientists' world and intense experience with scientific reasoning](messy-radon-data-window-into-scientists-world.md) — related
 - [Students most commonly portrayed scientists using microscopes, glasses, and chemical experiments rather than building robots or designing machines](scientist-drawings-dominant-instruments.md) — related
+- [In end-of-course reflections, students described the narrative framework as making them feel like real engineers](narrative-fostered-professional-identity.md) — related
+- [Scientific practices was the research component most often co-occurring with students’ authenticity talk](scientific-practices-cooccur-authenticity.md) — related

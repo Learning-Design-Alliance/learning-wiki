@@ -162,6 +162,7 @@ Performance on the day, persistence, reported feeling, delayed learning and the 
 - **Distanced self-talk**: Learners speak to themselves in second or third person to increase perspective during stress.
 - **Pre-performance cue cards**: Learners prepare short self-talk scripts for presentations, tests, or difficult problem sets.
 - [Pair a short psychoeducation video on staged emotion regulation with guided self-talk practice about a personal problem](../strategies/psychoeducation-video-plus-self-talk-practice.md)
+- [Use the ST-IMPACT-based self-talk practice progression: researcher-assigned cues first, then self-selected preferred cues, with a practice card specifying what, when and why](../strategies/st-impact-cue-selection-progression.md)
 
 ## Key Sources
 - Kross, E., Bruehlman-Senecal, E., Park, J., Burson, A., Dougherty, A., Shablack, H., Bremner, R., Moser, J., & Ayduk, O. (2014). Self-talk as a regulatory mechanism: How you do it matters. *Journal of Personality and Social Psychology, 106*(2), 304-324. [https://doi.org/10.1037/a0035173](https://doi.org/10.1037/a0035173)

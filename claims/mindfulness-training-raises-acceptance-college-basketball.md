@@ -94,3 +94,4 @@ Repeated measures ANOVA showed a significant time-by-intervention interaction on
 - [Interviewed athletes uniformly reported the MAIC training as beneficial and praised its clear structure and rundown](maic-qualitative-athlete-receptiveness.md) — related
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
 - [MAIC increased state self-confidence between groups, without a significant time × group interaction](maic-increases-state-self-confidence-sprinters.md) — related
+- [Mindfulness meditation improves performance-relevant outcomes and psychological state in athletes, but not subjective wellbeing](mindfulness-meditation-improves-performance-relevant-outcomes-athletes.md) — a broader claim this one bears on

@@ -48,3 +48,4 @@ Latent change score modeling (Table 5, Study 2, N = 209) of later-in-semester ch
 - [SBLE significantly reduces emotional exhaustion among nursing students compared with traditional instruction](sble-reduces-emotional-exhaustion-nursing-students.md) — related
 - [Balint group participation increased psychosocial self-efficacy and possibly decreased burnout, but did not increase knowledge](balint-groups-reflective-outcomes.md) — related
 - [A US randomized controlled trial found significantly decreased burnout after physicians attended four modules on stress, grief and burnout in medicine](us-rct-grief-modules-decreased-burnout.md) — related
+- [How much pre-service teachers used a voluntary self-care workbook during an internship did not predict their self-reported well-being, self-care or coping](voluntary-self-care-workbook-use-no-effect-preservice-wellbeing-coping.md) — related

@@ -62,6 +62,7 @@ A concrete session recipe from the ten-week Introduction to Clinical Medicine co
 - [Include facilitated social learning opportunities (introduction and debriefing) around individual IVR safety scenarios](facilitated-introduction-and-debriefing-around-ivr-scenarios.md)
 - [Run the feedback session with teacher-led recommendations: clear introduction, explain the feedback dilemma, encourage open discussion, avoid the word 'feedback' for student roles, and end with a debrief](holistic-feedback-session-recommendations.md)
 - [Deliver written patient feedback as an intervention pack with Pendleton-framework guided self-reflection before the final consultation](pendleton-reflection-on-written-patient-feedback.md)
+- [AI rehearsal of interviews limited to bounded tasks and fictional scenarios with structured debriefing](ai-rehearsal-limited-task-fictional-scenario.md)
 
 ## Examples
 -

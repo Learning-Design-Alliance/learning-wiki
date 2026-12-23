@@ -51,3 +51,4 @@ Frequency-distribution analysis of exam grades from the retrospective cohort com
 - [The flipped classroom group obtained better qualitative exam grade distributions, with more merit and outstanding grades and fewer failures, than the lecture-based group](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Game performance varied by grade, with grades 7-8 showing the highest median positive energy and grade 9 the lowest performance on all measures](grade-gradient-brain-agents-engagement.md) — related
 - [Score distributions narrowed and shifted upward after the VR intervention, with the posttest concentrated between 15 and 17 points versus 8 to 12 at pretest](vr-haptic-distribution-shift-narrowing.md) — related
+- [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related

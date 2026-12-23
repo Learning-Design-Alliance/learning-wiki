@@ -54,3 +54,4 @@ Multiple regression modeling characters written per prompt (5181 unique messages
 - [AI-generated questions instead of draft text significantly reduce actors' cognitive burden during character journaling](generative-refusal-reduces-cognitive-burden-journaling.md) — related
 - [Course users create their journal entries earlier relative to the daily notification, while assistant access shows no significant timing effect](course-users-earlier-journal-entry-timing.md) — related
 - [Success features of Internet-based courses are not intrinsic to any course but a function of the course-context interaction](success-features-function-of-course-context-interaction.md) — related
+- [Students' written answers lengthened more from task to task with individual AI feedback than with group-level lecturer feedback, a difference significant only at the 10% level](aif-increases-answer-text-length.md) — related

@@ -56,3 +56,4 @@ Same repeated-measures follow-up of course completers, using the identical surve
 - [Nursing students' self-rated resilience (BRCS) rose gradually up to 6 months after a standardised patient simulation programme, in a single-group pre-post study](sp-simulation-resilience-gradual-improvement-6-months.md) — related
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — reports the opposite
 - [In one single-group pre-post study, self-rated confidence in all five taught procedures rose significantly from before to immediately after a one-day regional OHNS simulation course](simulation-course-immediate-confidence-gains-ohns.md) — related
+- [Self-reported STEM curiosity rises most three months after a multi-day STEM programme rather than immediately](multi-day-stem-program-delayed-self-reported-curiosity.md) — related

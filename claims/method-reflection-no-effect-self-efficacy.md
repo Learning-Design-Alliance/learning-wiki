@@ -51,3 +51,4 @@ An ANCOVA on self-efficacy (ten items, Cronbach's Alpha = 0.89, scale 0–100) f
 - [Neither self-efficacy nor course type statistically predicted students' decisions to continue ChatGPT feedback conversations](self-efficacy-course-type-not-predict-continued-ai-conversations.md) — related
 - [Observational learning without reflection produced the lowest satisfaction, driven by the method × reflection interaction](observers-without-reflection-least-satisfied.md) — related
 - [Reflection did not affect academic writing performance and did not interact with instructional method](reflection-no-effect-academic-writing-performance.md) — related
+- [The modeling intervention did not significantly change reported strategy use, task performance, self-efficacy, or utility beliefs](modeling-video-no-effects-strategy-use-performance.md) — related

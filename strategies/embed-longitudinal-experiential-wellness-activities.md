@@ -65,6 +65,7 @@ The article recommends integrating wellness strategies into existing coursework 
 - [Embed a brief illness-script template within existing case-based teaching rather than introducing a separate course](embed-illness-script-template-case-based-teaching.md)
 - [Use elective curriculum hours to introduce eye-tracking classes, since the 2019 Polish ordinance leaves 405 undergraduate and 145 postgraduate hours to the university](eye-tracking-classes-curriculum-hours-strategy.md)
 - [Reorganise existing curricular spaces such as physical education as relational learning environments structured around paired interaction](reorganise-curricular-spaces-as-relational-environments.md)
+- [Deliver postgraduate well-being content through structured, standardized weekly sessions combining exposition, guided experiential activity, and group discussion](structured-weekly-wellbeing-session-strategy.md)
 
 ## Examples
 -

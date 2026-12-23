@@ -72,3 +72,4 @@ The study compares prediction accuracy only; it does not test whether a more acc
 - [Prior ITS assessment work focused on predicting immediate next performance rather than long-term retention](its-work-focused-on-immediate-performance.md) — related
 - [Under reduced behavioral data, semantic initialization improves test AUC at eight of nine nested sample sizes on ASSISTments 2017, with weak or unstable effects on 2009 and 2012](semantic-initialization-reduced-data-2017-gain.md) — related
 - [SPARFA-Trace outperforms knowledge tracing in predicting responses for new learners in an OpenStax Tutor computer engineering course](sparfa-trace-beats-kt-new-learners.md) — related
+- [Small differences in a student model’s predictive accuracy can go with sizeable differences in how much students over- or under-practise](small-predictive-differences-change-student-practice-amount.md) — related

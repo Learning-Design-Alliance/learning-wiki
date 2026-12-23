@@ -48,6 +48,7 @@ In their limitations and recommendations section, the authors propose concrete n
 - [Future flipped-classroom research should diversify samples, extend outcomes, include female students, and lengthen the study period](jdaitawi-2019-future-flipped-research-recommendations.md)
 - [Standardize implementation reporting (duration, assessment alignment, teacher preparation, collaboration structures) in reviews and primary studies of active methodologies](standardize-implementation-reporting-active-methodologies.md)
 - [Prioritize under-studied satisfaction themes, qualitative and mixed methods, and a comprehensive updated satisfaction scale](ols-review-future-research-strategy.md)
+- [Future Jigsaw workshop evaluations should use paired identifiers, larger multi-site cohorts, and durability and downstream outcome measures](future-jigsaw-evaluation-pairing-multi-site.md)
 
 ## Examples
 -

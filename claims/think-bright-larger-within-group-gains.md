@@ -50,3 +50,8 @@ Table 4 of the RCT reports pre-to-post improvement effect sizes for both groups 
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [The Think Bright mediated-learning group significantly outperformed the active control group on all six language and cognitive outcome measures after a 6-month intervention](think-bright-outperformed-control-all-outcomes.md) — related
 - [Both small-group interventions produced large gains on all reading outcomes, sustained at delayed post-test](large-reading-gains-both-phonic-interventions-cluster-rct.md) — related
+- [Self-reported resilience rose more in the NLP group than in the untreated group, but the article's tables disagree on by how much and on which group gained more self-awareness](delta-comparison-resilience-favors-experimental-self-awareness-favors-control.md) — related
+- [Experimental-group students gained substantially more than control-group students in self-regulatory competencies](udl-differentiated-lesson-self-regulatory-gains.md) — related
+- [All three groups improved significantly from pre-test to post-test, with large within-group effects.](within-group-prepost-gains-all-groups.md) — related
+- [Experimental-group students gained substantially more than control-group students in cognitive competencies over one semester](udl-differentiated-lesson-cognitive-gains.md) — related
+- [Experimental-group students gained more than control-group students in communicative competencies, by about as much as in the cognitive and self-regulatory clusters](udl-differentiated-lesson-communicative-gains.md) — a narrower finding that bears on this claim

@@ -50,6 +50,7 @@ The article recommends that programmes using the framework review it alongside l
 - [Getting-started sequence: build authentic partnerships, assess intervention-context fit, then budget for continuous revision](stakeholder-partnership-first-implementation-strategy.md)
 - [Contextualise international digital-health competency frameworks for India and deliver them through modularised blended learning for working professionals](contextualised-blended-competency-frameworks-india.md)
 - [Use the framework to build curricula, supervision, commissioning and audit for inpatient staff development](inpatient-competency-framework-applications-strategy.md)
+- [Localize dementia care competency indicators through culturally based development rather than adopting foreign frameworks directly](culturally-localized-dementia-competency-development.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ The authors recommend a short-term hybrid implementation in which probe handling
 
 - [Use automatic reflection classification for preliminary feedback and workload support, with final assessment retained by educators](automated-reflection-preliminary-feedback-educator-final.md)
 - [Implement AI in assessment as a hybrid support tool for low-stakes, formative stages while humans retain final grading authority](hybrid-ai-human-assessment-implementation.md)
+- [Intelligent OSCE and online video assessment for formative feedback and automatic score analysis](intelligent-osce-video-assessment-feedback-strategy.md)
 
 ## Examples
 -

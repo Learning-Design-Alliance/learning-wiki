@@ -58,3 +58,4 @@ Key finding on implementation supports: "Regular and tailored support helped tea
 - [MI Write's automated feedback is most useful to students when it supplements, not replaces, teacher feedback](automated-feedback-supplements-not-replaces-teacher-feedback.md) — related
 - [A key barrier to using MI Write is a lack of both curriculum integration and alignment](curriculum-integration-alignment-barrier-mi-write.md) — related
 - [Teachers' self-reported confidence in using digital tools (68%) exceeds their regular classroom integration of digital tools (45%)](teacher-confidence-integration-gap-digital-tools.md) — related
+- [Teachers using an international digital health curriculum find their own guidance essential and struggle where technical help and equipment are lacking](immune-patrol-teachers-guidance-essential-technical-support-needed.md) — related

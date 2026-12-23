@@ -52,6 +52,7 @@ The article reports five design principles used to redesign the course: collabor
 - [Mentor-supported implementation sequence: pre-course orientation workshops, one-on-one topic selection and individualized learning contracts](mentor-supported-topic-selection-implementation-sequence.md)
 - [Select course project topics for direct industry relevance in near-term application categories](qel-industry-relevant-topic-selection.md)
 - [Replace traditional course logistics with synchronous and collaborative activities on a virtual world island](second-life-island-activity-redesign-strategy.md)
+- [Design IT curricula around long-term team projects with industry-defined tasks, Belbin-informed team formation, industry involvement, and comprehensive competency assessment](it-curriculum-team-project-design-strategy.md)
 
 ## Examples
 -

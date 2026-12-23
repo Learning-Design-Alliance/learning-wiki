@@ -56,6 +56,7 @@ The article concludes that students need to be taught how to use genAI tools eff
 - [Teach productive genAI use, keep teaching staff available, and restrict genAI access for foundational skill development](teach-productive-genai-use-keep-tas-restrict-access.md)
 - [Seven-step amalgamated prompt engineering procedure for teaching and applying GenAI in coursework](seven-step-prompt-engineering-procedure.md)
 - [Higher education institutions should improve curricula to leverage AI benefits, build AI literacy, and foster responsible ChatGPT use](hei-curriculum-ai-literacy-chatgpt.md)
+- [Teach prompt literacy and critical reflection for academic writing with chatbots](teach-prompt-literacy-and-critical-reflection-with-clear-ai-rules-for-academic-writing.md)
 
 ## Examples
 -

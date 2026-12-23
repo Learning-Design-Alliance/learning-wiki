@@ -74,3 +74,4 @@ Mediation analysis of the four wellbeing subscales measured at 10-week follow-up
 - [Perceived family wealth shows a small indirect negative effect on dropout via institutional trust, with no total effect](perceived-wealth-indirect-institutional-trust.md) — related
 - [The Shaping the Social intervention reduced school dropout in vocational education over 2 years (36% vs 40%; OR = 0.86)](shaping-social-reduced-vocational-dropout.md) — a broader claim this one bears on
 - [School belonging and academic self-efficacy partly account for the intervention-associated difference in dropout risk](belonging-efficacy-mediate-dropout-risk.md) — related
+- [The review reports that inclusive environments built on good student-teacher and student-student relationships can prevent early dropout and build belonging](student-teacher-relationships-prevent-early-leaving-review-reports.md) — related

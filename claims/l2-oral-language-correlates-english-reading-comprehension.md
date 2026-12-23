@@ -59,3 +59,4 @@ Meta-analysis of eight independent correlations from eight studies covering 1,03
 - [The effect of CMC on L2 learning was not equal across the four language skills (listening, speaking, reading, writing)](cmc-effect-unequal-across-language-skills.md) — related
 - [Code-related skills remain important predictors throughout development even as oral language gains importance for comprehension](code-related-skills-remain-important-throughout.md) — possibly the same claim (merge candidate)
 - [Listening comprehension and reading comprehension correlate substantially (average weighted r = .603), with age moderating the correlation](listening-reading-comprehension-correlation-603.md) — related
+- [In English-speaking children learning Chinese, early pinyin reading predicts oral Chinese proficiency four months later, while early oral proficiency does not predict later pinyin reading](early-pinyin-reading-predicts-chinese-oral-proficiency-four-months.md) — related

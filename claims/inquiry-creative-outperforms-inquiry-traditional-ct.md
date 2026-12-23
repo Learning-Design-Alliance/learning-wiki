@@ -71,3 +71,4 @@ Same LSD analysis across the three treatment groups: the inquiry group scored ab
 - [RANDAI produced significantly higher critical thinking scores than both PBL and conventional instruction.](randai-lsd-outperforms-pbl-conventional.md) — related
 - [LoIRQA produced significantly higher critical thinking scores than LoI or RQA in Indonesian eleventh-grade biology classes](loirqa-higher-critical-thinking-than-loi-rqa.md) — related
 - [The integrated approach produced significantly greater critical thinking skill improvement than the conventional method at both universities](integrated-approach-critical-thinking-improvement.md) — related
+- [CT-IBI significantly outperformed traditional teaching on ODE achievement, while IBI alone did not differ from traditional teaching](ct-ibi-outperformed-traditional-ode-scores.md) — related

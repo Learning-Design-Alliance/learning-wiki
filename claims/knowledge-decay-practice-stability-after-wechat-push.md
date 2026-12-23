@@ -69,3 +69,4 @@ Same change-score analysis for the practice checklist. The authors attribute the
 - [Knowledge and self-efficacy scores remained stable, while attitude scores slightly decreased from post-test to two-month follow-up among medical interns in one uncontrolled pre-post study](knowledge-self-efficacy-attitude-retention.md) — related
 - [Long-term knowledge gain did not differ between groups, and neither group showed significant knowledge loss after the study period](no-kt2-difference-no-knowledge-loss-copd-zambia.md) — related
 - [Image acquisition skills are more vulnerable to decay than theoretical knowledge after ultrasound training](acquisition-decays-faster-than-knowledge.md) — reports the opposite
+- [Pre-test and post-test mean SEL scores remain relatively stable with slight competency-specific changes during the PBL period](sel-mean-scores-stable-across-pbl.md) — related

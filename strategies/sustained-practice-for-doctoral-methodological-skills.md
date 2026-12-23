@@ -61,6 +61,7 @@ The article recommends that doctoral programs support durable methodological cap
 - [Support the transition to active methodologies in IICs through teacher training courses, shared repositories of activities and formative-assessment questions, and institution-specific research](iic-active-methods-teacher-training-strategy.md)
 - [Professional development programs focused on digital collaboration and assessment methodologies](pd-programs-digital-collaboration-and-assessment.md)
 - [Combine brief strategy instructions on retrieval practice with an opportunity to practice retrieval in the course itself](strategy-instructions-with-practice-opportunity.md)
+- [Embed ultrasound content longitudinally with spaced retrieval practice, spiral-curriculum revisiting, and interprofessional training](spiral-ultrasound-curriculum-longitudinal-integration-strategy.md)
 
 ## Examples
 -

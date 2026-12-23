@@ -65,6 +65,8 @@ The article recommends deploying digital evaluation systems as a supplement to, 
 - [Deploy the chatbot as a support tool alongside human teaching, with teachers using conversation logs to diagnose student weaknesses](chatbot-as-support-tool-teacher-logs.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
+- [Design digital grammar practice as an extension of construction-based instruction rather than a replacement for grammar teaching](digital-practice-extension-of-constructional-instruction.md)
+- [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
 
 ## Examples
 -

@@ -52,6 +52,7 @@ The article demonstrates a concrete refinement recipe: build the scenario from e
 - [Refine the integrated model with richer visual materials, clear team roles, and hyperlinked entry queries](mcd-pbl-improvement-suggestions.md)
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 - [Refine a validated intervention with facilitation guides, IPC audit alignment, post-training mentorship and accessible supplementary resources](post-validation-refinement-hand-hygiene-intervention.md)
+- [Dual-phase pre-effectiveness validation: Modified Delphi content validation followed by school-based pilot feasibility testing](dual-phase-delphi-plus-feasibility-pilot-strategy.md)
 
 ## Examples
 -

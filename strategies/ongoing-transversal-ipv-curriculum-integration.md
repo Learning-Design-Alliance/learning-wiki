@@ -55,6 +55,7 @@ The authors recommend that IPV communication training should not remain a one-of
 - [Layered professional development for curriculum implementation (webinars, workshops, coaching)](stemscopes-layered-professional-development.md)
 - [Implement structured cognitive tools such as PEST repeatedly across training using a spiral curriculum with spaced repetition and successive deepening](spiral-curriculum-repeated-pest-implementation.md)
 - [Implement wellbeing-supporting curriculum change at programme level rather than single-module level](programme-level-wellbeing-change-strategy.md)
+- [Embed ultrasound content longitudinally with spaced retrieval practice, spiral-curriculum revisiting, and interprofessional training](spiral-ultrasound-curriculum-longitudinal-integration-strategy.md)
 
 ## Examples
 -

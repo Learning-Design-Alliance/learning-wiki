@@ -81,3 +81,4 @@ The review reports, citing Stieger et al. (2020a, b), a two-week digital coachin
 - [Some intensive environmental and clinical interventions produce persistent effects, in contrast to the ubiquity of fadeout in skill-targeted interventions](persistence-in-intensive-environmental-and-clinical-interventions.md) — related
 - [Mathematics gains largely did not persist six weeks after training; only Hands-On place value improvement remained](math-gains-not-durable-at-follow-up.md) — related
 - [Postprogram changes were maintained at 3-month follow-up, with participants reporting ongoing benefits](three-month-followup-maintained-benefits-cand.md) — related
+- [Self-reported pro-environmental behavior increased more substantially in the intervention group and was sustained at follow-up](catalytic-communication-proenvironmental-behavior.md) — a narrower finding that bears on this claim

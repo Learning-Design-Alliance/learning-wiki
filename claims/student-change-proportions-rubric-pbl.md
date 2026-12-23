@@ -46,3 +46,4 @@ Descriptive per-student change analysis in the quasi-experiment: the article rep
 
 ## Related Claims
 - [Variation in non-traditional writing tasks produced a large difference in critical-thinking-skill gains favoring the experimental class](writing-task-variation-critical-thinking-gains.md) — related
+- [The control group declined on every problem-solving indicator while the worked-example group rose slightly on three of four and did not change on planning, with the largest control decrease in carrying out the plan (4.16 points)](control-group-declined-all-indicators.md) — related

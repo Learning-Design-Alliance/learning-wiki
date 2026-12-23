@@ -50,3 +50,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Active training improved problem-solving performance, while traditional and heuristic methods did not differ from each other](active-training-best-for-problem-solving.md) — related
 - [Both blended learning and problem-based learning produced significantly higher algebra achievement than traditional lecture method, while BL and PBL did not differ significantly](bl-pbl-outperform-tlm-algebra.md) — related
 - [No significant between-group difference in objective-question scores](no-difference-objective-question-scores.md) — related
+- [E-learning with toolbox did not significantly outperform printed-algorithm teaching on post-intervention simulated performance](e-learning-no-better-than-algorithm-gps.md) — related

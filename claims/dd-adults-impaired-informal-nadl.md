@@ -74,3 +74,5 @@ Money usage subtest of the NADL Informal Test comparing DD and control participa
 - [Adults with developmental dyscalculia score significantly lower than controls on the formal NADL test of school-acquired numerical abilities](dd-adults-lower-formal-nadl.md) — related
 - [Numerical difficulties in adults with DD are associated with negative emotions and psychosomatic symptoms traceable to primary school age](dd-adults-emotional-impact-numerical-difficulties.md) — related
 - [Adults with DD show deficient time/duration processing but preserved length processing, with mixed findings across studies](dd-adults-time-duration-deficit-length-mixed.md) — related
+- [Among adults with dyscalculia, more severe dyscalculia goes with poorer duration discrimination](dyscalculia-severity-relates-to-poorer-duration-discrimination.md) — related
+- [Adults with dyscalculia are worse than controls at calculating with clock times but do not differ detectably in estimating durations or comparing times](dyscalculic-adults-time-calculation-impaired-estimation-not.md) — reports the opposite

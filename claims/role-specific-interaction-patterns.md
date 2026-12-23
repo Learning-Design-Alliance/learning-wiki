@@ -70,3 +70,4 @@ Problems in the article itself, found on checking this page against it: The text
 - [Problematizing scaffolds elicit constructive, interaction-embedded metacognitive activities, whereas structuring scaffolds elicit application of examples](problematizing-scaffolds-elicit-constructive-interaction.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
 - [In LLM tutoring of a simulated student, higher-scoring prompt-optimization methods kept scaffolding across turns while lower-scoring ones did more of the work for the student](sustained-scaffolding-differentiates-method-performance.md) — related
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) — related

@@ -62,6 +62,7 @@ SQ3R's active components align with well-supported learning science: generating 
 - [Question generation](../strategies/question-generation.md) — the Question step in isolation
 - [Annotating](../principles/annotating.md) — a lighter-weight active-reading alternative
 - [Match reading strategy to student curiosity level: INSERT for high-curiosity, SQ3R for low-curiosity learners](match-reading-strategy-to-curiosity-level.md)
+- [Seven-step self-regulatory reading of a novel](seven-step-self-regulatory-novel-reading.md)
 
 ## Examples
 - **College study-skills courses** (e.g., university learning-center curricula) teach SQ3R as the canonical textbook-reading routine for introductory survey courses.

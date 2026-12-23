@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: songlin-xu-2023
     resource: "https://doi.org/10.48550/arXiv.2312.02358"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Feedback-group participants showed significantly reduced inattention duration versus Controls in a between-subjects video-viewing experiment. [→ Songlin Xu 2023](#songlin-xu-2023)
@@ -68,3 +69,4 @@ Same between-subjects experiment; confusion recorded via participants' clicks on
 - [About a quarter of Essay 1 responses could not distinguish rotational from orbital motion, a confusion that dropped to 2% by Essay 3 after in-class demonstrations](rotation-versus-orbital-confusion-reduced.md) — related
 - [Experts show longer fixation durations only in ELN videos, with no overall expertise main effect](fixation-duration-expertise-video-interaction.md) — related
 - [Peer attention cues increase valid focus, course following, and crowd gaze consistency, yet students retain adaptability in following peer cues](peer-attention-shapes-gaze-with-retained-adaptability.md) — possibly the same claim (merge candidate)
+- [The article argues that showing an expert's raw fixations is precise but may overload novices, while attention maps are lighter but may lose detail](raw-fixation-versus-attention-map-gaze-display-tradeoff.md) — related

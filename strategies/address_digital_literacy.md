@@ -75,6 +75,7 @@ Digital skill varies widely within any cohort, and self-reported confidence is a
 - [Teach foundational AI competencies with low-tech analogies and contextually relevant activities where technology access is limited](low-tech-analogies-foundational-ai-competencies.md)
 - [Apply performance tests to determine digital literacy levels before online course implementation](digital-literacy-performance-tests.md)
 - [Open the course with a two-week C programming crash course on a shared HPC system to level differing backgrounds](two-week-c-crash-course-hpc-strategy.md)
+- [Embed intelligent learning assistants and systematic visual-literacy training in LMS-supported coursework](integrate-visual-literacy-training-smart-assistants-lms.md)
 
 ## Examples
 - **Community college online-course onboarding:** Many institutions (e.g., the California Community Colleges' [Online Education Initiative](https://cccconline.org)) provide pre-course readiness modules covering LMS navigation, file management, and netiquette before credit coursework begins.

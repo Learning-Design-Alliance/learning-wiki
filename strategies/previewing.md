@@ -71,6 +71,7 @@ Previewing works by orienting attention and reducing uncertainty: learners who k
 - [Use the Preview and Predict strategy: students preview title and pictures, predict from prior knowledge, then read and verify predictions](preview-and-predict-strategy.md)
 - [Begin each science unit with science-fiction reading to draw attention to the subject](unit-opener-scifi-reading.md)
 - [CTCA pre-lesson assignment: gather indigenous knowledge and web resources before class](strategy-ctca-prelesson-indigenous-web-assignment.md)
+- [Cognitively guided physics lesson with an advance organiser](cognitively-guided-physics-lesson-advance-organiser.md)
 
 ## Related Elements
 - [Gain attention](../elements/gain-attention.md) — the preview's opening function

@@ -64,6 +64,7 @@ The article recommends that LLM use in foundational biomedical education focus o
 - [Provide postscenario feedback that lets learners review errors, rationales, and expert responses](postscenario-feedback-review-errors-rationales.md)
 - [Implement AI-assisted imaging training through orientation, AI-assisted case exploration, explicit verification of AI outputs, and periodic AI-free assessments](ai-imaging-training-implementation-sequence.md)
 - [Confine reasoning-LLM clinical use to cold scenarios with asynchronous EMR triggers, and train AI literacy](cold-scenario-llm-deployment-asynchronous-trigger.md)
+- [Use the more stable AI models for dental exam review and practice, with supervised checking of their explanations](stable-ai-models-for-dental-exam-review-under-supervision.md)
 
 ## Examples
 -

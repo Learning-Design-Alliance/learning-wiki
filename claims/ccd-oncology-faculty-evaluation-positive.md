@@ -53,3 +53,4 @@ End-of-course faculty questionnaire (n = 6, three per semester) summarized descr
 - [More than 90% of respondents agreed or strongly agreed that JIT simulation participation would impact their future clinical practice](jit-simulation-perceived-impact-future-practice.md) — related
 - [Mobile VR and video refresher training were highly acceptable, with about 95–98% of respondents willing to use their assigned intervention again](ehbb-high-acceptability-vr-video.md) — related
 - [Participants overwhelmingly recommend the oncology CCD elective and report strong perceived gains in clinical reasoning](ccd-oncology-high-recommendation-and-reasoning-gains.md) — related
+- [All six instructors perceived the active-learning episodes as productive and would use them again, but only two found implementation straightforward](instructors-productive-intend-reuse-not-straightforward.md) — related

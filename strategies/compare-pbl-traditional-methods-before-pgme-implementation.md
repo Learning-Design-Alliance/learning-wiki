@@ -66,6 +66,7 @@ The review's future-directions recommendations call for comparative and better-p
 - [Adopt project-based learning in teaching and learning situations and verify it against traditional methods in Arab countries](adopt-pbl-and-research-arab-countries-strategy.md)
 - [Future S-PBL research should establish control groups, compare with traditional teaching, and test generalizability across learner variables](spbl-future-controlled-comparison-research.md)
 - [Progress TTT-delivered Paired Reading to an RCT with a larger sample, wider contexts, and pre-test minimisation before regional scale-up](ttt-paired-reading-rct-next-step-strategy.md)
+- [Future research should use mixed-method, quasi-experimental, or experimental designs to evaluate the pedagogy's impact on learning outcomes and professional identity](future-research-designs-role-play-gamification.md)
 
 ## Examples
 -

@@ -52,6 +52,7 @@ The study implemented a staged curriculum: baseline assessment, coached practice
 
 - [Deliberate Practice](../principles/deliberate-practice.md)
 - [Integrate high-fidelity body donor models with low-fidelity simulators across the training progression](integrate-high-and-low-fidelity-simulation.md)
+- [Deliver the curriculum as a single 3-hour workshop with pretest, didactics, deliberate practice, and posttest](single-3-hour-workshop-delivery-strategy.md)
 
 ## Examples
 -

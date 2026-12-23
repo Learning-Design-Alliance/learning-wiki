@@ -87,6 +87,8 @@ Guided inquiry outperforms unguided discovery because learners lack the prior kn
 - [Adapt open inquiry for low-ability students with advance instructions, general procedures and example observation before class](adapt-open-inquiry-low-ability-students.md)
 - [Reserve self-guided VP case construction for advanced learners; give novices structured VP solving](novice-structured-vp-solving-strategy.md)
 - [Support abstract-concept science units with interactive chatbots containing inquiry sources and questions, and train science teachers in PIM stages](abstract-concept-chatbot-support-strategy.md)
+- [Explicit and reflective inquiry with progressive scaffolding from structured toward open investigative activities](explicit-reflective-scaffolded-inquiry-historical-experiment.md)
+- [Scaffold inquiry tasks by breaking them into small sequential subtasks embedded with CT fire-up questions, and support self-assessment with modelling and guidance](ct-fire-up-question-scaffolding-strategy.md)
 
 ## Examples
 - **[IQWST (Investigating and Questioning our World through Science and Technology)](https://iqwst.org)** — a middle-school science curriculum in which lessons are organized around guided investigations of canonical phenomena, with embedded question prompts and reading scaffolds.

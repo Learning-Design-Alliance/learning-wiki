@@ -55,6 +55,7 @@ This strategy embeds ChatGPT into pedagogy as a catalyst for critical thinking r
 - [Run a preclass 30-minute AI literacy training covering query formulation and critical evaluation of AI output](preclass-ai-literacy-training-deepseek-pbl.md)
 - [Use masked ChatGPT responses in spot-the-bot activities to foster students' critical evaluation of scientific accuracy](spot-the-bot-chatgpt-evaluation-activity.md)
 - [Sequence AI-writing instruction by competence: build low-achieving students' independent process writing capacity first, then teach finer-grain AI integration skills to high achievers](competence-sequenced-ai-writing-instruction.md)
+- [Structured ChatGPT use sequence: generate ideas with AI, develop ideas without AI, then compare own writing with ChatGPT output](generate-develop-compare-chatgpt-sequence-strategy.md)
 
 ## Examples
 -

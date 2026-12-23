@@ -47,3 +47,4 @@ A series of ordinal logistic regression models on belief agreement ratings from 
 ## Related Claims
 - [More extensive AI training is associated with more frequent use of AI for pronunciation teaching](ai-training-associated-with-more-frequent-pronunciation-ai-use.md) — related
 - [Chatbot users held more positive attitudes and reported greater perceived knowledge gains than non-users](chatbot-users-more-positive-than-non-users.md) — related
+- [In a preliminary survey (n = 221), visitors' willingness to use AR and VR in museums was associated with their prior experience with such technologies](museum-survey-ar-vr-prior-experience.md) — related

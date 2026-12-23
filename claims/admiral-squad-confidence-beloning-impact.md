@@ -49,3 +49,4 @@ Qualitative case-study interview from the Admiral Squad case study: a 22-year-ol
 ## Related Claims
 - [Students with a stronger sense of belonging tend to show more academic self-confidence, motivation, engagement and achievement (review reports Pedler et al.)](stronger-belonging-linked-engagement-achievement.md) — related
 - [A regional collective initiative (Teaching is My Favorite Color) provided teachers of color a safe space, belonging, and authentic identity expression](teaching-is-my-favorite-color-belonging-impact.md) — related
+- [A twelve-week programme joining school subjects with community and arts activities raises students' sense of belonging to school more than traditional teaching](formal-non-formal-program-larger-rise-in-school-belonging.md) — related

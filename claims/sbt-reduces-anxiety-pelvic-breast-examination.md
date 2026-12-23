@@ -54,3 +54,4 @@ Longitudinal pre-post study of 80 fourth-year medical students completing two SB
 - [GTA-trained students outperform manikin- or clinical-patient-trained peers in examination technique and procedural sequencing, but not in diagnostic ability](gta-training-improves-technical-skill-not-diagnostic-ability.md) — related
 - [Patients' anxiety decreased from before to after the flipped-classroom education intervention, in one single-group pre-post study with no comparison group (p = 0.031)](flipped-classroom-patient-education-reduced-anxiety.md) — related
 - [Flipped-learning pre-simulation briefing did not lower anxiety relative to a general briefing](flipped-briefing-no-anxiety-reduction.md) — related
+- [Medical students who had simulation training rated their self-confidence in transvaginal sonography, fetometry, and breast sonography higher than a waitlist group did](ultrasound-simulation-self-confidence-increase.md) — related

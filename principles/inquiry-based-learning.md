@@ -51,7 +51,7 @@ sources:
 # Inquiry-based Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 121 claims (75 for, 36 mixed, 10 against) · 119 studies (53 causal, 20 quant-synthesis, 13 theoretical, 12 review, 10 design, 7 qualitative, 4 associational), `q1`–`q4` · 30 of 119 report an effect size · 107 claims rest on one study
+> **Evidence** · 122 claims (76 for, 36 mixed, 10 against) · 120 studies (54 causal, 20 quant-synthesis, 13 theoretical, 12 review, 10 design, 7 qualitative, 4 associational), `q1`–`q4` · 31 of 120 report an effect size · 108 claims rest on one study
 
 ## Conditional relationship
 
@@ -194,6 +194,7 @@ The heading is kept because tools look for it; new links land here unread. Re-re
 - [Girls in classes with an inquiry-based final robotics project reported higher problem-solving self-efficacy than control-class girls, while boys showed no significant difference](../claims/gender-moderation-inquiry-robotics-gains.md) [+W] — attached 2026-12-12 from Rina Zviel-Girshin et al. (2025), which proposed "Use diverse instructional approaches, including early inquiry-based robotics projects, to strengthen girls' technical confidence before later gender gaps emerge".
 - [Ethiopian grade 10 students taught with guided inquiry-based laboratory instruction (GIBLEI) reported significantly more positive overall attitudes toward biology than those in traditional laboratory instruction](../claims/giblei-overall-attitude-posttest-advantage.md) [+W] — attached 2026-12-12 from Chengere AM et al. (2025), which proposed "GIBLEI: an eight-step guided inquiry laboratory cycle structured by the 5E lesson plan format for resource-constrained secondary schools".
 - [Students' self-reported scientific literacy rose significantly from pretest to posttest in all three redesigned SSIBL chemistry modules](../claims/ssibl-curriculum-scientific-literacy-gains.md) [+W] — attached 2026-12-13 from Eleni A. Kyza et al. (2025), which proposed "Six design criteria for good SSIBL scenarios, from open solutions to student action"; tests this page's relationship.
+- [Secondary physics students taught with cognitively guided inquiry score higher on a post-test than students taught with minimally guided cubing, in a two-school comparison](../claims/guided-inquiry-class-higher-physics-posttest-than-cubing.md) [+M] — attached 2026-12-23 from Okeke et al. (2026), which proposed "Balance teacher guidance with student independence in physics inquiry"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 

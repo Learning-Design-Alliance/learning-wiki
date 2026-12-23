@@ -49,3 +49,4 @@ PROCESS Model 4 mediation analysis with bias-corrected bootstrapping (5000 resam
 - [Depression predicts increased assessment dishonesty, amplified among students with high non-academic screen time](depression-predicts-assessment-dishonesty-screen-time-moderation.md) — related
 - [Higher social media use and screen time are significantly associated with poorer mental health among tertiary students in Ghana](social-media-screen-time-poorer-mental-health-ghana-tertiary.md) — related
 - [Academic engagement partially mediated the relationship between feedback format and academic performance](engagement-mediation-feedback-format-achievement.md) — related
+- [Engagement and motivation partially mediated the instructional-group to achievement relationship](engagement-motivation-partial-mediation-ai-achievement.md) — a narrower finding that bears on this claim

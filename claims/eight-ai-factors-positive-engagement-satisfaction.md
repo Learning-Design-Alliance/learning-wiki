@@ -60,3 +60,4 @@ Systematic review of 30 studies (2020–2025) identified via PRISMA screening of
 - [Information quality, system quality, instructor attitude, assessment diversity, and learner interaction predict satisfaction](five-determinants-of-elearning-satisfaction.md) — related
 - [Learners' divergent learning preferences and cognitive styles shaped their evaluations of adaptive versus structured AI tutor styles](ai-tutor-style-learning-preference-divergence.md) — related
 - [In a review of AI in STEM education, 19 of 28 studies on learner autonomy highlight AI's potential to support self-directed learning, while nine raise concerns about reduced cognitive engagement](ai-supports-learner-autonomy-review.md) — related
+- [Improved LMS perception without changed engagement suggests behavioral change requires addressing workload, infrastructure, and the learning environment](perception-engagement-discrepancy-requires-external-factors.md) — related

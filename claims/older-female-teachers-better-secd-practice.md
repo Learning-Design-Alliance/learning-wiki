@@ -52,3 +52,4 @@ Multivariate logistic regression in the 251-teacher cross-sectional survey: teac
 - [Age and gender are associated with baseline motivation and Session 1 performance among preservice teachers](age-gender-associated-with-preservice-motivation.md) — related
 - [CHWs aged 50 years or older commit more total and safety errors when conducting RDTs than younger CHWs](older-chws-more-rdt-errors.md) — related
 - [Higher SECD knowledge predicts good practice while attitudes do not retain significance in the multivariate model](secd-knowledge-predicts-practice-attitudes-nonsignificant.md) — related
+- [Teacher age was associated with PBL adoption: teachers under 40 had the highest adoption rate and no teacher over 50 used PBL](teacher-age-pbl-adoption-inverted-u.md) — related

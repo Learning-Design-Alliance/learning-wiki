@@ -75,3 +75,4 @@ Focus group findings on communication. One anaesthesiologist described receiving
 - [First-year doctors report that non-technical skills trained in simulation — communication, teamwork, leadership and situational awareness — transferred to clinical practice](nts-transfer-to-clinical-practice.md) — related
 - [The performance benefit of named caps may be limited to newly formed, inexperienced teams with clearly defined roles](named-caps-benefit-newly-formed-teams.md) — related
 - [Supervision by more experienced physicians facilitates transfer of learned communication skills to practice, but could not be included in the developed course](clinical-supervision-skills-transfer-not-included.md) — related
+- Most experimental-group students reported realizing their team roles after the project: 84.7% reported increased role awareness, communication and contact, and 77% reported ability to perform tasks together — related

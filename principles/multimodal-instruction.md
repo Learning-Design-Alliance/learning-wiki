@@ -227,6 +227,7 @@ A learner's preference for a mode, immediate comprehension, the ability to trans
 - [Use parallel, standardized interactive computer presentations with multimodal demonstrations for technique-skill training](../strategies/parallel-standardized-computer-presentations-strategy.md)
 - [Instructor-provided physical artifacts plus gesture prompts to help students translate between representations](../strategies/instructor-physical-artifact-gesture-translation-strategy.md)
 - [Add narration and on-screen visual instructions to auto-generated instructional videos](../strategies/add-narration-to-generated-instructional-videos.md)
+- [Picture, sound and gesture vocabulary lessons for young EFL learners](../strategies/picture-sound-gesture-vocabulary-lessons-young-efl.md)
 
 ## Key Sources
 - Gellevij, M., Van der Meij, H., de Jong, T., & Pieters, J. (2002). Multimodal versus unimodal instruction in a complex learning context. *The Journal of Experimental Education, 70*(3), 215-239. [https://doi.org/10.1080/00220970209599507](https://doi.org/10.1080/00220970209599507)

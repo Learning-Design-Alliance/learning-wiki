@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Strong acquisition tasks explicating the organization produce better internalization than weak tasks asking only for a structured summary
-description: Strong acquisition tasks explicating the organization produce better internalization than weak tasks asking only for a structured summary
+title: "After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary"
+description: "After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary"
 id: strong-acquisition-tasks-improve-internalization
 status: review
 generated:
@@ -9,7 +9,6 @@ generated:
   at: 2026-09-25
 evidence_strength: moderate
 newest_evidence: 1979
-source_checked: 2026-12-23
 sources:
   - id: eylon-1979
     resource: "https://eric.ed.gov/?id=ED171804"
@@ -21,15 +20,15 @@ sources:
     rigour: 2
 ---
 
-# Strong acquisition tasks explicating the organization produce better internalization than weak tasks asking only for a structured summary
+# After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 1979 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 1979 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Subjects in strong treatments, whose acquisition tasks included marking organizational charts and arranging items into a chart, significantly outperformed weak-treatment subjects who wrote a structured summary. [→ Eylon 1979](#eylon-1979)
+`q2 i?` All subjects answered questions and marked items on an organizational chart while reading; those whose final tasks were more chart marking and arranging items into a chart (strong treatment) significantly outperformed those who instead wrote a structured summary (weak treatment). [→ Eylon 1979](#eylon-1979)
 
 ## Evidence
 

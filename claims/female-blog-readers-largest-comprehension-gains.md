@@ -53,3 +53,4 @@ Descriptive comparison of mean gain scores by group and gender in the same 62-st
 - [Post-treatment gain-score differences were concentrated between male control students and blog-group students, while within-condition gender contrasts were not significant](scheffe-gain-pairwise-blog-reading.md) — related
 - [No significant gender difference in mastering thanking under explicit instruction: the second null hypothesis was retained](no-gender-difference-explicit-thanking-instruction.md) — reports the opposite
 - [Gender moderates quasi-experimental effects, with male-only samples showing larger effects than female-only and mixed samples](gender-moderates-video-game-effects.md) — reports the opposite
+- [In a quasi-experiment, female learners practising with ChatGPT gained slightly more oral proficiency than male learners (2.50 vs. 2.20 points), with a reported gender interaction](gender-moderates-chatgpt-speaking-gains.md) — related

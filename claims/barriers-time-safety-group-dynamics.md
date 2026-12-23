@@ -52,3 +52,4 @@ Thematic analysis of five focus groups (25 students, 18 NUMed, 7 UK). "inadequat
 - [Before the flipped classes, students reported specific learning pain points including fear of public speaking, unfamiliarity with the method, and PPT-making difficulty](dt-flipped-pre-survey-pain-points.md) — related
 - [The debriefing session enabled bidirectional learning in which participants shared lived experience that identified barriers to resuscitation](bidirectional-learning-debriefing-non-clinicians.md) — related
 - [Focus group students said back-to-back tutorials close to exams left them mentally exhausted and less able to take part](back-to-back-tutorials-fatigue-reduced-efficacy.md) — a narrower finding that bears on this claim
+- [Participants reported medical hierarchical practices as a barrier that could undermine confidence and professional behaviour](proper-hierarchical-norms-barrier.md) — related

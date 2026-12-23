@@ -83,3 +83,4 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [Theoretical examination scores did not differ significantly between the segmented and traditional teaching groups, before or after training](segmented-teaching-no-theoretical-score-difference.md) — related
 - [Both conventional and conventional-plus-VR teaching significantly improve written and practical examination scores from baseline](both-teaching-modes-improve-pelvic-exam-scores.md) — related
 - [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — related
+- [No statistically significant difference in final skill operation scores between the PDCA-CBL group and the traditional-teaching group](pdca-cbl-no-skill-operation-difference-exit-exam.md) — related

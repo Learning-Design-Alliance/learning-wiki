@@ -47,6 +47,7 @@ The authors recommend that because EI is only weakly related to academic success
 
 - [Train school staff in emotional intelligence skills and embed them in the school curriculum](train-staff-ei-skills-curriculum-strategy.md)
 - [Combine personal intelligences in EI teaching: cooperative group work plus individualized tutor relations](combine-interpersonal-intrapersonal-ei-teaching.md)
+- [Embed explicit self-determination development and structured peer interaction in inclusive university curricula](self-determination-and-peer-interaction-strategies-inclusive-university.md)
 
 ## Examples
 -

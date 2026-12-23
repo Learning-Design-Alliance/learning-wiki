@@ -58,6 +58,8 @@ The article's actionable implementation steps for workplace-based assessment pro
 - [Targeted supervisor education on supporting trainee SRL and improving feedback quality in formative workplace assessment](supervisor-education-supporting-trainee-srl.md)
 - [Provide structured training for clinical teachers and Mini-CEX assessors in specific, student-centred feedback](structured-assessor-training-specific-student-centred-feedback.md)
 - [Remove numerical mini-CEX scores from assessment forms and provide narrative feedback only](remove-numerical-mini-cex-scores-narrative-feedback.md)
+- [Supervisors discuss what competence looks like and train for the feedback conversation](assessor-dialogue-on-competence-standards-and-feedback-training.md)
+- [Self DOPS: paired self and supervisor rating with feedforward and feedback](self-dops-feedforward-feedback-workplace-self-assessment.md)
 
 ## Examples
 -

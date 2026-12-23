@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 292 claims (183 show a difference, 61 mixed, 48 no difference) · 196 studies (73 causal, 72 associational, 23 quant-synthesis, 19 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 196 report an effect size · 289 claims rest on one study
+> **Evidence** · 293 claims (183 show a difference, 62 mixed, 48 no difference) · 197 studies (73 causal, 72 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 197 report an effect size · 290 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.
@@ -328,6 +328,7 @@ General cognitive ability is what intelligence and reasoning tests measure: flui
 - [Effects of both practice forms on arithmetic are partially mediated by increased reliance on retrieval, but only speeded practice helps at-risk children compensate for weak reasoning ability](../claims/retrieval-mediation-speeded-compensates-weak-reasoning.md) [~M] — an instructional effect differs with it
 - [IQ-achievement discrepancy classifications show negligible to small differences between discrepant and nondiscrepant poor readers](../claims/iq-discrepancy-classification-invalidity.md) [-W] — learners who differ on it differ in outcomes
 - [Exploratory aptitude-treatment interaction: benefits of high-intensity AMTES practice appear concentrated among students with higher baseline ability](../claims/ati-baseline-ability-moderates-amtes-intensity-benefit.md) [~W] — an instructional effect differs with it
+- [Under mastery learning, aptitude and intelligence scores predict the time and help students need in early units but not in later units](../claims/aptitude-tests-stop-predicting-time-needed-under-mastery-learning.md) [~M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 - *Does a learner's general cognitive ability predict how well they achieve, and how much of achievement does it explain?* [Secondary academic performance is predicted by cognitive ability more strongly than by curiosity](../claims/cognitive-ability-predicts-secondary-gpa-more-than-curiosity.md) [+M]

@@ -47,6 +47,6 @@ Chi-square comparisons across academic years in the multicentre cross-sectional 
 
 ## Related Claims
 - [Identification and categorization of performance problems and components improve significantly across academic years](identification-categorization-improves-across-years.md) — related
-- [Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning](genai-cbl-reasoning-dimensions.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison](genai-cbl-reasoning-dimensions.md) — related
 - [No undergraduate produced a complete occupational therapy diagnosis and fewer than half produced a partial one](no-complete-occupational-diagnosis-undergraduates.md) — related
 - [Most occupational therapy undergraduates fail to associate symptoms/signs as probable causes of performance problems when analysing information](ot-students-poor-analysis-symptoms-signs.md) — related

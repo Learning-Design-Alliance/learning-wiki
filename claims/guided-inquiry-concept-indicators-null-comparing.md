@@ -71,3 +71,4 @@ Problems in the article itself, found on checking this page against it: The firs
 - [Guided inquiry produces higher cognitive learning outcomes than conventional learning in chemistry](guided-inquiry-higher-cognitive-outcomes.md) — related
 - [Class IX physical science students taught with the constructivist 7E model achieved significantly higher post-test and gain scores than students taught with traditional methods](7e-model-higher-science-achievement-secondary.md) — related
 - [The GIReSiMCo learning model had a significant effect on students' cognitive learning outcomes, outperforming guided inquiry, RMS, and conventional models](giresimco-significant-effect-cognitive-learning-outcomes.md) — related
+- [Secondary physics students taught with cognitively guided inquiry score higher on a post-test than students taught with minimally guided cubing, in a two-school comparison](guided-inquiry-class-higher-physics-posttest-than-cubing.md) — related

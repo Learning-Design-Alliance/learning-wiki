@@ -80,6 +80,8 @@ The review recommends that clinical practice should design CPD programs with "ha
 - [Provide sufficient workplace time to address national guidelines and develop competences, treating this as a supervisor's task](supervisor-time-to-address-guidelines-strategy.md)
 - [Embed interprofessional simulation scenarios on infection control in health professionals' continuous professional development](ipsshaic-cpd-training-recommendation.md)
 - [Balance structured bad-news protocols with emotional intelligence, reflective practice and longitudinal reinforcement](balance-structure-with-empathetic-responsiveness.md)
+- [Improve eLearning uptake and completion via profession-tailored module assignment, CPD-aligned certificates, and targeting early-career transition points](cpd-certificates-and-tailored-assignment-strategies.md)
+- [Combine curated real-case image banks with expert-validated comparison tasks, formative feedback, repeatable practice, and flexible access in digital morphology CPD](digital-morphology-cpd-design-strategy.md)
 
 ## Examples
 -

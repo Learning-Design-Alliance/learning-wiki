@@ -47,3 +47,4 @@ Descriptive survey finding reported in the conclusion: 127 of 151 respondents re
 
 ## Related Claims
 - [Most undergraduate students in computer science–related programs are unaware of their institution's GenAI regulations (62.25% not aware; 25.83% aware)](low-student-awareness-institutional-genai-regulations.md) — related
+- [Undergraduate calculus students report widespread AI tool use, with most using AI for graded schoolwork](widespread-student-ai-use-graded-coursework.md) — a narrower finding that bears on this claim

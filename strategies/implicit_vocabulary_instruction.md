@@ -64,6 +64,7 @@ Incidental word learning from context is real but modest: learners pick up only 
 - [Teach vocabulary through contextual-clue inference strategies rather than mechanical grammar questions](contextual-clue-vocabulary-inference-strategy.md)
 - [Combine direct vocabulary teaching with multiple story encounters, especially for less-able learners](combine-direct-teaching-with-story-read-aloud.md)
 - [Teach vocabulary through context clues in supplementary reading passages](vocabulary-through-context-clues-supplementary-texts.md)
+- [Five-phase context clue vocabulary lesson](five-phase-context-clue-vocabulary-lesson.md)
 
 ## Examples
 - A science teacher reading a passage aloud pauses at *sediment*, says "bits of rock and soil that settle to the bottom," and moves on — a two-second gloss that preserves comprehension

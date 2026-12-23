@@ -49,3 +49,4 @@ MANOVA on pre-to-post difference scores for the secondary outcome measures, with
 - [High baseline reactive aggression marginally predicted a more rapid decrease of aggressive behavior in the control condition but not in the VR-GAIME condition](reactive-aggression-by-condition-interaction-marginal.md) — related
 - [Adding the VR-GAIME avoidance training to Aggression Replacement Training did not reduce aggressive behavior more than a control VR game in forensic psychiatric outpatients](vr-gaime-no-benefit-over-control-aggression.md) — related
 - [Aggressive behavior and negative emotional experience decreased over the 12-week treatment course in both conditions](aggression-decreased-over-treatment-both-conditions.md) — related
+- [VRAPT-ID is associated with decreased aggressive behavior in four of five completing forensic inpatients with MBID](vrapid-id-decreases-aggression-forensic-mbid.md) — related

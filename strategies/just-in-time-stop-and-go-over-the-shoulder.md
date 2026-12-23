@@ -52,6 +52,7 @@ For time-constrained settings, the article recommends just-in-time methods. In t
 - [Use screen-based 360° contextual simulation videos as a scalable supplement when supervised practice opportunities are constrained](360-video-scalable-supplement-nursing.md)
 - [Introduce just-in-time simulation training immediately prior to clinical procedures](just-in-time-simulation-bronchoscopy.md)
 - [Pause & Discuss: student-controlled pausing of simulation for team clinical reasoning](pause-and-discuss-simulation-strategy.md)
+- [Pair professionalism education with faculty development and experiential strategies targeting clinical barriers](pair-professionalism-teaching-with-environment-interventions.md)
 
 ## Examples
 -

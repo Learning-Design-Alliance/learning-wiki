@@ -53,3 +53,4 @@ Eye-tracking analysis with an EyeLink 1000+ during the multimedia lesson. The EC
 - [Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text](voice-media-outperform-picture-text-overall.md) — related
 - [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to the AI tutor avatar relative to a non-adaptive baseline](moderate-adaptivity-increases-avatar-dwell-time.md) — related
 - [Peer presence did not change students' percentage dwell time on the video lecture, generation, or peer areas during video-lecture learning](peer-presence-no-attention-effect-video-lectures.md) — related
+- [Adding redundant on-screen printed text to a tutor's spoken dialog does not significantly change learning gains](redundant-onscreen-text-spoken-tutoring-dialog-nonsignificant.md) — related

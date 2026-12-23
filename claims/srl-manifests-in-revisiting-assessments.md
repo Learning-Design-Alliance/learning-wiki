@@ -45,5 +45,6 @@ Session-level correlation analysis of log data from N = 2,949 learners with more
 
 
 ## Related Claims
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](goal-setting-strategic-planning-predict-mooc-goal-attainment.md) — related
 - [Interviewed students reported that the SRL intervention elicited self-regulated learning behaviors across goal setting, strategic planning, self-observation, and self-reflection](srl-intervention-elicited-srl-behaviors.md) — related
+- [The intervention produced significantly stronger behavioral SRL markers than control, with largest differences in planning initiation and routine formation](behavioral-srl-marker-gains.md) — related

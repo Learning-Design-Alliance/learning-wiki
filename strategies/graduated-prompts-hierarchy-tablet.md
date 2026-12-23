@@ -53,6 +53,7 @@ The dynamic training procedure provides standardized prompts in a "gradual, hier
 - [Teach Metacognitive Strategies](teach-metacognitive-strategies.md)
 - [Promoting Self-Directed Learning Strategies](promoting_self-directed_learning_strategies.md)
 - [Self-Instruction](self-instruction.md)
+- [Give graduated animated prompts after each wrong answer in reasoning tasks for autistic children](graduated-animated-prompts-after-errors-autistic-reasoning-tasks.md)
 
 ## Examples
 -

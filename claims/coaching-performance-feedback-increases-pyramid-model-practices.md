@@ -51,3 +51,4 @@ Single-case multiple probe design across three sets of Pyramid Model practices r
 - [Teachers rated the coaching process positively and agreed they would continue using the Pyramid Model practices](teachers-rate-pyramid-coaching-positively.md) — related
 - [Effects of teachers' Pyramid Model implementation on classroom-wide challenging behavior were mixed across the three classrooms](mixed-effects-on-classroom-wide-challenging-behavior.md) — related
 - [Effective skill training combines theory presentation, demonstration, practice with feedback, and coaching for transfer (review attribution)](skill-training-effective-techniques.md) — a broader claim this one bears on
+- [Adding coaching and communities of practice to Pyramid Model training shows no significant effects on Head Start children's behavior problems, self-regulation or approaches to learning](pyramid-model-teacher-supports-no-significant-child-outcomes.md) — related

@@ -50,4 +50,3 @@ Exploratory LME analyses with ΔAWT and ΔMWT as dependent variables in 30 parti
 ## Related Claims
 - [Higher visuospatial WM was associated with less improvement in temporal congruence on narrow paths, exploratorily](visuospatial-wm-associated-with-worse-imagery-change-narrow-path.md) — related
 - [Young adults trained with flow-based VR and pace-matching instructions reduced the mismatch between imagined and actual walking time more than a static-VR group after both sessions, in a non-randomised study](pace-cued-vr-improves-gait-imagery-temporal-accuracy.md) — related
-- [The WM–change association was substantially attenuated after adjusting for baseline absolute IP](wm-change-association-attenuated-by-baseline-adjustment.md) — related

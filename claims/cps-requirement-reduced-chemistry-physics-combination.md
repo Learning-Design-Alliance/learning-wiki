@@ -49,3 +49,4 @@ Cohort comparison of graduate transcripts, adjusted and unadjusted; taking both 
 - [Chicago's 1997 three-year college-preparatory science graduation requirement more than doubled the percentage of graduates completing three or more years of science](cps-1997-science-requirement-increased-course-completion.md) — related
 - [Dropout rates at age 17 remained at prepolicy levels for the first two cohorts through the promotion gate, then declined to 25 percent with the fourth cohort](chicago-gate-dropout-rates-flat-then-declined.md) — related
 - [Graduation rates declined by about four percentage points in the first policy year and one more the next, then recovered to nearly pre-policy levels within five years](cps-graduation-rates-declined-then-recovered.md) — related
+- Under the entry-exit model, a four-year readiness advance changed modeled research spans by -1 to +5 years across 64 gate-and-exit scenarios, with entry floors and earlier exit absorbing gains — related

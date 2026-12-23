@@ -55,3 +55,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [The 4-week game intervention did not significantly improve total social interaction development compared with the standard curriculum](game-intervention-no-social-interaction-gains.md) — related
 - [Preschool children in a six-week structured board-game program had higher early mathematical reasoning posttest scores than a comparison classroom, after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
 - [CHIN-SKIP intervention produced greater improvement than standard activities in total motor quotient in 5–6-year-old preschoolers](chin-skip-tmq-greater-gains.md) — related
+- [A 12-week EMT program produced higher adjusted post-intervention motor proficiency than standard physical education in Indonesian adolescents](emt-improves-motor-proficiency-adolescents.md) — related

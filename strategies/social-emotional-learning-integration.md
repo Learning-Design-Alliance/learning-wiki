@@ -70,6 +70,7 @@ Integrated SEL improves both behavioral and academic outcomes, with meta-analyti
 - [Train school staff in emotional intelligence skills and embed them in the school curriculum](train-staff-ei-skills-curriculum-strategy.md)
 - [Embed emotion regulation routines into ordinary speaking lessons rather than treating them as separate counseling](ert-efl-embedded-speaking-lesson-routines.md)
 - [Embed four design principles and a structured lesson sequence when integrating situational frustration education into PE lessons](sfe-lesson-structure-strategy.md)
+- [Embed social-emotional learning within problem-based learning rather than implementing it as a stand-alone programme](embed-sel-within-pbl-strategy.md)
 
 ## Examples
 - **[RULER](https://www.rulerapproach.org)** (Yale Center for Emotional Intelligence) — integrates emotion-labeling tools (mood meter, meta-moment) into classroom routines and academic work.

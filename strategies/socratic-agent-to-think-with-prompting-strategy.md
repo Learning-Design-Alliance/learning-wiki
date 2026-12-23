@@ -57,6 +57,8 @@ The article's third session opened with a detailed prompt instructing the chatbo
 - [Deepening Prompt v1.0: a five-component Socratic tutoring prompt structure for evaluating AI tutors](deepening-prompt-v1-socratic-components.md)
 - [Five-step algorithm for a teacher's preparation of a course chatbot](five-step-chatbot-preparation-algorithm.md)
 - [Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages](ai-agent-socratic-scaffold-configuration-strategy.md)
+- [Use Socratic questioning AI designs that withhold direct answers to reshape the trust-reliance relationship](socratic-withhold-answers-reshape-trust-reliance.md)
+- [Prompt-engineering strategy configuring AI as a strict, skeptical Socratic tutor with a four-step interaction algorithm](socratic-tutor-prompt-engineering-strategy.md)
 
 ## Examples
 -

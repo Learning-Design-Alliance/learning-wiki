@@ -70,3 +70,4 @@ Problems in the article itself, found on checking this page against it: The text
 - [Higher stress is associated with lower self-reported academic progress among operating room students](stress-associated-lower-academic-progress-or-students.md) — related
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related
 - [Two included studies, one of them non-randomised, reported lower self-rated clinical stress with mentorship than with traditional faculty-led methods](mentorship-reduced-clinical-stress.md) — related
+- [Peer mutual-aid sections reported lower T2 academic stress and lower stress transmission than standard lecture sections](peer-mutual-aid-lower-stress-transmission.md) — related

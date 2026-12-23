@@ -69,3 +69,4 @@ T-tests of homework and Physics 2 exam grades; Physics 2 exams showed "no statis
 - [The GPA-controlled in-term exam gender gap is about 0.23 standard deviations in medium-stakes non-retake classes but approximately zero in low-stakes retake classes](stakes-interaction-zeroes-gender-gap.md) — related
 - [Undergraduate women earned slightly but significantly higher course grades than men in both life and physical science STEM courses](women-higher-course-grades-stem-courses.md) — related
 - [Gender gaps in high-stakes exam scores are not statistically significant after controlling for test anxiety and self-efficacy](test-anxiety-mediates-exam-gender-gaps.md) — related
+- [Personalized homework was associated with a substantially smaller homework–exam gap than standard homework in Structural Analysis (7.9 vs 27.0 percentage points, Cohen's d = 1.70)](personalized-homework-smaller-gap-structural-analysis.md) — related

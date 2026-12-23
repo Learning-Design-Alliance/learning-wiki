@@ -73,3 +73,4 @@ Same RM MANOVA, interaction test: "Wilks' λ =0.75, F(30,172) = 0.88, p = 0.657,
 - [All children improved significantly in working memory and metacognition from pre-test to post-test regardless of condition](all-children-improved-wm-metacognition-over-time.md) — related
 - [No differential effect of feedback condition on writing performance: no significant time*group interaction](no-differential-feedback-type-effects-on-writing-performance.md) — related
 - [Feedback from the materials improved performance and gains persisted at posttests](tudge-study2-feedback-improves-retention.md) — related
+- [A mnemonic class and two conventional first-grade classes differed in letter recognition accuracy and speed taken together, and the differences did not change significantly between Weeks 10 and 18](rm-manova-omnibus-group-effect-letter-recognition.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
-description: Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
+title: "Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model"
+description: "Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model"
 id: goal-setting-strategic-planning-predict-mooc-goal-attainment
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 3
 ---
 
-# Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
+# Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`

@@ -47,3 +47,4 @@ The whitepaper reports the CCI's participation scale, citing the DOE program pag
 
 ## Related Claims
 - [PULSE-A participation is associated with professional and academic outcomes for students, including internships at research institutions and engineering companies and continued academic work in laser communication and related fields](pulse-a-student-career-outcomes.md) — related
+- [Studies from 2015–2025 regularly report that internships boost university students' employability, per a systematic review](internships-boost-university-student-employability.md) — related

@@ -50,3 +50,4 @@ Pilot study with ten fourth-year undergraduate medical students (five female, fi
 - [Pilot students requested clearer instructions, more accessible hints, and more mystery in escape room design](escape-room-improvement-suggestions.md) — related
 - [Expert suggestions were incorporated to improve the scenario's realism and information](expert-suggestions-improved-scenario.md) — related
 - [Students report a learning–realism trade-off: branching cases feel more realistic but the linear case was judged the better learning experience](vp-learning-realism-tradeoff.md) — related
+- [Intervention residents valued the case-based format, peer teaching, and the gamified Escape the OR activity, but described the material as dense and requested more time](qualitative-feedback-jigsaw-workshop.md) — related

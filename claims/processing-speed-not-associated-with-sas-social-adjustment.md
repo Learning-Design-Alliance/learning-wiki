@@ -73,3 +73,4 @@ Correlational analysis of processing speed composite against Global Assessment o
 - [In healthy controls, the processing speed–SAS-II association is not significant once IQ is accounted for](control-processing-speed-sas-association-iq-dependent.md) — related
 - [Slower processing speed in adults with ASD is associated with greater impairment on ADOS Communication and Reciprocal Social Interaction scores](processing-speed-associated-with-ados-social-communication.md) — related
 - [The article attributes the discrepancy with inspection-time studies to methodology, arguing standardized measures are sensitive enough to detect processing speed deficits in ASD](standardized-measures-detect-asd-processing-speed-deficit.md) — related
+- [Strict IQ-threshold identification under-identifies gifted students with autism spectrum characteristics or twice-exceptional profiles](iq-threshold-under-identify-twice-exceptional.md) — related

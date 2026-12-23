@@ -72,3 +72,4 @@ Group comparison using the study's baseline questionnaire in the same observatio
 - [Level of education and prior knowledge significantly influence anatomy post-test results, with training-completed participants outperforming those still in training](prior-knowledge-and-training-level-influence-post-test.md) — related
 - [Ergonomics-course knowledge correlated significantly with education level and work experience, while other courses' correlations were non-significant](ergonomics-course-knowledge-demographic-correlations.md) — related
 - [Students with prior ultrasound or echocardiography experience, and those who used the teaching materials for more than four hours, scored higher on objective tests](experience-and-study-time-influence-objective-results.md) — related
+- [Undergraduates observed to be more engaged in a context clue vocabulary course have higher post-test vocabulary scores](engagement-correlates-post-test-vocabulary-context-clue-course.md) — related

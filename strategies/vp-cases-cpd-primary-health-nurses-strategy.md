@@ -54,6 +54,7 @@ The article recommends that health systems use web-based VP cases as CPD for in-
 - [Intensify communication-skills training, including telephone- or internet-based physician-patient interaction, and integrate telemedicine via dedicated modules](intensify-communication-and-telemedicine-training.md)
 - [One-month VP training with two required feedback cases plus nine optional conditions](vp-two-required-plus-nine-optional-conditions-feedback.md)
 - [Adopt Merrill-based problem-centered workshops and blended/MOOC delivery in continuing education for health providers](merrill-workshops-continuing-education-strategy.md)
+- [Combine curated real-case image banks with expert-validated comparison tasks, formative feedback, repeatable practice, and flexible access in digital morphology CPD](digital-morphology-cpd-design-strategy.md)
 
 ## Examples
 -

@@ -50,6 +50,7 @@ The authors recommend that confirmation of the BOPPPS-CBL approach requires pros
 - [Phased implementation, rigorous case development, faculty development, and balanced assessment when adopting BOPPPS-CBL](boppps-cbl-implementation-strategies.md)
 - [Standardize delivery of a new teaching model via instructor training, standardized curriculum and shared teaching aids](standardized-delivery-instructor-training-curriculum-aids.md)
 - [Evaluate AI and VR as separate factors via factorial designs before attributing effects to either technology alone](factorial-design-recommendation-ai-vr.md)
+- [Prospective multi-center evaluation design recommended for the S-M-A-R-T model](smart-prospective-multicenter-evaluation-strategy.md)
 
 ## Examples
 -

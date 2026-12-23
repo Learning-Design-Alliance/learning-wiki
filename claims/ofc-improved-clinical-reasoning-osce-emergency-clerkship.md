@@ -63,3 +63,4 @@ Quasi-experimental single-group pre-test–post-test study of 45 medical student
 - [OFC+CBL students' self-reported confidence in conducting a neurotrauma primary survey increased significantly after the intervention](ofc-cbl-confidence-increase-self-reported.md) — related
 - [Within the OFC+CBL group, knowledge scores increased significantly from pre-test to post-test](ofc-cbl-within-group-knowledge-gain.md) — related
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
+- [Knowledge score improved significantly only in the flipped classroom group (p = 0.034, Cohen's d = 1)](knowledge-gain-only-flipped-classroom.md) — related

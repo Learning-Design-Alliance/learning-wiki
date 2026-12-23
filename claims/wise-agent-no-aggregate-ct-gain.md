@@ -68,3 +68,5 @@ Paired-sample t-tests in SPSS 26.0 on pre/post CCTDI-adapted disposition scores 
 - [Maturity, nationality, sample type, instruction type, and group size moderate PBL's effect on overall CT, and short-term intervention is ineffective](pbl-overall-ct-moderators.md) — related
 - [Both training groups improved over 12 months in theoretical knowledge and in questionnaire-rated critical-thinking disposition and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — related
 - [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related
+- [Civic dispositions showed no significant short-term change from pre-test to post-test after the intervention, in one single-group pre-post study](civic-dispositions-limited-short-term-change.md) — related
+- [CT test performance improved significantly after the eight-week Socratic agent intervention](socratic-agent-ct-test-improvement.md) — related

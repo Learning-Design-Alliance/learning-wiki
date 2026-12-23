@@ -52,3 +52,4 @@ Process models built with the Fuzzy Miner Algorithm in Disco from coded think-al
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — a broader claim this one bears on
 - [Process mining shows differences in the process models of prompted and unprompted learners, demonstrating the added value of activity order](process-models-differ-eg-cg-regulatory-patterns.md) — a broader claim this one bears on
 - [Regulatory activities correspond positively with learning outcomes](regulatory-activities-correspond-positively-learning-outcomes.md) — related
+- [Developers of a kindergarten STEM project programme report that children stayed more engaged once open-ended project phases were reorganized into clear sequential stages](sequential-stages-improved-engagement-pilot.md) — related

@@ -69,3 +69,4 @@ Same Evaluation 1 survey analysis (ANOVA with Bonferroni post-hoc, p < 0.05 thre
 - [Ruffle&Riley produced a significantly more coherent conversation than the LLM QA chatbot and more enjoyment than both QA chatbots](rr-coherence-enjoyment-advantage.md) — related
 - [Ruffle&Riley rated significantly more helpful than QA chatbots for understanding, remembering and support](rr-rated-more-helpful-than-qa-chatbots.md) — possibly the same claim (merge candidate)
 - [Ruffle&Riley users rated their perceived pre- and post-activity knowledge significantly higher than reading participants](rr-higher-perceived-knowledge-than-reading.md) — related
+- [Students rate an AI tutor as enjoyable and helpful in a course where the tutor produced no significant learning difference](favourable-ai-tutor-ratings-without-learning-gains.md) — related

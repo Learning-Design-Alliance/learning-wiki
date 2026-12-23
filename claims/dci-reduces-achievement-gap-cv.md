@@ -52,3 +52,4 @@ Problems in the article itself, found on checking this page against it: The desc
 - [Lower-baseline students show larger OSCE gains after AISP practice, narrowing the performance gap](aisp-cortex-catch-up-effect-low-performers.md) — related
 - [Non-English majors in a class taught with corpus-based instruction (DCI) scored higher on an ESP post-test than a conventionally taught class, a very large difference](dci-higher-posttest-esp-scores-large-effect.md) — related
 - [Post-test ESP scores were descriptively less spread out in a corpus-based (DCI) class than in a conventional class, but the variances did not differ significantly](dci-outcomes-more-homogeneous-lower-cv.md) — possibly the same claim (merge candidate)
+- [The PhET experimental group was more homogeneous and had no failing students on the post-test, while about 33% of the control group failed](phet-homogeneity-failure-rates.md) — related

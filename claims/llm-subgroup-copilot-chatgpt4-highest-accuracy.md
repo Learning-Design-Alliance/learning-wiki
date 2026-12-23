@@ -77,3 +77,4 @@ Model-stratified subgroup analysis within the meta-analysis of 39 studies. Copil
 - [ChatGPT 4.0 significantly outperforms ChatGPT 3.5 and Google Bard in accuracy on English NCLEX-RN practice MCQs](chatgpt-4-highest-accuracy-english-nclex-rn-mcqs.md) — a narrower finding that bears on this claim
 - [ChatGPT achieves a pooled overall accuracy of 0.64 on medical examinations](chatgpt-medical-exam-pooled-accuracy-0-64.md) — related
 - [A cohort-recency diagnostic found no statistically significant training-data contamination signal on this public examination item bank](cohort-recency-no-contamination-signal.md) — related
+- [Five AI models differed in accuracy on dental-specific exam questions, while no significant difference was detected on general-knowledge questions](ai-models-differ-on-dental-specific-not-general-enade-items.md) — a broader claim this one bears on

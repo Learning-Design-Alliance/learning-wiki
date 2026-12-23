@@ -63,6 +63,7 @@ Environmental quality operates as a background condition that modulates the cogn
 
 - [Acoustics and Noise Management](acoustics_and_noise_management.md) — the complementary physical-environment lever; light, air, and noise jointly determine ambient cognitive load
 - [Prioritise interventions to reduce traffic and emissions near schools, with indoor air filtration as a complementary opportunity](reduce-traffic-emissions-near-schools-strategy.md)
+- [Incorporate biophilic design elements—natural lighting, living plants, natural ventilation, and natural materials—into higher education classrooms](incorporate-biophilic-elements-classroom-strategy.md)
 
 ## Examples
 - **Heschong Mahone Group daylighting studies (1999, 2003)** — Large-scale analyses of over 21,000 U.S. students found classrooms with the most daylighting showed 20–26% faster learning progress in math and reading, controlling for other variables.

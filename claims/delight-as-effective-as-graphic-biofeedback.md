@@ -51,3 +51,4 @@ Twenty-participant within-subject relaxation study comparing DeLight lighting di
 - [During a stressful arithmetic task, heart rate increased significantly less under both warm-toned and cool-toned lighting biofeedback than under a no-biofeedback control condition](delight-lighting-biofeedback-lowers-hr-response.md) — related
 - [Warm-toned light was more strongly associated with stress while cool-toned light felt more relaxing, per post-task ratings](warm-cool-color-perception-stress-relaxation.md) — related
 - [Warm-toned lighting biofeedback was followed by a small SDNN increase rather than the stress-typical decrease, which the authors attribute to deep-breathing self-regulation](warm-toned-biofeedback-sdnn-increase.md) — related
+- [No HF HRV effect of the self-talk intervention was found, despite RMSSD effects](hf-hrv-null-effect-self-talk.md) — related

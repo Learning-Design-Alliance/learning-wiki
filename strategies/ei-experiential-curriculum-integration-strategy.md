@@ -86,6 +86,8 @@ The article recommends weaving EI training into existing courses with objectives
 - [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
 - [Integrate VR empathy experiences designed around clinician-perspective-taking into nursing curricula, starting with affordable solutions and pilot programs](vr-clinician-perspective-empathy-curriculum-strategy.md)
 - [Integrate clinical simulations with double debriefing (oral plus VAD) into mental health nursing training programs](double-debriefing-oral-plus-vad-strategy.md)
+- [Embed formative OSCE-based communication modules in professionalism curricula with format-matched control comparators, faculty development, and exploration of virtual/tele-simulation adjuncts](formative-osce-dispute-prevention-curricular-strategy.md)
+- [Embed reflective journals, guided self-assessment, peer review, group debates, literary circles, and collaborative annotations in literature curricula](reflective-collaborative-curriculum-strategies.md)
 
 ## Examples
 -

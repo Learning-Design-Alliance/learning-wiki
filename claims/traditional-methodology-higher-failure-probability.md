@@ -89,3 +89,5 @@ Meta-analysis of 45 samples reporting pass/fail or DFW rates. The article report
 - [The final exam score distribution shifted upward under flipped classroom, with more excellent and fewer fair or failing students than traditional teaching](flipped-classroom-better-qualitative-grade-distribution-social-work.md) — related
 - [Course performance rate and success rate were significantly higher under gamification, with most effect sizes in the large range](gamification-raises-performance-success-rates.md) — related
 - [The grade-category distribution did not differ significantly between the traditional and three-step teaching cohorts](grade-distribution-no-significant-difference.md) — related
+- Students taught speaking with Siri and the traditional PPP framework still mostly failed the post-test — related
+- [Post-test pass rates in speaking were substantially higher for the CAPE+Siri group than for the PPP+Siri group](cape-siri-higher-speaking-pass-rates-than-ppp-siri.md) — related

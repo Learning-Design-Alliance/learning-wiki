@@ -47,3 +47,4 @@ Single-group quasi-experiment measuring competency with a ten-station OSCE (57 m
 ## Related Claims
 - [Nurses' diabetes knowledge scores rose from pre-test to post-test after web-based diabetes education in a single-group quasi-experimental study with no comparison group](web-based-diabetes-education-increased-nurse-knowledge.md) — related
 - [All ten OSCE competency stations showed significant pre-post improvement, with the largest gains in nutrition education and glucometer use](osce-all-ten-stations-significant-improvement.md) — a narrower finding that bears on this claim
+- [Nursing students' overall self-rated competence does not change significantly from before to after a ten-station OSCE, in one group with no comparison group](overall-self-rated-competence-unchanged-after-osce.md) — related

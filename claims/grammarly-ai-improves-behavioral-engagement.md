@@ -55,3 +55,4 @@ ANCOVA analysis of the two-arm randomized controlled trial (N = 120 postgraduate
 - [Students given AI-assisted microlearning reported higher cognitive, behavioral, emotional and social engagement than students given traditional online materials](ai-microlearning-engagement-components.md) — related
 - [Grade 11 ABM students taught with an AI chatbot rated their behavioral and emotional engagement higher than students given standard instruction](ai-chatbots-increase-behavioral-emotional-engagement-abm.md) — a narrower finding that bears on this claim
 - [Self-rated cognitive engagement rose with AI chatbot-assisted instruction but was higher among students given standard instruction](cognitive-engagement-higher-under-standard-instruction.md) — related
+- [AI-enhanced instruction raised learners' self-reported engagement with a large effect](ai-instruction-raises-engagement.md) — related

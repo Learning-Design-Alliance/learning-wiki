@@ -52,3 +52,4 @@ Self-assessment of knowledge on a seven-point scale (adapted from Bhanji et al.)
 - [A 1-hour framework workshop improves faculty confidence in writing narrative evaluations, sustained at 3 months](framework-workshop-improves-faculty-confidence-sustained.md) — related
 - [Post-session self-reported knowledge of the session topic increased significantly (64.4% reported increase, P < 0.001)](post-session-knowledge-increase-64-percent.md) — related
 - [Residents rated the EBM workshop very positively and reported perceived knowledge gains, but these perceptions were not associated with measured skill increases](workshop-satisfaction-not-linked-to-gains.md) — related
+- [Both facilitated workshop arms (2-session and 3-session) produced significantly higher perceived skill gains than iCAM alone on MCA-short and CAM Skills at immediate post, with no significant difference between the two workshop arms](cam-facilitated-workshops-higher-skill-gains-than-icam.md) — related

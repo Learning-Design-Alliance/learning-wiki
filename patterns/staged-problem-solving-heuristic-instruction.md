@@ -136,6 +136,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Schema-based instruction theoretical framework: an elaboration of schema theory integrating four instructional components](../designs/sbi-schema-theory-four-component-framework-proportional.md)
 - [Three-stage iSTEM problem-solving cycle](../designs/three-stage-istem-problem-solving-cycle.md)
 - [Polya’s four-stage problem-solving framework as the structural basis of the instructional approach](../designs/polya-four-stage-problem-solving-framework-go-approach.md)
+- [Structured five-step lesson pattern alternating goal-setting, planning, application, presentation and reflection](../designs/gpas-five-step-lesson-pattern.md)
+- [Polya's method as explicit cognitive scaffolding functionally aligned with research-competency dimensions](../designs/polya-scaffolding-research-competency-alignment.md)
 
 ## Key Sources
 - Bethany Rittle-Johnson, Emily R. Fyfe, and Abbey M. Loehr. (2016). Improving conceptual and procedural knowledge: The impact of instructional content within a mathematics lesson. British Journal of Educational Psychology, 86, 576–591. https://doi.org/10.1111/bjep.12124

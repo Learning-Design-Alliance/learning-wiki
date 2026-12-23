@@ -48,3 +48,4 @@ Random-effects meta-analysis with robust variance estimation and a correlated-hi
 - [The 5E and related models significantly improve mathematics achievement (g = 0.70), though sensitivity analyses suggest the estimate may be smaller in practice](5e-model-improves-math-achievement.md) — related
 - [The 5E and related models significantly improve student motivation outcomes (g = 0.24)](5e-model-improves-motivation.md) — related
 - [The 5E learning model has a large positive effect on students' science process skills compared with traditional teaching](5e-model-large-effect-science-process-skills.md) — related
+- [Average achievement of skill and quality objectives was higher in a remote sensing course after an AI-supported 5E redesign, with a smaller difference for knowledge objectives](ai-supported-5e-blended-course-higher-skill-objective-achievement-than-earlier-semesters.md) — a narrower finding that bears on this claim

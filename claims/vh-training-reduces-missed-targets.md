@@ -49,3 +49,5 @@ Chi-square comparison of missed-target frequencies across the three training con
 - [Visual-haptic (WYFIWIF) training improves dyadic needle manipulation performance compared with paper-instruction and visual-only training](vh-training-improves-needle-manipulation-performance.md) — a broader claim this one bears on
 - [Visual-haptic training increases felt copresence and mutual understanding but not presence, enjoyment or perceived common achievement](vh-training-increases-copresence-mutual-understanding.md) — related
 - [Paper-instruction training outperforms visual and visual-haptic training on the planning phase of the collaborative biopsy task](pi-training-better-planning-performance.md) — reports the opposite
+- [Touch (haptic) feedback is reported to support dialogue and collaboration in shared virtual environments, even when partners see different views](haptic-feedback-supports-collaboration-virtual-environments-review.md) — related
+- [Missing physical cues make collaboration harder in virtual environments, so designers add maps, visual clues and directional sound](missing-physical-cues-hinder-virtual-collaboration-navigation-aids.md) — related

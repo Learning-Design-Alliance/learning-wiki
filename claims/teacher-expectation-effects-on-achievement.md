@@ -49,12 +49,12 @@ A Dutch cohort of roughly 11,000 students entering secondary school in 1999 was 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do a feedback giver's expectations of a learner, or of the learner's group, show in the feedback given and in the learner's later performance?* This table gathers the studies behind this claim and the 7 narrower claims that bear on it: **6 distinct studies** (2 associational, 1 qualitative, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do a feedback giver's expectations of a learner, or of the learner's group, show in the feedback given and in the learner's later performance?* This table gathers the studies behind this claim and the 6 narrower claims that bear on it: **6 distinct studies** (2 associational, 1 qualitative, 1 design, 1 review, 1 causal), `q1`–`q2`, 0 of 6 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [de Boer et al. 2010](https://doi.org/10.1037/a0017289) | q2 · associational · r2 | i? | this claim |
-| Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | [Teachers who took part in funds of knowledge household research are reported to have come to view their minority students as competent and to have raised their expectations of them.](funds-of-knowledge-research-raises-teacher-expectations.md) (supports); The perception that language minority students bring language disadvantages and knowledge  (supports) |
+| Funds of Knowledge: Learning from Language Minority Households. ERIC Digest 1994 | q1 · qualitative · r2 | i? | [Teachers who took part in funds of knowledge household research are reported to have come ](funds-of-knowledge-research-raises-teacher-expectations.md) (supports) |
 | Helping English Learners Rise to the Challenge of Complex Texts 2014 | q1 · design · r2 | i? | [Field testing the Persuasion across Time and Space unit changed teachers' beliefs about EL](complex-texts-unit-changed-teacher-beliefs.md) (supports) |
 | Gifted and talented students at risk for underachievement 2008 | q2 · review · r1 | i? | [Teachers underrefer culturally and linguistically diverse students for gifted identificati](teacher-underreferral-diverse-gifted.md) (supports) |
 | [Littenberg-Tobias 2021](https://doi.org/10.1177/23328584211045685) | q2 · associational · r1 | i? | [In Coach Wright, Asset-mindset participants noticed Jeremy's positive behaviors while Defi](coach-wright-topics-track-asset-deficit-mindsets.md) (qualifies) |
@@ -101,3 +101,4 @@ For learning designers, the practical implication is risk management, not exploi
 - [Teachers' trial-by-trial predictions about learners' performance track the actual performance of an independent sample of learners](teacher-predictions-track-independent-learner-performance.md) — related
 - [Rosenthal and Jacobson's classroom experiment found manipulated teacher expectations raised late-bloomer students' IQ scores](pygmalion-classroom-experiment-iq-gains.md) — related
 - [Positive teacher expectations, support and motivation have progressive effects on students, particularly lower-income students](teacher-expectations-support-lower-income-students.md) — related
+- [Interventions on teachers’ expectations have a small positive average effect on student achievement, with mixed results across studies](teacher-expectation-interventions-student-achievement-synthesis.md) — related

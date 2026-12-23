@@ -56,3 +56,6 @@ The report cites an evaluation of the New York City initiative, the largest in t
 - [Profiled New Mexico community schools showed improvement across attendance, graduation, achievement, climate, health access, and family engagement indicators](nm-community-schools-improved-outcomes-three-sites.md) — related
 - [Students experiencing homelessness show substantially lower achievement and graduation than housed peers (reported from a New York City study)](homeless-students-lower-achievement-graduation-nyc.md) — related
 - [Interrupted time series analyses suggest absence reductions in UBC attendance-priority schools can be attributed to UBC participation](its-attributes-absence-reductions-to-ubc.md) — related
+- [New York community schools had higher high school graduation rates than comparable schools after weighting for demographics and baseline outcomes](community-schools-higher-graduation-rates-new-york.md) — related
+- [New York community schools did not show better test results than comparable schools in English or mathematics](community-schools-no-better-achievement-new-york.md) — reports the opposite
+- [Among New York community schools, offering a school-based health center was associated with lower high school chronic absenteeism](school-based-health-centers-lower-high-school-chronic-absenteeism.md) — a narrower finding that bears on this claim

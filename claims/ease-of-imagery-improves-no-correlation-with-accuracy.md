@@ -46,5 +46,4 @@ Three-way ANOVA on 7-point ease ratings showed main effects of intervention peri
 
 ## Related Claims
 - [Higher visuospatial WM was associated with less improvement in temporal congruence on narrow paths, exploratorily](visuospatial-wm-associated-with-worse-imagery-change-narrow-path.md) — related
-- [The WM–change association was substantially attenuated after adjusting for baseline absolute IP](wm-change-association-attenuated-by-baseline-adjustment.md) — related
 - [Subjective cognitive workload decreases across teleoperation training and lower workload is associated with higher performance](workload-decreases-with-teleoperation-skill.md) — related

@@ -50,3 +50,4 @@ Meta-analysis of two observational studies evaluating training for umbilical cor
 - [Obstetric team training is associated with reduced delay of birth at emergency cesarean section (decision-to-delivery time excess of 30 min), with very low certainty evidence](obstetric-team-training-reduces-decision-to-delivery-delay.md) — related
 - [Certainty of evidence for AI-assisted surgical training effects is low, downgraded for risk of bias and imprecision](low-certainty-ai-surgical-training-evidence.md) — related
 - [Certainty of evidence for simulation-based team training effects is low for survival and morbidity and very low for clinical performance](sbtt-grade-certainty-low.md) — related
+- [Guideline awareness among participants is low and cord prolapse is mistakenly cited as a contraindication to DVE](dve-guideline-awareness-low-cord-prolapse-misconception.md) — related

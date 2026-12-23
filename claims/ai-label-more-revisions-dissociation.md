@@ -47,3 +47,4 @@ Independent-samples t-test on coded textual revisions of the essay by the same 5
 ## Related Claims
 - [Non-significant revision differences consistently favored the AI-label group for deletions and additions, while re-ordering slightly favored the teacher-label group](other-revision-types-ai-favoring-trend.md) — related
 - [Learners' ratings of identical feedback did not differ significantly whether it was labeled teacher-generated or AI-generated, though six of seven dimensions leaned toward the teacher label](teacher-label-favorable-perceptions-non-significant.md) — related
+- [Posttest differences favoring the substantive and combined revision groups over rewriting practice appeared in content addition but not in deletion, change, or reorganization](content-addition-gains-but-not-deletion-change-reorganization.md) — related

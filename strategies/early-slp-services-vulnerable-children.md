@@ -44,7 +44,8 @@ The article recommends that speech-language pathologists deliver "assessment, in
 - [Early language skills predict later adolescent externalizing behavior problems](../claims/early-language-predicts-externalizing.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Use interdisciplinary multi-level evaluation of toddler digital content quality](interdisciplinary-multi-level-content-evaluation.md)
 
 ## Examples
 -

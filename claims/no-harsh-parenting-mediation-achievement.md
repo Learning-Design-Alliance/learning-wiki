@@ -51,3 +51,4 @@ G-formula mediation analysis (Model 3) testing harsh parenting in early childhoo
 - [Family routines in early and mid-childhood partially mediate the association between parental education and child school achievement, independently of child intelligence](family-routines-mediation-school-achievement.md) — related
 - [Harsh parenting and corporal punishment were negatively associated with child intelligence, while family routines were not related to child IQ](harsh-parenting-lower-child-iq.md) — related
 - [No sequential (joint) mediation through early parenting and later child intelligence, or early intelligence and later parenting, was found](no-sequential-mediation-parenting-iq.md) — related
+- [Chinese preschool families with two or more children report less early learning and stimulation, greater endorsement of corporal punishment and higher parenting stress than 1-child families](family-size-baseline-differences-parenting.md) — related

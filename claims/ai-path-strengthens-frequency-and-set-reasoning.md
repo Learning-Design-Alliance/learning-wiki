@@ -46,3 +46,4 @@ Post-test analysis of the math-related exercises (Frequencies and Eulero-Venn) a
 
 ## Related Claims
 - [Final-test score distributions concentrated differently by group: the ChatGPT class peaked at interval 79-83 (32.26% of students) while the control class peaked at 56-61 (25.81%)](frequency-distribution-experimental-79-83-control-56-61.md) — related
+- [Despite higher overall scores with AI, most students did not demonstrate calculus-level mathematical reasoning on the AI-supported assessment's explanation component](ai-supported-task-completion-not-reasoning.md) — reports the opposite

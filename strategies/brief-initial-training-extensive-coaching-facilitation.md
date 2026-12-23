@@ -116,6 +116,7 @@ The SFA® staff development model "emphasizes a relatively brief initial trainin
 - [Facility-based peer-to-peer practice with peer cards plus mentorship visits every 3 months after initial training](peer-card-practice-plus-3-month-mentorship-strategy.md)
 - [Design and implement science-teacher professional development as a structured sequence of initial workshops, ongoing learning communities, facilitator feedback, and instructional materials](structured-science-pd-design-sequence.md)
 - [Deliver combined motor interventions through a kindergarten training plus home extension model with parental coaching](kindergarten-home-extension-combined-motor-intervention.md)
+- [Extend professional development with structural follow-up: coaching, peer-learning groups, experiential learning, longer duration, and institutional embedding](structural-follow-up-for-lasting-pdp-impact.md)
 
 ## Examples
 -

@@ -9,6 +9,7 @@ generated:
   at: 2026-11-07
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-23
 sources:
   - id: liaw-sok-ying-2023
     resource: "https://doi.org/10.1007/s11606-022-07557-7"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Independent sample t-tests showed no significant difference in simulation performance scores between VR and SP groups for medical students, nursing students, and overall. [→ Liaw Sok Ying 2023](#liaw-sok-ying-2023)

@@ -49,3 +49,4 @@ Repeated measures 2×2 ANOVA across 21 fNIRS channels found a significant intera
 - [Task and interpersonal interdependence interact on inter-brain synchrony in the right supramarginal gyrus](ibs-interaction-smg-right.md) — related
 - [In HICT, friend dyads' key-pressing scores correlate positively with IBS in right DLPFC and right pars triangularis](hict-friend-dyad-score-ibs-correlation.md) — related
 - [High interdependent cooperation tasks yield higher key-pressing scores than low interdependent tasks for both friend and stranger dyads](high-interdependence-task-improves-cooperation-scores.md) — related
+- [Friend feedforward targets raise Interest/Enjoyment compared with stranger targets, while objective movement outcomes are unaffected by target](friend-targets-higher-interest-enjoyment-than-stranger.md) — related

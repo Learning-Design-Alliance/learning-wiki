@@ -52,3 +52,4 @@ Repeated-measures ANOVA of IRI scores in the RCT with 82 professionals; the tota
 - [Role-playing empathy training significantly raises all three Jefferson Scale dimensions — perspective-taking, compassionate care, and standing in patient's shoes — versus control](empathy-training-raises-all-jse-dimensions.md) — related
 - [Perspective taking, empathic concern, and personal distress did not change significantly after simulation problem-based learning](no-significant-empathy-subscale-change-after-spbl.md) — related
 - [Perspective-taking outcomes diverged between the two completers: a statistically reliable increase for Steve and a statistically reliable decrease for Aron.](street-temptations-perspective-taking-divergent-routes.md) — related
+- [Civic dispositions showed no significant short-term change from pre-test to post-test after the intervention, in one single-group pre-post study](civic-dispositions-limited-short-term-change.md) — related

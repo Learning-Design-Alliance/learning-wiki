@@ -50,3 +50,4 @@ Hypothesis test in the same 468-student survey mediation analysis. The article r
 - [Perceived risk of using ChatGPT is negatively associated with both use frequency and intention to use among undergraduates](perceived-risk-negative-chatgpt-use-frequency-intention.md) — related
 - [ChatGPT use frequency and intention to use are strongly positively correlated](use-frequency-intention-correlated.md) — related
 - [Cheating tendency significantly predicts AI-assisted academic dishonesty, and the association is stronger at higher levels of AI use](cheating-tendency-predicts-ai-dishonesty-moderated-by-ai-use.md) — related
+- [Higher AI-literacy is associated with lower propensity for academic dishonesty among undergraduates](ai-literacy-negatively-correlated-with-academic-dishonesty.md) — related

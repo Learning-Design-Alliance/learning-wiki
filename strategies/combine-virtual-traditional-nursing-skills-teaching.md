@@ -75,6 +75,7 @@ The article recommends using both delivery modes together rather than choosing o
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Integrate disaster medicine into the fifth-year medical curriculum with a blended e-learning plus F2F practical-sessions design](blended-disaster-medicine-fifth-year-integration-strategy.md)
 - [Adopt VR as a supplement and consolidation course alongside iCST, potentially blended with medium-sized iCST to reduce facilitator load](vr-supplement-consolidation-blended-strategy.md)
+- [Blend digitally mediated learning for conceptual content with face-to-face instruction for practical skill development](blend-digital-conceptual-face-to-face-practical.md)
 
 ## Examples
 -

@@ -66,3 +66,4 @@ Boundary analysis in the same item-level Kahoot! data: at the extremes of item d
 ## Related Claims
 - [On an unspeeded low-stakes test, correct answers have shorter response times than incorrect answers](correct-answers-shorter-response-time-low-stakes.md) — related
 - [Reasoning for correct annotations is significantly shorter than for incorrect ones for most Talk Moves constructs, with Relating to Others the sole significant exception where correct reasoning is longer](concise-reasoning-predicts-correct-annotations.md) — related
+- [During the Kahoot activity, most learners were above average in accuracy on literal questions, while inferential and vocabulary-in-context items varied more and inferential items took longer](kahoot-analytics-literal-versus-inferential.md) — related

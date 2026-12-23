@@ -45,6 +45,7 @@ The article recommends implementing the GRF in courses with small student-to-tea
 
 - [Implement guided reflective diary writing with weekly entries and individualized teacher feedback](guided-reflective-diary-writing-strategy-nursing.md)
 - [Target oral retests only to unmastered topics and maintain roughly a 20:1 student-to-instructor ratio for feasible implementation](targeted-oral-retests-feasible-implementation.md)
+- [Integrate short planning exercises, oral explanation, guided reading, written synthesis, feedback, and reflection within the same university language learning cycle](integrated-language-cycle-with-cognitive-metacognitive-strategies.md)
 
 ## Examples
 -

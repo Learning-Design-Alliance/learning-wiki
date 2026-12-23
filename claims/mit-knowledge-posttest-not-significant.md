@@ -48,3 +48,4 @@ One-way ANOVA on post-test content acquisition between experimental (87) and con
 - [Both traditional and MIT-based Technology instruction produce statistically significant pre-to-post gains in emotional and knowledge scores](both-methods-significant-pre-post-gains.md) — related
 - [MIT-based instruction produced a statistically significant post-test emotional-yield advantage over traditional instruction](mit-emotional-posttest-advantage.md) — related
 - [Content-acquisition gains segmented by intelligence style reached significance only for Interpersonal and Intrapersonal IS](knowledge-gains-by-is-mostly-nonsignificant.md) — related
+- [Learned, baseline, and manual allocations show no statistically detectable differences in mean attainment across groups (ANOVA p-values 0.39–1.00)](group-attainment-anova-null-all-methods.md) — related

@@ -100,3 +100,4 @@ This systematic review summarises one of its included studies, Mendelson et al. 
 - [Classroom mindfulness meditation and a matched active control produced equally large reductions in sixth-graders' internalizing, externalizing, and attention problems](mindfulness-rct-ysr-improvements-both-groups.md) — a narrower finding that bears on this claim
 - [Students engaged with and reported benefits from the daily classroom meditation practice](student-journal-acceptability-mindfulness-module.md) — a narrower finding that bears on this claim
 - [Positive emotions and broad-minded coping mutually build on one another in an upward spiral toward emotional well-being](positive-emotions-trigger-upward-spirals-wellbeing.md) — related
+- [Mindfulness interventions reduce teachers’ self-reported stress and anxiety, but are not clearly better than other interventions](teacher-mindfulness-interventions-stress-anxiety-synthesis.md) — related

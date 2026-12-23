@@ -67,3 +67,4 @@ The results section's summary of the same repeated-measures ANOVA and simple eff
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' study engagement more than traditional classroom teaching.](mooc-flipped-study-engagement.md) — related
 - [In a 16-week college basketball course, MOOC+flipped classroom teaching improved students' self-regulated learning ability more than traditional classroom teaching.](mooc-flipped-self-regulated-learning.md) — related
 - [Blended learning produced greater effect sizes than traditional learning in set shots and half-court dribbling and shooting over 16 weeks](blended-learning-greater-basketball-skill-gains.md) — related
+- [In a large controlled K-12 mathematics study, flipped classroom with instructional videos but no self-regulation support did not significantly improve learning gains over traditional teaching](fcn-vs-tt-no-significant-learning-gain.md) — related

@@ -52,3 +52,4 @@ Repeated measures ANOVA of Group 1 attitude scores (10-item scale, Cronbach α =
 - [Male volunteers who learned MCH topics can teach another group of males with similar knowledge gains, but the attitude improvement does not transfer](peer-males-teach-others-knowledge-but-not-attitude.md) — related
 - [Attitudes toward EBP shift after training and are maintained at follow-up even when skill gains diminish](attitude-change-maintained-follow-up.md) — reports the opposite
 - [Planning measurements increased after teaching but fell back toward transfer, with the group difference confined to the post-teaching phase](sti-r-nmes-gain-not-maintained-at-transfer.md) — related
+- [Clinicians' attitude scores toward guideline-based liver cyst management rose right after an e-learning module but were close to baseline again at one and three months](elearning-attitude-gains-liver-cyst.md) — related

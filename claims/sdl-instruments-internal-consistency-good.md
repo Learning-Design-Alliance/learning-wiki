@@ -51,3 +51,4 @@ Comparison of psychometric properties across the 11 included validation studies,
 - [TAILS dimensions show high internal consistency, with Cronbach's alpha values above 0.90](tails-high-internal-consistency.md) — related
 - [AITAQS dimension reliabilities fall within 0.721–0.745 Cronbach's α, exceeding acceptability thresholds, with all CR values above 0.7 though some AVE values fall below 0.5.](aitaqs-reliability-alpha-cr-ave.md) — related
 - [The review recommends the SDLI for assessing SDL abilities among nursing students and nurses, given its excellent methodological quality](sdli-recommended-gold-standard-nursing.md) — related
+- The study's environmental knowledge, affect, and behavior instruments showed excellent internal consistency — related

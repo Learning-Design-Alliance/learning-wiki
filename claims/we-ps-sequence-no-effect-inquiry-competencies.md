@@ -89,3 +89,4 @@ MANCOVA on graphing application and transfer scores for 120 seventh-grade studen
 - [Experiment 1: no significant difference between sequences on transfer post-test questions](exp1-no-difference-transfer-questions.md) — related
 - [Classes taught with the mathematics-transfer model solved problems better than conventionally taught classes on level of sound intensity and the Doppler effect, but not on sound intensity](transfer-math-gains-topic-specific-sound-wave.md) — related
 - [Neither learning activity sequence was superior for post-intervention isomorphic, near transfer, or far transfer CK and CRS outcomes](no-sequence-superior-post-intervention.md) — related
+- [ANCOVA shows a significant posttest advantage in algebra problem-solving for the visualization-based worked example group after controlling for pretest scores (η² = 0.147)](visualization-worked-examples-ancova-algebra-effect.md) — related

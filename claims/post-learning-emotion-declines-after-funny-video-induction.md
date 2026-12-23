@@ -77,3 +77,4 @@ GEE pairwise comparisons within the experimental group across time points; the a
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](simulation-process-focus-frustrated-students.md) — related
 - [The Happy 12–16 gamified program significantly improved emotional awareness in experimental versus control students](happy-12-16-emotional-awareness-gains.md) — related
 - [The article claims constant use of the interactive tool enhances student motivation and the learning process](happy-12-16-motivation-learning-claim.md) — related
+- [Within-group change over 16 weeks diverges by condition: the C-STEAM group gains on emotions and engagement while the control group declines](c-steam-within-group-gains-control-declines.md) — reports the opposite

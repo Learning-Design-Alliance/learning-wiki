@@ -68,3 +68,4 @@ The same five-semester comparison shows mindset beliefs stayed within uncertaint
 - [Undergraduate course satisfaction dropped sharply after courses moved fully online during COVID-19, with very satisfied students falling from 51 percent to 19 percent](satisfaction-drop-sudden-online-covid.md) — a broader claim this one bears on
 - [STEM students' course satisfaction dropped sharply after courses moved fully online in spring 2020](stem-satisfaction-dropped-after-remote-shift-covid.md) — a broader claim this one bears on
 - [Post-shift satisfaction was lower for STEM courses than for non-STEM courses, a gap that predated the shift](stem-less-satisfied-than-non-stem-post-shift.md) — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — related

@@ -55,3 +55,5 @@ GEE modelling of error counts across baseline and 12-month observations for 103 
 - [Time since training and CHW age were significantly associated with perfect performance on critical RDT steps in GEE regression](time-and-age-predict-critical-step-perfection.md) — related
 - [One-day RDT training produced sustained practical competence in lower-level health workers six weeks post-training](one-day-rdt-training-competence-six-weeks.md) — related
 - [Older and female teachers report better sex education practice than younger and male teachers](older-female-teachers-better-secd-practice.md) — related
+- [Teacher age was associated with PBL adoption: teachers under 40 had the highest adoption rate and no teacher over 50 used PBL](teacher-age-pbl-adoption-inverted-u.md) — related
+- [Younger participants reported higher acceptability and realism for the simulator than older participants in this pilot](younger-participants-higher-acceptability-realism.md) — related

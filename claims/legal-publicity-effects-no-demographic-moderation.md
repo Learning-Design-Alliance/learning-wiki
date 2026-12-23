@@ -51,3 +51,5 @@ Moderation analysis of the cluster RCT via three-way interactions in the mixed m
 - [PD knowledge gains varied by district type but not school level: suburban participants improved significantly while urban and rural participants and all three school levels did not](cybersecurity-pd-gains-district-type-school-level.md) — related
 - [Urban boys reported significantly higher achievement motivation than rural boys, with no significant urban-rural difference among girls](urban-boys-higher-achievement-motivation.md) — related
 - [Interactive multimedia legal publicity reduces anxiety more than traditional legal publicity among Chinese vocational students](multimedia-legal-publicity-reduces-anxiety-vocational-students.md) — related
+- [The AI intervention's effects on learning motivation and emotional regulation varied by urban–rural context, while academic, anxiety and depression effects held in both](ai-intervention-contextual-variability-stratified.md) — reports the opposite
+- After the intervention, urban students outperformed rural students academically and reported lower anxiety and depression, but emotional regulation did not differ — related

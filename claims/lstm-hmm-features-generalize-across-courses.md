@@ -47,3 +47,4 @@ Transfer experiments (Table 6) testing classifiers trained on the algebra course
 
 ## Related Claims
 - [An LSTM using raw click features significantly outperforms SVM baselines at predicting final grades within the algebra course](lstm-outperforms-svm-grade-prediction-raw-clicks.md) — related
+- [Temporal CNN-LSTM with HMM-Viterbi decoding plus EAR/MAR/PERCLOS features raises five-state affect classification Macro F1-Score to 91.2% from 71.4% for single-frame emotion recognition and cuts false alarms from 14.2 to 3.8 per hour](lstm-viterbi-affective-f1-improvement.md) — related

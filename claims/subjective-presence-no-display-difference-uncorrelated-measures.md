@@ -50,3 +50,4 @@ A Pearson correlation between head sways and MEC-SPQ total score was not signifi
 - [Sense of presence is higher in the immersive HMD presentation than in the semi-immersive monitor presentation for both healthy participants and patients](hmd-higher-presence-than-monitor.md) — reports the opposite
 - [In a CAVE-based VR sales simulation, condition had no significant effect on presence (IPQ) or social presence (SPQ)](cave-sales-vr-no-presence-condition-effect.md) — related
 - [Visuospatial imagery is positively associated with sense of self-location in virtual environments](imagery-positive-self-location-association.md) — related
+- [Physical church visits stimulate a more pronounced auratic experience than virtual church visits via head-mounted displays, with hardly any mystical experience measured in either condition](physical-church-visits-elicit-more-auratic-experience-than-virtual-hmd-visits.md) — related

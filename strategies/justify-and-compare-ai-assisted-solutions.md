@@ -40,6 +40,7 @@ Because self-directed GenAI use alone did not produce measurable gains on AI-fre
 
 - [Engage students in active learning assignments using generative AI with structured reflection and critique of AI outputs](active-genai-assignments-structured-reflection.md)
 - [Design GenAI-integrated tasks that cast the tool as an object of critique rather than a solution generator](genai-as-critique-object-task-design.md)
+- [Mandate a structured GenAI use protocol that forbids direct AI output as a final deliverable and requires documented critique](structured-genai-critique-protocol-strategy.md)
 
 ## Examples
 -

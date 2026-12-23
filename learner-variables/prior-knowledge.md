@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 359 claims (216 show a difference, 93 mixed, 50 no difference) · 290 studies (107 causal, 58 associational, 43 review, 27 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 46 of 290 report an effect size · 339 claims rest on one study
+> **Evidence** · 368 claims (220 show a difference, 96 mixed, 52 no difference) · 296 studies (109 causal, 60 associational, 43 review, 29 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 48 of 296 report an effect size · 348 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.
@@ -397,6 +397,15 @@ The Learner Variability Navigator's Core Academic Literacies factor belongs here
 - [Domain-specific knowledge gains did not differ significantly across the six HI domains in the BPH group](../claims/no-domain-gain-differences-hi471.md) [-M] — measured as an outcome of the instruction studied
 - [Exploratory post-hoc analysis: novice and non-novice residents differed significantly on ORSIM scenario 4 but not on scenarios 3 and 5](../claims/novice-nonnovice-orsim-scenario4-difference.md) [~M] — learners who differ on it differ in outcomes
 - [Students with lower sentence-copying pretest scores benefited more from Sentences on that outcome](../claims/sentences-copying-pretest-moderation.md) [+M] — an instructional effect differs with it
+- [In the high expertise condition, entropy for role O2 was significantly lower than in the low expertise after the tips condition, opposite to the pattern for role O3](../claims/o2-entropy-opposite-pattern-basketball.md) [~M] — learners who differ on it differ in outcomes
+- [The coefficient of variation in the distance between the key player and each other player is significantly larger in the high expertise condition than in the low expertise before the tips condition](../claims/cv-distance-key-player-higher-expertise.md) [+M] — learners who differ on it differ in outcomes
+- [Fixation duration during ECMO priming steps tended to increase in the order of experts, novices with appropriate performance, and novices with inappropriate performance](../claims/fixation-duration-increases-expert-appropriate-inappropriate.md) [+M] — learners who differ on it differ in outcomes
+- [In first grade, the intervention advantage in writing decreased as pretest score increased; the same pattern for vocabulary and sound counting was less certain](../claims/first-grade-condition-pretest-moderation-writing-sound-counting.md) [~M] — an instructional effect differs with it
+- [In Level 5, the intervention benefit for sound identification and letter knowledge decreased as pretest score increased but stayed significant at low, medium, and high levels](../claims/level5-letter-knowledge-sound-identification-pretest-moderation.md) [~M] — an instructional effect differs with it
+- [No significant differences between novice and experienced signers on any of the five usability items](../claims/sl-usability-novice-experienced-no-difference.md) [-M] — learners who differ on it differ in outcomes
+- [Occupational therapy students with more prior knowledge scored lower on the knowledge test after an online course, and prior knowledge was the only significant predictor in the final model](../claims/prior-knowledge-negatively-predicts-post-course-knowledge-ot-online.md) [+M] — learners who differ on it differ in outcomes
+- [The gain in self-reported feeling of learning from a large-group interactive session does not differ detectably by prior achievement](../claims/feeling-of-learning-gain-interactive-session-not-moderated-prior-achievement.md) [-M] — an instructional effect differs with it
+- [The test-score benefit of a large-group interactive session over lecture is larger for medical students in the lower half of prior achievement](../claims/large-group-interactive-benefit-larger-lower-prior-achievement-medical.md) [+M] — an instructional effect differs with it
 
 ## The evidence by question
 - *Does knowing more beforehand mean learning more from the instruction?* [Prior Knowledge Determines New Learning](../claims/prior-knowledge-determines-new-learning.md) [+M]

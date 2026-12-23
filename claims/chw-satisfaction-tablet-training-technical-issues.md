@@ -50,3 +50,4 @@ Post-intervention open-ended questionnaire with thematic analysis; 94% (n = 59) 
 - [School administration reported practical difficulties with tablet implementation, including teacher workload, battery life, and off-task device use](tablet-implementation-difficulties-administration.md) — related
 - [Post-training clinical case assessment scores did not differ significantly between tablet-trained and traditionally trained community health workers](clinical-case-scores-no-group-difference.md) — related
 - [Tablet-based video training produced MCQ knowledge gains comparable to traditional in-person training among community health workers in rural Uganda](tablet-training-comparable-mcq-gains-chws.md) — related
+- [Lay health workers in Malawi say they need orientation to tablets and apps before tablet-based training starts](lay-health-workers-need-tablet-orientation-malawi.md) — related

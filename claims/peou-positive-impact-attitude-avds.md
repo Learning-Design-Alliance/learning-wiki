@@ -64,3 +64,4 @@ SEM analysis using IBM SPSS AMOS 27 on TAM questionnaire data from the experimen
 - [Perceived usefulness fully mediated the ease-of-use–attitude relationship, with no direct ease-of-use effect on attitudes](pu-fully-mediates-peou-attitude-ai-feedback.md) — reports the opposite
 - [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related
 - [Students appreciated the ease of use and usefulness of the chatbot-based tool for improving English skills](students-appreciated-chatbot-ease-of-use-usefulness.md) — related
+- [Two students with little computer experience and negative attitudes to technology struggled to use an AI-supported mathematics platform](ai-literacy-barriers-to-benefit.md) — related

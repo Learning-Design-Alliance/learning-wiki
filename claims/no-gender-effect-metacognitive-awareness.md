@@ -52,3 +52,4 @@ Two-way ANCOVA on Jr. MAI posttest scores with pretest as covariate found no sig
 - [Formative assessment instruction raised students' metacognitive awareness ratings compared with conventional teaching](formative-assessment-raises-metacognitive-awareness.md) — related
 - [Gender did not significantly influence mathematics posttest achievement, and gender did not interact with teaching approach](no-gender-effect-mathematics-achievement.md) — related
 - [Gender does not significantly moderate the effect of AI-supported PBL on computational thinking or academic achievement](gender-does-not-moderate-ai-pbl-effects.md) — related
+- [Male and female students do not differ significantly in chemistry achievement or metacognitive regulation, and gender does not moderate the regulation–achievement link](gender-null-metacognition-achievement.md) — related

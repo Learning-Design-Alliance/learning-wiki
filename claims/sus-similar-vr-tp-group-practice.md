@@ -49,3 +49,4 @@ Post-practice usability questionnaire in the non-inferiority RCT: the VR group s
 - [Individual self-practice of the ABCDE approach in an immersive and interactive VR application is non-inferior to individual self-practice with traditional equipment for first-year medical and nursing students](vr-self-practice-abcde-non-inferior.md) — related
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [The slideshow condition received higher usability (SUS) ratings than the VR application despite both scoring above the usability benchmark](slideshow-higher-sus-than-vr.md) — related
+- [Medical students rate a VR protective-equipment game as more usable than an instructional video controlled inside a headset](vr-ppe-game-rated-more-usable-than-instructional-video-watched-in-headset.md) — related

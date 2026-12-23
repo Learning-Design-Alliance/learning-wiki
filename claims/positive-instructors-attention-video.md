@@ -69,3 +69,5 @@ Effort, difficulty, enjoyment, and wanting-more-lessons items showed no signific
 - [Learners feel a stronger social connection with positive instructors than with negative instructors.](positive-instructors-social-connection-video.md) — related
 - [Learners recognize an instructor's positive versus negative emotional tone in video lectures.](learners-recognize-instructor-emotional-tone-video.md) — related
 - [Instructor competencies were the most critical factor in students' emotions and attention during live online lectures](instructor-competencies-most-critical-factor-live-lecture-emotions.md) — related
+- [Participants reported heightened sensitivity to instructor emotions, interpreting negative instructor displays as reducing their motivation and engagement](learner-sensitivity-negative-instructor-emotion.md) — related
+- [Instructor emotion had a large significant effect and idiom valence a significant effect on self-reported affective responses, with positive instructor emotions and positive vocabulary yielding the most favorable ratings](sam-affective-response-main-effects.md) — related

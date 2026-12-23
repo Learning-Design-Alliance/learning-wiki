@@ -48,3 +48,4 @@ Monitoring test comparison three months after implementation in the same quasi-e
 - [Including out-of-school learning environments in 6th-grade science instruction produces significantly higher attitudes toward the science course than curriculum-only instruction at posttest](out-of-school-environments-raise-science-attitudes-posttest.md) — related
 - [Within the experimental group, attitudes rose significantly from pretest to posttest and monitoring test, and the gain held between posttest and monitoring test](experimental-group-within-group-attitude-increase.md) — related
 - [The self-efficacy advantage of TPACK-based applications persists three months after the course ends](tpack-self-efficacy-gain-persists-three-months.md) — related
+- [Elementary school boys who play a health card game report more positive health attitudes a month later than boys in comparison schools](health-card-game-boys-attitude-scores-higher-one-month.md) — related

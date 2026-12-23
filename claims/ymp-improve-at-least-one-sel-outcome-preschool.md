@@ -51,3 +51,4 @@ Systematic review of 16 trials (10 RCTs, 5 QEDs, 1 pre-post) in early childhood 
 - [Mindfulness interventions show comparatively robust efficacy for preschool SR/EF, especially for outcomes requiring integrated mobilisation of EFs and SR](mindfulness-preschool-sr-ef-efficacy.md) — related
 - [Program duration moderated effectiveness: interventions lasting at least six weeks reported favorable results](ymp-duration-at-least-six-weeks-moderator.md) — related
 - [The CLASS–child outcomes evidence base comprises 35 studies (39 samples) of 15,167 preschool children, all conducted in the USA, mostly with at-risk children](class-evidence-base-35-studies-15167-children-usa.md) — related
+- [A third-grade class with short yoga sessions three times a week reports lower stress and negative emotions at post-test than a parallel class](classroom-yoga-class-lower-self-reported-stress-than-parallel-class.md) — related

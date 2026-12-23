@@ -67,3 +67,4 @@ Post hoc contrasts on the app-log repeated measures ANOVAs. The article reports 
 - [Bilingual children were slower searching for graphemes matching phonemes unique to English than phonemes shared with Chinese](english-specific-phonemes-slower-search.md) — possibly the same claim (merge candidate)
 - [Letter tracing showed no effect of grapheme type, consistent with tracing being a motor skill](tracing-no-grapheme-type-effect.md) — related
 - [Children learning orthographically consistent languages show fewer reading deficits and faster spelling development](orthographic-consistency-eases-reading-spelling.md) — a broader claim this one bears on
+- [Virtual search practice shows no group-specific gain on a standard computerised letter-search test](vr-search-practice-no-gain-on-computerised-visual-search.md) — related

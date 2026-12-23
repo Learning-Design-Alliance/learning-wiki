@@ -29,4 +29,4 @@ A researcher-developed online programme combining seven self-training modules fo
 -
 
 ## Key Sources
-- Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1
+- Panida Kratumnok, Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1

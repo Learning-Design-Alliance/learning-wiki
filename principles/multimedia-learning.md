@@ -255,6 +255,7 @@ A learning-phase preference, immediate recall, explanation of a mechanism, delay
 - [Use web-assisted conceptual change texts with visualizations to prevent and remediate science misconceptions](../strategies/web-assisted-cct-misconception-strategy.md)
 - [Integrate aesthetic pictures into physics tasks at the start of a lesson and for application and transfer](../strategies/aesthetic-pictures-in-tasks-teaching-strategy.md)
 - [Provide short, effective pre-module instructions and consider adding static visual images to text-based instructions for acquired brain injury patients](../strategies/short-instructions-static-images-abi.md)
+- [Delaying the verbal explanation after images and text appear in instructional vocabulary videos](../strategies/delayed-explanation-after-visuals-strategy.md)
 
 ### Illustrative
 

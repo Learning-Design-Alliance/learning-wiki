@@ -73,6 +73,7 @@ Adaptive systems work by keeping each learner operating at the edge of their cur
 - [Embed mastery-threshold questions in computerized health education, requiring at least 80% accuracy to advance through content domains](mastery-threshold-embedded-questions-strategy.md)
 - [Convert fixed-level training systems to performance-based difficulty adaptation](convert-fixed-level-to-performance-based-adaptation.md)
 - [Implement adaptive difficulty schedules and prefer variable-priority training over fractionated part-task training for complex multitask skills](adaptive-id-and-vpt-design-strategy.md)
+- [Fade visual guidance as movement accuracy rises and add support where a learner struggles](fade-vr-movement-guidance-as-accuracy-rises.md)
 
 ## Examples
 - **[ASSISTments](https://www.assistments.org)** — free math platform that adapts problem selection and scaffolding based on student responses; evaluated in randomized controlled trials in Maine middle schools.

@@ -68,3 +68,4 @@ The review reports McConnell et al.'s analysis of response time, flagging and an
 - [Higher student certainty in MCQ responses is associated with higher odds of answering correctly](mcq-certainty-odds-of-correctness.md) — related
 - [Adults' confidence judgments track answer accuracy: confidence is higher on correct than incorrect general-knowledge trials (metacognitive monitoring)](confidence-higher-correct-than-incorrect-trials.md) — a broader claim this one bears on
 - [Children of both age groups improved monitoring and control accuracy from T1 to T2 for both test formats, mainly for incorrect rather than correct answers](longitudinal-improvement-monitoring-control-incorrect-answers.md) — related
+- [Children in Grades 3 to 6 judge accurately which of their general knowledge answers are correct](grade-3-6-children-confidence-tracks-answer-correctness.md) — related

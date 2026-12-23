@@ -18,7 +18,7 @@ sources:
 # Systematic review
 
 > **Research Method** · [All research methods](index.md)
-> **Evidence** · 8 claims (8 for) · 5 studies (4 quant-synthesis, 1 review), `q1`–`q3` · 1 of 5 report an effect size · 8 claims rest on one study
+> **Evidence** · 9 claims (9 for) · 6 studies (4 quant-synthesis, 2 review), `q1`–`q3` · 1 of 6 report an effect size · 9 claims rest on one study
 
 ## Description
 The article defines systematic reviews as a distinct genre of research synthesis. It states that "It is important to define what we mean by a systematic review to distinguish it from simple summaries of research", and that "Systematic reviews are designed to answer a question and prevent the information overload that decision makers at all levels may face." The framework positions the systematic review as a purposeful, question-anchored alternative to ad hoc summaries, used to support evidence-based decision making at all levels.
@@ -41,6 +41,7 @@ The article defines systematic reviews as a distinct genre of research synthesis
 - **Digital Health Education Collaboration evidence synthesis methodology**: An element-level methodological approach applied across a series of systematic reviews of digital health education interventions. It follows Cochrane recommendations and PRISMA reporting, with expert-informed highly sensitive searches across seven databases plus trial registers, dual independent screening and extraction, Cochrane risk-of-bias assessment, standardized mean differences with the Cohen rule of thumb, and GRADE assessment with Summary of findings tables. The authors describe it as "commonly regarded as the most rigorous benchmark for conducting systematic reviews." (Marusic A et al. (2019))
 - **PROSPERO-registered systematic review protocol for digital education in chronic wound management (CRD42018109971)**: A protocol for a systematic review following the Cochrane Handbook, registered with PROSPERO (CRD42018109971). It will include RCTs, cluster RCTs, and quasi-RCTs comparing any digital or blended-learning intervention against traditional learning, another digital intervention, or no intervention, in pre- and postregistration health professionals. The article reports that "We have completed the screening of titles and abstracts for this systematic review and are currently selecting papers against our inclusion and exclusion criteria through full-text revision." Data will be extracted with a standardized form and quality-assessed with Cochrane's Risk of Bias tool. (Laura Martinengo et al. (2019))
 - **Systematic review protocol of chatbot and internet-accessibility literature for disadvantaged language learners (Web of Science, SCOPUS, DIALNET)**: The article's methodology is a systematic review of scientific literature on internet availability and chatbots in language learning among disadvantaged populations engaged in Early and Primary Language Education across Australia, the Caribbean, and Spain. As the article states, "A systematic review of scientific literature indexed in Web of Science, SCOPUS, and DIALNET was undertaken, focusing on publications relevant to the study." The search used "two Boolean factors related to the focus of the study." (Gonzalez Garcia et al. (2025))
+- **2015–2025 systematic review of peer-reviewed internship–employability studies**: The article itself is a systematic review: it employs "a comprehensive and structured methodology" and "synthesizes peer-reviewed papers from 2015–2025." Its scope covers the impact of internship experience on university students' employability and the mediating mechanisms of skill development, networking, and identity formation. It is positioned as providing "additional evidence" supporting the internship–employability link. The review serves educators, policymakers, and employers as an evidence synthesis. (Weiguang Li et al. (2026))
 
 ### Claims
 - [Using computerized systems as a differentiation tool has small to moderate positive effects on primary students' language and math performance](../claims/computerized-differentiation-systems-positive-effects-primary.md) [+M]
@@ -51,6 +52,7 @@ The article defines systematic reviews as a distinct genre of research synthesis
 - [The response summarizes the key findings of the Philipsen et al. (2019) meta-aggregative review](../claims/an-2021-summarizes-key-findings-pd-review.md) [+W]
 - [Substance use is negatively and significantly associated with academic achievement among university students, with a medium pooled effect (SMD = -0.61)](../claims/substance-use-negative-association-academic-achievement-smd-061.md) [+M]
 - [Alcohol consumption shows a small, non-statistically significant negative association with academic achievement among university students (SMD = -0.24)](../claims/alcohol-consumption-non-significant-association-academic-achievement.md) [+M]
+- [Studies from 2015–2025 regularly report that internships boost university students' employability, per a systematic review](../claims/internships-boost-university-student-employability.md) [+M]
 
 ## Related Research Methods
 
@@ -74,6 +76,7 @@ The article defines systematic reviews as a distinct genre of research synthesis
 - Marusic A, Buljan I, Gallagher S, O'Connor S, Jenkinson J, Car J, Carlstedt-Duke J, Tudor Car L, Posadzki P, Whiting P, Zary N, Atun R, Majeed A, Campbell J. (2019). Digital Education in Health Professions: The Need for Overarching Evidence Synthesis. Journal of Medical Internet Research. https://doi.org/10.2196/12913
 - Laura Martinengo, Natalie Jia Ying Yeo, Zheng Qiang Tang, Kasturi D/O Markandran, Bhone Myint Kyaw, Lorainne Tudor Car. (2019). Digital Education for the Management of Chronic Wounds in Health Care Professionals: Protocol for a Systematic Review by the Digital Health Education Collaboration. JMIR Research Protocols. https://doi.org/10.2196/12488
 - Gonzalez Garcia, P., Villarrubia Zúñiga, M. S., & Ortiz Jiménez, M. (2025). Artificial intelligence chatbots in language learning for disadvantaged populations (migrants and aboriginal). State of the art and challenge. EDMETIC, 14(2), art.5. https://doi.org/10.21071/edmetic.v14i2.17263
+- Weiguang Li, Tubagus Darodjat, Supot Rattanapun. (2026). Pathways to Employability: Mediating Impacts of Skill Growth, Professional Networks, and Identity Formation in Internship Experiences. World Journal of Education. https://doi.org/10.5430/wje.v16n1p118
 
 # Systematic reviews as question-driven syntheses distinct from simple research summaries
 

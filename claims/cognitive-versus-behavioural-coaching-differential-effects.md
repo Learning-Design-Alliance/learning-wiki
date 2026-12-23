@@ -80,3 +80,4 @@ Study 2 evaluated a behavioural-based coaching program with trainee accountants.
 - [Non-significant changes in deep and surface learning approaches for intervention versus control groups](curriculum-embedded-interventions-null-learning-approach.md) — related
 - [Peer mentoring did not significantly reduce anxiety or depression in operating room students](peer-mentoring-no-anxiety-depression-reduction-or-students.md) — related
 - [In two randomised trials, coaching programs were followed by short-lived reductions in depression and anxiety in one and lower perceived study stress in the other, with no difference on most other well-being measures](coaching-improves-psychological-wellbeing.md) — related
+- [High-ability students' self-reported deep learning strategy and overall deep approach fell during an online enrichment program, while a comparison group showed no significant change](enrichment-program-high-ability-self-reported-deep-strategy-fell.md) — related

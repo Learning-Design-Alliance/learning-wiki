@@ -70,3 +70,4 @@ Same gaze analysis: although peer cues raised consistency, the specific regions 
 - [Adaptive AI support directs regulatory activity toward monitoring while static AI support produces strategy-focused, procedural regulation](adaptive-ai-monitoring-static-strategy-networks.md) — related
 - [Peer attention cues improve accuracy on hard comprehension questions and overall test scores, but not easy recognition questions](peer-attention-improves-hard-question-accuracy.md) — related
 - [Displaying peer attention regions reduces inattention and confusion durations during online video learning](peer-attention-reduces-inattention-confusion.md) — possibly the same claim (merge candidate)
+- [High school students show individual differences in within-slide gaze allocation breadth and switching frequency when working through the same online lesson](within-slide-gaze-individual-differences-online-lesson.md) — related

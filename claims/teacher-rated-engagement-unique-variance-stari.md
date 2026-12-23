@@ -47,3 +47,4 @@ Hierarchical regression among STARI students only, partialing out pretest scores
 ## Related Claims
 - [Academic achievement predicts disaffection but not behavioral/cognitive or emotional engagement at the between-student level](achievement-predicts-disaffection-not-engagement.md) — related
 - [When previous academic achievement is controlled, intelligence predicts only later reading comprehension and age-10 mathematics, and WMC predicts nothing additionally](precursors-reduce-iq-wmc-prediction.md) — related
+- [Group assignment, baseline alignment, workshop engagement, and education predict post-intervention belief alignment](predictors-of-post-intervention-belief-alignment.md) — related

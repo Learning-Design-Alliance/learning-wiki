@@ -63,3 +63,4 @@ Subgroup ITT analysis in the Microeconomics RCT (915 randomized students) with f
 - [Personalized sequencing leads students to use the tutor chatbot more productively](sequencing-increases-productive-chat-quality.md) — related
 - [A future identity course activity raised final course grades by an average of eight percentage points in online university math courses (Study 1)](future-identity-activity-study1-higher-course-grades.md) — related
 - [Treatment effects show limited heterogeneity by student gender, grade and baseline school exam performance](limited-heterogeneity-treatment-effects.md) — reports the opposite
+- [Assignment to a six-week teacher-guided generative tutoring package raised overall assessment scores by 0.310 SD in resource-limited urban Nigerian secondary schools](generative-tutoring-package-overall-assessment-gain-nigeria.md) — related

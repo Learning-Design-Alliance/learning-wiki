@@ -55,3 +55,4 @@ Multivariate logistic regression in the retrospective Rouen cohort survey (523 r
 - [Sleep duration the night before a test positively predicts test scores in both samples](test-eve-sleep-predicts-performance.md) — related
 - [A physics diagnostic test used alongside the college entrance exam is reported as a relevant approach for qualifying astronomy students](physics-diagnostic-test-qualify-astronomy-students.md) — related
 - [Sleeping fewer than five hours was associated with higher adjusted GPA than sleeping more than eight hours — an isolated contrast the authors interpret cautiously](short-sleep-gpa-isolated-contrast.md) — related
+- [Late-night play is common (42.4%) and sleep is identified as the highest-value addition to follow-up work](late-night-gaming-sleep-pathway-unmeasured.md) — related

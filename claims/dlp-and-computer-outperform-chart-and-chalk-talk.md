@@ -46,3 +46,4 @@ Quasi-experimental comparison of four treatment groups (25 pupils each) taught t
 
 ## Related Claims
 - [The study concludes that ICT tools/models help teachers teach effectively compared with traditional/conventional teaching methods](ict-tools-more-effective-than-conventional-methods.md) — a broader claim this one bears on
+- [Grade 9 students in government schools using the embodied–digital astronomy module showed significantly larger pre-to-post gains in astronomy content knowledge than students taught by chalk-and-talk](intervention-schools-larger-gains-embodied-digital-astronomy.md) — related

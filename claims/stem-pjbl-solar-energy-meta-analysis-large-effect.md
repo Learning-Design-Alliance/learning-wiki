@@ -47,3 +47,5 @@ Problems in the article itself, found on checking this page against it: The prin
 ## Related Claims
 - [Effects of STEM project-based learning vary widely across the 15 studies in a meta-analysis, with a prediction interval from −0.09 to 3.60](stem-pjbl-solar-studies-heterogeneity.md) — related
 - [Controlled experiment: STEM–PjBL and control groups did not differ at pre-test but did at post-test, with a large effect (d = 1.27)](stem-pjbl-solar-experiment-post-test-difference.md) — a narrower finding that bears on this claim
+- [In an exploratory meta-regression of 15 STEM-oriented studies, interactive digital tools and fully applied formats (PBL/PjBL/real-world) were associated with larger effects](meta-regression-moderators-atomic-physics-stem.md) — related
+- [A meta-analysis of 15 STEM- and applied-oriented studies pooled a large positive effect (d = 1.28), but several studies did not teach atomic physics or measure student learning, and correcting for missing studies cut it to 0.88](rutherford-vr-stem-meta-analysis-d128.md) — related

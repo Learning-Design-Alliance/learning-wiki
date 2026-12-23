@@ -48,6 +48,7 @@ The article recommends that "teachers be encouraged to use GeoGebra software in 
 - [Use GeoGebra in three-dimensional geometry lessons to support mathematical communication](geogebra-three-dimensional-geometry-lessons-strategy.md)
 - [Adopt GeoGebra software for classroom mathematics teaching to develop student abilities](geogebra-classroom-adoption-strategy.md)
 - [Integrate GeoGebra®-based dynamic visualization into secondary geometry instruction strategically, alongside teacher preparation and as a complement to traditional teaching](integrate-geogebra-strategically-with-teacher-preparation.md)
+- [Adopt dynamic visualization tools like GeoGebra for parabolic and algebraic topics with teacher training, learner-centered group work, and adequate ICT facilities](integrate-geogebra-dynamic-visualization-mathematics-strategy.md)
 
 ## Examples
 -

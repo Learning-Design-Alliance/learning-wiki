@@ -52,3 +52,4 @@ Descriptive analysis of a needs assessment questionnaire completed by twenty inc
 ## Related Claims
 - [Initial observations of three learner profiles show the student with special educational needs relied heavily on concrete materials, visual representations, and individualized scaffolding](learner-profile-numeracy-observation-differences.md) — related
 - [Competence frustration is indirectly and positively associated with teacher-rated passive disengagement via reduced subjective vitality](competence-frustration-passive-disengagement-vitality.md) — related
+- [Active learning can produce anxiety, resistance, or disengagement when students are moved to complex tasks without preparation](active-learning-anxiety-risk-without-preparation.md) — related

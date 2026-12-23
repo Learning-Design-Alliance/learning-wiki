@@ -58,6 +58,7 @@ The article describes and endorses a three-stage progression in which students f
 - [Pair handmade-phantom training with post-training clinical observation and procedure-specific retraining, with standardized videos as an alternative for rare procedures](post-training-observation-and-retraining-strategy.md)
 - [Begin neurointerventional training with simulator sessions before patient contact](simulator-first-neurointerventional-onboarding.md)
 - [Structure astronomy training around progressive hands-on telescope operation with decreasing supervision](progressive-telescope-operation-training.md)
+- [A stepwise preclinical learning flow: begin with high-frequency, higher-evidence formulas, progress to specialty-prevalent cases, then teach Sho-based theoretical foundations](kampo-stepwise-learning-flow-strategy.md)
 
 ## Examples
 -

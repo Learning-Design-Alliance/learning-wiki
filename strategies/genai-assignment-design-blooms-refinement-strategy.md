@@ -46,6 +46,7 @@ A strategy for creating assessments with GenAI, shown in Figure 3. The fine-tune
 - [Develop Observable Criteria](develop_observable_criteria.md)
 - [Stepwise process for creating learning outcomes using SOLO taxonomy verbs and rubric scales](solo-verb-lo-creation-process.md)
 - [Lab design strategy: fine-tune on the same lecture reference material, prompt with the lecture topic, and validate solutions by execution](genai-lab-design-execution-validation-strategy.md)
+- [Run a Knowledge Marketplace with a tiered digital currency aligned to Bloom's Taxonomy so students co-create, trade, and reuse learning artifacts](knowledge-marketplace-tiered-currency-strategy.md)
 
 ## Examples
 -

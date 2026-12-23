@@ -121,3 +121,4 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 - [Students perceived instructor facilitation, direction, and feedback as the most important factors keeping them active and motivated](instructor-facilitation-perceived-most-important.md) — related
 - [Students rated traditional offline courses more effective than online live-streaming courses for interaction, review efficiency, information access and class management](students-rated-offline-superior-online-oral-medicine.md) — related
 - [Learner preferences shifted from favouring on-site facilitation before COVID-19 to satisfaction with remote facilitation afterwards](remote-facilitation-preferences-shifted-after-covid.md) — related
+- [Peer discussion was the element respondents most often named as valuable and the single most valuable element, but the study does not identify it as a causal mechanism](peer-discussion-most-valuable-element.md) — related

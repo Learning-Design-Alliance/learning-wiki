@@ -9,6 +9,7 @@ generated:
   at: 2026-12-10
 evidence_strength: moderate
 newest_evidence: 2022
+source_checked: 2026-12-23
 sources:
   - id: wen-h-2022
     resource: "https://doi.org/10.1186/s12909-022-03932-4"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` One week after training, the experimental group's ECG test score was significantly higher than the control group's (80.83 ± 6.52 vs. 73.50 ± 7.72, p < 0.001). [→ Wen H 2022](#wen-h-2022)
@@ -51,3 +52,4 @@ Randomized controlled trial of 120 trainee nurses randomly assigned to flipped c
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — related
 - [First-year nursing students taught with a flipped classroom scored significantly higher on knowledge post-test and persistence tests than students taught by traditional lecture](fcm-higher-knowledge-posttest-persistence-nursing.md) — related
 - [A blended learning ECG programme produces higher ECG interpretation and total knowledge scores than face-to-face lectures in undergraduate nursing education](bl-ecg-higher-interpretation-total-score.md) — related
+- [Flipped classroom training yields higher ECG interpretation competency scores than lecture-based training at two weeks and one month post-intervention in prehospital emergency personnel](flipped-classroom-higher-ecg-competency-than-lecture.md) — a narrower finding that bears on this claim

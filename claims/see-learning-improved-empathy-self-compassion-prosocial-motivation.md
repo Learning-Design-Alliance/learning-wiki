@@ -65,3 +65,4 @@ Same ANCOVA results section; the article states intervention effect sizes "range
 
 ## Related Claims
 - [Lower-empathy students' gains appeared in fantasy, empathic concern and personal distress sub-scales but not perspective-taking](pbl-empathy-subscale-pattern.md) — related
+- [Undergraduates reporting more engagement with compassion training mid-semester also report stronger prosocial ethical intentions at the end of the semester](compassion-training-engagement-predicts-self-reported-prosocial-intentions.md) — related

@@ -52,3 +52,4 @@ Quasi-experimental pretest-posttest control group study with 15 children with mi
 - [Teachers and children reported positive perceptions of the digital story intervention's social validity](ds-social-validity-positive.md) — related
 - [ToM training significantly improves affective and cognitive Theory of Mind abilities in children with intellectual disabilities](tom-training-improves-tom-children-ids.md) — related
 - [Children with learning disabilities using an AI-based adaptive grammar tool achieved significantly higher post-test grammar accuracy than a paper-based control group, with a large effect size](ai-grammar-tool-posttest-accuracy-ld.md) — related
+- [Kindergarteners taught with the revised 10 embodied mathematics teaching modules scored significantly higher in overall TEMA-SF mathematics at post-test than children taught with traditional modules](embodied-math-modules-posttest-total-score-advantage.md) — related

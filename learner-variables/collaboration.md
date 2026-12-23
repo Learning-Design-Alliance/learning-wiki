@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 245 claims (187 show a difference, 38 mixed, 20 no difference) · 213 studies (85 causal, 34 review, 28 qualitative, 23 associational, 22 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 23 of 213 report an effect size · 243 claims rest on one study
+> **Evidence** · 253 claims (192 show a difference, 39 mixed, 22 no difference) · 220 studies (90 causal, 34 review, 28 qualitative, 23 associational, 23 design, 13 quant-synthesis, 9 theoretical), `q1`–`q3` · 24 of 220 report an effect size · 251 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -287,6 +287,14 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [After a short podcast-based leadership course, residents rated themselves higher than before on personal qualities and working with others, with no control group](../claims/leadership-course-increased-personal-qualities-working-with-others.md) [+M] — measured as an outcome of the instruction studied
 - [Cadets rated contextualized PBL slightly above conventional learning for understanding, motivation, self-direction and collaboration, but slightly below it for problem-solving (descriptive, untested)](../claims/pbl-perception-four-positive-one-decline.md) [+W] — measured as an outcome of the instruction studied
 - [Natural science students in CURE courses reported significant gains in group work, presenting posters and critiquing peers' work; the smaller social science group's changes were not significant](../claims/discipline-split-collaborative-presentation-skills.md) [~M] — measured as an outcome of the instruction studied
+- [In two environmental engineering courses, student reflections indicated enhanced contextual understanding, engagement, professional reasoning, and collaborative problem-solving (exploratory, perception-based)](../claims/role-play-outcomes-contextual-understanding-engagement.md) [+W] — measured as an outcome of the instruction studied
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+M] — measured as an outcome of the instruction studied
+- [Teamwork appraisal showed an inverse marginal association with adjusted post-test performance within the game-based group (B = −0.811), which should not be interpreted as evidence that teamwork impaired learning](../claims/teamwork-appraisal-inverse-posttest-association.md) [~M] — learners who differ on it differ in outcomes
+- [After a single virtual reality trauma session, nursing teams' teamwork, role allocation and patient transport subscores did not change significantly](../claims/single-vr-trauma-session-no-change-teamwork-role-allocation-subscores.md) [-M] — measured as an outcome of the instruction studied
+- [Eight weeks of gamified biosignal missions show no statistically significant difference in self-rated collaboration, problem-solving or communication](../claims/gamified-biosignal-stem-missions-no-difference-in-social-skills.md) [-M] — measured as an outcome of the instruction studied
+- [Of five social dimensions, teamwork and collaboration rose most and peer interaction least across an immersive VR module, in one group with no comparison group](../claims/teamwork-largest-self-reported-gain-immersive-vr-module-one-group.md) [+W] — measured as an outcome of the instruction studied
+- [Pharmacy students rate a team quiz-game seminar higher for engagement and teamwork than an open-ended discussion seminar](../claims/students-rate-team-quiz-game-seminar-more-engaging-than-discussion.md) [+M] — measured as an outcome of the instruction studied
+- [Pharmacy students rate teamwork lower in an online discussion seminar with breakout rooms than in an in-person team quiz game](../claims/online-breakout-seminar-teamwork-rated-lower-than-in-person-game.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

@@ -47,3 +47,4 @@ Conclusions section of the action research reporting the distribution of Sinclai
 ## Related Claims
 - [Experimental-group students held more positive attitudes toward flexible hypertext course design than control-group students toward direct design (t = 4.723)](cft-hypertext-design-more-positive-attitudes.md) — related
 - [Cavity classification distribution favored the HVRS group but was not statistically significant](hvrs-cavity-classification-not-significant.md) — related
+- [At final assessment, 85.6% of integrated students' dimensional classifications reached Level 3 or 4 versus 44.1% under separate-subject instruction](higher-final-developmental-levels-integrated.md) — related

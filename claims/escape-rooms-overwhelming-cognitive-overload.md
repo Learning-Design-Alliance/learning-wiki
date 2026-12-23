@@ -53,3 +53,5 @@ Focus group interview and video data from the Round 1 pilot (n = 34) showed the 
 - [Prior escape room research lacks robust effectiveness evidence, with very few controlled or pre-post designs](escape-room-evidence-gap-few-controlled-studies.md) — related
 - [About half of teams (89 of 185) completed the escape room within the time limit, with a mean completion time of 93.4 minutes, and the last puzzle was the hardest](escape-room-team-performance-completion.md) — related
 - [Helplessness effects transfer across situations, tasks, and motivational systems](helplessness-transfer-generality.md) — related
+- [Classroom observations showed experimental-group students' tension and urgency during escape-game puzzle-solving was generally accompanied by continued task engagement and group collaboration rather than withdrawal](eeg-anxiety-with-continued-engagement-observation.md) — reports the opposite
+- [Students in an Earth history escape room reported that the time available was too short to complete the challenges well](students-report-too-little-time-in-earth-history-escape-room.md) — related

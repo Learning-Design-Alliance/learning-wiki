@@ -58,3 +58,4 @@ This is the review's framing statement about the dual scope of AI's influence �
 - [Integration of educational technology and digital tools enhances teaching and enables rapid feedback in virtual university environments](educational-technology-integration-enhances-teaching-feedback.md) — a broader claim this one bears on
 - [ISM model positions Automated Feedback and Evaluation and Data-Driven Analytics and Curriculum Improvement as foundational root opportunities](root-opportunities-feedback-analytics-foundational.md) — related
 - [Learning environments have a decisive impact on teaching processes and students' own learning.](enhanced-learning-environments-positive-impact.md) — related
+- [AI-enhanced instruction was associated with stronger self-reported gains in opportunity recognition and business model innovation](ai-enhanced-self-reported-competence-gains.md) — a narrower finding that bears on this claim

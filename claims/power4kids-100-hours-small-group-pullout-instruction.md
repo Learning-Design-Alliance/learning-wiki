@@ -51,3 +51,4 @@ Descriptive statement from the report overview about how the four interventions 
 - [The Mastering Math formative assessment and intervention program produced significantly higher learning gains than control programs in a field study with n = 1081 students](mastering-math-program-significant-learning-gains-n1081.md) — related
 - [The pull-out model is the most common form of support for students with special educational needs, but carries a problem of devaluation of such support](pull-out-model-common-support-devaluation.md) — related
 - [Students receiving pull-out support only earned significantly higher MAP posttest scores than students receiving both push-in and pull-out support](pull-out-only-higher-map-than-both-models.md) — related
+- [A third-grade reading intervention taught in groups of three to four raised reading scores for students near the cutoff, though group size itself was not tested](small-group-3-4-intervention-effective-third-grade.md) — related

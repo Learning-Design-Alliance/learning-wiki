@@ -48,3 +48,4 @@ Multigroup SEM comparing 323 undergraduates and 189 postgraduates rejected equal
 - [Self-efficacy, motivation, and resilience each mediate the relationship between emotional intelligence and academic achievement](ei-achievement-mediation-three-traits.md) — related
 - [Self-efficacy, motivation, and resilience each mediate the relationship between emotional intelligence and psychological well-being](ei-wellbeing-mediation-three-traits.md) — related
 - [Emotional intelligence is positively and significantly linked with self-efficacy, motivation, and resilience among both undergraduate and postgraduate students](ei-positive-links-self-efficacy-motivation-resilience.md) — related
+- [Undergraduates rated the academic integrity of AI-generated content higher than postgraduates did (d = 0.41), while postgraduates put more weight on human oversight (d = 0.31)](academic-level-moderates-integrity-and-phmr.md) — related

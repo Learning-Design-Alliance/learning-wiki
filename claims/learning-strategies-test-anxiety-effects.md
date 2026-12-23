@@ -64,3 +64,5 @@ Model M5 (Table 4) combining student characteristics, contextual factors, famili
 - [Test anxiety was not a significant predictor of assessment scores despite women reporting higher anxiety](test-anxiety-not-significant-predictor.md) — related
 - [Women reported lower self-efficacy and higher test anxiety than men in an active-learning introductory physics course](women-lower-self-efficacy-higher-test-anxiety.md) — related
 - [Personality traits are associated with medical students' self-determined motivation](personality-traits-associated-with-self-determined-motivation.md) — related
+- [Trait test anxiety is negatively associated with final course grade and first exam performance in introductory biology and chemistry courses](trait-test-anxiety-negatively-predicts-stem-course-performance.md) — related
+- [Women report higher test anxiety than men among undergraduates taking part in a serious-game study, a group difference not tied to the game](undergraduate-women-report-higher-test-anxiety-serious-game-study.md) — a narrower finding that bears on this claim

@@ -72,3 +72,4 @@ Teachers' perceived workload was measured with the raw NASA-TLX (0–10 per subs
 - [Cognitive load did not differ significantly between chatbot conditions, with trends toward lower performance and effort scores in the ChatGPT condition](cognitive-load-no-difference-chatbot-conditions.md) — related
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [Volumetric playback significantly reduced mental workload, effort, and frustration compared with the avatar cue, but not compared with non-embodied cues](volumetric-reduced-workload-versus-avatar.md) — related
+- [Perceived cognitive load did not differ significantly across the four interfaces, though the DesktopMouse interface frustrated users more than VREye](cognitive-load-no-difference-frustration-exception.md) — a narrower finding that bears on this claim

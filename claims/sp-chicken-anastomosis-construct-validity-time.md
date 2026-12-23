@@ -64,3 +64,4 @@ Blinded construct validity comparison of recorded SP chicken anastomosis perform
 - [Novices reached expert-set proficiency levels for all six tasks within about two weeks of at-home training](proficiency-reached-two-weeks-home-training.md) — related
 - [Objective kinematic measures differentiated expert from novice performance across robotic surgical tasks](kinematic-parameters-differentiate-novice-expert.md) — a broader claim this one bears on
 - [Participants took significantly longer to complete the hand lay-up task in VR than in the physical lab](vr-longer-completion-time-composite-lab.md) — related
+- [VR novices complete VR assembly tasks slower than operators with prior VR experience](vr-novices-slower-assembly-completion.md) — related

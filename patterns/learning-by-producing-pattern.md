@@ -30,7 +30,7 @@ sources:
 # Learning by Producing (multimedia production as learning)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (24 for, 11 mixed, 1 against) · 41 studies (15 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 11 of 41 report an effect size · 28 claims rest on one study
+> **Evidence** · 37 claims (25 for, 11 mixed, 1 against) · 42 studies (16 causal, 9 quant-synthesis, 6 design, 4 theoretical, 3 qualitative, 2 review, 2 associational), `q1`–`q4` · 11 of 42 report an effect size · 29 claims rest on one study
 
 ## Description and scope
 
@@ -153,6 +153,7 @@ Do not rank these against one another: their comparators (traditional instructio
 - [Digital-poster production improved EFL college students' engagement more than regular instruction over 12 weeks](../claims/digital-posters-improve-efl-engagement.md) [+W] — attached 2026-12-02 from Samah Zakareya Ahmad (2019), which proposed "Six-step digital-poster implementation sequence: orientation, preparation, production, presentation, evaluation, reflection"; tests this page's relationship.
 - [Nursing students' self-rated overall presentation skills rose by 0.47 points from baseline under traditional PowerPoint to endline under Pecha Kucha in one uncontrolled pre-post study](../claims/pecha-kucha-overall-presentation-skills-gain.md) [+W] — attached 2026-12-11 from Haramba et al. (2024), which proposed "Incorporate Pecha Kucha presentation pedagogy into nursing curricula to promote student-centred learning and the development of survival skills"; tests this page's relationship.
 - [Self-reported mastery of learning content rose significantly, from 4.18 ± 0.78 under traditional PowerPoint to 4.58 ± 0.65 under Pecha Kucha presentations, in one uncontrolled pre-post study](../claims/pecha-kucha-mastery-learning-content-gain.md) [+W] — attached 2026-12-11 from Haramba et al. (2024), which proposed "Incorporate Pecha Kucha presentation pedagogy into nursing curricula to promote student-centred learning and the development of survival skills"; tests this page's relationship.
+- [Interviewed students described active participation, peer-supported confidence and, for some, a wish to act as cultural ambassadors after DSTNCA digital storytelling](../claims/dstnca-qualitative-confidence-identity.md) [+W] — attached 2026-12-23 from Liang X et al. (2026), which proposed "Design cultural storytelling tasks around student agency, collaboration, authentic tasks, and familiar digital tools".
 
 ## Illustrative design instance and observation record
 

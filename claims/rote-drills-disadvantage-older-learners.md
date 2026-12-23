@@ -65,3 +65,4 @@ In its classroom practices section, the digest states that oral drills and memor
 - [Individual teaching and video tutorials are valued for personalised pacing in older adults' digital learning](individual-teaching-video-tutorials-personalised-pacing.md) — related
 - [The authors theorize that playback speed matters more for learning multi-step processes than for rote memorization facts](playback-speed-matters-more-for-multistep-processes.md) — related
 - [Student model misspecification in mastery learning can systematically disadvantage slower learners, even with separate models for fast and slow learners](model-misspecification-disadvantages-slower-learners.md) — related
+- [Kahoot's time limits created stress for many learners, an affective cost of the fast-paced format](kahoot-time-pressure-stress.md) — a narrower finding that bears on this claim

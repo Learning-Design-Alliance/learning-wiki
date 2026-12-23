@@ -72,6 +72,7 @@ Product testing operationalizes [Authentic Audiences & Purposes](../principles/a
 - [Participatory design sessions with educators to gather usability feedback on educational robot prototypes](participatory-design-educator-usability-sessions.md)
 - [Validate multimedia instructional materials with student feedback before deployment](pilot-validation-instructional-materials.md)
 - [Two-phase player-oriented iterative prototyping with educator and child feedback](two-phase-player-oriented-prototyping.md)
+- [Simulate hardware in an interactive web prototype to test with users before building the physical device](web-simulation-before-physical-hardware-testing.md)
 
 ## Examples
 - **Stanford d.school design courses** — student teams run live usability sessions with real users on low-fidelity prototypes, then iterate before final review ([https://dschool.stanford.edu](https://dschool.stanford.edu))

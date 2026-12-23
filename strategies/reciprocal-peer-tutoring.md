@@ -100,6 +100,7 @@ RPT converts review and practice into an active, social format: explaining mater
 - [Municipalized after-school science tutoring with individual attention plus peer discussion groups](doposcuola-scientifico-individual-plus-peer-discussion.md)
 - [Implement same-age reciprocal peer tutoring in mathematics with trained pairs and structured sessions to lower anxiety](same-age-reciprocal-peer-tutoring-protocol.md)
 - [Dyad practice protocol with alternating active and observer roles](dyad-practice-alternating-roles-protocol.md)
+- [Structured peer-tutoring program using vetted volunteer tutors, micro-teaching sessions, small tutor-to-tutee ratios, and preparatory training](structured-peer-tutoring-program-nursing-research-strategy.md)
 
 ## Examples
 - **Classwide Student Teams–Achievement Divisions adaptations and Fantuzzo's reciprocal tutoring** — classwide RPT in elementary mathematics where dyads alternate tutor/tutee roles weekly with structured materials and reward systems; improved computation fluency and conduct.

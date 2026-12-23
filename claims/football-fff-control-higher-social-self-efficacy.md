@@ -45,5 +45,4 @@ GLM univariate regression in the RCT (68 intervention, 36–37 controls) testing
 ## Related Claims
 - [In the FFF football trial, the control group rated their perceived competence higher than the intervention group at post-test, but it was already higher at pre-test and neither group changed significantly](football-fff-control-higher-perceived-competence.md) — related
 - [No significant between-group differences on cognitive reappraisal, expressive suppression, or family social support in the FFF trial](football-fff-null-secondary-emotion-regulation.md) — related
-- [Social self-efficacy correlated strongly with social support and significantly with cognitive reappraisal, but not with expressive suppression](football-fff-correlates-social-self-efficacy.md) — related
 - [Within-group change: expressive suppression rose in the control group while interest/enjoyment declined in the intervention group over the 4-month trial](football-fff-within-group-time-changes.md) — related

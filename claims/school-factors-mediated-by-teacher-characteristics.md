@@ -56,3 +56,4 @@ Latent one-level SEM with cluster robust standard errors (lavaan) on the same su
 - [Social and organizational support relate to AI well-being indirectly through AI literacy and technological self-efficacy](dual-mediation-support-to-ai-well-being.md) — related
 - [Teachers' Grow use is strongly influenced by technology professional development, their own use of technology, and principal support for Grow](tech-pd-own-use-influence-grow.md) — related
 - [Teacher beliefs explain variance in computer use comparable to technology-related variables](beliefs-explain-variance-comparable-to-technology-variables.md) — related
+- [Digital teaching assessment is the only external factor directly associated with teachers' self-reported digital competence; hardware, training, regulations and platforms are related to it only indirectly, through intention and confidence](digital-teaching-assessment-only-direct-external-factor.md) — related

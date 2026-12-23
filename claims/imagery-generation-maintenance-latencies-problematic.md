@@ -47,3 +47,4 @@ The review reports De Beni, Pazzaglia, and Gardini's (2007) study of image gener
 ## Related Claims
 - [Existing imagery assessment tools have validity concerns: subjective and objective tests are unrelated and most subjective tests are not sport-specific](imagery-assessment-tools-validity-concerns.md) — related
 - [Observation-based techniques offer greater control over the modifiers of neural activity than imagery](observation-greater-control-than-imagery.md) — related
+- [Motor imagery temporal congruency (IMIP) remained stable across graded acute-stress conditions in trained police officers](motor-imagery-imip-stable-under-acute-stress-police.md) — related

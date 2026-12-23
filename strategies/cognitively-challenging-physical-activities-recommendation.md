@@ -46,6 +46,7 @@ The article's concluding recommendation is that "school-aged children are alloca
 - [Regular Physical Education (PE) Classes](regular-physical-education-pe-classes.md)
 - [Design creative and challenging motor tasks during sensitive periods to support confidence, memory, and anticipation](creative-challenging-motor-tasks-sensitive-periods.md)
 - [Six design principles for executive function training in young children](six-ef-training-design-principles.md)
+- [School-based strategies providing regular motor stimulation and physical activity opportunities in early childhood](school-based-regular-motor-stimulation-strategy.md)
 
 ## Examples
 -

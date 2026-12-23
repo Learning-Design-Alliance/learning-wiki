@@ -50,3 +50,4 @@ Language-specific results in Table 3 report correct percentages per language, e.
 - [GPT-4o scores 75% on LLM-translated FCI versions across 53 languages, 76% on back-translations, and 77% in English, with GPT-o1 reaching 84% in English](fci-gpt4o-translation-overall-accuracy.md) — related
 - [Translating non-English examination questions into English improved GPT-3.5's performance but had limited effect on GPT-4](english-translation-improves-gpt35-not-gpt4.md) — related
 - [Translation and back-translation subtly shift FCI terminology, with \"speed\" appearing 1,514 times and \"velocity\" 702 times in back-translations](speed-velocity-terminology-shift-back-translation.md) — related
+- [Mixed-language reels, automatically translated into the languages of the largest follower groups, are found successful](cmsatdesy-mixed-language-reels-successful.md) — related

@@ -54,3 +54,4 @@ Authors' contextual argument in the Discussion, citing policy trends and inactiv
 - [Classroom management demands reduce Chicago students' daily instruction to roughly 240 minutes despite a 300-minute allocation](management-reduces-daily-instruction-240-minutes.md) — related
 - [School-based physical activity that improves fitness is suggested as potentially beneficial for both scholastic abilities and health](school-physical-activity-beneficial-scholastic-health.md) — related
 - [Aerobic physical activity reduces depression and increases self-esteem in children, with no change in anxiety](apa-reduced-depression-increased-self-esteem-no-anxiety-change.md) — related
+- [The authors argue the 2-hour daily physical activity target should be retained while motor competence is made an explicit learning outcome of its implementation, especially in primary school](motor-competence-explicit-outcome-two-hour-target.md) — related

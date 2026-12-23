@@ -54,3 +54,4 @@ Two-way MANOVA (2 genders × 2 teaching methods) on 64 junior and senior high sc
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Female students present more favorable empathy and actual behaviors than male students in environmental education across both teaching methods](female-students-more-favorable-empathy-behaviors.md) — related
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
+- [Higher immersion significantly increases university students' perceived ease of use, usefulness, and playfulness in VR-based recycling education](immersion-increases-tam-acceptance-recycling-vr.md) — related

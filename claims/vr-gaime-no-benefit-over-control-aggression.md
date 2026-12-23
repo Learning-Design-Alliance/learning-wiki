@@ -53,3 +53,4 @@ Double-blind RCT in which 30 forensic psychiatric outpatients receiving Aggressi
 - [The intervention did not improve caregiver-reported aggression, prosocial behavior, or observed defiance, but intervention children used fewer dysregulative strategies in the barrier task at follow-up](bebs-child-behavior-nulls-dysregulation-exception.md) — related
 - [Eight months of after-school small-sided volleyball is accompanied by a significant decrease in aggression compared to physical education classes only](ssv-reduces-adolescent-aggression.md) — related
 - [First Step Next reduces relational aggression and child-teacher conflict in at-risk preschoolers](fsn-relational-aggression-teacher-conflict-reduction.md) — related
+- [VRAPT-ID is associated with decreased aggressive behavior in four of five completing forensic inpatients with MBID](vrapid-id-decreases-aggression-forensic-mbid.md) — related

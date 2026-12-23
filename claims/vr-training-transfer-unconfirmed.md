@@ -58,3 +58,4 @@ The authors' own limitation statement: all outcome data came from standardized s
 - [VR removes social barriers in clinical skills training such as auscultation, supporting knowledge retention and skill acquisition](vr-removes-social-barriers-clinical-skills-training.md) — related
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
 - [HMD VR assessment predicted training transfer in a combined sample of seven students and eight experts, with no significant effect of expertise level](assessment-predicts-transfer-regardless-expertise.md) — related
+- [Procedural efficiency on untrained tasks moderates clinical performance in VR assessment: low standardized procedural time predicts higher performance](untrained-task-efficiency-moderates-vr-performance.md) — related

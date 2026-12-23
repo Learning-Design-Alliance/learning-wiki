@@ -71,3 +71,4 @@ Descriptive report that non-engineering roles on the team also yielded career ou
 - [Over 91% of USEQIP students from 2022-2025 secured a paid research internship](useqip-internship-placement-rate.md) — related
 - [Astronomy master's training develops transferable skills that industry and finance employers value beyond disciplinary specialisation](astronomy-degree-transferable-skills.md) — related
 - [The DOE Community College Internship program averaged 78 student participants per year from 2014 to 2020](cci-average-78-students-per-year.md) — related
+- [Studies from 2015–2025 regularly report that internships boost university students' employability, per a systematic review](internships-boost-university-student-employability.md) — a broader claim this one bears on

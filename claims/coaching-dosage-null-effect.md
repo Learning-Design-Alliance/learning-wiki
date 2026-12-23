@@ -68,3 +68,4 @@ Exploratory meta-analytic regressions across the 60 studies; the authors call th
 - [Intervention dosage (duration, frequency, intensity) shows no consistent association with app effect sizes](app-dosage-no-consistent-association.md) — related
 - [Intervention creativity ratings relate to practice frequency, session duration and teacher qualification, but not intervention duration or intensity](intervention-characteristics-associated-with-creativity-rating.md) — related
 - [Higher intervention dosage is associated with larger effects: each additional intervention hour corresponds to a 0.002 increase in effect size](dosage-moderator-reading-intervention.md) — reports the opposite
+- [Teacher check-in frequency and supervisor contact intensity were not independently associated with SRL change, and did not materially alter estimated intervention effects](human-oversight-null-association.md) — related

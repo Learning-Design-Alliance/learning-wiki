@@ -83,6 +83,7 @@ The authors recommend that future VR simulations "incorporate prebriefing, intui
 - [Add an active sandbox familiarisation phase before formal VR scenarios](sandbox-familiarisation-before-formal-vr-scenarios.md)
 - [Selectively deploy VR for topics where immersive visualization adds clear instructional value, with teachers central to implementation](selective-teacher-guided-vr-deployment-strategy.md)
 - [Design accompanying measures such as gradual immersion progressions or adaptive systems regulating cognitive load in real time](gradual-immersion-adaptive-cognitive-load-regulation-vr.md)
+- [Incorporate ergonomic modifications such as adjustable tablet mounts, hands-free supports and repositioning breaks during intradialytic tablet-based training](ergonomic-modifications-intradialytic-tablet-training.md)
 
 ## Examples
 -

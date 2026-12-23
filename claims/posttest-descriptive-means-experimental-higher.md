@@ -47,3 +47,4 @@ Descriptive statistics from Table 4 for 43 experimental and 43 control students:
 ## Related Claims
 - [In a quasi-experiment with pretest-posttest and control group, intercultural sensitivity development activities integrated with a scientific research methods course produced a significantly greater pretest-posttest change in intercultural sensitivity than the standard course](integrated-intercultural-activities-greater-sensitivity-gain.md) — related
 - [At the beginning of the semester, experimental and control groups did not differ significantly in intercultural sensitivity scale scores](pretest-no-difference-intercultural-sensitivity.md) — related
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom scored significantly higher than a control group on the Intercultural Sensitivity Scale](online-platforms-raise-intercultural-competence-scores.md) — related

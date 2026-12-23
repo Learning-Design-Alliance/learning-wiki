@@ -63,3 +63,4 @@ Validation testing with a cohort of 3 attending critical care physicians at a lo
 - [GREET checklist shows good criterion validity (ICC 0.73) and almost perfect inter-rater reliability (ICC 0.96) in psychometric testing with 31 health professional students](greet-psychometric-icc-validity-reliability.md) — related
 - [Four distinct behavioral clusters in collaborative tutorial video are reliably codable, with 90% inter-rater agreement to five seconds' accuracy](four-behavioral-clusters-tutorial-video.md) — related
 - [No statistically significant interaction between encoders and question prompt type, with substantial-to-nearly-perfect physician interrater agreement](no-encoder-prompt-type-interaction-usmle.md) — related
+- Inter-rater reliability of the procedural checklist was highest for direct injection steps and lowest for cartridge insertion and syringe withdrawal — related

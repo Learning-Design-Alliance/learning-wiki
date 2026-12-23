@@ -50,3 +50,4 @@ Frequency analysis of CT-involving connections in the 14 team CPDEs; the article
 - [In problem statements, mid- and low-performing teams demonstrated deeper design-related integrative thinking than the high-performing team, whose design and reflection connections stayed at Level 1](qualitative-it-problem-statement-comparison.md) — related
 - [Substantial-level integrative thinking was not limited to academically higher-performing teams](substantial-it-not-limited-to-high-performers.md) — a broader claim this one bears on
 - [Integrative thinking in engineering design-based physics essays can be operationalized as three levels of depth: superficial, intermediate, and substantial](three-level-integrative-thinking-rubric-cpde.md) — a broader claim this one bears on
+- [Engineering-thinking indicators were observed in 75.0–91.7% of experimental-group students, with engineering design the most frequent](engineering-thinking-indicators-observed-frequencies.md) — related

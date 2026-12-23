@@ -77,6 +77,9 @@ The article's implications recommend that institutions "avoid positioning AI as 
 - [Implement automated XR performance scoring as hybrid formative feedback with limited expert review](hybrid-xr-automated-formative-feedback-pocus.md)
 - [Position AI-generated feedback as a supplementary, preparatory tool before teacher evaluation rather than as a replacement for teacher feedback](ai-feedback-preparatory-tool-strategy.md)
 - [Use AI feedback for immediate revision tasks and reserve instructor feedback for building durable accessibility understanding](ai-for-immediate-instructor-for-durable-accessibility-learning.md)
+- [Prioritize human-in-the-loop implementation of AI-based assessment, particularly in high-stakes evaluation](human-in-the-loop-ai-assessment-implementation.md)
+- [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
+- [Let AI comment on early drafts and instructors on later ones](ai-feedback-early-drafts-instructor-feedback-later-drafts-writing-course.md)
 
 ## Examples
 -

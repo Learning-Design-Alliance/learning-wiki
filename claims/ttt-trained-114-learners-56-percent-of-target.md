@@ -49,3 +49,4 @@ Programme audit data from the nine-month TTT pilot across 17 care homes in the E
 - [Programme completion was not associated with care home ownership, type, size, prior end of life care training, or resident characteristics](no-association-home-characteristics-training-uptake.md) — related
 - [Expert facilitator support alone did not predict programme uptake and could not compensate for unvolunteered trainers or organisational disruption](facilitation-alone-insufficient-for-uptake.md) — related
 - [Training uptake was greater when teaching could be integrated with trainers' everyday working patterns and when trainers had ring-fenced time](workflow-integrated-teaching-greater-engagement.md) — related
+- [Trainers reported VR ALS training feasible: short setup, manageable supervision ratios, but frequent technical support needs](vr-als-training-trainer-reported-feasibility.md) — related

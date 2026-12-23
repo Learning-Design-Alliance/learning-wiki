@@ -82,6 +82,7 @@ Graphic organizers reduce extraneous cognitive load by offloading intermediate p
 - [Annotating](../principles/annotating.md) — marking up problems shares the goal of making structure visible
 - [Cognitive Apprenticeship](cognitive-apprenticeship.md) — teacher modeling of organizer use makes expert problem-reading visible
 - [Combine a graphic organizer with varied grouping formats to scaffold non-routine problem solving](combine-organizer-with-varied-grouping-scaffolds.md)
+- [Use the fishbone diagram as a structured problem-analysis routine before computation in algebra word-problem lessons](fishbone-before-computation-analysis-routine.md)
 
 ## Examples
 - **Schema diagrams in Jitendra's word-problem instruction** — students classify a problem as "change," "group," or "compare" and complete the matching diagram before solving; validated across elementary intervention studies.

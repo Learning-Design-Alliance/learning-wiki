@@ -47,3 +47,4 @@ Same policy analysis across the sampled institutions: "Ten university policies e
 ## Related Claims
 - [Universities converge on disclosure and attribution expectations as the condition distinguishing legitimate AI assistance from misrepresentation](genai-disclosure-attribution-convergence.md) — related
 - [Ethical concerns were the most commonly stated risk of ChatGPT, mentioned by 33 records (55.0%), especially risk of bias (18 records) and plagiarism (14 records)](chatgpt-ethical-concerns-33-records.md) — related
+- [Trust, disclosure of use, and AI knowledge were associated with self-reported plagiarism among 4,811 Ecuadorian students](trust-disclosure-knowledge-plagiarism-ecuador.md) — related

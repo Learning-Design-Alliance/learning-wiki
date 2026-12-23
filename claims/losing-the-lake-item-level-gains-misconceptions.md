@@ -50,3 +50,4 @@ Item analysis of the experimental group's posttest responses in the randomized t
 - [Students rated the game positively, most often citing fun/interactive features, visuals, and new information learned](losing-the-lake-positive-student-feedback.md) — related
 - [PAIR-C scaffolding improved near transfer and, by the authors' account, deep understanding and misconception reduction in emergent-phenomena instruction](pair-c-scaffolding-shows-mixed-evidence-for-emergent-phenomena-instruction.md) — related
 - [Playing Losing the Lake significantly increased seventh graders' objective-test content knowledge relative to a control group viewing an earth science website](losing-the-lake-objective-test-gains.md) — related
+- [Conceptual gains at both educational stages were largest in the water and waste domains and more moderate in energy, tracking domains with lower initial mastery.](domain-pattern-water-waste-energy-gains.md) — related

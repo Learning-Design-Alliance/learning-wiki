@@ -61,3 +61,4 @@ Follow-up assessment of the same quasi-experimental cohort: 36 of 43 students (8
 - [Effects of computer-tailored interventions peak at 4-12 months post baseline and decline significantly after intervention completion](tailored-effects-peak-4-12-months-then-decline.md) — related
 - [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related
 - [Knowledge scores were higher at one-month follow-up than pretest after microlearning, with no significant difference from immediate posttest in one single-group pre-post study](microlearning-knowledge-retained-one-month.md) — related
+- [Dental students' ultrasound theory scores rose sharply from before to after a head and neck ultrasound curriculum and, in the third retested at three months, had declined moderately but stayed above baseline](hnus-curriculum-large-theory-test-gains-retention.md) — a narrower finding that bears on this claim

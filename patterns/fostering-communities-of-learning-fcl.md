@@ -21,7 +21,7 @@ sources:
 # Fostering Communities of Learning (FCL)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 53 claims (35 for, 17 mixed, 1 against) · 59 studies (23 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 15 of 59 report an effect size · 41 claims rest on one study
+> **Evidence** · 57 claims (37 for, 19 mixed, 1 against) · 61 studies (25 causal, 13 quant-synthesis, 12 review, 6 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 16 of 61 report an effect size · 45 claims rest on one study
 
 ## Description and scope
 
@@ -143,6 +143,10 @@ Read against the model on 2026-10-19. Of the eleven claims listed here then, ten
 - [Self-reported critical thinking dispositions rose from pre-test to post-test in a Jigsaw class, overall and on six of seven subscales, while a Group Investigation class rose only on inquisitiveness](../claims/jigsaw-improves-ct-dispositions-group-investigation-not.md) [+W] — attached 2026-12-11 from Silva et al. (2023), which proposed "Jigsaw base-group / expert-group cycle for teaching problem-question content".
 - [Phase I MBBS students taught by jigsaw scored significantly higher on an immediate post-test than students who made and used their own flip flashcards](../claims/jigsaw-beats-student-flashcards-immediate-posttest-mbbs.md) [+M] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education"; tests this page's relationship.
 - [Students rated jigsaw learning more favourably than flip flashcard learning and preferred it for participation, peer teaching and conceptual understanding](../claims/jigsaw-preferred-perceptions-likert.md) [+W] — attached 2026-12-23 from Sinha S et al. (2026), which proposed "Use structured cooperative jigsaw learning when the goal is immediate conceptual learning of difficult content in competency-based medical education".
+- [A Jigsaw-based workshop was associated with notable knowledge gains in all four preoperative assessment domains, with the largest effect sizes in cardiovascular risk (4.04) and special populations (4.26)](../claims/jigsaw-workshop-knowledge-gains-preoperative.md) [+W] — attached 2026-12-23 from Abeles R et al. (2026), which proposed "Jigsaw-based preoperative workshop structure: expert packets, home-group case solving, debrief, and gamified escape activity".
+- [A flipped jigsaw anatomy class with senior-student mentors reported lower mental effort than an earlier class taught with the flipped jigsaw alone](../claims/peer-mentorship-added-to-flipped-jigsaw-lower-mental-effort-sectional-anatomy.md) [~W] — attached 2026-12-23 from Roozbehi et al. (2025), which proposed "Mentored flipped jigsaw for sectional anatomy".
+- [Adding senior-student mentors to a flipped jigsaw anatomy course was not followed by significantly higher learning scores than the flipped jigsaw alone](../claims/peer-mentorship-added-to-flipped-jigsaw-no-significant-learning-gain-sectional-anatomy.md) [~W] — attached 2026-12-23 from Roozbehi et al. (2025), which proposed "Mentored flipped jigsaw for sectional anatomy".
+- [A mentored flipped jigsaw class scored higher than an unmentored one on all eight dimensions of an interaction skills questionnaire](../claims/peer-mentorship-added-to-flipped-jigsaw-higher-questionnaire-interaction-scores.md) [+W] — attached 2026-12-23 from Roozbehi et al. (2025), which proposed "Mentored flipped jigsaw for sectional anatomy".
 
 ## Illustrative design instance and observation record
 
@@ -306,7 +310,7 @@ FCL is strongest when the curriculum can be organized around sustained inquiry a
 # Jigsaw Method
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 5 claims (1 for, 4 mixed) · 16 studies (5 quant-synthesis, 4 causal, 4 review, 1 associational, 1 qualitative, 1 theoretical), `q2`–`q4` · 2 of 16 report an effect size
+> **Evidence** · 4 claims (4 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 The Jigsaw Method is a cooperative learning pattern in which learners become responsible for one part of a larger topic, develop expertise in that part, and then teach it to peers who depend on them for the whole picture. The pattern is designed to create positive interdependence: no learner can complete the full task alone without contributions from others.
@@ -419,7 +423,7 @@ Two documented variants differ in when specialization happens. In the original v
 # Jigsaw
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size
+> **Evidence** · 4 claims (4 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Jigsaw is the short-form canonical pattern for dividing a topic into expert roles, peer teaching, and synthesis.
@@ -447,7 +451,7 @@ Jigsaw is the short-form canonical pattern for dividing a topic into expert role
 # Jigsaw Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q3` · 1 of 2 report an effect size
+> **Evidence** · 4 claims (4 for) · 2 studies (2 qualitative), `q2` · 0 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Jigsaw Learning is the short-form canonical target for the jigsaw pattern in which learners develop expertise on one part of the material and then teach it to peers so the group can assemble a fuller understanding.

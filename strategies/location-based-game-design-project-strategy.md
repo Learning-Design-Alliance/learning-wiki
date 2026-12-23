@@ -43,7 +43,8 @@ The article describes a concrete implementation recipe: over 12 weeks, external 
 
 
 ## Related Strategies
-- 
+
+- [Design IT curricula around long-term team projects with industry-defined tasks, Belbin-informed team formation, industry involvement, and comprehensive competency assessment](it-curriculum-team-project-design-strategy.md)
 
 ## Examples
 -

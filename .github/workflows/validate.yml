@@ -41,6 +41,8 @@ jobs:
         run: python3 scripts/test_contract_view.py
       - name: Claim index tests
         run: python3 scripts/test_claim_index.py
+      - name: Merging batch branches keeps corrected wording and new links
+        run: python3 scripts/test_merge_batches.py
 
       - name: Generated indexes are current
         run: |

@@ -44,7 +44,9 @@ A task-development route the article illustrates with the Quilt Problem, showing
 - [Boundary Crossing Learning](../theories/boundary-crossing-learning.md)
 
 ## Related Strategies
+
 - [Boundary Crossing Learning](../theories/boundary-crossing-learning.md)
+- [Teachers write a real-world problem for their own pupils after each lesson](teachers-design-problem-for-own-pupils-after-geometry-lesson.md)
 
 ## Examples
 -

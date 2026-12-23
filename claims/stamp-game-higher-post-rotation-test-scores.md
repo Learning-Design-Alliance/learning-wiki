@@ -50,3 +50,6 @@ Objective evaluation of the pilot RCT: prior test scores did not differ (means 7
 - [In a pilot RCT on a neonatology rotation, students using a stamp collecting game scored higher on total self-evaluation than standard-education controls](stamp-game-higher-total-self-evaluation.md) — related
 - [Instructors rated the stamp-game group as more proactive across both clinical courses during the rotation](instructor-rated-proactivity-higher-both-courses.md) — related
 - [Students in the stamp collecting game group rated their sense of participation and harvest degree higher, but self-rated proactivity did not differ significantly](stamp-game-participation-harvest-up-proactivity-null.md) — related
+- [Intervention-group students report a higher sense of achievement than conventional-group students (Cohen's d = 1.55)](stamp-rally-higher-sense-of-achievement.md) — related
+- [Students using a paper-based stamp rally had a higher documented clinical task completion rate than conventional-clerkship students (Cohen's d = 1.73), though completion was recorded differently](stamp-rally-higher-task-completion.md) — related
+- [Intervention-group students score higher on the end-of-clerkship written examination than conventional-group students (Cohen's d = 1.07)](stamp-rally-higher-written-exam-score.md) — related

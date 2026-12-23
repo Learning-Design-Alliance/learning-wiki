@@ -74,3 +74,5 @@ The essay reports, citing Zhang et al. (2006), a comparison of interactive and n
 - [Learner control over video playback (pause and rewind) allows students to manage the intrinsic cognitive load of a task](video-playback-control-manages-intrinsic-load.md) — related
 - [Guiding questions provided while watching a video raise later test scores](guiding-questions-video-test-scores.md) — possibly the same claim (merge candidate)
 - [Interactive video control improves learning outcomes and satisfaction compared with noninteractive video](interactive-video-control-improves-learning.md) — related
+- [There is some evidence, cited by the Guidelines, that students learn more from well-designed video demonstrations](well-designed-video-demonstrations-learning-advantage.md) — related
+- [Young adults who watched, summarized and questioned flossing videos in a gamified system scored higher on flossing knowledge than those who only watched the videos](gamified-watch-summarize-question-raises-flossing-knowledge-vs-video.md) — related

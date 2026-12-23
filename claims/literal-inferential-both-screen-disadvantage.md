@@ -74,3 +74,4 @@ Random effects meta-analysis of inferential performance measures across k = 13 s
 - [Readers have better calibrated (more accurate) judgement of their performance when reading from paper compared to screens (g = .20)](paper-better-calibration-metacognition.md) — related
 - [The paper advantage holds for informational or mixed-genre texts but not for narrative-only texts](text-genre-moderates-paper-advantage.md) — related
 - [No reliable difference in reading time between screens and paper (g = .08, p = .45)](no-reading-time-difference-medium.md) — related
+- [During the Kahoot activity, most learners were above average in accuracy on literal questions, while inferential and vocabulary-in-context items varied more and inferential items took longer](kahoot-analytics-literal-versus-inferential.md) — related

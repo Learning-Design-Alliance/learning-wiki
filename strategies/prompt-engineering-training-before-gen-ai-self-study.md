@@ -59,6 +59,7 @@ The authors recommend training students on prompt engineering before deploying G
 - [Support abstract-concept science units with interactive chatbots containing inquiry sources and questions, and train science teachers in PIM stages](abstract-concept-chatbot-support-strategy.md)
 - [Integrate prompt-engineering instruction into AI-supported mathematics teaching in higher education.](prompt-engineering-instruction-ai-mathematics-teaching.md)
 - [Use structured prompt engineering, teacher-guided contextualization, and source-verification pathways when deploying AI historical personas](structured-prompt-verification-ai-history-strategy.md)
+- [Demystify LLM mechanisms within existing computing courses to support students' understanding and prompting](demystify-llm-mechanisms-in-course.md)
 
 ## Examples
 -

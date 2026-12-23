@@ -56,3 +56,4 @@ Single-center prospective educational intervention with a historical-control com
 - [Communication simulation training raises senior medical students' informed consent OSCE scores under the UCD rubric versus standard clinical learning (mean grade C to B+, effect size 0.79)](cst-improves-consent-osce-ucd-rubric.md) — related
 - [New-curriculum students scored significantly higher on the OSCE than old-curriculum students](pbl-higher-osce-scores-psychiatry.md) — related
 - [Students taught with the integrated module achieved higher OSCE total scores than control-module students (68.6 vs 59.3, p = 0.001)](integrated-module-higher-osce-scores.md) — related
+- [The one-on-one mentorship cohort scored significantly lower on the end-of-clerkship theoretical examination than the historical cohort-rotation cohort (mean difference −7.6, d = 0.93)](mentorship-cohort-lower-theoretical-exam-scores.md) — related

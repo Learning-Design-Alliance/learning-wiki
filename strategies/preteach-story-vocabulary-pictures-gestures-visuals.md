@@ -51,6 +51,7 @@ This strategy sequences vocabulary work before and during storytelling: learners
 ## Related Strategies
 
 - [Story Telling (Pre-Reading)](story-telling-pre-reading.md)
+- [Picture, sound and gesture vocabulary lessons for young EFL learners](picture-sound-gesture-vocabulary-lessons-young-efl.md)
 
 ## Examples
 -

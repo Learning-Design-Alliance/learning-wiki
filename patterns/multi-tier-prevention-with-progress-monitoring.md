@@ -110,6 +110,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Direct Instruction](direct-instruction.md): the explicit-teaching design that can serve as the core or intervention curriculum; this pattern is the tier-and-decision structure around it.
 
 ## Examples
+
 - [Dynamic RTI versus Typical RTI: two models for timing assignment to multi-tier reading intervention](../designs/dynamic-vs-typical-rti-assignment-models.md)
 - [Eight-week tier movement cycles with fast-tracking and exit rules aligned to report card periods](../designs/eight-week-tier-movement-fast-tracking.md)
 - [MEYA Session Selector/Planner algorithm recommending modules from caregiver-rated Youth Top Problems](../designs/meya-session-selector-planner-algorithm.md)
@@ -117,6 +118,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Response to Intervention (RTI) tiered literacy programme with needs analysis, intervention menu and progress tracking tools](../designs/rti-tiered-literacy-programme-curee-afa.md)
 - [Three-tier Response to Intervention (RtI) framework for identifying and supporting struggling readers](../designs/three-tier-rti-model-swedish-context.md)
 - [Tiered model in which broad-based tier-two interventions are delivered before diagnosis and non-responders receive additional screening and augmented interventions](../designs/tiered-nonresponder-screening-model-asd.md)
+- [Repeated letter-sound assessment three times in first grade to track progress and tailor reading instruction](../strategies/repeated-lsk-assessment-first-grade.md)
 
 ## Key Sources
 - Al Otaiba, S., Connor, C. M., Folsom, J. S., Wanzek, J., Greulich, L., Schatschneider, C., & Wagner, R. K. (2015). To Wait in Tier 1 or Intervene Immediately: A Randomized Experiment Examining First Grade Response to Intervention (RTI) in Reading. SREE Spring 2015 Conference. https://eric.ed.gov/?id=ED562485 [doi:10.1177/0014402914532234](https://doi.org/10.1177/0014402914532234)

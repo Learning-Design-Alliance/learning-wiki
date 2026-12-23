@@ -51,6 +51,8 @@ The article's forward-looking recommendations: developers of teacher preparation
 - [Provide continuing education in ICT so teachers can integrate simulations appropriately into science teaching](ict-continuing-education-for-science-teachers.md)
 - [Prioritize research on technology integration in PjBL to determine student success and motivation outcomes](prioritize-pjbl-technology-integration-research.md)
 - [Provide pre-service training and professional development in CAI for teachers](pre-service-and-pd-training-in-cai.md)
+- [Integrate the ADDIE-NTT framework into regional pre-service and in-service teacher development programmes](addie-ntt-integration-teacher-development-programmes.md)
+- [Incorporate carefully designed mathematics activities in flexible, technology-enhanced environments into teacher education courses](fcl-activities-in-mathematics-teacher-education.md)
 
 ## Examples
 -

@@ -71,3 +71,4 @@ Within the content-based solution, Strategic Offloaders (36% active prompts) dir
 - [Intervention students' essays conveyed personal voice and agency, while control students tended to reproduce textbook content](intervention-essays-personal-voice-vs-textbook.md) — related
 - [Structure-focused Cluster 1 scored higher on essay Organization than content-focused Cluster 2, with a moderate effect size (r = 0.36) that did not remain significant after Holm correction](ewa-organization-cluster-difference-r036.md) — related
 - [Students' interactions with the EWA cluster into two patterns: one emphasising outline planning and essay structure, the other content development](ewa-two-interaction-clusters-structure-content.md) — related
+- [Only a minority of AI-enhanced students used AI strategically, and engagement profiles differed in project outcomes](ai-engagement-profiles-gradient-outcomes.md) — related

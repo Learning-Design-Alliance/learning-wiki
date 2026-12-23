@@ -52,3 +52,4 @@ Semi-structured interviews with ten of fourteen VR-group students after the post
 - [Technology sometimes distracted students from the learning experience, but distraction was balanced by the usefulness of content and structure](pda-distraction-balanced-by-structure.md) — related
 - [Immersion in VR increases learner presence and minimizes distractions but can create extraneous cognitive load that detracts from learning objectives](vr-immersion-balance-extraneous-load.md) — related
 - [Trails pointed students to objects they would not otherwise have noticed and helped when galleries felt overwhelming](trails-focus-attention-in-large-museums.md) — related
+- [The authors argue that leaving students without a checklist for village walks supported independent exploration but may have increased cognitive load](pratham-unstructured-observation-tradeoff.md) — related

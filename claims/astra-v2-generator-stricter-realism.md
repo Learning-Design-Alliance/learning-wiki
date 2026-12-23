@@ -47,3 +47,4 @@ Design description of the synthetic data generator (Section 4.3): it was tuned s
 ## Related Claims
 - [The ASTRA benchmark yields measurable condition-differentiated patterns consistent with its simulation assumptions](astra-benchmark-yields-condition-differentiated-patterns.md) — related
 - [Fine-tuning on clean synthetic data yields limited gains on hand-drawn tasks, indicating limited robustness to out-of-distribution hand-drawn inputs](fine-tuning-limited-gains-hand-drawn-tasks.md) — related
+- [In a constructed test case, a reported retry increase of 80 percentage points came entirely from changed participation: the four returning learners changed by zero points](retry-increase-caused-by-participation.md) — related

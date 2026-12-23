@@ -49,3 +49,4 @@ Descriptive account of the project's expansion: in-person events bring the onlin
 - [Direct messages from followers indicate Neutralina inspired young women in Latin America to view science as an attainable career path](neutralina-inspired-young-women-peru.md) — related
 - [Academics most often name YouTube and Instagram as the Web 2.0 tools they use to realise self-actualisation needs](academics-prefer-youtube-instagram-self-actualisation.md) — related
 - [Typical institute outreach activities (bars, schools, TV, newspapers) do not reach the young adult to mid-30s age group](typical-outreach-misses-young-adults.md) — related
+- [Personal \"journey to particle physics\" stories reach large audiences beyond the existing follower base and prompt engagement](cmsatdesy-personal-stories-perform-well.md) — related

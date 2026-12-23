@@ -45,3 +45,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — related
 - [Cadet cross-country runners in an 8-week self-compassion-based mental preparation program reported greater mood improvements than runners in regular training alone, in a non-randomised comparison](self-compassion-program-improves-mood-cadet-runners.md) — reports the opposite
+- [Depression and fatigue ratings rose and vigor fell from pre- to post-session in both game formats; a rise in confusion did not survive correction for multiple tests](mood-shifts-pre-post-regardless-of-format.md) — related

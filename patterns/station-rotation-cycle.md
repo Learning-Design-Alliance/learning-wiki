@@ -119,6 +119,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 ## Examples
 - [Station-rotation format with small-group equipment-based activities](../designs/sbsm-station-rotation-format.md)
 - [Rotating starter stations that stimulate interest and introduce concepts before a focused investigation](../designs/starter-stations-rotation-pattern.md)
+- [VR station rotation in a history lesson on a local heritage site](../designs/vr-station-rotation-local-heritage-history-lesson.md)
 
 ## Key Sources
 - Mevlut AYDOGMUS & Cihad SENTURK. (2019). THE EFFECTS OF LEARNING STATIONS TECHNIQUE ON ACADEMIC ACHIEVEMENT: A META-ANALYTIC STUDY. Research in Pedagogy, Vol.9, No.1. https://doi.org/10.17810/2015.87

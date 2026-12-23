@@ -66,3 +66,5 @@ Longitudinal study by D'Hondt et al. showed an increasingly wide gap in gross mo
 ## Related Claims
 - [Higher BMI is negatively correlated with motor coordination, stability, and the skill composite, but not with object control skill competency](bmi-negative-correlate-motor-competence.md) — related
 - [Neither sex nor age group moderates the motor competence–physical activity relationships in preschoolers, and adjustment for SES and BMI does not change the effects](no-sex-age-moderation-mc-pa-preschool.md) — related
+- [Gross motor coordination decreased with increasing age among children aged 5–9 regardless of nutritional status](age-negative-motor-coordination-children.md) — related
+- [An eight-week non-immersive VR exergame protocol did not significantly improve gross motor coordination in children aged 5–9, whatever their nutritional status](nivr-exergame-no-significant-motor-coordination-effect.md) — related

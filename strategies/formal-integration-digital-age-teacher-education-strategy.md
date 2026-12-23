@@ -52,6 +52,7 @@ The article recommends institutionalizing structured digital pedagogy training w
 - [Integrate structured opportunities for critical engagement with AI into teacher education programs](structured-critical-ai-engagement-teacher-education.md)
 - [Embed AI training for pre-service science teachers within science pedagogy and inquiry-based teaching rather than general tool operation](embed-ai-training-within-science-pedagogy-inquiry-teaching.md)
 - [Implement structured professional development that pairs technical skills with pedagogical strategies, hands-on workshops, peer collaboration, and ongoing mentorship](strategy-pedagogy-focused-digital-pd-programs.md)
+- [Embed the integrated PBL–simulation–AI model in physics teacher training programmes.](teacher-training-integrated-pbl-simulation-ai-strategy.md)
 
 ## Examples
 -

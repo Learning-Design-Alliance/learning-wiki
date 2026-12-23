@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 241 claims (181 show a difference, 43 mixed, 17 no difference) · 136 studies (68 causal, 26 associational, 19 review, 10 quant-synthesis, 6 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 35 of 136 report an effect size · 237 claims rest on one study
+> **Evidence** · 252 claims (187 show a difference, 47 mixed, 18 no difference) · 142 studies (73 causal, 26 associational, 19 review, 10 quant-synthesis, 6 design, 5 theoretical, 3 qualitative), `q1`–`q3` · 38 of 142 report an effect size · 248 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -276,6 +276,17 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](../claims/vr-raises-creative-thinking-disposition-chemistry.md) [+M] — measured as an outcome of the instruction studied
 - [Students' eye-tracking experiment hypotheses were only partly verified, and the most creative phase was test preparation and discussion rather than data collection](../claims/student-hypotheses-partially-verified.md) [~M] — measured as an outcome of the instruction studied
 - [VR and PC groups showed no significant differences in analogy, logical thinking, or creative thinking tests](../claims/vr-no-difference-analogy-logic-creative.md) [-M] — measured as an outcome of the instruction studied
+- [After controlling for pre-test scores, a project-based STEAM kindergarten and a theme-based one did not differ significantly on any creative potential measure](../claims/ancova-adjusted-posttest-moderate-effects.md) [-M] — measured as an outcome of the instruction studied
+- [Children in a project-based STEAM kindergarten gained significantly in flexibility over a year, with non-significant rises in fluency, originality and total creative potential; the theme-based comparison group showed no significant change](../claims/steam-pbl-gains-flexibility-fluency-originality-preschool.md) [~M] — measured as an outcome of the instruction studied
+- [In a quasi-experimental study of gifted eighth-grade students, the effectiveness of modelling-centred PBL with rotational roles on scientific creativity varied depending on students' baseline creativity levels (significant Group × Pre-test interaction)](../claims/modelling-pbl-rotational-roles-baseline-creativity-interaction.md) [+M] — an instructional effect differs with it
+- [In the podcast group, verbal flexibility and originality rose most, with smaller gains in cognitive meaningfulness and emotional-expressive richness](../claims/podcast-gains-flexibility-originality-largest.md) [+W] — measured as an outcome of the instruction studied
+- [The spread of creative potential scores widened over the year in both a STEAM and a theme-based group, more for total score in the STEAM group](../claims/widening-individual-differences-steam.md) [~M] — measured as an outcome of the instruction studied
+- [Total creative potential rose more over the year in a project-based STEAM kindergarten than in a theme-based one (Group × Time interaction, ηp² = 0.072)](../claims/group-time-interaction-creative-potential.md) [+M] — measured as an outcome of the instruction studied
+- [Within a project-based STEAM group, only flexibility rose significantly over a year, and no single dimension rose significantly more than in a theme-based group](../claims/dimension-specific-steam-creativity-effects.md) [~M] — measured as an outcome of the instruction studied
+- [A proposed, untested theory holds that reflective engagement raises divergent- and convergent-thinking performance only under psychological safety and meaningful challenge (P2)](../claims/p2-reflective-engagement-creative-activation.md) [~W] — measured as an outcome of the instruction studied
+- [A proposed, untested theory holds that repeated, reflected creative activity in authentic professional tasks consolidates into durable creative competence (P3)](../claims/p3-professional-consolidation-retention-transfer.md) [+W] — measured as an outcome of the instruction studied
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](../claims/text-ai-divergence-higher-divergent-performance.md) [+M] — measured as an outcome of the instruction studied
+- [Nursing students who report stronger creative thinking dispositions also report stronger self-regulated learning, before and after a cooperative learning course](../claims/creative-thinking-disposition-correlates-self-regulated-learning-nursing-students.md) [+M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

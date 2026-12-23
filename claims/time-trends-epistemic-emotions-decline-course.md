@@ -79,3 +79,5 @@ RDSEM within-person trend models (Model 3) on 212 session surveys; standardised 
 - [Engaged concentration and frustration are both associated with positive learning outcomes](engaged-concentration-frustration-positive-outcomes.md) — related
 - [Math boredom remained stable while learning-related anxiety decreased from Year 2 to 3, counter to hypotheses](boredom-stable-anxiety-decreased-elementary.md) — related
 - [Boredom was fairly uncommon among Reasoning Mind students, occurring in only 10% of observations](reasoning-mind-boredom-uncommon.md) — related
+- [A 16-week project-based C-STEAM science course raises primary students' enjoyment, curiosity, and engagement and lowers boredom relative to regular science instruction](c-steam-course-raises-enjoyment-curiosity-engagement-lowers-boredom.md) — reports the opposite
+- [Within-group change over 16 weeks diverges by condition: the C-STEAM group gains on emotions and engagement while the control group declines](c-steam-within-group-gains-control-declines.md) — related

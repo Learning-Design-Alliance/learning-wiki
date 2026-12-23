@@ -50,3 +50,4 @@ ANCOVA in the RCT (N = 120). Table 4 reports self-efficacy F = 3.44, p = .066, 9
 - [Learning self-efficacy and confidence in nursing skills improved significantly in both groups with no significant between-group differences](vr-cpr-self-efficacy-confidence-gains-equal.md) — related
 - [The teaching method used in CPR training affects post-training self-efficacy, which differed significantly among the gamification, role-playing and lecture groups](cpr-teaching-method-affects-self-efficacy-three-groups.md) — related
 - [Blended learning achieves higher self-perceived laboratory competence than traditional lectures in practical immunohematology training](blended-learning-higher-self-perceived-competence-immunohematology.md) — related
+- [N-Gain difference between groups is statistically significant (d = 1.23) despite a very small absolute gain in the experimental group (N-gain mean = 0.02)](algebra-ngain-significant-but-small-absolute-gain.md) — related

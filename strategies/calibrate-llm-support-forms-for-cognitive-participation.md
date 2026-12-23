@@ -56,6 +56,7 @@ The article recommends that the educational value of future AI assistants lies i
 - [Three theory-grounded instructional levers for AI-automation tooling: instruction-sequencing scaffolds, self-efficacy supports, and trust-calibration interventions](three-instructional-levers-ai-automation-acceptance.md)
 - [Configure AI teammates to preserve opportunities for human-human exchange](configure-ai-teammates-to-preserve-human-human-exchange.md)
 - [Use AI feedback for immediate revision tasks and reserve instructor feedback for building durable accessibility understanding](ai-for-immediate-instructor-for-durable-accessibility-learning.md)
+- [Build configurable productive-friction requirements into AI reflection systems](productive-friction-ai-reflection-systems.md)
 
 ## Examples
 -

@@ -62,3 +62,4 @@ Per-protocol analysis of the randomized controlled trial's primary outcome: LP s
 - [A visual-only simulation without haptic feedback produced a 10% quiz-score increase over the reading-and-video group](visual-only-simulation-10-percent-quiz-gain.md) — related
 - [Gamified teaching produced comparable skill outcomes with higher reported motivation](gamification-pocus-comparable-skills-higher-motivation.md) — related
 - [Adding a passive-haptics VRTS practice session to video-based firefighting lessons improved trainees' procedural learning, motivation, and perceived quality of the learning experience](vrts-passive-haptics-improves-firefighting-procedural-learning.md) — related
+- [An AR lumbar puncture simulator was rated higher than a mannequin simulator on face validity and perceived educational value, but not on usability or overall satisfaction](ar-lp-simulator-higher-fv-pev-not-usability.md) — related

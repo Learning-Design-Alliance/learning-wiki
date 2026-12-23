@@ -13,7 +13,7 @@ generated:
 # Dual Coding Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 45 claims (36 for, 7 mixed, 2 against) · 36 studies (27 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 6 of 36 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (37 for, 7 mixed, 2 against) · 38 studies (29 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 7 of 38 report an effect size · 43 claims rest on one study
 
 ## Description
 Dual Coding Theory proposes that verbal and nonverbal information can be processed in partly distinct but connected representational systems. Learning can improve when instruction coordinates language with meaningful imagery or other visual representation.
@@ -71,6 +71,12 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [Dental students given Video or Visual-text instruction had higher immediate post-test knowledge than those given text only, but only the Visual-text group gained significantly more than the text-only group](../claims/multimedia-formats-higher-post-test-than-text-only.md) [+W] — attached 2026-12-23 from Sanlidag A et al. (2026), which proposed "Mayer's Cognitive Theory of Multimedia Learning as the framework for why multimedia formats may aid procedural knowledge acquisition".
 - [Learners of Chinese judged matching word pairs more accurately when the cue was an emoji than when it was an English word, with no such difference for mismatched pairs](../claims/emoji-chinese-higher-matching-accuracy.md) [~W] — attached 2026-12-23 from Li Y et al. (2025), which proposed "Dual coding as the explanatory account of emoji-supported vocabulary processing"; tests this page's relationship.
 - [Emoji facilitation is context-dependent: the emoji–Chinese match condition shows the highest accuracy, but no emoji advantage appears in mismatch conditions](../claims/emoji-facilitation-context-dependent-accuracy.md) [~W] — attached 2026-12-23 from Li Y et al. (2025), which proposed "Dual coding as the explanatory account of emoji-supported vocabulary processing"; tests this page's relationship.
+- [First graders in a class taught letters with embedded picture mnemonics recognised letters faster than those in two conventional classes (large difference, partial η2 = 0.355)](../claims/embedded-picture-mnemonics-letter-recognition-speed-turkish-first-graders.md) [+W] — attached 2026-12-23 from Kalender B (2026), which proposed "Integrated Dual Coding Theory and Cognitive Load Theory account of embedded picture mnemonics as referential connections that reduce extraneous cognitive load".
+- [Design demonstration videos with textual and visual cues and pair them with supplementary explanatory videos](../strategies/cued-supplemented-demonstration-video-design.md)
+
+## Examples
+
+- [Delaying the verbal explanation after images and text appear in instructional vocabulary videos](../strategies/delayed-explanation-after-visuals-strategy.md)
 
 ## Related Theories
 

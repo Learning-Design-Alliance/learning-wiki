@@ -54,3 +54,4 @@ A secondary comparison within the same pretest-posttest study, contrasting paren
 - [Zirkus Empathico increased parent-rated prosocial behavior but not child-assessed prosocial behavior](zirkus-empathico-prosocial-behavior-parent-rated.md) — reports the opposite
 - [Parents of programme participants reported that children’s appropriate behaviours increased and undesired behaviours decreased after the Values Education Programme](parents-report-behaviour-changes-after-values-education.md) — related
 - [Qualitative findings show parents at the public playground follow their children's wishes rather than providing opportunities for prosocial socialization](parents-not-implementing-prosocial-development-playground.md) — related
+- [Civic dispositions showed no significant short-term change from pre-test to post-test after the intervention, in one single-group pre-post study](civic-dispositions-limited-short-term-change.md) — related

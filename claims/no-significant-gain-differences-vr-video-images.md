@@ -61,3 +61,5 @@ Controlled randomized treatment study in calculus-based freshman physics at OSU:
 - [Students who learned with phasors and students who learned from a series of static images outperformed students learning according to the conventional approach to visualizing light waves, as measured by a conceptual survey one week after treatment](phasors-static-images-outperform-conventional-wave-visualization.md) — related
 - [Heart rate did not differ between VR and 2D video groups, but skin conductance responses were significantly more frequent in the 2D video group](scr-higher-in-2d-video-group-hr-no-difference.md) — related
 - [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related
+- [Participants reported lower mental effort in the VR condition than with static images and videos](vr-geoscience-lower-mental-effort.md) — related
+- [No significant difference between the VR and traditional conditions in perceived information understanding](vr-geoscience-no-difference-perceived-understanding.md) — related

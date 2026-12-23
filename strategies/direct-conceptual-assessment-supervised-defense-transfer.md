@@ -56,6 +56,7 @@ A concrete response to LLM outsourcing: allow students to use AI for syntax, set
 - [Pair GAI-allowed and GAI-discouraged assignment portions with no-electronics proctored exams to incentivize independent mastery](hybrid-gai-assignments-with-no-electronics-exams.md)
 - [Sampled oral code interviews over accepted solutions](sampled-oral-code-interviews.md)
 - [Pair project-based take-home exams with written reports and oral presentations to assess understanding and expose plagiarism](oral-presentation-pairing-for-project-exams.md)
+- [Profession-oriented transfer prompts requiring a transferable principle, its mathematical/circuit representation, and a named device-model limitation](transfer-prompt-principle-representation-limitation.md)
 
 ## Examples
 -

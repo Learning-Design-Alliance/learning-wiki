@@ -63,3 +63,4 @@ Covariate results from Model 2 of the hierarchical regression (n = 1,552 belongi
 - [Students' individual background of gender and academic level significantly positively affects both knowledge and experiential dHealth competences](individual-background-dhealth-competences.md) — related
 - [At both timepoints boys reported higher well-being but obtained lower grades than girls](gender-gaps-wellbeing-grades.md) — related
 - [A brief belonging reappraisal intervention raises sixth-grade GPAs and reduces failing grades during the middle school transition](belonging-reappraisal-improves-gpa-middle-school.md) — related
+- [Perceived teacher support is more strongly associated with expectancy and subject value for girls than for boys in middle school](teacher-support-motivation-association-stronger-girls-middle-school.md) — related

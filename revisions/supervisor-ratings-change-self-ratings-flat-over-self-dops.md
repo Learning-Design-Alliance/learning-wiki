@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/supervisor-ratings-change-self-ratings-flat-over-self-dops.md
+---
+
+# Revision history: [claims/supervisor-ratings-change-self-ratings-flat-over-self-dops](../claims/supervisor-ratings-change-self-ratings-flat-over-self-dops.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w4382932314 (Evaluation of a workplace assessment method designed to improve self-assessment in operative dentistry: a quasi-experiment) via eval_harness.py + ingest_extractions.py

@@ -53,7 +53,8 @@ The article recommends integrating AI literacy into teacher preparation through 
 - [Three months after an AI-literacy course, its students still scored above the comparison classes, and the share at the high level had slipped from 34.9% to 30.1%](../claims/delayed-post-test-86-percent-retention.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Blend AI-supported activities with predominantly instructor-led, face-to-face instruction at roughly a 30–40% AI share](blended-ai-time-allocation-strategy.md)
 
 ## Examples
 -

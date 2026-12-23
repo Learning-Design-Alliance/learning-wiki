@@ -13,7 +13,7 @@ generated:
 # Statistical Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 90 claims (62 show a difference, 23 mixed, 5 no difference) · 57 studies (25 causal, 12 design, 6 qualitative, 5 associational, 4 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 6 of 57 report an effect size · 90 claims rest on one study
+> **Evidence** · 91 claims (63 show a difference, 23 mixed, 5 no difference) · 58 studies (25 causal, 12 design, 7 qualitative, 5 associational, 4 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 6 of 58 report an effect size · 91 claims rest on one study
 
 ## Description
 Statistical reasoning is thinking about uncertainty and building mental models of real-world phenomena from data. The Learner Variability Navigator describes it as a cycle: learners pose a question about data, decide what data they need, gather it, organise, analyse and display it, and then describe what it shows and draw inferences to answer the question. It is assessed with questionnaires on understanding of variation (in chance settings such as dice, and in data and graphs) that pair multiple-choice items with written explanations, and with the data-analysis and probability subtests of diagnostic batteries.
@@ -127,6 +127,7 @@ LVN follows it from grade 3 to grade 10. It builds on [measurement](measurement.
 - [Board-game intervention gains are larger in the data analysis-probability subdimension than in the measurement subdimension](../claims/board-games-gains-larger-data-analysis-probability-than-measurement.md) [+M] — measured as an outcome of the instruction studied
 - [Preschool children in a classroom that played board games gained more in mathematical reasoning than children in a comparison classroom on change scores](../claims/board-game-change-score-analysis-corroborates-effect.md) [+W] — measured as an outcome of the instruction studied
 - [Ten preschoolers in the home-based HBMR program scored higher in measurement, data analysis, and overall mathematical reasoning at post-test than at pre-test](../claims/hbmr-improves-preschool-mathematical-reasoning.md) [+M] — measured as an outcome of the instruction studied
+- [Participants perceived the platform's AI-related features — intelligent distractors and AI-generated probability feedback — as structured supports for comparison and reflective reasoning rather than standalone answers](../claims/ai-features-perceived-structured-comparison-supports.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Statistical Variation Measure** (Watson et al., 2003): Questionnaire examining student understanding of statistical variation, including understanding of basic chance measurement and graph reading, variation in a chance setting (e.g., results of throwing a die), and variation in data and graphs. Students respond to multiple choice questions but also have space to explain their responses which allows for a more comprehensive measure of their understanding.

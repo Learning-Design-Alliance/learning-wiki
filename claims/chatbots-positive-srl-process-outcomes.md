@@ -55,3 +55,4 @@ Review synthesis of SRL process outcomes across multiple studies; it reports stu
 - [Using the chatbot-based journaling system improves self-reported SRL strategy use from pre-survey to 12-week follow-up in all groups, including baseline](journaling-system-improves-srl-all-groups.md) — related
 - [Self-regulated learning improves achievement](self-regulated-learning-improves-achievement.md) — a broader claim this one bears on
 - [Students reported that coaching enhanced their self-determination in five ways, including autonomy, self-awareness, self-esteem, goal effectiveness, and realistic goal setting](coaching-enhances-self-determination-five-ways.md) — related
+- [Pre-service teachers who chose chatbot simulation reported higher teaching self-efficacy afterwards than self-selected controls, overall and for instructional strategies and student engagement](chatbot-sim-self-efficacy-gain.md) — related

@@ -52,3 +52,4 @@ Quasi-experimental pre/post study of 121 third-year engineering students (experi
 - [Saudi EFL undergraduates in a section taught with a structured AI-supported writing workflow scored much higher on posttest writing than those in a traditionally taught section](structured-ai-workflow-writing-gains-efl.md) — related
 - [Corpus-tool instruction significantly improves EFL student teachers' production of verb-noun collocations in writing, with a medium-to-large effect](corpus-tools-improve-collocation-production-writing.md) — related
 - [The experimental group scored significantly higher than the control group on all five targeted writing sub-skills at post-test.](whatsapp-tasks-writing-subskills-gains.md) — related
+- [A corpus-based TALL intervention produced significantly higher post-test medical English writing scores than traditional instruction after controlling for pre-test scores](corpus-tall-raises-medical-english-writing-scores.md) — related

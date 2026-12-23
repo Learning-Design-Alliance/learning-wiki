@@ -46,7 +46,8 @@ The article proposes expanding teachers' toolbox with "the more innovative appro
 - [The two embedded interventions did not differ significantly from each other on any oral language outcome](../claims/qa-and-ef-embeddings-equally-effective.md) [~W]
 
 ## Related Strategies
-- 
+
+- [Embed executive function strategies in literacy sessions via designated cartoon icons (Pay attention, Focus, Wait and Plan response, Verbalize)](embedded-ef-strategy-icons-in-literacy-sessions.md)
 
 ## Examples
 -

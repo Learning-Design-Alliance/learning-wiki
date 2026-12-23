@@ -106,6 +106,7 @@ Video is a delivery medium, not a pedagogy — its effectiveness depends entirel
 - [Deliver conflict-reducing practices through a short prerecorded video completed outside class](prerecorded-out-of-class-crp-video-strategy.md)
 - [Use a very short (under 5 minutes) instructional video teaching a concrete graphical trend-identification procedure to improve novice teachers' prediction of learning progress](short-video-tukey-tri-split-instruction-strategy.md)
 - [Deliver DST-based video lectures through a flipped classroom sequence of pre-test, self-paced video viewing, and post-test](dst-flipped-pretest-video-posttest-strategy.md)
+- [Deploy a flipped-classroom web platform with AI guidance, video games, videos, and pre-class interaction for autonomous mathematics learning](virtualcontext-web-platform-strategy.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org)** — short narrated screencasts with worked examples, followed by practice exercises; a canonical application of the short-video-plus-practice model

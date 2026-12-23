@@ -68,3 +68,5 @@ Descriptive post-test communication items in the experimental group, with learne
 - [EFL learners who used Padlet in group work held positive perceptions of it as a collaborative learning tool](efl-learners-positive-perceptions-padlet-collaboration.md) — related
 - [Before the experiment, the Padlet and control groups were statistically equivalent on collaboration and communication, with low baseline skill levels](padlet-groups-equivalent-low-baseline-pretest.md) — related
 - [EFL learners who used Padlet in collaborative learning reported significantly higher collaboration skills than traditionally taught learners after six weeks](padlet-raises-efl-collaboration-skills-posttest.md) — related
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom achieved significantly higher communicative competence scores than a control group](online-platforms-raise-communicative-competence-scores.md) — related
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom scored significantly higher than a control group on the Intercultural Sensitivity Scale](online-platforms-raise-intercultural-competence-scores.md) — related

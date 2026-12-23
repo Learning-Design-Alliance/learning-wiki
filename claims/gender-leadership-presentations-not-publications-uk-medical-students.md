@@ -58,3 +58,4 @@ Fully adjusted multivariable logistic regression in the FAST national cross-sect
 - [Extracurricular participation rises steeply with year of study, with final-year students most likely to participate and to author publications](year-of-study-gradient-extracurricular-participation.md) — related
 - [Raw ethnic disparities in UK medical students' extracurricular attainment largely attenuate after adjustment, though white students remain more likely to receive academic prizes](ethnic-disparities-attenuated-after-adjustment-prizes-persist.md) — related
 - [Female participants received higher expert-rated performance scores than male participants in the adjusted model](gender-associated-expert-rated-performance.md) — related
+- [Postgraduate medical students who hold student leadership posts rate their caring ability higher than non-leaders, both before and after an oncology psychology course](student-leaders-rate-own-caring-ability-higher.md) — related

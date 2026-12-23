@@ -47,6 +47,7 @@ The article recommends reaching genuinely interested amateurs in person: "genuin
 ## Related Strategies
 
 - [Blend art and science in public exhibits and events to reach unconventional audiences](art-science-blended-outreach-events.md)
+- [Use stringent verification against professional registration databases when recruiting health professionals online](verify-online-recruits-registration-databases.md)
 
 ## Examples
 -

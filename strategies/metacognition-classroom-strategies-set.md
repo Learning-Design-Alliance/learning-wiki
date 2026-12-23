@@ -47,6 +47,7 @@ The article enumerates strategies for promoting metacognitive work at individual
 - [Shared Reflection](shared_reflection.md)
 - [Teach Self Regulation Strategies](teach-self-regulation-strategies.md)
 - [Use dialogue and shared interpretation discussion to develop reading and writing competences and metalinguistic consciousness](dialogue-discussion-metalinguistic-consciousness.md)
+- [Model metacognitive thinking explicitly in chemistry teaching through think-aloud modelling, reflective journals, self-questioning, concept mapping, and retrieval practice](explicit-metacognition-strategies-chemistry.md)
 
 ## Examples
 -

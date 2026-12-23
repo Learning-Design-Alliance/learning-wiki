@@ -103,6 +103,7 @@ Revision cycles operationalize [Assessment for Learning](../principles/assessmen
 - [Incorporate automated skills testing as formative assessment in an adaptive learning cycle with repetitive testing](automated-testing-adaptive-learning-cycle.md)
 - [Fade explicit comparison-cycle support across the course (instructions first, then marks, then instructor support)](fading-comparison-cycle-support-strategy.md)
 - [Deliver sequential, step-by-step feedback addressing one error at a time to support cognitive load management](sequential-stepwise-feedback-cognitive-load.md)
+- [Use AI tools to increase feedback frequency and enable revision rather than merely automate existing tasks](ai-tools-increase-feedback-frequency-revision.md)
 
 ## Examples
 - **[Calibrated Peer Review](calibrated_peer_review.md) (https://calibratedpeerreview.org)** — learners first calibrate their reviewing skill against instructor-graded sample essays, then review peers' drafts and revise their own based on received comments.

@@ -68,3 +68,4 @@ Summary-of-testing-results table reporting that "H7 PEOU-PU Non-STEM > STEM Supp
 - [Computer self-efficacy has a positive effect on perceived usefulness and on perceived ease of use of e-learning](cse-positive-paths-pu-peou.md) — related
 - [Perceived usefulness and perceived ease of use are direct significant predictors of intention to use mobile library applications](pu-peou-predict-intention-mobile-library-apps.md) — related
 - [STEM students report higher behavioural intention to use e-learning than non-STEM students](stem-students-higher-intention-elearning.md) — related
+- [Humanities educators showed significantly larger net gains in Perceived Usefulness and Behavioral Intention than STEM educators after training](humanities-larger-net-gains-ai-training.md) — reports the opposite

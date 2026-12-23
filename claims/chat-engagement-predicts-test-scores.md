@@ -65,3 +65,4 @@ Correlational analysis of over 100,000 learning records from the MAIC pilot, reg
 - [Course grades significantly predict participation: A students participate at far higher rates than F students, but practices did not differentially motivate high and low performers](course-grade-predicts-assessment-participation.md) — related
 - [Students of AP science teachers who spent time in an online forum subsequently performed higher on AP exams, even when teachers were passive participants](otpd-forum-participation-higher-ap-exam-scores.md) — related
 - [Self-reported total engagement rose more in CR-DDL courses than in standard LMS-based courses over the semester, in a non-randomised comparison](cr-ddl-larger-total-engagement-gain.md) — related
+- [GPA predicted aggregate engagement volume but not per-unit interaction-quality indicators](gpa-predicts-volume-not-per-unit-quality.md) — related

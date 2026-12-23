@@ -56,3 +56,4 @@ Reading motivation was measured with a one-item 4-point Likert scale before and 
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [In a randomised experiment, AI access raised students' enjoyment of learning (p = 0.063) with no statistically detectable effect on self-assessed knowledge or felt effectiveness](genai-raises-learning-enjoyment.md) — related
 - [Higher synopsis enjoyment predicts better comprehension of that synopsis, even controlling for reading ability in Experiment 1](enjoyment-predicts-synopsis-comprehension.md) — related
+- [Students in HDL sections of a GenAI-rich Data Science module reported significantly larger increases in Deep Motive and Deep Strategy than students in a control section](hdl-intervention-increases-deep-approach-scores.md) — related

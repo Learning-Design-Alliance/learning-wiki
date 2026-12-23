@@ -46,3 +46,4 @@ In the randomized study of 85 fourth and fifth graders, the article reports that
 
 ## Related Claims
 - [Fourth and fifth graders gained conceptual knowledge about energy from pre-test to post-test and maintained it at delayed post-test regardless of whether they read a refutation or standard expository text](energy-knowledge-gains-maintained-regardless-of-text-type.md) — related
+- [Fifth graders in classes given a refutational text about light show more conceptual change than those given a traditional text, with an advantage still present after 2 months](refutational-text-light-conceptual-change-fifth-grade.md) — related

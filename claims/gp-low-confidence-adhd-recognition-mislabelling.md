@@ -70,3 +70,4 @@ Symptom-recognition assessment findings from two studies (Australia 2002, UK 200
 - [GPs attribute ADHD to parenting and family factors as strongly as or more strongly than to biological factors](gps-attribute-adhd-to-parenting-over-biology.md) — related
 - [GPs had difficulty making psychiatric diagnoses due to lacking ability and confidence, misunderstandings about diagnoses, and unclear qualifications](gps-difficulty-making-psychiatric-diagnosis.md) — related
 - [GPs' ADHD knowledge is insufficient for identification and pathway guidance, and misconceptions about ADHD persist in primary care](gp-adhd-knowledge-gaps-and-misconceptions.md) — a broader claim this one bears on
+- [In a voluntary survey, general practitioners give the lowest and mental health professionals the highest mean ratings to a module on the GP's role in ADHD care](gps-rate-gp-role-adhd-module-lower-than-mental-health-professionals.md) — related

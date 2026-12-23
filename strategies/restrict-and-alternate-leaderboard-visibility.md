@@ -46,6 +46,7 @@ The article's practical implications propose managing how much ranking informati
 ## Related Strategies
 
 - [Leaderboards](leaderboards.md)
+- [Tailor leaderboard exposure to individual differences rather than uniformly exposing all users to rankings](tailor-leaderboard-exposure-to-users.md)
 
 ## Examples
 -

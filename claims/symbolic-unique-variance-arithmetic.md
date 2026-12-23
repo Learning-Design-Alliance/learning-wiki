@@ -70,3 +70,4 @@ Second one-step linear regression predicting Calculation raw scores in the same 
 - [ANS acuity correlates with later number sets fluency but does not emerge as a unique predictor once symbolic knowledge is controlled](ans-acuity-not-unique-predictor-of-number-sets.md) — related
 - [Numerical magnitude comparison explains significant unique variance in multiplication fact performance over and above phonological processing, intellectual ability, and general reaction time](magnitude-comparison-unique-variance-multiplication.md) — related
 - [Symbolic magnitude comparison is a robust and consistent longitudinal predictor of children's future mathematical achievement across kindergarten, grade 1 and grade 2](symbolic-comparison-robust-longitudinal-predictor-math.md) — related
+- [Pre-test symbolic abilities predict post-test nonsymbolic performance in preschoolers, supporting the refinement account](symbolic-predicts-nonsymbolic-refinement.md) — related

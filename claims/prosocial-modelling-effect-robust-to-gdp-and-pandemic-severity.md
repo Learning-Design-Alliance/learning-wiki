@@ -46,7 +46,6 @@ Columns (3)-(4) of Table 2 add provincial GDP and cumulative cases as of 20 Marc
 Problems in the article itself, found on checking this page against it: The article reads coefficients on log personnel (0.087, 0.067) as an 8.7% and 6.7% rise per 1% more personnel; on its own equation the change is about a hundredth of that.
 
 ## Related Claims
-- [Provincial professional-identity scores correlated with deployment counts only after the pandemic](professional-identity-deployment-correlation-post-pandemic-only.md) — related
 - [Medical students' endorsement of doctor as their ideal career rose more after the COVID-19 outbreak in provinces that sent more medical staff to Hubei](prosocial-modelling-increased-medical-student-professional-identity.md) — related
 - [Among medical students under economic pressure, staff deployment was significantly associated with professional identity only for those in the bottom half academically; subgroup differences were not tested](prosocial-modelling-larger-effect-economically-pressured-students.md) — related
 - [Among medical students under economic pressure, staff deployment was significantly associated with professional identity for those unsure in high school about becoming doctors, not for those who were certain](prosocial-modelling-larger-effect-initially-undecided-students.md) — a narrower finding that bears on this claim

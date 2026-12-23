@@ -67,3 +67,4 @@ The authors' review of Cronbach's alpha for relevant scales of existing online S
 - [The ten-item interferometry test showed acceptable reliability: average α = 0.675 with post-test discriminations within accepted limits except item 10 in fall 2016](interferometry-test-alpha-0-675-reliability.md) — related
 - [The MPI's inter-interview reliability of 0.56 falls below accepted standards of 0.70–0.90, supporting only moderate confidence in consistent candidate discrimination](mpi-inter-interview-reliability-0-56-below-standards.md) — a narrower finding that bears on this claim
 - [Existing epistemic-belief measures show low predictive validity for learning outcomes and substantial psychometric problems](low-predictive-validity-epistemic-belief-measures.md) — related
+- Cognitive engagement subscale reliability was initially low and only became acceptable at the third administration — a narrower finding that bears on this claim

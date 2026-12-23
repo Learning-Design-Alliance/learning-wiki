@@ -54,3 +54,4 @@ GEE analysis of SDLRS pre/post scores in the same 485-student quasi-experiment; 
 - [Students found the flipped classroom approach more motivating because it allowed greater differentiation of instruction](flipped-classroom-motivating-differentiation.md) — related
 - [Integrated model produces greater gains in self-directed learning readiness, with significant group-by-time interaction on SDLRS total scores](flipped-mini-cex-sdlrs-gains.md) — related
 - [The integrated group achieved higher post-training self-directed learning readiness than the conventional group](integrated-higher-sdlrs.md) — related
+- [BOPPPS + flipped classroom training raises self-directed learning readiness (SDLRS total and all three subscales) in gastroenterology residents](boppps-flipped-sdlrs-self-directed-learning.md) — related

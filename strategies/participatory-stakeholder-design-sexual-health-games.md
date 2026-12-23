@@ -48,6 +48,7 @@ The article recommends developing sexual health GBL and gamification interventio
 - [Involve key stakeholders directly in defining privacy and designing LA systems](stakeholder-involvement-defining-privacy-la.md)
 - [Human-Centered Design co-design process for developing a departmental-culture survey](hcd-co-design-survey-development-strategy.md)
 - [Co-design a health awareness game with a multidisciplinary team of lived-experience experts, charity advocates, healthcare professionals, and public end-users](co-design-multidisciplinary-health-game-strategy.md)
+- [Participatory AI design with educators as co-designers of scenarios, training data, and revisions](participatory-ai-design-educators-co-designers.md)
 
 ## Examples
 -

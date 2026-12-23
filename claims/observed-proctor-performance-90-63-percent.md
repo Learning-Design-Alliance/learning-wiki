@@ -51,3 +51,4 @@ Direct observation study: trained nurse observers completed a 26-item checklist 
 - [Pediatric faculty members' knowledge of clinical supervision rose significantly from before to after a blended faculty development program in a single-group pre-post study (Cohen's d = 1.046)](faculty-development-increased-supervision-knowledge.md) — related
 - [Faculty knowledge and attitude gains were not significantly correlated with academic rank or educational level, and did not differ by gender](no-rank-gender-differences-in-gains.md) — related
 - [Surgeons rated proctoring feedback and the feedback form very positively, with helpfulness varying by position and institutional proprietorship](feedback-during-proctoring-rated-positively.md) — related
+- [Students rated their teachers' coaching behavior significantly higher after teachers applied the program](coach-program-student-ratings-significantly-higher.md) — related

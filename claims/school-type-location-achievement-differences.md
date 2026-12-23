@@ -66,3 +66,4 @@ Final behavioral-strategy HLM (Table 4) confirming the urban-over-rural math adv
 
 ## Related Claims
 - [Urban schools in Latin America outperform rural schools in PISA, with an average rural–urban gap of 42 points in reading and 33 points in mathematics](rural-urban-pisa-gap-latin-america.md) — related
+- After the intervention, urban students outperformed rural students academically and reported lower anxiety and depression, but emotional regulation did not differ — related

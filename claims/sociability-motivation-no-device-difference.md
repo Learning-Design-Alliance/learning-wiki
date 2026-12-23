@@ -52,3 +52,4 @@ Two-way ANOVA on the same quasi-experiment comparing students connecting by comp
 - [Perceived sociability and distance learning motivation in synchronous distance courses do not differ by gender](sociability-motivation-no-gender-difference.md) — related
 - [Undergraduates in 3D VR-based synchronous distance courses report higher perceived sociability than those in web-based synchronous courses](vr-synchronous-courses-higher-perceived-sociability.md) — related
 - [Undergraduates in 3D VR-based synchronous distance courses report higher distance learning motivation than those in web-based synchronous courses](vr-synchronous-courses-higher-motivation.md) — related
+- [In the VCC condition, laptop users reported higher Interface ratings than tablet or smartphone users; no significant device-related comparison was reported for standard AI](laptop-users-higher-interface-ratings-vcc.md) — related

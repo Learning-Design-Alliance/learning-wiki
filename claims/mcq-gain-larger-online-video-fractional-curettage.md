@@ -49,3 +49,5 @@ Knowledge-gain analysis in the same rotation-sequence quasi-experiment. The gain
 - [Online video-assisted teaching produced higher post-test MCQ knowledge scores than traditional class for fractional curettage](mcq-posttest-higher-online-video-fractional-curettage.md) — related
 - [Tablet-based video training produced MCQ knowledge gains comparable to traditional in-person training among community health workers in rural Uganda](tablet-training-comparable-mcq-gains-chws.md) — reports the opposite
 - [Online video-assisted teaching produced higher OSCE scores than traditional class for learning fractional curettage in fourth-year medical students](osce-higher-online-video-fractional-curettage.md) — related
+- [The OSCE-simulation group scored higher than the traditional instruction group on a post-training MCQ knowledge test (Cohen's d = 0.84), after a larger gain from pre-test (pilot, non-randomised)](mcq-gains-greater-simulation-group.md) — related
+- [Unadjusted mean CHW knowledge scores differ significantly across the three training groups, with the NGO-supported Group A highest](welch-anova-knowledge-group-differences-chw.md) — related

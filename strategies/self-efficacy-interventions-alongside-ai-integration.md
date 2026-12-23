@@ -44,6 +44,7 @@ The article's practical implications recommend designing intervention programs f
 
 - [Develop training programs for in-service teachers to build self-efficacy for inclusive practices](in-service-training-programs-inclusive-self-efficacy.md)
 - [Design palliative care interventions to target Bandura's four sources of self‐efficacy alongside knowledge building](four-sources-selfefficacy-palliative-care-training.md)
+- [Design gradual, experiential research training that builds academic self-efficacy through mastery experiences, focused feedback, and guided research support](gradual-experiential-research-training-self-efficacy.md)
 
 ## Examples
 -

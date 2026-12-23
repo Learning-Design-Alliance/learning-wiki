@@ -53,6 +53,7 @@ The article's third design recommendation is to vary adaptivity intensity across
 - [Adapt open-endedness to learner skill level and scaffold exploration with graduated guidance](adapt-open-endedness-to-skill-level.md)
 - [Guided Inquiry](guided_inquiry.md)
 - [Use real-time eye-tracking in adaptive learning systems to personalize feedback and pacing](real-time-eye-tracking-adaptive-learning-strategy.md)
+- [Fade visual guidance as movement accuracy rises and add support where a learner struggles](fade-vr-movement-guidance-as-accuracy-rises.md)
 
 ## Examples
 -

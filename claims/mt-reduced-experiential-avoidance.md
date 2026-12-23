@@ -49,3 +49,4 @@ Three-arm RCT (n = 95); MT reduced experiential avoidance versus WL and PST ("pr
 - [Mindfulness training increased decentering relative to both wait-list and psychological skills training](mt-increased-decentering.md) — related
 - [PST increased athletes' use of mental techniques compared with wait-list control](pst-increased-use-of-mental-techniques.md) — related
 - [Both MT and PST equally improved athletes' emotional control in training and competition](shared-emotional-control-improvement.md) — related
+- [The four randomised trials of mindfulness training in adult athletes identified by one protocol all report gains, but the evidence is thin and quality limited](mindfulness-trials-adult-athletes-all-report-gains-with-quality-limits.md) — a broader claim this one bears on

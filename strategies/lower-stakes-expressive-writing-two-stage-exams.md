@@ -42,7 +42,8 @@ Because the study found test anxiety negatively associated with exam scores at e
 - [Test anxiety was universally negatively associated with exam scores across community college, inclusive, and selective institutions](../claims/test-anxiety-negatively-associated-exam-scores-all-contexts.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Replicate psychosocial interventions across institution types, including minority-serving institutions and community colleges](multi-institution-type-intervention-replication-strategy.md)
 
 ## Examples
 -

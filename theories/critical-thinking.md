@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 41 claims (27 for, 8 mixed, 6 against) · 38 studies (12 causal, 8 qualitative, 6 review, 5 associational, 4 design, 3 quant-synthesis), `q1`–`q3` · 5 of 38 report an effect size · 41 claims rest on one study
+> **Evidence** · 42 claims (28 for, 8 mixed, 6 against) · 39 studies (13 causal, 8 qualitative, 6 review, 5 associational, 4 design, 3 quant-synthesis), `q1`–`q3` · 6 of 39 report an effect size · 42 claims rest on one study
 
 ## Description
 Critical thinking requires both a skill (analyzing the reliability and validity of information) and a disposition to actually apply that skill, in principle across any realm of knowledge, not only a single subject or topic (Halpern, 2003; Williams, Oliver, & Stockade, 2004). A critical thinker is not simply someone with a negative or fault-finding attitude; rather, the critical thinker asks key questions, evaluates evidence for ideas, reasons about problems logically and objectively, and expresses ideas and conclusions clearly and precisely — and can carry these habits of mind across more than one domain of life or knowledge.
@@ -82,6 +82,7 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [Water Module students found the active, integrative teaching style stimulating for independent and critical thinking despite initial discomfort](../claims/water-module-active-learning-reception.md) [+W]
 - [Distance education was perceived to negatively affect both professional competencies and critical thinking skills](../claims/distance-education-negative-effects-competencies-ct.md) [-W]
 - [Students engaged in evaluative and verification practices when encountering unreliable AI-generated writing content](../claims/visar-students-verify-ai-outputs.md) [+W] — attached 2026-11-21 from Yinuo Yang et al. (2026), which proposed "Critical AI literacy as a situated capability enacted through concrete writing practices".
+- [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](../claims/structured-ct-training-improves-dispositions.md) [+M] — attached 2026-12-23 from Önal İ et al. (2026), which proposed "Critical thinking as a two-dimension construct of dispositions and skills".
 
 ## The evidence by question
 - *Does teaching critical thinking explicitly, rather than expecting it to emerge from other activities, improve learners' critical thinking, and does it transfer beyond the subject it was taught in?* [Direct CT instruction combined with modeling, coaching, and discussion yields more consistent CT improvement than implicit teaching strategies](../claims/direct-ct-instruction-outperforms-implicit-strategies.md) [+M]
@@ -103,6 +104,7 @@ Second, who should be taught critical thinking. Surveys have found that teachers
 - [Deliver a critical thinking module through three sequenced instructional strategies ending in applied reflection](../strategies/three-strategy-critical-thinking-module-sequence.md)
 - [Bring physics–environment relations into teaching practice through interdisciplinarity, contextualization of concepts, complex thinking and critical thinking](../strategies/physics-environment-teaching-four-emergent-categories.md)
 - [Embed a timestamped three-step annotation heuristic with theory-aligned prompts in practicum seminars](../strategies/timestamped-three-step-annotation-heuristic-strategy.md)
+- [Speak–Think–Feel–Verify sequence: express independently, reason, consider others' emotions, then verify AI output](../strategies/speak-think-feel-verify-sequence.md)
 
 ## Key Sources
 - Halpern, D. F. (2003). *Thought and knowledge: An introduction to critical thinking* (4th ed.). Lawrence Erlbaum Associates.

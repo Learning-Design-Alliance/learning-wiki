@@ -50,3 +50,5 @@ The review reports two experimental literatures: Vohs & Schooler's manipulation 
 - [Academic procrastination and learned helplessness positively predict cheating tendency, while academic self-efficacy negatively predicts it among university students](psychological-antecedents-predict-cheating-tendency.md) — related
 - [Attributing outcomes to Allah's will among some PSMTs functioned as probabilistic reasoning, not mere personalist belief](allahs-will-as-probabilistic-reasoning.md) — related
 - [Inducing negative beliefs about errors reduces action-related responses, persistence, and metacognitive control (Study 1)](negative-error-beliefs-reduce-adaptive-responses.md) — related
+- [A single-session growth mindset intervention reduced the occurrence of cheating on a subsequent test among Chinese university students](growth-mindset-intervention-reduces-cheating-occurrence-rct.md) — related
+- [The growth mindset intervention reduced the magnitude of cheating on the subsequent test](growth-mindset-intervention-reduces-cheating-magnitude.md) — related

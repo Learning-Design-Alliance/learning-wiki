@@ -49,3 +49,4 @@ Randomized trial (Gordon 2013, respiratory therapists and nurses) within the rev
 - [VR shows no difference from traditional learning on postintervention attitude scores, and satisfaction findings are inconclusive](vr-attitude-satisfaction-inconclusive.md) — related
 - [Evidence on practice and behavior change after digital education for smoking cessation is mixed](mixed-behavior-change-digital-education-smoking-cessation.md) — related
 - [Prior systematic reviews indicate digital education programs are at least as effective as traditional learning for health professionals' outcomes](digital-education-at-least-as-effective-as-traditional.md) — related
+- [Teaching evidence-based practice to postgraduate health professionals has small to moderate effects on skills, behavior and attitudes measured separately](ebp-teaching-small-moderate-effects-skills-behavior-attitudes.md) — related

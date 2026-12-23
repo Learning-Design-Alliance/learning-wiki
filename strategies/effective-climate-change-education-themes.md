@@ -44,6 +44,7 @@ Drawing on the Alberta Council for Environmental Education, the article lists ef
 - [Transform community climate attitudes through student fieldwork using learning by doing, demonstrations and workshops](community-transformation-learning-by-doing-strategy.md)
 - [Bridge scientist-educator divides by clarifying visions of participation and identifying scalable practices](clarify-visions-and-scalable-practices-stsp-design.md)
 - [Focus on Issues of Justice](focus_on_issues_of_justice.md)
+- [Design sustainability lessons around story-based, dialogic, and emotionally engaging communication plus action projects](catalytic-communication-lesson-design-strategy.md)
 
 ## Examples
 -

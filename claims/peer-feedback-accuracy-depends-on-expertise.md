@@ -143,3 +143,4 @@ Schunn, C., Godley, A., & DeMartino, S. (2016). The reliability and validity of 
 - [Peer assessment functions as a learning activity: evaluating peers helps students review their own knowledge and clinical skills](peer-assessment-as-learning-activity.md) — related
 - [Tier 2 assessment tasks are non-standardizable by design, so closing the assessment gap requires trained professional judgment applied repeatedly rather than rubrics alone](tier2-assessment-nonstandardizable.md) — related
 - [MDS organizes peer feedback quality measures along expertise-versus-effort and review-level-versus-comment-level axes](mds-expertise-effort-axes.md) — related
+- [Students' global self-assessments (satisfaction, self-rated quality) carried no detectable information about how many planted errors they caught, even though self-rated quality weakly tracked writing performance](subjective-judgements-uninformative-about-error-detection.md) — related
