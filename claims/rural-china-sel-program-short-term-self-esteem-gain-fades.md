@@ -48,4 +48,3 @@ Quasi-experiment comparing one programme school with one control school, mixed m
 ## Related Claims
 - [Sel Program Self Esteem Gain Larger For Poorer Children](sel-program-self-esteem-gain-larger-for-poorer-children.md)
 - [Rural China Sel Program No Self Efficacy Difference](rural-china-sel-program-no-self-efficacy-difference.md)
-- [After SEL classes in rural China, about a third of interviewed children and most interviewed teachers and caregivers report more confidence in children](some-children-and-teachers-report-more-confidence-after-sel-classes.md) — related

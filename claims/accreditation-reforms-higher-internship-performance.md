@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: The mode
 ## Related Claims
 - [Accreditation-performance associations are larger and more precisely estimated for female students than for male students](gender-heterogeneity-internship-association.md) — a narrower finding that bears on this claim
 - [Accreditation-performance associations are significant in finance, trade, manufacturing, and technology placements but not in education and healthcare placements](industry-heterogeneity-internship-association.md) — a narrower finding that bears on this claim
-- [Pre-reform parallel trends hold, with significant performance differences emerging only from 2020 onward, suggesting cumulative effects](parallel-trends-cumulative-effects.md) — a narrower finding that bears on this claim
 - [Internal medicine trainees at an ACGME-I accredited program in Qatar averaged 8.9 of 15 on the ACE evidence-based medicine competency tool](qatar-im-trainees-ace-mean-8-9-of-15.md) — related
 - [Faculty consider their courses in broader departmental and accountability contexts, including program-level assessment and accreditation-driven pressures.](broader-context-program-assessment-accreditation-pressures.md) — related
 - [In the survey-filler discourse, patient involvement in trainee assessment is driven mainly by accreditation requirements and psychometric reliability concerns](survey-filler-discourse-accreditation-driven.md) — related

@@ -46,4 +46,3 @@ In a randomised fMRI experiment, adults played Re-Mission or watched a yoked rec
 
 ## Related Claims
 - [In Game Success Events Not Linked Reward Activation Re Mission](in-game-success-events-not-linked-reward-activation-re-mission.md)
-- [Among people playing a cancer-education game, a stronger parahippocampal response at game onset goes with rating chemotherapy as more important](parahippocampal-response-game-onset-correlates-chemotherapy-attitudes.md) — related

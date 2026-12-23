@@ -66,4 +66,4 @@ Same questionnaire sample; the figure caption reports a median motivational lear
 ## Related Claims
 - [Team composition does not affect knowledge gain from iRAT to tRAT; the assembly bonus effect appears in both permanent and temporary teams](assembly-bonus-effect-in-unfamiliar-teams.md) — related
 - [Discordant tRAT votes are submitted more frequently in temporary than in permanent TBL teams, for both correct and incorrect majority decisions](discordant-trat-more-frequent-temporary-teams.md) — related
-- [Lower self-rated learning climate is associated with a higher probability of voting against the team majority](learning-climate-predicts-discordant-voting.md) — related
+- [Lower self-rated learning climate is associated with a higher probability of voting against the team majority](lower-learning-climate-higher-probability-discordant-vote.md) — related

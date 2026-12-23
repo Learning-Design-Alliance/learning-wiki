@@ -50,5 +50,4 @@ Pearson correlation analysis among 32 students (25 for cortisol) in the mixed-me
 - [A high proportion of physical therapy students showed high trait anxiety before an OSCE, with trait anxiety scores significantly elevated above normative values](osce-students-high-trait-anxiety-elevated.md) — related
 - [Only self-reported, not physiological, indices of math-related state anxiety correlate with both math anxiety and math performance](self-report-not-physiological-state-anxiety-predicts.md) — related
 - [Examination periods are associated with elevated physiological stress and self-reported anxiety](exam-periods-elevated-physiological-stress-anxiety.md) — related
-- [IMIP did not correlate with trait anxiety, MIQ-R imagery ability, or perceived stress level](imip-uncorrelated-with-anxiety-and-imagery-ability.md) — related
 - [Motor imagery temporal congruency (IMIP) remained stable across graded acute-stress conditions in trained police officers](motor-imagery-imip-stable-under-acute-stress-police.md) — related

@@ -13,7 +13,7 @@ generated:
 # Safety
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 201 claims (141 show a difference, 45 mixed, 15 no difference) · 123 studies (33 associational, 25 review, 23 qualitative, 18 causal, 10 quant-synthesis, 10 design, 4 theoretical), `q1`–`q4` · 14 of 123 report an effect size · 201 claims rest on one study
+> **Evidence** · 204 claims (143 show a difference, 46 mixed, 15 no difference) · 125 studies (33 associational, 25 review, 23 qualitative, 20 causal, 10 quant-synthesis, 10 design, 4 theoretical), `q1`–`q4` · 14 of 125 report an effect size · 204 claims rest on one study
 
 ## Description
 Safety here means both being and feeling physically and psychologically secure in the places a learner spends time: home, school or work, the neighbourhood and the wider community. It covers violence and crime, bullying and cyberbullying, and, from adolescence on, a learner's own risk-taking behaviour such as substance use. It matters for learning because a learner who feels safe can focus on the task, while one who feels unsafe tends to miss school and take part less in class, losing learning opportunities. For adults, the LVN adds that learners who had bad experiences of school need to feel safe enough to learn again. It is measured with self-report bullying and victimisation scales, neighbourhood questionnaires and screening tools for risky behaviour. It overlaps with [adverse experiences](adverse-experiences.md), since feeling unsafe can be traumatic, and with [belonging](belonging.md).

@@ -14,7 +14,7 @@ grain_size: lesson
 # Embodied Concept Enactment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (26 for, 2 mixed, 2 against) · 21 studies (7 qualitative, 6 causal, 5 design, 1 review, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 21 report an effect size · 29 claims rest on one study
+> **Evidence** · 26 claims (22 for, 2 mixed, 2 against) · 19 studies (7 qualitative, 6 causal, 4 design, 1 associational, 1 theoretical), `q1`–`q3` · 2 of 19 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

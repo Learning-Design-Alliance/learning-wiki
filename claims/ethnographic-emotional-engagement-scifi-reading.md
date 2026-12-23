@@ -45,7 +45,6 @@ Problems in the article itself, found on checking this page against it: Table 1 
 
 ## Related Claims
 - [Global self-reported STEM attitudes of elementary students remained essentially stable after classroom reading of a digital science fiction story, with no statistically significant change](digital-scifi-story-stable-global-stem-attitudes.md) — related
-- [Classroom observations documented student questioning, peer interaction, and engagement with digital activities during the multimodal sequence](multimodal-classroom-observations-questioning-engagement.md) — related
 - [Ethnographically-oriented methods surface five dimensions of classroom context that text-only transcripts omit, including multimodal communication and relationships](ethnographic-methods-surface-context-transcripts-omit.md) — a broader claim this one bears on
 - [Introducing iPads and screencasting into an urban high school physics class was followed by increased student social status, opportunities for play, and a sense of agency](ipad-inclusion-social-status-play-agency.md) — related
 - [Dimension-level attitude shifts after the science fiction intervention were small and non-significant, including a slight non-significant increase in interest in mathematics](small-non-significant-dimension-shifts-math.md) — related

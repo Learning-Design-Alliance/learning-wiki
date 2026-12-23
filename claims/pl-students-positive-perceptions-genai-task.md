@@ -86,4 +86,3 @@ Descriptive analysis of the PL group’s future-intention items showed “a high
 - [University students who collaborated with generative AI in a digital content contest reported stronger creative problem-solving than those who created content with conventional digital tools](genai-collaboration-enhances-creative-problem-solving.md) — related
 - [Graduate students experienced GenAI-assisted research as supporting originality through new ideas and perspectives](genai-assisted-research-supports-originality.md) — related
 - [IDs use GenAI to brainstorm ideas and overcome creative blocks when drafting content](genai-brainstorm-ideas-creative-blocks.md) — related
-- [Through chatbot interaction, students came to perceive AI as a useful tool for learning, career exploration, and everyday problem-solving, and expressed intentions to use AI in the future](chatbot-use-built-ai-perceptions-and-intentions.md) — related

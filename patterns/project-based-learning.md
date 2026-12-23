@@ -14,7 +14,7 @@ grain_size: unit
 # Project-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 35 claims (24 for, 11 mixed) · 29 studies (13 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 6 of 29 report an effect size · 33 claims rest on one study
+> **Evidence** · 32 claims (23 for, 9 mixed) · 29 studies (13 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 7 of 29 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 

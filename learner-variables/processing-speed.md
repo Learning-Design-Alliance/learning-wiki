@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 154 claims (90 show a difference, 40 mixed, 24 no difference) · 114 studies (55 causal, 35 associational, 15 quant-synthesis, 6 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 41 of 114 report an effect size · 151 claims rest on one study
+> **Evidence** · 156 claims (92 show a difference, 40 mixed, 24 no difference) · 115 studies (56 causal, 35 associational, 15 quant-synthesis, 6 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 42 of 115 report an effect size · 153 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).

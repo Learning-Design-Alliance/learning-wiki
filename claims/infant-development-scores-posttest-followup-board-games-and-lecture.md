@@ -67,4 +67,3 @@ Within-group post hoc tests for the lecture group. Here too "no significant diff
 - [Board Games Vs Lecture Infant Development Knowledge Psychology Students](board-games-vs-lecture-infant-development-knowledge-psychology-students.md)
 - [Knowledge scores relapsed significantly from immediately after the intervention to one-month follow-up in both groups, with a significantly greater reduction in the lecture group.](knowledge-relapse-t2-to-t3-greater-in-lecture-group.md) — reports the opposite
 - [A board-game gamification intervention produced significantly greater one-month AMR knowledge retention than a conventional lecture covering the same information.](board-game-better-amr-retention-than-lecture.md) — related
-- [Psychology students taught infant milestones by lecture describe rushed sessions and fatigue from memorising](lecture-taught-students-report-rushed-sessions-memorising-fatigue.md) — related

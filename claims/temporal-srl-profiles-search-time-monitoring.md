@@ -45,9 +45,6 @@ Clustering analysis (RQ1) of multivariate DTW distances over 15 consecutive 3-mi
 
 
 ## Related Claims
-- [The two temporal profiles differed in internal regulatory organization: Search-Oriented Regulators showed repeated searching while Time-Monitoring Regulators showed recurrent searching and time-monitoring motifs](srl-profile-motif-organization.md) — a narrower finding that bears on this claim
 - [Aggregate-only representations of the same regulatory processes did not recover the same learner grouping as the segmented temporal representation, though aggregate features predicted profile labels above chance](temporal-versus-aggregate-srl-representation.md) — related
 - [The identified temporal profiles were sensitive to sample perturbation and temporal granularity, so individual profile assignments should not be treated as stable](temporal-srl-profiles-sensitive-to-granularity.md) — related
-- [Between-profile differences in writing-related task production were small, indicating temporal SRL patterns were not primarily reducible to writing quantity](writing-production-small-across-srl-profiles.md) — related
 - [Trace data can capture the temporal progress of regulation as learners engage in learning tasks over time](trace-data-capture-temporal-regulation.md) — a broader claim this one bears on
-- [Profile membership was not explained by overall scaffold exposure and showed only a small association with country or task language, appearing in all countries](srl-profiles-not-explained-by-scaffold-exposure.md) — related

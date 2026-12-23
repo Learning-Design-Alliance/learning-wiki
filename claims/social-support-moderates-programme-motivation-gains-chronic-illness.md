@@ -50,5 +50,4 @@ Moderation analysis in the same trial: "Teacher support (β = 1.20, t = 4.1, p <
 ## Related Claims
 - [University students with chronic illness report higher learning motivation and lower academic stress after a combined support programme than under standard support](combined-support-programme-motivation-stress-chronically-ill-students.md) — related
 - [University students with chronic illness report less depression and anxiety and higher self-esteem after a combined counselling, health education and academic support programme than under standard support](combined-support-programme-self-reported-mental-health-chronically-ill-students.md) — related
-- [Mental health accounts for only a small part of a support programme's association with learning motivation among chronically ill university students](mental-health-small-mediator-support-programme-motivation-chronic-illness.md) — related
 - [Motivation gains from a combined support programme differ in size between university students with diabetes, epilepsy and asthma](support-programme-motivation-gains-by-chronic-illness-type.md) — related

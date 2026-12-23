@@ -14,7 +14,7 @@ grain_size: lesson
 # Generate-Compare-Revise Cycles
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 29 claims (11 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 6 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 28 claims (10 for, 14 mixed, 4 against) · 25 studies (12 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), `q1`–`q4` · 4 of 25 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

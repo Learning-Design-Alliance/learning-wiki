@@ -2,7 +2,7 @@
 
 What published meta-analyses report, side by side, for each teaching or learning approach. Every number is on the claim page it links to, as the review prints it. **Nothing here is averaged or converted.**
 
-**967 estimates** from **447 meta-analyses** across 45 approaches; 552 of them with a confidence interval on the claim page.
+**971 estimates** from **450 meta-analyses** across 45 approaches; 554 of them with a confidence interval on the claim page.
 
 ## How to read this
 
@@ -41,7 +41,7 @@ Of the estimates with an interval, how many favour the approach, how many are un
 | [Mindfulness and wellbeing programmes](#mindfulness-and-wellbeing-programmes) | 4 | 11 | 4 | 1 | 0 | 6 |
 | [Mobile learning](#mobile-learning) | 6 | 10 | 4 | 1 | 0 | 5 |
 | [Motivation, mindset and autonomy support](#motivation-mindset-and-autonomy-support) | 5 | 5 | 2 | 0 | 0 | 3 |
-| [Multimedia and video design](#multimedia-and-video-design) | 9 | 20 | 13 | 1 | 0 | 6 |
+| [Multimedia and video design](#multimedia-and-video-design) | 10 | 21 | 14 | 1 | 0 | 6 |
 | [Online and blended learning](#online-and-blended-learning) | 16 | 49 | 23 | 15 | 0 | 11 |
 | [Other educational technology](#other-educational-technology) | 27 | 47 | 15 | 8 | 0 | 24 |
 | [Peer and self-assessment](#peer-and-self-assessment) | 3 | 5 | 1 | 0 | 0 | 4 |
@@ -52,7 +52,7 @@ Of the estimates with an interval, how many favour the approach, how many are un
 | [Reading instruction](#reading-instruction) | 27 | 45 | 12 | 2 | 0 | 31 |
 | [Retrieval practice and testing](#retrieval-practice-and-testing) | 4 | 4 | 2 | 0 | 0 | 2 |
 | [Scaffolding and guidance](#scaffolding-and-guidance) | 6 | 9 | 4 | 0 | 0 | 5 |
-| [Science and STEM instruction](#science-and-stem-instruction) | 2 | 5 | 1 | 0 | 0 | 4 |
+| [Science and STEM instruction](#science-and-stem-instruction) | 3 | 7 | 2 | 0 | 0 | 5 |
 | [Self-explanation](#self-explanation) | 1 | 1 | 0 | 0 | 0 | 1 |
 | [Simulation (mannequin, patient or computer)](#simulation-mannequin-patient-or-computer) | 19 | 56 | 30 | 12 | 0 | 14 |
 | [Social and emotional learning](#social-and-emotional-learning) | 10 | 20 | 7 | 1 | 0 | 12 |
@@ -64,7 +64,7 @@ Of the estimates with an interval, how many favour the approach, how many are un
 | [Vocabulary and second-language instruction](#vocabulary-and-second-language-instruction) | 8 | 11 | 2 | 2 | 0 | 7 |
 | [Worked examples](#worked-examples) | 1 | 1 | 0 | 0 | 0 | 1 |
 | [Writing instruction](#writing-instruction) | 9 | 10 | 1 | 0 | 0 | 9 |
-| [Other approaches](#other-approaches) | 73 | 140 | 52 | 9 | 0 | 79 |
+| [Other approaches](#other-approaches) | 74 | 141 | 52 | 9 | 0 | 80 |
 
 Where lower is better (anxiety, errors, time), a negative effect is counted as favouring the approach; the tables below keep the printed sign.
 
@@ -501,6 +501,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Learning outcomes combined | no treatment or waiting list | *d* = 0.38 (no interval) | – | [Clear Structure Improves Learning](claims/clear-structure-improves-learning.md) | Alpizar 2020 |
 | Learning outcomes combined | another active method | *g* = 0.63 (no interval) | 58 | [Cognitive Load Reduction Improves Learning](claims/cognitive-load-reduction-improves-learning.md) | Schroeder 2018 |
 | Learning outcomes combined | another active method | *g* = 0.63 (0.55 to 0.71) | 58 | [Presenting related material contiguously in space and time yields large learning benefits](claims/contiguity-spatial-temporal-large-learning-benefits.md) | Noetel 2022 |
+| Learning outcomes combined | another active method | *d* = 0.38 (0.27 to 0.50) | – | [Across 86 comparisons, spoken text with pictures has a small advantage over printed text with pictures, which falls further…](claims/spoken-over-printed-text-with-pictures-small-effect-86-comparisons.md) | Reinwein 2011 |
 | Learning outcomes combined | another active method | *g* = 0.15 (0.08 to 0.22) | 57 | [Verbal redundancy (spoken–written presentation) yields a small overall learning benefit with large between-study heterogeneity](claims/verbal-redundancy-small-overall-effect.md) | Adesope 2012 |
 | Learning outcomes combined | not stated on the page | *g* = 0.74 (0.67 to 0.82) | 46 | [Presenting related material contiguously in space and time yields large learning benefits](claims/contiguity-spatial-temporal-large-learning-benefits.md) | Noetel 2022 |
 | Learning outcomes combined | not stated on the page | *g* = 0.38 (0.27 to 0.49) | 808 | [Cognitive Overload Degrades Learning](claims/cognitive-overload-degrades-learning.md) | Noetel 2022 |
@@ -865,6 +866,8 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Skills or performance | not stated on the page | *g* = 0.81 (0.22 to 1.41) | – | [STEM-based interventions show a positive pooled effect on soft skills development (Hedges' g = 0.813)](claims/stem-meta-analysis-pooled-effect-soft-skills.md) | Rizakhojayeva G 2025 |
 | Critical thinking, problem solving or creativity | see the claim page | *d* = 1.02 (no interval) | 16 | [STEM enactment in Asia has a large effect on students' higher-order thinking skills (d = 1.02)](claims/stem-asia-large-hots-effect-102.md) | Bevo Wahono 2020 |
 | Motivation, attitudes or satisfaction | not stated on the page | *d* = 0.49 (no interval) | 14 | [STEM enactment in Asia has a medium effect on students' motivation (d = 0.49)](claims/stem-asia-medium-motivation-effect-049.md) | Bevo Wahono 2020 |
+| Learning outcomes combined | not stated on the page | *d* = 1.28 (0.97 to 1.58) | 15 | [A meta-analysis of 15 STEM- and applied-oriented studies pooled a large positive effect (d = 1.28), but several studies did…](claims/rutherford-vr-stem-meta-analysis-d128.md) | Kurbanbekov B 2026 |
+| Learning outcomes combined | not stated on the page | *d* = 1.28 (no interval) | 15 | [A meta-analysis of 15 STEM- and applied-oriented studies pooled a large positive effect (d = 1.28), but several studies did…](claims/rutherford-vr-stem-meta-analysis-d128.md) | Kurbanbekov B 2026 |
 | Learning outcomes combined | not stated on the page | ES = 0.69 (no interval) | 54 | [STEM enactment in Asia improves students' learning outcomes with a medium overall effect size of 0.69](claims/stem-asia-medium-overall-effect-069.md) | Bevo Wahono 2020 |
 
 ## Self-explanation
@@ -1247,8 +1250,9 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Behaviour or engagement (lower is better) | not stated on the page | *g* = −0.34 (no interval) | – | [Classroom structure interventions produce significant positive average effects on achievement and engagement and reduce…](claims/classroom-structure-intervention-average-effects.md) | Patall 2023 |
 | Learning outcomes combined | usual or lecture-based teaching | SMD = 2.91 (1.74 to 4.07) † | 11 | [CBL significantly increases comprehensive ability scores compared with LBL (SMD=2.91)](claims/cbl-increases-comprehensive-ability-scores.md) | Dong Haitao 2022 |
 | Learning outcomes combined | usual or lecture-based teaching | SMD = 1.25 (0.83 to 1.66) | 27 | [Early clinical exposure significantly improves dental students' overall competency compared with traditional teaching (SMD =…](claims/ece-improves-dental-student-competency-meta.md) | Pang Xuefei 2026 |
-| Learning outcomes combined | usual or lecture-based teaching | SMD = 1.22 (0.85 to 1.59) | 19 | [BOPPPS teaching significantly improves comprehensive ability scores compared with LBL (SMD 1.22)](claims/boppps-improves-comprehensive-ability-scores-vs-lbl.md) | Ma X 2022 |
+| Learning outcomes combined | usual or lecture-based teaching | SMD = 1.22 (0.85 to 1.59) | 19 | [In Chinese medical education, students taught with BOPPPS scored significantly higher on comprehensive ability than students…](claims/boppps-improves-comprehensive-ability-scores-vs-lbl.md) | Ma X 2022 |
 | Learning outcomes combined | mixed controls | *d* = 0.50 (0.44 to 0.56) | – | [Presenting multiple cases from different perspectives supports transfer in ill-structured domains](claims/cognitive-flexibility-theory-multiple-cases.md) | Alfieri 2013 |
+| Learning outcomes combined | not stated on the page | ES = 1.55 (no interval) | 17 | [A meta-analysis of 17 articles reports a very large but highly heterogeneous average effect of constructivist learning models…](claims/constructivist-learning-models-pooled-effect-1-548-heterogeneous.md) | Tanjung 2023 |
 | Learning outcomes combined / Other | not stated on the page | SMD = 1.37 (0.92 to 1.82) | 12 | [IPE intervention shows statistically significant effectiveness in healthcare with a pooled standardized mean difference of 1.37](claims/ipe-intervention-statistically-significant-effectiveness-pooled-smd-1-37.md) | Guraya Salman Yousuf 2018 |
 | Learning outcomes combined | not stated on the page | ES = 0.78 (no interval) | 21 | [Constructivist learning models have a medium-level overall effect (ES=.78) on K-12 student outcomes across 19 meta-analyses](claims/clm-medium-overall-effect-second-order-meta-analysis.md) | Demir 2022 |
 | Learning outcomes combined | not stated on the page | *g* = 0.52 (no interval) | 75 | [RCR courses produce a pooled mean effect of g = 0.52, with knowledge (0.64) and behavior (0.69) outcomes showing larger…](claims/rcr-training-pooled-main-effects.md) | Johannes Katsarov 2021 |
@@ -1262,6 +1266,6 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 
 ## What is left out
 
-2458 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 394 they labelled differently; 16 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
+2475 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 394 they labelled differently; 17 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
 
 *Generated by `scripts/build_pooled_estimates.py`; do not edit by hand.*

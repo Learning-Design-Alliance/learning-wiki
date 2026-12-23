@@ -47,4 +47,3 @@ Within the active-play group of the fMRI experiment, analyses of enemy kills and
 
 ## Related Claims
 - [Active Serious Game Play Activates Reward Circuits More Than Watching](active-serious-game-play-activates-reward-circuits-more-than-watching.md)
-- [Among people playing a cancer-education game, a stronger parahippocampal response at game onset goes with rating chemotherapy as more important](parahippocampal-response-game-onset-correlates-chemotherapy-attitudes.md) — related

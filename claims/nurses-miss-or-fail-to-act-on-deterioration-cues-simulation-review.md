@@ -47,6 +47,5 @@ Scoping review, narrative synthesis of simulated deterioration studies: "nurses 
 
 ## Related Claims
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — related
-- [Learners rated RCDP-based simulations highly acceptable and educationally valuable, with most reporting positive impact on task ability, rotation objectives, and comfort managing deteriorating patients](rcdp-high-acceptability-perceived-impact.md) — related
 - [During a 4-week ICU rotation with weekly RCDP simulations, 43% of assessed learners (10 of 23) completed ≥80% of targeted key clinical tasks, missing the pre-set target of ≥80% of learners](rcdp-icu-43-percent-reach-80-percent-target.md) — related
 - [When ethics games lack explicit cues distinguishing ethical from unethical choices, some players fail to recognize the intended dilemma and the games risk encouraging unethical behavior](missing-ethical-cues-risk-unethical-play.md) — related

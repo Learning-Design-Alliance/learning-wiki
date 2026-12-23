@@ -13,7 +13,7 @@ generated:
 # Phonological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 168 claims (103 show a difference, 27 mixed, 38 no difference) · 110 studies (52 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 34 of 110 report an effect size · 163 claims rest on one study
+> **Evidence** · 172 claims (106 show a difference, 27 mixed, 39 no difference) · 111 studies (53 causal, 32 associational, 12 quant-synthesis, 10 review, 2 design, 2 theoretical), `q1`–`q4` · 34 of 111 report an effect size · 167 claims rest on one study
 
 ## Description
 Phonological awareness is the ability to hear and manipulate the sound structure of spoken words: recognising rhymes, splitting words into syllables and individual sounds (phonemes), and blending sounds into words. The broader term phonological processing, which this page also covers, includes detecting and handling speech sounds rapidly in both spoken and written words and holding sound information briefly in memory. These skills are measured with tasks such as rhyming, blending (combining separate sounds into a word), elision (saying what remains when a sound is removed) and phoneme manipulation.

@@ -44,4 +44,3 @@ Problems in the article itself, found on checking this page against it: Table 5:
 
 ## Related Claims
 - [The control group showed a closely similar priority pattern, so the attitudinal inversion may not be specific to VR instruction](control-group-similar-priority-pattern.md) — related
-- [Among five career-and-attitude criteria, students taught oracy in VR weighted willingness to recommend immersive learning second (0.266 to 0.274), behind attitude change](peer-recommendation-second-highest-criterion.md) — related

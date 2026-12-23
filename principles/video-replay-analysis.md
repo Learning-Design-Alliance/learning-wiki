@@ -30,7 +30,7 @@ sources:
 # Video Replay Analysis
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (29 for, 12 mixed) · 40 studies (11 qualitative, 8 causal, 6 quant-synthesis, 6 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 6 of 40 report an effect size · 37 claims rest on one study
+> **Evidence** · 40 claims (29 for, 11 mixed) · 40 studies (11 qualitative, 8 causal, 6 quant-synthesis, 6 review, 4 design, 3 theoretical, 2 associational), `q1`–`q4` · 6 of 40 report an effect size · 36 claims rest on one study
 
 ## Conditional relationship
 

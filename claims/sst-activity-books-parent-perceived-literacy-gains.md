@@ -47,4 +47,3 @@ Parent-rated literacy items (listening, speaking, reading, writing) from the sam
 - [The home literacy–vocabulary and home literacy–word adaptation relations persist after controlling for parental reading skill and parental perception of the child's reading skill](literacy-practices-robust-to-parental-skill-controls.md) — related
 - [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — related
 - [Parents' self-rated empowerment rose over six weeks of using sustained shared thinking activity books with their children aged 4–6, and stayed high three months later](sst-activity-books-increase-parental-empowerment.md) — related
-- [Parents' self-reported open reflections after the intervention described six themes, including increased family interaction and better communication](parental-reflections-six-benefit-themes.md) — related

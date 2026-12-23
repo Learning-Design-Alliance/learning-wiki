@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: Printed 
 - [Formal integration policies coexist with three classroom-level implementation patterns that maintain educational silos in CIPE institutions](three-silo-maintaining-implementation-patterns.md) — related
 - [Sustained pre-implementation faculty development correlates with higher integration quality in teaching-focused institutions](faculty-development-hours-integration-quality.md) — related
 - [Faculty confidence in guiding student AI use rose markedly after the six-week institute, with high-confidence responses increasing from 0% to 60%](ubridge-confidence-gains-pre-post.md) — related
-- [Silo manifestations vary by institutional type, and newly established interdisciplinary programs show markedly higher integration quality than traditional programs](institutional-variation-silo-null-instances.md) — related

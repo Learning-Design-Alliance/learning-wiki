@@ -14,7 +14,7 @@ grain_size: lesson
 # Human-Gated AI Collaboration
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (18 for, 14 mixed) · 23 studies (10 causal, 3 qualitative, 3 design, 3 theoretical, 2 review, 2 associational), `q1`–`q4` · 5 of 23 report an effect size · 31 claims rest on one study
+> **Evidence** · 34 claims (20 for, 14 mixed) · 25 studies (9 causal, 5 design, 3 review, 3 qualitative, 3 theoretical, 2 associational), `q1`–`q4` · 6 of 25 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 

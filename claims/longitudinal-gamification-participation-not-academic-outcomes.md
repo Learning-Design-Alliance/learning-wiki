@@ -45,4 +45,3 @@ This is the article's account, in its Discussion, of a longitudinal study (Svanb
 
 
 ## Related Claims
-- [Iterative refinement across ten academic cycles targeted scenario fidelity, debriefing structure, and CR alignment, without an evaluation of outcomes](iterative-refinement-ten-academic-cycles.md) — related

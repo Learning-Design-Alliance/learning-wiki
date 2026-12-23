@@ -24,7 +24,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In coded survey responses not matched across timepoints, reports of AI-guided step-by-step workflows nearly tripled (7 to 20), concept explanation requests more than doubled (12 to 28), and markers of sophistication — prompt constraint setting (8 to 15), explicit skepticism (4 to 11), and diagram-interpretation awareness (1 to 8) — all grew. [→ Shuang Geng 2026](#shuang-geng-2026)

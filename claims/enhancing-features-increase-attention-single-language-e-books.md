@@ -9,7 +9,6 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2019
-source_checked: 2026-12-23
 sources:
   - id: yow-2019
     resource: "https://doi.org/10.1177/2332858419878126"

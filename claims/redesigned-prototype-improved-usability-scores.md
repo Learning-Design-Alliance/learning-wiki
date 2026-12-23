@@ -50,5 +50,4 @@ Final quantitative usability evaluation of the proposed prototype in the same te
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
 - [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
 - [Applying User Centered Design to the MTsN 33 Jakarta e-learning website raised the average SUS score from 48.71 (Not Acceptable, Poor) to 82.00 (Acceptable, Excellent)](ucd-redesign-sus-improvement-mtsn33-elearning.md) — related
-- [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
 - [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related

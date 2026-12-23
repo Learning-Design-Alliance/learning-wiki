@@ -45,5 +45,4 @@ Cross-sectional observational analysis of discovery-cohort strokes (50 participa
 
 
 ## Related Claims
-- [Experts show anticipatory regulation: earlier grip stabilization and drive peaks before impact](expertise-anticipatory-regulation.md) — related
 - [Spatiotemporal coordination follows a non-monotonic acquire–refine pattern across proficiency levels](acquire-refine-spatiotemporal-coordination.md) — related

@@ -64,7 +64,7 @@ This meta-analysis covered 39 classroom (not laboratory) studies from 1980 onwar
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does working jointly on a task raise achievement over working alone or instruction without group work?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **27 distinct studies** (7 review, 5 quant-synthesis, 5 causal, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4`, 5 of 27 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does small-group work beat working alone, and how should groups be set up?* This table gathers the studies behind this claim and the 19 narrower claims that bear on it: **27 distinct studies** (7 review, 5 quant-synthesis, 5 causal, 4 qualitative, 3 design, 3 theoretical), `q1`–`q4`, 5 of 27 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|

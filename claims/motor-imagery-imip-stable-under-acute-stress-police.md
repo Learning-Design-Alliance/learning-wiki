@@ -45,7 +45,6 @@ Repeated-measures experiment with 14 police officers performing and imagining a 
 Problems in the article itself, found on checking this page against it: Printed F values and partial eta squared do not agree: modality F(1,13) = 66.35 gives .84, not .37; F(1,13) = 144.8 gives .92, not .53; stress F(2,26) = 0.51 gives p of about .61, not .95. The claims kept rest on the non-significant IMIP result, F(2,26) = 0.43 (p of about .66, printed .71; .032, printed .026), whose conclusion does not change.
 
 ## Related Claims
-- [IMIP did not correlate with trait anxiety, MIQ-R imagery ability, or perceived stress level](imip-uncorrelated-with-anxiety-and-imagery-ability.md) — related
 - No learning or adaptation effects across trials within sessions for executed or imagined movements — related
 - [Frontal theta activity differed significantly between easy and hard VR shooting difficulty levels in trained police officers](frontal-theta-easy-hard-difficulty-vr-shooting.md) — related
 - [Imagery is multicomponential and its generation and maintenance latencies are problematic for temporally paced skilled sport behavior](imagery-generation-maintenance-latencies-problematic.md) — related

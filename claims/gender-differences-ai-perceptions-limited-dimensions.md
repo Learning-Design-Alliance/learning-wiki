@@ -62,4 +62,3 @@ Independent-samples t-tests in the quantitative phase (N = 302) compared percept
 - [Nursing students score higher on SOC meaningfulness than medical students; male students score higher on meaningfulness than female students](meaningfulness-subscale-group-differences.md) — related
 - [Males reported a significantly higher post-session belief than females that chatbots can improve learning, with a large effect size.](gender-difference-improve-learning-perception.md) — related
 - [At baseline, female nursing students scored higher than male students on attitudes towards communication and the informative communication dimension](baseline-gender-differences-communication-attitudes.md) — related
-- [Perceptions of AI-supported learning were highly similar across genders (overall M = 3.25 for females, M = 3.22 for males)](ai-perceptions-similar-across-genders.md) — related

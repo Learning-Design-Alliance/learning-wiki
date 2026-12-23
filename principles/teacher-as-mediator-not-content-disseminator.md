@@ -68,7 +68,7 @@ sources:
 # Educators should act as mediators and facilitators of learning rather than content disseminators
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 59 claims (39 for, 19 mixed, 1 against) · 58 studies (12 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 58 report an effect size · 54 claims rest on one study
+> **Evidence** · 60 claims (39 for, 20 mixed, 1 against) · 59 studies (13 causal, 11 qualitative, 11 theoretical, 10 review, 9 quant-synthesis, 3 associational, 2 design), `q1`–`q4` · 7 of 59 report an effect size · 55 claims rest on one study
 
 ## Conditional relationship
 

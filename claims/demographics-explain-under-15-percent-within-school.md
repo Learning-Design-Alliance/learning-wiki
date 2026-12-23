@@ -53,4 +53,3 @@ R2 estimation from conditional two- and three-level hierarchical models with stu
 - [Between-school differences and covariate-explained variance vary widely across countries and educational outcomes](design-parameters-vary-widely-across-countries-outcomes.md) — related
 - [Sociodemographic covariates explain outcome variance at both student and school levels in PISA data](sociodemographic-covariates-explain-l1-l2-variance.md) — related
 - [Sociodemographic covariates are powerful predictors at classroom and school levels (medians R²L2 = .55, R²L3 = .85) but considerably less effective at the student level (median .04)](sociodemographic-r2-by-level-germany.md) — related
-- [Gross explanatory power of family social capital for reading literacy varies widely across economies and is mostly lower than that of demographic factors](fsc-gross-explanatory-power-model-02.md) — related

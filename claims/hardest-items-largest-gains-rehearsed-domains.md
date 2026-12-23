@@ -69,4 +69,3 @@ Descriptive item-level result in the same quasi-experiment: Q2 correct-answer ra
 - [Procedural IPC items respond more to short simulation training than conceptual items, with the sterile field item weakest post-workshop](differential-item-responsiveness-ipc-training.md) — related
 - [Retention differs by content: organ-system knowledge is better retained than general knowledge, and abnormal-process items improved while normal-process items declined](content-type-differences-retention.md) — related
 - [Undergraduate medical students scored substantially higher on a mass casualty knowledge test six months after a two-hour MassCas tabletop session than before it (d = 1.19), with no comparison group](masscas-tabletop-6month-knowledge-gain.md) — related
-- [The largest knowledge gains occurred in the personal and environmental influences domain of physical literacy](largest-gains-personal-environmental-domain.md) — related

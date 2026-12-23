@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 385 claims (248 show a difference, 81 mixed, 56 no difference) · 275 studies (121 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 77 of 275 report an effect size · 376 claims rest on one study
+> **Evidence** · 394 claims (257 show a difference, 81 mixed, 56 no difference) · 280 studies (125 causal, 54 review, 50 associational, 21 quant-synthesis, 18 qualitative, 7 design, 5 theoretical), `q1`–`q4` · 80 of 280 report an effect size · 385 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.

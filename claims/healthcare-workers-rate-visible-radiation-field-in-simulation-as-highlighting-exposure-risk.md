@@ -45,5 +45,4 @@ Post-simulation questionnaire from nine healthcare workers, with no comparison g
 
 
 ## Related Claims
-- [Over Half Of Healthcare Workers Feel More Confident About Radiation Risk After Xr Simulation](over-half-of-healthcare-workers-feel-more-confident-about-radiation-risk-after-xr-simulation.md)
 - [Healthcare Workers Disagree On Xr Simulation Value For Learning The Surgical Procedure](healthcare-workers-disagree-on-xr-simulation-value-for-learning-the-surgical-procedure.md)

@@ -53,4 +53,3 @@ The review's evidence-gaps section (RQ6) states that "Priorities include longitu
 - [Comprehensive data linking simulation training to patient outcomes, complication rates, and long-term skill retention are lacking](simulation-skill-transfer-outcomes-lacking.md) — related
 - [The framework carries stated limitations: no empirical evidence yet and an equity risk from elaborate natural-language prompting](epistemic-prompting-limitations-equity.md) — a narrower finding that bears on this claim
 - [The authors report that empirical effectiveness data for the Gudeg-based model are not yet available](gudeg-model-effectiveness-data-missing.md) — a narrower finding that bears on this claim
-- [A bibliometric review of 223 articles concludes that virtual simulation teaching has been evaluated for short-term effects but lacks empirical studies of long-term effects](virtual-simulation-education-research-lacks-long-term-effects.md) — related

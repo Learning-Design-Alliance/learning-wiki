@@ -14,7 +14,7 @@ grain_size: lesson
 # Structured Creative Drama Session Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 25 claims (16 for, 9 mixed) · 12 studies (5 causal, 4 quant-synthesis, 3 qualitative), `q2`–`q3` · 2 of 12 report an effect size · 25 claims rest on one study
+> **Evidence** · 26 claims (17 for, 9 mixed) · 13 studies (6 causal, 4 quant-synthesis, 3 qualitative), `q2`–`q3` · 2 of 13 report an effect size · 26 claims rest on one study
 
 ## Description and scope
 

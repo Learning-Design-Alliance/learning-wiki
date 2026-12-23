@@ -45,7 +45,6 @@ Free-text feedback from the student questionnaire: "the animations are overly ar
 
 
 ## Related Claims
-- [Presence Ratings Near Neutral In Vr Role Play With Simulated Audience](presence-ratings-near-neutral-in-vr-role-play-with-simulated-audience.md)
 - [Students judge conventional simulation training unrealistic, confined to pre-established scenario behaviors, and variable in effectiveness across instructors](conventional-simulation-unrealistic-instructor-variability.md) — a broader claim this one bears on
 - [VR communication training faces challenges of scenario realism, lack of clinical urgency in virtual characters, and language barriers](vr-communication-training-challenges-realism-urgency-language.md) — a broader claim this one bears on
 - [Master's students who presented to a disruptive simulated audience in VR rate the role-play as having helped them train communication skills](students-rate-vr-hostile-audience-role-play-helpful-for-communication-skills.md) — related

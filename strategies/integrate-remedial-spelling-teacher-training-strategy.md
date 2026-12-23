@@ -17,7 +17,7 @@ sources:
 # Integrate structured remedial spelling programs with teacher training and routine formative assessment for students with learning disabilities
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 1 of 2 report an effect size · 4 claims rest on one study
+> **Evidence** · 4 claims (4 for) · 2 studies (2 causal), `q3` · 2 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 Based on the trial's results, the article recommends that remedial spelling programs be incorporated into regular schooling for students with learning disabilities: "The findings support integrating remedial spelling programs into the regular curriculum for students with learning disabilities." It further states that "Teacher training in explicit phonological, orthographic, and morphological instruction, as well as routine formative assessment, is essential for sustaining these gains." Educators need professional development in systematic, multisensory spelling instruction with error analysis, and administrators should allocate time and resources.

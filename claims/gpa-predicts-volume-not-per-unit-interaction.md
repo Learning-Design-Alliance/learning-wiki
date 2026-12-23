@@ -49,4 +49,3 @@ Covariate analysis within the ANCOVA model (n = 177). GPA effects on aggregate-v
 - [Concept-map scaffolding produced deeper GenAI interaction: longer question chains, longer questions, and longer sessions after GPA adjustment](concept-map-deeper-genai-interaction.md) — related
 - [Treatment dyads exchanged more words per message and spent more time on chat than control dyads](clair-dyads-higher-chat-activity.md) — related
 - [Prior GPA correlates significantly with study volume (r = 0.132±0.013) while math test score does not, so a GPAO baseline washes out over half of the measurable study benefit (0.28±0.07 vs 0.77 grade points)](gpao-correlates-with-study-washes-out-gains.md) — related
-- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related

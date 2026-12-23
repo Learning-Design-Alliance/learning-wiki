@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The PLEY intervention produced no effect on any fundamental movement skill variable measured by the TGMD-3, while all FMS variables increased across baseline, 3-month and 6-month time points in both intervention and control children. [→ Caldwell HAT 2023](#caldwell-hat-2023)

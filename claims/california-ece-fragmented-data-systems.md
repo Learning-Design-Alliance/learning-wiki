@@ -52,4 +52,3 @@ Report's data systems section, from county interviews and document review, finds
 - [Fragmented data systems made intervention planning slow and burdensome, with educators spending 2-3 hours building a single student intervention plan](fragmented-data-systems-slow-intervention-planning.md) — related
 - [Insufficient data systems, LCFF funding limits, transportation barriers, and child welfare capacity constraints impede coordinated support for students in foster care](foster-care-coordination-challenges.md) — related
 - [Inconsistent terminology across agencies and restrictive data-sharing rules are central barriers to identifying and serving highly mobile youth in both states](terminology-and-data-sharing-barriers-hmy.md) — related
-- [Teachers and administrators reported across all seven POSDCORB dimensions that current ECPE training lacks planning, coordination, funding, and feedback systems](teacher-administrator-perspective-gaps.md) — related

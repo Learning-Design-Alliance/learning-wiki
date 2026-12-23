@@ -49,4 +49,3 @@ A cross-level interaction in the cluster-randomised trial showed Black students 
 
 ## Related Claims
 - [Fast Family Program No Overall Effect School Mobility](fast-family-program-no-overall-effect-school-mobility.md)
-- [Parent Networks Associated With Lower School Mobility Fast Trial](parent-networks-associated-with-lower-school-mobility-fast-trial.md)

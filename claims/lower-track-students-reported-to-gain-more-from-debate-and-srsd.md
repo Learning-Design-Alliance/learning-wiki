@@ -46,6 +46,5 @@ Authors' reading of descriptive means in the non-randomised study: "students fro
 
 
 ## Related Claims
-- [Higher Track Ninth Graders Write Better Rated Arguments](higher-track-ninth-graders-write-better-rated-arguments.md)
 - [Whether debating comes before or after SRSD writing lessons makes no significant difference to ninth graders' argumentative text quality](debate-before-or-after-srsd-no-difference-in-text-quality.md) — related
 - [Combined debating and SRSD lessons show no significant advantage over regular lessons in the statistical test of ninth graders' argumentative text quality, though quality rises over time](debate-plus-srsd-no-significant-group-by-time-effect-on-writing.md) — related

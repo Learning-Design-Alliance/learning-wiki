@@ -49,6 +49,5 @@ Problems in the article itself, found on checking this page against it: The DIBE
 - [Reading and Language](../learner-variables/reading-and-language.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Parents said the Literacy Packs made them more confident and involved in at-home reading practice, and participants valued the QR-code video lessons in both languages](jrr-packs-parent-confidence-home-practice.md) — related
 - [Parent Involvement Improves Early Reading](parent-involvement-improves-early-reading.md) — a broader claim this one bears on
 - [Non-academic student supports, including social-emotional learning strategies and parent and family outreach, are positively associated with early literacy intervention effects on alphabetics outcomes](non-academic-supports-positively-associated-alphabetics.md) — a broader claim this one bears on

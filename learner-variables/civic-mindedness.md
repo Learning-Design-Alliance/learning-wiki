@@ -13,7 +13,7 @@ generated:
 # Civic Mindedness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 71 claims (51 show a difference, 9 mixed, 11 no difference) · 42 studies (25 causal, 7 associational, 3 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 13 of 42 report an effect size · 67 claims rest on one study
+> **Evidence** · 83 claims (62 show a difference, 9 mixed, 12 no difference) · 47 studies (28 causal, 8 associational, 4 review, 3 qualitative, 3 theoretical, 1 quant-synthesis), `q1`–`q4` · 16 of 47 report an effect size · 79 claims rest on one study
 
 ## Description
 Civic mindedness is a learner's orientation toward their community: seeing themselves as someone who can contribute, being informed about and attentive to the needs and goals of others (including needs that differ from their own), and joining with others to pursue shared aims. It includes thinking critically about civic content and social movements and about the democratic systems that govern communities, including the inequities those systems can produce and how they might be addressed. Prosocial behaviour, acting with others in mind, is described as one of its foundations. It is measured with sets of civic-outcome instruments for elementary classrooms (knowledge, thinking, dispositions and participation) and with critical-consciousness scales for older adolescents and adults.

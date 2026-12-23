@@ -48,7 +48,6 @@ Free-text feedback after the VR session: students "reported higher levels of psy
 - [Safety](../learner-variables/safety.md) — outcome: measured as an outcome of the instruction studied
 
 ## Related Claims
-- [Students' presence ratings are close to neutral after a VR role-play with a simulated lecture audience](presence-ratings-near-neutral-in-vr-role-play-with-simulated-audience.md) — related
 - [Fear of embarrassment and lack of psychological safety reduce nursing students' participation and retention in active learning activities](psychological-safety-barrier-active-learning-nursing.md) — related
 - [Clinical simulation is perceived as a safe environment that allows learning from mistakes without risk to patients](simulation-safe-environment-learning-from-errors.md) — a broader claim this one bears on
 - [Students experience the AI-simulated patient as a psychologically safe environment that lets them practise challenging communication skills more freely than with real patients](ai-simulation-safe-practice-environment.md) — related

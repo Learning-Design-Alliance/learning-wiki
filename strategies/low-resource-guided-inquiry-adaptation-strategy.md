@@ -17,7 +17,7 @@ sources:
 # Adapt guided inquiry laboratory instruction to resource-limited settings using locally available materials, virtual labs, and teacher training
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 7 claims (7 for) · 3 studies (1 causal, 1 design, 1 theoretical), `q1`–`q2` · 0 of 3 report an effect size · 7 claims rest on one study
+> **Evidence** · 6 claims (6 for) · 2 studies (1 causal, 1 theoretical), `q1`–`q2` · 0 of 2 report an effect size · 6 claims rest on one study
 
 ## Description
 The article recommends that resource-limited schools implement guided inquiry laboratory instruction by using locally available materials for cost-effective experiments, incorporating virtual laboratory tools to simulate processes that limited equipment cannot support, and providing comprehensive teacher training in inquiry-based pedagogy. It also recommends gender-sensitive teaching practices so that both boys and girls participate actively in inquiry-based learning.

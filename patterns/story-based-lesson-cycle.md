@@ -14,7 +14,7 @@ grain_size: lesson
 # Story-Based Lesson Cycle
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (17 for, 12 mixed, 2 against) · 18 studies (16 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 6 of 18 report an effect size · 30 claims rest on one study
+> **Evidence** · 28 claims (17 for, 9 mixed, 2 against) · 18 studies (16 causal, 1 quant-synthesis, 1 design), `q1`–`q3` · 4 of 18 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

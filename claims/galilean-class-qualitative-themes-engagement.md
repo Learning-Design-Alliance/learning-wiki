@@ -44,5 +44,4 @@ Qualitative phase of the sequential explanatory mixed-methods study: semi-struct
 
 ## Related Claims
 - [Interviews found epistemological belief change themes only in the EETAM group (certain knowledge, omniscient authority, innate ability), with no epistemological findings in the TAM group](qualitative-eetam-belief-change-tam-none.md) — related
-- [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
 - [Students perceived GeoGebra®-based dynamic visualization as enhancing conceptual understanding, reasoning, problem-solving and engagement in circle theorems](students-perceive-geogebra-enhances-circle-theorem-understanding-engagement.md) — related

@@ -65,7 +65,6 @@ Visual inspection of the same fixation maps: "the darker and more complex a targ
 
 
 ## Related Claims
-- [Eye Movement Features Only Modestly Separate Architecture Majors](eye-movement-features-only-modestly-separate-architecture-majors.md)
 - [Students used GenAI and XR in complementary roles: GenAI for ideation and visual reference generation, XR for spatial, contextual, and scale-based evaluation](genai-xr-complementary-roles-design.md) — related
 - [Measures of how similarly viewers look or respond can be low in video scenes with several meaningful places to look, even when viewers are attentive](gaze-synchrony-low-in-scenes-with-several-meaningful-foci.md) — related
 - [In anatomy VR scenes, recorded gaze of individual pre-service teachers rests longer on key structures than on background animation](pre-service-teachers-gaze-in-anatomy-vr-rests-mostly-on-key-structures.md) — related

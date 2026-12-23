@@ -46,5 +46,4 @@ Same survey, final regression model: "Hostile sexism emerged as a negative predi
 
 ## Related Claims
 - [Future Teachers Emotional Attention Correlates Disability Attitudes Spain](future-teachers-emotional-attention-correlates-disability-attitudes-spain.md)
-- [Student teachers' self-reported emotional intelligence has only small negative correlations with hostile and benevolent sexism](future-teachers-emotional-intelligence-small-negative-correlation-sexism.md) — related
 - [Student teachers who report bullying peers also report more hostile sexism](future-teachers-self-reported-bullying-correlates-hostile-sexism.md) — related

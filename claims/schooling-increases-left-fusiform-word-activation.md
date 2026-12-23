@@ -45,7 +45,5 @@ In the school cut-off fMRI study, post-hoc pairwise comparisons of estimated mar
 
 
 ## Related Claims
-- [Among first graders, a larger increase in left fusiform activation for words over the year correlated with larger reading gains (r = .53, n = 19), with no significant brain-behavior correlations for mathematics](fusiform-word-activation-correlates-reading-gains.md) — related
 - [Children who attended first grade made larger pretest-to-posttest gains in early reading and early mathematics than similar-aged children who stayed in preschool](schooling-behavioral-gains-reading-mathematics.md) — related
-- [Children who spent a year in first grade also showed increased word-related activation in the left supplementary motor area, unlike similar-aged preschoolers; the left middle frontal increase did not survive FDR correction](schooling-increases-sma-word-activation.md) — related
 - [Printing (sensori-motor) training, but not visual-only training, increases left posterior fusiform activation during letter perception in pre-school children](printing-training-increases-left-posterior-fusiform-letter-activation.md) — related

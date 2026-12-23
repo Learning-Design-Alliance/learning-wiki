@@ -79,4 +79,3 @@ Thematic analysis of semi-structured interviews with 20 adult learners, prompted
 - [Active methodologies increase student motivation and engagement, with durability contingent on guided autonomy, meaningful tasks, and regular low-stakes feedback](active-methodologies-motivation-engagement-gains.md) — related
 - [Non-AI collaborative case work was perceived as fostering intellectual autonomy, deeper analysis, empathy and emotional engagement](non-ai-case-work-fosters-autonomy-empathy.md) — related
 - [Systematic review identifies AI-supported learning designs structured through activation, demonstration, application, problem-centred learning, and integration](ai-supported-learning-design-five-principles-weng-chiu.md) — related
-- [Qualitative interviews showed students perceived improved AI transparency, adaptive learning, sustainability awareness, human-AI collaboration, and workforce preparedness](egaie-qualitative-five-themes.md) — related

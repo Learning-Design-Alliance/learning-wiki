@@ -45,6 +45,5 @@ Qualitative strand of the mixed-methods study: interviews with 20 students from 
 
 
 ## Related Claims
-- [Students using the chatbot reported interactive, personalized, and clarifying instructional experiences across four interview themes](students-report-chatbot-engagement-personalization-clarity.md) — related
 - [Most students used ChatGPT to support procedural steps or clarify concepts, while a smaller group used it to verify their work and demonstrated critical thinking by correcting AI errors](supporting-versus-verifying-ai-use.md) — related
 - [Three multilingual international students critically evaluated AI feedback, recognized peer-AI agreement, and maintained their voices while revising](multilingual-students-critically-evaluate-ai-feedback-pairr.md) — related

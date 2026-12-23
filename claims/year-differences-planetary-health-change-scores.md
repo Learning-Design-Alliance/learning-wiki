@@ -61,7 +61,6 @@ Kruskal–Wallis comparisons of pretest and posttest scores across years in the 
 
 ## Related Claims
 - [Post-intervention planetary health awareness and attitude scores were higher than pretest scores in preclinical medical students after a two-session structured education program](planetary-health-education-pretest-posttest-score-increase.md) — related
-- [Planetary health awareness and attitude scores increased in each of the three academic years, with all pairwise pretest–posttest changes significant](planetary-health-score-increase-all-three-years.md) — related
 - [In a multiple regression, pretest score was most strongly associated with posttest self-rated planetary health awareness and attitude scores, and second- and third-year students had higher posttest scores; this was measured in one group before and after with no comparison group](regression-predictors-planetary-health-posttest.md) — related
 - [Awareness of LGBTQ+ health increased progressively across academic years among Indian MBBS students, whereas attitudes and confidence did not differ by year](lgbtq-awareness-rises-with-year-confidence-does-not.md) — related
 - [Confidence, risk-recognition and trauma-management scores differed significantly across study years, with senior students (Year VI) outperforming earlier years](study-year-differences-senior-students-higher.md) — related

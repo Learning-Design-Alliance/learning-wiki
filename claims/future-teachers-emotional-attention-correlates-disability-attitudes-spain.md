@@ -46,5 +46,4 @@ Cross-sectional survey, hierarchical regression: "Attention (β = 0.29, 95% CI [
 
 ## Related Claims
 - [Student teachers in Spain with stronger hostile sexist beliefs hold less favourable attitudes toward people with disabilities, also when emotional intelligence is taken into account](future-teachers-hostile-sexism-predicts-less-favourable-disability-attitudes.md) — related
-- [Student teachers' self-reported emotional intelligence has only small negative correlations with hostile and benevolent sexism](future-teachers-emotional-intelligence-small-negative-correlation-sexism.md) — related
 - [Students with a connection to disability hold more positive attitudes than students without one, differing significantly in normalised life and professional environment](disability-connection-linked-more-positive-attitudes.md) — related

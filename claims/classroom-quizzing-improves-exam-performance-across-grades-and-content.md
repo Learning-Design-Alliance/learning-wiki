@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · review `r3` · `q2`
-> **Currency** · newest study 2017 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing McDaniel et al. (2011), that clicker quizzes in eighth grade science produced positive effects on all exams, even at the end of the school year. [→ Karpicke 2017](#karpicke-2017)
@@ -107,7 +107,7 @@ The chapter reports Lindsey et al. (2014), whose personalized review system impl
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Karpicke 2017](https://doi.org/10.1016/b978-0-12-809324-5.21055-9) | q2 · review · r3 | i? | this claim |
-| [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions than absent students, but by quartile only answering both votes correctly was significantly better, and only for the second and fourth quartiles](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (supports); [Being present for a clicker question predicts a higher likelihood of providing a homework ](clicker-presence-predicts-homework-explanation-quality.md) (supports) |
+| [Dana L. Kirkwood-Watts 2022](https://doi.org/10.1128/jmbe.00038-22) | q3 · associational · r2 | i? | [Overall, students with any clicker vote pattern scored higher on related exam questions th](any-clicker-pattern-beats-absence-except-lowest-quartile.md) (qualifies); [Clicker participation and homework completion each significantly predict performance on is](clicker-participation-and-homework-completion-predict-exam-performance.md) (supports); [Being present for a clicker question predicts a higher likelihood of providing a homework ](clicker-presence-predicts-homework-explanation-quality.md) (supports) |
 | [Steven C. Pan 2023](https://doi.org/10.1007/s10648-023-09814-5) | q3 · review · r3 | i? | [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% ov](classroom-pretesting-exam-gains.md) (supports) |
 | [Yang 2020](https://doi.org/10.1037/bul0000309) | q4 · quant-synthesis · r? | i2 | [The classroom testing effect transfers to mismatched test formats, but consistent quiz–exa](format-consistency-moderates-classroom-testing-effect.md) (qualifies) |
 | [Deborah K. Anderson 2023](https://doi.org/10.1128/jmbe.00151-22) | q3 · causal · r2 | i2 | [HOCS clicker questions during learning improve performance on LOCS exam questions more tha](hocs-clickers-improve-locs-exam-performance.md) (qualifies) |

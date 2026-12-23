@@ -27,7 +27,7 @@ sources:
 # Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i3` large
+> **Evidence** · 2 studies · 2 causal `r1`–`r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -66,4 +66,3 @@ Same pre-test and post-test ratings. The indicator ‘relevant for the present�
 ## Related Claims
 - [Students who used VR before worksheets and students who used it after them did not differ significantly in how they rated the heritage site](vr-before-or-after-worksheets-no-rating-difference.md) — related
 - [VR experience significantly increases foreign university students' interest in Chinese intangible cultural heritage (M=3.08 to M=4.04, p<0.05)](vr-increases-foreign-student-interest-in-chinese-ich.md) — related
-- [History students gave only a middling rating to the idea that a VR visit could replace an excursion to a heritage building](students-doubt-vr-visit-replaces-history-excursion.md) — related

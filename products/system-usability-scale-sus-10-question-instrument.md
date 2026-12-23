@@ -14,7 +14,7 @@ generated:
 # System Usability Scale (SUS) 10-question instrument
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 13 claims (11 for, 2 mixed) · 13 studies (7 design, 3 causal, 3 associational), `q2`–`q3` · 0 of 13 report an effect size · 12 claims rest on one study
+> **Evidence** · 14 claims (12 for, 2 mixed) · 14 studies (8 design, 3 causal, 3 associational), `q1`–`q3` · 0 of 14 report an effect size · 13 claims rest on one study
 
 ## Description
 A standardized 10-item questionnaire developed by John Brooke for measuring perceived usability of interactive systems and applications.

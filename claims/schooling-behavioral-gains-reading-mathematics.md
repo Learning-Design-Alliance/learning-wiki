@@ -45,8 +45,5 @@ Behavioral analyses of word reading (Drie-Minuten-Test) and arithmetic in the sc
 
 
 ## Related Claims
-- [Activation for ascending digit sequences in the right inferior parietal cortex rose in children who attended first grade and fell in similar-aged children who stayed in preschool](schooling-right-inferior-parietal-number-activation.md) — related
 - [Children who spent a year in first grade showed increased left fusiform activation for words, while similar-aged children who stayed in preschool showed no change](schooling-increases-left-fusiform-word-activation.md) — related
-- [Children who spent a year in first grade also showed increased word-related activation in the left supplementary motor area, unlike similar-aged preschoolers; the left middle frontal increase did not survive FDR correction](schooling-increases-sma-word-activation.md) — related
-- [In the left superior frontal cortex, activation for numbers decreased over the year in children who stayed in preschool and did not change significantly in first graders](left-superior-frontal-numbers-decrease-nonschooling.md) — related
 - [Preschool attendees outperform informal-care peers on academic achievement from kindergarten through early adolescence](preschool-academic-benefits-persist-through-adolescence.md) — a broader claim this one bears on

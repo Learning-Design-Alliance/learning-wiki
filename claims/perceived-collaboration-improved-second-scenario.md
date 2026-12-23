@@ -45,4 +45,3 @@ Questionnaire results from the three-hour workshop with 16 university students (
 
 
 ## Related Claims
-- [Awareness of teammates' actions remained the weakest questionnaire item across both VR scenarios](awareness-weakest-questionnaire-item.md) — related

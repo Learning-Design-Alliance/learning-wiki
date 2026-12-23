@@ -47,5 +47,3 @@ Hierarchical regression adjusting for pretest, text length, deletion rate, typin
 ## Related Claims
 - [A student’s overall typing-pause pattern showed no significant correlation with total score on six physics problems](overall-pause-tail-exponent-not-correlated-with-physics-score.md) — related
 - [How typing-pause patterns relate to physics problem-solving performance differs from task to task](pause-pattern-performance-association-differs-by-physics-task.md) — related
-- [Greater variability in the length of students’ long typing pauses across tasks was not significantly associated with physics performance](long-pause-length-variability-not-associated-with-physics-score.md) — reports the opposite
-- [Typing pauses during written physics problem solving are heavy-tailed and can be described by three overlapping time ranges](typing-pauses-physics-problems-three-overlapping-time-ranges.md) — related

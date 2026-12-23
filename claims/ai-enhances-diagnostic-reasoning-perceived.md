@@ -50,4 +50,3 @@ Quote from participant P5 in the article's Table 2, within the theme AI in Enhan
 - [Students reported high confidence gains in history-taking, differential diagnosis, and management planning from AIVP](aivp-survey-confidence-gains.md) — related
 - [The report attributes to Clancey (1984) that GUIDON field-test students had difficulty understanding and remembering MYCIN's production rules because reasoning strategies and system knowledge were not represented](guidon-students-could-not-understand-mycin-rules.md) — related
 - [Participants reported that the symptom-oriented approach and integration of epidemiological knowledge improved their understanding of diagnostic reasoning](symptom-oriented-approach-epidemiology-themes.md) — related
-- [Medical students perceive AI as supporting clinical knowledge development through rapid access to updated information and conceptual integration](ai-supports-clinical-knowledge-development-perceived.md) — related

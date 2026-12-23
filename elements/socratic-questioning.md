@@ -18,7 +18,7 @@ sources:
 # Socratic Questioning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (8 for, 6 mixed, 3 against) · 12 studies (8 causal, 2 qualitative, 1 associational, 1 theoretical), `q1`–`q3` · 3 of 12 report an effect size · 17 claims rest on one study
+> **Evidence** · 18 claims (9 for, 6 mixed, 3 against) · 13 studies (8 causal, 2 qualitative, 1 associational, 1 design, 1 theoretical), `q1`–`q3` · 3 of 13 report an effect size · 18 claims rest on one study
 
 ## Description
 Socratic questioning is the element in which prompts are used to probe assumptions, clarify reasoning, test evidence, and extend implications. It is useful when the goal is not simply to elicit an answer, but to strengthen the quality of explanation and judgment behind the answer.

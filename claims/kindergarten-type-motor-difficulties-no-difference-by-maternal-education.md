@@ -46,4 +46,3 @@ Stratified analysis in the register-based comparison. "No significant between gr
 
 ## Related Claims
 - [Outdoor Versus Conventional Kindergarten No Difference Motor Difficulties](outdoor-versus-conventional-kindergarten-no-difference-motor-difficulties.md)
-- [Outdoor kindergartens in Copenhagen enrol more children of highly educated parents, which may explain earlier findings of better motor skills](outdoor-kindergarten-enrolment-socioeconomic-selection-motor-findings.md) — related

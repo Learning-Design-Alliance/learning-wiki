@@ -46,6 +46,5 @@ Problems in the article itself, found on checking this page against it: Table 3 
 
 ## Related Claims
 - [Undergraduate medical imaging students taught in a competency-based cloud laboratory achieved higher case-based final examination scores than students taught with traditional instruction (Cohen's d = 0.55)](cloud-lab-higher-final-exam-scores-medical-imaging.md) — a broader claim this one bears on
-- [Within-group correlation between laboratory assessment and final examination was moderate in the experimental group (r = 0.333) and weaker in the control group (r = 0.178)](four-stage-model-lab-exam-correlations.md) — related
 - [Homework and examination scores correlated positively in all groups (Pearson r = 0.632–0.830), with higher Spearman correlations in personalized Surveying groups (ρ = 0.756, 0.734) than the standard group (ρ = 0.309)](homework-exam-correlations-by-format.md) — related
 - [Per-protocol case completion correlated positively with exam scores in the intervention group but negatively in the control group, with a significant difference in slope](per-protocol-case-completion-exam-score-correlation-differs-by-group.md) — related

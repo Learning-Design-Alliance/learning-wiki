@@ -45,6 +45,5 @@ Pre- and post-course motivation questionnaire of the CBL group only: initial ben
 
 
 ## Related Claims
-- [In the CBL group, the percentage of students endorsing CBL for critical thinking rose from 70.7% before to 91.4% after a case-based laboratory course, and endorsement for teamwork rose from 60.3% to 84.5% from pre-test to post-test](cbl-ability-perceptions-critical-thinking-teamwork.md) — related
 - [Students perceived FC+CBL as more beneficial than LBC for motivation, comprehension, critical thinking, patient management and teamwork](fc-cbl-perceived-benefits-questionnaire.md) — related
 - [Gender differences in CBL attitudes: females reported greater ability gains; male preference rose from 34.6% before to 88.5% afterwards](cbl-gender-differences-attitudes.md) — related

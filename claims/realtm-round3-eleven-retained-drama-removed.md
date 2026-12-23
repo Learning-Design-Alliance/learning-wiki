@@ -67,4 +67,3 @@ Delphi Round 3 results for The Drama of Life: mean 2.83, IQR 0.00, I-CVI 0.00. R
 - [Content validity evaluation of the preliminary 30-item CRCDCS indicated CVR values from 0.40 to 1.00 with nine items below the 0.62 threshold removed, and I-CVI values from 0.80 to 1.00 for retained items.](crcdc-content-validity-cvr-icvi.md) — related
 - [Expert review establishes excellent content validity for TAILS (S-CVI/Ave = 0.98; I-CVI 0.86–1.00)](tails-content-validity-cvi.md) — related
 - [Content validity of the pilot scale was established by a seven-member expert panel](phlcs-content-validity-expert-panel.md) — related
-- [Key Feature examination items met validity criteria and showed acceptable internal consistency for assessing surgical nursing reasoning](kf-exam-validated-reasoning-measure.md) — related

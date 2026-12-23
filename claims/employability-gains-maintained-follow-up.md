@@ -44,6 +44,4 @@ Repeated-measures ANOVA within the experimental group only (n = 79) across pre-t
 
 ## Related Claims
 - [Within the experimental group, self-reported Decent Work perceptions rose from pre-test to post-test, followed by a slight decline at follow-up while remaining well above baseline](decent-work-gains-maintained-follow-up.md) — related
-- [Employability and Decent Work perceptions are positively correlated at pre-test and post-test, but the association attenuates at follow-up](employability-decent-work-correlated-attenuate.md) — related
 - [Gains were maintained at the three-week follow-up, with the experimental group higher than the control group on all criteria, though some effect sizes decreased slightly](ds-followup-maintenance-partial-decline.md) — a broader claim this one bears on
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — a broader claim this one bears on

@@ -45,5 +45,4 @@ Three separate linear mixed-effects models within the GBG, each with one FSQ sub
 
 
 ## Related Claims
-- [Within the game-based group, nine of 30 game-element appraisal–flow associations met the FDR criterion, with enjoyment showing six, sense of control two, and engagement one](element-appraisals-associated-with-flow-fdr.md) — related
 - [Teamwork appraisal showed an inverse marginal association with adjusted post-test performance within the game-based group (B = −0.811), which should not be interpreted as evidence that teamwork impaired learning](teamwork-appraisal-inverse-posttest-association.md) — reports the opposite

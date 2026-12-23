@@ -45,7 +45,6 @@ Quasi-experimental analysis of naturally occurring notifications, recorded from 
 
 
 ## Related Claims
-- [In a 2024 Los Angeles County sample, 46% of third graders and 70% of sixth graders had their own phone, higher than 2021 national rates](elementary-phone-ownership-risen-2024.md) — related
 - [Among phone-owning children from non-English-speaking homes, sixth graders who began texting earlier and children who played games on their first phone had better reading comprehension; neither link was significant for English-speaking homes](language-moderates-phone-use-comprehension-links.md) — related
 - [The authors argue push notifications from game apps are an impediment to attending to lectures, and that effects may grow over full-length lectures](push-messages-impediment-lecture-attention.md) — related
 - [Students who played a smartphone game during a lecture video with push notifications enabled showed lower quiz performance than a non-gaming control group](push-notifications-gaming-lower-quiz-performance.md) — related

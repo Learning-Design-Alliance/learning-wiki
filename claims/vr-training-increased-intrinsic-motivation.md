@@ -79,4 +79,3 @@ Bivariate correlation and linear regression in the same 18-physician study, rela
 - [VR group reported higher intrinsic motivation than the lecture group](vr-higher-intrinsic-motivation.md) — related
 - [Nursing students taught anatomy with immersive VR reported higher situational motivation than those taught traditionally (η²=0.256)](vr-simulation-increases-anatomy-motivation-nursing.md) — related
 - [Distance students' test scores rose from pre-test to post-test after a session in immersive virtual reality and after a session on Zoom](distance-students-knowledge-rose-both-vr-and-zoom-sessions.md) — a narrower finding that bears on this claim
-- [Students' presence ratings are close to neutral after a VR role-play with a simulated lecture audience](presence-ratings-near-neutral-in-vr-role-play-with-simulated-audience.md) — related

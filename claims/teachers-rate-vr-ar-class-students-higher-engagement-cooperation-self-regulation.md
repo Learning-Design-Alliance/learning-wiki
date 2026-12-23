@@ -47,5 +47,4 @@ Teachers’ 5-point ratings compared by ANOVA: "Engagement 4.3 ± 0.5 3.6 ± 0.6
 
 ## Related Claims
 - [Secondary students taught for twelve weeks with VR, AR and virtual labs answer more history, geography and ecology test questions correctly afterwards than students taught conventionally](scottish-secondary-vr-ar-lessons-higher-post-test-history-geography-ecology.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [The VR group rated class evaluation, simulation design evaluation, and practice immersion significantly higher than the e-book control group](vr-group-higher-secondary-outcomes-dka-simulation.md) — a broader claim this one bears on

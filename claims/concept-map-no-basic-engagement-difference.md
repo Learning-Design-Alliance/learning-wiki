@@ -47,5 +47,4 @@ GPA-adjusted ANCOVA of all 12 behavioral indicators (n = 177). Basic engagement 
 
 ## Related Claims
 - [Concept-map scaffolding produced deeper GenAI interaction: longer question chains, longer questions, and longer sessions after GPA adjustment](concept-map-deeper-genai-interaction.md) — related
-- [The two GenAI conditions did not differ significantly in interaction volume, with all usage-metric effect sizes small](genai-usage-metrics-no-significant-difference.md) — related
 - [GPA predicted aggregate-volume interaction metrics but not per-unit quality indicators](gpa-predicts-volume-not-per-unit-interaction.md) — related

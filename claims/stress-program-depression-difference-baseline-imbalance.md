@@ -46,4 +46,3 @@ Limitation reported for the quasiexperimental study: the starting depression sco
 
 ## Related Claims
 - [Stress Program Health Students Lower Stress Not Anxiety](stress-program-health-students-lower-stress-not-anxiety.md)
-- [Operating room students entered internship with high stress, anxiety and depression and low self-confidence](or-students-high-stress-low-confidence-at-internship-start.md) — related

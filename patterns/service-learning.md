@@ -14,7 +14,7 @@ grain_size: course
 # Service-Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (22 for, 6 mixed, 2 against) · 22 studies (15 causal, 2 review, 2 qualitative, 2 design, 1 associational), `q1`–`q3` · 3 of 22 report an effect size · 26 claims rest on one study
+> **Evidence** · 35 claims (25 for, 8 mixed, 2 against) · 25 studies (17 causal, 3 qualitative, 2 review, 2 design, 1 associational), `q1`–`q3` · 4 of 25 report an effect size · 31 claims rest on one study
 
 ## Description and scope
 

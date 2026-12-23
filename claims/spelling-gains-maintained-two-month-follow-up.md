@@ -48,4 +48,3 @@ Problems in the article itself, found on checking this page against it: The spel
 - [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — possibly the same claim (merge candidate)
 - [At post-test, the experimental group scored significantly higher than the control group on all LDSS spelling dimensions](remedial-spelling-posttest-group-difference.md) — related
 - [Visual spelling, phonetic spelling, and total spelling scores rose significantly from pre-test to post-test in the experimental group after the remedial spelling program](remedial-spelling-program-significant-gains-experimental-group.md) — related
-- [The control group showed no statistically significant change in spelling scores from pre-test to post-test](control-group-spelling-no-change.md) — related

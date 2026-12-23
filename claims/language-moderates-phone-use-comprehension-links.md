@@ -83,7 +83,6 @@ Correlations among the 38 sixth graders and 22 third graders with their own phon
 
 
 ## Related Claims
-- [In a 2024 Los Angeles County sample, 46% of third graders and 70% of sixth graders had their own phone, higher than 2021 national rates](elementary-phone-ownership-risen-2024.md) — related
 - [Among third- and sixth-graders, having a personal cell phone is significantly associated with lower reading comprehension scores with grade controlled](phone-ownership-lower-reading-comprehension-children.md) — related
 - [Notifications received during a seven-minute reading test were not significantly related to elementary children's reading comprehension, because most children received none](notifications-not-related-comprehension.md) — related
 - [Timing of English exposure moderates how vocabulary growth predicts reading: English vocabulary growth predicted HEC children's English passage comprehension while Spanish vocabulary growth predicted SEC children's English reading](timing-english-exposure-moderates-vocabulary-reading-effects.md) — related

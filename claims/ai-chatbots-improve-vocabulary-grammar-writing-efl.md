@@ -24,7 +24,7 @@ sources:
 # AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
+> **Evidence** · 1 study · review `r?` · `q3` · n=43 articles
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

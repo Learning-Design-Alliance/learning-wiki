@@ -44,11 +44,11 @@ Within-student comparison, with no control group, in two sections of a junior/se
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Does the team readiness test raise scores above the individual one?* This table gathers the studies behind this claim and the 4 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 design, 1 associational), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Does the team readiness test raise scores above the individual one?* This table gathers the studies behind this claim and the 3 narrower claims that bear on it: **4 distinct studies** (2 causal, 1 design, 1 associational), `q1`–`q2`, 0 of 4 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| Peterson 2015 | q2 · design · r2 | i? | this claim; Both course sections show the same team-over-individual RAT trend despite a significant di (supports); [Instructors of one behavioural genetics laboratory course judged students better prepared for independent final research projects after a two-week TBL module; no measure or comparison is reported](tbl-module-prepares-independent-projects.md) (qualifies) |
+| Peterson 2015 | q2 · design · r2 | i? | this claim; [Instructors of one behavioural genetics laboratory course judged students better prepared ](tbl-module-prepares-independent-projects.md) (qualifies) |
 | [Cynthia J. Miller 2015](https://doi.org/10.5430/wje.v5n4p1) | q2 · causal · r1 | i? | [In both TBL formats, tRAT and iSAT scores significantly improve over preceding iRAT scores](tbl-trat-isat-improve-over-irat.md) (supports) |
 | [Bell 2022](https://doi.org/10.29333/iji.2022.15142a) | q1 · associational · r1 | i? | [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team col](trat-scores-exceed-irat-scores.md) (supports) |
 | [Ngoc Lan Duong Thi 2025](https://doi.org/10.1371/journal.pone.0323656) | q2 · causal · r1 | i? | [Students' IRAT scores were consistently poorer than their TRAT scores, suggesting team col](trat-scores-exceed-irat-scores.md) (supports) |

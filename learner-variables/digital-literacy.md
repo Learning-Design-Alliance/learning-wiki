@@ -13,7 +13,7 @@ generated:
 # Digital Literacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 139 claims (103 show a difference, 19 mixed, 17 no difference) · 106 studies (34 causal, 25 associational, 15 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 20 of 106 report an effect size · 130 claims rest on one study
+> **Evidence** · 142 claims (106 show a difference, 19 mixed, 17 no difference) · 110 studies (37 causal, 25 associational, 16 qualitative, 13 review, 9 design, 5 quant-synthesis, 5 theoretical), `q1`–`q4` · 21 of 110 report an effect size · 134 claims rest on one study
 
 ## Description
 Whether a learner can *operate* the interface — distinct from [access](access.md), which is whether they can load it at all. It covers navigation, file handling, knowing what is clickable, and the confidence to explore without fear of breaking something. Every course here is delivered digitally, so this is never out of scope, and it is the dimension most often assumed away: a designer fluent in the interface cannot see it.

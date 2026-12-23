@@ -13,7 +13,7 @@ generated:
 # Domain Context
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 169 claims (111 show a difference, 42 mixed, 16 no difference) · 145 studies (40 causal, 31 qualitative, 24 review, 23 design, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 20 of 145 report an effect size · 163 claims rest on one study
+> **Evidence** · 167 claims (109 show a difference, 42 mixed, 16 no difference) · 144 studies (39 causal, 31 qualitative, 24 review, 23 design, 13 associational, 8 theoretical, 6 quant-synthesis), `q1`–`q4` · 19 of 144 report an effect size · 161 claims rest on one study
 
 ## Description
 The sector, role or setting a scenario must be placed in before a learner recognises it as theirs. This is the course-specific dimension: what counts as a recognisable case differs by subject in a way the other dimensions do not. It changes who appears in a scenario and what a task is *about*, not how hard it is — and it is the dimension most likely to be filled with the designer's own context by default.

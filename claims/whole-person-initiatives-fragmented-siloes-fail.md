@@ -63,5 +63,3 @@ The guide's introduction asserts, without presenting new data, that whole-person
 - [Diet and nutrition education within dental and dental hygiene schools is often fragmented and incomplete](diet-nutrition-education-fragmented-incomplete.md) — a narrower finding that bears on this claim
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — a narrower finding that bears on this claim
 - [Centralized gifted education achieves institutional coherence but standardized testing may narrow the operational definition of giftedness](centralized-model-coherence-testing-constraint.md) — related
-- [Silo manifestations vary by institutional type, and newly established interdisciplinary programs show markedly higher integration quality than traditional programs](institutional-variation-silo-null-instances.md) — related
-- [Teachers and administrators reported across all seven POSDCORB dimensions that current ECPE training lacks planning, coordination, funding, and feedback systems](teacher-administrator-perspective-gaps.md) — related

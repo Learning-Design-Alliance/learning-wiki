@@ -46,8 +46,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - During the GSEA pilot, enterprise-commissioned R&D projects grew from 4 to 15, regional standards were adopted by 28 enterprises, and cooperation projects diversified. — related
-- [In a GSEA pharmaceutical vocational-education pilot, the professional employment rate rose from 68.3% (2023) to 89.5% (2025).](gsea-pilot-employment-rate-rise.md) — related
 - In the GSEA SEM, association standard translation partially mediated the path from government policy empowerment to industry–education integration (indirect β = 0.13, 34.7% of the total modeled association). — related
 - [In the GSEA pilot, the municipal skill certification pass rate rose from 48.6% to 78.5%, 31.7 percentage points above non-pilot colleges.](gsea-certification-pass-rate-gain.md) — related
 - [In the GSEA SEM, curriculum–practice alignment was strongly associated with professional competency development (β = 0.55), which was linked to employment matching quality (β = 0.38) and enterprise satisfaction (β = 0.29).](gsea-sem-alignment-competency-employment-path.md) — related
-- [Enterprise satisfaction with graduates rose from 62.1% to 85.7% during the GSEA pilot, with the largest gains in compliance operation and problem-solving ability.](gsea-enterprise-satisfaction-rise.md) — related

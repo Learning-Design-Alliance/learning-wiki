@@ -24,7 +24,7 @@ sources:
 # Lack of social interaction and emotional support in digital environments hinders online learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
+> **Evidence** · 1 study · review `r?` · `q3`
 > **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

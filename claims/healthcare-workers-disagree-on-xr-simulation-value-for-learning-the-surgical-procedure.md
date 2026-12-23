@@ -46,5 +46,4 @@ Post-simulation questionnaire from nine healthcare workers: a score of 5 out of 
 
 ## Related Claims
 - [Healthcare Workers Rate Visible Radiation Field In Simulation As Highlighting Exposure Risk](healthcare-workers-rate-visible-radiation-field-in-simulation-as-highlighting-exposure-risk.md)
-- [More than half of a small group of healthcare workers feel more confident about radiation exposure risk after a cross-reality simulation](over-half-of-healthcare-workers-feel-more-confident-about-radiation-risk-after-xr-simulation.md) — related
 - [No trainee reported augmented reality availability in their centre, and most were uncertain whether AR should be part of every dental education program](ar-unavailable-prosthodontics-trainees-pakistan.md) — related

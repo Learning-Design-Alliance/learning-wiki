@@ -47,5 +47,4 @@ Area-based sensitivity analysis limited to history and knowledge walls, using ar
 ## Related Claims
 - [The E-optotype modules drew the highest mean fixation duration percentage on the knowledge wall (31.83% pooled), with a child-to-adult difference that did not survive within-wall adjustment](e-optotype-modules-highest-knowledge-wall-share.md) — related
 - [Fixation time was unevenly distributed across the educational displays, with Information regions accounting for most labeled-AOI fixation time on the animal and history walls](fixation-time-unevenly-distributed-information-dominance.md) — related
-- [Children show higher mean labeled-AOI fixation counts than adults on the knowledge and history walls, meeting the three-wall adjustment threshold but not the broader 12-test threshold](children-higher-fixation-counts-knowledge-history-walls.md) — related
 - [Whole-participant permutation tests found no age-group difference in AOI category profiles on any wall after adjustment, and this null does not establish equivalence](no-age-group-difference-aoi-profiles-permutation.md) — related

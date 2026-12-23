@@ -13,7 +13,7 @@ generated:
 # General Cognitive Ability
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 294 claims (184 show a difference, 62 mixed, 48 no difference) · 198 studies (74 causal, 72 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 198 report an effect size · 291 claims rest on one study
+> **Evidence** · 293 claims (183 show a difference, 62 mixed, 48 no difference) · 197 studies (73 causal, 72 associational, 23 quant-synthesis, 20 review, 5 theoretical, 4 design), `q1`–`q4` · 45 of 197 report an effect size · 290 claims rest on one study
 
 ## Description
 General cognitive ability is what intelligence and reasoning tests measure: fluid reasoning, crystallised knowledge and processing speed. It is a strong predictor of achievement, and research uses it as a covariate and as a moderator: some designs, such as highly structured instruction, help lower-ability learners more, while discovery-based designs can favour higher-ability learners (aptitude-treatment interactions). It overlaps with [prior knowledge](prior-knowledge.md) and [working memory](working-memory.md), and studies often cannot separate them.

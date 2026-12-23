@@ -49,5 +49,4 @@ Narrative review synthesis attributing this to Sambu (2015), a survey of IDP com
 
 ## Related Claims
 - [Resilience, professional well-being and pedagogical competence are significantly positively intercorrelated among early childhood teachers](resilience-wellbeing-competence-correlations.md) — related
-- [Teacher Stability Index scores show a gradient across crisis-affected contexts, with no setting reaching the resilient band and Yemen lowest at 0.02](teacher-stability-index-gradient-no-resilient-setting.md) — related
 - [In one single-group pre-test–post-test study with no comparison group, resilience in handover had the strongest observed association with self-rated perceived competency (β = 0.376) and the strongest correlation with it (r = 0.920)](resilience-strongest-predictor-of-handover-competency.md) — related

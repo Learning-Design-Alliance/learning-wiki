@@ -65,4 +65,3 @@ Problems in the article itself, found on checking this page against it: The tact
 
 ## Related Claims
 - [Advanced basketball players rated tactical and technical visualisation in VR as more important than beginners did](advanced-players-rate-vr-tactical-visualisation-higher-than-beginners.md) — related
-- [Student-athletes who gave higher ratings to interactive decision scenarios also gave higher ratings to eye tracking in a proposed VR basketball system](athletes-valuing-interactive-scenarios-value-gaze-tracking.md) — related

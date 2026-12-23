@@ -48,4 +48,3 @@ Construct validity study comparing 42 first-year and 22 third-year medical stude
 ## Related Claims
 - [OSCE scores across three virtual-patient stations show low reliability (Cronbach's alpha 0.415)](vp-low-reliability-osce.md) — related
 - [Student performance with virtual patients correlates only weakly and non-significantly with performance with human standardized patients](vp-concurrent-validity-weak-correlation.md) — related
-- [Fourth-year nursing students score slightly higher on a first OSCE than third-year students](fourth-year-nursing-students-higher-first-osce.md) — related

@@ -47,4 +47,3 @@ Within-group pre-post comparison of 70 adolescents using the Wilcoxon signed-ran
 
 ## Related Claims
 - [Adolescents with depressive and anxiety disorders reported higher total coping scores after a nurse-led psychosocial intervention than before it (single group, no control)](nursing-intervention-coping-score-improvement.md) — related
-- [Higher self-esteem is positively correlated with better coping patterns both before and after the intervention](self-esteem-coping-positive-correlation-adolescents.md) — related

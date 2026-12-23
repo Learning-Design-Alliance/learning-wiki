@@ -15,7 +15,7 @@ grain_size: course
 # Online Course Design (Community of Inquiry)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 65 claims (34 for, 30 mixed, 1 against) · 48 studies (14 causal, 12 associational, 6 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 11 of 48 report an effect size · 62 claims rest on one study
+> **Evidence** · 65 claims (34 for, 30 mixed, 1 against) · 48 studies (14 causal, 12 associational, 6 quant-synthesis, 6 qualitative, 5 design, 3 review, 2 theoretical), `q1`–`q4` · 12 of 48 report an effect size · 62 claims rest on one study
 
 ## Description and scope
 

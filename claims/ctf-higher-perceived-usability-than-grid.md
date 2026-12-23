@@ -48,4 +48,3 @@ Independent-sample t-tests comparing UX and UI scores between layout conditions 
 - [Third-year students assign higher perceived UX and UI scores than first-year students](seniority-higher-usability-ratings.md) — related
 - [Perceived usability evaluations and layout-related patterns do not differ significantly by gender](gender-no-usability-difference.md) — related
 - [Applied-science students report higher UX scores than social-science students, but layout-related evaluation patterns do not differ by discipline](discipline-ux-difference-layout-null.md) — related
-- [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — a broader claim this one bears on

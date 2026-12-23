@@ -25,7 +25,7 @@ sources:
 # Expert review of a library website before user testing led to clearer menu labels, a home link placed first and the same menu on every page
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · design `r?` · `q2`
+> **Evidence** · 1 study · design `r?` · `q1` · n=3 expert evaluators, 10 students
 > **Currency** · newest study 2006 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

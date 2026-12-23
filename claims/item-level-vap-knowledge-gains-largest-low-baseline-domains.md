@@ -57,4 +57,3 @@ Descriptive item-level comparison of correct responses before (n = 57) and after
 - [Only 17.7% of nurses had good patient safety practice before training, rising to 79.6% after the intervention](low-baseline-practice-rises-after-training.md) — related
 - [Knowledge scores rose from pre-test to post-test in every topic area after the module, in one single-group pre-post study, with the largest rise for hypertension management in CKD (+33.5%)](topic-level-ckd-gains-largest-hypertension.md) — related
 - [Six months after a MassCas session, students' correct answers had risen on nearly every rehearsed topic, including the two hardest at baseline, but fell on one confusingly worded item](hardest-items-largest-gains-rehearsed-domains.md) — a narrower finding that bears on this claim
-- [The largest knowledge gains occurred in the personal and environmental influences domain of physical literacy](largest-gains-personal-environmental-domain.md) — related

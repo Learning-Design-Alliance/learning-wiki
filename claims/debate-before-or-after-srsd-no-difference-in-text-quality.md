@@ -50,7 +50,6 @@ Comparison of students randomly divided within classes into the two sequences: "
 
 ## Related Claims
 - [Debate Plus Srsd No Significant Group By Time Effect On Writing](debate-plus-srsd-no-significant-group-by-time-effect-on-writing.md)
-- [Ninth graders in higher-track German schools write better-rated argumentative texts than those in lower-track schools](higher-track-ninth-graders-write-better-rated-arguments.md) — related
 - [Lower-track students are reported to benefit more than higher-track students from debating plus SRSD lessons](lower-track-students-reported-to-gain-more-from-debate-and-srsd.md) — related
 - [French fourth- and fifth-graders who received SRSD instruction produced higher-quality stories than matched peers who received regular writing instruction](srsd-improves-french-pupils-story-quality.md) — related
 - [Strategy Instruction Improves Writing Quality](strategy-instruction-improves-writing-quality.md) — related

@@ -50,4 +50,3 @@ Problems in the article itself, found on checking this page against it: Table 3'
 - [Eight-week mindfulness training significantly increased CUBA athletes' self-efficacy in sports training relative to control](mindfulness-training-increases-sports-training-self-efficacy.md) — related
 - [MAIC training significantly enhanced athletes' satisfaction with performance at post-training and follow-up](maic-enhances-performance-satisfaction.md) — related
 - [A 7-week MAIC mindfulness training program raises mindfulness (FFMQ) in male college basketball athletes, with significant between-group, within-group, and time-by-group interaction effects](mindfulness-training-raises-ffmq-mindfulness-college-basketball.md) — related
-- [Only the control dimension of self-efficacy significantly predicted training competition satisfaction among basketball athletes in the cross-sectional study](control-dimension-dominates-cross-sectional-prediction.md) — related

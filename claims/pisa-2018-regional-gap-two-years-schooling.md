@@ -46,5 +46,3 @@ Review of Beatriz-Afonso and Cruz-Jesus (2024), a whole-population analysis of P
 ## Related Claims
 - [Prior Portuguese PISA studies associate much of the regional achievement gap with student background and school factors, and one puts between-region variance under 5% after accounting for SES](ses-composition-explains-regional-variance-pisa.md) — related
 - [In PISA 2022 published estimates, the Azores scored 64 points below the Portuguese national mathematics estimate while Madeira scored 2 points above](azores-madeira-pisa-2022-divergence.md) — related
-- [Portuguese students in the highest ESCS quartile scored 101 points more in PISA 2022 mathematics than those in the lowest quartile](portugal-escs-quartile-101-point-gap.md) — related
-- [In Beatriz-Afonso et al.'s (2024) models, socioeconomic status had a minor impact among rural students while academic-background variables were strongest predictors in both contexts](rural-urban-predictor-differences-portugal.md) — related

@@ -49,4 +49,3 @@ Linear model of self-esteem change in the two-school quasi-experiment: children 
 - [Rural China Sel Program Short Term Self Esteem Gain Fades](rural-china-sel-program-short-term-self-esteem-gain-fades.md)
 - [Within low-income rural Chinese schools, children from lower family economic status report lower self-esteem and self-efficacy than better-off peers](poorer-rural-children-report-lower-self-esteem-and-self-efficacy.md) — related
 - [Gender, age, ethnicity, boarding status, paternal education, paternal migration, and family assets show no significant association with self-esteem in adjusted models](null-associations-self-esteem-adjusted-model.md) — related
-- [After SEL classes in rural China, about a third of interviewed children and most interviewed teachers and caregivers report more confidence in children](some-children-and-teachers-report-more-confidence-after-sel-classes.md) — related

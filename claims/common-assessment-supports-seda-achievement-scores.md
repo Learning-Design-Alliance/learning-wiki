@@ -52,4 +52,3 @@ The brief's own summary of the validation study states that "New research suppor
 - [SEDA and MAP Growth district growth estimates in ELA correlate at .82 (precision-adjusted)](seda-map-growth-ela-growth-correlation-082.md) — related
 - [Discrepancies between SEDA and MAP Growth ELA growth estimates are slightly more pronounced in high-socioeconomic-status districts](seda-ela-discrepancy-larger-high-ses-districts.md) — related
 - [Small systematic discrepancies imply SEDA growth estimates may not generalize to MAP Growth-based estimates in some states](seda-growth-generalization-limited-some-states.md) — related
-- [Applied to 5,600 SEDA districts, EB mirror identifies eight districts in five states with evidence of mathematics gap widening in every annual interval at a target FDR of 25%](eb-mirror-eight-seda-districts-persistent-widening.md) — related

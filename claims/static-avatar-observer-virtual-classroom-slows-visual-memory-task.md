@@ -67,4 +67,3 @@ Same within-subjects experiment, visual patterns task (recreating a grid of colo
 ## Related Claims
 - [Social Facilitation Social Presence Performance](social-facilitation-social-presence-performance.md)
 - [A motionless avatar observer in a virtual classroom shows no significant effect on accuracy in visual memory tasks, possibly because scores were near ceiling](static-avatar-observer-virtual-classroom-no-accuracy-effect.md) — related
-- [A single-point-tracked self-avatar degraded object placement accuracy when learning in the low detail virtual environment](self-avatar-degrades-low-detail-placement-accuracy.md) — related

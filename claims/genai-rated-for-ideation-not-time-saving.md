@@ -92,5 +92,4 @@ Section-level post-course ratings in the intervention cohort: flipped-learning c
 - [Residents show no significant preference between formats and rate the formats similarly on motivation, efficiency, and effectiveness](no-format-preference-evaluation.md) — related
 - [ChatGPT and DeepSeek show complementary pedagogical strengths in higher education: ChatGPT in creative ideation and motivation, DeepSeek in analytical accuracy](chatgpt-deepseek-complementary-strengths.md) — related
 - [Students rated code received from ChatGPT as highly understandable](chatgpt-code-understandability-high.md) — related
-- [Teacher-education students rated ChatGPT's perceived support for case work above 3 on all five dimensions, with feedback highest](genai-supported-case-work-rated-above-3-all-dimensions.md) — related
 - [Students who did not use AI in the ideation phase perceived themselves and their groups as more creative than students who used generative AI](no-ai-group-felt-more-creative-than-ai-group.md) — related

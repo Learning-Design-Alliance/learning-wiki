@@ -53,6 +53,5 @@ Post-redesign evaluation of the Open Library website interface reports that "a s
 - [An English learning app prototype's mean SUS score was 71.8 before a user-centred redesign and 78.6 after it, rated by five users each time](sus-scores-71-8-to-78-6-good.md) — related
 - [A university e-learning system's mean SUS score was 44.56, and a Lean UX prototype of its redesign scored 62.37 from the same users, still short of acceptable](lean-ux-redesign-sus-44-56-to-62-37.md) — related
 - [Heuristic evaluation and usability study findings were applied in an iterative redesign of an LIS library Web site to better serve its special academic library population](ucd-lis-site-iterative-redesign.md) — related
-- [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
 - [A redesigned prototype of a flight-attendant education website scored higher on usability than the existing site (effectiveness 94.29% vs 74.29%, efficiency 95.57% vs 74.19%, SUS 86 vs 59)](redesigned-prototype-improved-usability-scores.md) — related
 - [The average SUS score of the E-Campuz website was 61.35 before a User Centered Design redesign and 70.4 after it, reaching the acceptable usability category](ucd-redesign-e-campuz-sus-increase.md) — related

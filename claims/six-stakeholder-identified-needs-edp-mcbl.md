@@ -48,5 +48,4 @@ Qualitative Phase One analysis using reflexive thematic analysis of interview da
 
 ## Related Claims
 - [Students attributed CSG-supported 4 Cs skills development to enjoyment, relevance, and increased self-confidence](csg-skills-factors-enjoyment-relevance-confidence.md) — related
-- [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
 - [Students perceived GeoGebra®-based dynamic visualization as enhancing conceptual understanding, reasoning, problem-solving and engagement in circle theorems](students-perceive-geogebra-enhances-circle-theorem-understanding-engagement.md) — related

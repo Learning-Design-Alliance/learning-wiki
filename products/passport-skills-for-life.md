@@ -13,7 +13,7 @@ generated:
 # Passport: Skills for Life
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 2 claims (1 mixed, 1 against) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 2 claims rest on one study
+> **Evidence** · 4 claims (1 for, 1 mixed, 2 against) · 2 studies (1 causal, 1 qualitative), `q2` · 1 of 2 report an effect size · 4 claims rest on one study
 
 ## Description
 A universal, teacher-delivered social and emotional learning curriculum for children aged 9–11, developed by Professor Brian Mishara and brought to England by the Partnership for Children.

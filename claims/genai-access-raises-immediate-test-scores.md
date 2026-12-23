@@ -24,8 +24,8 @@ sources:
 # AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r3` · `q4`
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 1 of 1 entry) · not reviewed by a person
+> **Evidence** · 1 study · causal `r3` · `q4` · `i1` small
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i1` Undergraduates randomly allowed to use generative AI while learning an unfamiliar topic score 7.2 pp (0.28 SD) higher on an immediate unaided knowledge test than the AI-forbidden control group. [→ Zara Contractor and Germán Reyes 2026](#zara-contractor-and-german-reyes-2026)

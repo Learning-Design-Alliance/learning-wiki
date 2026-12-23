@@ -46,5 +46,4 @@ Comparative usability evaluation of sixteen named mobile pattern-making apps rep
 
 ## Related Claims
 - [Mobile pattern-making applications are limited: they lack printable pattern export, advanced customization and fully automated pattern generation, and cover few garment categories](mobile-pattern-apps-limitations-export-customization.md) — related
-- [Most evaluated mobile applications provide only pattern diagrams that can be referred from pattern-making books as well](most-pattern-apps-pattern-diagrams-only.md) — a narrower finding that bears on this claim
 - [Language-learning app design is criticized as basic, replicating earlier technologies with limited instruction and feedback](mall-app-design-basic-limited-feedback-criticism.md) — related

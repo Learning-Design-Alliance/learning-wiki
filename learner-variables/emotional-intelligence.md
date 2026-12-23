@@ -13,7 +13,7 @@ generated:
 # Emotional Intelligence
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 226 claims (156 show a difference, 42 mixed, 28 no difference) · 142 studies (70 causal, 29 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 53 of 142 report an effect size · 217 claims rest on one study
+> **Evidence** · 233 claims (160 show a difference, 43 mixed, 30 no difference) · 145 studies (72 causal, 30 associational, 18 review, 17 quant-synthesis, 4 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 55 of 145 report an effect size · 224 claims rest on one study
 
 ## Description
 Emotional intelligence is the ability to perceive emotions accurately, use them to support thinking, understand them and manage them. It is measured either as an ability (performance tests) or as a self-reported trait. It correlates with academic achievement, more strongly in the humanities than in STEM subjects, and overlaps with [affect regulation](affect-regulation.md) and with social-emotional skills that programmes aim to build.

@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 545 claims (347 show a difference, 140 mixed, 58 no difference) · 397 studies (147 associational, 133 causal, 54 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 105 of 397 report an effect size · 532 claims rest on one study
+> **Evidence** · 551 claims (352 show a difference, 141 mixed, 58 no difference) · 406 studies (149 associational, 140 causal, 54 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 109 of 406 report an effect size · 536 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.

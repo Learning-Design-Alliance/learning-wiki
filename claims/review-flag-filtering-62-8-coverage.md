@@ -45,7 +45,6 @@ Filtered analysis of the 2026 workflow: review-flagged parts removed from both A
 
 
 ## Related Claims
-- [The AI-integrated essay subtotal (mean 0.486) was not trivially maximized relative to the MCQ subtotal (mean 0.767), and module components were descriptively summarized](genai-coursework-descriptive-attainment.md) — related
 - [For complete-exam raw totals, the 2026 unfiltered fit reached slope 0.997 and R2 = 0.937, versus R2 of 0.43–0.48 for the earlier systems](ai-scoring-2026-grand-total-unit-slope.md) — related
 - [In the 2025 study, 43% of exam parts the AI scored as all-zero — treated as presumed skipped — nevertheless received some TA credit](all-zero-ai-parts-ta-credit.md) — related
 - [Round II raised exact question-part agreement from about 63% to about 70% and cut parts differing by more than one point from about 13% to 7%, while exact partial-credit scoring remained hardest](question-part-agreement-partial-credit-limits.md) — related

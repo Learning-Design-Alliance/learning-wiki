@@ -17,7 +17,7 @@ sources:
 # Use VR technology to enhance engagement and interactivity when presenting museum content and educational material
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 causal), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q1` · 0 of 1 report an effect size · 1 claim rests on one study
 
 ## Description
 This strategy recommends applying virtual reality technology in educational and museological settings to increase user engagement and interactivity. The article states that the demonstrated enhancement is "crucial for the future of education and the presentation of museum content." It is implementable by developing VR versions of exhibits, as in the Unity-based VR version of the Chirchiq Virtual Museum. The article presents this as grounded in its research findings on engagement and interactivity.
@@ -41,7 +41,6 @@ This strategy recommends applying virtual reality technology in educational and 
 ## Claims
 
 - [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](../claims/vr-enhances-engagement-virtual-museum.md) [+W]
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](../claims/vr-intensifies-immersive-engaging-learning.md) [+W]
 
 ## Related Strategies
 

@@ -52,5 +52,4 @@ Twelve people aged 18 to 65, mostly new to VR, used the desktop version of one v
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [IVR-based and desktop VR-based STREAM lessons show no significant differences in cognitive, behavioral, or general engagement](ivr-no-difference-cognitive-behavioral-engagement.md) — reports the opposite
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
-- [VR technologies can intensify students' learning experiences toward more immersive and engaging involvement in the learning process in higher education](vr-intensifies-immersive-engaging-learning.md) — a broader claim this one bears on
 - [The developed IVR learning object outperformed a certified 2D desktop interactive learning object on all WBLT constructs (learning, design, engagement) with statistically significant differences](ivr-lo-outperforms-2d-lo-wblt.md) — reports the opposite

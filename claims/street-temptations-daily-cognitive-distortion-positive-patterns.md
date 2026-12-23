@@ -64,4 +64,3 @@ Overarching synthesis across the three analyzed participants' daily measurements
 
 ## Related Claims
 - [Daily assessments showed no increase in adolescents' motivation for behavior change during Street Temptations.](street-temptations-daily-motivation-no-increase.md) — related
-- [One of two adolescents who completed Street Temptations reported a statistically reliable increase in treatment motivation from pre-measurement to follow-up, which most of his daily ratings did not match](aron-atmq-reliable-motivation-increase.md) — related

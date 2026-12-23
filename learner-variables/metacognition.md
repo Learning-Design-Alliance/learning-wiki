@@ -13,7 +13,7 @@ generated:
 # Metacognition
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 235 claims (157 show a difference, 46 mixed, 32 no difference) · 175 studies (94 causal, 26 associational, 19 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 44 of 175 report an effect size · 232 claims rest on one study
+> **Evidence** · 245 claims (161 show a difference, 47 mixed, 37 no difference) · 182 studies (98 causal, 28 associational, 20 review, 12 qualitative, 12 theoretical, 7 quant-synthesis, 5 design), `q1`–`q4` · 47 of 182 report an effect size · 240 claims rest on one study
 
 ## Description
 Metacognition is knowing about and managing one's own cognition. It has two sides: knowledge (what a learner knows about how they learn, what they do and do not understand, and which strategies suit a task) and regulation (planning an approach, monitoring progress and comprehension, and adjusting when it is not working). It is usually measured by self-report inventories of strategy awareness, by parent and teacher rating scales, and by comparing a learner's confidence judgements with their actual performance (calibration).

@@ -17,7 +17,7 @@ sources:
 # Pair flipped pre-class videos with structured in-class collaborative techniques (station, jigsaw, creative drama, concept mapping, project-based learning)
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q2` · 0 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · no claims cited
 
 ## Description
 The study's flipped condition combined pre-class video preparation with in-class active learning methods. The article reports that "active learning methods such as the station technique, creative drama, the jigsaw technique, mind and concept mapping, and project-based learning were employed to enhance students’ CL experiences". The authors suggest cooperative learning attitudes are strengthened when technology is combined with structured in-class social interaction such as interdependent face-to-face group work.
@@ -43,7 +43,6 @@ The study's flipped condition combined pre-class video preparation with in-class
 
 ## Claims
 
-- [Class time in the flipped model was devoted to active learning activities rather than lecturing](../claims/flipped-class-time-active-learning-activities.md) [+W]
 
 ## Related Strategies
 

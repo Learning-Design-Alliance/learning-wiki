@@ -17,7 +17,7 @@ sources:
 # Trial AI tutoring against delayed, unaided, common-schedule mastery confirmation rather than immediate scores
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 4 claims (3 for, 1 mixed) · 7 studies (3 causal, 2 theoretical, 1 review, 1 qualitative), `q1`–`q4` · 1 of 7 report an effect size · 3 claims rest on one study
+> **Evidence** · 4 claims (3 for, 1 mixed) · 7 studies (3 causal, 2 theoretical, 1 review, 1 qualitative), `q1`–`q4` · 2 of 7 report an effect size · 3 claims rest on one study
 
 ## Description
 The article proposes that instructional trials compare a source-grounded AI tutor with an otherwise comparable non-generative adaptive program, adding a human-tutoring arm where feasible, and align the mastery criterion across groups with "A common assessment schedule, blinded scoring, unseen problems and delayed confirmation". It defines an intention-to-treat estimand measuring expected reduction in calendar time without confirmed mastery through a common follow-up end, with interval-censored or discrete-time analysis reflecting visit-based assessment.

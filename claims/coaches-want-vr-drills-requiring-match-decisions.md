@@ -45,7 +45,6 @@ Thematic analysis of interviews and focus groups with coaches and lecturers. The
 Problems in the article itself, found on checking this page against it: The tactical visualisation rating is M = 4.28 for all 120 athletes in Table 5 but M = 3.85 in Table 9, and the means and SDs in Table 9 give F of about 7.1, not the printed 5.46.
 
 ## Related Claims
-- [Athletes Valuing Interactive Scenarios Value Gaze Tracking](athletes-valuing-interactive-scenarios-value-gaze-tracking.md)
 - [Coaches and lecturers expect gaze data and instant visual feedback to help players review their own attention](coaches-expect-gaze-data-support-attention-review.md) — related
 - [Thematic analysis of focus groups and open-ended responses identified immersion, clinical communication practice and safe decision-making environments as key perceived benefits](vr-pilot-qualitative-benefit-themes.md) — related
 - [Nursing students want VR-based simulation to offer difficulty-phased scenarios, immediate game-like feedback, emergency and rare cases, and communication practice](student-needs-vr-simulation-scenarios-feedback-communication.md) — related

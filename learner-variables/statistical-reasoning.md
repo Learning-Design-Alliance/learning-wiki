@@ -13,7 +13,7 @@ generated:
 # Statistical Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 90 claims (62 show a difference, 23 mixed, 5 no difference) · 57 studies (25 causal, 12 design, 6 qualitative, 5 associational, 4 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 6 of 57 report an effect size · 90 claims rest on one study
+> **Evidence** · 91 claims (63 show a difference, 23 mixed, 5 no difference) · 58 studies (25 causal, 12 design, 7 qualitative, 5 associational, 4 review, 4 theoretical, 1 quant-synthesis), `q1`–`q3` · 6 of 58 report an effect size · 91 claims rest on one study
 
 ## Description
 Statistical reasoning is thinking about uncertainty and building mental models of real-world phenomena from data. The Learner Variability Navigator describes it as a cycle: learners pose a question about data, decide what data they need, gather it, organise, analyse and display it, and then describe what it shows and draw inferences to answer the question. It is assessed with questionnaires on understanding of variation (in chance settings such as dice, and in data and graphs) that pair multiple-choice items with written explanations, and with the data-analysis and probability subtests of diagnostic batteries.

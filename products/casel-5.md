@@ -19,7 +19,7 @@ sources:
 # CASEL 5
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 1 claim (1 for) · 2 studies (2 quant-synthesis), `q4` · 2 of 2 report an effect size
+> **Evidence** · 7 claims (7 for) · 7 studies (4 quant-synthesis, 2 causal, 1 associational), `q2`–`q4` · 5 of 7 report an effect size · 6 claims rest on one study
 
 ## Description
 A framework developed by the Collaborative for Academic, Social, and Emotional Learning (CASEL) that organizes social and emotional competence into five interrelated areas: self-awareness, self-management, social awareness, relationship skills, and responsible decision-making.

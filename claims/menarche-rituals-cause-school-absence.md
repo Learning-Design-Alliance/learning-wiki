@@ -50,4 +50,3 @@ Qualitative findings on the 20 regular attendees: menarche rituals caused absenc
 - [Active parental encouragement of educational aspirations and open parent-daughter communication foster girls' agency to communicate at home and school and allow subtle changes to gender performance](open-communication-fosters-girls-agency-retention.md) — related
 - [School dropout among lower-caste girls is a process of accumulating social-norm and household pressures rather than a one-off event](dropout-is-a-process-not-one-off-event.md) — related
 - [Fear of social sanctions and suspicion about girls' sexual purity drives dropout and prevents re-entry to school after marriage in this setting](purity-fears-drive-girls-school-dropout.md) — related
-- [Some parents in rural Nigeria say a free girls' preschool changed their plans from early marriage to further schooling for their daughters](parents-describe-new-aspirations-after-girls-preschool-nigeria.md) — related

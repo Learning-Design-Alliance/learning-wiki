@@ -45,7 +45,6 @@ Shuo Wu, Yutong Li, Kai Wang. (2026). Visual Attention Allocation Toward Ophthal
 
 
 ## Related Claims
-- [Children show higher mean labeled-AOI fixation counts than adults on the knowledge and history walls, meeting the three-wall adjustment threshold but not the broader 12-test threshold](children-higher-fixation-counts-knowledge-history-walls.md) — related
 - [The E-optotype modules drew the highest mean fixation duration percentage on the knowledge wall (31.83% pooled), with a child-to-adult difference that did not survive within-wall adjustment](e-optotype-modules-highest-knowledge-wall-share.md) — related
 - [Area-standardized fixation density reversed the descriptive interpretation on the knowledge wall: Information showed higher mean density than Graphic despite a smaller share](area-density-reverses-knowledge-wall-interpretation.md) — related
 - [Fixation time was unevenly distributed across the educational displays, with Information regions accounting for most labeled-AOI fixation time on the animal and history walls](fixation-time-unevenly-distributed-information-dominance.md) — related

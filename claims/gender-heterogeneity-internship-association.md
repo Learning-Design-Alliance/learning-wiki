@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: The mode
 - [International accreditation-driven reforms are associated with higher internship performance in structured placement contexts](accreditation-reforms-higher-internship-performance.md) — a broader claim this one bears on
 - [Male students show stronger causal effects of motivational climate on anxiety and average mark than female students](male-stronger-climate-effects.md) — related
 - [Treatment effects on evaluations of female instructors appear concentrated among male students, though the male-versus-female difference is not statistically significant](student-sex-moderation-female-instructor-ratings.md) — related
-- [Pre-reform parallel trends hold, with significant performance differences emerging only from 2020 onward, suggesting cumulative effects](parallel-trends-cumulative-effects.md) — related

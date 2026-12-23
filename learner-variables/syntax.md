@@ -13,7 +13,7 @@ generated:
 # Syntax
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 101 claims (68 show a difference, 14 mixed, 19 no difference) · 77 studies (47 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 8 of 77 report an effect size · 98 claims rest on one study
+> **Evidence** · 107 claims (72 show a difference, 15 mixed, 20 no difference) · 83 studies (53 causal, 9 review, 9 associational, 6 quant-synthesis, 3 design, 3 theoretical), `q1`–`q3` · 10 of 83 report an effect size · 104 claims rest on one study
 
 ## Description
 Syntax is knowledge of how sentences work: how the order of words, the arrangement of clauses and the use of punctuation change what a sentence means. Readers draw on it to work out who did what to whom in a long sentence, and writers draw on it to turn an idea into a sentence that says what they intend. It is assessed through samples of a learner's speech or writing, coded for features such as words per clause and clauses per sentence, and through standardised language batteries with syntax subtests.

@@ -45,5 +45,4 @@ Findings section of the comparative evaluation of the sixteen named apps. The ar
 
 
 ## Related Claims
-- [Most evaluated mobile applications provide only pattern diagrams that can be referred from pattern-making books as well](most-pattern-apps-pattern-diagrams-only.md) — related
 - [Mobile pattern-making applications provide varied outcomes including useful instructional content, basic drafting support, and pattern diagrams with required markings](mobile-pattern-apps-varied-features-outcomes.md) — related

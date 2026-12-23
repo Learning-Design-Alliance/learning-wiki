@@ -49,5 +49,4 @@ Exploratory within-GBG model (n = 56, seven blocks) with post-test score as outc
 
 ## Related Claims
 - [No FSQ flow subscale was statistically significantly associated with post-test performance after adjustment within the game-based group](no-fsq-subscale-posttest-association.md) — reports the opposite
-- [Within the game-based group, nine of 30 game-element appraisal–flow associations met the FDR criterion, with enjoyment showing six, sense of control two, and engagement one](element-appraisals-associated-with-flow-fdr.md) — related
 - [Under the observed schedules, the game-based group scored higher on adjusted post-test knowledge than the conventional teaching group (adjusted difference 1.036 points), but the difference cannot be attributed to game-based learning alone](gbg-higher-adjusted-posttest-scores-confounded.md) — related

@@ -63,6 +63,5 @@ Abstract-level statement of the motivation null result from the daily repeated m
 
 
 ## Related Claims
-- [One of two adolescents who completed Street Temptations reported a statistically reliable increase in treatment motivation from pre-measurement to follow-up, which most of his daily ratings did not match](aron-atmq-reliable-motivation-increase.md) — related
 - [Daily self-ratings suggested positive patterns on some cognitive-distortion and emotion-regulation items during Street Temptations, with at least one favorable item for each of three adolescents](street-temptations-daily-cognitive-distortion-positive-patterns.md) — related
 - [Qualitative interviews highlighted the VR street view component as added value: it let therapists observe the adolescent's real-life situation and let adolescents revisit places they could not physically access.](vr-street-view-added-value-forensic-therapy.md) — related

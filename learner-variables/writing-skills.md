@@ -13,7 +13,7 @@ generated:
 # Writing Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 289 claims (200 show a difference, 53 mixed, 36 no difference) · 178 studies (104 causal, 29 associational, 21 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 55 of 178 report an effect size · 283 claims rest on one study
+> **Evidence** · 298 claims (204 show a difference, 56 mixed, 38 no difference) · 184 studies (110 causal, 29 associational, 21 review, 13 quant-synthesis, 5 design, 4 theoretical, 2 qualitative), `q1`–`q4` · 58 of 184 report an effect size · 292 claims rest on one study
 
 ## Description
 Writing skills run from the foundational to the compositional. At the foundation are the motor skills of handwriting, knowledge of letters and print, spelling, punctuation, capitalisation and writing speed. Composition is the expression of ideas in writing: setting goals for a piece, deciding on content and structure, and shaping it for an audience and purpose. Genre knowledge is knowing the elements, vocabulary and order a narrative, persuasive or informative text calls for, and argumentative reasoning is the ability to make and support a claim with evidence and judge other people's arguments. The Learner Variability Navigator covers these as five factors across early childhood, the primary and secondary grades and adult learning.

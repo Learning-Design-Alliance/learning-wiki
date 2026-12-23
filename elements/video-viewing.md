@@ -13,7 +13,7 @@ generated:
 # Guided Video Viewing
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 19 claims (12 for, 6 mixed, 1 against) · 15 studies (9 causal, 3 associational, 1 review, 1 qualitative, 1 design), `q1`–`q3` · 3 of 15 report an effect size · 19 claims rest on one study
+> **Evidence** · 20 claims (13 for, 6 mixed, 1 against) · 15 studies (10 causal, 3 associational, 1 review, 1 qualitative), `q1`–`q3` · 3 of 15 report an effect size · 20 claims rest on one study
 
 ## Description
 

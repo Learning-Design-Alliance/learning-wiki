@@ -78,5 +78,5 @@ Engaged time on appropriately challenging tasks is one of the most consistent co
 - Gettinger, M., & Seibert, J. K. (2002). Contributions of study skills to academic competence. *School Psychology Review, 31*(3), 350–365. [doi:10.1080/02796015.2002.12086160](https://doi.org/10.1080/02796015.2002.12086160)
 - Sweller, J., van Merriënboer, J. J. G., & Paas, F. (2019). Cognitive architecture and instructional design: 20 years later. *Educational Psychology Review, 31*(2), 261–292. [doi:10.1007/s10648-019-09465-5](https://doi.org/10.1007/s10648-019-09465-5)
 - Clark, R. C., & Mayer, R. E. (2016). *E-Learning and the Science of Instruction* (4th ed.). Wiley. [doi:10.1002/9781119239086](https://doi.org/10.1002/9781119239086)
-- Carroll, J. B. (1963). A model of school learning. *Teachers College Record, 64*(8), 723–733.
+- Carroll, J. B. (1963). A model of school learning. *Teachers College Record, 64*(8), 723–733. [doi:10.1177/016146816306400801](https://doi.org/10.1177/016146816306400801)
 - Hattie, J. (2009). *Visible Learning: A Synthesis of Over 800 Meta-Analyses Relating to Achievement*. Routledge. [doi:10.4324/9780203887332](https://doi.org/10.4324/9780203887332)

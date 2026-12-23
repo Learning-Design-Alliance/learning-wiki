@@ -45,6 +45,4 @@ Sensitivity analysis (Supplementary Table S2) restricted to students completing 
 
 
 ## Related Claims
-- [Domain-level and scenario subgroup differences in consultation scores were descriptive only, with largest median first-to-last gains in structure/efficiency and safety](domain-and-scenario-subgroup-descriptives.md) — related
-- [Most students scored higher at their last consultation than at their first (n=263)](higher-final-than-first-consultation-score.md) — related
 - [Median first-to-last performance change increased with engagement band, rising from 3.75 points in the 2–3 band to about 12.8 points at 11 or more consultations](larger-gains-higher-engagement-bands.md) — related

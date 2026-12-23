@@ -47,4 +47,3 @@ Post-programme survey of the intervention group: participants named "breathing a
 
 ## Related Claims
 - [Stress Program Health Students Lower Stress Not Anxiety](stress-program-health-students-lower-stress-not-anxiety.md)
-- [Health science students most often name overthinking and course load as their sources of stress](health-science-students-overthinking-course-load-stress-sources.md) — related

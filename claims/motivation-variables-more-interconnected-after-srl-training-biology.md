@@ -47,4 +47,3 @@ Exploratory network comparison on trial completers: in the trained group "24 of 
 ## Related Claims
 - [Self Efficacy Exam Link Only After Srl Training Network](self-efficacy-exam-link-only-after-srl-training-network.md)
 - [A brief multimedia training in self-regulated learning makes no significant difference to average course performance or motivation in introductory biology](multimedia-srl-training-no-mean-difference-biology-performance-motivation.md) — related
-- [Posttest attitude dimensions were more strongly interconnected in the GIBLEI group than in the traditional-instruction group](giblei-attitude-dimension-correlations.md) — related

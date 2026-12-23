@@ -66,6 +66,5 @@ Narrative synthesis attributing credential non-recognition to Bradley et al. (20
 
 ## Related Claims
 - [Female teachers are underrepresented in conflict-affected education systems, with only 20% of secondary schools in South Sudan employing even one female teacher](south-sudan-20-percent-schools-female-teacher.md) — related
-- [Teacher Stability Index scores show a gradient across crisis-affected contexts, with no setting reaching the resilient band and Yemen lowest at 0.02](teacher-stability-index-gradient-no-resilient-setting.md) — related
 - [Professional development training was linked to lower emotional exhaustion among Syrian teachers, according to a narrative review](cpd-training-lowered-emotional-exhaustion-syria.md) — related
 - [Female teachers in conflict-affected settings show high prevalence of PTSD (22–35%), burnout (40–70%) and severe stress (over 70% in Ukraine)](female-teachers-conflict-ptsd-burnout-prevalence.md) — related

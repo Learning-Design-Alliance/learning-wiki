@@ -13,7 +13,7 @@ generated:
 # Executive Function
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 236 claims (140 show a difference, 52 mixed, 44 no difference) · 148 studies (55 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 44 of 148 report an effect size · 230 claims rest on one study
+> **Evidence** · 242 claims (144 show a difference, 53 mixed, 45 no difference) · 152 studies (59 causal, 45 associational, 23 review, 18 quant-synthesis, 6 theoretical, 1 design), `q1`–`q4` · 48 of 152 report an effect size · 236 claims rest on one study
 
 ## Description
 Executive function covers inhibitory control, updating working memory, and shifting between tasks or rules. It is measured by performance tasks (such as the Stroop, Flanker and dimensional card-sort tasks) and by teacher or parent ratings. It develops through childhood and adolescence, predicts school readiness and achievement, moderates designs that load self-direction on learners, and is the target of training programmes, whose effects rarely transfer beyond the trained tasks. It underlies [self-regulation](self-regulation.md) and [attention](attention.md) and overlaps with [working memory](working-memory.md).

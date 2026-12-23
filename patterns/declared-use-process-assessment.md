@@ -14,7 +14,7 @@ grain_size: unit
 # Declared-Use Process Assessment
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 30 claims (11 for, 19 mixed) · 25 studies (7 qualitative, 7 design, 5 causal, 3 theoretical, 2 review, 1 associational), `q1`–`q4` · 0 of 25 report an effect size · 28 claims rest on one study
+> **Evidence** · 27 claims (11 for, 16 mixed) · 23 studies (7 qualitative, 7 design, 4 causal, 2 review, 2 theoretical, 1 associational), `q1`–`q4` · 0 of 23 report an effect size · 25 claims rest on one study
 
 ## Description and scope
 

@@ -46,5 +46,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [The experimental group scored higher than the control group on all four Text Linguistics mastery indicators, including comprehensive text analysis using AI (p < 0.001)](ai-group-higher-linguistics-mastery.md) — related
 - [Research competence test scores rose from 58.43 to 84.27 in a group taught Text Linguistics with AI tools, against 57.96 to 64.18 in a conventionally taught group at another university](ai-text-linguistics-large-gain-research-competence.md) — related
-- [A formative intervention in strategic AI tool use significantly improved the quality of students' research-study redaction and edition compared with a traditional-methods control (Mann–Whitney U p < 0.001)](ai-writing-intervention-improved-research-quality-quasi-experiment.md) — related
 - [TAIA produced higher adjusted post-test scientific achievement than worksheet-supported inquiry, controlling for pre-test and ICT competency](taia-higher-posttest-achievement-rural.md) — related

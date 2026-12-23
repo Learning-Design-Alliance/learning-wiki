@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 48 claims (36 for, 11 mixed, 1 against) · 29 studies (22 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 13 of 29 report an effect size · 47 claims rest on one study
+> **Evidence** · 50 claims (37 for, 12 mixed, 1 against) · 30 studies (23 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 15 of 30 report an effect size · 49 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.

@@ -65,4 +65,3 @@ Post hoc group comparison in the same experiment. The board-game group "exhibite
 
 ## Related Claims
 - [Psychology students' infant-development test scores do not differ significantly between posttest and follow-up, whether taught with board games or by lecture](infant-development-scores-posttest-followup-board-games-and-lecture.md) — related
-- [Psychology students taught infant milestones by lecture describe rushed sessions and fatigue from memorising](lecture-taught-students-report-rushed-sessions-memorising-fatigue.md) — related

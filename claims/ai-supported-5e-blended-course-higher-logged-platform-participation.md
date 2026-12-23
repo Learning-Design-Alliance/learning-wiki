@@ -47,6 +47,5 @@ Discussion section on platform logs: "Learning-behavior logs revealed higher vid
 
 ## Related Claims
 - [Ai Supported 5E Blended Course Higher Exam Scores Than Earlier Semesters Remote Sensing](ai-supported-5e-blended-course-higher-exam-scores-than-earlier-semesters-remote-sensing.md)
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [In a single-group pre-post study with no comparison group in a remote sensing course, the failure rate fell and the excellent rate rose from before to after an AI-supported 5E blended model](ai-supported-5e-blended-course-lower-failure-rate-than-earlier-semesters-remote-sensing.md) — related
 - [Average achievement of skill and quality objectives was higher in a remote sensing course after an AI-supported 5E redesign, with a smaller difference for knowledge objectives](ai-supported-5e-blended-course-higher-skill-objective-achievement-than-earlier-semesters.md) — related

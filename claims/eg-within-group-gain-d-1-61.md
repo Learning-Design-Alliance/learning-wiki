@@ -47,6 +47,4 @@ Within-group paired t-test for the EG (n = 45) across the semester, reported in 
 ## Related Claims
 - [Students in groups using structured ChatGPT tasks rated their linguistic creativity higher after a semester than students in traditionally taught groups (d = 1.10), with intact groups compared](chatgpt-mediated-tasks-stronger-linguistic-creativity-gains.md) — a broader claim this one bears on
 - [After a semester of structured ChatGPT tasks no student's self-rated linguistic creativity was in the low band, against 13 of 43 in traditionally taught groups](low-level-eliminated-ai-mediated-group.md) — related
-- [Mean research-study quality scores rose from 37.15 to 46.92 in the AI-trained group, with dispersion narrowing (CV from 11.79% to 6.97%) and 64.1% of students reaching higher quality rankings](descriptive-gains-eg-means-cv.md) — related
-- [Within the experimental group, redaction quality improved significantly from pre-test to post-test (Wilcoxon p < 0.001), while the control group showed no significant change](wilcoxon-intra-group-gain-experimental-only.md) — related
 - [ChatGPT feedback produced greater English academic writing gains than traditional teacher feedback over 16 weeks](chatgpt-feedback-greater-writing-gains-than-teacher-feedback.md) — related

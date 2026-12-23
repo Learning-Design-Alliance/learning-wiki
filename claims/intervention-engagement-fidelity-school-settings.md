@@ -62,7 +62,6 @@ Retention and adherence analysis: 72 of 84 intervention students (85.7%) complet
 
 ## Related Claims
 - [AI-supported e-mentoring with structured self-regulation training raised disadvantaged underachieving students' self-reported self-regulated learning over routine support, at post-intervention and follow-up](ai-e-mentoring-srl-gains.md) — related
-- [Intervention adherence in the experimental group is high, with a 96.7% mean micro-video completion rate, 100% online quiz participation, and 93.3% mean seminar attendance](spoc-blended-package-high-adherence.md) — related
 - [Lay health care workers report high engagement with and satisfaction toward blended digital training in low-resource settings](digital-training-high-engagement-satisfaction.md) — related
 - [Minimally trained, non-education-major college tutors implemented the structured program with high fidelity (average 96.3%)](minimally-trained-tutors-high-fidelity.md) — related
 - [Implementation fidelity problems, including missing audio devices and insufficient lab monitoring, compromised the blended learning intervention](blended-implementation-fidelity-compromised-outcomes.md) — reports the opposite

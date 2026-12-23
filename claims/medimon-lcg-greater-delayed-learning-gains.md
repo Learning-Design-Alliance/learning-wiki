@@ -48,6 +48,5 @@ Quasi-experimental between-group comparison of normalized change scores on an 18
 ## Related Claims
 - [The Card group scored significantly higher than the control group on the delayed posttest, with no baseline difference on the pretest](medimon-lcg-posttest-significant-control-not.md) — possibly the same claim (merge candidate)
 - [Course examination scores did not differ significantly between medical students who chose to play the Medimon card game and those who did not](medimon-lcg-no-course-exam-difference.md) — related
-- [Qualitative analysis identified five recurring themes describing learners' experiences: affective engagement, cognitive reinforcement, social learning, implementation barriers, and supplemental role](medimon-lcg-five-qualitative-themes.md) — related
 - [Knowledge gains persisted one month post-intervention despite a slight decline, remaining above pre-intervention levels](knowledge-gains-persisted-one-month-post-intervention.md) — related
 - [Students' posttest knowledge differed between groups despite equivalent pretests](students-posttest-difference-equivalent-pretest.md) — a broader claim this one bears on

@@ -46,7 +46,6 @@ Two-school quasi-experiment, self-efficacy used as a proxy for confidence: "Ther
 
 
 ## Related Claims
-- [Some Children And Teachers Report More Confidence After Sel Classes](some-children-and-teachers-report-more-confidence-after-sel-classes.md)
 - [A 16-week school SEL programme in rural China is followed by a larger rise in self-reported self-esteem than in a comparison school, not detected five months later](rural-china-sel-program-short-term-self-esteem-gain-fades.md) — related
 - [Within low-income rural Chinese schools, children from lower family economic status report lower self-esteem and self-efficacy than better-off peers](poorer-rural-children-report-lower-self-esteem-and-self-efficacy.md) — related
 - [Within the experimental group, self-efficacy rose significantly from pretest to posttest and follow-up, with no significant drop from posttest to follow-up](experimental-group-within-group-self-efficacy-gain.md) — related

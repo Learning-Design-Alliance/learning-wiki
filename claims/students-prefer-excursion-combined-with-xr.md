@@ -64,4 +64,3 @@ Post-test question on sequencing in the same class: 60% said "an excursion shoul
 
 
 ## Related Claims
-- [Students Doubt Vr Visit Replaces History Excursion](students-doubt-vr-visit-replaces-history-excursion.md)

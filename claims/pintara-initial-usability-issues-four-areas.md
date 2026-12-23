@@ -47,5 +47,4 @@ Heuristic Evaluation performed by three usability evaluators on the Pintara Kids
 
 ## Related Claims
 - [Expert evaluators judged APi's features suitable for preschool children in colour, fonts and buttons, but button position and background theme needed changes](api-features-suitable-button-position-changes.md) — related
-- [Some missing checklist items represented important usability aspects, notably the absence of search functionality on the site](missing-search-functionality-usability-gap.md) — related
 - [Students testing an AI learning platform most often complained of small, hard-to-read text, a monotonous look, unclear navigation and features whose purpose they could not recognise](ue1-usability-issues-typography-navigation.md) — related

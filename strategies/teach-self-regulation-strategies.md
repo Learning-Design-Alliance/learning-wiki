@@ -13,7 +13,7 @@ generated:
 # Teach Self Regulation Strategies
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 12 studies (5 quant-synthesis, 4 review, 2 causal, 1 theoretical), `q1`–`q4` · 5 of 12 report an effect size
+> **Evidence** · 7 claims (4 for, 2 mixed, 1 against) · 18 studies (8 quant-synthesis, 6 review, 3 causal, 1 theoretical), `q1`–`q4` · 8 of 18 report an effect size
 
 ## Description
 Teaching self-regulation strategies means explicitly instructing learners in the processes they need to direct their own learning: setting goals, planning approaches, monitoring comprehension and progress, and adjusting strategies or effort based on feedback. Rather than assuming learners will acquire these skills incidentally, the instructor models, teaches, and provides practice in the strategies themselves — planning, self-monitoring, self-evaluation, and help-seeking — alongside the content. This is the instructional counterpart to the broader [Self-Regulated Learning](../theories/self-regulated-learning.md) framework.

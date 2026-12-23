@@ -13,7 +13,7 @@ generated:
 # Socioeconomic Status
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 318 claims (192 show a difference, 69 mixed, 57 no difference) · 236 studies (126 associational, 64 causal, 19 review, 16 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 32 of 236 report an effect size · 316 claims rest on one study
+> **Evidence** · 320 claims (193 show a difference, 69 mixed, 58 no difference) · 238 studies (126 associational, 66 causal, 19 review, 16 quant-synthesis, 5 theoretical, 3 qualitative, 3 design), `q1`–`q4` · 32 of 238 report an effect size · 318 claims rest on one study
 
 ## How to read this page
 

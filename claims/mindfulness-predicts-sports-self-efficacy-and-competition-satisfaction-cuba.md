@@ -45,7 +45,6 @@ Cross-sectional questionnaire study of 684 CUBA athletes; Pearson correlation an
 Problems in the article itself, found on checking this page against it: Table 3's confidence intervals exclude their own point estimates (a = 0.536, CI 0.373-0.493; b = 0.391, CI 0.198-0.290; c' = 0.254, CI 0.088-0.171), so standardised estimates are probably paired with unstandardised intervals. Table 5 prints the same F and partial eta squared (44.60, 0.598) for the satisfaction interaction and the group effect.
 
 ## Related Claims
-- [Only the control dimension of self-efficacy significantly predicted training competition satisfaction among basketball athletes in the cross-sectional study](control-dimension-dominates-cross-sectional-prediction.md) — related
 - [Eight-week mindfulness training significantly increased CUBA athletes' self-efficacy in sports training relative to control](mindfulness-training-increases-sports-training-self-efficacy.md) — related
 - [An eight-week mindfulness training intervention significantly increased CUBA athletes' training competition satisfaction relative to a control group](mindfulness-training-increases-competition-satisfaction.md) — related
 - [Eight-week mindfulness training significantly increased CUBA athletes' mindfulness levels relative to control](mindfulness-training-increases-mindfulness-levels.md) — related

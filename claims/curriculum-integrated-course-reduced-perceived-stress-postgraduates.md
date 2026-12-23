@@ -46,11 +46,8 @@ One-group pretest–posttest study (no control group) of 31 postgraduate student
 Problems in the article itself, found on checking this page against it: Table 2 is suspect: three WHOQOL domains have identical pre and post means and SDs with zero-variance differences although the global score rose, and the text claims no missing data while the tests' df (21 to 26) show 4 to 9 of 31 pairs missing.
 
 ## Related Claims
-- [A 10-week REE program delivered via WhatsApp significantly reduced perceived stress at post-test among religious education undergraduates compared with a control group](ree-whatsapp-reduces-stress-posttest-religious-education-undergraduates.md) — related
 - [Over an 8-week pilot, students using the agent showed statistically significant pre-post reductions in stress and anxiety and gains in motivation with large effect sizes (Cohen's d 0.87–1.20)](pilot-psychometric-gains-stress-anxiety-motivation.md) — related
 - [The escape room-based physical activity intervention significantly reduces perceived stress and self-imposed academic pressure in adolescents](escape-room-pa-reduces-stress-and-self-pressure.md) — related
 - [Student self-reported negative-emotion responses about metabolism decreased and positive responses increased from week 4 to week 16 in a course using an illustrated story, in one uncontrolled pre-post study](storytelling-improved-metabolism-attitudes.md) — related
-- [The stress reduction achieved by the REE program was maintained at 3-month follow-up, with treatment-group scores remaining far below control-group scores](ree-stress-reduction-maintained-followup.md) — related
 - [Pre-to-post improvements over time were significant for all measures except the Stroop Test, and perceived stress decreased over time](active-breaks-time-effects-all-variables.md) — related
-- [Within the treatment group, perceived stress dropped significantly from pre-test to post-test, with no significant further change from post-test to follow-up](ree-within-group-stress-change-sustained.md) — related
 - [GAD-7 and PSS declined significantly over time in both groups, but treatment-by-time interactions were not significant](gad7-pss-time-decline-no-group-interaction.md) — related

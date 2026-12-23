@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 196 claims (124 show a difference, 33 mixed, 39 no difference) · 120 studies (67 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 120 report an effect size · 191 claims rest on one study
+> **Evidence** · 199 claims (126 show a difference, 34 mixed, 39 no difference) · 121 studies (68 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 121 report an effect size · 194 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.

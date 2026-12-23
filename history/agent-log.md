@@ -5,6 +5,17 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · December refresh finished: batches c, d and e, and the prune
+
+- **918 more sources** (c 316, d 294, e 308; e was extracted by agents), read in three git worktrees beside batch b and merged with the
+  new `scripts/merge_batches.py`. Where a batch and the corrections above rewrote the same line of an older page, the corrected wording
+  stays, and links only the batch added are kept (1,250 bullets). With b and the earlier batches the month's queue of 2,178 sources is read.
+- **Load-bearing failures**: all 164 raised in c, d and e settled, about three in four by correcting the page.
+- **Tier B prune of the month's claims**: 2,576 new candidates read by agents, who would drop 523; the second model agreed on 181, of
+  which 108 were removed and 73 stay because a page added in the same month cites them (the reverse index was stale when they were listed).
+- **Site size**: 732 MB on the last deploy before these batches (141,700 pages); the wiki is now about 147,000 pages.
+- 51 study-table specs no longer name removed claims.
+
 ## 2026-12-23 · Corrections to published claims; leftovers of removed claims cleared
 
 - **The agents' corrections to pages already published** (the last four rows of the table below): about 2,150 claims corrected and

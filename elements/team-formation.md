@@ -13,7 +13,7 @@ generated:
 # Team Formation
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 17 claims (9 for, 8 mixed) · 13 studies (5 causal, 3 design, 2 associational, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 1 of 13 report an effect size · 17 claims rest on one study
+> **Evidence** · 16 claims (9 for, 7 mixed) · 12 studies (5 causal, 2 associational, 2 design, 1 quant-synthesis, 1 review, 1 qualitative), `q1`–`q3` · 1 of 12 report an effect size · 16 claims rest on one study
 
 ## Description
 

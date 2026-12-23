@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Badminton gaze counts differed between experts and both beginners and intermediates in overall tests, but not between beginners and intermediates, and the article is inconsistent about whether skill level matters](gaze-count-skill-level-pairwise-differences.md) — related
 - [Prefix counts are significantly higher during backhand drives than during forehand clears at every skill level](prefix-counts-higher-backhand-drive-than-forehand-clear.md) — related
-- [No significant differences among skill groups in gaze velocity or trajectory length during either stroke](no-skill-differences-gaze-velocity-trajectory-length.md) — related

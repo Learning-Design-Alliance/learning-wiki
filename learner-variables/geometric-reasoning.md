@@ -13,7 +13,7 @@ generated:
 # Geometric Reasoning
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 86 claims (66 show a difference, 10 mixed, 10 no difference) · 52 studies (35 causal, 6 qualitative, 3 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 12 of 52 report an effect size · 86 claims rest on one study
+> **Evidence** · 93 claims (70 show a difference, 12 mixed, 11 no difference) · 55 studies (37 causal, 6 qualitative, 4 associational, 3 design, 2 quant-synthesis, 2 theoretical, 1 review), `q1`–`q3` · 15 of 55 report an effect size · 93 claims rest on one study
 
 ## Description
 Geometric reasoning is the abstract thinking used to define shapes, analyse their properties and relationships, and argue about them; in the secondary grades it extends to formalising those arguments as written proofs. The Learner Variability Navigator notes that geometric knowledge gives concrete representations and models for abstract mathematical ideas, which can serve as an entry point to higher-order mathematical thinking. It is assessed with short geometry tasks that ask learners to explain their reasoning in writing or diagrams, which also reveal misconceptions, and with the geometry subtests of diagnostic batteries.

@@ -47,5 +47,4 @@ Narrative review synthesis of the Sharifian et al. (2023) study of ~120 Syrian p
 ## Related Claims
 - [Cognitive reappraisal protects teachers from emotional exhaustion and burnout, while expressive suppression and surface acting are negatively linked to teaching effectiveness](reappraisal-protective-suppression-harmful-teachers.md) — related
 - [Gratitude, therapy-based, and the single physical activity intervention positively contributed to teacher well-being, though the physical activity intervention did not mitigate burnout](gratitude-therapy-physical-activity-intervention-outcomes.md) — related
-- [Teacher Stability Index scores show a gradient across crisis-affected contexts, with no setting reaching the resilient band and Yemen lowest at 0.02](teacher-stability-index-gradient-no-resilient-setting.md) — related
 - [Salary arrears, credential non-recognition and exclusion from CPD are linked in a narrative review to instability and attrition among female teachers in conflict settings](structural-deprivation-salary-credential-cpd-attrition.md) — related

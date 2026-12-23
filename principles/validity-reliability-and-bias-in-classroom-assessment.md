@@ -36,7 +36,7 @@ sources:
 # Validity, Reliability, and Bias in Classroom Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 569 claims (318 for, 221 mixed, 30 against) · 428 studies (134 associational, 103 design, 77 causal, 54 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 45 of 428 report an effect size · 557 claims rest on one study
+> **Evidence** · 574 claims (323 for, 221 mixed, 30 against) · 432 studies (134 associational, 105 design, 78 causal, 55 review, 37 theoretical, 17 quant-synthesis, 6 qualitative), `q1`–`q4` · 45 of 432 report an effect size · 562 claims rest on one study
 
 ## Conditional relationship
 

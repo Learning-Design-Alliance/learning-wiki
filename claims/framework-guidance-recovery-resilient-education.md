@@ -72,4 +72,3 @@ Authors' interpretive commentary (type e) in a response paper asserting that the
 - [The COVID-19 mandated shift to digital teaching created learning and performance contexts so different that the Philipsen et al. TPD-for-OBL framework's applicability may be limited](covid-context-limits-tpd-ob-framework.md) — related
 - [The response summarizes the key findings of the Philipsen et al. (2019) meta-aggregative review](an-2021-summarizes-key-findings-pd-review.md) — related
 - [The Philipsen et al. framework of TPD components for online and blended learning is biased toward higher education settings](philipsen-framework-higher-education-bias.md) — related
-- [Teacher Stability Index scores show a gradient across crisis-affected contexts, with no setting reaching the resilient band and Yemen lowest at 0.02](teacher-stability-index-gradient-no-resilient-setting.md) — related

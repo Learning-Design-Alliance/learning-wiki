@@ -67,4 +67,3 @@ The review of generative AI in immersive environments attributes to El-Hajji et 
 - [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related
 - [In immersive environments with AI, lower user control can reduce mental workload but may weaken agency, while greater control often raises engagement and cognitive load](user-control-versus-ai-autonomy-trades-agency-against-load-in-immersive-environments.md) — related
 - [In immersive generative AI systems, excessive explanations may interrupt immersion, increase cognitive load or create only superficial understanding](excessive-ai-explanations-may-interrupt-immersion-and-add-load.md) — related
-- [Immersive environments can support experiential learning processes when pedagogically structured and aligned with curricular goals](immersive-environments-support-experiential-learning-when-structured.md) — related

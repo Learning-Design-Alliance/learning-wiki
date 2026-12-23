@@ -58,4 +58,3 @@ Re-estimated main models testing whether pandemic effects vary by socioeconomic 
 - [The COVID-19 pandemic pushed institutions globally to abruptly shift instruction digital](covid-19-abrupt-digital-shift-instruction.md) — related
 - [SES is negatively associated with children's cognitive and academic performance, leading to long-term educational and economic disparities](ses-negative-association-cognitive-academic.md) — related
 - [Socio-economic status (ESCS) is the most influential predictor of math performance in virtually all countries studied](escs-top-predictor-pisa-math-xai.md) — related
-- [Portuguese students in the highest ESCS quartile scored 101 points more in PISA 2022 mathematics than those in the lowest quartile](portugal-escs-quartile-101-point-gap.md) — related

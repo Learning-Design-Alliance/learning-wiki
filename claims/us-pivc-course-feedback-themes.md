@@ -62,4 +62,3 @@ Thematic grouping of free-text responses from the post-course questionnaire; par
 - [Students identified project management, resource utilization, and better research methods as future improvements to the project experience](student-suggested-project-improvements.md) — related
 - [A simulation-based blended learning program yields significantly higher PIVC insertion knowledge, confidence, and skills than wait-list control in a simulated environment](blended-simulation-pivc-training-improves-knowledge-confidence-skills.md) — related
 - [Almost all intervention-group students reported they would reuse the EME video resource, and free-text feedback clustered into four themes](eme-video-acceptability-feedback.md) — related
-- [Qualitative themes reflected students' perceived value of the animated module for engagement, practicality, communication skills, and non-stigmatizing empathic language.](animated-oud-module-qualitative-themes.md) — related

@@ -23,7 +23,7 @@ sources:
 # Both instructional groups improved significantly from pre-test to immediate post-test and declined significantly by four weeks; the larger gain and larger decline in the VR group were descriptive only, as the interaction was not significant
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 1 study · causal `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 > **Design limits** · Shahzad Ahmed 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-12-23)
 

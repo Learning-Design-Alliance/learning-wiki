@@ -51,4 +51,3 @@ Authors' theoretical interpretation offered in the discussion, not a separately 
 - [Creative drama-based learning has a large positive effect on academic success in Turkish language instruction (REM ES = 1.712)](creative-drama-large-effect-turkish.md) — related
 - [Using CMODS is argued to shift teaching from passive to active methods and activate students' learning activity](cmods-passive-to-active-shift.md) — related
 - [Microworld-type pedagogical software can give significant pedagogical effect despite minimal teaching-management functions](activity-oriented-software-develops-intellect.md) — related
-- [The authors interpret the caregiver-rated executive function improvements as mediated learning within structured social contexts, following Vygotsky](vygotskian-mediated-learning-interpretation-sel-ef.md) — related

@@ -13,7 +13,7 @@ generated:
 # Morphological Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 44 claims (30 show a difference, 7 mixed, 7 no difference) · 26 studies (14 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 9 of 26 report an effect size · 43 claims rest on one study
+> **Evidence** · 47 claims (32 show a difference, 7 mixed, 8 no difference) · 27 studies (15 causal, 8 quant-synthesis, 2 associational, 1 review, 1 qualitative), `q2`–`q4` · 9 of 27 report an effect size · 46 claims rest on one study
 
 ## Description
 Morphological awareness is recognising and using morphemes, the smallest meaningful parts of words, such as the root and prefix in *replay*. This page also covers morphological knowledge, the LVN's name for the same capacity in older children. Learners who understand morphemes can treat them as building blocks, recognising, understanding and producing longer, more complex words when reading and writing. It also includes knowing how stress and pronunciation change between related words (*sign* and *signature*) and how some morphemes carry grammatical meaning (adding *-ed* for the past tense). It is measured with tasks in which learners choose or complete the right word form, such as picking the suffix that fits a sentence.

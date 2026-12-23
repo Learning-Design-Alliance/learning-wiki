@@ -49,4 +49,3 @@ Quasi-experiment comparing the 36% of children who had a phone with them that da
 - [Presence of a child's phone next to the test did not significantly affect elementary children's reading comprehension in a repeated-measures experiment](phone-presence-no-reading-comprehension-effect.md) — related
 - [Notifications received during a seven-minute reading test were not significantly related to elementary children's reading comprehension, because most children received none](notifications-not-related-comprehension.md) — related
 - [Among third- and sixth-graders, having a personal cell phone is significantly associated with lower reading comprehension scores with grade controlled](phone-ownership-lower-reading-comprehension-children.md) — reports the opposite
-- [In a 2024 Los Angeles County sample, 46% of third graders and 70% of sixth graders had their own phone, higher than 2021 national rates](elementary-phone-ownership-risen-2024.md) — related

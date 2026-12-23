@@ -48,6 +48,5 @@ Scalability analysis from the evaluation section: the evaluation model processes
 - [Automated evaluation of a 10-question assessment cost $0.00275 per student using GLM 4.7 Flash](edhivo-evaluation-unit-cost.md) — related
 - [Human scoring and feedback for HDR takes about 11 minutes 30 seconds per learner, while GPT-based scoring and feedback is nearly instant](hdr-human-scoring-time-burden.md) — related
 - [The AI feedback system returns responses in under a second for MCQs and about six seconds for open-ended questions, and its reusable prompt is roughly 2.77 times more time-efficient to prepare than equivalent educator text](ai-feedback-response-time-and-authoring-efficiency.md) — related
-- [Automated AI assessment systems reduce grading time and improve evaluation consistency in nursing education](automated-ai-assessment-reduces-grading-time-bias.md) — a broader claim this one bears on
 - [A pilot deployment of Edhivo supported high-frequency formative pre/post assessments across a full semester with a 36-student cohort](edhivo-pilot-high-frequency-formative-assessment.md) — related
 - [Edhivo is estimated to cut assessment authoring from 30 minutes to about 5.2 minutes including human review](edhivo-authoring-time-savings.md) — related

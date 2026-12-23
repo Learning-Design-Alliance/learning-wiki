@@ -14,7 +14,7 @@ grain_size: course
 # Simulate-Then-Authenticate
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 32 claims (18 for, 14 mixed) · 21 studies (12 causal, 6 design, 2 qualitative, 1 review), `q1`–`q3` · 4 of 21 report an effect size · 31 claims rest on one study
+> **Evidence** · 31 claims (17 for, 14 mixed) · 21 studies (12 causal, 6 design, 2 qualitative, 1 review), `q1`–`q3` · 4 of 21 report an effect size · 30 claims rest on one study
 
 ## Description and scope
 

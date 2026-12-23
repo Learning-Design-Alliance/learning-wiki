@@ -64,5 +64,4 @@ Participant-level fixation durations across four pause categories: "longer pause
 
 
 ## Related Claims
-- [Typing pauses during written physics problem solving are heavy-tailed and can be described by three overlapping time ranges](typing-pauses-physics-problems-three-overlapping-time-ranges.md) — related
 - [How typing-pause patterns relate to physics problem-solving performance differs from task to task](pause-pattern-performance-association-differs-by-physics-task.md) — related

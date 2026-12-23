@@ -14,7 +14,7 @@ grain_size: lesson
 # Worked Examples
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 44 claims (20 for, 22 mixed, 2 against) · 35 studies (19 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 5 of 35 report an effect size · 40 claims rest on one study
+> **Evidence** · 44 claims (20 for, 22 mixed, 2 against) · 35 studies (19 causal, 6 review, 4 design, 4 theoretical, 2 quant-synthesis), `q1`–`q3` · 6 of 35 report an effect size · 40 claims rest on one study
 
 ## Description and scope
 

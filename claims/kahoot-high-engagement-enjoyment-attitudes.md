@@ -44,7 +44,6 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — related
-- [Students in the games group reported positive attitudes toward gamification's benefit, motivation, and engagement](positive-student-attitudes-gamification-ppe.md) — related
 - [Peer competition and focus on the activity were the most highly rated engagement aspects of gamified TP ARS games, with most flow-related prompts endorsed by at least 85% of respondents.](peer-competition-focus-top-engagement-aspects.md) — related
 - [Students report gamified EFL/ESL activities as enjoyable and motivating, with low-to-moderate anxiety](students-report-enjoyment-low-moderate-anxiety-gamified-efl.md) — related
 - [Kahoot! use raised post-intervention general motivation, self-efficacy, and interest and enjoyment, but not connection to daily life or importance to the student](kahoot-post-motivation-self-efficacy-interest-gains.md) — related

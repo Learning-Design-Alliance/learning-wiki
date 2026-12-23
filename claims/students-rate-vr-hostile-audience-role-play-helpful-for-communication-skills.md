@@ -45,6 +45,5 @@ Post-session questionnaire in one group of master's students: question 5, on tra
 
 
 ## Related Claims
-- [Presence Ratings Near Neutral In Vr Role Play With Simulated Audience](presence-ratings-near-neutral-in-vr-role-play-with-simulated-audience.md)
 - [Students criticise artificial, exaggerated avatar reactions in a VR de-escalation role-play, and one worries they set wrong expectations for real conflict](artificial-avatar-reactions-main-student-criticism-of-vr-de-escalation-role-play.md) — related
 - [House officers attribute the effectiveness of psychiatric emergency simulation to realistic immersive scenarios, equipment practice, and peer learning in a safe environment](qualitative-realism-immersion-peer-learning-feedback.md) — related

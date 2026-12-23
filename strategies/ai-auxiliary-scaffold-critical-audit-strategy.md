@@ -17,7 +17,7 @@ sources:
 # Position AI in teacher training as an auxiliary scaffold with explicit cultivation of critical audit ability
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 6 claims (6 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 6 claims rest on one study
+> **Evidence** · 5 claims (5 for) · 1 study (1 causal), `q2` · 1 of 1 report an effect size · 5 claims rest on one study
 
 ## Description
 The article recommends that teacher-education programs use generative AI to automate computationally intensive load-quantification work while deliberately guarding against over-dependence. It warns that "it is still necessary to be vigilant about the risk of cognitive skills removal that may be caused by long-term use" and that "pre-service teachers should strengthen their critical audit ability of AI output results to deal with the potential over-dependence." The strategy is to keep AI in an auxiliary role so trainees retain professional judgment and autonomous decision-making in complex teaching scenarios.

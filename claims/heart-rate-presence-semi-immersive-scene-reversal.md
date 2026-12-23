@@ -44,5 +44,3 @@ Heart rate derived from BVP recordings of the Empatica E4 across the four scenes
 Problems in the article itself, found on checking this page against it: The article contradicts itself on skin conductance (higher in the experimental group in the results, slightly higher in the control group in the conclusions), and Table 5 prints eta squared 0.000 for engagement beside F=1.06, which implies about 0.05.
 
 ## Related Claims
-- [Frontal engagement-index values favored the experimental group in Scenes 1 and 4 but the control group in Scenes 2 and 3](engagement-index-scene-specific-advantages.md) — related
-- [Skin conductance responses averaged more in a semi-immersive group than in a classroom group in Scenes 1 and 3, but the difference was untested, highly variable and contradicted in the article's conclusions](scr-count-higher-semi-immersive-scenes-1-and-3.md) — related

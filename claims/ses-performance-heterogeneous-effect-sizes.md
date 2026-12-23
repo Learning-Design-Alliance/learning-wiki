@@ -49,4 +49,3 @@ Hedge's Q homogeneity test on the pooled effect size from the meta-analysis of t
 - [Creativity partially mediates the relationship between family capital and geography achievement](creativity-partially-mediates-family-capital-geography-achievement.md) — related
 - [Heterogeneity estimates suggested SBI effects varied across cases and studies, with LRRi the most homogeneous measure](sbi-heterogeneity-lrri-homogeneous.md) — related
 - [Socio-economic status, academic achievement and family support mediate the mental health–dropout association](mediating-factors-mental-health-dropout.md) — related
-- [Effects of each aspect of family-based social capital on reading achievement vary significantly across economies (Hedges' Q)](hedges-q-heterogeneity-fsc-effects.md) — related

@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 245 claims (184 show a difference, 44 mixed, 17 no difference) · 140 studies (69 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 36 of 140 report an effect size · 239 claims rest on one study
+> **Evidence** · 252 claims (187 show a difference, 47 mixed, 18 no difference) · 142 studies (73 causal, 26 associational, 19 review, 10 quant-synthesis, 6 design, 5 theoretical, 3 qualitative), `q1`–`q3` · 38 of 142 report an effect size · 248 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.

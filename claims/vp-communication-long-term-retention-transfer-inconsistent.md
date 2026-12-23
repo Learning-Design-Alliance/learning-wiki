@@ -77,4 +77,3 @@ Narrative synthesis in the Discussion contrasting two included reviews' retentio
 - [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim
 - [Students taught English without AI tools did best on short-term memory (83% above average) but trailed the AI-tool group on long-term memory (56% vs 95%) and speaking scores](ai-tools-short-term-memory-limited-communication.md) — related
 - [Studies of evidence-based practice teaching rarely test whether learning lasts or whether patients benefit](ebp-teaching-studies-rarely-test-long-term-or-patient-outcomes.md) — related
-- [A bibliometric review of 223 articles concludes that virtual simulation teaching has been evaluated for short-term effects but lacks empirical studies of long-term effects](virtual-simulation-education-research-lacks-long-term-effects.md) — related

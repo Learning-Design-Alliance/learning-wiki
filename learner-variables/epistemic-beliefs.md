@@ -13,7 +13,7 @@ generated:
 # Epistemic Beliefs
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 108 claims (71 show a difference, 23 mixed, 14 no difference) · 76 studies (23 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q4` · 7 of 76 report an effect size · 106 claims rest on one study
+> **Evidence** · 110 claims (71 show a difference, 24 mixed, 15 no difference) · 77 studies (24 causal, 16 qualitative, 11 design, 9 review, 9 associational, 5 theoretical, 3 quant-synthesis), `q1`–`q4` · 8 of 77 report an effect size · 108 claims rest on one study
 
 ## Description
 Epistemic (or epistemological) beliefs are what a learner takes knowledge and knowing to be. Learners who see knowledge as certain, simple and given by authority tend to read conflicting sources less critically and to expect quick answers; learners who see it as tentative and evidence-based integrate sources and argue more. Beliefs are measured by questionnaires and interviews and vary by domain. They predict comprehension of conflicting texts and argumentation, moderate inquiry-based designs, and are an outcome that instruction in the nature of science or in sourcing can change.

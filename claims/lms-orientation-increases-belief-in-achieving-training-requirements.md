@@ -46,5 +46,4 @@ Pre–post paired comparison of 111 Egyptian fellowship trainees completing both
 
 ## Related Claims
 - [After a structured LMS orientation session, Egyptian fellowship trainees rated institutional support for online learning and distance learning overall higher than before it](lms-orientation-improves-institutional-support-and-distance-learning-perception.md) — related
-- [The proportion of students answering \"Yes\" to general questions about digital tools increased from pre-test to post-test in both year groups](yes-answers-general-questions-increased.md) — a broader claim this one bears on
 - [Structured LMS orientation does not significantly change engagement, perceived effectiveness of distance learning, trainer helpfulness, or LMS challenge perceptions](lms-orientation-does-not-change-engagement-or-effectiveness.md) — related

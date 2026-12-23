@@ -13,7 +13,7 @@ generated:
 # Alphabet Knowledge and Print Awareness
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 107 claims (61 show a difference, 20 mixed, 26 no difference) · 65 studies (43 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 32 of 65 report an effect size · 104 claims rest on one study
+> **Evidence** · 110 claims (64 show a difference, 20 mixed, 26 no difference) · 67 studies (45 causal, 10 quant-synthesis, 7 associational, 3 review, 1 qualitative, 1 design), `q1`–`q4` · 33 of 67 report an effect size · 107 claims rest on one study
 
 ## Description
 Alphabet knowledge is knowing the names, written forms and sounds of letters, including letter combinations that represent a single sound. Print awareness is the understanding that print carries meaning and has different functions, and of how it works on the page (that text is read in a set direction, that words are separated by spaces, and so on), something experienced readers forget they had to learn. Both are measured in early childhood: alphabet knowledge by asking children to name and sound out randomly ordered upper- and lower-case letters, print awareness by informal assessments in which a child handles a book.

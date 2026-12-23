@@ -122,4 +122,3 @@ Critical-reflection items of the post-course questionnaire (n=29 respondents). S
 - [The article asserts ChatGPT can act as an intelligent tutor within problem-based learning while patient-based learning remains the cornerstone](chatgpt-intelligent-tutor-pbl-assertion.md) — related
 - [Nursing students expect AI training in advanced functions, discipline-specific applications, and case-based guidance, plus teacher support for AI-resourced course design and critical-thinking guidance](ai-training-and-teacher-support-expectations.md) — related
 - [Students perceived AI and non-AI work as complementary rather than opposed, valuing AI for starting and structuring tasks and human mediation for depth and ethical judgement](ai-human-complementarity-perception.md) — related
-- [Teacher-education students rated ChatGPT's perceived support for case work above 3 on all five dimensions, with feedback highest](genai-supported-case-work-rated-above-3-all-dimensions.md) — related

@@ -13,7 +13,7 @@ generated:
 # BOPPPS six-step teaching model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 53 claims (47 for, 6 mixed) · 24 studies (22 causal, 2 quant-synthesis), `q2`–`q3` · 9 of 24 report an effect size · 53 claims rest on one study
+> **Evidence** · 61 claims (55 for, 6 mixed) · 26 studies (24 causal, 2 quant-synthesis), `q2`–`q3` · 9 of 26 report an effect size · 61 claims rest on one study
 
 ## Description
 BOPPPS is a goal-oriented, student-centered teaching framework organized around bridge-in, objectives, pre-assessment, participatory learning, post-assessment, and summary, used by educators to structure lessons and courses.

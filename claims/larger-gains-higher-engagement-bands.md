@@ -45,8 +45,6 @@ Descriptive engagement-stratified summary (Fig. 2) of within-student first-versu
 
 
 ## Related Claims
-- [Domain-level and scenario subgroup differences in consultation scores were descriptive only, with largest median first-to-last gains in structure/efficiency and safety](domain-and-scenario-subgroup-descriptives.md) — related
-- [Most students scored higher at their last consultation than at their first (n=263)](higher-final-than-first-consultation-score.md) — related
 - [Median consultation performance rose from 70.0% at attempt 1 to 84.1% by attempt 6, then fluctuated modestly](performance-rose-attempts-plateau.md) — related
 - [In a sensitivity analysis using median early-versus-late scores, 82.0% of students completing at least four consultations improved](sensitivity-analysis-majority-improved.md) — related
 - [Uptake and engagement in an optional AI-simulated consultation pilot: 292 students completed 2,215 consultations across 24 scenarios with wide variation in individual engagement](medascend-pilot-uptake-engagement.md) — related

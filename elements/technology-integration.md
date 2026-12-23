@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 193 claims (99 for, 80 mixed, 14 against) · 164 studies (42 causal, 28 review, 27 associational, 24 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 31 of 164 report an effect size · 189 claims rest on one study
+> **Evidence** · 203 claims (108 for, 81 mixed, 14 against) · 173 studies (50 causal, 28 review, 27 associational, 25 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 33 of 173 report an effect size · 199 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.

@@ -47,4 +47,3 @@ Narrative synthesis citing Windle Trust International (2023) NGO field reporting
 
 ## Related Claims
 - [Salary arrears, credential non-recognition and exclusion from CPD are linked in a narrative review to instability and attrition among female teachers in conflict settings](structural-deprivation-salary-credential-cpd-attrition.md) — related
-- [Teacher Stability Index scores show a gradient across crisis-affected contexts, with no setting reaching the resilient band and Yemen lowest at 0.02](teacher-stability-index-gradient-no-resilient-setting.md) — related

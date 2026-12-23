@@ -17,7 +17,7 @@ sources:
 # Evaluate a UI/UX redesign with the same SUS-based method before and after development
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (4 design), `q2` · 0 of 4 report an effect size · 5 claims rest on one study
+> **Evidence** · 5 claims (4 for, 1 mixed) · 4 studies (4 design), `q1`–`q2` · 0 of 4 report an effect size · 5 claims rest on one study
 
 ## Description
 This strategy assesses whether a redesign improved usability by applying an identical evaluation instrument to the running system and the redesigned system. The article evaluates the UI/UX "using the same method when evaluating the UI/UX AIS running in the third stage to prove whether there has been a significant improvement or not", using the System Usability Scale (SUS) in both passes and then running statistical tests on the two questionnaire results.

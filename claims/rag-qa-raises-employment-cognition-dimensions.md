@@ -85,6 +85,5 @@ Dimension-level post-test comparison of the same quasi-experiment, from the effe
 
 ## Related Claims
 - [Students who had only the standard lectures showed little change in self-rated employment cognition over the same eight weeks](control-group-lecture-limited-cognitive-change.md) — related
-- [Within the experimental group, self-ratings on all four employment cognition dimensions were higher after eight weeks than before, with vocational value cognition rising least (0.34 points)](within-group-gains-vocational-value-resistance.md) — a narrower finding that bears on this claim
 - [A fine-tuned, RAG-enhanced IPE Q&A system answered 89.4% of test questions correctly, ahead of the unaugmented base LLM and a keyword-matching FAQ baseline](rag-ipe-qa-outperforms-base-and-faq.md) — related
 - [The RAG-enhanced system got the highest user ratings on helpfulness, fluency and ideological appropriateness, and fewer of its answers contained unsupported assertions than the unaugmented model's](rag-system-satisfaction-and-faithfulness.md) — related

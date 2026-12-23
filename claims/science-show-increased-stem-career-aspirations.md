@@ -50,4 +50,3 @@ Pre/post questionnaire analysis of 363 respondents (191 boys, 157 girls, 15 unsp
 - [Short series of STEM interventions show some impacts but limited evidence of lasting aspiration change](short-series-interventions-limited-aspiration-evidence.md) — reports the opposite
 - [Students tended to choose same-gender role models, an effect larger among female students](same-gender-role-model-selection.md) — related
 - [Focus groups identified perceived danger of science jobs as a deterrent, raised equally by boys and girls](perceived-danger-deters-stem-jobs.md) — related
-- [The proportion of students answering \"Yes\" to general questions about digital tools increased from pre-test to post-test in both year groups](yes-answers-general-questions-increased.md) — related

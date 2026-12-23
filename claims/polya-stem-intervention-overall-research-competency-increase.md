@@ -47,7 +47,6 @@ Wilcoxon signed-rank test for related samples comparing overall research compete
 
 ## Related Claims
 - [Three research-competency dimensions (research background and objectives; development of research activities; evaluation of research results) improved significantly after the Polya-based STEM intervention, while problem identification and formulation did not.](dimension-specific-polya-stem-gains-mixed.md) — related
-- [Descriptive mean scores increased across all four research-competency dimensions from pretest to posttest, with differing dispersion patterns by dimension.](descriptive-dimension-gains-dispersion.md) — a narrower finding that bears on this claim
 - [Students shifted from lower achievement levels at pretest to higher achievement levels at posttest in research competencies.](achievement-level-shift-pre-post.md) — related
 - [In one uncontrolled pre-post study of graduate nursing students, research competence scores rose most from before to after the FC-TBL seminar in thesis writing, problem identification, and data processing abilities](fc-tbl-seminar-largest-gains-thesis-writing-problem-identification-data-processing.md) — related
 - [Undergraduate students taught with the scenario-based, Polya-integrated Go instructional approach showed higher problem-solving competency after the intervention than before](sbl-polya-go-improved-problem-solving-within-group.md) — related

@@ -13,7 +13,7 @@ generated:
 # Dual Coding Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 45 claims (36 for, 7 mixed, 2 against) · 36 studies (27 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 6 of 36 report an effect size · 43 claims rest on one study
+> **Evidence** · 46 claims (37 for, 7 mixed, 2 against) · 38 studies (29 causal, 5 review, 1 quant-synthesis, 1 associational, 1 qualitative, 1 design), `q1`–`q4` · 7 of 38 report an effect size · 43 claims rest on one study
 
 ## Description
 Dual Coding Theory proposes that verbal and nonverbal information can be processed in partly distinct but connected representational systems. Learning can improve when instruction coordinates language with meaningful imagery or other visual representation.

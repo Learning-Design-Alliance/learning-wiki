@@ -17,7 +17,7 @@ sources:
 # Evaluate academic website UI/UX with paired SUS and UEQ instruments on a sample drawn by the Slovin formula
 
 > **Strategy** · [All strategies](index.md)
-> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q2` · 0 of 2 report an effect size · 2 claims rest on one study
+> **Evidence** · 2 claims (2 for) · 2 studies (2 design), `q1`–`q2` · 0 of 2 report an effect size · 2 claims rest on one study
 
 ## Description
 The article's implementable evaluation recipe combines two instruments: "System evaluation used the System Usability Scale (SUS) and User Experience Questionnaire (UEQ) methods." Respondents are drawn with the Slovin formula from the student population — "questionnaires involving 100 respondents selected using the Slovin formula from a population of 3,388 students with a 10% error rate" — and SUS and UEQ are administered before and after redesign to yield usability and user-experience comparisons.

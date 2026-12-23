@@ -65,4 +65,3 @@ The same quasi-experiment: the discussion reports a "medium effect size (partial
 
 ## Related Claims
 - [Self-reported mathematical resilience shows no significant time effect after a 12-week module, which the authors read as an early plateau](resilience-module-no-significant-time-effect-plateau.md) — related
-- [In a resilience module study with Chinese college students, the self-rated value of mathematics shows the largest pre-to-post change and struggle the smallest](resilience-module-value-subscale-largest-change-struggle-smallest.md) — related

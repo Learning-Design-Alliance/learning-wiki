@@ -14,7 +14,7 @@ grain_size: unit
 # Staged Skill Training: Learn–See–Practice–Prove–Do–Maintain
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 36 claims (22 for, 14 mixed) · 20 studies (14 causal, 3 design, 2 review, 1 associational), `q1`–`q3` · 7 of 20 report an effect size · 36 claims rest on one study
+> **Evidence** · 37 claims (23 for, 14 mixed) · 21 studies (15 causal, 3 design, 2 review, 1 associational), `q1`–`q3` · 7 of 21 report an effect size · 37 claims rest on one study
 
 ## Description and scope
 

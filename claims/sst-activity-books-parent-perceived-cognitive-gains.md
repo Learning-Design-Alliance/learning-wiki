@@ -46,4 +46,3 @@ Parent-rated questionnaire (10 items scored 0–2, six Bloom's-taxonomy cognitiv
 - [Parents' self-rated empowerment rose over six weeks of using sustained shared thinking activity books with their children aged 4–6, and stayed high three months later](sst-activity-books-increase-parental-empowerment.md) — related
 - [Parents' self-rated empowerment was nearly unchanged three months after the activity books ended, and remained well above baseline](empowerment-declines-from-peak-at-three-months.md) — related
 - [Parents perceive improved literacy skills in their children following the SST activity-book intervention](sst-activity-books-parent-perceived-literacy-gains.md) — related
-- [Parents' self-reported open reflections after the intervention described six themes, including increased family interaction and better communication](parental-reflections-six-benefit-themes.md) — related

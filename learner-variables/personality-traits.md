@@ -13,7 +13,7 @@ generated:
 # Personality Traits
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 221 claims (143 show a difference, 48 mixed, 30 no difference) · 104 studies (54 associational, 19 review, 15 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 37 of 104 report an effect size · 221 claims rest on one study
+> **Evidence** · 224 claims (145 show a difference, 49 mixed, 30 no difference) · 107 studies (54 associational, 20 review, 17 causal, 10 quant-synthesis, 6 theoretical), `q1`–`q4` · 40 of 107 report an effect size · 223 claims rest on one study
 
 ## Description
 Personality traits are relatively stable individual differences, most often measured on the Big Five dimensions. For learning, conscientiousness (being organised, persistent and self-controlled) is the trait most consistently associated with achievement, and openness (curiosity, breadth of interests) the second; agreeableness, extraversion and neuroticism show little association. Traits correlate with other variables here, such as [self-regulation](self-regulation.md) and [need for cognition](need-for-cognition.md).

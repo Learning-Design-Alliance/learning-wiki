@@ -13,7 +13,7 @@ generated:
 # Flipped classroom model
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 34 claims (32 for, 2 mixed) · 21 studies (18 causal, 1 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 9 of 21 report an effect size · 34 claims rest on one study
+> **Evidence** · 35 claims (33 for, 2 mixed) · 23 studies (20 causal, 1 quant-synthesis, 1 review, 1 design), `q1`–`q3` · 11 of 23 report an effect size · 34 claims rest on one study
 
 ## Description
 A student-centered instructional framework that moves initial content exposure outside class and uses facilitated in-class time for collaborative application and higher-order learning.

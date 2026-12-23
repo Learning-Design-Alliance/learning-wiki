@@ -13,7 +13,7 @@ generated:
 # Digital Tools
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 215 claims (132 for, 71 mixed, 12 against) · 176 studies (87 causal, 25 review, 20 design, 17 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 25 of 176 report an effect size · 214 claims rest on one study
+> **Evidence** · 221 claims (138 for, 71 mixed, 12 against) · 179 studies (90 causal, 25 review, 20 design, 17 associational, 14 quant-synthesis, 7 theoretical, 6 qualitative), `q1`–`q4` · 27 of 179 report an effect size · 220 claims rest on one study
 
 ## Description
 Digital tools are the element in which learners use software, platforms, or digital applications to create, collaborate, practice, or receive feedback. They are useful when a tool meaningfully extends what learners can do.

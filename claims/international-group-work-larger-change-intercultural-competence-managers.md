@@ -48,4 +48,3 @@ Factor table from a single-group pre-post study: group work with international c
 ## Related Claims
 - [Rated digital, strategic and intercultural competence rose from before to after a one-semester course for future educational managers in one group with no comparison group](future-educational-managers-rated-competence-rose-after-three-module-course.md) — related
 - [Only two intercultural communication items (IC1, IC2) were removed from the global competence model, attributed to limited intercultural exposure](global-competence-model-ic-items-removed.md) — related
-- [Changing, digitalised working life requires new and modified competences that education must respond to](industry-4-0-competence-requirements-education.md) — a broader claim this one bears on

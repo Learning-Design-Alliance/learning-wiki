@@ -13,7 +13,7 @@ generated:
 # Prior Knowledge
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 362 claims (218 show a difference, 93 mixed, 51 no difference) · 292 studies (108 causal, 58 associational, 43 review, 28 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 49 of 292 report an effect size · 342 claims rest on one study
+> **Evidence** · 368 claims (220 show a difference, 96 mixed, 52 no difference) · 296 studies (109 causal, 60 associational, 43 review, 29 design, 27 theoretical, 15 qualitative, 13 quant-synthesis), `q1`–`q4` · 48 of 296 report an effect size · 348 claims rest on one study
 
 ## Description
 A learner's existing domain knowledge in the subject area before instruction begins — the organized network of concepts, procedures, and experiences that new learning must connect to. It is typically operationalized as a pretest score, a standardized prior-achievement measure, or instructor-rated expertise level, and functions as the single strongest predictor of learning gains in most instructional research [~S]. Prior knowledge is the learner-side variable that drives the [Expertise Reversal Effect](../theories/expertise-reversal-effect.md): the same technique that helps novices can hinder more knowledgeable learners.

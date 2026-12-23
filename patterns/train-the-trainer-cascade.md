@@ -14,7 +14,7 @@ grain_size: course
 # Train-the-Trainer Cascade
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 27 claims (13 for, 8 mixed, 6 against) · 17 studies (6 qualitative, 6 design, 4 causal, 1 review), `q1`–`q3` · 0 of 17 report an effect size · 27 claims rest on one study
+> **Evidence** · 28 claims (14 for, 8 mixed, 6 against) · 18 studies (6 qualitative, 6 design, 5 causal, 1 review), `q1`–`q3` · 0 of 18 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

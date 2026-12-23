@@ -65,4 +65,3 @@ The same simulation, false alarms: the model with the test-level constraint "cla
 
 
 ## Related Claims
-- [On some PISA 2015 items, middle-ability students answered correctly less often than low-ability students](pisa-items-middle-ability-students-below-low-ability.md) — related

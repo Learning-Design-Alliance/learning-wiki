@@ -25,7 +25,7 @@ sources:
 # High school students using a physics chatbot had a higher normalized gain on global warming (0.87) than a control group (0.60), but they started far ahead and gained fewer raw points
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r1` · `q2`
+> **Evidence** · 1 study · causal `r1` · `q2` · `i3` large · n=64 (32 per group)
 > **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

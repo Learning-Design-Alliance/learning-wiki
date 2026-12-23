@@ -45,4 +45,3 @@ Problems in the article itself, found on checking this page against it: The mode
 
 ## Related Claims
 - [International accreditation-driven reforms are associated with higher internship performance in structured placement contexts](accreditation-reforms-higher-internship-performance.md) — a broader claim this one bears on
-- [Pre-reform parallel trends hold, with significant performance differences emerging only from 2020 onward, suggesting cumulative effects](parallel-trends-cumulative-effects.md) — related

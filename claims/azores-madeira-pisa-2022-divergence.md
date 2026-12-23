@@ -44,5 +44,4 @@ Descriptive analysis of published PISA 2022 regional point estimates (IAVE, 2023
 
 ## Related Claims
 - [PISA 2018 regional gap in Portugal spanned roughly 80 points — about two years of schooling — and rural small-town schools scored significantly below city schools](pisa-2018-regional-gap-two-years-schooling.md) — related
-- [Portuguese students in the highest ESCS quartile scored 101 points more in PISA 2022 mathematics than those in the lowest quartile](portugal-escs-quartile-101-point-gap.md) — related
 - [Prior Portuguese PISA studies associate much of the regional achievement gap with student background and school factors, and one puts between-region variance under 5% after accounting for SES](ses-composition-explains-regional-variance-pisa.md) — related

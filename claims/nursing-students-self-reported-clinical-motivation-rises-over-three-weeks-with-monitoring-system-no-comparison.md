@@ -46,4 +46,3 @@ Pre-post study of one group: a "statistically significant increase in mean score
 
 ## Related Claims
 - [Nursing Students Intrinsic And Extrinsic Motivation Rise Amotivation Falls Monitored Placement No Comparison](nursing-students-intrinsic-and-extrinsic-motivation-rise-amotivation-falls-monitored-placement-no-comparison.md)
-- [Nursing students who joined the profession for autonomy, travel or job availability report higher motivation in clinical learning than those who did not give these reasons](nursing-students-reasons-for-joining-profession-associated-with-clinical-learning-motivation.md) — related

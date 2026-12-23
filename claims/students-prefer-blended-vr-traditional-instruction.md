@@ -50,6 +50,5 @@ Problems in the article itself, found on checking this page against it: Engageme
 - [Students overwhelmingly favored a hybrid approach combining VDTs with cadaveric dissection over full replacement](students-favor-hybrid-vdt-cadaver-approach.md) — related
 - [Only 18% of the 1011 students chose to follow lectures exclusively online in the binding ex ante survey AS2](eighteen-percent-students-chose-exclusively-online-as2.md) — related
 - [Most medical students demand clinically integrated case teaching and prefer blended learning over traditional classroom instruction](student-demand-case-integrated-blended-statistics-teaching.md) — related
-- [Intervention-group students reported favorable perceptions: 90.9% found the blended model useful, 86.4% reported better engagement, and 78.4% preferred the question-based model](perceptions-favor-blended-dental-model.md) — related
 - [Students favored a blended instructional approach combining lectures with games or case studies rather than replacing lectures with games](students-favor-blended-lecture-game-approach.md) — related
 - [Students preferred traditional training over VR-based training yet 91.8% would repeat VR training and rated overall quality 9.0/10](vr-training-acceptance-preference-pattern.md) — related

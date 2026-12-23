@@ -51,4 +51,3 @@ Trial with random assignment comparing the programme with standard support on se
 - [Aerobic physical activity reduces depression and increases self-esteem in children, with no change in anxiety](apa-reduced-depression-increased-self-esteem-no-anxiety-change.md) — related
 - [Motivation gains from a combined support programme differ in size between university students with diabetes, epilepsy and asthma](support-programme-motivation-gains-by-chronic-illness-type.md) — related
 - [A support programme for chronically ill university students is associated with larger motivation gains when teacher, family and peer support is stronger](social-support-moderates-programme-motivation-gains-chronic-illness.md) — related
-- [Mental health accounts for only a small part of a support programme's association with learning motivation among chronically ill university students](mental-health-small-mediator-support-programme-motivation-chronic-illness.md) — related

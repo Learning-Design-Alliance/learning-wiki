@@ -47,4 +47,3 @@ Problems in the article itself, found on checking this page against it: Printed 
 ## Related Claims
 - [Beginners exhibit significantly higher prefix counts than intermediates and experts for both stroke types](beginners-higher-prefix-counts-than-intermediates-experts.md) — related
 - [Prefix counts are significantly higher during backhand drives than during forehand clears at every skill level](prefix-counts-higher-backhand-drive-than-forehand-clear.md) — related
-- [No significant differences among skill groups in gaze velocity or trajectory length during either stroke](no-skill-differences-gaze-velocity-trajectory-length.md) — related

@@ -50,4 +50,3 @@ Large-scale observational analysis of PISA 2018 item-level responses (GLMM/MIRT 
 - [Both low and high internet users also show lower baseline accuracy on PISA mathematics and science items than moderate users](internet-use-lower-baseline-accuracy-math-science.md) — related
 - [Internet use is unrelated to skipping or undifferentiated questionnaire responses, though low and high users respond less predictably within Likert scales](internet-use-questionnaire-response-behaviours.md) — related
 - [Students' odds of answering correctly drop sharply for items placed at the end rather than the start of the PISA test](item-position-end-of-test-lower-accuracy.md) — related
-- [On some PISA 2015 items, middle-ability students answered correctly less often than low-ability students](pisa-items-middle-ability-students-below-low-ability.md) — related

@@ -48,7 +48,7 @@ A meta-analysis of 54 control-group studies (141 effect sizes; the abstract's fi
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Should learners assess each other's work, and does it need a rubric or script?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **16 distinct studies** (5 quant-synthesis, 5 causal, 4 associational, 2 review), `q2`–`q4`, 6 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Can peers give the feedback, and how does peer feedback compare with none and with a teacher's?* This table gathers the studies behind this claim and the 16 narrower claims that bear on it: **16 distinct studies** (5 quant-synthesis, 5 causal, 4 associational, 2 review), `q2`–`q4`, 6 of 16 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|

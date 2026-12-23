@@ -14,7 +14,7 @@ grain_size: unit
 # Integrated-Discipline Project Curriculum
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 31 claims (20 for, 10 mixed, 1 against) · 26 studies (8 causal, 5 design, 4 review, 4 qualitative, 2 associational, 2 theoretical, 1 quant-synthesis), `q1`–`q3` · 3 of 26 report an effect size · 30 claims rest on one study
+> **Evidence** · 29 claims (19 for, 9 mixed, 1 against) · 26 studies (9 causal, 5 design, 4 review, 4 qualitative, 2 associational, 2 theoretical), `q1`–`q3` · 3 of 26 report an effect size · 28 claims rest on one study
 
 ## Description and scope
 

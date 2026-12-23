@@ -71,4 +71,3 @@ Channel-level ANCOVA on post-test P3N1 latency controlling pre-test values, over
 - [Brief mindfulness meditation does not significantly change alerting or orienting network efficiency](bmm-no-alerting-orienting-effects.md) — related
 - [Eighteen days of brief mindfulness meditation selectively improves executive control network efficiency in healthy adults](bmm-selectively-improves-executive-control-ant.md) — related
 - [Brief mindfulness meditation speeds overall ANT reaction times without compromising accuracy](bmm-faster-reaction-time-no-accuracy-cost.md) — related
-- [Experts show shorter model-estimated perception-to-control intervals with more focused temporal integration](expertise-shorter-perception-control-interval.md) — related

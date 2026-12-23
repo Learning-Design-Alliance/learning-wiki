@@ -46,7 +46,6 @@ Problems in the article itself, found on checking this page against it: Table 2 
 
 ## Related Claims
 - [In a 2x2x3 repeated-measures ANOVA, feedback timing and frequency showed no significant main effects or interaction on test-session CPR scores; only measurement sequence was significant](no-timing-frequency-main-effects-test-sessions.md) — related
-- [Mixed-model ANOVA showed a significant main effect of Session on performance, no main effect of Format/Order, and no Session × Format/Order interaction](mixed-anova-session-main-effect.md) — related
 - [Undergraduate students perform similarly on forward-sequenced and randomized MCQ formats at test level, with no statistically significant sequencing effect](no-significant-forward-vs-random-mcq-sequencing-effect.md) — possibly the same claim (merge candidate)
 - [Descriptive trends show slightly higher performance under forward sequencing, suggesting possible small or context-dependent sequencing effects](descriptive-forward-sequencing-trend-undergraduate-mcq.md) — related
 - [GPA does not moderate the sequencing–performance relationship, but GPA has a significant main effect on MCQ performance](gpa-main-effect-no-moderation-mcq-sequencing.md) — related

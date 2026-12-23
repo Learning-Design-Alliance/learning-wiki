@@ -18,7 +18,7 @@ sources:
 # Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 54 claims (24 for, 27 mixed, 3 against) · 46 studies (11 causal, 9 design, 8 review, 8 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 46 report an effect size · 52 claims rest on one study
+> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 45 studies (10 causal, 9 design, 8 review, 8 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 51 claims rest on one study
 
 ## Description
 Assessment is the structured collection of evidence about learner understanding, performance, or progress for the purposes of feedback, decision making, grading, or revision.

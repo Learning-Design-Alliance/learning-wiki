@@ -46,4 +46,3 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Gaze counts are significantly higher during forehand clears than during backhand drives for beginners, intermediates, and experts alike](gaze-counts-higher-forehand-clear-than-backhand-drive-all-skill-levels.md) — related
-- [No significant differences among skill groups in gaze velocity or trajectory length during either stroke](no-skill-differences-gaze-velocity-trajectory-length.md) — related

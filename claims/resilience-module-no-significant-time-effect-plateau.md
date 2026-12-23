@@ -47,4 +47,3 @@ Quasi-experiment with assessments before, after and one month after the module: 
 ## Related Claims
 - [Resilience Module Calculus Self Reported Resilience Gains](resilience-module-calculus-self-reported-resilience-gains.md)
 - [Twelve weeks of daily active breaks significantly improved psychological resilience in management students, with a significant Group × Time interaction favouring the experimental group](active-breaks-improve-resilience-management-students.md) — related
-- [In a resilience module study with Chinese college students, the self-rated value of mathematics shows the largest pre-to-post change and struggle the smallest](resilience-module-value-subscale-largest-change-struggle-smallest.md) — related

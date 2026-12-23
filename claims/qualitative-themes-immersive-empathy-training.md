@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Thematic analysis of the two qualitative reviews yields five themes: embodied perspective-taking, emotional engagement requiring guided debriefing, disruption of clinical detachment, the power of narrative, and difficulty transferring empathy gains to practice. [→ Mosalanejad L 2026](#mosalanejad-l-2026)

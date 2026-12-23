@@ -65,7 +65,6 @@ The null dimension result from the same Table 4 analysis: a descriptive increase
 
 
 ## Related Claims
-- [Descriptive mean scores increased across all four research-competency dimensions from pretest to posttest, with differing dispersion patterns by dimension.](descriptive-dimension-gains-dispersion.md) — related
 - [After a 16-week Polya-based STEM problem-solving intervention, first-year nursing students' overall research competency scores were significantly higher at posttest than pretest (W = 122, p < 0.001, r = 0.896).](polya-stem-intervention-overall-research-competency-increase.md) — related
 - [The DMG-STEM PBL advantage in perceived inquiry competence appears in planning, experimenting and data collection, and analyzing and concluding, but not in identifying questions, formulating hypotheses, or communicating](dmg-stem-pbl-inquiry-dimension-pattern.md) — related
 - [In one uncontrolled pre-post study of graduate nursing students, research competence scores rose most from before to after the FC-TBL seminar in thesis writing, problem identification, and data processing abilities](fc-tbl-seminar-largest-gains-thesis-writing-problem-identification-data-processing.md) — related

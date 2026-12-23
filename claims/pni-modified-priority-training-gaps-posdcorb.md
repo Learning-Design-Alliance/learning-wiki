@@ -46,6 +46,5 @@ Questionnaire survey of 354 preschool education majors across six Hubei universi
 
 
 ## Related Claims
-- [Teachers and administrators reported across all seven POSDCORB dimensions that current ECPE training lacks planning, coordination, funding, and feedback systems](teacher-administrator-perspective-gaps.md) — related
 - [Self-rated scores rose significantly on all five ECPE competency dimensions among students who took the POSDCORB training](within-group-prepost-gains-all-dimensions.md) — related
 - [Students randomly assigned to POSDCORB-based training scored higher than the control group on a Likert scale of their ECPE teaching competency (65.00 vs 59.20, p = 0.001)](posdcorb-model-significant-overall-competency-gains.md) — related

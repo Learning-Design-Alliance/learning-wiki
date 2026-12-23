@@ -45,5 +45,4 @@ Content analysis of the board-game group's weekly journals. Reusing market games
 
 
 ## Related Claims
-- [Psychology students taught infant milestones by lecture describe rushed sessions and fatigue from memorising](lecture-taught-students-report-rushed-sessions-memorising-fatigue.md) — related
 - [Students report that some educational board games leave parts of the content uncovered for individual players](some-board-game-designs-leave-content-gaps-for-players.md) — related

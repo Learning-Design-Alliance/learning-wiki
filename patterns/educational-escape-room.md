@@ -14,7 +14,7 @@ grain_size: lesson
 # Educational Escape Room
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 33 claims (21 for, 10 mixed, 2 against) · 13 studies (6 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3` · 5 of 13 report an effect size · 33 claims rest on one study
+> **Evidence** · 27 claims (19 for, 7 mixed, 1 against) · 13 studies (6 causal, 3 review, 2 qualitative, 2 design), `q1`–`q3` · 5 of 13 report an effect size · 27 claims rest on one study
 
 ## Description and scope
 

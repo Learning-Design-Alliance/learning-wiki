@@ -46,6 +46,4 @@ Correlational analysis across all six tasks: "no significant correlation between
 
 ## Related Claims
 - [Students whose typing-pause pattern varied more across physics problems scored higher overall, after adjustment for prior knowledge and typing measures](greater-across-task-pause-variation-associated-with-higher-physics-score.md) — related
-- [Greater variability in the length of students’ long typing pauses across tasks was not significantly associated with physics performance](long-pause-length-variability-not-associated-with-physics-score.md) — related
 - [How typing-pause patterns relate to physics problem-solving performance differs from task to task](pause-pattern-performance-association-differs-by-physics-task.md) — related
-- [Typing pauses during written physics problem solving are heavy-tailed and can be described by three overlapping time ranges](typing-pauses-physics-problems-three-overlapping-time-ranges.md) — related

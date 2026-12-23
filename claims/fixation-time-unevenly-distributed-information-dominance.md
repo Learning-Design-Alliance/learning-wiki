@@ -46,6 +46,5 @@ Descriptive major-category AOI analysis of the same wearable eye-tracking datase
 
 ## Related Claims
 - [Area-standardized fixation density reversed the descriptive interpretation on the knowledge wall: Information showed higher mean density than Graphic despite a smaller share](area-density-reverses-knowledge-wall-interpretation.md) — related
-- [Children show higher mean labeled-AOI fixation counts than adults on the knowledge and history walls, meeting the three-wall adjustment threshold but not the broader 12-test threshold](children-higher-fixation-counts-knowledge-history-walls.md) — related
 - [The E-optotype modules drew the highest mean fixation duration percentage on the knowledge wall (31.83% pooled), with a child-to-adult difference that did not survive within-wall adjustment](e-optotype-modules-highest-knowledge-wall-share.md) — related
 - [Whole-participant permutation tests found no age-group difference in AOI category profiles on any wall after adjustment, and this null does not establish equivalence](no-age-group-difference-aoi-profiles-permutation.md) — related

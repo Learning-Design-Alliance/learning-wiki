@@ -51,4 +51,3 @@ Authors' interpretive claim in the discussion, grounded in interview accounts su
 - [Nearly all students valued learning through effort while feeling drawn toward AI, and split into those who limited use and those whose use conflicted with stated values](value-effort-tension-ai-shortcuts.md) — related
 - [Student engagement with generative AI in unsupervised assessments forms a spectrum bounded by cognitive outsourcing and cognitive reallocation](genai-engagement-spectrum-outsourcing-to-reallocation.md) — related
 - [Students experienced ethically scaffolded AI tools as cognitive partners, metacognitive mirrors, and equity tools in EFL writing](ai-cognitive-partner-metacognitive-mirror-equity-roles.md) — related
-- [The design carries unresolved tensions including tool fragmentation, accessibility of no-copy code containers, and AI cognitive outsourcing](unresolved-tensions-tool-fragmentation-accessibility-ai.md) — related

@@ -46,6 +46,5 @@ Problems in the article itself, found on checking this page against it: Citation
 
 ## Related Claims
 - [After peer productivity scores were recalibrated closer to participants' own performance, simulation testers reported stronger motivation to compete](calibrated-peer-scores-required-for-motivating-comparison.md) — related
-- [After ingredient images were enlarged and the puzzle and sequence boards repositioned, beta testers said the tasks closely resembled a real kitchen](gui-revisions-improved-verisimilitude.md) — related
 - [In a workplace simulation, testers could tell high from low peer safety conditions only after peer safety scores were predefined rather than tied to their own behavior](predefined-peer-safety-scores-needed-for-contrast.md) — related
 - [Representative learning design preserves perception-action coupling needed for real-world clinical skill](representative-learning-design-clinical.md) — a broader claim this one bears on

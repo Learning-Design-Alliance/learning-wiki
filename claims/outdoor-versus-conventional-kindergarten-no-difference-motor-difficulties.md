@@ -46,4 +46,3 @@ Register-based observational comparison, fully adjusted logistic regression. The
 
 ## Related Claims
 - [The motor difficulties of outdoor and conventional kindergarten children do not differ significantly whether mothers have low or high education](kindergarten-type-motor-difficulties-no-difference-by-maternal-education.md) — related
-- [Outdoor kindergartens in Copenhagen enrol more children of highly educated parents, which may explain earlier findings of better motor skills](outdoor-kindergarten-enrolment-socioeconomic-selection-motor-findings.md) — related

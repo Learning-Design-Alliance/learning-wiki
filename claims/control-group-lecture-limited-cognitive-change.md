@@ -47,4 +47,3 @@ Paired-samples t-tests within the control cohort of the same quasi-experiment, w
 
 ## Related Claims
 - [After eight weeks with a RAG Q&A system, students rated their own employment cognition higher than a lecture-only group on all four dimensions, most on employment policy and least on vocational values](rag-qa-raises-employment-cognition-dimensions.md) — related
-- [Within the experimental group, self-ratings on all four employment cognition dimensions were higher after eight weeks than before, with vocational value cognition rising least (0.34 points)](within-group-gains-vocational-value-resistance.md) — related

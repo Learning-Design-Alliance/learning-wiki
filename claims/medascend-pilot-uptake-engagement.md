@@ -48,4 +48,3 @@ Descriptive analysis of automatically captured platform usage records during the
 - [Median consultation performance rose from 70.0% at attempt 1 to 84.1% by attempt 6, then fluctuated modestly](performance-rose-attempts-plateau.md) — related
 - [AI-generated OPTION-12 ratings agree strongly with human expert ratings of shared decision-making performance in AI-simulated consultations](ai-human-option12-agreement-feasibility.md) — related
 - [Median first-to-last performance change increased with engagement band, rising from 3.75 points in the 2–3 band to about 12.8 points at 11 or more consultations](larger-gains-higher-engagement-bands.md) — related
-- [Domain-level and scenario subgroup differences in consultation scores were descriptive only, with largest median first-to-last gains in structure/efficiency and safety](domain-and-scenario-subgroup-descriptives.md) — related

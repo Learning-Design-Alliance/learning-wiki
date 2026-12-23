@@ -13,7 +13,7 @@ generated:
 # Race and Ethnicity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 313 claims (238 show a difference, 52 mixed, 23 no difference) · 240 studies (124 associational, 48 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 16 of 240 report an effect size · 311 claims rest on one study
+> **Evidence** · 316 claims (240 show a difference, 52 mixed, 24 no difference) · 243 studies (124 associational, 51 causal, 36 review, 13 theoretical, 8 qualitative, 8 design, 3 quant-synthesis), `q1`–`q4` · 17 of 243 report an effect size · 314 claims rest on one study
 
 ## How to read this page
 

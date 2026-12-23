@@ -67,7 +67,6 @@ Same trial, domain scores: the programme increased "early literacy skills (d T =
 - [Montessori Preschool Nigeria Executive Function Motor Approaches](montessori-preschool-nigeria-executive-function-motor-approaches.md)
 - [Montessori Preschool Nigeria Larger Gains Unschooled Parents](montessori-preschool-nigeria-larger-gains-unschooled-parents.md)
 - [Montessori Preschool Nigeria No Moderation Baseline Age Assets](montessori-preschool-nigeria-no-moderation-baseline-age-assets.md)
-- [Some parents in rural Nigeria say a free girls' preschool changed their plans from early marriage to further schooling for their daughters](parents-describe-new-aspirations-after-girls-preschool-nigeria.md) — related
 - [Montessori preschool halves the income–achievement correlation and closes the income achievement gap by the end of preschool](montessori-preschool-income-achievement-gap.md) — related
 - [Children in high-fidelity Montessori classrooms show significantly greater gains in school readiness skills than children in supplemented Montessori or conventional classrooms](montessori-fidelity-greater-school-readiness-gains.md) — related
 - [Nine months of the youth-led LEAPS programme significantly improved children's school readiness (IDELA total score, Cohen's d = 0.31) in rural Pakistan](leaps-improves-school-readiness-idela.md) — related

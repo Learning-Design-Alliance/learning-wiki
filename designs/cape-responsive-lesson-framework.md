@@ -17,7 +17,7 @@ sources:
 # CAPE (Context–Analysis–Practice–Evaluation) as a responsive lesson-planning framework for language teaching
 
 > **Design** · [All designs](index.md)
-> **Evidence** · 1 claim (1 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 1 claim rests on one study
+> **Evidence** · 2 claims (2 for) · 1 study (1 causal), `q3` · 1 of 1 report an effect size · 2 claims rest on one study
 
 ## Description
 The article presents CAPE as "a responsive lesson-planning framework that sequences contextualization, needs analysis, guided practice, and evaluation/feedback". Unlike the linear PPP sequence, CAPE's responsive analysis and evaluation stages aim to tailor task demands such as complexity and feedback focus to emergent learner needs, and the study used it as the lesson design for the experimental group's speaking instruction alongside Apple's Siri.

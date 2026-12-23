@@ -44,5 +44,4 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 - [Faculty in CIPE institutions report a significant confidence gap in delivering content outside their professional domain](faculty-capacity-deficit-cipe.md) — related
-- [Silo manifestations vary by institutional type, and newly established interdisciplinary programs show markedly higher integration quality than traditional programs](institutional-variation-silo-null-instances.md) — related
 - [Sustained pre-implementation faculty development correlates with higher integration quality in teaching-focused institutions](faculty-development-hours-integration-quality.md) — related

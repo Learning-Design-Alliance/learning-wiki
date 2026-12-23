@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 392 claims (247 show a difference, 71 mixed, 74 no difference) · 281 studies (117 causal, 65 associational, 42 quant-synthesis, 38 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 65 of 281 report an effect size · 379 claims rest on one study
+> **Evidence** · 396 claims (250 show a difference, 72 mixed, 74 no difference) · 284 studies (119 causal, 65 associational, 42 quant-synthesis, 38 review, 8 theoretical, 6 qualitative, 6 design), `q1`–`q4` · 65 of 284 report an effect size · 383 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].

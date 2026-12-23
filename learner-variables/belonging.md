@@ -13,7 +13,7 @@ generated:
 # Belonging
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 251 claims (174 show a difference, 54 mixed, 23 no difference) · 173 studies (47 causal, 37 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 22 of 173 report an effect size · 245 claims rest on one study
+> **Evidence** · 256 claims (178 show a difference, 55 mixed, 23 no difference) · 176 studies (50 causal, 37 associational, 32 review, 25 qualitative, 14 design, 9 quant-synthesis, 9 theoretical), `q1`–`q4` · 24 of 176 report an effect size · 250 claims rest on one study
 
 ## Description
 Whether a learner expects to be treated as a full participant here — and how much attention the question itself consumes. It is measured by self-report scales of social belonging, by stereotype-threat manipulations, and by behavioural proxies such as help-seeking and persistence after failure. Belonging is not a proxy for motivation: a learner can want the outcome badly and still spend working memory monitoring whether they are welcome, which is why brief interventions that change the *interpretation* of difficulty can move outcomes without changing the instruction at all [+M].

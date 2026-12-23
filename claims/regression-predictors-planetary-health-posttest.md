@@ -45,4 +45,3 @@ Multiple linear regression (n = 217) with posttest score as dependent variable a
 ## Related Claims
 - [Post-intervention planetary health awareness and attitude scores were higher than pretest scores in preclinical medical students after a two-session structured education program](planetary-health-education-pretest-posttest-score-increase.md) — related
 - [Change scores differed significantly across years of study, with the largest increase among second-year students](year-differences-planetary-health-change-scores.md) — related
-- [Planetary health awareness and attitude scores increased in each of the three academic years, with all pairwise pretest–posttest changes significant](planetary-health-score-increase-all-three-years.md) — related

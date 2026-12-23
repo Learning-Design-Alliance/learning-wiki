@@ -60,5 +60,4 @@ Spearman correlation of change scores with NEP total and subscales in the same s
 
 
 ## Related Claims
-- [Environmental health literacy was moderately-to-strongly positively correlated with planetary health awareness and attitude scores at both pretest and posttest](ehls-planetary-health-awareness-correlation.md) — related
 - [Post-intervention planetary health awareness and attitude scores were higher than pretest scores in preclinical medical students after a two-session structured education program](planetary-health-education-pretest-posttest-score-increase.md) — related

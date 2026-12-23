@@ -43,8 +43,6 @@ Quasi-experimental, single-group pretest–posttest pilot study of 217 first-, s
 
 
 ## Related Claims
-- [Planetary health awareness and attitude scores increased in each of the three academic years, with all pairwise pretest–posttest changes significant](planetary-health-score-increase-all-three-years.md) — a narrower finding that bears on this claim
 - [Change scores differed significantly across years of study, with the largest increase among second-year students](year-differences-planetary-health-change-scores.md) — related
 - [Ecological worldview (NEP) was weakly positively correlated with planetary health awareness and attitudes, with very weak negative correlations with change scores](nep-planetary-health-weak-correlations.md) — related
 - [In a multiple regression, pretest score was most strongly associated with posttest self-rated planetary health awareness and attitude scores, and second- and third-year students had higher posttest scores; this was measured in one group before and after with no comparison group](regression-predictors-planetary-health-posttest.md) — related
-- [Environmental health literacy was moderately-to-strongly positively correlated with planetary health awareness and attitude scores at both pretest and posttest](ehls-planetary-health-awareness-correlation.md) — related

@@ -47,4 +47,3 @@ Cross-sectional survey, years 1–5 analysis (Table 3): fifth-year 'Definitely/p
 ## Related Claims
 - [Large proportions of final-year chiropractic students hold non-evidence-based beliefs that chiropractic spinal adjustments can prevent or help biologically implausible conditions](csa-non-evidence-beliefs-prevalent-final-years.md) — related
 - [Australian chiropractic students are highly likely to report they would give advice often on non-musculoskeletal conditions, with proportions lowest in first year and highest in the final years](chiro-students-advice-out-of-scope-conditions.md) — related
-- [The proportion of students answering \"Yes\" to general questions about digital tools increased from pre-test to post-test in both year groups](yes-answers-general-questions-increased.md) — related

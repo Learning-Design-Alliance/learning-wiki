@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a three-week chatbot intervention, the experimental group's mean conversation test score rose from 10.40 to 15.64, an average gain of 5.24 points reported at p < 0.001 and supported by a paired-sample t-test, t(14) = 12.78. [→ Abdullah Alenezi and Abdulhameed Alenezi 2025](#abdullah-alenezi-and-abdulhameed-alenezi-2025)

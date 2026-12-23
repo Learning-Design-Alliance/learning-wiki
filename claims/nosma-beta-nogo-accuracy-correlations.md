@@ -48,4 +48,3 @@ EEG beta power from R SMA used as seed with a No-Go accuracy regressor controlli
 ## Related Claims
 - [Functional connectivity after correct versus incorrect responses differs by pedagogy: ACC–hippocampus in traditional students after correct trials, ACC–frontal connectivity in Montessori students after incorrect trials](pedagogy-acc-connectivity-error-monitoring.md) — related
 - [Interpersonal feedback induced higher interpersonal neural synchronization in superior frontal gyrus and inferior parietal cortex channels than control conditions](if-increases-ins-sfg-ipc.md) — related
-- [Among people playing a cancer-education game, a stronger parahippocampal response at game onset goes with rating chemotherapy as more important](parahippocampal-response-game-onset-correlates-chemotherapy-attitudes.md) — related

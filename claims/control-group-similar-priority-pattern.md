@@ -44,4 +44,3 @@ Problems in the article itself, found on checking this page against it: Table 5:
 
 ## Related Claims
 - [First-generation engineering students assign higher AHP priority weights to attitudinal/prospective criteria (0.4514–0.5090) than to skill-effectiveness criteria (0.0348–0.0542) across four oracy hypotheses](ahp-attitudinal-inversion-oracy-first-generation.md) — related
-- [Among five career-and-attitude criteria, students taught oracy in VR weighted willingness to recommend immersive learning second (0.266 to 0.274), behind attitude change](peer-recommendation-second-highest-criterion.md) — related

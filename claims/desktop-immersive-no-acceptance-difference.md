@@ -65,7 +65,6 @@ Descriptive contrast between the same two class-group conditions on the behaviou
 
 
 ## Related Claims
-- [Desktop VR participants had significantly more previous experience with their device than immersive VR participants](desktop-group-higher-previous-device-experience.md) — related
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — reports the opposite
 - [Social presence elicited by virtual humans did not differ significantly between the VH-VR and VH-MR conditions](social-presence-vh-vr-vh-mr-no-difference.md) — related
 - [Technology acceptance differed significantly across the six training formats on all three TAM scales, with iVR classroom the only condition significantly different from training-as-usual on every scale after Bonferroni correction](tam-scales-differ-across-formats-ivr-classroom-consistent.md) — related

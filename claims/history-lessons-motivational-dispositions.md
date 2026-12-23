@@ -46,7 +46,6 @@ Third theme from the interview thematic analysis. Codes included interest in anc
 - [Students taught cubic equations through their history used innovative first steps more often on a post-test than students taught standard methods](history-integrated-lessons-higher-cubic-flexibility.md) — related
 - [Students in history-integrated lessons report expansion of their strategy repertoire for solving cubic equations](history-lessons-expand-strategy-repertoire.md) — related
 - [Students in history-integrated lessons report improved situational strategy selection based on equation structure](history-lessons-situational-strategy-selection.md) — related
-- [Students reported that the virtual-lab lesson made learning fun, helped them figure out concepts themselves, and supported thinking like real scientists](students-report-simulation-lesson-fun-and-concept-figuring.md) — related
 - [Instructors perceive that experiential learning cultivates enjoyment, satisfaction, and self-confidence through peer and community engagement (beauty)](instructors-enjoyment-peer-community-engagement.md) — related
 - [Experimental-group students reported enjoying learning Newton's Laws through game-based projects and wanted the method used in other lessons](pbl-game-student-enjoyment-interviews.md) — related
 - [Focus group interviews identify motivation (fun, attractiveness, clarity) and knowledge transfer (real life, speaking) as student themes about UbD](ubd-student-views-motivation-knowledge-transfer.md) — related

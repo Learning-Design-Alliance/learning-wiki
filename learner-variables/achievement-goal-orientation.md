@@ -13,7 +13,7 @@ generated:
 # Achievement Goal Orientation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 230 claims (128 show a difference, 67 mixed, 35 no difference) · 104 studies (42 associational, 32 causal, 15 review, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 36 of 104 report an effect size · 226 claims rest on one study
+> **Evidence** · 234 claims (131 show a difference, 68 mixed, 35 no difference) · 107 studies (42 associational, 35 causal, 15 review, 11 quant-synthesis, 4 theoretical), `q1`–`q4` · 37 of 107 report an effect size · 230 claims rest on one study
 
 ## Description
 Achievement goal theory distinguishes mastery goals (developing competence and understanding) from performance goals (showing competence relative to others), each with an approach form (seeking success) and an avoidance form (avoiding failure or looking incompetent). Goals are measured by self-report and are shaped by classroom goal structures: how tasks, evaluation and recognition are organised. Mastery-approach goals generally go with persistence and deeper processing, performance-avoidance goals with anxiety and lower achievement. It is one part of [motivation](motivation.md).

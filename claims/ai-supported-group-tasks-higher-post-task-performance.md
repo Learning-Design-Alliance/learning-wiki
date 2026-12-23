@@ -59,6 +59,5 @@ Descriptive analysis of post-task score distributions. "27.8% of students obtain
 
 
 ## Related Claims
-- [Most students given AI support (69.4%) reported judging their own performance from their own understanding, group discussion and AI support together](ai-condition-judgement-sources-descriptive.md) — related
 - [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](no-condition-difference-cognitive-calibration.md) — related
 - [AI-supported and non-AI-supported conditions did not differ significantly in predicted performance, confidence in performance, or confidence in understanding](no-condition-difference-predictions-confidence.md) — related

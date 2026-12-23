@@ -50,5 +50,4 @@ Wilcoxon signed-rank comparison of A-COPE total coping scores in the one-group p
 
 ## Related Claims
 - [Self-esteem rose significantly from pre-test to post-test among adolescents with depressive and anxiety disorders in a one-group pre-post study of a nurse-led structured psychosocial intervention](nursing-intervention-self-esteem-increase-adolescents.md) — related
-- [Higher self-esteem is positively correlated with better coping patterns both before and after the intervention](self-esteem-coping-positive-correlation-adolescents.md) — related
 - [A 7-month exercise intervention programme significantly increased adolescent psychosocial adjustment scores from pre-test to post-test in the experimental group](7-month-exercise-intervention-increased-psychosocial-adjustment.md) — a broader claim this one bears on

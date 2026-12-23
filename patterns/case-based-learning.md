@@ -37,7 +37,7 @@ sources:
 # Case-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 108 claims (61 for, 45 mixed, 2 against) · 83 studies (47 causal, 15 quant-synthesis, 9 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 25 of 83 report an effect size · 102 claims rest on one study
+> **Evidence** · 110 claims (62 for, 46 mixed, 2 against) · 84 studies (48 causal, 15 quant-synthesis, 9 review, 5 design, 3 associational, 3 qualitative, 1 theoretical), `q1`–`q4` · 25 of 84 report an effect size · 104 claims rest on one study
 
 ## Description and scope
 

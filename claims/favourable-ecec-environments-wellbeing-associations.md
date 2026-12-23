@@ -47,4 +47,3 @@ Systematic review of 18 studies (10 outdoor, 5 indoor spatial, 3 indoor environm
 ## Related Claims
 - [Guided play outperforms direct instruction or free play on a few early-childhood outcomes, with no reliable difference on most others, in one meta-analysis](play-based-learning-improves-outcomes.md) — related
 - [Block Play Predicts Math Achievement](block-play-predicts-math-achievement.md) — related
-- [Evidence on indoor environmental quality in early childhood settings is mainly indirect, covering comfort, exposure and habitability rather than direct child well-being outcomes](ieq-indirect-evidence-indicators.md) — a narrower finding that bears on this claim
