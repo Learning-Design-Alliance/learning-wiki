@@ -26,7 +26,7 @@ from html import escape as html_escape
 import posixpath
 import re
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 LONGTAIL_ALWAYS = ("claims", "strategies", "products", "research-methods", "designs")
@@ -293,6 +293,30 @@ HEADER_SEARCH = ('<form class="lt-header-search" action="{rel}search/" role="sea
                  '></form>')
 
 
+# The header's links to the other LDA sites and to the source, shared by both tiers: here on the
+# curated pages, and from lt-nav.js on the long tail (scripts/build_longtail.py). They match the
+# header of reports.learningdesignalliance.org and sim.learningdesignalliance.org.
+LDA_HOME = "https://www.learningdesignalliance.org"
+WIKI_NAME = "Learning Design Wiki"
+HEADER_LINKS = (("Reports", "https://reports.learningdesignalliance.org"),
+                ("Simulator", "https://sim.learningdesignalliance.org"),
+                ("GitHub", "https://github.com/Learning-Design-Alliance/learning-wiki"))
+HEADER_NAV = ('<nav class="lda-out" aria-label="Learning Design Alliance sites and source">'
+              + "".join(f'<a href="{url}">{name} <span aria-hidden="true">\u2197</span></a>' for name, url in HEADER_LINKS)
+              + "</nav>")
+_SOURCE = re.compile(r'<div class="md-header__source">.*?</div>\s*(?=</nav>)', re.S)
+_DRAWER = '<label class="md-header__button md-icon" for="__drawer">'
+
+
+def _header(output: str, rel: str) -> str:
+    """Material's header with the wiki's name beside the mark, a search box (the theme's own went
+    with its lunr search) and HEADER_LINKS in place of the theme's repository icon."""
+    if output.count(_DRAWER) != 1 or not _SOURCE.search(output):
+        raise ValueError("two_tier: the theme's header has changed; update _header()")
+    output = output.replace(_DRAWER, f'<a class="lda-home" href="{rel or "./"}">{WIKI_NAME}</a>{_DRAWER}')
+    return _SOURCE.sub(lambda _: HEADER_SEARCH.format(rel=rel) + HEADER_NAV, output, count=1)
+
+
 def on_post_page(output, page, config):
     kind = str((page.meta or {}).get("type") or "")
     meta = page.meta or {}
@@ -307,8 +331,11 @@ def on_post_page(output, page, config):
     if page.file.src_uri != "search.md":       # the search page itself is not a result
         output = output.replace('<article class="md-content__inner md-typeset">',
                                 f'<article class="md-content__inner md-typeset"{pagefind_attrs(kind)}>{mark}', 1)
-    # A search box in the header, sending the reader to the search page (?q=), since
-    # the theme's own box went with its lunr search.
-    rel = "../" * page.url.count("/")
-    return output.replace('<div class="md-header__source">',
-                          HEADER_SEARCH.format(rel=rel) + '<div class="md-header__source">', 1)
+    return _header(output, "../" * page.url.count("/"))
+
+
+def on_post_template(output, template_name, config):
+    """The not-found page gets the same header; it is served at any depth, so its links start at the root."""
+    if template_name != "404.html":
+        return output
+    return _header(output, urlparse(config.site_url or "/").path or "/")

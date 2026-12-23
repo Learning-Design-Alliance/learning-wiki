@@ -213,18 +213,16 @@ body[data-md-color-primary="custom"] {
   row-gap: 0.4rem;
 }
 
-/* Logo only in the header, no adjacent site-name text: learningdesignalliance.org and
- * lazuli.design carry just the mark, and the landing page names the wiki below it. */
+/* The theme's own title is hidden: the mark links to learningdesignalliance.org and .lda-home,
+ * the wiki's name beside it, to the wiki's home, on both tiers (docs_hooks/two_tier.py). */
 .md-header__title {
   display: none;
 }
 
 /* One clean header row: the logo on the left; search, the palette toggle and the
- * GitHub link as one cluster on the right. The search box is the Pagefind form
- * docs_hooks/two_tier.py inserts before the source link (the theme's own .md-search went
- * with lunr), so the rules that once placed .md-search placed nothing, and the toggle and
- * GitHub icon floated mid-header (maintainer, 2026-10-15). DOM order is toggle, search,
- * source; flex `order` puts search first and `margin-left: auto` pushes the cluster right. */
+ * links to the reports, the simulator and GitHub (.lda-out) as one cluster on the right. The
+ * search box is the Pagefind form docs_hooks/two_tier.py inserts (the theme's own .md-search
+ * went with lunr). DOM order is toggle, search, links; flex `order` puts search first and `margin-left: auto` pushes the cluster right. */
 .lt-header-search {
   order: 1;
   margin: 0 0 0 auto;
@@ -234,15 +232,42 @@ body[data-md-color-primary="custom"] {
   order: 2;
   margin-left: 0.4rem;
 }
-.md-header__source {
-  order: 3;
-  margin-left: 0.2rem;
-  width: auto; /* Material reserves wide fixed width here for the repo name */
+.lda-home,
+.lda-out {
+  font-family: "DM Mono", ui-monospace, Menlo, monospace;
+  font-size: 0.62rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  white-space: nowrap;
 }
-
-/* Icon-only GitHub link: the repo name text was as wide as the search box itself. */
-.md-source__repository {
-  display: none;
+.lda-home { margin: 0 1rem 0 0.4rem; }
+.lt-header .lda-home { margin-left: 0; }
+.lt-header .lda-out a { margin: 0; }
+.lda-out {
+  order: 3;
+  display: flex;
+  gap: 1.1rem;
+  margin: 0 0.4rem 0 0.8rem;
+}
+.lda-home:hover,
+.lda-out a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* Below the sidebar's width the menu button leads home, so the name gives way to the search box. */
+@media screen and (max-width: 76.24em) {
+  .lda-home { display: none; }
+}
+/* On a phone the links take a row of their own, as on the reports and simulator sites. */
+@media screen and (max-width: 44.9375em) {
+  .md-header__inner { flex-wrap: wrap; }
+  .lda-out {
+    flex: 1 0 100%;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0 0.4rem 0.45rem;
+  }
+  .lt-header .lda-out { padding: 0; }
 }
 
 /* Search: a field with a visible lapis border and its own fill, so it reads as something

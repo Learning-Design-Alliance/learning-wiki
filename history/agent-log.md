@@ -5,6 +5,13 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · Site header links to GitHub, the reports and the simulator
+
+- Every page's header names the wiki and links to Reports, Simulator and GitHub in words, matching the reports and simulator
+  sites (maintainer: the GitHub link was "kind of hidden"; claim and strategy pages had none). The mark now goes to
+  learningdesignalliance.org and the name beside it to the wiki's home. The links are defined once, in `docs_hooks/two_tier.py`
+  (`HEADER_LINKS`); long-tail pages get them from `lt-nav.js`, so the 137,000 pages carry no extra bytes. The footer gains Simulator.
+
 ## 2026-12-23 · Corrections to published claims; leftovers of removed claims cleared
 
 - **The agents' corrections to pages already published** (the last four rows of the table below): about 2,150 claims corrected and
