@@ -91,3 +91,4 @@ Interview analysis of Cluster 3: high-capability teachers critiqued platform con
 - [Review reports that teachers' beliefs, attitudes and TPACK—not AI knowledge alone—mediate AI integration](teacher-beliefs-mediate-ai-integration.md) — related
 - Qualitative educator interviews corroborate and explain the quantitative path findings — related
 - [Faculty attitudes toward AI fall into four profiles—optimistic, critical, critically reflective, and neutral—and optimistic faculty with high AI self-efficacy are more likely to adopt AI](faculty-four-ai-attitude-profiles.md) — related
+- [TPACK components and self-efficacy beliefs are the most significant variables explaining technology adoption by special education teachers, with TPACK emerging as a holistic construct rather than a summation of knowledge domains.](tpack-self-efficacy-explain-sped-tech-adoption.md) — related

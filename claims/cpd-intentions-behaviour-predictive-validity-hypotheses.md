@@ -47,3 +47,5 @@ Protocol statement in the Statistical analyses section; these are planned analys
 ## Related Claims
 - [Post-course intention was significantly higher among physicians who reported adopting the targeted behavior six months later](post-course-intention-associated-with-six-month-behavior-adoption.md) — related
 - [Applying a learning theory is associated with validated instruments and statistically significant primary outcomes](learning-theory-associated-with-validated-instruments-and-significant-outcomes.md) — related
+- [In a multi-theory CPD study, post-course intention increased significantly and higher post-course intention predicted self-reported behavior change at six-month follow-up](godin-tdf-intention-predicts-behavior-change.md) — a narrower finding that bears on this claim
+- [Participants of a sex/gender-integrated CPD module reported stronger intention and confidence to apply these concepts than controls](sex-gender-integrated-module-intention-confidence.md) — related

@@ -1,0 +1,54 @@
+---
+type: claim
+title: AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency
+description: AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency
+id: ai-chatbots-improve-vocabulary-grammar-writing-efl
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: weak
+newest_evidence: 2025
+sources:
+  - id: syaifulloh-2025
+    resource: "https://doi.org/10.51878/edutech.v5i1.4701"
+    title: "Syaifulloh, R. B., & Yappi, S. N. (2025). AI CHATBOTS IN EFL: SYNTHESIZING COGNITIVE, PSYCHOLOGICAL, AND ETHICAL IMPLICATIONS. EDUTECH : Jurnal Inovasi Pendidikan Berbantuan Teknologi, 5(1), 113–119. https://doi.org/10.51878/edutech.v5i1.4701"
+    author: "Syaifulloh, R. B., & Yappi, S. N."
+    q: 2
+    i: "?"
+    kind: review
+    rigour: "?"
+---
+
+# AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study · review `r?` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` Across the review's 43 included studies, cognitive outcomes include improvements in vocabulary acquisition, grammar mastery, and writing fluency. [→ Syaifulloh 2025](#syaifulloh-2025)
+
+## Evidence
+
+### Syaifulloh 2025
+
+Syaifulloh, R. B., & Yappi, S. N. (2025). AI CHATBOTS IN EFL: SYNTHESIZING COGNITIVE, PSYCHOLOGICAL, AND ETHICAL IMPLICATIONS. EDUTECH : Jurnal Inovasi Pendidikan Berbantuan Teknologi, 5(1), 113–119. https://doi.org/10.51878/edutech.v5i1.4701
+
+`q2 · i?` · `review · r?`
+
+Systematic review of 43 peer-reviewed articles published between 2023 and 2025 on chatbot use in EFL. The review's thematic synthesis reports "cognitive outcomes, including improvements in vocabulary acquisition, grammar mastery, and writing fluency"; no pooled effect size is printed.
+
+> "The findings are thematically categorized into three domains: (1) cognitive outcomes, including improvements in vocabulary acquisition, grammar mastery, and writing fluency"
+
+## Discussion
+
+
+## Learner Variables
+- [Syntax](../learner-variables/syntax.md) — outcome: measured as an outcome of the instruction studied
+- [Writing Skills](../learner-variables/writing-skills.md) — outcome: measured as an outcome of the instruction studied
+
+## Related Claims
+- [Students using AI-driven EFL tools showed notable improvements in vocabulary, grammar, speaking fluency, and comprehension compared to traditional methods, per the review's synthesis](ai-efl-skill-improvements-vs-traditional.md) — related
+- [AI-mediated language instruction produces significantly greater English learning achievement gains than traditional instruction among EFL learners](ai-instruction-greater-efl-achievement-gains.md) — related
+- [Low-proficiency EFL undergraduates report feeling more competent in English tasks through ChatGPT-assisted writing feedback, conversational practice, and translation support](chatgpt-competence-experience-efl-undergraduates.md) — related

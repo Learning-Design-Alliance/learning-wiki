@@ -47,3 +47,4 @@ One-way ANOVA with Bonferroni post-hoc tests comparing Year 1 (n = 38), Year 2 (
 ## Related Claims
 - [Mentees experienced progressively less mentor guiding role over the years, suggesting growing self-directed learning](mentee-self-direction-increases-guiding-role-declines.md) — related
 - [Mentors and mentees show both alignment and gaps in perceived critical incidents, with cultural sensitivity a top gap for both groups](mentoring-alignment-gaps-cultural-sensitivity.md) — related
+- [All four included studies demonstrated reciprocal learning for both mentors and mentees, extending beyond knowledge acquisition to leadership and professional identity development](reverse-mentoring-reciprocal-learning-both-parties.md) — related

@@ -49,6 +49,7 @@ The article recommends strengthening disaster drills beyond correct clinical pro
 
 - [Build disaster nursing preparedness through a national competency framework, mandatory disaster modules, scenario-based simulation and leadership development](national-disaster-nursing-competency-framework-strategy.md)
 - [Embed repeated exposure to diverse disaster triage scenarios in training to build adaptive decision-making](repeated-diverse-scenario-exposure-triage-strategy.md)
+- [Simulate decision-making under changing hazardous conditions to observe continue-or-interrupt safety decisions](decision-making-under-changing-conditions-strategy.md)
 
 ## Examples
 -

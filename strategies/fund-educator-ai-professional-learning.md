@@ -46,6 +46,7 @@ The brief recommends that federal policymakers invest in educator AI literacy tr
 - [Federal policy should invest in high-quality professional learning for educators, prioritizing preparation and professional development designs including teachers teaching teachers](federal-invest-educator-professional-learning.md)
 - [Provide teachers with adequate training and support for AI use, embedded in leadership-led professional development](teacher-training-support-strategy-ai-implementation.md)
 - [Pair literacy accountability indicators with funded professional development and aligned mandates](pair-literacy-accountability-with-funded-pd.md)
+- [Threefold planning agenda for embedding VR in sustainable education: teacher development, low-cost scalable solutions, and sustainability criteria](vr-sustainable-education-planning-agenda.md)
 
 ## Examples
 -

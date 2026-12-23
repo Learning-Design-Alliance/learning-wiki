@@ -59,3 +59,5 @@ Prediction-interval diagnostic reported alongside the primary synthesis. The art
 - [Effects of writing interventions are highly heterogeneous across Turkish thesis studies (I² = 88.2% for all outcomes)](substantial-heterogeneity-writing-intervention-effects.md) — related
 - [Effects of AWE feedback are significantly heterogeneous, so automated feedback is not a single-consistent intervention](awe-feedback-heterogeneous-effects.md) — related
 - [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — related
+- [Effects of blended learning on test performance are highly heterogeneous, with the prediction interval crossing the null](blended-learning-performance-heterogeneity-prediction-interval.md) — a narrower finding that bears on this claim
+- [95% prediction intervals cross zero for both VR outcome domains, so educational advantages may vary or reverse across future instructional settings](vr-prediction-intervals-cross-zero.md) — related

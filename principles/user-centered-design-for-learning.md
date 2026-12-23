@@ -19,7 +19,7 @@ sources:
 # User-Centered Design for Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 73 claims (59 for, 13 mixed, 1 against) · 60 studies (31 design, 11 causal, 8 qualitative, 5 associational, 3 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 60 report an effect size · 71 claims rest on one study
+> **Evidence** · 75 claims (60 for, 14 mixed, 1 against) · 62 studies (33 design, 11 causal, 8 qualitative, 5 associational, 3 review, 1 quant-synthesis, 1 theoretical), `q1`–`q4` · 4 of 62 report an effect size · 72 claims rest on one study
 
 ## Conditional relationship
 
@@ -169,6 +169,8 @@ Read against the model on 2026-10-19; these three are relevant but do not change
 - [Task performance on the seated exercises improved across the three VR prototypes as interactions were simplified and visual feedback added](../claims/vr-dementia-task-performance-improved.md) [+W] — attached 2026-12-23 from Matsangidou et al. (2022), which proposed "Four-factor design pattern for VR physical rehabilitation systems for people with dementia"; tests this page's relationship.
 - [Presence and perceived usability increased significantly across the three prototypes as environments were personalized and interactions simplified](../claims/vr-dementia-presence-usability-increased.md) [+W] — attached 2026-12-23 from Matsangidou et al. (2022), which proposed "Four-factor design pattern for VR physical rehabilitation systems for people with dementia"; tests this page's relationship.
 - [For on-site collaborators, the Head-Mounted Display was perceived best for maintenance and learning tasks, closely followed by HHD & Articulated Support](../claims/hmd-best-onsite-maintenance-learning.md) [+W] — attached 2026-12-23 from Bernardo Marques et al. (2024), which proposed "Match XR content creation and display methods to task characteristics and collaborator role rather than fixing one setup"; tests this page's relationship.
+- [VR Forge and IN Tiles showed no significant difference in ease of use but differed significantly in workflow, with VR Forge rated lower](../claims/vr-forge-vs-in-tiles-comparison.md) [~W] — attached 2026-12-23 from Horst R et al. (2022), which proposed "Design VR-nugget-based authoring environments with both immersive and desktop UI technologies, requiring frequent alternation"; tests this page's relationship.
+- [Spatial authoring tasks via desktop UI in VR Forge were perceived as counter-intuitive, with Q7 rated lowest](../claims/vr-forge-spatial-tasks-counter-intuitive.md) [+W] — attached 2026-12-23 from Horst R et al. (2022), which proposed "Design VR-nugget-based authoring environments with both immersive and desktop UI technologies, requiring frequent alternation"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -228,6 +230,7 @@ Rated usability, task success, understanding of what a screen shows, and learnin
 - [Redesign the Home Page around a clear value proposition, task-oriented navigation, and accordion-organized getting-started instructions](../strategies/home-page-value-proposition-task-oriented-redesign.md)
 - [Improve LMS navigation by adding missing features and simplifying navigation structure based on user feedback](../strategies/improve-lms-navigation-user-feedback.md)
 - [Apply rigorous usability testing during the design process of any e-learning resource](../strategies/usability-testing-during-e-learning-design.md)
+- [Design VR learning with clear objectives, learner understanding, and emphasized relevant information to reduce cognitive load and improve acceptance](../strategies/vr-learning-clear-objectives-usability-strategy.md)
 
 ## Key Sources
 - Earnshaw, Y., Tawfik, A. A., & Schmidt, M. (2018). User experience design. In R. West (Ed.), *Foundations of Learning and Instructional Design Technology*. EdTech Books. [https://edtechbooks.org/lidtfoundations/user_experience_design](https://edtechbooks.org/lidtfoundations/user_experience_design)

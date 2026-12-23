@@ -63,6 +63,7 @@ The review's practical recommendations translate its findings into implementable
 - [Differentiate GenAI training by students' likely work function and integrate GenAI literacy across courses with faculty development](differentiated-genai-training-by-function.md)
 - [Align infrastructural AI investment with sustained teacher professional capacity development in vocational institutions](align-infrastructure-investment-with-teacher-capacity-development.md)
 - [Use the synthesized AIL/AITC domain mapping to structure faculty development pathways, curriculum review, and institutional AI governance in higher education](use-domain-mapping-faculty-development.md)
+- [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ Theoretical analysis in Section 4.3.1 of this conceptual paper. The article reas
 - [Retrieval-augmented generation grounding achieves near-perfect correctness compared to untuned LLM baseline](rag-grounding-near-perfect-correctness.md) — related
 - [A RAG-augmented LLM translation pipeline raised pre-human-review translation accuracy from approximately 80% to over 95%](rag-llm-translation-accuracy-above-95-percent.md) — related
 - [AI-generated educational content may be imprecise, distorted, or fabricated and should be treated as preliminary drafts requiring verification and refinement](ai-outputs-require-teacher-verification.md) — related
+- [Learning analytics can reveal patterns such as repeated coursework difficulties or reduced participation, but must prompt human review rather than automatic high-risk classification](learning-analytics-prompt-human-review-support.md) — a narrower finding that bears on this claim

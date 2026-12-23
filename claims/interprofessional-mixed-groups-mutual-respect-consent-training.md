@@ -102,3 +102,5 @@ Theme from the same focus group thematic analysis with intervention participants
 - [Communication is identified as a core preparedness attribute shaping patient trust, clinical confidence, and interprofessional collaboration](communication-core-preparedness-attribute.md) — related
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
 - [High-fidelity simulation improves team collaboration, communication and leadership in pediatric emergency scenarios](hfs-teamwork-communication-narrative-synthesis.md) — related
+- [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related
+- [Fifteen core collaboration elements emerged from open coding, with three primary elements appearing in over 80% of studies](fifteen-collaboration-elements-three-tiers.md) — related

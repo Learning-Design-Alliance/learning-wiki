@@ -52,3 +52,4 @@ Meta-regression on participant type as moderator across the 28 RCTs. The article
 - [Older and younger Chinese children benefit comparably from reading interventions](intervention-timing-not-moderator-chinese-children.md) — related
 - [Reading interventions significantly improve literacy skills of Chinese children overall (g = 0.68)](reading-interventions-overall-effect-chinese-children.md) — related
 - [Children and adolescents with mild reading disabilities show more improvement in literacy skills than more severely impaired participants](mild-reading-disability-greater-improvement.md) — related
+- [Sample type significantly moderates Montessori effects: significant for typically developing students (g = 0.56) but not for students with disabilities or combined populations](sample-type-moderator-montessori-effects.md) — related

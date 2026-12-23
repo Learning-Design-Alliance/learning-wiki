@@ -67,6 +67,9 @@ Based on the evidence gaps it identifies, the review recommends that future work
 - [Expand design education research with qualitative and quantitative student responses and more case types](expand-studio-research-student-responses-data.md)
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
+- [Five near-term research priorities for XR in nephrology and dialysis](five-priorities-xr-nephrology-research-agenda.md)
+- [Design recommendations for school-based VR studies: physical outcomes, time-matched active comparisons, masked assessors, delayed retention tests, untrained transfer tasks, adequate samples, and separating VR from gamification](school-based-vr-study-design-recommendations.md)
+- [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
 
 ## Examples
 -

@@ -65,6 +65,7 @@ Based on the model's findings, the authors recommend a set of institutional acti
 - [Mandate a critical proofreading phase and targeted verification training when juniors use AI advice](critical-proofreading-phase-ai-consultation.md)
 - [Policy and practice strategies for ethical, equitable integration of AI chatbots in schools](ai-chatbot-school-integration-policy-strategies.md)
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
+- [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 
 ## Examples
 -

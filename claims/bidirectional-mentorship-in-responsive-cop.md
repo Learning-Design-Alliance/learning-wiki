@@ -57,3 +57,4 @@ Analysis of 29 coded segments from 12 teachers on mentorship opportunities showe
 - [Mentee experiences in the CNEP program are similar to those in the PMI's novice mentoring program](cnep-experiences-similar-to-novice-mentoring.md) — related
 - [Training and mentoring were valued as continuous professional development that boosted educators’ confidence, despite initial fears that mentorship was supervisory](educator-mentoring-cpd-confidence-emonc.md) — related
 - [Active learning strategies increase teacher engagement, and grouping similar teachers boosts mutual interaction in mandatory PD](active-learning-and-collective-participation-engagement.md) — related
+- [All four included studies demonstrated reciprocal learning for both mentors and mentees, extending beyond knowledge acquisition to leadership and professional identity development](reverse-mentoring-reciprocal-learning-both-parties.md) — related

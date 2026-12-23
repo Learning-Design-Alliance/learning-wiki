@@ -53,3 +53,4 @@ Pilot pre-post evaluation of the INSIGHT training with paired-samples t-tests on
 - [Teachers rate AI-interaction training as useful and relevant and report positive adoption intentions](teachers-rate-ai-training-useful-positive-adoption.md) — related
 - [A professional development masterclass produces a 24% overall improvement in educators' AI utilization competence with large effect sizes](pd-masterclass-24-percent-ai-competence-gain.md) — related
 - [Engaging with texts about the usefulness of educational sciences raises student teachers' perceived utility value of educational sciences, regardless of variant](treatment-raises-perceived-utility-value-educational-sciences.md) — related
+- [In a 5-week classroom MRT, AI feedback with utterance-level reflection raised perceived learning utility by +1.29 (p < 0.05) over the no-feedback, session-reflection baseline](ai-feedback-utterance-reflection-learning-utility-mrt.md) — related

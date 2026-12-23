@@ -84,3 +84,4 @@ The review attributes this long-term-use finding to Huang et al. (2024), and sep
 - [Explainability fosters trust and engagement with AI systems among students and educators in educational settings](explainability-fosters-trust-in-educational-ai.md) — related
 - [Latent class profiles differ sharply: computer-based systems are 100% non-anthropomorphic with 90% text-based feedback, while verbal systems are 100% physical-robot interaction and multimodal systems are 80% fully anthropomorphic](lca-class-feature-profiles.md) — related
 - Bold-text visual attention cues do not significantly affect trust in AI-generated health information in either experiment (null) — a narrower finding that bears on this claim
+- [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — reports the opposite

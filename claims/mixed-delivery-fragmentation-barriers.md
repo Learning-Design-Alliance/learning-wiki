@@ -58,3 +58,4 @@ Descriptive analysis in the report's background section enumerates challenges of
 - [Clinical and non-clinical staff reported joint training as beneficial given the siloed nature of primary care, though practical barriers exist](joint-training-beneficial-siloed-primary-care.md) — related
 - [High staff turnover and absenteeism limited the intervention, with only 20% of baseline workers still in place after two years](high-staff-turnover-limited-supervision-impact.md) — related
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — related
+- [The review proposes the testable hypothesis that mixed-financing, open-access health system structures inhibit multi-institutional and higher-level outcome research](mixed-financing-system-structure-research-feasibility-hypothesis.md) — related

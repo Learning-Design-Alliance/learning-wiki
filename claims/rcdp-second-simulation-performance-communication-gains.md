@@ -71,3 +71,4 @@ Same within-group Wilcoxon comparison for team communication (5-item checklist, 
 - [Knowledge test scores rose from pre-test median 6 to post-test median 8 after RCDP-within-TeamSTEPPS interprofessional simulation, in one uncontrolled pre-post study](ipstar-mcq-knowledge-gain.md) — related
 - [Clustered communication and therapy checklist scores increased in both groups between examinations but without a significant group difference](communication-therapy-scores-no-group-difference.md) — related
 - [Checklist skill scores improve from the first simulation series to the second, reaching 9.1 at three-week deferred evaluation](checklist-skills-improve-across-simulation-series.md) — related
+- [RCDP-based emergency undocking training was followed by higher technical checklist scores in both interprofessional teams, though neither reached 70%](rcdp-raises-emergency-undocking-technical-scores.md) — a narrower finding that bears on this claim

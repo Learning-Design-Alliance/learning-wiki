@@ -63,3 +63,4 @@ Narrative synthesis in the educator-advantages section of the review. The review
 - [Teachers and students envision PAs providing practical learning support such as reminders, task organization, and repetition-based practice in math and languages](pa-practical-learning-support-reminders-repetition.md) — related
 - [Most DES respondents favor centralized EPO efforts, valuing time savings and avoidance of duplicated effort](epo-centralization-favorable.md) — related
 - [AI tools enhance administrative efficiency and sustainability in higher education by automating enrollment, scheduling, and student support](ai-administrative-efficiency-sustainability.md) — related
+- [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related

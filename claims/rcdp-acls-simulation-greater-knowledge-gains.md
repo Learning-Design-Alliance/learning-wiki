@@ -51,3 +51,4 @@ Quasi-experiment comparing RCDP ACLS simulation to traditional simulation in nur
 - [Computer, mannequin, and combined simulation all significantly improve ACLS technical skills (megacode scores, CPR initiation time, defibrillation time) with no significant between-group differences](three-simulation-modes-equal-technical-acls-gains.md) — related
 - [Facilitators observed improved communication, teamwork, role delegation, and defibrillator use among residents after RCDP-based ACLS simulation](rcdp-acls-facilitator-observations.md) — related
 - [Constructivist simulation-based training produces higher immediate ACLS performance scores than traditional lecture-based simulation training](csbt-higher-immediate-acls-performance-than-tsbt.md) — related
+- [Non-technical TEAM performance improved in Team 1 but declined in Team 2 after RCDP training](rcdp-nontechnical-team-performance-divergent.md) — related

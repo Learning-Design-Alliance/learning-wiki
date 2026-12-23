@@ -76,3 +76,4 @@ An unexpected pattern in Study One: although activities were designed for one ch
 - [The authors report the robotics methodology also supported social skills such as communication, collaborative work, creativity, autonomy and leadership](robotics-social-skills-interpretation.md) — related
 - Playfulness can be induced through a variety of contextual play cues without requiring engagement — related
 - [The one-hour cluster activity often took two class sessions with frequent data science scaffolding](one-hour-activity-often-took-two-sessions.md) — related
+- [Robotic-assisted instruction facilitates social prerequisite skills (eye contact, turn-taking, joint attention) in children with autism, but much research occurs outside natural settings and skill generalization to real-world contexts remains limited.](robot-assisted-instruction-autism-social-skills-limited-generalization.md) — related

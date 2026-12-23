@@ -123,3 +123,4 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [A bottom-up approach giving community nurses ownership and flexibility to adapt the innovation facilitated implementation](bottom-up-ownership-flexibility-facilitator.md) — related
 - [Allocating dedicated roles such as implementation teams and key implementers supported implementation in seven studies](role-allocation-implementation-strategy.md) — related
 - [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related
+- [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related

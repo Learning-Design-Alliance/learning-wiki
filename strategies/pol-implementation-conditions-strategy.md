@@ -51,6 +51,7 @@ The article lists six conditions "for the POL to be eﬀective": form work teams
 - [Implementation recipe for a graduate PBL course: administration support, facilitator buy-in, group continuity, curricular coordination, and recognized effort](pbl-graduate-course-implementation-strategy.md)
 - [Facilitation conditions for the drawing and Facebook activities: clear presentation, small rotating comparison groups, climate of trust, and active participation in online sharing](drawingvoice-facilitation-conditions.md)
 - [Task Force Teams of Inquiry](task_force_teams_of_inquiry.md)
+- [Design AI-integrated inquiry tasks, assess reasoning processes with oral defences and project-based evaluation, and build faculty AI literacy](ai-integrated-inquiry-assessment-strategies.md)
 
 ## Examples
 -

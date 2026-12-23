@@ -47,3 +47,4 @@ Null findings from the three-condition RCT comparing both GenAI interventions ag
 ## Related Claims
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](combined-condition-improved-specific-srl-components.md) — related
 - [In a randomized trial of SRL interventions in an online mathematics preparation course, group and time interacted significantly on SRL knowledge, self-efficacy and the SRL overall score, with Group TDP (training + diary + peer feedback) showing the most prominent gains](srl-web-training-peer-feedback-group-by-time-interaction-online-math-prep.md) — related
+- [Pooled-sample DERS improved over time but with no condition-specific advantage](dbt-digital-formats-ders-time-effect-no-interaction.md) — related

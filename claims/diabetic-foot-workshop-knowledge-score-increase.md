@@ -95,3 +95,4 @@ Distribution of individual score change in the matched cohort: "No change in kno
 - [The six-month SRCC significantly improved diabetes-related knowledge (MCQ) among Malaysian primary care physicians and nurses](srcc-improved-diabetes-knowledge-mcq.md) — related
 - [Didactic knowledge showed the largest pre-to-post gain, moving from the poor to the good category](pbedm-didactic-knowledge-highest-gain.md) — related
 - [Knowledge scores changed significantly in eleven of twelve modules, while diabetic foot module scores rose from pre-test to post-test without a significant change, in one uncontrolled pre-post study](foot-ulcers-module-knowledge-gain-not-significant.md) — related
+- [Jigsaw-based education did not significantly increase diabetic foot risk assessment knowledge compared with traditional teaching](jigsaw-core-knowledge-null.md) — related

@@ -60,3 +60,4 @@ The review's synthesis of the 13 adaptive-learning studies, many adopting a thre
 - [Self-adaptive game design with multiple difficulty levels is positively associated with intervention effectiveness](self-adaptation-supports-effectiveness.md) — a narrower finding that bears on this claim
 - [The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback](dynamic-adaptation-during-training-feedback.md) — a narrower finding that bears on this claim
 - [A/B experiments are mathematically equivalent to personalized delivery of different versions of a resource in the MOOClet formalization](ab-experiments-equivalent-personalization.md) — related
+- [AI-supported adaptive learning and generative AI can personalize content, explanations, practice, and feedback to individual learning requirements](ai-personalized-learning-pathways-inclusion.md) — possibly the same claim (merge candidate)

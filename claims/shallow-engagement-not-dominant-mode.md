@@ -60,3 +60,4 @@ Authors' interpretation of the session-level clustering results, in which shallo
 - [In a four-month field study, students used the digital tutor extensively, initiating over 37,000 sessions and solving more than 80,000 formative questions](digital-tutor-field-study-high-usage.md) — related
 - [Copy & paste was the most used interaction strategy with ChatGPT, and 62% of final answers were extracted directly from ChatGPT](copy-paste-dominant-chatgpt-strategy.md) — reports the opposite
 - [Exam-dominated systems produce negative backwash, encouraging strategic and surface-level learning](exam-dominated-systems-negative-backwash-surface-learning.md) — reports the opposite
+- [Pre-ChatGPT educational chatbots were mostly used for administrative Q&A, FAQs, quizzing and language practice, with limited evidence of robust learning gains](pre-chatgpt-chatbots-limited-learning-gains.md) — related

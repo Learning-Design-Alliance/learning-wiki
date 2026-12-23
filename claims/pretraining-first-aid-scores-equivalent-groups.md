@@ -54,3 +54,4 @@ Baseline comparison of the experimental and control groups' pre-training emergen
 - [Before training, the two intern groups showed no statistically significant differences in any assessment items](pal-scenario-baseline-equivalence-interns.md) — related
 - [Experimental and control groups were statistically equivalent in ICT knowledge before the intervention](groups-equivalent-pretest-tpack.md) — related
 - [Pre-test vocabulary knowledge did not differ significantly between the meaning-first and form-first groups, with a small pooled effect size of 0.26](pretest-equivalence-small-effect-vocabulary-groups.md) — related
+- [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related

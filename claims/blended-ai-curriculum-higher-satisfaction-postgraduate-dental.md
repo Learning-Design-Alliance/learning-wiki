@@ -55,3 +55,4 @@ Quasi-experimental comparison of two course sections (intervention n=26, control
 - [Blended learning raises student engagement and satisfaction with electronic contents without reducing satisfaction with the face-to-face lecture](blended-engagement-satisfaction-gains.md) — related
 - [Overall course satisfaction did not differ significantly between the intervention and control groups](no-difference-overall-satisfaction-ultrasound-teaching.md) — reports the opposite
 - [Students in the blended teaching group reported higher overall teaching satisfaction than the traditional teaching group](wechat-tbl-flipped-teaching-satisfaction.md) — related
+- [Blended learning is associated with higher student satisfaction than traditional face-to-face teaching in basic medical courses (OR = 4.88)](blended-learning-higher-satisfaction-basic-medical.md) — related

@@ -65,3 +65,7 @@ Narrative synthesis in the review's student-advantages section. The review repor
 - [Computer-based learning systems need to adapt to learners' needs to provide effective personalised instruction](adaptation-needed-for-personalised-instruction.md) — a broader claim this one bears on
 - [AI models could forecast student outcomes, supporting personalised learning strategies and early intervention](ai-models-forecast-student-outcomes-personalised-learning.md) — possibly the same claim (merge candidate)
 - [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — a narrower finding that bears on this claim
+- [AI-supported adaptive learning and generative AI can personalize content, explanations, practice, and feedback to individual learning requirements](ai-personalized-learning-pathways-inclusion.md) — possibly the same claim (merge candidate)
+- [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — possibly the same claim (merge candidate)
+- [Educational chatbots provide targeted, immediate assistance and constant access to online STEM content at any time](chatbots-targeted-immediate-assessment-stem.md) — related
+- [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related

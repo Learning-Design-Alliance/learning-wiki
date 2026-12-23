@@ -51,3 +51,4 @@ Review finding across the three studies (Second Step, RULER, 4Rs) that included 
 - [Social-emotional learning benefits persist at follow-up](sel-benefits-persist-follow-up.md) — related
 - [CARE for Teachers improved the emotional support domain of observed classroom interaction quality (CLASS)](care-teachers-improves-classroom-emotional-support.md) — related
 - [Prior randomized evaluation of the 4Rs program found moderate to large positive impacts on teacher practices and small positive impacts on student outcomes](prior-4rs-rct-impacts.md) — related
+- [Social-emotional learning and behaviour programmes in Nordic ECEC tend to yield small to moderate benefits, contingent on staff stress levels, implementation fidelity, and contextual fit](sel-programmes-small-moderate-benefits-contingent.md) — related

@@ -98,3 +98,4 @@ Synthesized student-challenges finding; one student described sweating and feeli
 - [Insufficient integration between virtual and real-life tools causes users to prefer the No VR option](insufficient-vr-integration-prefers-no-vr.md) — related
 - [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
+- [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related

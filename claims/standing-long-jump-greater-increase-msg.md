@@ -56,3 +56,4 @@ Results-section mixed ANOVA of the primary standing long jump outcome in the qua
 - [Structured PE (HS and OPE) produced significantly greater improvements than free play in standing long jump, 10-m shuttle run, and balance beam walking in preschoolers](hs-ope-greater-fitness-gains-than-free-play.md) — related
 - [The MOGBA group showed declining muscular fitness relative to control, with negative effect sizes for standing jump and plank](mogba-rct-muscular-fitness-decline.md) — related
 - [Eduball and traditional PE produced comparable gains in cardiorespiratory endurance and agility, with no post-test between-group differences](no-between-group-difference-shuttle-run-eduball.md) — related
+- [No instruction-group differences across nine outcomes, with performance deteriorating from the uninstructed baseline, in a study of 29 skilled artistic gymnasts performing stretching jumps with a 450-degree turn](no-group-differences-stretch-jump-skilled-gymnasts.md) — related

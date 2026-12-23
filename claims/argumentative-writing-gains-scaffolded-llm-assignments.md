@@ -63,3 +63,4 @@ Paired-sample t-tests comparing each student's Assignment 1 and Assignment 5 sco
 - Instructor feedback on individual CASP-based RCT assignments significantly improved fifth-year pharmacy students' RCT evaluation scores — a narrower finding that bears on this claim
 - [The article reports a proposed exploratory between-subjects study of Claude.ai predicting improved comprehension and engagement over independent study](claude-ai-exploratory-study-design-predicts-gains.md) — related
 - [In a connectivist Contemporary Physics sequence, prospective physics teachers' group reports showed generally favourable developments across assessed dimensions, with argumentation and questioning improving over the sequence](connectivist-sequence-report-dimensions-improved.md) — related
+- [Prompt engineering significantly improved the quality of ChatGPT-generated EFL writing feedback, per Algobaei & Alzain (2026)](prompt-engineering-improves-chatgpt-feedback-quality.md) — related

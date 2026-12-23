@@ -50,3 +50,4 @@ The review's synthesis of artefact explanations (effect-size scaling, publicatio
 - [The authors conclude education is the most consistent, robust, and durable method yet identified for raising intelligence](education-most-durable-method-raising-intelligence.md) — reports the opposite
 - [In some rigorously evaluated early childhood interventions, initial fadeout is followed by the emergence of long-term effects, often in different developmental domains](fadeout-followed-by-emergence-of-long-term-effects.md) — related
 - [Practice and fatigue labels for item-position effects are relabelings of the phenomenon rather than explanations of its cause](position-effect-labels-not-explanations.md) — related
+- [Fade-out of intervention effects is a genuine phenomenon, not mainly a measurement or estimation artifact](fadeout-is-genuine-not-measurement-artifact.md) — possibly the same claim (merge candidate)

@@ -52,3 +52,4 @@ Assessor-blinded non-inferiority parallel-group RCT in which 175 second-year nur
 - [Self-perceived confidence communicating with ISBAR did not differ significantly between the VR and paper-based groups](vr-confidence-gain-not-significant.md) — related
 - [Perceived usability of desktop VR on the System Usability Scale was non-inferior to paper-based simulation with no significant difference](desktop-vr-sus-non-inferior.md) — related
 - [Individual self-practice of the ABCDE approach in an immersive and interactive VR application is non-inferior to individual self-practice with traditional equipment for first-year medical and nursing students](vr-self-practice-abcde-non-inferior.md) — related
+- [VR-based emergency nursing training in RCTs is generally non-inferior or equivalent to traditional training, while quasi-experimental studies report larger outcome magnitudes](vr-emergency-nursing-rct-non-inferiority-design-gradient.md) — related

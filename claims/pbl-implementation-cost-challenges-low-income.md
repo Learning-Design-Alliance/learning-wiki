@@ -53,3 +53,4 @@ Narrative review synthesis of implementation case studies and concern papers fro
 - [Universities in developing countries lacked the financial resources and technical infrastructure to purchase and operate e-learning platforms during COVID-19](universities-lacked-finance-infrastructure-e-learning.md) — related
 - [E-learning is resource-intensive in time, cost and labour](e-learning-resource-intensive-barrier.md) — related
 - [The cost study found that the financial and other resources required by schools to implement the Reading Partners program are low, illustrating the program's potential value from the schools' perspective.](low-cost-to-schools-cost-study.md) — related
+- [Evidence on IVR in health sciences education is limited from low- and middle-income countries, and few studies evaluate long-term retention or transfer to clinical practice](ivr-lmic-and-retention-transfer-evidence-gaps.md) — related

@@ -44,6 +44,8 @@ The review's conclusions propose four directions for advancing AI–metacognitio
 - [Use large-scale surveys to evaluate ethical components of professional development in assessment](large-scale-surveys-ethical-pdp-evaluation.md)
 - [Future CT-in-ELT research should prioritise inclusive, data-driven, longitudinal approaches integrating pedagogical experimentation and sociocultural perspectives](ct-elt-future-research-recommendations.md)
 - [Prioritize robust ethical frameworks, enhanced memory architectures, and culturally adaptive designs coordinating cultural intelligence, emotional responsiveness, and memory-driven personalization in virtual and robotic AI agents](future-priorities-culturally-adaptive-ai-agents.md)
+- [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
+- [Future research agenda: extend metacognition-in-simulation research to SimZones 3 and 4, Kirkpatrick Levels 3 and 4, and AI-supported metacognition](future-agenda-zones-3-4-kirkpatrick-3-4-ai.md)
 
 ## Examples
 -

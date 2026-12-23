@@ -65,3 +65,4 @@ Diary-based self-study: the author, an advanced learner with 1.5 years in Englis
 - [Ongoing assessment showed students could exchange information but struggled to maintain basic conversation with the native speaker, with pronunciation and limited vocabulary as main problems](ongoing-assessment-conversation-club-limits.md) — a narrower finding that bears on this claim
 - [Student mobility alone is insufficient for developing intercultural competence in student teachers](student-mobility-insufficient-intercultural-competence.md) — related
 - [Negative feedback combined with opportunities to modify output improved Thai learners' English question development](feedback-plus-modified-output-question-development.md) — related
+- [Retirement migrants adopt a pragmatic, goal-oriented language-learning approach focused on vocabulary for daily needs rather than fluency](pragmatic-goal-oriented-vocabulary-learning-retirement-migrants.md) — related

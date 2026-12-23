@@ -67,3 +67,4 @@ Interview with the single course-implementing instructor at a Hispanic-serving P
 - [Instructors request supports including student educational materials, instructor background materials and training, time, a troubleshooting contact, and a resource-sharing platform](oqtant-instructor-support-needed.md) — related
 - [Demonstrating quantum behavior with BECs was the most-selected specific learning goal, and all listed goals interested the majority of instructors](demonstrating-quantum-behavior-top-goal.md) — related
 - [Instructors considering Oqtant want students to pursue multiple learning goals concurrently, averaging five goals per course](instructors-multiple-concurrent-learning-goals-oqtant.md) — related
+- [Instructor interviews identified seven objectives themes and five implementation-experience themes for AI use](instructor-interview-objectives-implementation-themes.md) — related

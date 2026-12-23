@@ -53,4 +53,5 @@ Review synthesis of four RCTs comparing cadaveric with low-fidelity simulation. 
 - [Evidence on surgical console simulators for skill development is mixed, with some studies showing no benefit or inferior performance versus dry lab or cadaveric training](simulator-training-effectiveness-mixed-evidence.md) — possibly the same claim (merge candidate)
 - [Fidelity findings are mixed: one study found no significant difference between low-fidelity (€14) and high-fidelity (€2600) model groups, while nursing evidence favours fidelity for technical skills only](model-fidelity-nts-outcomes-mixed.md) — related
 - [Low-fidelity phantom models produced equivalent simulated UGRA skill outcomes to high-fidelity cadaveric or mannequin models in comparative studies](low-fidelity-equivalent-to-high-fidelity-ugra.md) — related
+- [VR-based emergency nursing training in RCTs is generally non-inferior or equivalent to traditional training, while quasi-experimental studies report larger outcome magnitudes](vr-emergency-nursing-rct-non-inferiority-design-gradient.md) — related
 

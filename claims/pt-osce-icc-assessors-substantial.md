@@ -116,3 +116,4 @@ Random effects meta-analysis of intraclass correlation coefficients between OSCE
 - [The OSCE total score correlates moderately with the post-course knowledge test (r = 0.38), supporting combined use of OSCE and MCQ](osce-total-score-correlates-with-knowledge-test.md) — related
 - [Validity evidence for pandemic-adapted assessments was strikingly limited, confined to inter-rater reliability in a minority of studies](covid19-validity-evidence-limited.md) — related
 - [Blinded dual-rater scoring of assessments showed excellent inter-rater consistency (ICC = 0.938)](dual-rater-scoring-icc-0938.md) — related
+- [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](team-icc-wide-confidence-intervals.md) — related

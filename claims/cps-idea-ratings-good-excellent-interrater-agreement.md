@@ -68,3 +68,4 @@ Psychometric analysis in Study 2, in which two postgraduate raters who received 
 - [Implementation of the three levels of inquiry was rated very good with high inter-observer reliability](three-levels-inquiry-implementation-very-good-reliability.md) — related
 - [The problem-solving level analysis framework's indicators were rated appropriate by experts (means above 2.7) with an inter-rater consistency coefficient of 0.882](framework-indicators-expert-rated-and-interrater-consistent.md) — related
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
+- [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](team-icc-wide-confidence-intervals.md) — related

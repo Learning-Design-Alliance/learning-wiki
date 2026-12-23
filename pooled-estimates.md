@@ -2,7 +2,7 @@
 
 What published meta-analyses report, side by side, for each teaching or learning approach. Every number is on the claim page it links to, as the review prints it. **Nothing here is averaged or converted.**
 
-**959 estimates** from **441 meta-analyses** across 45 approaches; 546 of them with a confidence interval on the claim page.
+**965 estimates** from **446 meta-analyses** across 45 approaches; 550 of them with a confidence interval on the claim page.
 
 ## How to read this
 
@@ -20,7 +20,7 @@ Of the estimates with an interval, how many favour the approach, how many are un
 
 | Approach | Meta-analyses | Estimates | Favour it | Unclear | Favour the comparison | No interval |
 |---|---|---|---|---|---|---|
-| [AI tutors, chatbots and generative AI](#ai-tutors-chatbots-and-generative-ai) | 10 | 21 | 12 | 6 | 0 | 3 |
+| [AI tutors, chatbots and generative AI](#ai-tutors-chatbots-and-generative-ai) | 11 | 22 | 12 | 6 | 0 | 4 |
 | [Arts and music](#arts-and-music) | 3 | 9 | 4 | 4 | 0 | 1 |
 | [Behaviour support and special education](#behaviour-support-and-special-education) | 8 | 11 | 6 | 1 | 0 | 4 |
 | [Cognitive training](#cognitive-training) | 8 | 16 | 6 | 2 | 0 | 8 |
@@ -42,7 +42,7 @@ Of the estimates with an interval, how many favour the approach, how many are un
 | [Mobile learning](#mobile-learning) | 6 | 10 | 4 | 1 | 0 | 5 |
 | [Motivation, mindset and autonomy support](#motivation-mindset-and-autonomy-support) | 5 | 5 | 2 | 0 | 0 | 3 |
 | [Multimedia and video design](#multimedia-and-video-design) | 9 | 20 | 13 | 1 | 0 | 6 |
-| [Online and blended learning](#online-and-blended-learning) | 14 | 47 | 21 | 15 | 0 | 11 |
+| [Online and blended learning](#online-and-blended-learning) | 16 | 49 | 23 | 15 | 0 | 11 |
 | [Other educational technology](#other-educational-technology) | 27 | 47 | 15 | 8 | 0 | 24 |
 | [Peer and self-assessment](#peer-and-self-assessment) | 3 | 5 | 1 | 0 | 0 | 4 |
 | [Peer tutoring](#peer-tutoring) | 3 | 4 | 1 | 0 | 0 | 3 |
@@ -54,13 +54,13 @@ Of the estimates with an interval, how many favour the approach, how many are un
 | [Scaffolding and guidance](#scaffolding-and-guidance) | 6 | 9 | 4 | 0 | 0 | 5 |
 | [Science and STEM instruction](#science-and-stem-instruction) | 2 | 5 | 1 | 0 | 0 | 4 |
 | [Self-explanation](#self-explanation) | 1 | 1 | 0 | 0 | 0 | 1 |
-| [Simulation (mannequin, patient or computer)](#simulation-mannequin-patient-or-computer) | 18 | 55 | 30 | 12 | 0 | 13 |
+| [Simulation (mannequin, patient or computer)](#simulation-mannequin-patient-or-computer) | 19 | 56 | 30 | 12 | 0 | 14 |
 | [Social and emotional learning](#social-and-emotional-learning) | 10 | 20 | 7 | 1 | 0 | 12 |
 | [Spaced practice](#spaced-practice) | 4 | 9 | 5 | 1 | 0 | 3 |
 | [Teacher professional development](#teacher-professional-development) | 14 | 20 | 5 | 0 | 0 | 15 |
 | [Team-based learning](#team-based-learning) | 7 | 19 | 15 | 4 | 0 | 0 |
 | [Tutoring by adults](#tutoring-by-adults) | 4 | 4 | 0 | 0 | 0 | 4 |
-| [Virtual and augmented reality](#virtual-and-augmented-reality) | 13 | 39 | 17 | 12 | 0 | 10 |
+| [Virtual and augmented reality](#virtual-and-augmented-reality) | 14 | 41 | 19 | 12 | 0 | 10 |
 | [Vocabulary and second-language instruction](#vocabulary-and-second-language-instruction) | 8 | 11 | 2 | 2 | 0 | 7 |
 | [Worked examples](#worked-examples) | 1 | 1 | 0 | 0 | 0 | 1 |
 | [Writing instruction](#writing-instruction) | 9 | 10 | 1 | 0 | 0 | 9 |
@@ -80,6 +80,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Knowledge or achievement | not stated on the page | *g* = 0.88 (0.36 to 1.40) | 10 | [Integrated AI-based cognitive and emotional support shows a large effect on knowledge acquisition (g = 0.88)](claims/integrated-ai-support-large-knowledge-effect.md) | Heng Zhang 2025 |
 | Knowledge or achievement / Learning outcomes combined | see the claim page | SMD = 0.90 (0.18 to 1.62) | 7 | [LLM-based teaching is associated with higher post-course score-based outcomes than non-AI teaching in an exploratory pooled…](claims/llm-teaching-exploratory-post-course-score-advantage.md) | Liu Xiaoliu 2026 |
 | Knowledge or achievement / Learning outcomes combined | see the claim page | *g* = 0.14 (−0.18 to 0.47) | – | [GenAI assistance shows no statistically significant pooled effect on programming learning outcomes (g = 0.14, 95% CI (-0.18,…](claims/genai-assistance-no-significant-learning-outcome-effect.md) | Maier 2026 |
+| Skills or performance | usual or lecture-based teaching | *g* = 2.41 (no interval) † | – | [Chatbot-assisted instruction shows a statistically significant large positive pooled effect on student science performance…](claims/chatbot-integration-large-pooled-effect-science-performance.md) | Joselito Christian Paulus M. Villanueva 2026 |
 | Skills or performance / Other | usual or lecture-based teaching | SMD = 1.25 (0.81 to 1.69) | – | [GAI-assisted teaching significantly improves self-directed learning ability compared with traditional teaching (SMD = 1.25; OR…](claims/gai-teaching-improves-self-directed-learning-ability.md) | Ma Xingming 2026 |
 | Skills or performance | usual or lecture-based teaching | SMD = 0.27 (−0.13 to 0.66) | 9 | [GenAI does not significantly improve clinical skills of clinical medicine students compared with traditional teaching](claims/genai-no-clinical-skill-gain-clinical-medicine-students.md) | Xie Guanli 2026 |
 | Skills or performance | not stated on the page | *g* = 0.44 (no interval) | 11 | [Cognitive-only AI support yields medium effects on knowledge (g = 0.52), skill (g = 0.44), and affect (g = 0.48) and a large…](claims/cognitive-only-ai-support-outcomes.md) | Heng Zhang 2025 |
@@ -508,6 +509,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 
 | Outcome | Compared with | Effect | k | Finding | Review |
 |---|---|---|---|---|---|
+| Knowledge or achievement | usual or lecture-based teaching | SMD = 1.30 (0.95 to 1.65) | 26 | [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional…](claims/blended-learning-test-performance-smd-1-30.md) | Man Li 2026 |
 | Knowledge or achievement | usual or lecture-based teaching | *g* = 1.13 (0.47 to 1.79) | 8 | [Computer-assisted instruction blended learning improves knowledge outcomes over traditional learning (pooled SMD 1.13), with…](claims/cai-blended-learning-knowledge-effect.md) | Vallée A 2020 |
 | Knowledge or achievement | usual or lecture-based teaching | SMD = 1.09 (0.73 to 1.45) | 39 | [Blended BOPPPS teaching is associated with higher medical theory knowledge scores than LBL](claims/blended-boppps-higher-knowledge-scores.md) | Li Shuze 2024 |
 | Knowledge or achievement | usual or lecture-based teaching | *g* = 1.07 (0.85 to 1.28) | 56 | [Blended learning produces significantly better knowledge outcomes than traditional learning in health professions education…](claims/blended-learning-knowledge-outcomes-meta-analysis.md) | Vallée A 2020 |
@@ -523,6 +525,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Knowledge or achievement | no treatment or waiting list | SMD = 1.40 (1.04 to 1.77) | 20 | [Blended learning shows a large positive pooled effect on knowledge acquisition compared with no intervention in health…](claims/blended-learning-large-effect-versus-no-intervention.md) | Liu Q 2016 |
 | Knowledge or achievement | another active method | SMD = 0.99 (0.02 to 1.96) | 3 | [Online training was more effective than written manuals for knowledge (SMD 0.99) but showed no difference for clinical…](claims/online-vs-manual-knowledge-superior.md) | Richmond Helen 2017 |
 | Knowledge or achievement | another active method | SMD = 0.04 (−0.28 to 0.36) | 3 | [Online training shows no difference from interactive workshops for knowledge, practical skills, clinical behaviour,…](claims/online-vs-workshop-no-difference-hcp.md) | Richmond Helen 2017 |
+| Knowledge or achievement | before and after, no control group | SMD = 1.11 (0.27 to 1.94) | – | [Uncontrolled before-and-after studies show significant knowledge improvement after e-learning, but this is evidence of change,…](claims/elearning-before-after-knowledge-change-not-causal.md) | Hanieh Asgharian 2026 |
 | Knowledge or achievement | see the claim page | SMD = 2.00 (−0.13 to 4.13) | 3 | [Pre- and post-test score gains show no significant difference between online and offline learning](claims/pre-post-gains-no-significant-difference.md) | Pei L 2019 |
 | Knowledge or achievement | see the claim page | SMD = 0.81 (0.57 to 1.05) | 56 | [Blended learning is more effective than or at least as effective as nonblended learning for knowledge acquisition, with the…](claims/blended-versus-nonblended-pooled-effect.md) | Liu Q 2016 |
 | Skills or performance | usual or lecture-based teaching | SMD = 1.25 (0.80 to 1.69) | 14 | [Blended BOPPPS teaching is associated with higher practical skills scores than LBL](claims/blended-boppps-higher-practice-scores.md) | Li Shuze 2024 |
@@ -897,6 +900,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Skills or performance / Learning outcomes combined | another active method | SMD = 0.96 (0.63 to 1.30) | 21 | [Simulation-based education compared to patient-based clinical teaching alone shows a large pooled advantage in objectively…](claims/sbe-vs-clinical-pooled-smd-0-96.md) | Prothero 2026 |
 | Skills or performance | another active method | SMD = 0.67 (0.27 to 1.07) | 12 | [Competency-based simulation training outperforms noncompetency-based simulation for procedural skill outcomes in health…](claims/competency-simulation-beats-noncompetency-procedural-skills.md) | Vermylen JH 2026 |
 | Skills or performance | another active method | SMD = 0.64 (0.06 to 1.21) | – | [High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64)…](claims/hf-vs-lf-small-moderate-benefit.md) | Huang Jichong 2019 |
+| Skills or performance | another active method | *g* = 0.45 (no interval) | – | [Virtual experiments produce a significant small-to-moderate positive effect on students' scientific inquiry skills relative to…](claims/virtual-experiments-inquiry-skills-pooled-effect.md) | Hongwei Wu 2026 |
 | Skills or performance | another active method | SMD = −0.12 (−0.47 to 0.23) | 10 | [Virtual simulations and mannequins or real persons show no significant difference in improving procedural skills, with a…](claims/vs-mannequin-rp-no-difference-procedural-skills.md) | Jiang N 2024 |
 | Skills or performance (lower is better) | another active method | SMD = −0.13 (−0.82 to 0.57) | – | [Simulation-based training shows no significant benefit over non-simulation based training for time-skill in airway management](claims/sbt-no-time-skill-benefit-airway.md) | Sun Yanxia 2017 |
 | Skills or performance | mixed controls | SMD = 0.63 (0.21 to 1.04) | 21 | [HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD =…](claims/hf-simulation-improves-als-skill-course-conclusion.md) | Zeng Qin 2023 |
@@ -1035,6 +1039,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Knowledge or achievement | usual or lecture-based teaching | SMD = 0.97 (0.48 to 1.46) | – | [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](claims/vr-improves-nursing-theoretical-knowledge.md) | Liu Kai 2023 |
 | Knowledge or achievement | usual or lecture-based teaching | ES = 0.52 (no interval) | 16 | [AR applications have a medium positive pooled effect (ES = 0.517) on students' academic achievement compared with traditional…](claims/ar-medium-positive-effect-academic-achievement.md) | Ozdemir M 2018 |
 | Knowledge or achievement | usual or lecture-based teaching | SMD = 0.44 (0.18 to 0.69) | 8 | [VR slightly improves postintervention knowledge of health professionals compared with traditional learning (SMD=0.44)](claims/vr-improves-knowledge-versus-traditional-learning.md) | Kyaw Bhone Myint 2019 |
+| Knowledge or achievement | usual or lecture-based teaching | SMD = 0.43 (0.20 to 0.66) | – | [VR-based instruction significantly improves cognitive/knowledge outcomes compared with traditional teaching (SMD = 0.43), a…](claims/vr-cognitive-knowledge-outcomes-meta-analysis-smd-043.md) | Daojun Zhang 2026 |
 | Knowledge or achievement | usual or lecture-based teaching | *g* = 0.33 (0.04 to 0.61) | 11 | [IVR simulation significantly improves nursing students' knowledge acquisition with a small-to-medium effect](claims/ivr-improves-nursing-knowledge-acquisition.md) | Li Xia 2026 |
 | Knowledge or achievement | not stated on the page | *d* = 0.53 (no interval) | 31 | [Immersive virtual reality environments had a positive, medium effect (d = 0.526) on students' academic achievement](claims/immersive-vr-medium-positive-effect-academic-achievement.md) | Muhterem Akgün 2022 |
 | Knowledge or achievement | see the claim page | SMD = 0.58 (0.41 to 0.75) | 7 | [VR education is more effective than control conditions in improving knowledge among nursing students and staff (pooled SMD=0.58)](claims/vr-improves-knowledge-nursing-education.md) | Chen Feng-Qin 2020 |
@@ -1065,6 +1070,7 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 | Motivation, attitudes or satisfaction | not stated on the page | SMD = 0.00 (−0.28 to 0.27) | 4 | [VR education shows no significant difference from other education methods in learners' confidence (pooled SMD=0.00)](claims/vr-confidence-no-difference.md) | Chen Feng-Qin 2020 |
 | Motivation, attitudes or satisfaction | see the claim page | SMD = 1.14 (0.85 to 1.43) | – | [VR instruction raises nursing students' academic satisfaction more than control teaching modalities (SMD = 1.14)](claims/vr-raises-nursing-student-satisfaction.md) | Liu Kai 2023 |
 | Behaviour or engagement | usual or lecture-based teaching | SMD = 1.15 (0.91 to 1.39) | 7 | [VR-based teaching yields significantly higher initiative ability than traditional teaching](claims/vr-higher-initiative-ability.md) | Li Ting 2025 |
+| Learning outcomes combined | usual or lecture-based teaching | SMD = 0.65 (0.40 to 0.90) | – | [Pooled across both outcome domains, VR significantly improves objectively assessed learning outcomes versus traditional…](claims/vr-overall-pooled-effect-smd-065.md) | Daojun Zhang 2026 |
 | Learning outcomes combined | not stated on the page | ES = 1.06 (no interval) | – | [Mixed reality interventions significantly enhance grade-level STEM and STEAM learning, with an overall effect size of 1.06](claims/mr-overall-effect-size-1-06-grade-level-stem-steam.md) | Segun Michael Ojetunde 2026 |
 | Learning outcomes combined | not stated on the page | *g* = 0.38 (no interval) | 48 | [Prior general meta-analyses of IVR learning found small positive effects (g = 0.24 and g = 0.38), supporting the hypothesis…](claims/prior-ivr-meta-analyses-small-effects.md) | Jongbloed 2024 |
 | Learning outcomes combined | not stated on the page | *g* = 0.24 (no interval) | 35 | [Prior general meta-analyses of IVR learning found small positive effects (g = 0.24 and g = 0.38), supporting the hypothesis…](claims/prior-ivr-meta-analyses-small-effects.md) | Jongbloed 2024 |
@@ -1254,6 +1260,6 @@ Where lower is better (anxiety, errors, time), a negative effect is counted as f
 
 ## What is left out
 
-2454 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 391 they labelled differently. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
+2479 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 394 they labelled differently; 2 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
 
 *Generated by `scripts/build_pooled_estimates.py`; do not edit by hand.*

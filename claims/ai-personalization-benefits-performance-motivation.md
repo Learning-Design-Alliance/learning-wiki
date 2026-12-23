@@ -63,3 +63,4 @@ Thematic synthesis of the reviewed studies (Section 4.1). The review reports tha
 - [The article asserts ChatGPT enables personalized medical education by generating materials adapted to each student's needs and feedback](chatgpt-personalized-learning-materials-assertion.md) — related
 - [The review concludes chatbots offer benefits including teaching personalization, self-learning, and real-time feedback](chatbot-benefits-personalization-self-learning-feedback.md) — related
 - [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — a narrower finding that bears on this claim
+- [Educational chatbots offer continuous interaction with instructional support and feedback tailored to individual needs](chatbots-continuous-interaction-tailored-feedback.md) — a narrower finding that bears on this claim

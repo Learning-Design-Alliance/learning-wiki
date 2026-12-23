@@ -63,3 +63,4 @@ Cluster-randomized controlled study of 328 fourth-year medical undergraduates in
 - [Theoretical knowledge test scores did not differ significantly among the three training groups](theoretical-knowledge-no-group-differences.md) — reports the opposite
 - [A virtual-world pediatric dentistry simulation used as a supplement to lectures produced significantly higher knowledge scores than lectures alone](vp-simulation-knowledge-gain-pediatric-dentistry.md) — related
 - [CCS-based instruction produces more learning than the traditional lecture format and learning of a different, more conceptual kind](ccs-more-different-learning-than-lecture.md) — related
+- [Cohorts exposed to integrated teaching models performed significantly better than traditional teaching cohorts on theoretical knowledge exams and clinical case analyses (P < 0.05)](integrated-teaching-outperforms-traditional-neurology.md) — related

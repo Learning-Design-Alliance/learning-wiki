@@ -51,3 +51,4 @@ One-way ANOVA across three grades (senior university, first-year graduate, secon
 - [Teaching experience does not significantly enhance MTES AI-TPACK proficiency, though experienced MTES scored slightly higher on every variable](teaching-experience-no-aick-gain.md) — related
 - [Self-perceived TPACK-21 domain scores do not differ significantly by faculty age group or appointment type](no-age-or-career-type-differences-tpack-genai.md) — related
 - [No significant differences in self‐efficacy beliefs across teachers' disciplines](no-discipline-differences-university-teacher-self-efficacy.md) — related
+- [TPACK components and self-efficacy beliefs are the most significant variables explaining technology adoption by special education teachers, with TPACK emerging as a holistic construct rather than a summation of knowledge domains.](tpack-self-efficacy-explain-sped-tech-adoption.md) — related

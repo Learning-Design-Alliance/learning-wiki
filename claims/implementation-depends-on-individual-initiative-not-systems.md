@@ -71,3 +71,4 @@ Survey of 120 complete responses distributed via AAC&U's member directory to fac
 - [Adoption of active methodologies faces workload, large-class, schedule, and assessment-alignment barriers, and effective implementation depends on teacher training and ongoing support](active-methodologies-barriers-and-teacher-training.md) — related
 - [Adoption barriers for ChatGPT and DeepSeek are structural, institutional, and cultural rather than inherent to the tools](ai-adoption-barriers-structural-institutional-cultural.md) — a narrower finding that bears on this claim
 - [Barriers to GbL integration are primarily institutional while enablers are primarily individual](institutional-barriers-individual-enablers-gbl.md) — related
+- [Integrating pedagogy, accessibility, and analytics in one XR design artifact increases conceptual and organizational adoption overhead](framework-breadth-adoption-overhead-tradeoff.md) — related

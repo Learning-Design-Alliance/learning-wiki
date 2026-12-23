@@ -60,3 +60,4 @@ Descriptive survey results from the 229-student comparison section: 79.9% (n=183
 - [High-quality manikins and bespoke surgical models engaged all disciplines, including surgeons, in in situ simulations](high-fidelity-models-engage-all-disciplines.md) — related
 - [Real or simulated clinical contexts enabled safe experiential learning of pharmacotherapy skills](simulated-clinical-contexts-experiential-pharmacology.md) — related
 - [IVR holds considerable potential in higher education disciplines requiring practical applications, such as simulation-based training and testing](ivr-potential-practical-application-disciplines.md) — reports the opposite
+- [Recent systematic reviews suggest positive potential for learning, engagement, competence development, and skill training in AR/VR-based learning](arvr-systematic-reviews-positive-learning-potential.md) — related

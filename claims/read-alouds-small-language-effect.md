@@ -54,3 +54,4 @@ Meta-analysis of language effect sizes from treatment-comparison studies in the 
 - [Read-aloud interventions produce a large positive effect on phonological awareness, and repeated reading interventions outperformed dialogic reading on this outcome](read-alouds-phonological-awareness-repeated-reading-stronger.md) — related
 - [Read-aloud interventions produce a positive effect on reading comprehension, with computer-assisted interventions showing stronger differentiation than dialogic reading](read-alouds-comprehension-computer-assisted-stronger.md) — related
 - [Dosage and preintervention language skills showed little moderation of vocabulary treatment effects](moderation-dosage-celf-small.md) — related
+- [Reading with synthetic speech and read-aloud tools improves reading comprehension in students with reading difficulties (weighted average effect 0.35)](tts-read-aloud-comprehension-effect-0-35.md) — related

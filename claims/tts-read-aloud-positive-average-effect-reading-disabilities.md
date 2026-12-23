@@ -48,3 +48,4 @@ Random effects meta-analysis (metafor/REML) of 22 studies of students with readi
 - [Study design moderates read-aloud effects: between-subject studies show larger effects (d̄ = .61) than within-subject studies (d̄ = .15, non-significant)](study-design-moderator-between-within-subject.md) — related
 - [Effect sizes are significantly heterogeneous across studies of read-aloud tools](tts-effect-heterogeneity-significant.md) — related
 - [Most candidate moderators of read-aloud effects were non-significant under the random effects model](tts-moderators-non-significant-random-effects.md) — related
+- [Reading with synthetic speech and read-aloud tools improves reading comprehension in students with reading difficulties (weighted average effect 0.35)](tts-read-aloud-comprehension-effect-0-35.md) — possibly the same claim (merge candidate)

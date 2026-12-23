@@ -13,7 +13,7 @@ generated:
 # Oral Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 252 claims (162 show a difference, 47 mixed, 43 no difference) · 175 studies (85 causal, 32 associational, 29 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 57 of 175 report an effect size · 247 claims rest on one study
+> **Evidence** · 253 claims (163 show a difference, 47 mixed, 43 no difference) · 176 studies (85 causal, 32 associational, 30 review, 24 quant-synthesis, 3 theoretical, 2 design), `q1`–`q4` · 57 of 176 report an effect size · 248 claims rest on one study
 
 ## Description
 Oral language covers the spoken side of language: understanding what is said, using vocabulary and grammar to express ideas, and organising sentences into a coherent account or story. The Learner Variability Navigator includes two factors here: narrative skills, the ability to tell and understand stories, and the broader language skills that support early mathematics as well as reading. Narrative skill is often assessed by asking a child to tell a story from a wordless picture book or sequencing cards and scoring its overall structure and its sentence-level detail; early literacy batteries assess related skills such as vocabulary and phonological awareness.
@@ -332,6 +332,7 @@ It matters most in preschool and the early grades. Telling stories helps childre
 - [Heritage-language phonological, morphological, and comprehension skills transfer to learning to read in English](../claims/heritage-language-skills-transfer-english-literacy.md) [+M] — learners who differ on it differ in outcomes
 - [Oral language skill at kindergarten entry explained most of the effect of SES on elementary school performance](../claims/oral-language-mediation-ses-achievement.md) [+M] — learners who differ on it differ in outcomes
 - [Same-language captions improve second-language learners' listening comprehension across languages and genres](../claims/captions-improve-l2-listening-comprehension-across-genres.md) [+W] — measured as an outcome of the instruction studied
+- [Structured, small-group, research-based language and literacy instruction produces measurable early gains, strongest for children with initially weaker language skills](../claims/structured-small-group-language-instruction-gains.md) [+M] — an instructional effect differs with it
 
 ## Measures
 - **Story Generation Tasks**: Macrostructure and microstructure of narrative elements can be assessed by having students tell a story using a wordless picture book or sequencing cards.

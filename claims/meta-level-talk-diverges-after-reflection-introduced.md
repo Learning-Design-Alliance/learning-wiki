@@ -51,3 +51,4 @@ Microgenetic analysis of metatalk in the electronic dialogs, with utterances cat
 - [Adolescents who engaged in reflective activities alongside dialogic argumentation showed greater gains in using evidence to weaken the opposing position than peers who only argued](reflection-boosts-weakening-other-argument-skill.md) — related
 - [Both conditions improved in overall idea units, evidence-based units and functional units, with no significant condition-by-time differences](argumentation-practice-improves-argument-output-both-conditions.md) — related
 - [Anger-related science talk rose in parallel until an apparent tipping point in group dynamics](anger-science-talk-tipping-point.md) — related
+- [Utterance-level reflection conditions significantly increased reflection engagement, with completion rising about nine-fold over session-level reflections](utterance-reflection-engagement-increase.md) — related

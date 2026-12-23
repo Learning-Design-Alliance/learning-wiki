@@ -55,3 +55,4 @@ Systematic review synthesis of media-comparison studies (Table 4). The review re
 - [IVR is not necessarily the ideal medium for teaching factual knowledge; comparative findings are mixed](ivr-not-ideal-factual-knowledge.md) — reports the opposite
 - [Declarative knowledge shows a larger acquisition effect size when delivered via presentation-type format (DKPT) than via practical tasks in a realistic VR setting (DKVR)](dkpt-larger-acquisition-effect-than-dkvr.md) — reports the opposite
 - [IVR presentation did not outperform desktop VR on semantic knowledge acquisition in a randomized experiment with a virtual Sistine Chapel environment](ivr-no-advantage-semantic-knowledge.md) — related
+- [In educational contexts, DT VR produces comparable results to HMD VR for memory retention and theoretical knowledge acquisition](dt-vr-comparable-learning-outcomes-to-hmd.md) — related

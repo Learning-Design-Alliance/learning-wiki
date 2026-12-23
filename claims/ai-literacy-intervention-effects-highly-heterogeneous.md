@@ -63,3 +63,4 @@ Heterogeneity assessment within the same three-level meta-analysis. All variance
 - [High heterogeneity (I-squared = 100.0%) across reconfigured teaching strategy effect sizes indicates substantial variation](high-heterogeneity-teaching-strategies.md) — related
 - [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — related
 - [Effect sizes in the semantic categorization meta-analysis are heterogeneous, with substantial between-study and between-condition variance](heterogeneity-variance-decomposition-priming-meta-analysis.md) — related
+- [95% prediction intervals cross zero for both VR outcome domains, so educational advantages may vary or reverse across future instructional settings](vr-prediction-intervals-cross-zero.md) — related

@@ -64,6 +64,8 @@ The article recommends that nurse managers and innovation mentors treat post-cou
 - [Design service-learning projects tailored to the disciplinary structure of each field of knowledge and monitor project quality on-site](sl-discipline-tailored-design-monitoring.md)
 - [Introduce PBL gradually with clear guidelines, mentorship, and institutional backing, supported by dedicated teacher training workshops and preparation time](pbl-physics-gradual-introduction-teacher-support.md)
 - [Context-adapted post-training mentorship model built on Nepali-language support, workflow-integrated coaching and resource-adaptive problem solving](nepali-language-mentorship-model.md)
+- [Adopt mentorship as a supplementary strategy in resource-constrained perioperative education, adapted to institutional needs, with peer mentoring as a promising model](peer-mentoring-supplementary-strategy-resource-constrained-perioperative.md)
+- [Structure reverse mentoring programmes with participant matching, orientation, mentor preparation, defined objectives and organisational support](reverse-mentoring-implementation-supports-strategy.md)
 
 ## Examples
 -

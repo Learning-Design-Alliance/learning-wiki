@@ -72,3 +72,4 @@ The review reports a single initial-evaluation study (attributed by the review, 
 
 - [Correlations between simulator task performance and intraoperative GEARS domains vary by task, and one study found no correlation between dVSS scores and intraoperative GEARS scores](task-specific-correlations-and-null-mills-study.md) — related
 - [Robotic VR simulator performance is positively correlated with intraoperative performance, with a pooled correlation of r = 0.67 (95% CI 0.22 to 0.88)](vr-simulator-performance-predicts-intraoperative-performance-r067.md) — a broader claim this one bears on
+- [Surgeons rated MR holograms for nephron-sparing surgery planning highly, and many changed their planned approach after MR visualization compared with CT alone](mr-holograms-surgical-planning-perception.md) — related

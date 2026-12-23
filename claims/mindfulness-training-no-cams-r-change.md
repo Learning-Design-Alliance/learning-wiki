@@ -48,3 +48,4 @@ Repeated-measures ANOVA of CAMS-R total scores in the pilot RCT (analyzed n = 10
 - [Improvements in self-reported mindfulness correlated with affect improvements in meditators but not controls](cams-r-affect-correlations-meditators-only.md) — related
 - [No significant between-group differences emerged on trait mindfulness, social connectedness, or intimacy](no-differences-maas-scs-intimacy.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — reports the opposite
+- [No condition-specific change in self-reported mindfulness (MAAS) across the three formats](genai-dbt-maas-no-group-interaction.md) — related

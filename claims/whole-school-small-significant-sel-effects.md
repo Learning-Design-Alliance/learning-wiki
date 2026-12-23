@@ -51,3 +51,4 @@ Random-effects meta-analysis (CMA programme) of 45 studies of whole school inter
 - [Whole school interventions were not shown to significantly impact academic achievement at post-intervention](whole-school-no-academic-achievement-effect.md) — related
 - [Across all RCTs, mindfulness-based interventions significantly improve mindfulness, executive functioning, attention, depression, anxiety/stress and negative behaviours in youth, with small effect sizes](mbis-small-positive-effects-all-rcts-youth.md) — related
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — related
+- [Social-emotional learning and behaviour programmes in Nordic ECEC tend to yield small to moderate benefits, contingent on staff stress levels, implementation fidelity, and contextual fit](sel-programmes-small-moderate-benefits-contingent.md) — related

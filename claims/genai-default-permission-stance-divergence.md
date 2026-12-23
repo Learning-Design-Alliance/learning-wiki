@@ -54,3 +54,4 @@ Document analysis of institutional policy pages across the 50-institution corpus
 - [University administrations endorse contradictory positions on GenAI, encouraging faculty integration while treating AI-generated work as misconduct](institutional-contradiction-genai-integration-versus-misconduct.md) — related
 - [Academic publishers permit declared GenAI use and AI-text detection tools show significant limitations, undermining prohibition-and-detection approaches](genai-publishers-permit-declared-use.md) — related
 - [Students viewed AI as an ethical academic aid and favored flexible rather than restrictive course policies, with none supporting an outright ban](student-ai-policy-preferences-flexibility.md) — related
+- [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related

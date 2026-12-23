@@ -84,3 +84,4 @@ Within-group paired-samples analyses reported descriptively in the same study. T
 - [Baccalaureate students taught with a historical-thinking unit plan reported higher post-test perceptions of effectiveness and transfer of learning than control-group students taught traditionally](historical-thinking-unit-posttest-perception-advantage.md) — related
 - [The competency-development module produces a substantial improvement in educators' digital literacy skills](module-enhances-educator-digital-literacy.md) — related
 - [Observation-group students reported higher academic self-efficacy scale scores than control-group students](sa-cbs-higher-academic-self-efficacy.md) — related
+- [TikTok-based speaking tasks are associated with a very large pre/post improvement in speaking accuracy (Hedges g = 2.13), based on a single extractable study](tiktok-speaking-accuracy-hedges-g-2-13.md) — related

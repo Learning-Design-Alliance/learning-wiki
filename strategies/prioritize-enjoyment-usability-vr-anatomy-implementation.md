@@ -57,6 +57,7 @@ The authors recommend that educators emphasize enjoyment and ease of use when in
 - [Address technical infrastructure and user comfort (Wi-Fi reliability, cybersickness) when implementing holographic simulation education](holopatient-implementation-technical-infrastructure-comfort.md)
 - [Pre-semester training sessions plus continuous on-demand technical support throughout the semester](training-and-continuous-technical-support-blended-teaching.md)
 - [Choose online learning software with valuable content and tasks, and support learners unfamiliar with online devices](choose-valuable-online-software-support-device-familiarity.md)
+- [Design VR learning with clear objectives, learner understanding, and emphasized relevant information to reduce cognitive load and improve acceptance](vr-learning-clear-objectives-usability-strategy.md)
 
 ## Examples
 -

@@ -68,3 +68,4 @@ In the same qualitative interview study of 14 Rhode Island key officials, partic
 - [Lack of regular, open communication is the most common reason NITARP teams break](nitarp-team-break-communication.md) — related
 - [Collaboration with local tradespeople and institutions situated the project in a community of practice, with students moving from peripheral participation to trusted contributors](community-integration-situated-learning-case.md) — related
 - [Collaboration and knowledge sharing within and beyond the school foster sustainability of educational innovations](collaboration-knowledge-sharing-sustain-innovations.md) — related
+- [Collaboration among administrators, teachers, and stakeholders strengthens system functionality and responsiveness within the ARAL framework, the review reports](aral-collaboration-system-functionality-responsiveness.md) — related

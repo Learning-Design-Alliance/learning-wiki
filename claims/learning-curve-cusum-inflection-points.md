@@ -74,3 +74,4 @@ Learning curves were generated using the cumulative sum (CUSUM) method based on 
 - [OCHRA can quantify proficiency–gain curves marking a trainee's attainment of the proficiency zone, and P-GCs are surgeon- and operation-specific](ochra-proficiency-gain-curves.md) — related
 - [In one group with no comparison group, all participants crossed the procedural proficiency threshold in simulated preterm airway endoscopy within 12 assessed trials, with most crossing by the second trial](lc-cusum-proficiency-preterm-airway-endoscopy-simulation.md) — related
 - [Most VRT learning gains occur within the first ten sessions, with smaller improvements thereafter](vrt-gains-first-ten-sessions.md) — related
+- [Structured scoring systems show progressively higher checklist and procedure-specific scores across repeated simulation sessions](checklist-score-gains-repeated-simulation-sessions.md) — related

@@ -52,3 +52,4 @@ Evaluation of two prompt variants beyond the base template: one specifying the s
 - [In-context learning did not consistently improve LLM annotation reliability over zero-shot prompting for engagement coding](icl-no-better-than-zero-shot-engagement-coding.md) — related
 - [Few-shot prompting does not uniformly improve LLM performance and can degrade subskill mastery estimates, most notably for phonology](few-shot-prompting-degrades-phonology-mastery.md) — related
 - [Claude's few-shot scoring behaved erratically across items: best few-shot model on Item 1 but by far the worst model on Item 2](claude-erratic-few-shot-performance-across-items.md) — related
+- [Few-shot prompting is not significantly associated with LLM–human agreement on TOEFL11](few-shot-prompting-null-association-toefl11.md) — related

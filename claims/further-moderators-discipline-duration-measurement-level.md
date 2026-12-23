@@ -74,3 +74,4 @@ Meta-regression of effect sizes on the natural logarithm of study duration; the 
 - [Teaching type, intervention duration, subject area, group size, and learning scaffold significantly moderate the effect of collaborative problem-solving on critical thinking](five-significant-moderators-cps-critical-thinking.md) — related
 - Learner level and discipline moderated effect sizes, with graduate/professional learners and the education discipline showing larger estimates — related
 - [The effect of embodied learning is greater in the humanities than in other disciplines, with no significant effect in computing](embodied-learning-discipline-moderator.md) — related
+- [Educational level, discipline type, intervention duration, and inquiry skill dimension show no significant overall moderating effects on the virtual-versus-physical effect](no-significant-moderators-ve-pe.md) — related

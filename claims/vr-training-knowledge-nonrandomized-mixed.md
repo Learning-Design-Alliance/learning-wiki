@@ -97,3 +97,4 @@ Prospective cohort study of 299 undergraduate nursing students using a VP game d
 - [Students readily recognized most in-game characters as unwell and expressed willingness to help with common disorders, but recognition and helping dropped for bipolar disorder and schizophrenia](stigma-stop-character-recognition-patterns.md) — related
 - [VR exposure improved mental health knowledge (MAKS part I) significantly in the experimental group despite no explicit diagnostic information provided](vr-improves-maks-knowledge-part-i.md) — related
 - [VR simulation of psychotic symptoms significantly increased positive attitudes toward people with schizophrenia in health students (Cohen's D = 0.478)](vr-simulation-increases-attitudes-toward-schizophrenia.md) — related
+- [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related

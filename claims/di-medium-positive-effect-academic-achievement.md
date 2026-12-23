@@ -57,3 +57,4 @@ Random-effects meta-analysis of three differentiated-instruction studies; pooled
 - STEM educational practices have a moderate positive effect on students' academic achievement compared with traditional teaching (REM ES = 0.442) — related
 - [Effect sizes of e-learning in VET vary widely across studies: 11 articles showed large, 4 medium, and 3 small effects](vet-e-learning-effect-size-distribution.md) — related
 - [AR applications have a medium positive pooled effect (ES = 0.517) on students' academic achievement compared with traditional learning methods](ar-medium-positive-effect-academic-achievement.md) — related
+- [95% prediction intervals cross zero for both VR outcome domains, so educational advantages may vary or reverse across future instructional settings](vr-prediction-intervals-cross-zero.md) — related

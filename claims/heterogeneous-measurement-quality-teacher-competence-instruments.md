@@ -65,3 +65,4 @@ Synthesis of prior reviews' measurement-quality conclusions: the review reports 
 - [Few EBP measurement instruments exist, and validation studies using comparison groups are rare](paucity-of-ebp-instruments.md) — related
 - [Quantum education initiatives lack systematic evaluation of learning outcomes](quantum-education-lacks-empirical-evaluation.md) — a narrower finding that bears on this claim
 - [The CASHN questionnaire scored highest on methodological quality and level of evidence, and the Chase instrument was the most comprehensive, among ten nurse manager competency instruments](cashn-highest-quality-nm-competency-instrument.md) — related
+- [Objective assessment tools in 3D cardiac simulation training are heterogeneous, and many lack evidence of reliability, discrimination, or construct validity](heterogeneous-objective-assessment-validity-gap.md) — a narrower finding that bears on this claim

@@ -55,3 +55,4 @@ Narrative review of user studies, section 2.1. The review reports this from Rose
 - [Listening was the most frequently practiced language skill in the applications, while grammar was the least frequently practiced](listening-most-practiced-skill-apps.md) — related
 - MALL research to 2015 concentrates on vocabulary learning, SMS delivery, and sophomore university learners — related
 - [Teacher-created m-learning apps were used mainly in formal, university, classroom-based contexts over short periods](mlw-apps-formal-university-classroom-contexts.md) — related
+- [Residing mainly within expatriate communities reduces retirement migrants' motivation and opportunities to learn the local language](expatriate-enclaves-reduce-language-learning-motivation.md) — related

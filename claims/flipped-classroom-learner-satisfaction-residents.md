@@ -94,3 +94,4 @@ Learner-group subgroup analysis for satisfaction (Fig. 6B): undergraduates SMD =
 - [Flipped learning has its largest effect on critical thinking ability in nursing education (Hedges' g = 0.87)](flipped-learning-critical-thinking-effect-0-87.md) — related
 - [Flipped learning shows a small overall advantage over traditional instruction (g = 0.37) with very large heterogeneity across studies](flipped-learning-overall-effect-heterogeneity.md) — related
 - [Problem-solving prior to instruction benefited learning in both traditional and flipped instruction, consistent with the productive failure effect](problem-solving-before-instruction-productive-failure.md) — related
+- [Exploratory subgroup analyses suggest larger pooled VR effects for residents (SMD = 1.06) than students (SMD = 0.37), but this is confounded by outcome-domain distribution](vr-subgroup-residents-students-exploratory.md) — related

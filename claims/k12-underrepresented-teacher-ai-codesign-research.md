@@ -49,3 +49,4 @@ Distribution analysis of educational contexts across the 28 studies (Fig. 2). Th
 - [Research on generative AI in secondary STEM education is concentrated in the Global North, with 73% of affiliations and the United States accounting for 30% of publications](global-north-concentration-generative-ai-stem-research.md) — related
 - [AI-motivation research is geographically and educationally concentrated: over half of reviewed studies were conducted in China and most in higher education](ai-motivation-research-china-higher-ed-concentration.md) — related
 - [AI's direct impact on SRL concentrates on metacognitive and cognitive aspects while motivation remains underexplored](ai-srl-impact-metacognitive-cognitive-motivation-underexplored.md) — related
+- [VR learning research remains concentrated in higher education (27.0% of primary studies), with limited early-childhood and school-level evidence](vr-research-higher-education-concentration-gap.md) — related

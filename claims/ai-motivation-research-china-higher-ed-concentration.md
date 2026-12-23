@@ -92,3 +92,4 @@ Charted educational levels of the 156 included studies. The review reports highe
 - All eight included studies were cross-sectional, conducted in Asia, and most lacked a comparator — related
 - More than half of the included records were published by authors in the United States, with no records originating from South American or African countries. — related
 - Most homeschooling research settings are concentrated in the United States — a narrower finding that bears on this claim
+- [VR learning research remains concentrated in higher education (27.0% of primary studies), with limited early-childhood and school-level evidence](vr-research-higher-education-concentration-gap.md) — related

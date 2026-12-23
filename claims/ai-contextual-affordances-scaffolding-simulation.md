@@ -74,3 +74,4 @@ Thematic synthesis codes 14 studies to authentic interaction simulation, reporti
 - Meaning-oriented approaches providing rich, authentic input with high involvement load tend to be more successful in FL learning — related
 - Feedback on videotaped patient consultations is reported to increase trainees' powers of perception and support adaptive, case-tailored application of expertise — related
 - [Intelligent tutoring systems are automated teaching platforms that provide individualized performance feedback to learners using a variety of simulators](its-automated-individualized-feedback.md) — related
+- [Personalization, feedback, learner autonomy, and adaptive learning pathways are reported as core mechanisms by which AI enhances EFL learning across skills, per Kundu & Bej (2025)](ai-personalization-feedback-autonomy-core-mechanisms-efl.md) — a broader claim this one bears on

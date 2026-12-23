@@ -127,3 +127,4 @@ Inter-rater reliability analysis of the three instructors' independent blind gra
 - [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
 - [Assessment instruments show excellent internal consistency and inter-rater reliability in the feasibility study](simulator-assessment-reliability-excellent.md) — related
+- [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](team-icc-wide-confidence-intervals.md) — related

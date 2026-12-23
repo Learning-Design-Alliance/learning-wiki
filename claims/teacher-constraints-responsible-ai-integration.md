@@ -110,3 +110,4 @@ Negative-perceptions sub-theme from thematic analysis of interviews with 10 trai
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — related
 - [Metaverse adoption in education and finance faces challenges including cybersecurity, legislation needs, and digital divide issues](metaverse-challenges-cybersecurity-digital-divide.md) — related
 - [Respondents treat chatbot malfunctions as a technological issue, defining the technology discourse negatively](chatbot-technology-discourse-negative-definition.md) — a narrower finding that bears on this claim
+- [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on

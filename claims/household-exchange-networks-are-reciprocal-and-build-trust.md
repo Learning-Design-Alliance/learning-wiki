@@ -80,3 +80,4 @@ The digest, citing Moll and Greenberg (1990), reports this trust grew as partici
 - [Trust is a key enabler of knowledge sharing in online learning communities](trust-enables-knowledge-sharing-online.md) — related
 - [Moderator collaboration was evident through mutual reinforcement of prompts, cross-referencing prior discussions, peer questioning, and comment-building](moderator-cross-moderation-collaboration.md) — related
 - [Collaboration with local tradespeople and institutions situated the project in a community of practice, with students moving from peripheral participation to trusted contributors](community-integration-situated-learning-case.md) — related
+- [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related

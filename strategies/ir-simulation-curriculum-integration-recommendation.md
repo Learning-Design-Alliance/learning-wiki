@@ -60,6 +60,8 @@ The review's forward-looking recommendation is that "Adequately powered, multice
 - [Prioritize adequately powered studies of clinical transfer, standardized validation frameworks, and curricular integration for VR orthopedic training](future-vr-orthopedic-research-priorities-strategy.md)
 - [Future simulation research should use rigorous designs, standardized tools, and transparent reporting](strategy-rigorous-simulation-research-design.md)
 - [Future translational simulation initiatives should adopt standardised nomenclature, address routine perioperative care, and embed within quality and safety structures](ts-future-standardisation-routine-care.md)
+- [Prioritise standardised evaluation methods, cost-effectiveness analysis and resource-constrained contexts in future IVR education research](ivr-research-priorities-standardised-evaluation-lmic.md)
+- [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
 
 ## Examples
 -

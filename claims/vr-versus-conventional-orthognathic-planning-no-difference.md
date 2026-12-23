@@ -82,3 +82,5 @@ The review reports, from Sakowitz et al.'s randomized controlled trial comparing
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
 - [VR-based hand hygiene training performs at least as well as traditional lectures, with one trial showing significantly higher post-test scores for the VR group](vr-at-least-as-effective-as-lectures-hand-hygiene.md) — related
 - [No significant difference between VR drawing and conventional drawing in improving learner behavior](no-difference-vr-conventional-drawing-behavior.md) — related
+- [The review reports a comparison finding no statistically significant difference in assessment scores between a VR metaverse environment and traditional lectures, with higher motivation in the metaverse group](review-metaverse-lecture-null-scores-higher-motivation.md) — related
+- [VR-based 3D visualisation significantly enhanced CRC patients' comprehension of surgical procedures in preoperative education](vr-3d-visualisation-improves-surgical-comprehension.md) — related

@@ -56,3 +56,4 @@ Narrative comparison in the Discussion section: the review of prior work reports
 - [PRONTO training showed no statistically significant impact on the incidence of maternal complications](pronto-no-significant-impact-maternal-complications.md) — related
 - [The authors hypothesize that simulation-based obstetric training in a low-income country will decrease the composite of maternal and perinatal mortality ratios](simulation-obstetric-training-hypothesized-mortality-decrease.md) — related
 - [The authors hypothesize simulation-based LDHF/m-Mentoring will yield better satisfaction, knowledge and skill outcomes and greater cost-effectiveness than group-based training](ldhf-hypothesis-better-outcomes-cost.md) — related
+- [Simulation-based team training improved morbidity outcomes in 3 of 8 controlled studies](sbtt-morbidity-three-of-eight-improved.md) — a narrower finding that bears on this claim

@@ -62,3 +62,4 @@ Narrative synthesis of single-modality comparisons in the review corpus. The rev
 - [The article reports, citing Corter and colleagues, that remote hands-on lab experiments are at least as effective as traditional brick-and-mortar labs for student learning](remote-hands-on-labs-at-least-as-effective-corter.md) — related
 - [Students using an AI-enhanced virtual laboratory achieved significantly superior post-test knowledge scores compared to traditional laboratory students](ai-virtual-lab-superior-knowledge-scores.md) — reports the opposite
 - [VR laboratories enhance learning experiences and knowledge levels, and can match traditional laboratory outcomes](vr-laboratories-enhance-learning.md) — related
+- [Virtual experiments show no significant advantage over physical experiments for the inquiry skill dimension of designing controlled experiments (g = 0.056)](designing-controlled-experiments-no-ve-advantage.md) — related

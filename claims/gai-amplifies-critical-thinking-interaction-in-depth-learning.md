@@ -71,3 +71,4 @@ The article's reading of Figure 4 and Table 6 reports that "With the introductio
 - [Critical thinking skills significantly predicted in-depth learning performance, while GAI use alone did not, in hierarchical regression](critical-thinking-predicts-in-depth-learning-gai-use-alone-does-not.md) — related
 - [Prior meta-analytic evidence indicates chatbot technology has a substantial positive effect on overall learning outcomes and knowledge retention, but not on critical thinking, engagement, or motivation](chatbot-meta-analysis-learning-outcomes-retention.md) — related
 - [Over-reliance on GAI risks weakening teaching and social presence and depriving students of foundational skill development](gai-overreliance-risks-presence-and-skills.md) — related
+- [Instructional design conditions, not the technology itself, determine whether chatbots affect critical thinking positively or negatively](instructional-design-determines-chatbot-outcomes.md) — related

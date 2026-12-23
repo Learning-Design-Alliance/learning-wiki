@@ -57,3 +57,4 @@ Descriptive app-usage statistics reported in the Results for the 344 HMP-assigne
 - [Most intervention physicians engaged with the Web-based intervention at least once, but fewer than half completed the course](low-completion-high-partial-engagement.md) — related
 - [Low intervention exposure — students attended a mean of 4.2 of eight lessons and only about half attended five or more — may have limited detectable effects](low-lesson-attendance-limited-exposure.md) — related
 - [Treatment children sustained high engagement with the app across the 16-week study, averaging 101 minutes and 61 unique activities per week.](abcmouse-english-16-week-engagement.md) — related
+- [GenAI-DBT showed the highest observed 30-day practice adherence, with engagement differences reported descriptively](genai-dbt-highest-observed-weekly-adherence.md) — related

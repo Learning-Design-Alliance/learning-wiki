@@ -48,3 +48,4 @@ In the RCT's hypothesis-2 testing, post-intervention CPR knowledge (10-item Kore
 - [Learning self-efficacy and confidence in nursing skills improved significantly in both groups with no significant between-group differences](vr-cpr-self-efficacy-confidence-gains-equal.md) — related
 - [Nursing students trained with VR CPR achieved significantly higher cardiac compression scores than students trained with face-to-face BLS](vr-cpr-higher-cardiac-compression-score.md) — related
 - [Hand position accuracy during chest compressions was significantly higher in the VR CPR group than in the BLS group](vr-cpr-higher-hand-position-accuracy.md) — related
+- [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — related

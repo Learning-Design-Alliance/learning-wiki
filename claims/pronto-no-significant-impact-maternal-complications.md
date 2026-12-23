@@ -56,3 +56,4 @@ Per-protocol cumulative negative binomial regression analysis at 6- and 12-month
 - [Self-reported personal practice change at 12–18 months centered on obstetric hemorrhage, eclampsia, a structured ABC assessment approach, and spinal anesthesia, while neonatal resuscitation and airway management were reported only at 4 months](safe-ob-practice-change-themes-over-time.md) — related
 - [PRONTO simulation training reduced hospital cesarean delivery incidence by about 21% cumulatively over 12 months in intervention hospitals relative to controls](pronto-reduced-cesarean-delivery-incidence.md) — related
 - [PRONTO training showed a marginal increase in skin-to-skin contact at 4 months post-intervention](pronto-marginal-increase-skin-to-skin-contact.md) — related
+- [Simulation-based team training improved morbidity outcomes in 3 of 8 controlled studies](sbtt-morbidity-three-of-eight-improved.md) — related

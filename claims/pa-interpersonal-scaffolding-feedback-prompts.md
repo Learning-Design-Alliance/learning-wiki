@@ -51,3 +51,4 @@ Discussion of the thematic review of 31 empirical studies. The review states tha
 - [Active verbal cues provide concrete, partial information that reduces novices' uncertainty during visual problem-solving](verbal-cues-reduce-uncertainty.md) — related
 - [Scaffolding improves learning](scaffolding-improves-learning.md) — a broader claim this one bears on
 - [Astus's pedagogical module automatically generates next-step hint content from the task model, whereas frameworks such as TDK and CTAT require hint messages to be included in the model of the task](astus-auto-generates-next-step-hints.md) — related
+- [Empathic pedagogical conversational agents incorporating affective feedback and personalised, theory-based scenarios tend to improve student motivation and perceived support](empathic-pcas-improve-motivation-support.md) — related

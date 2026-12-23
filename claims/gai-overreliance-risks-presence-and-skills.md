@@ -80,3 +80,5 @@ Authors' conceptual interpretation in the framework development section, not a t
 - [The review reports concerns that inappropriate use of emerging technologies can decrease social interaction and critical thinking](inappropriate-tech-use-social-interaction-critical-thinking.md) — related
 - [Extensive reliance on self-paced AI tools was perceived to reduce peer interaction opportunities in ESL classrooms](self-paced-ai-reduces-peer-interaction-esl.md) — a narrower finding that bears on this claim
 - [GAI use in higher education raises risks of student overreliance, diminished metacognitive engagement, and demotivation for independent study](gai-overreliance-reduces-metacognitive-engagement.md) — related
+- [Human-like AI features risk over-reliance and reduced critical thinking because students may misjudge the AI as emotionally intelligent](anthropomorphic-ai-overreliance-reduced-critical-thinking.md) — related
+- [Empirical studies report overreliance and shortcut learning as high-evidence cognitive risks of chatbot use, with plagiarism and loss of metacognition at medium evidence](chatbot-cognitive-risks-overreliance-shortcut-learning.md) — related

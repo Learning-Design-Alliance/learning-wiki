@@ -47,3 +47,4 @@ Study at a Midwest university speech-language clinic of children with speech lan
 ## Related Claims
 - [Controlled trials of computer- and robot-assisted social skills therapy for children with ASD split into robot interventions (11 studies) and serious computer game interventions (7 studies), with most showing promising results](eighteen-controlled-studies-robot-serious-game-asd-social-skills.md) — related
 - [Parent Implemented Intervention Improves Outcomes](parent-implemented-intervention-improves-outcomes.md) — related
+- [Most reviewed VR speech and language therapy studies indicated improvement in communication abilities, with observation and pre-/post-evaluation the dominant evaluation methods](vr-slt-evaluation-methods-improvement.md) — a broader claim this one bears on

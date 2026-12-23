@@ -54,3 +54,5 @@ In the usability theme of the post-session interviews with VR-group students, on
 - [Users mounted and adjusted the Samsung Odyssey+ about twice as fast as the other two HMDs](odyssey-plus-fastest-hmd-mounting-time.md) — related
 - [Computer-based simulation and immersive VR platforms differ in their primary limitations: feedback timeliness versus physiological discomfort](vs-platform-specific-limitations.md) — related
 - [HMD use produced higher simulation sickness than a triple-monitor set-up in simulated driving](hmd-higher-simulation-sickness.md) — related
+- [Device-specific patterns: HTC users more frequently reported physical discomfort while Oculus users more frequently encountered technical glitches](htc-oculus-device-specific-vr-discomfort-glitches.md) — related
+- [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — related

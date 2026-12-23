@@ -51,3 +51,4 @@ Meta-analysis of 10 RCT studies of VR skills training (total subjects 297; 11 an
 - [VR medical education does not significantly improve knowledge overall (g = 0.29, ns)](vr-education-knowledge-not-significant.md) — related
 - [VR medical education does not significantly improve self-efficacy (g = 0.46, ns)](vr-education-self-efficacy-not-significant.md) — related
 - [VR medical education reduces anxiety but not statistically significantly (g = 0.35, ns)](vr-education-anxiety-not-significant.md) — related
+- [Collaborative VR meta-analysis reports a positive effect on learning achievement (g = 0.50), but the intervention bundles collaboration with immersion](collaborative-vr-achievement-positive-g050.md) — related

@@ -57,3 +57,5 @@ In this RCT, XR-group participants completed a cybersickness questionnaire; "Mod
 - [Users found the HTC Vive Pro slightly more comfortable than the Samsung Odyssey+ and Oculus Rift S, reporting the fewest discomfort complaints](vive-pro-slightly-more-comfortable-fewest-discomfort-reports.md) — related
 - [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
+- [Device-specific patterns: HTC users more frequently reported physical discomfort while Oculus users more frequently encountered technical glitches](htc-oculus-device-specific-vr-discomfort-glitches.md) — related
+- [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — related

@@ -118,3 +118,4 @@ Open questions include how to measure load reliably in real classrooms (subjecti
 - [Linking too many embodied interventions at once risks extraneous cognitive load](excessive-embodiment-extraneous-cognitive-load.md) — related
 - [Instructional support that reduces extraneous load for novices can increase extraneous load for more proficient learners (expertise reversal effect), so support should fade gradually](expertise-reversal-support-should-fade.md) — related
 - [Novice and advanced beginner nurses report cognitive overload in nutritional care and demand systematic procedural scaffolding](novice-cognitive-overload-procedural-scaffolding-nutritional-care.md) — a narrower finding that bears on this claim
+- [VR shows substantial but mixed cognitive effects, with non-significant results when instructional design fails to manage task complexity or cognitive load](vr-cognitive-effects-mixed-under-poor-design.md) — related

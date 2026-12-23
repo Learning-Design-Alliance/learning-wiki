@@ -55,3 +55,4 @@ Descriptive statistical analysis of the post-test survey of 412 MTES from seven 
 - [Faculty report high self-perceived knowledge in traditional TPACK domains but substantially lower self-perceived knowledge in technology-integrated GenAI domains](faculty-high-traditional-low-technology-integrated-genai-knowledge.md) — related
 - [Review reports that teachers' beliefs, attitudes and TPACK—not AI knowledge alone—mediate AI integration](teacher-beliefs-mediate-ai-integration.md) — related
 - [Teachers transitioned from using AI for basic routine tasks to leveraging it as a tool for innovation](ai-use-transition-routine-to-innovation.md) — related
+- [TPACK components and self-efficacy beliefs are the most significant variables explaining technology adoption by special education teachers, with TPACK emerging as a holistic construct rather than a summation of knowledge domains.](tpack-self-efficacy-explain-sped-tech-adoption.md) — related

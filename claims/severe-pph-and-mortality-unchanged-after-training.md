@@ -51,3 +51,4 @@ Null findings from the same before-after observational study: severe PPH was 0.4
 - [Diagnosed postpartum hemorrhage incidence, based on visual estimation of blood loss, did not change significantly after training](pph-visual-estimate-unchanged.md) — related
 - [Multidisciplinary obstetric simulation team training with human factors components is associated with reduced maternal mortality and obstetric adverse outcomes](obstetric-simulation-team-training-outcomes-review.md) — reports the opposite
 - [No statistically significant differences in adverse maternal or neonatal outcomes between pre- and post-intervention periods](no-significant-change-adverse-outcomes-twin-birth-training.md) — possibly the same claim (merge candidate)
+- [Three maternal deaths occurred in the post-intervention period and none preintervention](maternal-deaths-post-intervention-judged-unrelated.md) — related

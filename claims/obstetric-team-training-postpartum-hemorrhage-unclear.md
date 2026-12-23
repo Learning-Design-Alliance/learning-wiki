@@ -53,3 +53,4 @@ Meta-analysis of eight studies evaluating postpartum hemorrhage outcomes after t
 - [Improved PBM knowledge is associated with reduced blood transfusions, per prior literature cited in the article](improved-pbm-knowledge-reduces-transfusions.md) — related
 - [In one uncontrolled pre-post study, post-birth whole blood transfusion rates fell from 3.2% to 1.7% after multi-professional, scenario-based PPH training (47% reduction)](scenario-pph-training-reduces-transfusion-rates.md) — reports the opposite
 - [Required annual multi-professional obstetric emergency training is temporally associated with reduced caesarean section and episiotomy rates](multiprofessional-obstetric-training-reduced-caesarean-episiotomy.md) — related
+- [Simulation-based team training improved morbidity outcomes in 3 of 8 controlled studies](sbtt-morbidity-three-of-eight-improved.md) — related

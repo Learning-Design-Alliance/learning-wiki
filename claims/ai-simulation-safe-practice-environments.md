@@ -159,3 +159,4 @@ Thematic analysis of qualitative data from 11 studies (focus groups, think-aloud
 - [Feedback separated from ASSESSMENT, as in coaching clearly distinguished from evaluation, fosters psychological safety and openness about weaknesses](feedback-without-assessment-fosters-psychological-safety.md) — related
 - [High-school students perceived VR public-speaking training as more useful and beneficial for their future oral presentations than classroom rehearsal](students-rate-vr-training-more-useful.md) — related
 - [Repeated VR-simulated interviews with personality-differentiated virtual agents significantly reduce interview anxiety in shy college students across training sessions](vr-agent-interview-training-reduces-anxiety-shy-students.md) — a narrower finding that bears on this claim
+- [Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments](vr-safe-social-practice-asd.md) — related

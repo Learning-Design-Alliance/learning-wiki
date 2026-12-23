@@ -64,3 +64,4 @@ Thematic synthesis across the reviewed studies; the review attributes the overde
 - [Overreliance on AI-generated content could attenuate learners' critical thinking and deep cognitive engagement if not carefully scaffolded](ai-overreliance-attenuates-critical-thinking.md) — a broader claim this one bears on
 - [GAI use in higher education raises risks of student overreliance, diminished metacognitive engagement, and demotivation for independent study](gai-overreliance-reduces-metacognitive-engagement.md) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
+- [Human-like AI features risk over-reliance and reduced critical thinking because students may misjudge the AI as emotionally intelligent](anthropomorphic-ai-overreliance-reduced-critical-thinking.md) — related

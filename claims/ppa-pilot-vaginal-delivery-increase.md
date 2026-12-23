@@ -51,3 +51,4 @@ Gamma-distribution generalized estimating equation analysis of monthly hospital 
 - [Global adverse event rates did not change significantly across the project periods, and the study could not establish an effect of training on obstetric complication rates](adverse-event-rates-no-significant-change.md) — related
 - [Vaginal twin birth rates increased significantly after training interventions, from 9.2% to 40.8% overall](vaginal-twin-birth-rate-increased-after-training-interventions.md) — related
 - [Prior evidence cited by the article shows simulation training improved shoulder dystocia delivery outcomes and reduced neonatal complications](prior-evidence-simulation-improves-outcomes.md) — related
+- [After the training, the estimated median duration of active labor until vaginal delivery was longer (330 to 435 minutes)](longer-active-labor-duration-post-training.md) — related

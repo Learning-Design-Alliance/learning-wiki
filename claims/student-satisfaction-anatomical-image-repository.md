@@ -57,3 +57,4 @@ Anonymous satisfaction survey of 54 students (60% of quiz participants; 30% of a
 - [Instructor review of student-authored MCQs retained most of them in a repository whose questions spanned diverse taxonomic levels of knowledge](student-mcq-repository-quality.md) — related
 - [Ciênsação experiments are accessed by teachers worldwide, with appreciative feedback from countries as diverse as Ghana and Germany](ciensacao-global-teacher-uptake.md) — related
 - [Students report that interactive visualizations in class were motivating and aided understanding of core concepts](student-survey-interactive-visualizations-motivating.md) — related
+- [Students in treatment classes overwhelmingly rated their instructor-designed AI experience positively, and their AI appreciation strongly correlated with course appreciation](student-survey-positive-ai-experience.md) — related

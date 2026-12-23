@@ -47,3 +47,4 @@ Paired-samples t tests comparing VAS emoji-scale mood (0 = happy, 5 = sad) befor
 ## Related Claims
 - [Observed pleasure increased and sadness decreased during and after VR exposure in the personalized-environment prototypes, but not in the first prototype](vr-dementia-oers-emotion-changes.md) — possibly the same claim (merge candidate)
 - [Healthy participants report higher mood and motivation after immersive VR than after semi-immersive VR or no-VR, but patients show no significant motivation difference](hmd-higher-motivation-mood-healthy-not-patients.md) — related
+- [Within-session self-reported mood change did not differ significantly across the three delivery formats](dbt-digital-formats-mood-change-null.md) — related

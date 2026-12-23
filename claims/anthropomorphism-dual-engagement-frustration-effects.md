@@ -72,3 +72,4 @@ A second interpretive line (type e) from the article's literature discussion, at
 - [Anthropomorphic video-based sewing instruction that facilitates affordances produced significantly more correct stitches and fewer incorrect stitches than non-anthropomorphic diagram-and-text instruction for both easy and difficult stitch tasks](anthropomorphic-sewing-feedback-more-correct-fewer-incorrect-stitches.md) — related
 - [Explainability fosters trust and engagement with AI systems among students and educators in educational settings](explainability-fosters-trust-in-educational-ai.md) — related
 - [Most educational chatbots act as teaching agents, with peer agents the second most common role](educational-chatbots-mostly-teaching-agents.md) — related
+- [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — related

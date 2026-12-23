@@ -65,3 +65,4 @@ Requisite Relationship Components section: focus group data showed coaches empha
 - [Freelance game coaches without shared formal training converge on a common session workflow of rapport building, assessment, gameplay observation, diagnosis, targeted feedback, and a closing summary](coach-session-structure-convergence.md) — related
 - [Coaches position personalized, relationship-centered instruction as their primary value over freely available online content](personalized-coaching-value-over-free-content.md) — related
 - [Expert teachers create positive, supportive learning environments and build close relationships marked by mutual respect and trust](expert-teachers-positive-relationships-trust.md) — possibly the same claim (merge candidate)
+- [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related

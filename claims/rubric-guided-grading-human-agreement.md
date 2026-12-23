@@ -55,3 +55,4 @@ In the review's descriptive outcome signals for assessment, it reports that "rub
 - [Automated essay scoring can achieve high agreement with human raters but faces calibration constraints](aes-high-agreement-calibration-constraint.md) — a narrower finding that bears on this claim
 - [The proposed AES system predicts holistic essay scores through predicted rubric scores, achieving a QWK of 0.78, competitive with cutting-edge AES tools reporting 0.77–0.81](aes-holistic-qwk-078-competitive.md) — related
 - [Expert-graded essay scores increase significantly from pre to post learning with both tools, except flow/organization and spelling/grammar/mechanics](pre-post-gains-both-tools.md) — related
+- [Additional adaptation procedures are significantly positively associated with LLM–human agreement on TOEFL11 (β = 0.202)](adaptation-procedures-higher-llm-agreement-toefl11.md) — related

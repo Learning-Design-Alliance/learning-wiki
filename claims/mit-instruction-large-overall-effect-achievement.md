@@ -75,3 +75,4 @@ Cochran's Q heterogeneity test on the pooled effect sizes. The variance "is larg
 - [Effect of MIT-based instruction does not differ significantly between master's theses and doctoral dissertations](mit-effect-homogeneous-thesis-type.md) — related
 - The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods — related
 - Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382) — related
+- [Chatbot-assisted instruction shows a statistically significant large positive pooled effect on student science performance versus traditional instruction (Hedges' g = 2.41)](chatbot-integration-large-pooled-effect-science-performance.md) — a narrower finding that bears on this claim

@@ -61,3 +61,4 @@ Theme from qualitative coding of student survey comments, written reflections an
 - [Human mentor feedback was often judged superior to automated simulator feedback for guiding skill acquisition](human-feedback-superior-to-automated-feedback-dp-sbst.md) — related
 - [Claude showed strong Turkish-language adaptability, which the authors attribute to its superior scenario performance](claude-turkish-language-adaptability.md) — related
 - [ChatGPT detects surface-level writing errors but not deep-structure and pragmatic errors, where human teachers retain an advantage](chatgpt-surface-errors-not-deep-structure.md) — related
+- [ChatGPT can support academic performance in higher education, especially for second-language learners and students needing writing support, while sometimes increasing technostress](chatgpt-supports-performance-second-language-learners.md) — related

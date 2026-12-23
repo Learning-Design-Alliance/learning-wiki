@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Order the monthly refresh's queue, because a month reads at most six batches of it (README.md).
+"""Order the monthly refresh's queue, so an interrupted month has read the strongest sources first.
 
 Reviews and meta-analyses first (CLAUDE.md: new sources come from syntheses), then trials and experiments, then the
 rest; newest first inside each. A synthesis or a trial is told by its title, or for the HCI universe by the kind both
-models gave it (rank_hci.py). Nothing is dropped: what a month does not reach waits for the next.
+models gave it (rank_hci.py). Nothing is dropped: what a month does not reach waits.
 
     python3 scripts/sweep/order_refresh.py
 """

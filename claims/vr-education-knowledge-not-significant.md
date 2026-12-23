@@ -51,3 +51,4 @@ Random effects meta-analysis of seven RCTs (238 subjects) with high-moderate het
 - [VR medical education does not significantly improve self-efficacy (g = 0.46, ns)](vr-education-self-efficacy-not-significant.md) — related
 - [VR medical education significantly improves learner satisfaction (g = 1.16)](vr-education-improves-satisfaction.md) — related
 - [VR instruction improves nursing students' theoretical knowledge more than traditional teaching methods (SMD = 0.97)](vr-improves-nursing-theoretical-knowledge.md) — reports the opposite
+- [Collaborative VR meta-analysis reports a positive effect on learning achievement (g = 0.50), but the intervention bundles collaboration with immersion](collaborative-vr-achievement-positive-g050.md) — related

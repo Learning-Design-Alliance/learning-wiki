@@ -47,3 +47,4 @@ Authors' report from the prototype demonstration and feedback collection on play
 ## Related Claims
 - [Interacting with geometric abstract concepts during VR precedent exploration was associated with faster assemblage and higher reported understanding and motivation than building geometry alone](abstract-concepts-vr-precedent-faster-assemblage.md) — related
 - [In Study 2, Content Snapping's immediate visual confirmation resolved learners' referential uncertainty about system recognition](content-snapping-resolves-referential-uncertainty.md) — related
+- [Inadequate interactivity and difficulty executing tasks within the VR environment feature prominently as system-centric factors in nursing VR studies](inadequate-interaction-task-difficulty-vr-quality.md) — reports the opposite

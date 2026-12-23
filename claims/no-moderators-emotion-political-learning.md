@@ -67,3 +67,4 @@ Exploratory Bayesian regularized meta-analysis (BRMA with horseshoe priors, thre
 - [Assessment instrument format is a major source of variability between study outcomes](assessment-format-moderator-variability.md) — related
 - [Recruitment strategy, country, demographics, study quality, and comparison-group design do not significantly moderate tailored intervention effects](null-moderators-recruitment-demographics-quality.md) — related
 - [Participant characteristics (gender, race/ethnicity, age, comorbidity, delinquency, baseline severity) show no significant association with substance use reduction](participant-characteristics-not-associated-with-reduction.md) — related
+- [Educational level, discipline type, intervention duration, and inquiry skill dimension show no significant overall moderating effects on the virtual-versus-physical effect](no-significant-moderators-ve-pe.md) — related

@@ -47,3 +47,4 @@ Post-intervention QCPR skill measures in the RCT: "The mean depth of cardiac com
 ## Related Claims
 - [Percentage of sufficient compressions, compression depth, and compression frequency show no significant difference between the teaching groups](sufficient-compressions-no-group-difference.md) — related
 - [Nursing students trained with VR CPR achieved significantly higher cardiac compression scores than students trained with face-to-face BLS](vr-cpr-higher-cardiac-compression-score.md) — related
+- [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — possibly the same claim (merge candidate)

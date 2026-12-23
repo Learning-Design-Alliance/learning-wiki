@@ -55,3 +55,4 @@ Orthogonal contrast within the choice condition (N=73) between students who rece
 - [Control group reported higher interest/enjoyment and perceived choice than the camera group](control-group-higher-interest-and-choice.md) — related
 - [Intrinsic motivation one week after training does not differ between in situ and off-site simulation participants](iss-oss-motivation-no-difference.md) — related
 - [Votes for the most surprising minicourse meeting were evenly distributed, with the three most-voted meetings tied to current Astrobiology research topics and to the scientists' own everyday experience](balanced-votes-top-three-astrobiology-meetings.md) — related
+- [Interest/enjoyment was the most common intrinsic-motivation subscale associated with learning in the corpus's experimental studies](interest-enjoyment-most-common-subscale-learning.md) — related

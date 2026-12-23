@@ -51,3 +51,4 @@ A theoretical argument in this perspective article, citing prior literature on t
 - [AI takeover of metacognitive monitoring may foster illusion of competence (untested conjecture)](metacognitive-displacement-illusion-of-competence.md) — related
 - [Self-perceived competence is a limited proxy for actual competence because perceived competencies do not always match objectively measured competencies](self-perceived-competence-limited-proxy-objective-competence.md) — related
 - [The DTI measures self-assessment of clinical reasoning, not actual diagnostic ability, limiting cross-faculty calibration](dti-measures-self-assessment-not-actual-ability.md) — related
+- [Debriefing with structured reflection supports clinical reasoning development and helps minimize cognitive biases and diagnostic errors](debriefing-structured-reflection-supports-reasoning-reduces-bias.md) — related

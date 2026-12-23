@@ -50,6 +50,7 @@ The authors recommend strengthening MATOSH's impact by "incorporating gamified l
 - [Enhance digital training platforms with interactivity, supervision, and expanded content coverage](optimize-digital-platforms-engagement-supervision-content.md)
 - [Improve open-access CME e-learning by adding pre- and postmodule assessments, increasing interactivity and multimedia, and strengthening outreach in underrepresented regions](espe-cme-improvement-strategy-assessments-interactivity-outreach.md)
 - [Future Metaverse heritage platforms should add voice interaction, collaborative multi-user modes, longitudinal assessment, and broader intangible heritage content](metaverse-heritage-future-improvements.md)
+- [Report training objectives, intervention content, frequency, duration, and cumulative exposure explicitly in simulation team training studies](sbtt-clearer-intervention-reporting-strategy.md)
 
 ## Examples
 -

@@ -122,3 +122,6 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related
 - [Most VR-group students reported the tour as immersive, confidence-building, and helpful for visualising abstract concepts](vr-tour-qualitative-feedback-themes.md) — related
 - [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related
+- [Recent systematic reviews suggest positive potential for learning, engagement, competence development, and skill training in AR/VR-based learning](arvr-systematic-reviews-positive-learning-potential.md) — a broader claim this one bears on
+- [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related
+- [Affective outcomes are the most consistently reported benefit of VR-based learning, appearing in 48.6% of primary studies](vr-affective-outcomes-most-consistently-reported.md) — related

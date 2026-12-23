@@ -61,3 +61,4 @@ Thematic synthesis (RQ 3) of included studies' reports of enablers and barriers,
 - [Realistic virtual environments advance motivational and attitudinal objectives but have not yet proven to enhance conceptual understanding of SRT](realistic-virtual-environments-motivational.md) — reports the opposite
 - [Virtual patient simulations enhance nursing students' critical thinking and clinical reasoning by enabling independent high-stakes clinical judgments in safe scenarios](virtual-simulations-enhance-clinical-reasoning.md) — related
 - [The article claims FVR improves cultural literacy by enabling immersive, direct engagement with cultural environments](fvr-immersive-engagement-mechanism.md) — a narrower finding that bears on this claim
+- [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related

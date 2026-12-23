@@ -138,3 +138,6 @@ Contrast finding from the same reflection analysis: when staff assumed too much 
 - [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](jutlp-shift-passive-objects-to-agentic-partners.md) — related
 - [Simulation temporarily reconfigures social and professional roles, enabling junior learners to practice explicit communication, leadership, and collaboration](simulation-social-reconfiguration-collaborative-learning.md) — related
 - [Collaboration among team members and faculty support were the primary enabling factors reported by students](collaboration-faculty-support-enabling-factors.md) — related
+- [Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports](ethical-dispositions-leadership-common-good.md) — related
+- [Collaboration develops through a four-phase process: relationship initiation, partnership consolidation, collaborative implementation, and outcome optimization](four-phase-collaboration-process.md) — related
+- [Professional role complementarity in these partnerships manifests through expertise integration, responsibility distribution, and intervention coordination](role-complementarity-three-dimensions.md) — related

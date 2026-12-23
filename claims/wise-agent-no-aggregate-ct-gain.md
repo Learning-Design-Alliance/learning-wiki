@@ -67,3 +67,4 @@ Paired-sample t-tests in SPSS 26.0 on pre/post CCTDI-adapted disposition scores 
 - [Overall critical thinking scores did not significantly change from pre-test to post-test in either group](integrated-training-no-critical-thinking-gain.md) — related
 - [S-PBL did not produce a significant improvement in metacognition after a one-week intervention](s-pbl-no-metacognition-effect-short-term.md) — related
 - [Maturity, nationality, sample type, instruction type, and group size moderate PBL's effect on overall CT, and short-term intervention is ineffective](pbl-overall-ct-moderators.md) — related
+- [Both training groups improved over 12 months in theoretical knowledge, critical-thinking disposition, and core competence, with significant time effects and no group differences](both-groups-improved-over-time-all-outcomes.md) — related

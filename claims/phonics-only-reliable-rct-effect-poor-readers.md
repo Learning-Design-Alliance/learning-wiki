@@ -68,3 +68,4 @@ The same systematic review of RCTs in poor readers, as reported in the article. 
 - [The Torgerson et al. (2006) meta-analysis of randomized controlled trials found almost no strong evidence for systematic phonics](torgerson-rct-meta-analysis-weak-evidence-phonics.md) — reports the opposite
 - [Phonemic Awareness Training Improves Reading](phonemic-awareness-training-improves-reading.md) — related
 - There were no randomized controlled trials or systematic reviews in the identified papers — related
+- [Among reading-intervention approaches, systematic phonics instruction is the only one with statistically confirmed efficacy on reading and spelling](phonics-only-statistically-confirmed-reading-approach.md) — possibly the same claim (merge candidate)

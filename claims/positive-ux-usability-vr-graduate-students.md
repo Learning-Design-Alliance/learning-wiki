@@ -69,3 +69,4 @@ Interview findings from the same qualitative phase: students rated VR strongly f
 - [DVRS students rated the simulator as user-friendly, with clear automatic scoring and timely, effective feedback](dvrs-students-rate-usability-and-feedback-positively.md) — related
 - [Participants rate the vENC app positively, with ease of navigation lower and some VR-mode discomfort reported](venc-participant-feedback-acceptable.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
+- [A seven-participant pilot evaluation of a MITE-designed metaverse environment reports positive usability, educational effectiveness and multi-user experience](mite-pilot-seven-participants-positive-feedback.md) — related

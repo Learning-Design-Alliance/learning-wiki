@@ -51,3 +51,4 @@ Authors' concluding interpretation (type e) of the descriptive survey findings; 
 - [Self-efficacy correlates positively with foreign language achievement measures](self-efficacy-correlates-language-achievement.md) — a broader claim this one bears on
 - [Academic performance correlates positively with intrinsic knowledge motivation, intrinsic achievement motivation, and self-efficacy](performance-correlates-intrinsic-motivation-self-efficacy.md) — related
 - [The educational model positively influenced learning motivation, self-efficacy, student engagement, and academic performance, with durable effects at follow-up](model-improved-motivation-efficacy-engagement-performance.md) — related
+- [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related

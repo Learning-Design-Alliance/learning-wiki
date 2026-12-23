@@ -77,3 +77,4 @@ Quasi-experiment in Moroccan public schools with 109 secondary students in three
 - [Students reported positive feedback on differentiated calculus instruction across content, methods, motivation, and learning experience](student-feedback-positive-differentiated-calculus.md) — related
 - [Personalized learning guidance based on interest direction showed a better trend in students' learning needs, and customized content enhanced learning experience and performance](personalized-guidance-learning-needs-better-trend.md) — related
 - [Using the iLearnTech AI chatbot significantly improves junior secondary students' Basic Technology achievement](chatbot-improves-achievement-jss.md) — related
+- [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related

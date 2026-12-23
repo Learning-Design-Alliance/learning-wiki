@@ -70,3 +70,4 @@ Subgroup analysis by study design within the meta-analysis; among non-randomized
 - [Task completion time is similar between VR- and dry lab-trained participants](vr-dl-similar-task-completion-time.md) — related
 - [Evidence on surgical console simulators for skill development is mixed, with some studies showing no benefit or inferior performance versus dry lab or cadaveric training](simulator-training-effectiveness-mixed-evidence.md) — related
 - [Post-training satisfaction and confidence findings are mixed: VR raised novice confidence, while preference and expert satisfaction varied without consistent advantage](vr-dl-satisfaction-confidence-mixed.md) — related
+- [The pooled VR effect is significantly larger for procedural/technical outcomes than for cognitive/knowledge outcomes](vr-domain-difference-procedural-versus-knowledge.md) — related

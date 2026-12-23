@@ -47,6 +47,7 @@ The article recommends estimating retention effects with prospective studies tha
 
 - [Use propensity-score matching to minimize selection bias when randomized control groups are unavailable](propensity-score-matching-selection-bias.md)
 - [Estimate teacher compliance propensity from baseline covariates across experimental groups](compliance-propensity-estimation-baseline-covariates-strategy.md)
+- [Address selection bias in SBP evaluation through experimental designs or matching techniques such as propensity score matching](sbp-address-selection-bias-matching-strategy.md)
 
 ## Examples
 -

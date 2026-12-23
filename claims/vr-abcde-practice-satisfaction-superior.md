@@ -51,3 +51,4 @@ Questionnaire secondary outcomes in the same randomized controlled trial (VR n=1
 - [Students practicing in VR completed more full ABCDE examinations during the practice session than students practicing with traditional equipment](vr-more-full-abcde-repetitions.md) — related
 - [VR students more often correctly observed respiratory frequency than traditional-practice students, while other individual ABCDE observations were similar](vr-respiratory-frequency-observation-advantage.md) — related
 - [Nursing students liked practicing ISBAR in desktop VR more than traditional paper-based simulation](desktop-vr-more-likable-practice-method.md) — related
+- [Immersive VR produced cognitive knowledge outcomes non-inferior to conventional physical training for ABCDE assessment, with differences of 2.3 to 7.8 percentage points within a pre-specified 13% margin](vr-abcde-knowledge-non-inferiority-berg.md) — related

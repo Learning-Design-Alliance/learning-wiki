@@ -117,6 +117,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Game-Based Mastery Learning](../patterns/game-based-mastery-learning.md): mastery gating inside a game, usually with built-in feedback; RCDP's gate is a coach-scored checklist.
 
 ## Examples
+
 - [Five-round progressive RCDP scenario structure pairing technical objectives with TeamSTEPPS team-performance objectives](../designs/ipstar-five-round-rcdp-structure.md)
 - [IP-STAR: an instructional model integrating RCDP methodology within the TeamSTEPPS framework for interprofessional simulation](../designs/ipstar-rcdp-teamstepps-model.md)
 - [Micro-credential-based comprehensive educational program for acquiring and maintaining neonatal endotracheal intubation skills](../designs/neonatal-eti-micro-credential-education-program.md)
@@ -127,6 +128,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Rapid cycle deliberate practice (RCDP): short practice–feedback–rewind cycles with immediate correction of performance gaps](../designs/rcdp-short-cycle-deliberate-practice-model.md)
 - [Pragmatic weekly low-fidelity RCDP curriculum with rotating scenarios covering shared objectives and a formative capstone assessment](../designs/rcdp-weekly-icu-rotation-curriculum-pattern.md)
 - [Reflective Deliberate Practice (RDP): a combined debriefing framework pairing deliberate practice with reflective debriefing](../designs/reflective-deliberate-practice-framework.md)
+- [Apply Rapid Cycle Deliberate Practice to interprofessional emergency undocking training with facilitator-interrupted cycles and performance-based progression](../strategies/rcdp-emergency-undocking-training-strategy.md)
 
 ## Key Sources
 - Bosse Hans Martin, Mohr Jonathan, Buss Beate, Krautter Markus, Weyrich Peter, Herzog Wolfgang, Jünger Jana, Nikendei Christoph. (2015). The benefit of repetitive skills training and frequency of expert feedback in the early acquisition of procedural skills. BMC Medical Education. https://doi.org/10.1186/s12909-015-0286-5

@@ -111,3 +111,4 @@ Leave-one-out sensitivity analysis for theoretical knowledge: pooled effects sta
 - [Flipped classroom significantly improves Chinese nursing students' skill scores compared to lecture-based learning](fc-improves-skill-scores-china.md) — related
 - [Flipped classroom learning is associated with significantly higher examination scores than lecture-based learning in higher education (pooled SMD 0.468)](fc-better-examination-scores-than-lb.md) — related
 - [Flipped classroom improves student learning outcomes compared with conventional teaching in health professions education](flipped-classroom-improves-outcomes-health-professions.md) — a broader claim this one bears on
+- [Blended learning is associated with higher course-specific theoretical knowledge test performance than traditional face-to-face teaching (SMD = 1.30, very low certainty)](blended-learning-test-performance-smd-1-30.md) — related

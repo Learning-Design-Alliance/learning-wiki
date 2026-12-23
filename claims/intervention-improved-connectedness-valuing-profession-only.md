@@ -51,3 +51,4 @@ General linear regression of intervention effect on each potential mediator in t
 - [School connectedness mediated the intervention effect on dropout; no mediation was found for the other wellbeing factors](school-connectedness-mediated-dropout-effect.md) — related
 - [Interventions targeting teacher-student relationships improved relationship ratings, but effects on teacher wellbeing were mixed](tsr-interventions-relationship-gains-mixed-wellbeing.md) — related
 - [Both meditation groups reported higher post-intervention connectedness with others in the room than the control group](meditation-groups-higher-in-room-connectedness.md) — related
+- [Coaching programs report high satisfaction, belonging, and other positive outcomes across health professions cohorts](coaching-high-satisfaction-belonging.md) — related

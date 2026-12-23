@@ -378,7 +378,9 @@ reasons and the numbers (moved there 2026-10-09, when this file had reached 272 
   addition (`eval/screening/<universe>--<date>.ndjson`) holding only sources no earlier file of it has, with the
   query it ran in its header. PubMed Central by date added to PubMed, ERIC by re-running to this year, OpenAlex
   this year and last with no citation minimum, arXiv from DataCite (export.arxiv.org's robots.txt refuses
-  automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place.
+  automated clients) with the subject-only rescreen. Never widen a frozen universe's query in place. A month
+  reads the whole refresh queue, syntheses first (`order_refresh.py`), with no batch cap, stops at 850 MB of site, and
+  **ends with Tier B pruning** (maintainer, 2026-12-23; `prune_tier_b.py`).
 - **Interface and interaction design is in when it bears on learning** (maintainer, 2026-12-21; `INCLUSION.md`).
   No separate folder: such sources settle into principles, elements, strategies and theories through the ledger,
   and their results are coded `usability` or `accessibility` (outcome values) where that is what was measured, never

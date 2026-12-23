@@ -49,3 +49,4 @@ An 11 × 2 × 2 ANOVA (session × time × group) on TDMS pleasure and arousal ac
 - [Skin conductance level did not differ significantly between instructor-presence conditions, though arousal patterns appeared to vary with content difficulty](instructor-presence-no-scl-difference.md) — related
 - [Combined breakfast and exercise improves subjective feeling and reduces perceived mental effort mid-morning relative to individual interventions](breakfast-exercise-feeling-mental-effort.md) — related
 - [Afternoon sessions show higher oral temperature and more disturbed mood states than morning sessions across all three treatments](cl-afternoon-mood-disturbance-higher-oral-temperature.md) — related
+- [Within-session self-reported mood change did not differ significantly across the three delivery formats](dbt-digital-formats-mood-change-null.md) — related

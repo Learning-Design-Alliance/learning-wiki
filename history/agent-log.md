@@ -5,6 +5,17 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-23 · December refresh, second pass (batches from j-ref202612-3 on)
+
+New since 2026-12-17: PubMed Central 27 (24 passed), OpenAlex 27 (24), arXiv 11 (3), ERIC none, and the HCI universe's first
+refresh 1,340 (939 passed; 296 of those turned away as single-product or measuring-method studies). With the 1,309 papers
+the first pass screened and did not read, 1,916 were queued, ordered syntheses first (`order_refresh.py`).
+**The six-batch monthly cap is gone** (maintainer; it was an agent's precaution): a month reads its whole queue, stops at
+850 MB of site, and ends with Tier B pruning. The scheduled task says the same.
+
+- `j-ref202612-3` (syntheses): 92 ingested, 5 rejected for invalid extractions; 379 claims, 20 designs, 17 products,
+  71 strategies. Three load-bearing failures settled.
+
 ## 2026-12-23 · Published pooled estimates side by side; the rest of the HCI queue turned away
 
 - **`pooled-estimates.md`** (maintainer: "try the pooled estimates update") replaces the "Toward pooled estimates" note in

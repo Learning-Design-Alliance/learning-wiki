@@ -142,3 +142,4 @@ A meta-analysis of 31 experiments and quasi-experiments (2,049 children) in whic
 - [Children assessed with the 4–5-year-old PELI book version scored significantly higher, by 41.26 points, than children administered the 3–4-year-old version](older-book-version-higher-peli-scores.md) — related
 - [A school-based SBR intervention with free books and parent information significantly increases shared book reading frequency](rct-sbr-frequency-increase-8-percentage-points.md) — related
 - [Dialogic reading styles significantly increase children's word learning from shared storybook reading relative to non-dialogic styles](dialogic-reading-style-moderates-word-learning.md) — related
+- [Dialogic reading with a conversational agent replicates adult dialogic reading benefits in typically developing children aged 3 to 6](agent-dialogic-reading-replicates-adult-benefits.md) — a narrower finding that bears on this claim

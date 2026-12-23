@@ -51,6 +51,7 @@ The review's concluding recommendation is that "Longitudinal, culturally grounde
 - [Researchers developing technology integration surveys should explicitly define TI, ground instruments in theory, and report validity and reliability information.](recommendations-ti-survey-development.md)
 - [Research agenda: develop an existential hope scale, then test the framework with SEM and network analysis in longitudinal designs](existential-hope-research-agenda.md)
 - [Use validated context-specific resilience measures to identify students vulnerable to early dropout and target support](measure-academic-resilience-to-support-at-risk-students.md)
+- [Develop and validate an HPE-specific teacher engagement framework grounded in established psychological causal models rather than a single unified model](hpe-specific-teacher-engagement-framework-strategy.md)
 
 ## Examples
 -

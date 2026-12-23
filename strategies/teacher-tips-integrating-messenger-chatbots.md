@@ -44,7 +44,8 @@ The article's findings "provide tips for teachers to integrate chatbots into cla
 - [Messenger educational chatbots sit between Satow Levels 1 and 4, with all top ten using quizzes or Q&A modules](../claims/messenger-chatbots-satow-levels-1-to-4.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Strengthen the teacher's role as a guide supporting children and adolescents in their relationships with chatbots](teacher-guide-in-bot-relationships-strategy.md)
 
 ## Examples
 -

@@ -55,6 +55,7 @@ The evaluation's development recommendation for PAL: address inconsistent delive
 - [Support Head Start teachers with manualized enrichment curricula plus weekly mentoring to raise implementation fidelity of research-based practices](manualized-curriculum-with-weekly-mentoring-fidelity-strategy.md)
 - [Prepare scale-up readiness supports: cost tools, materials, training, technical assistance, fidelity monitoring, and recruitment systems](scaleup-readiness-supports-strategy.md)
 - [Train classroom teachers through group-matched virtual courses plus weekly in-school monitoring before PAL and PAB delivery](erguer-teacher-training-virtual-courses.md)
+- [Structure reverse mentoring programmes with participant matching, orientation, mentor preparation, defined objectives and organisational support](reverse-mentoring-implementation-supports-strategy.md)
 
 ## Examples
 -

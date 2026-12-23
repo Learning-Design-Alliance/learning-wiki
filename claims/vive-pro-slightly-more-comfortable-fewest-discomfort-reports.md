@@ -50,3 +50,4 @@ Multi-user questionnaire study (27 users) on three HMDs; participants reported V
 - [The Samsung Odyssey+ showed the least heat development inside the HMD among the three finalist devices](odyssey-plus-least-heat-development.md) — related
 - [Approximately one quarter of XR-group participants reported cybersickness complaints](xr-cybersickness-complaints.md) — related
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
+- [Device-specific patterns: HTC users more frequently reported physical discomfort while Oculus users more frequently encountered technical glitches](htc-oculus-device-specific-vr-discomfort-glitches.md) — related

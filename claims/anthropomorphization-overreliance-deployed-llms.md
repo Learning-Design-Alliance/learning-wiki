@@ -52,3 +52,5 @@ The review's discussion of harms arising from human-computer interaction at the 
 - [Anthropomorphic language about AIED tools misleads people into overestimating what the tools can do](anthropomorphic-language-misleads-about-aied.md) — related
 - [Intensive LLM use in educational contexts may lead to an accumulation of cognitive debt that weakens critical thinking and epistemic ownership](llm-cognitive-debt-weakens-critical-thinking.md) — related
 - [Some GenAI tools can inhibit productive struggle by reducing cognitive effort (metacognitive laziness)](genai-metacognitive-laziness.md) — related
+- [Human-like AI features risk over-reliance and reduced critical thinking because students may misjudge the AI as emotionally intelligent](anthropomorphic-ai-overreliance-reduced-critical-thinking.md) — a narrower finding that bears on this claim
+- [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — reports the opposite

@@ -42,6 +42,7 @@ The article's ethics section recommends a microethical implementation for the sp
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Train teachers in prompt engineering, evaluating AI-generated responses, ethical and privacy considerations, and integrating AI outputs into pedagogical decision-making](teacher-training-ai-tools-prompt-evaluation-ethics.md)
 - [Use audio-only recording (with transcription) for privacy-preserving automated discourse assessment](audio-only-privacy-preserving-discourse-assessment.md)
+- [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 
 ## Examples
 -

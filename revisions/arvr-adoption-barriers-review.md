@@ -1,0 +1,9 @@
+---
+type: revisions
+page: ../claims/arvr-adoption-barriers-review.md
+---
+
+# Revision history: [claims/arvr-adoption-barriers-review](../claims/arvr-adoption-barriers-review.md)
+
+### 2026-12-23 · ingest · process:wiki-ingest
+Ingested from oa-w7250224419 (Post-2022 Developments in Augmented and Virtual Reality for Human–Computer Interaction: An Integrative Review of Immersive Computing Applications) via eval_harness.py + ingest_extractions.py

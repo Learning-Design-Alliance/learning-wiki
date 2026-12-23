@@ -71,3 +71,4 @@ Random-effects meta-analysis reporting heterogeneity statistics: I2 ranges from 
 - [STEM-based interventions show a positive pooled effect on soft skills development (Hedges' g = 0.813)](stem-meta-analysis-pooled-effect-soft-skills.md) — related
 - [Effect sizes vary substantially across studies of STEM-based soft-skills interventions (Q = 23.865, I2 = 62%)](stem-soft-skills-meta-heterogeneity.md) — related
 - [Effect estimates for non-cognitive skill interventions are highly heterogeneous, with 95% prediction intervals spanning negative, null and positive effects](noncognitive-effects-heterogeneous-prediction-intervals.md) — related
+- [Effects of blended learning on test performance are highly heterogeneous, with the prediction interval crossing the null](blended-learning-performance-heterogeneity-prediction-interval.md) — a narrower finding that bears on this claim

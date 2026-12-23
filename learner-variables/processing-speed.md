@@ -13,7 +13,7 @@ generated:
 # Processing Speed
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 150 claims (87 show a difference, 40 mixed, 23 no difference) · 110 studies (54 causal, 34 associational, 14 quant-synthesis, 5 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 40 of 110 report an effect size · 147 claims rest on one study
+> **Evidence** · 152 claims (89 show a difference, 40 mixed, 23 no difference) · 112 studies (54 causal, 34 associational, 15 quant-synthesis, 6 review, 2 qualitative, 1 theoretical), `q1`–`q4` · 40 of 112 report an effect size · 149 claims rest on one study
 
 ## Description
 Processing speed (the LVN calls it speed of processing) is how quickly a learner perceives and processes information and formulates a response. Reading and mathematics both require it constantly: a reader takes in letters, words, punctuation and layout, a mathematics learner numbers, shapes and symbols, and each has to choose and apply the right skills fast enough to keep the whole task in view. It grows quickly in the early years and keeps improving through adolescence, may dip during puberty, and declines with age in older adults. It is measured with timed tasks, such as pattern-matching and cancellation subtests of cognitive batteries and rapid automatised naming, though naming tasks also draw on vocabulary. It is related to [working memory](working-memory.md), since faster processing lets more be rehearsed and held, and to fluid reasoning in [general cognitive ability](general-cognitive-ability.md). Slow processing is also reported in learners with hearing loss and with dyslexia, which overlaps [learning disabilities](learning-disabilities.md).
@@ -190,6 +190,8 @@ Processing speed (the LVN calls it speed of processing) is how quickly a learner
 - [Multivariate logistic regression showed the 360° VR video module was independently and positively associated with a 10th-minute reaction time of ≥3.6 seconds and a Milestone level of ≥3, but prolonged reaction time was not related to the higher Milestone level](../claims/vr-module-regression-milestone-reaction-time.md) [~M] — learners who differ on it differ in outcomes
 - [Secondary-task reaction time at the 10th minute was significantly higher in the 360° VR video group than in the 2D video group](../claims/vr-video-prolonged-secondary-task-reaction-time.md) [+M] — measured as an outcome of the instruction studied
 - [The composite improvement is driven primarily by a large effect on the CAVIR psychomotor (processing) speed subtest](../claims/vr-training-effect-driven-by-processing-speed.md) [+M] — measured as an outcome of the instruction studied
+- [Higher cognitive load consistently impairs processing speed, coordination, and neural efficiency in older adults in virtual and simulated environments](../claims/higher-cognitive-load-impairs-cognitive-motor-performance.md) [+M] — measured as an outcome of the instruction studied
+- [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](../claims/ran-fluency-pa-accuracy-task-moderation.md) [+M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Woodcock-Johnson Tests of Cognitive Abilities** (Schrank, Mather, & McGrew, 2014): includes number-pattern matching, pair cancellation and letter-pattern matching subtests of processing speed.

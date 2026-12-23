@@ -55,3 +55,5 @@ RCT randomizing 20 anesthesia post-graduate trainees to simulation teaching or d
 - [High-fidelity simulation improves skill acquisition and retention compared with traditional training methods](high-fidelity-sim-improves-skill-acquisition.md) — a broader claim this one bears on
 - [Replacing traditional seminars with standardized-patient training does not compromise factual knowledge as measured by written examination](standardized-patients-no-written-exam-difference.md) — related
 - [On the global rating scale, all intervention groups except the control improved significantly, and both multimedia-based groups outgained the practical training group](global-rating-scale-multimedia-groups-outgain-practical.md) — related
+- [Limited evidence suggests 3D model simulation training may transfer to clinical outcomes such as reduced cross-clamp and cardiopulmonary bypass time](3d-simulation-clinical-outcome-transfer-cross-clamp.md) — related
+- [Simulation-based team training improved clinical performance in 6 of 12 controlled studies, with improvements in secondary outcomes in three more](sbtt-clinical-performance-six-of-twelve.md) — a broader claim this one bears on

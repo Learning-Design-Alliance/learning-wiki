@@ -44,6 +44,7 @@ The review recommends using its unified analytical perspective as an evidence-ba
 - [Pursue inclusive digital strategies, educator professional development, and ethical AI governance for AI in adult education](inclusive-digital-strategies-ai-adult-education-policy.md)
 - [Preparing preservice teachers to implement AI-powered personalized learning in special education through professional development in technical and pedagogical expertise](preservice-teacher-ai-ppl-professional-development.md)
 - [Pursue theory-inscribed customization that embeds pedagogical principles into AI system architecture](theory-inscribed-customization-ai-writing.md)
+- [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
 
 ## Examples
 -

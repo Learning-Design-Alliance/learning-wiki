@@ -66,3 +66,4 @@ The review's synthesis of partnership-engagement studies reports that existing i
 ## Related Claims
 - [Comparing CALD students to a non-CALD reference group on a scale developed in that reference population raises fundamental validity issues under a critical lens](cald-reference-population-validity-issue.md) — related
 - [Cross-cultural measurement problems may bias psychosocial instruments translated across cultures](cross-cultural-measurement-bias-in-translated-psychosocial-instruments.md) — related
+- [Direct evidence linking teacher engagement to improved student outcomes in HPE remains limited](limited-direct-evidence-teacher-engagement-student-outcomes.md) — related

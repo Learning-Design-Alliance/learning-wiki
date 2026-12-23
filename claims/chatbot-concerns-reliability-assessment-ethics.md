@@ -76,3 +76,4 @@ Narrative synthesis in the concerns section of the review. The review reports ch
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Assessment across five prespecified AI-concern domains identifies no major concerns except student-reported preparation time burden](custom-gpt-concern-domains-time-burden.md) — a narrower finding that bears on this claim
+- [Included EFL chatbot studies raise ethical concerns about data privacy, algorithmic bias, and digital equity](ai-chatbot-efl-ethical-concerns-privacy-bias-equity.md) — related

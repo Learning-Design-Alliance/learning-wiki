@@ -81,3 +81,4 @@ Thematic-analysis finding on role expansion: participants questioned the legitim
 - [Students proposed new assessment traits for an AI-rich future, with efficacy in using AI the most frequently mentioned](new-assessment-traits-ai-adoption-pbl.md) — related
 - [Chatbot-assisted classroom debates helped students anticipate counterarguments, producing more organized arguments and higher motivation](chatbot-assisted-debate-argumentation.md) — related
 - [Nurses across all levels envision a \"Socratic AI\" that questions and prompts rather than provides answers, with personalized pre-assessment and dynamic feedback loops](socratic-ai-nurse-preferences.md) — related
+- [The article predicts a considerable expansion of chatbots' role in education in the years ahead](chatbot-role-expansion-prediction.md) — related

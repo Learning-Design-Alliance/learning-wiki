@@ -82,3 +82,4 @@ This is the protocol's discussion-section synthesis (authors' interpretation) of
 - [The evidence for PBL plus skeletal simulation is preliminary: single-center, short-term, with unvalidated self-designed scales](pbl-skeletal-simulation-evidence-preliminary-limits.md) — a narrower finding that bears on this claim
 - [Frequent clinical practice, refresher sessions and structured longitudinal training are associated with better ultrasound skill retention](reinforcement-associated-with-retention.md) — a narrower finding that bears on this claim
 - [Enhanced supervision and longitudinal formats improved POCUS technical skills, autonomy, and long-term retention](pocus-training-intensity-supervision-drive-outcomes.md) — a narrower finding that bears on this claim
+- [Long-term evidence of VR intervention effectiveness remains scarce, with novelty effects and insufficient durations as named gaps](vr-long-term-evidence-scarce.md) — a narrower finding that bears on this claim

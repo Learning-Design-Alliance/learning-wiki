@@ -50,6 +50,7 @@ The article's recommendation for district leaders rolling out new tools: "pair n
 - [Use pragmatic implementation and dissemination strategies to boost e-learning usage and sustainability](pragmatic-rlo-implementation-strategies.md)
 - [Use in-class demonstrations and targeted guides to support adoption of new tools](in-class-demos-targeted-guides-tool-adoption.md)
 - [Roll out PBP training and skill verification organization-wide and evaluate impact on real-world safety events](pbp-organization-wide-rollout-strategy.md)
+- [Implementation recommendations: teacher training in prompt design, syllabus use rules, gradual topic-by-topic rollout, and combined traditional controls](gradual-chatbot-implementation-recommendations.md)
 
 ## Examples
 -

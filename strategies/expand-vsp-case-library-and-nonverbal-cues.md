@@ -71,6 +71,7 @@ The authors' forward-looking recommendations for strengthening VSP-based psychia
 - [Combine VSP for daily practice with traditional SP for periodic assessment and empathy cultivation](vsp-daily-practice-sp-periodic-assessment.md)
 - [Teach cultural conversational protocols through immersive virtual human interaction with interactive feedback, assessed by enactment before videos of real people](virtual-human-interactive-feedback-cultural-training-strategy.md)
 - [Next step: add interaction with the trained tool inside the virtual environment and link it to the ongoing story](add-in-vr-tool-interaction-to-story-training.md)
+- [Enrich 360-degree video simulation with pop-up quizzes, virtual patients for consent role play, and haptic pairing with a mechanical endoscopy model](enrich-360-video-simulation-quizzes-virtual-patients-haptics.md)
 
 ## Examples
 -

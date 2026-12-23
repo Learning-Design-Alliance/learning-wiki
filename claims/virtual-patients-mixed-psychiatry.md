@@ -152,3 +152,4 @@ Uncontrolled before-after study (RT-SIM) with 32 psychiatry residents completing
 - [AI-assisted platform training was followed by a substantial pre-to-post diagnostic score gain in the experimental resident group (P = 0.002, Cohen’s d=-1.44)](ai-platform-breast-ultrasound-experimental-gain.md) — related
 - [Structured education with hands-on practice outperformed no training and theory-only instruction](hands-on-pocus-practice-beats-theory-only.md) — related
 - [TBL shows mixed results against other active learning methods: no difference versus standardized patients, better short-term gains than seminars, but task-based learning outperformed TBL on clinical evaluation](tbl-iran-mixed-vs-other-active-methods.md) — related
+- [VR-assisted peritoneal dialysis exchange training improves PD exchange step performance and is preferred by patients over standard instruction](vr-pd-exchange-training-improves-performance.md) — related

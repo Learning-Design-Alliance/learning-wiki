@@ -52,3 +52,4 @@ Design-experience report from Section 4.1. The authors built a larger (9:1) scal
 - [Students sometimes perceived the Arduino lab work as extra work tangential to the course syllabus and their careers](arduino-lab-perceived-as-extra-work.md) — related
 - [Lecture-demonstration predictions prompted gut-feeling reasoning: students had more difficulty reconciling force-field perpendicularity with real setups than with equations](lecture-demo-prediction-gut-feeling.md) — related
 - [Students with low prior microcontroller experience reported feeling confident to use the microcontroller in other projects after the lab course](self-reported-confidence-microcontroller-after-lab-course.md) — related
+- [Adaptive laboratory equipment such as 3D models and speech-activated gadgets greatly enhances self-directed learning among students with visual impairments](adaptive-lab-equipment-enhances-self-directed-learning.md) — a broader claim this one bears on

@@ -56,3 +56,4 @@ This is the review's cross-study synthesis of the 22 included empirical studies,
 - [PBL is reported to improve specific EFL language skills, including vocabulary, speaking, persuasive writing, and reading comprehension](pbl-improves-efl-language-skills.md) — related
 - [Flipped instruction is most effective for writing outcomes and least conclusively effective for vocabulary/grammar outcomes](flipped-instruction-writing-speaking-strongest.md) — related
 - [Vocabulary acquisition and speaking are the most common VR language targets; VR facilitates initial vocabulary learning but shows less evidence of long-term retention](vr-vocabulary-acquisition-most-common-target.md) — related
+- [AI chatbot use in EFL contexts is associated with improvements in vocabulary acquisition, grammar mastery, and writing fluency](ai-chatbots-improve-vocabulary-grammar-writing-efl.md) — related

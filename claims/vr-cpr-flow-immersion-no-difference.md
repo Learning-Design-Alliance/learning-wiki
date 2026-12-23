@@ -47,3 +47,4 @@ The RCT measured class engagement with the modified Short Flow Scale. "a higher,
 ## Related Claims
 - [Intervention-group participants rated the game positively on experience and usability (SUS total 71.5, SD=5.92; high positive affect, flow and immersion; PAESIS α=0.74)](reverie-user-experience-sus-geq-paesis.md) — related
 - [Classical CPR training produces higher self-assessed CPR competence and teaching-effectiveness ratings despite worse objective performance](classical-cpr-training-overestimates-self-confidence.md) — related
+- [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — related

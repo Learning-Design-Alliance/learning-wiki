@@ -148,3 +148,4 @@ The founding cognitive load paper. It argues that conventional problem solving b
 - [The expertise reversal effect extends beyond the redundancy principle to other cognitive-load design principles, with direction depending on the principle](expertise-reversal-generalizes-across-principles.md) — related
 - [A developmental interaction effect driven by intrinsic cognitive load emerged between grade level and multimedia-integrated instruction on immediate retrieval scores](developmental-interaction-intrinsic-load-multimedia.md) — related
 - [Cognitive load effects are only obtainable when intrinsic cognitive load is high (the element interactivity effect)](element-interactivity-effect-gates-load-effects.md) — related
+- [VR shows substantial but mixed cognitive effects, with non-significant results when instructional design fails to manage task complexity or cognitive load](vr-cognitive-effects-mixed-under-poor-design.md) — related

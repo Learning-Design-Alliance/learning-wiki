@@ -50,6 +50,7 @@ The review concludes that despite advantages of AI-based technologies, "Successf
 - [Future directions for equitable AI-driven education: privacy, digital divide, and adoption through training and support](equitable-aied-future-directions-strategy.md)
 - [Institutional recommendations: continuous teacher training, robust technology infrastructure and digital literacy as a priority](continuous-teacher-digital-training-recommendations-unasam.md)
 - [Three-priority policy agenda for equitable AI adoption in LMICs: foundational infrastructure investment, sustained teacher training, and clear governance frameworks](three-priority-lmic-ai-policy-agenda.md)
+- [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
 
 ## Examples
 -

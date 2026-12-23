@@ -68,3 +68,5 @@ Stepped-wedge cluster randomized trial at Mulago National Referral Hospital, Uga
 - [The education effect was driven by reductions in non-administration for reasons other than patient refusal](education-reduced-non-administration-for-other-reasons.md) — related
 - [Low-dose high-frequency onsite clinical mentorship in EmONC improved referral and breech delivery outcomes in a rural Kenyan hospital](ldhf-clinical-mentorship-improved-emonc-outcomes-kenya.md) — reports the opposite
 - [Adverse event rates do not differ significantly between simulator and control training groups](bct-simulator-no-adverse-event-difference.md) — related
+- [Reported benefits of simulation-based team training are more frequent in district or lower-resource hospital settings, while brief one-off interventions show fewer measurable effects](sbtt-benefits-context-and-dose-dependent.md) — related
+- [Simulation-based team training improved morbidity outcomes in 3 of 8 controlled studies](sbtt-morbidity-three-of-eight-improved.md) — related

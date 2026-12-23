@@ -73,3 +73,4 @@ Pre/post survey analysis (S-DSS, BRIEF-A, LASSI) in a self-selected quasi-experi
 - [ACCESS produces a small improvement in self-reported well-being relative to delayed treatment among college students with ADHD](access-improves-well-being.md) — related
 - [ACCESS does not improve self-reported interpersonal functioning relative to delayed treatment among college students with ADHD](access-no-interpersonal-gains.md) — related
 - The time management intervention did not improve self-reported time management skills relative to control in skill-bucket analyses — related
+- [Executive/life coaching improved stress management self-efficacy and resilience in first-year medical students with high adherence and no adverse events](executive-life-coaching-stress-resilience.md) — related

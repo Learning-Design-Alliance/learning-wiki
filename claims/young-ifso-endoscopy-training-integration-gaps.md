@@ -54,3 +54,4 @@ Cross-sectional online survey of 273 Young-IFSO members (surgeons aged ≤45) fr
 - [Only 7.9% of Italian surgical residents report receiving formal communication training during residency, despite 91% rating it as crucial](surgical-residents-formal-communication-training-gap.md) — related
 - [About 90% of surveyed surgeons consider emergency surgery an indispensable basic skill, yet fewer than 30% report sufficient learning opportunities in everyday clinical practice](emergency-surgery-core-competence-but-few-learning-opportunities.md) — related
 - [Half of surveyed residents received no specialized GBT examination and 43% no formal GBT courses during residency training](gbt-training-assessment-curriculum-gaps.md) — related
+- [Fire-safety training access among Dubai and Sharjah residents is structurally unequal and employer-dependent, with 37.58% never having received training](fire-safety-training-access-unequal-employer-dependent.md) — related

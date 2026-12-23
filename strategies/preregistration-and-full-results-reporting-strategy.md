@@ -42,6 +42,7 @@ The article recommends open-science practices as concrete remedies for the repli
 - [Adopt open science practices—data and code sharing, pre-registration, and Registered Reports—to improve reproducibility and replicability](open-science-preregistration-reproducibility.md)
 - [Share all study materials on open repositories to enhance reproducibility and transparency](share-study-materials-open-repositories.md)
 - [Education journal editors adopt staged TOP-aligned transparency policies, enforced with the TOP Statement](editor-staged-top-policy-adoption-strategy.md)
+- [Preregistration, open data, and multimethod bias diagnostics as metascientific safeguards in education research syntheses](preregistration-open-data-multimethod-bias-diagnostics-strategy.md)
 
 ## Examples
 -

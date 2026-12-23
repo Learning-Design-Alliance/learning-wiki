@@ -52,3 +52,4 @@ Authors' interpretation from the Discussion of the randomized study: without beh
 - [The authors recommend longer-term use of integrated STEM education and process-oriented assessment to clarify its effects on achievement](longer-term-integrated-stem-process-oriented-assessment-recommendation.md) — related
 - [Students' impressions of what improves their learning may not align with actual learning outcomes](student-perceptions-misalign-with-actual-learning.md) — related
 - [Behavioral marker systems offer greater objectivity than self-report but are more resource intensive](behavioral-marker-systems-objective-but-costly.md) — related
+- [Triangulating presence measurement across sentiment analysis, physiological, and behavioral methods is recommended over questionnaires alone](presence-measurement-triangulation.md) — related

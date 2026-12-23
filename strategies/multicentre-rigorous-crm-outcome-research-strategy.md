@@ -47,6 +47,8 @@ The review's forward-looking research recommendations: moving forward, "larger s
 - [Strengthen CRM training evaluation through multi-level, multicentre, multispecialty and longitudinal studies with standardised measures](crm-evaluation-robust-multicentre-longitudinal-strategy.md)
 - [Embed simulation within competency-based curricula with validated assessments and patient-level outcomes in adequately powered multicentre trials](ir-simulation-curriculum-integration-recommendation.md)
 - [Future translational simulation initiatives should adopt standardised nomenclature, address routine perioperative care, and embed within quality and safety structures](ts-future-standardisation-routine-care.md)
+- [Prioritise standardised evaluation methods, cost-effectiveness analysis and resource-constrained contexts in future IVR education research](ivr-research-priorities-standardised-evaluation-lmic.md)
+- [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
 
 ## Examples
 -

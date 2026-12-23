@@ -73,3 +73,4 @@ Review synthesis of generation-task performance. Codex generated sensible novel 
 - [An LLM-based AI Evaluator agrees with expert human raters on collaboration transcripts at a level similar to inter-expert agreement](llm-evaluator-agreement-matches-expert-raters.md) — related
 - [Human Graders of Open-Ended Work Agree With Each Other Less Than Treating One Grade as Ground Truth Implies](human-graders-agree-less-than-single-grade-ground-truth-implies.md) — related
 - [LLM marking agrees with human markers on only about half of graded Physics answers, and assigns higher, less variable normalized scores than humans](llm-marking-concordance-with-humans-about-half.md) — reports the opposite
+- [LLM-generated scores show moderate agreement (pooled QWK = .572) with human ratings on TOEFL11 essays](pooled-qwk-0572-toefl11-llm-aes.md) — related

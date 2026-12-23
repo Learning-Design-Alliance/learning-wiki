@@ -119,3 +119,4 @@ Observation from the WBA transcripts (e.g. a developmental psychology question i
 - [LLMs such as GPT-4 generate citations that do not exist or are irrelevant to the topic, per studies the article cites](llms-generate-nonexistent-or-irrelevant-citations.md) — possibly the same claim (merge candidate)
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Lay readers overtrust fluent AI-generated medical text, rating it as accurate as physicians' own responses](lay-readers-overtrust-fluent-ai-medical-text.md) — related
+- [Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers](spontaneous-chatbot-use-reduces-independent-activity.md) — related

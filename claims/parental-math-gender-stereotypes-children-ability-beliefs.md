@@ -51,3 +51,4 @@ Narrative review of studies of parental beliefs, citing Eccles & Jacobs, Frome &
 - [Endorsement of brilliance-oriented FABs predicts lower self-efficacy among stigmatized students in brilliance-oriented contexts](brilliance-contexts-lower-self-efficacy.md) — related
 - [Brilliance stereotypes associating brilliance with boys, higher-SES, and White children emerge by age 6](brilliance-stereotypes-emerge-by-age-six.md) — related
 - [Teachers' gender stereotypes about math predict differential expectations, and the more a teacher stereotypes math as male, the more students endorse that stereotype](teacher-math-gender-stereotypes-student-endorsement.md) — related
+- [Black parents hold lower academic aspirations and expectations for sons than daughters, with decreased self-aspirations among Black males as a possible consequence](black-parents-lower-aspirations-for-sons.md) — related

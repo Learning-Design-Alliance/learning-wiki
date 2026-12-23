@@ -66,3 +66,4 @@ Review of side effects across included studies. In Chao et al, 23% of students r
 ## Related Claims
 - [IVR teaching produced learning outcomes similar to other teaching methods in undergraduate health care students, with 60% of studies showing no difference](ivr-learning-outcomes-similar-to-other-methods.md) — related
 - [VR use in anatomy learning can cause adverse effects and disorientation for some learners](vr-anatomy-adverse-effects-cybersickness.md) — related
+- [IVR in undergraduate health sciences education has been applied across procedural training, anatomy learning, clinical reasoning, patient care and interprofessional education, mostly in nursing, radiography and medicine](ivr-applications-range-health-sciences-education.md) — a broader claim this one bears on

@@ -68,6 +68,7 @@ The report recommends treating infrastructure investment as inseparable from tec
 - [Three-priority policy agenda for equitable AI adoption in LMICs: foundational infrastructure investment, sustained teacher training, and clear governance frameworks](three-priority-lmic-ai-policy-agenda.md)
 - [Centralize low-volume, high-complexity procedures and build expertise networks to sustain shared retraining infrastructure](centralization-expertise-networks-skill-maintenance.md)
 - [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
+- [Begin with lower-cost immersive formats such as 360-degree video before investing in fully immersive VR, especially in rural and under-resourced institutes](start-360-degree-video-before-full-vr-rural-institutes.md)
 
 ## Examples
 -

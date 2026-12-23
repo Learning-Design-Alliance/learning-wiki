@@ -54,3 +54,4 @@ Thematic analysis of open-ended questions from the 26 autistic students on suppo
 - [Youth with an IEP are more likely than youth without an IEP to struggle academically, yet less likely to receive some forms of school-based support](iep-youth-academic-struggle-less-support.md) — related
 - [Very preterm children receive significantly more school support services than full-term controls, even when educational abilities are age appropriate](very-preterm-more-support-services.md) — related
 - [Most disabled respondents had not sought accommodations, and only 5% reported receiving full accommodations](low-accommodation-access-physics.md) — related
+- [Even in developed education systems, support for students with disabilities in music higher education remains fragmented and compensatory, many impairments are hidden, and academic accommodations encounter ableism](music-he-disability-support-fragmented-compensatory-ableism.md) — related

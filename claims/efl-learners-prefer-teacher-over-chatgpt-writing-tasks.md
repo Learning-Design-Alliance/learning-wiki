@@ -49,3 +49,4 @@ The review summarizes the cited case study [29], which concluded ChatGPT "can su
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — related
 - [Interviewees reported ChatGPT supported CSL academic writing through error correction and by inspiring ideas and refining expression](chatgpt-dual-feedback-error-correction-idea-inspiration.md) — related
 - [Structured AI-supported writing instruction produced a large posttest writing proficiency advantage over traditional instruction in Saudi EFL undergraduates](structured-ai-workflow-writing-gains-efl.md) — related
+- [L2 learners use ChatGPT more during planning and idea generation than during grammar and text editing in writing tasks, per Hwang et al. (2025)](chatgpt-writing-stage-use-planning-over-editing.md) — related

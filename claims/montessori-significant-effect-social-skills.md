@@ -52,3 +52,4 @@ Three-level multilevel meta-analysis of 64 social skills effect sizes from 14 st
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's social problem-solving skills](montessori-social-skills-training-improves-social-problem-solving.md) — related
 - [Montessori method supported by a Social Skills Training Program improves kindergarten children's skills of understanding feelings](montessori-social-skills-training-improves-understanding-feelings.md) — related
 - [Experimental-group post-test and six-week follow-up scores on both tests showed no significant difference six weeks after the program ended](montessori-social-skills-gains-maintained-six-weeks.md) — related
+- [Exploratory analysis finds slightly lower outcome dispersion in Montessori groups (lnVR = −0.10, p = .036), not greater individualized-learning variability](montessori-outcome-dispersion-exploratory-lower.md) — related

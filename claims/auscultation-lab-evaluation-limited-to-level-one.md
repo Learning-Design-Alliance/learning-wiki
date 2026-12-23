@@ -53,3 +53,4 @@ Authors' stated limitation in the Limitations section: evaluations are based pri
 - [Self-assessed gains are Kirkpatrick level 2 perceptions, not evidence of behavioral change or durable effects](kirkpatrick-level2-limit-self-assessment.md) — related
 - [Self-assessed abilities are uncorrelated with actual performance measures, and Kirkpatrick level 1 is generally not recommended](self-assessment-uncorrelated-with-performance.md) — related
 - [Student evaluations of the cardiac auscultation lab improved after introduction of the auscultation manikin, with more students rating it very or extremely effective by 2018](manikin-lab-improved-student-evaluations.md) — related
+- [Skill retention, nonoperative technical skills, and delayed assessment are rarely evaluated in objective assessment of 3D cardiac model training](rare-evaluation-of-retention-and-nots-3d-cardiac-simulation.md) — related

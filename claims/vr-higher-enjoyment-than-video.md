@@ -80,3 +80,4 @@ MANCOVA in the same randomized experiment (N = 91) using five enjoyment items fr
 - [Learning with the VRAM 3D VR app significantly improved the overall composite of flow experience, learning motivation, learning interaction, self-efficacy, and presence over a two-week quasi-experiment](vram-improves-five-perceived-learning-measures.md) — related
 - [No significant difference in overall quality of experience ratings across VR, 2D, audio, and text environments](no-qoe-difference-across-environments.md) — related
 - [VR simulation produces larger increments in self-efficacy in classroom management than a video viewing task](vr-higher-self-efficacy-than-video-classroom-management.md) — related
+- [Slideshow outperformed immersive VR on science posttest despite higher headset motivation; segmenting the lesson improved scores](immersive-vr-posttest-parong-mayer-2018.md) — related

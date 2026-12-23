@@ -71,3 +71,4 @@ Descriptive moderator comparison of supplemental versus replacing computer use a
 - [Students perceived desktop VE-based simulation as a post-class complement that reinforces, rather than replaces, conventional PowerPoint learning](dvsim-complements-powerpoint-learning.md) — related
 - [Experimental-group students framed AI as a flexible writing scaffold supporting their own composing rather than a substitute for authorship](ai-scaffold-authorship-retained-theme1.md) — related
 - [Residents strongly prefer VR as an adjunct to conventional training rather than a replacement (89% support adjunct use; only 3.4% prefer VR alone)](residents-prefer-vr-as-adjunct.md) — related
+- [Chatbot assistance used in addition to the instructor is associated with moderate increases in student achievement, rather than replacing the instructor's methods](chatbot-assistance-additive-to-instructor.md) — a narrower finding that bears on this claim

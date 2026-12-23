@@ -1,0 +1,70 @@
+---
+type: claim
+title: Coaching interventions improve psychological well-being outcomes including depression, anxiety, and stress in graduate health professions students
+description: Coaching interventions improve psychological well-being outcomes including depression, anxiety, and stress in graduate health professions students
+id: coaching-improves-psychological-wellbeing
+status: review
+generated:
+  by: "process:wiki-ingest"
+  at: 2026-12-23
+evidence_strength: moderate
+newest_evidence: 2025
+sources:
+  - id: donaldson-m-2025
+    resource: "https://doi.org/10.1080/10872981.2025.2581671"
+    title: "Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswold D. (2025). Exploring the impact of academic coaching interventions on student outcomes in graduate healthcare and medical education: a systematic scoping review. Medical Education Online. https://doi.org/10.1080/10872981.2025.2581671"
+    author: Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswold D.
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 3
+  - id: donaldson-m-2025-2
+    resource: "https://doi.org/10.1080/10872981.2025.2581671"
+    title: "Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswold D. (2025). Exploring the impact of academic coaching interventions on student outcomes in graduate healthcare and medical education: a systematic scoping review. Medical Education Online. https://doi.org/10.1080/10872981.2025.2581671"
+    author: Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswold D.
+    q: 2
+    i: "?"
+    kind: review
+    rigour: 3
+---
+
+# Coaching interventions improve psychological well-being outcomes including depression, anxiety, and stress in graduate health professions students
+
+> **Claim** · [All claims](index.md)
+> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
+> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+
+## Subclaims
+`q2 i?` A self-development coaching program reduced depression and anxiety in preclinical medical and dental students. [→ Donaldson M 2025](#donaldson-m-2025)
+`q2 i?` Resource-oriented coaching reduced examination-related stress in medical students. [→ Donaldson M 2025 (2)](#donaldson-m-2025-2)
+
+## Evidence
+
+### Donaldson M 2025
+
+Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswold D. (2025). Exploring the impact of academic coaching interventions on student outcomes in graduate healthcare and medical education: a systematic scoping review. Medical Education Online. https://doi.org/10.1080/10872981.2025.2581671
+
+`q2 · i?` · `review · r3`
+
+The review's narrative summary of two RCTs reports that the self-development coaching program (HBUSS) "positively impacted depression and anxiety but did not significantly affect other measured outcomes" including GPA, self-efficacy, and satisfaction with life.
+
+> "Aboalshamat et al. [9] concluded that the self–development coaching program positively impacted depression and anxiety but did not significantly affect other measured outcomes."
+
+### Donaldson M 2025 (2)
+
+Donaldson M, McBride S, Wilhelm M, Parent-Nichols J, Thomas R, Scanlon E, Griswold D. (2025). Exploring the impact of academic coaching interventions on student outcomes in graduate healthcare and medical education: a systematic scoping review. Medical Education Online. https://doi.org/10.1080/10872981.2025.2581671
+
+`q2 · i?` · `review · r3`
+
+The narrative summary of the second RCT reports the resource-oriented coaching program "effectively reduced examination–related stress" while showing no differences in self-rated general health or HADS-D mental health measures.
+
+> "Kötter and Niebuhr [17] discovered that the resource–oriented coaching program effectively reduced examination–related stress but did not significantly influence general health or mental well–being."
+
+## Discussion
+
+
+## Related Claims
+- [Coaching programs report high satisfaction, belonging, and other positive outcomes across health professions cohorts](coaching-high-satisfaction-belonging.md) — related
+- [Cognitive-only coaching increased deep and achieving learning approaches, academic self-concept, and reduced test anxiety and anxiety/depression, but academic performance declined relative to control; behavioural-only coaching decreased test anxiety and increased academic performance with no other effects.](cognitive-versus-behavioural-coaching-differential-effects.md) — related
+- [School-based PSC programs improve students' self-esteem, relationships, school performance and reduce stress, anxiety, depression, bullying and violence compared to controls](psc-programs-improve-mental-health-and-school-outcomes.md) — related
+- [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related

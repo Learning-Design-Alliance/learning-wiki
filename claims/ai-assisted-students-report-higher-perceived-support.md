@@ -49,3 +49,4 @@ Perceived-support comparison reported in section 3.4: the pattern reversed for s
 - [Graduate students rated AI-generated weekly readings as effective preparation, with 75% agreeing they learned more than in a comparable course without AI assistance](ai-generated-readings-positive-perceived-value-graduate-course.md) — related
 - [Self-evaluation favored the traditionally taught control group while confidence favored the AI-assisted experimental group](self-evaluation-and-confidence-mixed-pattern-ai-versus-traditional.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher engagement than students learning with AI assistants](traditional-lecture-students-show-higher-engagement.md) — related
+- [Instructor-designed AI showed no statistically significant effect on student satisfaction measured by course evaluations](no-satisfaction-effect-instructor-ai.md) — related

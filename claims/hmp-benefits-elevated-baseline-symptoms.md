@@ -53,3 +53,4 @@ Exploratory (not preregistered) subsample mixed effects models on participants w
 - [A five-week P4C intervention lowered anxiety symptoms in elementary students compared to a wait-list control group](p4c-decreased-anxiety-elementary-cluster-trial.md) — related
 - [Both intervention and control groups showed significant within-group reductions in depression, anxiety, and stress over follow-ups, with larger effects in the intervention group](within-group-das-reductions-both-groups.md) — related
 - [Prevention effects on depression and anxiety symptoms persist at reduced magnitude up to 12-month follow-up](prevention-effects-persist-12-month-followup.md) — related
+- [VR benefits for hemodialysis pain and anxiety are concentrated among patients with higher baseline symptoms, with smaller benefits or occasional worsening among low-baseline patients](vr-baseline-symptom-moderation-hemodialysis.md) — related

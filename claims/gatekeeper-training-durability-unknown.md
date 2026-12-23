@@ -52,3 +52,4 @@ This is the authors' own stated limitation in the Discussion of the controlled s
 - [Confidence gains after brief RaT workshops do not automatically translate into improved teaching performance](confidence-gains-not-translate-performance.md) — related
 - [Longitudinal, integrated RaT programs produce more durable teaching skill gains than brief stand-alone workshops](longitudinal-rat-programs-durable-gains.md) — related
 - [The gatekeeper training did not improve treatment-promoting social norms more than the attention control](gatekeeper-training-social-norms-null.md) — related
+- [Anxiety was measured only immediately after the intervention in most included studies, so durability of any effect is unknown](anxiety-measured-immediately-post-intervention-only.md) — related

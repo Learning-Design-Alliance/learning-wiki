@@ -53,3 +53,4 @@ The review's synthesis of qualitative studies of children's adaptive behavior (M
 - [Inclusive, family-focused co-curricular events deepened relationships between educators and parents](family-focused-co-curricular-events-relationships.md) — related
 - [Attending to affect in co-design supports community formation and cross-scale transfer](attending-to-affect-in-co-design-supports-community-and-cross-scale-transfer.md) — related
 - [Virtual meeting options gave parents more flexible scheduling opportunities to communicate with educators during remote schooling](virtual-meetings-flexible-parent-communication.md) — related
+- [Interaction and teaching quality, rather than external structural conditions, plays the most decisive role in children's learning in ECEC](interaction-quality-decisive-for-ecec-learning.md) — related

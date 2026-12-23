@@ -162,3 +162,4 @@ This meta-analysis updated earlier work (Niemiec, Sikorski, & Walberg) on giving
 - [Learner-paced part-part presentation yielded better transfer than whole-whole presentation in Experiment 2](exp2-part-part-transfer-advantage.md) — a narrower finding that bears on this claim
 - [Learner-paced part-before-whole presentation yielded better transfer than whole-before-part presentation in Experiment 1](exp1-part-whole-transfer-advantage.md) — a narrower finding that bears on this claim
 - [In one trial, mouse-triggered animated demonstrations ('click') produced better auscultation skill than passive pace-control ('watch') and tool-dragging ('drag') modes](click-mode-beats-watch-and-drag-for-abdominal-examination-skills.md) — related
+- [VR shows substantial but mixed cognitive effects, with non-significant results when instructional design fails to manage task complexity or cognitive load](vr-cognitive-effects-mixed-under-poor-design.md) — related

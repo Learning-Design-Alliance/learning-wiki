@@ -179,6 +179,7 @@ This pattern is scoped to regulation attached to subject-matter tasks over a uni
 - [SRL-LMS: a learning management system with a separate SRL training section (goal map tree, spider chart, strategy practices)](../designs/srl-lms-system-du-2025.md)
 - [Staged technology of self-regulation formation moving students from external regulation to autonomous self-regulation](../designs/staged-self-regulation-formation-technology.md)
 - [Three-session module structure with two-week intervals mapped to self-regulation phases](../designs/three-session-two-week-self-regulation-structure.md)
+- [Embed SRL scaffolds inside the XR environment rather than as external questionnaires only](../strategies/in-environment-srl-scaffolds-xr-strategy.md)
 
 ## Key Sources
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)

@@ -56,3 +56,4 @@ Authors' interpretive discussion (type e), not a tested comparison in this study
 - [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — related
 - [Students experience a higher sense of presence in immersive VR than in desktop VR when playing an educational conflict scenario (large effect)](immersive-vr-higher-sense-of-presence-than-desktop.md) — a narrower finding that bears on this claim
 - [VR gameplay significantly enhances nursing students' perceived self-location compared with non-VR gameplay](vr-enhances-perceived-self-location-nursing.md) — related
+- [Desktop VR can be more efficient and less uncomfortable than immersive HMD VR, though HMDs enhance perceived control and immersion](dt-vr-greater-efficiency-less-discomfort-than-hmd.md) — reports the opposite

@@ -94,3 +94,4 @@ Participants stressed enabling conditions: "One person may be capable, but that 
 - [Participants reported increased confidence, readiness and teamwork after completing the SimLab programme](simlab-confidence-teamwork-gains.md) — related
 - [Panelists identified distributed leadership, role clarity, and structured team functioning as a core collaboration domain](smh-collab-leadership-team-functioning-domain.md) — related
 - [Readiness requires reorientation from hospital-based individual clinical care to disaster task logic and organised action](reorientation-hospital-practice-to-disaster-task-functioning.md) — related
+- [Effective educational leadership arises from cultivating ethical dispositions that prioritize the common good, the review reports](ethical-dispositions-leadership-common-good.md) — related

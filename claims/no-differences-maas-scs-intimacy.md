@@ -57,3 +57,4 @@ Null ANCOVA results in the pilot randomized trial (N=104); the discussion states
 - [The CBT-MBSR program significantly increased mindfulness among TVET students relative to waitlist control, continuing to rise at follow-up](cbt-mbsr-increased-mindfulness-tvet.md) — reports the opposite
 - [An SEL program with mindfulness training (MindUP) improved diurnal cortisol slopes and social-emotional, self-concept, and math outcomes versus an active control](mindup-cortisol-randomized-trial.md) — related
 - [Mindfulness training did not increase self-reported mindfulness (CAMS-R) in meditators or controls](mindfulness-training-no-cams-r-change.md) — related
+- [No condition-specific change in self-reported mindfulness (MAAS) across the three formats](genai-dbt-maas-no-group-interaction.md) — related

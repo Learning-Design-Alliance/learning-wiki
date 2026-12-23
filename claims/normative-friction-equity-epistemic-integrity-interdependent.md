@@ -74,3 +74,4 @@ Second component of analytical result 3. The article reports that well-governed 
 - [Effective tutoring behavior emerges from the dynamic interaction of self-, user-, and context-knowledge rather than from isolated knowledge](gsr-knowledge-type-interdependencies.md) — a narrower finding that bears on this claim
 - [Economic, educational, and geopolitical inequalities structure differential access to AI capabilities, reproducing an epistemic hierarchy](differential-ai-access-reproduces-epistemic-hierarchy.md) — related
 - [OER design, use, and research should be intentional and theoretically grounded with focus on quality, pedagogy, differentiation, and equity](oer-work-needs-intentional-theoretical-grounding.md) — related
+- [Integrating pedagogy, accessibility, and analytics in one XR design artifact increases conceptual and organizational adoption overhead](framework-breadth-adoption-overhead-tradeoff.md) — related

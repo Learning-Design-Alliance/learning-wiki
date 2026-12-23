@@ -64,3 +64,4 @@ Null moderator results from three-way interaction Bayesian models (SI Appendix, 
 - [Accommodation effects are moderated by accommodation type but not by grade level, test domain, or assessment source](accommodation-effects-moderated-by-type-not-grade-domain.md) — related
 - [Grade level, instrument type, intervention length, and country did not significantly moderate mathematics game-based learning effects](gbl-math-null-moderators-grade-instrument-length-country.md) — related
 - [The online-in-person exam score correlation did not vary significantly by question type, field of study, course level, exam duration, or enrollment, and score inflation did not reduce it](online-exam-correlation-moderators-null.md) — related
+- [Practical-skills VR effects vary significantly by discipline: medical students g = 0.790 while engineering, science, and agronomy estimates are near zero](discipline-moderates-vr-practical-skills.md) — related

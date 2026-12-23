@@ -50,3 +50,4 @@ In the same RCT's post-intervention skills assessment with the Resusci Junior QC
 - [Feedback-based CPR training is associated with more accurate chest compression performance than standard instruction](feedback-based-cpr-training-improves-compression-performance.md) — a broader claim this one bears on
 - [Real-time feedback systems generally improve CPR quality in simulation-based training, particularly compression rate and depth](real-time-feedback-improves-cpr-quality-simulation.md) — a broader claim this one bears on
 - [CPR knowledge improved significantly in both VR CPR and BLS groups with no significant between-group difference](vr-cpr-knowledge-gains-equal-to-bls.md) — related
+- [VR psychomotor advantages in emergency nursing training are task-specific: large gains for CPR hand positioning but no significant between-group differences for decontamination skills](vr-psychomotor-task-specific-emergency-nursing.md) — possibly the same claim (merge candidate)

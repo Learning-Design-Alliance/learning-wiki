@@ -42,6 +42,7 @@ The review's core method: a mixed-methods systematic review that pools quantitat
 - [Follow guidelines distinguishing joint display development for analysis (process) versus reporting (product) purposes](guidelines-analysis-versus-reporting-joint-displays.md)
 - [Use qualitative interview data from teachers and students to account for quantitative results and derive productive AR implementation strategies](qualitative-interviews-guide-ar-implementation.md)
 - [Searching and quality-assessment strategies for qualitative synthesis: purposive sampling, grey literature, and sensitivity analyses](qualitative-synthesis-searching-quality-strategy.md)
+- [Use Joanna Briggs Institute scoping review methodology, searching databases plus grey literature (Mednar), combining quantitative and qualitative interview data](jbi-scoping-review-vr-athletes-strategy.md)
 
 ## Examples
 -

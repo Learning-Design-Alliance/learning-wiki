@@ -58,3 +58,4 @@ The brief reports subgroup patterns in fall 2021 MAP Growth achievement: decline
 - [A 2021 review series aims to provide a definitive account of the best available evidence on how the COVID-19 pandemic affected America's students academically](pandemic-academic-miss-evidence-review-series.md) — a broader claim this one bears on
 - [The COVID-19 pandemic impacted historically underserved students more severely than their peers](covid-impacted-historically-underserved-students-more-severely.md) — possibly the same claim (merge candidate)
 - [Black, AIAN, and Latinx students made 55-68% of typical math gains and 73-86% of typical reading gains during the pandemic, while Asian American students made 88-100%](bipoc-fraction-of-typical-gains-pandemic.md) — a narrower finding that bears on this claim
+- [The SES–achievement motivation association increased over historical time but declined after the COVID-19 pandemic](ses-motivation-temporal-trend-covid.md) — related

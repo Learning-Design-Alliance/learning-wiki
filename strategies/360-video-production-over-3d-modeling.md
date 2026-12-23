@@ -41,6 +41,7 @@ The article recommends producing VR educational content by recording real proced
 - [Use accessible SV-IVR (360-degree video with cardboard goggles) as a low-cost VR alternative when field visits are impossible](sv-ivr-accessible-alternative-strategy.md)
 - [Design 360° VR learning applications to reduce simulator sickness: high-resolution video, reduced camera movement, and limited session duration](reduce-ss-360vr-design-strategy.md)
 - [Implement 360°-video VFTs with dedicated camera equipment, instructional-design expertise, and adequate design time](vft-360v-implementation-requirements-strategy.md)
+- [Implement 360-degree experiments in a game engine using spheres, directional transition points, and stimulus textures](game-engine-sphere-transition-strategy.md)
 
 ## Examples
 -

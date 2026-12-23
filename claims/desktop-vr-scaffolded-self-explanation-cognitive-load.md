@@ -91,3 +91,4 @@ Bayesian estimation compared germane cognitive load between conditions. No meani
 - [Desktop VR with scaffolded interaction and reflective self-explanation increases self-efficacy compared to traditional instruction](desktop-vr-scaffolded-self-explanation-self-efficacy.md) — related
 - [Combined verbal+visual AI scaffolding lowers intrinsic cognitive load relative to verbal-only scaffolding, but not relative to no scaffolding](qookies-visual-scaffolding-lower-intrinsic-cognitive-load.md) — related
 - [Self-generation with feedback raises intrinsic, extraneous and overall cognitive load and lowers germane load compared to reading](generation-raises-cognitive-load-lowers-germane.md) — related
+- [VR shows substantial but mixed cognitive effects, with non-significant results when instructional design fails to manage task complexity or cognitive load](vr-cognitive-effects-mixed-under-poor-design.md) — a broader claim this one bears on

@@ -50,3 +50,4 @@ Subgroup analysis of the knowledge outcome by degree of immersion: three less-im
 - [Knowledge transfer outcomes show the largest effect sizes of immersive procedural training (g = 1.80), while knowledge gain and retention effects are not significant](ivr-knowledge-transfer-largest-effect.md) — related
 - [VR medical education does not significantly improve knowledge overall (g = 0.29, ns)](vr-education-knowledge-not-significant.md) — related
 - [Most studies comparing HMD-based I-VR with less immersive methods found a significant advantage for I-VR in quantitative learning outcomes](ivr-most-studies-significant-advantage.md) — reports the opposite
+- [Collaborative VR meta-analysis reports a positive effect on learning achievement (g = 0.50), but the intervention bundles collaboration with immersion](collaborative-vr-achievement-positive-g050.md) — related

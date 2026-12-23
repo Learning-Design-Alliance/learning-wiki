@@ -55,3 +55,4 @@ Sub-theme 'VP potential' from the thematic analysis. One student noted "you can 
 - [The article reports that AR-supported experiments offer a safe way to run experiments teacher-guided or independently, addressing risks of hazardous materials and time/material constraints in classroom research](ar-safe-remote-experiments-physics.md) — related
 - [Representative simulators are the safest way to gain repetitions in dynamic decision-making and fault response](simulators-safest-repetitions-dynamic-decisions.md) — related
 - [Digital simulation was described as a way to address limited continuity in clinical placements by enabling time manipulation and virtual follow-ups for longitudinal clinical reasoning](ds-time-manipulation-virtual-follow-ups-longitudinal-reasoning.md) — related
+- [Review finds VR supports social-skills practice for students with autism in safe, predictable, and sensory-controllable environments](vr-safe-social-practice-asd.md) — related

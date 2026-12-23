@@ -78,3 +78,4 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 - [Virtual technologies improved dental education outcomes in a majority of reviewed studies and were positively perceived by participants](vr-improves-dental-education-outcomes-review.md) — reports the opposite
 - [End-of-workshop evaluation scores did not differ between the VR and conventional groups](vr360-workshop-evaluation-no-difference.md) — related
 - [Surveys of FCT knowledge and confidence did not favor the VR-trained group over controls](vr-fct-knowledge-confidence-no-group-advantage.md) — related
+- [Teaching sequence (simulation-first vs. conventional-first) was not associated with self-perceived endoscopy-related competence](endoscopy-sbme-sequence-not-associated-competence.md) — related

@@ -13,7 +13,7 @@ generated:
 # Self-Efficacy
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 433 claims (328 show a difference, 62 mixed, 43 no difference) · 341 studies (122 causal, 105 associational, 38 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 71 of 341 report an effect size · 428 claims rest on one study
+> **Evidence** · 435 claims (330 show a difference, 62 mixed, 43 no difference) · 343 studies (122 causal, 105 associational, 40 review, 29 qualitative, 23 design, 14 quant-synthesis, 9 theoretical), `q1`–`q4` · 71 of 343 report an effect size · 430 claims rest on one study
 
 ## Description
 Self-efficacy is Bandura's term for task-specific confidence: how sure a learner is that they can do what a task requires. It is measured with self-report scales tied to a domain (mathematics self-efficacy, writing self-efficacy, computer self-efficacy). It predicts effort, persistence and achievement, it moderates some instructional effects, and it is itself an outcome that instruction can raise, chiefly through experiences of success, seeing similar others succeed, and specific feedback. It is narrower than [motivation](motivation.md) and distinct from general self-esteem.
@@ -482,6 +482,8 @@ Self-efficacy is Bandura's term for task-specific confidence: how sure a learner
 - [In the explorative analysis, SUD and heart rate correlated negatively with self-efficacy, while speech length and self-esteem showed no significant correlation with self-efficacy](../claims/sud-hr-negative-correlation-self-efficacy-explorative.md) [~W] — learners who differ on it differ in outcomes
 - [Interest, motivation, general self-efficacy, embodiment and self-regulation correlate with transfer-related self-efficacy in IVR teaching](../claims/camil-factors-transfer-self-efficacy.md) [+M] — learners who differ on it differ in outcomes
 - [The study concludes AI chatbots are an effective and innovative learning tool that improves academic outcomes and builds students' confidence in understanding learning materials](../claims/ai-chatbots-effective-tool-confidence.md) [+W] — measured as an outcome of the instruction studied
+- [Mentorship was reported to improve academic progress, satisfaction with clinical education, learning-environment quality, and self-confidence versus traditional faculty-led instruction](../claims/mentorship-benefits-academic-progress-satisfaction-environment-confidence.md) [+M] — measured as an outcome of the instruction studied
+- [TPACK components and self-efficacy beliefs are the most significant variables explaining technology adoption by special education teachers, with TPACK emerging as a holistic construct rather than a summation of knowledge domains.](../claims/tpack-self-efficacy-explain-sped-tech-adoption.md) [+M] — learners who differ on it differ in outcomes
 
 ## The evidence by question
 

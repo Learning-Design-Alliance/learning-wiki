@@ -45,6 +45,7 @@ The article recommends that implementation "should begin with the curriculum pro
 - [Use the attempt, compare, critique, and act learner routine to convert AI feedback into learning actions](attempt-compare-critique-act-routine.md)
 - [Integrate GenAI around a defined educational problem with explicit guardrails, not around the novelty of the tool](integrate-genai-around-defined-educational-problem.md)
 - [AI-assisted learning systems should scaffold cognitive development rather than replace it, and require active student contribution to preserve ownership](genai-systems-scaffold-not-replace-cognitive-development.md)
+- [Begin XR design with learning outcomes, learner profiles, and accessibility requirements rather than technology-first decisions](objectives-first-xr-design-strategy.md)
 
 ## Examples
 -

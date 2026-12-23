@@ -74,3 +74,4 @@ Same qualitative study; debriefers compensated by shifting focus to verbal commu
 - [Current virtual reality simulators target skill acquisition and lack authenticity for workflow and teamwork learning](cl-vr-simulators-skill-acquisition-lack-workflow-authenticity.md) — related
 - [Hospital staff in EOL simulation workshops recurrently reported lack of training, knowledge and time, technology overuse, uncertainty, and poor communication and teamwork skills](eol-workshop-recurring-barrier-themes.md) — related
 - [Haptic communication training shifts partners' verbal communication toward haptic content and away from spatial directions](haptic-training-shifts-verbal-communication.md) — related
+- [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — a broader claim this one bears on

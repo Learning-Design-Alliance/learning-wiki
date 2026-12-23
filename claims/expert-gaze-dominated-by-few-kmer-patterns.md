@@ -49,5 +49,6 @@ Analysis of mean relative appearance frequencies of 3-mer patterns over all tria
 ## Related Claims
 - [Expert regional anaesthesia practitioners show more efficient gaze behaviour, with fewer and longer fixations on key areas of interest, than novices in simulated procedures](experts-fewer-longer-fixations-regional-anaesthesia.md) — a broader claim this one bears on
 - [Novice gaze sequences develop expert k-mer patterns significantly over repeated assembly trials](novice-gaze-develops-expert-kmer-patterns.md) — related
-- [In one uncontrolled pre-post study, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related
+- [Across novices' repeated assembly trials, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related
 - [In one uncontrolled pre-post study, novice frequencies of the four analyzed gaze patterns moved towards the expert reference over eight trials of task practice](gaze-patterns-converge-to-expert-plateau.md) — related
+- [Review reports expert maritime operators show more efficient gaze behavior than novices](experts-efficient-gaze-clusters-novices-scattered.md) — related

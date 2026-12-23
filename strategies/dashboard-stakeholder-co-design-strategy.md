@@ -46,6 +46,7 @@ The article recommends that dashboard designers "carefully select visual represe
 - [Embed factor-aware guidance directly within analytics tools at the point of interpretation](embed-factor-aware-guidance-in-analytics-tools.md)
 - [Deliver AI-generated visual explanations adaptively based on learner engagement profiles rather than uniformly](adaptive-delivery-gats-by-engagement-profile.md)
 - [Learning Dashboards](learning-dashboards.md)
+- [Apply four visualization-guidance techniques for teacher-facing dashboards grounded in teachers' Visual Literacy](visual-literacy-dashboard-guidance-strategy.md)
 
 ## Examples
 -

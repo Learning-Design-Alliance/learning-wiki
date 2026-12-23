@@ -94,3 +94,4 @@ Comparison reported in the Results section across the same four-course module-le
 - [The support vector machine classifier achieved the highest recall (84%) on the test set, improving on regularized logistic regression](svm-highest-recall-test-set.md) — related
 - [Logistic regression predicted a 77.78% chance that PRT participants would reach their best competition records, indicating a positive effect of PRT on sports performance](prt-positive-effect-sports-performance-logistic-regression.md) — related
 - [Machine learning classifier accuracy varied by task, with SVM (Linear) highest and LDA lowest on the clipping and grasping task](ml-algorithm-accuracy-varies-by-task.md) — related
+- [Eye-tracking data analysis employs classification, regression and clustering ML paradigms that are interpretable and computationally efficient for educational real-time use but require manual feature engineering](ml-paradigms-for-et-in-education.md) — related

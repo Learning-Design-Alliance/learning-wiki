@@ -53,3 +53,4 @@ Meta-analysis in Review Manager 5.3 of eleven randomized controlled trials compa
 - [VR education is more effective than control conditions in improving knowledge among nursing students and staff (pooled SMD=0.58)](vr-improves-knowledge-nursing-education.md) — possibly the same claim (merge candidate)
 - [VR education shows no significant advantage over other education methods for nursing skills (pooled SMD=0.01)](vr-no-advantage-nursing-skills.md) — related
 - [VR medical education does not significantly improve knowledge overall (g = 0.29, ns)](vr-education-knowledge-not-significant.md) — reports the opposite
+- [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related

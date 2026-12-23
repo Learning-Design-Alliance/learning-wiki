@@ -76,3 +76,4 @@ Follow-up observation reported by the authors, citing Buyarski (2016): after the
 - [Sustaining a strengthened PE program in high-stakes academic settings is difficult, and discontinuation erodes its academic benefits](pe-program-sustainability-challenge-exam-pressure.md) — related
 - [Learning gains from the transformed course persisted when taught four years later by a different instructor using the same materials](deliberate-practice-gains-sustain-second-instructor.md) — related
 - [Courses taught by part-time or non-tenure-track faculty are associated with lower persistence and graduation outcomes (as reported by the chapter, citing Supiano 2018)](part-time-faculty-lower-persistence-graduation.md) — related
+- [SBP academic evaluations rely mainly on subsequent course performance, retention or graduation rates, and GPA, mostly short-term](sbp-outcomes-course-retention-gpa-short-term.md) — a broader claim this one bears on

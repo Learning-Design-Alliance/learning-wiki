@@ -53,6 +53,7 @@ The review's forward-looking recommendation for future research on GenAI in Glob
 - [Use conceptual meta-analysis by interdisciplinary teams to generate discipline-specific learning goals for literacy instruction](conceptual-meta-analysis-learning-goals-strategy.md)
 - [Draw on systematic review of international PE establishments to adapt future PE improvements to globalization](international-pe-review-globalization-adaptation.md)
 - [Prioritize longitudinal, equity-focused, and comparative research on AI-driven micro-credentialing](ai-microcredential-research-agenda.md)
+- [Prioritise experimental and longitudinal research on GAI's impact in Ecuadorian higher education](experimental-longitudinal-gai-ecuador-research-gap.md)
 
 ## Examples
 -

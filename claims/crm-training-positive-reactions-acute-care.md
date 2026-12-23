@@ -49,3 +49,4 @@ Meta-analytic synthesis of reaction outcomes across the 20 included CRM-type tea
 - [Participants approved the simulation-based laparoscopic training program at very high rates, with module ratings of excellent or very good for all respondents](high-satisfaction-simulation-laparoscopic-program.md) — related
 - [Participants rated the POCUS course near the maximum on all evaluation measures, exceeding the pre-set satisfaction threshold](pocus-course-high-satisfaction-ratings.md) — related
 - [CRM training in acute care produces only a small effect on attitudes (d=0.22)](crm-training-small-attitude-effect-acute-care.md) — related
+- [Most controlled studies of simulation-based team training in acute care report improvements in at least one outcome domain, but effects are inconsistent across studies](sbtt-inconsistent-improvement-controlled-studies.md) — related

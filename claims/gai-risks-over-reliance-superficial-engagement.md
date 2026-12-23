@@ -58,3 +58,4 @@ Qualitative survey findings: 'challenges such as AI "hallucinations" (fabricated
 - [The most reported risks of AI tools in science and chemistry education are ethical issues, including gender and racial bias, hallucinations, copyright infringement, and plagiarism](ethical-issues-most-reported-ai-risk.md) — related
 - [Challenges with chatbot-integrated IDLE differed by achievement level, with digital literacy a barrier across both groups](chatbot-idle-challenges-by-achievement-level.md) — related
 - [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — related
+- [Empirical studies report overreliance and shortcut learning as high-evidence cognitive risks of chatbot use, with plagiarism and loss of metacognition at medium evidence](chatbot-cognitive-risks-overreliance-shortcut-learning.md) — related

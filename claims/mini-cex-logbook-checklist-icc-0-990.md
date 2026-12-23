@@ -66,3 +66,4 @@ Reliability analysis in SPSS-25 of the Delphi- and face-to-face-validated checkl
 - [A 9-point mini-CEX rating scale showed better agreement with established competence levels than a 5-point scale, with similar inter-rater reliability](9-point-vs-5-point-mini-cex-scale-agreement.md) — related
 - [Criterion validity of the mini-CEX and the clinical encounter card is supported by strong and significant correlations with other valid assessments](mini-cex-clinical-encounter-card-criterion-validity-correlations.md) — related
 - [The teaching-evaluation questionnaire showed inter-rater reliability ICCs of 0.81/0.80 and criterion validity ICCs of 0.42/0.34 across Grades 2019–2020](pbl-questionnaire-reliability-iccs-immunochemistry.md) — related
+- [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](team-icc-wide-confidence-intervals.md) — related

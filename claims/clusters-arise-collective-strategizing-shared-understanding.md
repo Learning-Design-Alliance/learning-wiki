@@ -50,3 +50,4 @@ Cross-episode grounded-theory analysis of 27 episodes from eight pairs identifie
 - [Metacognitive interactions between paired students help them efficiently rule out troubleshooting approaches that would not be productive](metacognition-rules-out-unproductive-troubleshooting-approaches.md) — related
 - [Pairs of students engage in socially mediated metacognition while collaboratively troubleshooting a malfunctioning electric circuit](pairs-engage-smm-collaborative-circuit-troubleshooting.md) — a broader claim this one bears on
 - [In episodes with no clusters, students were not metacognitively engaging in each other's ideas; one student dominating conversation precluded nodes](no-clusters-no-mutual-metacognitive-engagement.md) — related
+- [Three interconnection patterns among primary elements: goal–communication reciprocity, role clarity as foundation, and mutual respect mediating structural elements](collaboration-element-interconnections.md) — related

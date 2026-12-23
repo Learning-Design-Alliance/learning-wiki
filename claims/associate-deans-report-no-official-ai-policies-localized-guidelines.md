@@ -72,3 +72,4 @@ Qualitative case study based on an 11-question Qualtrics survey of academic lead
 - [Many Hong Kong schools lack specific AI-use guidelines, leaving students uncertain whether AI use is permitted and to what extent](hk-schools-lack-ai-guidelines-student-uncertainty.md) — related
 - [Conceptual ambiguity of personalized learning is a main gap that can lead to superficial implementation and leaves educators uncertain about roles and the extent of student freedom](pl-ambiguity-gap-superficial-implementation.md) — related
 - [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related
+- [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related

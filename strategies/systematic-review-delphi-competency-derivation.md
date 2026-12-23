@@ -61,6 +61,7 @@ The article describes a novel methodological approach combining a mixed-methods 
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 - [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
 - [Adopt-and-adapt stakeholder-driven methodology for integrating an external competency framework into an existing IPE curriculum](adopt-and-adapt-competency-integration-methodology.md)
+- [Use Joanna Briggs Institute scoping review methodology, searching databases plus grey literature (Mednar), combining quantitative and qualitative interview data](jbi-scoping-review-vr-athletes-strategy.md)
 
 ## Examples
 -

@@ -51,6 +51,7 @@ The authors recommend that, given the individualized, context-specific and dynam
 
 - [Provide organizational structures and opportunities for developing mentors' interprofessional mentoring competence](organizational-support-for-mentor-competence-development.md)
 - [When planning mentoring to support evidence uptake, plan regular meetings over time, choose an appropriate delivery approach, establish a mentor-mentee matching process, and consider combining mentoring with other KT interventions](plan-mentoring-kt-implementation-recommendations.md)
+- [Structure reverse mentoring programmes with participant matching, orientation, mentor preparation, defined objectives and organisational support](reverse-mentoring-implementation-supports-strategy.md)
 
 ## Examples
 -

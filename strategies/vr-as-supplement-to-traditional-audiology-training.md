@@ -70,6 +70,7 @@ The article recommends deploying immersive VR training alongside traditional cli
 - [Replace traditional physics lab activities with VR virtual experiments and evaluate with pre/post-tests](vr-lab-replacement-prepost-ttest-strategy.md)
 - [Use the VR simulator as a safe, repeatable complement to real-circuit PWC driving training, preferring real-life practice first](simulator-complement-pwc-training-strategy.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
+- [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
 
 ## Examples
 -

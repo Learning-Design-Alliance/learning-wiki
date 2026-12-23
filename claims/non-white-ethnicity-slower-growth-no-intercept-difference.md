@@ -71,3 +71,4 @@ Chi-squared tests comparing demographic composition of the lowest Time 1 quartil
 - [African American children show lower prekindergarten math but faster math growth, and higher prekindergarten letter–word knowledge with slower growth after covariate adjustment](african-american-ethnicity-math-reading-growth-patterns.md) — related
 - [Controlling for school poverty greatly reduces but does not eliminate racial/ethnic gaps at kindergarten entry](school-poverty-controls-reduce-racial-entry-gaps.md) — related
 - [Ever-ELs closed in on the national average by end of 4th grade, with Asian and White ever-ELs surpassing it in 2nd grade](ever-els-closing-national-average-gap.md) — related
+- [Most support for mechanisms predicting slower treatment-group skill growth relative to controls](most-support-slower-treatment-growth-mechanisms.md) — related

@@ -74,3 +74,4 @@ Face-validity Likert ratings collected only from the IVR group after the operati
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [Free-hand VR interaction yields significantly lower haptic realism ratings than controller, tangible, and real-world training](free-hand-vr-lowest-haptic-realism.md) — a narrower finding that bears on this claim
 - [Immersive VR training is as good as, or slightly better than, physical training for improving buzz-wire fine motor task performance](vr-buzzwire-training-as-effective-as-physical.md) — related
+- [IVR implementation in health sciences education faces challenges of cybersickness, limited haptic feedback, high costs and inconsistent outcome measures](ivr-implementation-challenges-cybersickness-cost-outcome-measures.md) — a broader claim this one bears on

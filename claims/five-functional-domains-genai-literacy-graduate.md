@@ -49,3 +49,4 @@ Qualitative grounded theory study interviewing 14 professors from Double First-C
 - [Marzano's taxonomy chosen over Bloom's because it accommodates three knowledge types and positions metacognition and ethics](marzano-over-bloom-rationale-genai-literacy.md) — related
 - The theoretical framework categorised SRL into four main categories (Metacognition, Low Cognition, High Cognition, Other) and eight subcategories — related
 - [Explainable AI in education is an ethical design choice, grounded in the five principles of beneficial AI including explicability](explainable-ai-education-ethical-design-choice.md) — related
+- [The three metacognitive domains — knowledge, skills, and experiences — were positively identified across simulation practices](three-metacognitive-domains-identified-in-simulation.md) — related

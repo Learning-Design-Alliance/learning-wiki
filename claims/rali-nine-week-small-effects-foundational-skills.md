@@ -62,3 +62,4 @@ Randomised controlled trial (Experimental group: 18 weeks of intervention; Waiti
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — reports the opposite
 - [Response to intervention was not determined by the nature of children's risk for dyslexia (family risk, language impairment, or both)](rali-risk-type-did-not-predict-response.md) — related
 - [Neither programme produced statistically significant gains in early literacy (letter-sound knowledge and word reading)](neli-no-early-literacy-gains.md) — related
+- [Structured, small-group, research-based language and literacy instruction produces measurable early gains, strongest for children with initially weaker language skills](structured-small-group-language-instruction-gains.md) — related

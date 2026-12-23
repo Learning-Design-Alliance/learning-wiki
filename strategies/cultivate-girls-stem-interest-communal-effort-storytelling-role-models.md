@@ -56,6 +56,7 @@ The review's policy and practice recommendations target interest enhancement alo
 - [Establish remote STEM mentoring for girls by matching tailored pairs, choosing proven communication tools, and educating both sides on role-specific challenges](remote-mentoring-implementation-lessons.md)
 - [Use culturally diverse examples, values affirmation, and equity strategies to reduce stress and support students' sense of belonging in science](culturally-diverse-examples-equity-strategy.md)
 - [Build students' mathematics ability, alongside STEM exposure, to foster STEM career interest during middle school.](build-math-ability-to-foster-stem-interest.md)
+- [Role models in interventions should share personal interests, explicitly contradict stereotypes, be diverse, and avoid jobs that blur from exciting to dangerous](role-model-video-content-design-strategy.md)
 
 ## Examples
 -

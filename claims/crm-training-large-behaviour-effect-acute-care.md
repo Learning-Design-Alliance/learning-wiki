@@ -50,3 +50,4 @@ Pooled estimate from the meta-analysis of 20 CRM-type team training evaluation s
 - [CRM training in acute care produces large effects on participants' knowledge (d=1.05)](crm-training-large-knowledge-effect-acute-care.md) — related
 - [CRM-trained participants respond positively to the training (mean reaction score 4.25 of 5)](crm-training-positive-reactions-acute-care.md) — related
 - [A simulation-based CRM workshop significantly improves situational awareness, decision-making, and role responsibility ratings on the Clinical Teamwork Scale](simulation-crm-workshop-improves-cts-awareness-decision-role.md) — related
+- [Most controlled studies of simulation-based team training in acute care report improvements in at least one outcome domain, but effects are inconsistent across studies](sbtt-inconsistent-improvement-controlled-studies.md) — related

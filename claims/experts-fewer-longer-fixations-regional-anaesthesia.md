@@ -97,4 +97,5 @@ The review reports this observational study of five novices and five experts int
 - [Expert golfers showed fewer but longer visual fixations in a virtual green-reading task](expert-golfers-fewer-longer-fixations-green-reading.md) — a narrower finding that bears on this claim
 - [Eye-tracking feedback improved dental students' clinical skills and radiograph interpretation](eye-tracking-dental-education-skill-gains.md) — related
 - [Expert gaze behavior in the assembly task is dominated by a few k-mer patterns, while novice gaze is more broadly distributed](expert-gaze-dominated-by-few-kmer-patterns.md) — a narrower finding that bears on this claim
-- [In one uncontrolled pre-post study, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related
+- [Across novices' repeated assembly trials, learning behavior was more evident in gaze patterns of k ≥ 2 than in traditional eye-tracking metrics such as fixation duration](kmer-more-evident-than-traditional-et-metrics.md) — related
+- [Review reports expert maritime operators show more efficient gaze behavior than novices](experts-efficient-gaze-clusters-novices-scattered.md) — a narrower finding that bears on this claim

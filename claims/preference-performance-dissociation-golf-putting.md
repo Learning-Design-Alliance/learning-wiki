@@ -48,3 +48,4 @@ One-way ANOVA on the 1–5 helpfulness rating collected after acquisition in the
 - [Most learners given free choice of visual-aid placement chose the circle in front of the hole, not the symmetric around-the-hole placement](learners-chose-front-circle-placement.md) — related
 - [Interest ratings were the only significant predictor of readers' predictive judgments of understanding](interest-predicts-judgments-of-understanding.md) — related
 - [Adding the visual circle improved putting accuracy (AE, |CE|) from pre-test to the first acquisition block, but no group differences emerged in any measure during acquisition or transfer](visual-aid-improved-accuracy-not-consistency.md) — related
+- [VR golf putting practice produced no group difference in improvement compared with real putting practice, and equivalence was not established](vr-vs-real-practice-null-group-difference.md) — related

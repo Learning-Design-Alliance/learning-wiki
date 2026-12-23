@@ -48,3 +48,4 @@ Model-comparison experiment on a participant-wise split (13 train, 3 test partic
 - [DMO-GRU trains faster than the deep learning baselines, with a 98 s training time versus 150 s for CNN-GRU and 138 s for LSTM](dmo-gru-faster-training-time.md) — related
 - [Deep learning models (LSTM, GRU, transformer) achieve high and comparable accuracy (0.90–0.93) on physiological exam-outcome prediction](deep-learning-models-comparable-accuracy-physiological-exam-prediction.md) — related
 - [Random forest achieves the highest mean test accuracy (0.9590) of all models compared for predicting exam grade categories from physiological signals](random-forest-highest-accuracy-physiological-exam-prediction.md) — reports the opposite
+- [Attributed review finding: hybrid models such as CNN–LSTM combinations have demonstrated consistently superior accuracy compared to traditional methods for eye-movement classification](hybrid-cnn-lstm-superior-accuracy-et.md) — related

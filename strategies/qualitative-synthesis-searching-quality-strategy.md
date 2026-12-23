@@ -43,6 +43,7 @@ For qualitative syntheses the authors recommend borrowing principles from primar
 - [Follow transparent, replicable meta-analysis practices tailored to PBL: multiple databases, gray literature, full heterogeneity reporting, funnel plots with Egger's test, and RVE for dependent outcomes](pbl-meta-analysis-best-practices.md)
 - [Mixed-methods systematic review combining random-effects meta-analysis of experimental and quasi-experimental studies with narrative synthesis of qualitative and non-intervention evidence](mixed-methods-lac-reading-review-design.md)
 - [Future AI-SRL research should broaden search strategies, include educators and younger learners, address motivation, and apply longitudinal designs](ai-srl-future-research-recommendations.md)
+- [Use Joanna Briggs Institute scoping review methodology, searching databases plus grey literature (Mednar), combining quantitative and qualitative interview data](jbi-scoping-review-vr-athletes-strategy.md)
 
 ## Examples
 -

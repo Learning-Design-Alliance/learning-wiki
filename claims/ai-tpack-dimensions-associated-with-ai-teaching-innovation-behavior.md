@@ -53,3 +53,4 @@ PLS-SEM path analysis of survey data from 898 Chinese university teachers, contr
 - [The model explains 62.50% of variance in AI teaching innovation behavior, with moderate predictive relevance and good fit](model-explains-variance-in-ai-teaching-innovation-behavior.md) — related
 - [Review reports that teachers' beliefs, attitudes and TPACK—not AI knowledge alone—mediate AI integration](teacher-beliefs-mediate-ai-integration.md) — related
 - [Chinese MTES show medium-level AI-TPACK overall, with AI-TK the lowest-scoring component and teaching beliefs the highest, indicating a basic, preliminary stage](mtes-aick-tk-lowest-medium-level-basic-stage.md) — related
+- [TPACK components and self-efficacy beliefs are the most significant variables explaining technology adoption by special education teachers, with TPACK emerging as a holistic construct rather than a summation of knowledge domains.](tpack-self-efficacy-explain-sped-tech-adoption.md) — related

@@ -48,6 +48,7 @@ The article outlines a forward-looking research agenda for wearable-enhanced Web
 - [Future improvements: real-world user studies, advanced student modeling, and spaced repetition](future-work-user-studies-student-modeling-spaced-repetition.md)
 - [Enhance lacrimal irrigation simulation training with force-sensitive gloves, longitudinal validation, and motion analytics](future-enhanced-simulation-validation-motion-analytics.md)
 - [Direct future research toward longitudinal impacts of immersive technologies and their potential to democratize education](future-research-longitudinal-vr-ar-democratization.md)
+- [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
 
 ## Examples
 -
