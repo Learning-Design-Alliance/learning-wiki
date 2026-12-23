@@ -86,3 +86,4 @@ Thematic analysis of 11 interview transcripts under the ITEM immersion domain. P
 - [Focus group participants described VR as realistic, interactive and immersive, enabling safe practice and learning from mistakes, but noted haptics limitations and distraction for VR novices](qualitative-vr-safe-practice-haptics-limits.md) — related
 - [In resource-limited settings, learners use simulation as guided rehearsal of competence under constraint, valuing orientation and readiness over high-fidelity realism](guided-rehearsal-competence-under-constraint.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
+- [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related

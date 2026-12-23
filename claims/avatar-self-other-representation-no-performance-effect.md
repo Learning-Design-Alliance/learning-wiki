@@ -87,3 +87,4 @@ Subsample comparison in §3.2.3 (N = 68 vs. N = 65 recruiting periods): quiz per
 - [Peer presence did not change students' percentage dwell time on the video lecture, generation, or peer areas during video-lecture learning](peer-presence-no-attention-effect-video-lectures.md) — related
 - [Attention paid to the pedagogical agent correlates positively with learners' satisfaction with the online course](teacher-attention-satisfaction-correlation.md) — related
 - [Moderate adaptivity, but not high adaptivity, significantly increases visual attention to the AI tutor avatar relative to a non-adaptive baseline](moderate-adaptivity-increases-avatar-dwell-time.md) — related
+- [Students' subjective estimates of their quiz performance were unaffected by experimental condition despite objective performance differences](subjective-performance-estimates-unaffected.md) — related

@@ -46,6 +46,7 @@ Based on the Optimal Development Zone finding, the authors recommend differentia
 - [Profile-based stratified competency development: an assessment-intervention-reassessment pathway tailored to low-, moderate- and high-level nurses](stratified-competency-development-pathway.md)
 - [Stratify embodied Tai Chi tasks by proficiency: simplified movements for beginners, autonomy in creation for advanced learners, paired practice for similar-ability peers](stratified-embodied-task-support.md)
 - [Provide structured end-of-exercise tasks with model solutions in introductory coding courses](structured-end-of-exercise-tasks-strategy.md)
+- [Provide differentiated scaffolding in chatbot-supported game-based learning: challenging open tasks for high achievers, specific cues and engaging videos for low achievers](differentiated-scaffolding-chatbot-game-learning.md)
 
 ## Examples
 -

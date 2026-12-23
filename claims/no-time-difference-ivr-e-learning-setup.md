@@ -53,3 +53,4 @@ Secondary endpoint from the same randomized trial (Table 1); the article states 
 - [The VR group showed larger but non-significant cognitive gains than the control group overall and in each cognitive category](vr-larger-cognitive-gains-non-significant.md) — related
 - [Median task-completion time was 2.47 minutes for instructors and 1.07 minutes for trainees per QR-code-based recording task](short-task-completion-times-qr-attendance.md) — related
 - [Task completion times averaged 33.3 minutes for academics across 20 tasks and 26.6 minutes for students across 19 tasks.](task-completion-times-both-groups.md) — related
+- [Adaptive IVR training produced no better performance or self-efficacy outcomes than fixed IVR training in a preregistered experiment](adaptive-ivr-training-no-better-than-fixed.md) — related

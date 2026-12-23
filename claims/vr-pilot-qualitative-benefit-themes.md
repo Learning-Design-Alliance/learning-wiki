@@ -121,3 +121,6 @@ Braun and Clarke thematic analysis of two post-course focus groups (five and six
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
 - [VR participants reported high satisfaction and praised hands-on interactivity, but were frustrated by weak knowledge reinforcement and initial control difficulties](vr-qualitative-satisfaction-frustration-firefighter-vrle.md) — related
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
+- [Only two of eleven reviewed studies grounded immersive hand hygiene training in pedagogical theories or concepts](few-theory-grounded-immersive-hand-hygiene-studies.md) — related
+- [Learners strongly preferred VR training, citing hazard-free practice, repeatability, and embedded step-by-step guidance](learner-preference-vr-hazard-free-repeatable.md) — related
+- [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related

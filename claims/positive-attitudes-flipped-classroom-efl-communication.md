@@ -70,3 +70,4 @@ Descriptive Likert-scale analysis of the 20 experimental students' questionnaire
 - [Experimental-group students held positive attitudes toward the flipped model across peers, teacher, ICT tools and motivation, with ICT tools rated highest](positive-attitudes-flipped-adt-four-dimensions.md) — related
 - [Sixth-grade students expressed positive attitudes towards the flipped classroom's effect on their science performance, with maximum agreement that it made learning easier and more motivating](grade6-students-positive-attitudes-flipped-classroom.md) — related
 - [Students who experienced the flipped classroom mostly reported positive opinions, including reduced stress and flexible individual learning](flipped-classroom-positive-student-opinions.md) — related
+- [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related

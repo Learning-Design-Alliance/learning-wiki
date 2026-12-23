@@ -156,10 +156,12 @@ Performance on the day, persistence, reported feeling, delayed learning and the 
 - [Check-ins](check-ins.md) — brief self-check prompts can help learners notice and redirect internal dialogue.
 
 ## Examples
+
 - **Instructional self-talk prompts**: Learners practice phrases like "First I identify the goal, then I choose a strategy."
 - **Reframing routines**: Learners replace defeatist statements with credible next-step language.
 - **Distanced self-talk**: Learners speak to themselves in second or third person to increase perspective during stress.
 - **Pre-performance cue cards**: Learners prepare short self-talk scripts for presentations, tests, or difficult problem sets.
+- [Pair a short psychoeducation video on staged emotion regulation with guided self-talk practice about a personal problem](../strategies/psychoeducation-video-plus-self-talk-practice.md)
 
 ## Key Sources
 - Kross, E., Bruehlman-Senecal, E., Park, J., Burson, A., Dougherty, A., Shablack, H., Bremner, R., Moser, J., & Ayduk, O. (2014). Self-talk as a regulatory mechanism: How you do it matters. *Journal of Personality and Social Psychology, 106*(2), 304-324. [https://doi.org/10.1037/a0035173](https://doi.org/10.1037/a0035173)

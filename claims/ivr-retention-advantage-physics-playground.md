@@ -49,3 +49,4 @@ In the four-week high-school Physics Playground deployment (74 students, class-l
 - [In Physics Playground's classroom study, IVR raised motivation and presence, and presence correlated positively with sense of positive agency](motivation-presence-agency-physics-classroom.md) — related
 - [IVR serious games produce better evacuation knowledge retention and transfer than traditional training approaches](ivr-sgs-better-knowledge-retention-transfer-than-traditional.md) — related
 - [Knowledge differences between IVR and textbook groups were no longer statistically significant four weeks after the intervention](ivr-knowledge-advantage-not-maintained-at-4-weeks.md) — related
+- [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related

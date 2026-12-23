@@ -64,3 +64,4 @@ Secondary outcome of the feasibility RCT, NASA TLX completed after the video and
 - [Training and navigation with the omnidirectional treadmill imposed significantly higher task load than the gamepad](treadmill-higher-task-load-than-gamepad.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [Subjective cognitive load rose above reference values after video learning but did not differ between the 360° VR and 2D video groups](subjective-cognitive-load-comparable-between-modules.md) — related
+- [Using the iLearnTech AI chatbot significantly reduces junior secondary students' cognitive load compared with traditional instruction](chatbot-reduces-cognitive-load-jss.md) — related

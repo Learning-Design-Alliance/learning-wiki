@@ -79,3 +79,4 @@ YouTube analytics across two course offerings (534 students). The article report
 - [Online-only instruction is associated with more self-directed learning behaviors and greater reported time on course activities than flipped instruction](online-only-more-self-directed-learning.md) — related
 - [Attendance declined over the semester in both groups, and the decline was steeper for flipped-classroom treatment students](fc-treatment-steeper-attendance-decline.md) — related
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](anonymous-omp-response-rates-decline-with-overuse.md) — related
+- [Few first-year students voluntarily participated in the gamified online learning activities despite being nudged toward them](low-voluntary-gamified-participation.md) — related

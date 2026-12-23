@@ -87,3 +87,5 @@ The article attributes to Christopoulos et al. (2022) a retention advantage for 
 - [Review reports VR simulations improved secondary students' conceptual understanding of complex and abstract physics topics](vr-improved-physics-conceptual-understanding.md) — reports the opposite
 - [There is relatively little evidence that VR promotes language gains, with the exception of short-term vocabulary retention](vr-limited-language-gains-short-term-vocabulary.md) — related
 - [Review reports VR simulations produced higher knowledge retention and engagement than traditional methods in a UCL science education study](vr-simulations-higher-retention-engagement-ucl.md) — related
+- [Seventh-grade students learning a STREAM religious-studies lesson through IVR show significantly higher emotional engagement than students using desktop VR](ivr-higher-emotional-engagement-stream.md) — related
+- [The IVR lesson was deliberately stripped to a single medium characteristic — 3D portrayal of space — and designed to Mayer's multimedia principles to equate cognitive load with the PowerPoint condition](ivr-lesson-minimal-design-mayer-principles.md) — related

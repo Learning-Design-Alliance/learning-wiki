@@ -86,3 +86,4 @@ The same workshop position paper, which runs no study and has no review method, 
 - [Inquiry-based learning has the potential to develop critical thinking, especially when supported by discussion, open-ended questioning and metacognitive reflection (attributed to cited research)](ibl-discussion-questioning-reflection-critical-thinking.md) — related
 - [AI diagnostic tool outperformed physicians without improving their clinical reasoning](ai-diagnostic-tool-outperformed-physicians-no-reasoning-gain.md) — a narrower finding that bears on this claim
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
+- [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related

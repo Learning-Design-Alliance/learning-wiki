@@ -77,3 +77,4 @@ In the same focus group analysis, students contrasted case-based learning where 
 - [Nursing students' bioscience knowledge learned through remembering and understanding fades quickly and is difficult to apply in care practice](bioscience-knowledge-remembering-fades-care-practice-gap.md) — reports the opposite
 - [Students reported that video was a more effective learning tool because they could remember what they saw and could stop, start and rewind it](video-stop-rewind-perceived-effectiveness.md) — related
 - [Participants wanted more interaction with the 360° environment and perceived teacher presence as crucial when a skill is new or difficult](360-vle-interaction-and-teacher-presence-needs.md) — related
+- [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — related

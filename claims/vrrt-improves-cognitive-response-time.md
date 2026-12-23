@@ -53,3 +53,4 @@ In the same RCT, the Group × Time interaction on cognitive-task response time w
 - [Reaction time on the Sternberg task shows no group effects: it shortens with time and lengthens with set size for both groups](sternberg-rt-no-group-effect.md) — reports the opposite
 - [VR reaction training increases the Bereitschaftspotential, an index of motor preparation, in the experimental group only](vrrt-increases-bp-motor-preparation.md) — related
 - [VR reaction training shows a trend toward increased prefrontal pN amplitude, reflecting cognitive top-down preparation](vrrt-pn-prefrontal-trend.md) — related
+- [Short-term Beat Saber VR training produced no significant changes in reaction time or motor time in amateur e-athletes](vr-beat-saber-training-no-rt-mt-gains.md) — related

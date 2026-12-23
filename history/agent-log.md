@@ -5,6 +5,11 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-22 · HCI sweep, batch 3
+
+`j-scrhci-3`: 92 ingested, 6 rejected for invalid extractions; 381 claims, 28 designs, 21 products, 7 research methods, 76 strategies. Settled:
+2 load-bearing failures (1 reworded, 1 dismissed). No lint issue, stripped DOI or open validity finding.
+
 ## 2026-12-22 · HCI sweep, batch 2
 
 `j-scrhci-2`, the first batch from the reordered queue: 120 taken, 86 fetched, 82 ingested; 400 claims, 27 designs, 13

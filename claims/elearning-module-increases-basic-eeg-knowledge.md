@@ -49,3 +49,4 @@ Secondary outcome analysis using the same mixed-effects proportional odds models
 - [Classification accuracy improved across EEG domains after the module, with seizure patterns slightly harder than normal activity](poceeg-domain-accuracy-improves-seizure-patterns-harder.md) — related
 - [EEG total score gains declined by the 3-month retention test but remained above pretest levels](poceeg-skill-retention-declines-but-persists-3-months.md) — related
 - [Guess rates fell after training and rose again at 3 months, while self-reported confidence improved across groups](guess-rates-confidence-shift-after-elearning.md) — related
+- [Memorization improved from pretest to posttest but declined significantly by the 7-day retention test](poem-recall-gain-then-decline.md) — related

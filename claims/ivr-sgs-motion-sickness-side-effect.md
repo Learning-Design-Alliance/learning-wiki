@@ -64,3 +64,4 @@ The review reports that only one eligible study (Smith & Ericson, 2009) used a q
 - [Simulation sickness scores did not differ between AR and manikin simulations](simulation-sickness-no-difference.md) — related
 - [Motion sickness symptoms experienced during IVR lessons show no significant link to domain-specific posttest performance](motion-sickness-no-link-posttest.md) — related
 - [Students reported a learning curve with VR headsets and motion sickness as drawbacks of virtual field trips](vft-learning-curve-motion-sickness.md) — related
+- [VR tour participants described positive experiences of autonomy and immersiveness, desired a wider range of actions, and at times reported motion sickness and discomfort](vr-tour-perceptions-autonomy-immersion.md) — related

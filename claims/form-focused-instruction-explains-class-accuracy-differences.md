@@ -51,3 +51,4 @@ Analysis of a large corpus of classroom observation data from four intact classe
 - [Intensive ESL learners' oral English development was examined in four intact classes of approximately 100 French-speaking students aged 10–12 after a 5-month course](intensive-esl-quebec-corpus-study-design.md) — related
 - [Form-focused instruction on noun endings significantly increases French immersion students' ability to correctly assign grammatical gender, with gains maintained on delayed posttests](ffi-noun-endings-improves-gender-attribution.md) — related
 - [Second language instruction increases the rate of acquisition of English relativization by ESL learners](sl-instruction-effective-relativization-rate.md) — related
+- [Both chatbot and control groups progressed on the grammar posttest, an improvement the authors attribute to teachers' in-class instructions](both-groups-progressed-grammar-posttest.md) — related

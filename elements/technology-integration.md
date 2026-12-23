@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 191 claims (97 for, 80 mixed, 14 against) · 162 studies (40 causal, 28 review, 27 associational, 24 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 30 of 162 report an effect size · 187 claims rest on one study
+> **Evidence** · 192 claims (98 for, 80 mixed, 14 against) · 163 studies (41 causal, 28 review, 27 associational, 24 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 30 of 163 report an effect size · 188 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -217,6 +217,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [Students in ChatGPT-integrated classroom activities found ChatGPT easy to use and beneficial for learning, but did not believe it could replace instructors in addressing individual needs](../claims/chatgpt-easy-use-beneficial-not-instructor-replacement.md) [+W] — attached 2026-12-12 from Guo F et al. (2025), which proposed "ChatGPT-integrated classroom activities: paired Python coding and group-based phase exploration".
 - [ChatGPT-supported structured exercises significantly enhanced undergraduate foundational cognitive skills (remembering, understanding, applying)](../claims/chatgpt-enhanced-foundational-bloom-skills.md) [+W] — attached 2026-12-12 from Gohar Rahman et al. (2025), which proposed "Six-week ChatGPT structured academic exercise intervention for undergraduates"; tests this page's relationship.
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](../claims/chatgpt-negligible-higher-order-effects.md) [~W] — attached 2026-12-12 from Gohar Rahman et al. (2025), which proposed "Six-week ChatGPT structured academic exercise intervention for undergraduates"; tests this page's relationship.
+- [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](../claims/chatbot-assisted-instruction-improves-efl-writing-proficiency.md) [+W] — attached 2026-12-22 from Apriani et al. (2024), which proposed "ChatBot-assisted writing instruction for EFL students"; tests this page's relationship.
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

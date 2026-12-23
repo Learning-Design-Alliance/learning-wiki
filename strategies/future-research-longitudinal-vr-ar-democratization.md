@@ -43,7 +43,8 @@ The review's forward-looking recommendation is that research on VR and AR in hig
 - [The review concludes that VR and AR captivate students' interest and facilitate deeper understanding and retention of complex material](../claims/vr-ar-interest-understanding-retention.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future research agenda for immersive WebVR learning: longitudinal retention studies, sensor analytics, personalization, cross-cultural validation, and ethical frameworks](webvr-future-research-agenda.md)
 
 ## Examples
 -

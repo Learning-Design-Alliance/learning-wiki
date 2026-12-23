@@ -48,3 +48,4 @@ Prospective quasiexperimental study with control group of 120 nurses randomly di
 - [Virtual reality simulation training combined with skills training produces higher emergency care capability ratings than conventional training in reserve nurses](vr-simulation-higher-emergency-care-capability.md) — related
 - [Virtual reality simulation training improved reserve nurses' theoretical knowledge, emergency care capability, and total disaster preparedness, but not post-disaster management](vr-simulation-training-improved-response-capability.md) — related
 - [Technical skills scores after VR-based training were slightly lower than after conventional training, attributed to reduced skills-practice time](vr-group-technical-skills-slightly-lower.md) — related
+- [VR simulation practice produced significantly higher nursing skills performance than control practice](vr-simulation-nursing-skills-performance-increase.md) — related

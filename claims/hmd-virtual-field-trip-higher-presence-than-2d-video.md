@@ -55,3 +55,4 @@ Independent-samples t-test in the between-subjects experiment (49 HMD, 53 2D vid
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
 - [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — related
 - [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related
+- [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related

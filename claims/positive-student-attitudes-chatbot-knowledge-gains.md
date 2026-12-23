@@ -53,3 +53,4 @@ One-sample t-tests in the RQ1 results of the survey study (n = 121 cohort) showe
 - Despite implementation problems, teaching assistants and students rated Units of Sound positively, with 81% of surveyed students saying it helped them read better — related
 - [Student attitudes toward VOLTA were positive when it supplemented TA help but mixed when it replaced TA assistance](volta-attitudes-positive-with-ta-mixed-without.md) — a narrower finding that bears on this claim
 - [VLI learners held more positive attitudes toward the learning situation than TCI learners](vli-more-positive-attitudes-than-tci.md) — related
+- [Educational technology professionals attribute teacher-like characteristics to non-AI chatbots](teacher-like-perceptions-of-non-ai-chatbots.md) — related

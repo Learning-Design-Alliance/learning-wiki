@@ -65,3 +65,4 @@ Prospective controlled study of 3D vs 2D stereoscopic neuroanatomy video (175 ba
 - [Students in the experimental group achieved higher post-test scores than those in the control group in the 3D modeling course](experimental-group-higher-posttest-than-control.md) — related
 - [Overall anatomical knowledge posttest scores did not differ significantly between the stereoscopic 3D AR, monoscopic 3D desktop, and 2D anatomical atlas conditions](ar-stereoscopic-overall-posttest-similar-to-controls.md) — related
 - [VR experiential learning produced a significant 20.67-point knowledge improvement in assistive technology, whereas 2D video produced a non-significant 3.67-point improvement](vr-experiential-learning-knowledge-gain-assistive-technology.md) — related
+- [Interactive VR teaching yields higher course concentration and knowledge mastery than non-interactive VR and traditional video](interactive-vr-higher-concentration-knowledge-mastery.md) — related

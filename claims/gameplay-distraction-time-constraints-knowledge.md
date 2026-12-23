@@ -68,3 +68,4 @@ Same focus group interview on knowledge-acquisition challenges; students "report
 - [Competitive sandbox game-based instruction did not improve 4 Cs conceptual knowledge relative to teacher-led instruction](csg-no-advantage-4cs-conceptual-knowledge.md) — related
 - [Students attributed CSG-supported 4 Cs skills development to enjoyment, relevance, and increased self-confidence](csg-skills-factors-enjoyment-relevance-confidence.md) — related
 - [NGI did not appear to divert students from learning objectives; attention momentarily shifted but quickly returned to gameplay](ngi-not-distracting-attention-returns.md) — related
+- [Feeling distracted by the game did not correlate with achieved quiz scores](distraction-rating-quiz-score-no-correlation.md) — related

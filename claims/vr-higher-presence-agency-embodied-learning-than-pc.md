@@ -60,3 +60,6 @@ In the 2x2 between-subjects experiment, 177 high school students learned a pipet
 - [First-person perspective of a moving virtual body induces significantly stronger subjective body ownership and agency in elderly participants than third-person perspective](1pp-virtual-body-ownership-agency-elderly.md) — a narrower finding that bears on this claim
 - [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — a narrower finding that bears on this claim
 - [Post-session offline questionnaire confirms stronger locatedness, ownership, effort, vection and walking sensations in the 1PP group](offline-questionnaire-illusion-1pp-elderly.md) — related
+- [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — a narrower finding that bears on this claim
+- [Interactive immersive VR teaching outperforms no-interaction VR and traditional video on students' sense of experience and emotion (immersion, empathy, presence)](interactive-vr-outperforms-video-on-experience-emotion.md) — related
+- [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related

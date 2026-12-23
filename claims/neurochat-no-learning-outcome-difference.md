@@ -49,3 +49,5 @@ Within-subjects comparison of quiz (fill-in-the-blank and MCQ, blind-scored) and
 - [Purpose-built AI chatbot coaching is generally well received and supports short-term motivation and selected behavior change, but effects on sustained, meaningful outcomes are inconsistent](purpose-built-chatbot-coaching-short-term-benefits-inconsistent-sustained.md) — a broader claim this one bears on
 - [Participating in an informal letter-writing assignment did not significantly improve scores on a multiple-choice-only quiz](letter-writing-no-effect-mc-quiz.md) — related
 - [Experimental evaluations of educational chatbots primarily point to improved learning and subjective satisfaction](chatbot-experiments-improved-learning.md) — reports the opposite
+- [Advanced-level experimental and control groups showed no statistically significant difference in essay outcomes after the chatbot intervention](advanced-group-no-significant-chatbot-effect.md) — related
+- [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related

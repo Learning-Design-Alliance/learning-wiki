@@ -65,3 +65,4 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 - [The 5E instructional model was followed by a statistically significant improvement in meaningful learning of Science and Technology (Wilcoxon p = 0.008) in a pre-experimental study of 22 Peruvian secondary students](wilcoxon-p008-5e-meaningful-learning-pasco.md) — related
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [Using the low-cost STEM tool significantly increased rural high school students’ interest in physics, while traditional instruction did not](low-cost-stem-tool-interest-gain-rural.md) — reports the opposite
+- [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related

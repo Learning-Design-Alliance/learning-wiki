@@ -208,3 +208,4 @@ Student interview excerpt in the theme simulation can support inquiry learning a
 - [Students reported in open-ended responses that the platform helps improve their scientific writing through real-article examples and a structured approach](open-ended-perceived-writing-improvement-platform.md) — related
 - [Students infected with Covid-19 report positive affection toward folkloric gamified dance, describing it as fun, connective and supportive](student-affection-toward-folkloric-gamified-dance.md) — related
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
+- [Students reported an overall positive learning experience with high presence, enjoyment, idea generation confidence, and appreciation for IVR's flexible, reusable hands-on activities](ivr-elm-positive-learning-experience.md) — related

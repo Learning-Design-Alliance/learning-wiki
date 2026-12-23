@@ -48,3 +48,4 @@ Randomized true control-group pretest-posttest experiment with 40 Thai vocationa
 ## Related Claims
 - [Vocational students taught with JiTT through web technologies showed significantly more positive attitudes toward English learning than control students](jitt-web-attitudes-significant.md) — related
 - [Reading ability differed significantly between the JiTT and control groups at the .05 level as reported](jitt-web-reading-ability-significant.md) — related
+- [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](instagram-caption-process-approach-writing-effect.md) — related

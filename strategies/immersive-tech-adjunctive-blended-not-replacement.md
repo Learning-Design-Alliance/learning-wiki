@@ -103,6 +103,7 @@ The review recommends a measured adoption strategy: immersive technologies and v
 - [Deploy VR self-training for BLS where trainees are dispersed or traditional formats are unavailable, such as pandemics](vr-bls-self-training-dispersed-regions-pandemics.md)
 - [Use simulation-based assessment as one component of a multimodal assessment approach rather than as a stand-alone tool](multimodal-simulation-assessment-strategy.md)
 - [Design AI-enhanced virtual patients starting from the intended reasoning outcome, matching AI role to instructional function](ai-vp-design-outcome-first-strategy.md)
+- [Integrate VR technology into the higher-education renewable energy curriculum](integrate-vr-into-renewable-energy-curriculum.md)
 
 ## Examples
 -

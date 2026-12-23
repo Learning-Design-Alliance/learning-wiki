@@ -50,3 +50,5 @@ The review synthesizes multiple studies (including Makransky et al. 2019b; Meyer
 - [Immersion in virtual reality adds extraneous load yet can boost transfer, enjoyment, and motivation, with no significant effect on retention](immersion-cost-benefit-transfer-motivation.md) — related
 - [Prior single-exposure IVR studies show mixed cognitive outcomes: affective gains without cognitive benefits (Parong & Mayer) and short-lived retention gains (Christopoulos)](ivr-single-exposure-mixed-cognitive-outcomes.md) — related
 - [The VRLE's design scored in hypothesized CAMIL affordance ranges, with embodied learning unexpectedly high and unrelated to knowledge test results](vrle-design-camil-affordance-scores.md) — reports the opposite
+- [Within IVR teaching, presence correlates with most CAMIL affective and cognitive factors while agency correlates only with interest and cognitive load](presence-agency-camil-correlations.md) — reports the opposite
+- [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related

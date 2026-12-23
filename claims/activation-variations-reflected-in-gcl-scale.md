@@ -71,3 +71,4 @@ Between-subject experiment (N = 36) on Earth's time zones, reusing data from Seu
 - [Imagining worked examples benefits learners with adequate prior knowledge but harms performance for low-knowledge learners](imagined-worked-examples-prior-knowledge.md) — related
 - [Practitioner inquiry fostered learning about how to learn from practice](practitioner-inquiry-learning-to-learn.md) — related
 - [Germane cognitive load did not differ significantly between the exploRNN and text groups](no-gcl-difference-explornn-text.md) — related
+- [Germane Cognitive Load was rated higher in 2D video conditions than in HMD VR conditions on both CL scales](gcl-higher-2d-video-than-vr.md) — related

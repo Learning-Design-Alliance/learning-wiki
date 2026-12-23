@@ -65,3 +65,4 @@ The same interviews surfaced reservations: "The prevalent concern was primarily 
 
 ## Related Claims
 - [Pre-service preschool teachers using a MAS-based AI pedagogical agent outperformed control-group peers using a conventional agent on creative instructional design task performance](mas-agent-improves-instructional-design-performance.md) — related
+- [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — possibly the same claim (merge candidate)

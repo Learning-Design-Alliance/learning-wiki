@@ -58,3 +58,4 @@ Post-video knowledge test in a randomized study of TalkTools clients: "19 profes
 - [VR experiential learning produced a significant 20.67-point knowledge improvement in assistive technology, whereas 2D video produced a non-significant 3.67-point improvement](vr-experiential-learning-knowledge-gain-assistive-technology.md) — reports the opposite
 - [The VR group scored significantly higher (+2.17 points) than the 2D video group on residential environment evaluation skills](vr-group-higher-rea-evaluation-skills.md) — related
 - [VR-based OSH training produced significantly larger knowledge gains than lecture intervention among electrical workers](vr-training-larger-knowledge-gains-than-lecture-electrical-workers.md) — related
+- [VR-based soft skills training produces significantly larger knowledge gains than traditional workshop training, with a large effect size](vr-training-larger-knowledge-gains-than-traditional.md) — related

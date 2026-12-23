@@ -74,3 +74,4 @@ Same chi-squared mosaic-plot analysis, low-proficiency group pattern: significan
 - [Module users showed a different response-frequency pattern: more correct responses but also more extreme over- and under-diagnoses](chi2-response-frequency-pattern-module.md) — related
 - [Higher English proficiency was associated with more confident and successful interaction in paired tasks](proficiency-positively-related-to-interaction.md) — related
 - [Learning emerges under interacting individual, environmental and task constraints](constraints-interaction-shape-clinical-learning.md) — a broader claim this one bears on
+- [High and low achievers in the game-based chatbot environment showed significantly different behavior distributions, with high achievers using more systematic strategies and low achievers relying on immediate feedback and external help](high-low-achiever-behavior-patterns-game-chatbot.md) — related

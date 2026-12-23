@@ -65,3 +65,4 @@ Mann-Whitney U comparison of post-intervention cognitive load in the cluster-ran
 - [Chatbot use showed mixed effects on SRL processing and learning performance, with several non-significant results](chatbot-srl-effects-mixed.md) — a broader claim this one bears on
 - [Extrinsic cognitive load is significantly lower for students doing smartphone-based experimental exercises than for those doing paper–pencil tests, while intrinsic and germane loads are similar](smartphone-exercises-lower-extrinsic-load.md) — related
 - [In-service personnel using an adaptive microlearning system reported significantly lower cognitive load than those using a conventional microlearning system](aml-lower-cognitive-load-than-cml.md) — related
+- [Using the iLearnTech AI chatbot significantly reduces junior secondary students' cognitive load compared with traditional instruction](chatbot-reduces-cognitive-load-jss.md) — related

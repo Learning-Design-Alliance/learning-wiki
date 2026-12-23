@@ -49,3 +49,4 @@ Prospective single-center parallel-group study of 29 first-year audiology studen
 - [Post-training satisfaction and self-confidence ratings were significantly higher for VR training than traditional training](vr-training-higher-satisfaction-self-confidence.md) — related
 - [VR training outperformed traditional training on specific test questions covering speech audiometry, otoscopy, tympanometry and speech recognition thresholds](vr-gains-larger-on-specific-audiometry-questions.md) — a narrower finding that bears on this claim
 - [Both traditional and VR training significantly improved post-training test scores over pre-test](both-training-modes-significantly-improve-scores.md) — related
+- [VR-based soft skills training produces significantly larger knowledge gains than traditional workshop training, with a large effect size](vr-training-larger-knowledge-gains-than-traditional.md) — related

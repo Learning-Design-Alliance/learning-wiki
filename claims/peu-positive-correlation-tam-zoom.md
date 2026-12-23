@@ -52,3 +52,4 @@ Correlation analysis of the 75-student survey data testing Hypotheses 3 and 4 in
 - [Perceived usefulness and perceived ease of use of GenAI tools significantly predict teachers' attitudes and behavioural intention](usefulness-ease-predict-attitude-intention-genai.md) — related
 - [Perceived usefulness of Zoom is strongly positively correlated with students' attitude toward it and their behavioral intention to use it in language learning](pu-strongly-correlated-attitude-behavioral-intention-zoom.md) — related
 - [Perceived Usefulness, Perceived Ease of Use, and Behavioral Intention toward ABCD technologies show no significant relationship among college students](pu-peou-bi-no-relationship-abcd-assessments.md) — reports the opposite
+- [Interest/Enjoyment correlates strongly with Perceived Usefulness and Behavioral Intention in the 2D video groups](enjoyment-correlates-pu-bi.md) — related

@@ -57,3 +57,4 @@ This is the review authors' interpretive statement in the Discussion, not a test
 - [The authors conclude there is still equipoise about flipped classroom effectiveness, with outcomes conditional on context](flipped-classroom-equipoise-context-dependent.md) — related
 - [E-mentoring supplements but cannot replace face-to-face mentoring, while enhancing access to support and feedback](e-mentoring-supplements-not-replaces-face-to-face.md) — related
 - [Virtual reality shows promising cognitive learning outcomes as a supplement to classroom training and some simulator procedure training, but is not expected to replace traditional flight simulators soon](vr-supplements-classroom-and-procedure-training-cognitive-outcomes.md) — a narrower finding that bears on this claim
+- [VR in pharmacy education remains limited for practical skills and faces standardization, technical, and accessibility constraints](vr-pharmacy-education-limitations.md) — related

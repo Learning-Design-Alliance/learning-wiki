@@ -22,7 +22,7 @@ sources:
 # Self-Regulated Learning
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 347 claims (172 for, 160 mixed, 15 against) · 261 studies (81 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 63 of 261 report an effect size · 326 claims rest on one study
+> **Evidence** · 350 claims (175 for, 160 mixed, 15 against) · 263 studies (83 causal, 77 associational, 34 review, 24 quant-synthesis, 17 qualitative, 15 theoretical, 13 design), `q1`–`q4` · 64 of 263 report an effect size · 329 claims rest on one study
 
 ## Description
 Self-Regulated Learning (SRL) explains learning as a cyclical process in which learners set goals, choose strategies, monitor progress, and reflect on outcomes in order to improve later performance. Rather than treating learning as passive reception, SRL emphasizes that effective learners actively manage attention, effort, strategy use, and feedback across time.
@@ -395,6 +395,9 @@ A second, complementary formulation comes from clinical and addiction-behavior r
 - [Item selection depends on mastery goals: learners choose yet-to-be-learned items when mastery is possible but the easiest unlearned items when mastery is impossible](../claims/rpl-selection-depends-on-mastery-goal.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Region of proximal learning (RPL) framework of study-time allocation"; tests this page's relationship.
 - [Honoring learners' study choices improves learning, and participants whose choices violate the region of proximal learning model perform poorly](../claims/rpl-choice-honoring-improves-learning.md) [+W] — attached 2026-12-13 from Nate Kornell et al. (2007), which proposed "Region of proximal learning (RPL) framework of study-time allocation"; tests this page's relationship.
 - [When already-learned items are eliminated, people choose the easiest remaining items, supporting the region-of-proximal-learning framework over discrepancy reduction](../claims/choose-easiest-unlearned-items-first.md) [+W] — attached 2026-12-13 from Metcalfe et al. (2009), which proposed "Region-of-proximal-learning framework of study-time allocation".
+- [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](../claims/self-regulation-needed-for-flipped-classroom-online-success.md) [+W] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Flipped classroom model as an online-dependent model requiring self-regulation".
+- [Chatbot-assisted self-regulated vocabulary learning improves EFL learners' incidental vocabulary knowledge more than traditional instruction](../claims/chatbot-srl-improves-incidental-vocabulary.md) [+M] — attached 2026-12-22 from Mahmoud Omar Jalambo et al. (2025), which proposed "Integrated Theoretical Framework for AI Chatbot-Assisted Vocabulary Learning".
+- [Chatbot-assisted self-regulated learning improves EFL learners' receptive knowledge of collocations more than traditional instruction](../claims/chatbot-srl-improves-collocation-knowledge.md) [+W] — attached 2026-12-22 from Mahmoud Omar Jalambo et al. (2025), which proposed "Integrated Theoretical Framework for AI Chatbot-Assisted Vocabulary Learning".
 
 ## The evidence by question
 

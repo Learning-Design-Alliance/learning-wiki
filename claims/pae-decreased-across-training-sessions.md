@@ -56,3 +56,4 @@ Linear mixed model with random intercept and random slope for learning rate, fit
 - [In Study 1, fraction number line estimation accuracy rose greatly from pretest to posttest after a brief fraction number line game intervention, in one group with no comparison group](fraction-game-large-number-line-gains-study1.md) — related
 - [The intervention produced a smaller, condition × time interaction on fraction magnitude comparison, with the experimental group's gain only marginal](magnitude-comparison-interaction-study2.md) — related
 - [App training produced significant pre/post gains in number line estimation in both experimental groups while the control group's mean slightly decreased](app-training-number-line-estimation-gains.md) — related
+- [Playing the Number Trace fraction game improved participants' conceptual fraction knowledge regardless of scaffolding condition](number-trace-improved-fraction-knowledge.md) — related

@@ -50,3 +50,4 @@ Delayed post-test administered after a one-month gap to both groups; independent
 - [Component-level retention shows the same pattern: LTM superior except knowledge, where the traditional method is superior](ltm-component-retention-pattern.md) — related
 - [LTM-taught students achieve significantly higher overall chemistry achievement than traditionally taught students](ltm-higher-overall-chemistry-achievement.md) — related
 - [Undergraduate chemistry students taught the reformed TC course showed significant improvement, with approximately two-thirds learning new knowledge](tc-course-36-students-significant-improvement.md) — related
+- [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related

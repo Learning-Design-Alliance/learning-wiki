@@ -58,3 +58,5 @@ The review reports, citing Han et al. (2022), a study of collaborative learning 
 - [Technological and scenic novelty sustained learners' situational interest across repeated VR lessons, contrary to the expectation that novelty fades](scenic-technological-novelty-sustains-interest.md) — related
 - [Social presence is associated with positive communication outcomes including trust, enjoyment, persuasion, and attraction](social-presence-positive-outcomes-association.md) — related
 - [Visual-haptic training increases felt copresence and mutual understanding but not presence, enjoyment or perceived common achievement](vh-training-increases-copresence-mutual-understanding.md) — related
+- [SEM shows perceived presence and realism are positively and significantly related to motivation (perceived value and enjoyment), supporting CAMIL](sem-presence-realism-motivation.md) — related
+- [Questionnaires showed no significant social presence difference between VR and VC, while interviews suggested VR's heightened interactivity may be offset by not seeing others' real appearances](vr-social-presence-questionnaire-null-interview-nuance.md) — related

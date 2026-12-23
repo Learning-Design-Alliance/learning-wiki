@@ -47,3 +47,4 @@ Post-usage MARS survey of 12 undergraduate nursing students after one week of VE
 ## Related Claims
 - [Preliminary survey found VEGA's cases, items, and feedback easy to understand, with all ratings between 3 and 4 on a 4-point scale](vega-preliminary-survey-comprehensibility.md) — related
 - [Students perceived VEGA's on-demand vignette generation as compensating for limited clinical practicum opportunities](vega-unlimited-vignettes-compensate-practicum.md) — related
+- [Nurses rated the web-based program's usability and quality positively, with overall course evaluation highest and computer use lowest among usability variables](nurses-positive-usability-quality-ratings.md) — related

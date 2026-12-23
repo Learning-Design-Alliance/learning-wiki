@@ -54,3 +54,4 @@ Field test in which 19 participants (12 female, 7 male, mean age 36.6) independe
 - [Experimental-group participants rated TibetCPR highly usable (SUS = 84.3, an Excellent rating), with the highest items on voluntary engagement and independent use](tibetcpr-high-usability-sus-84-3.md) — related
 - [The system achieves Good usability, scoring 73.75 on average (SD=14.66) on the SUS](sus-good-usability-73-75.md) — related
 - [Overall performance scores in the field study averaged 69.81 with high variability across students](overall-score-distribution-mean-69-81.md) — related
+- [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related

@@ -67,3 +67,4 @@ A validation analysis explored the "correlation between automatically annotated 
 ## Related Claims
 - [In authentic classroom videos, students' attention directions are almost consistent with their body orientations, allowing engagement to be inferred non-intrusively](body-orientation-indicates-classroom-attention.md) — related
 - [Head-pose-estimation-based proctoring systems report widely varying accuracies, from 75.6% for cheating detection to 100% for yaw-angle estimation](head-pose-proctoring-accuracy-range.md) — related
+- [Kinect-based skeleton recognition of improper interview postures achieved high accuracy rates (96–100%) across five behavior types](kinect-improper-posture-recognition-accuracy.md) — related

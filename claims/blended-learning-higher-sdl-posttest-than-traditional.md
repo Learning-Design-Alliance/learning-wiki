@@ -63,3 +63,4 @@ Kruskal-Wallis comparison of self-directed learning post-test scores across the 
 - [Passive-type students in the blended-teaching group improved significantly in only one SDL factor, information processing](passive-type-eg-improved-information-processing-only.md) — related
 - [After one semester, blended teaching produced significant differences from traditional didactic teaching in all six SDL ability factors of medical students (p < 0.05)](blended-teaching-improves-all-six-sdl-factors.md) — possibly the same claim (merge candidate)
 - [Control-group students showed no significant SDL ability differences after classification in any behavior type (comprehensive, interactive, or passive)](cg-no-sdl-gains-any-type.md) — related
+- [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related

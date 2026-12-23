@@ -52,3 +52,4 @@ Between-subjects training experiment with 50 high-school students (VR N = 30, No
 - [Repeated brief VR exposures reduced state anxiety during the first two practice sessions.](vr-practice-sessions-reduce-state-anxiety.md) — related
 - [Simulation training does not significantly reduce anxiety or stress relative to theoretical instruction alone, though both improved within the simulation group](simulation-no-between-group-anxiety-stress-reduction.md) — related
 - [Individual anxiety items decrease after simulation, but not all significantly in both sessions](anxiety-item-level-changes-mixed.md) — related
+- [Repeated VR-simulated interviews with personality-differentiated virtual agents significantly reduce interview anxiety in shy college students across training sessions](vr-agent-interview-training-reduces-anxiety-shy-students.md) — related

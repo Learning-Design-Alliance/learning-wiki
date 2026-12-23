@@ -56,6 +56,7 @@ The review recommends treating gamification as an intentional pedagogical strate
 - [Five-phase design process for gamified AIER instruction](five-phase-gamified-aier-design-process.md)
 - [Vary and add game elements over time to diminish the novelty effect and maintain student interest](vary-game-elements-diminish-novelty-effect.md)
 - [Implement gamified digital assessment with orientation, facilitator preparation, and experience monitoring](educaplay-implementation-recommendations.md)
+- [Integrate AI chatbots deeply with digital game-based learning strategies, combining narrative elements with real-world problems](integrate-chatbot-with-game-narrative-strategy.md)
 
 ## Examples
 -

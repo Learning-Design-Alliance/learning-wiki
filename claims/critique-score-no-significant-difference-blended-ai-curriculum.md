@@ -57,3 +57,5 @@ Independent t-test of CASP-rubric critique scores, double-rated (Cohen's kappa a
 - [No significant differences between chatbot and traditional groups in total completion time, time per question, or question revisits](no-time-or-navigation-differences-chatbot.md) — related
 - [Blended GC-plus-traditional teaching produced non-inferior learning satisfaction and academic achievement compared with traditional teaching, with no significant between-group differences in progress](blended-gc-non-inferior-outcomes.md) — related
 - [Students in a problem-based learning class showed higher academic achievement in a postgraduate research methods course than students in a lecture-based learning class](pbl-higher-achievement-research-methods-quasiexperiment.md) — related
+- [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
+- [AI chatbot use produced no significant difference in learning outcomes compared with traditional instruction in a higher education quasi-experiment](ai-chatbots-no-learning-outcome-difference.md) — possibly the same claim (merge candidate)

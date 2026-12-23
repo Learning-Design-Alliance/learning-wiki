@@ -50,3 +50,4 @@ In the same randomized experiment (N = 60), Bayesian t-tests showed no significa
 - [Slideshow control participants outperformed both VR conditions on spatial learning tasks in RHOME-VR](rhome-vr-spatial-control-outperformed.md) — reports the opposite
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [IVR presentation promoted a stronger sense of self-location in the virtual environment than desktop VR](ivr-promotes-self-location.md) — related
+- [Students did not learn more or retain better when identical geography material was delivered via immersive virtual reality rather than a PowerPoint slideshow](ivr-no-advantage-over-ppt-matched-lesson.md) — related

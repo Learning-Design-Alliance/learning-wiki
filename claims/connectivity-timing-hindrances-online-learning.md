@@ -55,3 +55,4 @@ Survey results on barriers: 33.7% could not focus from home/hostel/room, citing 
 - [Difficulty accessing technology and internet connection issues are barriers to completing MOOCs, especially in developing countries](mooc-technology-access-barrier.md) — possibly the same claim (merge candidate)
 - [Infrastructure inequities — chronic bandwidth limitations, power outages, and device incompatibility — severely disrupt proctored assessments and exacerbate educational disadvantages in low-resource settings](infrastructure-inequities-disrupt-proctored-assessments.md) — related
 - [Student journal feedback on the FCP was mixed but generally positive, with hindrances including lack of immediate help and internet connectivity problems](fcp-journal-feedback-mixed-positive.md) — related
+- [Poor pedagogical design is a main barrier type in online education](poor-pedagogical-design-hinders-online-learning.md) — related

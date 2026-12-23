@@ -51,3 +51,4 @@ Descriptive thematic finding from the 49-essay corpus: "Emotion was the rarest t
 - [Students report negative experiences with ChatGPT including inaccurate outputs, lack of emotional connection, and risk of overreliance, which constrain competence](chatgpt-negative-experiences-inaccuracy-overreliance.md) — related
 - [80% of IB student essays explicitly link reliance on AI to reduced thinking](essays-link-ai-reliance-to-reduced-thinking.md) — related
 - [Nervousness is the main emotion students identify after their first simulation day, and students link nerves to detrimentally influenced client interactions](nervousness-main-emotion-simulation-reflection.md) — reports the opposite
+- [Respondents show thematic ambivalence about whether a chatbot can replace a human](chatbot-human-replacement-ambivalence.md) — related

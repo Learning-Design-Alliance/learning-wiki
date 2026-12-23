@@ -78,3 +78,4 @@ Adverse-effect reporting within the meta-analysis's review of the five satisfact
 - [No adverse events were reported for either VR or physician-led education in the trial](no-adverse-events-vr-education.md) — reports the opposite
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
+- [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related

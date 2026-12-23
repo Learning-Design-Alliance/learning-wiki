@@ -54,6 +54,7 @@ The review recommends that educators treat eye tracking primarily as an investig
 
 - [Standardise outcome measurements and isolate individual instructional design features in future research](standardise-outcomes-isolate-features-research.md)
 - [Pair convenient platform analytics with transparent, education-specific evaluation criteria rather than trusting either alone](pair-platform-analytics-with-transparent-criteria.md)
+- [Use eye-tracking gaze data to deliver targeted, on-the-spot feedback in clinical skills training](gaze-based-targeted-feedback-strategy.md)
 
 ## Examples
 -

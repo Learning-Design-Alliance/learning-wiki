@@ -70,3 +70,4 @@ Braver and Braver main effect test on nurses' post-MCQ scores: pretested group F
 - [A 3-h mixed interactive and didactic diabetic foot workshop significantly increased rural and remote health professionals' knowledge scores](diabetic-foot-workshop-knowledge-score-increase.md) — related
 - [SRCC participation significantly improved clinical and soft skills (OSCE) of physicians and nurses](srcc-improved-osce-skills.md) — related
 - [All interviewed SRCC participants reported applying new knowledge and skills in diabetes care, and most physicians reported transfer to other clinical areas](srcc-self-reported-application-transfer.md) — related
+- [Nurses' diabetes knowledge scores rose from pre-test to post-test after web-based diabetes education in a single-group quasi-experimental study with no comparison group](web-based-diabetes-education-increased-nurse-knowledge.md) — related

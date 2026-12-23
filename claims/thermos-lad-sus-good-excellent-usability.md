@@ -73,3 +73,4 @@ A survey of 42 participants from various study programs completed the ten-item S
 - [Implementation of the model is rated good by students and very good by teachers](construction-project-model-implementation-ratings.md) — related
 - [CBT Trainer achieved excellent usability with a mean System Usability Scale score of 82.2](cbt-trainer-sus-excellent-usability.md) — related
 - [Final BeatHealth system rated 78.6 on SUS after three-month field trials with 37 PwPD](final-system-sus-78-6-field-trials.md) — related
+- [The nursing VR simulation content achieved a usability score of 78.13±9.80 out of 100, rated acceptable and good](vr-nursing-simulation-usability-78-good.md) — related

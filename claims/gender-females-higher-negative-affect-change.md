@@ -47,3 +47,4 @@ Mann Whitney U test in the experiment compared negative affect change between ge
 ## Related Claims
 - [Consuming sorrowful first-person media content lowers positive affect and heightens negative affect across article, 2D video, and VR formats](sorrowful-media-affect-change-all-formats.md) — related
 - [Higher media immersiveness predicts a larger increase in negative affect, with VR differing significantly from the article](immersiveness-increases-negative-affect.md) — related
+- [Female students scored better than male students in empathy in the immersive VR learning experience](female-students-higher-empathy-vr.md) — related

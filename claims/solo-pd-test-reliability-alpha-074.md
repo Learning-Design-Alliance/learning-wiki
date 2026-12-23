@@ -54,3 +54,4 @@ Pilot study with thirty students (twenty grade 11, ten grade 12) evaluating vali
 - [A pilot study (N = 10) established timed-administration parameters, showing high internal consistency and minimal speededness for the SCS1 12-item subset](pilot-timed-scs1-subset-reliability-speededness.md) — related
 - [The CURrENT shows adequate internal consistency (α=0.74) and very high inter-rater reliability](current-reliability-alpha-and-irr.md) — related
 - [The self-developed evaluation instrument showed high internal consistency across its three parts (Cronbach's α = 0.941, 0.973, 0.953)](self-developed-training-evaluation-instrument-reliability.md) — related
+- [The researcher-developed reading tests showed acceptable reliability across pre-, post-, and delayed post-test administrations](reading-tests-cronbach-reliability.md) — related

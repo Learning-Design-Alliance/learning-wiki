@@ -50,3 +50,4 @@ Quasi-experiment with randomized pretest-posttest control group design; 28 stude
 - [Students taught light and sound waves with guided inquiry teaching method scored significantly higher at post-test than students taught with the conventional method](gitm-beats-conventional-light-sound-waves.md) — related
 - [Creative problem-solving learning through open-ended experiments improved vocational students' understanding of separation of mixtures more than conventional learning](cps-open-ended-experiment-improved-understanding.md) — related
 - [Normalized gain for the VR class was 0.5 (medium category) versus 0.2 (low category) for the conventional class](vr-medium-n-gain-medium-vs-control-low.md) — related
+- [Senior high school students using the AIIL physics chatbot achieved a higher normalized gain (0.87, high category) than control students (0.60, medium category) on global warming learning outcomes](aiil-chatbot-higher-normalized-gain-global-warming.md) — related

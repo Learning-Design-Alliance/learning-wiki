@@ -55,3 +55,4 @@ Semi-experimental two-group comparison of 168 tenth-grade students (84 experimen
 - [Experimental-group students showed higher creative thinking than the traditionally taught control group at the .01 level of significance](experimental-higher-creative-thinking-than-control.md) — related
 - [PBL combined with computer simulation significantly improves students’ creative thinking skills compared with PBL only and conventional instruction](pbl-simulation-improves-creative-thinking-physics.md) — related
 - [Experimental-group students scored higher on creative thinking skill posttest than control-group students (mean 67.84 vs 58.8)](treffinger-rme-higher-creative-thinking-posttest.md) — related
+- [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](vr-raises-creative-thinking-disposition-chemistry.md) — related

@@ -59,6 +59,8 @@ The article recommends adopting immersive VR to address the lack of structured s
 - [Co-design VR communication scenarios with nurse educators and technology developers, incorporating authentic clinical cases and language resources](co-design-vr-scenarios-educators-developers.md)
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)
 - [Use simulated ward environments to train and assess surgical ward round processes through repeated safe practice](simulated-ward-round-training-strategy.md)
+- [Use repeatable VR emergency scenarios as a safe precursor to live-fire training](vr-repeatable-emergency-training-precursor.md)
+- [Adopt VR simulation as a supplement to nursing skills practice education to raise skills confidence and performance](vr-simulation-supplement-nursing-skills-practice-strategy.md)
 
 ## Examples
 -

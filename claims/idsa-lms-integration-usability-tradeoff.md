@@ -53,3 +53,4 @@ Authors' reflection on shortcomings observed during the ADR-guided development a
 - LMS and firewall restrictions prevent academic integrity content from being available to students before the first day of classes — related
 - [Consolidating tools into Nearpod improved coherence, with teachers valuing no-registration access and reduced skipped content despite media-integration and data-export limits](nearpod-unified-platform-teacher-valued.md) — related
 - [Interview participants experienced the e-portfolio as simple, accessible and user-friendly, improving on the paper portfolio.](eportfolio-experienced-simple-and-accessible.md) — related
+- [Integrating a collaboration tool directly into a virtual patient platform does not impair system usability compared to individual learning](integrated-collaboration-tool-no-usability-impairment.md) — related

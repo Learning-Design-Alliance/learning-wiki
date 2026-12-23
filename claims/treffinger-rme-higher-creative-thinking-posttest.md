@@ -52,3 +52,4 @@ Descriptive analysis of posttest essay-test data (five items, 0-4 rubric) from 5
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Brainstorming instruction raised 10th-grade students' total creative-thinking posttest scores in English relative to conventional teaching](brainstorming-improves-creative-thinking-posttest-english.md) — related
 - [Experimental-group students scored higher on mathematics learning outcome posttest than control-group students (mean 57.94 vs 51.2)](treffinger-rme-higher-math-outcome-posttest.md) — related
+- [Immersive VR instruction produces significantly higher creative thinking disposition than non-VR instruction in 11th-grade chemistry students](vr-raises-creative-thinking-disposition-chemistry.md) — related

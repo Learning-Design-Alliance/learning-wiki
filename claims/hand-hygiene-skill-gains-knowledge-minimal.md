@@ -67,3 +67,4 @@ Pre/post 7-question hand hygiene knowledge questionnaire adapted from the WHO in
 - [Immersive VR training decreases hand hygiene confidence from baseline while AR training improves it](immersive-vr-confidence-decrease-ar-increase.md) — related
 - [Immersive VR and AR hand hygiene training show good usability while non-immersive VR shows borderline poor usability in care home staff](vr-ar-hand-hygiene-usability-care-homes.md) — related
 - [AR/VR hand hygiene training triggers the learning mechanisms of repeated practice, task realism, feedback and reminding, and interactivity](ar-vr-learning-mechanisms-hand-hygiene.md) — related
+- [Only two of eleven reviewed studies grounded immersive hand hygiene training in pedagogical theories or concepts](few-theory-grounded-immersive-hand-hygiene-studies.md) — related

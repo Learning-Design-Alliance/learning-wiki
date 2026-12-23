@@ -54,3 +54,4 @@ Survey responses on challenges in participating or recruiting participants (sect
 - [Resource limitations, technical hurdles and time constraints were the primary reported barriers to implementing paediatric SBE](sbe-implementation-barriers-cost-faculty-maintenance.md) — related
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Virtual escape rooms face challenges of technical malfunction, low survey response rates, missing in-person moderators, and narrow topical focus](virtual-escape-room-challenges.md) — related
+- [Students and teachers using online platforms encounter challenges including unstable internet connections and the need to self-organise the learning process](online-learning-challenges-connectivity-self-organisation.md) — related

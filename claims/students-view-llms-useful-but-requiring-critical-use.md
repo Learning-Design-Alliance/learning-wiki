@@ -89,3 +89,7 @@ Questionnaire with five-point Likert scales and open-text feedback in both user-
 - [AI hallucinations, digital literacy gaps, and cultural biases underscored risks of over-reliance and superficial engagement](gai-risks-over-reliance-superficial-engagement.md) — related
 - [Unguided use of AI chatbots lets students complete assignments without engaging critical thinking because chatbots are designed to be helpful, not to promote learning.](unguided-ai-chatbots-bypass-critical-thinking.md) — related
 - [The same prompt submitted simultaneously by three researchers returned three responses of different quality, illustrating LLM output inconsistency](llm-same-prompt-different-quality-responses.md) — related
+- [A key challenge for educational chatbots is evaluation and research into their effectiveness for education](chatbot-effectiveness-evaluation-challenge.md) — related
+- [Challenges with chatbot-integrated IDLE differed by achievement level, with digital literacy a barrier across both groups](chatbot-idle-challenges-by-achievement-level.md) — related
+- [Chatbot information reliability poses obstacles in subjects with high academic content such as physics](chatbot-reliability-obstacle-high-academic-content.md) — related
+- [AI-chatbot users did not perform significantly better than matched non-users on DOM-COR reasoning quality in open-web assessment tasks](llm-users-no-better-dom-cor-quality.md) — related

@@ -65,3 +65,5 @@ Measure description: pre- and post-test mockup designs were rated on 7-point Lik
 
 ## Related Claims
 - [Mixed-design ANOVAs reveal significant group-by-time interactions on visual discrimination sensitivity in both tasks](se-group-time-interaction-vds.md) — related
+- [In a within-subjects experiment with 24 participants, DesignQuizzer improved efficiency in exploring helpful UI examples and comments, engagement, and the number of visual-element points produced in critique compared with the r/UI_Design baseline](designquizzer-experiment1-efficiency-engagement.md) — related
+- [In a between-subjects experiment with 28 participants, both DesignQuizzer and baseline groups designed more consistent, distinct, and intentional UIs in the post-test visual design task than in the pre-test](designquizzer-experiment2-design-application.md) — related

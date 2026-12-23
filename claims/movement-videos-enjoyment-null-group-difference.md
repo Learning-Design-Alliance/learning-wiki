@@ -55,3 +55,4 @@ ANOVA on children's two-item smiley-face enjoyment-of-instructional-type scale, 
 - [KBD configuration produced no significant between-condition differences in system acceptance, intrinsic motivation, or subjective learning effectiveness in a single tutoring session](kbd-no-difference-acceptance-motivation-subjective-learning.md) — related
 - [In a randomised experiment, young children who watched geography videos with whole-body movements showed no greater knowledge recall than children who watched the same videos seated](movement-videos-no-knowledge-gain-young-children.md) — related
 - [Experimental-group students rated the Every Circuit system highly enjoyable, with all nine responses between 7 and 9 on a 1-10 scale](every-circuit-enjoyment-ratings.md) — related
+- [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](no-media-segmentation-effect-interest-enjoyment.md) — related

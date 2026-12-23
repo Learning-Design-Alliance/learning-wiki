@@ -46,3 +46,4 @@ Correlational analysis within the user study relating participants' education le
 
 ## Related Claims
 - [Self-reported perceived quality is largely decoupled from quiz performance in AI-generated educational interactive fiction](if-quality-ratings-decoupled-from-quiz-performance.md) — related
+- [Feeling distracted by the game did not correlate with achieved quiz scores](distraction-rating-quiz-score-no-correlation.md) — related

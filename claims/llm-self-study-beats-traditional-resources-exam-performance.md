@@ -62,3 +62,4 @@ Randomized controlled experiment at Texas A&M University with 179 participants, 
 - [In two laboratory experiments, LLM access during learning shows no statistically significant effect on overall learning outcomes in Python coding](llm-access-no-significant-effect-lab-learning.md) — reports the opposite
 - [After propensity adjustment, only two of seven lessons show statistically significant learning benefits from LLM feedback (β = 0.33 and β = 0.28)](llm-feedback-lesson-heterogeneity.md) — related
 - [A brief training intervention increases law students' self-reported use of an LLM in an issue-spotting examination (41.38% vs 26.32%)](training-increases-genai-adoption-issue-spotting.md) — related
+- [Students' programming exam scores rose significantly from 48.33 to 74.47 between exams without and with the AI assistant, in one group measured before and after with no comparison group (d = 1.56)](ai-assistant-raises-programming-exam-scores-d-1-56.md) — related

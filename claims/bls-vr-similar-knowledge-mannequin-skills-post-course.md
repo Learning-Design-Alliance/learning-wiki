@@ -51,3 +51,4 @@ Randomized experimental study comparing traditional (CG) and VR (EG) BLS–AED t
 - [BLS–AED competency retention decreased significantly in both training groups at six months, by around 1.5 points out of 10 in knowledge and practical skills](bls-competency-retention-declines-six-months-both-groups.md) — related
 - [Both VR and mannequin simulation situational-awareness scores rose significantly from pre-test to post-test within each group](both-modalities-improved-sa-within-groups.md) — related
 - [VR-based learning does not significantly improve learning competency of librarian students compared to traditional text-based learning](vr-no-competency-gain-librarian-metadata.md) — related
+- [A VR-based library tour instructional unit produced no statistically significant advantage over traditional librarian presentations in student retention of library-services information](vr-library-tour-no-retention-advantage.md) — a narrower finding that bears on this claim

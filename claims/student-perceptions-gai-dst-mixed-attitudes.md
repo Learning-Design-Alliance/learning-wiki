@@ -65,3 +65,4 @@ Descriptive survey results from an 18-item modified scale (Cronbach's α = 0.86)
 - [More than 60% of ChatGPT-feedback students reported positive behavioral engagement in English academic writing](chatgpt-positive-behavioral-engagement-efl-writing.md) — related
 - [More than 60% of ChatGPT-feedback students reported positive cognitive engagement in English academic writing](chatgpt-positive-cognitive-engagement-efl-writing.md) — related
 - [More than 60% of ChatGPT-feedback students reported positive social engagement in English academic writing](chatgpt-positive-social-engagement-efl-writing.md) — related
+- [Interviews with ChatBot-group students highlighted increased confidence, motivation, and engagement, alongside concerns about over-reliance and plagiarism](chatbot-interviews-confidence-motivation-engagement.md) — related

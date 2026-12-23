@@ -54,3 +54,4 @@ Correlational analysis within the 21-child user study: familiarity with video ga
 - [Non-primed search travel in the SMILE game took longer on the desktop than in the immersive FLEX](non-primed-travel-slower-desktop-smile.md) — related
 - [Primed search travel time did not differ between the FLEX and desktop platforms](primed-travel-no-platform-difference.md) — related
 - [VR users complete the autonomous assembly assignment significantly faster and with fewer errors than desktop users](vr-faster-fewer-errors-assignment.md) — related
+- [Students found the video conferencing platform easier to use than the VR social platform, attributed to its familiarity and user-friendliness](vc-easier-to-use-than-vr.md) — related

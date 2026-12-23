@@ -51,7 +51,8 @@ The article distills five actionable guidelines: "instructors should prioritize 
 - [Students who experienced the virtual field trip via a 3D HMD scored higher on a delayed posttest roughly three weeks later than 2D-video students](../claims/hmd-virtual-field-trip-better-delayed-retention.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Support comprehensive-school students learning in IVR with pre-training, scaffolding of contour-line subskills, and summarising strategies](pretraining-scaffolding-summarising-for-ivr.md)
 
 ## Examples
 -

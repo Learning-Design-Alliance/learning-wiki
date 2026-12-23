@@ -56,6 +56,7 @@ The review recommends that future virtual simulation tools move beyond current l
 - [Extend the evaluation system with NLP-based analysis of feedback tone and bias](nlp-feedback-tone-bias-analysis-strategy.md)
 - [Hybrid training pathways that pair GPT questioning practice with human or avatar-delivered non-verbal cues](hybrid-gpt-nonverbal-cue-training-pathways.md)
 - [Use AI-NLP tools (wit.ai and voice SDK) to generate dynamic alternative examples and voiced feedback within VR](witai-dynamic-example-generation-strategy.md)
+- [Address language-specific speech recognition accuracy before deploying voice interfaces in VR-based training modules](optimize-ai-voice-recognition-language-accuracy-strategy.md)
 
 ## Examples
 -

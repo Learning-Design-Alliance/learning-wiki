@@ -53,3 +53,4 @@ Randomized comparison of the SPOC + flipped classroom model against traditional 
 - [Flipped classroom shows a significant pooled advantage over lecture-based learning in dental education (SMD = 0.50)](flipped-classroom-significant-vs-lbl-dental.md) — a broader claim this one bears on
 - [Flipped classroom significantly improves practical exam scores over lecture-based learning (pooled SMD 0.50)](fc-practical-exam-smd-050.md) — a broader claim this one bears on
 - [Video lecture-based pre-class preview was more effective than textbook-based preview for residents' pre-class quiz performance](video-preview-outperformed-textbook-preclass-scores.md) — related
+- [Inverted classroom students scored slightly higher on pathophysiology quizzes and final exams than traditional lecture-based students, but the differences were not statistically significant](inverted-classroom-pathophysiology-scores-not-significant.md) — related

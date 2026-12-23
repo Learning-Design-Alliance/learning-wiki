@@ -50,3 +50,4 @@ Exploratory analysis of head-mounted display log data from the VR group (usable 
 - [On complex subtasks, both training time and the group-by-time interaction significantly predict performance, with the complex group better at later progress tests](btt-complex-subtask-group-by-time-effect.md) — related
 - [AI assistance provides no significant overall time savings and can slow completion on easy task variants, with chat-interface friction (prompting time) dominating on trivial tasks](ai-no-efficiency-gain-simple-tasks.md) — related
 - [Subtask-level performance effects are mixed: the AI group did better on calculating the constant of proportionality, the textbook group better on two table values](ai-explanations-mixed-subtask-performance.md) — related
+- [VR elicits greater exploratory density (object clicks) than AR with comparable task-completion efficiency](vr-greater-exploratory-density.md) — related

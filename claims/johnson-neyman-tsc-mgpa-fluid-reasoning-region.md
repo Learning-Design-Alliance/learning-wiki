@@ -49,3 +49,4 @@ Post hoc Johnson–Neyman probing of the non-significant interaction (Figures 1�
 - [Trait self-control correlates with grades but not with standardized test scores at the bivariate level](tsc-correlates-grades-not-standardized-tests.md) — related
 - [No significant trait self-control × fluid reasoning interaction effects on grades or standardized test scores](no-tsc-fluid-reasoning-interaction-achievement.md) — related
 - [Trait self-control and conscientiousness overlap substantially, and conscientiousness slightly outperforms self-control for grades](tsc-conscientiousness-overlap-and-comparison.md) — related
+- [The moderating effect of motivation on assessment–transfer validity diminishes at higher motivation levels, losing significance above a motivation level of 5.040](motivation-moderation-threshold-johnson-neyman.md) — related

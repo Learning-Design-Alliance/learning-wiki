@@ -48,3 +48,5 @@ Between-subjects experiment with 87 participants randomly distributed across VR 
 - [The authors argue immersive 360° VR may offer equivalent or superior learning effectiveness to game-style VR for cost and fine-motor reasons](immersive-360-vr-may-surpass-game-style-vr.md) — related
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
 - [VR and conventional teaching produce equivalent short-term learning success in a quasi-randomized field experiment](vr-unit-equivalent-short-term-learning-success.md) — related
+- [Contact time (accuracy) and completion time (speed) on a virtual fine motor task fell from pre-test to post-test after IVR-based training, in one single-group pre-post study](ivr-training-improves-virtual-performance.md) — related
+- [On the real wire, accuracy rose but speed fell from pre-test to post-test in one group with no comparison group after IVR training](limited-skill-transfer-ivr-to-physical.md) — reports the opposite

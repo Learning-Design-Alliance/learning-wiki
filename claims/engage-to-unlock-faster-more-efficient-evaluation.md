@@ -51,3 +51,4 @@ Planned contrasts on Task 2 accuracy-per-minute measures in the N=398 between-pa
 - [Engage-to-Unlock redistributed effort across tasks: participants spent more time writing and less time evaluating, without increasing overall task duration](engage-to-unlock-redistributes-effort-across-tasks.md) — related
 - [AI-tutored students spend less time on task than the 60-minute in-class lesson, with no correlation between time and scores](ai-tutor-less-time-on-task.md) — related
 - [RL-timed GenAI access improves metacognitive accuracy of self-assessment compared with unrestricted access](rl-timed-access-metacognitive-accuracy-vs-always.md) — related
+- [AI-chatbot users completed DOM-COR tasks significantly faster than matched non-users](llm-users-faster-dom-cor-tasks.md) — related

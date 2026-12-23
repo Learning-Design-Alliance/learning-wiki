@@ -68,3 +68,5 @@ In the same deployment, presence measured only in VR groups correlated positivel
 - [In Physics Playground's classroom deployment, IVR and control retained more factual knowledge at two weeks than DVR](ivr-retention-advantage-physics-playground.md) — related
 - [ARPS scores are positively and significantly correlated with all four RIMMS motivation dimensions](arps-rimms-positive-correlations.md) — related
 - [Perceived quality of the VR experience correlates positively with motivation (Attention, Relevance, Confidence, Satisfaction) and sense of virtual presence (p < 0.05)](vr-experience-quality-positive-motivation-correlations.md) — related
+- [Performance correlated negatively and weakly with sense of presence, positively and moderately with motivation, and not at all with flow experience](correlations-performance-presence-motivation-flow.md) — related
+- [Within IVR teaching, presence correlates with most CAMIL affective and cognitive factors while agency correlates only with interest and cognitive load](presence-agency-camil-correlations.md) — related

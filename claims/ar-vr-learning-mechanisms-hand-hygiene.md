@@ -75,3 +75,5 @@ Objective performance data across three repetitions recorded by the AR app (pose
 - [IVR application shows face validity for realism of anatomy and equipment, but tissue-interaction realism is rated low due to suboptimal haptic feedback](ivr-face-validity-haptic-limitation.md) — related
 - [Hand hygiene technique scores increase after AR/VR training while knowledge gains are minimal](hand-hygiene-skill-gains-knowledge-minimal.md) — related
 - [Immersive VR training decreases hand hygiene confidence from baseline while AR training improves it](immersive-vr-confidence-decrease-ar-increase.md) — related
+- [Only two of eleven reviewed studies grounded immersive hand hygiene training in pedagogical theories or concepts](few-theory-grounded-immersive-hand-hygiene-studies.md) — related
+- [Most reviewed studies found immersive technology useful for teaching hand hygiene, though a substantial minority did not establish usefulness](immersive-tech-usefulness-hand-hygiene.md) — related

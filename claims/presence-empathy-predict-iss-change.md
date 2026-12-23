@@ -66,3 +66,4 @@ Second block of the hierarchical regression on the T1-to-T2 ISS change of VR-gro
 - [Emotional empathy, but not presence, predicts retention of intercultural sensitivity three weeks after VR exposure](empathy-predicts-iss-retention.md) — related
 - [A one-hour VR exposure significantly enhances intercultural sensitivity immediately after exposure, in both within-subject and between-subject comparisons](vr-exposure-enhances-intercultural-sensitivity.md) — related
 - [Neither empathy nor compassion changed significantly from pre-test to post-test in single-group measurements with no comparison group after the VR experience](vr-no-empathy-compassion-change.md) — related
+- [Sense of presence and motivation together explained 20% of the variance in performance](presence-motivation-explain-20-percent-variance.md) — related

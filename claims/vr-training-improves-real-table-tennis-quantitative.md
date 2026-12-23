@@ -47,3 +47,4 @@ Mixed-model experiment with 57 novice adults; expert coach blinded to group asse
 - [A significant time × group interaction on quantitative performance shows VR training's improvement exceeded the control group's](vr-table-tennis-time-group-interaction.md) — related
 - [Control participants' scores rose substantially from pre-test to post-test without any training](control-group-improved-without-training.md) — related
 - [Adolescent tennis players who supplemented regular training with an adaptive VR cognitive training program showed significantly greater Universal Tennis Rating improvement than a training-as-usual control group](vr-cognitive-training-greater-utr-improvement-ancova.md) — related
+- [VR-trained novices achieve a higher overall table tennis test battery score than untrained controls](vr-training-higher-overall-test-battery-score.md) — related

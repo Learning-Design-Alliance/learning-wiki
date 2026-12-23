@@ -97,3 +97,4 @@ Interview question on effects on success in social studies; permanent learning w
 - [Students reported the Korbit dialogue chat was at least as fun as learning alone and often helped them learn](korbit-chat-fun-and-learning-help-questionnaire.md) — related
 - [Focus-group students valued the ball activities as their favorite part of class and related them to the theory](cps-ball-focus-group-favorite-activities.md) — related
 - [Most students agreed the strategy encouraged creative ideas and better lesson understanding, and 71.3% held a satisfactory attitude toward six hats](six-hats-student-opinions-satisfactory.md) — related
+- [Students reported that the chatbot contributed to learning performance through reteaching, pre-lesson preparation, out-of-school use, and permanent learning support](student-experiences-chatbot-learning-benefits.md) — related

@@ -13,7 +13,7 @@ generated:
 # Multimedia Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 74 claims (51 for, 23 mixed) · 67 studies (38 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 16 of 67 report an effect size · 67 claims rest on one study
+> **Evidence** · 75 claims (52 for, 23 mixed) · 68 studies (39 causal, 8 review, 6 quant-synthesis, 6 associational, 5 design, 3 qualitative, 1 theoretical), `q1`–`q4` · 16 of 68 report an effect size · 68 claims rest on one study
 
 ## Description
 Multimedia learning is the element in which learners engage with coordinated combinations of words, visuals, audio, animation, or interactive media. It is useful when multiple representations clarify structure, process, or relationship more effectively than a single mode alone.
@@ -115,6 +115,7 @@ Multimedia learning is the element in which learners engage with coordinated com
 - [Students using the multisensory SV-IVR system showed significantly better learning attitudes than students taught with traditional methods](../claims/sv-ivr-better-learning-attitudes.md) [+M] — attached 2026-12-22 from Weilong Wu et al. (2022), which proposed "Multisensory SV-IVR landscape architecture conservation learning system".
 - [Using virtual reality in 6th-grade cell-topic teaching has a significant effect on students' academic achievement, per the authors' conclusion](../claims/vr-cell-topic-significant-achievement-effect.md) [+W] — attached 2026-12-22 from Sarıoğlu et al. (2020), which proposed "Researcher-adapted virtual reality applications for the 6th-grade cell topic".
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](../claims/vt-focus-group-motivation-immersion-comprehension.md) [+W] — attached 2026-12-22 from Mónica Hernández-Campos et al. (2023), which proposed "Virtual Tour application of a car-seat assembly line built in Unity 3D".
+- [VR-assisted patient education improved recall of procedure information compared with standard oral education before EGD](../claims/vr-education-egd-recall-improvement.md) [+W] — attached 2026-12-22 from Siripongsaporn Surachet et al. (2024), which proposed "Standalone VR headset patient education program for patients undergoing unsedated EGD".
 
 ## The evidence by question
 

@@ -57,3 +57,4 @@ The dissertation reports, citing Azevedo, Cuthrie, & Seibert (2004) and Shapiro 
 - [Students in virtual, technology-enhanced environments generally do not deploy effective metacognitive strategies unless guided by appropriate scaffolding](vle-learners-need-metacognitive-scaffolding.md) — related
 - [Adult learners identify metacognition and crafting diverse, high-quality questions at different cognitive levels as crucial supports for learner-AI cognitive interaction](metacognition-question-crafting-ai-cognitive-interaction.md) — related
 - [Metacognition is the sole regulatory-learning theme, framed as self-assessment and self-regulation practices that equitize learning opportunities](metacognition-regulatory-theme-ei-classrooms.md) — related
+- [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](self-regulation-needed-for-flipped-classroom-online-success.md) — related

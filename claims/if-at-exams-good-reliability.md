@@ -66,3 +66,4 @@ Reliability analysis of the two case-study examinations, whose unadjusted Cronba
 - [Physics graduate students benchmark an average MCS score of 83% with KR-20 of 0.87](mcs-graduate-student-benchmark.md) — related
 - [The QMFPS is reliable and shows good item discrimination for low-stakes assessment](qmfps-reliable-kr20-item-discrimination.md) — related
 - [Despite weak faculty prediction ability, the examinations were of high quality, with reliability coefficients of 0.70–0.92 and mean item discrimination of 0.37](exam-quality-high-despite-weak-prediction.md) — related
+- [The chatbot usability questionnaire and course tests showed high reliability in this study](chatbot-study-instruments-reliability.md) — related

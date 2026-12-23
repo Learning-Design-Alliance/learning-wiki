@@ -100,3 +100,4 @@ Post-test enjoyment ratings (two smiley-scale questions averaged) analyzed in a 
 - [Diary completion duration and usability ratings did not differ between ePRO and Game-Motivated ePRO groups, though age and gender effects appeared](no-duration-or-sus-difference-between-diary-formats.md) — related
 - [The board game was feasible and acceptable: most preschool children rated Gem Heroes as very fun and easy to understand across both studies](gem-heroes-feasibility-ratings.md) — related
 - [No significant differences among DC, DR, VI, and VE conditions on engagement, enjoyment, user experience, or memory performance](no-significant-differences-four-cvr-control-conditions.md) — related
+- [No significant media type or segmentation effects on Interest/Enjoyment, which was rated high across all experimental conditions](no-media-segmentation-effect-interest-enjoyment.md) — related

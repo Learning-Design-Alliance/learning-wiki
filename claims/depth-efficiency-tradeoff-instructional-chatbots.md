@@ -58,3 +58,4 @@ Qualitative findings from the 41-instructor user study, drawn from surveys and 1
 - [GenAI use in the workforce varies by work function and by the expertise of the user, from fine-tuned technical deployments to off-the-shelf applications](genai-use-varies-by-function-and-expertise.md) — related
 - [Supervised LearnLM sessions appeared more efficient, with tutors sustaining more simultaneous conversations, though throughput was not rigorously measured](supervised-learnlm-sessions-efficiency-signals.md) — related
 - [A feedback session presenting modelling outcomes deepened students' understanding of trade-offs, prompted reconsideration of some choices, and addressed misconceptions](feedback-session-deepens-understanding-trade-offs.md) — related
+- [Students experienced chatbot-integrated IDLE as more interactive, engaging, and personalized than traditional out-of-class resources](chatbot-idle-interactivity-personalization-experience.md) — related

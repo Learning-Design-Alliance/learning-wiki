@@ -48,3 +48,5 @@ Post-intervention 10-item Likert-scale questionnaire administered to the experim
 - [Students in secondary mathematics report high acceptance of the domain-specific AI chatbot ADA across all Technology Acceptance Model dimensions](ada-high-tam-acceptance-secondary-math.md) — related
 - [Learners rate the AI-Mentor cognitive core highly on technology acceptance](ai-mentor-high-tam-acceptance.md) — related
 - [Students reported positive usability and acceptance of MentorChat](mentorchat-positive-usability-acceptance.md) — related
+- [Using the iLearnTech AI chatbot significantly improves junior secondary students' attitudes toward learning Basic Technology](chatbot-improves-attitude-jss.md) — related
+- [Students appreciated the ease of use and usefulness of the chatbot-based tool for improving English skills](students-appreciated-chatbot-ease-of-use-usefulness.md) — related

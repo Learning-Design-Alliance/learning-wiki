@@ -50,3 +50,6 @@ Two-way repeated measures ANOVA on pretest-posttest knowledge scores of first-ye
 - [The experimental and control groups did not differ significantly in writing scores at pre-test, supporting attribution of post-test differences to the instructional methods](groups-equivalent-at-pretest-writing.md) — related
 - [Fifth-graders learning science in IVR with embedded SRL support outperformed the non-SRL group on posttest water-concept knowledge](srl-ivr-posttest-outperformed-nsrl.md) — related
 - [AR-based instruction increases computer hardware course achievement compared to print materials in vocational education](ar-increases-vet-hardware-achievement.md) — related
+- [IVR-based instruction yields higher knowledge acquisition than traditional analog teaching in vocational retail lessons](ivr-higher-knowledge-acquisition-vet.md) — possibly the same claim (merge candidate)
+- [IVR-based instruction raises transfer-related self-efficacy more than traditional teaching in vocational retail lessons](ivr-raises-transfer-related-self-efficacy.md) — related
+- [Test performance developed more favorably over time in the IVR group (significant time × group interaction)](time-group-interaction-favors-ivr.md) — possibly the same claim (merge candidate)

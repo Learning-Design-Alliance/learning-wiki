@@ -49,6 +49,7 @@ The review recommends that future ITS research strengthen its empirical foundati
 - [Adopt a generalizability challenge requiring tutoring classifiers to be validated across diverse datasets](tutoring-classifier-generalizability-challenge.md)
 - [Address scalability, instructor engagement, gender participation, localization, and evaluation design when adopting arts-based STEM integration](arts-stem-integration-open-issues-strategy.md)
 - [Evaluate AI tutoring with consistent support assignments over months and external standardized assessments](longitudinal-consistent-support-ai-tutoring-evaluation.md)
+- [Prioritize evaluation studies and effectiveness research when deploying chatbots in education](prioritize-chatbot-effectiveness-evaluation-research.md)
 
 ## Examples
 -

@@ -59,3 +59,4 @@ Independent-samples t-test (Hypothesis 2) in the same between-subjects media-com
 - [The 3D feature is rated as moderately interesting relative to 2D video, with no difference between novice and experienced groups](3d-feature-moderate-added-interest.md) — related
 - [Self-rated interest in VR for learning rose from pretest to posttest in the full sample while exploring an educational VR environment via HMD](vr-hmd-increases-situational-interest-in-vr-learning.md) — related
 - [FVR-based cultural learning produces significantly higher cultural literacy than video learning media in elementary students](fvr-improves-cultural-literacy-vs-video.md) — related
+- [VR-based poetry learning produces significantly higher motivation than conventional audio learning in middle school students](vr-poetry-higher-motivation.md) — related

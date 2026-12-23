@@ -70,3 +70,4 @@ In the RHOME-VR study (161 participants), overall learning did not differ by con
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — a broader claim this one bears on
 - [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — related
 - [A plot-based VR COVID-19 education system produces significantly higher public-health knowledge scores than no media (control)](vr-covid-education-beats-control-knowledge.md) — reports the opposite
+- [Students did not learn more or retain better when identical geography material was delivered via immersive virtual reality rather than a PowerPoint slideshow](ivr-no-advantage-over-ppt-matched-lesson.md) — a narrower finding that bears on this claim

@@ -50,3 +50,4 @@ Moderated mediation analysis (PROCESS Model 83) on the randomized experiment dat
 - [IVR presentation did not outperform desktop VR on spatial knowledge acquisition despite more accurate spatial representation](ivr-no-advantage-spatial-knowledge.md) — related
 - [The indirect advantage of IVR over desktop VR on semantic knowledge through self-location and enjoyment depends on learners' visuospatial imagery level](moderated-mediation-imagery-semantic.md) — related
 - [Spatial presence promotes semantic knowledge acquisition through increased enjoyment, supporting a serial mediation pathway](presence-enjoyment-semantic-mediation.md) — related
+- [Seventh-grade students learning a STREAM religious-studies lesson through IVR show significantly higher emotional engagement than students using desktop VR](ivr-higher-emotional-engagement-stream.md) — related

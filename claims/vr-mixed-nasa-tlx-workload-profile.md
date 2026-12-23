@@ -59,3 +59,4 @@ NASA Task Load Index administered after the physical drilling task to both group
 - [Switching from long-form videos to LLM-generated reels did not increase cognitive load](reelsed-no-cognitive-load-increase.md) — related
 - [Proctor workload is significantly lower for VR sessions than for HFS across all NASA-TLX domains](vr-proctor-workload-lower-than-hfs.md) — related
 - [Participants in the VR condition reported increased self-efficacy and immersion, with marginally significant differences in presence and temporal demand](vr-condition-self-efficacy-immersion-gains.md) — related
+- [VR significantly reduced mental, physical, and effort-related workload compared with the physical lab](vr-reduced-mental-physical-effort-workload.md) — reports the opposite

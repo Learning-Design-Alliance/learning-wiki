@@ -68,3 +68,4 @@ Manual coding plus keyword-based classification of all chatbot messages (Table 4
 - [Learners engaged extensively with the chatbot, overwhelmingly communicating in Japanese rather than English](penny-usage-metrics-japanese-preference.md) — related
 - [Most unrestricted-mode interactions were direct answer retrieval: 52.9% of exercise interactions were copy-paste of the question, and participant answers were linguistically near-identical to chatbot text in 25.3% of cases](unrestricted-mode-answer-retrieval-copy-paste.md) — related
 - [Chatbot engagement was highly uneven: 8 of 15 voluntary users interacted continuously while 7 interacted superficially](chatbot-engagement-bimodal-continuous-versus-superficial-users.md) — related
+- [Zone-level usage data showed the Interactive Game Zone drew the most engagement time and the Knowledge Exhibition Zone the least](metaverse-lanna-zone-engagement.md) — related

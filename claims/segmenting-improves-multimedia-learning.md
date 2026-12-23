@@ -158,3 +158,5 @@ Meta-analysis of the segmenting effect covering "56 investigations including 88 
 - [Segmentation breaks tasks into serial steps that each stay within processing capacity](segmentation-serial-steps-within-capacity.md) — a narrower finding that bears on this claim
 - [Signaling and segmenting principles positively affected learning in roughly two-thirds or more of reviewed studies](signaling-segmenting-positive-effects.md) — a broader claim this one bears on
 - [Participants showed more exploratory behavior in the Introduction segment than in the main content segments](more-exploration-introduction-segment.md) — related
+- [Continuous presentation produced significantly higher Objective Knowledge than segmented presentation, contradicting the segmenting principle](continuous-beats-segmented-objective-knowledge.md) — reports the opposite
+- [Participants in segmented conditions took significantly more time to complete the learning content than participants in continuous conditions](segmented-conditions-longer-completion-time.md) — related

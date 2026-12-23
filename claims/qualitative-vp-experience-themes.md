@@ -91,3 +91,4 @@ Qualitative inductive content analysis of participants' open-ended responses in 
 - [Qualitative syntheses identify embodied perspective-taking, emotional engagement, disruption of clinical detachment, narrative power, and transfer difficulty as key themes](qualitative-themes-immersive-empathy-training.md) — related
 - [Participants wanted more interaction with the 360° environment and perceived teacher presence as crucial when a skill is new or difficult](360-vle-interaction-and-teacher-presence-needs.md) — related
 - [Experiments and questionnaires were the dominant evaluation methods for ILEs, with evaluations showing improved performance and engagement but usability issues](ile-review-evaluation-methods-outcomes.md) — related
+- [Lack of social interaction and emotional support in digital environments hinders online learning](socio-communicative-limits-hinder-online-learning.md) — related

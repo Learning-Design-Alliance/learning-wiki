@@ -74,3 +74,6 @@ Independent-samples t-test (Hypothesis 5) on the delayed posttest after the full
 - [FVR-based cultural learning produces significantly higher cultural literacy than video learning media in elementary students](fvr-improves-cultural-literacy-vs-video.md) — related
 - [Immersive stereoscopic VR produced stronger learning gains than an equally interactive 2D flatscreen version of Cellverse](stereoscopic-vr-beats-2d-equally-interactive.md) — related
 - [VR experiential learning produced a significant 20.67-point knowledge improvement in assistive technology, whereas 2D video produced a non-significant 3.67-point improvement](vr-experiential-learning-knowledge-gain-assistive-technology.md) — related
+- [HMD VR and 3D desktop VR assessments show no significant difference in concurrent validity for predicting training transfer](hmd-vs-desktop-vr-transfer-validity-null.md) — related
+- [IVR-supported experiential learning produced significantly higher knowledge retention, creative design abilities, engagement, interest, and perceived competency than a traditional classroom in middle-school Arts lessons](ivr-elm-higher-retention-creativity-engagement.md) — related
+- [VR immersion did not improve poem memorization; the control group scored significantly higher overall](vr-no-memorization-advantage.md) — related

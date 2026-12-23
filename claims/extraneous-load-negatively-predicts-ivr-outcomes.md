@@ -72,3 +72,4 @@ PLS-SEM structural model for the NSRL group; f² values were 0.329 for high-leve
 - [Extraneous cognitive load is negatively associated with autonomous motivation and positively with disengagement, while intrinsic load is negatively associated with motivation, engagement, and achievement](cognitive-load-negatively-associated-motivation-engagement.md) — related
 - [Cognitive load mediates the effect of personalized paths on learning outcomes, with motivation and self-efficacy as complementary mediators](cognitive-load-mediation-pathway.md) — related
 - [An immersive virtual reality classroom in Primary Education significantly improved students’ academic performance and motivation while reducing cognitive load](ivr-classroom-primary-science-motivation-performance.md) — related
+- [Interest, motivation and self-regulation correlate with knowledge acquisition in IVR-integrated teaching](camil-factors-knowledge-acquisition.md) — related

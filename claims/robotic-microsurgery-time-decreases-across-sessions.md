@@ -52,3 +52,4 @@ Prospective preclinical trial of 13 participants performing 117 anastomoses on 2
 - [Mean anastomosis completion time decreased significantly after training, with significant reductions among second- and third-year residents](anastomosis-completion-time-reduction-pgy2-3.md) — related
 - [Surgeons trained on a 3D-printed biliary-enteric anastomosis model earn higher anastomosis quality scores than surgeons trained by video observation or general suture practice](3d-printed-model-training-higher-operative-score.md) — related
 - [Suture time decreased significantly across the three simulator training stages](vats-simulator-suture-time-decrease.md) — related
+- [A single VRPST session with three practice runs produced the performance benefit, without multiple sessions over time](vrpst-single-session-three-runs-effective.md) — related

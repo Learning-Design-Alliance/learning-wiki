@@ -49,3 +49,4 @@ Repeated measures ANOVA on knowledge test scores at pre, post, and follow-up (ab
 - [The VR group retained the intercultural sensitivity enhancement three weeks after exposure, better than the video group](vr-retains-intercultural-sensitivity-enhancement.md) — related
 - [No significant difference between post and one-month follow-up cognitive achievement scores, both significantly higher than pretest](cognitive-gains-retained-one-month-online.md) — related
 - [Within the experimental group, scores rose significantly from baseline to week 4 and week 8, with no significant change between week 4 and week 8; the comparison group showed no significant changes over time](snpcohs-within-group-gains-sustained-to-week8.md) — related
+- [VR-trained participants retain more knowledge after four weeks (89%) than traditionally trained participants (72%)](vr-training-knowledge-retention-four-weeks.md) — related

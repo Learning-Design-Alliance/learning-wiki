@@ -49,3 +49,6 @@ Quasi-experimental teaching experiment with 40 HMD VR and 40 desktop VR undergra
 - [HMD VR produces a higher sense of presence than desktop VR in the virtual ecological environment](hmd-vr-higher-presence-than-desktop.md) — related
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — reports the opposite
 - [VR serious game students show significantly better delayed post-test academic performance than the webcam lecture group; the desktop group does not differ significantly from the lecture group](vr-game-better-posttest-than-lecture.md) — related
+- [The HMD advantage over desktop persisted after controlling for prior knowledge measured by the digital quiz](hmd-advantage-robust-to-prior-knowledge-covariate.md) — related
+- [HMD VR produced significantly higher perceived presence than 3D desktop VR, confirming the immersion manipulation](hmd-higher-presence-than-desktop-vr.md) — related
+- [VET students using VR with HMDs detected significantly more housing defects than students using a desktop computer](hmd-vr-more-defects-than-desktop-vet.md) — related

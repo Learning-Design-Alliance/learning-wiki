@@ -53,3 +53,4 @@ Randomized controlled trial with 24 university students assigned to experimental
 - [VR reaction training does not improve cognitive-task accuracy beyond a general learning effect](vrrt-no-accuracy-benefit.md) — related
 - [VR reaction training shows a trend toward increased prefrontal pN amplitude, reflecting cognitive top-down preparation](vrrt-pn-prefrontal-trend.md) — related
 - [Both experimental programs significantly reduce reaction time on sport-relevant selective attention questions while the control group does not](vr-and-typical-training-reduce-rt-relevant-questions.md) — related
+- [Short-term Beat Saber VR training produced no significant changes in reaction time or motor time in amateur e-athletes](vr-beat-saber-training-no-rt-mt-gains.md) — related

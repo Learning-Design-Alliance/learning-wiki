@@ -57,3 +57,4 @@ Qualitative interview phase (formal teacher-led and informal interviews) address
 - [Students held uniformly positive attitudes toward learning programming early, and these views persisted or improved after instruction](positive-attitudes-programming-persist.md) — related
 - [Qualitative interviews indicated the gamified group reported more positive attitudes towards English class after the intervention](amonglish-positive-emotions-qualitative.md) — related
 - [Students reported increased motivation toward vocabulary learning and strategy training after the intervention](vls-training-motivation-interview-findings.md) — related
+- [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related

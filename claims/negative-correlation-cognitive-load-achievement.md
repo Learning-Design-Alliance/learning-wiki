@@ -54,3 +54,4 @@ Pearson correlation analysis (N=55) shows strong negative correlations between s
 - [No significant interaction between pre-academic performance and material modality on cognitive load or learning outcomes](no-aptitude-modality-interaction-nursing.md) — related
 - [Higher cognitive load from AI-generated materials was negatively associated with course grades across all assessment stages](cognitive-load-negative-correlation-grades.md) — a narrower finding that bears on this claim
 - [Review reports a strong inverse correlation between flow experience and cognitive load impacting learning outcomes](flow-cognitive-load-inverse-correlation.md) — related
+- [Cognitive load correlates negatively with achievement, attitude and retention, which correlate positively with one another](cl-achievement-attitude-retention-correlations.md) — a broader claim this one bears on

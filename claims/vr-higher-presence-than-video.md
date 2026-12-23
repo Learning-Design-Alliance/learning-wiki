@@ -51,3 +51,4 @@ MANCOVA in the same randomized experiment (N = 91) measuring presence with an ad
 - [VR and video instruction groups reported comparable cognitive load in the anatomy lesson](vr-video-comparable-cognitive-load.md) — related
 - [VR can replicate fieldwork in the physical sciences but loses embodied presence in Geography, and Geography teachers need discipline-specific capabilities in GIS, remote sensing and UAVs](geography-vr-fieldwork-limits.md) — reports the opposite
 - [Collaborative learning of geography in immersive virtual reality significantly increases test score but not solving speed](collaborative-ivr-learning-increases-score-not-speed.md) — related
+- [VR-based poetry learning produces a significantly stronger sense of presence than conventional learning](vr-poetry-stronger-presence.md) — related

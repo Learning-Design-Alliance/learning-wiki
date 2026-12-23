@@ -93,3 +93,4 @@ Descriptive results from the attitude items (A1–A5) of the cross-sectional que
 - [Experimental-group students responded positively to the self-built Vibrio cholerae virtual simulation experiment in end-of-term questionnaires](vibrio-cholerae-virtual-simulation-positive-questionnaire.md) — related
 - [Residents reported high satisfaction with the virtual laboratory platform, with most agreeing the content was systematic, interest-stimulating, and supportive of autonomous learning](virtual-lab-high-satisfaction-survey.md) — related
 - [Field-trial participants were generally satisfied but most had difficulty recovering from problems or mistakes](field-trial-satisfaction-recovery-difficulty.md) — related
+- [Most reviewed studies found immersive technology useful for teaching hand hygiene, though a substantial minority did not establish usefulness](immersive-tech-usefulness-hand-hygiene.md) — related

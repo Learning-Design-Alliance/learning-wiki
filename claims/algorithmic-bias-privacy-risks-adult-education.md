@@ -86,3 +86,4 @@ This conceptual policy paper, drawing on contemporary literature and internation
 - [No significant program-of-study differences emerged on the unethical-bias, transparency, or information-literacy items](no-program-differences-bias-transparency-items.md) — related
 - [Students’ prior AI use correlated negatively with believing that AI use leads to unethical bias in academic assessment](prior-ai-use-bias-belief-correlation.md) — related
 - [Privacy concerns, algorithmic biases, and the digital divide challenge the integration of AI in education](privacy-concerns-algorithmic-biases-and-the-digital-divide-challenge-ai-in-education.md) — possibly the same claim (merge candidate)
+- [AI-enabled personalized learning pathways in the metaverse raise ethical dilemmas, notably biometric data privacy and algorithmic biases](metaverse-ai-ethical-dilemmas-privacy-bias.md) — related

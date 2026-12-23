@@ -54,3 +54,4 @@ Discussion-section interpretation of interview data. The authors suggest frustra
 - [The review reports that ChatGPT's lack of emotional intelligence may leave students frustrated or feeling alienated when their problems are not properly handled](chatgpt-lacks-emotional-intelligence-alienation.md) — related
 - [The process-focused simulation instruction and assessments frustrated students and decreased their motivation to learn](simulation-process-focus-frustrated-students.md) — a narrower finding that bears on this claim
 - [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](attribution-retraining-growth-mindset-benefits.md) — related
+- [Postgraduate students writing dissertations show a lack of APA reference skills and frequent negative feelings](postgraduates-lack-apa-skills-negative-feelings.md) — related

@@ -72,3 +72,4 @@ The review reports this null finding for neuroanatomy learning, adding that the 
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [HMDs increase motivation and enjoyment but do not improve anatomy knowledge test performance versus textbooks](hmd-anatomy-motivation-no-knowledge-gain.md) — a narrower finding that bears on this claim
 - [No significant difference in anxiety between HMD VR and desktop VR groups, and both report low anxiety](no-anxiety-difference-between-vr-interfaces.md) — related
+- [VET students using VR with HMDs detected significantly more housing defects than students using a desktop computer](hmd-vr-more-defects-than-desktop-vet.md) — related

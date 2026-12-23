@@ -47,7 +47,8 @@ The article's winning intervention prompted teachers to log into the Zearn Math 
 - [The most effective intervention, Nudging Weekly Logins, increased students' math progress by 5.06% (3.30% after winner's-curse adjustment) and was the only intervention significant after multiple-comparison correction](../claims/weekly-login-nudge-best-intervention.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Issue a digitally nudged call to action to direct students toward an online learning activity](digital-nudge-call-to-action-strategy.md)
 
 ## Examples
 -
