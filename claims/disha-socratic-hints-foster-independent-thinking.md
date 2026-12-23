@@ -51,3 +51,4 @@ Thematic analysis of 25 semi-structured interviews (424.16 minutes of recordings
 - [Prompt-literacy guidance was associated with higher transcript-coded rule-following compliance than unrestricted LLM access, mainly in process-over-answer and stepwise-hint behaviors](guided-llm-training-raises-rule-following-compliance.md) — related
 - [Supervising tutors praised LearnLM's Socratic dialogue, and three of five interviewed tutors reported professional growth from supervising it](tutors-praise-learnlm-socratic-dialogue.md) — related
 - [AI chatbot use fostered students' learning independence, with students becoming more accustomed to finding answers and solutions independently](ai-chatbot-use-fostered-learning-independence.md) — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

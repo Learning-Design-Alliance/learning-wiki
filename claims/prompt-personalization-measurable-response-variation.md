@@ -54,3 +54,4 @@ Automated NLP analysis of 2,910 responses generated with GPT-4.1 (temperature 0)
 - [Implicit demographic cues produce larger and less predictable effects in open-ended tasks, including longer responses for laptop users and education-related length effects](implicit-cues-unpredictable-effects-open-ended-tasks.md) — related
 - [LLM temperature settings significantly affect generated-text length and complexity, with Llama3 producing more complex texts than GPT-3.5](temperature-drives-generated-text-complexity.md) — related
 - [LLM chatbots adapt response complexity and length to student grade level but show no significant sensitivity to gender, race, or state cues](grade-level-adaptation-minimal-demographic-sensitivity.md) — a narrower finding that bears on this claim
+- [Synthetic survey responses showed reduced variation and sensitivity to prompts and models (article reports Bisbee et al. 2024)](synthetic-survey-responses-reduced-variation-bisbee-2024.md) — related

@@ -124,3 +124,5 @@ Qualitative analysis of fall 2023 interviews with 36 district leaders, school le
 - [Allocating dedicated roles such as implementation teams and key implementers supported implementation in seven studies](role-allocation-implementation-strategy.md) — related
 - [Readiness is enacted collectively through team functioning, leadership and coordination, and organisational support and logistics](readiness-enacted-collectively-teams-leadership-organisational-support.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
+- [Administrators judged the model appropriate, feasible, correct, and useful, but flagged funding, staffing, bureaucracy, and long-term sustainability constraints](cipp-administrator-evaluation-constraints.md) — related
+- [Supportive administration and availability of hands-on materials are positively associated with teachers' attitudes toward learning through play in crisis-affected schools](school-supports-associated-ltp-attitudes.md) — related

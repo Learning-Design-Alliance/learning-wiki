@@ -13,7 +13,7 @@ generated:
 # Gamification
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 137 claims (101 for, 29 mixed, 7 against) · 88 studies (63 causal, 8 quant-synthesis, 8 review, 6 design, 1 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 26 of 88 report an effect size · 136 claims rest on one study
+> **Evidence** · 139 claims (102 for, 30 mixed, 7 against) · 90 studies (64 causal, 8 quant-synthesis, 8 review, 6 design, 2 associational, 1 qualitative, 1 theoretical), `q1`–`q4` · 27 of 90 report an effect size · 138 claims rest on one study
 
 ## Description
 Gamification is the element in which points, progress indicators, challenges, or other game-like structures are used to shape participation and persistence.
@@ -166,6 +166,8 @@ Gamification is the element in which points, progress indicators, challenges, or
 - [Gamified smartphone indirect vision training significantly reduces cavity outline percentage error in four of six parameters compared with conventional training in preclinical dental students](../claims/gamified-indirect-vision-training-reduces-cavity-outline-error.md) [+W] — attached 2026-12-23 from Surajit Kizhur Suresh et al. (2026), which proposed "Pac-Man-based gamified mirror training setup for indirect vision practice".
 - [Adding gamification to an asynchronous faculty development course did not improve post-course teaching self-efficacy relative to a content-equivalent standard course](../claims/gamification-no-self-efficacy-gain-faculty-development.md) [~W] — attached 2026-12-23 from András Komócsi et al. (2026), which proposed "Gamified Moodle course layer with map-based progression, experience points, badges, and leaderboard".
 - [Gamification shifted educators' relative teaching orientation toward student-focused over teacher-focused (CCSF−ITTF index)](../claims/gamification-shifted-orientation-index-ccsf-ittf.md) [~W] — attached 2026-12-23 from András Komócsi et al. (2026), which proposed "Gamified Moodle course layer with map-based progression, experience points, badges, and leaderboard".
+- [Medical students rated their rhythm-analysis competence higher after gamified VR training (median 8.0) than they recalled it being before (5.0)](../claims/vr-als-training-self-rated-competence-gain.md) [~W] — attached 2026-12-23 from Ettl F et al. (2026), which proposed "Gamified VR rhythm-analysis application for ALS training (Pico 4)".
+- [Post-intervention physiotherapy students scored significantly higher on all five self-perceived physiotherapy-specific competencies after a curriculum-wide gamification programme](../claims/physiotherapy-olympic-games-specific-competency-gains.md) [+W] — attached 2026-12-23 from Arguisuelas MD et al. (2026), which proposed "Physiotherapy Olympic Games: a longitudinal curriculum-wide gamification programme for undergraduate physiotherapy students".
 
 ## Examples
 

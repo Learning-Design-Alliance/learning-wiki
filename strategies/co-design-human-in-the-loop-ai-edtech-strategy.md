@@ -61,6 +61,7 @@ The report recommends that AI developers "embrace and center the expertise of te
 - [Developers should prioritize user understanding and bias mitigation, while policymakers should mandate explainability, accountability, and educator AI training](developer-policymaker-recommendations-hcxai.md)
 - [Educators should engage with explainable AI tools, teach critical evaluation of AI outputs, and feed usability insights back to developers](educator-recommendations-explainable-ai.md)
 - [Integrate human expertise at each AIG stage in a human-in-the-loop approach](human-in-the-loop-aig-expertise.md)
+- [Participatory AI design with educators as co-designers of scenarios, training data, and revisions](participatory-ai-design-educators-co-designers.md)
 
 ## Examples
 -

@@ -85,3 +85,4 @@ A t-test comparing normalized learning gains between groups in the same quasi-ex
 ## Related Claims
 - [Both conditions improved Java knowledge from pre- to post-test, with no difference in learning outcomes between structured and free collaboration](dpp-pre-post-knowledge-gains.md) — related
 - [Freshmen's physics test scores showed statistically significant gains from pre-test to post-test after an integrated teaching methodology combining peer learning, technology and lectures in large size classes, in a within-group pre-post analysis](itm-effective-physics-large-size-classes.md) — related
+- [Reading test scores rose from pre-test to post-test in a class using four-stage annotated reading (r = .54), but the class did not differ significantly from a control class at post-test](ec-significant-reading-improvement-wilcoxon.md) — related

@@ -44,6 +44,7 @@ Because not all students possess the metacognitive readiness to act on reflectiv
 - [Embed SRL-oriented AIGC pedagogy: prompt-and-reflect routines, verification rubrics, and feedback literacy](srl-oriented-aigc-pedagogy-routines.md)
 - [Guide Student Reflection](guide_student_reflection.md)
 - [Combine required written justification with explicit metacognitive scaffolding prompts](justification-plus-metacognitive-scaffolding-strategy.md)
+- [Supplement AI-supported group tasks with explicit metacognitive scaffolds if improved judgement accuracy is a goal](metacognitive-scaffolds-alongside-ai-group-tasks.md)
 
 ## Examples
 -

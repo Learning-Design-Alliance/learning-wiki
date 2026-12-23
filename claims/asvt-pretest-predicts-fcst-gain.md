@@ -71,3 +71,4 @@ Same linear regression model predicting ΔFCST, shown in Fig 4. The printed unst
 - [A short PBL-VR training session significantly increased both apparel spatial visualization and fit correction skills](pbl-vr-improves-spatial-visualization-fit-correction.md) — related
 - [Gender and its interaction with prior fit correction skill did not significantly predict FCST post-test scores](gender-not-significant-fcst-improvement.md) — related
 - [Baseline visuospatial ability independently predicted final camera navigation and hand–eye coordination performance](baseline-visuospatial-ability-predicts-laparoscopic-performance.md) — a broader claim this one bears on
+- [Students showed a large significant increase in correct visual diagnoses from the first to the second MC test, with no gender difference in gains](large-learning-gain-visual-diagnosis-mc-test.md) — related

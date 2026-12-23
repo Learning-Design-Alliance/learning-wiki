@@ -67,3 +67,4 @@ Descriptive VRISE analysis from the VRNQ post-assessment; the article interprets
 ## Related Claims
 - [Simulator sickness was low (median SSQ 1.9) with no serious adverse events](ncpr-vr-low-simulator-sickness.md) — related
 - [VR sickness in the system is minimal overall (SSQ total 12.88), with nausea lowest and oculomotor symptoms most significant](photon-fusion-minimal-vr-sickness-ssq.md) — related
+- [Usability correlated positively with self-rated in-app performance and negatively with VR-induced symptoms](vr-usability-correlates-performance-symptoms.md) — related

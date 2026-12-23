@@ -63,3 +63,4 @@ Sensitivity analysis excluding 24 laboratory-based effect sizes from Meta-Analys
 - [Mindset interventions show small and contested effects on academic achievement in the broader literature the review cites](mindset-intervention-effects-small-and-contested.md) — related
 - [Correlations of close and proximal assessments with distal scores were similar and moderate, dropping when adjusted for general ability](proximal-distal-correlations-ability-adjusted.md) — related
 - [The online-in-person exam score correlation did not vary significantly by question type, field of study, course level, exam duration, or enrollment, and score inflation did not reduce it](online-exam-correlation-moderators-null.md) — related
+- [Within-group correlation between laboratory assessment and final examination was moderate in the experimental group (r = 0.333) and weaker in the control group (r = 0.178)](four-stage-model-lab-exam-correlations.md) — related

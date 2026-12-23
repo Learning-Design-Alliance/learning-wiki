@@ -81,3 +81,4 @@ Same SET-M post-simulation survey. The article reports "94%, N = 15" strongly ag
 - [Managers perceive that nurses need confidence in their practical role before they can lead, distribute and prioritise work](confidence-before-leadership-nurses.md) — related
 - [A majority of students self-report confidence in CPR skills despite measured performance deficiencies after BLS training](cpr-self-confidence-exceeds-performance.md) — related
 - [Clinical simulation allows student nurses to gain self-confidence to perform community work](simulation-confidence-community-work.md) — related
+- [Simulated patient simulation is associated with greater perceived empowerment for clinical decisions and more reported opportunity to practise decision-making](sp-decision-making-confidence-and-practice-opportunity.md) — related

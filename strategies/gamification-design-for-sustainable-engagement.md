@@ -59,6 +59,7 @@ The review recommends treating gamification as an intentional pedagogical strate
 - [Integrate AI chatbots deeply with digital game-based learning strategies, combining narrative elements with real-world problems](integrate-chatbot-with-game-narrative-strategy.md)
 - [Interest-sustaining tactics: interview-style chatbot conversation, gamified rewards, and a named chatbot persona](chatbot-interest-sustaining-tactics.md)
 - [In future comparative research, vary gamification strategies—adaptive difficulty levels, team-based competition, and social collaboration—and measure effects on motivation, cognitive load, and skill acquisition](comparative-gamification-strategy-research-strategy.md)
+- [Select gamification mechanisms according to the intended engagement outcome in synchronous VC course design](select-gamification-by-intended-engagement-outcome.md)
 
 ## Examples
 -

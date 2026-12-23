@@ -65,3 +65,4 @@ Between-group independent t-test comparison in a two-group pre-test–post-test 
 - [Nursing students taught via OFC+CBL achieved slightly higher post-test knowledge scores than a historical on-site SBL control group](ofc-cbl-slightly-higher-posttest-knowledge-than-sbl.md) — related
 - [I3E intervention improves comprehensive clinical assessment and theoretical examination scores](i3e-intervention-improves-clinical-performance-and-theoretical-scores.md) — related
 - [Simulation-based PBLS training is associated with higher adjusted post-test knowledge than lecture-demonstration among undergraduate nursing students](simulation-pbls-higher-post-test-knowledge-quasi-experimental.md) — related
+- [Hematology interns taught with a PDCA-CBL model outperformed traditionally taught peers on theoretical knowledge, case analysis and comprehensive examination at the final exit examination](pdca-cbl-higher-exit-exam-cognitive-scores.md) — related

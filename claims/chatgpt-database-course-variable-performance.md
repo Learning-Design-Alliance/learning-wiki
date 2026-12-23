@@ -71,3 +71,4 @@ Evaluation of ChatGPT 3.5 on two computer-based database midterms, with question
 - [ChatGPT performs best on objective health classification quiz items (88%) but scores only 7% on scenario-based clinical coding, far below the top student (87%)](chatgpt-objective-strong-scenario-coding-weak.md) — related
 - [ChatGPT scores rose from V1 to V3 across assessment types in one uncontrolled pre-post study, with V3 achieving the highest average scores](rubric-integration-improves-chatgpt-scores.md) — related
 - [The advanced o1 Preview model did not consistently outperform GPT-4, underperforming V3 on descriptive tasks](o1-preview-no-consistent-advantage.md) — related
+- [ChatGPT had the highest average effectiveness score (4.71 points) among the integrated AI tools, though the article does not say how the scores were obtained](chatgpt-highest-tool-effectiveness-rating.md) — related

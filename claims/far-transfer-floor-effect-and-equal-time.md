@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2004
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: reisslein-2004
     resource: "https://eric.ed.gov/?id=ED484994"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
-> **Currency** · newest study 2004 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2004 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 3 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence): All learners, regardless of condition, showed a floor effect on far-transfer problems, and instructional time did not differ between treatment groups -->
 
@@ -49,7 +49,7 @@ Reisslein, J., Atkinson, R. K., & Reisslein, M. (2004). Exploring the Presentati
 
 `q2 · i?` · `causal · r2`
 
-In the 51-participant experiment, far-transfer posttest means were low in all four conditions (e.g., 1.04 and 1.00 of 12); the authors state "we encountered a floor effect on this measure".
+In the 51-participant experiment, far-transfer posttest means were low for both prompt formats (1.04 textual, 1.00 pictorial) and both ways of presenting prompts (1.29 self-regulated, 0.78 externally regulated); means for the four separate conditions are not printed; the authors state "we encountered a floor effect on this measure".
 
 > "The results suggest that all the learners, regardless of the treatment condition, encountered difficulties when attempting to solve the far -transfer problems. Essentially, we encountered a floor effect on this measure."
 

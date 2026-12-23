@@ -68,3 +68,4 @@ Paired-samples t-test on the same 60-nurse single-group pilot, using a locally m
 - [Medical students' systems thinking scores rose modestly from pre-test to post-test after the e-learning course, in one single-group pre-post study](elpas-systems-thinking-gain.md) — related
 - Technical stream chapter: score gain and a collaborative-learning–efficacy correlation of 0.606 in an uncontrolled 20-student study — related
 - [Medical residents' basic oncology knowledge scores rose from pre-test to post-test after a psychoeducational intervention, in one uncontrolled pre-post study (small effect size ES = 0.38)](psychoeducation-increased-resident-oncology-knowledge.md) — related
+- [On a seven-item knowledge test, one class's accuracy was 70% before and 95% after a neurodiversity-themed PBL course; a comparison class, tested only before the course, scored 72%](pbl-objective-knowledge-corroboration.md) — related

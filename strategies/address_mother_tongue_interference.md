@@ -69,6 +69,7 @@ Interference errors are systematic, not random, which makes them anticipatable t
 - [Combine translation-based contrastive analysis with phonological-awareness instruction when teaching formulaic sequences](combine-pbi-tbi-chunk-instruction.md)
 - [Explain how to produce target phonemes in students' first language during pronunciation instruction](l1-explanation-of-phoneme-production.md)
 - [Explicit phonological instruction: directly teach articulatory and acoustic features of voicing contrasts](explicit-phonological-instruction-voicing.md)
+- [Align every game mechanic with a specific phonetic contrast and pair digital response cycles with explicit contrastive explanation, error-focused reteaching, and offline contingencies](align-game-mechanics-with-phonetic-contrasts-strategy.md)
 
 ## Examples
 - A French L1 English class studies the false-friend pairs *actually/currently* and *librairie/bookshop* through erroneous-example diagnosis before a vocabulary quiz.

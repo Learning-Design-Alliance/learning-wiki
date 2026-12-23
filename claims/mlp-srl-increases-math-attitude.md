@@ -68,3 +68,4 @@ Because attitude scores were not normally distributed, the article also ran a Ma
 - [Mlp Srl Reduced Math Anxiety Reports](mlp-srl-reduced-math-anxiety-reports.md)
 - [An eight-week MLP-SRL intervention significantly increases high school students’ mathematics motivation relative to a control group](mlp-srl-increases-math-motivation.md) — related
 - [An eight-week MLP-SRL intervention significantly increases high school students’ self-regulation scores relative to a control group following the existing curriculum](mlp-srl-increases-self-regulation.md) — related
+- [Participation in the eight-week EDP-MGBL intervention was associated with a significantly different pattern of change in overall attitudes toward science than conventional instruction (significant Group × Time interaction).](edp-mcbl-group-time-interaction-science-attitudes.md) — related

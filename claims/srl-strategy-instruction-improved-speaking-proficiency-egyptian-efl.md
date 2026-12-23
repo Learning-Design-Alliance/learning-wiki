@@ -48,3 +48,4 @@ One-group pre-posttest quasi-experiment with forty third-year English majors at 
 - [Prior evidence on self-regulated learning and speaking proficiency is mixed, with one study finding significant effects and another only a weak relationship](mixed-prior-evidence-srl-speaking-proficiency.md) — related
 - [Speaking anxiety scores decreased significantly from pretest to posttest after self-regulated strategy instruction, in one group of Egyptian EFL university students with no comparison group](srl-strategy-instruction-reduced-speaking-anxiety.md) — related
 - [Speaking proficiency and speaking anxiety were significantly negatively correlated at posttest](speaking-proficiency-anxiety-negative-correlation.md) — related
+- [Grade 9 EFL students' English speaking scores were significantly higher after instruction with the MICRO-DST model than before it, with no comparison group](micro-dst-raises-efl-speaking-scores.md) — related

@@ -57,3 +57,4 @@ The review's Device Usability theme examined physical, technical, and functional
 - [Participants who accessed the report card site with mobile devices had more difficulty using it](mobile-access-increases-report-card-difficulty.md) — related
 - [mLearning devices are valued for efficiency and personalization but raise concerns over vigilance and poor device functionality](mlearning-devices-valued-efficiency-personalization-concerns.md) — related
 - Within academia, hardware constraints have hindered the ability to provide positive empirical evidence of flight simulator XR effectiveness — related
+- [E-government and educational portals in developing countries show persistent usability problems in navigation efficiency, mobile responsiveness, information organization, and system performance during peak usage periods](portal-usability-problems-developing-countries.md) — related

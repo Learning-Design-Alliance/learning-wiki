@@ -66,6 +66,7 @@ Learners are systematically miscalibrated: they overestimate what they know and 
 - **Exam wrappers / post-task reflection** — the structured reflection step after results return
 - **Portfolio self-assessment** — longer-cycle version using accumulated work rather than single tasks
 - [Incorporate reflective practices, feedback mechanisms, and pre/post ADKS assessment into training to foster accurate self-assessment of dementia knowledge](reflective-practices-accurate-self-assessment-strategy.md)
+- [Pair student self-assessment items with an objective knowledge test before and after instruction to calibrate self-assessment accuracy](self-assessment-paired-with-objective-test-design.md)
 
 ## Related Elements
 - [Practice](../elements/practice.md) — repeated estimate–result cycles are what produce calibration

@@ -49,11 +49,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies (4 entries) · 1 causal `r2`, 1 theoretical `r3` · `q2` · `i1` small
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 
-`q2 i1` AI-usage groups did not differ at pretest but differed significantly at test in solve rate (η² = 0.040) and skip rate (η² = 0.014). [→ Grace Liu 2026](#grace-liu-2026)
+`q2 i1` The control group and the three AI-usage groups did not differ at pretest but differed significantly at test in solve rate (η² = 0.040) and skip rate (η² = 0.014). [→ Grace Liu 2026](#grace-liu-2026)
 `q2 i1` Direct-solution users showed lower test solve rates than controls, hint-users, and non-users. [→ Grace Liu 2026 (2)](#grace-liu-2026-2)
 `q2 i1` Direct-solution users also skipped more at test than controls and hint-users. [→ Grace Liu 2026 (3)](#grace-liu-2026-3)
 
@@ -67,7 +67,7 @@ Grace Liu, Brian Christian, Tsvetomira Dumbalska, Michiel A. Bakker, Rachit Dube
 
 `q2 · i1` · `associational · r2`
 
-Cross-sectional analysis of the AI-assisted subset of Experiment 2, grouping participants by self-reported usage (direct answers 61%, hints 27%, no usage 12%). Pretest ANOVAs showed no group differences; test ANOVAs were significant for both measures.
+Cross-sectional analysis of Experiment 2 comparing four groups: the control group and the AI-assisted participants split by self-reported usage (direct answers 61%, hints 27%, no usage 12%). Pretest ANOVAs showed no group differences; test ANOVAs were significant for both measures.
 
 > "However, a one-way ANOVA test revealed a significant difference between the groups for both test solve rate (F(3, 581) = 8.15, P< 0.001, η2 = 0.040) and test skip rate (F(3, 581) =2.80,P=0.039,η 2 =0.014)."
 

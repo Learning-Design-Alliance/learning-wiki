@@ -67,3 +67,4 @@ Same assessor-blinded RCT of 50 clinical medical students. Clinical skills were 
 - [Online PBL tutoring with academic supervision raised vigor among master's students relative to standard online courses (EC M = 23.18 vs CC M = 19.76)](pbl-tutoring-online-raised-vigor-masters.md) — related
 - [Observation-group students earned higher theoretical and practical exam scores than control-group students](sa-cbs-higher-theoretical-practical-scores.md) — related
 - [GPT-group students showed significantly greater score improvement after training than the control group](gpt-group-greater-osce-score-improvement.md) — related
+- [No statistically significant difference in final skill operation scores between the PDCA-CBL group and the traditional-teaching group](pdca-cbl-no-skill-operation-difference-exit-exam.md) — related

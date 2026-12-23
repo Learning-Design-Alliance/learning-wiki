@@ -50,3 +50,4 @@ Cluster comparison within the matched user cohort (n=157) using Mann-Whitney U a
 - [Voluntary extracurricular AMTES use is associated with a 2.09-point higher final history-taking examination score in propensity score-matched comparisons](amtes-voluntary-use-att-2-points.md) — related
 - [Exploratory aptitude-treatment interaction: benefits of high-intensity AMTES practice appear concentrated among students with higher baseline ability](ati-baseline-ability-moderates-amtes-intensity-benefit.md) — related
 - [Adding practice volume and case breadth does not improve cross-validated prediction of OSCE scores beyond the platform score](amtes-practice-dose-no-predictive-gain.md) — related
+- [Intervention-cohort students scored 8.00 points higher on the common final examination (Hedges’ g = 1.19), with pass rates at 100% in both cohorts](building-materials-reform-final-exam-gain.md) — related

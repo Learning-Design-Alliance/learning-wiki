@@ -56,6 +56,7 @@ The article prescribes concrete ethical boundaries for GAI use within LEARN-info
 - [Design AI-mediated cognitive supports with transparency, clear boundaries, and teacher evaluation](ai-supports-transparency-boundaries-evaluation.md)
 - [Assess the process: grade design rationales, prompt logs, and oral defenses, avoiding reliance on AI detectors](assess-process-evidence-genai.md)
 - [Assess learning with AI-independent tasks and make output treatment visible](ai-independent-assessment-and-visible-verification.md)
+- [Attach AI use to defined disciplinary purposes with verification requirements made visible in assessment](purpose-bound-ai-use-with-verification-strategy.md)
 
 ## Examples
 -

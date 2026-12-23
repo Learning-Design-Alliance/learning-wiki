@@ -55,3 +55,4 @@ CSAS scores in the 16-week RCT (n = 120, 40 per group), with repeated-measures A
 - [Gender and age did not significantly moderate the intervention effects of the three teaching models](gender-age-no-moderation-swimming-intervention.md) — related
 - [Swimming skill mastery did not differ significantly across the three pedagogical models](swimming-skill-mastery-no-group-difference.md) — related
 - [SSII students taught trigonometry with concept mapping or cooperative learning achieved significantly higher post-test scores than students taught with conventional methods](concept-mapping-cooperative-learning-beat-conventional-trigonometry.md) — related
+- [Assigned group-work conditions differed in academic dishonesty, with the collaborative group reporting less than the cooperative group, though gender adjustment attenuated the overall effect](condition-differences-academic-dishonesty-attenuated-by-gender.md) — related

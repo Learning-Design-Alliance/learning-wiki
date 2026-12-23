@@ -71,3 +71,4 @@ Same randomized controlled experiment; estimated marginal means from the ANCOVA 
 - Students reported that the game stimulated and maintained learning motivation, extending to a reflective learning orientation about their own limitations — related
 - [Pre-service teachers who learned ICT spreadsheets via a Semantic Web based learning environment achieved significantly higher post-test scores than those receiving traditional teaching](swbl-higher-ict-achievement-than-traditional-teaching.md) — a broader claim this one bears on
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
+- [After ANCOVA adjustment for pre-test scores, metaverse participation remained associated with a higher post-test score (adjusted difference 0.77, partial η² = 0.102)](ancova-adjusted-posttest-difference-metaverse.md) — related

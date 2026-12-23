@@ -19,7 +19,7 @@ sources:
 # Universal Design for Learning (UDL) framework
 
 > **Product or Programme** · [All products and programmes](index.md)
-> **Evidence** · 7 claims (5 for, 1 mixed, 1 against) · 4 studies (3 causal, 1 qualitative), `q2`–`q3` · 0 of 4 report an effect size · 7 claims rest on one study
+> **Evidence** · 9 claims (6 for, 2 mixed, 1 against) · 5 studies (4 causal, 1 qualitative), `q2`–`q3` · 1 of 5 report an effect size · 9 claims rest on one study
 
 ## Description
 CAST's framework for designing flexible instruction around learner variability through multiple means of Engagement, Representation, and Action & Expression.
@@ -36,6 +36,7 @@ CAST's framework for designing flexible instruction around learner variability t
 - **Universal Design for Learning (UDL) as a foundational pedagogical philosophy for AI-enhanced STEM environments**: Universal Design for Learning (UDL) is presented as a research-based framework for curriculum development that emphasizes instructional flexibility so learners with diverse needs, backgrounds, and abilities can access, engage with, and express understanding of content. The review highlights its "three core principles: providing multiple means of engagement, representation, and expression" as critical design prompts for building AI systems that respect neurodiversity, language variation, and cognitive diversity at scale. (Leon C et al. (2025))
 - **Universal Design for Learning as theoretical foundation for evaluating AI applications in inclusive education**: The article positions UDL — with its emphasis on "multiple means of engagement, representation, and action and expression" — as the pedagogical basis for judging AI in inclusive higher education. Generative AI can help teachers prepare alternative explanations, speech technologies can present information in different formats, and adaptive systems can recommend practice according to progress. UDL frames evaluation around whether AI expands meaningful learning opportunities rather than merely adding technological features. (Dildora Nutfieva (2026))
 - **Universal Design for Learning principles applied to VR tools: multiple representation channels, diverse action and expression, and varied engagement**: The review presents three UDL principles that VR tools should follow under a universal access approach. Principle 1 "provides multiple ways of perceiving information" across sensory media; Principle 2 offers "several physical ways of action," communication fluidity, and alternatives for executive work with feedback and clear goals; Principle 3 provides ways to engage interest, maintain commitment, and support "self-regulation," which the article links to improved self-esteem and motivation. These principles structure how VR should be designed for inclusive use. (Murrugarra-Retamozo (2026))
+- **Universal Design for Learning: a three-principle framework for designing instruction that anticipates learner variability**: Universal Design for Learning (UDL) is a framework rooted in cognitive neuroscience for designing instruction that anticipates learner variability rather than responding reactively. It is structured around three principles corresponding to brain networks: Engagement (the why of learning), Representation (the what of learning), and Action & Expression (the how of learning). The article treats UDL as providing "flexibility in instructional and assessment options" and uses it as the pedagogical framework that the AI tools were trained to support in lesson planning. (Mokhlesse A et al. (2026))
 
 ### Claims
 - [Most Equatio-using teachers were not using the tool to support UDL-based practices, with only about 22% reporting use of a given UDL affordance on average](../claims/equatio-udl-practice-low-baseline-usage.md) [+M]
@@ -45,6 +46,8 @@ CAST's framework for designing flexible instruction around learner variability t
 - [A UDL-based faculty development programme significantly increased medical educators' adoption of all three UDL principles from zero prior use](../claims/udl-training-increases-principle-adoption-medical-faculty.md) [+M]
 - [UDL interventions to lecture slides offered no benefit to simulated ASD learners, with each intervention rated lower on average than the original slides](../claims/udl-interventions-no-benefit-asd-learners.md) [-M]
 - [Students learning with an extensive UDL environment did not outperform students learning in a multiple-representations environment on epistemic beliefs](../claims/udl-environment-no-outperformance-epistemic-beliefs.md) [~M]
+- [The UDL + AI group showed a very large within-group increase in total UDL lesson-plan scores from pretest to posttest (d = 2.33)](../claims/tg2-large-within-group-udl-score-gain.md) [+M]
+- [The UDL-only training group did not differ significantly from the control group in adjusted posttest lesson-plan scores](../claims/tg1-udl-only-no-adjusted-gain-over-control.md) [~M]
 
 ## Related Products and Programmes
 
@@ -64,6 +67,7 @@ CAST's framework for designing flexible instruction around learner variability t
 - Leon C, Lipuma J and Oviedo-Torres X (2025). Artificial intelligence in STEM education: a transdisciplinary framework for engagement and innovation. Front. Educ. 10:1619888. https://doi.org/10.3389/feduc.2025.1619888
 - Dildora Nutfieva. (2026). Advancing Inclusive Higher Education Through Artificial Intelligence: Opportunities for Accessibility, Personalization, And Student Support. European International Journal of Pedagogics. https://doi.org/10.55640/eijp-06-10-03
 - Murrugarra-Retamozo, Brenda-Isabel (2026). Impact of Virtual Reality Technologies on Inclusive and Participatory Education. ANDULI 29. https://doi.org//10.12795/anduli.2026.i29.08
+- Mokhlesse A and Hafdi Idrissi L (2026). The AI–UDL nexus in teacher education: designing inclusive learning for student variability. Front. Educ. 11:1923954. https://doi.org/10.3389/feduc.2026.1923954
 
 # Universal Design for Learning framework: three principles for supporting learner variability
 

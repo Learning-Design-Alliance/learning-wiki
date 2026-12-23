@@ -56,3 +56,4 @@ Secondary analyses using the Mann-Whitney U test (sex) and Kruskal-Wallis test (
 - [Lower-GPA ('Satisfactory') students performed worse in the live lecture setting, with trends favoring flipped formats for lower-GPA subgroups](satisfactory-gpa-students-worse-live-lecture.md) — related
 - Pre-test OSCE scores differed by age and gender, but post-test scores did not — related
 - [TmL scores of engineering candidates did not differ significantly by gender before or after the intervention](no-gender-difference-tml-engineering-candidates.md) — a narrower finding that bears on this claim
+- [No statistically significant gender differences in the magnitude of pre-test–post-test SEL change for any competency](no-gender-differences-sel-change-pbl.md) — related

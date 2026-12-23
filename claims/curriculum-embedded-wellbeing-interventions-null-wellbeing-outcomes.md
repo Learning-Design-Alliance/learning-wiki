@@ -57,3 +57,4 @@ Random effects meta-analysis pooling four non-randomised intervention–control 
 - [No significant differences were found in the jealousy/loneliness subdomain after the gamification program](gamification-no-effect-jealousy-loneliness.md) — related
 - [MBPs improve anxiety, affectivity, engagement, burnout, emotion regulation, mindfulness and self-compassion versus relaxation, mostly at follow-up](mbp-secondary-outcomes-versus-relaxation.md) — related
 - [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](l2l-leader-wellbeing-improved.md) — a narrower finding that bears on this claim
+- [The article cites two studies in which TD students changed after ASD-related programs: more ASD knowledge and positive attitudes after a short education program, and more social skills knowledge and less loneliness among peer mentors](td-peers-benefit-from-asd-interactions-cited-studies.md) — related

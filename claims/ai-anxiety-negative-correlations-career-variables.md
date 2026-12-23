@@ -59,3 +59,4 @@ Pearson correlation analysis (Table 2) in the 315-student sample, where mean AI 
 - AI employment threat perception positively predicts career decision-making anxiety among Chinese college students — related
 - [Perceived employability negatively predicts career decision-making anxiety among Chinese college students](perceived-employability-negatively-predicts-career-anxiety.md) — related
 - Negative AI attitudes correlate positively with job finding anxiety more strongly than positive AI attitudes — related
+- [Self-rated GenAI literacy and employment anxiety are significantly and negatively correlated among Chinese pre-service L2 teachers](genai-literacy-employment-anxiety-negative-correlation.md) — related

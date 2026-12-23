@@ -51,3 +51,4 @@ ANCOVA of posttest rubric scores for two intact third-year advertising design cl
 - [STEM students using real-time AI feedback achieved nearly double the mean gain score of students receiving conventional human-led instruction](ai-feedback-nearly-doubles-technical-skill-gain-kwara.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [AI-peer integrated feedback produces significantly higher posttest behavioral engagement than conventional peer feedback in EFL writing](ai-peer-feedback-higher-behavioral-engagement.md) — related
+- [At posttest, the experimental group received higher expert-rated instructional-content quality than the control group (7.8 vs. 6.9 on a 0-10 scale, Cohen's d = 0.74, unadjusted).](ai-ustaz-content-quality-rating.md) — related

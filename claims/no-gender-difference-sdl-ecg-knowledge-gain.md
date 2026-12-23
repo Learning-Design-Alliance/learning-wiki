@@ -56,3 +56,4 @@ Secondary subgroup analysis of the 50-nurse sample: the Mann-Whitney U test foun
 - EBPQ and PES-NWI scores show no difference between female and male primary care nurses — related
 - [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
 - Gender-based learning outcome and SDL means are reported descriptively but were not tested for significance — related
+- [No statistically significant gender differences in the magnitude of pre-test–post-test SEL change for any competency](no-gender-differences-sel-change-pbl.md) — related

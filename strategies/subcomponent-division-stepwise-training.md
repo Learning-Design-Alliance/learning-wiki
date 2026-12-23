@@ -44,6 +44,7 @@ The article recommends decomposing a novel surgical technique into measurable su
 ## Related Strategies
 
 - [Use predefined progression criteria and staged supervised practice to standardize training in invasive dental procedures](predefined-progression-criteria-staged-supervised-practice.md)
+- [Practical implementation recommendations for OKR in occupational health practical courses](okr-implementation-recommendations-strategy.md)
 
 ## Examples
 -

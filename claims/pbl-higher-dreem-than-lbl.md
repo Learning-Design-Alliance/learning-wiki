@@ -64,3 +64,4 @@ Random-effects meta-analysis of six RCTs (pooled n = 673; PBL 335, LBL 338), all
 - [PBL produces significantly higher examination scores than lecture-based learning in Iranian undergraduate medical courses (pooled SMD=0.80)](pbl-outperforms-lbl-iranian-undergraduate-smd-080.md) — related
 - [CBL improves medical students' clinical skills scores more than LBL (pooled SMD 1.24, 5 RCTs)](cbl-improves-clinical-skills-smd-1-24.md) — related
 - [CBL improves medical students' theoretical knowledge scores more than LBL (pooled SMD 0.93, 10 RCTs)](cbl-improves-theoretical-knowledge-smd-0-93.md) — related
+- [Students perceived teaching more favorably under the novel digital process, scoring about 11/48 points (23%) higher than traditional learning](novel-process-teaching-perception-23-percent.md) — related

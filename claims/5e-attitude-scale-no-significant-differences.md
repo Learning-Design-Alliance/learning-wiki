@@ -66,3 +66,4 @@ Independent t-tests on the 30-item Science Attitude Scale's three subfactors, ea
 - [An inquiry-based final project does not produce a statistically reliable increase in first graders' future interest in robotics or STEM](inquiry-final-project-future-stem-interest-null.md) — related
 - [Using the low-cost STEM tool significantly increased rural high school students’ interest in physics, while traditional instruction did not](low-cost-stem-tool-interest-gain-rural.md) — reports the opposite
 - [AI chatbot use produced no significant difference in student engagement compared with traditional instruction](ai-chatbots-no-engagement-difference.md) — related
+- [Two of three first-year bioscience sections taught mathematics with STEAM, project-based learning and Design Futures biopolymer labs scored higher than lecture-taught sections; the third did not differ significantly](steam-pbl-df-biopolymer-intervention-improves-math-performance.md) — related

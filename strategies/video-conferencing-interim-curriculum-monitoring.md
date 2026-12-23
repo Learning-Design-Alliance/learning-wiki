@@ -46,6 +46,7 @@ The curriculum held two telephone video conferences after 6 and 12 months with f
 - [Run academic conferences by teleconference with live-chat question submission and recorded sessions stored for later review](teleconferenced-academic-conferences-live-chat-recording.md)
 - [Run online PBL by uploading micro clinical cases 3 days before class, having students present via video conferencing, and quizzing after each class](wechat-pbl-case-upload-and-quiz-strategy.md)
 - [Layered professional development: summer institute plus weekly web conferencing follow-up](tri-layered-pd-summer-institute-web-conferencing.md)
+- [Weekly telephone follow-up and WhatsApp peer-support groups to maintain engagement between sessions](weekly-phone-whatsapp-follow-up-strategy.md)
 
 ## Examples
 -

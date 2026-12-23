@@ -51,6 +51,7 @@ Digital Promise supports program coaches through a layered professional learning
 - [Implement Reading Edge with two days of initial teacher training plus monthly in-class coaching and peer support structures](reading-edge-training-coaching-rollout.md)
 - [Layered educator support: coaching, curated resources, low-lift entry points, and community engagement](layered-educator-support-ai-labs.md)
 - [Digital Training and Support Workshop for the Virtual Learning System with a four-moment session dynamic](unasam-vls-digital-training-support-workshop.md)
+- [Pair teacher workshops with ongoing in-school mentoring during implementation of the embodied–digital module](teacher-workshops-in-school-mentoring.md)
 
 ## Examples
 -

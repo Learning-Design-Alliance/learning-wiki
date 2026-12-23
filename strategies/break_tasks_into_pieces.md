@@ -72,6 +72,7 @@ Chunking reduces the working-memory and attentional demands of a task by letting
 - [Divide a demanding programming project into incrementally more complex chunks with small self-set goals](chunked-incremental-goals-student-programming-project.md)
 - [Design assignments as smaller pieces with fixed due dates to encourage earlier student work](small-exercises-fixed-deadlines-earlier-start.md)
 - [Break complex tasks into smaller sub-tasks when completing programming work with AI assistance](decompose-tasks-into-subtasks-for-ai-assistance.md)
+- [Scaffold inquiry tasks by breaking them into small sequential subtasks embedded with CT fire-up questions, and support self-assessment with modelling and guidance](ct-fire-up-question-scaffolding-strategy.md)
 
 ## Examples
 - **Writing instruction:** a research essay broken into topic selection, source gathering, outline, draft, and revision, each with its own due date and rubric line — standard practice in process-writing curricula such as [Writer's Workshop](https://www.heinemann.com/writersworkshop/) models.

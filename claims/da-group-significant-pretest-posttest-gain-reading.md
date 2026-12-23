@@ -53,3 +53,4 @@ Paired-samples t-test on the 14 experimental-group learners' pretest and post-te
 - [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related
 - [Dynamic assessment produced significantly higher EFL reading comprehension scores than non-dynamic assessment on an immediate non-dynamic post-test](dynamic-assessment-outperforms-non-dynamic-reading-posttest.md) — related
 - Mediation effects varied among students, with variance explained by pre–post correlations ranging from 4.9 to 43.5% — related
+- [Reading test scores rose from pre-test to post-test in a class using four-stage annotated reading (r = .54), but the class did not differ significantly from a control class at post-test](ec-significant-reading-improvement-wilcoxon.md) — related

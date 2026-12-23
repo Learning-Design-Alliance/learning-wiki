@@ -98,3 +98,4 @@ Ngo et al. (2024) support this claim for ASR-based training, with a large pooled
 - [Software-only instruction produced significantly greater gains on segmental than on suprasegmental pronunciation aspects](software-gains-segmental-over-suprasegmental.md) — related
 - [Indonesian EFL teachers and students perceived segmentals (consonants and vowels) as the top priority for pronunciation teaching, contrary to the suprasegmental trend](segmentals-prioritized-by-indonesian-efl-teachers-students.md) — related
 - [VR-trained students showed significantly less prosodic erosion across repeated rehearsals than Non-VR students](vr-training-reduces-prosodic-erosion.md) — related
+- [EFL learners perceived Siri's clear pronunciation as supporting their pronunciation of difficult words](siri-pronunciation-practice-perception.md) — a narrower finding that bears on this claim

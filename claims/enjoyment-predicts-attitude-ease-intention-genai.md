@@ -71,3 +71,4 @@ PLS-SEM bootstrapped path analysis of a cross-sectional convenience-sample surve
 - [Ease of use, perceived importance, and interest positively predict students' intention to use ChatGPT frequently](ease-of-use-importance-interest-predict-chatgpt-intention.md) — related
 - [Perceived usefulness, intrinsic motivation, and facilitating conditions drive university students' intention to use AI](perceived-usefulness-predicts-ai-adoption-peou-mixed.md) — related
 - Perceived benefits and positive attitudes toward digital learning were positively associated with intention to use e-learning again among blended-cohort survey respondents — related
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

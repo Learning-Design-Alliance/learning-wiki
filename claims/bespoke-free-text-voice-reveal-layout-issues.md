@@ -82,3 +82,4 @@ across the entire video” and “very distracting. ”"
 - [Pedagogical experts rated all Learn Your Way components highly (overall experience above 0.90), with Visual Illustration lowest and narrated slides more engaging than slides alone](expert-pedagogy-ratings-components.md) — related
 - [Viewer comments identified readability problems, suggesting color and font changes for future videos](viewer-feedback-color-font-improvements.md) — related
 - [Text-only retrieval over subtitles remains weak for concept-to-example retrieval, suggesting subtitles alone miss visually expressed teaching evidence](text-only-subtitle-retrieval-weak.md) — related
+- [AI-generated voice guidance was the lowest-rated part of a VR self-service simulation (M = 3.71; instruction clarity M = 3.60), and a participant comment pointed to inconsistency between voice and screen prompts](ai-voice-guidance-lowest-rated-voice-screen-inconsistency.md) — related

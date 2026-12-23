@@ -72,3 +72,4 @@ For the 10 direct queries whose terms appear in transcripts, retrieval found rel
 - [In one on-premise introductory computer-science QA system built on open educational resources, a local LLM without retrieval scored below a TF-IDF baseline on 300 test queries](retrieval-augmentation-essential-local-llm-below-tfidf.md) — a broader claim this one bears on
 - [NCERT-tailored RAG preprocessing and figure-aware indexing improve retrieval precision over a generic-chunking baseline, per the authors' assertion](ncert-tailored-rag-improves-retrieval-precision.md) — related
 - [Fragmented vocabularies bias AI-mediated literature retrieval toward the user's home discipline](fragmented-vocabularies-bias-ai-retrieval.md) — related
+- [Retrieval augmentation's accuracy gains were strongest for factual queries (93.8% to 96.0%), with more moderate gains for conceptual and procedural queries](rag-accuracy-gains-strongest-factual-queries.md) — related

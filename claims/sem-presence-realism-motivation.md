@@ -55,3 +55,4 @@ SEM submodels (segmented due to small sample size) on the 91-student dataset, te
 - [Learning in IVR leads to higher extraneous cognitive load than less immersive media, and presence and agency can increase extraneous load](ivr-higher-extraneous-cognitive-load.md) — related
 - [Enjoyment mediates the pathway from immersive media to immediate posttest score while interest mediates the pathway to delayed posttest score](camil-enjoyment-immediate-interest-delayed-pathways.md) — related
 - [SEM paths: interaction positively predicts physical presence and agency, which drive intrinsic motivation and engagement, and engagement predicts learning outcomes](sem-paths-presence-motivation-engagement.md) — related
+- [Perceived immersion in AI-driven VR is associated with perceived student engagement among UK higher education students and lecturers](immersive-involvement-predicts-engagement-ai-vr.md) — related

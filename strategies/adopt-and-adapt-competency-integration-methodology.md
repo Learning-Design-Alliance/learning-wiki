@@ -49,6 +49,7 @@ The article offers a replicable two-phase methodology: a cross-sectional survey 
 - [Adapt an existing European or global competency framework to national needs rather than developing one de novo](adapt-existing-competency-framework-to-national-needs.md)
 - [Integrate a pragmatic set of universal HI competencies into existing postgraduate medical curricula rather than adding stand-alone HI courses](integrate-universal-hi-competencies-into-existing-curricula.md)
 - [Use a systematic review plus Delphi process to derive competency frameworks from empirical evidence](systematic-review-delphi-competency-derivation.md)
+- [Engage students, teachers, curriculum specialists, and technology specialists in a four-stage framework-development process before intervention design](four-stage-stakeholder-framework-development-strategy.md)
 
 ## Examples
 -

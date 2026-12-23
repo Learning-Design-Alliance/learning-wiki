@@ -120,3 +120,4 @@ Study 2 thematic analysis of twelve student interviews produced Global Theme 1 f
 - [Cooperative Learning in physical education develops interpersonal skills, empathy, and leadership, occurring alongside academic gains](cl-pe-social-learning-outcomes.md) — related
 - [Reverse mentoring promoted perspective transformation through experiential dialogue rather than simple knowledge transfer](reverse-mentoring-perspective-transformation.md) — related
 - [Role rotation and cooperative play restructured interpersonal relationships, reducing static subgroups and increasing relational permeability](baskin-reduces-static-subgroups.md) — related
+- [Students described collaborative teamwork and an initial-challenge-then-confidence growth trajectory in the redesigned course](teamwork-and-challenge-growth-themes-obe-course.md) — related

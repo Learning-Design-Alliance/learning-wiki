@@ -55,3 +55,4 @@ Focus-group finding from a high school teacher describing app-based messaging du
 - [Text-message alerts to parents about incomplete middle-school homework raise student performance](parent-text-alerts-incomplete-homework-raise-performance.md) — related
 - Implementation of assigned communication was incomplete but high for weekly messages — related
 - [Both interventions raise parental engagement, self-efficacy and perceptions of child learning, with parents updating beliefs about their child's level](parental-engagement-self-efficacy-mechanisms.md) — related
+- [Responses to the virtual character and notification panel were mixed, with 4 of 6 participants appreciating reminders](virtual-character-mixed-responses-tiria.md) — related

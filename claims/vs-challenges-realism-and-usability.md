@@ -99,3 +99,4 @@ Synthesized student-challenges finding; one student described sweating and feeli
 - [Students reported realism, deeper understanding, and empathy building from the VR experience, alongside cybersickness and device-weight complaints](vr-experience-student-feedback-empathy-cybersickness.md) — related
 - [First-time low-cost VR users report predominantly positive initial impressions alongside technical challenges and physiological problems](first-time-low-cost-vr-mixed-initial-impressions.md) — related
 - [Lack of immersion is the most frequently reported system-centric factor limiting VR quality in nursing education, reported in 12 studies](limited-immersion-system-centric-vr-quality.md) — related
+- [Students reported cognitive overload from processing multiple simultaneous cues, HMD adaptation difficulties, and a realism gap as challenges of the IVR simulation](ivr-ctg-challenges-cognitive-overload-adaptation-realism-gap.md) — related

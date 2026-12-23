@@ -51,3 +51,4 @@ Autoregressive paths from the cross-lagged models in the SISU sample. Achievemen
 - [School achievement is highly stable across primary school, with prior achievement the main predictor by grades 4 and 6](school-achievement-high-autoregressive-stability.md) — related
 - [Achievement rank-order stability is high across primary school, with written-language stability (β = 0.62–0.75) exceeding mathematics stability (β = 0.38–0.45)](high-achievement-stability-primary-school.md) — related
 - Current and future GPA are highly stable across the college years (r = 0.758) — related
+- [Academic relative standing in early adolescence is highly stable year-to-year (City A r = 0.81–0.88; City B r = 0.862 and 0.822)](early-adolescent-achievement-relative-standing-highly-stable.md) — related

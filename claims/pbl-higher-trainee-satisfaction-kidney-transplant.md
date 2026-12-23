@@ -54,3 +54,4 @@ Anonymous 5-point Likert satisfaction questionnaire administered at the end of t
 - [PBL-trained kidney transplantation trainees show higher clinical reasoning performance than traditionally trained trainees on structured case analyses](pbl-higher-clinical-reasoning-kidney-transplant.md) — related
 - Control and PBL cohorts of kidney transplantation trainees were comparable at baseline on demographics, training exposure, and initial theoretical performance — related
 - [Trainees in the humanism-centered group report higher satisfaction across all assessed aspects of the training program](humanism-curriculum-trainee-satisfaction.md) — related
+- [HPTM residents reported higher overall training satisfaction than traditionally trained residents](hptm-higher-resident-satisfaction.md) — related

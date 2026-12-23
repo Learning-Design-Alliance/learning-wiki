@@ -72,3 +72,4 @@ End-of-preschool regression on the same sample: point-to-x was "highly significa
 - [Point-to-x is the most consistent end-of-preschool predictor of kindergarten number sets performance across item types](point-to-x-strongest-end-of-preschool-predictor.md) — related
 - [Preschoolers' implicit understanding of arithmetic (nonverbal calculation) predicts later number sets fluency above and beyond cardinal knowledge](preschool-nonverbal-calculation-predicts-number-sets-fluency.md) — related
 - [The intervention showed no significant effects on counting or nonverbal calculation subtests](number-sense-intervention-null-counting-nonverbal.md) — related
+- [Pre-test symbolic abilities predict post-test nonsymbolic performance in preschoolers, supporting the refinement account](symbolic-predicts-nonsymbolic-refinement.md) — related

@@ -54,3 +54,4 @@ Reliability analysis in the 19-participant feasibility study, with two blinded n
 - [Three independent expert instructors reached exceptionally high inter-rater reliability when grading 1200 bash exam responses, establishing a reliable human reference standard](expert-triad-high-inter-rater-reliability-bash-grading.md) — related
 - [The 17-item pharmacopuncture OSCE checklist shows excellent inter-rater reliability within each rater pair (ICC = 0.972 and 0.986)](pharmacopuncture-osce-checklist-excellent-icc.md) — related
 - [Inter-rater reliability of physical exam checklist scores was excellent (ICC = 0.965)](pe-checklist-icc-0-965-excellent.md) — related
+- [Pooled mean student APS development was 1.965 analytical code units under integrated instruction versus 1.059 under separate-subject instruction, a difference of +0.905](integrated-curriculum-greater-aps-development-pooled.md) — related

@@ -50,4 +50,4 @@ Think-aloud analysis of prompt use among the 17 prompted participants; complianc
 - [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proportional learning gains](revise-summary-compliance-predicts-learning-gains.md) — related
 - [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-diagram prompts shows no significant effect on learning gains](no-learning-effect-for-four-explicit-srl-prompts.md) — related
 - [More fixations on the learning content after an add-subgoal prompt are associated with higher learning gains, suggesting complying with that prompt may not be effective](add-subgoal-prompt-compliance-may-not-help-learning.md) — related
-- [No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts relates to learning gains](no-learning-effect-for-metacognitive-monitoring-prompts.md) — related
+- [In a 16-student analysis, no behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts was significantly related to learning gains](no-learning-effect-for-metacognitive-monitoring-prompts.md) — related

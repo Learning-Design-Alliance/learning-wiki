@@ -62,3 +62,4 @@ Qualitative semi-structured interviews with four OFD participants (S1–S4), ana
 - [Students and teachers reported improved autonomous learning, participation, and peer interaction in interviews after the integrated course](wfc-boppps-interviews-autonomous-learning.md) — related
 - [EFL learners report positive attitudes toward chatbot-assisted vocabulary learning, citing autonomy, motivation, and reduced boredom](efl-learner-attitudes-chatbot-vocabulary.md) — related
 - [Student interviews identified visualization, iterative feedback, and teacher scaffolding as mechanisms of the unit's motivational benefits, alongside cognitive overload and technical challenges](kortam-2026-interview-themes.md) — related
+- [Teachers reported implementation difficulties alongside perceived gains in confidence, classroom organization, and student vocabulary and comprehension](golden-triangle-teacher-perceptions.md) — related

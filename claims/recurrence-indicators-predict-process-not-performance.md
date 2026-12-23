@@ -50,3 +50,4 @@ Laboratory experiment with 44 learners in dyads using a PCA during a jigsaw-like
 - [Lexical alignment reduces ambiguity and cognitive costs and is detectable as recurrence in conversational data](lexical-alignment-reduces-ambiguity.md) — related
 - [Facial expression recognition of six basic emotions via FACS can detect learner emotional states in real time](facs-six-basic-emotions-detection.md) — related
 - [Joint visual attention correlates with collaboration quality, but unbalanced visual participation is negatively correlated with learning gains](joint-visual-attention-correlates-collaboration-quality.md) — related
+- [In descriptive results, a semi-immersive group proposed more words, better aligned with the chosen passion, and showed a wider variety of detected facial emotions toward a Vanitas painting than a classroom group](content-measures-word-richness-emotion-diversity-immersive.md) — related

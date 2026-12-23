@@ -44,7 +44,7 @@ sources:
 # Formative Assessment
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 89 claims (60 for, 29 mixed) · 85 studies (34 causal, 15 review, 14 quant-synthesis, 8 design, 6 associational, 6 theoretical, 2 qualitative), `q1`–`q4` · 21 of 85 report an effect size · 74 claims rest on one study
+> **Evidence** · 91 claims (62 for, 29 mixed) · 87 studies (34 causal, 15 review, 14 quant-synthesis, 8 design, 7 associational, 7 theoretical, 2 qualitative), `q1`–`q4` · 22 of 87 report an effect size · 76 claims rest on one study
 
 ## Description
 
@@ -178,6 +178,8 @@ Claims this page cited before it was rewritten as a conditional model. They are 
 - [Peer tutors receiving structured formative assessment reported significantly lower teaching anxiety than control tutors (η2 = 0.14)](../claims/pal-fa-tutor-teaching-anxiety-reduced.md) [+W] — attached 2026-12-12 from Zhang D et al. (2025), which proposed "Embed structured formative assessment (Mini-CEX, DOPS, and reflective teaching journals with faculty feedback) within peer-assisted learning to raise teaching quality and learner outcomes".
 - [Grading one-minute papers is associated with worse subsequent test performance, so non-grading is recommended](../claims/grading-omp-worsens-performance.md) [+W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value"; tests this page's relationship.
 - [An anonymous, unchanging one-minute paper shows a sizeable decline in completion over the first few consecutive lectures](../claims/anonymous-omp-response-rates-decline-with-overuse.md) [~W] — attached 2026-12-13 from David R. Stead (2005), which proposed "The one-minute paper should be kept anonymous and ungraded because anonymity encourages open responses and grading reduces learning value".
+- [A cluster randomized trial in Hong Kong found that after 6 hours of teacher training, a formative-assessment-based intervention improved children's locomotor skills and overall fundamental movement skill proficiency relative to controls](../claims/formative-assessment-teacher-training-improves-fms.md) [+W] — attached 2026-12-23 from Tu Y et al. (2026), which proposed "Complement physical fitness testing with formative motor competence assessment that identifies learning needs and records progress rather than ranking children"; tests this page's relationship.
+- [First-year dental students who mastered all the incentivized weekly formative quizzes (Responders) scored higher on raw summative examinations than those who did not, across all three evaluation periods](../claims/responders-higher-raw-summative-scores.md) [+W] — attached 2026-12-23 from Beyer-Soto A et al. (2026), which proposed "Scale coordinated formative assessment in large courses by leveraging existing institutional infrastructure rather than new tools"; tests this page's relationship.
 
 ## Source verification and open tests
 

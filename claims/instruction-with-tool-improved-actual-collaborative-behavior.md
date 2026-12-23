@@ -76,3 +76,4 @@ Chat-coding comparison of the instruction-only condition against control found n
 - [Individually processed reflection prompts alone were insufficient to foster knowledge acquisition in secondary vocational students](individual-reflection-prompts-insufficient-vocational-students.md) — related
 - Only limited response generalization occurs, suggesting skills be taught in a context similar to desired performance — related
 - [No significant treatment-control difference was found in students' observed communication modes](no-difference-communication-modes.md) — related
+- [The full reflection condition (Condition 4) showed a significant within-group increase in patient-centered behaviors from Time 1 to Time 2, though the overall Condition × Time interaction was not significant](condition4-within-group-increase-t1-t2.md) — related

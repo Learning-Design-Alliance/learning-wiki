@@ -55,3 +55,4 @@ Paired t-tests within the control group (n = 51), which received no clinical com
 - [The training intervention significantly raises physiotherapy students' patient education self-efficacy after the experiment (d = 1.033)](training-raises-student-self-efficacy-patient-education.md) — related
 - [Within-group knowledge, confidence, and skills improve significantly after the blended training in each group when it receives the intervention](within-group-pivc-gains-after-training.md) — related
 - [Within-group knowledge scores improved significantly from pre- to post-test in both the intervention and control groups, while self-efficacy did not change significantly](within-group-knowledge-gains-both-conditions.md) — reports the opposite
+- [All three intervention conditions reported a greater perceived improvement in communication confidence than the control group](intervention-conditions-greater-perceived-confidence-improvement.md) — related

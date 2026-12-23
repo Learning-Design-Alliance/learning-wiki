@@ -80,6 +80,9 @@ The review recommends that future research adopt more rigorous methodologies, in
 - [Conduct a large, well-designed, preferably multicenter RCT of virtual simulation for competent and safe clinical robotic-assisted surgery](multicenter-rct-robotic-simulator-efficacy.md)
 - [Design recommendations for future school-based curriculum evaluations using cluster designs](future-cluster-design-recommendations-strategy.md)
 - [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
+- [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
+- [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
+- [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
 
 ## Examples
 -

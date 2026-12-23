@@ -54,3 +54,4 @@ The article's conclusions state that statistical data from the experiment "по�
 - [AIGC-based digital scenario teaching produced larger language-proficiency gains than traditional methods in speech clarity, grammar accuracy and communicative flow](aigc-scenario-teaching-improves-language-proficiency.md) — related
 - [Sixth-grade students taught English grammar with the brainstorming method achieved significantly higher post-test scores than students taught with traditional methods](brainstorming-improves-english-grammar-achievement-sixth-grade.md) — related
 - [Chatbot interaction effects differ by learner proficiency, so lessons must be differentiated by level](chatbot-effects-differ-by-proficiency-level.md) — a broader claim this one bears on
+- [Grade 10 science students using the Tagalog-speaking AI chatbot Sir Ben achieved a significantly higher mean gain score than students taught with traditional methods](sir-ben-chatbot-higher-mean-gain-science.md) — related

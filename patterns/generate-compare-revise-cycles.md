@@ -142,6 +142,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Writing Lab six-lesson lesson-series pattern alternating divergent and convergent thinking with a fixed compare-contrast, generate, select, apply, evaluate activity cycle](../designs/writing-lab-alternating-divergent-convergent-lesson-pattern.md)
 - [Klamen et al.'s online video-based critical clinical competency curriculum for deliberate clinical reasoning practice](../designs/klamen-online-clinical-reasoning-ccc-curriculum.md)
 - [Kolb-based comparative-case reflection design: structuring side-by-side comparison to prevent passive AI acceptance](../designs/comparative-utterance-reflection-design.md)
+- [Six formative moments model for AI-integrated ethnographic pedagogy](../designs/six-formative-moments-ai-ethnographic-pedagogy.md)
 
 ## Key Sources
 - Ates, H. (2026). Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00614-9

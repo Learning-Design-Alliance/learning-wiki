@@ -44,7 +44,8 @@ The article recommends that structured remedial spelling programs be adopted sys
 - [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](../claims/spelling-gains-maintained-followup.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Integrate structured remedial spelling programs with teacher training and routine formative assessment for students with learning disabilities](integrate-remedial-spelling-teacher-training-strategy.md)
 
 ## Examples
 -

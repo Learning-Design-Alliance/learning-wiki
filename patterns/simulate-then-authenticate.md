@@ -128,6 +128,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Teaching model combining virtual simulation and real experiment across a sequenced semester](../designs/virtual-real-combined-teaching-model-microbiology.md)
 - [Blended training model combining VR simulation, thinking-path tracking map method, and bedside assignments](../designs/vr-thinking-path-bedside-assignment-blended-model.md)
 - [Quantum Communications Lab — a 3-hours hands-on workshop at the 6th INFIERI Summer School](../designs/quantum-communications-lab-infieri-workshop.md)
+- [Six interdependent design principles anchoring the framework](../designs/stem-pjbl-six-design-principles-rectification.md)
 
 ## Key Sources
 - Flegr, S., Kuhn, J., & Scheiter, K. (2023). How to foster STEM learning during Covid-19 remote schooling: Combining virtual and video experiments. Learning and Instruction, 86, 101778. https://doi.org/10.1016/j.learninstruc.2023.101778

@@ -52,3 +52,4 @@ Mann-Whitney U comparison of retention scores collected 25 days after the post-t
 - [Multimedia glosses improve EFL students' vocabulary retention two weeks after treatment relative to no glosses](multimedia-glosses-improve-efl-vocabulary-retention.md) — related
 - [Subtitled-video viewing outperformed traditional instruction on long-term vocabulary retention at a three-week delay](subtitled-videos-better-long-term-vocabulary-retention.md) — related
 - [The RPG condition showed 21–27% higher one-week vocabulary retention than the control, whose retention declined](rpg-higher-one-week-retention-slang.md) — related
+- [Metaverse participants reported higher engagement, comfort and focus, and confidence in learning outcomes than traditional-classroom participants](metaverse-higher-engagement-comfort-confidence.md) — related

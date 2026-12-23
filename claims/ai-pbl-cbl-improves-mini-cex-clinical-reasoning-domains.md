@@ -120,3 +120,4 @@ Same Mini-CEX assessment in the RCT. Two domains showed "no statistically signif
 - [FC-SNAPPS showed no significant advantage over lecture-based teaching in doctor-patient communication or professional behavior](fc-snapps-no-gain-communication-professionalism.md) — related
 - [No significant SBL-LBL difference in Mini-CEX pre-procedure preparation or communication and humanistic care](minicex-no-difference-communication-preparation.md) — related
 - [SBL interns scored significantly higher than LBL interns in six Mini-CEX technical and professional domains](sbl-higher-minicex-technical-domains.md) — related
+- [Case-based scenario simulation raised total Mini-CEX practical assessment scores far above lecture-based instruction in intern CPR training](case-scenario-simulation-higher-mini-cex-total.md) — related

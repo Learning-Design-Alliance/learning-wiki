@@ -71,6 +71,7 @@ The review recommends that future research focus on large-scale, well-controlled
 - [Evaluate low‐cost instructional approaches such as DVD tutorials and stand‐alone video presentations for short‐term certification courses](explore-dvd-video-low-cost-instructional-methods.md)
 - [Standardize implementation reporting (duration, assessment alignment, teacher preparation, collaboration structures) in reviews and primary studies of active methodologies](standardize-implementation-reporting-active-methodologies.md)
 - [Direct future empathy-intervention research toward longitudinal designs, multidimensional measurement, cost-effectiveness, and mechanism exploration](future-empathy-research-priorities-strategy.md)
+- [Improve classroom digital-learning evaluations with longer interventions, delayed post-tests, blinded raters, language-specific outcomes, and cluster-adjusted analysis](cluster-adjusted-blinded-digital-study-design.md)
 
 ## Examples
 -

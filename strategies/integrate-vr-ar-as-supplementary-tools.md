@@ -95,6 +95,7 @@ The review recommends that immersive technologies like VR and AR be used as supp
 - [Incorporate digital games as a supplement in clinical education and workplace-based training](supplement-clinical-education-with-digital-games.md)
 - [Teach vocational engineering drawing through learning management plans that combine design thinking with VR technology](design-thinking-vr-learning-management-strategy.md)
 - [Integrate VR and video-based materials into hybrid, self-directed medical procedural training rather than as stand-alone replacements](hybrid-vr-video-procedural-training-strategy.md)
+- [Integrate gamified VR training as a complement to, not a replacement for, hands-on resuscitation training within existing curricula](vr-as-complement-in-resuscitation-curricula.md)
 
 ## Examples
 -

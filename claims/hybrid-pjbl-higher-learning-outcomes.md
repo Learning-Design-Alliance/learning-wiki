@@ -55,3 +55,4 @@ Nonrandomized control group pretest-posttest quasi-experiment with two classes o
 - [PjBFC produced significantly higher post-test critical thinking scores than PjBL in an online Geography Education Research Methods course](cl-pjbfc-higher-posttest-ct-than-pjbl.md) — related
 - [Project-based learning showed no significant effect on empowering SciPreneur skills in the control class](pjbl-no-significant-scipreneur-effect.md) — related
 - [Conventional media produced no significant pretest-post-test learning outcome gain in the control class](control-class-no-significant-outcome-gain-conventional-media.md) — related
+- [Students in classes taught with an integrated STEM-PjBL intervention scored higher on physics achievement, self-reported interest in physics, and research skills than conventionally taught students](integrated-intervention-higher-achievement-interest-research-skills.md) — related

@@ -69,3 +69,4 @@ The article reports that perceptions of teachers’ goals and study-effort showe
 - [Study-effort adds 4% explained variance to perceived learning outcomes, and study year—but not gender—is significantly associated with perceived learning outcomes](study-effort-and-study-year-associate-plo.md) — a narrower finding that bears on this claim
 - [Students’ perceptions of teachers’ mastery goals add 6% explained variance to perceived learning outcomes and remain significant through the final model](teacher-mastery-goals-add-six-percent-plo.md) — a narrower finding that bears on this claim
 - [Prior knowledge and individual effort, not classroom type, predict postcourse content knowledge](prior-knowledge-effort-predict-post-knowledge.md) — related
+- [Project performance and learning engagement predicted perceived career relevance in regression](project-performance-engagement-predict-career-relevance.md) — related

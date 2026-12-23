@@ -61,3 +61,4 @@ The page summarizes classroom-approach research on the Classrooms section, asser
 - [Pedagogy has evolved to include gaming, social interaction and play, and contemplative practices](pedagogy-evolved-new-methods.md) — related
 - [Project-based instruction enhances ESP teaching and learning by promoting self-directed, independent, cooperative and out-of-classroom study habits](pbl-esp-study-habits-qassim.md) — related
 - [Emotional competence can be taught and effectively learned by university students](emotional-competence-can-be-taught-higher-education.md) — a narrower finding that bears on this claim
+- [Sustainability for Well-Being participation was associated with increased empathy (+18.4%), cooperation (+24.3%) and social responsibility (+26.5%) in primary school students](esd-socio-emotional-competency-gains.md) — a narrower finding that bears on this claim

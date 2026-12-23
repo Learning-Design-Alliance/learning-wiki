@@ -50,3 +50,4 @@ Three separate multilevel models used classroom-aggregated student ratings of ea
 - [Student cognitive ability shows a significant cross-level interaction with supportive climate in predicting science understanding](cognitive-ability-supportive-climate-cross-level-interaction.md) — related
 - [Class-level instructional quality (classroom management, cognitive activation, supportive climate) is positively related to student self-efficacy](instructional-quality-related-student-self-efficacy.md) — related
 - [Class-level instructional quality is positively related to student intrinsic motivation, with all three dimensions similarly important](instructional-quality-related-intrinsic-motivation.md) — related
+- [Perceived instructional quality (classroom management, cognitive activation, student support) is positively associated with mathematics post-test achievement in everyday classrooms](instructional-quality-positive-achievement-everyday-classrooms.md) — related

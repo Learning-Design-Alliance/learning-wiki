@@ -31,7 +31,7 @@ sources:
 # Clear Structure
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 41 claims (26 for, 13 mixed, 2 against) · 44 studies (14 causal, 9 quant-synthesis, 7 review, 6 qualitative, 4 theoretical, 3 associational, 1 design), `q1`–`q4` · 9 of 44 report an effect size · 32 claims rest on one study
+> **Evidence** · 42 claims (27 for, 13 mixed, 2 against) · 45 studies (15 causal, 9 quant-synthesis, 7 review, 6 qualitative, 4 theoretical, 3 associational, 1 design), `q1`–`q4` · 10 of 45 report an effect size · 33 claims rest on one study
 
 ## Conditional relationship
 
@@ -107,6 +107,7 @@ Claims this page cited before it was rewritten as a conditional model. Each was 
 - [Under structured pre-session planning, students across four repeatedly taught groups reported no significant differences in perceptions of structure and organization](../claims/pre-session-planning-consistent-structure-perceptions.md) [~W] — attached 2026-11-05 from Alotiby Amna (2025), which proposed "Use structured pre-session planning to maintain teaching consistency across repeated delivery of identical sessions".
 - [Average introductory physics unit test scores were 79% under the efficient question-group design versus 76% under the traditional format](../claims/efficient-design-unit-test-scores-76-to-79.md) [+W] — attached 2026-11-18 from Benjamin O. Tayo (2018), which proposed "One question on a single central topic per test page"; tests this page's relationship.
 - [Advance organizers facilitated retention of unfamiliar but meaningful verbal material in college students](../claims/advance-organizers-retention-college-students.md) [+W] — attached 2026-12-12 from Ausubel (1960), which proposed "Introduce relevant subsuming concepts before learners encounter unfamiliar but meaningful verbal material"; tests this page's relationship.
+- [The linear collapsed-topics layout is associated with higher perceived UX and UI usability than the grid layout in a mandatory Moodle course](../claims/ctf-higher-perceived-usability-than-grid.md) [+W] — attached 2026-12-23 from Nathan D et al. (2026), which proposed "Use clear, linear, structured LMS layouts for mandatory or content-heavy courses, treating layout as a pedagogical design decision".
 
 ## Objective and learner-valued goal
 

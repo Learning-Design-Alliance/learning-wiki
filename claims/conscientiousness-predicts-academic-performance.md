@@ -57,3 +57,4 @@ Correlational and hierarchical regression analysis in the same 148-student sampl
 - [Non-cognitive traits (narcissism, aloofness, irrational thinking, conscientiousness, confidence, INVOLVEMENT) predict examination performance, but not Theme C](non-cognitive-traits-predict-exam-outcomes.md) — related
 - [After controlling for attractiveness (and age and sex), perceived conscientiousness from faces significantly predicts actual academic performance](perceived-conscientiousness-predicts-actual-gpa-after-controls.md) — related
 - [SET adds a significant 7% of variance to final achievement beyond prior achievement in hierarchical regression](set-unique-variance-hierarchical-regression.md) — related
+- [The five personality dimensions jointly predict self-reported academic dishonesty, academic integrity, and GPA after controlling for gender](big-five-predict-dishonesty-integrity-gpa.md) — related

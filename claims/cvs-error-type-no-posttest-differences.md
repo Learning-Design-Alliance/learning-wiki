@@ -70,3 +70,4 @@ Four-condition ANCOVA including the combination group found no significant overa
 - [Physical and virtual instructional materials are equally effective for teaching fourth- and fifth-graders to design unconfounded experiments when instructional method is controlled](physical-virtual-materials-equal-cvs-learning.md) — related
 - [Seminar group membership remained a significant predictor of improvement after controlling for pretest scores (η²p = 0.075)](seminar-ancova-group-effect.md) — related
 - [PS-I and I-PS groups did not differ in prior diagnostic-strategy knowledge at pretest](pretest-equivalence-ps-i-i-ps.md) — related
+- [The naive individual-level ANCOVA of posttest rubric scores did not yield a statistically significant Condition term](ancova-condition-term-not-significant.md) — related

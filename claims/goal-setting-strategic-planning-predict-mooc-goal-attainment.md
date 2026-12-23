@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
-description: Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
+title: "Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model"
+description: "Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model"
 id: goal-setting-strategic-planning-predict-mooc-goal-attainment
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-16
 evidence_strength: moderate
 newest_evidence: 2017
-source_checked: 2026-12-17
+source_checked: 2026-12-23
 sources:
   - id: kizilcec-2017
     resource: "https://doi.org/10.1016/j.compedu.2016.10.001"
@@ -21,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs
+# Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r3` · `q3`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-17 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Learners reporting 1 SD higher goal setting had 54% higher odds of earning a course certificate, and strategic planning was also a strong positive predictor of goal attainment. [→ Kizilcec 2017](#kizilcec-2017)
+`q3 i?` Learners reporting 1 SD higher goal setting had 54% higher odds of earning a course certificate, while strategic planning was a strong positive predictor of goal attainment only in a model that left goal setting out. [→ Kizilcec 2017](#kizilcec-2017)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Kizilcec, R. F., Pérez-Sanagustín, M., & Maldonado, J. J. (2017). Self-regulat
 
 `q3 · i?` · `associational · r3`
 
-Logistic regression on survey and platform data from 4,831 learners across six MOOCs evaluated all six SRL strategies simultaneously. "learners who indicated 1 SD higher levels of goal setting had 54% higher odds of achieving their goal of earning a certi ﬁcate ( z ¼ 2.68, p ¼ 0.007)". Results were robust to covariate adjustment.
+Logistic regression on survey and platform data from 4,831 learners across six MOOCs evaluated all six SRL strategies simultaneously; in that model goal setting (positive) and help seeking (negative) were the key predictors, and strategic planning was a strong positive predictor when goal setting was excluded. "learners who indicated 1 SD higher levels of goal setting had 54% higher odds of achieving their goal of earning a certi ﬁcate ( z ¼ 2.68, p ¼ 0.007)". Results were robust to covariate adjustment.
 
 > "learners who indicated 1 SD higher levels of goal setting had 54% higher odds of achieving their goal of earning a certi ﬁcate ( z ¼ 2.68, p ¼ 0.007)"
 

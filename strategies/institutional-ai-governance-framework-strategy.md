@@ -76,6 +76,7 @@ The brief recommends that postsecondary leaders develop comprehensive AI usage g
 - [Train education stakeholders on benefits, limitations, and risks of AI tools and implement data-protection policies](responsible-ai-use-training-and-policies.md)
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
+- [Address privacy, data governance, and LMS integration conditions when deploying learning analytics dashboards](lad-deployment-privacy-governance-strategy.md)
 
 ## Examples
 -

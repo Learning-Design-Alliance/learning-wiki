@@ -58,3 +58,4 @@ The review reports, citing Bergman (2014), a randomly selected treatment in whic
 - Teacher-to-parent communication did not affect teachers' assessments of student effort or in-class behavior — reports the opposite
 - Implementation of assigned communication was incomplete but high for weekly messages — related
 - [Email reminder messages increase average homework performance by about 4 percentage points](email-reminders-increase-homework-performance.md) — a narrower finding that bears on this claim
+- [Item associations with final-year achievement split into stable Year-1 correlates (breakfast, class engagement, homework completion, notetaking, library use, low messaging-app use) and strengthening correlates (weekend sleep, enjoyment of learning, problem-solving practice, favourite subjects, future-oriented motives)](temporal-correlation-profiles-stable-versus-strengthening-items.md) — related

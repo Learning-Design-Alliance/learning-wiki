@@ -207,3 +207,5 @@ Table 6 summary of the author's lab's experimental tests reports the immersion p
 - [Declarative (conceptual) knowledge gains did not differ significantly between VR and lecture modalities](vr-lecture-declarative-no-difference.md) — a narrower finding that bears on this claim
 - [VR instruction yielded more consistent (lower-variance) overall performance than lecture, though total scores did not differ significantly](vr-more-consistent-total-scores.md) — related
 - VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related
+- [Post-session self-rated understanding was higher after the interactive 360 video module than after catheterization-laboratory observation](interactive-360-video-higher-post-session-understanding-than-cathlab-observation.md) — related
+- [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — related

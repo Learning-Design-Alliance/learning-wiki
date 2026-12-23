@@ -58,3 +58,4 @@ Subscale analysis of the 70-item CTDI-CV (baseline and post-course) in the rando
 - [AI-enabled personalized teaching improved several CTDI-CV subdimensions but not critical thinking self-confidence or cognitive maturity](ctdi-cv-subdimension-effects-mixed.md) — related
 - [Critical thinking gains favour TA+CBL rounds on six of seven dimensions, with no significant difference on cognitive maturity](ta-cbl-critical-thinking-dimensions-cognitive-maturity-null.md) — related
 - [All critical thinking subscales except inquisitiveness improved after DBSS; inquisitiveness showed no significant change](dbss-cctdi-subscales-except-inquisitiveness-improve.md) — related
+- [Secondary chemistry students scored higher on a critical thinking test after a six-week STEM-integrated AR/VR unit than before it, in one class with no comparison group](stem-arvr-critical-thinking-gain-one-group.md) — related

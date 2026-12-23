@@ -9,7 +9,7 @@ generated:
   at: 2026-10-18
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: stefan-a-schreder-2025
     resource: "https://doi.org/10.1007/s11251-025-09716-9"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r3` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Participants reported learning from observing others' actions and mistakes on video, seeing how actions related to team performance; facilitators observed that most participants mainly focused on their own performance. [→ Stefan A. Schreder 2025](#stefan-a-schreder-2025)
@@ -87,3 +87,4 @@ Facilitator interview evidence corroborating participant self-focus: FA 1 had th
 - [Learning in the peer assessment program was facilitated by psychological safety and the quality of feedback](psychological-safety-and-feedback-quality-facilitate-pa-learning.md) — related
 - [The video concepts that impressed audiences most were self-assembly into designed structures, academic values, and rich career opportunities (Concepts 1, 2, and 5)](top-impressed-concepts-self-assembly-academic-career.md) — related
 - [CIVA-guided video-assisted reflection supports clinical reasoning, situational awareness, and recognition of potential complications](civa-video-reflection-clinical-reasoning-situational-awareness.md) — related
+- [When both peer safety and peer productivity scores were displayed, most beta participants focused primarily on the productivity scoreboard](participants-focused-on-productivity-over-safety-scores.md) — related

@@ -94,3 +94,4 @@ Null direct association between global trait EI (TEIQue) and GPA in this sample,
 - [Trait EI measures predict typical behavior better than ability EI measures, which are tests of maximal performance](trait-ei-predicts-typical-behavior-better-than-ability-ei.md) — related
 - [Trait EI is positively correlated with self-efficacy appraisal and negatively correlated with expressive suppression](trait-ei-self-efficacy-suppression.md) — related
 - [Self-report trait EI measures are susceptible to faking, mainly when results are seen by someone of importance](trait-ei-self-report-faking-susceptibility.md) — related
+- [Within the platform condition, no measured platform variable reliably predicted post-training self-efficacy, and use-intensity/engagement associations with learning were weak (model R² = 5.0%, omnibus p = 0.063)](within-platform-predictors-weak-exploratory.md) — related

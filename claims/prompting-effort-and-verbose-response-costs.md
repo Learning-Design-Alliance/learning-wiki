@@ -62,3 +62,4 @@ Analysis of user-LLM interaction logs found more than 70% single-turn interactio
 - [A slight majority of students prompt genAI to directly generate solutions rather than to scaffold their own problem-solving](students-prompt-genai-direct-solutions.md) — related
 - [Chatbot users transition from a 'Chatbot as Machine' mental model to 'Chatbot as Human' after initial prompts](chatbot-mental-model-shift-machine-to-human.md) — related
 - [Spontaneous, unguided student use of generative chatbots reduces independent cognitive activity and produces uncritical copying of ready-made answers](spontaneous-chatbot-use-reduces-independent-activity.md) — related
+- [Students using GenAI with design-thinking scaffolds made fewer answer-completion prompts and more comparison, critique and reflection prompts than students using GenAI without scaffolds](dt-genai-prompt-function-profile.md) — related

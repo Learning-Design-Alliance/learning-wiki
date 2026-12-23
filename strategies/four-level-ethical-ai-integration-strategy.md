@@ -94,6 +94,7 @@ The study's concluding recommendation is that ethical AI use in higher education
 - [Establish communities of critical AI practice with ongoing institutional support for teachers](communities-of-critical-ai-practice.md)
 - [Institutional governance: clear academic integrity guidelines, transparent AI disclosure norms and responsible data governance](institutional-ai-governance-guidelines.md)
 - [Adopt structured AI governance: AI-literacy faculty development, clear use policies, AI citation requirements, and bias audits](structured-ai-governance-strategy-higher-education.md)
+- [Integrate teacher training, institutional rules, and process assessment for responsible GenAI use](integrated-training-governance-process-assessment.md)
 
 ## Examples
 -

@@ -54,3 +54,4 @@ Tertiary endpoint from a 14-item adapted comparative self-assessment completed b
 - [Effects of the AI–VR enhanced flipped classroom on learning motivation and metacognitive self-regulation are preliminary, not surviving multiple-comparison adjustment](ai-vr-flipped-preliminary-motivation-msr-effects.md) — related
 - [First-year students' engagement advantage for differentiated instruction reached nominal significance but did not survive correction for multiple comparisons](di-engagement-first-year-nominal-not-robust.md) — related
 - [No OSCE item-level between-group difference remained significant after false discovery rate adjustment](osce-item-level-no-significant-differences.md) — related
+- [Image-generative AI during convergence yields higher final Aesthetic Quality at the unadjusted level but not after Holm correction](image-ai-convergence-aesthetic-quality-mixed.md) — related

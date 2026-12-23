@@ -60,3 +60,4 @@ Inductive thematic analysis (following Maguire & Delahunt and Braun & Clarke) of
 - [Students perceive metacognitive questioning as fostering collaboration and deepened understanding in the biology course](student-perceptions-collaboration-understanding-themes.md) — related
 - [Deductive content analysis of students' free-description responses identified four themes: expertise and collaboration, learning strategies, clinical skills, and medical systems](four-themes-free-description-content-analysis.md) — related
 - Forum and interview analysis identified cognitive, emotional, social, and behavioral engagement themes with six subthemes, with cognitive engagement the most frequent theme (85%). — related
+- [Qualitative themes reflected students' perceived value of the animated module for engagement, practicality, communication skills, and non-stigmatizing empathic language.](animated-oud-module-qualitative-themes.md) — related

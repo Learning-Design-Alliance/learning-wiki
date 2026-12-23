@@ -52,3 +52,4 @@ Comparative experiment in which 13 teachers each produced a traditional and a Ch
 - [Teachers rated ChatGPT as effective for interdisciplinary integration, with 61% giving ratings of 4 or above](chatgpt-supports-interdisciplinary-integration-ratings.md) — related
 - [Drawings produced with AIfred are ranked best by independent art and design professors in 33 of 36 cases](aifred-drawing-quality-ranked-first.md) — related
 - [Blind expert reviewers ranked PAGE-generated personalized content far above the human-authored baseline on personalization relevance and student engagement](page-expert-eval-outperforms-human-baseline.md) — related
+- [Blinded expert evaluators rated the experimental group's final heritage design artifacts significantly higher on all three rubric dimensions](expert-evaluation-heritage-artifacts-higher-ai-group.md) — related

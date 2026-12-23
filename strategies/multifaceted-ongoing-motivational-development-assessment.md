@@ -55,6 +55,7 @@ The article recommends a "multi-faceted, ongoing assessment strategy" combining 
 - [Evaluate interdisciplinary course success with triangulated quantitative and qualitative measures, including pre/post tests, rubric-tracked journals, and an in-class ethics conference](pose-triangulated-course-evaluation-plan.md)
 - [Assess competence development with repeated online tests, questionnaires, and interviews across a course sequence](repeated-triangulated-competence-assessment-strategy.md)
 - [Use longitudinal and pluralistic methodological approaches rather than single-timepoint single-method quantitative measures for developmental constructs](longitudinal-pluralistic-assessment-complex-constructs.md)
+- [Monitor professional identity and interdependence longitudinally with validated instruments at three points during the semester](longitudinal-piq-socs-monitoring-strategy.md)
 
 ## Examples
 -

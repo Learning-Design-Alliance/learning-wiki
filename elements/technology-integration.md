@@ -13,7 +13,7 @@ generated:
 # Technology Integration
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 193 claims (99 for, 80 mixed, 14 against) · 164 studies (42 causal, 28 review, 27 associational, 24 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 30 of 164 report an effect size · 189 claims rest on one study
+> **Evidence** · 194 claims (100 for, 80 mixed, 14 against) · 165 studies (43 causal, 28 review, 27 associational, 24 qualitative, 22 quant-synthesis, 16 design, 5 theoretical), `q1`–`q4` · 31 of 165 report an effect size · 190 claims rest on one study
 
 ## Description
 Technology integration is the element in which digital tools are used in direct service of learning goals, feedback, access, or collaboration.
@@ -219,6 +219,7 @@ Technology integration is the element in which digital tools are used in direct 
 - [ChatGPT use showed negligible effects on undergraduate higher-order critical thinking (analyzing, evaluating, creating)](../claims/chatgpt-negligible-higher-order-effects.md) [~W] — attached 2026-12-12 from Gohar Rahman et al. (2025), which proposed "Six-week ChatGPT structured academic exercise intervention for undergraduates"; tests this page's relationship.
 - [ChatBot-assisted instruction improved EFL students' writing proficiency more than traditional writing instruction, with post-test scores rising from 55.84 to 88.92](../claims/chatbot-assisted-instruction-improves-efl-writing-proficiency.md) [+W] — attached 2026-12-22 from Apriani et al. (2024), which proposed "ChatBot-assisted writing instruction for EFL students"; tests this page's relationship.
 - [Undergraduates using integrated collaborative digital tasks developed greater overall digital competence than a conventional-instruction control group in ecophysiology](../claims/integrated-digital-tasks-greater-digital-competence.md) [+W] — attached 2026-12-23 from Gaukhar Baitasheva et al. (2026), which proposed "Inquiry-based integrated digital tasks on collaborative visual platforms (ecophysiology intervention)"; tests this page's relationship.
+- [A physics class using an AI chatbot in study groups had a larger gain in self-rated self-efficacy than a conventionally taught class (N-gain 0.57 vs 0.32), with no significance test](../claims/ai-chatbot-study-group-higher-n-gain-self-efficacy.md) [+W] — attached 2026-12-23 from Maulia et al. (2026), which proposed "AI chatbots embedded in study group learning for class X renewable energy physics".
 
 ## The evidence by question
 - *Does building AI tools into instruction raise achievement over teaching the same content without them, and in which settings?* [AI-supported instruction has a moderate positive effect on student achievement in STEM education (g = 0.670 under a random effects model)](../claims/ai-instruction-stem-moderate-positive-effect.md) [+M]

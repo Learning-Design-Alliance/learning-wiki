@@ -52,3 +52,4 @@ Meta-analysis pooling Hedges' g effect sizes from 136 studies (2013–2023, chil
 - [Students in GBL and gamification conditions reported higher motivation than traditional teaching students across ARCS components](gbl-gamification-higher-motivation-arcs.md) — a narrower finding that bears on this claim
 - [Digital game-based STEM learning outperforms traditional STEM learning with a larger-than-medium pooled effect (g = 0.624)](meta1-dgbl-stem-medium-large-general-effect.md) — related
 - [Gamification shows a large statistically significant overall positive effect on student learning outcomes in educational settings (g = 0.822)](gamification-large-overall-effect-learning-outcomes.md) — related
+- [GBL shows a moderate-to-large effect on cognitive outcomes (g = 0.67) but no significant improvement in metacognitive outcomes (reported by Barz et al., 2024)](barz-2024-gbl-cognitive-g-0-67-no-metacognitive-gain.md) — related

@@ -51,3 +51,4 @@ ANCOVA on the randomized controlled trial comparing the AI-equipped and non-equi
 - [AI-equipped writing instruction reduces negative academic emotions relative to non-equipped instruction at post-intervention](grammarly-ai-reduces-negative-emotions.md) — related
 - [AI-equipped writing instruction improves self-efficacy for writing relative to non-equipped instruction at post-intervention](grammarly-ai-improves-writing-self-efficacy.md) — related
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
+- [AI-enhanced instruction raised learners' self-reported engagement with a large effect](ai-instruction-raises-engagement.md) — related

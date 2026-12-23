@@ -49,3 +49,4 @@ Within-group Wilcoxon test on the 15-student experimental group's achievement ra
 - Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - Both ABSL and traditionally taught groups showed statistically significant pre-test to post-test achievement gains in probability — related
 - Both the mind map group and the control group improved significantly on maths and science skills over the 10 weeks — related
+- [A significant difference favoring the mind-mapping group already emerged at the Week 3 mid-test](mind-mapping-mid-test-significant-week3.md) — related

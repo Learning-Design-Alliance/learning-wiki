@@ -89,3 +89,4 @@ Within-subject Pearson correlations between NASA-TLX and performance score acros
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — related
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
 - [Skin conductance response amplitude correlates moderately with temporal demand during VR training](scramp-temporal-demand-correlation.md) — related
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](mw-adaptive-vr-reduces-mental-workload.md) — related

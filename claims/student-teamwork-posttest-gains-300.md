@@ -9,12 +9,12 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-11
+source_checked: 2026-12-23
 sources:
   - id: panida-kratumnok-2024
     resource: "https://doi.org/10.5430/wje.v14n2p1"
-    title: "Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1"
-    author: Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana
+    title: "Panida Kratumnok, Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1"
+    author: Panida Kratumnok, Phrakhrusutheejariyawattana
     q: 2
     i: "?"
     kind: design
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2024 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Three hundred students in the target group obtained statistically significantly higher post-test scores than pre-test scores in the second project. [→ Panida Kratumnok 2024](#panida-kratumnok-2024)
@@ -34,7 +34,7 @@ sources:
 
 ### Panida Kratumnok 2024
 
-Panida Kratumnok, Phrakhrusutheejariyawattana Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1
+Panida Kratumnok, Phrakhrusutheejariyawattana. (2024). Empowering Teachers' Learning to Strengthen Students' Teamwork Skills. World Journal of Education, 14(2). https://doi.org/10.5430/wje.v14n2p1
 
 `q2 · i?` · `design · r2`
 

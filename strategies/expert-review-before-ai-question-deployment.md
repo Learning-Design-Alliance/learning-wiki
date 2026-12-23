@@ -59,6 +59,7 @@ The article recommends that AI-generated assessment questions undergo structured
 - [Use an AI-human collaborative workflow in which LLMs draft MCQs and human experts review, revise, and approve items before examination use](ai-human-collaborative-mcq-workflow.md)
 - [Apply error mitigation such as self-consistency before deploying LLM-generated help, and frame unmitigated LLM feedback as an imperfect source](mitigate-llm-hint-errors-before-deployment.md)
 - [Use embeddings for exploratory organization and human-in-the-loop review of student solutions, with external validation before any grading use](embeddings-exploratory-human-in-the-loop-review.md)
+- [Before wider adoption of AI-generated viva questions: lecturer review of every question, expert validation, and a randomized comparison](adopt-ai-viva-questions-with-review-validation-rct.md)
 
 ## Examples
 -

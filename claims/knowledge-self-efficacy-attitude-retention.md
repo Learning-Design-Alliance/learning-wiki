@@ -107,3 +107,5 @@ In the 32-intern study, knowledge (8.7 ± 1.4 to 8.4 ± 1.3), self-efficacy (36.
 - [The intervention did not significantly change the affective dimension of attitudes toward disability](awareness-intervention-no-affective-change.md) — related
 - [In the experimental group, control-skill scores kept rising slightly after the intervention ended, while in the control group they slightly declined, with neither change statistically significant](constraints-gains-maintained-control-declined-dcd.md) — related
 - [Self-rated self-achievement scores did not differ significantly between post-test and two-week follow-up in the experimental group](self-achievement-sustained-two-week-follow-up.md) — related
+- [Pre-test and post-test mean SEL scores remain relatively stable with slight competency-specific changes during the PBL period](sel-mean-scores-stable-across-pbl.md) — related
+- [A three-day UDL professional development program was associated with a statistically significant decrease in educators' concerns about inclusive education from pre-measurement to six-month follow-up](udl-pdp-significant-decrease-concerns-follow-up.md) — related

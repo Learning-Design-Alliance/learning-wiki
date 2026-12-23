@@ -62,3 +62,4 @@ The editorial describes the Eshuis et al. study of vocational students across th
 - The online space intended to motivate production and critique was not well utilized in Year 1 — related
 - [Meta-analysis finds collaboration, computer use, and learning environments/tools/scaffolds each have significantly positive effects on knowledge acquisition in CSCL](chen-2018-meta-analysis-cscl-positive-effects.md) — related
 - [Relatively slight differences in framing prompts drastically changed the technology's effectiveness, with the same technology used in both experimental conditions](slight-framing-differences-drastic-effects.md) — related
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) — related

@@ -69,4 +69,4 @@ This was a prospective, single-centre, quasi-experimental crossover study with 1
 - [VR training produces significantly larger self-assessed gains in empathy, active listening, and conflict handling than traditional training](vr-training-self-assessed-soft-skill-gains.md) — related
 - [Empathy is identified as a mediating factor strengthening the connection between immersion and knowledge retention](empathy-mediation-immersion-retention.md) — related
 - [Clinicians' self-efficacy rose and their negative beliefs about exposure fell after VR practice with a distressed virtual patient that followed didactic training, while their exposure knowledge did not change](setvr-experiential-improves-self-efficacy-beliefs-not-knowledge.md) — related
-- [VR-based learning significantly enhances student empathy compared to conventional instructional methods in history education](vr-enhances-student-empathy.md) — related
+- [History students taught with VR-based learning scored significantly higher on empathy than students taught conventionally, in one quasi-experiment](vr-enhances-student-empathy.md) — related

@@ -82,3 +82,4 @@ Primary outcome domains B and E in the within-participants comparison of 20 stud
 - The VR group rated engagement and usability higher than the traditional training group — reports the opposite
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](vr-sims-higher-conceptual-comprehension-secondary-physics.md) — reports the opposite
 - VR-based immersive training produced higher post-test practical teaching skill scores than pre-test in higher vocational ECE students — related
+- [Perceived usability of the VR system (SUS) is higher in the VR-first sequence than in the traditional-first sequence](vr-first-sequence-higher-sus-usability.md) — related

@@ -92,3 +92,4 @@ ANCOVA on post-test scores with pre-test as covariate (Table 2) showed a signifi
 - [Cooperative learning signiﬁcantly improves overall learning motivation under both grouping methods](cooperative-learning-improves-motivation-both-groupings.md) — related
 - [Cooperative learning, with or without concept maps, produced significantly greater critical and creative thinking gains than lecturing over one semester in higher education](cl-greater-cct-gains-than-lecture.md) — related
 - [SCC-IBL significantly improves students' cognitive learning outcomes compared to conventional cooperative learning, with a posttest margin of 17 points](scc-ibl-improves-learning-outcomes.md) — related
+- [Gain scores on the aligned trigonometry assessment differed markedly between cohorts: mean gains were 13.34 (visual-genetic) versus 3.81 (conventional), Hedges' g = 3.18](gain-score-difference-hedges-g.md) — related

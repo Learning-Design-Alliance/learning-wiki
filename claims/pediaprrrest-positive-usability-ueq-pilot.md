@@ -52,3 +52,4 @@ Primary-outcome usability evaluation in a single-center nonrandomized controlled
 - [UEQ-S user-experience ratings were positive across tasks except one hedonic item on Task 1, with pragmatic qualities rated higher than hedonic](nev-ueq-positive-except-task1-hedonic.md) — related
 - [Pediatric residents reported four main difficulties using PediAppRREST during simulated resuscitation, prompting app redesign](pediaprrrest-qualitative-difficulties.md) — related
 - [Effectiveness, efficiency, learnability, and user satisfaction are the top four usability dimensions used in evaluating m-learning apps for children](top-four-usability-dimensions-children-mlearning.md) — related
+- [User experience ratings of an English learning app prototype were slightly higher after redesign on all six UEQ dimensions, most of all novelty (1.55 to 1.90)](ueq-dimensions-enhanced-average-1-92.md) — related

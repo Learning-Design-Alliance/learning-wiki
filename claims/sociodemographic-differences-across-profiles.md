@@ -74,3 +74,4 @@ Chi-square and ANOVA comparisons of sociodemographic variables across the four p
 - [The three study groups showed no significant baseline differences in clinical competence or socio-demographic and job characteristics](baseline-equivalence-three-groups.md) — related
 - [Higher work experience is associated with higher clinical competence in all dimensions except ensuring quality](work-experience-higher-competence-except-ensuring-quality.md) — related
 - [Self-confidence in learning was significantly higher among nurses with more work experience, while satisfaction did not differ by work experience](self-confidence-higher-more-work-experience-simulation.md) — related
+- [Teaching experience is negatively associated with all five self-reported competence dimensions, while sex and professional title show no significant associations](teaching-experience-negative-association-digital-competence.md) — reports the opposite

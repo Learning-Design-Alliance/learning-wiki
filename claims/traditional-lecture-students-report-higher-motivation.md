@@ -49,3 +49,4 @@ Independent-samples t-test comparing motivation scores reported in section 3.3: 
 - [Students taught through traditional lecture-based instruction achieved significantly higher post-test achievement than students taught with an AI assistant](traditional-lectures-outperform-ai-assistants-achievement-test.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher satisfaction than students taught with AI assistants](traditional-lecture-students-report-higher-satisfaction.md) — related
 - [Students taught through traditional lecture-based instruction reported significantly higher engagement than students learning with AI assistants](traditional-lecture-students-show-higher-engagement.md) — related
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — reports the opposite

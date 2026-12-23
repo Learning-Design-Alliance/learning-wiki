@@ -68,3 +68,4 @@ Eye-tracking analysis (Tobii Pro Glasses 2) of the eight-participant pilot showe
 - [Correct interpreters dwell longer on the diagnostically salient leads (V1, V2) of the anterolateral STEMI ECG, while incorrect interpreters dwell mostly on the less useful lead aVL](correct-group-dwell-salient-leads-stemi.md) — related
 - [Review reports expert maritime operators show more efficient gaze behavior than novices](experts-efficient-gaze-clusters-novices-scattered.md) — related
 - [Attributed finding: longer fixation on an area is associated with poorer reading performance, though technical constraints and a small sample limited the study's accuracy](longer-fixation-poorer-reading-performance.md) — related
+- [Experts make fewer fixations and saccades than novices overall and in rotation, but fixate longer per fixation in puncture](expert-fewer-fixations-saccades-longer-fixation.md) — related

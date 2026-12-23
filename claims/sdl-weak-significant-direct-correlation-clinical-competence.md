@@ -57,3 +57,4 @@ Pearson correlation analysis in the Findings section of a cross-sectional descri
 - [Conventional medical school evaluation metrics only vaguely capture students' self-directed learning readiness, with no combination of grades or test scores strongly predicting it](assessment-metrics-vaguely-capture-sdlr-medical-students.md) — related
 - [Clinical reasoning performance in the FPE is positively but weakly correlated with average academic performance](fpe-weakly-correlated-with-academic-performance.md) — related
 - Nurses showed a good baseline readiness for self-directed learning, with pre-course SDLRSNE scores ranging from 136 to 183 out of 200. — related
+- [Regular student work with the platforms' interactive tools directly correlates with competence development](regular-platform-activity-correlates-competence-development.md) — related

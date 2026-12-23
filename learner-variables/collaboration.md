@@ -13,7 +13,7 @@ generated:
 # Collaboration
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 243 claims (186 show a difference, 37 mixed, 20 no difference) · 211 studies (84 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 8 theoretical), `q1`–`q3` · 24 of 211 report an effect size · 241 claims rest on one study
+> **Evidence** · 245 claims (187 show a difference, 38 mixed, 20 no difference) · 213 studies (85 causal, 34 review, 28 qualitative, 23 associational, 21 design, 13 quant-synthesis, 9 theoretical), `q1`–`q3` · 24 of 213 report an effect size · 243 claims rest on one study
 
 ## Description
 Collaboration is the ability to work with a diverse group toward a common goal: putting forward one's own ideas, listening to others' thoughts and needs, being flexible and compromising, and sharing responsibility for the result. It is measured in several ways, including observation, self-report, rating scales, standardised measures and performance tasks.
@@ -299,6 +299,8 @@ It overlaps with [social awareness and relationship skills](social-awareness-and
 - [Instructor-rated learning performance differed among the three groups in course engagement, teamwork collaboration, problem-solving ability, and overall performance](../claims/mdtbl-instructor-rated-engagement-teamwork-problem-solving-differences.md) [+W] — measured as an outcome of the instruction studied
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](../claims/peer-led-higher-satisfaction-and-learning-experience.md) [+W] — measured as an outcome of the instruction studied
 - [Students in the AI–VR+peer configuration more frequently described collaborative sense-making, normalization of uncertainty, and reduced emotional threat in qualitative reflections](../claims/peer-config-reflections-collaborative-sensemaking.md) [+W] — measured as an outcome of the instruction studied
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+M] — measured as an outcome of the instruction studied
+- [Teamwork appraisal showed an inverse marginal association with adjusted post-test performance within the game-based group (B = −0.811), which should not be interpreted as evidence that teamwork impaired learning](../claims/teamwork-appraisal-inverse-posttest-association.md) [~M] — learners who differ on it differ in outcomes
 
 ## Measures
 - **Measuring Student Collaboration** (Evans et al., 2020): a guide to collaboration measures of several types: observation, self-report, rating scales, standardised measures and performance assessments.

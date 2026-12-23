@@ -104,3 +104,4 @@ Course evaluation survey using a researcher-designed five-point Likert scale adm
 - Participants reported high satisfaction with and perceived effectiveness of the outcome-based training curriculum — related
 - Participants in Study 1 reported high satisfaction with the training and high intentions to apply the acquired knowledge in daily work. — related
 - [Satisfaction with peer and instructor interaction was lowest among microlearning course satisfaction dimensions](interaction-dimension-lowest-satisfaction-microlearning.md) — related
+- [The novel integrated digital learning process yields higher academic performance than traditional learning, averaging about 18 points on a 100-point scale](integrated-digital-process-higher-academic-performance.md) — related

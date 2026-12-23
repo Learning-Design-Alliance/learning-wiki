@@ -61,3 +61,4 @@ Quasi-experimental post-test comparison of two intact Grade 10 classes (EG N=46,
 - [Environmental approach-based learning produced significantly higher science process skills post-test scores than conventional teaching in a quasi-experimental comparison of children](environmental-approach-improves-science-process-skills.md) — related
 - [GIBLEI produced its largest effect on understanding biology as a process](giblei-biology-as-process-posttest-advantage.md) — related
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
+- [Students taught English phonetics and phonology through inquiry-based learning scored higher on the achievement posttest than a traditionally taught group in a small non-randomised comparison](ibl-higher-phonetics-achievement-posttest.md) — related

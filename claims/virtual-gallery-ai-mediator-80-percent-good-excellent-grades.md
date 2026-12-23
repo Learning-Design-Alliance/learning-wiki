@@ -67,3 +67,4 @@ Result of the binomial/Z-test for proportions reported in section 8.1.2 of the s
 - 98.7% of participants were willing to apply the virtual-environment technology in other subjects, and 93.5% rated the material as excellent or good — related
 - [Learner acceptance of AI simulations is generally high, with System Usability Scale scores of 61.6 to 78.56 and 72%-93% willingness to recommend](ai-simulation-high-learner-acceptance.md) — a broader claim this one bears on
 - [A larger share of the SPOC+TBL group reached excellent or good overall grades](spoc-tbl-excellent-good-rate-ophthalmology.md) — related
+- [Experimental groups finished the core course with somewhat better grades (61.0% vs 48.8% good or excellent; d = 0.21), but the difference is compatible with no effect once clustering is considered](integrated-syllabus-exit-grades-compatible-with-no-effect.md) — related

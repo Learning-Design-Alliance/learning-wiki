@@ -91,6 +91,7 @@ The authors recommend that advanced simulation-based scenarios be embedded into 
 - [Embed frequent simulation and structured feedback into paramedicine curricula regardless of delivery model](embed-frequent-simulation-feedback-curricula.md)
 - [Build deterioration-response non-technical skills through simulation-based curricula and psychologically safe clinical cultures with mentoring and non-punitive debriefing](simulation-psychological-safety-deterioration-training.md)
 - [Enhance empathy training through structured communication workshops and guided reflective activities woven into the simulation curriculum](structured-communication-workshops-empathy-training.md)
+- [Explore more structured implementation models — weekly teaching themes, staged scenario release, faculty-led debriefing, and curriculum integration — to support consistent engagement](structured-implementation-models-ai-consultation.md)
 
 ## Examples
 -

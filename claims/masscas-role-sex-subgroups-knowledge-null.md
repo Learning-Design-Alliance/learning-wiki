@@ -68,3 +68,4 @@ Exploratory Mann-Whitney U subgroup analyses of self-efficacy dimensions; agains
 - [Knowledge acquisition and retention generally did not differ significantly between observer and active participant roles, though decay patterns differed across studies](knowledge-outcomes-no-role-difference-uneven-decay.md) — related
 - [Gender differences in skill scores were not statistically significant overall, though female participants in one group scored lower at retention](gender-score-differences-null-with-one-retention-exception.md) — related
 - [A single 2-hour MassCas tabletop session yields substantially higher MCI knowledge scores in undergraduate medical students at 6-month follow-up than baseline (d = 1.19)](masscas-tabletop-6month-knowledge-gain.md) — related
+- [The group association did not differ by baseline performance or sex (exploratory interactions non-significant)](sit-reach-group-interactions-null.md) — related

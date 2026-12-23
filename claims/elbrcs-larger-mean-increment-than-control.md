@@ -59,3 +59,4 @@ Descriptive comparison in Table 2 (N = 45 per group): experimental means 53.26 (
 - [Students in both the experimental and control groups successfully boosted their reading speed and comprehension](experimental-and-control-groups-boosted-reading-speed-and-comprehension.md) — related
 - [In the Brooks et al. RCT, the ICT intervention group scored lower than controls on reading at post-test with no delayed benefit](brooks-ict-reading-lower-posttest.md) — related
 - [The experimental group's average learning gain (M = 21.32, SD = 26.80) was descriptively larger than the control group's (M = 7.03, SD = 19.60)](descriptive-learning-gain-comparison.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

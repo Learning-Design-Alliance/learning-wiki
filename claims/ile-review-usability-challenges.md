@@ -56,3 +56,4 @@ Review results section (RQ7) cataloguing challenges shown in Figure 14. The revi
 - [Qualitative feedback identified physical discomfort, logistical barriers and usability problems for immersive video, and content-quality and camera-angle concerns for non-immersive video](qualitative-modality-challenges-themes.md) — a narrower finding that bears on this claim
 - [Immersive VR was unfamiliar to most participating biology teachers and grade 10 students in the surveyed Hanoi schools](low-prior-vr-exposure-hanoi-secondary.md) — related
 - [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related
+- [MR group participants reported usability challenges during CPR compressions, including headset slippage, calibration difficulties, and limited visibility](mr-cpr-usability-challenges-during-compressions.md) — a narrower finding that bears on this claim

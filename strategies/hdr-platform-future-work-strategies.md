@@ -43,6 +43,7 @@ The authors lay out four forward-looking directions for the platform. They plan 
 - [Next-step post-training strategy: reinforcement learning from human feedback on authentic learning dialogues and scaling student feedback](rlhf-next-step-post-training-education.md)
 - [Expand the VSP case library, stratify difficulty, and add richer interactivity and non-verbal cue capture](expand-vsp-case-library-and-nonverbal-cues.md)
 - [Future directions for ML-based science assessment: generalizability, unbalanced data handling, user guidelines, and score interpretation supports](ml-science-assessment-future-directions-strategy.md)
+- [Scheduled future upgrades: 478-keypoint iris mesh, federated DQN policy sharing, rPPG stress sensing, and LTI integration with mainstream LMS platforms](gazelearn-ui-future-development-strategy.md)
 
 ## Examples
 -

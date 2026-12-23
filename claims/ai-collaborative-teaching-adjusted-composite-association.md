@@ -69,3 +69,4 @@ Non-randomized parallel-group implementation study of 62 neurosurgery trainees (
 - [Integrated clinical pathway and case-based teaching yields higher post-training theoretical examination scores than traditional teaching in endocrinology residency](clinical-pathway-cbt-higher-theoretical-scores.md) — related
 - [Fifth-year medical students taught with BOPPPS combined with Rain Classroom scored significantly higher on a nephrology final examination than students taught by traditional lecture](boppps-rain-classroom-higher-nephrology-exam-scores.md) — related
 - [Integrated model improves all seven Mini-CEX domains, largest gain in physical examination](microskills-cptm-minicex-all-domains.md) — related
+- [Assignment to a virtual simulation platform is associated with a 6.96-point higher adjusted composite entrepreneurial learning score than conventional training in a classroom-level quasi-experiment](virtual-simulation-platform-composite-learning-gain.md) — related

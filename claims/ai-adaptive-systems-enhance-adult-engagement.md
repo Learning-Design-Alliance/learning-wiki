@@ -110,3 +110,4 @@ The review reports, in its section on adult learning theory and AI integration, 
 - [Assistive and AI-mediated technology extends access when aligned with instructional goals](assistive-ai-technology-extends-access.md) — related
 - [Review finds VR enables personalized learning by adapting academic content to individual students' needs and paces](vr-personalizes-content-for-inclusion.md) — related
 - [The nine-module TICII-informed methodical system comprises eight types of methodical tasks, project-based activities, pedagogical simulations, and the EduAI platform, targeting seven functional competence criteria](ticii-methodical-system-components.md) — a narrower finding that bears on this claim
+- [Systematic review identifies AI-supported learning designs structured through activation, demonstration, application, problem-centred learning, and integration](ai-supported-learning-design-five-principles-weng-chiu.md) — related

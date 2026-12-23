@@ -94,6 +94,7 @@ Role assignment converts loose cooperation into structured collaboration, which 
 - [Explicitly assign and rotate lab group roles, with reflection on role participation](assign-rotate-lab-group-roles.md)
 - [Six defined roles and responsibilities for an early-career special interest group](nesig-six-roles-responsibilities.md)
 - [Rotate defined group roles around a single shared telescope, including a skeptic-checker role](telescope-role-rotation-skeptic-checker.md)
+- [Structure preclinical collaborative learning with fixed teams, rotating functional roles, and interdependent case-based tasks to support professional identity formation](fixed-teams-rotating-roles-interdependent-tasks-strategy.md)
 
 ## Examples
 - **[Complex Instruction](complex_instruction.md) (Cohen & Lotan, Stanford)** — role structures (facilitator, recorder/reporter, materials manager, understanding checker) combined with status treatments to equalize participation in heterogeneous classrooms. See https://cgi.stanford.edu/group/pci/cgi-bin/site.cgi

@@ -119,3 +119,6 @@ Completion-sample participants answered the 5-question NASA-TLX after each task.
 - [Task completion clicks were close to the criterion group while completion times were longer, supporting efficiency](efficiency-clicks-close-duration-longer.md) — related
 - [IVR-based 3D modeling reduced students' cognitive load, including both mental load and mental effort, compared with CVR-based 3D modeling](ivr-3d-modeling-reduces-cognitive-load.md) — related
 - [Higher NASA-TLX mental load is associated with longer completion times and more collisions in VR](mental-load-predicts-time-and-collisions-vr.md) — related
+- [The General and Challenging LLM conditions were associated with higher mental load and mental effort, whereas the Supportive condition was associated with lower levels of both](cognitive-load-higher-general-challenging-conditions.md) — related
+- [Students perceived GenAI as reducing stress through four roles: task alignment, immediate feedback, autonomy support, and reduced cognitive load](genai-four-stress-reduction-roles.md) — related
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](mw-adaptive-vr-reduces-mental-workload.md) — related

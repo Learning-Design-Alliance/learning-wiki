@@ -58,6 +58,7 @@ The authors recommend that training for beginners be dominated by theoretical le
 - [Use dynamic perfused-cadaver simulation to overcome insufficient annual caseload in subspecialized surgical training](dynamic-cadaver-simulation-for-low-caseload-subspecialties.md)
 - [Use a progressive curriculum from low-fidelity to high-fidelity simulation, reserving high-fidelity simulation for refining performance](progressive-low-to-high-fidelity-simulation-curriculum.md)
 - [Stratify curriculum design by empirically derived skill acquisition half-lives: short half-life skills as early milestones, intermediate as recurring objectives, prolonged as capstone competencies](half-life-informed-staged-curriculum-design.md)
+- [Adapt a longitudinal stratified model into a short rotation by aligning tiers to baseline competency levels](adapted-hptm-three-month-rotation-strategy.md)
 
 ## Examples
 -

@@ -61,3 +61,4 @@ Conditional linear mixed model on absolute monitoring accuracy showed measuremen
 - Interest and self-concept measures decrease between pre- and post-tests regardless of intervention, making a control group essential for interpretation — a narrower finding that bears on this claim
 - [In Study 1, GenAI feedback shifted monitoring bias from overestimation toward underestimation without improving absolute monitoring accuracy](genai-feedback-monitoring-bias-underestimation.md) — reports the opposite
 - [Math performance improved from pretest to posttest in all conditions, with no condition differences in progression](math-gains-all-conditions-no-condition-differences.md) — related
+- [AI-supported and non-AI-supported conditions did not differ significantly in calibration bias or absolute calibration error, despite the performance difference](no-condition-difference-cognitive-calibration.md) — related

@@ -56,6 +56,7 @@ The review's recommendations section (Table 2) presents sample undergraduate and
 - [Engage students in active learning assignments using generative AI with structured reflection and critique of AI outputs](active-genai-assignments-structured-reflection.md)
 - [Use structured exercises requiring students to compare, critique, and justify against AI-generated code](compare-critique-ai-generated-code-exercises.md)
 - [Structure assignments in which students obtain an AI explanation and then critically dissect it in class](dissect-ai-explanations-strategy.md)
+- [Integrating AI-generated texts into coursework as objects that students analyze, critique, and rebuild](ai-texts-as-critique-materials.md)
 
 ## Examples
 -

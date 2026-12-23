@@ -49,3 +49,4 @@ Covariate effects in the reciprocal effects models showed gender differences in 
 - [Girls report higher initial mathematics enjoyment and boys higher initial boredom, with no gender differences in arithmetic skill development or mathematics performance](gender-differences-enjoyment-boredom-early-grades.md) — reports the opposite
 - [Female EFL students report more positive and fewer negative achievement emotions than males, and age and home resources show distinct associations](gender-age-home-resources-emotion-associations.md) — related
 - [Gender, intelligence, and SES show distinct covariate effects on math emotions and achievement](gender-intelligence-ses-covariate-effects-math-emotions.md) — possibly the same claim (merge candidate)
+- [All six Arab systems scored above the OECD mean on mathematics anxiety, with girls reporting higher anxiety than boys in five of six systems](elevated-math-anxiety-arab-systems-gender-gap.md) — related

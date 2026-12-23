@@ -75,3 +75,4 @@ Theoretical argument about perception-action mutuality being strengthened throug
 - [Health service board members rated the simulation-based training as relevant and useful, and reported behaviour change in board meetings](board-members-rated-simulation-training-useful.md) — related
 - [Long-term WeChat communication may erode face-to-face social skills relevant to doctor–patient relationships](wechat-pbl-poor-social-skills-caution.md) — related
 - [Clunky, unnatural controls and displays in virtual worlds reduce students' opportunity to immerse themselves and focus on experiential learning](clunky-vw-controls-reduce-immersion.md) — a narrower finding that bears on this claim
+- [After a message said virtual peer scores came from real people's performances, simulation testers were reported to find the peers more realistic and engaging](real-people-peer-score-message-increased-credibility.md) — a narrower finding that bears on this claim

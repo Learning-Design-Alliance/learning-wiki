@@ -52,3 +52,4 @@ Validation of the study's 12-question Key Feature examination, developed by two 
 - [In expert validation with 11 experts, most items of a 20-item virtual simulation scenario for teaching Standard Precautions reached content validity indices above 0.80, while four item ratings were 0.73](virtual-simulation-scenario-standard-precautions-cvi-above-080.md) — related
 - [Expert review establishes excellent content validity for TAILS (S-CVI/Ave = 0.98; I-CVI 0.86–1.00)](tails-content-validity-cvi.md) — related
 - [Expert review established content validity of VEGA's generated content, with I-CVIs of 0.83–1.00 and S-CVI/Ave of 0.96](vega-content-validity-cvi.md) — related
+- [After revision, 11 of 12 REALTM activity stations met the Round 3 retention criterion; The Drama of Life was removed after uniformly unfavourable ratings (I-CVI = 0.00)](realtm-round3-eleven-retained-drama-removed.md) — related

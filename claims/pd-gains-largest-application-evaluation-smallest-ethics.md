@@ -57,3 +57,4 @@ Study 3 pre-post dimension analysis (n=36). Table 5: practical application 45(20
 - [AI competency gains varied across the six domains, with the largest effects in basic AI knowledge, AI awareness, and basic AI skills and the smallest in problem-solving and AI teaching practice](ai-competency-gains-vary-across-six-subdomains.md) — related
 - [AI-GBP produced a strong multivariate effect on the three AI literacy subconstructs, with the largest gain in critical appraisal and only modest gain in technical understanding](aigbp-subconstruct-mancova-critical-appraisal-largest.md) — related
 - [Students' self-ratings rose significantly on six of seven generic competency dimensions after a term using VR, with no comparison group (r = 0.35–0.45)](vr-gains-six-of-seven-generic-competencies.md) — related
+- [Daily internet usage time relates only to the usage and ethics dimensions of self-rated AI literacy, not overall scores](internet-time-usage-ethics-dimensions.md) — related

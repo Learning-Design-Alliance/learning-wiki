@@ -59,6 +59,7 @@ A concrete implementable recipe drawn from what students themselves requested an
 - [Encouraging learners to generate self-explanations](encouraging-self-explanations-instruction.md)
 - [Author hint messages that tell the same information the scaffolding questions ask](tell-hints-matched-to-scaffold-questions.md)
 - [Configure a course-specific AI learning agent as a Socratic scaffold that withholds direct answers and adjusts support across instructional stages](ai-agent-socratic-scaffold-configuration-strategy.md)
+- [Prompt-engineering strategy configuring AI as a strict, skeptical Socratic tutor with a four-step interaction algorithm](socratic-tutor-prompt-engineering-strategy.md)
 
 ## Examples
 -

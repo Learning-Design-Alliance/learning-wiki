@@ -59,3 +59,4 @@ Parent-completed EDAH scale scores (attention deficit, hyperactivity/impulsivity
 - [FSS produced no intervention effect on ADHD and ODD symptoms or on teacher-rated academic performance](fss-no-effect-symptoms-academic-performance.md) — related
 - [Children with ASD in all training conditions who completed the training improved in WM, cognitive flexibility, attention, and parent-rated outcomes, but not in inhibition](within-condition-gains-all-ef-training-conditions.md) — related
 - [Children with ADHD who played Plan-It Commander showed significantly greater improvements in parent-rated time management skills than the crossover control group after 10 weeks](plan-it-commander-greater-parent-rated-time-management-gains.md) — related
+- [Both intervention and comparison groups improved significantly from pretest to posttest across mathematical competence, attention, and the visual perception measures.](within-group-gains-both-groups-cognitive-outcomes.md) — related

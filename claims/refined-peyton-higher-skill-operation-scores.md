@@ -59,3 +59,4 @@ Cohort comparison of 57 RP residents (2022 intake) with 59 TTM residents (2021 i
 - [Peyton's four-step approach yields significantly higher practical skill scores than conventional instruction for complex spinal manipulation](peyton-four-step-superior-ospe-spinal-manipulation.md) — related
 - [Simulation-based TVS training before clinical training yields higher clinical performance on real patients 2 months into residency than clinical training alone](simulation-tvs-training-sustained-clinical-performance.md) — related
 - [Medical students trained with the segmented teaching method scored higher on the post-training operational assessment than students trained with traditional teaching](segmented-teaching-higher-operational-assessment-scores.md) — related
+- [HPTM residents scored higher on theoretical knowledge than traditionally trained residents in the 3-month rotation](hptm-higher-theoretical-knowledge-scores.md) — related

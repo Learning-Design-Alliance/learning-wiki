@@ -50,3 +50,4 @@ Qualitative interview and focus group findings from trainers, educators/facilita
 - Implementation uptake of Everyday Mathematics in treatment schools was low, with only 55% of teachers in year one and 44% in year two implementing the unique and essential components — related
 - [In three areas where attendees had trained colleagues no carers received START, with set-up time, staffing shortfalls and competing service priorities cited as barriers](start-implementation-barriers-time-and-resources.md) — related
 - [Implementing peer review with audit and feedback without embedded researchers proved not feasible in Dutch primary care](peer-review-audit-feedback-implementation-infeasible.md) — related
+- [Trainers reported VR ALS training feasible: short setup, manageable supervision ratios, but frequent technical support needs](vr-als-training-trainer-reported-feasibility.md) — related

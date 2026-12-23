@@ -85,6 +85,7 @@ Mindfulness breaks address the attentional and emotional preconditions for learn
 - [Begin remote lessons with grounding and centering exercises to help students focus](grounding-centering-exercises-remote-lessons.md)
 - [Begin class with a mindful moment to settle students’ minds and bodies in preparation for learning](mindful-moment-class-opening-strategy.md)
 - [Universities should provide exercise breaks, wellness programs, and physical activity campaigns for medical students](exercise-breaks-wellness-programs-medical-students.md)
+- [Design multisensory mindfulness environments by balancing sensory-stimulus complexity against users' long-term calm requirements](balance-sensory-complexity-vs-calm-mindfulness-design.md)
 
 ## Examples
 - A teacher leads the class through rotating mindfulness and movement exercises, with students taking turns leading — building both regulation skills and ownership.

@@ -50,3 +50,4 @@ Descriptive results from the quasi-experimental pre/posttest comparison reported
 - [Both cooperative and individual sections improved significantly on a key concepts test, with no significant difference between treatments at pretest or posttest.](key-concepts-test-no-treatment-difference.md) — related
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
 - [BFP students' Scientific Literature Test scores rose from 32% to 86% in one uncontrolled pre-post study](bfp-slt-gains-32-to-86.md) — related
+- [The experimental group's total ATSS mean rose from 83.59 at pretest to 90.59 at post-test and 91.79 at delayed post-test, while the comparison group changed only from 82.62 to 83.62.](edp-mcbl-descriptive-atss-gains-persist-delayed.md) — related

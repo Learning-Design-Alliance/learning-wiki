@@ -61,3 +61,4 @@ Qualitative analysis of interviews and focus groups with 11 FYSCP county coordin
 - [Structural Fragmentation of HRM Functions Impedes Strategic Coordination in School Districts](hrm-structural-fragmentation-impedes-coordination.md) — related
 - [Integrated student supports are associated with improvements in attendance, behavior, social functioning, and academic achievement](integrated-student-supports-positive-outcomes.md) — related
 - [Logistical constraints, including limited time for individualized feedback and challenges related to the physical learning environment, were identified as barriers to the integrated module.](logistical-constraints-limit-individualized-feedback.md) — related
+- [Teachers and administrators reported across all seven POSDCORB dimensions that current ECPE training lacks planning, coordination, funding, and feedback systems](teacher-administrator-perspective-gaps.md) — related

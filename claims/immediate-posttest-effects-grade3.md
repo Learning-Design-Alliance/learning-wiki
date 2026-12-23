@@ -52,3 +52,4 @@ Reported from the original randomized study (intervention n = 57; control n = 55
 - [Word-reading interventions significantly improve decoding, nonword decoding, reading comprehension, and spelling (g = 0.29-0.45) but not reading fluency](word-reading-interventions-outcome-type-effects.md) — a broader claim this one bears on
 - [The MSDS curriculum showed no statistically significant effects on word recognition, spelling, fluency, or comprehension outcomes](msds-no-effects-other-reading-measures.md) — related
 - [Intervention effects persisted one year later as significant indirect effects on all reading outcomes, with no direct effects at follow-up](intervention-indirect-effects-one-year-followup.md) — related
+- [At Grade-8 follow-up, intervention students scored higher on a different, non-equivalent reading-comprehension measure after baseline adjustment, an association limited by selective retention](golden-triangle-grade8-followup-association.md) — related

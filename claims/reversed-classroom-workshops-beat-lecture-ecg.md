@@ -76,3 +76,4 @@ Within-group paired t-tests on the 30-minute 10-tracing ECG test at baseline and
 - [Peer teaching and lectures increase learning effort: peer teaching more than quadruples the odds of over two hours weekly ECG self-study versus self-directed learning](teaching-intensity-increases-learning-effort.md) — related
 - [Flipped classroom produced higher ECG interpretation test scores than lecture-based learning in junior medical undergraduates](flipped-ecg-interpretation-scores-higher.md) — related
 - [A single 30-minute self-learning session significantly improves high-risk ACS ECG interpretation and decision-making knowledge in both format groups](thirty-minute-self-learning-improves-acs-knowledge.md) — related
+- [Lecture-based training produced no significant change in ECG interpretation competency over time](lecture-group-no-significant-change-over-time.md) — related

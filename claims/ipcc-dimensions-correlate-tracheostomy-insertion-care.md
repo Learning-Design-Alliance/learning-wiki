@@ -48,3 +48,4 @@ Spearman correlation analysis in the cross-sectional study; the Results report t
 - [No Significant Association Total Ipcc Total Qtc](no-significant-association-total-ipcc-total-qtc.md)
 - [Iranian ICU nurses report relatively low interprofessional collaborative competencies, highest for team cohesion attitudes and lowest for providing care that respects patients](low-ipcc-scores-iranian-icu-nurses.md) — related
 - [Observed tracheostomy care quality is relatively low, highest for insertion and lowest for feeding and communication](low-qtc-scores-subscale-pattern.md) — related
+- [Professional identity score correlates moderately with interdependence dimensions: team-based learning r = 0.420, collaborative work r = 0.417, means/resources r = 0.392, boundaries r = 0.329](identity-interdependence-dimension-correlations.md) — related

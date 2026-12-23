@@ -97,3 +97,4 @@ Wilcoxon Signed-Ranks pre-post comparison of perceived likelihood of applying se
 - [The increase in self-regulation after online learning is not statistically significant](online-learning-self-regulation-non-significant-increase.md) — related
 - [A 12-week online self-regulation program significantly increased Flow State in performing musicians (d = 0.36)](hami-program-increased-flow-state-musicians.md) — related
 - [Among program completers, knowledge of psychodynamic theory and confidence to apply it in practice were reported as notably higher at program end than before the program in a single-group pre-post study.](participant-reported-knowledge-confidence-gains-cand.md) — related
+- [Four of five self-perceived SEL competencies show no statistically significant pre-test–post-test change after PBL participation without explicit SEL instruction](pbl-no-sel-change-four-competencies.md) — related

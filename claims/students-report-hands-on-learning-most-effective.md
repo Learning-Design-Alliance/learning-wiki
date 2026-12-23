@@ -101,3 +101,4 @@ Qualitative synthesis of collaborative small focus groups with approximately 70 
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](authentic-community-issues-competency-growth.md) — a narrower finding that bears on this claim
 - [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — related
 - [Participants report hand tracking promotes better understanding through actual handling, while controllers are easier to command](hand-tracking-realism-understanding-interviews.md) — a narrower finding that bears on this claim
+- [In an exploratory meta-regression of 15 STEM-oriented studies, interactive digital tools and fully applied formats (PBL/PjBL/real-world) were associated with larger effects](meta-regression-moderators-atomic-physics-stem.md) — related

@@ -58,3 +58,4 @@ Independent samples t-tests on post-test scores of a true-experimental pretest-p
 - [Outdoor learning furthers deeper learning and demonstrates the practicality of taught skills, per the Rickinson et al. review](outdoor-classroom-deeper-learning.md) — a broader claim this one bears on
 - [Environmental attitude N-gain after Ethno-STEM learning does not differ significantly between any pair of achievement groups, and all groups' N-gain is low](ethno-stem-environmental-attitude-n-gain-group-null.md) — related
 - [VR game-based learning significantly improved environmental attitudes, with the VR group outperforming the Web group after pre-test adjustment](vr-dgbl-improves-environmental-attitudes.md) — related
+- [Positive dynamics appeared in both educational contexts, with higher increases in social responsibility and environmental participation among Azerbaijani participants (p < 0.05)](esd-country-moderator-azerbaijani-higher-gains.md) — related

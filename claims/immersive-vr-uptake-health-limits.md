@@ -54,3 +54,4 @@ Uptake measured as proportion of participants completing the training session of
 - [A systematic review and meta-analysis of fifty-two empirical studies (2014–2024) concluded VR offers teacher education immersive, interactive, repeatable environments, while noting the evidence base remains fragmented](vr-teacher-ed-meta-analysis-52-studies.md) — related
 - [Immersive VR was unfamiliar to most participating biology teachers and grade 10 students in the surveyed Hanoi schools](low-prior-vr-exposure-hanoi-secondary.md) — related
 - [VR intervention delivered through Sharecare YOU VR across four physiology practical sessions in dedicated ITEVR classrooms](sharecare-you-vr-physiology-session-setup.md) — related
+- [MR group participants reported usability challenges during CPR compressions, including headset slippage, calibration difficulties, and limited visibility](mr-cpr-usability-challenges-during-compressions.md) — related

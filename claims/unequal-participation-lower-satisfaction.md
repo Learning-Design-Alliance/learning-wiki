@@ -57,3 +57,4 @@ Spearman correlations between group-level gini coefficient and group-mean satisf
 - [Courses with higher posting participation show more subgroups and more unequal communication than expected by chance, while high-interactivity courses show more equal participation](participation-unequal-communication-interactivity-equal.md) — related
 - [The balanced knowledge acquisition policy achieved more even task distribution across learning goals than free collaboration](balanced-knowledge-policy-task-distribution.md) — related
 - [Platform satisfaction is strongly positively correlated with willingness to recommend](cataract-vsim-satisfaction-recommend-correlation.md) — related
+- [Student questionnaires reported coordination and digital-tool use in every response, and perceived learning in all experimental responses, but unequal participation in 8 of 15 experimental respondents](questionnaire-themes-unequal-participation.md) — related

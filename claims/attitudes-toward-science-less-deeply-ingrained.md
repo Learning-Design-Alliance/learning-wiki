@@ -56,3 +56,4 @@ This is the author's interpretation in the conclusions section, offered as a pos
 - [Standard physics courses often have a negative impact on students' attitudes and beliefs, leaving students' beliefs less expertlike after a course](standard-courses-negative-belief-shifts.md) — related
 - [Students' attitudes toward astronomy and science are positively correlated with the grade they expect to receive in introductory astronomy](astro-attitude-correlates-expected-grade.md) — related
 - [Student attitudes (MPEX) showed very little change over the semester in the algebra-based PI course, while instructor evaluation scores dropped significantly in that course](pi-mpex-attitudes-little-change.md) — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — related

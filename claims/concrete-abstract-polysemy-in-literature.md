@@ -55,3 +55,4 @@ Qualitative corpus study: the authors searched the ERIC database for peer-review
 - [Concreteness fading enables learners to build a store of memorable images usable when abstract symbols lose meaning](fading-builds-memorable-images.md) — related
 - [Disagreements about concreteness and abstraction in mathematics education may be verbal disputes rooted in word meaning](verbal-disputes-concreteness-abstraction.md) — a broader claim this one bears on
 - [Concreteness fading may not be as broadly generalizable across mathematics and natural science domains as has been suggested](concreteness-fading-limited-domain-generalizability.md) — related
+- [Semantic-differential ratings associated Guanga with unusual, culturally specific, symbolically rich representations and Autopista with concrete, coherent, domain-aligned ones](semantic-differential-distinct-symbolic-perceptions.md) — related

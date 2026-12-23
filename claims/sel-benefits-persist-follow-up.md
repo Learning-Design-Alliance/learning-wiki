@@ -9,6 +9,7 @@ id: sel-benefits-persist-follow-up
 aliases: [sel-long-term-sustained-effects]
 evidence_strength:
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: taylor-et-al-2017
     resource: "https://doi.org/10.1111/cdev.12864"
@@ -42,7 +43,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r?`, 1 review `r2` · `q3`–`q4` · `i1` small
-> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 
 Students who participate in social-emotional learning (SEL) programs retain gains in skills, attitudes, and behavior after the program ends, rather than showing only immediate post-intervention effects.
 
@@ -172,3 +173,4 @@ Open questions: how large effects remain beyond the typical 1–2 year follow-up
 - [SEL program effects persist at follow-up (ES = 0.27), but conduct problems show no significant follow-up effect](japanese-sel-follow-up-effects.md) — possibly the same claim (merge candidate)
 - [The SEL intervention did not significantly improve positive identity or any other developmental asset or well-being category except social competencies](sel-intervention-no-positive-identity-gain.md) — reports the opposite
 - [Training-related improvements were retained at post-training follow-ups, which were reported in 8/13 articles ranging from 4 days to 7 months](cbat-retention-of-learning-follow-ups.md) — a narrower finding that bears on this claim
+- [Sustainability for Well-Being participation was associated with increased empathy (+18.4%), cooperation (+24.3%) and social responsibility (+26.5%) in primary school students](esd-socio-emotional-competency-gains.md) — a narrower finding that bears on this claim

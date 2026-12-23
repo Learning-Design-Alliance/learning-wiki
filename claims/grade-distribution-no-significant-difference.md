@@ -50,3 +50,4 @@ Chi-square comparison of grade-category distributions between the 121-student co
 - [Probability of notable grades is substantially higher under flipped classroom methodology](flipped-classroom-notable-grade-odds.md) — related
 - [Probability of a passing grade (5–7) is higher under traditional methodology](traditional-methodology-higher-pass-band-probability.md) — related
 - [Students taught with the project-driven offline–chairside–digital three-step model achieved higher overall pediatric dentistry course grades than students taught with traditional instruction](three-step-model-higher-course-grades.md) — reports the opposite
+- [Experimental groups finished the core course with somewhat better grades (61.0% vs 48.8% good or excellent; d = 0.21), but the difference is compatible with no effect once clustering is considered](integrated-syllabus-exit-grades-compatible-with-no-effect.md) — related

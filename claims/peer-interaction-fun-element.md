@@ -73,3 +73,4 @@ Focus group thematic analysis (N = 12 students): a shy student described friends
 - [Qualitative interview data support the quantitative findings, with peer-relationship proactivity graded by attendance regularity](football-united-qualitative-peer-gradient.md) — related
 - [Supportive environments and social networks — parental autonomy support, peer relationships, and school belongingness — protect children across the transition](protective-social-factors-transition.md) — related
 - [A subset of learners preferred individual work in socially enriched yet non-collaborative VLS environments](subset-preferred-individual-work-socially-enriched-vls.md) — reports the opposite
+- [Most participants preferred cooperation and friend targets, with descriptive subgroup and friendship-quality patterns](cooperation-and-friend-target-preference-exploratory.md) — related

@@ -18,7 +18,7 @@ sources:
 # Adaptive Difficulty
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 21 claims (13 for, 7 mixed, 1 against) · 19 studies (7 causal, 4 design, 3 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 5 of 19 report an effect size · 20 claims rest on one study
+> **Evidence** · 23 claims (14 for, 8 mixed, 1 against) · 20 studies (8 causal, 4 design, 3 quant-synthesis, 2 associational, 2 theoretical, 1 qualitative), `q1`–`q4` · 6 of 20 report an effect size · 22 claims rest on one study
 
 ## Description
 Adaptive difficulty adjusts task challenge in response to learner performance so work remains demanding enough to promote growth without becoming discouraging or trivial.
@@ -73,6 +73,8 @@ Adaptive difficulty adjusts task challenge in response to learner performance so
 - [An instance-level adaptive curriculum that promotes problems upon reaching 50% accuracy improves sample efficiency and prevents performance plateaus](../claims/instance-level-curriculum-sample-efficiency.md) [+W] — attached 2026-11-23 from Justin Chih-Yao Chen et al. (2026), which proposed "Cog-DRIFT framework for adaptive reformulation-based curriculum RL"; tests this page's relationship.
 - [The adaptive-difficulty steering game induced a high and stable mean level of Flow across all sessions](../claims/adaptive-steering-game-induces-stable-flow.md) [+W] — attached 2026-12-02 from Cowley BU et al. (2019), which proposed "CogCarSim: an open-source adaptive-difficulty high-speed steering game for Flow research".
 - [Adolescent tennis players who supplemented regular training with an adaptive VR cognitive training program showed significantly greater Universal Tennis Rating improvement than a training-as-usual control group](../claims/vr-cognitive-training-greater-utr-improvement-ancova.md) [~W] — attached 2026-12-12 from Mavragani Amaryllis et al. (2025), which proposed "Mastermind Cognitive Training program: adaptive VR and tablet cognitive training targeting cognitive control".
+- [Mental-workload-based adaptation makes difficulty progress more slowly than performance-only adaptation, and fewer participants reached a plateau](../claims/mw-adaptive-vr-slower-progression-fewer-plateaus.md) [+M] — attached 2026-12-23 from Emilie Hummel et al. (2026), which proposed "VR document-sorting cognitive task with performance and mental workload adaptive logic"; tests this page's relationship.
+- [Participants' ratings of what drove the VR difficulty adaptation did not differ significantly between performance-only and workload-based adaptation](../claims/mw-adaptive-vr-imperceptible-adaptation.md) [~M] — attached 2026-12-23 from Emilie Hummel et al. (2026), which proposed "VR document-sorting cognitive task with performance and mental workload adaptive logic".
 
 ## The evidence by question
 

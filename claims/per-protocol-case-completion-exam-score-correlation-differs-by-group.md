@@ -88,3 +88,4 @@ Comparing the two per-protocol regression lines, the article reports 'a signific
 - [Number of BESE quizzes completed is not associated with ABP CE failure rates or scores](quiz-completion-count-not-associated-outcomes.md) — related
 - [Alerts encouraging spaced education produced no significant improvement in clinical knowledge among Family Medicine residents](spaced-education-alerts-no-significant-clinical-knowledge-gain.md) — related
 - [The association between final exam and pre-exam performance was the same for both teaching modes, and students performed better in coursework than in the final exam](equal-final-exam-pre-exam-association-across-modes.md) — related
+- [Within the cloud laboratory group, the number of cases completed (r = 0.632) and reports written (r = 0.587) were positively correlated with final examination scores](platform-engagement-correlated-final-exam.md) — related

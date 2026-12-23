@@ -74,3 +74,4 @@ Fisher's LSD post hoc analysis of interaction effects in the same 2×2 ANOVA fou
 - Pupils taught with the IWB and XERTE resource scored no better on post-tests than pupils taught traditionally — related
 - [Mathematical knowledge on the geometry ethnomathematical task did not increase significantly after the intervention](pbedm-geometry-task-no-significant-gain.md) — reports the opposite
 - [Within the control group, the change from pre-test to post-test knowledge scores was not statistically significant](dildav-pilot-control-group-no-significant-change.md) — related
+- [Geometry scores did not differ between DMP and GP pupils](geometry-no-difference-dmp-gp.md) — related

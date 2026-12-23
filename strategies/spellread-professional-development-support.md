@@ -82,6 +82,7 @@ The article reports that SpellRead™ implementation is supported by "comprehens
 - [Two-phase leader training with weekly tips and motivational-interviewing support calls for afterschool physical literacy delivery](two-phase-leader-training-weekly-support-strategy.md)
 - [Sustain program gains by providing teachers additional training or coaching to embed program language after formal lessons end](ongoing-teacher-coaching-embed-program-language.md)
 - [Deliver school-based PA programs with autonomy-supportive coaching and standardized session plans to support fidelity](autonomy-supportive-standardized-delivery-strategy.md)
+- [Pair teacher workshops with ongoing in-school mentoring during implementation of the embodied–digital module](teacher-workshops-in-school-mentoring.md)
 
 ## Examples
 -

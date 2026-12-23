@@ -52,3 +52,4 @@ Pre–post comparison of attitudes using the Chinese-version APuP (13 items, fiv
 - [Written knowledge scores rose from 19.04 (SD 3.77) to 22.32 (SD 3.23) among 94 paired participants in one uncontrolled pre-post study of the BEST 3N1 workshop (mean change 3.28 points on a 30-item test, Cohen dz=0.60)](best-3n1-knowledge-test-improvement.md) — related
 - [The BEST 3N1 workshop improved orthopedic casting competence (total rubric score change 2.19 points, Cohen dz=1.27)](best-3n1-casting-competence-improvement.md) — related
 - [Nursing students' attitudes towards pressure injury prevention are generally positive, with APUP scores averaging 76.4%](cl-apup-attitudes-positive-76-percent.md) — related
+- [After the training, teachers agreed more that automatic tutors match human tutors’ efficiency, and their answers were more spread out](increased-divergence-automated-tutoring-perceptions.md) — related

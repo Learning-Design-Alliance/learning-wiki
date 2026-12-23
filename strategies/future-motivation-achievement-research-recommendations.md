@@ -46,7 +46,8 @@ Based on their null mediation finding and unilateral result, the authors recomme
 - [In a short-timeframe vocabulary-learning experiment, achievement shows a unilateral effect on subsequent intrinsic motivation, with no reciprocal motivation→achievement effect](../claims/unilateral-achievement-to-motivation-no-reciprocity-short-timeframe.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Future studies of AI affordances and autonomy should use more discriminating measures and longitudinal or experimental designs](more-discriminating-measures-longitudinal-designs-future.md)
 
 ## Examples
 -

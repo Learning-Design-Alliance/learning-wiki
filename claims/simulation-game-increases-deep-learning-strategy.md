@@ -54,3 +54,4 @@ ANCOVA of 53 students (29 game, 24 no-game) with post-game deep-learning strateg
 - [Pre-game competence interacts with learning condition in predicting post-game competence](pre-game-competence-condition-interaction.md) — related
 - [During the game, most students reported exerting effort, but fewer than half reported feeling competent or interested, and most reported deeper study](post-game-perception-distributions.md) — related
 - [ANCOVA on final test scores showed a significant difference favoring the simulation-based group, with a printed effect size of 0.90](ancova-final-test-simulation-advantage.md) — related
+- [Under the observed schedules, the game-based group scored higher on adjusted post-test knowledge than the conventional teaching group (adjusted difference 1.036 points), but the difference cannot be attributed to game-based learning alone](gbg-higher-adjusted-posttest-scores-confounded.md) — related

@@ -69,6 +69,8 @@ The paper's policy recommendations center on inclusive digital strategies: "A ke
 - [Coordinated institutional implementation: involve students with disabilities in selecting, testing, and evaluating AI against accessibility and inclusion objectives](coordinated-ai-implementation-student-involvement-strategy.md)
 - [Educators follow the review's practical recommendations and pursue research on long-term impact and ethical safeguards](educator-recommendations-and-ethics-research-agenda-chatbot-efl.md)
 - [Integrate generative AI chatbots into ESL/EFL as complementary mediators under teacher-led, instructionally planned, ethically governed practice](teacher-mediated-human-centered-chatbot-integration-strategy.md)
+- [Recommendations for the AI-EFL field: teacher training on digital literacy, investigation of learner obstacles, and management and supervision of AI integration](ai-efl-teacher-training-supervision-recommendations.md)
+- [Integrate localized AI-supported chatbot interventions in schools to promote inclusive, scalable learning](integrate-localized-ai-chatbot-interventions.md)
 
 ## Examples
 -

@@ -49,3 +49,4 @@ Wait-list crossover comparison at Unit 2 pretest: the group that had received th
 - [Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here](generative-processing-improves-learning.md) — related
 - [MLS-WEPs improved the quality of written explanations, with larger gains in fully correct explanations and reduced blank and concept-irrelevant responses](mls-weps-improved-explanation-quality.md) — related
 - [MLS-WEPs intervention predicted higher Unit 1 calculation and explanation scores among English learners when controlling for prior knowledge](mls-weps-improved-unit1-calculation-explanation.md) — related
+- [Despite higher overall scores with AI, most students did not demonstrate calculus-level mathematical reasoning on the AI-supported assessment's explanation component](ai-supported-task-completion-not-reasoning.md) — related

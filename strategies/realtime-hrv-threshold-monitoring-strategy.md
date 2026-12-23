@@ -53,6 +53,7 @@ The authors recommend developing physiological workload monitoring in clinical a
 - [Provide real-time multimodal feedback during early training, then withdraw guidance for unassisted assessment to prevent over-reliance](guided-practice-then-unassisted-assessment.md)
 - [Use within-subject, randomized or counterbalanced HRV measurement designs in larger standardized simulation studies](within-subject-hrv-simulation-study-design-strategy.md)
 - [Adaptive rule using frontal theta and heart rate thresholds to modulate VR simulation difficulty in real time](theta-hr-threshold-adaptive-rule-strategy.md)
+- [Four-phase ET-VR training initiation protocol: Description, Calibration, Tolerance Testing, Monitoring](four-phase-etvr-initiation-protocol.md)
 
 ## Examples
 -

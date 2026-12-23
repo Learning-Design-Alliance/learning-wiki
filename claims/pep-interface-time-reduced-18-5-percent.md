@@ -48,3 +48,4 @@ Findings from the two think-aloud usability trials with APRN users of the PEP to
 - [Iterative usability testing reduced PEP interface errors by 76% between the two think-aloud trials](pep-interface-errors-reduced-76-percent.md) — related
 - APRN users rated PEP system usability, system information, and system-use satisfaction at a moderately high level between trials — related
 - [Think-aloud self-monitoring increased the time taken to complete the problem-solving session](think-aloud-monitoring-increases-completion-time.md) — reports the opposite
+- [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related

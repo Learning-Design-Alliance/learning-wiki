@@ -99,3 +99,4 @@ Assessor-blinded RCT of 50 clinical medical students interning at the First Affi
 - [A larger share of blended-arm students scored 4 or higher and achieved full marks (88.7% vs. 61.9%; exploratory chi-square 18.71, p < 0.001)](high-mcq-score-proportions-blended-arm.md) — related
 - [Simulation-integrated PBL produced greater improvement in appropriate oxygen use than PBL alone, while venous access gains were comparable](simulation-integrated-pbl-oxygen-use-improvement.md) — related
 - [The experimental group started with a lower pre-test mean but achieved a higher post-test mean than the control group](smrpg-pre-post-descriptives-law-groups.md) — related
+- [The reform cohort achieved significantly higher graduation skills exam scores in all six components, with the largest differences in emergency nursing and surgical skills](graduation-skills-exam-higher-all-components-reform-cohort.md) — related

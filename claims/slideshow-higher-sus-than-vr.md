@@ -57,3 +57,4 @@ Exploratory SUS measure in the quantitative study; the "control group having a h
 - [Health-related VR applications warrant greater usability testing focus than nonhealth applications because their user base is diverse and may have special needs](health-vr-needs-heightened-usability-testing.md) — related
 - [The virtual tour received significantly higher user experience ratings than traditional material on all UEQ subscales and performed above the benchmark](vt-higher-user-experience-ueq-all-subscales.md) — related
 - The VR group rated engagement and usability higher than the traditional training group — reports the opposite
+- [Perceived usability of the VR system (SUS) is higher in the VR-first sequence than in the traditional-first sequence](vr-first-sequence-higher-sus-usability.md) — related

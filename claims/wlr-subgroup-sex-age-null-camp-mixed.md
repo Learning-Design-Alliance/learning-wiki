@@ -58,3 +58,4 @@ Exploratory pre-registered mixed ANOVAs in the RCT tested treatment interactions
 - [No significant time, group or interaction effects were found for any of the five quality of life dimensions rated by parents or the child](no-quality-of-life-effects-either-training.md) — related
 - [SEGUE score improvement did not differ significantly by PGY level, specialty, or educational background in exploratory subgroup analyses](no-subgroup-differences-segue-improvement.md) — related
 - [Intervention effects did not differ significantly by gender or urban–rural residence](legal-publicity-effects-no-demographic-moderation.md) — related
+- [The group association did not differ by baseline performance or sex (exploratory interactions non-significant)](sit-reach-group-interactions-null.md) — related

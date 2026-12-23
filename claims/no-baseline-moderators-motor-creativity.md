@@ -62,3 +62,4 @@ Sex was added as a moderator in a separate LMM; the Group × Time × Sex interac
 ## Related Claims
 - [Motor creativity correlates weakly to moderately with motor coordination, creative thinking, and inhibition but not working memory, with correlations stronger in males](baseline-correlates-motor-creativity.md) — related
 - [Preliminary experimental evidence supports motor competence moderating the influence of cognitively enriched physical activity on cognitive outcomes, especially working memory and social-emotional skills](motor-competence-moderates-enriched-pa-effects.md) — reports the opposite
+- [The group association did not differ by baseline performance or sex (exploratory interactions non-significant)](sit-reach-group-interactions-null.md) — related

@@ -46,7 +46,7 @@ Distribution analysis across the six collaborative tasks (three open: CT4, CT6, 
 
 ## Related Claims
 - [Completing meaning-focused tasks through CMC fosters negotiated interactions in all three modes (discussion board, text chat, videoconferencing)](cmc-meaning-focused-tasks-foster-negotiated-interactions.md) — a broader claim this one bears on
-- [Unprompted self-correction dominates negative feedback in NNS-NNS CMC interaction, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related
+- [Among 48 French biology master's students working online with each other, unprompted self-correction made up almost all negative feedback, interpreted as a face-saving preference](self-correction-dominates-negative-feedback-face-saving.md) — related
 - [In one study, discussion board interactions produced no negative feedback, which the author attributes to their asynchrony](discussion-board-no-negative-feedback-synchrony-required.md) — related
 - [Unfocused tasks elicit significantly more confirmation checks and clarification requests than focused tasks](unfocused-tasks-more-confirmation-and-clarification-strategies.md) — reports the opposite
 - [Content-related problems trigger most negotiation routines, and syntactic triggers are absent from text chat where turns are short](content-triggers-dominate-syntactic-triggers-absent-text-chat.md) — related

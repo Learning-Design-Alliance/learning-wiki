@@ -57,3 +57,4 @@ Model-comparison results from the TIMSS 2019 cross-national analysis, in which 3
 - [Common and exceptional problems elicit distinct speed-accuracy profiles: curvilinear for common problems versus linear for exceptional problems, converging in older and higher-achieving students](speed-accuracy-profiles-differ-by-problem-type.md) — related
 - [Linearized school mathematics contributed to a resilient clockwork-reality worldview](linearized-curriculum-clockwork-worldview.md) — related
 - The RFR-revealed association between academic achievement and CRF is not linear — a narrower finding that bears on this claim
+- [A tuned XGBoost model predicts adolescents' mathematics anxiety from PISA 2022 questionnaire and achievement data better than linear benchmarks, explaining about 27% of variance](xgboost-predicts-math-anxiety-mena-pisa.md) — related

@@ -46,7 +46,7 @@ Quasi-experimental study of 50 gynecology residents assigned to PBL-CBL or tradi
 
 
 ## Related Claims
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
 - [No significant difference between PBL-CBL and traditional groups in post-class basic knowledge or skills scores](pbl-cbl-no-difference-basic-knowledge-skills-scores.md) — related
 - [PBL-CBL teaching increases residents' learning interest, initiative, and critical thinking compared with traditional teaching](pbl-cbl-increases-interest-initiative-thinking.md) — related
 - [PBL-CBL teaching increases resident satisfaction compared with traditional lecture-based teaching](pbl-cbl-increases-resident-satisfaction.md) — related
@@ -63,3 +63,4 @@ Quasi-experimental study of 50 gynecology residents assigned to PBL-CBL or tradi
 - [Students taught with 3D-PBL-annotation teaching score significantly higher on subjective case-analysis questions than students taught by traditional lectures](3d-pbl-annotation-higher-case-analysis-scores.md) — related
 - [Interns taught with 3D printing + PBL achieved significantly higher post-class theoretical examination scores than interns taught with traditional methods](3d-printing-pbl-higher-post-class-theoretical-scores.md) — related
 - [In the PBL–CBL group, clinical case analysis scores improved more than basic knowledge scores](pbl-cbl-case-analysis-gains-exceed-basic-knowledge.md) — related
+- [Emergency residents taught with the \"Script Killing\" method scored significantly higher on theoretical knowledge and practical skills examinations than those taught with traditional lectures](script-killing-higher-exam-scores-residents.md) — related

@@ -14,7 +14,7 @@ grain_size: lesson
 # BOPPPS (Bridge-In, Objectives, Pre-Assessment, Participatory Learning, Post-Assessment, Summary)
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (25 for, 7 mixed, 2 against) · 18 studies (14 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 9 of 18 report an effect size · 34 claims rest on one study
+> **Evidence** · 35 claims (25 for, 8 mixed, 2 against) · 19 studies (15 causal, 3 quant-synthesis, 1 qualitative), `q2`–`q3` · 10 of 19 report an effect size · 35 claims rest on one study
 
 ## Description and scope
 
@@ -111,6 +111,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [BOPPPS-based blended teaching yields higher total semester performance than conventional lecture-based teaching in undergraduate nursing students](../claims/boppps-blended-higher-semester-performance.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "BOPPPS six-phase lesson structure for active, student-centered instruction"; tests this page's relationship.
 - [BOPPPS-based blended teaching yields higher academic self-efficacy than conventional lecture-based teaching, in both learning-ability and learning-behavior domains](../claims/boppps-blended-higher-academic-self-efficacy.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "BOPPPS six-phase lesson structure for active, student-centered instruction"; tests this page's relationship.
 - [BOPPPS-based blended teaching yields higher learning engagement than conventional lecture-based teaching across vigor, dedication, and concentration](../claims/boppps-blended-higher-learning-engagement.md) [+W] — attached 2026-12-23 from Yehua Dai et al. (2026), which proposed "BOPPPS six-phase lesson structure for active, student-centered instruction"; tests this page's relationship.
+- [BOPPPS + flipped classroom training yields higher clinical practice competency scores than lecture-based teaching across admission interview, clinical reasoning, and procedural skills in gastroenterology residents](../claims/boppps-flipped-clinical-competency-gastroenterology-rct.md) [~W] — attached 2026-12-23 from Li J et al. (2026), which proposed "BOPPPS + flipped classroom combined session design for procedural residency training".
 
 ## Related Patterns
 - [Gagné's 9 Events of Instruction](gagnes-9-events-of-instruction.md): a longer event list for a lesson; BOPPPS has six phases and places the pre-assessment and post-assessment at fixed points.
@@ -142,6 +143,8 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [\"W + flipped classroom\": course development based on working process systematization fused with flipped classroom activities](../designs/w-flipped-classroom-working-process-systematization.md)
 - [BOPPPS-CBL clinical clerkship sequence: pre-class videos and pre-assessment, in-class case-based participatory learning, post-assessment and summary](../designs/boppps-cbl-clerkship-sequence-pattern.md)
 - [Multi-component BOPPPS-CBL educational programme for occupational therapy clinical placements](../designs/boppps-cbl-ot-clinical-programme-element.md)
+- [Dual-loop nested four-stage progressive smart practice teaching model mapping Kolb's experiential learning cycle onto the BOPPPS structure](../designs/four-stage-progressive-dual-loop-model.md)
+- [Interactive small-group session design combining standardized structure with varied active-teaching methods](../designs/interactive-standardized-session-structure-adolescent-program.md)
 
 ## Key Sources
 - Fan J, Wang M, Lv Q, Li D, Jiang H, Fu G, Zhang W. (2025). Application of the BOPPPS-CBL model in emergency chest pain management teaching for resident physicians: a randomized comparison. BMC Medical Education. https://doi.org/10.1186/s12909-025-06939-9

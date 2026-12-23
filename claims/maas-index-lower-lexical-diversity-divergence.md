@@ -48,3 +48,4 @@ Mixed-effects model of the Maas index (where higher values indicate lower lexica
 ## Related Claims
 - [Supplementary practice with a speech-based chatbot was associated with significantly greater pretest-to-posttest gains in lexical complexity (MTLD, HD-D, and lexical density) than classroom instruction alone in beginner Arabic L2 learners](chatbot-supplementary-practice-lexical-complexity-gains.md) — related
 - [Gains in Catalan lexical diversity were driven by greater language productivity: when TNW was controlled, the experimental group's rate of lexical diversity decreased](catalan-ndw-length-controlled-gains-productivity-driven.md) — related
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](genai-lexical-diversity-complexity-no-difference.md) — related

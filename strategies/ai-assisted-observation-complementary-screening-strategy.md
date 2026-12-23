@@ -63,6 +63,7 @@ The article recommends positioning AI-assisted observation as a complement to, n
 - [Position AI writing-support systems as adjuncts to supervision and prompts for reflective dialogue rather than authoritative sources of truth](ai-writing-support-as-adjunct-to-supervision.md)
 - [Use ChatGPT as a teacher-supervised complementary tool for formative assessment of laboratory reports, not as an automated grader](teacher-supervised-chatgpt-formative-assessment-strategy.md)
 - [Use LLM grading for programmatic assessment and triage, not for unreviewed student-facing feedback](llm-grading-programmatic-assessment-triage.md)
+- [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
 
 ## Examples
 -

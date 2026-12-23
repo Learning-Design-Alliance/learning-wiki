@@ -47,6 +47,7 @@ The article recommends that immersive environments be made accessible to novice 
 - [Integrate VR simulation design with prebriefing, intuitive interfaces, adaptive difficulty, scenario variability, ergonomic hardware, and structured debriefing](vr-design-balance-usability-load-debriefing-strategy.md)
 - [Design virtual simulations with ease-of-use features, haptic technology, moderate immersion, and postscenario feedback](vs-design-features-strategy.md)
 - [Use immersive interactive VR with real-time translation as a gateway to offline heritage engagement](vr-gateway-strategy-for-heritage-engagement.md)
+- [Use VR technology to enhance engagement and interactivity when presenting museum content and educational material](vr-for-education-and-museum-presentation.md)
 
 ## Examples
 -

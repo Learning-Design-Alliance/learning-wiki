@@ -177,6 +177,7 @@ This pattern is scoped to complex skills where whole-task transfer is the object
 - [Five-month workplace-based PD program blueprint for teacher differentiation skills](../designs/pd-program-differentiation-blueprint.md)
 - [The module's instructional design integrated competency-based medical education, the 4CID model, and constructive alignment under Kern's six-step model](../designs/vc-module-cbme-4cid-constructive-alignment-design.md)
 - [Worksheet-driven problem sequence with just-in-time concepts and fading support](../designs/worksheet-just-in-time-concepts-fading-support.md)
+- [A didactic model integrating Challenge-Based Learning with the 4C/ID model for developing methodological competence](../designs/cbl-4cid-didactic-model-methodological-competence.md)
 
 ## Key Sources
 - van Merrienboer, J. J. G. (1997). *Training complex cognitive skills*. Educational Technology Publications.

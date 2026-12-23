@@ -68,3 +68,4 @@ Sensitivity analysis adjusting T2 class means for T0 class means by OLS on six o
 - [The structured protocol reduced reactance to teacher guidance more than self-directed preparation (−0.497)](genai-protocol-reactance-reduction.md) — related
 - Baseline self-efficacy showed a descriptive pattern consistent with amplifying the belonging contrast, but did not establish effect modification — related
 - [The structured protocol produced a much smaller confidence–performance discrepancy (−15.24 points) driven by reduced reported confidence, not better examination performance](genai-protocol-cpdi-confidence-shift.md) — related
+- [Peer mutual-aid sections reported higher T2 class belonging, collective coping efficacy, and help-seeking openness than control sections](peer-mutual-aid-higher-belonging-coping-helpseeking.md) — related

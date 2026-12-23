@@ -65,3 +65,4 @@ ANCOVA validation analysis conducted "with post-test scores as dependent variabl
 - [The group effect on post-test CFS remained significant after ANCOVA adjustment for baseline scores, department, and academic year](pk-ancova-group-effect.md) — related
 - [ANCOVA adjustment for baseline imbalance left significant post-test group differences on every outcome but did not remove design concerns](ppa-ancova-adjusted-robustness.md) — related
 - [TIBLEP students achieved significantly higher adjusted post-test achievement than traditionally taught students, F(1, 180) = 133.83, p < .001, partial η2 = .426](tiblep-higher-achievement-ancova.md) — related
+- [After ANCOVA adjustment for pre-test scores, metaverse participation remained associated with a higher post-test score (adjusted difference 0.77, partial η² = 0.102)](ancova-adjusted-posttest-difference-metaverse.md) — related

@@ -53,3 +53,4 @@ Repeated-measures ANOVA on SDLRS scores (40-item self-report, administered at ba
 - [Subscale SDLR differences between FCM and CTM groups were not statistically significant, with self-control the one subscale where the CTM group was at best](fcm-subscale-differences-nonsignificant-self-control.md) — related
 - [Repeated-measures ANOVA showed statistically significant change over time in the SDLRS and PSI subscales across the study periods (p < 0.001)](repeated-measures-anova-sdlrs-psi-significant.md) — related
 - [The integrated group achieved higher post-training self-directed learning readiness than the conventional group](integrated-higher-sdlrs.md) — possibly the same claim (merge candidate)
+- [BOPPPS + flipped classroom training raises self-directed learning readiness (SDLRS total and all three subscales) in gastroenterology residents](boppps-flipped-sdlrs-self-directed-learning.md) — related

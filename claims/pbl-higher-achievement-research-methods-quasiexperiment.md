@@ -9,7 +9,7 @@ generated:
   at: 2026-12-11
 evidence_strength: moderate
 newest_evidence: 2023
-source_checked: 2026-12-11
+source_checked: 2026-12-23
 sources:
   - id: kaeedi-2023
     resource: "https://doi.org/10.53761/1.20.5.07"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2023 · checked against its sources 2026-12-11 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` In a quasi-experimental comparison of two postgraduate research methods classes, the PBL class showed higher academic achievement on the course final exam than the LBL class. [→ Kaeedi 2023](#kaeedi-2023)
@@ -38,7 +38,7 @@ Kaeedi, A., Nasr Esfahani, A. R., Sharifian, F., & Moosavipour, S. (2023). The Q
 
 `q2 · i?` · `causal · r1`
 
-Quasi-experimental comparison in which two classes of research methods in a postgraduate program randomly received either an LBL or a PBL treatment, with academic achievement assessed by a final exam on the course. The article reports "a higher academic achievement of students in the PBL class compared to LBL class" and prints no test statistic or effect size.
+Quasi-experimental comparison in which two classes of research methods in a postgraduate program randomly received either an LBL or a PBL treatment, with academic achievement assessed by a final exam on the course. The article reports "a higher academic achievement of students in the PBL class compared to LBL class"; the full text prints F(1, 37) = 10.853, p = .002, η² = .227 for achievement.
 
 > "The results indicated a higher academic achievement of students in the PBL class compared to LBL class."
 
@@ -55,3 +55,4 @@ Quasi-experimental comparison in which two classes of research methods in a post
 - [PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](pbl-higher-examination-scores-pharmacology.md) — related
 - [Critique scores did not differ significantly between the blended AI-integrated curriculum group and the traditional lecture group](critique-score-no-significant-difference-blended-ai-curriculum.md) — related
 - [Final exam knowledge scores do not differ significantly between students completing PBL only and students completing PBL plus TBL in a first-year postgraduate medical renal block](tbl-pbl-comparable-exam-scores-pilot.md) — related
+- [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](cbl-ai-higher-posttest-digital-literacy-vocational.md) — related

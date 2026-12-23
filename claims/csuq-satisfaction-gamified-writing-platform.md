@@ -71,3 +71,4 @@ Factor-level analysis of the same CSUQ administration: "5.80 for quality of info
 - [Residents reported high satisfaction with the COVID-19-adapted simulation activity](high-satisfaction-covid-simulation.md) — related
 - [Students rated the virtual simulation system highly across learning effectiveness, usability, instructional value, and satisfaction (means above 4.2/5; Cronbach's α > 0.80)](vs-irrigation-questionnaire-high-acceptability.md) — related
 - [Engineering students using the gamified platform Call for Papers for Engineers achieved higher scientific-writing knowledge post-test scores than control students, with a large effect size](gamified-platform-higher-scientific-writing-posttest.md) — related
+- [Responses to TIRIA's gamification layer were markedly polarized across participants (individual means ranging from 1.2 to 5.0)](gamification-responses-polarized-tiria.md) — related

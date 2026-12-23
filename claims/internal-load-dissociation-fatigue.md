@@ -48,3 +48,4 @@ Between-group comparison of internal-load changes in the quasi-experimental stud
 - [Perceived exertion showed a significant group-by-time interaction while motivation did not differ across groups](rpe-interaction-significant-motivation-not.md) — related
 - [Physiological stress and subjective fatigue changes did not differ significantly between robotic and laparoscopic approaches, though trends favored the robotic approach](hinotori-stress-fatigue-no-significant-difference.md) — related
 - [Ratings of perceived exertion showed no significant main effects of time, group, or time × group across the intervention](rpe-no-significant-effects.md) — related
+- [Wearable heart-rate records indicated lower physiological load in the PBL experimental classes, especially in aerobics, where more time fell in lower heart-rate zones](pbl-lower-heart-rate-physiological-load.md) — related

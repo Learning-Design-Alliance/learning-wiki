@@ -52,6 +52,7 @@ The report details a repeatable recipe for co-designing evaluation criteria: "Di
 - [Iterative simulation design cycle with think-aloud student interviews before classroom use](phet-interview-driven-design-cycle.md)
 - [Sequence usability evaluation from designer criteria through expert test to user test](designer-expert-user-usability-sequence.md)
 - [Use a questionnaire-based survey of actual student users to gather educational-website usability data](questionnaire-survey-usability-data-strategy.md)
+- [Participatory AI design with educators as co-designers of scenarios, training data, and revisions](participatory-ai-design-educators-co-designers.md)
 
 ## Examples
 -

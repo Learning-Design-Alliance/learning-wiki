@@ -52,6 +52,7 @@ The authors recommend resource-adaptive adjustments to keep the program's multi-
 - [Implement FLS-style simulation training with low-cost materials in resource-limited settings](low-cost-fls-implementation-resource-limited-settings.md)
 - [Adopt motion-sensing video-game consoles as a low-cost adjunct to simulator-based laparoscopic training, especially in lower-budget institutions or at home](wii-as-low-cost-adjunct-to-simulator-training.md)
 - [Tiered community-hospital adaptation: retain the PBL+CBL closed loop, omit 3D reconstruction content](community-hospital-cttm-omission-adaptation.md)
+- [Adapt the molecular biology experimental design to alternative model organisms (mammalian cell culture, zebrafish embryos, or bacteria) when budget or fly availability limits implementation](alternative-model-organism-molecular-lab-adaptation.md)
 
 ## Examples
 -

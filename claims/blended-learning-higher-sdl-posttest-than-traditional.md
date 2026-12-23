@@ -65,3 +65,5 @@ Kruskal-Wallis comparison of self-directed learning post-test scores across the 
 - [Control-group students showed no significant SDL ability differences after classification in any behavior type (comprehensive, interactive, or passive)](cg-no-sdl-gains-any-type.md) — related
 - [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related
 - [At post-test, Spaced Learning classes significantly outperformed traditionally taught control classes at both grade levels](sl-posttest-outperforms-control-both-grades.md) — related
+- [Self-reported classroom attitudes rose more in an IRS-supported university EFL class than in a traditionally taught class on all eight dimensions, in a non-randomised comparison of two intact classes](irs-supported-instruction-greater-attitudinal-improvement-efl.md) — related
+- [Teacher candidates taught with an eight-week self-directed learning (SDL) design rated their SDL skills higher at posttest, adjusted for pretest, than those taught by lecture](sdl-instructional-design-raises-total-sdl-scores.md) — related

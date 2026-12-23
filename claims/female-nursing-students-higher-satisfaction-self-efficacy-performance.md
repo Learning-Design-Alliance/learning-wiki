@@ -68,3 +68,4 @@ Independent samples t-test comparing male (n=73) and female (n=90) nursing stude
 - [Male residents reported larger hands-on skill self-efficacy gains than female residents across all three stations](gender-difference-se-gains-hands-on-stations.md) — related
 - [Male residents reported larger self-efficacy gains than female residents for professionalism and general knowledge](gender-difference-se-gains-knowledge-assessment.md) — related
 - [Interventions show a significant positive overall effect on teacher self-efficacy](interventions-significant-positive-overall-effect-teacher-self-efficacy.md) — related
+- [Female medical students initially self-assess dermatological knowledge and diagnostic skills significantly lower than male students despite comparable objective performance](female-students-initially-lower-dermatology-self-assessment.md) — related

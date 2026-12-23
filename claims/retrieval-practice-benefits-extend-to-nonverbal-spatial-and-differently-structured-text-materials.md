@@ -40,7 +40,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Kang (2010), advantages of retrieval practice over restudy when subjects mentally visualized Chinese characters during retrieval. [→ Karpicke 2017](#karpicke-2017)
@@ -55,7 +55,7 @@ Karpicke, J. D. (2017). Retrieval-Based Learning: A Decade of Progress. Learning
 
 `q2 · i?` · `review · r3`
 
-The chapter reports Kang (2010), with materials presumably not verbalizable: "He observed advantages of retrieval practice relative to a restudy condition with these materials".
+The chapter reports Kang (2010), who used Chinese characters that students pictured rather than named: "He observed advantages of retrieval practice relative to a restudy condition with these materials".
 
 > "Kang (2010) had subjects practice retrieval of Chinese characters by mentally visualizing the characters during retrieval trials. He observed advantages of retrieval practice relative to a restudy condition with these materials."
 

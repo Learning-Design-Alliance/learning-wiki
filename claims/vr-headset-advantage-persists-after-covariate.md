@@ -53,3 +53,4 @@ Supplementary ANCOVA with post-test score as dependent variable, device type as 
 - [Gain scores in recalling, understanding and total achievement were significantly higher in the VR-headset group than the mobile-phone group](vr-headset-gain-scores-exceed-mobile.md) — related
 - [The VR-headset group achieved higher post-test recalling of cultural content than the mobile-phone group](vr-headset-recall-beats-mobile-posttest.md) — related
 - [The VR-headset group achieved higher post-test understanding of cultural content than the mobile-phone group](vr-headset-understanding-beats-mobile-posttest.md) — related
+- [After ANCOVA adjustment for pre-test scores, metaverse participation remained associated with a higher post-test score (adjusted difference 0.77, partial η² = 0.102)](ancova-adjusted-posttest-difference-metaverse.md) — related

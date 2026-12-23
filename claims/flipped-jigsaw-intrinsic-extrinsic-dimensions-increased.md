@@ -70,3 +70,4 @@ Same within-group paired t-test analysis; extrinsic motivation rose from 50.727 
 - [Flipped learning increases both intrinsic and extrinsic learning motivation compared with traditional teaching in high school language learning](flipped-learning-increases-intrinsic-extrinsic-motivation-language.md) — related
 - [Intrinsic and extrinsic motivation each positively predict academic success, while amotivation shows no significant direct effect](motivation-predicts-academic-success-nursing-gpa.md) — related
 - [The gamified e-book flipped group scored higher on both intrinsic and extrinsic motivation, while the traditional flipped group exceeded only the traditional group on extrinsic motivation](giefc-higher-intrinsic-extrinsic-motivation.md) — related
+- [A multidimensional progress-based assessment standard increased male and female students' self-reported extrinsic motivation more than conventional assessment](progress-assessment-extrinsic-motivation.md) — related

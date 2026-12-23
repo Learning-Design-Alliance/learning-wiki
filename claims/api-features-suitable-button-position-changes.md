@@ -47,3 +47,4 @@ Analysis of the Cognitive Walkthrough results (Tables 4 and 5), where six respon
 ## Related Claims
 - [A preliminary study found interaction-style issues in the existing fire safety games Help Mikey Make It Out and Fire Safety Challenge when tested with preschool children](preliminary-study-existing-fire-games-interaction-issues.md) — related
 - [A Cognitive Walkthrough with six expert evaluators identified interface design and functionality problems in the low-fidelity APi fire safety game prototype](cognitive-walkthrough-six-experts-api-prototype.md) — related
+- [Experts reviewing a children's learning website gave top repair priority to missing Home buttons, an unclear AI story-generator flow and a confusing parent panel](pintara-initial-usability-issues-four-areas.md) — related

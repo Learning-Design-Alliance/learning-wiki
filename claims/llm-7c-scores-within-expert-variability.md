@@ -79,3 +79,4 @@ Spearman correlation between LLM scores and human mean scores across the 10 disc
 - [An automated scoring engine matched experienced human markers yet was rejected over the confidentiality-explainability conflict](crase-scoring-equivalent-to-human-markers-rejected.md) — related
 - [Agreement between AI-generated competency scores and human ratings was mixed across studies, with some reporting moderate to strong agreement and others showing score inflation and inconsistent performance](ai-ssp-score-agreement-with-human-ratings-mixed.md) — related
 - [Early inter-rater reliability studies found significant variation between teachers grading the same assignment, about 5 points on a 100 point scale](inter-rater-grading-variation-five-points.md) — related
+- [AI-generated diagnoses under the MDAF show high agreement with expert assessments](ai-diagnoses-agree-with-expert-assessments.md) — related

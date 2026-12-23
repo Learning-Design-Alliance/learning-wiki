@@ -56,3 +56,4 @@ Exploratory analysis: coded forum and wiki actions (coordination, monitoring, ma
 - [Blackboard-based instruction is associated with more balanced participation than face-to-face discussion, where one or two participants tend to dominate](blackboard-more-balanced-participation-than-face-to-face.md) — related
 - [Combining instructional video and self-study immediately before testing yields equally high scores regardless of sequence](immediate-video-self-study-combination-sequence-null.md) — related
 - [Automatically detected drivers report significantly higher self-reported individual engagement than passengers in face-to-face collaborative learning](drivers-higher-self-reported-engagement.md) — related
+- [Higher collaboration scores are associated with higher self-reported academic integrity](collaboration-associated-with-academic-integrity.md) — related

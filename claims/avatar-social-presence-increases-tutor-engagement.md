@@ -98,3 +98,4 @@ The paper cites Basori et al. (2011) for the claim that realistic avatars commun
 - [Embodied pedagogical agents enhance students' engagement, interest and motivation in virtual-world learning activities](embodied-agents-enhance-engagement-virtual-world.md) — related
 - [Well-designed Metaverse classroom configurations, realistic avatars, and virtual co-learner characters contribute to greater immersion and improved learning experience](metaverse-design-immersion-learning-experience.md) — related
 - [Anthropomorphic features such as avatars, voice interfaces, and conversational tone can enhance trust and engagement](anthropomorphic-features-enhance-trust-engagement.md) — a broader claim this one bears on
+- [Perceived social presence statistically accounted for the higher satisfaction with a humanoid virtual teacher when it used a social style, but not a task-oriented one](social-presence-mediation-fidelity-communication-satisfaction.md) — related

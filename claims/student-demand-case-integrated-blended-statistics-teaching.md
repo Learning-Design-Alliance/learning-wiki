@@ -60,3 +60,4 @@ Descriptive survey results on demand for statistics education (N = 274) from sec
 - [Australian GPs surveyed preferred face-to-face lectures over online learning](gps-prefer-face-to-face-lectures-online.md) — related
 - [Most experimental-group students accepted and preferred the flipped classroom teaching mode in the theoretical part of the practical course](flipped-classroom-acceptance-clinical-biochemistry.md) — related
 - [Intervention-group students reported favorable perceptions: 90.9% found the blended model useful, 86.4% reported better engagement, and 78.4% preferred the question-based model](perceptions-favor-blended-dental-model.md) — related
+- [After taking both lessons, most engineering students said they would prefer a blend of VR and traditional instruction over VR alone](students-prefer-blended-vr-traditional-instruction.md) — related

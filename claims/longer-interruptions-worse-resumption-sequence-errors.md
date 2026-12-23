@@ -72,3 +72,4 @@ The same ANOVA on post-interruption sequence errors in Experiment 1 "revealed si
 - [Sequence errors shift from skipping steps in uninterrupted trials to repeating steps after interruptions](error-type-shift-skip-repeat-interruption.md) — related
 - [Interruption-task accuracy correlates with resumption time only in the no-acronym group](interruption-accuracy-resumption-correlation-no-acronym-only.md) — related
 - [A two-word mnemonic acronym produced mixed evidence of chunked task representation and position-specific resumption benefits](acronym-structure-chunked-representation-mixed-evidence.md) — related
+- [Structural constraints on task order and input values (sequentially constrained UI, clear hierarchy) raised error-prevention ratings by 1.7 and 1.2 points and satisfaction by 1.4 and 1.3 points](smart-speech-constraints-error-prevention-gains.md) — related

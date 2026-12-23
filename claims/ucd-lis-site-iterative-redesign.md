@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2006
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: manzari-2006
     resource: "https://doi.org/10.6017/ital.v25i3.3348"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q2`
-> **Currency** · newest study 2006 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2006 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Findings from a heuristic evaluation and a usability study were applied in an iterative redesign of the LIS library Web site. [→ Manzari 2006](#manzari-2006)
@@ -57,3 +57,6 @@ The study reports a user-centered design life cycle for a library Web site servi
 - [The UMN library website had never previously been examined for usability, motivating new interface recommendations](umn-library-website-first-usability-examination.md) — related
 - [Prioritized redesign based on an expert usability review raised the website's overall Travis-guideline usability score from 63% to 73%](usability-score-improved-63-to-73.md) — related
 - [After the Double Diamond redesign, the Digilib Unsri website prototype reached a webuse satisfaction score of 0.85, at the excellent usage level](digilib-unsri-redesign-satisfaction-085.md) — related
+- [Users rated the Open Library Telkom University interface prototype as more usable after a User-Centered Design redesign (SUS 79.5, Good) than the original interface (47.5, Poor)](open-library-sus-79-5-good-after-ucd-redesign.md) — related
+- [A redesigned prototype of a flight-attendant education website scored higher on usability than the existing site (effectiveness 94.29% vs 74.29%, efficiency 95.57% vs 74.19%, SUS 86 vs 59)](redesigned-prototype-improved-usability-scores.md) — related
+- [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related

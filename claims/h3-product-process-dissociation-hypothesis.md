@@ -68,3 +68,4 @@ Theoretical argument, not a tested result: the article formalizes Hypothesis 3 a
 - [The author hypothesizes that changing from open-ended conversational prompts to task-based assignment prompts caused students to frame the activity as homework rather than conversation](framing-hypothesis-prompt-change-homework-frame.md) — related
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [Success on recognition-style verification items did not predict success on the transfer-oriented prediction task](verification-does-not-predict-prediction-success.md) — related
+- [Students high in dependent offloading tendency re-delegated their assigned evaluation to the AI, and re-outsourcing scaled with tendency but did not statistically mediate the transfer shortfall](reoutsourcing-assigned-evaluation-scales-with-tendency.md) — related

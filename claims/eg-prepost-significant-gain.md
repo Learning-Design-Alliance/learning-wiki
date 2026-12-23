@@ -51,3 +51,4 @@ Paired Samples t-test on the experimental group (df 17, mean difference -5.72, S
 - [Posttest critical thinking scores averaged 11.64 in the e-book class versus 9.41 in the control class, with pretest means of 4.42 and 4.31](posttest-means-ebook-1164-vs-control-941.md) — related
 - [Descriptive means moved in opposite directions: the treatment group's critical thinking disposition mean rose while the control group's fell](ctd-means-opposite-directions.md) — related
 - [Instructional condition significantly affects posttest CT dispositions in inquiry-based writing, with multimodal GenAI outperforming text-based GenAI and no-GenAI control](multimodal-genai-ct-dispositions-main-effect.md) — related
+- [The experimental group's total ATSS mean rose from 83.59 at pretest to 90.59 at post-test and 91.79 at delayed post-test, while the comparison group changed only from 82.62 to 83.62.](edp-mcbl-descriptive-atss-gains-persist-delayed.md) — related

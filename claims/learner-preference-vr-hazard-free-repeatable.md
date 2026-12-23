@@ -50,3 +50,4 @@ Inductive thematic analysis (NVivo 12) of approximately 10-minute semi-structure
 - [Thematic analysis of open-ended responses identified four themes: enhanced skill development and safe learning environment, bridging theory with practice, barriers, and looking ahead](four-themes-sbl-oral-radiology-qualitative.md) — related
 - [Qualitative interviews identified a judgment-free practice environment and specific actionable feedback as key mechanisms of SOPHIE's training value](sophie-qualitative-judgment-free-actionable-feedback.md) — related
 - [Students qualitatively preferred the VR experience over the traditional lecture as more engaging, tangible, and confidence-building](students-preferred-vr-immersive-career-exploration.md) — related
+- [Qualitative analysis identified three hypothesised mechanisms: a judgment-free interaction space, scaffolded persistence and temporal flexibility](edubot-three-hypothesised-mechanisms.md) — related

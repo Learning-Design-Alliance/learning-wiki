@@ -51,3 +51,4 @@ Mann-Whitney U tests across school type (pre-test p = 0.866, post-test p = 0.078
 - Type of school affected CCI-21 and GC scores, with private-paid and public-free schools differing significantly on CCI-21 post-test — related
 - [No significant difference in physics classroom practices between Government and Private schools](no-school-ownership-difference-rtop-uganda.md) — related
 - [Overall competence scores did not differ significantly by school type or entry scheme](no-competence-difference-school-type-entry-scheme.md) — related
+- [Positive descriptive change appeared under both active conditions in both government and private schools, with no uniform advantage for either ownership category](ownership-descriptive-no-uniform-advantage.md) — related

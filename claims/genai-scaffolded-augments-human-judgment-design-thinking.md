@@ -62,3 +62,4 @@ Mixed-methods analysis of 112 student reflections from a 12-week undergraduate d
 - [Students' overreliance on generative AI can limit development of critical thinking skills when AI replaces rather than scaffolds learner reasoning](generative-ai-overreliance-limits-critical-thinking-development.md) — reports the opposite
 - [AI in education should enhance rather than replace human decision-making to preserve educator and student autonomy](ai-should-enhance-not-replace-human-decision-making.md) — a broader claim this one bears on
 - [Human-AI complementarity: most productive outcomes arise when AI augments rather than automates core educational processes](human-ai-complementarity-augment-not-automate.md) — a broader claim this one bears on
+- [Undergraduates using GenAI with design-thinking scaffolds reported higher cognitive flexibility than those using GenAI without scaffolds](dt-genai-scaffold-cognitive-flexibility.md) — related

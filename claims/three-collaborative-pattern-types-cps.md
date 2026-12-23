@@ -62,3 +62,4 @@ Application of the MCSA pipeline (optimal matching plus Ward's clustering) to 24
 - Hepatitis medical care coordinators can be classified into four activity-based groups via hierarchical cluster analysis of 13 activity items — a narrower finding that bears on this claim
 - [Small groups of three or four students were perceived as optimal for collaboration because of the level of responsibility felt](small-group-size-three-or-four-responsibility.md) — related
 - Selective coding integrated the categories into eight distinct collaboration model types ranging from parallel cooperative approaches to integrated co-treatment — related
+- [Four decision-trajectory profiles differ in their association with analytical problem-solving success](trajectory-profiles-associated-with-problem-solving-success.md) — related

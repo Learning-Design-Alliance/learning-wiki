@@ -44,6 +44,7 @@ The strategy sets AI permissions course by course rather than adopting a single 
 - [Move beyond permit-or-restrict GenAI policies toward policies that clarify appropriate use, support equitable access, and extend rather than replace independent reasoning](genai-policy-clarify-access-extend-reasoning.md)
 - [Design task-sensitive institutional AI policies rather than blanket permitted/prohibited distinctions](task-sensitive-institutional-ai-policy.md)
 - [Stage GAI use in assessment: permit exploration, restrict independent reasoning, require justification](staged-gai-permission-assessment-strategy.md)
+- [Attach AI use to defined disciplinary purposes with verification requirements made visible in assessment](purpose-bound-ai-use-with-verification-strategy.md)
 
 ## Examples
 -

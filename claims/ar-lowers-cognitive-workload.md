@@ -91,3 +91,4 @@ Crossover RCT (n=60 laparoscopic novices) using iSurgeon AR telestration versus 
 - [AR telestration reduces subjective workload and stress during laparoscopic training (NASA-TLX)](ar-telestration-reduces-subjective-workload.md) — possibly the same claim (merge candidate)
 - [Specialized physiotherapists reported lower mental demand and higher perceived skill than the other groups under ultrasound guidance](specialists-lower-mental-demand-ultrasound-needling.md) — related
 - [VR-based instruction lowered NASA-TLX mental demand relative to traditional lecture among senior technical university students](vr-lower-mental-demand-nasa-tlx.md) — related
+- [Adapting VR task difficulty using both performance and self-reported mental workload lowers participants' self-rated mental workload compared with performance-only adaptation](mw-adaptive-vr-reduces-mental-workload.md) — related

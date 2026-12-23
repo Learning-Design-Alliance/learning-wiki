@@ -54,3 +54,5 @@ Pre/post evaluation of a university Academic Information System: the running AIS
 - [Redesigning Platform 1 based on established design principles produced statistically significant improvements in all measured usability areas](redesign-improves-platform-usability-significantly.md) — a narrower finding that bears on this claim
 - Design approaches must adapt to the diverse needs of users and systems — a broader claim this one bears on
 - [Design quality relates to user perception of products](design-quality-relates-user-perception.md) — related
+- [A university e-learning system's mean SUS score was 44.56, and a Lean UX prototype of its redesign scored 62.37 from the same users, still short of acceptable](lean-ux-redesign-sus-44-56-to-62-37.md) — related
+- [The average SUS score of the E-Campuz website was 61.35 before a User Centered Design redesign and 70.4 after it, reaching the acceptable usability category](ucd-redesign-e-campuz-sus-increase.md) — a narrower finding that bears on this claim

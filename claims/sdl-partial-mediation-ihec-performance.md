@@ -55,3 +55,4 @@ Bootstrapped mediation analysis (5,000 bias-corrected resamples) within a struct
 - [The blended model's effect on clinical skills scores splits into a direct pedagogical effect and an indirect effect mediated by increased training time](mediation-direct-pedagogical-effect-plus-training-time.md) — related
 - [E-learning motivation partially mediates the relationship between technology access and satisfaction with e-learning (proportion mediated 31.2%)](elearning-motivation-partially-mediate-tech-access-satisfaction.md) — related
 - [Improvements in digital literacy partially mediate the effect of training on self-leadership change](digital-literacy-gain-partially-mediates-self-leadership-change.md) — related
+- [Engagement and motivation partially mediated the instructional-group to achievement relationship](engagement-motivation-partial-mediation-ai-achievement.md) — a narrower finding that bears on this claim

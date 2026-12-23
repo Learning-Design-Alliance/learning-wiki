@@ -99,3 +99,4 @@ Survey finding (120 respondents): over 70% reported campus provision of paid gen
 - [In most reviewed studies, students were not instructed on how to use generative AI](most-studies-lacked-guidance-on-genai-use.md) — related
 - [A large majority of faculty perceive their institutions' AI guidelines for teaching as incomprehensive and unclear.](faculty-find-institutional-ai-guidelines-unclear.md) — related
 - [Institutional AI adoption shows full integration (Stanford, Harvard) versus selective implementation in policy and monitoring (Georgia State, Khan Academy)](institutional-ai-adoption-alignment-apim.md) — related
+- [Undergraduate calculus students report widespread AI tool use, with most using AI for graded schoolwork](widespread-student-ai-use-graded-coursework.md) — related

@@ -89,3 +89,4 @@ In the longitudinal analysis of 112 children, ANS acuity (Panamath percent corre
 - [Mapping precision (cv) predicts performance on heavily symbolic mathematics tasks more strongly than ANS acuity (w)](cv-more-predictive-than-w-for-symbolic-tasks.md) — related
 - [Preschoolers' ANS acuity, measured by accuracy, Weber fraction, and response time on a non-symbolic dot comparison task, correlates with math ability before formal math instruction](preschool-ans-acuity-correlates-math-ability.md) — related
 - [Only symbolic, not nonsymbolic, magnitude comparison accounts for unique variance in arithmetic achievement after controlling for age, working memory, reading and IQ](symbolic-unique-variance-arithmetic.md) — related
+- [Pre-test symbolic abilities predict post-test nonsymbolic performance in preschoolers, supporting the refinement account](symbolic-predicts-nonsymbolic-refinement.md) — related

@@ -13,7 +13,7 @@ generated:
 # Self-Regulation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 323 claims (226 show a difference, 58 mixed, 39 no difference) · 242 studies (98 causal, 52 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 49 of 242 report an effect size · 311 claims rest on one study
+> **Evidence** · 324 claims (227 show a difference, 58 mixed, 39 no difference) · 243 studies (99 causal, 52 associational, 45 review, 19 quant-synthesis, 13 theoretical, 12 qualitative, 3 design), `q1`–`q4` · 49 of 243 report an effect size · 312 claims rest on one study
 
 ## Description
 Whether a learner can plan, monitor and adjust without the structure being supplied for them. It decides whether a multi-week deliverable survives without scaffolding and pacing support. The finding that matters most for design is that self-monitoring is unreliable by default: learners judge fluency rather than learning, and confident misjudgement is the normal case rather than the exception [-M]. So the design job is supplying the external signal, not exhorting reflection.
@@ -83,7 +83,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - Students in grades 2-12 whose teachers received STRP training used 19 of 35 framework metacognitive behaviors in reading [+M] — instruction changes it
 - [Students with belonging, purpose, collaboration, goal-setting, and perseverance skills alongside academic knowledge are more likely to reach their full potential](../claims/sel-skills-plus-academics-full-potential.md) [+W] — learners who differ on it differ in outcomes
 - [Successful readers out-use less successful readers on global and support strategies but not problem-solving strategies](../claims/successful-readers-global-support-strategy-difference.md) [+M] — learners who differ on it differ in outcomes
-- [Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies](../claims/teacher-modeling-internalizes-reading-strategies.md) [+W] — instruction changes it
+- [EFL students' written comments suggested that the teacher's modelling with examples helped them internalize reading comprehension strategies](../claims/teacher-modeling-internalizes-reading-strategies.md) [+W] — instruction changes it
 - The authors conclude that bilingual students can benefit from instruction in metacognitive strategy use [+W] — instruction changes it
 - [Students taught with the TEFA-T model rated their own metacognitive skills higher than a conventionally taught class](../claims/tefa-t-improves-metacognitive-skills.md) [+M] — instruction changes it
 - [Web-based SRL training interventions produced statistically significant group by time interactions on the SRL subscales planning, self-motivation, volition, elaboration and metacognition, but not on goal-setting or reflection](../claims/web-based-srl-training-subscale-interactions-planning-metacognition-volition.md) [~M] — instruction changes it
@@ -382,6 +382,7 @@ Whether a learner can plan, monitor and adjust without the structure being suppl
 - [Enhancing parental metacognitive talk improves toddlers' early metacognition measured via eye-tracking](../claims/parental-talk-improves-toddler-metacognition.md) [+M] — measured as an outcome of the instruction studied
 - [Joint phonological-awareness and executive-function training improves the executive functions themselves, with persistent one-year effects](../claims/combined-training-improves-executive-functions.md) [+M] — measured as an outcome of the instruction studied
 - [Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life](../claims/mlp-srl-strategy-transfer-science.md) [+W] — measured as an outcome of the instruction studied
+- [In non-randomised school volleyball classes, self-reported goal setting and time management rose with SGA plus explicit life skills teaching and ended higher than with direct instruction or control, while communication was only maintained](../claims/sga-ls-goal-setting-time-management-communication.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's self-regulation predict achievement, and how strongly?* [Self Regulated Learning Predicts Achievement](../claims/self-regulated-learning-predicts-achievement.md) [+S]

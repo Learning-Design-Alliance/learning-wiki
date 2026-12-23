@@ -47,3 +47,4 @@ Tukey–Kramer test (α = 0.05) with multiple-comparison adjustment across the t
 ## Related Claims
 - [Female students showed significantly higher learning gain, usability adjective ratings and educational experience than male students, but the SUS difference was not significant](ethics-game-gender-differences-favor-females.md) — related
 - [Paramedic trainees in VR and MR team training report high intrinsic motivation, acceptable spatial presence, and near-acceptable usability](paramedic-vr-mr-high-motivation-presence-usability.md) — related
+- [Usability did not differ by gender but was higher among students with prior VR experience](vr-als-usability-subgroup-differences.md) — reports the opposite

@@ -46,7 +46,7 @@ sources:
 # Motivation
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 178 claims (115 for, 61 mixed, 2 against) · 154 studies (48 causal, 33 review, 30 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 30 of 154 report an effect size · 163 claims rest on one study
+> **Evidence** · 179 claims (116 for, 61 mixed, 2 against) · 155 studies (49 causal, 33 review, 30 associational, 13 quant-synthesis, 13 theoretical, 10 qualitative, 7 design), `q1`–`q4` · 30 of 155 report an effect size · 164 claims rest on one study
 
 ## Conditional relationship
 
@@ -259,6 +259,7 @@ Read 2026-10-19 and left here because they do not change the model. Claims attac
 - [Attribution retraining and growth mind-set instruction improve perceived control, emotions, persistence, and academic performance](../claims/attribution-retraining-growth-mindset-benefits.md) [+W] — attached 2026-12-13 from Lisa Linnenbrink-Garcia et al. (2016), which proposed "Support competence through well-designed instruction, challenging work, and informational and encouraging feedback"; tests this page's relationship.
 - [Prior perceived control in math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with no significant reverse effects](../claims/control-appraisals-predict-subsequent-math-emotions.md) [+W] — attached 2026-12-14 from Lara Forsblom et al. (2021), which proposed "Promote students' positive perceptions of control and value to foster positive emotional experiences and achievement in math".
 - [Prior perceived value of math positively predicts subsequent enjoyment and negatively predicts subsequent anger and boredom, with value effects on enjoyment and boredom significant only from Time 1 to 2](../claims/value-appraisals-predict-subsequent-math-emotions.md) [+W] — attached 2026-12-14 from Lara Forsblom et al. (2021), which proposed "Promote students' positive perceptions of control and value to foster positive emotional experiences and achievement in math".
+- [Career calling amplifies the negative effect of AI-assisted revision on psychological ownership and on the indirect path to state pride](../claims/calling-amplifies-ai-ownership-cost-task.md) [+W] — attached 2026-12-23 from Ma et al. (2026), which proposed "Design educational AI systems and institutional AI policy to protect teachers' psychological ownership, especially for high-calling teachers".
 
 ## Objective and learner-valued goal
 

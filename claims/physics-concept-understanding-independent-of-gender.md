@@ -51,3 +51,4 @@ Null result from the 2x2 factorial ANCOVA: "The adjusted F-value of Gender is .0
 - Among students taught with portfolio assessment, post-test geography performance did not differ significantly by gender — related
 - [Gender related to students' emotions but showed no significant effects on math grades, while intelligence and SES related positively to grades](covariates-gender-intelligence-ses-effects.md) — related
 - [Physics concept understanding is independent of intelligence when prior understanding is a covariate](physics-concept-understanding-independent-of-intelligence.md) — related
+- [Gender and educational background showed no significant effects on emotions or self-efficacy as covariates](no-gender-background-covariate-effects.md) — related

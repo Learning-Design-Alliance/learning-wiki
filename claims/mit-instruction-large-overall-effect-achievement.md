@@ -76,3 +76,4 @@ Cochran's Q heterogeneity test on the pooled effect sizes. The variance "is larg
 - The article reports that prior Turkish studies found computer-aided and simulation-supported instruction more effective than traditional methods — related
 - Brain-based learning has a large positive effect on academic achievement in science education in Turkey (ES = 1.382) — related
 - [Chatbot-assisted instruction shows a statistically significant large positive pooled effect on student science performance versus traditional instruction (Hedges' g = 2.41)](chatbot-integration-large-pooled-effect-science-performance.md) — a narrower finding that bears on this claim
+- [Pooled mean student APS development was 1.965 analytical code units under integrated instruction versus 1.059 under separate-subject instruction, a difference of +0.905](integrated-curriculum-greater-aps-development-pooled.md) — related

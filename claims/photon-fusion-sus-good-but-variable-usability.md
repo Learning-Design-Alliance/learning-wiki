@@ -80,3 +80,4 @@ SUS questionnaire administered after the one-hour lab session with 10 participan
 - [The CodeSaya programming learning site scored 72.1 on the SUS among familiar users and 70 among unfamiliar users](codesaya-sus-scores-familiar-unfamiliar.md) — related
 - [Participants rated the Metaverse Lanna Dance platform as acceptable and good in usability, with an average SUS score of 77](metaverse-lanna-sus-usability.md) — related
 - [System usability was above average in all cue conditions except the avatar condition, with volumetric playback rated highest](sus-above-average-except-avatar.md) — related
+- [An e-learning interface adapted by Q-learning was reported with faster confusion recovery (18.5 vs. 38.4 s), higher quiz scores (84.6% vs. 61.2%) and higher usability ratings (SUS 89.2 vs. 58.4) than a static interface, without a stated assignment procedure or statistical test](q-learning-ui-adaptation-recovery-quiz-sus.md) — related

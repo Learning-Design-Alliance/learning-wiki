@@ -81,3 +81,4 @@ Descriptive thematic analysis of focus group discussions conducted after the pos
 - [Qualitative syntheses identify embodied perspective-taking, emotional engagement, disruption of clinical detachment, narrative power, and transfer difficulty as key themes](qualitative-themes-immersive-empathy-training.md) — related
 - [Student qualitative feedback emphasized course relevance and demanded interactive practical sessions and curriculum integration](qualitative-feedback-practical-sessions-demand.md) — related
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
+- [Interviews with 11 HR professionals yielded four team-development themes, and one interviewee saw VR as a promising tool to restore emotional depth to team interactions](hr-experts-four-themes-vr-emotional-depth.md) — related

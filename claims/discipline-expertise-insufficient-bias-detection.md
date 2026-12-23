@@ -56,3 +56,4 @@ The review reports, citing Feldman-Maggor et al. (2025), that disciplinary exper
 - [AI literacy requires discipline-specific calibration beyond prompt-writing skills](ai-literacy-discipline-specific-calibration.md) — a broader claim this one bears on
 - [Students did not consistently detect scientific errors in ChatGPT responses, and students with stronger prior knowledge evaluated AI responses more critically](prior-knowledge-supports-critical-ai-evaluation.md) — related
 - [The most frequently cited ethical concerns about GenAI in research were hallucinated facts, fabricated references, and misleading content](hallucinated-facts-fabricated-references-top-concerns.md) — related
+- [Pedagogical supervision of GenAI requires multidimensional teacher competence, and technological knowledge alone does not guarantee appropriate integration](multidimensional-teacher-competence-genai-latam.md) — a broader claim this one bears on

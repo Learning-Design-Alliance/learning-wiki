@@ -57,3 +57,5 @@ Cross-sectional rating study of 144 students across three educational levels who
 - [Human feedback was rated most clear and most trusted, while AI feedback received the lowest trust rating (50.00%)](slideitright-human-feedback-highest-clarity-trust.md) — related
 - [In a small blinded human pilot, ToST receives the strongest learner self-ratings on helpfulness, clarity, willingness to continue, and manageability](tost-human-pilot-learner-ratings.md) — related
 - [Students rated LLM-generated explanations more favorably than instructors across all evaluation dimensions](students-rate-llm-explanations-favorably-instructors-cautious.md) — related
+- [Students in the RAG-enhanced cohort perceived AI-generated feedback as higher quality than the pre-RAG cohort](rag-cohort-higher-perceived-feedback-quality.md) — related
+- [Students in the RAG-enhanced cohort perceived AI-generated feedback as more useful than the pre-RAG cohort](rag-cohort-higher-perceived-feedback-usefulness.md) — related

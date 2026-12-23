@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning
-description: Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning
+title: "Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison"
+description: "Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison"
 id: genai-cbl-reasoning-dimensions
 status: review
 generated:
@@ -9,32 +9,33 @@ generated:
   at: 2026-11-03
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
-  - id: waseem-j-2026
+  - id: su-2026
     resource: "https://doi.org/10.2196/103584"
-    title: "Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
-    author: Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S.
+    title: "Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584"
+    author: Su P, Hu M, Chen C, Xu S.
     q: 2
     i: 3
     kind: causal
     rigour: 2
 ---
 
-# Intervention improves information gathering, hypothesis generation, and differential diagnosis but not treatment planning
+# Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on information gathering, hypothesis generation and differential diagnosis, but not treatment planning, than static-CBL classes in a nonrandomized comparison
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
-> **Design limits** · Waseem J 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
+> **Design limits** · Su 2026: groups were assigned but students were analysed as independent (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i3` Significant improvements in information gathering, hypothesis generation, and differential diagnosis (all P<.001 after Holm correction), but not treatment/management planning (P=.19). [→ Waseem J 2026](#waseem-j-2026)
+`q2 i3` The GenAI-assisted CBL classes scored significantly higher than static-CBL classes on information gathering, hypothesis generation, and differential diagnosis (all P<.001 after Holm correction), but not treatment/management planning (P=.19). [→ Su 2026](#su-2026)
 
 ## Evidence
 
-### Waseem J 2026
+### Su 2026
 
-Waseem J, Ritter Nicola L, McMordie J, Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
+Su P, Hu M, Chen C, Xu S. (2026). Generative AI–Assisted Progressive-Disclosure Case-Based Learning for Clinical Reasoning in Occupational Medicine: Quasi-Experimental Study. JMIR Medical Education. https://doi.org/10.2196/103584
 
 `q2 · i3` · `causal · r2`
 
@@ -47,7 +48,7 @@ Subdimensional analysis of the case-analysis score across 4 reasoning dimensions
 
 ## Related Claims
 - [Students reported high confidence gains in history-taking, differential diagnosis, and management planning from AIVP](aivp-survey-confidence-gains.md) — related
-- [GenAI-assisted progressive-disclosure CBL improves case-analysis performance with a large effect size](genai-progressive-disclosure-cbl-case-analysis.md) — related
+- [Classes taught with GenAI-assisted progressive-disclosure CBL scored higher on a case-analysis assignment than classes taught with static CBL, a large difference (d = 1.51) in a nonrandomized comparison](genai-progressive-disclosure-cbl-case-analysis.md) — related
 - [GenAI-assisted progressive-disclosure CBL is associated with modestly higher delayed final exam performance in a nonrandomized class-level comparison](genai-progressive-disclosure-cbl-final-exam.md) — related
 - [A retrospective pre-post survey of 30 BS/MD students found that self-rated scores for distinguishing CBL roles, interpreting case components, and formulating a differential diagnosis rose significantly from before to after a student-led CBL workshop, in one group without a comparison group](cbl-workshop-significant-competency-gains-bsmd.md) — related
 - [A hypothesis-driven physical exam session significantly increases rising third-year students' confidence in performing a problem-focused PE and using a differential diagnosis to select PE maneuvers](hdpe-session-increases-student-confidence.md) — related

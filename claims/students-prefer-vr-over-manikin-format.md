@@ -52,3 +52,4 @@ Pilot survey asking all students which course format they would prefer in the fu
 - [Residents strongly prefer VR as an adjunct to conventional training rather than a replacement (89% support adjunct use; only 3.4% prefer VR alone)](residents-prefer-vr-as-adjunct.md) — related
 - [VR simulation is rated highly effective for distinguishing tooth textures and more engaging than manikin training](vr-engagement-tactile-tooth-texture.md) — related
 - [The VR course scaled to nearly 800 students, a number infeasible with real patients or per-student manikins](vr-course-scaled-to-800-students.md) — related
+- [Students preferred traditional training over VR-based training yet 91.8% would repeat VR training and rated overall quality 9.0/10](vr-training-acceptance-preference-pattern.md) — related

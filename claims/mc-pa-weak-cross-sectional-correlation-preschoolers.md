@@ -57,3 +57,4 @@ Baseline cross-sectional correlations from a latent variable cross-lagged panel 
 - [Higher BMI is negatively correlated with motor coordination, stability, and the skill composite, but not with object control skill competency](bmi-negative-correlate-motor-competence.md) — related
 - [Longitudinal evidence links childhood object control skill to adolescent physical activity, but locomotor skill does not](childhood-object-control-predicts-adolescent-pa.md) — related
 - [Motor competence is positively associated with physical activity across childhood, with low to moderate associations](mc-positive-association-physical-activity-childhood.md) — a broader claim this one bears on
+- [Weekly physical education time showed no association with primary children's basic motor competencies after accounting for individual factors](weekly-pe-time-no-association-motor-competencies.md) — related

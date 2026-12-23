@@ -104,3 +104,5 @@ Repeated measures ANOVA over the whole sample showed a significant "interaction 
 - [An 8-week blended app-based intervention increased self-confidence in competitive tennis players relative to a control group](perform-up-increased-self-confidence.md) — related
 - [An 8-week blended app-based intervention reduced cognitive anxiety in competitive tennis players relative to a control group](perform-up-reduced-cognitive-anxiety.md) — related
 - [Mindfulness increased significantly in MT and CT groups but slightly decreased in the RFB group, with a large group × time interaction](mindfulness-gains-mt-ct-rfb-decrease.md) — related
+- [The experimental group's mindfulness scores increased significantly from pre-test to post-test over the eight-week program](blended-program-within-group-mindfulness-gain.md) — related
+- [An 8-week mindfulness training program is associated with large improvements in total psychological resilience in adolescent athletes, while the control group shows no significant changes](mindfulness-training-large-resilience-gains-adolescent-athletes.md) — related

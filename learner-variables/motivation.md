@@ -13,7 +13,7 @@ generated:
 # Motivation
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 540 claims (343 show a difference, 140 mixed, 57 no difference) · 394 studies (146 associational, 132 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 103 of 394 report an effect size · 527 claims rest on one study
+> **Evidence** · 541 claims (344 show a difference, 140 mixed, 57 no difference) · 395 studies (146 associational, 133 causal, 53 review, 18 quant-synthesis, 16 qualitative, 15 theoretical, 14 design), `q1`–`q4` · 103 of 395 report an effect size · 528 claims rest on one study
 
 ## Description
 Whether a learner will spend effort here, and what makes it feel worth spending. It decides whether a page must earn attention before it can teach, and how much open-endedness is tolerable. The honest state of the evidence is that the mechanisms are well supported and the *interventions* are modest — growth-mindset programmes produce small average effects concentrated in specific subgroups [+W], which is a reason to design for motivation rather than to bolt an intervention on.
@@ -616,6 +616,7 @@ Whether a learner will spend effort here, and what makes it feel worth spending.
 - [The moderating effect of motivation on assessment–transfer validity diminishes at higher motivation levels, losing significance above a motivation level of 5.040](../claims/motivation-moderation-threshold-johnson-neyman.md) [~M] — an instructional effect differs with it
 - [Health professionals' motivation to participate in CPD decreases over time, and high motivation does not always translate into higher CPD participation](../claims/sdt-motivation-declines-not-translate-participation.md) [~M] — learners who differ on it differ in outcomes
 - [VR group reported higher intrinsic motivation than the lecture group](../claims/vr-higher-intrinsic-motivation.md) [+M] — measured as an outcome of the instruction studied
+- [The AIT class showed greater pretest-posttest gains than the conventional class in self-reported behavioral, emotional, cognitive, and overall engagement, strongest for overall and behavioral engagement](../claims/ait-class-engagement-gains.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does autonomy-supportive teaching raise motivation and engagement compared with controlling teaching?* [Self-determination theory holds that autonomy support raises intrinsic motivation, and a meta-analysis finds expected tangible rewards undermine it](../claims/autonomy-supports-intrinsic-motivation.md) [+M]

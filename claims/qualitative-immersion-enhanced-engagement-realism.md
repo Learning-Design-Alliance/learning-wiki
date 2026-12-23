@@ -133,3 +133,4 @@ Semistructured interviews with all 54 experimental-group participants, analyzed 
 - [VR-group students qualitatively perceived greater understanding, motivation, immersion, and reduced anticipatory anxiety for LP OSCE preparation](vr-positive-perceived-educational-value-qualitative.md) — related
 - Qualitative focus-group themes on immersion, interaction, and conceptual clarity converged with the quantitative gains — related
 - VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

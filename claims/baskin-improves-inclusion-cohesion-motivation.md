@@ -53,3 +53,4 @@ Parallel-group quasi-experimental study of 600 students (non-randomized assignme
 - [Qualitative analysis identified improvement of the classroom climate that transferred from Baskin sessions to other disciplines](baskin-climate-transfer-other-subjects.md) — related
 - [Baskin's differentiated roles led students to revalue disability and diversity as a resource for the group rather than an obstacle](baskin-revalues-diversity-as-resource.md) — related
 - [A 12-week structured counselor–teacher collaboration program significantly improves teacher-perceived inclusive school climate compared with routine practice in inclusive junior secondary schools](sctc-improves-inclusive-school-climate.md) — related
+- [Secondary students at risk of educational exclusion reported higher intrinsic motivation after a twelve-week accessible playful-experiences program (η² = .31)](accessible-play-experiences-intrinsic-motivation-gains.md) — related

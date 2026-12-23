@@ -70,6 +70,10 @@ Dual Coding Theory proposes that verbal and nonverbal information can be process
 - [Adding short textual annotations to a VR learning environment does not significantly improve learning outcome on any level of Bloom's taxonomy](../claims/annotations-no-significant-main-effect-vrle.md) [-W] — attached 2026-12-23 from Vogt A et al. (2021), which proposed "Integrated Model of Text and Picture Comprehension (IMTPC) with CTML as the framework for coherence formation in VRLEs"; tests this page's relationship.
 - [Video and Visual-text formats yielded significantly higher post-intervention knowledge scores than text-only instruction](../claims/multimedia-formats-higher-post-test-than-text-only.md) [+W] — attached 2026-12-23 from Sanlidag A et al. (2026), which proposed "Mayer's Cognitive Theory of Multimedia Learning as the framework for why multimedia formats may aid procedural knowledge acquisition".
 
+## Examples
+
+- [Delaying the verbal explanation after images and text appear in instructional vocabulary videos](../strategies/delayed-explanation-after-visuals-strategy.md)
+
 ## Related Theories
 
 - [Cognitive Load Theory](cognitive-load-theory.md)

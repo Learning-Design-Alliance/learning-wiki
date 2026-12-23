@@ -64,3 +64,4 @@ Experiment 1 assigned 96 first graders quasi-randomly to four training condition
 - [Math-trained preschool children show immediate gains on symbolic mathematical skills](math-games-immediate-symbolic-gains.md) — related
 - [Math game training confers no advantage in subsequent learning of the language and concepts of school mathematics](math-games-no-formal-math-advantage.md) — related
 - [Practice with knowledge of results improved learning of the symbol and +1 material but not the +all material](kr-practice-improves-symbol-plus1-not-plusall.md) — related
+- [Post-hoc analyses suggest, but do not establish, that early nonsymbolic skill predicted later symbolic skill more strongly in number-line-trained preschoolers than in controls (interaction p = 0.090)](stronger-ans-sns-pathway-in-trained-group.md) — a narrower finding that bears on this claim

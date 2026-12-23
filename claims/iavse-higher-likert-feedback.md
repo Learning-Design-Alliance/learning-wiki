@@ -81,3 +81,4 @@ Questionnaire administered to all 102 students after the intervention with 100% 
 - [VR-arm students report significantly higher satisfaction than traditional-visit students on all satisfaction variables except the environment variable](vr-higher-satisfaction-except-environment.md) — related
 - [Trainees in the humanism-centered group report higher satisfaction across all assessed aspects of the training program](humanism-curriculum-trainee-satisfaction.md) — related
 - [Students in peer-led swimming instruction reported higher satisfaction, learning initiative, collaborative communication and self-rated swimming skill than students in traditional instruction](peer-led-higher-satisfaction-and-learning-experience.md) — related
+- [Students in the cloud laboratory group reported more favorable self-assessed competency-related learning outcomes across all five questionnaire dimensions (Cronbach's α = 0.87)](cloud-lab-self-reported-competency-outcomes.md) — related

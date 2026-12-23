@@ -51,3 +51,4 @@ Rubric developed through iterative analysis of CPDEs from 14 teams in one labora
 - [Students most frequently integrated science-based thinking with design-based and mathematics-based thinking across all performance levels](sbt-dbt-sbt-mbt-most-frequent-connections.md) — a narrower finding that bears on this claim
 - [Student teams need increased guidance for iterative problem framing in student-generated engineering design tasks](increased-guidance-iterative-problem-framing.md) — related
 - [In problem statements, mid- and low-performing teams demonstrated deeper design-related integrative thinking than the high-performing team, whose design and reflection connections stayed at Level 1](qualitative-it-problem-statement-comparison.md) — related
+- [Engineering-thinking indicators were observed in 75.0–91.7% of experimental-group students, with engineering design the most frequent](engineering-thinking-indicators-observed-frequencies.md) — related

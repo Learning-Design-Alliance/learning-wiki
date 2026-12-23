@@ -60,3 +60,4 @@ Satisfaction survey of the same 128-trainee cohort comparison using a 25-item Li
 - [Trainees who assessed peer performance during simulation training were more satisfied with the training format than those who did not](peer-assessment-raises-training-satisfaction.md) — related
 - [Students report higher concentration during PB-ARS lectures, but overall satisfaction does not differ significantly between PB-ARS and control groups](pb-ars-perception-concentration-satisfaction.md) — related
 - [VR-arm students report significantly higher satisfaction than traditional-visit students on all satisfaction variables except the environment variable](vr-higher-satisfaction-except-environment.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related

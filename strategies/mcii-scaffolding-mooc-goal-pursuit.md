@@ -38,7 +38,7 @@ Based on converging correlational evidence that goal setting and strategic plann
 
 ## Claims
 
-- [Goal setting and strategic planning positively predict attainment of personal course goals in MOOCs](../claims/goal-setting-strategic-planning-predict-mooc-goal-attainment.md) [+W]
+- [Goal setting positively predicts attainment of personal course goals in MOOCs, and strategic planning does so when goal setting is left out of the model](../claims/goal-setting-strategic-planning-predict-mooc-goal-attainment.md) [+W]
 - [Forming implementation intentions (if-then plans) improves goal attainment](../claims/implementation-intentions-improve-goal-attainment.md) [+M]
 - [Planning prompts increase payment for certificates in MOOCs by 40%](../claims/planning-prompts-increase-certificate-payment.md) [+W]
 - [Open-ended planning prompts at the start of a MOOC increase course completion by 29%](../claims/planning-prompts-increase-mooc-completion.md) [+W]

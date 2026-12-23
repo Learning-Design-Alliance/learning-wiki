@@ -67,6 +67,7 @@ The review recommends that educators craft assignments incorporating generative 
 - [Structured ChatGPT-integrated writing lessons with collaborative analysis of AI output](chatgpt-collaborative-lesson-strategy.md)
 - [Embed AI tools into reflective metacognitive tasks and cyclical process-writing activities in EAP curricula](embed-ai-in-reflective-metacognitive-tasks.md)
 - [Implement guided-use AI policies that specify when and how AI may be used, with documented assistance and reflection](guided-use-ai-policy-disclosure.md)
+- [Integrating AI-generated texts into coursework as objects that students analyze, critique, and rebuild](ai-texts-as-critique-materials.md)
 
 ## Examples
 -

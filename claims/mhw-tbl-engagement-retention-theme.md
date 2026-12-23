@@ -72,3 +72,5 @@ Illustrative student quotation (S2) within the engagement and retention theme of
 - [Focus group participants reported the virtual tour felt game-like and immersive and helped them understand the manufacturing process](vt-focus-group-motivation-immersion-comprehension.md) — related
 - [Metaverse has significant potential for transforming higher education through immersive, interactive environments and digital twins](metaverse-potential-higher-education-transformation.md) — related
 - [Virtual simulations and excursions in the Metaverse help students learn complex concepts and real-world situations more engagingly](metaverse-simulations-excursions-engagement.md) — a broader claim this one bears on
+- [Focus-group participants described the metaverse as more engaging, freer and anonymity-supportive, but noted gameplay sometimes drew attention away from content](focus-group-engagement-anonymity-gameplay-distraction.md) — related
+- [Metaverse participants reported higher engagement, comfort and focus, and confidence in learning outcomes than traditional-classroom participants](metaverse-higher-engagement-comfort-confidence.md) — related

@@ -55,3 +55,4 @@ Exploratory Mann-Whitney U subgroup comparisons in the same N=37 classroom study
 - [Aligning instructional modality with learner-stated VARK preference does not significantly improve short-term learning gains](preference-alignment-no-significant-learning-gains.md) — reports the opposite
 - [Preferred VARK learning style did not affect shoulder examination scores](vark-learning-style-no-effect-shoulder-examination.md) — related
 - [Effects are larger when practice and test modalities match; cross-modality transfer is limited](modality-matching-larger-effects.md) — related
+- [Learning preference did not moderate the delivery-modality effect: no interaction between modality and kinesthetic-only versus other preferences](vark-does-not-moderate-modality-effect.md) — related

@@ -14,7 +14,7 @@ grain_size: unit
 # Project-Based Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 34 claims (23 for, 11 mixed) · 28 studies (12 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 5 of 28 report an effect size · 32 claims rest on one study
+> **Evidence** · 35 claims (24 for, 11 mixed) · 29 studies (13 causal, 5 qualitative, 4 quant-synthesis, 4 review, 3 design), `q1`–`q4` · 6 of 29 report an effect size · 33 claims rest on one study
 
 ## Description and scope
 
@@ -112,6 +112,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [In an A2 English course, the experimental group using authentic materials and tasks within a pedagogical project achieved a slightly higher post-test gain than the control group (0.4 vs 0.3 on a 0-5 scale)](../claims/authentic-materials-project-slightly-higher-posttest-gain.md) [+W] — attached 2026-12-17 from Castillo Losada et al. (2017), which proposed "Integrate authentic materials with authentic tasks within a pedagogical project framework rather than using materials in isolation"; tests this page's relationship.
 - [Project-Based Learning outperformed Standards-Based Learning on the combined budgeting posttest in a class-randomized trial of sixth graders (Hedges' g = 0.78)](../claims/pbl-outperformed-sbl-budgeting-posttest-middle-school.md) [+M] — attached 2026-12-23 from Mishra I et al. (2026), which proposed "Embed financial literacy in short, project-based tasks as a scalable, low-burden instructional model"; tests this page's relationship.
 - [Grade 11 students taught a geometrical optics unit via curriculum-integrated STEM PjBL showed significantly higher post-test achievement than students receiving conventional instruction, with a large effect size](../claims/stem-pjbl-optics-higher-posttest-achievement.md) [+W] — attached 2026-12-23 from Shalanova et al. (2026), which proposed "Curriculum-aligned engineering project design model: stage-by-stage alignment with curriculum objectives, structured worksheets, formative checkpoints, and an adaptive element with a continuously variable parameter"; tests this page's relationship.
+- [A 16-week project-based C-STEAM science course raises primary students' enjoyment, curiosity, and engagement and lowers boredom relative to regular science instruction](../claims/c-steam-course-raises-enjoyment-curiosity-engagement-lowers-boredom.md) [+W] — attached 2026-12-23 from Yu L et al. (2026), which proposed "The 6C Instructional Design Model: six sequential stages for embedding cultural heritage in project-based STEAM".
 
 ## Related Patterns
 - [Problem-Based Learning](../patterns/problem-based-learning.md): centres on resolving a problem; a tangible product and public presentation are not its defining parts.

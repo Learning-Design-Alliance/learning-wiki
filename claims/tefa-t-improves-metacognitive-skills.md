@@ -76,3 +76,4 @@ Per-indicator comparison of the self-report Likert metacognition scale, plotted 
 - [The TEFA-T model syntax meets goodness-of-fit criteria in confirmatory factor analysis, supporting its construct validity](tefa-t-syntax-construct-validity-cfa.md) — related
 - [The TEFA-T model and its supporting products are rated Very Practical by instructors and students](tefa-t-very-practical-rating.md) — related
 - [Metacognitive skills differed between the CirGI and conventional classes on every indicator — planning, monitoring and evaluation](cirgi-mean-differences-all-metacognitive-indicators.md) — related
+- [A physics class using an AI chatbot in study groups had a larger gain in self-rated self-efficacy than a conventionally taught class (N-gain 0.57 vs 0.32), with no significance test](ai-chatbot-study-group-higher-n-gain-self-efficacy.md) — related

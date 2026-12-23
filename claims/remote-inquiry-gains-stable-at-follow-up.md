@@ -57,3 +57,4 @@ Post-to-follow-up mixed ANOVA in the randomized experiment, based on only n = 72
 - [Knowledge gains from both PAL and NAL weeks were not significantly retained at the one-week follow-up](pal-nal-retention-not-significant.md) — related
 - [In one uncontrolled pre-post study, intervention-group accuracy rose significantly from baseline to final training and was similar at follow-up and under distraction](lp-accuracy-retention-stability.md) — related
 - [Objective anatomy knowledge scores declined slightly from pre- to post-intervention in both metacognitive awareness groups](cpssm-knowledge-slight-decline.md) — related
+- [Pre-test and post-test mean SEL scores remain relatively stable with slight competency-specific changes during the PBL period](sel-mean-scores-stable-across-pbl.md) — related

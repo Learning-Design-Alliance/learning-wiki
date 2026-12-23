@@ -72,3 +72,4 @@ The same ANOVA analysis showed a marginal trend "favoring the LNLS condition ove
 - [Letter sound only instruction may interfere with letter name learning relative to incidental exposure](ls-only-possible-letter-name-interference.md) — related
 - [Number instruction outperformed both alphabet instruction conditions on number identification gains](number-condition-outgained-alphabet-conditions.md) — related
 - The ToTAL intervention in Haiti had a positive impact on the foundational skills of initial sound identification and letter sound identification, though not on all combinations of language and grade. — related
+- [Single-letter identification threshold showed no differential improvement between intervention and control groups](slit-no-differential-improvement.md) — related

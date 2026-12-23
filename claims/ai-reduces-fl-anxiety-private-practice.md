@@ -130,3 +130,4 @@ Thematic synthesis codes 31 studies to self-efficacy and self-confidence enhance
 - [Prior studies report statistically significant positive effects of chatbots on speaking skills and reduced anxiety](chatbots-positive-speaking-and-affective-effects-review.md) — a narrower finding that bears on this claim
 - [AI chatbot use in EFL is associated with increased learner confidence and reduced language anxiety](ai-chatbots-reduce-language-anxiety-raise-confidence-efl.md) — possibly the same claim (merge candidate)
 - WETA's motivational-affective benefits are implied but hypothesis-generating, without direct psychometric measurement — a narrower finding that bears on this claim
+- [EFL learners taught with Siri and the CAPE framework reported that practising with Siri motivated them to speak English](siri-cape-sustained-speaking-motivation.md) — a narrower finding that bears on this claim

@@ -118,3 +118,5 @@ Same assessor-blinded RCT of 50 clinical medical students. Teaching effectivenes
 - [Intervention-group students rated the blended model significantly higher than the traditional model on paired 10-point retrospective ratings (p < 0.001)](paired-ratings-blended-over-traditional.md) — related
 - [Post-simulation satisfaction and simulation design agreement ratings concentrated toward higher agreement categories](post-simulation-satisfaction-design-ratings-high-agreement.md) — related
 - [VR-based instruction produced significantly higher procedural skill scores than lecture-based instruction in powder bed fusion learning among undergraduates](vr-procedural-skills-pbf-quasi-experiment.md) — related
+- [Interns taught CPR with case-based scenario simulation reported higher satisfaction with classroom interaction and teaching methods than lecture-based peers](case-scenario-simulation-higher-satisfaction.md) — related
+- [Interns in the PDCA-CBL group reported significantly higher overall teaching satisfaction than those taught traditionally](pdca-cbl-higher-teaching-satisfaction.md) — related

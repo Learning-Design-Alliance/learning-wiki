@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: isaksson-johan-2026
     resource: "https://doi.org/10.1186/s12909-026-10933-0"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students described the simulation as a safe environment in which they dared to practise communication skills more freely than in encounters with real patients, feeling less judged and less pressured. [→ Isaksson Johan 2026](#isaksson-johan-2026)

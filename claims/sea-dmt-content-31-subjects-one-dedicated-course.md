@@ -52,3 +52,4 @@ Phase 1 documentary review of study plans and syllabi at four SEA dental schools
 - [Interviewed academics unanimously reported that DMT training is mostly theoretical, with insufficient hands-on practice limiting students' clinical preparedness](dmt-training-insufficient-hands-on-practice-barrier.md) — related
 - [DMT assessment across the four schools relies predominantly on written examinations, with comprehensive clinical competency assessments reported by only two countries](dmt-assessment-predominantly-written-exams.md) — related
 - [A shortage of trauma patients in dental school clinics restricts students' opportunities for real-life DMT management](dmt-patient-shortage-clinic-barrier.md) — related
+- [Garment-related content is spread across all 15 other compulsory courses, totalling about 302 contact hours, 2.5 times the core course's 120 hours](garment-content-302-hours-across-15-courses.md) — related

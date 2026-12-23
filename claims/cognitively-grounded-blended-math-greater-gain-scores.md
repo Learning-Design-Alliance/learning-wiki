@@ -62,3 +62,4 @@ Descriptive comparison of gain-score dispersion within the same randomized pilot
 ## Related Claims
 - [Both experimental and control groups improved significantly in French vocabulary over time, with no time-versus-group interaction attributable to the digital game treatment](pan-no-time-group-interaction-vocabulary.md) — related
 - [AI-supported PBL offerings showed higher A-rates and fewer low grades than pre-integration control offerings when including the COVID-19 year](genai-pbl-higher-a-rates-fewer-low-grades.md) — related
+- [Gain scores on the aligned trigonometry assessment differed markedly between cohorts: mean gains were 13.34 (visual-genetic) versus 3.81 (conventional), Hedges' g = 3.18](gain-score-difference-hedges-g.md) — related

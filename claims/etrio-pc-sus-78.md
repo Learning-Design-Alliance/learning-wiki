@@ -50,3 +50,4 @@ Think-aloud usability evaluation of the eTRIO-pc module with 6 patients and care
 - [Clinicians and patients/carers expressed divergent design preferences for the eTRIO modules: concise skimmable content versus empathetic conversational tone](etrio-divergent-user-group-preferences.md) — related
 - [Heuristic evaluation of the draft eTRIO modules identified 37 usability issues, each rated for severity](etrio-heuristic-evaluation-37-issues.md) — related
 - [Think-aloud analysis revealed seven categories of clinician attitudes toward eTRIO design, including snackable, trackable, clickable, skimmable, relatable, supported, and diverse content](etrio-clinician-seven-design-categories.md) — related
+- [Eye-tracking revealed that control-mode changes were not sufficiently communicated by the GUI status area or info label, a design issue not captured by SUS or heuristic ratings](eye-tracking-mode-change-communication-gap.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: bradley-irwin-and-theron-muller-2026
     resource: "https://doi.org/10.3390/educsci16040544"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Repeated exposure to exemplar-based calibration is expected to reduce systematic gaps between student ratings and expert ratings, with trained students' rubric scores showing stronger agreement with teacher or expert judgments than untrained peers, especially on analytic criteria such as organization and delivery. [→ Bradley Irwin and Theron Muller 2026](#bradley-irwin-and-theron-muller-2026)
@@ -56,3 +57,4 @@ Theoretical expectation (Expectation 3) grounded in cited evidence that rater tr
 - [Rubric-guided grading pipelines can approach human-level agreement when explicit rubrics, exemplars, and calibration are used](rubric-guided-grading-human-agreement.md) — a broader claim this one bears on
 - [NoTSS-trained expert raters scored participants significantly differently from non-trained raters, which the authors cite as highlighting the value of training the trainers](trained-vs-non-trained-rater-score-difference.md) — a narrower finding that bears on this claim
 - [Peer-rater training, explicit rating criteria, and rater/teacher counts show no significant effect on peer-teacher agreement](peer-assessment-null-predictors-training-criteria-counts.md) — related
+- [Medical students who engaged with exemplars and self-assessment (Condition 3) had modestly and borderline higher odds of demonstrating patient-centered communication behaviors than controls at Time 1](condition3-exemplar-self-evaluation-higher-odds-time1.md) — related

@@ -59,3 +59,4 @@ In this RCT, XR-group participants completed a cybersickness questionnaire; "Mod
 - [Students report technical and comfort difficulties with VR head-mounted displays, including for glasses wearers](vr-headset-setup-difficulties-librarian-students.md) — related
 - [Device-specific patterns: HTC users more frequently reported physical discomfort while Oculus users more frequently encountered technical glitches](htc-oculus-device-specific-vr-discomfort-glitches.md) — related
 - [VR in nursing education presents inclusivity challenges for users who wear glasses, left-handed users, elderly users, and women](vr-inclusivity-challenges-glasses-handedness-age-sex.md) — related
+- [Each viewpoint-sharing technique produced distinct comfort complaints: disorientation for teleport, sickness for streaming video, and distance concerns for Model Movement](viewpoint-technique-complaint-profiles.md) — related

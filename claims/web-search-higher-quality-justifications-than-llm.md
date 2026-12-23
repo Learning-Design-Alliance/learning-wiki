@@ -72,3 +72,4 @@ ANCOVA on coded justification quality (number of relevant aspects mentioned; int
 - [LLM-supported socio-scientific inquiry lowered cognitive load but produced lower-quality reasoning and argumentation than conventional search](llm-inquiry-lower-load-lower-reasoning.md) — a broader claim this one bears on
 - [ChatGPT and Google groups produced the most additional correct information beyond the sample solution; paper and video groups produced less](chatgpt-google-most-additional-information.md) — related
 - [Search engine users favoured preprocessing strategies while copy & paste was rare (3 uses)](search-engine-users-preprocessing-dominant.md) — related
+- [The search-engine group significantly outperformed the GenAI group on writing novelty](genai-novelty-gain-smaller.md) — related

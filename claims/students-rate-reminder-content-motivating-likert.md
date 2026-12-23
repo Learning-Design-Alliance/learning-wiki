@@ -67,3 +67,4 @@ Same post-intervention Likert-scale survey of 935 students. The article reports 
 - [Students in the technology-enhanced learning group rate e-mail reminders significantly more important after experiencing the course than before it](tel-students-value-email-reminders-more-after-course.md) — related
 - [Procrastination in the program's first 2021 installment negatively affected group work assignments, motivating the reminder experiment](first-installment-procrastination-hurt-group-work.md) — related
 - [Personalized email reminders raised the probability of being on time with online coursework by an estimated 14 percentage points (95% CI 3%-25%) compared with general reminders among adult professionals](personalized-reminders-increase-ontime-probability.md) — related
+- [Responses to the virtual character and notification panel were mixed, with 4 of 6 participants appreciating reminders](virtual-character-mixed-responses-tiria.md) — related

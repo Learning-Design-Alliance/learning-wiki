@@ -71,6 +71,8 @@ The article implements a blended instructional model in which foundational conte
 - [Use real patients' Internet forum questions as virtual cases for teaching and assessing clinical decision-making in undergraduates](internet-forum-questions-as-virtual-cases-strategy.md)
 - [Use AI-handled simulation mechanics to shift class time and assessment toward reflection on parameter choices](ai-simulation-reflection-assessment-strategy.md)
 - [Deploy AI-assisted pre-consultation nutrition questioning in clinic waiting rooms to prepare patients and focus dietitian time on specialized guidance](ai-preconsultation-tablet-nutrition-strategy.md)
+- [Adapt the experiential networking cycle to flipped and blended designs by moving theoretical explanation to pre-class materials and combining virtual and physical practice](flipped-blended-experiential-networking-strategy.md)
+- [Deploy a flipped-classroom web platform with AI guidance, video games, videos, and pre-class interaction for autonomous mathematics learning](virtualcontext-web-platform-strategy.md)
 
 ## Examples
 -

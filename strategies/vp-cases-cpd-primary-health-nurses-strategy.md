@@ -53,6 +53,7 @@ The article recommends that health systems use web-based VP cases as CPD for in-
 - [Use open free virtual courses and real-time smartphone consultation with specialists to train and support first-level providers in VIA/VILI](virtual-courses-smartphone-consultation-via-vili-training.md)
 - [Intensify communication-skills training, including telephone- or internet-based physician-patient interaction, and integrate telemedicine via dedicated modules](intensify-communication-and-telemedicine-training.md)
 - [One-month VP training with two required feedback cases plus nine optional conditions](vp-two-required-plus-nine-optional-conditions-feedback.md)
+- [Combine curated real-case image banks with expert-validated comparison tasks, formative feedback, repeatable practice, and flexible access in digital morphology CPD](digital-morphology-cpd-design-strategy.md)
 
 ## Examples
 -

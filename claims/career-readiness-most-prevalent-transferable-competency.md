@@ -70,3 +70,4 @@ The review's weighting of competency claims against study evidence types (Sectio
 - [Nursing academics fear GenAI overreliance undermines critical thinking, knowledge translation and graduates' readiness for safe clinical practice](genai-overreliance-threatens-clinical-readiness.md) — related
 - [Adult learners expect AI to support problem-centered learning by activating background knowledge, generating diagnostic insights, and strengthening critical thinking](ai-supports-problem-centered-critical-thinking.md) — related
 - [Nursing students and faculty report concerns that AI use may weaken critical thinking, enable plagiarism and misinformation, and create unequal access](ai-concerns-critical-thinking-plagiarism-nursing.md) — related
+- [Vocational students' self-rated workforce readiness, green competencies, learning engagement and AI literacy rose by large amounts over a course using the Explainable Green AI Ecosystem](egaie-large-gains-four-outcomes.md) — related

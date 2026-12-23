@@ -66,3 +66,4 @@ One-way ANOVA across the four classes on subjective scores, F = 70.254, p < 0.00
 - [Postassessment theoretical knowledge, clinical skill and total scores were significantly higher in the hybrid BOPPPS group than in the traditional-teaching control group](boppps-gyn-postassessment-scores-higher.md) — related
 - [Strategy-trained students significantly outperformed control students on the posttest objective and subjective measures](strategy-training-posttest-group-differences.md) — related
 - [The ARCS + BOPPPS blended learning model significantly improves practical skills, innovative ability, and overall comprehensive competency but not theoretical knowledge](arcs-boppps-blended-model-improves-competencies-not-theoretical-knowledge.md) — related
+- [The experimental group scored higher than the control group on all four Text Linguistics mastery indicators, including comprehensive text analysis using AI (p < 0.001)](ai-group-higher-linguistics-mastery.md) — related

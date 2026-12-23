@@ -71,3 +71,4 @@ The same interview analysis explained the failure to detect positive effects by 
 - [GenAI lowers the barrier to advanced tasks, letting less-experienced practitioners achieve outcomes once requiring formal training or mentorship](genai-lowers-barrier-to-advanced-it-tasks.md) — related
 - [Resource mismatch, missing incentives, and discontinuous post-training support constrain the sustainability of training transfer](resource-mismatch-and-support-discontinuity-constrain-transfer.md) — related
 - [Self-reported 4Cs scores did not differ significantly between near and far transfer tasks following competitive sandbox gaming](no-near-far-self-report-difference-csg.md) — related
+- [Qualitatively, CT-IBI students showed more consistent CT understanding, reported scaffolded tasks and instructor feedback as supports, and perceived CT skills as transferable to everyday problem solving](ct-ibi-interview-perceptions-transfer.md) — related

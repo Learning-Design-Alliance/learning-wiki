@@ -52,3 +52,4 @@ Cohort survey with a 7-point self-confidence item and the ISAR anxiety item, ana
 - [Baseline characteristics did not differ between the simulation and conventional training groups in this retrospective cohort](st-ct-baseline-groups-balanced.md) — related
 - Baseline characteristics (age, sex, pre-rotation theoretical scores) did not differ significantly between the PBL and lecture cohorts — related
 - [The virtual and traditional groups did not differ significantly in GPA, age or sex at baseline](groups-matched-gpa-age-sex-baseline.md) — related
+- [No statistically significant instructional group differences or group × sex interactions were detected for situational motivation, self-efficacy, or learning satisfaction and confidence after MR-supported versus conventional CPR practice](no-group-differences-broad-learner-outcomes-mr-cpr.md) — related

@@ -66,3 +66,4 @@ The guide's introduction asserts, without presenting new data, that whole-person
 - Poor educator knowledge, unfavorable attitudes, and lack of careful planning impede PBL — related
 - [Siloed, competitive professional environments that avoid shared decision-making produce poor communication, fragmented care and error-prone systems](siloed-teamwork-fragments-care.md) — a narrower finding that bears on this claim
 - [The review proposes the testable hypothesis that mixed-financing, open-access health system structures inhibit multi-institutional and higher-level outcome research](mixed-financing-system-structure-research-feasibility-hypothesis.md) — related
+- [Teachers and administrators reported across all seven POSDCORB dimensions that current ECPE training lacks planning, coordination, funding, and feedback systems](teacher-administrator-perspective-gaps.md) — related

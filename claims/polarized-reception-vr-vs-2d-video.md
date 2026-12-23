@@ -55,3 +55,7 @@ Opinion-test portion of the same randomized survey (6 Likert and diagnostic item
 - [Participants preferred the VR condition over the paper condition despite the VR task being more difficult](vr-preferred-over-paper-mci-dementia.md) — reports the opposite
 - [A large majority of participants report higher engagement in VR training than in traditional training methods](vr-training-higher-engagement-reports.md) — reports the opposite
 - [MAR n-back training did not produce significantly higher immersion than traditional 2D n-back training on the modified IEQ](mar-nback-no-immersion-advantage-over-2d.md) — related
+- [Overall simulator preference was nearly split, and preference was not significantly associated with expertise level](lp-simulator-preference-split-not-expertise-linked.md) — related
+- [Participants reported lower mental effort in the VR condition than with static images and videos](vr-geoscience-lower-mental-effort.md) — related
+- [Participants significantly preferred the VR condition over the traditional condition overall](vr-geoscience-significant-condition-preference.md) — related
+- [Students preferred traditional training over VR-based training yet 91.8% would repeat VR training and rated overall quality 9.0/10](vr-training-acceptance-preference-pattern.md) — related

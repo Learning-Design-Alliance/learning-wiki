@@ -71,3 +71,4 @@ Figure-based observation in Results: "Fig 1(I) shows that the RPE scores were si
 - [Mindfulness training preserved attention focus and shift and raised mindfulness state scores under mental fatigue](mindfulness-preserved-attention-and-mindfulness-state.md) — related
 - [Internal load showed a dissociated pattern under constraints-led training: perceived fatigue fell significantly more while average heart rate and session-RPE did not differ](internal-load-dissociation-fatigue.md) — related
 - [Ratings of perceived exertion showed no significant main effects of time, group, or time × group across the intervention](rpe-no-significant-effects.md) — reports the opposite
+- [Children with CP or ABI rated their mental and physical fatigue slightly higher after immersive AR exergame sessions than before, with no significant difference between the two games](ar-exergame-small-fatigue-increase-cp-abi.md) — related

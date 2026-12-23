@@ -46,3 +46,4 @@ Post-study preference ranking after all four conditions in the within-subjects s
 
 ## Related Claims
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
+- [Students ranked the VR headset walkthrough as their favourite modality, ahead of the 360-degree video and desktop tours](vr-walkthrough-ranked-highest-modality.md) — related

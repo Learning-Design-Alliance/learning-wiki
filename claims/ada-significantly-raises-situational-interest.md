@@ -71,3 +71,4 @@ Group comparison in the cluster-randomized controlled study (N = 195 ninth-grade
 - [The AIIL chatbot produced a Cohen's d effect size of 0.93 (high category) for increasing learning outcomes](aiil-chatbot-cohens-d-093-learning-outcome.md) — related
 - [The digital game-based AI chatbot raised both intrinsic and extrinsic learning motivation more than the traditional AI chatbot](game-based-ai-chatbot-learning-motivation.md) — related
 - [Learners in the AI-supported condition demonstrated higher post-intervention mathematical interest and confidence than learners in the conventional condition](fgii-interest-confidence-secondary-outcome.md) — related
+- [AI-enhanced instruction raised learners' self-reported motivation with a large effect](ai-instruction-raises-motivation.md) — related

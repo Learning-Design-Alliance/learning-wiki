@@ -69,3 +69,4 @@ Follow-up mean comparisons after a significant coding × time interaction, F(1,1
 - [Knowledge measured by MCQ decays significantly between immediate post-lecture testing and delayed testing 8–12 weeks later, regardless of lecture format](mcq-decay-8-12-weeks-after-lectures.md) — related
 - [Final-test accuracy and the overall proportion of errors corrected decline after a 1-week delay compared with a 6-min delay](error-correction-declines-one-week-delay.md) — related
 - [Multimodal input showed no significant advantage over monomodal input on the one-week delayed vocabulary post-test](multimodal-no-advantage-delayed-vocabulary-posttest.md) — reports the opposite
+- [Adolescent EFL learners in classes using a digital mnemonic package retrieved word meanings more accurately than classes doing paper-based rote practice, immediately and four weeks later](digital-mnemonic-package-accuracy-retention.md) — related

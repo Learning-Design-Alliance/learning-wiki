@@ -66,6 +66,7 @@ Because packets lack an instructor to monitor comprehension in real time, they m
 - [Teacher training packets operationalize communicative competence theory through workshop activities, pre/posttests, and guided discussion rather than expert knowledge alone](workshop-packet-operationalize-communicative-competence-theory.md)
 - [Pair online practice with offline Guided Practice materials for small group or 1:1 sessions](offline-guided-practice-pairing.md)
 - [Use the self-contained text directly as a learning tool for early undergraduates and as teacher material](tensor-text-direct-learning-tool-early-undergraduates.md)
+- [Align every game mechanic with a specific phonetic contrast and pair digital response cycles with explicit contrastive explanation, error-focused reteaching, and offline contingencies](align-game-mechanics-with-phonetic-contrasts-strategy.md)
 
 ## Examples
 - **[Khan Academy](https://www.khanacademy.org) offline mode** — Khan Academy's app allows downloading exercises and videos for offline completion, syncing progress when connectivity returns.

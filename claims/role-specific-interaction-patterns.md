@@ -70,3 +70,4 @@ Coded chat messages in the Control condition showed disengagement beginning by t
 - [Problematizing scaffolds elicit constructive, interaction-embedded metacognitive activities, whereas structuring scaffolds elicit application of examples](problematizing-scaffolds-elicit-constructive-interaction.md) — related
 - [Learning By Teaching Improves Tutor Learning](learning-by-teaching-improves-tutor-learning.md) — related
 - [Sustained scaffolding—continuing to guide rather than execute on the student's behalf—differentiates high- from low-performing optimization methods across dialog turns](sustained-scaffolding-differentiates-method-performance.md) — related
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) — related

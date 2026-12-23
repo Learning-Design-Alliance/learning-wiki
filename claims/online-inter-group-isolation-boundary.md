@@ -53,3 +53,4 @@ Perception-of-other-groups theme from the focus groups, linked by the authors to
 - [Virtual-world-based teaching helped lecturers deliver courses more interactively than pure online video-based modes during the pandemic.](vw-more-interactive-than-video-only-mode.md) — related
 - [Outcome interdependence improved significantly only in the online group, while boundary and means interdependence improved significantly in both environments](outcome-interdependence-improved-only-online.md) — related
 - [Desktop-based VR social platforms did not notably impact long-term knowledge retention in online synchronous learning](vr-social-platforms-no-longterm-retention-effect.md) — related
+- [In a 5E-designed flipped classroom course, students differed only in declarative knowledge between online and face-to-face in-class modalities.](modality-only-declarative-knowledge-differs.md) — related

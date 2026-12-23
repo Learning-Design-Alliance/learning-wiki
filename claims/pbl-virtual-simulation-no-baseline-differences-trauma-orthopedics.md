@@ -88,3 +88,4 @@ Baseline comparison in the same assessor-blinded RCT of 50 clinical medical stud
 - [Both conventional and conventional-plus-VR teaching significantly improve written and practical examination scores from baseline](both-teaching-modes-improve-pelvic-exam-scores.md) — related
 - [No significant difference between VR-assisted and conventional teaching groups on written examination scores](no-written-exam-difference-vr-vs-conventional.md) — related
 - The VR and 2D video groups did not differ significantly in baseline knowledge before the intervention — a narrower finding that bears on this claim
+- [No statistically significant difference in final skill operation scores between the PDCA-CBL group and the traditional-teaching group](pdca-cbl-no-skill-operation-difference-exit-exam.md) — related

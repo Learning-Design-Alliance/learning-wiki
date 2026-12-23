@@ -60,3 +60,4 @@ The review reports this second-hand from Son's (2024) synthesis, attributing the
 - [Local Physics Alliances are valued by members but have not realized their potential to improve teaching practice](lpas-valued-but-limited-purpose.md) — related
 - [Most reviewed AI learning tools fall within the SAMR model's Modification and Redefinition levels, reshaping instructional practices and learner experiences](ai-lts-samr-modification-redefinition.md) — reports the opposite
 - [AI intervention effectiveness does not differ significantly between SAMR Substitution and Augmentation levels, and no included study applied AI at the Modification or Redefinition levels](samr-level-no-effect-difference-ai-preservice.md) — related
+- [Teachers still mostly opposed AI replacing classroom instruction and textbooks after training, but less than before, while agreement that AI requires careful use stayed near ceiling](opposition-to-ai-replacing-human-educators-stable.md) — related

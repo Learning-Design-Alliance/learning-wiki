@@ -47,7 +47,7 @@ Descriptive statistics from Table 1 of the pretest-posttest-delayed posttest stu
 ## Related Claims
 - [No significant difference between the Clicker and Non-Clicker groups on the immediate posttest](clickers-no-significant-posttest-group-difference.md) — related
 - [Students answering both clicker votes correctly score significantly higher on isomorphic exam questions than all other vote patterns](correct-correct-clicker-pattern-higher-exam-performance.md) — related
-- [Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
+- [Students who voted on a clicker question scored higher on the related exam question than absent students overall; by quartile, only voting correctly twice went with a significant advantage, and not in the lowest quartile](any-clicker-pattern-beats-absence-except-lowest-quartile.md) — related
 - [Both Grade 8 groups improved in L2 vocabulary knowledge over time, with no significant time-by-group interaction favoring clickers](clickers-no-significant-time-group-interaction-l2-vocabulary.md) — related
 - [Peer Discussion Improves Conceptual Understanding](peer-discussion-improves-conceptual-understanding.md) — related
 - [Clicker vote patterns show no significant effect on homework explanation quality, though correct-correct students tended to explain best](clicker-vote-patterns-null-on-homework-explanations.md) — related

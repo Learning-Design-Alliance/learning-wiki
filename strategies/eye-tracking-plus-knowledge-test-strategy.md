@@ -48,7 +48,8 @@ The article demonstrates and recommends a concrete evaluation recipe: expose par
 - [Upper quadrants of the graphical intervention attracted significantly longer fixation than lower quadrants, with the bottom text block among the least-fixated areas](../claims/upper-quadrants-longer-fixation-than-lower.md) [+W]
 
 ## Related Strategies
-- 
+
+- [Verify gaze mapping and AOI geometry prospectively and measure comprehension or recall alongside visual attention in future waiting-area display studies](verify-mapping-and-add-comprehension-measures-strategy.md)
 
 ## Examples
 -

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit
-description: Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit
+title: "Students who voted on a clicker question scored higher on the related exam question than absent students overall; by quartile, only voting correctly twice went with a significant advantage, and not in the lowest quartile"
+description: "Students who voted on a clicker question scored higher on the related exam question than absent students overall; by quartile, only voting correctly twice went with a significant advantage, and not in the lowest quartile"
 id: any-clicker-pattern-beats-absence-except-lowest-quartile
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2022
-source_checked: 2026-12-05
+source_checked: 2026-12-23
 sources:
   - id: dana-l-kirkwood-watts-2022
     resource: "https://doi.org/10.1128/jmbe.00038-22"
@@ -29,15 +29,15 @@ sources:
     rigour: 2
 ---
 
-# Any clicker participation outperforms absence on exam questions, but the lowest quartile sees no significant benefit
+# Students who voted on a clicker question scored higher on the related exam question than absent students overall; by quartile, only voting correctly twice went with a significant advantage, and not in the lowest quartile
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q3`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Students with any clicker vote pattern scored significantly higher on exam questions than absent students, with correct-correct students scoring highest. [→ Dana L. Kirkwood-Watts 2022](#dana-l-kirkwood-watts-2022)
-`q3 i?` Compared to being absent, the lowest quartile saw no significant benefit of either answering correctly on both votes or having any other clicker pattern. [→ Dana L. Kirkwood-Watts 2022 (2)](#dana-l-kirkwood-watts-2022-2)
+`q3 i?` Compared to being absent, the lowest quartile saw no significant benefit of either answering correctly on both votes or having any other clicker pattern. In the top three quartiles, two correct votes went with higher scores (significant for Q2 and Q4), but any other pattern was not significantly better than absence. [→ Dana L. Kirkwood-Watts 2022 (2)](#dana-l-kirkwood-watts-2022-2)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Dana L. Kirkwood-Watts, Emily K. Bremers, Emily A. Robinson, Kathleen R. Brazeal
 
 `q3 · i?` · `associational · r2`
 
-Exploratory quartile analysis of the same comparison; the lowest-quartile students showed no significant exam benefit from any clicker pattern relative to absence, while the top three quartiles showed apparent correct-correct benefits reaching significance for Q2 and Q4.
+Exploratory quartile analysis of the same comparison; the lowest-quartile students showed no significant exam benefit from any clicker pattern relative to absence, while the top three quartiles showed apparent correct-correct benefits reaching significance for Q2 and Q4, and no significant difference between any other pattern and absence. These are associations: attendance and voting were not assigned.
 
 > "Compared to being absent, the lowest quartile saw no signiﬁcant beneﬁts of either answering correctly on both votes or having any other clicker pattern."
 

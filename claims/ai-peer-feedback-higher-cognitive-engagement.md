@@ -65,3 +65,5 @@ One-way ANCOVA on posttest cognitive engagement with pretest covariate in the qu
 - [Use of AI-empowered educational applications significantly raises EFL learners' overall classroom engagement after controlling for pretest scores](ai-apps-multivariate-engagement-effect.md) — related
 - [AI-integrated instruction yields moderate-to-large gains in undergraduate EAP students’ metacognitive strategy use compared with conventional instruction](ai-integrated-instruction-metacognitive-strategy-gains.md) — related
 - [The experimental group showed significant group effects on emotional, behavioral, and cognitive learning engagement](ai-simulation-higher-learning-engagement.md) — related
+- [AI-enhanced instruction raised learners' self-reported engagement with a large effect](ai-instruction-raises-engagement.md) — related
+- [Assignment to a virtual simulation platform is associated with a 6.96-point higher adjusted composite entrepreneurial learning score than conventional training in a classroom-level quasi-experiment](virtual-simulation-platform-composite-learning-gain.md) — related

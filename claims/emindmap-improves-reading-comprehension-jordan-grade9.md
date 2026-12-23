@@ -81,3 +81,4 @@ Quasi-experimental study of two ninth-grade sections (30 students each) in two I
 - [One semester of human-computer interaction English teaching improved overall class performance, with significant gains among low-scoring students but no significant improvement for high-scoring students](hci-english-teaching-improved-overall-performance.md) — related
 - [Blended learning produced significantly higher EFL reading comprehension post-test scores than traditional face-to-face teaching among Libyan grade-nine students](blended-learning-improves-efl-reading-comprehension-posttest-libya.md) — related
 - [Google Translate-supported instruction improves Thai EFL Grade 10 students' English reading fluency more than traditional instruction](google-translate-improves-efl-reading-fluency.md) — related
+- [A significant difference favoring the mind-mapping group already emerged at the Week 3 mid-test](mind-mapping-mid-test-significant-week3.md) — related

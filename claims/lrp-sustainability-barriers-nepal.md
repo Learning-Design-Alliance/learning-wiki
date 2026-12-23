@@ -71,3 +71,4 @@ A staff nurse interviewee stated: "The English materials were sometimes difficul
 - [Faculty and students report that inadequate physical facilities and restricted human resources limit clinical learning in Iranian teaching hospitals.](limited-resources-clinical-education-iran.md) — related
 - [Midwifery faculty shortage and heavy workload hindered skills teaching, student supervision and mentoring](midwifery-faculty-shortage-workload-barrier.md) — related
 - [Workforce shortages and heavy workloads confound supervisors' judgements of nurses' competency](workload-confounds-competency-judgement.md) — related
+- [Participants reported that heavy clinical workloads, limited convenience, and static materials are barriers in the existing CPD system and expressed demand for technology-enabled online learning](cpd-barriers-demand-for-technology-enabled-learning.md) — related

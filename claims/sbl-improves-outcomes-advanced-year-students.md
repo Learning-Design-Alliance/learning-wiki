@@ -56,3 +56,4 @@ Stratified analysis of fourth-year students (n = 120 pre, n = 113 post) using Ma
 - [After the online course, learning no longer differed between early-year and late-year nursing students](bls-online-learning-no-year-group-difference.md) — related
 - [The intervention significantly increased both engagement dimensions (vigor and dedication) only in the intervened group](cbt-intervention-increases-engagement-vigor-dedication.md) — related
 - [Multimodal AI-supported simulation produced higher baseline-adjusted postintervention self-reported empathy than conventional role-play in undergraduate nursing students](ai-simulation-higher-empathy-nursing-students.md) — related
+- [Differences in self-perceived competency before and after the programme varied by academic year: mainly physiotherapy-specific in first and second year, broader and including transversal competencies in third year](physiotherapy-olympic-games-year-level-pattern.md) — related

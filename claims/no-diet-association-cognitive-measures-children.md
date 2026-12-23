@@ -50,3 +50,4 @@ Poisson regression (Digit Span) and linear regression (Stroop ratio) on the FLEX
 ## Related Claims
 - [Greater intake of less healthful food groups (sweet snacks, salty snacks, sugar-sweetened beverages) is associated with lower math and English standardized test scores in lower-income schoolchildren](less-healthful-food-groups-lower-mcas-scores.md) — related
 - [No effects of combined breakfast and exercise on working memory (Digit-Span) or oral word fluency](no-effect-digit-span-oral-word-fluency.md) — related
+- [No adjusted between-group differences were observed for Lawton-Brody, Digit Span, TMT-A or SDMT, and the TMT-B time difference did not survive Holm adjustment](xr-no-differences-secondary-outcomes-tmtb-nonsignificant.md) — related

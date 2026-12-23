@@ -54,3 +54,4 @@ Robustness analyses of the SPLASHY panel model (550 children): "nei ther age gro
 - [Physical activity is not a longitudinal determinant of motor competence in preschoolers, nor motor competence of physical activity (negligible cross-lagged effects)](null-cross-lagged-mc-pa-preschoolers.md) — related
 - [Preschoolers receiving the All 4 Kids© intervention improved more in the 12-skill composite than children receiving usual physical activity programming](all4kids-12skills-intervention-beats-comparison.md) — related
 - [Motor competence shows an inverse association with weight status, emerging at preschool age, with MC both precursor and consequence of weight status](mc-inverse-association-weight-status.md) — related
+- [Weekly physical education time showed no association with primary children's basic motor competencies after accounting for individual factors](weekly-pe-time-no-association-motor-competencies.md) — related

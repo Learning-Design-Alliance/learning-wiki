@@ -97,3 +97,4 @@ One-way repeated-measures ANOVA on experiment-1's pre-test, post-test and retent
 - [Knowledge scores differ significantly across the four testing rounds over time](time-trend-knowledge-scores-testing-rounds.md) — related
 - [Online active learning techniques produced a statistically significant main effect on cognitive achievement in an online physical education methods e-course](online-active-learning-cognitive-achievement-effect.md) — related
 - [Within the experimental group, physics scores rose from pretest to posttest, with a statistically significant change and a large effect; within the control group, the change was not statistically significant](within-group-prepost-physics-gains-mixed.md) — related
+- [A proportional-odds model of the group × time interaction showed a significantly larger pretest-to-posttest shift toward higher outcome levels in the experimental group across all three outcomes](it-alem-group-time-interaction-ordinal-model.md) — related

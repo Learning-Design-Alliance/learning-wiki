@@ -47,6 +47,7 @@ Because the case study showed that a bijective relation between eye movements an
 - [Envisioned subdomain-specific interpretation tool that semi-automates ET data interpretation by sequencing data and highlighting alternative interpretations](et-interpretation-tool-vision.md)
 - [Use eye tracking as an objective process measure in video-based learning research, and extend bibliometric mapping to other databases and domains](eye-tracking-vbl-future-research-strategy.md)
 - [Triangulate teacher gaze data with gaze replays, interviews and questionnaires](teacher-gaze-data-triangulation.md)
+- [Verify gaze mapping and AOI geometry prospectively and measure comprehension or recall alongside visual attention in future waiting-area display studies](verify-mapping-and-add-comprehension-measures-strategy.md)
 
 ## Examples
 -

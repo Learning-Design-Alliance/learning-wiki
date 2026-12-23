@@ -9,7 +9,7 @@ generated:
   at: 2026-09-26
 evidence_strength: mixed
 newest_evidence: 2018
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: chorianopoulos-2018
     resource: "https://doi.org/10.19173/irrodl.v19i1.2920"
@@ -41,7 +41,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · review `r2` · `q2`
-> **Currency** · newest study 2018 · checked against its sources 2026-12-04 (automated, 3 of 3 entries) · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 3 of 3 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 7 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
@@ -125,3 +125,5 @@ Narrative review attributing to Li, Kizilcec, Bailenson, and Ju (2016) an examin
 - [The majority of students prefer instructor-only videos over instructor–tutee videos](students-prefer-instructor-only-videos.md) — related
 - [Undergraduate students receiving video-feedback with audible or visible instructor presence outperformed those receiving written feedback on course achievement, with no significant difference between the two video formats](video-feedback-outperforms-written-academic-achievement.md) — related
 - [Participants who saw the instructor reported strongly positive affective responses, with 87% rating instructor presence as helpful, useful, or engaging](instructor-presence-positive-affective-response.md) — related
+- [With a social communication style, a humanoid virtual teacher was rated higher for learning satisfaction than a cartoon one; with a task-oriented style the two did not differ significantly](humanoid-social-communication-satisfaction-advantage.md) — related
+- [Perceived social presence statistically accounted for the higher satisfaction with a humanoid virtual teacher when it used a social style, but not a task-oriented one](social-presence-mediation-fidelity-communication-satisfaction.md) — a narrower finding that bears on this claim

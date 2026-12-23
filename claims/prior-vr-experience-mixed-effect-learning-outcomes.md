@@ -67,3 +67,4 @@ The article's summary of its own findings states VR experience significantly imp
 - [Age positively predicts learning outcomes in VR-enhanced engineering education, with older students reaching higher outcomes](age-predicts-learning-outcomes-vr-engineering.md) — related
 - [Combined VR experience and sustainability attitudes account for 45% of variation in learning outcomes in the multilevel model](mlm-combined-effects-45-percent-variance.md) — related
 - [Positive sustainability attitudes are associated with higher learning outcomes and post-test scores in VR-based engineering education](sustainability-attitudes-associated-learning-outcomes.md) — related
+- [Students without prior on-site GMP experience reported substantially enhanced understanding more often than experienced students](novice-students-benefited-most-from-virtual-trip.md) — related

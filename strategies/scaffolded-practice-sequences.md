@@ -86,6 +86,7 @@ Sequenced practice with fading outperforms both unsupported practice and practic
 - [Scaffold reflection prompts in assessment tasks early, then remove the scaffolding to promote autonomy](scaffold-reflection-prompts-assessment-tasks.md)
 - [Use worked cases, part task practice, hints and gradually increasing task complexity to prepare novices for open cases](scaffold-open-cases-worked-examples-hints.md)
 - [Gradually fade worked examples into question prompts in primary scientific argumentation instruction](fade-worked-examples-into-question-prompts.md)
+- [Teachers may incorporate scaffolding-based differentiated instruction in algebra through structured guidance, questioning, worked examples, collaborative learning, formative feedback, and differentiated tasks while gradually transferring responsibility](sbdi-implementation-strategy.md)
 
 ## Examples
 - **[4C/ID](../patterns/4cid-four-component-instructional-design.md)** — organizes whole learning tasks into task classes of increasing complexity with systematically fading support; the canonical design model for scaffolded sequences.

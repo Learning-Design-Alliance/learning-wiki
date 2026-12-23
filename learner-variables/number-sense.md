@@ -13,7 +13,7 @@ generated:
 # Number Sense
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 190 claims (126 show a difference, 39 mixed, 25 no difference) · 86 studies (37 causal, 37 associational, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 35 of 86 report an effect size · 180 claims rest on one study
+> **Evidence** · 195 claims (128 show a difference, 42 mixed, 25 no difference) · 89 studies (40 causal, 37 associational, 4 review, 2 quant-synthesis, 2 qualitative, 2 design, 2 theoretical), `q1`–`q4` · 35 of 89 report an effect size · 184 claims rest on one study
 
 ## Description
 Number sense is a learner's grasp of how large numbers are and how they relate to one another. It is measured with magnitude comparison (which of two numbers or dot arrays is larger), number line estimation (placing a number on a line with labelled ends) and similar tasks. These measures correlate with mathematics achievement and predict later mathematics learning, and they can be improved by instruction such as number board games and number line activities. It is a domain-specific part of [prior knowledge](prior-knowledge.md) in mathematics.
@@ -240,6 +240,11 @@ Number sense is a learner's grasp of how large numbers are and how they relate t
 - [Number sense scores among fourth-grade students with high initial number sense rose from pre-test to post-test after number talks, but the within-group change was not statistically significant](../claims/number-talks-null-effect-high-number-sense-students.md) [-W] — an instructional effect differs with it
 - [Number talks significantly improve fourth-grade students' number sense compared to standard instruction over a 10-week intervention](../claims/number-talks-improve-fourth-grade-number-sense.md) [+M] — measured as an outcome of the instruction studied
 - [Number sense scores rose significantly from pretest to posttest among fourth-grade students with low initial number sense in the experimental group (d = 0.59)](../claims/number-talks-improve-low-number-sense-students.md) [+M] — an instructional effect differs with it
+- [Number-line estimation training with trial-by-trial feedback reduces preschoolers' percentage of absolute error more than regular preschool instruction alone](../claims/number-line-training-reduces-pae-preschoolers.md) [+M] — measured as an outcome of the instruction studied
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](../claims/pae-reduction-experimental-only.md) [+M] — measured as an outcome of the instruction studied
+- [Number-sense gains during a co-developed self-regulated learning programme were not found in every school: near zero in two schools and 1.2 to 2.0 points on a 12-point test in the other three](../claims/no-overall-knowledge-progression-srl-material.md) [~M] — measured as an outcome of the instruction studied
+- [Number-sense progress during a self-regulated learning programme differed significantly between schools, with School E progressing more than Schools A and B and School D more than School B](../claims/school-differences-knowledge-progression-srl.md) [~M] — measured as an outcome of the instruction studied
+- [Post-hoc analyses suggest, but do not establish, that early nonsymbolic skill predicted later symbolic skill more strongly in number-line-trained preschoolers than in controls (interaction p = 0.090)](../claims/stronger-ans-sns-pathway-in-trained-group.md) [~M] — learners who differ on it differ in outcomes
 
 ## Related Learner Variables
 

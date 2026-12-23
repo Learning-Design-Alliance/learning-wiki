@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences
-description: Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences
+title: "Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences"
+description: "Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences"
 id: professional-experience-ai-perception-differences
 status: review
 generated:
@@ -9,32 +9,33 @@ generated:
   at: 2026-10-10
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 recheck_by: 2031
 sources:
-  - id: ciğercci-fm-and-uygun-n-2026
+  - id: ciğerci-fm-and-uygun-n-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1741116"
-    title: "Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
-    author: Ciğercci FM and Uygun N
+    title: "Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116"
+    author: Ciğerci FM and Uygun N
     q: 2
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Earlier and mid-career teachers report more positive AI perceptions than teachers with 21 or more years of experience, except in personal experiences
+# Teachers with 6–10 years of experience report more positive AI perceptions than teachers with 21 or more years, except in personal experiences
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2031: baselines and conditions change
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2031: baselines and conditions change
 
 ## Subclaims
-`q2 i?` Teachers with 6–10 years of experience reported more positive scores than teachers with 21 years or more on the overall score and several sub-dimensions, with no significant difference in the personal-experiences dimension. [→ Ciğercci FM and Uygun N 2026](#cigercci-fm-and-uygun-n-2026)
+`q2 i?` Teachers with 6–10 years of experience reported more positive scores than teachers with 21 years or more on the overall score and several sub-dimensions, with no significant difference in the personal-experiences dimension. [→ Ciğerci FM and Uygun N 2026](#cigerci-fm-and-uygun-n-2026)
 
 ## Evidence
 
-### Ciğercci FM and Uygun N 2026
+### Ciğerci FM and Uygun N 2026
 
-Ciğercci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
+Ciğerci FM and Uygun N (2026). Evaluation of primary school teachers' use and perceptions of artificial intelligence in primary school mathematics instruction: a mixed-methods study. Front. Psychol. 17:1741116. https://doi.org/10.3389/fpsyg.2026.1741116
 
 `q2 · i?` · `associational · r1`
 

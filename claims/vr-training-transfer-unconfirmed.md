@@ -59,3 +59,4 @@ The authors' own limitation statement: all outcome data came from standardized s
 - [No included neurosurgical study directly tested whether individual simulator scores predict subsequent independently assessed operative performance](no-direct-simulator-score-predictive-evidence.md) — related
 - [VR assessment predicts training transfer regardless of expertise level, though the expertise main effect itself was not significant](assessment-predicts-transfer-regardless-expertise.md) — related
 - [Healthcare studies show growing AR/VR applications in clinical visualization, medical education, and procedure support](arvr-healthcare-growing-applications.md) — related
+- [Procedural efficiency on untrained tasks moderates clinical performance in VR assessment: low standardized procedural time predicts higher performance](untrained-task-efficiency-moderates-vr-performance.md) — related

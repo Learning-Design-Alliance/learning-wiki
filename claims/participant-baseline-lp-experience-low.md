@@ -53,3 +53,4 @@ Baseline characteristics reported in the Results section: 25/40 (62.5%) had no p
 - [Simulation-trained students performed lumbar punctures faster than bedside-trained students, though the difference was not statistically significant](ar-simulation-shorter-procedure-duration.md) — related
 - [No statistically significant difference in procedural performance between VR and slideshow lecture groups](vr-slideshow-similar-procedural-performance-usg-lp.md) — related
 - [Complication rates were low and comparable between simulation-trained and conventionally trained students](lp-complications-comparable-simulation.md) — related
+- [An AR lumbar puncture simulator was rated higher than a mannequin simulator on face validity and perceived educational value, but not on usability or overall satisfaction](ar-lp-simulator-higher-fv-pev-not-usability.md) — related

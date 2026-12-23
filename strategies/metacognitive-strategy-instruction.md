@@ -71,6 +71,7 @@ Strategy instruction produces reliable but moderate gains, strongest when instru
 - [Use co-regulated learning prompts and multimodal scaffolds to explicitly teach monitoring strategies](co-regulation-prompts-monitoring-strategies.md)
 - [Teach critical thinking strategies explicitly, within subject matter, with staged practice and fading cues](explicit-contextualized-critical-thinking-strategy-teaching.md)
 - [Train meta-cognitive awareness through activities such as reciprocal teaching to facilitate transfer](metacognitive-awareness-training-for-transfer.md)
+- [Model metacognitive thinking explicitly in chemistry teaching through think-aloud modelling, reflective journals, self-questioning, concept mapping, and retrieval practice](explicit-metacognition-strategies-chemistry.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md)** ([Palincsar & Brown, 1984](https://doi.org/10.1207/s1532690xci0102_1)) — small-group reading instruction cycling through predicting, questioning, clarifying, and summarizing, with teacher modeling fading to student leadership.

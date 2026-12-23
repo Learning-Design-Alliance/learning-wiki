@@ -9,10 +9,11 @@ generated:
   at: 2026-09-26
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-23
 sources:
   - id: pollard-2025
     resource: "https://doi.org/10.24059/olj.v29i3.4555"
-    title: "Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–253. https://doi.org/10.24059/olj.v29i3.4555"
+    title: "Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555"
     author: "Pollard, V., Armatas, C., & Pepe, A."
     q: 2
     i: "?"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` The audit found an uneven distribution of ICAP modes across the eight units, with some units Interactive and some entirely Passive. [→ Pollard 2025](#pollard-2025)
@@ -33,7 +34,7 @@ sources:
 
 ### Pollard 2025
 
-Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–253. https://doi.org/10.24059/olj.v29i3.4555
+Pollard, V., Armatas, C., & Pepe, A. (2025). Feedback is integral: Using a revised ICAP Framework to achieve active learning in an asynchronous online course. Online Learning, 29(3), 236–254. https://doi.org/10.24059/olj.v29i3.4555
 
 `q2 · i?` · `design · r2`
 

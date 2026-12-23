@@ -79,3 +79,4 @@ Omnibus ANOVA on overestimation (perceived minus achieved) was significant with 
 - [Students consistently overestimated how much they learned with answer-revealing images](overestimating-learning-with-answer-revealing-images.md) — related
 - [Students in all conditions significantly overestimated their current understanding after the learning activity](all-conditions-overestimated-comprehension.md) — related
 - [Students overestimate their skill performance under both feedback types, with significantly greater overestimation under positive feedback.](self-assessment-overestimation-both-feedback-types.md) — related
+- [AI-supported and non-AI-supported conditions did not differ significantly in predicted performance, confidence in performance, or confidence in understanding](no-condition-difference-predictions-confidence.md) — related

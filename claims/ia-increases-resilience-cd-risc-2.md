@@ -48,3 +48,4 @@ Study 2 repeated-measures ANOVA on the CD-RISC-2 resilience measure. The IA grou
 - [IA reduces anxiety symptoms in middle school students (GAD-2) relative to controls](ia-reduces-middle-school-anxiety-gad2.md) — related
 - [Gender, age, and time showed no significant main effects on resilience scores in the mentoring trial](no-gender-age-time-main-effect-resilience.md) — related
 - [Pre-to-post improvements over time were significant for all measures except the Stroop Test, and perceived stress decreased over time](active-breaks-time-effects-all-variables.md) — related
+- [An 8-week mindfulness training program is associated with large improvements in total psychological resilience in adolescent athletes, while the control group shows no significant changes](mindfulness-training-large-resilience-gains-adolescent-athletes.md) — related

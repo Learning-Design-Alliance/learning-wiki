@@ -54,3 +54,4 @@ Authors' findings-and-conclusion section following the ANOVA results; it states 
 - [The article concludes that computer-assisted education produced more permanent and more associable learning of seasons concepts than traditional teaching methods](cae-permanent-associable-learning-seasons.md) — a narrower finding that bears on this claim
 - Teachers reported high student motivation and self-directed learning when teaching through ICT tools — related
 - [The reviewed studies conclude that the quantum learning model increases academic achievement, ensures meaningful learning, and increases permanence in learning.](qlm-positive-effect-academic-achievement.md) — related
+- [Grade 9 students in government schools using the embodied–digital astronomy module showed significantly larger pre-to-post gains in astronomy content knowledge than students taught by chalk-and-talk](intervention-schools-larger-gains-embodied-digital-astronomy.md) — related

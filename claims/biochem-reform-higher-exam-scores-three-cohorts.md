@@ -91,3 +91,4 @@ Xu Shuzi, Chen Yiyang, and Wu Juanjuan. (2025). Practical Exploration of Medical
 - [Engineering students under an intensive learning model achieved significantly higher final grades in mathematics courses than students under the traditional parallel-course model](intensive-model-higher-final-grades.md) — related
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
 - Interrupted time series showed a large instantaneous level shift in competency performance at the 2022 reform breakpoint, treated as descriptive rather than causal evidence — related
+- [Overall course scores, which include process components, were higher in the reformed cohort](smart-reform-higher-overall-course-score.md) — related

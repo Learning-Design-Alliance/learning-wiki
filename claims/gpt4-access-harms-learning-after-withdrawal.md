@@ -49,7 +49,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · 2 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

@@ -53,3 +53,4 @@ Pilot study with 32 IT undergraduate participants who completed the skeleton tas
 - [Stereoscopic 3D lecture was statistically non-inferior to 2D lecture on knowledge and rated better on spatial understanding and enjoyment (Kockro et al.)](kockro-3d-lecture-noninferior-rated-better.md) — related
 - [AR and 2D methods boosted knowledge similarly, but the 3D AR method drew greater satisfaction and student preference (Lopez et al.)](lopez-ar-similar-knowledge-higher-satisfaction.md) — related
 - [Real-world learning yielded lower placement error than HMD learning, which in turn yielded lower error than desktop learning](real-world-hmd-desktop-placement-error-ordering.md) — related
+- [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — reports the opposite

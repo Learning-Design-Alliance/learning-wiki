@@ -232,6 +232,7 @@ Observed practice, student achievement, teacher satisfaction and maintenance aft
 - [Three-stage 50-hour professional development program preparing teachers to plan, implement, and reflect on STEM activities](../strategies/three-stage-stem-teacher-pd-strategy.md)
 - [Two-hour facilitated peer support session scheduled mid-way through team teaching](../strategies/mid-way-facilitated-team-teaching-support-session.md)
 - [Plan in-service professional development with distributed multiple learning opportunities and ongoing supports rather than one or a few sessions](../strategies/pd-distributed-learning-opportunities-strategy.md)
+- [Extend professional development with structural follow-up: coaching, peer-learning groups, experiential learning, longer duration, and institutional embedding](../strategies/structural-follow-up-for-lasting-pdp-impact.md)
 
 ## Key Sources
 - Ferraro, Joan M. (2000). Reflective Practice and Professional Development. ERIC Digest. https://eric.ed.gov/?id=ED449120

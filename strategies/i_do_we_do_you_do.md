@@ -70,6 +70,7 @@ The sequence embodies [Scaffolding](../principles/scaffolding.md) and [Fading](.
 - [Balance structure and open-endedness by scaffolding agency with modeling, coaching, and fading support](scaffold-agency-modeling-coaching-fading.md)
 - [Use less-structured, multi-part problems with scaffolding that is gradually faded, plus grade incentives, to develop expert-like problem solving](less-structured-problems-scaffolding-fading-strategy.md)
 - [Present worked examples to novices and gradually fade them out as knowledge increases](fade-worked-examples-with-increasing-expertise.md)
+- [Teachers may incorporate scaffolding-based differentiated instruction in algebra through structured guidance, questioning, worked examples, collaborative learning, formative feedback, and differentiated tasks while gradually transferring responsibility](sbdi-implementation-strategy.md)
 
 ## Patterns That Use This Strategy
 - [Direct Instruction](../patterns/direct-instruction.md) — the modeled–guided–independent practice arc is its central structure

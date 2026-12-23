@@ -48,6 +48,7 @@ Form-focused pronunciation teaching directly explains the articulatory and acous
 - [Plan systematic voiced/voiceless instruction: embedded mini-lessons, functional-load-sequenced curricula, and teacher training in pronunciation pedagogy](systematic-voicing-instruction-curriculum-teacher-training.md)
 - [Address Mother Tongue Interference](address_mother_tongue_interference.md)
 - [Use acoustically expanded and amplified speech stimuli in auditory training to make voiceless/voiced contrasts perceptible](acoustic-expansion-speech-training-strategy.md)
+- [Align every game mechanic with a specific phonetic contrast and pair digital response cycles with explicit contrastive explanation, error-focused reteaching, and offline contingencies](align-game-mechanics-with-phonetic-contrasts-strategy.md)
 
 ## Examples
 -

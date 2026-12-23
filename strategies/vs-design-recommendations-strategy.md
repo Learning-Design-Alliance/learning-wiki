@@ -96,6 +96,7 @@ The review's forward-looking recommendations for VS teaching design: future devi
 - [Design VR nursing education for inclusivity, shorter sessions, and device-specific tradeoffs, with international collaboration for standardization](vr-nursing-design-recommendations-inclusivity-collaboration.md)
 - [Train practising speech therapists in VR use, progress-tracking tools, and specified timing and frequency of VR in therapy](vr-slt-therapist-training-strategy.md)
 - [Use immersive interactive VR with real-time translation as a gateway to offline heritage engagement](vr-gateway-strategy-for-heritage-engagement.md)
+- [Improvement set for immersive evacuation-training systems: simpler interactions, navigation support, onboarding, and reduced simulation effects](immersive-evacuation-improvement-set.md)
 
 ## Examples
 -

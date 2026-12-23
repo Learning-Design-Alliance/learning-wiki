@@ -59,3 +59,4 @@ Time-trend estimates from the same linear mixed-effects models; interest was the
 - [Self-reported understanding of astronomy content shows a positive trend across all three cohorts, while interest gains are more varied but positive in each cycle](sattaa-interest-understanding-trends.md) — reports the opposite
 - [Students' physics interest and general science interest both decrease significantly over a semester of Modeling Instruction](mi-course-interest-decreases.md) — a narrower finding that bears on this claim
 - [Self-rated agreement with CodeTutor's comprehension declined significantly over the semester, with a weakly significant decline in preference for it as a TA replacement, in a single-group pre-post study with no comparison group](codetutor-attitudes-decline-over-time.md) — related
+- [Time predicted negative trends of course rating and social relatedness over the semester.](time-negative-trends-course-rating-social-relatedness.md) — related

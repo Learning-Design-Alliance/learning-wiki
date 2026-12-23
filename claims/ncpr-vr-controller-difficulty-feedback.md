@@ -49,3 +49,4 @@ Qualitative free-text feedback from the custom questionnaire in the feasibility 
 - [VR/AR implementation challenges fall on three fronts: learner distraction and discomfort, teacher classroom-management and design burdens, and school cost and infrastructure limits](vr-ar-challenges-learners-teachers-schools.md) — related
 - [Technical issues (login scanning, internet connectivity, projector setup, and glitches) frustrated students and created a significant barrier to playlist implementation](technical-issues-barrier-playlist-implementation.md) — related
 - [NCPR-VR showed moderate usability (median SUS 65.0) with midwives scoring lower than physicians and nurses](ncpr-vr-sus-moderate-usability.md) — related
+- [Trainers reported VR ALS training feasible: short setup, manageable supervision ratios, but frequent technical support needs](vr-als-training-trainer-reported-feasibility.md) — related

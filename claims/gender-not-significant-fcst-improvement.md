@@ -49,3 +49,4 @@ Regression models predicting FCST post-test score in the same 40-participant stu
 - [Gender and the gender × pre-test interaction significantly predicted ASVT post-test scores, with women improving more at low spatial skill levels](gender-interaction-asvt-women-greater-low-spatial-gains.md) — related
 - [Gender was not a determining factor in FACT efficacy, although only males showed a significant pre-to-post gain](gender-not-determining-factor-facts.md) — related
 - [A short PBL-VR training session significantly increased both apparel spatial visualization and fit correction skills](pbl-vr-improves-spatial-visualization-fit-correction.md) — related
+- [Students showed a large significant increase in correct visual diagnoses from the first to the second MC test, with no gender difference in gains](large-learning-gain-visual-diagnosis-mc-test.md) — related

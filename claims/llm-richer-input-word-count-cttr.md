@@ -68,3 +68,4 @@ Descriptive distributions of the same input measures reported in the results tex
 - Feature operationalization can reverse the direction of the relationship with essay score, as with document length and TTR variants — related
 - The most predictive linguistic features differ across datasets, overlapping only in lexical diversity measures — related
 - [Post-learning essays show no significant difference in text complexity or structural measures between LLM and search conditions](no-essay-text-difference-llm-search.md) — related
+- [GenAI support showed no significant differences from search-engine support in lexical diversity, sentence complexity, or sentence length](genai-lexical-diversity-complexity-no-difference.md) — related

@@ -72,3 +72,4 @@ GAM trend and STL seasonal-trend decomposition of each learner's 21-day series; 
 - [Cohort effects on activity emotions are minimal across fourteen years, with cohort accounting for only 0.2% to 1.2% of variance in mean emotion scores](cohort-effects-minimal-activity-emotions.md) — related
 - [Both lecture time and independent study time show a seven-day weekly rhythm, with lecture time peaking midweek and approaching zero on weekends](weekly-rhythm-study-time-spectral-analysis.md) — related
 - [Response boundary changes flexibly, with within-day decreases in most participants and primarily day-1-to-2 between-day decreases](response-boundary-flexible-within-between-day.md) — related
+- [Pilot skill development followed a non-linear, burst-like trajectory coinciding with affect-rich episodes, but alternative accounts remain unexcluded](burst-like-literacy-emergence-descriptive.md) — related

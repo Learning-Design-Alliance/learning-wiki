@@ -52,3 +52,4 @@ Study 2, a new sample of 60 last-year medical students with sex-stratified rando
 - [Groups that initiated collaboration early, coordinated before problem-solving, and interacted continuously tended to achieve equal participation and higher satisfaction](early-coordination-continuous-interaction-equal-participation.md) — related
 - [An instructional video as a stand-alone first exposure yields higher practical skill scores than unsupervised self-study in last-year medical students](instructional-video-standalone-beats-self-study-first-exposure.md) — related
 - [Both discovery-then-instruction and instruction-then-discovery sequences improve otoscopy knowledge with no significant difference between groups](otoscopy-simulator-sequence-no-knowledge-difference.md) — related
+- [The Text-to-Image sequence achieves higher baseline-adjusted immediate post-task knowledge scores than alternative sequences](text-to-image-higher-immediate-knowledge.md) — related

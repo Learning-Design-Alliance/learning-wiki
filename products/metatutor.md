@@ -30,7 +30,7 @@ MetaTutor is a hypermedia-based intelligent tutoring system developed by educati
 ### Claims
 - [More fixations on the learning content after an add-subgoal prompt are associated with higher learning gains, suggesting complying with that prompt may not be effective](../claims/add-subgoal-prompt-compliance-may-not-help-learning.md) [~W]
 - [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-diagram prompts shows no significant effect on learning gains](../claims/no-learning-effect-for-four-explicit-srl-prompts.md) [-M]
-- [No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts relates to learning gains](../claims/no-learning-effect-for-metacognitive-monitoring-prompts.md) [-W]
+- [In a 16-student analysis, no behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts was significantly related to learning gains](../claims/no-learning-effect-for-metacognitive-monitoring-prompts.md) [-W]
 - [Higher compliance with MetaTutor's review-notes prompt is associated with larger proportional learning gains](../claims/review-notes-compliance-predicts-learning-gains.md) [+M]
 - [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proportional learning gains](../claims/revise-summary-compliance-predicts-learning-gains.md) [+M]
 - [Higher compliance with MetaTutor's suggest-subgoal prompt is associated with larger proportional learning gains](../claims/suggest-subgoal-compliance-predicts-learning-gains.md) [+M]
@@ -71,7 +71,7 @@ MetaTutor is "a hypermedia -based ITS  containing multiple pages of content abou
 
 - [More fixations on the learning content after an add-subgoal prompt are associated with higher learning gains, suggesting complying with that prompt may not be effective](../claims/add-subgoal-prompt-compliance-may-not-help-learning.md) [~W]
 - [Compliance with MetaTutor's summarize, stay-on-subgoal, move-to-next-subgoal, and open-diagram prompts shows no significant effect on learning gains](../claims/no-learning-effect-for-four-explicit-srl-prompts.md) [-M]
-- [No behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts relates to learning gains](../claims/no-learning-effect-for-metacognitive-monitoring-prompts.md) [-W]
+- [In a 16-student analysis, no behavioral measure of compliance with MetaTutor's stay-on-page and move-to-next-page prompts was significantly related to learning gains](../claims/no-learning-effect-for-metacognitive-monitoring-prompts.md) [-W]
 - [Higher compliance with MetaTutor's review-notes prompt is associated with larger proportional learning gains](../claims/review-notes-compliance-predicts-learning-gains.md) [+M]
 - [Higher compliance with MetaTutor's revise-summary prompt is associated with larger proportional learning gains](../claims/revise-summary-compliance-predicts-learning-gains.md) [+M]
 - [Higher compliance with MetaTutor's suggest-subgoal prompt is associated with larger proportional learning gains](../claims/suggest-subgoal-compliance-predicts-learning-gains.md) [+M]

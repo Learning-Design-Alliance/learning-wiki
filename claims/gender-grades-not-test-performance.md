@@ -65,3 +65,4 @@ Bivariate correlations in the descriptive analysis of the full sample showed gen
 - [Academic achievement correlates weakly with Flanker task performance, with somewhat stronger correlations among girls than boys](weak-correlations-achievement-flanker.md) — related
 - [At grades 4 and 5 girls perform better in reading and report stronger school belonging, while boys perform better in mathematics](gender-gaps-reading-math-belonging-grades-4-5.md) — related
 - [Boys and girls do not differ significantly in mathematics achievement](no-gender-difference-math-achievement.md) — related
+- [Girls reported using more of the taught self-regulated learning strategies in mathematics than boys, while knowledge progression showed no significant gender difference](girls-report-more-strategy-use-than-boys.md) — related

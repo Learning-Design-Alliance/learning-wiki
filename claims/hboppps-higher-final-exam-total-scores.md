@@ -56,3 +56,4 @@ A three-cohort comparison of final examination scores among 1576 clinical medici
 - Within the hybrid cohorts, the Class of 2020 achieved the highest total scores, which the authors link to iterative curriculum improvement under OBE — related
 - [OBE-based hybrid online-offline teaching produced higher total course scores than traditional face-to-face instruction in environmental health](obe-hybrid-higher-total-scores-environmental-health.md) — related
 - [Objective test scores were higher under hybrid teaching overall, but the highest objective score occurred in the Class of 2019 rather than the best-performing Class of 2020](objective-scores-mixed-pattern-hybrid.md) — related
+- [The cohort taught with a four-stage Kolb-BOPPPS laboratory model had a significantly lower failure rate on the final examination (15.5% vs. 55.0%) than the previous year's cohort, and more excellent grades (14.8% vs. 1.3%)](four-stage-model-grade-distribution-shift.md) — related

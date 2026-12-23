@@ -70,3 +70,4 @@ Psychometric analysis in Study 2, in which two postgraduate raters who received 
 - [Assessment of simulated endoscopy performance shows high inter-rater reliability for success classifications and time measures](high-inter-rater-reliability-endoscopy-assessment.md) — related
 - [TEAM inter-rater agreement point estimates were high but all 95% confidence intervals included zero, precluding firm reliability conclusions](team-icc-wide-confidence-intervals.md) — related
 - [Graduation-project rubric assessment mapped four dimensions onto key sustainability competencies and achieved excellent interrater reliability (ICC = 0.87), though reviewers could not be blinded to cohort](graduation-rubric-assessment-icc-0-87.md) — related
+- [CPS-OG shows excellent interrater reliability across both task domains](cps-og-excellent-interrater-reliability.md) — related

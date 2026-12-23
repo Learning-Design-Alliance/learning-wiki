@@ -56,3 +56,4 @@ Quasi-experimental single-group pre/post study with 36 university students; pair
 - [Collaborative learning improves knowledge gain and retention of concise cultural heritage content in an immersive VR Edu-Metaverse](collaboration-improves-concise-content-knowledge-in-edu-metaverse.md) — related
 - [Usability testing showed 80% knowledge accuracy, 100% module completion, and about 11.5 minutes mean lesson completion time](epst-knowledge-completion-efficiency.md) — related
 - [Media students' recalling of cultural content was significantly higher at post-test than pre-test after a metaverse-based learning experience, in a pre-test/post-test comparison](metaverse-recall-pre-post-improvement.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

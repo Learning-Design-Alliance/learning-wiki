@@ -51,3 +51,4 @@ Test-set evaluation of the action recognition network trained on 435 annotated r
 - [The skill assessment network distinguishing novice from expert surgeons reached only 56% test accuracy, failing to achieve useful performance](skill-assessment-network-56-percent-accuracy-failed.md) — related
 - This is the first end-to-end trained approach classifying open surgery skill directly from video without hand-crafted feature extraction — related
 - [Deep learning models classify open suturing videos into three skill levels with up to 75% accuracy and 72% F1, comparable to individual human raters](video-models-three-level-open-suturing-skill-classification.md) — related
+- [Temporal CNN-LSTM with HMM-Viterbi decoding plus EAR/MAR/PERCLOS features raises five-state affect classification Macro F1-Score to 91.2% from 71.4% for single-frame emotion recognition and cuts false alarms from 14.2 to 3.8 per hour](lstm-viterbi-affective-f1-improvement.md) — related

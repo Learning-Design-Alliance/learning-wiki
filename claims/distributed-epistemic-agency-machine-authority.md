@@ -76,3 +76,4 @@ Third macro-transformation reported in Section 4.3, drawing on distributed cogni
 - [Using GenAI as a dialogic agent in secondary school poetry tasks engendered critical thinking and creativity, with students verifying ChatGPT responses through follow-up research](dialogic-genai-engenders-critical-thinking.md) — related
 - [Increased AI support in creative tasks correlates with decreased human creative autonomy](ai-support-agency-tradeoff-creativity.md) — related
 - [JUTLP scholarship shifted from studying students as passive objects of research toward students as active, agentic participants, partners and leaders](jutlp-shift-passive-objects-to-agentic-partners.md) — related
+- [In reflection journals, design students described shifting from drafters to cultural curators and engaging closely with heritage sources under value-driven AI constraints, though some found the constraints fatiguing](algorithmic-friction-curator-shift-themes.md) — related

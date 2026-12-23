@@ -50,3 +50,4 @@ Intergroup Mann–Whitney comparisons in the quasi-experimental study: at post-t
 - [No significant difference in theoretical knowledge between mobile app and control groups](no-theoretical-knowledge-difference-mobile-app.md) — related
 - [The experimental group started with lower pre-test scores but achieved a higher average than the control group in the post-test](qmp-lower-pretest-higher-posttest-descriptive.md) — related
 - [Post-test graphic digital competence scores were higher in the experimental group than the control group, but the between-group difference was only marginally significant](cl-between-group-posttest-marginal.md) — reports the opposite
+- [Percentage-score gains did not differ significantly between the digital-practice group and the control group, with a descriptively larger but unreliable digital gain](digital-vs-control-gain-difference-nonsignificant.md) — related

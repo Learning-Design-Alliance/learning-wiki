@@ -48,3 +48,5 @@ Wilcoxon signed-ranks comparison of the experimental group's (n = 12) LDSS pre-t
 - [The experimental group's spelling scores showed no statistically significant change from post-test to the two-month follow-up](spelling-gains-maintained-followup.md) — related
 - [The LDSS two-factor model (visual and phonetic spelling) achieved acceptable fit and significant factor loadings, supporting the scale's reliability](ldss-two-factor-structure-validated.md) — related
 - [L2 reading speed (SLRT-I) and L2 spelling showed no improvement as a function of the intervention, and no group made significant gains in L2 spelling](l2-reading-speed-spelling-not-remediated.md) — related
+- [A 20-session structured remedial program produces larger English spelling gains than regular classroom instruction in Saudi primary students with learning disabilities (d = 1.92)](remedial-spelling-program-beats-regular-instruction-ld.md) — related
+- [Spelling scores after the remedial program were still at post-test level two months later in the experimental group, with no control-group follow-up](spelling-gains-maintained-two-month-follow-up.md) — related

@@ -93,3 +93,4 @@ RCT of 120 medical and nursing students comparing VR with live simulation, asses
 - [Recent representative primary studies report mixed VR learning outcomes: gains on some measures and non-significant results on others](recent-vr-studies-mixed-outcomes.md) — related
 - [Affective gains from VR-based emergency nursing training attenuate at follow-up, from three weeks to six months post-intervention](vr-affective-gain-attenuation-follow-up.md) — related
 - [Emergency nurses trained with VR simulation reported larger gains in air-to-ground patient handoff preparedness than nurses trained with a traditional drill, still larger at 8 weeks](vr-simulation-air-to-ground-handoff-preparedness.md) — related
+- [A three-day UDL professional development program was associated with a statistically significant decrease in educators' concerns about inclusive education from pre-measurement to six-month follow-up](udl-pdp-significant-decrease-concerns-follow-up.md) — related

@@ -223,7 +223,7 @@ def _own_article_lead(citation: str, lead: str, year: str | None = None) -> str 
         # an odd number of parts: some author has one name only ("Samo, Damianus D., Darhim,
         # Kartasasmita, Bana"), so the pairs cannot be read; the first part is still the first
         # surname, and the citation says how many authors there are
-        sur = [parts[0]] + [a.replace(".", " ").split()[-1] for a in authors[1:] if a.split()]
+        sur = [parts[0]] + [a.replace(".", " ").split()[-1] for a in authors[1:] if a.replace(".", " ").split()]
     words = (lead or "").replace(".", " ").split()
     if not sur or len(words) < 2:
         return None

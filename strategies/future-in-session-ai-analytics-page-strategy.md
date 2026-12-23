@@ -45,6 +45,7 @@ The authors' forward-looking recommendation is to continue designing interfaces 
 ## Related Strategies
 
 - [Design recommendations for tutor-authoring systems using interactive AI agents](atb-design-recommendations-interactive-agent-authoring.md)
+- [Follow a Lean UX redesign of an e-learning interface with work on component consistency, mobile responsiveness, feature clarity, and quantitative task-based testing](post-redesign-remaining-work-strategy.md)
 
 ## Examples
 -

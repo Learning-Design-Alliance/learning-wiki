@@ -58,3 +58,4 @@ One-way ANCOVA on SRL (seven-item scale) with pretest as covariate in the quasi-
 - [Post-test SRL scores do not differ significantly between intervention and control groups](srl-posttest-no-group-difference.md) — related
 - [Self-directed GenAI use does not significantly differ from traditional instruction on posttest GenAI literacy](self-directed-genai-no-literacy-gain.md) — related
 - [Teacher-guided GenAI use yields higher adjusted posttest GenAI literacy than both self-directed GenAI use and traditional instruction](teacher-guided-genai-higher-literacy.md) — related
+- [GenAI scaffolding shows advantages over traditional static scaffolding in learning outcomes and self-regulated learning behaviors (reported by Gong et al., 2026)](gong-2026-genai-scaffolding-advantages-over-static.md) — reports the opposite

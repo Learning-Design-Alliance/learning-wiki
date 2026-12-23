@@ -76,3 +76,4 @@ The report attributes to cited research (Fan et al., 2024; Gerlich, 2025; Kosmyn
 - [Deployed LLM-based systems risk overreliance because users may anthropomorphize conversational agents](anthropomorphization-overreliance-deployed-llms.md) — related
 - [Previously identified metacognitive difficulties persist among novices using GenAI tools and can be compounded by them](genai-compounds-existing-metacognitive-difficulties.md) — related
 - [Struggling students expressed cognitive dissonance, overestimated their performance, and finished with an illusion of competence](genai-illusion-of-competence.md) — related
+- [GBL shows a moderate-to-large effect on cognitive outcomes (g = 0.67) but no significant improvement in metacognitive outcomes (reported by Barz et al., 2024)](barz-2024-gbl-cognitive-g-0-67-no-metacognitive-gain.md) — related

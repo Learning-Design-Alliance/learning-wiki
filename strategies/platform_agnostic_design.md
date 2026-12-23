@@ -69,6 +69,7 @@ Platform dependence adds extraneous load and friction that is unrelated to learn
 - [Local deployment via PyPI installation or flash-drive distribution for regions with limited internet](local-deployment-flash-drive-pypi-distribution.md)
 - [Minimize platform-specific friction in workshop exercise materials](wac-content-design-guidelines-strategy.md)
 - [Deliver outreach data-analysis activities through the browser to remove installation barriers](browser-based-no-install-outreach-strategy.md)
+- [Adopt responsive design frameworks, Progressive Web Apps, and mobile-first design to raise mobile task success on OER platforms](responsive-design-pwa-oer-mobile-optimization-strategy.md)
 
 ## Examples
 - **Open textbook platforms such as [OpenStax](https://openstax.org)** — textbooks readable as web pages, downloadable PDFs, and e-book formats on any device, with no account or specific software required.

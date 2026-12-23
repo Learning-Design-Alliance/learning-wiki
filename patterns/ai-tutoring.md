@@ -14,7 +14,7 @@ grain_size: course
 # AI Tutoring
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 466 claims (213 for, 196 mixed, 57 against) · 322 studies (136 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 70 of 322 report an effect size · 449 claims rest on one study
+> **Evidence** · 468 claims (215 for, 196 mixed, 57 against) · 323 studies (137 causal, 60 review, 43 design, 28 theoretical, 22 quant-synthesis, 17 associational, 16 qualitative), `q1`–`q4` · 71 of 323 report an effect size · 451 claims rest on one study
 
 ## Description and scope
 
@@ -346,6 +346,8 @@ Claims linked to this pattern that the model above does not use. All were read a
 - [Three elementary teachers rated the design principles maximally usable for lesson planning](../claims/usability-evaluation-teachers-rated-principles-helpful.md) [+W] — attached 2026-12-23 from Jihee Han et al. (2024), which proposed "Ten-principle design framework for elementary English speaking lessons using AI chatbots".
 - [A step-by-step chatbot-practice method outperformed traditional instruction on seven of ten foreign language speech skills](../claims/chatbot-practice-improves-seven-speech-skills.md) [+W] — attached 2026-12-23 from Sysoyev et al. (2023), which proposed "Seven-stage method integrating chatbot practice with in-class analysis of dialogue transcripts"; tests this page's relationship.
 - [Decision-tree chatbot support produced no statistically significant improvement in Excel test performance compared with traditional instruction](../claims/decision-tree-chatbot-no-significant-achievement-gain.md) [~W] — attached 2026-12-23 from Smutny P et al. (2026), which proposed "Deploy educational chatbots strategically as supplementary support for factual course content rather than broad primary instruction"; tests this page's relationship.
+- [Access to a Socratic AI conversational agent was associated with higher self-reported behavioural, cognitive, agentic and emotional engagement over a semester among Chinese undergraduates](../claims/edubot-socratic-agent-higher-engagement-all-dimensions.md) [+M] — attached 2026-12-23 from Chen Y et al. (2026), which proposed "Design AI learning tools as pedagogical scaffolds that guide rather than provide answers, with priority on Socratic dialogue, clarification prompts and metacognitive questioning"; tests this page's relationship.
+- [Qualitative analysis identified three hypothesised mechanisms: a judgment-free interaction space, scaffolded persistence and temporal flexibility](../claims/edubot-three-hypothesised-mechanisms.md) [+W] — attached 2026-12-23 from Chen Y et al. (2026), which proposed "Design AI learning tools as pedagogical scaffolds that guide rather than provide answers, with priority on Socratic dialogue, clarification prompts and metacognitive questioning".
 
 ## Illustrative design instance and observation record
 

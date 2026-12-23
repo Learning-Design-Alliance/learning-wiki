@@ -123,7 +123,7 @@ sources:
 # Simulations & Immersive Virtual Environments
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 663 claims (432 for, 205 mixed, 26 against) · 433 studies (216 causal, 83 review, 46 design, 45 quant-synthesis, 27 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 78 of 433 report an effect size · 656 claims rest on one study
+> **Evidence** · 667 claims (435 for, 206 mixed, 26 against) · 436 studies (218 causal, 83 review, 46 design, 45 quant-synthesis, 28 qualitative, 12 theoretical, 4 associational), `q1`–`q4` · 78 of 436 report an effect size · 660 claims rest on one study
 
 ## Conditional relationship
 
@@ -661,6 +661,10 @@ Read against this model on 2026-10-15 and again on 2026-10-19; the claims below 
 - [Metaverse-based training produced significantly higher OSCE clinical competency scores than traditional training across emergency skill stations](../claims/metaverse-training-higher-osce-scores-than-traditional.md) [+W] — attached 2026-12-23 from SHAIKH et al. (2026), which proposed "Include immersive metaverse technologies in the academic toolset for clinical skills training".
 - [VR-supported physics laboratory instruction produced significantly higher conceptual comprehension than conventional laboratory instruction in secondary physics](../claims/vr-sims-higher-conceptual-comprehension-secondary-physics.md) [+W] — attached 2026-12-23 from Enǎchescu et al. (2026), which proposed "Integrate immersive VR as a pedagogical catalyst within reflective, teacher-mediated instructional design aligned with curricular goals"; tests this page's relationship.
 - [VR-supported physics instruction produced significantly higher learner motivation than conventional laboratory instruction](../claims/vr-instruction-higher-learner-motivation.md) [+W] — attached 2026-12-23 from Enǎchescu et al. (2026), which proposed "Integrate immersive VR as a pedagogical catalyst within reflective, teacher-mediated instructional design aligned with curricular goals".
+- [Dizziness during XR exposure was most frequent during therapist-guided 360° videos depicting movement through the environment](../claims/dizziness-most-frequent-360-movement-videos.md) [~W] — attached 2026-12-23 from Ferrer Costa J et al. (2026), which proposed "Select and adapt XR configurations according to immersion, interaction and task demands and participant capabilities rather than treating XR as a uniform intervention".
+- [After peer productivity scores were recalibrated closer to participants' own performance, simulation testers reported stronger motivation to compete](../claims/calibrated-peer-scores-required-for-motivating-comparison.md) [+W] — attached 2026-12-23 from Brini S et al. (2026), which proposed "Design nonimmersive simulations around calibrated social comparison, credible peer representation, and realistic task contingencies rather than technological immersion".
+- [Fifth-year medical students scored higher on an ultrasound knowledge post-test after three short simulation sessions than a waitlist group (3.27 versus 2.25 out of 10)](../claims/ultrasound-simulation-knowledge-gain-mandatory-curriculum.md) [+W] — attached 2026-12-23 from Tüscher L et al. (2026), which proposed "Integrate simulation-based ultrasound training as a complementary element within a broader, longitudinal ultrasound curriculum".
+- [Medical students who had simulation training rated their self-confidence in transvaginal sonography, fetometry, and breast sonography higher than a waitlist group did](../claims/ultrasound-simulation-self-confidence-increase.md) [+W] — attached 2026-12-23 from Tüscher L et al. (2026), which proposed "Integrate simulation-based ultrasound training as a complementary element within a broader, longitudinal ultrasound curriculum".
 
 ## Objective and learner-valued goal
 

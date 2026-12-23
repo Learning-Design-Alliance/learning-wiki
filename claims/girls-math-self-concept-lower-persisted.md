@@ -51,3 +51,4 @@ Gender effect from the final HLM with boys as reference category, controlling fo
 - [Girls exhibited a stronger decrease in mathematics ASC than boys over the school year, while school type did not predict ASC development](girls-stronger-asc-decrease-school-type-null.md) — related
 - [SAT scores underpredict the academic performance of high school girls, who average lower scores than boys despite higher grades](sat-underpredicts-girls-performance.md) — related
 - [Across nations, boys outperform girls in mathematics by a small average margin while girls outperform boys in reading by a margin three times larger](pisa-sex-differences-math-small-reading-three-times-larger.md) — related
+- [Girls had slightly higher predicted mathematics anxiety than boys; self-efficacy and persistence predicted lower anxiety about equally for both, while bullying predicted higher anxiety more steeply for girls](gender-differentiated-math-anxiety-mena.md) — related

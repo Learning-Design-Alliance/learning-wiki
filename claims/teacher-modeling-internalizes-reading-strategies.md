@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies
-description: Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies
+title: "EFL students' written comments suggested that the teacher's modelling with examples helped them internalize reading comprehension strategies"
+description: "EFL students' written comments suggested that the teacher's modelling with examples helped them internalize reading comprehension strategies"
 id: teacher-modeling-internalizes-reading-strategies
 status: review
 generated:
@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: weak
 newest_evidence: 2025
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: üstündağ-algın-2025
     resource: "https://doi.org/10.61871/mj.v49n4-2"
@@ -21,11 +21,11 @@ sources:
     rigour: "?"
 ---
 
-# Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies
+# EFL students' written comments suggested that the teacher's modelling with examples helped them internalize reading comprehension strategies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r?` · `q1`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Students' questionnaire reflections indicated that the teacher explaining and giving examples as a role model supported their internalization of the comprehension strategies. [→ Üstündağ-Algın 2025](#ustundag-algn-2025)

@@ -68,3 +68,4 @@ Paired t-test for sense of ability in the experimental group: the post-test scor
 - [A social media-assisted course produced significantly higher post-test learning self-efficacy than a conventional course across all six dimensions](social-media-course-posttest-self-efficacy-higher.md) — related
 - [The study's 50-item learning self-efficacy scale showed high reliability (Cronbach's α > 0.8) and acceptable validity](self-efficacy-scale-reliability-validity.md) — related
 - [A six-week MOOC-based flipped learning course produced no significant change in students' self-efficacy or self-regulated learning](mbfl-no-change-se-srl.md) — reports the opposite
+- [Treatment-group students' self-reported resilience, self-efficacy, and self-awareness scores rose from before to after the REAL-MPC module](real-mpc-within-group-gains.md) — related

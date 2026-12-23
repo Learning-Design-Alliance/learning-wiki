@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-23
 sources:
   - id: mevlut-aydogmus-cihad-senturk-2019
     resource: "https://doi.org/10.17810/2015.87"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` No significant difference was found between effect sizes for applications of 2 weeks or less (0.804), 3-4 weeks (1.192), and 5 weeks or more (0.703) (QB=2.242; p=0.326). [→ Mevlut AYDOGMUS & Cihad SENTURK 2019](#mevlut-aydogmus-cihad-senturk-2019)

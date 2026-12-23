@@ -76,3 +76,4 @@ Short-term (1-6 month) follow-up meta-analysis of the nRCTs found no statistical
 - [Occupational status moderates the associations: educational staff show the highest burnout–depression effect sizes, healthcare professionals the lowest for burnout–anxiety](occupation-moderator-burnout.md) — related
 - [Prevention effects on depression and anxiety symptoms persist at reduced magnitude up to 12-month follow-up](prevention-effects-persist-12-month-followup.md) — related
 - [Learning to Lead student Leaders' self-reported wellbeing improved significantly versus control (d = 0.07)](l2l-leader-wellbeing-improved.md) — a narrower finding that bears on this claim
+- [Students in the REAL-MPC treatment group reported higher post-test resilience, self-efficacy, and self-awareness than a non-randomised control group](real-mpc-treatment-outperformed-control.md) — a narrower finding that bears on this claim

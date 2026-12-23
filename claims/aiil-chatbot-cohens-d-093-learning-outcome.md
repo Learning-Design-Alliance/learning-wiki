@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2024
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: kusuma-2024
     resource: "https://doi.org/10.21067/mpej.v8i1.8942"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2` · `i3` large
-> **Currency** · newest study 2024 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The Cohen's d effect-size test yielded 0.93, categorized as high, for AIIL increasing learning outcome. [→ Kusuma 2024](#kusuma-2024)

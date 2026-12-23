@@ -190,3 +190,4 @@ Open questions: how durable the recall advantage is over long retention interval
 - [Open-ended responses identified four themes, with bolded words reported as helpful and pictures as distracting for both textbook types](open-ended-textbook-perception-themes.md) — related
 - [Mental imagery benefits are limited to imagery-friendly material, though for willing students and suitable materials it likely does not hurt learning](imagery-benefits-limited-to-imagery-friendly-material.md) — related
 - [Actively integrating symbolic and pictorial representations in the external environment improved learning in Experiment 2](active-integration-improves-learning-exp2.md) — related
+- [Learners reported prioritizing visual materials over the instructor's emotional cues during the videos, describing multimodal processing limitations](learner-visual-attention-dominance-multimodal.md) — related

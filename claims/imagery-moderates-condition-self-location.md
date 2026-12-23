@@ -52,3 +52,4 @@ Moderated mediation analysis revealed a significant condition × visuospatial im
 - [IVR presentation promoted a stronger sense of self-location in the virtual environment than desktop VR](ivr-promotes-self-location.md) — related
 - [Visuospatial imagery is positively associated with sense of self-location in virtual environments](imagery-positive-self-location-association.md) — related
 - [Media presentation alone did not directly affect enjoyment or semantic knowledge performance](no-direct-media-effect-enjoyment-semantic.md) — related
+- [Interviewed students reported IVR created a stronger sense of self-location in the virtual hotel than DVR](ivr-stronger-self-location-qualitative.md) — related

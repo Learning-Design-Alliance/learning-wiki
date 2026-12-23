@@ -73,3 +73,4 @@ Descriptive examination of EDA values in the same 87-participant study; the arti
 - [Participants in the VR condition showed on average less physiological arousal during training than those in the physical condition](vr-training-lower-physiological-arousal.md) — related
 - [Feedback condition had no effect on physiological or subjective arousal during VR training](no-feedback-effect-on-arousal-vr-training.md) — related
 - A moderate negative correlation between SBP change from before to during VR immersion and knowledge gain suggests lower physiological arousal may accompany stronger learning (exploratory) — related
+- [Cognitive load in VR assessment shows an inverted pattern: medium subjective load accompanies the best performance, and EDA shows no group differences during assessment](cognitive-load-inverted-moderation-vr-assessment.md) — related

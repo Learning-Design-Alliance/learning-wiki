@@ -49,3 +49,4 @@ Conversation-level log analysis of 144 Chatbot and 203 GenAI-DBT sessions; media
 - [GenAI-DBT produced a larger positive shift in textual sentiment than a general-purpose chatbot in a 30-day pilot RCT](genai-dbt-larger-textual-sentiment-shift-than-chatbot.md) — related
 - [Users experienced a trade-off between conversational depth and interaction efficiency between the fine-tuned and baseline chatbots](depth-efficiency-tradeoff-instructional-chatbots.md) — related
 - [Within-session self-reported mood change did not differ significantly across the three delivery formats](dbt-digital-formats-mood-change-null.md) — related
+- [Concept-map users spent more time per chat session with the GenAI advisor in the main analysis, but the difference was not significant when sessions were re-split at 30- or 60-minute gaps](concept-map-longer-chat-sessions.md) — related

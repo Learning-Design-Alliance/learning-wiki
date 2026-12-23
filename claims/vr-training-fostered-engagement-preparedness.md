@@ -64,3 +64,4 @@ Thematic analysis under the ITEM motivation domain of interviews with 11 medical
 - [HMD-based VR training can foster empathy and increase surgical self-confidence](hmd-attitude-empathy-self-confidence.md) — related
 - [Training with AR- and VR-based HMDs is perceived as salient, motivating, and engaging](hmd-training-perceived-motivating-engaging.md) — a broader claim this one bears on
 - VR-group participants reported enhanced realism, professional confidence, reflective thinking, and decision-making in qualitative findings — related
+- [Simulated patient simulation is associated with greater perceived empowerment for clinical decisions and more reported opportunity to practise decision-making](sp-decision-making-confidence-and-practice-opportunity.md) — related

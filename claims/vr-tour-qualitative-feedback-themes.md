@@ -52,3 +52,4 @@ A concise qualitative feedback questionnaire distributed to the experimental gro
 - [Qualitative findings indicate SVVR immersion enhanced engagement, concentration, perceived realism, patient assessment, clinical decision-making, and interdisciplinary collaboration](qualitative-immersion-enhanced-engagement-realism.md) — related
 - Most MR-group interns rated the MR glasses positively for confidence, accuracy and spatial understanding, reported only as acceptability — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
+- [Stakeholder interviews identified six instructional needs for the framework: enjoyment, confidence, everyday relevance, learner agency, collaboration, and visualisation of abstract energy concepts.](six-stakeholder-identified-needs-edp-mcbl.md) — related

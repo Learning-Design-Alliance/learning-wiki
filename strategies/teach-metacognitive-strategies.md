@@ -99,6 +99,7 @@ Metacognitive strategy instruction reliably improves achievement, with the stron
 - [Directly instruct learning strategies in course context: model strategies with think-alouds, explain benefits, and train with practice and feedback over time](direct-instruction-learning-strategies-metacognition.md)
 - [Teach critical thinking strategies explicitly, within subject matter, with staged practice and fading cues](explicit-contextualized-critical-thinking-strategy-teaching.md)
 - [Train meta-cognitive awareness through activities such as reciprocal teaching to facilitate transfer](metacognitive-awareness-training-for-transfer.md)
+- [Model metacognitive thinking explicitly in chemistry teaching through think-aloud modelling, reflective journals, self-questioning, concept mapping, and retrieval practice](explicit-metacognition-strategies-chemistry.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md)** (Palincsar & Brown) — small groups rotate leading four comprehension strategies (predicting, questioning, clarifying, summarizing) with teacher modeling fading over ~20 sessions; large comprehension gains for struggling readers.

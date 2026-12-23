@@ -55,9 +55,11 @@ Self talk functions as a metacognitive control system: verbalizing a plan or a r
 5. Debrief which statements helped and revise the cue set; connect the routine to broader [Self-Regulated Learning](../theories/self-regulated-learning.md) cycles of planning, monitoring, and reflection
 
 ## Related Strategies
+
 - [Think-Aloud Modeling](../strategies/think-aloud-modeling.md) — the social precursor; self talk is the internalized version of the modeled speech
 - [Check-ins](../principles/check-ins.md) — structured moments that prompt learners to verbalize progress and obstacles
 - [Goal Setting](../elements/goal-setting.md) — self talk statements often encode the goals learners set for themselves
+- [Use the ST-IMPACT-based self-talk practice progression: researcher-assigned cues first, then self-selected preferred cues, with a practice card specifying what, when and why](st-impact-cue-selection-progression.md)
 
 ## Examples
 - **First Steps / early literacy programs** — teachers cue beginning readers with "Get your mouth ready; does it make sense?" statements children repeat before decoding attempts

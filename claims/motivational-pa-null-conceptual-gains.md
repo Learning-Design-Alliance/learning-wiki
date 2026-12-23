@@ -59,3 +59,4 @@ A between-groups classroom comparison of 49 9th- and 10th-grade students in the 
 - [Pretest, quiz 1, and quiz 2 scores significantly predict posttest, while female and English-language-learner indicators do not](prior-scores-predict-posttest-gender-ell-do-not.md) — related
 - [Pretest argumentation competence significantly predicts posttest argumentation competence after the intervention (Matthew effect).](prior-argumentation-competence-predicts-posttest.md) — a narrower finding that bears on this claim
 - [Prior knowledge in statistics relates to pretest argumentation competence but not to posttest competence after the intervention.](statistics-prior-knowledge-pretest-not-posttest.md) — related
+- [Grade 7 students' algebraic expression scores improved significantly after using the SOLO–CoI online tutoring program (mean 7.92% to 29.25%, p = 0.00).](otp-algebraic-expression-significant-gain.md) — related

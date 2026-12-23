@@ -54,6 +54,7 @@ The article recommends that AI-generated educational content undergo rigorous in
 - [Use embeddings for exploratory organization and human-in-the-loop review of student solutions, with external validation before any grading use](embeddings-exploratory-human-in-the-loop-review.md)
 - [Hybrid LLM translation with human-in-the-loop expert validation for onboarding documentation](hybrid-llm-human-translation-strategy.md)
 - [Deploy AI-generated questions only for formative self-assessment with structured expert review before use](expert-review-before-ai-question-deployment.md)
+- [Before wider adoption of AI-generated viva questions: lecturer review of every question, expert validation, and a randomized comparison](adopt-ai-viva-questions-with-review-validation-rct.md)
 
 ## Examples
 -

@@ -56,3 +56,4 @@ Engagement comparison in first-year classes using the researcher-developed nine-
 - [Acceptance and satisfaction favored the Five-Step Model group but were not statistically significant after Holm correction; completion showed no significant difference](five-step-model-acceptability-not-significant.md) — related
 - [Second-year students reported significantly higher learning engagement following differentiated instruction than following traditional instruction](di-higher-engagement-second-year.md) — related
 - [First-year students showed no statistically significant differences between differentiated and traditional instruction in quiz performance](di-quiz-no-significant-first-year.md) — related
+- [Image-generative AI during convergence yields higher final Aesthetic Quality at the unadjusted level but not after Holm correction](image-ai-convergence-aesthetic-quality-mixed.md) — related

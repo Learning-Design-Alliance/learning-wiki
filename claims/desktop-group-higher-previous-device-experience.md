@@ -53,3 +53,4 @@ Between-group t-test (corrected for heteroskedasticity) on the previous-experien
 - [Immersive VR yields higher user experience, technology acceptance, and presence than desktop VR and slideshow controls in the RHOME-VR study](ivr-higher-ux-acceptance-presence-rhome-vr.md) — related
 - [Learning in immersive VR produces higher self-reported presence, agency, location, body ownership, and embodied learning than learning via a PC screen](vr-higher-presence-agency-embodied-learning-than-pc.md) — related
 - [Negative affect increases after the scenario in the sample as a whole, with no significant difference between immersive and desktop VR groups](negative-affect-increased-no-group-difference.md) — related
+- [Student acceptance of VR did not differ significantly between desktop and immersive class groups (rank-based r ≤ 0.11; largest mean gap g = 0.29, favouring desktop)](desktop-immersive-no-acceptance-difference.md) — related

@@ -52,3 +52,4 @@ Within-group related-samples t tests on mean academic performance in both groups
 - [Both experimental and control groups improved significantly on social problem-solving over the school period](both-groups-improved-social-problem-solving.md) — related
 - [The experimental group gained substantially in speaking scores from pre-test to post-test](experimental-group-pre-post-speaking-gain.md) — related
 - [Comparison-group students showed a statistically significant decrease in emotional engagement from pretest to posttest](comparison-group-emotional-engagement-decrease.md) — related
+- [The control group showed no statistically significant change in terminal or instrumental value ratings over the same period](control-group-no-significant-value-change.md) — related

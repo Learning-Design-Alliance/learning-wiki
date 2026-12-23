@@ -50,6 +50,7 @@ The article recommends deploying VR-based virtual field trips when actual site v
 - [Use VR ecological simulations to replace or supplement travel to real habitats for environmental education](vr-simulation-replaces-habitat-trips-environmental-education.md)
 - [Field Trips](field_trips.md)
 - [Three-phase educational trip procedure: preliminary preparation, site visit with observation, follow-up evaluation](educational-trips-three-phase-procedure.md)
+- [Use VR and simulation field trips to increase student access to restricted sterile manufacturing sites while balancing physical visits](virtual-field-trips-for-restricted-manufacturing-access.md)
 
 ## Examples
 -

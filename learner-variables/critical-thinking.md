@@ -13,7 +13,7 @@ generated:
 # Critical Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 285 claims (211 show a difference, 42 mixed, 32 no difference) · 201 studies (113 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 9 theoretical, 8 qualitative), `q1`–`q3` · 43 of 201 report an effect size · 283 claims rest on one study
+> **Evidence** · 289 claims (214 show a difference, 42 mixed, 33 no difference) · 204 studies (115 causal, 28 review, 21 associational, 12 design, 10 quant-synthesis, 10 theoretical, 8 qualitative), `q1`–`q3` · 45 of 204 report an effect size · 287 claims rest on one study
 
 ## Description
 Critical thinking is purposeful, reasoned evaluation: asking who is presenting information, in what context and on what evidence, considering several perspectives and kinds of evidence before drawing an inference, and using that to make decisions and solve problems. It combines a set of reasoning skills with a disposition to use them. It is often measured by questionnaires about attitudes toward critical thinking, as well as by reasoning tasks.
@@ -343,6 +343,10 @@ It draws on [metacognition](metacognition.md) (monitoring one's own reasoning), 
 - [Integrated model improves overall critical thinking disposition but not the higher-order subscales open-mindedness, systematicity, truth-seeking, and cognitive maturity](../claims/flipped-mini-cex-ctdi-subscale-limits.md) [~M] — measured as an outcome of the instruction studied
 - [Scaffolded dialogic peer feedback shifted discourse from simple agreement toward evidence-based argumentation relative to the control](../claims/sdf-vs-df-epistemic-network-shift.md) [+M] — measured as an outcome of the instruction studied
 - [Structured AI feedback favored four of five critical thinking dimensions (Evaluation of Arguments, Interpretation, Recognition of Assumptions, Inference) while Deduction showed no significant difference](../claims/critical-thinking-dimension-differences-structured-ai-feedback.md) [~W] — measured as an outcome of the instruction studied
+- [Adding fixed-camera video to smart-glasses first-person-view video brought no significant further gain in students' self-rated self-efficacy, higher-order thinking or reflective thinking](../claims/hybrid-no-additional-benefit-over-fpv.md) [-W] — measured as an outcome of the instruction studied
+- [Dental students shown smart-glasses first-person-view video of a sinus lift reported larger gains in higher-order thinking than those shown fixed-camera video](../claims/fpv-video-greater-hots-gains-than-fixed-camera.md) [+W] — measured as an outcome of the instruction studied
+- [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](../claims/structured-ct-training-improves-dispositions.md) [+M] — measured as an outcome of the instruction studied
+- [Synergistic cognitive, peer and metacognitive scaffolds shift collaborative GBL behavior toward higher-order thinking more than cognitive scaffolding alone (Kuo and Hou, 2025)](../claims/kuo-hou-2025-lsa-synergistic-scaffolds-higher-order-behaviors.md) [+W] — measured as an outcome of the instruction studied
 
 ## Measures
 - **California Critical Thinking Disposition Inventory** (Facione et al., 2001): learner questionnaire on attitudes and dispositions toward critical thinking.

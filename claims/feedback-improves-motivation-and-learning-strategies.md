@@ -72,3 +72,4 @@ The same pre-post questionnaire comparison showed a "significant increase of cog
 - [Both face-to-face and video-recorded feedback significantly improved suturing skill after in-class small-group learning](feedback-improves-suturing-skill-after-small-group-learning.md) — related
 - [Experimental-group students scored significantly higher than controls on all three MSLQ subscales (cognitive, metacognitive, resource management)](srl-lms-raises-all-mslq-subscale-scores.md) — related
 - [A cognitive-behavioral intervention targeting pre-exam anxiety significantly increased university students' academic self-efficacy compared with both control groups](cbt-anxiety-intervention-increases-academic-self-efficacy.md) — related
+- [Experimental groups reported higher intrinsic goal orientation, task value, self-efficacy, cognitive strategy use, and self-regulation than the control group, with causality unwarranted](mslq-higher-in-experimental-groups-correlational.md) — related

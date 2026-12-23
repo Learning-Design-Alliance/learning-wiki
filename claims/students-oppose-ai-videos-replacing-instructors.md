@@ -68,3 +68,4 @@ Likert items on future inclusion of AI videos in coursework, from the same post-
 - [Distrust in AI was negatively correlated with system usage, while comfort and perceived homework helpfulness were positively correlated with engagement](distrust-comfort-correlate-ai-usage.md) — related
 - [Learners expressed high trust in the LLM-generated reels, with residual skepticism about transparency](reelsed-high-trust-llm-content.md) — related
 - [Coaches resist AI replacing live coaching and diagnosis but welcome it as a behind-the-scenes administrative assistant, with chess a notable exception to skepticism](ai-boundaries-admin-assistant-not-live-coach.md) — related
+- [Teachers still mostly opposed AI replacing classroom instruction and textbooks after training, but less than before, while agreement that AI requires careful use stayed near ceiling](opposition-to-ai-replacing-human-educators-stable.md) — related

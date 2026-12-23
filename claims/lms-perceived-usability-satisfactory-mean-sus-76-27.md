@@ -53,3 +53,4 @@ Across eleven studies in which 769 students evaluated two LMSs used within cours
 - [The VR system received a mean System Usability Scale score of 76.68, indicating good usability](vr-als-system-sus-76-good-usability.md) — related
 - [Adults rated the LLM-powered iCub storytelling system as usable, with a total SUS score of 76.70 indicating good product usability](icub-storytelling-sus-76-good-usability.md) — related
 - [The AR learning environment achieved excellent usability among secondary school students, with an average SUS score of 80.18 (SD: 12.06).](ar-lorentz-force-sus-80-excellent-usability.md) — related
+- [After a design thinking redesign of an LMS for elderly teachers, its System Usability Scale score rose from 50 to 76, with no comparison group](design-thinking-lms-elderly-teachers-sus-gain.md) — related

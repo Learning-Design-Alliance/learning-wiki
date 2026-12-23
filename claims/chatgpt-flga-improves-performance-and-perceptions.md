@@ -88,3 +88,4 @@ A quasi-experiment in a courseware project compared two intact classes: one (42 
 - [AI-supported PBL students reported significantly higher intrinsic motivation than traditional PBL students](ai-supported-pbl-motivation-effect.md) — related
 - [The digital game-based AI chatbot raised both intrinsic and extrinsic learning motivation more than the traditional AI chatbot](game-based-ai-chatbot-learning-motivation.md) — related
 - [Gen-AI integrated science reading activity significantly improves primary school students’ intrinsic reading motivation more than traditional reading activity (ANCOVA η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
+- [Design students' self-rated confidence in implementing heritage designs rose more in classes using a VSD-guided generative AI pipeline than in classes using traditional methods](vsd-generative-ai-aesthetic-implementation-gains.md) — related

@@ -9,7 +9,7 @@ generated:
   at: 2026-10-11
 evidence_strength: moderate
 newest_evidence: 2026
-source_checked: 2026-11-05
+source_checked: 2026-12-23
 sources:
   - id: alexandre-clin-deffarges-2026
     resource: "https://doi.org/10.48550/arxiv.2609.00584"
@@ -33,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` The unrestricted chatbot condition produced significantly higher learning delta than the Socratic condition (d = 0.80) and the adaptive condition (d = 0.85), against the authors' hypothesis H1. [→ Alexandre Clin Deffarges 2026](#alexandre-clin-deffarges-2026)
@@ -96,3 +96,4 @@ Linear mixed model on all 500 per-question learning-delta change scores with par
 - [No significant between-group differences in pre-test, post-test, or improvement (delta) performance scores across the three training mixes](no-between-group-delta-differences-pt-cl-mixes.md) — reports the opposite
 - [Intelligent tutoring systems show generally positive effects on learning, whereas naive chatbots delivering pre-digested answers limit reflection and critical engagement](pedagogically-aligned-ai-enhances-outcomes.md) — reports the opposite
 - [Direction of effects varies by AI role: tutor/mentor systems favored AI in 5 of 6 studies (83%) and feedback generators in 8 of 10 (80%), versus simulation-only in 1 of 5 (20%)](ai-vp-effect-varies-by-ai-role.md) — related
+- [Prospective biology teachers in a section using an AI Socratic tutor reached higher overall argumentation quality than a section using peer discussion, in a non-randomised comparison](genai-socratic-tutor-higher-argumentation-quality.md) — related

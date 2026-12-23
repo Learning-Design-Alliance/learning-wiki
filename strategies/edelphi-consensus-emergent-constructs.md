@@ -51,6 +51,7 @@ The article demonstrates using a Delphi methodology to generate consensus among 
 - [Multi-stage instrument development combining a systematic review, Delphi expert rounds and teacher consultation](ecaq-multi-stage-item-development-strategy.md)
 - [Use a consensus-based Delphi process with piloting and expert feedback to develop and refine an instructional or appraisal instrument](delphi-consensus-instrument-development-strategy.md)
 - [Cross-cultural adaptation procedure combining two-round Delphi expert judgment, semantic pilot testing, and preliminary psychometric evaluation](delphi-semantic-pilot-cross-cultural-adaptation-strategy.md)
+- [Develop instructional models through systematic synthesis of recent studies plus expert validation](systematic-synthesis-expert-validation-rd-strategy.md)
 
 ## Examples
 -

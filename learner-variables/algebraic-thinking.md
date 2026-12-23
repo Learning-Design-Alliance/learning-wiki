@@ -13,7 +13,7 @@ generated:
 # Algebraic Thinking
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 114 claims (69 show a difference, 30 mixed, 15 no difference) · 79 studies (42 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 15 of 79 report an effect size · 110 claims rest on one study
+> **Evidence** · 116 claims (71 show a difference, 30 mixed, 15 no difference) · 82 studies (44 causal, 12 qualitative, 10 associational, 6 theoretical, 5 review, 3 design, 1 quant-synthesis), `q1`–`q4` · 17 of 82 report an effect size · 111 claims rest on one study
 
 ## Description
 Algebraic thinking is the ability to generalise, represent, justify and reason with abstract mathematical structures and relationships: noticing that a pattern holds for all numbers, writing it with symbols, and arguing why it holds. The Learner Variability Navigator stresses that it is not only a secondary-school subject: in the primary grades it deepens understanding of arithmetic, for example by making the properties of operations explicit, and it helps students connect separate parts of their early mathematics. It is assessed with written early-algebra assessments and with researcher-designed measures that separate conceptual knowledge, procedural knowledge and flexibility in solving equations.
@@ -169,6 +169,8 @@ LVN follows it from grade 3 to grade 10. It links forward to [geometric reasonin
 - [WEI4S significantly improves far transfer to a dissimilar algebra word problem relative to a problem-solving control group](../claims/wei4s-improves-far-transfer-algebra-performance.md) [+M] — measured as an outcome of the instruction studied
 - [WEI4S significantly improves novice seventh-graders' conceptual algebra performance (AAT-CK) relative to a problem-solving control group](../claims/wei4s-improves-conceptual-algebra-performance.md) [+M] — measured as an outcome of the instruction studied
 - [WEI4S significantly improves novice seventh-graders' procedural algebra performance (AAT-PK) relative to a problem-solving control group](../claims/wei4s-improves-procedural-algebra-performance.md) [+M] — measured as an outcome of the instruction studied
+- [Grade 7 students' algebraic expression scores improved significantly after using the SOLO–CoI online tutoring program (mean 7.92% to 29.25%, p = 0.00).](../claims/otp-algebraic-expression-significant-gain.md) [+W] — measured as an outcome of the instruction studied
+- [Senior high school students taught algebraic word problems with the Fishbone Diagram Strategy achieved significantly higher adjusted post-test scores than students taught conventionally](../claims/fishbone-strategy-higher-algebra-word-problem-achievement.md) [+M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Early algebra assessment** (Blanton et al., 2015): Written assessment to measure students' understanding of core algebraic concepts and practices.

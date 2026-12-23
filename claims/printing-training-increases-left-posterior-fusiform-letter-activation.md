@@ -52,3 +52,4 @@ ROI analysis in twelve pre-literate children randomly assigned to sensori-motor 
 - [Printing training increases letter-evoked activation in left anterior fusiform gyrus of pre-school children](printing-training-increases-left-anterior-fusiform-activation.md) — related
 - [Printing training increases letter response in right anterior fusiform but produces no change in right posterior fusiform](printing-training-right-fusiform-asymmetric-change.md) — related
 - [Behavioural letter recognition improves more after printing than visual-only training, but not significantly](printing-training-letter-recognition-nonsignificant-trend.md) — related
+- [Children who spent a year in first grade showed increased left fusiform activation for words, while similar-aged children who stayed in preschool showed no change](schooling-increases-left-fusiform-word-activation.md) — related

@@ -47,3 +47,4 @@ Within the 2021 online tm-OSCE cognitive domain, 'Groups A1 and A2 achieved medi
 ## Related Claims
 - [Students taught clinical skills online performed significantly better in transferring skills from the online platform to onsite assessment than the 2019 face-to-face cohort taught and assessed onsite (p < 0.05)](blended-group-beat-face-to-face-psychomotor-transfer.md) — related
 - [The 2021 online cohort's affective-domain history-taking scores were significantly better than the 2019 face-to-face cohort's (median 80% vs 70%, p < 0.05), and the blended group outperformed the e-learning group (p < 0.05)](online-cohort-affective-osce-beat-face-to-face.md) — related
+- [In the DXR clinical thinking exam component, the reform cohort scored significantly higher (84.80±0.95 vs 76.93±1.36), which the authors interpret as evidence of improved clinical decision-making](dxr-clinical-thinking-exam-significantly-higher.md) — related

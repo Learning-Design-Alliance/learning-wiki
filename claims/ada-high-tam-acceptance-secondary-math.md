@@ -72,3 +72,4 @@ Descriptive post-intervention analysis within the experimental group (n = 102) o
 - [Using the iLearnTech AI chatbot significantly improves junior secondary students' attitudes toward learning Basic Technology](chatbot-improves-attitude-jss.md) — related
 - [Students appreciated the ease of use and usefulness of the chatbot-based tool for improving English skills](students-appreciated-chatbot-ease-of-use-usefulness.md) — related
 - [Participants who completed VRPST report high technology acceptance across usefulness, ease of use, and behavioral intention](vrpst-high-technology-acceptance.md) — related
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

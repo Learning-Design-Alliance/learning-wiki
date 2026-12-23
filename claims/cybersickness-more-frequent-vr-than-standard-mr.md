@@ -51,3 +51,4 @@ Narrative review citing comparative work on cybersickness in head-mounted displa
 - [Physical symptoms such as dizziness and nausea are common during VR MCI training and can degrade training quality for some users](vr-mci-training-physical-symptoms.md) — a narrower finding that bears on this claim
 - [A majority of students experienced side effects such as dizziness, headache or nausea while viewing the 360° VR video](360-vr-video-side-effects-nausea-dizziness.md) — a narrower finding that bears on this claim
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related
+- [Dizziness during XR exposure was most frequent during therapist-guided 360° videos depicting movement through the environment](dizziness-most-frequent-360-movement-videos.md) — a narrower finding that bears on this claim

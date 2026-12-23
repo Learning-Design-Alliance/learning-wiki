@@ -67,3 +67,4 @@ Exploratory Spearman correlations between objective score and motivation ratings
 - [Self-rated intrinsic motivation scores rose from pretest to posttest after VR training in one uncontrolled pre-post study (d=0.61), and presence correlated strongly with posttraining intrinsic motivation (r=.62)](vr-training-increased-intrinsic-motivation.md) — related
 - [Cumulative versus delayed feedback timing does not affect performance or motivation in a navigation training game for acquired brain injury patients](feedback-timing-no-effect-navigation-game.md) — related
 - [Mouse-controlled movement in 3D virtual environments is faster than keyboard-controlled movement for acquired brain injury patients, with no difference in wall collisions](mouse-faster-than-keyboard-navigation-abi.md) — related
+- [Usability correlated positively with self-rated in-app performance and negatively with VR-induced symptoms](vr-usability-correlates-performance-symptoms.md) — related

@@ -72,6 +72,8 @@ The article recommends deploying immersive VR training alongside traditional cli
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Combine educational chatbots with teaching methods to enable a dynamic, hands-on, learner-driven acquisition of STEM skills](combine-chatbots-teaching-methods-stem.md)
 - [Embed AR-based virtual patient tools as supplementary clinical reasoning modules within relevant courses](embed-vpar-supplementary-module-strategy.md)
+- [Deploy webcam-based sign language feedback systems as complementary tools between human-led sessions](sign-language-tool-between-human-sessions-strategy.md)
+- [Integrate gamified VR training as a complement to, not a replacement for, hands-on resuscitation training within existing curricula](vr-as-complement-in-resuscitation-curricula.md)
 
 ## Examples
 -

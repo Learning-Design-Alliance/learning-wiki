@@ -13,7 +13,7 @@ generated:
 # Reading Fluency
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 194 claims (123 show a difference, 33 mixed, 38 no difference) · 119 studies (66 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 119 report an effect size · 189 claims rest on one study
+> **Evidence** · 196 claims (124 show a difference, 33 mixed, 39 no difference) · 120 studies (67 causal, 18 associational, 15 review, 14 quant-synthesis, 4 design, 2 theoretical), `q1`–`q4` · 38 of 120 report an effect size · 191 claims rest on one study
 
 ## Description
 Reading fluency is reading text accurately, at an appropriate rate and smoothly, whether silently or aloud. It rests on the word-level skills beneath it: [decoding](decoding.md), orthographic processing, phonological processing, [morphological awareness](morphological-awareness.md) and an understanding of [syntax](syntax.md). It is measured by counting words read correctly within a time limit and by having students read passages aloud, scored for accuracy and rate.
@@ -246,6 +246,8 @@ It is part of the wiki's broader [reading and language](reading-and-language.md)
 - [RAN is more strongly associated with word reading fluency than with accuracy, whereas phonological awareness shows the converse pattern](../claims/ran-fluency-pa-accuracy-task-moderation.md) [+M] — learners who differ on it differ in outcomes
 - [A 15-week Welsh structured literacy intervention significantly improves Welsh word reading efficiency at posttest in bilingual children with poor reading skills (d = 0.21)](../claims/welsh-intervention-improves-welsh-word-reading-posttest.md) [+W] — measured as an outcome of the instruction studied
 - [A reading strategy intervention focusing on sublexical and contextual cues did not improve text or sentence reading fluency in children with comorbid fluency problems](../claims/reading-strategy-intervention-no-reading-fluency-effect.md) [-M] — measured as an outcome of the instruction studied
+- [Second graders in a class given visual-search training had higher adjusted post-test Arabic reading accuracy than children in business-as-usual classes](../claims/visual-search-training-improved-arabic-reading-accuracy.md) [+M] — measured as an outcome of the instruction studied
+- [Visual-search training did not produce a between-group difference in Arabic reading speed, consistent with no speed–accuracy trade-off being observed](../claims/visual-search-training-reading-speed-no-difference.md) [-M] — measured as an outcome of the instruction studied
 
 ## Measures
 - **Test of Word Reading Efficiency (TOWRE)** (Torgesen et al., 1999): number of printed words read correctly in 45 seconds.

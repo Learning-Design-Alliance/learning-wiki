@@ -54,3 +54,6 @@ Group-comparison analysis of the numerical estimation task in the same quasi-exp
 - [In a randomized comparison, the game intervention improved number line estimation while practice without feedback did not (condition × time interaction)](feedback-condition-interaction-number-line-study2.md) — related
 - [Estimation accuracy (PAE) improved significantly across the five training sessions in both conditions](pae-decreased-across-training-sessions.md) — related
 - [Magnitude comparison gains did not differ significantly between app-trained groups and the control group](magnitude-comparison-gains-null.md) — reports the opposite
+- [Number-line estimation training with trial-by-trial feedback reduces preschoolers' percentage of absolute error more than regular preschool instruction alone](number-line-training-reduces-pae-preschoolers.md) — related
+- [Number-line estimation training transfers modestly to broader early mathematical abilities in preschoolers](number-line-training-transfer-early-math.md) — related
+- [Number-line training gains in estimation accuracy are specific to the experimental group, whose PAE fell about 32% while controls remained stable](pae-reduction-experimental-only.md) — related

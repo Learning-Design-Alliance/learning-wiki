@@ -53,3 +53,4 @@ Study 1 latent correlations from hierarchical (multilevel for state) CFA models 
 - The number of manipulation trials showed little variation across participants and was deliberately not statistically controlled — related
 - A single boredom item correlated strongly with the full TBS-S scale in both the easy and difficult test parts — related
 - Residual covariances were specified between specific item pairs in the Study 1 measurement-invariance test of the TBS-S across difficult and easy test parts — related
+- [Museum boredom is positively associated with feeling overchallenged and underchallenged, consistent with control-value theory](museum-boredom-over-underchallenge-associations.md) — a narrower finding that bears on this claim

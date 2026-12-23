@@ -43,6 +43,8 @@ The article's authors state future studies should "prospectively register multi-
 - [Future HFS trials for practising nurses need larger samples, rigorous randomised design and standardised, fully reported measures](hfs-nurse-research-quality-recommendations.md)
 - [Future active-learning research should use randomised controlled designs with larger samples and standardised outcome measures](rigorous-rct-design-future-active-learning-research.md)
 - [Future simulation evaluations should use rigorous designs, reduce attrition, and add booster practice, team dynamics, and distraction](future-simulation-evaluation-design-recommendations.md)
+- [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
+- [Design future school-based movement studies as cluster-randomized trials with blinded, standardized outcome assessment and documented fidelity](cluster-randomized-fidelity-design-strategy.md)
 
 ## Examples
 -

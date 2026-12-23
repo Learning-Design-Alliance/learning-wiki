@@ -60,3 +60,4 @@ Prospective observational analysis of 180 procedures by 3 novice residents; pool
 - [CUSUM analysis of time-to-completion shows the video group reached a learning-curve plateau within two cycles versus four cycles for the control group](educational-video-shortens-cusum-learning-curve.md) — related
 - [CUSUM-based studies suggest 22 to 45 intubation attempts are needed to reach a less-than-20% failure rate, rising to 57 to 75 attempts at a less-than-10% failure rate](intubation-attempts-competency-cusum-ranges.md) — related
 - [Linear extrapolation suggests expert-benchmark procedure duration may be reached after approximately 188 procedures, an illustrative estimate only](mt-expert-duration-extrapolated-188-procedures.md) — related
+- [Expert ICSI operators complete microinjection significantly faster than novices and stably from the first trial](experts-faster-stable-icsi-task-times.md) — related

@@ -54,3 +54,4 @@ Interview study of 15 CALD occupational therapy students; reflexive thematic ana
 - [Group composition and educator cultural responsiveness shape CALD students' participation and sense of belonging in SBL](peer-educator-relationships-cald-sbl.md) — related
 - [Clinical instructors perceive SBE role-play as mitigating language barriers when teaching international students from non-English-speaking countries](sbe-language-barrier-mitigation.md) — related
 - [AI-powered translation tools can mitigate English-language barriers to the production and consumption of academic knowledge for LMIC teachers and researchers](ai-translation-mitigates-english-barrier-lmics.md) — related
+- [Students did not engage with the intervention uniformly: some reported initial difficulty with structured reflection and persistent hesitation despite the simulated environment](uneven-engagement-3c-reflection.md) — related

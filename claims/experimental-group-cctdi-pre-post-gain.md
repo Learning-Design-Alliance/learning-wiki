@@ -60,3 +60,4 @@ Paired samples t-test on the experimental group (n=22) in the quasi-experimental
 - [Critical thinking scores changed significantly from pre-test to post-test within all three treatment groups (paired t-tests)](paired-t-ct-gains-all-three-groups.md) — related
 - [The AI-assisted experimental group improved significantly from pre-test to post-test on critical thinking dispositions (Wilcoxon p < 0.001)](ai-group-significant-pre-post-gain.md) — possibly the same claim (merge candidate)
 - [AI-CAS-PBL students reported higher self-efficacy and higher critical-thinking disposition than conventional PBL students](ai-cas-pbl-higher-self-efficacy-critical-thinking.md) — related
+- [Pre-service teachers' self-reported critical thinking dispositions were higher after a 9-week critical thinking course than before it (dz = 0.67), with no comparison group](structured-ct-training-improves-dispositions.md) — a narrower finding that bears on this claim

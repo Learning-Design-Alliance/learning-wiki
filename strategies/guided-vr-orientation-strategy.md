@@ -44,7 +44,8 @@ The article's interview findings indicate that unguided VR exploration leads stu
 - [Desktop VR showed no significant declarative-knowledge advantage over traditional instruction after unguided exploration (d = 0.24), and a marginal, non-significant one after scaffolded guidance (d = 0.63, p = .06)](../claims/desktop-vr-scaffolded-guidance-declarative-knowledge-statics.md) [+M]
 
 ## Related Strategies
-- 
+
+- [Use VR technology to enhance engagement and interactivity when presenting museum content and educational material](vr-for-education-and-museum-presentation.md)
 
 ## Examples
 -

@@ -67,3 +67,4 @@ Descriptive comparison of final-test means from the results section, with 31 res
 - [ChatGPT-assisted instruction produced significantly higher overall post-test academic writing scores than conventional writing instruction](chatgpt-outperformed-conventional-writing-instruction-posttest.md) — related
 - [ChatGPT-integrated reading instruction was associated with larger reading comprehension gains than traditional instruction in B1 EFL classes](chatgpt-integrated-reading-larger-comprehension-gains.md) — related
 - [The personalized-learning class scored significantly higher on the post-test mathematics achievement test than the control class (d = 0.76)](posttest-advantage-conflict-personalized.md) — related
+- [ChatGPT had the highest average effectiveness score (4.71 points) among the integrated AI tools, though the article does not say how the scores were obtained](chatgpt-highest-tool-effectiveness-rating.md) — related

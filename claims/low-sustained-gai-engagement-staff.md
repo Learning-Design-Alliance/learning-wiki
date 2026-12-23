@@ -67,3 +67,4 @@ Authors' interpretation (type e) in the Discussion: because free versions are ra
 - Retrieved knowledge-graph subgraphs suggest dyslexic learners perceive existing AI tools as useful but still limited — related
 - [User engagement with GAI tools is filtered through imagined affordances rather than direct encounter with software functionalities](imagined-affordances-filter-gai-engagement.md) — related
 - [Few surveyed students knew of or had experienced simulation-based education, and low fidelity was raised as a concern](low-familiarity-with-simulation-education-among-undergraduates.md) — related
+- [Only about a third of surveyed teaching staff reported working with links between specialist courses, although most judged their teaching materials adequate and used digital tools regularly](only-third-of-staff-work-with-course-links.md) — related

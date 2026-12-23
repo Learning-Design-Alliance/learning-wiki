@@ -72,3 +72,4 @@ Item-level analysis of the concluding survey (Likert scale 1–10) administered 
 - [Students rated code received from ChatGPT as highly understandable](chatgpt-code-understandability-high.md) — related
 - [No significant differences in quiz completion time among resource groups in either week, indicating no measurable efficiency advantage for ChatGPT](no-quiz-completion-time-differences.md) — related
 - [Student perceptions showed no significant group differences in comfort with the assigned resource or perceived retention, while ChatGPT users reported high satisfaction but mixed confidence in AI reliability](student-perceptions-survey-mixed-confidence.md) — related
+- [ChatGPT had the highest average effectiveness score (4.71 points) among the integrated AI tools, though the article does not say how the scores were obtained](chatgpt-highest-tool-effectiveness-rating.md) — related

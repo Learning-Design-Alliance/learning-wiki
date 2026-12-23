@@ -54,3 +54,5 @@ Voluntary 5-question follow-up survey answered by 580/801 (72.4%) of trained nur
 - [Participant reception of VR-modified video was polarized: 2D viewers reported higher average enjoyment, knowledge gained, and engagement, while exactly half of 3D viewers preferred VR to traditional lecture](polarized-reception-vr-vs-2d-video.md) — related
 - [More flipped classroom residents self-reported improved communication, problem-solving, information-retrieval and teamwork abilities than lecture-based residents](fc-residents-self-reported-learning-ability-gains.md) — related
 - [Nurse education via web-based modules significantly reduces non-administration of prescribed VTE prophylaxis doses](nurse-education-reduces-vte-prophylaxis-non-administration.md) — related
+- [Participants rated communication about the task more effective in the VR condition than with static images and videos](vr-geoscience-better-task-communication.md) — related
+- [Participants reported higher satisfaction with the VR condition than with static images and videos](vr-geoscience-higher-satisfaction.md) — related

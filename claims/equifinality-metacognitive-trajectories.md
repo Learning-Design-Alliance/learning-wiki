@@ -55,3 +55,4 @@ Authors' interpretive analysis in the Developmental Trajectories discussion sect
 - [Multiple sufficient configurations lead to high AI literacy performance (equifinality)](fsqca-multiple-pathways-high-ai-literacy.md) — related
 - [AI literacy priorities manifest as developmentally distinct pedagogical patterns across educational phases](developmentally-distinct-ai-literacy-patterns-by-phase.md) — related
 - [University students report heterogeneous retrospectively perceived GenAI skill-development trajectories, with rapid-early-improvement-then-plateau the most frequent pattern](heterogeneous-perceived-genai-skill-trajectories.md) — related
+- [Pilot skill development followed a non-linear, burst-like trajectory coinciding with affect-rich episodes, but alternative accounts remain unexcluded](burst-like-literacy-emergence-descriptive.md) — a narrower finding that bears on this claim

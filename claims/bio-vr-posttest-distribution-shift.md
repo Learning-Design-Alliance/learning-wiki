@@ -55,3 +55,4 @@ Performance classification of post-test results on the 10-point test (weak/poor 
 - [A far larger share of simulation-cohort students reached the good knowledge category after training compared with the control cohort](knowledge-category-shift-simulation-vs-control.md) — related
 - [The RFPETM group had a far larger proportion of students rated excellent (69.77%) on final scores than the TPETM group (4.62%)](rfpetm-excellent-final-score-proportion-69-77-percent.md) — related
 - [Score distributions narrowed and shifted upward after the VR intervention, with the posttest concentrated between 15 and 17 points versus 8 to 12 at pretest](vr-haptic-distribution-shift-narrowing.md) — related
+- [Intervention-cohort students scored 4.67 points higher on the experimental grade (Hedges’ g = 1.28), concentrated in the 80–89 ‘good’ band](building-materials-reform-experimental-grade-gain.md) — related

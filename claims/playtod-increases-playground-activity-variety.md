@@ -52,3 +52,4 @@ Linear regression on averaged post-program observations in the PLAYTOD randomize
 - [Girls in Playworks schools were less likely to be sedentary and more likely to engage in jumping, tag, and playground games during recess](playworks-girls-recess-activity-types.md) — related
 - [Playworks showed significant impact on some measures of girls' physical activity but no significant impact on measures of boys' physical activity](playworks-gender-differential-impact.md) — related
 - [Fixed playground equipment restricts children’s freedom to explore, making playgrounds less effective for STEM-related play](fixed-playground-equipment-restricts-stem-play.md) — related
+- [Educator professional development improved educator engagement in movement activities, which was positively associated with children's physical activity (ACTNOW trial)](actnow-pd-engagement-associated-child-physical-activity.md) — related

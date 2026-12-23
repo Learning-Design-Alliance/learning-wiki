@@ -46,6 +46,7 @@ The discussion notes that "hands-on simulation demonstrates advantages over VR s
 ## Related Strategies
 
 - [Virtual Reality Immersive Training](virtual-reality-immersive-training.md)
+- [Limit VR immersion sessions to roughly 20–30 minutes and carefully manage frame rate, response delay, and session duration to reduce eye strain](limit-vr-sessions-20-30-minutes.md)
 
 ## Examples
 -

@@ -60,3 +60,4 @@ Randomized comparison of 54 nephrology residents (28 experimental, 26 control) t
 - [Nephrology residency trainees taught with O2O/PBL scored higher on theoretical knowledge examinations than trainees taught with lecture-based teaching](o2o-pbl-higher-theory-scores-nephrology-residency.md) — related
 - [Differentiated instruction in a 16-week calculus program produced significantly higher final-exam scores than traditional teaching for Taiwanese college freshmen](differentiated-instruction-improves-calculus-achievement-college.md) — related
 - [Biotechnology PBL experimental groups scored significantly higher than the control group on mathematical functions assessment (p < 0.001)](pbl-biotech-math-higher-scores.md) — related
+- [HPTM residents scored higher on theoretical knowledge than traditionally trained residents in the 3-month rotation](hptm-higher-theoretical-knowledge-scores.md) — related

@@ -56,3 +56,4 @@ Self-reported technical and comfort items from the VR 360° experience survey co
 - [Five of 20 midwives reported mild cybersickness after VR training, resolving within 5 minutes without any participant stopping the session](virgid-mild-cybersickness-five-midwives-transient.md) — related
 - [Qualitative feedback showed the 360° VR module was fun but caused mild dizziness, while the 2D module was easy to follow but tedious](qualitative-feedback-vr-fun-dizziness-2d-tedious.md) — related
 - [Most VR-group students reported cybersickness symptoms, most commonly dizziness and headaches](cybersickness-middle-school-vr.md) — related
+- [Dizziness during XR exposure was most frequent during therapist-guided 360° videos depicting movement through the environment](dizziness-most-frequent-360-movement-videos.md) — related

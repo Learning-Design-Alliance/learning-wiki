@@ -52,3 +52,4 @@ Quasi-experimental comparison of four treatment groups (25 pupils each) taught t
 - Undergraduate students taught IUPAC nomenclature of organic chemistry through an e-content package scored significantly higher on the post-test than students taught by conventional methods — related
 - Prospective teachers taught Mathematics with a multimedia package scored significantly higher on the post-test than peers taught with Active Learning Methodology — related
 - ICT-supported social studies teaching produced higher achievement post-test scores than traditional instruction in a quasi-experiment with 6th graders — related
+- [Grade 9 students in government schools using the embodied–digital astronomy module showed significantly larger pre-to-post gains in astronomy content knowledge than students taught by chalk-and-talk](intervention-schools-larger-gains-embodied-digital-astronomy.md) — related

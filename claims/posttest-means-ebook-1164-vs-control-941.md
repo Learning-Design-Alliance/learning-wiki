@@ -74,3 +74,4 @@ Descriptive statistics from Table 2 of the quasi-experiment (experimental n = 30
 - [Control-group students following the standard textbook curriculum showed no significant pretest-to-posttest change in self-rated critical thinking](control-group-no-ctss-gain.md) — reports the opposite
 - The size of the e-book condition's advantage did not differ significantly between the two universities (group-by-campus interaction not significant) — related
 - [Undergraduate students taught research proposal writing with a project-based interactive e-book scored higher on the posttest than students taught conventionally, with a large standardized difference (d = 1.49)](pjbl-interactive-ebook-posttest-proposal-writing.md) — related
+- [Within the two participating classes, first-year vocational students receiving CBL-AI had higher posttest digital literacy scores than students receiving traditional teaching](cbl-ai-higher-posttest-digital-literacy-vocational.md) — related

@@ -54,3 +54,4 @@ Mann-Whitney U tests on NASA TLX ratings in the between-subjects study found no 
 - [Adding scratch-off interaction to LLM scaffolding did not increase perceived workload and the interface was rated highly usable](interactive-scaffolding-no-workload-increase.md) — related
 - [Controller-VR training produces lower perceived workload than Free-Hand-VR training](controller-vr-lower-workload.md) — related
 - [Cognitive workload (NASA-TLX) did not differ significantly between conventional and VR-based 3D modelling, though the VR mean was higher](nasa-tlx-no-significant-difference-vr-modelling.md) — related
+- [The General and Challenging LLM conditions were associated with higher mental load and mental effort, whereas the Supportive condition was associated with lower levels of both](cognitive-load-higher-general-challenging-conditions.md) — related

@@ -51,3 +51,4 @@ Independent-groups t-test on posttest Self-directed Learning Readiness Scale sco
 - [Nursing students taught with the flipped classroom model improved more in overall self-directed learning readiness than students taught with the conventional teaching method (p=0.030)](fcm-greater-sdlr-gain-than-ctm.md) — related
 - [Flipped classroom instruction improves undergraduate course success more than traditional instruction](flipped-classroom-improves-course-success.md) — related
 - [The experimental group scored significantly higher than the control group on the posttest of self-directed learning](chatbot-posttest-between-group-difference.md) — related
+- [Teacher candidates taught with an eight-week self-directed learning (SDL) design rated their SDL skills higher at posttest, adjusted for pretest, than those taught by lecture](sdl-instructional-design-raises-total-sdl-scores.md) — related

@@ -70,3 +70,4 @@ Content assessment by seven nurse reviewers via an online Likert-scale form, ana
 - [All items in the final version of the ABC competency frameworks reached a Content Validation Index of at least 85% after revision of below-threshold items.](cvi-at-least-85-percent-final-items.md) — related
 - [Iterative revision produced a 20-item PIQL whose final version meets reliability and item-quality thresholds (Cronbach's α = 0.80 on v2.2)](piql-final-version-reliable-alpha-080.md) — related
 - [Expert validation converged from low initial agreement to full agreement on the design principles](expert-validation-raised-cvi-ira-to-1-00.md) — related
+- [After revision, 11 of 12 REALTM activity stations met the Round 3 retention criterion; The Drama of Life was removed after uniformly unfavourable ratings (I-CVI = 0.00)](realtm-round3-eleven-retained-drama-removed.md) — related

@@ -61,6 +61,7 @@ The article recommends that resource-limited schools implement guided inquiry la
 - [Attend to student characteristics, resource availability, and time allocation when implementing guided inquiry](guided-inquiry-implementation-conditions-strategy.md)
 - [Combine a virtual laboratory with a physical experimental system so students develop their own understanding of the phenomenon](virtual-lab-plus-experiment-acoustics-strategy.md)
 - [Integrate virtual laboratories into biology lessons as a supplementary resource with teacher training and technical support](virtual-lab-supplementary-integration-strategy.md)
+- [Adapt the molecular biology experimental design to alternative model organisms (mammalian cell culture, zebrafish embryos, or bacteria) when budget or fly availability limits implementation](alternative-model-organism-molecular-lab-adaptation.md)
 
 ## Examples
 -

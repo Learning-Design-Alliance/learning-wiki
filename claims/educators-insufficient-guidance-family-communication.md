@@ -52,3 +52,4 @@ Focus-group finding across all six groups. One teacher reported that despite a s
 - [Metacognitive prompts during collaboration improve communication of knowledge and its underlying assumptions](metacognitive-prompts-improve-collaborative-communication.md) — related
 - [Mobile apps increased timely, direct communication between parents and educators during remote schooling](mobile-apps-timely-parent-teacher-communication.md) — related
 - [Schools enlisted all staff, including non-instructional staff, as communication resources, opening additional school-family channels](all-staff-family-communication-channels.md) — related
+- [Caregivers wanted action guidance on rule-setting, negotiation, duration control, and replacement activities rather than additional risk information](caregivers-want-action-guidance-over-risk-info.md) — related

@@ -9,6 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: moderate
 newest_evidence: 2017
+source_checked: 2026-12-23
 sources:
   - id: karaoğlan-yılmaz-2017
     resource: "https://doi.org/10.1177/0735633117707696"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` University students in the flipped classroom who received metacognitive support through a pedagogical agent had statistically significantly higher self-regulation skills than control students who did not. [→ Karaoğlan Yılmaz 2017](#karaoglan-ylmaz-2017)

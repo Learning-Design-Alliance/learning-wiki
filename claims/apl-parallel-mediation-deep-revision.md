@@ -72,3 +72,5 @@ Specific indirect effects assessed with a 10,000-resample bootstrapping procedur
 - [Higher student writing assessment literacy is positively associated with writing achievement motivation among Chinese EFL undergraduates](swal-positively-predicts-achievement-motivation.md) — related
 - [AI assistance significantly affected EFL learners' writing motivation, self-efficacy, engagement, and collaborative writing tendency](chatgpt-affects-motivation-self-efficacy-engagement.md) — related
 - [Basic psychological needs do not significantly mediate the effect of developmental feedback on learning engagement](no-significant-bpn-mediation-feedback-engagement.md) — related
+- [A proposed, untested theory holds that reflective engagement raises divergent- and convergent-thinking performance only under psychological safety and meaningful challenge (P2)](p2-reflective-engagement-creative-activation.md) — related
+- [Within the PEH condition, increases in perceived psychological safety covaried with pre-post improvements in tactical decision-making (indirect effect ab = 0.160, exploratory)](peh-safety-decision-covariation.md) — related

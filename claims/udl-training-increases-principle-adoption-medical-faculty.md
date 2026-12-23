@@ -49,3 +49,4 @@ Pre/post survey of 262 medical faculty in a UDL-based faculty development progra
 - UDL treatment students were significantly more actively engaged while control students were significantly more passively engaged and spent more time not engaged — related
 - UDL instructor training significantly increased students' reported observation of representation-related UDL strategies in intervention sections but not control sections — related
 - Student-reported engagement, instructor enthusiasm, and helpful feedback improved across a semester in both trained and untrained sections, suggesting rapport effects independent of UDL training — related
+- [Educators reported no statistically significant change in professional attitude, teaching different learners or UDL-based teaching of each student after a three-session UDL programme](no-change-diversity-udl-practice-clusters.md) — related

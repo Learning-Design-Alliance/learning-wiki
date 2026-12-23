@@ -61,6 +61,7 @@ Model drawing externalizes the problem structure, offloading quantitative relati
 - [Schema-Based Instruction](schema-based-instruction.md) — model drawing is the visual-representation component of the broader schema-based approach
 - [Cognitive Strategy Instruction](cognitive-strategy-instruction.md) — model drawing is typically embedded in a read–plan–solve–check strategy routine
 - [Teach prepositions by presenting the core spatial sense first, then deriving metaphoric senses, supported by diagrams and schemas](core-sense-first-diagram-preposition-teaching.md)
+- [Use the fishbone diagram as a structured problem-analysis routine before computation in algebra word-problem lessons](fishbone-before-computation-analysis-routine.md)
 
 ## Related Elements
 - [Demonstration](../elements/demonstration.md) — the instructor models the read-to-draw translation explicitly

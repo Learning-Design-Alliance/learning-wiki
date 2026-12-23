@@ -76,3 +76,4 @@ In the same paired rating study, accuracy showed no statistically significant di
 - [Teaching agents without knowledge-graph integration improved Socratic dialogue structure but limited the depth and breadth of instructional content](agents-without-kg-limited-content-depth.md) — related
 - [Blind expert reviewers ranked PAGE-generated personalized content far above the human-authored baseline on personalization relevance and student engagement](page-expert-eval-outperforms-human-baseline.md) — related
 - [Groups using MIRACLE produce significantly higher-quality collaborative artifacts than groups using a general GPT assistant](miracle-higher-quality-collaborative-artifacts.md) — related
+- [Experts rated Version 1 of the VR learning object 0.40–0.72 points higher on all five quality dimensions (g = 0.25–0.45), a descriptive comparison only](vr-object-version1-quality-ratings-descriptive.md) — related

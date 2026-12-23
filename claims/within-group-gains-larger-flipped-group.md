@@ -65,3 +65,4 @@ Paired-samples t-tests within each group showed significant pre- to post-test ga
 - D2 total hits increased significantly from pre-test to post-test in both the control group (d = 0.21) and the experimental group (d = 0.44) — related
 - [Both groups improved from pre-test to post-test, but the experimental group's gain was much larger](blended-learning-larger-prepost-gain.md) — related
 - [Both instructional models produced statistically significant within-group score gains from pre-test to post-test](both-models-significant-within-group-gains.md) — related
+- [Within-group pre-to-post changes in questionnaire scores were larger with Smart Green Pedagogy (Cohen's d = 1.79 to 2.01, largest for Workforce Sustainability Readiness) than with conventional instruction (d = 0.49–0.58)](smart-green-pedagogy-effect-sizes-d-179-201.md) — related

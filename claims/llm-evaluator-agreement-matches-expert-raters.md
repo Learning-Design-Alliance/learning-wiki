@@ -95,3 +95,4 @@ Evaluation of the Vantage collaboration protocol with 188 Prolific-recruited par
 - [A hosting platform's built-in session-review feature rated every simulated cheater as honest, while rubric-based transcript review discriminated](platform-review-tools-rate-cheaters-honest.md) — related
 - [The RED achieved an average interrater kappa of 0.9, and response coding reached saturation at 40 responses per assessment](red-reliability-kappa-0-9.md) — related
 - [LLM prediction and generation performance is reliable for essay scoring, short-answer grading, and content generation](llm-prediction-generation-performance-reliable.md) — related
+- [AI-generated diagnoses under the MDAF show high agreement with expert assessments](ai-diagnoses-agree-with-expert-assessments.md) — related

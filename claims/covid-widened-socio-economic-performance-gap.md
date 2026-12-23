@@ -62,3 +62,4 @@ Country-level analysis of the Pandemic-Related Performance Gap (difference betwe
 - [School achievement level is associated with school type and socio-economic status, entrenching educational disadvantage in Chile](school-achievement-level-associated-ses-school-type.md) — related
 - [Socio-economically disadvantaged students were overrepresented among those needing team support and underrepresented among self-sufficient students](socioeconomic-background-readiness-association.md) — related
 - [Socioeconomically advantaged German students consistently outperformed disadvantaged students across all domains and grade levels, with gaps smaller in upper secondary (.13–.18) than elementary (.29–.40) education](german-ses-gaps-smaller-upper-secondary.md) — related
+- [Portuguese students in the highest ESCS quartile scored 101 points more in PISA 2022 mathematics than those in the lowest quartile](portugal-escs-quartile-101-point-gap.md) — related

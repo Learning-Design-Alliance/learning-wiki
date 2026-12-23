@@ -53,3 +53,4 @@ ANCOVA on 20-item multiple-choice post-test scores with pre-test as covariate in
 - [Peer and Challenger agents raise perceived competence relative to Control, and all three role-based agents raise perceived critical thinking relative to Control](roles-raise-perceived-competence-and-critical-thinking.md) — related
 - [Objective learning gains did not differ significantly by condition in the primary ANCOVA, but KBD showed a significant positive effect on learning gains in exploratory regressions accounting for learner covariates](kbd-objective-learning-gains-ancova-null-exploratory-positive.md) — related
 - [The adaptive peer-like agent brought the most benefit to children's vocabulary learning and affective engagement compared with fixed-role agents](adaptive-peer-agent-most-benefit.md) — related
+- [The naive individual-level ANCOVA of posttest rubric scores did not yield a statistically significant Condition term](ancova-condition-term-not-significant.md) — related

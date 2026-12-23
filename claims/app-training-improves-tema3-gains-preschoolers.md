@@ -52,3 +52,4 @@ Quasi-experimental pre/post study of 193 preschoolers in three groups formed by 
 - [Low-achieving children showed much stronger learning gains when using the math apps, though this observation is weakly secured](low-achievers-stronger-gains-math-apps-weak-observation.md) — related
 - [Educational apps produce a positive mean effect of about +0.31 standard deviations on preschool to Grade 3 children's literacy and math achievement](educational-apps-mean-effect-0-31-preschool-grade3.md) — a broader claim this one bears on
 - [App training produced significant pre/post gains in number line estimation in both experimental groups while the control group's mean slightly decreased](app-training-number-line-estimation-gains.md) — related
+- [Number-line estimation training transfers modestly to broader early mathematical abilities in preschoolers](number-line-training-transfer-early-math.md) — related

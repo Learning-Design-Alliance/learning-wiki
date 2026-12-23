@@ -23,7 +23,7 @@ sources:
 # Evidence-Based Teaching and Scientific Reasoning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 56 claims (33 for, 20 mixed, 3 against) · 53 studies (12 causal, 12 review, 11 theoretical, 8 associational, 5 design, 4 qualitative, 1 quant-synthesis), `q1`–`q4` · 1 of 53 report an effect size · 54 claims rest on one study
+> **Evidence** · 57 claims (33 for, 21 mixed, 3 against) · 54 studies (13 causal, 12 review, 11 theoretical, 8 associational, 5 design, 4 qualitative, 1 quant-synthesis), `q1`–`q4` · 2 of 54 report an effect size · 55 claims rest on one study
 
 ## Conditional relationship
 
@@ -180,6 +180,7 @@ Claims the earlier page cited, or that bear on the decision, that are used above
 - [An e-learning course on breast imaging improves senology knowledge of radiographers and radiology students in a stratified RCT](../claims/elearning-breast-imaging-knowledge-gain.md) [+W] — attached 2026-12-02 from Moreira IC et al. (2015), which proposed "Use randomized controlled trials with pre- and post-knowledge tests to evaluate e-learning systems".
 - [Across all five samples, whole-child curricular packages differed significantly in math activity quantity and classroom quality, but no package was a consistent top performer](../claims/package-anova-differences-no-top-performer.md) [~M] — attached 2026-12-02 from Jenkins et al. (2019), which proposed "Use empirically derived curricula guidance to improve preschool program consistency and effectiveness".
 - [In HSIS grantee fixed-effects models, children in Scholastic and HighScope classrooms outperformed children in Creative Curriculum classrooms on some academic subtests, while High Reach children scored worse on receptive vocabulary](../claims/hsis-grantee-fe-curricular-package-outcomes.md) [+M] — attached 2026-12-02 from Jenkins et al. (2019), which proposed "Use empirically derived curricula guidance to improve preschool program consistency and effectiveness".
+- [The one-on-one mentorship cohort scored significantly lower on the end-of-clerkship theoretical examination than the historical cohort-rotation cohort (mean difference −7.6, d = 0.93)](../claims/mentorship-cohort-lower-theoretical-exam-scores.md) [~W] — attached 2026-12-23 from Qian Liu (2026), which proposed "Future clerkship-model comparisons should employ concurrent controls and symmetrical outcome measures rather than single-cohort descriptive data".
 
 ## Objective and learner-valued goal
 

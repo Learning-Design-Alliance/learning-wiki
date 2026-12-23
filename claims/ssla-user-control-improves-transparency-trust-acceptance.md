@@ -52,3 +52,4 @@ Qualitative online user study with moderated think-aloud sessions and semi-struc
 - [User acceptance of AI-driven decisions depends on explanation type, with sensitivity-analysis and certification explanations increasing acceptance](explanation-type-ai-decision-acceptance.md) — related
 - [Information quality, system quality, instructor attitude, assessment diversity, and learner interaction predict satisfaction](five-determinants-of-elearning-satisfaction.md) — related
 - [Learners reported high acceptability of MAPLE-CR, with questionnaire means of 4.19-4.62 on positively worded items but salient cognitive-load concerns](maple-cr-high-acceptability-cognitive-load.md) — related
+- [Qualitative interviews showed students perceived improved AI transparency, adaptive learning, sustainability awareness, human-AI collaboration, and workforce preparedness](egaie-qualitative-five-themes.md) — related

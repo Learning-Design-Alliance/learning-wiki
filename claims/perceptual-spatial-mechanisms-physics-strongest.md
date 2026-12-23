@@ -49,3 +49,4 @@ The review reports "Reviews of spatial reasoning and physics education report th
 - [Learners judge field strength by the number of vectors drawn per spatial area, and this density misconception persists after instruction explicitly addressing it](density-misconception-persists-post-test.md) — reports the opposite
 - [Manipulatives Improve Math Learning](manipulatives-improve-math-learning.md) — a broader claim this one bears on
 - [Collaborative dynamic-geometry problem solving relies on coordinating math-content and social/collaborative resources](oner-coordinated-math-social-resources.md) — related
+- [Gains were strongest on spatial and explanatory astronomy items aligned with embodied–digital activities, while observational and indigenous-knowledge items showed weak gains or regression](spatial-explanatory-item-gains-with-indigenous-regression.md) — a narrower finding that bears on this claim

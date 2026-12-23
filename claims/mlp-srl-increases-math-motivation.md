@@ -70,3 +70,4 @@ Simple main effects for motivation in the same mixed ANOVA. The experimental gro
 - [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
 - [Students reported transferring goal setting and error analysis strategies from the MLP-SRL math program to other school subjects and daily life](mlp-srl-strategy-transfer-science.md) — related
+- [Participation in the eight-week EDP-MGBL intervention was associated with a significantly different pattern of change in overall attitudes toward science than conventional instruction (significant Group × Time interaction).](edp-mcbl-group-time-interaction-science-attitudes.md) — related

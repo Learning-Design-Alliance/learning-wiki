@@ -9,7 +9,7 @@ generated:
   at: 2026-10-02
 evidence_strength: moderate
 newest_evidence: 2025
-source_checked: 2026-12-04
+source_checked: 2026-12-23
 sources:
   - id: üstündağ-algın-2025
     resource: "https://doi.org/10.61871/mj.v49n4-2"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
-> **Currency** · newest study 2025 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` After a 16-week intervention, experimental group students who received explicit instruction of questioning, visualization, making connections, and summarizing scored significantly higher on a reading comprehension post-test than control group students who followed the regular syllabus. [→ Üstündağ-Algın 2025](#ustundag-algn-2025)
@@ -56,7 +56,7 @@ Quasi-experimental post-test control group study with 25 experimental and 25 con
 - [All experimental group EFL students expressed positive perspectives on explicit instruction of reading comprehension strategies](efl-students-positive-views-explicit-strategy-instruction.md) — related
 - [Explicit morphology instruction raises EFL secondary students' reading comprehension more than regular EFL instruction alone](emi-raises-efl-reading-comprehension.md) — related
 - [Short stories as classroom tools improved motivation toward L2 reading for most but not all EFL students](short-stories-mixed-motivation-efl-reading.md) — related
-- [Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies](teacher-modeling-internalizes-reading-strategies.md) — related
+- [EFL students' written comments suggested that the teacher's modelling with examples helped them internalize reading comprehension strategies](teacher-modeling-internalizes-reading-strategies.md) — related
 - [Teacher-student interactive semantic mapping produced higher EFL reading comprehension posttest scores than teacher-initiated and student-mediated semantic mapping](interactive-semantic-mapping-outperforms-teacher-initiated-and-student-mediated.md) — related
 - [Kyrgyzstani EFL students' written English responses increased and non-responses decreased without explicit instruction to answer in English](increased-english-use-adt-responses.md) — related
 - [Seventh-grade Thai students taught with the genre-based approach reported significantly higher motivation to read English than students taught with the teacher's manual](genre-based-approach-reading-motivation-thai-grade7.md) — related
@@ -66,7 +66,7 @@ Quasi-experimental post-test control group study with 25 experimental and 25 con
 - [The review reports that pre-reading activities have received abundant empirical support for enhancing EFL reading comprehension across contexts](prereading-activities-enhance-comprehension-empirical-support.md) — related
 - [Prior studies report positive relationships between genre awareness or genre-based instruction and reading comprehension](prior-gbi-reading-studies-positive-findings.md) — related
 - [Instructional strategy (Pre-question, genre-based, or combined) shows no significant main effect on science undergraduates' reading comprehension achievement](no-strategy-effect-reading-achievement-nigerian-undergraduates.md) — reports the opposite
-- [Embedded comprehension lessons did not improve story comprehension relative to story exposure alone](no-comprehension-effect-asc.md) — related
+- [Preschoolers hearing stories with embedded vocabulary and comprehension lessons did not score significantly higher on story comprehension than children hearing the stories alone](no-comprehension-effect-asc.md) — related
 - [Explicit reading strategy instruction produced a statistically significant pre-to-post gain in reading comprehension for Ethiopian EFL university students](strategy-instruction-significant-prepost-gain-efl.md) — related
 - Metacognitive strategy instruction improves EFL student-teachers' listening comprehension relative to traditional instruction — related
 - [Training Saudi EFL college students in the 3-2-1 reading strategy for six weeks significantly improves their reading comprehension compared with no strategy training](3-2-1-strategy-improves-efl-reading-comprehension.md) — related

@@ -62,3 +62,4 @@ Randomized two-group comparison during a 4-week gynecological internship in Jiax
 - [The intervention class achieved higher theoretical examination and overall course scores than the control class](cdio-gamified-higher-theoretical-and-course-scores.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship practical assessment scores significantly higher than traditional instruction](pbl-cbl-rise-higher-practical-scores-pharmacy-interns.md) — related
 - [PBL-CBL-RISE integrated teaching raised post-internship theoretical knowledge scores significantly higher than traditional instruction in pharmacy interns](pbl-cbl-rise-higher-theoretical-scores-pharmacy-interns.md) — related
+- [Medical students in the intelligent learning community scored significantly higher on clinical skills assessment than traditionally taught students](clinical-skills-learning-community-higher-skills-score.md) — related

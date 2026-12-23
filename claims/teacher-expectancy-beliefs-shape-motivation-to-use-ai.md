@@ -124,3 +124,4 @@ Theoretical argument in the same section, offered as an example with no data: th
 - [Educator attitudes and self-efficacy significantly predicted whether educators instigated engagement with the intervention's online professional development](educator-attitudes-self-efficacy-predict-instigation-engagement.md) — related
 - [Identity acts as a selective filter on role expectations; conflict arises from perceived obligation rather than lack of competence](identity-selective-filter-role-expectation-internalization.md) — related
 - [Teacher engagement in HPE is influenced by individual, institutional, student, and relationship factors](hpe-teacher-engagement-four-factor-categories.md) — related
+- [Post-test acceptance beliefs predict self-rated competency but show no significant positive association with instructor-assessed performance](acceptance-beliefs-predict-self-rating-not-performance.md) — related

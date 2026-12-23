@@ -51,3 +51,4 @@ Questionnaire and open-comment data; one student suggested repeating similar sim
 - [Participants reported high satisfaction with simulation sessions but criticized time allocation and group size](simulation-session-satisfaction-time-group-size.md) — related
 - [Students responded favorably to the modified labs, with 76.5% preferring technology-based labs and 60.3% reporting increased interest](favorable-student-perceptions-spirometry-lab.md) — related
 - [Male nursing students reported a theory-practice gap and insufficient simulation lab time before OSCE examinations](theory-practice-gap-insufficient-simulation-lab-time.md) — related
+- [91% of students welcomed wider use of VR and simulation in their course, and comfort with the technology was associated with satisfaction](students-welcome-wider-vr-simulation-use.md) — related

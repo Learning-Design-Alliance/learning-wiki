@@ -62,6 +62,7 @@ In the Limitations section, the authors recommend strategies to sustain long-ter
 - [Formulate a medium-term social cognition training program for pre-schoolers at risk of externalizing behavior disorders](medium-term-social-cognition-training-at-risk-preschoolers.md)
 - [Maintain psychological training effects through longer continuous ACT training reinforced by organizational structures](continuous-act-training-organizational-reinforcement.md)
 - [Provide long-term post-training support mechanisms such as online forums or booster sessions to maintain parents' mediation skills](post-training-booster-support-for-parents.md)
+- [Weekly telephone follow-up and WhatsApp peer-support groups to maintain engagement between sessions](weekly-phone-whatsapp-follow-up-strategy.md)
 
 ## Examples
 -

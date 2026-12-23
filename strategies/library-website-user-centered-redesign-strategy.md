@@ -59,6 +59,7 @@ The authors recommend user-centered redesign of academic library websites, espec
 - [User-Friendly Library Website Practices](user-friendly_library_website_practices.md)
 - [Implementing intermediary homepage changes targeting usability-identified discovery problems while a full redesign is planned](intermediary-redesign-from-usability-findings.md)
 - [Discuss and derive design recommendations for Web-based services for library patrons from LIS programs](web-services-recommendations-lis-patrons.md)
+- [Produce interface redesign prototypes targeting identified usability issues in an institutional LMS](live-unpad-interface-redesign-prototype-strategy.md)
 
 ## Examples
 -

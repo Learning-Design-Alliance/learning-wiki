@@ -53,3 +53,4 @@ SEM results of the modified UXIVE Model (Table 3) from the 152-participant study
 - [Lower extraneous cognitive load is associated with greater flow experience, and greater flow with higher learning engagement](load-flow-engagement-associations-nursing-simulation.md) — related
 - [A modified UXIVE Model with fifteen statistically significant relations was validated in the edutainment field](uxive-modified-model-fifteen-significant-relations.md) — related
 - [Usability correlates negatively with extraneous load and positively with engagement, and flow correlates positively with engagement](correlations-among-usability-load-flow-engagement.md) — related
+- [Positive affect correlated positively with competence, immersion, and flow; competence correlated with better accuracy, less time spent, and lower cybersickness](competence-correlates-positive-affect-accuracy-low-vrsq.md) — related

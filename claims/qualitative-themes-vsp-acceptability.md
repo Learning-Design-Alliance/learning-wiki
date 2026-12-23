@@ -9,6 +9,7 @@ generated:
   at: 2026-12-17
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-23
 sources:
   - id: mao-chong-2026
     resource: "https://doi.org/10.1186/s12909-026-10161-6"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r3` · `q2`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Of 35 questionnaire respondents, 82.9% cited convenience of repeatable practice, 71.4% targeted structured feedback, 54.3% reduced psychological pressure, and 45.7% enhanced SEGUE understanding; 60.0% cited insufficient emotional realism and 34.3% speech recognition errors. [→ Mao Chong 2026](#mao-chong-2026)
+`q2 i?` In thematic coding of 35 questionnaires and 10 interviews, the article's table gives these frequencies (it divides all of them by 35, whichever source a theme came from): 82.9% cited convenience of repeatable practice, 71.4% targeted structured feedback, 54.3% reduced psychological pressure, and 45.7% enhanced SEGUE understanding; 60.0% cited insufficient emotional realism and 34.3% speech recognition errors. [→ Mao Chong 2026](#mao-chong-2026)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Mao Chong, Lu Wei. (2026). Improving doctor–patient communication competency i
 
 `q2 · i?` · `qualitative · r3`
 
-Inductive content analysis of 35 open-ended questionnaires plus 10 semi-structured interviews, coded by two coders (κ = 0.841, observed agreement 86.9%); six thematic categories emerged, four positive and two negative.
+Inductive content analysis of 35 open-ended questionnaires plus 10 semi-structured interviews, coded by two coders (κ = 0.841, observed agreement 86.9%); six thematic categories emerged, four positive and two negative. The article draws convenience, targeted feedback and emotional realism from both sources, reduced pressure and recognition errors from the questionnaire, and SEGUE understanding from the interviews (although it counts 16 people for that theme and interviewed 10).
 
 > "Qualitative feedback highlighted repeatable practice convenience (82.9%) and targeted feedback (71.4%), while insufficient emotional realism was the most cited limitation (60.0%)."
 

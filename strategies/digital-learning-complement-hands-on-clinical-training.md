@@ -54,6 +54,7 @@ The article recommends that when hands-on clinical training is disrupted, digita
 - [Integrate virtual and augmented reality as supplementary tools rather than full replacements for traditional learning methods](integrate-vr-ar-as-supplementary-tools.md)
 - [Use case-based VR simulation as a complement to, not a replacement for, traditional pelvic trauma teaching, and improve it by enlarging the case database, widening disease coverage, and advancing ESP intelligence](vr-complement-traditional-teaching-improvement-strategy.md)
 - [Integrate simulation-based education into traditional lecture-based teaching during the clinical apprenticeship phase of medical imaging courses](integrate-sbe-into-tbe-clinical-apprenticeship-phase.md)
+- [Design digital grammar practice as an extension of construction-based instruction rather than a replacement for grammar teaching](digital-practice-extension-of-constructional-instruction.md)
 
 ## Examples
 -

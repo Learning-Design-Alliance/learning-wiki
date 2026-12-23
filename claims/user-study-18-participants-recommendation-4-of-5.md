@@ -76,3 +76,4 @@ The same 18-participant Likert-scale usability study reports "The overall recomm
 - [Users rated SAM positively on satisfaction, response quality, and trust in accuracy](sam-positive-usability-ratings.md) — related
 - [CARES achieved an overall answer relevance score of 1.00, consistently addressing the user's immediately preceding message](cares-answer-relevance-100.md) — related
 - [Chatbot responses were mostly rated incomplete (76.2%) on completeness yet mostly correct (83.3%) on accuracy](responses-incomplete-but-accurate.md) — related
+- [The RAG-enhanced system got the highest user ratings on helpfulness, fluency and ideological appropriateness, and fewer of its answers contained unsupported assertions than the unaugmented model's](rag-system-satisfaction-and-faithfulness.md) — related

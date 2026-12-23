@@ -51,3 +51,4 @@ ANOVA on difference scores (post-test minus pre-test) with background variables 
 - No significant baseline differences in engagement, positive emotions, or academic emotions by most demographic variables — related
 - No sociodemographic variable was associated with pre-intervention CENVE scores or with the pre-post differences in scores — related
 - [Exploratory subgroup analyses find no statistically significant differences in SPICES improvement by field of study, gender, marital status, age group, or GPA](no-subgroup-differences-spices-improvement.md) — related
+- [Gender and educational background showed no significant effects on emotions or self-efficacy as covariates](no-gender-background-covariate-effects.md) — related

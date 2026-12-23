@@ -18,7 +18,7 @@ sources:
 # Problem-Based Learning
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 47 claims (35 for, 11 mixed, 1 against) · 26 studies (19 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 10 of 26 report an effect size · 47 claims rest on one study
+> **Evidence** · 48 claims (36 for, 11 mixed, 1 against) · 29 studies (22 causal, 4 quant-synthesis, 2 design, 1 qualitative), `q1`–`q3` · 13 of 29 report an effect size · 47 claims rest on one study
 
 ## Description
 Problem-based learning, as an element, refers to the use of an authentic or ill-structured problem as the immediate driver of inquiry, information seeking, and solution development inside a larger design. This page serves as the canonical short-form target for element links that point to PBL-style problem framing.
@@ -94,6 +94,7 @@ Problem-based learning, as an element, refers to the use of an authentic or ill-
 - [A 14-week community-pharmacy PBL intervention was associated with a significantly different pattern of change in social problem-solving scores than lecture-based instruction](../claims/pbl-social-problem-solving-interaction-pharmacy.md) [+W] — attached 2026-12-17 from Ulutas Deniz Elif (2026), which proposed "14-week community-pharmacy PBL intervention with small-group case sessions and facilitator-guided discussion".
 - [Students experienced PBL as an active, experience-based process that supported transfer of theory to practice and more systematic, multifaceted problem-solving](../claims/pbl-student-experiences-pharmacy-qualitative.md) [+W] — attached 2026-12-17 from Ulutas Deniz Elif (2026), which proposed "14-week community-pharmacy PBL intervention with small-group case sessions and facilitator-guided discussion".
 - [Engagement with authentic community health issues supported students' perceived growth in community health nursing competencies](../claims/authentic-community-issues-competency-growth.md) [+W] — attached 2026-12-17 from An Soomin (2026), which proposed "Action learning-based Public Health Program Development course for undergraduate nursing students".
+- [Students in one class rated their understanding of (d = 0.77), interest in (d = 0.48) and willingness to socialize with neurodivergent people (d = 0.37) higher after a neurodiversity-themed PBL course than before it](../claims/pbl-neurodiversity-within-group-gains.md) [+W] — attached 2026-12-23 from Zhou X et al. (2026), which proposed "Technology-assisted neurodiversity-themed PBL module for design students".
 
 ## Related Elements
 - [Problem Scenario](problem-scenario.md)

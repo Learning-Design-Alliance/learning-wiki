@@ -9,7 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: weak
 newest_evidence: 2026
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: han-xue-2026
     resource: "https://doi.org/10.3390/bs16071069"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2026 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Han Xue 2026: the comparison group also received the intervention (read from the study by two models, 2026-10-25)
 
 ## Subclaims
@@ -61,3 +61,4 @@ Thematic analysis of reflection reports and interviews. Of 114 codes related to 
 - [Learners attempt to share personal values with LLM-generated learning materials as they would with human instructors, raising design questions about AI versus human disclosure](sharing-personal-values-with-llm-materials.md) — related
 - [A larger share of the hybrid-feedback group would adopt the study's writing methodology, including AI tools, in their future teaching](hybrid-group-more-willing-adopt-writing-methodology.md) — related
 - [AI feedback shifted revision behavior: 88% revised after seeing AI alternatives, with most students creating hybrid integrations rather than adopting AI responses verbatim](ai-feedback-hybrid-revision-patterns.md) — related
+- [Participants perceived the platform's AI-related features — intelligent distractors and AI-generated probability feedback — as structured supports for comparison and reflective reasoning rather than standalone answers](ai-features-perceived-structured-comparison-supports.md) — related

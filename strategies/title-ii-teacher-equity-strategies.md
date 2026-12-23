@@ -49,6 +49,7 @@ The report recommends that states and districts use ESSA Title II professional d
 - [Seven-policy comprehensive approach to equalizing student access to certified and experienced teachers](comprehensive-policies-equitable-teacher-access.md)
 - [Invest in educator professional learning on experiential AI pedagogies using existing federal funding streams](fund-educator-ai-professional-learning.md)
 - [Sequenced multi-year investment plan across teacher and principal pipelines, early childhood, high-poverty schools, funding, and assessment and accountability to achieve Leandro compliance](leandro-sequenced-investment-action-plan-strategy.md)
+- [Context-sensitive territorial equity policies: targeted funding, hard-to-staff incentives and regional professional-learning networks](territorial-equity-context-sensitive-policy-set.md)
 
 ## Examples
 -

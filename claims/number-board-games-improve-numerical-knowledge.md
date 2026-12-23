@@ -94,3 +94,4 @@ Boundary conditions and open questions remain. Gains are expected to be largest 
 - [Change-score analysis corroborates the board-game intervention effect on mathematical reasoning](board-game-change-score-analysis-corroborates-effect.md) — a narrower finding that bears on this claim
 - [A six-week Snakes and Ladders board-game intervention significantly improved overall hydration knowledge in 6–7-year-old children compared with a no-intervention control group](board-game-hydration-knowledge-gains-children.md) — related
 - [A six-week structured board-game intervention raises preschool children's overall early mathematical reasoning posttest scores after controlling for pretest](board-game-intervention-improves-preschool-mathematical-reasoning.md) — related
+- [Number-line estimation training transfers modestly to broader early mathematical abilities in preschoolers](number-line-training-transfer-early-math.md) — related

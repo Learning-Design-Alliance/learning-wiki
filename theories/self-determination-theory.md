@@ -19,7 +19,7 @@ moved_from: [principle/self-determination-theory]
 # Self-Determination Theory
 
 > **Theory** · [All theories](index.md)
-> **Evidence** · 196 claims (145 for, 46 mixed, 5 against) · 131 studies (53 associational, 31 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 35 of 131 report an effect size · 188 claims rest on one study
+> **Evidence** · 199 claims (148 for, 46 mixed, 5 against) · 133 studies (53 associational, 33 causal, 15 review, 11 quant-synthesis, 11 qualitative, 6 theoretical, 4 design), `q1`–`q4` · 36 of 133 report an effect size · 191 claims rest on one study
 
 ## Description
 Self-Determination Theory (SDT) explains motivation in terms of the degree to which behavior is experienced as autonomous, competent, and socially connected. Developed by Edward Deci and Richard Ryan, the theory argues that learners are more likely to engage deeply and persist when three basic psychological needs are supported: autonomy, competence, and relatedness.
@@ -253,6 +253,9 @@ These tactics are not unconditionally beneficial, however. Offering choice can h
 - [Students and teacher reported that Gen-AI integrated reading supported autonomy, competence, and relatedness needs underlying intrinsic motivation](../claims/gen-ai-reading-sdt-needs-mechanisms.md) [+W] — attached 2026-12-23 from Wang X et al. (2026), which proposed "Self-determination theory as the explanatory framework for Gen-AI’s effect on intrinsic reading motivation".
 - [Competence need satisfaction first dips under developmental feedback, then breaks through from Week 8](../claims/developmental-feedback-competence-initial-dip-late-leap.md) [~W] — attached 2026-12-23 from Cai L et al. (2026), which proposed "Teacher Developmental Feedback Strategies (TDFS) across three need-supportive dimensions".
 - [Relatedness need satisfaction shows a four-week latency and late-stage eruption under developmental feedback](../claims/developmental-feedback-relatedness-latency-late-eruption.md) [~W] — attached 2026-12-23 from Cai L et al. (2026), which proposed "Teacher Developmental Feedback Strategies (TDFS) across three need-supportive dimensions".
+- [Competence and challenge were the only independent predictors of final positive affect; display mode and objective performance were not](../claims/competence-challenge-predict-positive-affect.md) [+W] — attached 2026-12-23 from XiaCheng Song et al. (2026), which proposed "The immersion paradox: maximizing immersion alone is insufficient for sustaining older adults' positive affect in repeated exergame sessions"; tests this page's relationship.
+- [Secondary students at risk of educational exclusion reported higher intrinsic motivation after a twelve-week accessible playful-experiences program (η² = .31)](../claims/accessible-play-experiences-intrinsic-motivation-gains.md) [+W] — attached 2026-12-23 from Marcos Cantos (2026), which proposed "Self-determination theory framing of motivation change through accessible playful learning experiences".
+- [Students at risk of educational exclusion reported higher identified regulation after an accessible gamified program (η² = .27)](../claims/identified-regulation-gains-accessible-gamification.md) [+W] — attached 2026-12-23 from Marcos Cantos (2026), which proposed "Self-determination theory framing of motivation change through accessible playful learning experiences".
 
 ## The evidence by question
 

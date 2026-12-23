@@ -74,3 +74,6 @@ Exploratory Pearson correlation between VRSQ total scores and GEQ tension in 45 
 - [Immersion in the virtual classroom did not induce unwanted negative side effects (cybersickness)](vr-immersion-no-cybersickness.md) — related
 - [Mild, transient cybersickness occurs in a minority of novices using 3D VR video acclimatisation](3d-vr-mild-transient-cybersickness.md) — related
 - [Motion sickness after the iVR experience was negligible for most participants, but a minority felt significant discomfort](ivr-motion-sickness-negligible-minority-discomfort.md) — related
+- [Cybersickness symptoms (VRSQ) did not differ significantly between VR and MR modes](no-vrsq-difference-vr-mr-older-adults.md) — related
+- [Cardiac surgery patients had a low mean VR sickness score after a virtual patient tour (12.5 ± 9.1), though more than half reported difficulty focusing or blurred vision](vpt-tolerable-low-vrsq.md) — related
+- [VR-induced symptoms were low during gamified VR ALS training and did not deter completion](vr-als-training-low-symptom-burden.md) — related

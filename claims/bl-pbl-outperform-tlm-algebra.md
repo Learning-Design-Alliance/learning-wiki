@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-23
 sources:
   - id: ojaleye-2018
     resource: "https://doi.org/10.21890/ijres.428286"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Bonferroni post-hoc comparisons showed BL and PBL each significantly outperformed TLM, but the BL-PBL difference was not statistically significant. [→ Ojaleye 2018](#ojaleye-2018)
@@ -59,3 +60,4 @@ Bonferroni post-hoc comparison of treatment groups' adjusted mean scores on the 
 - [PBL produced significantly higher FCI mechanics achievement than traditional instruction in Group Two and Overall, but not in Group One after Bonferroni correction](pbl-fci-achievement-gain-high-school-physics.md) — a narrower finding that bears on this claim
 - [STEM-PBL advanced mathematics instruction produced significantly higher post-test problem-solving scores than traditional teaching in higher vocational engineering students](stem-pbl-advanced-math-improves-psa-post-test.md) — a narrower finding that bears on this claim
 - [Students taught Algebra with Gagné's instructional strategy significantly outperformed those taught with the conventional method after adjusting for pretest scores, with a large effect](gagne-strategy-outperforms-conventional-algebra-performance.md) — related
+- [Senior high school students taught algebraic word problems with the Fishbone Diagram Strategy achieved significantly higher adjusted post-test scores than students taught conventionally](fishbone-strategy-higher-algebra-word-problem-achievement.md) — related

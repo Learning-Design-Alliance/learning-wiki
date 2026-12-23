@@ -54,3 +54,4 @@ The review presents these as examples of material-oriented interventions within 
 - [When text is read aloud (reducing split visual attention), undergraduates generalize more broadly from bland than rich visualizations, but the text and visualization cues' effects do not compound](study7-bland-visualization-narration.md) — a narrower finding that bears on this claim
 - Comic materials reduce abstraction and present text patterns sequentially through framed pictures — related
 - [Participants perceived video as well-suited to displaying clinical procedures, though this was not tested by the intervention](vp-pbl-video-suited-procedures-perception.md) — related
+- [Learners reported prioritizing visual materials over the instructor's emotional cues during the videos, describing multimodal processing limitations](learner-visual-attention-dominance-multimodal.md) — related

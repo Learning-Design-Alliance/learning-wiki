@@ -49,3 +49,4 @@ Pre-post comparison of 90 postgraduate students in a cross-sectional study using
 - [An online EBM course integrated with clinical clerkships significantly improved question development, sources of evidence, and search strategies scores among medical students](online-ebm-course-domain-gains.md) — related
 - [A single two-hour EBM literature searching workshop did not significantly improve medical students' overall EBM literature searching skills at one week (10.51 vs. 10.50, P=0.99)](single-workshop-no-literature-searching-gain.md) — related
 - [Medical students who received multifaceted EBM training and searched PubMed or Medline more than three times per week increased from 9.7% to 31.7% (P<0.001)](search-frequency-increased-after-ebm-training.md) — related
+- [Pre-service teachers reported more positive attitudes toward teaching critical thinking after a 9-week course than before it, with no comparison group](ct-training-improves-teaching-attitudes.md) — related

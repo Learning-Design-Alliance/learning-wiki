@@ -85,3 +85,4 @@ The article reports, citing Stadler et al. (2024), a comparison of university st
 - [The authors report interactive testing lowers critical thinking and formal notation while increasing motivation and cognitive development](interactive-testing-lowers-critical-thinking-raises-motivation.md) — related
 - [Gesturing facilitates thinking by offloading cognition and providing kinesthetic information that can change predictions](gesturing-facilitates-idea-construction.md) — related
 - [High dependence on AI correlates with lower critical-thinking performance, mediated by cognitive offloading, and AI tools that minimize cognitive struggle risk weakening critical thinking](ai-cognitive-offloading-lower-critical-thinking.md) — possibly the same claim (merge candidate)
+- [AI dependence showed a negative association with critical thinking in first-year Peruvian students](ai-dependence-critical-thinking-negative.md) — a narrower finding that bears on this claim

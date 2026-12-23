@@ -69,3 +69,4 @@ Descriptive survey of the 50 flipped classroom students using a validated 5-poin
 - [Objective indicators corroborate student-reported engagement in flipped classrooms, including increased attendance and high video access rates](fc-objective-engagement-evidence.md) — related
 - [More flipped-classroom students agreed the course improved learning motivation, understanding of material, and examination preparation](flipped-classroom-motivation-understanding-exam-prep.md) — related
 - [Most inverted classroom students reported increased learning motivation, better content understanding, and improved self-learning and problem-solving abilities](inverted-classroom-improves-motivation-self-learning.md) — related
+- [In focus groups, students said the novel digital process helped their comprehension, flexibility, engagement and self-regulated learning, but preferred traditional instruction for practical lessons](qualitative-themes-novel-process-experience.md) — related

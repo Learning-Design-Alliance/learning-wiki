@@ -47,4 +47,4 @@ Quasi-experimental pretest-posttest study with 44 students selected through tota
 ## Related Claims
 - [Using Instagram captions significantly improves vocabulary mastery of grade eight EFL students at SMPN 4 Tanantovea Donggala](instagram-captions-improve-grade-eight-vocabulary-mastery.md) — possibly the same claim (merge candidate)
 - [Caption type produced no differences in vocabulary recall scores, with clear ceiling effects in the tested vocabulary](no-vocabulary-recall-differences-ceiling-effects.md) — related
-- [Writing Instagram captions through a process approach has a positive effect on vocational high school students' English writing skill in recount text](instagram-caption-process-approach-writing-effect.md) — related
+- [Vocational high school students who wrote Instagram captions through a process approach scored higher on English recount writing than a comparison class](instagram-caption-process-approach-writing-effect.md) — related

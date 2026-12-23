@@ -53,6 +53,7 @@ The authors' forward-looking design recommendation is that "Future versions of t
 - [Use the diverse e-learning activity repertoire (microlearning, gamification, adaptive quizzes, virtual patients) matched to learning needs](elearning-activity-repertoire-medical-education.md)
 - [Design virtual patients with interactivity, repetitive practice in multiple varied scenarios, and both verification and elaborated feedback](virtual-patient-design-features-strategy.md)
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
+- [Extend simulator-based safety-planning training with longer or repeated sessions, diverse vignettes, richer interaction formats, and voice or avatar interfaces](extend-genai-simulator-training-sessions-and-vignettes.md)
 
 ## Examples
 -

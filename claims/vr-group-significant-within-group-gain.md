@@ -51,3 +51,4 @@ Within-group Wilcoxon signed-rank test for the 17 experimental students; mean sc
 - [The experimental group's achievement scores rose significantly from pre-test to post-test under the technology-supported program](experimental-group-significant-pretest-posttest-gain.md) — related
 - Both experimental and control students showed significant pre-to-post gains on the Newton's Laws achievement test — related
 - [Personalized quiz generation produced significant pretest-to-posttest gains within the experimental group, while the two groups did not differ significantly on the posttest](personalized-quiz-pre-post-gains-not-posttest-group-difference.md) — related
+- [The experimental group's total ATSS mean rose from 83.59 at pretest to 90.59 at post-test and 91.79 at delayed post-test, while the comparison group changed only from 82.62 to 83.62.](edp-mcbl-descriptive-atss-gains-persist-delayed.md) — related

@@ -92,3 +92,4 @@ Between-group posttest comparison of the Open-mindedness subscale: the differenc
 - [Four CTDI-CV dimensions (open-mindedness, inquisitiveness, cognitive maturity, systematicity) scores rose significantly from pre-test to post-test after mind mapping, in one uncontrolled pre-post study](mind-mapping-improved-four-ctdi-dimensions.md) — related
 - [A 14-week structured critical thinking course raised first-year nursing students' CTDS critical thinking disposition scores relative to a control elective group](ct-course-raises-ctds-nursing-students.md) — a broader claim this one bears on
 - CTDS systematicity correlated negatively with NESS nursing education stress at posttest (r = −0.385) — related
+- [Pre-service teachers' scores rose on four of five critical thinking disposition dimensions from pre-test to post-test in one uncontrolled pre-post study, but not significantly on perseverance-patience](ct-training-disposition-dimension-gains.md) — related

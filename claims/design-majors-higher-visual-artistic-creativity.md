@@ -51,3 +51,4 @@ Weighted independent-samples t-tests (FDR-corrected) on creativity task ratings 
 - Design majors show greater right dorsolateral prefrontal activation during early idea generation, while non-design peers rely more on sensory, visual, and motor regions — related
 - Design majors spend more time in an efficient brain-network state and switch between states more flexibly during art design idea generation — related
 - [Students' quiz scores are positively correlated with their relevant knowledge base](vr-quiz-scores-correlate-with-knowledge-base.md) — related
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

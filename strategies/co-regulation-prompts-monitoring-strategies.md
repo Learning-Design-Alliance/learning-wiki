@@ -54,6 +54,7 @@ Drawing on a co-regulated learning model, the authors recommend that instructors
 - [Metacognitive Strategy Instruction](metacognitive-strategy-instruction.md)
 - [Make students' ideas public in a communal technology-supported space to prompt co-regulation](public-ideas-communal-space-prompt-co-regulation.md)
 - [Support flipped pre-learning with advance plans, infrastructure checks, monitoring, and in-class feedback linking to offline activities](flipped-prelearning-support-strategies.md)
+- [Model metacognitive thinking explicitly in chemistry teaching through think-aloud modelling, reflective journals, self-questioning, concept mapping, and retrieval practice](explicit-metacognition-strategies-chemistry.md)
 
 ## Examples
 -

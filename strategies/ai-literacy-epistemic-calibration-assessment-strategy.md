@@ -49,6 +49,7 @@ The article's discussion recommends that universities first avoid assuming lower
 - [Six recommendations for educators addressing AI in Physics education](educator-recommendations-ai-physics-education.md)
 - [Design GenAI support in assessed laboratory courses with explicit boundaries, verification routines and assessment requirements that preserve epistemic responsibility](genai-lab-design-boundaries-verification.md)
 - [Provide practical GenAI guidance while designing assessment that makes student reasoning visible](practical-genai-guidance-and-visible-reasoning-strategy.md)
+- [Attach AI use to defined disciplinary purposes with verification requirements made visible in assessment](purpose-bound-ai-use-with-verification-strategy.md)
 
 ## Examples
 -

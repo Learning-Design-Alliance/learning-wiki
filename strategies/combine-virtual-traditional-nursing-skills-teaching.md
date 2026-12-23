@@ -74,6 +74,7 @@ The article recommends using both delivery modes together rather than choosing o
 - [During disrupted clinical education, use digital simulations and online lectures for theory, combined with targeted self-learning and enhanced instructor feedback, to complement rather than replace hands-on clinical training](digital-learning-complement-hands-on-clinical-training.md)
 - [Use VR simulation alongside, not instead of, traditional video in teacher education](use-vr-alongside-video-teacher-education.md)
 - [Integrate disaster medicine into the fifth-year medical curriculum with a blended e-learning plus F2F practical-sessions design](blended-disaster-medicine-fifth-year-integration-strategy.md)
+- [Blend digitally mediated learning for conceptual content with face-to-face instruction for practical skill development](blend-digital-conceptual-face-to-face-practical.md)
 
 ## Examples
 -

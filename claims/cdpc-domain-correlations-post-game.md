@@ -54,3 +54,4 @@ Spearman correlation analysis of domain-wise scores after playing the CDPC game,
 - [No correlation between motivation or engagement measures and tutor learning gains](no-correlation-motivation-learning-gain.md) — related
 - [The Clinical group shows no significant pre/post difference after playing the CDPC game](cdpc-game-no-effect-clinical-group.md) — related
 - [Before playing, the Clinical group rates self-efficacy higher than preclinical students on assessing physical frailty](clinical-group-higher-baseline-self-efficacy.md) — related
+- [Self-rated comprehension, motivation and collaborative participation after the Hercules VR course were not significantly correlated with one another](hercules-vr-outcomes-uncorrelated-post-test.md) — related

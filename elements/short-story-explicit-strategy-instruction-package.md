@@ -40,7 +40,7 @@ An instructional package combining researcher-developed strategy presentations w
 ## Claims
 
 - [Explicit instruction of four reading comprehension strategies with short stories yields higher reading comprehension post-test scores than regular syllabus instruction in EFL preparatory students](../claims/explicit-strategy-instruction-short-stories-improve-efl-reading-comprehension.md) [+W]
-- [Teacher modeling with worked examples helped EFL students internalize reading comprehension strategies](../claims/teacher-modeling-internalizes-reading-strategies.md) [+W]
+- [EFL students' written comments suggested that the teacher's modelling with examples helped them internalize reading comprehension strategies](../claims/teacher-modeling-internalizes-reading-strategies.md) [+W]
 - [All experimental group EFL students expressed positive perspectives on explicit instruction of reading comprehension strategies](../claims/efl-students-positive-views-explicit-strategy-instruction.md) [+W]
 
 ## Related Elements

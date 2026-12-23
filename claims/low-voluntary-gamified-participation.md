@@ -9,7 +9,7 @@ generated:
   at: 2026-12-22
 evidence_strength: weak
 newest_evidence: 2022
-source_checked: 2026-12-22
+source_checked: 2026-12-23
 sources:
   - id: byrne-2022
     resource: "https://doi.org/10.3991/ijet.v17i12.30567"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
-> **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2022 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Active voluntary participation in the fun gamified activities was low even though students received a digital nudge toward the tool. [→ Byrne 2022](#byrne-2022)
@@ -38,7 +38,7 @@ Byrne, J. R., Ito, T., & Furuyabu, M. (2022). Digitally Nudged Learning: A Nudge
 
 `q2 · i?` · `causal · r?`
 
-Participation finding from the same regression discontinuity design study: the article states that "few students actively participated in the fun gamified activities". No participation rate is printed. The article also reports a significant 5% treatment effect of the digitally nudged call to action on completing the learning activity, which this claim does not cover.
+Participation finding from the same regression discontinuity design study: the article states that "few students actively participated in the fun gamified activities". No participation rate is given for the whole treatment group of 91; of the 29 who answered the survey, 12 (41.4%) tried the Kahoot quizzes and 8 (27.6%) returned for a second week. The article also reports a significant 5% treatment effect of the nudge (an estimated 1.52 points) on the post-test, which this claim does not cover.
 
 > "The findings show that few students actively participated in the fun gamified activities, yet none-the-less there was a significant 5% treatment effect afforded by the digitally nudged call to action."
 

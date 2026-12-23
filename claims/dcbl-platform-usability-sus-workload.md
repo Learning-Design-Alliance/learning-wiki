@@ -82,3 +82,4 @@ Two-item NASA-TLX workload assessment in the same study. The authors conclude th
 - [SUS scores that remain marginal can still accompany a statistically significant difference between two system versions](marginal-sus-significant-difference-caveat.md) — related
 - [Redesigning an online learning platform significantly increased overall System Usability Scale scores from 42 to 78](redesign-sus-42-to-78.md) — related
 - Web analytics of Platform 1 over one year revealed a 72.64% bounce rate and average engagement under 39 seconds, exceeding usability concerns — related
+- [After an interface redesign, an AI learning platform was rated more usable (SUS 62 to 80) and less cognitively demanding, though task success fell slightly from 100% to 96%](ue2-airaf-improvements-after-redesign.md) — related

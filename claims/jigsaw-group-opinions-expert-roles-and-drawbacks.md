@@ -9,7 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2017
-source_checked: 2026-12-02
+source_checked: 2026-12-23
 sources:
   - id: ataman-karacop-2017
     resource: "https://eric.ed.gov/?id=EJ1133003"
@@ -25,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2017 · checked against its sources 2026-12-02 (automated, 1 of 1 entry) · not reviewed by a person
+> **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q1 i?` Jigsaw group student teachers most frequently complained about the high number of experiments (f=9) and lack of time (f=5), while also reporting benefits of having an expert for each topic. [→ Ataman Karacop 2017](#ataman-karacop-2017)

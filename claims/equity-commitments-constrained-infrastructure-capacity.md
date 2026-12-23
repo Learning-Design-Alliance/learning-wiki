@@ -76,3 +76,4 @@ Focus group finding: virtually every participant stressed equity, but campuses l
 - [Successful AI feedback adoption is conditional on teacher preparedness, institutional support and governance, pedagogical fit, and infrastructure](conditional-ai-feedback-implementation-conditions.md) — related
 - [Insufficient educator capacity, funding difficulties, and educator attitudes are the major challenges obstructing SL implementation in higher education](sl-obstructors-capacity-funding-attitudes.md) — related
 - [Integrating pedagogy, accessibility, and analytics in one XR design artifact increases conceptual and organizational adoption overhead](framework-breadth-adoption-overhead-tradeoff.md) — related
+- [Administrators judged the model appropriate, feasible, correct, and useful, but flagged funding, staffing, bureaucracy, and long-term sustainability constraints](cipp-administrator-evaluation-constraints.md) — related

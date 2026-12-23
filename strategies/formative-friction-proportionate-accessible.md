@@ -46,6 +46,7 @@ This strategy distinguishes exclusionary friction from formative friction in AI-
 - [Post-instrumental assessment: certify the learner's accountable relation to AI-mediated work via a design sequence of naming the capacity, classifying AI use, and requiring evidence at the point of judgment](post-instrumental-assessment-design-sequence.md)
 - [Four-question public template for high-stakes AI assessment tasks](four-question-policy-template-high-stakes-tasks.md)
 - [Develop AI literacy frameworks that build metacognitive awareness distinguishing system-assisted performance from independent competence](metacognitive-ai-literacy-frameworks.md)
+- [Build configurable productive-friction requirements into AI reflection systems](productive-friction-ai-reflection-systems.md)
 
 ## Examples
 -

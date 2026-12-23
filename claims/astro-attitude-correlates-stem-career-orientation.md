@@ -61,3 +61,4 @@ Regression analysis of the full survey sample; 370 out of 749 respondents, or ne
 - [70% of students in the undergraduate algebra-based physics class expected the subject to consume most of their out-of-class time without yielding good grades](physics-time-grade-expectations.md) — related
 - [Algebra-based physics students differ from calculus-based physics students in needs, motivation, and background](algebra-based-student-population-characteristics.md) — related
 - The least positive attitudes towards science appear at intermediate knowledge levels, which also show the highest confidence-to-knowledge ratios — related
+- [Intervention students reported significantly improved attitudes toward science and astronomy while non-intervention students' attitude scores significantly dropped](attitudes-significant-small-effect-intervention.md) — related

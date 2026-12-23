@@ -71,3 +71,5 @@ Delayed post-test gains in the same RCT maintained the monotonic ordering across
 - [Constructive learning beats active and passive learning](constructive-learning-beats-active-passive.md) — a broader claim this one bears on
 - [In math problem solving, a tutor-plus-peers LLM arrangement produced the strongest unassisted post-task test accuracy, with accuracy increasing monotonically from Control to Tutor + Peers](tutor-plus-peers-strongest-unassisted-math-accuracy.md) — related
 - [Students in every condition sustained voluntary pedagogical prompting use above once per week, and confidence grew in step with skill](voluntary-use-confidence-gains.md) — related
+- [Confidence gains were larger in the instructed conditions and correlated with prompting skill gains, but did not spill over into final examination performance](prompting-confidence-gains-track-skill-not-exam.md) — related
+- [Prompting gains scaled monotonically with the designed ICAP engagement level, with Conditions 2–4 each exceeding the brief reminder and Condition 4 exceeding Condition 2](prompting-gains-scale-with-icap-engagement-level.md) — possibly the same claim (merge candidate)

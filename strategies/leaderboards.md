@@ -71,6 +71,7 @@ Leaderboards operate on competitive and achievement-based motivation, which reli
 - [Add leaderboard-based virtual achievements to learning apps to increase user engagement time](add-leaderboards-to-learning-apps-strategy.md)
 - [Design gamified learning experiences tied to learning objectives with adaptive difficulty, narrative, and refreshed mechanics](gamification-design-for-sustainable-engagement.md)
 - [Design gamified EFL/ESL environments around an accumulative points-based or stratified levels system with feedback, progress indicators, and rewards for demonstrated knowledge](points-levels-reward-paradigm-gamified-efl-design.md)
+- [Select gamification mechanisms according to the intended engagement outcome in synchronous VC course design](select-gamification-by-intended-engagement-outcome.md)
 
 ## Related Elements
 - [Assess Performance](../elements/assess-performance.md) — the scoring mechanism that feeds the leaderboard

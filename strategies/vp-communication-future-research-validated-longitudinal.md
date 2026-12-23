@@ -78,6 +78,7 @@ The review recommends that future research prioritize standardized and validated
 - [Prioritise prospective simulator-score validation studies and controlled training studies to establish predictive and translational validity](prospective-validation-and-controlled-training-studies-strategy.md)
 - [Future virtual CME efforts should add longitudinal follow-up, objective practice-change measures, and multilingual, adaptive access features](cme-longitudinal-followup-and-multilingual-access-strategy.md)
 - [Develop companion design outputs in a range of media and formats, and run long-term follow-up studies to measure adherence](companion-outputs-and-long-term-adherence-studies.md)
+- [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
 
 ## Examples
 -

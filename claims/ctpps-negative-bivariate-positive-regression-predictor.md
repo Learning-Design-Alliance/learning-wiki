@@ -68,3 +68,4 @@ The multiple regression model in the same 386 students reversed the bivariate si
 - [Critical thinking skills correlate strongly and positively with personal and professional competency perceptions among earthquake-exposed teacher candidates](ct-competency-strong-correlation-earthquake-candidates.md) — related
 - Generation Z nursing students self-reported 21st-century skills at a good level and a quasi-rational clinical decision-making profile — related
 - [21st-century skill sub-dimensions explained 52.4% of the variance in clinical decision-making, with career awareness the strongest independent positive predictor and social responsibility/leadership non-significant](m21css-subdimensions-explain-52-percent-decision-making-variance.md) — related
+- [Students' critical thinking scores correlated strongly and positively with their ODE achievement (r = 0.746)](ct-ode-achievement-correlation.md) — related

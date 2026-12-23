@@ -75,6 +75,8 @@ The review recommends that future research strengthen study designs through adeq
 - [Future research agenda: extend metacognition-in-simulation research to SimZones 3 and 4, Kirkpatrick Levels 3 and 4, and AI-supported metacognition](future-agenda-zones-3-4-kirkpatrick-3-4-ai.md)
 - [Priority research and implementation directions for VR in emergency nursing education](vr-emergency-nursing-research-priorities-strategy.md)
 - [Future PPE training research should use randomized designs, validated instruments and objective educational outcomes](randomized-designs-objective-outcomes-for-ivr-research.md)
+- [Design the next evaluation as a cluster-randomised 2×2 factorial trial with linked individual records and a blinded transfer-task outcome](cluster-randomised-factorial-trial-design-strategy.md)
+- [Deploy virtual simulation with equal objectives, blinded scoring, and classroom-aware sensitivity analyses when comparing against conventional instruction](quasi-experimental-platform-deployment-strategy.md)
 
 ## Examples
 -

@@ -47,3 +47,4 @@ Independent samples t-test comparing pretest mean scores of the 43-student exper
 ## Related Claims
 - [In a quasi-experiment with pretest-posttest and control group, intercultural sensitivity development activities integrated with a scientific research methods course produced a significantly greater pretest-posttest change in intercultural sensitivity than the standard course](integrated-intercultural-activities-greater-sensitivity-gain.md) — related
 - [Descriptively, the experimental group's posttest intercultural sensitivity mean (99.20) was higher than the control group's (89.27), with both groups starting at moderate levels](posttest-descriptive-means-experimental-higher.md) — related
+- [An experimental group working with Duolingo, Padlet, Flip and Zoom scored significantly higher than a control group on the Intercultural Sensitivity Scale](online-platforms-raise-intercultural-competence-scores.md) — related

@@ -112,3 +112,4 @@ Post-hoc comparison following the ANCOVA on post-test AT scores in the quasi-exp
 - [Seventh-graders taught with an inquiry-based tea-heritage package scored higher overall on TCH cognition at post-test than a conventionally taught class (r = 0.769)](ibl-overall-tch-cognition-advantage.md) — related
 - [The integrated theory–practice group showed greater skill improvement than the conventional group after baseline adjustment in a non-randomized cohort of undergraduates](integrated-model-greater-skill-improvement-ancova.md) — related
 - [PPA program produced favorable pre-to-post changes in mathematical, linguistic, and social competence (school readiness)](ppa-school-readiness-domain-gains.md) — related
+- [A project-based group outscored a recipe-based group on analytical problem solving (d = 1.26) by more than on subject knowledge (d = 0.84), in a non-randomised comparison](pjbl-problem-solving-larger-than-knowledge-effect.md) — related

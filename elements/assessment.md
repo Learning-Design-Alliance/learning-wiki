@@ -18,7 +18,7 @@ sources:
 # Assessment
 
 > **Element** · [All elements](index.md)
-> **Evidence** · 53 claims (24 for, 26 mixed, 3 against) · 45 studies (11 causal, 9 design, 8 review, 7 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 45 report an effect size · 51 claims rest on one study
+> **Evidence** · 54 claims (24 for, 27 mixed, 3 against) · 46 studies (11 causal, 9 design, 8 review, 8 associational, 6 quant-synthesis, 3 qualitative, 1 theoretical), `q1`–`q4` · 6 of 46 report an effect size · 52 claims rest on one study
 
 ## Description
 Assessment is the structured collection of evidence about learner understanding, performance, or progress for the purposes of feedback, decision making, grading, or revision.
@@ -105,6 +105,7 @@ Assessment is the structured collection of evidence about learner understanding,
 - [Individual WBA tools reach a generalisability coefficient of at least 0.80 with nine DOPS, eight mini-CEX, and nine MSF rounds](../claims/individual-wba-tools-g08-thresholds.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "WBA toolbox of mini-CEX, DOPS and MSF in the resident portfolio".
 - [Combining WBA tools in a portfolio reaches a reliability coefficient of 0.80 with seven mini-CEX, eight DOPS, and one MSF round (six DOPS and five mini-CEX for the year-1 portfolio)](../claims/portfolio-composite-reliability-g08.md) [+W] — attached 2026-12-10 from Moonen-van Loon et al. (2013), which proposed "WBA toolbox of mini-CEX, DOPS and MSF in the resident portfolio".
 - [Self-directed learning and critical thinking disposition show no independent association with comprehensive end-of-rotation instructor evaluations](../claims/sdl-ct-not-associated-instructor-evaluation.md) [~W] — attached 2026-12-17 from Dai Caixia et al. (2026), which proposed "Set of five routine internship performance indicators spanning knowledge, skills, engagement, synthesis, and global appraisal".
+- [Item-level response profile distributions on concept-matched anchor questions did not differ significantly between Responders and Non-responders after FDR adjustment, with small effect sizes (Cramer's V = 0.06–0.11)](../claims/anchor-response-profiles-non-significant.md) [~W] — attached 2026-12-23 from Beyer-Soto A et al. (2026), which proposed "Concept-matched anchor-question design with LOCS/HOCS pairs and Null/Basic/Deep response profiles".
 
 ## The evidence by question
 - *Does using assessment evidence during instruction raise achievement compared with the usual teaching?* [Assessment for learning improves achievement](../claims/assessment-for-learning-improves-achievement.md) [+S]

@@ -72,3 +72,4 @@ Content analysis of the six TAM-group interviews found perceived effects on achi
 - [EETAM produced significantly higher epistemological belief post-test scores than the comparison group, while TAM did not differ from either the comparison group or EETAM](eetam-significant-over-comparison-tam-not.md) — related
 - [The authors interpret the six-week intervention length as insufficient for a significant TAM-versus-EETAM difference in epistemological beliefs](six-weeks-insufficient-tam-eetam-difference.md) — related
 - [SIWI PD did not significantly change teachers' attitudes toward writing, and innate, expert, and certain epistemological beliefs showed no notable group differences](siwi-pd-no-change-attitude-most-epistemological-beliefs.md) — related
+- [Students in the Galilean-enriched class described conceptual reconsideration, attention to structural relationships, and engagement](galilean-class-qualitative-themes-engagement.md) — related

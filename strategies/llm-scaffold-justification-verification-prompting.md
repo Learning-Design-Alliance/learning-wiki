@@ -48,6 +48,7 @@ The article recommends a safer educational workflow: rather than treating chatbo
 - [Embed AI in guided accept/reject/justify workflows, teach digital critical thinking explicitly, and integrate institutional authorship standards](embed-ai-guided-workflows-explicit-dct-instruction.md)
 - [Verify LLM outputs against primary sources, cross-check models against each other, prompt for reasoning, and start a new chat when errors persist](llm-research-verification-practices-strategy.md)
 - [Practical recommendations for integrating Gen-AI into primary science reading](gen-ai-science-reading-integration-recommendations.md)
+- [Supplement AI-supported group tasks with explicit metacognitive scaffolds if improved judgement accuracy is a goal](metacognitive-scaffolds-alongside-ai-group-tasks.md)
 
 ## Examples
 -

@@ -13,7 +13,7 @@ generated:
 # Creativity
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 244 claims (183 show a difference, 44 mixed, 17 no difference) · 139 studies (68 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 4 theoretical, 3 qualitative), `q1`–`q3` · 35 of 139 report an effect size · 238 claims rest on one study
+> **Evidence** · 247 claims (185 show a difference, 45 mixed, 17 no difference) · 141 studies (69 causal, 26 associational, 20 review, 11 quant-synthesis, 7 design, 5 theoretical, 3 qualitative), `q1`–`q3` · 36 of 141 report an effect size · 241 claims rest on one study
 
 ## Description
 Creativity as a learner characteristic is the ability to produce ideas that are both new and fitting. It is most often measured with divergent-thinking tests (how many and how varied the uses someone can find for an object). It correlates with intelligence and with achievement, including in mathematics, where generating several solution paths may deepen understanding. Creativity can also be an outcome that instruction aims at; this page is about learners who differ in it.
@@ -283,6 +283,9 @@ Creativity as a learner characteristic is the ability to produce ideas that are 
 - [Students' eye-tracking experiment hypotheses were only partly verified, and the most creative phase was test preparation and discussion rather than data collection](../claims/student-hypotheses-partially-verified.md) [~M] — measured as an outcome of the instruction studied
 - [Dark mode is reported to weigh reduced blue light exposure against decreased visibility and possible adverse impacts on children's creativity and mood](../claims/dark-mode-blue-light-visibility-mood-tradeoff.md) [~W] — measured as an outcome of the instruction studied
 - [VR and PC groups showed no significant differences in analogy, logical thinking, or creative thinking tests](../claims/vr-no-difference-analogy-logic-creative.md) [-M] — measured as an outcome of the instruction studied
+- [A proposed, untested theory holds that reflective engagement raises divergent- and convergent-thinking performance only under psychological safety and meaningful challenge (P2)](../claims/p2-reflective-engagement-creative-activation.md) [~W] — measured as an outcome of the instruction studied
+- [A proposed, untested theory holds that repeated, reflected creative activity in authentic professional tasks consolidates into durable creative competence (P3)](../claims/p3-professional-consolidation-retention-transfer.md) [+W] — measured as an outcome of the instruction studied
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](../claims/text-ai-divergence-higher-divergent-performance.md) [+M] — measured as an outcome of the instruction studied
 
 ## Related Learner Variables
 

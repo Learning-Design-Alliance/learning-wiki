@@ -75,6 +75,7 @@ Scaffolded questioning operationalizes [Scaffolding](../principles/scaffolding.m
 - [Use guiding questions in a Socratic style to break research tasks into smaller steps and steer discussion](socratic-guiding-questions-research-tasks.md)
 - [Step-by-step guided analysis of real satellite data with embedded questions](step-by-step-real-satellite-data-analysis-strategy.md)
 - [Instructor-mediated questioning prompts that move students from time to energy, from energy to mass-normalized energy, and toward interpreting the fitted constant](instructor-prompts-scaling-rescaling.md)
+- [Scaffold inquiry tasks by breaking them into small sequential subtasks embedded with CT fire-up questions, and support self-assessment with modelling and guidance](ct-fire-up-question-scaffolding-strategy.md)
 
 ## Examples
 - **[Reciprocal Teaching](reciprocal_teaching.md) (Palincsar & Brown)** — small groups take turns leading discussion using trained question prompts (predict, clarify, question, summarize), with the teacher modeling and fading over roughly 20 sessions.

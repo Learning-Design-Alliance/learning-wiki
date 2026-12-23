@@ -55,3 +55,4 @@ A post hoc hierarchical regression estimate presented in the discussion, assumin
 - [Both admission tests show substantial incremental validity over high-school GPA for predicting preclinical performance, whereas GPA adds little beyond admission test scores](admission-tests-incremental-validity-over-gpa.md) — related
 - [Each admissions tool adds incremental validity for explaining GPA variance, jointly explaining 3 to 36 per cent of variance](incremental-validity-multiple-admissions-tools.md) — related
 - [Adding placement test scores as baseline covariates yields only a small gain in explained outcome variance, similar to adding survey covariates](cc-placement-tests-small-r2-gain.md) — a narrower finding that bears on this claim
+- [The five personality dimensions jointly predict self-reported academic dishonesty, academic integrity, and GPA after controlling for gender](big-five-predict-dishonesty-integrity-gpa.md) — related

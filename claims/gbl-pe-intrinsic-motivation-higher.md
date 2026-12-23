@@ -47,3 +47,4 @@ Mixed-design two-way ANOVA with repeated measures on SIMS intrinsic motivation s
 - [Game-based PE raised identified regulation relative to conventional teaching, driven by a group effect rather than change over time](gbl-pe-identified-regulation-higher.md) — related
 - [The ACTIVE VALUES program significantly increased intrinsic motivation and the self-determination index in the experimental group relative to the control group](active-values-increased-intrinsic-motivation-sdi.md) — related
 - [Game-based PE increased motor engagement on one LTAS dimension but not another](gbl-pe-motor-engagement-mixed.md) — related
+- [Students taught volleyball with SGA plus explicit life skills reported higher identified regulation and intrinsic motivation at post-test than a non-volleyball control group, partly because control-group scores fell](sga-ls-motivational-regulation-selective.md) — related

@@ -63,3 +63,4 @@ Post-intervention evaluation subscales in the RCT. 68% of game subjects strongly
 - [Children rated the VR experience significantly more acceptable than an active video/mobile-game control in a pilot RCT](vr-higher-child-acceptability-than-active-control.md) — related
 - [Educators and parents rated the ASAP intervention as highly acceptable, with similar ratings across PD conditions](asap-high-social-acceptability.md) — related
 - Preschool children reported high interest in learning through the computer games (mean 4.18 on a 5-point scale) — related
+- [Students without environment-specific VR training report more distraction from interface barriers during VR assessment, while enjoyment and acceptance ratings are similar across groups](interface-barriers-distraction-vr-assessment.md) — related

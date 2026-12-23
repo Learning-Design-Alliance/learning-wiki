@@ -67,3 +67,4 @@ Simple-effects analyses within each group across pre-training, post-training, an
 - [Both groups maintain proficiency at a retention session 7–14 days after training without refresher instruction](retention-maintained-seven-to-fourteen-days-endoscopy.md) — related
 - [Eye–hand coordination gains from the eight-day VR training were sustained at 31-day follow-up, while TPED gains were not](vr-ehc-gains-sustained-followup.md) — related
 - [Active mediation scores in the trained group continued rising from posttest to follow-up, a pattern the authors call a sleeper effect](parent-training-sleeper-effect.md) — a narrower finding that bears on this claim
+- [Resilience improvements from mindfulness training are sustained at 3-month follow-up (d = 1.58 vs pre-intervention)](mindfulness-resilience-gains-sustained-3-month-followup.md) — related

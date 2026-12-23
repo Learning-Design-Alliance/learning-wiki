@@ -88,3 +88,5 @@ Table 8 comparison of average scores shows the control group began higher (43.91
 - [All 16 students in the STEM PjBL group improved from pre-test to post-test (median gain 27 points), whereas in the control group 14 of 16 improved (median gain 4.5 points)](pjbl-optics-individual-gain-distribution.md) — related
 - [Experimental post-test scores exceed regional normative data with large effect sizes](post-test-exceeds-regional-norms-large-effects.md) — related
 - Classes 11B and 11V were selected as experimental and control groups because their pretest means differed by only 0.4 percentage points — related
+- [Percentage-score gains did not differ significantly between the digital-practice group and the control group, with a descriptively larger but unreliable digital gain](digital-vs-control-gain-difference-nonsignificant.md) — related
+- [Unadjusted post-test scores were higher in the metaverse group (d = 0.59) while pre-test scores did not differ between the self-selected groups](unadjusted-posttest-difference-pretest-equivalence.md) — related

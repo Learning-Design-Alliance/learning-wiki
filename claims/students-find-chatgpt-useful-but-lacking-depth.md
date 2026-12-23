@@ -68,3 +68,4 @@ Qualitative student comment (S1) on how students generally evaluated ChatGPT's a
 - [Students showed no significant overall preference between LLM and TA feedback, preferred LLM feedback on correctly answered questions, and disliked only Nvidia-70B feedback on incorrect answers](students-no-significant-preference-llm-vs-ta-feedback.md) — related
 - [ChatGPT-3.5's explanations were rated effective, detailed, and comprehensible across four studies](chatgpt-explanations-rated-effective.md) — related
 - [ChatGPT generates more in-depth and fluent feedback that coherently summarises student performance compared to human educators](chatgpt-feedback-more-in-depth-than-human-educators.md) — reports the opposite
+- [Some EFL learners found chatbot grammar explanations too complex or insufficient when confused, while human-tutored learners named limited time and access as the main constraint](chatbot-contextual-explanation-limitation-human-time-constraint.md) — related

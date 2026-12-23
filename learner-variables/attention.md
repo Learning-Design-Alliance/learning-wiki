@@ -13,7 +13,7 @@ generated:
 # Attention
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 308 claims (197 show a difference, 65 mixed, 46 no difference) · 227 studies (98 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 53 of 227 report an effect size · 296 claims rest on one study
+> **Evidence** · 309 claims (198 show a difference, 65 mixed, 46 no difference) · 228 studies (99 causal, 46 associational, 38 review, 18 quant-synthesis, 11 qualitative, 10 design, 6 theoretical), `q1`–`q4` · 53 of 228 report an effect size · 297 claims rest on one study
 
 ## Description
 How long a learner can sustain focus, and how readily something else takes it. Distinct from [working memory](working-memory.md): attention governs what *reaches* the store, capacity governs what it holds. It converts into segment length, distractor design, and how much a page may hold in one uninterrupted run. The design lever is mostly subtractive — the strongest findings here are about what to remove [-M].
@@ -51,7 +51,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Students are more attentive to the teacher's model track when they hear their own recording first](../claims/student-recording-first-increases-attention-to-model.md) [+M] — instruction changes it
 - [Students in Playworks schools reported better behavior and attention in class after sports, games, and play](../claims/playworks-students-reported-better-behavior-attention-after-play.md) [+W] — instruction changes it
 - Students with lower Attention skills struggle to learn Alphabet Knowledge and Phonological Awareness, both important for Decoding [+M] — learners who differ on it differ in outcomes
-- [The attention-guiding effect of narration-plus-animation is phase-dependent: target-language attention drops significantly after the animation ends](../claims/animation-phase-dependent-attention-to-print.md) [+W] — instruction changes it
+- [The attention-guiding effect of narration-plus-animation is phase-dependent: children look more at the other language's text once the animation ends, though the target text still draws more looking](../claims/animation-phase-dependent-attention-to-print.md) [+W] — instruction changes it
 - [The physical stability of material artifacts such as stacked tickertape strips and worksheets stabilizes students' attention, action, and knowledge use](../claims/material-artifact-stability-stabilizes-thinking.md) [+M] — instruction changes it
 - [Unfamiliar problem contexts and vocabulary distract students from the mathematics and reasoning a problem requires](../claims/unfamiliar-contexts-distract-from-mathematics.md) [+W] — instruction changes it
 - [Unpressured within-task planning improves accuracy only when attention is guided to form](../claims/unpressured-within-task-planning-form-focused-accuracy.md) [~W] — an instructional effect differs with it
@@ -355,6 +355,7 @@ How long a learner can sustain focus, and how readily something else takes it. D
 - [Traditional culture picture book intervention improves preschool children's cognitive function indicators including sustained attention, working memory and Stroop reaction time](../claims/picture-book-intervention-improves-cognitive-functions.md) [+M] — measured as an outcome of the instruction studied
 - [Within the experimental group, mind wandering scores decreased significantly from pre-test to post-test after the counseling program](../claims/mind-wandering-decrease-pre-to-post-experimental-group.md) [+M] — measured as an outcome of the instruction studied
 - [Experimental-group children significantly improved in maintaining stable attention for more than 10 minutes while controls did not](../claims/game-intervention-sustained-attention-gain.md) [+M] — measured as an outcome of the instruction studied
+- [Children given visual-search training showed greater gains in visual attention span than controls, particularly on the Arabic partial-report task](../claims/intervention-improved-vas-partial-report.md) [+M] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does making material more interesting with details that do not carry the target cost learning?* [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](../claims/seductive-details-effect.md) [+S]

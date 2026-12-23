@@ -57,3 +57,4 @@ The article asserts, in its framing of the study's context, that VR technologies
 - [Consumer-technology headset displays can improve learners' immersion in virtual-world learning activities](consumer-headset-improves-vw-immersion.md) — a narrower finding that bears on this claim
 - [An experimental user study was carried out to measure user experience (UX) in immersive virtual learning environments in higher education](ux-user-study-immersive-vle.md) — a narrower finding that bears on this claim
 - [AI-integrated VR can adapt the learning environment in real time to personalize support and challenges](ai-adaptive-vr-personalization.md) — related
+- [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — a narrower finding that bears on this claim

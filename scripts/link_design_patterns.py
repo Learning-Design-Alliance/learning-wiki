@@ -153,7 +153,7 @@ def pattern_records():
         if f.stem == "index":
             continue
         t = f.read_text(encoding="utf-8")
-        fm = yaml.safe_load(t.split("\n---", 1)[0][3:]) or {}
+        fm = yaml.load(t.split("\n---", 1)[0][3:], Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
         body = t.split("\n---", 1)[-1]
         ph = re.search(r"## Phases and elements\n(.*?)(?=\n## )", body, re.S)
         phases = re.sub(r"<!--.*?-->|\]\([^)]*\)|\[", "", ph.group(1), flags=re.S).strip() if ph else ""

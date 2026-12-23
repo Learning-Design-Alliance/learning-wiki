@@ -54,6 +54,7 @@ The article describes a systematic faculty development program with four key ele
 - [Mentor-apprentice co-teaching with weekly full-team studio preparation to sustain active-learning implementation](mentor-apprentice-coteaching-ipls.md)
 - [Co-plan Eduball PE lessons weekly with the classroom teacher so activities match current classroom topics](coplan-eduball-pe-lessons-classroom-teacher.md)
 - [Reintroduce a PBL tutor course and sustain faculty development and inter-institutional cooperation to support PBL under resource constraints](pbl-tutor-course-reintroduction-strategy.md)
+- [Teacher training to identify socio-emotional demands embedded in project work and transform them into intentional learning opportunities](teacher-training-sel-demands-pbl.md)
 
 ## Examples
 -

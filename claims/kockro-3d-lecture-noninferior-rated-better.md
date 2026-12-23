@@ -165,3 +165,4 @@ Randomised study of 169 second-year medical students comparing a stereoscopicall
 - [Hands-on 3D model instruction significantly increased situational affective outcomes — lesson enjoyment, model construction interest, perceived mastery, perceived utility, and modeling skill need — relative to conventional instruction](affective-gains-3d-phage-model.md) — related
 - [Participants rated immersive VR training as more engaging and confidence-building than video training](vr-bess-higher-engagement-confidence.md) — related
 - [Multi-sensory VR simulation improved spatial understanding and reconstruction accuracy substantially more than traditional instruction (Cohen's d = 0.91)](vr-multisensory-spatial-understanding-gains.md) — related
+- [No significant difference between the VR and traditional conditions in perceived information understanding](vr-geoscience-no-difference-perceived-understanding.md) — related

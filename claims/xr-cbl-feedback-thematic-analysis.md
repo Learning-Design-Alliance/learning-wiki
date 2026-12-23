@@ -79,3 +79,4 @@ Qualitative thematic analysis of open-ended survey responses from both cohorts t
 - [Qualitative student reflections indicate that perceptions of attention, relevance, confidence, and satisfaction were enhanced by XR-immersive labs](xr-labs-reflections-arcs-enhanced.md) — related
 - [Most students perceive CCM-FC as helpful for understanding, organizing, and reviewing course content, though some report practical and collaborative challenges](ccm-fc-student-perceptions-qualitative.md) — related
 - [Thematic analysis of student feedback identified engagement and integration benefits of the three-step model alongside implementation barriers of digital practice time and equipment access](student-feedback-themes-three-step.md) — related
+- [Three interviewed students credited 3D visualization, interactivity and structured guidance in STEM-AR/VR learning with helping them think critically](tap-themes-visualization-interactivity-gains.md) — related

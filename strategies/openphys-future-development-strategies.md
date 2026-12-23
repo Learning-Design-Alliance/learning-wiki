@@ -54,6 +54,7 @@ Based on student feedback and best practices in simulation-based learning, the a
 - [Three paired, modular simulation-based lab activities on measurement uncertainty](pdl-three-lab-activities-strategy.md)
 - [Add an emergency dispatching and drill knowledge module to the virtual simulation platform in version 2.0](add-emergency-dispatch-drill-module-platform-v2.md)
 - [Future implementation should add hands-on experiences in remote locations and interactive simulations or virtual laboratories](chatgpt-physics-future-implementation-recommendations.md)
+- [Follow a Lean UX redesign of an e-learning interface with work on component consistency, mobile responsiveness, feature clarity, and quantitative task-based testing](post-redesign-remaining-work-strategy.md)
 
 ## Examples
 -

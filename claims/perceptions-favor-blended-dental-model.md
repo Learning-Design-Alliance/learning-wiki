@@ -52,3 +52,4 @@ Perception survey of 88 of 98 blended-arm students (89.8% response rate), using 
 - [Most students in the HBOPPPS cohort were satisfied, perceived improved learning ability, and preferred HBOPPPS over offline or online-only teaching](hboppps-student-satisfaction-and-preference.md) — related
 - [Interns in the flipped classroom group report high acceptance of online pre-class videos and offline interactive sessions](fc-questionnaire-high-acceptance-interns.md) — related
 - [Lecturers and students rated the e-book as workable for regular instruction (overall student rating 69.89%, lecturer rating 86.88%), with indicator gaps of 12.3 to 21.1 points](practicality-ratings-ebook-lecturer-student-gap.md) — related
+- [After taking both lessons, most engineering students said they would prefer a blend of VR and traditional instruction over VR alone](students-prefer-blended-vr-traditional-instruction.md) — related

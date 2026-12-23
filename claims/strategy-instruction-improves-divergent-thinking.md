@@ -57,3 +57,4 @@ Quasi-experiment with a pretest–posttest control group design across two cohor
 - A 7th-grade lesson-plan proposal allocates fixed minutes of a 50-minute period to review, assignment, silent study, oral expression, and summary, and the reviewer warns this may formalize the lesson — related
 - [Brainstorming instruction improved each creative-thinking skill — fluency, flexibility and originality — on the posttest](brainstorming-improves-fluency-flexibility-originality.md) — related
 - [Positive affect broadens cognition, producing flexible, creative, integrative and open patterns of thought](positive-affect-broadens-cognition-isen.md) — related
+- [Text-based AI during the divergent phase produces higher divergent creative performance than image-generative AI in art and design students](text-ai-divergence-higher-divergent-performance.md) — related

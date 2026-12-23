@@ -35,7 +35,7 @@ sources:
 # Self-Regulated Learning
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 213 claims (99 for, 103 mixed, 11 against) · 149 studies (62 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 41 of 149 report an effect size · 200 claims rest on one study
+> **Evidence** · 215 claims (100 for, 104 mixed, 11 against) · 151 studies (64 causal, 27 review, 23 associational, 18 quant-synthesis, 13 theoretical, 5 design, 1 qualitative), `q1`–`q4` · 41 of 151 report an effect size · 202 claims rest on one study
 
 ## Conditional relationship
 
@@ -176,6 +176,8 @@ Claims read against the model above that do not bear on its relationship, steps 
 - [Students given metacognitive support by a pedagogical agent in a flipped classroom reported significantly higher self-regulation than students without it](../claims/pedagogical-agent-metacognitive-support-raises-self-regulation.md) [+M] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill"; tests this page's relationship.
 - [Self-regulation skills are important for students to successfully complete the online learning process of the flipped classroom model](../claims/self-regulation-needed-for-flipped-classroom-online-success.md) [+W] — attached 2026-12-22 from Karaoğlan Yılmaz et al. (2017), which proposed "Support self-regulation directly when learning depends on it, rather than assuming students already possess the skill".
 - [Training in Wolters' motivational regulation strategies modestly raises control of learning beliefs, with borderline support due to low subscale reliability and weak robustness checks](../claims/motivational-regulation-training-raises-control-learning-beliefs.md) [+W] — attached 2026-12-23 from Mahboobeh Fouladchang (2026), which proposed "Universities may offer brief group-based motivational regulation training through counseling and student development services for students troubled by test anxiety, pending replication"; tests this page's relationship.
+- [Number-sense gains during a co-developed self-regulated learning programme were not found in every school: near zero in two schools and 1.2 to 2.0 points on a 12-point test in the other three](../claims/no-overall-knowledge-progression-srl-material.md) [~W] — attached 2026-12-23 from Balan A et al. (2025), which proposed "Involve teachers in developing SRL material and integrate it into regular instruction, with teachers linking back to the material between modules"; tests this page's relationship.
+- [AI-based Socratic scaffolding outperformed traditional digital tools only under metacognitive training, not under placebo training](../claims/ai-socratic-advantage-only-with-metacognitive-training.md) [+W] — attached 2026-12-23 from Zhang WL et al. (2026), which proposed "Pair AI-supported reflective practice with explicit metacognitive strategy training"; tests this page's relationship.
 
 ## Objective and learner-valued goal
 
@@ -340,6 +342,7 @@ Gains in strategy knowledge, self-reported regulation, self-efficacy, study time
 - [Support SRL in the clinical context with a dual approach: improve individuals' goal setting, reflection skills and SRL confidence while creating a learning environment that lets students use their skills](../strategies/dual-approach-srl-clinical-context.md)
 - [Integrate task-specific feedback on self-monitoring accuracy into regular progress test reports](../strategies/feedback-on-self-monitoring-in-progress-test-reports.md)
 - [Embed SRL scaffolds inside the XR environment rather than as external questionnaires only](../strategies/in-environment-srl-scaffolds-xr-strategy.md)
+- [Supplement AI-supported group tasks with explicit metacognitive scaffolds if improved judgement accuracy is a goal](../strategies/metacognitive-scaffolds-alongside-ai-group-tasks.md)
 
 ## Key Sources
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)

@@ -170,3 +170,5 @@ Participants also reported "the lack of emotional connection and dependence on t
 - [The article identifies inconsistent, potentially inaccurate ChatGPT answers and overreliance as challenges that may hinder critical thinking and communication skills](chatgpt-inconsistent-answers-overreliance-challenges.md) — related
 - [Nursing students' top reported generative AI barriers are information accuracy, variable output quality, and medical terminology misunderstanding](ai-barriers-accuracy-terminology-nursing.md) — related
 - [Some included studies caution against over-reliance on AI chatbots in EFL learning](studies-caution-against-chatbot-over-reliance-efl.md) — a broader claim this one bears on
+- [Students valued immediate feedback and debugging support from the AIT system but raised concerns about dependency risk, accuracy, ethical boundaries, and the need for teacher support](ait-open-ended-feedback-valued-and-concerns.md) — related
+- [Emotional engagement showed the smallest difference, suggesting affective connection to the course was less responsive to the AI tool](edubot-emotional-engagement-smallest-difference.md) — related

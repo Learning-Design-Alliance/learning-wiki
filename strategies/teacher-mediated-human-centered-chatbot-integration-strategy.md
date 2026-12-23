@@ -48,6 +48,7 @@ The review recommends treating generative AI chatbots as "complementary pedagogi
 - [Address equity, transparency, and teacher professional judgment when deploying AI-mediated collaboration](equity-transparency-teacher-judgment-ai-collaboration.md)
 - [Institutional governance should establish practical conditions supporting AI literacy, learner agency, and critical evaluation rather than relying on prohibition and detection](governance-beyond-prohibition-detection.md)
 - [Ground AI integration in higher education on core principles of human agency, academic freedom, transparency, ethics, inclusivity, and critical thinking](core-principles-ai-integration-higher-education.md)
+- [Integrate drill-and-practice chatbots into teacher-educator morphology instruction](integrate-drill-chatbots-morphology-instruction-strategy.md)
 
 ## Examples
 -

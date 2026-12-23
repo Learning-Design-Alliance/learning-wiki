@@ -70,3 +70,4 @@ Simple main effects breaking down the self-regulation interaction in the same mi
 - [Students in the MLP-SRL program reported reduced mathematics anxiety and more positive feelings toward mathematics](mlp-srl-reduced-math-anxiety-reports.md) — related
 - [Students in the MLP-SRL program reported improved metacognitive monitoring and more realistic time planning](mlp-srl-metacognitive-monitoring-gains.md) — related
 - [Overall intervention effects on self-regulation were limited: hypotheses were only partially confirmed and effect sizes ranged from very small to moderate](srl-intervention-partial-confirmation-small-effects.md) — related
+- [Participation in the eight-week EDP-MGBL intervention was associated with a significantly different pattern of change in overall attitudes toward science than conventional instruction (significant Group × Time interaction).](edp-mcbl-group-time-interaction-science-attitudes.md) — related

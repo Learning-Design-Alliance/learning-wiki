@@ -55,3 +55,4 @@ Qualitative coding of the open-ended critical thinking questionnaire given to pe
 - [Students and teachers identified reflective critical thinking as one of the most significant contributions of the peer feedback model](peer-feedback-critical-reflective-thinking-contribution-nursing.md) — related
 - [Six of nine interviewed students reported that collaborative activities enhanced their disposition toward critical thinking](constructivist-disposition-critical-thinking-interviews.md) — related
 - [Instructor and peer feedback combined with inter-team comparison fostered reflective thinking and revision of program plans](feedback-comparison-fostered-reflective-thinking.md) — related
+- [Qualitatively, CT-IBI students showed more consistent CT understanding, reported scaffolded tasks and instructor feedback as supports, and perceived CT skills as transferable to everyday problem solving](ct-ibi-interview-perceptions-transfer.md) — related

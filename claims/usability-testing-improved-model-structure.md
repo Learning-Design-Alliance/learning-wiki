@@ -62,3 +62,4 @@ Internal validation through model usability tests with the instructional design 
 - The AI Literacy for All curriculum was refined through teaching across multiple settings including general education, CS-major courses, and a summer camp — related
 - [Small-scale iterative testing can improve usability: two questionnaire cycles showed improvement after design changes in one reviewed study](two-cycle-testing-improved-usability.md) — related
 - [Three elementary teachers rated the design principles maximally usable for lesson planning](usability-evaluation-teachers-rated-principles-helpful.md) — related
+- [Iterative usability testing of SMARTCLOTH web prototypes showed error rates and required guidance decreasing as prototypes evolved](smartcloth-errors-guidance-decreased-iterations.md) — related

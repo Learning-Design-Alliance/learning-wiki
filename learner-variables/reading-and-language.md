@@ -13,7 +13,7 @@ generated:
 # Reading and Language
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 391 claims (247 show a difference, 71 mixed, 73 no difference) · 280 studies (116 causal, 65 associational, 42 quant-synthesis, 38 review, 8 theoretical, 6 design, 5 qualitative), `q1`–`q4` · 64 of 280 report an effect size · 378 claims rest on one study
+> **Evidence** · 392 claims (248 show a difference, 71 mixed, 73 no difference) · 281 studies (116 causal, 65 associational, 42 quant-synthesis, 38 review, 8 theoretical, 6 qualitative, 6 design), `q1`–`q4` · 64 of 281 report an effect size · 379 claims rest on one study
 
 ## Description
 What a learner can read without effort, and whether the language of instruction is the one they think in. LVN's largest factor family — decoding, vocabulary, fluency, composition, disciplinary literacy and language of instruction all sit here. The load-bearing fact is that decoding which is not automatic spends the same budget comprehension needs, so a reading problem presents as a thinking problem [+S].
@@ -469,6 +469,7 @@ What a learner can read without effort, and whether the language of instruction 
 - [A reading strategy intervention focusing on sublexical and contextual cues did not improve text or sentence reading fluency in children with comorbid fluency problems](../claims/reading-strategy-intervention-no-reading-fluency-effect.md) [-W] — measured as an outcome of the instruction studied
 - [Welsh-language literacy instruction transfers short-term to English word reading at posttest in children with reading difficulties (d = 0.20)](../claims/cross-language-transfer-welsh-english-posttest.md) [+M] — measured as an outcome of the instruction studied
 - [Prior vocabulary knowledge appears to moderate CD effects: greater vocabulary knowledge tends to benefit from contextually varied input, which may adversely affect lower-proficiency learners](../claims/prior-vocab-knowledge-moderates-cd-benefit.md) [+M] — an instructional effect differs with it
+- [Parents and educators reported increased reading confidence, independence, engagement, and family involvement among multilingual students using the Literacy Packs](../claims/jrr-literacy-packs-qualitative-engagement-themes.md) [+W] — measured as an outcome of the instruction studied
 
 ## The evidence by question
 - *Does a learner's oral language and vocabulary predict how well they come to read and understand texts?* [A 1997 conference paper reports, citing Sticht, a positive correlation between preschool oral language skills and later reading achievement](../claims/oral-language-predicts-reading-achievement.md) [+W]

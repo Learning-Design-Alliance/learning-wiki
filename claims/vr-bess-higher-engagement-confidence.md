@@ -56,3 +56,4 @@ Post-training UX questionnaire with 20 Likert-scale items adapted from the unifi
 - [Immersion principle: people do not necessarily learn better in 3D immersive virtual reality than with a corresponding 2D desktop presentation (d = -0.10 across 9 tests)](immersion-principle-no-vr-benefit.md) — related
 - [Immersive VR training produced higher spatial understanding of BESS equipment layout than video-based training in engineering students](vr-bess-spatial-understanding-advantage.md) — related
 - [VR and video training produced similar step and sequence recall of the BESS shutdown procedure](vr-video-similar-sequence-recall.md) — related
+- [Twelve users rated a virtual museum somewhat more engaging and immersive in VR than on a desktop, but no better for learning something new](vr-enhances-engagement-virtual-museum.md) — related
