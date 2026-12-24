@@ -1,0 +1,1528 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Run repeatable cycles in which learners first commit to their own answer, prediction, or artifact, then juxtapose it with an external candidate (an AI output, dataset, expert model, or flawed case), argue which is better and why, and revise or re-run their attempt before cycling again.">
+      
+      
+      
+        <link rel="canonical" href="https://wiki.learningdesignalliance.org/patterns/generate-compare-revise-cycles/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../branding/lda-monogram-dawn.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Generate-Compare-Revise Cycles - Learning Design Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+      <link rel="stylesheet" href="../../branding/lda-theme.css">
+    
+      <link rel="stylesheet" href="../../branding/lda-bar.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  <script src="../../branding/lda-bar.js" data-palette="../../"></script></head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#generate-compare-revise-cycles" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="lda-bar is-wiki has-search" data-md-component="header"><label class="lda-menu" for="__drawer" aria-label="Menu" title="Menu"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6.5h18M3 12h18M3 17.5h18"/></svg></label><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="name" href="../../">Learning Design Wiki</a><form class="lt-header-search" action="../../search/" role="search"><input name="q" type="search" placeholder="Search" aria-label="Search the wiki" ></form><nav class="sites" aria-label="Learning Design Alliance sites"><a href="https://reports.learningdesignalliance.org">Reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a></nav><span class="tools"><a href="https://github.com/Learning-Design-Alliance/learning-wiki" aria-label="Learning Design Wiki on GitHub" title="GitHub"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="currentColor"><path d="M12,2A10,10 0 0,0 2,12C2,16.42 4.87,20.17 8.84,21.5C9.34,21.58 9.5,21.27 9.5,21C9.5,20.77 9.5,20.14 9.5,19.31C6.73,19.91 6.14,17.97 6.14,17.97C5.68,16.81 5.03,16.5 5.03,16.5C4.12,15.88 5.1,15.9 5.1,15.9C6.1,15.97 6.63,16.93 6.63,16.93C7.5,18.45 8.97,18 9.54,17.76C9.63,17.11 9.89,16.67 10.17,16.42C7.95,16.17 5.62,15.31 5.62,11.5C5.62,10.39 6,9.5 6.65,8.79C6.55,8.54 6.2,7.5 6.75,6.15C6.75,6.15 7.59,5.88 9.5,7.17C10.29,6.95 11.15,6.84 12,6.84C12.85,6.84 13.71,6.95 14.5,7.17C16.41,5.88 17.25,6.15 17.25,6.15C17.8,7.5 17.45,8.54 17.35,8.79C18,9.5 18.38,10.39 18.38,11.5C18.38,15.32 16.04,16.16 13.81,16.41C14.17,16.72 14.5,17.33 14.5,18.26C14.5,19.6 14.5,20.68 14.5,21C14.5,21.27 14.66,21.59 15.17,21.5C19.14,20.16 22,16.42 22,12A10,10 0 0,0 12,2Z"/></svg></a><button type="button" class="lda-theme" hidden><svg class="system" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="12" rx="1.5"/><path d="M8.5 20h7M12 16.5V20"/></svg><svg class="sun" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8"/></svg><svg class="moon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg></button></span></header><div hidden><form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 16H3V4h18m0-2H3c-1.11 0-2 .89-2 2v12a2 2 0 0 0 2 2h7v2H8v2h8v-2h-2v-2h7a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script></div>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Learning Design Wiki" class="md-nav__button md-logo" aria-label="Learning Design Wiki" data-md-component="logo">
+      
+  <img src="../../branding/lda-monogram-lapis.svg" alt="logo">
+
+    </a>
+    Learning Design Wiki
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/Learning-Design-Alliance/learning-wiki" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    Learning-Design-Alliance/learning-wiki
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Common Questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../situations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design for a Situation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Application
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Application
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../principles/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Principles
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Patterns
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../elements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Elements
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strategies
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../designs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Designs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../products/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Products & Programmes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Research
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../claims/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Claims
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../theories/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Theories
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../learner-variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Learner Variables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Methods
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Methods
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../processes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Processes
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Design Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../research-methods/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Research Methods
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    About
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    About
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../evidence/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    State of the Evidence
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../disagreements/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Where Studies Disagree
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../pooled-estimates/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Published Pooled Estimates
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../checks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    How Claims Are Checked
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../CLAUDE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schema & Guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#description-and-scope" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Description and scope
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#inputs-establish-the-design-brief" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Inputs: establish the design brief
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sequence-and-conditional-policy" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sequence and conditional policy
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#choosing-configurations-from-evidence" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Choosing configurations from evidence
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#fitting-the-design-to-a-situation" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Fitting the design to a situation
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#the-evidence-by-question" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The evidence by question
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#elements-and-limits" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Elements and limits
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#phases-and-elements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Phases and elements
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#further-evidence-not-yet-read-against-this-model" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Further evidence, not yet read against this model
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#related-patterns" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Related Patterns
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#key-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Key Sources
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+                
+
+
+
+  
+
+
+              
+              <article class="md-content__inner md-typeset" data-pagefind-body data-pagefind-filter="kind:Pattern"><span data-pagefind-filter="tier:canonical"></span>
+                
+                  
+
+
+
+<h1 id="generate-compare-revise-cycles">Generate-Compare-Revise Cycles<a class="headerlink" href="#generate-compare-revise-cycles" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p><strong>Pattern</strong> · <a href="../">All patterns</a><br />
+<strong>Evidence</strong> · 29 claims (11 for, 14 mixed, 4 against) · 26 studies (13 causal, 8 design, 2 qualitative, 2 theoretical, 1 review), <code>q1</code>–<code>q4</code> · 4 of 26 report an effect size · 28 claims rest on one study</p>
+</blockquote>
+<h2 id="description-and-scope">Description and scope<a class="headerlink" href="#description-and-scope" title="Permanent link">&para;</a></h2>
+<p>A reusable policy for a repeatable lesson-scale cycle: <strong>commit to your own answer, prediction or artifact → set it beside an external candidate → argue which is better and why → revise or re-run → name what changed and what triggered it, then cycle on a new prompt, dataset or case</strong>. The external candidate can be an AI output, a new dataset, an expert model or a deliberately flawed case. The order matters to the design: the learner's own attempt exists and is recorded before the external source is seen, so the comparison is between two things rather than a replacement of one by the other. The wiki's designs that use this shape include a comparison-cycle framework for quantitative critical thinking, built around data, and the P-A.I.R. framework (identify, explain, replicate, reflect) for AI use in introductory physics.</p>
+<p><strong>No claim in this wiki tests the Generate-Compare-Revise sequence as a whole, and none tests committing before seeing the external candidate as a component.</strong> The evidence below bears on parts. It covers repeated comparison cycles in lab courses, learners' evaluation of AI output across cycles, and revision with and without AI help. Many of the cited claims involve AI outputs, and the comparison-cycle claims come from lab courses. The phase-by-phase policy and its dose are <strong>untested design proposals</strong>. Use them to gather observations of what learners think before and after the comparison, not to conclude that learners reason well because the cycle was run.</p>
+<h2 id="inputs-establish-the-design-brief">Inputs: establish the design brief<a class="headerlink" href="#inputs-establish-the-design-brief" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Record or elicit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learner and starting observation</td>
+<td>What learners can produce before seeing the external candidate. The commit step is the cheapest observation of this. Prior knowledge of the topic and experience with the kind of artifact (essay, model, experiment). Experience judging AI or expert output. Preserve unknowns rather than labelling learners <code>novice</code> or <code>advanced</code>.</td>
+</tr>
+<tr>
+<td>Context and activities</td>
+<td>Setting (<code>classroom</code>, <code>online-instructor-led</code>, <code>online-self-paced</code>, <code>workplace</code>). What the external candidate is, who or what produced it, and whether it has known flaws the designer planted. The medium of the commit (written, drawn, a data prediction). Minutes per phase. How many cycles fit. What revising means here (editing a text, changing a model, re-running a measurement).</td>
+</tr>
+<tr>
+<td>Learner-valued goal</td>
+<td>Ask what learners want from the cycle. Some want the correct answer fast, and an external candidate is an easy source of it. Record disagreement with the designer's objective.</td>
+</tr>
+<tr>
+<td>Designer objective</td>
+<td>What the cycle is for: a <code>concept</code> revised, a <code>skill</code> of evaluating outputs, a <code>procedure</code> improved, or the habit of iterating. These need different instruments.</td>
+</tr>
+<tr>
+<td>Outcome</td>
+<td>The observation that will show it: the revised artifact, the stated reasons for preferring one attempt, an individual re-attempt made without the external source, a reflection note, and the horizon (<code>immediate</code> in the lesson or <code>delayed</code>).</td>
+</tr>
+</tbody>
+</table>
+<p>A request to "use AI so students think critically" does not specify these inputs. Ask for them before choosing the candidate, the criteria or the number of cycles. Check that learners can attempt the prompt unaided at all. If they cannot, the commit step produces nothing to compare.</p>
+<h2 id="sequence-and-conditional-policy">Sequence and conditional policy<a class="headerlink" href="#sequence-and-conditional-policy" title="Permanent link">&para;</a></h2>
+<ol>
+<li><strong>Commit.</strong> Learners produce their own answer, prediction or artifact before seeing the external candidate (<a href="../../elements/argument-construction/">Argument Construction</a>). Make it short, written and saved, with a stated reason for the answer where the prompt allows. Withhold the candidate until the commit is submitted. Record what was asked and the time given. This is the only observation of the learner's thinking that the external source has not yet shaped.</li>
+<li><strong>Compare.</strong> Learners place their attempt and the candidate side by side and list differences before judging either (<a href="../../elements/comparing-cases/">Comparing Cases</a>). Early on, give a short comparison template (what agrees, what differs, what each assumes). Later, learners build their own.</li>
+<li><strong>Critique.</strong> Learners argue which attempt is better and why, citing evidence, and must name at least one error or limit on <strong>both</strong> sides (<a href="../../elements/justification-argumentation/">Justification &amp; Argumentation</a>). As an untested proposal, treat a verdict that keeps some of the candidate and drops some of it as an acceptable outcome, not a failure, provided the reasons are stated.</li>
+<li><strong>Revise.</strong> Learners revise the answer, model or artifact, or re-run the experiment, and record what they changed and the reason for each change (<a href="../../elements/model-revision/">Model Revision</a>). Ask for the revision before any further consultation of the external source.</li>
+<li><strong>Reflect.</strong> Learners name what changed in their thinking and what triggered it (<a href="../../elements/metacognitive-strategies/">Metacognitive Strategies</a>). Then start the next cycle on a new prompt, dataset or case, so the cycle is not repeated on the same item.</li>
+</ol>
+<p><strong>Dose and fading (untested proposal).</strong> In a lesson-length session, run one full cycle with a commit of a few minutes, and two to three short cycles if the artifact is small. Plan several cycles across a course so the habit is practised. In early cycles, give the criteria, the comparison template and a candidate with planted flaws, and require the written reasons. In later cycles, ask learners to propose the criteria, give candidates whose flaws are not flagged, and drop the template. Ask learners to produce or source the candidate themselves only once they can critique one reliably. Move to the next stage on the observed critiques (are both sides' limits named?), not on the number of cycles completed.</p>
+<table>
+<thead>
+<tr>
+<th>Observation</th>
+<th>Discriminating probe</th>
+<th>Proposed action, with its uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Commits are blank, one line, or look copied from the candidate</td>
+<td>Compare saved commit times with the time the candidate was shown. Ask a few learners what they took the prompt to ask.</td>
+<td>Lock the candidate until the commit is submitted and shorten the commit. If learners lack the concept, teach or show an example first. This is an untested proposal, and a thin commit may mean unclear prompts rather than reluctance.</td>
+</tr>
+<tr>
+<td>Learners adopt the candidate without naming limits</td>
+<td>Ask each learner for one error or limit of the candidate and one of their own.</td>
+<td>Add the both-sides requirement and a planted flaw. <a href="../../claims/critical-evaluation-of-ai-outputs-increased-unevenly/">Critical examination of AI output rose across cycles, unevenly</a> [~M], with some learners still seeking AI confirmation in later cycles, so expect to repeat the prompt rather than assume it takes.</td>
+</tr>
+<tr>
+<td>Revision is mostly consulting the tool again</td>
+<td>Ask learners to explain each change without the tool open. Compare the revision log with the critique.</td>
+<td>Require a written revision and its reason before further consultation. A process-mining comparison of revision-stage trace data <a href="../../claims/chatgpt-process-map-loop-metacognitive-disengagement/">reports a revision loop centred on consulting ChatGPT in the ChatGPT group</a> [~M], while the human-expert group strengthened connections between revising and reading, orientation and evaluation. That comparison involved no commit-first step. No claim in this wiki tests whether committing first changes the pattern, so the order is a proposal, not a safeguard.</td>
+</tr>
+<tr>
+<td>Revised artifact improves but individual re-attempts are weak</td>
+<td>Give a new, similar prompt to answer alone, with no candidate.</td>
+<td>Treat the improved artifact as a product observation only, and add explanation and another individual attempt. <a href="../../claims/chatgpt-greater-essay-score-improvement/">Score improvement in the ChatGPT group</a> [~M] is a measure of revised essays and does not settle what learners can do alone.</td>
+</tr>
+<tr>
+<td>Critique says only "mine is worse" or "the AI is wrong"</td>
+<td>Ask for the specific evidence, data point or criterion.</td>
+<td>Provide criteria or sentence starters and model one critique. Untested proposal.</td>
+</tr>
+<tr>
+<td>Learners cannot find flaws in the candidate</td>
+<td>Check the commit for missing prior knowledge. Ask what a correct answer would look like.</td>
+<td>Add worked explanation or an example before the next cycle, and use an obvious planted flaw first. <a href="../../claims/active-ai-engagement-depends-on-prior-knowledge/">Active engagement with AI outputs was reported to depend on prior knowledge</a> [~M], and the entries are second-hand.</td>
+</tr>
+<tr>
+<td>Reflection notes are generic ("I learned a lot")</td>
+<td>Ask for the one difference between the first and revised versions that mattered most.</td>
+<td>Ask for a named trigger (a specific difference, a data point, an argument) in each note. Untested proposal.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="choosing-configurations-from-evidence">Choosing configurations from evidence<a class="headerlink" href="#choosing-configurations-from-evidence" title="Permanent link">&para;</a></h2>
+<ul>
+<li>For repeated cycles with a graded emphasis on iterating, <a href="../../claims/comparison-cycles-sustained-method-changes/">repeatedly instructed and graded comparison cycles in an introductory physics lab</a> [+M] were followed, in a cohort comparison with a prior-year control, by over half of the experimental students continuing to make or propose changes to their methods after instructions were removed. No effect size is printed. It supports repeating cycles and giving credit for the iteration, not the effect of a particular candidate, an AI source or commit-first ordering.</li>
+<li>For reasoning quality, <a href="../../claims/comparison-cycles-reflection-sophistication/">comparison-cycle instruction raised the sophistication of written reasoning</a> [~M] in the first-year lab cohorts, with the gap most dramatic when the model was inadequate. The sophomore-lab difference was not statistically significant. Expect effects to vary with the setting.</li>
+<li>For learners' growing skepticism of AI, <a href="../../claims/critical-evaluation-of-ai-outputs-increased-unevenly/">critical examination of AI outputs increased across learning cycles, unevenly</a> [~M] is an observational field note from later cycles of an eight-week intervention, where some participants kept seeking confirmation from AI before contributing their own interpretations. It supports planning for several cycles and checking who still defers.</li>
+<li>For the critique step, <a href="../../claims/deep-engagement-llm-feedback-reflection-rebuttal-acceptance/">coded student responses to LLM feedback showed reflection, rebuttal and acceptance</a> [+W]. Two blind coders found evidence of reflection in 92.7%, rebuttal in 87.8% and acceptance in 93.6% of responses on average, in an assignment that required students to respond to the critique. The authors read this as students making active decisions about what feedback to accept and what to rebut. This is consistent with asking learners to judge a candidate rather than simply take it. It is a coding of what students wrote. It does not test a requirement to state what is accepted and what is rebutted, and no claim in this wiki tests that requirement.</li>
+<li>For the evaluative loop, <a href="../../claims/query-evaluation-verification-loop/">student-agent interaction showed a significant Query-Evaluation-Query verification loop</a> [+M], which the authors read as students critically evaluating agent output. <a href="../../claims/ai-iteration-generation-selection-evaluation-revision/">A review of AI-mediated design learning</a> [+M] describes AI-supported iteration as generation, selection, evaluation and revision rather than one-off generation. Both fit the shape of the cycle.</li>
+<li>For the form of the support, <a href="../../claims/genai-feedback-design-argument-quality-gain/">reflective and hybrid GenAI feedback designs outperformed direct GenAI feedback</a> [+M] on an immediate argument-quality gain (d = 0.29 and 0.40 against direct GenAI), and direct GenAI feedback improved on peer feedback (d = 0.25), in a multisite cluster-randomized experiment. It supports building reflection around AI input. It does not test the commit-first order.</li>
+<li>For what the supports change in revision, <a href="../../claims/agent-support-srl-frequency-differences-revision/">supported groups (AI, human expert, checklist) engaged more in elaboration, organisation and orientation during revision</a> [~M], while the AI and human-expert groups read less than the control group. A more active revision stage can come with less reading of the source material.</li>
+<li>For self-regulation limits, <a href="../../claims/genai-qualitative-shift-requires-meta-level-interventions/">reaching a qualitative SOLO phase in GenAI interaction required repeated meta-level learner interventions</a> [-W]. It is a reflective demonstration, and the authors say the learner needed fairly advanced self-regulatory skills to tune the tool. Do not assume novices critique and steer well without support.</li>
+<li>For how learners distribute across engagement, <a href="../../claims/three-developmental-trajectories-episode-distribution/">observed AI-mediated interpretive episodes fell into dependent, enhanced and critical trajectories</a> [~W], with fully critical engagement least frequent among 42 episodes observed in one lower secondary class. Plan for mixed engagement within a class.</li>
+<li>For learner-reported benefits, <a href="../../claims/pair-qualitative-benefit-themes/">qualitative themes credited P-A.I.R.</a> [+M] with, among others, metacognitive prompt-crafting. Students described needing to understand the problem structure themselves first. <a href="../../claims/iterative-feedback-low-stakes-practice-themes/">Students' reported GenAI feedback as enabling iterative learning and low-stakes practice</a> [+W] is qualitative self-report from one case study.</li>
+<li>For repetition across sessions, <a href="../../claims/prompt-revision-engagement-increase/">prompt revisions per session rose from 1.8 in Week 2 to 4.6 in Week 11</a> [+M] in a single cohort, which the author reads as deeper engagement with iterative thinking. No inferential test is printed, and it shows revising behaviour, not learning.</li>
+<li>For repeated measurement across cycles, <a href="../../claims/group-cycle-interactions-formative-outcomes/">group-by-cycle interactions</a> [~M] were significant for revision quality and self-assessment accuracy, widening across cycles, but not for feedback actionability. This was AI-supported formative assessment in English writing, so carry it to other settings only as a reason to measure each cycle.</li>
+</ul>
+<p>Do not convert these into a combined effect size, rank the configurations by marker, or predict delayed retention from in-lesson critique quality. A precise abstention names the missing comparison. No claim here compares cycles that begin with a learner commit against cycles that begin with the external candidate.</p>
+<h2 id="fitting-the-design-to-a-situation">Fitting the design to a situation<a class="headerlink" href="#fitting-the-design-to-a-situation" title="Permanent link">&para;</a></h2>
+<p>Ask for three facts when the brief omits them: <strong>what the external candidate is and how reliable it is</strong> (AI output, data, expert model, planted flawed case), <strong>what the learners can produce unaided before seeing it</strong>, and <strong>what the cycle is for</strong> (a concept revised, evaluating sources, improving a procedure, or the habit of iterating).</p>
+<table>
+<thead>
+<tr>
+<th>If the brief says…</th>
+<th>Then change…</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Learners are <code>novice</code> on the topic and the goal is a <code>concept</code></td>
+<td>Explain or show an example first, use a candidate with an obvious planted flaw, supply criteria and a template, and run one short cycle</td>
+<td><a href="../../claims/active-ai-engagement-depends-on-prior-knowledge/">Active AI engagement depends on prior knowledge</a> [~M]</td>
+</tr>
+<tr>
+<td>Learners are <code>advanced</code> in the artifact type</td>
+<td>Let learners set the criteria, use candidates whose flaws are not flagged, and ask for a written verdict that states what they keep, what they reject and why</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>The goal is a <code>procedure</code> or <code>skill</code> practised with data or an experiment (<code>classroom</code> lab)</td>
+<td>Make the revise step a re-run of the measurement or method, and give credit for iterating, not only the final value</td>
+<td><a href="../../claims/comparison-cycles-sustained-method-changes/">Graded comparison cycles in a physics lab</a> [+M]</td>
+</tr>
+<tr>
+<td>The setting is <code>online-self-paced</code> with an AI candidate</td>
+<td>Require the written commit before the tool opens, a revision written before further consultation, and a reflection note naming the trigger</td>
+<td><a href="../../claims/chatgpt-process-map-loop-metacognitive-disengagement/">Revision loop centred on consulting ChatGPT</a> [~M]</td>
+</tr>
+<tr>
+<td>Learners are new to steering AI and have little self-regulation</td>
+<td>Add scaffolds that demand the meta-level moves (state your criteria, ask for a simplification, say what is unclear) rather than relying on learners to do so</td>
+<td><a href="../../claims/genai-qualitative-shift-requires-meta-level-interventions/">Qualitative shift needed repeated learner interventions</a> [-W]</td>
+</tr>
+<tr>
+<td>The course runs many sessions and some learners keep deferring to the candidate</td>
+<td>Repeat cycles on new cases, rotate which side is flawed, and check who still seeks confirmation before contributing</td>
+<td><a href="../../claims/critical-evaluation-of-ai-outputs-increased-unevenly/">Critical examination rose across cycles, unevenly</a> [~M]</td>
+</tr>
+<tr>
+<td>Only one lesson slot (<code>classroom</code>)</td>
+<td>Run one cycle, compare on two or three criteria, and push the reflection to a written exit note</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>The class is <code>online-instructor-led</code></td>
+<td>Use breakout pairs with a shared document, where the commit is saved before the candidate is posted and the critique is written</td>
+<td>untested proposal</td>
+</tr>
+<tr>
+<td>The work is graded</td>
+<td>Give credit for the iteration itself (the changes made and the reasons for them), not only for the final artifact</td>
+<td><a href="../../claims/comparison-cycles-sustained-method-changes/">Graded comparison cycles in a physics lab</a> [+M], which graded iterating to improve measurements; grading a revision log is an extension of it, not what was studied</td>
+</tr>
+<tr>
+<td>A group product is shared, or the aim is to know what each learner can do alone</td>
+<td>Add an individual re-attempt on a new prompt with no candidate available, and grade it separately from the group product</td>
+<td>untested proposal</td>
+</tr>
+</tbody>
+</table>
+<h2 id="the-evidence-by-question">The evidence by question<a class="headerlink" href="#the-evidence-by-question" title="Permanent link">&para;</a></h2>
+<p>Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.</p>
+<ul>
+<li><em>Does having an AI critique and rework its own output make the materials better?</em> <a href="../../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3/">Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds</a> [~M]</li>
+<li><em>Do students examine what an AI gives them, rather than take it as it comes?</em> <a href="../../claims/critical-evaluation-of-ai-outputs-increased-unevenly/">Students' critical examination of AI-generated outputs increased across learning cycles, though unevenly, with some participants continuing to seek confirmation from AI</a> [~M]</li>
+<li><em>Does working through cycles of attempt, feedback and revision improve the quality of learners' work?</em> <a href="../../claims/essay-quality-improves-from-initial-to-revised/">Students' argumentative essay quality improves substantially from initial to revised drafts regardless of feedback source</a> [+M]</li>
+</ul>
+<h2 id="elements-and-limits">Elements and limits<a class="headerlink" href="#elements-and-limits" title="Permanent link">&para;</a></h2>
+<p>Phase elements: <a href="../../elements/argument-construction/">Argument Construction</a>, <a href="../../elements/comparing-cases/">Comparing Cases</a>, <a href="../../elements/justification-argumentation/">Justification &amp; Argumentation</a>, <a href="../../elements/model-revision/">Model Revision</a> and <a href="../../elements/metacognitive-strategies/">Metacognitive Strategies</a>. Related elements: <a href="../../elements/iterative-learning/">Iterative Learning</a>, <a href="../../elements/revision/">Revision</a>, <a href="../../elements/reassessment/">Reassessment</a> and <a href="../../elements/generative-processing/">Generative Processing</a>. Principles the pattern draws on: <a href="../../principles/feedback-loops/">Feedback Loops</a>, <a href="../../principles/assessment-for-learning/">Assessment for Learning</a>, <a href="../../principles/active-learning/">Active Learning</a>, <a href="../../principles/scaffolding/">Scaffolding</a> and <a href="../../principles/technology-augments-not-supplants-processes/">Technology should augment, not supplant, learning processes</a>.</p>
+<p>This pattern is scoped to a lesson-level routine. It is not a full course design, an extended project or a tutoring system, and recall or fluency goals need other configurations. No claim in this wiki tests the whole cycle, commit-before-compare as a component, or any phase length or number of cycles. The fading schedule, the both-sides requirement, the planted-flaw candidates, the keep-and-reject verdict, the individual re-attempt and the online variants are untested proposals. The supporting claims come from specific settings (lab courses, AI-feedback and writing studies, one eight-week intervention). Check each against the learners and domain you have before relying on it.</p>
+<h2 id="phases-and-elements">Phases and elements<a class="headerlink" href="#phases-and-elements" title="Permanent link">&para;</a></h2>
+<!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it; a phase whose element the wiki lacks says so. -->
+<ol>
+<li><strong>Commit</strong> (elicit own thinking): <a href="../../elements/argument-construction/">Argument Construction</a>. Learners produce their own initial answer, prediction, or artifact before seeing any external source.</li>
+<li><strong>Compare</strong> (juxtapose with external): <a href="../../elements/comparing-cases/">Comparing Cases</a>. Learners set their own attempt side-by-side with the external candidate (AI output, new data, expert model, or problematic case).</li>
+<li><strong>Critique</strong> (adjudicate): <a href="../../elements/justification-argumentation/">Justification &amp; Argumentation</a>. Learners argue which attempt is better and why, citing evidence and naming errors or limits on both sides.</li>
+<li><strong>Revise</strong> (update own work): <a href="../../elements/model-revision/">Model Revision</a>. Learners revise their answer, model, or artifact, or re-run the experiment, in light of the critique.</li>
+<li><strong>Reflect</strong> (consolidate): <a href="../../elements/metacognitive-strategies/">Metacognitive Strategies</a>. Learners name what changed in their thinking and what triggered it, then the cycle repeats on a new prompt, dataset, or case.</li>
+</ol>
+<h2 id="further-evidence-not-yet-read-against-this-model">Further evidence, not yet read against this model<a class="headerlink" href="#further-evidence-not-yet-read-against-this-model" title="Permanent link">&para;</a></h2>
+<p>Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
+- <a href="../../claims/multi-step-prompt-model-mcq-prototypes/">A multi-step three-prompt model with human control between steps generated more acceptable MCQ prototypes than a single direct prompt</a> [~M]
+- <a href="../../claims/self-critique-improves-gmsl-reframings/">One round of self-critique raised ratings of GPT-4's growth-mindset reframings only slightly (1-6%), and the reframings nearly doubled students' hypothetical choice of a hard assignment relative to the original utterances</a> [~M]
+- <a href="../../claims/generate-then-refine-raises-usable-simulations-3-5-to-69-3/">Iterative generate-then-refine with multi-axis critiques raises the share of generated simulations that pass all of the system's own critiques from 3.5% after first generation to 69.3% after 10 improvement rounds</a> [~M]
+- <a href="../../claims/facet-single-iteration-sufficient/">The developers of FACET, a multi-agent worksheet generator, report that extra refinement iterations did not improve results over a single learner, teacher and evaluator pass</a> [-W]
+- <a href="../../claims/pedagogical-prompting-intervention-improves-prompt-writing/">CS novices' pedagogical prompt writing improved significantly on all six prompt components from pre-test to post-test after a scenario-based pedagogical prompting intervention (single group, no control)</a> [+W]
+- <a href="../../claims/prompting-gains-scale-icap-engagement/">Learning-oriented prompting gains scaled monotonically with the designed ICAP engagement level of the instruction</a> [+M]
+- <a href="../../claims/unrestricted-chatbot-higher-learning-delta-than-socratic-and-adaptive/">In an immediate post-test design, participants with an unrestricted chatbot achieved significantly higher learning deltas than participants with a Socratic chatbot (d = 0.80) or an EEG-adaptive exercise system (d = 0.85)</a> [-M]
+- <a href="../../claims/live-feedback-tags-modest-gains/">Adding end-of-turn feedback tags to a personalised AI tutor gave less adaptable replies than onboarding personalisation alone, and users rarely used the tags</a> [-M]
+- <a href="../../claims/feedback-type-shifts-engagement-by-question-type/">Learners given educator feedback submit more attempts on multiple-choice items than learners given AI feedback, with no significant difference on open-ended items or overall</a> [~M]
+- <a href="../../claims/feynman-bot-higher-learning-gain/">In a small trial with 14 working adults, those who discussed lectures with the Feynman Bot had a higher mean learning gain than passive learners, with no significance test reported</a> [~W]
+- <a href="../../claims/mcq-series-example-based-acceptance/">The example-based one-step model produced about half acceptable MCQs in series, with minor correction raising example-based acceptance by 15%</a> [~M]</p>
+<h2 id="related-patterns">Related Patterns<a class="headerlink" href="#related-patterns" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../experiential-learning-cycle/">Experiential Learning Cycle</a>: a general cycle through experience and reflection. This pattern is narrower: each cycle turns on a recorded commit and a comparison with an external candidate.</li>
+<li><a href="../ai-tutoring/">AI Tutoring</a>: the AI leads the interaction. Here the AI output is one candidate the learner must evaluate, and the learner's own attempt comes first.</li>
+<li><a href="../structured-peer-review/">Structured Peer Review</a>: peers' work is the object of review. Here the external candidate may be a dataset, an expert model or AI output, and the reviewer revises their own work in the same cycle.</li>
+<li><a href="../worked-examples/">Worked Examples</a>: an expert solution is studied. Here an expert model is compared against the learner's own attempt and argued over, and it may be flawed.</li>
+</ul>
+<h2 id="examples">Examples<a class="headerlink" href="#examples" title="Permanent link">&para;</a></h2>
+<ul>
+<li><a href="../../designs/blog-assisted-life-education-three-phase-model/">Three-phase ideal model for blog-assisted life education instruction (preparation, implementation, finish)</a></li>
+<li><a href="../../designs/cft-while-noticing-tasks-pattern/">While-noticing stage pairs contrastive-critical framing with transformed practice as interrelated tasks</a></li>
+<li><a href="../../designs/digital-fraction-bar-learning-environment-six-groups/">Digital fraction-bar learning environment with six experimental groups</a></li>
+<li><a href="../../designs/ewriting-instructional-design-program-google-sites/">E-Writing instructional design program on Google Sites for Thai EFL essay writing</a></li>
+<li><a href="../../designs/frac-feedback-literacy-script/">FRAC Feedback Literacy Script (Filter–Reason–Act–Check)</a></li>
+<li><a href="../../designs/generalisation-assessment-game/">Generalisation Assessment Game (GAG)</a></li>
+<li><a href="../../designs/generate-compare-revise-algorithm-inquiry-process/">Generate–compare–revise process for data-driven inquiry into algorithm efficiency</a></li>
+<li><a href="../../designs/google-sites-ecg-interpretation-platform/">Dedicated Google Sites platform for methodical ECG interpretation</a></li>
+<li><a href="../../designs/make-an-oscillator-making-project/">The 'Make an Oscillator' making project in the Tufts computational physics course</a></li>
+<li><a href="../../designs/six-cards-decimal-construction-task/">The six-cards task for eliciting argumentation about decimal fraction magnitude</a></li>
+<li><a href="../../designs/six-step-ci-classroom-process/">Six-step classroom C/I process: ideas, questions, positive comments, negative comments, metric, new ideas — cycled to refine the solution</a></li>
+<li><a href="../../designs/student-authored-texts-for-conceptual-change/">Student-Authored Texts for Conceptual Change</a></li>
+<li><a href="../../designs/three-activities-grades-calibration-framework/">Three-activity framework for interventions that use grades to improve calibration accuracy</a></li>
+<li><a href="../../designs/three-phase-genai-workflow-property-law/">Three-phase instructional workflow with iFlytek Spark in property law sessions</a></li>
+<li><a href="../../designs/two-hour-ai-literacy-regulation-workshop/">Two-hour classroom AI literacy workshop combining LLM concepts with agency-preserving regulation practice</a></li>
+<li><a href="../../designs/writing-lab-alternating-divergent-convergent-lesson-pattern/">Writing Lab six-lesson lesson-series pattern alternating divergent and convergent thinking with a fixed compare-contrast, generate, select, apply, evaluate activity cycle</a></li>
+<li><a href="../../designs/klamen-online-clinical-reasoning-ccc-curriculum/">Klamen et al.'s online video-based critical clinical competency curriculum for deliberate clinical reasoning practice</a></li>
+<li><a href="../../designs/comparative-utterance-reflection-design/">Kolb-based comparative-case reflection design: structuring side-by-side comparison to prevent passive AI acceptance</a></li>
+<li><a href="../../designs/radec-learning-model/">RADEC learning model (Read, Answer, Discuss, Explain, Create)</a></li>
+<li><a href="../../designs/remote-mdt-three-stage-teaching-model/">Structured three-stage remote MDT teaching model (preparation–discussion–reflection)</a></li>
+<li><a href="../../designs/t-prime-comparison-framework/">The t' framework: comparing measurements against their combined uncertainty to guide iterative lab improvement</a></li>
+<li><a href="../../designs/six-formative-moments-ai-ethnographic-pedagogy/">Six formative moments model for AI-integrated ethnographic pedagogy</a></li>
+</ul>
+<h2 id="key-sources">Key Sources<a class="headerlink" href="#key-sources" title="Permanent link">&para;</a></h2>
+<ul>
+<li>Ates, H. (2026). Human-centered GenAI feedback design in higher education: a multisite experiment on direct, reflective, and hybrid approaches to scientific argumentation. International Journal of Educational Technology in Higher Education. https://doi.org/10.1186/s41239-026-00614-9</li>
+<li>Fan, Y., Tang, L., Le, H., Shen, K., Tan, S., Zhao, Y., Shen, Y., Li, X., &amp; Gasevic, D. (2025). Beware of Metacognitive Laziness: Effects of Generative Artificial Intelligence on Learning Motivation, Processes, and Performance. British Journal of Educational Technology. https://doi.org/10.1111/bjet.13544</li>
+<li>N.G. Holmes, Carl E. Wieman, D.A. Bonn. (2015). Teaching critical thinking. Proceedings of the National Academy of Sciences. https://doi.org/10.1073/pnas.1505329112</li>
+<li>Daniel M. Oppenheimer, Trent N. Cash, Allison E. Connell Pensky. (2025). You've Got AI Friend in Me: LLMs as Collaborative Learning Partners. International Journal of Artificial Intelligence in Education. https://doi.org/10.1007/s40593-025-00521-6</li>
+<li>Jason Zagami. (2026). Generative AI as a cognitive partner: personalised GPTs and differentiated learning in undergraduate teacher education. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10746-4</li>
+<li>Kenzhebayeva Z 2026</li>
+<li>Kenzhebayeva Z 2026 (2)</li>
+<li>Li, X., Liu, Z., Jiang, S., Chen, J., &amp; Chen, W. (2026). The impact of an LLM-based educational agent on learning achievement, cognitive dynamics, and student perceptions in computer science education. International Journal of STEM Education. https://doi.org/10.1186/s40594-026-00641-y</li>
+<li>Paul, B. (2026). P-A.I.R.: A Structured AI-Replication Framework for Active Learning in Introductory Physics. arXiv. <a href="https://doi.org/10.48550/arXiv.2607.18587">doi:10.48550/arXiv.2607.18587</a></li>
+<li>Rummel, N., Nachtigall, V., &amp; Panadero, E. (2026). “With a Thermomix You Lose the Ability to Cook”: A Kitchen Machine Analogy for Applications of Generative AI in Education. https://arxiv.org/abs/2609.09856 <a href="https://doi.org/10.48550/arxiv.2609.09856">doi:10.48550/arxiv.2609.09856</a></li>
+<li>Voicu, C.-G. (2026). AI-Mediated Learning and the Restructuring of Interpretive Cognition: A Developmental-Critical Model for Social Sciences and Humanities Education. Journal of Digital Pedagogy, 5(1), 37–51. https://doi.org/10.61071/jdp.2665</li>
+<li>Yao X-C and Fan L 2026</li>
+<li>Yu J, Liu L and Zhu Q (2026). Is hands-on learning still necessary in the age of AI? A thematic review. Front. Psychol. 17:1897168. https://doi.org/10.3389/fpsyg.2026.1897168</li>
+<li>Haifang Liu. (2026). AI-enhanced legal pedagogy: a case study of generative AI integration in property law courses. Education Tech Research Dev. https://doi.org/10.1007/s11423-026-10698-9</li>
+<li>Linus Brunnström &amp; Lisa Palmqvist. (2026). AI-interaction literacy: reflections on how generative AI might be used to support self-regulated learning in higher education. Assessment &amp; Evaluation in Higher Education. https://doi.org/10.1080/02602938.2026.2731261</li>
+</ul>
+<details class="info">
+<summary>Page metadata</summary>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>type</code></td>
+<td><code>pattern</code></td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td><code>generate-compare-revise-cycles</code></td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td><code>Generate-Compare-Revise Cycles</code></td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td><code>Run repeatable cycles in which learners first commit to their own answer, prediction, or artifact, then juxtapose it with an external candidate (an AI output, dataset, expert model, or flawed case), argue which is better and why, and revise or re-run their attempt before cycling again.</code></td>
+</tr>
+<tr>
+<td><code>status</code></td>
+<td><code>review</code></td>
+</tr>
+<tr>
+<td><code>grain_size</code></td>
+<td><code>lesson</code></td>
+</tr>
+<tr>
+<td><code>canonical</code></td>
+<td><code>True</code></td>
+</tr>
+<tr>
+<td><code>generated</code></td>
+<td>by <code>claude/unspecified</code> on <code>2026-12-15</code></td>
+</tr>
+<tr>
+<td><code>trust</code></td>
+<td>unverified — no one has confirmed this page's content</td>
+</tr>
+</tbody>
+</table>
+<p>Frontmatter is the page's machine-readable record — see the <a href="../../CLAUDE/">Schema &amp; Guide</a>.</p>
+</details>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      &copy; Learning Design Alliance — content licensed CC BY-SA 4.0 where copyright applies; pages are written largely by AI (<a href="https://wiki.learningdesignalliance.org/checks/#who-wrote-this-and-the-license">who wrote this, and the license</a>)
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.sections", "navigation.top", "navigation.tracking", "navigation.path", "navigation.prune", "toc.follow", "content.code.copy", "content.tooltips"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  <footer class="lda-foot is-wiki"><nav aria-label="Learning Design Alliance"><a class="mark" href="https://www.learningdesignalliance.org" aria-label="Learning Design Alliance"><svg aria-hidden="true" focusable="false" width="157" height="68" viewBox="35 40 157 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M156.697 100C157.088 100 157.444 100.228 157.606 100.584L160.353 106.584C160.655 107.246 160.171 108 159.442 108H139.303C138.912 108 138.556 107.772 138.394 107.416L135.648 101.416C135.345 100.754 135.829 100 136.558 100H156.697ZM53.4473 40C54.4823 40.0001 54.9531 40.3765 54.9531 41.0352C54.9531 41.694 54.6705 41.9767 54.0117 42.4473L51.0938 44.6113C50.0585 45.3643 49.9648 45.6474 49.9648 47.1533V97.7881H69.0703C73.8702 97.7881 75.2818 96.9407 77.1641 93.835L79.7998 89.5996C80.1365 89.0104 80.3981 88.6483 80.9883 88.5781V47.1533C80.9883 45.6474 80.8937 45.3643 79.8584 44.6113L76.9414 42.4473C76.2826 41.9767 76 41.694 76 41.0352C76.0001 40.3764 76.4706 40 77.5059 40H103.671C122.871 40.0002 136.235 53.0826 136.235 72C136.235 90.9174 122.871 104 103.671 104H36.5059C35.4708 104 35.0002 103.623 35 102.965C35 102.306 35.2826 102.023 35.9414 101.553L38.8584 99.3877C39.8937 98.6348 39.9883 98.3526 39.9883 96.8467V47.1533C39.9883 45.6474 39.8937 45.3643 38.8584 44.6113L35.9414 42.4473C35.2826 41.9767 35 41.694 35 41.0352C35.0001 40.3764 35.4707 40 36.5059 40H53.4473ZM145.312 40C146.169 40 146.456 40.2792 146.885 41.1855L176.27 102.536C176.77 103.512 176.127 104 175.197 104H167.619C166.69 104 166.475 103.651 166.046 102.814L136.589 41.4639C136.16 40.5577 136.733 40 137.662 40H145.312ZM160.867 40C161.725 40 162.011 40.2792 162.44 41.1855L191.825 102.536C192.326 103.512 191.682 104 190.753 104H183.175C182.245 104 182.031 103.651 181.602 102.814L152.145 41.4639C151.716 40.5577 152.288 40 153.218 40H160.867ZM90.9648 97.9766H100.847C115.058 97.9766 125.694 90.0704 125.694 72C125.694 53.9295 115.058 46.0234 100.847 46.0234H90.9648V97.9766Z" fill="currentColor"/>
+</svg></a><a class="lda" href="https://www.learningdesignalliance.org">Learning Design Alliance</a><a href="https://reports.learningdesignalliance.org">Research reports</a><a href="https://sim.learningdesignalliance.org">Simulator</a><a href="../../" aria-current="true">Wiki</a><a href="https://lazuli.design">Lazuli</a></nav></footer></body>
+</html>
