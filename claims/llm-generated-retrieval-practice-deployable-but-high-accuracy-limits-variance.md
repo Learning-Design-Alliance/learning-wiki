@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance"
-description: "LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance"
+title: "LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone"
+description: "LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone"
 id: llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.27063"
     title: "Yuan An, Lei Wang. (2026). Student Use of LLMs and the Limits of AI-Generated Question Difficulty in Data Science Courses. https://arxiv.org/abs/2609.27063 [doi:10.48550/arxiv.2609.27063](https://doi.org/10.48550/arxiv.2609.27063)"
     author: Yuan An, Lei Wang
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance
+# LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In-class deployment of LLM-generated MCQs succeeded logistically, with approximately 70% of items achieving a 100% correct response rate. [→ Yuan An 2026](#yuan-an-2026)
+`q1 i?` LLM-generated multiple-choice questions were used in lectures throughout a 10-week term, and approximately 70% of the items had a 100% correct response rate. [→ Yuan An 2026](#yuan-an-2026)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Yuan An, Lei Wang. (2026). Student Use of LLMs and the Limits of AI-Generated Question Difficulty in Data Science Courses. https://arxiv.org/abs/2609.27063 [doi:10.48550/arxiv.2609.27063](https://doi.org/10.48550/arxiv.2609.27063)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
-Deployment analysis of 311 in-class MCQs across 52 quizzes (7,888 responses from 54 participants) found "approximately 70% of items achieving a 100% correct response rate (p= 1.0)", limiting variance for item statistics.
+Deployment analysis of 311 in-class MCQs across 52 quizzes (7,888 responses from 54 participants) found "approximately 70% of items achieving a 100% correct response rate (p= 1.0)", limiting variance for item statistics. The authors also call the quizzes well received, but report no student ratings of them.
 
 > "Student scores were high
 overall, with approximately 70% of items achieving a 100% correct response rate (p= 1.0). This performance level

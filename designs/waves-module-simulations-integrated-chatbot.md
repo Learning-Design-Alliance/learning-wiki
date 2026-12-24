@@ -38,7 +38,7 @@ A 10-page extra-credit online activity on wave concepts, built for a large-enrol
 
 ### Claims
 
-- [Most introductory physics students preferred a combination chatbot (guidance first, answers when stuck), while few preferred pure guided Q&A](../claims/students-prefer-combination-chatbot-over-guided-qa.md) [+W]
+- [Just over half of introductory physics students (52%) preferred a combination chatbot (guidance first, answers when stuck), while few (7.6%) preferred pure guided Q&A](../claims/students-prefer-combination-chatbot-over-guided-qa.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

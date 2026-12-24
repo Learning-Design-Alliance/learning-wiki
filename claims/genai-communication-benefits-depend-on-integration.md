@@ -66,7 +66,7 @@ The review reports Lin et al.'s (2024) randomised controlled trial finding that 
 ## Related Claims
 - [Excessive dependence on AI may reduce human interaction and dehumanize adult education](over-reliance-ai-reduces-human-interaction.md) — related
 - [Frequent generative AI use enhances perceived confidence and efficiency but increases technological dependence among university students](genai-self-efficacy-paradox-technological-dependence.md) — related
-- [Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
+- [Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
 - [Evidence exists for AI agents as collaborative partners, but more work is needed on how computing agents can best support learning of AI itself](ai-partners-evidence-but-more-work-needed.md) — related
 - [A mixed-methods study addresses groupthink in newly formed student teams by introducing a genAI agent into small-group processes of a VIPE problem-based learning session](genai-agent-vipe-small-groups-counters-groupthink.md) — related
 - [Case-based learning benefits were reported particularly when GenAI was embedded in faculty-guided teaching, while complex cases and team workflows showed null or unfavorable effects](genai-cbl-faculty-guided-conditional-benefits.md) — related

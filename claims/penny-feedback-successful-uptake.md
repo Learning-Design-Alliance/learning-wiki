@@ -46,7 +46,7 @@ Coded behavioural analysis of 63,328 events from the same 119-learner log datase
 
 
 ## Related Claims
-- [Enacted Feedback yields higher workflow-specific uptake of AI-generated feedback than Directed and Self-Directed Feedback workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
+- [Students edited their work after AI-generated feedback more often in a semester using an Enacted Feedback workflow than in earlier semesters using Directed or Self-Directed workflows](enacted-feedback-higher-uptake-than-directed-self-directed.md) — related
 - [Enacted Feedback produces more post-workflow revisions per resource than the comparison workflows](enacted-feedback-more-revisions-per-resource.md) — related
 - [In the Enacted Feedback workflow most resources moved from AI feedback to suggestion selection, while optional AI assistance was rarely entered](event-flow-selection-versus-optional-assistance-use.md) — related
 - [Pairs of programmers made more code changes in response to proactive AI feedback than in a no-feedback control condition](propact-feedback-increases-feedback-uptake.md) — related

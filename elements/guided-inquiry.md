@@ -40,7 +40,7 @@ Guided inquiry is the element in which learners investigate questions or problem
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
 - [Unassisted discovery produces less learning than explicit instruction, while discovery enhanced with guidance outperforms other instruction](../claims/minimal-guidance-less-effective-for-novices.md) [+S]
 - [Inquiry Based Teaching Improves Science Achievement](../claims/inquiry-based-teaching-improves-science-achievement.md) [+M]
-- [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](../claims/llm-participants-stage-goal-clarification.md) [+W]
+- [Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection](../claims/llm-participants-stage-goal-clarification.md) [+W]
 - [Guided inquiry was positively associated with science achievement in all 16 PISA 2015 regions where it was applied](../claims/guided-inquiry-positive-all-regions.md) [+W]
 - [Scaffolded and unscaffolded groups showed few differences in knowledge of flu symptoms, home resources and self-care medicines during the Inquiry Stage](../claims/few-group-differences-inquiry-stage-knowledge.md) [~W]
 - [Physics education students' questionnaire scores for science process skills were higher after six guided inquiry practicums than after three, in one class of 15 with no comparison group](../claims/guided-inquiry-practicum-improves-science-process-skills.md) [+W] — attached 2026-11-19 from Albertus Hariwangsa Panuluh (2017), which proposed "Guided inquiry electricity and magnetism practicum course for physics teacher candidates".

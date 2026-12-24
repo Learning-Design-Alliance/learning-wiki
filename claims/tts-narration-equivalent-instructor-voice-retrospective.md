@@ -11,7 +11,7 @@ evidence_strength: moderate
 newest_evidence: 2026
 sources:
   - id: gendo-kumoi-2026
-    resource: "https://doi.org/10.48550/arxiv.2607.12235"
+    resource: "https://doi.org/10.1109/ACCESS.2026.3756639"
     title: "Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa. (2026). A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential. IEEE Access, 14, 189125-189144. https://doi.org/10.1109/ACCESS.2026.3756639"
     author: Gendo Kumoi, Fumie Watanabe, Tota Suko, Takashi Ishida, Yuko Kuma, Manabu Kobayashi, and Shigeichi Hirasawa
     q: 2

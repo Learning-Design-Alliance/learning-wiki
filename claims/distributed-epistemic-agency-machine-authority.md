@@ -60,7 +60,7 @@ Classroom observation of one class of 27 students aged 13–15 in Romania over s
 - [Using generative AI as a dialogic partner for brainstorming, feedback, and co-construction can support constructive and interactive learning](ai-dialogic-partner-constructive-interactive-learning.md) — related
 - [Client interviews suggest a recurring shift from treating AI as a passive answer machine (\"Oracle\") to engaging it as a collaborative tool under human direction (\"Process Partner\")](oracle-to-process-partner-shift.md) — related
 - [Productive cognitive offloading to AI can shift into cognitive surrender, abdicating learner intellectual agency](cognitive-offloading-shifts-to-cognitive-surrender.md) — related
-- [Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading](genai-delegation-erodes-epistemic-agency.md) — related
+- [Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk](genai-delegation-erodes-epistemic-agency.md) — related
 - [Automation bias toward fluent LLM output may lead learners to stop checking whether it is true, a proposed loss of epistemic agency](automation-bias-surrenders-epistemic-agency.md) — possibly the same claim (merge candidate)
 - [Learners using a GenAI system issued prompts that offloaded tasks that may have been important for them to perform themselves, such as differentiating concepts and deciding what to learn](genai-prompt-offloading-learning-tasks.md) — related
 - [GenAI can most effectively support knowledge building in the Collaboration Zone as a dialogic 'sparring partner'](genai-collaboration-zone-sparring-partner.md) — related

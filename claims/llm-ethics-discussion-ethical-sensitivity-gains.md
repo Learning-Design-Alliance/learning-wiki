@@ -47,5 +47,5 @@ Pre-post paired t-tests in a user study with 45 undergraduate STEM students acro
 ## Related Claims
 - [Ethical issue awareness improved more than ethical consequence reasoning after LLM-supported group ethics discussion](ethical-issue-awareness-greater-gain-than-reasoning.md) — related
 - [An LLM facilitator agent maintains pace and coherence in structured group ethics discussions](llm-facilitator-pace-coherence.md) — related
-- [LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection](llm-participants-stage-goal-clarification.md) — related
+- [Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection](llm-participants-stage-goal-clarification.md) — related
 - [Students in an ethics-framed educational process demonstrate greater ethical sensitivity than students in an accounting-framed process when evaluating an ambiguous scenario](ethical-context-higher-ethical-sensitivity.md) — related

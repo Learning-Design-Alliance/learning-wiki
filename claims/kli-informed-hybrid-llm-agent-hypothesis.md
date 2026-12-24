@@ -45,6 +45,6 @@ This is the article's design proposal and stated hypothesis, not a tested result
 
 
 ## Related Claims
-- [Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance](cognitive-noncognitive-integration-adapts-ai-explanations.md) — related
+- [In a demonstration with two student cases, adding a combined cognitive and non-cognitive performance score to an AI tutor's prompt gave explanations that differed in tone, depth and scaffolding](cognitive-noncognitive-integration-adapts-ai-explanations.md) — related
 - [Direct GenAI-supported feedback improves immediate argument-quality gain over peer feedback, while reflective and hybrid designs outperform direct GenAI feedback](genai-feedback-design-argument-quality-gain.md) — related
 - [In prior work, both structuring and problematizing LLM scaffolding supported diagnostic-reasoning learning, with clear tendencies that different diagnostic strategies benefited from different forms of scaffolding](structuring-problematizing-llm-scaffolding-strategy-tendencies.md) — related

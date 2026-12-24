@@ -48,7 +48,7 @@ Small-group hands-on testing during Session 3, in which faculty tried prompts on
 ## Related Claims
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](usability-test-strengths-and-limits.md) — related
 - [Feedback prompted with ELL status narrows to surface-level grammar and mechanics corrections, assuming limited language competency rather than addressing argument and reasoning](ell-feedback-language-inadequacy-pedagogy.md) — a broader claim this one bears on
-- [A six-session faculty learning community on AI was implemented in a physics department, engaging nineteen faculty across biweekly meetings](physics-faculty-learning-community-ai-workshop-series.md) — related
+- [In a six-session physics faculty learning community on AI, the nine faculty who answered a closing survey most often valued seeing colleagues' approaches, local student data and airing concerns](physics-faculty-learning-community-ai-workshop-series.md) — related
 - [Students primarily benefit from AI chatbots in three key areas: homework and study assistance, personalized learning, and skills development](ai-chatbots-three-student-benefit-areas.md) — reports the opposite
 - [Reviewed papers name detailed feedback, step-by-step homework solutions and self-quizzing as main ways AI chatbots can support students](chatbot-homework-study-assistance.md) — reports the opposite
 - [AI chatbots support skills development in writing, problem-solving, and group discussion facilitation](chatbot-skills-development.md) — reports the opposite

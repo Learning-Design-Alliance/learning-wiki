@@ -47,7 +47,7 @@ Two authors independently scored all blinded submissions across T0–T2 after ca
 
 ## Related Claims
 - [A fine-tuned BERT model achieves almost perfect agreement with human coders when classifying student self-affirmation essays, matching human-human reliability](fine-tuned-bert-matches-human-coders-self-affirmation-essays.md) — related
-- [Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
+- [Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics](stp-low-reliability-complex-construct.md) — related
 - [Doctoral students' conceptual understanding of data visualization declined significantly over twelve months following structured instruction](conceptual-visualization-knowledge-declines-twelve-months.md) — related
 - [Rubric-based grading in dental education mostly showed high inter-rater reliability, especially among faculty](rubrics-enhance-grading-consistency-dental-education.md) — a broader claim this one bears on
 - [Most students reached good proficiency levels in technical skills, conceptual knowledge and the ISLE process on final tests](final-test-proficiency-isle-iolab-modules.md) — related

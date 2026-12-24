@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing
-description: Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing
+title: "Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing"
+description: "Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing"
 id: five-faulty-assumptions-aied-dependence
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing
+# Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
@@ -37,7 +37,7 @@ Luis P. Prieto, Yannis Dimitriadis. (2026). An emancipatory vision for designing
 
 `q1 · i?` · `theoretical · r2`
 
-This is a theoretical argument in a position paper, not an empirical test. The authors enumerate five problematic assumptions of current AIED, including that agency is a zero-sum game and that tools can be designed without considering human values, and argue these lead to downstream risks to learner flourishing.
+This is a theoretical argument in a position paper, not an empirical test. The authors enumerate five problematic assumptions of current AIED, including that ever more agentic tools can be built without damaging learner agency and that tools can be designed without considering human values, and argue these lead to downstream risks to learner flourishing.
 
 > "designing learning technology under these faulty assumptions leads to downstream risks such as those mentioned above, not only to long-term learning and agency, but also to learner flourishing"
 

@@ -53,4 +53,4 @@ DIF analyses using the standardization method with ETS classification compared s
 - [The overall CT–PCK Survey functioned similarly across teacher characteristic groups, though some items showed raw differential item functioning above 0.64 logits](ct-pck-dif-dtf-findings.md) — related
 - [The ULTrA measure functions equivalently across gender, race/ethnicity, first-generation status, disability status, first language, institution type, and course enrolled](ultra-measurement-invariance.md) — related
 - [Of 217 questions exhibiting DIF at the .01 alpha level, the effects were almost always negligible](217-dif-questions-almost-always-negligible.md) — related
-- [14 of 30 FCI items exhibit high DIF between US and South African cohorts after controlling for latent skill mastery](fci-14-of-30-items-high-dif-us-south-africa.md) — related
+- [14 of 30 Force Concept Inventory items show high differential item functioning between US and South African students, with severity rated from the gap in success rates](fci-14-of-30-items-high-dif-us-south-africa.md) — related

@@ -47,4 +47,4 @@ The review reports that micro-level revision support targeting "grammar, spellin
 ## Related Claims
 - [Available tools are imbalanced with regard to supported languages and genres, with argumentative essay writing in English over-represented](strobl-2019-language-genre-imbalance.md) — related
 - [Tool type shapes learning activity: annotation users perform more macro-actions, hyperlink users more micro-actions](tool-use-shapes-micro-macro-learning-activity.md) — related
-- [Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission](students-recognize-writing-improvement-ai-feedback.md) — related
+- [Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising](students-recognize-writing-improvement-ai-feedback.md) — related

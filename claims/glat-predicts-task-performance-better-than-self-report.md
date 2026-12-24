@@ -16,7 +16,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.15624"
     title: "Daniele Verí. (2026). Beyond AI Literacy: A Structured Review and Exploratory Meta-Analysis of Measures for Competent Generative-AI Use. arXiv. https://arxiv.org/abs/2609.15624 [doi:10.48550/arxiv.2609.15624](https://doi.org/10.48550/arxiv.2609.15624)"
     author: Daniele Verí
-    q: 3
+    q: 2
     i: "?"
     kind: quant-synthesis
     rigour: 1
@@ -38,7 +38,7 @@ sources:
 
 ## Subclaims
 
-`q3 i?` GLAT, a 20-item objective GenAI literacy test validated with 355 higher-education students, predicted performance on GenAI-supported tasks better than perceived ChatGPT proficiency. [→ Daniele Verí 2026](#daniele-veri-2026)
+`q2 i?` A review reports that GLAT, a 20-item objective GenAI literacy test validated with 355 higher-education students, predicted performance on GenAI-supported tasks better than perceived ChatGPT proficiency; the comparison came from 83 participants. [→ Daniele Verí 2026](#daniele-veri-2026)
 
 `q2 i?` GLAT scores were significant predictors of learners' performance in GenAI-supported tasks and outperformed self-reported measures such as perceived ChatGPT proficiency. [→ Yueqiao Jin 2024](#yueqiao-jin-2024)
 
@@ -48,9 +48,9 @@ sources:
 
 Daniele Verí. (2026). Beyond AI Literacy: A Structured Review and Exploratory Meta-Analysis of Measures for Competent Generative-AI Use. arXiv. https://arxiv.org/abs/2609.15624 [doi:10.48550/arxiv.2609.15624](https://doi.org/10.48550/arxiv.2609.15624)
 
-`q3 · i?` · `quant-synthesis · r1`
+`q2 · i?` · `quant-synthesis · r1`
 
-Criterion evidence from the GLAT validation study (Jin et al., 2025) as reported in the review's results section. The test showed internal consistency of α = .80 and ω = .81 with good 2PL IRT structural fit; the review reports no effect size for the criterion comparison.
+Criterion evidence from the GLAT validation study (Jin et al., 2025) as reported in the review's results section. The test showed internal consistency of α = .80 and ω = .81 with good 2PL IRT structural fit; for the criterion comparison, the review says 83 participants took both measures and that self-reported literacy had a negative, non-significant coefficient in the regression, and it prints no effect size.
 
 > "GLAT scores predicted performance on GenAI-supported tasks better than perceived ChatGPT proficiency [Jin et al., 2025]."
 

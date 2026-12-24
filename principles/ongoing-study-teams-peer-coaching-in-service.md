@@ -379,7 +379,7 @@ The article identifies teacher development as a condition for sustained implemen
 - [ePortfolio outcomes were reported as stronger where faculty and staff had extended intensive professional development than where they had brief training or none](../claims/intensive-professional-development-stronger-epportfolio-outcomes.md) [+W]
 - [Students in ePortfolio-based Personal Development Plan sections had significantly higher first-year GPAs and retention than non-ePDP peers, but gains were not sustained without intensive professional development](../claims/epdp-pilot-gpa-retention-gains-not-sustained.md) [+W]
 - [Monthly coaching sessions helped teachers use and integrate MI Write with their instruction](../claims/monthly-coaching-helped-teachers-integrate-mi-write.md) [~W]
-- [A six-session faculty learning community on AI was implemented in a physics department, engaging nineteen faculty across biweekly meetings](../claims/physics-faculty-learning-community-ai-workshop-series.md) [+W]
+- [In a six-session physics faculty learning community on AI, the nine faculty who answered a closing survey most often valued seeing colleagues' approaches, local student data and airing concerns](../claims/physics-faculty-learning-community-ai-workshop-series.md) [+W]
 
 ## Related Principles
 - 

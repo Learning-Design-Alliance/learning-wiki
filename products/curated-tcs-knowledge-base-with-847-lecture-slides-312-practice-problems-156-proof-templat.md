@@ -23,7 +23,7 @@ A curated theoretical computer science knowledge base assembled by Sushan Adhika
 
 ### Claims
 
-- [Pedagogical-criterion breakdown shows worked examples in only about 42% of responses, the weakest criterion despite 312 practice problems in the knowledge base](../claims/algorag-worked-example-retrieval-42-percent.md) [-W]
+- [Only about 42% of AlgoRAG's responses included a worked example, the lowest of the five rubric criteria reported, despite 312 practice problems in the knowledge base](../claims/algorag-worked-example-retrieval-42-percent.md) [-W]
 - [Per-topic performance varied: NP-completeness scored highest ROUGE-1 F1 (0.1285), sorting algorithms highest pedagogical quality (0.8250), and recurrence relations lowest pedagogical quality (0.6629)](../claims/algorag-topic-specific-performance-variation.md) [~W]
 
 ## Related Products and Programmes

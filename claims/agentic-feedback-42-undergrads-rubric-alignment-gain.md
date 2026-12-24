@@ -51,4 +51,4 @@ The review reports a quasi-experimental design-based study (ref [30]) with 42 un
 - [GPT-4 generated detailed per-response feedback that was useful for identifying scoring errors and could support personalized student feedback](gpt4-feedback-useful-for-error-identification.md) — related
 - [Qualitatively, AI-peer integrated feedback was associated with a broader repertoire of revision operations and more agentive cognitive strategies than peer feedback alone](ai-peer-feedback-agentive-revision-strategies.md) — related
 - [Natural language AI feedback is associated with faster convergence to correct solutions](nl-feedback-faster-convergence-correctness.md) — related
-- [Students reported recognizing writing improvements after revising in response to AI feedback, with observed rubric-score gains on resubmission](students-recognize-writing-improvement-ai-feedback.md) — related
+- [Students across five schools reported that rubric-based AI feedback helped them see where to improve their writing, and some saw higher rubric scores after revising](students-recognize-writing-improvement-ai-feedback.md) — related

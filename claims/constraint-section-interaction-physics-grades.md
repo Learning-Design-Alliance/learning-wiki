@@ -69,6 +69,6 @@ OLS model with an interaction between network constraint and academic section pr
 
 ## Related Claims
 
-- [Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) scored higher on physics grades than Traditional-section students](treatment-section-higher-physics-grades.md) — related
+- [Students in the Treatment section (ill-structured problems with socialization-and-creativity instruction) had higher physics grades than Traditional-section students after adjustment for background and network position](treatment-section-higher-physics-grades.md) — related
 - [Eigenvector centrality was negatively related to problem elaboration, an effect driven mainly by the Mixed and Treatment sections](eigenvector-negative-problem-elaboration.md) — related
 - [Students who seek information from more peers earn lower grades on well-structured (algebra-based) physics problems](information-seeking-outdegree-negative-physics-grades.md) — related

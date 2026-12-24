@@ -24,7 +24,7 @@ ResidencyRL is an online multi-turn reinforcement-learning environment developed
 
 ### Claims
 - [Multi-turn RL training in simulated clinical encounters improves diagnostic accuracy under adversarial conditions, raising rubric-based accuracy from 81.0% to 88.0%](../claims/residencyrl-improves-adversarial-diagnostic-accuracy.md) [+M]
-- [RL training reduces missed red flag rates by approximately one third under adversarial conditions, mitigating premature closure](../claims/residencyrl-reduces-missed-red-flags.md) [+M]
+- [RL training in simulated consultations lowers an AI medical agent's missed red flag rate by about a third (45.5% to 31.5%) on simulated adversarial cases](../claims/residencyrl-reduces-missed-red-flags.md) [+M]
 - [Blinded board-certified clinicians prefer the RL-trained agent in 87.6% of side-by-side comparisons for overall clinical impression](../claims/residencyrl-clinician-preference-side-by-side.md) [+M]
 - [Procedural competencies from simulation-based RL training generalize to out-of-domain benchmarks including AMIE Mx, AgentClinic, and CRAFT-MD](../claims/residencyrl-generalizes-out-of-domain.md) [+M]
 

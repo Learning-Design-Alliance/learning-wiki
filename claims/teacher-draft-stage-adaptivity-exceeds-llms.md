@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the composition course, the teacher shows significant feedback focus changes across draft stages in five types (Task Constraints, Elaboration, Clarification, Mistakes, Praise), while the closest model, Mistral-24B, shows significant changes in only three, and some models show none. [→ Norah Almousa 2026](#norah-almousa-2026)
+`q2 i?` In the composition course, the teacher shows significant feedback focus changes across draft stages in five types (Task Constraints, Elaboration, Clarification, Mistakes, Praise), while the closest model, Mistral-24B, shows significant changes across both stages in only three, and one model, Mistral-7B, shows none. [→ Norah Almousa 2026](#norah-almousa-2026)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Norah Almousa, Shayan Peyghambari Oskoui, Raquel Coelho, Gayle Rogers, Xiang Lor
 
 `q2 · i?` · `design · r2`
 
-Fisher's Exact Test analysis of feedback focus type distributions across initial, revision, and final drafts in the composition course under zero-shot prompting. The teacher shows significant changes in five types across both stages; Mistral-24B shows the closest pattern with three types, while Mistral-7B and Qwen-70B show no significant changes.
+Fisher's Exact Test analysis of feedback focus type distributions across initial, revision, and final drafts in the composition course under zero-shot prompting. The teacher shows significant changes in five types across both stages; Mistral-24B shows the closest pattern with three types across both stages (Elaboration, Clarification, Mistakes); Qwen-70B shows one significant change, in Task Constraints from initial to revision, and Mistral-7B shows none.
 
 > "Table 5 presents zero-shot results, and shows that the teacher demonstrates clear feedback adaptiv- ity across draft stages, with significant changes in five feedback focus types: Task Constraints, Elabo- ration, Clarification, Mistakes, and Praise, across both stages, from initial to revision and from revi- sion to final."
 

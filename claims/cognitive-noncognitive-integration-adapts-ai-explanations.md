@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance
-description: Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance
+title: "In a demonstration with two student cases, adding a combined cognitive and non-cognitive performance score to an AI tutor's prompt gave explanations that differed in tone, depth and scaffolding"
+description: "In a demonstration with two student cases, adding a combined cognitive and non-cognitive performance score to an AI tutor's prompt gave explanations that differed in tone, depth and scaffolding"
 id: cognitive-noncognitive-integration-adapts-ai-explanations
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Integrating cognitive scores with non-cognitive learner attributes enables the system to dynamically adapt AI-generated explanations in tone, depth and instructional strategy to individual learner performance
+# In a demonstration with two student cases, adding a combined cognitive and non-cognitive performance score to an AI tutor's prompt gave explanations that differed in tone, depth and scaffolding
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`

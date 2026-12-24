@@ -40,7 +40,7 @@ The authors recommend students use ChatGPT to quiz themselves on practice items 
 
 ## Claims
 
-- [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](../claims/llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) [+W]
+- [LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone](../claims/llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) [+W]
 - [Undergraduates learning IoT tasks in VR with ChatGPT-integrated feedback reached significantly higher cognitive levels on memory, understanding, and application tasks than peers receiving traditional VR feedback](../claims/gpt-feedback-vr-higher-cognitive-levels.md) [+W]
 - [o1-Pro significantly outperforms GPT-4o on UKMLA-style single-best-answer items (93.0% vs 88.8% accuracy)](../claims/mcnemar-significant-o1-pro-advantage-ukmla.md) [+W]
 - [Both ChatGPT models exceed the UKMLA pass threshold (57.5%) on UKMLA-style items](../claims/chatgpt-models-exceed-ukmla-pass-threshold.md) [+W]

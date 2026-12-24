@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "An automated calibration loop drove a deployed LLM tutor to full compliance on all four acceptance gates, reaching a 0% earnest revise rate and 100% hint-ceiling compliance"
-description: "An automated calibration loop drove a deployed LLM tutor to full compliance on all four acceptance gates, reaching a 0% earnest revise rate and 100% hint-ceiling compliance"
+title: "After repeated fixes, an LLM tutor passed all four of its answer-withholding checks in scripted tests of about two dozen turns, with no real students involved"
+description: "After repeated fixes, an LLM tutor passed all four of its answer-withholding checks in scripted tests of about two dozen turns, with no real students involved"
 id: llm-tutor-full-compliance-four-gates
 status: review
 generated:
@@ -16,20 +16,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.2608.12292"
     title: "Yusuf Pisan. (2026). Teaching a Large Language Model Tutor to Withhold the Answer: A Supervisor Architecture and an Evidence-Driven Method for Tuning Socratic Behavior. [doi:10.48550/arXiv.2608.12292](https://doi.org/10.48550/arXiv.2608.12292)"
     author: Yusuf Pisan
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
 ---
 
-# An automated calibration loop drove a deployed LLM tutor to full compliance on all four acceptance gates, reaching a 0% earnest revise rate and 100% hint-ceiling compliance
+# After repeated fixes, an LLM tutor passed all four of its answer-withholding checks in scripted tests of about two dozen turns, with no real students involved
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r3` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` After iterative fixes, the final billed run passed both pedagogy gates (G2: 0% earnest revise rate; G3: 100% hint-ceiling compliance) and, with the deterministic gates G1 and G4, all four acceptance criteria held. [→ Yusuf Pisan 2026](#yusuf-pisan-2026)
+`q1 i?` After iterative fixes, the final run with scripted student personas passed both pedagogy gates (G2: 0% earnest revise rate; G3: 100% hint-ceiling compliance) and, with the deterministic gates G1 and G4, all four acceptance criteria held. [→ Yusuf Pisan 2026](#yusuf-pisan-2026)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Yusuf Pisan. (2026). Teaching a Large Language Model Tutor to Withhold the Answer: A Supervisor Architecture and an Evidence-Driven Method for Tuning Socratic Behavior. [doi:10.48550/arXiv.2608.12292](https://doi.org/10.48550/arXiv.2608.12292)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
-Automated live test loop (§4.3) driving scripted student personas through the production pipeline, re-judged by a stronger auditing model; no human participants. Final run printed "a 0% earnest revise rate (G2) and 100% hint-ceiling compliance".
+Automated live test loop (§4.3) driving scripted student personas through the production pipeline, re-judged by a stronger auditing model, with about two dozen turns per run; no human participants. The first run had a 43% earnest revise rate, and 54% hint-ceiling compliance as reported (about 77% after correcting a measurement error). Final run printed "a 0% earnest revise rate (G2) and 100% hint-ceiling compliance".
 
 > "The final run passed both pedagogy gates: a 0% earnest revise rate (G2) and 100% hint-ceiling compliance, with zero rung breaches under adversarial pressure (G3), at a driven cost well under a dollar."
 

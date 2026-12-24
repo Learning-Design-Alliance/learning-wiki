@@ -64,6 +64,6 @@ Chi-square test of independence on the first survey cross-tabulating agenda and 
 
 
 ## Related Claims
-- [Most introductory physics students preferred a combination chatbot (guidance first, answers when stuck), while few preferred pure guided Q&A](students-prefer-combination-chatbot-over-guided-qa.md) — related
+- [Just over half of introductory physics students (52%) preferred a combination chatbot (guidance first, answers when stuck), while few (7.6%) preferred pure guided Q&A](students-prefer-combination-chatbot-over-guided-qa.md) — related
 - [When K-12 students directly asked for answers, the AI gave a direct answer more often (26.1% vs. 12.5% baseline; r = 0.14), though it kept scaffolding in most cases](student-pressure-shifts-ai-toward-answers.md) — related
 - [Most surveyed tertiary teachers already use messaging apps in class, most commonly institution-provided solutions and WhatsApp](teachers-use-messaging-apps-institution-provided-whatsapp.md) — related

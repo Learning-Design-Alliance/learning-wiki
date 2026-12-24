@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading
-description: Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading
+title: "Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk"
+description: "Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk"
 id: genai-delegation-erodes-epistemic-agency
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2608.05545"
     title: "Riichiro Mizoguchi, Tomoki Aburatani, Kento Koike, Machi Shimmei. (2026). Vibe Compiler: A Research-Logic Synthesis Tool That Runs without Prompt Engineering —Toward Enhancing Metacognition for Sustaining Agency in the Age of Generative AI—. arXiv preprint. https://arxiv.org/abs/2608.05545 [doi:10.48550/arxiv.2608.05545](https://doi.org/10.48550/arxiv.2608.05545)"
     author: Riichiro Mizoguchi, Tomoki Aburatani, Kento Koike, Machi Shimmei
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# Delegating intellectual work to generative AI risks eroding epistemic agency through reduced critical effort and cognitive offloading
+# Greater trust in generative AI goes with less reported critical-thinking effort, and the authors argue that routine delegation puts epistemic agency at risk
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Users who place greater trust in GenAI report expending less cognitive effort on critical thinking, and delegating writing is accompanied by declined neurophysiological engagement, as the paper reports citing prior work. [→ Riichiro Mizoguchi 2026](#riichiro-mizoguchi-2026)
+`q1 i?` Users who place greater trust in GenAI report expending less cognitive effort on critical thinking, and delegating writing is accompanied by declined neurophysiological engagement, as the paper reports citing prior work. [→ Riichiro Mizoguchi 2026](#riichiro-mizoguchi-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Riichiro Mizoguchi, Tomoki Aburatani, Kento Koike, Machi Shimmei. (2026). Vibe Compiler: A Research-Logic Synthesis Tool That Runs without Prompt Engineering —Toward Enhancing Metacognition for Sustaining Agency in the Age of Generative AI—. arXiv preprint. https://arxiv.org/abs/2608.05545 [doi:10.48550/arxiv.2608.05545](https://doi.org/10.48550/arxiv.2608.05545)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-The paper reports, citing Gerlich (2025), Lee et al. (2025), and Kosmyna et al. (2025), that greater trust in GenAI accompanies less critical-thinking effort and that delegating writing accompanies declined neurophysiological engagement. These are second-hand citations narrated in the introduction; the cited studies' designs were not read here.
+The paper reports, citing Gerlich (2025), Lee et al. (2025), and Kosmyna et al. (2025), that greater trust in GenAI accompanies less critical-thinking effort and that delegating writing accompanies declined neurophysiological engagement. These are second-hand citations in the introduction; the paper collected no data on them, and the risk to epistemic agency is its own argument.
 
 > "Users who place greater trust in GenAI report expending less cognitive effort on critical thinking ( Gerlich, 2025 ; Lee et al., 2025 ). Delegating the act of writing is likewise accompanied by a decline in neurophysiological engagement ( Kosmyna et al., 2025 )."
 

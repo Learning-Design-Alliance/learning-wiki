@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A six-session faculty learning community on AI was implemented in a physics department, engaging nineteen faculty across biweekly meetings
-description: A six-session faculty learning community on AI was implemented in a physics department, engaging nineteen faculty across biweekly meetings
+title: "In a six-session physics faculty learning community on AI, the nine faculty who answered a closing survey most often valued seeing colleagues' approaches, local student data and airing concerns"
+description: "In a six-session physics faculty learning community on AI, the nine faculty who answered a closing survey most often valued seeing colleagues' approaches, local student data and airing concerns"
 id: physics-faculty-learning-community-ai-workshop-series
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# A six-session faculty learning community on AI was implemented in a physics department, engaging nineteen faculty across biweekly meetings
+# In a six-session physics faculty learning community on AI, the nine faculty who answered a closing survey most often valued seeing colleagues' approaches, local student data and airing concerns
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: local conditions change quickly
 
 ## Subclaims
-`q1 i?` A faculty learning community comprising six biweekly sessions of 60-75 minutes engaged about ten faculty per session and nineteen across the series in collective inquiry on AI use. [→ Perl-Nussbaum 2026](#perl-nussbaum-2026)
+`q1 i?` A faculty learning community comprising six biweekly sessions of 60-75 minutes engaged about ten faculty per session and nineteen across the series in collective inquiry on AI use, built around local data and small-group work with shared materials. Of nine who answered the closing survey, four valued seeing colleagues' approaches, three the local data on students' AI use and three surfacing concerns; two reported adding or refining an AI policy statement. [→ Perl-Nussbaum 2026](#perl-nussbaum-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Perl-Nussbaum, D., & Finkelstein, N. D. (2026). A Workshop Series for Effective 
 
 `q1 · i?` · `design · r2`
 
-Case description of the Spring 2026 workshop series in the University of Colorado Boulder Physics Department. The article reports the format and participation: "six bi-weekly sessions, 60-75 minutes each" with nineteen faculty participating across the series. No outcome evaluation is offered.
+Case description of the Spring 2026 workshop series in the University of Colorado Boulder Physics Department. The article reports the format and participation: "six bi-weekly sessions, 60-75 minutes each" with nineteen faculty participating across the series. Nine participants answered an open reflection survey at the end; of the six who addressed whether their thinking had changed, four reported a shift, mostly modest. The authors call these counts descriptive rather than evaluative.
 
 > "It comprised six bi-weekly sessions, 60-75 minutes each, with about ten faculty attending any given session and nineteen participating across the series."
 

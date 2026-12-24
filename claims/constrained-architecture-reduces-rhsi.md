@@ -14,7 +14,7 @@ sources:
   - id: oluseyi-olukolaa-2026
     resource: "https://doi.org/10.48550/arxiv.2604.04237"
     title: "Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237 [doi:10.48550/arxiv.2604.04237](https://doi.org/10.48550/arxiv.2604.04237)"
-    author: Oluseyi Olukolaa, Nick Rahimia
+    author: Oluseyi Olukola, Nick Rahimi
     q: 2
     i: 3
     kind: causal
@@ -22,7 +22,7 @@ sources:
   - id: oluseyi-olukolaa-2026-2
     resource: "https://arxiv.org/abs/2604.04237"
     title: "Oluseyi Olukola, Nick Rahimi. (2026). Pedagogical Safety in Educational Reinforcement Learning: Formalizing and Detecting Reward Hacking in AI Tutoring Systems. arXiv. https://arxiv.org/abs/2604.04237"
-    author: Oluseyi Olukolaa, Nick Rahimia
+    author: Oluseyi Olukola, Nick Rahimi
     q: 2
     i: "?"
     kind: causal

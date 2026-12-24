@@ -1,7 +1,7 @@
 ---
 type: claim
-title: RL training reduces missed red flag rates by approximately one third under adversarial conditions, mitigating premature closure
-description: RL training reduces missed red flag rates by approximately one third under adversarial conditions, mitigating premature closure
+title: "RL training in simulated consultations lowers an AI medical agent's missed red flag rate by about a third (45.5% to 31.5%) on simulated adversarial cases"
+description: "RL training in simulated consultations lowers an AI medical agent's missed red flag rate by about a third (45.5% to 31.5%) on simulated adversarial cases"
 id: residencyrl-reduces-missed-red-flags
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# RL training reduces missed red flag rates by approximately one third under adversarial conditions, mitigating premature closure
+# RL training in simulated consultations lowers an AI medical agent's missed red flag rate by about a third (45.5% to 31.5%) on simulated adversarial cases
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Under adversarial conditions, the ResidencyRL-trained agent reduces missed red flag rates by 31% relative to the base model. [→ Liévin 2026](#lievin-2026)
+`q2 i?` Under adversarial conditions, the ResidencyRL-trained agent missed red flags in 31.5% of 200 simulated cases, against 45.5% for the base model, a relative reduction of 31%. [→ Liévin 2026](#lievin-2026)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Liévin, V., Schmidgall, S., Strother, T., Bijamov, A., Goel, A., Palepu, A., Pa
 
 `q2 · i?` · `causal · r1`
 
-Held-out adversarial safety evaluation comparing the ResidencyRL-trained agent to the base model on missed safety-critical red flags. The article reports the agent "reduces missed red flag rates by approximately one third" and frames this as mitigation of premature closure, the most common source of diagnostic error. No effect size is printed.
+Held-out adversarial safety evaluation comparing the ResidencyRL-trained agent to the base model on missed safety-critical red flags. The article reports the agent "reduces missed red flag rates by approximately one third" and frames this as mitigation of premature closure, the most common source of diagnostic error. The 200 cases per arm came from the same scenario generator and automated rubric used in training, and the patients were simulated. No standardised effect size is printed.
 
 > "Under adversarial conditions, the agent reduces missed red flag rates by approximately one third, demonstrating rigorous mitigation of premature closure."
 

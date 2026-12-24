@@ -1,7 +1,7 @@
 ---
 type: claim
-title: LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection
-description: LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection
+title: "Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection"
+description: "Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection"
 id: llm-participants-stage-goal-clarification
 status: review
 generated:
@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.11529"
     title: "Seo, Y., Jang, S., Park, H., Gutierrez, R. S., Seering, J., & Lee, U. (2026). Ethics Training Agents: Facilitating Group-Based Ethics Education with Role-Playing and Discussion for Ethical Reflection and Exploration. https://arxiv.org/abs/2609.11529 [doi:10.48550/arxiv.2609.11529](https://doi.org/10.48550/arxiv.2609.11529)"
     author: "Seo, Y., Jang, S., Park, H., Gutierrez, R. S., Seering, J., & Lee, U."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: "?"
@@ -23,20 +23,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.11529"
     title: "Seo, Y., Jang, S., Park, H., Gutierrez, R. S., Seering, J., & Lee, U. (2026). Ethics Training Agents: Facilitating Group-Based Ethics Education with Role-Playing and Discussion for Ethical Reflection and Exploration. https://arxiv.org/abs/2609.11529. [doi:10.48550/arxiv.2609.11529](https://doi.org/10.48550/arxiv.2609.11529)"
     author: "Seo, Y., Jang, S., Park, H., Gutierrez, R. S., Seering, J., & Lee, U."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# LLM participant agents clarify stage goals, keep discussions on topic, and prompt deeper ethical reflection
+# Students in AI-supported group ethics discussions reported that LLM participant agents clarified stage goals, kept discussion on topic and prompted deeper ethical reflection
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Participants reported that LLM participant agents were helpful in clarifying the purpose of each discussion stage, maintaining focus when conversations went off-topic, and prompting deeper ethical reflection through their questions. [→ Seo 2026](#seo-2026)
+`q1 i?` Participants reported that LLM participant agents were helpful in clarifying the purpose of each discussion stage, maintaining focus when conversations went off-topic, and prompting deeper ethical reflection through their questions. [→ Seo 2026](#seo-2026)
 
 ## Evidence
 
@@ -44,7 +44,7 @@ sources:
 
 Seo, Y., Jang, S., Park, H., Gutierrez, R. S., Seering, J., & Lee, U. (2026). Ethics Training Agents: Facilitating Group-Based Ethics Education with Role-Playing and Discussion for Ethical Reflection and Exploration. https://arxiv.org/abs/2609.11529 [doi:10.48550/arxiv.2609.11529](https://doi.org/10.48550/arxiv.2609.11529)
 
-`q2 · i?` · `qualitative · r?`
+`q1 · i?` · `qualitative · r?`
 
 Focus group interview data from the user study. Participants reported that "the LLM participants were helpful in clarifying the purpose of each stage and maintaining the focus of the discussion." One participant noted AI agents stayed on-topic, helping others redirect the conversation.
 
@@ -54,9 +54,9 @@ Focus group interview data from the user study. Participants reported that "the 
 
 Seo, Y., Jang, S., Park, H., Gutierrez, R. S., Seering, J., & Lee, U. (2026). Ethics Training Agents: Facilitating Group-Based Ethics Education with Role-Playing and Discussion for Ethical Reflection and Exploration. https://arxiv.org/abs/2609.11529. [doi:10.48550/arxiv.2609.11529](https://doi.org/10.48550/arxiv.2609.11529)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Focus group interview data. Participants reported that "the agents' questions prompted deeper ethical reflection." One participant noted agents asked questions people "might want to clarify but would feel uncomfortable asking themselves because the questions seem too obvious or general."
+Focus group interview data. Participants reported that "the agents' questions prompted deeper ethical reflection." One participant noted agents asked questions people "might want to clarify but would feel uncomfortable asking themselves because the questions seem too obvious or general." Participants also said that the agents tended to agree rather than rebut, which limited how deep the ethical thinking could go.
 
 > "participants reported that the agents' questions prompted deeper ethical reflection, encouraging them not only to clarify their perspectives but also to reflect more critically on their own views"
 

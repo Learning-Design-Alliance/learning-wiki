@@ -66,4 +66,4 @@ Comparison against the random-student baseline dataset, in which responses were 
 
 ## Related Claims
 - [BEDCI pretest responses from similar first-year student populations correlate highly, indicating reliability (r = 0.84)](bedci-reliability-r084.md) — related
-- [A Gemini-based creativity autorater scores real students' complex multimedia creativity tasks on par with human experts (item Kappa 0.66; total-score Pearson r = 0.88)](gemini-autorater-creativity-real-students.md) — related
+- [A Gemini-based creativity autorater's scores on real students' complex multimedia creativity tasks agree closely with trained experts' scores (item kappa 0.66; total-score Pearson r = 0.88)](gemini-autorater-creativity-real-students.md) — related

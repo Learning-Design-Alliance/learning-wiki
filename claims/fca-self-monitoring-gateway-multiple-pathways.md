@@ -10,7 +10,7 @@ generated:
 evidence_strength: weak
 newest_evidence: 2025
 sources:
-  - id: gibson-2025
+  - id: gibson-2026
     resource: "https://doi.org/10.48550/arxiv.2605.24142"
     title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142 [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
     author: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M."
@@ -18,7 +18,7 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 2
-  - id: gibson-2025-2
+  - id: gibson-2026-2
     resource: "https://doi.org/10.48550/arxiv.2605.24142"
     title: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M. (2026). A Taxonomy of Metacognitive Learning Scenarios in Professional Contexts: Integrating Systems Theory with Empirical Constraints. https://arxiv.org/abs/2605.24142. [doi:10.48550/arxiv.2605.24142](https://doi.org/10.48550/arxiv.2605.24142)"
     author: "Gibson, D. C., Azukas, M. E., & Yilmaz Soylu, M."

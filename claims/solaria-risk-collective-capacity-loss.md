@@ -46,5 +46,5 @@ This is the paper's own theoretical argument, illustrated with the Asimov Solari
 
 ## Related Claims
 - [Individual institutions cannot provide the structural protections behavioural architecture demands, because the institution operating the system is the same one assessing the student](institution-cannot-provide-structural-protections.md) — related
-- [Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
+- [Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
 - [Perfect AI execution cannot remove four limits: accuracy does not settle end-setting, safety does not confer legitimacy, detection does not secure integrity, and outputs do not replace participation](four-limits-perfect-ai-execution.md) — related

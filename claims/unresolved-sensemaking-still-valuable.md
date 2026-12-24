@@ -47,4 +47,4 @@ The article's own interpretive claim in the discussion of teacher support, suppo
 ## Related Claims
 - [Articulating what does not make sense is a major part of resolving intuitive inconsistencies in physics](articulating-inconsistency-half-of-sensemaking.md) — related
 - [Thinking computationally about implementing a better model is the key to resolving the accuracy-realism inconsistency](thinking-computationally-key-resolution.md) — related
-- [Once students commit to and externalize an answer, they become emotionally invested and pay far more attention to subsequent discussion](ccs-answer-commitment-boosts-attention.md) — related
+- [A bulletin on classroom communication systems argues that students who commit to an answer become invested in the problem and attend more to the discussion that follows](ccs-answer-commitment-boosts-attention.md) — related

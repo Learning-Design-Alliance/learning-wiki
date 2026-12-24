@@ -42,7 +42,7 @@ The article argues that equitable participation in AI education depends on human
 ## Claims
 
 - [Without attention, educational innovations tend to exacerbate rather than reduce learning gaps between well-off and lower-resourced individuals](../claims/educational-innovations-exacerbate-learning-gaps-without-attention.md) [+W]
-- [Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing](../claims/five-faulty-assumptions-aied-dependence.md) [+W]
+- [Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing](../claims/five-faulty-assumptions-aied-dependence.md) [+W]
 
 ## Related Strategies
 - 

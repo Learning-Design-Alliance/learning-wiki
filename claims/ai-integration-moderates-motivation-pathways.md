@@ -68,5 +68,5 @@ The engagement × AI interaction was also significant, "β = 0.048, t = 3.857, p
 - [Flourishing and engagement partially mediate the effect of teacher competence on English learning motivation](flourishing-engagement-mediate-competence-motivation.md) — related
 - [The indirect effect of AI literacy on engagement via psychological capital strengthens as professional commitment rises (moderated mediation)](moderated-mediation-conditional-indirect-effect.md) — a broader claim this one bears on
 - [Open science engagement significantly moderates the mediated pathway, amplifying the indirect effect by 58% under high-engagement conditions](open-science-moderates-mediated-pathway-58-percent.md) — a broader claim this one bears on
-- [Current AIED rests on five faulty assumptions that risk learner dependence, isolation, and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
+- [Two authors argue that most current proposals for AI in education rest on one or more of five faulty assumptions that risk learner dependence, isolation and reduced flourishing](five-faulty-assumptions-aied-dependence.md) — related
 - [Teacher competence positively predicts both English learning flourishing and English learning engagement](teacher-competence-predicts-flourishing-engagement.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics
-description: Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics
+title: "Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics"
+description: "Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics"
 id: stp-low-reliability-complex-construct
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Systems Thinking Practices is the hardest CT construct to code reliably for both human raters and the LLM, requiring more explicitly operationalized rubrics
+# Systems Thinking Practices was the hardest computational thinking construct to code reliably for both human raters and the LLM, and the authors call for more explicitly operationalized rubrics
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` Human inter-rater reliability was lowest for Systems Thinking Practices (κ = 0.51), and the LLM's lower agreement on STP mirrored this, indicating the variance stems from construct complexity rather than model deficiency. [→ Sean Savage 2026](#sean-savage-2026)
+`q2 i?` Human inter-rater reliability was lowest for Systems Thinking Practices (κ = 0.51), and the LLM's agreement with the human coders was also lowest there (κ = 0.48); the authors attribute this to the complexity of the construct rather than to a deficiency in the model. [→ Sean Savage 2026](#sean-savage-2026)
 
 ## Evidence
 

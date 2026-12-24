@@ -102,7 +102,6 @@ This pattern is scoped to one lesson built on one analog. The analog is only as 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
 - [97 per cent of students reported that coupling gameplay to authentic quantum research gave them a higher or much higher motivation for learning](../claims/research-games-boosted-motivation-97-percent.md) [~W]
-- [Anecdotal trial: a few children who played Quantum Focus became motivated to learn quantum mechanics](../claims/children-playing-quantum-focus-want-to-learn-quantum-mechanics.md) [+W]
 - [Undergraduates showed better conceptual understanding of probability in an evaluation of the quantum game Particle in a Box, and qualitative evaluations found that Psi and Delta engaged students with basic quantum concepts](../claims/georgia-tech-quantum-games-evaluations.md) [~W]
 - [The authors argue that a puzzle-game format is well suited to learning Feynman diagram rules because learning to draw diagrams is rule application and problem solving, the format in which players readily learn complicated rules through play](../claims/puzzle-game-format-for-feynman-diagram-rules.md) [~W]
 - [Particle Builder study (N=225) found students learned concepts directly related to the game's core mechanics](../claims/particle-builder-n225-learned-core-mechanic-concepts.md) [+M]

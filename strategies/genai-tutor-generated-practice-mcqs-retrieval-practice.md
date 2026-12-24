@@ -39,7 +39,7 @@ A strategy in which learners use GenAI as an academic tutor that generates accur
 
 ## Claims
 
-- [LLM-generated retrieval practice was practical to deploy and well received, but high correctness rates (about 70% of items at p=1.0) restricted score variance](../claims/llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) [+W]
+- [LLM-written quiz questions were practical to use in data science lectures but mostly too easy to tell students apart, with about 70% of items answered correctly by everyone](../claims/llm-generated-retrieval-practice-deployable-but-high-accuracy-limits-variance.md) [+W]
 - [AI-generated assessment items frequently need faculty correction, supporting AI as a draft generator within quality assurance](../claims/genai-assessment-items-draft-generator-quality-assurance.md) [~W]
 - [On the live single-node deployment, short-answer rounds take ≈32 s (≈$0.015/round) while multiple-choice rounds are ≈4× faster (≈7.6 s, ≈$0.005/round) because grading is deterministic](../claims/collearn-latency-cost-efficiency.md) [+W]
 - [ChatGPT answered unsupervised web-based MCQ assessments with a mean accuracy of 70% (range 35–100%)](../claims/chatgpt-wba-mcq-mean-70-percent.md) [~W]

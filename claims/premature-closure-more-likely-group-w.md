@@ -47,5 +47,5 @@ Multinomial logistic regression with GEE on the completed-map dataset, with grou
 ## Related Claims
 - [ADHD children do not differ from controls on Elaboration, Abstractness of Titles or Resistance to Premature Closure](adhd-no-difference-elaboration-abstractness-closure.md) — related
 - [Students' confidence distinguishes accurate from inaccurate model-evaluation trials, with a large printed effect size (d = 1.09), though students remain often confident on inaccurate trials](confidence-higher-on-accurate-biology-model-trials.md) — related
-- [RL training reduces missed red flag rates by approximately one third under adversarial conditions, mitigating premature closure](residencyrl-reduces-missed-red-flags.md) — related
+- [RL training in simulated consultations lowers an AI medical agent's missed red flag rate by about a third (45.5% to 31.5%) on simulated adversarial cases](residencyrl-reduces-missed-red-flags.md) — related
 - [Only early SDF presentation is associated with reduced processing time per word, consistent with premature closure](early-sdf-reduced-processing-time-premature-closure.md) — related

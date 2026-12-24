@@ -28,7 +28,7 @@ The article applies G-DINA, a model in the family of cognitive diagnostic models
 ### Claims
 - [A saturated G-DINA Q-matrix validation found 89% overlap between the expected and measured competencies in a blueprint-based medical school selection procedure (n = 547 applicants).](../claims/g-dina-q-matrix-validation-89-percent-overlap-selection-blueprint.md) [+M]
 - [Test-level classification accuracy was moderate for the V-SJT (0.72) but very low for the WAT (0.20), while attribute-level accuracies were acceptable for both tests.](../claims/test-level-accuracy-vs-attribute-level-accuracy-selection-tests.md) [+M]
-- [14 of 30 FCI items exhibit high DIF between US and South African cohorts after controlling for latent skill mastery](../claims/fci-14-of-30-items-high-dif-us-south-africa.md) [+M]
+- [14 of 30 Force Concept Inventory items show high differential item functioning between US and South African students, with severity rated from the gap in success rates](../claims/fci-14-of-30-items-high-dif-us-south-africa.md) [+M]
 - [DIF severity classifications are 100% invariant across alternative FCI Q-matrix specifications](../claims/fci-dif-severity-invariant-across-q-matrices.md) [+M]
 - [In its saturated form, the G-DINA model is equivalent to other general models for cognitive diagnosis based on alternative link functions](../claims/saturated-gdina-equivalent-general-cdm-models.md) [+W]
 - [With appropriate constraints, several commonly used cognitive diagnosis models are special cases of the general G-DINA framework models](../claims/constrained-gdina-special-cases-common-cdms.md) [+W]

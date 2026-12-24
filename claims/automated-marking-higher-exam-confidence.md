@@ -43,7 +43,7 @@ Independent samples t-test on post-intervention survey data; composite Likert-sc
 > "Self-reported “Exam Confidence“ was significantly higher in the intervention group (M= 4.3/5.0) compared to the control group (M= 3.4/5.0),t(140) = 4.56,p < .001,d= 0.76."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Printed statistics do not fit together for the main outcome: adjusted means 81.2 (SE 1.2) and 64.4 (SE 1.4) imply F of about 83, but F(1,139) = 24.32 is reported. The exam-confidence result used here is internally consistent.
 
 ## Related Claims
 - [In a 16-week quasi-experiment, A-Level STEM students receiving high-frequency automated marking scored 16.8 percentage points higher on a blind-graded final mock exam than control students with human marking](automated-marking-16-point-mock-gain-a-level-stem.md) — related
