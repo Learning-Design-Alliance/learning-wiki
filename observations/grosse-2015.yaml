@@ -1,0 +1,700 @@
+# Große (2015): forward fading, backward fading, example-problem pairs and problem-example pairs, grade 8.
+#
+# Every pairwise contrast the paper prints between these formats on its three outcomes is recorded.
+# Pairwise tests carry a p value but no effect size; only the omnibus on translation has one.
+# The backward-over-forward result on the equation system follows an omnibus test that was not
+# significant (p = .173).
+
+schema_version: 2
+
+study:
+  key: grosse-2015
+  citation: "Große, C. S. (2015). Fostering modeling competencies: Benefits of worked examples, problems to be solved,\
+    \ and fading procedures. European Journal of Science and Mathematics Education, 3(4), 364–375."
+  doi: 10.30935/scimath/9444
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students randomly assigned to four conditions, about equally within each class; pretest, four\
+      \ problems, immediate posttest."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-publisher-fulltext
+  verification: unverified
+
+appears_in:
+- claim: fading-and-principle-prompts-improve-probability-transfer
+  bearing: qualifies
+  anchor: große-2015
+- claim: "identical-example-problem-order-advantage-not-detected-at-final-test"
+  bearing: qualifies
+  anchor: große-2015
+
+evidence_base:
+  unit: participants
+  size:
+    value: 143
+    unit: participants
+  population:
+    description: "Grade 8 students of a German Gymnasium (73 female, 70 male) who had just learned to solve systems\
+      \ of equations."
+    age:
+      unit: years
+      mean: 13.56
+      sd: 0.61
+  context:
+    setting: "Regular mathematics lessons; four modelling problems solvable with a system of two linear equations,\
+      \ some information to be estimated"
+  arms:
+  - id: forward-fading
+    description: "A complete example, then examples with the first step, then the first two steps, left out, then\
+      \ a whole problem."
+    size:
+      value: 37
+      unit: participants
+  - id: backward-fading
+    description: "A complete example, then examples with the last step, then the last two steps, left out, then\
+      \ a whole problem."
+    size:
+      value: 35
+      unit: participants
+  - id: example-problem-pairs
+    description: Example, problem, example, problem.
+    size:
+      value: 35
+      unit: participants
+  - id: problem-example-pairs
+    description: Problem, example, problem, example.
+    size:
+      value: 36
+      unit: participants
+
+comparisons:
+- id: pairs-vs-backward
+  kind: between-groups
+  index_arm: example-problem-pairs
+  reference_arm: backward-fading
+  description: Example-problem pairs against backward fading.
+- id: pairs-vs-forward
+  kind: between-groups
+  index_arm: example-problem-pairs
+  reference_arm: forward-fading
+  description: Example-problem pairs against forward fading.
+- id: example-first-vs-problem-first
+  kind: between-groups
+  index_arm: example-problem-pairs
+  reference_arm: problem-example-pairs
+  description: "Pairs starting with the example against pairs starting with the problem."
+- id: backward-vs-forward
+  kind: between-groups
+  index_arm: backward-fading
+  reference_arm: forward-fading
+  description: Backward against forward fading.
+- id: fading-vs-no-fading
+  kind: between-groups
+  index_arm:
+  - forward-fading
+  - backward-fading
+  reference_arm:
+  - example-problem-pairs
+  - problem-example-pairs
+  description: Both fading conditions against both kinds of pairs.
+
+observations:
+- id: translation-omnibus
+  sample:
+    value: 143
+    unit: participants
+  comparison_ref: fading-vs-no-fading
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: partial_eta_squared
+    estimate: 0.06
+    statistic: F(3, 138) = 2.93
+    p_value: = .036
+    model: "One-factor ANCOVA over all four conditions, prior knowledge as covariate"
+    interpretation: "The four conditions differed; this is the omnibus over all four, not the two-against-two contrast\
+      \ (F(1, 138) = 2.34, p = .129, not significant)."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "the main effect “condition” reached the level of significance, F(3, 138) = 2.93, p = .036, partial\
+    \ η² = .060, medium effect."
+  source_location: Results, Translation (p. 370)
+- id: translation-pairs-vs-backward
+  sample:
+    value: 70
+    unit: participants
+  comparison_ref: pairs-vs-backward
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .009
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: Pairs scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "No effect size is printed for this pairwise test; the omnibus is in translation-omnibus."
+  source_quote: "actually significantly better compared to the “backward fading” condition, p = .009, and just barely\
+    \ not significantly better than the “forward fading” condition, p = .056."
+  source_location: Results, Translation (p. 371)
+- id: translation-pairs-vs-forward
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: pairs-vs-forward
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .056
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: Not significant; the pairs mean was the higher one.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "No effect size is printed for this pairwise test; the omnibus is in translation-omnibus."
+  source_quote: "actually significantly better compared to the “backward fading” condition, p = .009, and just barely\
+    \ not significantly better than the “forward fading” condition, p = .056."
+  source_location: Results, Translation (p. 371)
+- id: translation-example-first-vs-problem-first
+  sample:
+    value: 71
+    unit: participants
+  comparison_ref: example-first-vs-problem-first
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .015
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: Example first scored higher.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "No effect size is printed for this pairwise test; the omnibus is in translation-omnibus."
+  source_quote: "and according to a simple effects test, this difference was actually significant, p = .015."
+  source_location: Results, Translation (p. 371)
+- id: modeling-example-first-vs-problem-first
+  sample:
+    value: 71
+    unit: participants
+  comparison_ref: example-first-vs-problem-first
+  outcome:
+    construct: Solving a full modelling problem
+    source_language: modeling
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .866
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "The “backward fading” and the “forward fading” conditions did not differ significantly, p = .965,\
+    \ and no significant difference between “problem-example pairs” and “example-problem pairs” were found, p =\
+    \ .866."
+  source_location: Results, Modeling (p. 371)
+- id: equations-backward-vs-forward
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: backward-vs-forward
+  outcome:
+    construct: Solving an equation system
+    source_language: intra-mathematics
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .047
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: "Backward scored higher, after an omnibus test that was not significant (F(3, 138) = 1.69, p\
+      \ = .173)."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "However, the superiority of “backward fading” over “forward fading” reached the level of significance,\
+    \ p = .047."
+  source_location: Results, Intra-mathematics (p. 371)
+- id: translation-backward-vs-forward
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: backward-vs-forward
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .432
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "(and according to a simple effects test, this difference was not significant, p = .432)"
+  source_location: Results, Translation (p. 371)
+- id: modeling-backward-vs-forward
+  sample:
+    value: 72
+    unit: participants
+  comparison_ref: backward-vs-forward
+  outcome:
+    construct: Solving a full modelling problem
+    source_language: modeling
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    p_value: = .965
+    model: "Simple effects test after a one-factor ANCOVA with prior knowledge as covariate; no correction for multiple\
+      \ tests stated"
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "The “backward fading” and the “forward fading” conditions did not differ significantly, p = .965,\
+    \ and no significant difference between “problem-example pairs” and “example-problem pairs” were found, p =\
+    \ .866."
+  source_location: Results, Modeling (p. 371)
+- id: equations-fading-vs-no-fading
+  sample:
+    value: 143
+    unit: participants
+  comparison_ref: fading-vs-no-fading
+  outcome:
+    construct: Solving an equation system
+    source_language: intra-mathematics
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    statistic: F(1, 138) = .117
+    p_value: = .733
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "did not yield a significant result, F(1, 138) = .117, p = .733."
+  source_location: Results, Intra-mathematics (p. 371)
+- id: modeling-fading-vs-no-fading
+  sample:
+    value: 143
+    unit: participants
+  comparison_ref: fading-vs-no-fading
+  outcome:
+    construct: Solving a full modelling problem
+    source_language: modeling
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: other
+    statistic: F(1, 138) = .57
+    p_value: = .452
+    interpretation: No significant difference.
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: "the groups “with fading” and the groups “without fading” did not differ significantly, F(1, 138)\
+    \ = .57, p = .452."
+  source_location: Results, Modeling (p. 371)
+- id: mean-translation-forward-fading
+  sample:
+    value: 37
+    unit: participants
+  arm_ref: forward-fading
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 1.57
+    sd: 0.86
+    unit: points out of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-translation-backward-fading
+  sample:
+    value: 35
+    unit: participants
+  arm_ref: backward-fading
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 1.34
+    sd: 0.75
+    unit: points out of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-translation-example-problem-pairs
+  sample:
+    value: 35
+    unit: participants
+  arm_ref: example-problem-pairs
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 2.0
+    sd: 0.94
+    unit: points out of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-translation-problem-example-pairs
+  sample:
+    value: 36
+    unit: participants
+  arm_ref: problem-example-pairs
+  outcome:
+    construct: Translating between a real situation and mathematics
+    source_language: translation
+    measure: four problems
+    scale: 0 to 4 points
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 1.5
+    sd: 0.85
+    unit: points out of 4
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-equations-forward-fading
+  sample:
+    value: 37
+    unit: participants
+  arm_ref: forward-fading
+  outcome:
+    construct: Solving an equation system
+    source_language: intra-mathematics
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 0.51
+    sd: 0.41
+    unit: points out of 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-equations-backward-fading
+  sample:
+    value: 35
+    unit: participants
+  arm_ref: backward-fading
+  outcome:
+    construct: Solving an equation system
+    source_language: intra-mathematics
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 0.66
+    sd: 0.41
+    unit: points out of 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-equations-example-problem-pairs
+  sample:
+    value: 35
+    unit: participants
+  arm_ref: example-problem-pairs
+  outcome:
+    construct: Solving an equation system
+    source_language: intra-mathematics
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 0.64
+    sd: 0.38
+    unit: points out of 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+- id: mean-equations-problem-example-pairs
+  sample:
+    value: 36
+    unit: participants
+  arm_ref: problem-example-pairs
+  outcome:
+    construct: Solving an equation system
+    source_language: intra-mathematics
+    measure: one problem
+    scale: 0 to 1 point
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: immediate posttest, same session of about 45 minutes
+  result:
+    measure_type: mean
+    estimate: 0.54
+    sd: 0.42
+    unit: points out of 1
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: One group's raw mean; the quote is from the table's caption.
+  source_quote: "Means and standard deviations (in parentheses) of the prior knowledge scores"
+  source_location: Table 3 (p. 370)
+
+not_yet_extracted:
+- "Self-reported certainty and ease of the practice problems (pp. 371-372)."
+- "Modelling means (Table 3): .24, .21, .22, .22."

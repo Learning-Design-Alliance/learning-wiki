@@ -1,0 +1,272 @@
+# Carroll (1992), Study 1: algebra worksheets with worked examples against the same practice without them.
+#
+# A conference paper (AERA), ERIC ED353130; no DOI is registered for it that we know of, so `doi` is left out.
+# The figures in the tables were read from the page images, because the scan's text layer garbles some of
+# them. The outcome is a count of errors, so a lower number is better. The author taught the
+# classes. Studies 1 and 2 used the same students.
+
+schema_version: 2
+
+study:
+  key: carroll-1992-study1
+  citation: "Carroll, W. M. (1992, April). The use of worked examples in teaching algebra. Paper presented at the\
+    \ Annual Meeting of the American Educational Research Association, San Francisco, CA. (ERIC ED353130)"
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students paired within each of three classes and randomly assigned to worked examples or conventional\
+      \ practice, all in the same lessons taught by the author."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-conference-paper-fulltext
+  verification: unverified
+
+appears_in:
+- claim: worked-example-worksheets-high-school-algebra-carroll-1992
+  bearing: supports
+  anchor: carroll-1992-study-1
+
+evidence_base:
+  unit: participants
+  size:
+    value: 47
+    unit: participants
+  population:
+    description: "First-year algebra students in three classes taught by the author at a general public high school\
+      \ in a large Midwestern US city. Students with one or no errors on the pretest took part but were left out\
+      \ of the analysis."
+    age: unreported
+  context:
+    setting: "Regular algebra lessons; writing equations from sentences, two days"
+  arms:
+  - id: worked-examples
+    description: "Practice worksheet of 12 examples linking key phrases to symbols, each followed by a similar problem."
+    size:
+      value: 23
+      unit: participants
+  - id: conventional-practice
+    description: The same 24 problems, none worked out.
+    size:
+      value: 24
+      unit: participants
+
+comparisons:
+- id: examples-vs-practice
+  kind: between-groups
+  index_arm: worked-examples
+  reference_arm: conventional-practice
+  description: "Worked examples followed by problems against practice problems only."
+
+observations:
+- id: classtest-errors
+  sample:
+    value: 47
+    unit: participants
+  comparison_ref: examples-vs-practice
+  outcome:
+    construct: Writing equations from sentences
+    source_language: CLASSTEST
+    measure: test at the end of the lesson
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "test at the end of the first day, right after 20 minutes of practice"
+  result:
+    measure_type: other
+    statistic: F(1,43) = 4.56
+    p_value: < .04
+    model: Two-way ANOVA, group by achievement level, on errors
+    descriptives: mean errors .9 (SD .82) with examples, 2.3 (SD 2.58) without
+    interpretation: Fewer errors with examples; no effect size printed.
+  moderators:
+    reported:
+    - variable: Achievement (placement test, high or low)
+      relationship: "Low achievers gained most from the examples and did about as well as high achievers"
+      source_quote: "the low-achievers in the WE group gained more than any other sub-group"
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  source_quote: CLASSTEST, F(1,43) = 4.56, p < .04
+  source_location: Results (p. 5), Table 1 (p. 10)
+- id: posttest-errors
+  sample:
+    value: 43
+    unit: participants
+  comparison_ref: examples-vs-practice
+  outcome:
+    construct: Writing equations from sentences
+    source_language: POSTTEST
+    measure: 12-item test identical to the pretest
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test the following day
+  result:
+    measure_type: other
+    p_value: < .10
+    model: "Analysis of covariance with pretest errors as covariate; the ANOVA result for this test is not printed"
+    descriptives: "mean errors 1.3 (SD 1.16) with examples, 2.6 (SD 2.66) without"
+    interpretation: "The paper names only the end-of-lesson test and homework as significant; for this test it says\
+      \ only that an analysis of covariance approached significance (p < .10)."
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "No F or p is printed for the group effect in the ANOVA on this test; the p given is the\
+    \ covariance analysis, which the paper describes as approaching significance."
+  source_quote: "The ANOVAs showed these differences to be significant on CLASSTEST"
+  source_location: Results (p. 5), Table 1 (p. 10)
+- id: mean-classtest-worked-examples
+  sample:
+    value: 23
+    unit: participants
+  arm_ref: worked-examples
+  outcome:
+    construct: Writing equations from sentences
+    source_language: CLASSTEST
+    measure: test at the end of the lesson
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "test at the end of the first day, right after 20 minutes of practice"
+  result:
+    measure_type: mean
+    estimate: 0.9
+    sd: 0.82
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all four measures (see Table 1)."
+  source_location: Table 1 (p. 10)
+- id: mean-classtest-conventional-practice
+  sample:
+    value: 24
+    unit: participants
+  arm_ref: conventional-practice
+  outcome:
+    construct: Writing equations from sentences
+    source_language: CLASSTEST
+    measure: test at the end of the lesson
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "test at the end of the first day, right after 20 minutes of practice"
+  result:
+    measure_type: mean
+    estimate: 2.3
+    sd: 2.58
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all four measures (see Table 1)."
+  source_location: Table 1 (p. 10)
+- id: mean-posttest-worked-examples
+  sample:
+    value: 20
+    unit: participants
+  arm_ref: worked-examples
+  outcome:
+    construct: Writing equations from sentences
+    source_language: POSTTEST
+    measure: 12-item test identical to the pretest
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test the following day
+  result:
+    measure_type: mean
+    estimate: 1.3
+    sd: 1.16
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all four measures (see Table 1)."
+  source_location: Table 1 (p. 10)
+- id: mean-posttest-conventional-practice
+  sample:
+    value: 23
+    unit: participants
+  arm_ref: conventional-practice
+  outcome:
+    construct: Writing equations from sentences
+    source_language: POSTTEST
+    measure: 12-item test identical to the pretest
+    scale: number of errors
+    direction: lower-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: test the following day
+  result:
+    measure_type: mean
+    estimate: 2.6
+    sd: 2.66
+    unit: errors
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's mean, read from the page image of the table; the quote is the sentence that\
+    \ points to it."
+  source_quote: "outperformed the CP group on all four measures (see Table 1)."
+  source_location: Table 1 (p. 10)
+
+not_yet_extracted:
+- "Homework errors: 1.2 against 2.9, F(1,30) = 5.52, p < .03."
+- "Pretest-to-posttest gain: 3.5 against 2.9."
+- "Study 3: whole classes, not randomly assigned; no significant differences."

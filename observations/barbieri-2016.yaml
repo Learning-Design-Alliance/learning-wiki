@@ -1,0 +1,275 @@
+# Barbieri & Booth (2016): worksheets with correct or incorrect examples to explain, against problems only.
+#
+# Read from the authors' accepted manuscript on ERIC (ED566951); page numbers are the manuscript's. The
+# condition effect the paper tests is the condition-by-time interaction over all three groups; it prints no
+# pairwise contrast on learning, so none is recorded. The effect size is printed as ωp2, not eta squared.
+
+schema_version: 2
+
+study:
+  key: barbieri-2016
+  citation: "Barbieri, C., & Booth, J. L. (2016). Support for struggling students in algebra: Contributions of incorrect\
+    \ worked examples. Learning and Individual Differences, 48, 36–44."
+  doi: 10.1016/j.lindif.2016.04.001
+  design:
+    family: randomized-controlled-trial
+    design_detail: "Students randomly assigned within five Algebra I classrooms to one of three kinds of worksheet;\
+      \ pretest and posttest."
+    preregistration:
+      status: unreported
+
+provenance:
+  source_type: research
+  extracted_by: claude/unspecified
+  extracted_at: 2026-12-24
+  extraction_method: manual-from-author-manuscript
+  verification: unverified
+
+appears_in:
+- claim: incorrect-examples-no-overall-learning-effect
+  bearing: supports
+  anchor: barbieri-2016
+- claim: prior-knowledge-moderates-incorrect-examples
+  bearing: supports
+  anchor: barbieri-2016
+- claim: worked-examples-improve-math-performance
+  bearing: qualifies
+  anchor: barbieri-booth-2016
+
+evidence_base:
+  unit: participants
+  size:
+    value: 125
+    unit: participants
+  additional_sizes:
+  - value: 140
+    unit: participants
+    note: enrolled; 15 who did not complete all measures were left out
+  - value: 5
+    unit: classes
+    note: Algebra I classrooms
+  population:
+    description: "Middle school students in Algebra I, 97% in grade 8; 10.9% low income."
+    age: unreported
+  context:
+    setting: "Regular Algebra I lessons during the unit on systems of equations; four worksheets of about 20 minutes\
+      \ each, given by the teachers"
+  arms:
+  - id: correct-examples
+    description: "Each worksheet: four correct examples to study and explain, each followed by a similar problem\
+      \ to solve."
+    size:
+      value: 44
+      unit: participants
+  - id: incorrect-examples
+    description: The same with incorrect examples showing a common error.
+    size:
+      value: 40
+      unit: participants
+  - id: problems-only
+    description: The same eight problems a worksheet, all to be solved.
+    size:
+      value: 41
+      unit: participants
+
+comparisons:
+- id: examples-vs-problems-only
+  kind: between-groups
+  index_arm:
+  - correct-examples
+  - incorrect-examples
+  reference_arm: problems-only
+  description: "Test across all three conditions: examples to explain plus problems (correct or incorrect) and problems\
+    \ only."
+- id: incorrect-vs-problems-only
+  kind: between-groups
+  index_arm: incorrect-examples
+  reference_arm: problems-only
+  description: "Incorrect examples against problems only, in the regression with prior knowledge."
+
+observations:
+- id: knowledge-condition-by-time
+  sample:
+    value: 125
+    unit: participants
+  comparison_ref: examples-vs-problems-only
+  outcome:
+    construct: Knowledge of systems of equations
+    source_language: content knowledge
+    measure: "25-item test on features of systems of equations and solving them (alpha .763)"
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest at the end of the study, after a unit of five to seven weeks (two weeks in one accelerated\
+      \ class)"
+  result:
+    measure_type: other
+    estimate: 0.003
+    unit: partial omega squared
+    statistic: F(2,122) = 1.182
+    p_value: = .310
+    model: "3 (condition) x 2 (time) repeated-measures ANOVA; classrooms not modelled (ICC .169)"
+    interpretation: Gains did not differ by condition.
+    power:
+      value: 0.7
+      kind: post-hoc
+      test: "overall condition effect on learning (sample of 125, alpha .05)"
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  observability_notes: "The interaction figures are in Table 2: Condition x Time 2,122 1.182 .310, ωp2 .003."
+  source_quote: "participants demonstrated improvement from pre- to post-test4 but this did not vary by condition\
+    \ providing no supporting evidence for Hypothesis 1."
+  source_location: Section 4.2 and Table 2 (manuscript pp. 15-16)
+- id: knowledge-prior-knowledge-by-incorrect
+  sample:
+    value: 125
+    unit: participants
+  comparison_ref: incorrect-vs-problems-only
+  outcome:
+    construct: Knowledge of systems of equations
+    source_language: content knowledge
+    measure: "25-item test on features of systems of equations and solving them (alpha .763)"
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest at the end of the study, after a unit of five to seven weeks (two weeks in one accelerated\
+      \ class)"
+  result:
+    measure_type: regression_coefficient
+    estimate: -0.182
+    unit: "standardised beta, prior knowledge x incorrect-examples interaction"
+    p_value: = .045
+    model: "Multiple regression on posttest with pretest, demographics, motivation, condition and pretest-by-condition\
+      \ terms"
+    interpretation: "Students who began with low scores gained more from incorrect examples than the others did."
+  moderators:
+    reported:
+    - variable: Prior knowledge (pretest score)
+      relationship: "Low scorers benefited more from incorrect examples; high scorers did about equally well in\
+        \ all three conditions"
+      source_quote: "These results suggest that students with low prior knowledge benefitted more from the incorrect\
+        \ worked examples condition than the correct and problem-solving control groups."
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: observed
+  source_quote: "This moderation model revealed a significant Prior Knowledge by Incorrect condition interaction\
+    \ (β = -.182, p = .045)."
+  source_location: Section 4.3 (manuscript p. 17)
+- id: mean-post-correct-examples
+  sample:
+    value: 44
+    unit: participants
+  arm_ref: correct-examples
+  outcome:
+    construct: Knowledge of systems of equations
+    source_language: content knowledge
+    measure: "25-item test on features of systems of equations and solving them (alpha .763)"
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest at the end of the study, after a unit of five to seven weeks (two weeks in one accelerated\
+      \ class)"
+  result:
+    measure_type: mean
+    estimate: 47.91
+    sd: 19.4
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's raw posttest mean; the quote is the table's caption."
+  source_quote: "Student cognitive, motivation, and demographic factors by condition"
+  source_location: Table 1 (manuscript p. 15)
+- id: mean-post-incorrect-examples
+  sample:
+    value: 40
+    unit: participants
+  arm_ref: incorrect-examples
+  outcome:
+    construct: Knowledge of systems of equations
+    source_language: content knowledge
+    measure: "25-item test on features of systems of equations and solving them (alpha .763)"
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest at the end of the study, after a unit of five to seven weeks (two weeks in one accelerated\
+      \ class)"
+  result:
+    measure_type: mean
+    estimate: 48.3
+    sd: 17.53
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's raw posttest mean; the quote is the table's caption."
+  source_quote: "Student cognitive, motivation, and demographic factors by condition"
+  source_location: Table 1 (manuscript p. 15)
+- id: mean-post-problems-only
+  sample:
+    value: 41
+    unit: participants
+  arm_ref: problems-only
+  outcome:
+    construct: Knowledge of systems of equations
+    source_language: content knowledge
+    measure: "25-item test on features of systems of equations and solving them (alpha .763)"
+    scale: percent correct
+    direction: higher-is-better
+    role: proximal-outcome
+    role_basis: inferred
+    valued_by: []
+  time:
+    label: "posttest at the end of the study, after a unit of five to seven weeks (two weeks in one accelerated\
+      \ class)"
+  result:
+    measure_type: mean
+    estimate: 50.34
+    sd: 20.53
+    unit: percent correct
+  moderators:
+    reported: []
+    candidate: []
+  observability:
+    population_detail: observed
+    implementation_detail: observed
+    outcome_timing: observed
+    effect_size: unreported
+  observability_notes: "One group's raw posttest mean; the quote is the table's caption."
+  source_quote: "Student cognitive, motivation, and demographic factors by condition"
+  source_location: Table 1 (manuscript p. 15)
+
+not_yet_extracted:
+- "Competence expectancy and sense of belonging (Tables 3 and 4)."
+- "Split regressions of posttest on pretest within each condition (manuscript p. 19)."
