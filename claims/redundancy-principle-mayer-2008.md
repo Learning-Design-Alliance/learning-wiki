@@ -18,19 +18,46 @@ sources:
     i: 2
     kind: review
     rigour: 2
+  - id: candido-et-al-2026
+    resource: "https://doi.org/10.1002/jcal.70185"
+    title: "Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No News Is Good News Testing Modality and Redundancy in Immersive Augmented Reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)"
+    author: "Candido, V., Lam, F., Petko, D., & Cattaneo, A."
+    q: 3
+    i: "?"
+    n: 104 male vocational students across three conditions
+    kind: causal
+    rigour: 2
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The Effects of the Multimedia, Modality, and Redundancy Principles in a Computer-Based Environment on Adult Learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates across six conditions
+    kind: causal
+    rigour: 2
+  - id: kutbay-akpınar-2020
+    resource: "https://doi.org/10.46328/ijemst.v8i2.710"
+    title: "Kutbay, E., & Akpınar, Y. (2020). Investigating Modality, Redundancy and Signaling Principles with Abstract and Concrete Representation. *International Journal of Education in Mathematics, Science and Technology, 8*(2), 131-145. [https://doi.org/10.46328/ijemst.v8i2.710](https://doi.org/10.46328/ijemst.v8i2.710)"
+    author: "Kutbay, E., & Akpınar, Y."
+    q: 2
+    i: "?"
+    n: 855 pupils aged 11-12 across ten conditions
+    kind: causal
+    rigour: 2
 ---
 
 # In Mayer's five experiments, animation with narration beat animation with narration and on-screen text for transfer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3` · `i2` medium
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r2` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In 5 of 5 experiments, people who received animation and narration performed better on transfer tests than people who received animation, narration, and on-screen text, median d = 0.72. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
 `q3 i?` On-screen text identical to the narration made no reliable difference to how accurately vocational students learned a folding procedure from animations in augmented reality. [→ Candido et al. 2026](#candido-et-al-2026)
 `q3 i?` Identical text added to narration and drawings made no reliable difference to undergraduates' transfer or recall. [→ Pastore et al. 2019](#pastore-et-al-2019)
-`q2 i?` Adding written text to a narrated animation made no reliable difference to middle school pupils' achievement gains. [→ Kutbay & Akpınar 2020](#kutbay-akpınar-2020)
+`q2 i?` Adding written text to a narrated animation made no reliable difference to middle school pupils' achievement gains. [→ Kutbay & Akpınar 2020](#kutbay-akpnar-2020)
 
 ## Evidence
 

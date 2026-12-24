@@ -26,12 +26,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: rummer-et-al-2019
+    resource: "https://doi.org/10.3389/fpsyg.2019.00463"
+    title: "Rummer, R., Schweppe, J., & Schwede, A. (2019). Open-Book Versus Closed-Book Tests in University Classes: A Field Experiment. *Frontiers in Psychology, 10*, 463. [https://doi.org/10.3389/fpsyg.2019.00463](https://doi.org/10.3389/fpsyg.2019.00463)"
+    author: "Rummer, R., Schweppe, J., & Schwede, A."
+    q: 3
+    i: 3
+    n: 59 university students in two seminar groups
+    kind: causal
+    rigour: 2
 ---
 
 # Closed-book self-explanation prompts show no added value on delayed posttest performance, even with prior active processing of instructional explanations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3` · `i3` large · n=59 university students in two seminar groups
 > **Currency** · newest study 2020 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims

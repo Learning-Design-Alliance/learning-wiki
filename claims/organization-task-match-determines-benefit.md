@@ -68,11 +68,11 @@ ANOVA on the difference score between composite type-a and type-b task scores in
 
 - [Graphic Organizers Support Novice Comprehension](graphic-organizers-support-novice-comprehension.md) — the general claim this finding bears on, with the studies behind it
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — related
-- [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — related
+- [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — related
 - [Information at higher levels of an acquired hierarchical organization is recalled better than information at lower levels](higher-hierarchy-levels-recalled-better.md) — related
 - [In one physics experiment, the hierarchical-organization advantage was significant for medium-ability but not low-ability subjects; no ability-by-treatment interaction was reported](ability-moderates-hierarchical-organization-benefit.md) — related
 - [After the same reading and interspersed tasks, learners who then rebuilt the organization as a chart internalized it better than learners who wrote a structured summary](strong-acquisition-tasks-improve-internalization.md) — related
 - [Structural signals show no consistent recall benefits but can aid deeper understanding measured by problem-solving tests](structural-signals-aid-problem-solving-not-recall.md) — related
 - [Hierarchical versus single-level organization does not significantly affect performance on local tasks relying only on individual detailed steps](no-organization-effect-on-local-tasks.md) — related
-- [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related
+- [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related
 - [The scale measures only the ability to recall definite facts promptly, a limited kind of historical ability](scale-measures-prompt-factual-recall-only.md) — related

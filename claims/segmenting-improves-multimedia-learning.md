@@ -20,12 +20,39 @@ sources:
     n: 56 studies / 88 pairwise comparisons
     kind: quant-synthesis
     rigour: "?"
+  - id: liu-et-al-2021
+    resource: "https://doi.org/10.14742/ajet.7267"
+    title: "Liu, T.-C., Lin, Y.-C., & Kalyuga, S. (2021). Effects of complexity-determined system pausing on learning from multimedia presentations. *Australasian Journal of Educational Technology, 38*(1), 102-114. [https://doi.org/10.14742/ajet.7267](https://doi.org/10.14742/ajet.7267)"
+    author: "Liu, T.-C., Lin, Y.-C., & Kalyuga, S."
+    q: 3
+    i: 2
+    n: 128 undergraduates
+    kind: causal
+    rigour: 2
+  - id: thompson-et-al-2021
+    resource: "https://doi.org/10.28945/4756"
+    title: "Thompson, P., Xiu, Y., Tsotsoros, J. D., & Robertson, M. A. (2021). The Effect of Designing and Segmenting Instructional Video. *Journal of Information Technology Education: Research, 20*, 173-200. [https://doi.org/10.28945/4756](https://doi.org/10.28945/4756)"
+    author: "Thompson, P., Xiu, Y., Tsotsoros, J. D., & Robertson, M. A."
+    q: 3
+    i: "?"
+    n: 82 university students
+    kind: causal
+    rigour: 2
+  - id: wyssenbach-et-al-2025
+    resource: "https://doi.org/10.1007/s10055-025-01186-1"
+    title: "Wyssenbach, T., Kaufmann, K., & Schwaninger, A. (2025). Segmentation influences learning: a study of knowledge acquisition through virtual reality and 2D video with airport security screeners. *Virtual Reality, 29*(3), 107. [https://doi.org/10.1007/s10055-025-01186-1](https://doi.org/10.1007/s10055-025-01186-1)"
+    author: "Wyssenbach, T., Kaufmann, K., & Schwaninger, A."
+    q: 3
+    i: 1
+    n: 130 security screeners in the four lesson groups (162 with controls)
+    kind: causal
+    rigour: 2
 ---
 
 # Segmenting Improves Multimedia Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=56 studies / 88 pairwise comparisons
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 Presenting continuous multimedia material (e.g., a narrated animation) in segments rather than as a continuous unit reduces cognitive load and improves retention and transfer. The segmenting effect is usually defined for learner-paced segments; the one meta-analysis recorded here reports that its effects on retention, transfer, cognitive load and learning time are confirmed for system-paced segmentation as well.

@@ -19,12 +19,30 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: "?"
+  - id: seok-et-al-2026
+    resource: "https://doi.org/10.1186/s40359-026-04575-6"
+    title: "Seok, R., Park, S.-U., & Kwak, J.-H. (2026). Effect of feedback-enhanced reflective journaling on self-regulation and perceived performance among Taekwondo athletes. *BMC Psychology, 14*(1), 855. [https://doi.org/10.1186/s40359-026-04575-6](https://doi.org/10.1186/s40359-026-04575-6)"
+    author: "Seok, R., Park, S.-U., & Kwak, J.-H."
+    q: 3
+    i: 3
+    n: 52 Taekwondo athletes
+    kind: causal
+    rigour: 2
+  - id: baleghizadeh-mortazavi-2014
+    resource: "https://doi.org/10.15446/profile.v16n1.37184"
+    title: "Baleghizadeh, S., & Mortazavi, M. (2014). The impact of different types of journaling techniques on EFL learners’ self-efficacy. *PROFILE Issues in Teachers' Professional Development, 16*(1), 77–88. [https://doi.org/10.15446/profile.v16n1.37184](https://doi.org/10.15446/profile.v16n1.37184)"
+    author: "Baleghizadeh, S., & Mortazavi, M."
+    q: 3
+    i: "?"
+    n: sixty upper-intermediate learners of English
+    kind: causal
+    rigour: 2
 ---
 
 # Descriptively, monitoring interventions with teacher feedback on entries and direct revision opportunities showed higher effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3`
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i3` large
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

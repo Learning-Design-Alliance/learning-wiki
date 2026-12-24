@@ -139,7 +139,7 @@ This pattern is scoped to selecting solution support for structured tasks. Open-
 - [Students rated the tutor 3.4 out of 5 overall and particularly liked the worked-out solution feedback](../claims/ask-elle-student-satisfaction-3-4-of-5.md) [~W]
 - [Alternating examples and problems yielded more learning than examples alone and more conceptual knowledge than problem-solving alone](../claims/examples-plus-problems-beat-examples-alone.md) [~W]
 - [MetaForest identifies worked-out examples, intervention duration, intervention condition, learning outcome type, and immediate measurement as the most important moderators](../claims/metaforest-top-moderators-its-effects.md) [~M]
-- [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](../claims/its-on-demand-features-significant-effects.md) [+W]
+- [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](../claims/its-on-demand-features-significant-effects.md) [+W]
 
 ## Examples
 - [Four-step heuristic worked example model for mathematical modeling with dialogical fictitious-student examples](../designs/four-step-heuristic-worked-example-model-modeling.md)

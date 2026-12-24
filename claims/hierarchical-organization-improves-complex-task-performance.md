@@ -1,12 +1,12 @@
 ---
 type: claim
-title: A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge
-description: A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge
+title: "In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization"
+description: "In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization"
 id: hierarchical-organization-improves-complex-task-performance
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 1979
 source_checked: 2026-12-23
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge
+# In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
@@ -29,6 +29,8 @@ sources:
 
 ## Subclaims
 `q3 i?` College physics subjects trained with a hierarchical organization scored highest on composite complex-task scores; treatment differed significantly overall, and in a priori t-tests the hierarchical group beat the single-level-twice group, which in turn beat the single-level-once group (no direct hierarchical versus single-level-once test is reported). [→ Eylon 1979](#eylon-1979)
+`q2 i?` Guiding physics students through top-down, principle-first problem analysis did not raise problem-solving scores more than other practice, though it improved judging which problems share a principle. [→ Mestre et al. 1988](#mestre-et-al-1988)
+`q3 i?` Teaching eighth-graders a system from the whole down to its parts improved recall of how the parts relate, but not recall of each part. [→ Carson & Reigeluth 1983](#carson-reigeluth-1983)
 
 ## Evidence
 
@@ -41,6 +43,26 @@ Eylon, Bat-Sheva; Reif, F. (1979). Effects of Internal Knowledge Organization on
 Experiment 1: 36 paid volunteers from an introductory college physics course, blocked by ability and randomly assigned to hierarchical (H), single-level once (S1), or single-level twice (S2) treatments. A two-way ANOVA on composite complex-task scores showed statistically significant treatment effects [F(2,27)=10.84, p<0.001], A priori one-tailed t-tests showed H significantly better than S2 (t = 2.68, df = 21, p < 0.01) and S2 significantly better than S1 (t = 1.96, df = 27, p < 0.05); no direct H-versus-S1 test is reported. Scores on "local" tasks did not differ significantly between treatments.
 
 > "Consistently, subjects in the II-treatment performedbetter than subjects in the S2-treatment, who performed better than (or equivalently to) subjects in the S1-treatment."
+
+### Mestre et al. 1988
+
+Mestre, J., Dufresne, R., Gerace, W., & Hardiman, P. T. (1988). Hierarchical problem solving as a means of promoting expertise. University of Massachusetts at Amherst. ERIC ED310931. [https://eric.ed.gov/?id=ED310931](https://eric.ed.gov/?id=ED310931)
+
+`q2 · three-group experiment, assignment by pretest scores` · `i? · no effect size reported` · `n=42 undergraduates` · `causal · r2`
+
+42 undergraduates who had done well in first-semester physics solved 25 mechanics problems over five sessions, in groups of 14. One group used a computer tool that led them from general principles down to equations. The others used a searchable equation list or a textbook. Problem-solving scores rose by similar amounts in all three groups, with no reliable difference. The hierarchical group alone improved at judging which problems share a principle (56% to 66%). It used the tool properly on fewer than half the problems.
+
+> "the hierarchical approach didnotlead to significantly more improvement in problem solving than a "homework style" approach."
+
+### Carson & Reigeluth 1983
+
+Carson, C. H., & Reigeluth, C. M. (1983). The effects of sequence and synthesis on concept learning using a parts-conceptual structure (IDD&E Working Paper No. 8). Syracuse University, School of Education. ERIC ED288518. [https://eric.ed.gov/?id=ED288518](https://eric.ed.gov/?id=ED288518)
+
+`q3 · randomised experiment (working paper)` · `i? · no effect size reported` · `n=128 eighth-graders` · `causal · r2`
+
+128 eighth-graders were randomly assigned to slide lessons on the 20 parts of a microcomputer system. Lessons ran from the whole system down to its parts, or from the parts up. The top-down order gave better recall of how the parts relate (p = .048) but no reliable difference in recall of what each part does. A tree chart of the structure shown first lowered recall of the relations compared with no chart. Both measures were immediate recall, not problem solving.
+
+> "relationships were learned better (1) with a general-to-detailed sequence than with a detailed-to-general"
 
 ## Studies bearing on this claim
 
@@ -57,6 +79,8 @@ Experiment 1: 36 paid volunteers from an introductory college physics course, bl
 
 ## Discussion
 
+Eylon and Reif trained students to hold the content itself in a hierarchy, while Mestre et al. guided students through a hierarchical way of analysing problems, so the two are related but not the same test. Mestre et al. found no advantage in problem solving after five hours, and students often misused the tool. Carson and Reigeluth found that a top-down lesson helped recall of relations but not of single facts, which fits the pattern of gains on connected knowledge and none on local details, but they did not test complex problems.
+
 ## Related Claims
 
 - [Advance organizers produce a small average learning benefit, larger for high-ability than for low-ability learners](advance-organizers-improve-learning.md) — the general claim this finding bears on, with the studies behind it
@@ -71,7 +95,7 @@ Experiment 1: 36 paid volunteers from an introductory college physics course, bl
 - [Participants in higher hierarchy positions were more active and showed better learning performance than those at lower levels](higher-hierarchy-position-more-active-better-performance.md) — related
 - [Adding a teachable agent to the standard science curriculum improved fourth-graders' learning gains on both curriculum tests and researcher-designed hierarchical reasoning tests](ta-improves-basic-and-added-value-gains-fourth-grade.md) — related
 - [The simulation advantage was larger in a study on a complex Baltic Sea topic than in one on a simpler ocean acidification topic, which the authors attribute to complexity](complexity-moderates-simulation-advantage.md) — related
-- [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](hierarchical-schema-instruction-transfer.md) — related
+- [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](hierarchical-schema-instruction-transfer.md) — related
 - [Blended web-based learning with Getsmart significantly improves Year 12 physics Knowledge and Complex Reasoning post-test scores relative to a comparison class](web-based-learning-improves-physics-knowledge-and-complex-reasoning.md) — related
 - [Teaching physics content with knowledge presented hierarchically improved students' subsequent task performance compared with sequential presentation](hierarchical-presentation-improves-problem-performance.md) — possibly the same claim (merge candidate)
 - [The review reports that students taught content with knowledge presented hierarchically performed significantly better on complex tasks than students taught the same content sequentially](hierarchical-organization-complex-task-performance-review.md) — a narrower finding that bears on this claim

@@ -18,12 +18,21 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: cevik-et-al-2019
+    resource: "https://doi.org/10.1186/s12245-019-0222-2"
+    title: "Cevik, A. A., ElZubeir, M., Abu-Zidan, F. M., & Shaban, S. (2019). Team-based learning improves knowledge and retention in an emergency medicine clerkship. *International Journal of Emergency Medicine, 12*(1), 6. [https://doi.org/10.1186/s12245-019-0222-2](https://doi.org/10.1186/s12245-019-0222-2)"
+    author: "Cevik, A. A., ElZubeir, M., Abu-Zidan, F. M., & Shaban, S."
+    q: 2
+    i: "?"
+    n: 145 final-year medical students in two year groups (79 and 66)
+    kind: causal
+    rigour: 1
 ---
 
 # In one medical ethics clerkship study, TBL groups outscored lecture groups at 1 and 2 years, although end-of-clerkship scores did not differ significantly
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3`
+> **Evidence** · 2 studies · 1 causal `r1`, 1 review `r2` · `q2`–`q3` · n=145 final-year medical students in two year groups (79 and 66)
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

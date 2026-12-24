@@ -18,12 +18,39 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 3
+  - id: knoop-van-campen-et-al-2018
+    resource: "https://doi.org/10.1002/dys.1585"
+    title: "Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy effects in multimedia learning in children with dyslexia. *Dyslexia, 24*(2), 140-155. [https://doi.org/10.1002/dys.1585](https://doi.org/10.1002/dys.1585)"
+    author: "Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L."
+    q: 3
+    i: "?"
+    n: 26 children with dyslexia and 38 typical readers
+    kind: causal
+    rigour: 2
+  - id: van-der-zee-et-al-2017
+    resource: "https://doi.org/10.1027/1864-1105/a000208"
+    title: "van der Zee, T., Admiraal, W., Paas, F., Saab, N., & Giesbers, B. (2017). Effects of Subtitles, Complexity, and Language Proficiency on Learning From Online Education Videos. *Journal of Media Psychology, 29*(1), 18-30. [https://doi.org/10.1027/1864-1105/a000208](https://doi.org/10.1027/1864-1105/a000208)"
+    author: "van der Zee, T., Admiraal, W., Paas, F., Saab, N., & Giesbers, B."
+    q: 4
+    i: "?"
+    n: 125 non-native English speakers
+    kind: causal
+    rigour: 3
+  - id: ramsin-2022
+    resource: "https://doi.org/10.58837/chula.pasaa.63.1.1"
+    title: "Ramsin, A. (2022). The Effects of Multimedia-Enhanced Instruction on Knowledge Gain and Retention of ESL Learners: An Assessment of Mayer's Redundancy Principle. *PASAA, 63*(1), 1-34. [https://doi.org/10.58837/chula.pasaa.63.1.1](https://doi.org/10.58837/chula.pasaa.63.1.1)"
+    author: Ramsin, A.
+    q: 2
+    i: 2
+    n: 214 university second-language learners in 11 classes
+    kind: causal
+    rigour: 2
 ---
 
 # Spoken–written advantages are larger for second-language and nonfluent first-language readers and for low prior knowledge learners
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
+> **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i2`–`i3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

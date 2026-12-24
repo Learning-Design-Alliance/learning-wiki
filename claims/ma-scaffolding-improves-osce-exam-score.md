@@ -5,8 +5,8 @@ description: Multi-agent AI standardized patient training improved final OSCE-al
 id: ma-scaffolding-improves-osce-exam-score
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-10
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
 source_checked: 2026-12-23
@@ -38,6 +38,8 @@ sources:
 ## Subclaims
 `q3 i3` Students trained with the multi-agent AI standardized patient system achieved higher final examination scores than the structured control group, with a large standardized effect size. [→ Yang 2026](#yang-2026)
 `q3 i?` In a linear model, multi-agent assignment was associated with a 16.4-percentage-point higher final examination score, and a higher weighted checklist score. [→ Yang 2026 (2)](#yang-2026-2)
+`q4 i?` In a registered randomised trial, practice with a single AI patient led to higher history-taking scores than bedside group teaching, on an exam run in the AI system itself. [→ Luo et al. 2025](#luo-et-al-2025)
+`q3 i?` In a small pilot trial, practice with a structured AI patient did not reliably raise clinical examination scores above no extra practice. [→ Wu et al. 2026](#wu-et-al-2026)
 
 ## Evidence
 
@@ -61,8 +63,29 @@ Linear-model analysis of the same randomized comparison confirmed the exam-score
 
 > "Assignment to the multi-agent group was associated with a 16.4-percentage-point higher final examination score compared with the control group(β = 16.4; 95% CI, 7.7 to 25.1; P = 3.30 × 10−4)"
 
+### Luo et al. 2025
+
+Luo, M.-J., Bi, S., Pang, J., Liu, L., Tsui, C.-K., Lai, Y., Chen, W., Yang, Y., Xu, K., Zhao, L., Jin, L., Lin, D., Wu, X., Chen, J., Chen, R., Liu, Z., Zou, Y., Yang, Y., Li, Y., & Lin, H. (2025). A large language model digital patient system enhances ophthalmology history taking skills. *npj Digital Medicine, 8*(1), 502. [https://doi.org/10.1038/s41746-025-01841-6](https://doi.org/10.1038/s41746-025-01841-6)
+
+`q4 · prospectively registered randomised controlled trial` · `i? · no effect size reported` · `n=84 fourth-year medical students` · `causal · r2`
+
+84 fourth-year medical students were randomised to one hour of history-taking practice with a single AI digital patient, or to one hour with three real patients in groups of five under a physician. On the history-taking assessment the AI group scored higher (64.62 ± 9.52 against 54.12 ± 8.80, a difference of 10.50 points, 95% CI 4.66–16.33, p < 0.001). This was one AI patient with feedback, not a multi-agent tutor, and the comparison was bedside teaching. The assessment was taken and automatically scored in the AI system, which only the AI group had trained on.
+
+> "students trained with LLMDP achieved a 10.50-point increase in medical history-taking assessment scores (95% CI: 4.66–16.33, p < 0.001) compared to those using traditional methods"
+
+### Wu et al. 2026
+
+Wu, P., Han, Y., Zhang, J., Li, Y., Jiang, M., Lu, X., Zhang, H., Xu, D., Ming, H., Wang, L., & Wen, Q. (2026). From simulation to pedagogy: multi-model and randomized evaluation of structured AI standardized patients. *npj Digital Medicine*. [https://doi.org/10.1038/s41746-026-03372-0](https://doi.org/10.1038/s41746-026-03372-0)
+
+`q3 · pilot randomised trial, three arms` · `i? · no effect size reported` · `n=58 medical students analysed (21 AI patient, 18 human patient, 19 control)` · `causal · r2`
+
+This pilot trial compared practice with a structured AI standardised patient, practice with a human standardised patient, and no extra practice, in 58 medical students. The AI patient released information according to the learner's skill, but it was not a multi-agent tutor. Gains on a clinical examination checklist, scored by blinded examiners, did not differ reliably (+1.4, +0.9 and +1.0, p = 0.483). The trial was too small to rule out a useful difference.
+
+> "The absence of a statistically significant between-group OSCE difference (p = 0.483; checklist dAB = 0.38) is consistent both with true equivalence and with a clinically meaningful difference"
+
 ## Discussion
 
+No independent study was found that tests multi-agent scaffolding against a structured control without a language model. The nearest trials used a single AI patient. One found higher history-taking scores than bedside teaching, but its exam ran in the AI system that only the AI group had practised on. The other found no reliable gain over no extra practice, and was too small to settle the question. In the original trial, too, both groups were examined with an AI patient. The size of the multi-agent advantage therefore still rests on one trial.
 
 ## Related Claims
 - [The largest OSCE-domain improvement from multi-agent scaffolding was in communication performance](communication-largest-osce-gain.md) — a narrower finding that bears on this claim
@@ -97,3 +120,4 @@ Linear-model analysis of the same randomized comparison confirmed the exam-score
 - [Corrective feedback with suggestions on how to improve is associated with higher clinical reasoning performance in final practical examinations](corrective-feedback-with-suggestions-improves-clinical-reasoning.md) — related
 - [Questionnaire-based and LLM-based reflection produced comparable exam performance, apparently better than slide review, with no significant differences (Study 2)](questionnaire-and-llm-reflection-comparable-study2.md) — related
 - [AI Cosmos yields larger immediate legal-reasoning learning gains than a conventional LLM with the same underlying model](ai-cosmos-greater-legal-reasoning-gains-vs-vanilla-llm.md) — related
+- [OSCE performance did not differ significantly between AI-VSP and SP groups](ai-vsp-sp-osce-scores-similar.md) — a trial with no reliable difference between AI and human patients

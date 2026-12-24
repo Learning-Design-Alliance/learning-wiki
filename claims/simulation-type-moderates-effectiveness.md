@@ -19,12 +19,39 @@ sources:
     i: 1
     kind: quant-synthesis
     rigour: "?"
+  - id: bentley-et-al-2015
+    resource: "https://doi.org/10.5811/westjem.2015.9.27276"
+    title: "Bentley, S., Mudan, G., Strother, C., & Wong, N. (2015). Are live ultrasound models replaceable? Traditional vs. simulated education module for FAST exam. *Western Journal of Emergency Medicine, 16*(6), 818–822. [https://doi.org/10.5811/westjem.2015.9.27276](https://doi.org/10.5811/westjem.2015.9.27276)"
+    author: "Bentley, S., Mudan, G., Strother, C., & Wong, N."
+    q: 2
+    i: "?"
+    n: 93 medical students
+    kind: causal
+    rigour: 2
+  - id: sterz-et-al-2021
+    resource: "https://doi.org/10.1007/s00068-021-01695-z"
+    title: "Sterz, J., Gutenberger, N., Stefanescu, M.-C., Zinßer, U., Bepler, L., Linßen, S., Schäfer, V., Carstensen, P., Verboket, R. D., Adili, F., & Ruesseler, M. (2021). Manikins versus simulated patients in emergency medicine training: A comparative analysis. *European Journal of Trauma and Emergency Surgery, 48*(5), 3793–3801. [https://doi.org/10.1007/s00068-021-01695-z](https://doi.org/10.1007/s00068-021-01695-z)"
+    author: "Sterz, J., Gutenberger, N., Stefanescu, M.-C., Zinßer, U., Bepler, L., Linßen, S., Schäfer, V., Carstensen, P., Verboket, R. D., Adili, F., & Ruesseler, M."
+    q: 3
+    i: "?"
+    n: 126 medical students
+    kind: causal
+    rigour: 2
+  - id: dang-et-al-2026
+    resource: "https://doi.org/10.1186/s12909-026-09305-5"
+    title: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H. (2026). Artificial intelligence–powered virtual standardized patients in teaching history-taking skills to medical students: A randomized controlled trial. *BMC Medical Education, 26*(1), 984. [https://doi.org/10.1186/s12909-026-09305-5](https://doi.org/10.1186/s12909-026-09305-5)"
+    author: "Dang, H. N. N., Luong, T. V., Vo, H. T. H., Nguyen, L. T. K., Tran, T. N., Pham, H. T. A., Truong, H. T., Tran, H., Tran, T. T., Hoang, T. A., Doan, T. C., Huynh, Q., & Marwick, T. H."
+    q: 3
+    i: "?"
+    n: 67 medical students in 4 classes
+    kind: causal
+    rigour: 2
 ---
 
 # Live simulations with real patients showed the greatest effects among simulation types (g = 2.27, medical education only)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i1` small
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

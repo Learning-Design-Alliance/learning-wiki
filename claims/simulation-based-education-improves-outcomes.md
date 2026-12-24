@@ -18,12 +18,30 @@ sources:
     n: 609 studies (35,226 trainees)
     kind: quant-synthesis
     rigour: 3
+  - id: kim-et-al-2016
+    resource: "https://doi.org/10.1186/s12909-016-0672-7"
+    title: "Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education depending on fidelity: A meta-analysis. *BMC Medical Education, 16*(1), 152. [https://doi.org/10.1186/s12909-016-0672-7](https://doi.org/10.1186/s12909-016-0672-7)"
+    author: "Kim, J., Park, J.-H., & Shin, S."
+    q: 3
+    i: 2
+    n: 40 controlled studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: beal-et-al-2017
+    resource: "https://doi.org/10.1097/sih.0000000000000189"
+    title: "Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L. (2017). The effectiveness of medical simulation in teaching medical students critical care medicine: A systematic review and meta-analysis. *Simulation in Healthcare, 12*(2), 104–116. [https://doi.org/10.1097/sih.0000000000000189](https://doi.org/10.1097/sih.0000000000000189)"
+    author: "Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L."
+    q: 4
+    i: 3
+    n: 22 randomised trials, 1,325 medical students
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Simulation Based Education Improves Outcomes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i3` large · n=609 studies (35,226 trainees)
+> **Evidence** · 3 studies · 3 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2`–`i3`
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 Simulation-based education — structured practice in interactive representations of real tasks (mannequins, virtual patients, flight simulators, role-play) — improves learning and performance outcomes relative to instruction without deliberate practice in the simulated environment.

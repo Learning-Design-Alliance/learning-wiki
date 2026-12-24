@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: meier-et-al-2024
+    resource: "https://doi.org/10.1007/s11251-023-09651-7"
+    title: "Meier, J., Hesse, P., Abele, S., Renkl, A., & Glogger-Frey, I. (2024). Better self-explaining backwards or forwards? Prompting self-explanation in video-based modelling examples for learning a diagnostic strategy. *Instructional Science, 52*(4), 613–638. [https://doi.org/10.1007/s11251-023-09651-7](https://doi.org/10.1007/s11251-023-09651-7)"
+    author: "Meier, J., Hesse, P., Abele, S., Renkl, A., & Glogger-Frey, I."
+    q: 3
+    i: 1
+    n: 46 automotive apprentices in the two prompt groups
+    kind: causal
+    rigour: 2
 ---
 
 # One review reports, second-hand from a meta-analysis, that self-explanation prompts work best when placed before instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 2 studies · 1 causal `r2`, 1 review `r2` · `q2`–`q3` · `i1` small · n=46 automotive apprentices in the two prompt groups
 > **Currency** · newest study 2023 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

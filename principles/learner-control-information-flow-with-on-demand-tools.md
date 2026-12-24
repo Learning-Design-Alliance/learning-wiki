@@ -148,7 +148,7 @@ Use of a help, assisted performance, unaided immediate performance, delayed rete
 - [Providing navigation features in an instructional video does not improve retention or comprehension when learning time is controlled](../claims/navigation-features-no-learning-benefit-controlled-time.md) [-W]
 - [In the responsive condition, learners requested less than half of the information the PAL was designed to deliver](../claims/responsive-pal-requests-underused.md) [~W]
 - [Students frequently used on-demand help ineffectively, and raw help frequency correlated negatively with learning gains](../claims/ineffective-help-seeking-log-data-findings.md) [~W]
-- [On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning](../claims/its-on-demand-features-significant-effects.md) [+W]
+- [In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction](../claims/its-on-demand-features-significant-effects.md) [+W]
 - [The gloss-giver group outscored the control group on both fill-in-the-blank posttests, but the gloss-receiver group significantly only on the delayed posttest](../claims/giver-group-best-fill-in-blank-posttests.md) [+W]
 
 ## Related Principles

@@ -34,12 +34,21 @@ sources:
     i: 1
     kind: causal
     rigour: 3
+  - id: lim-et-al-2023
+    resource: "https://doi.org/10.1007/s11251-023-09616-w"
+    title: "Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and explicit instruction in preparing intellectually gifted adolescents for learning. *Instructional Science, 51*(6), 921-952. [https://doi.org/10.1007/s11251-023-09616-w](https://doi.org/10.1007/s11251-023-09616-w)"
+    author: "Lim, S., Jung, J. Y., & Kalyuga, S."
+    q: 3
+    i: 1
+    n: 199 seventh graders
+    kind: causal
+    rigour: 2
 ---
 
 # Inventing with contrasting cases before being told produces more spontaneous transfer to semantically unrelated ratio phenomena than being told first
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (3 entries) · causal `r2`–`r3` · `q3` · `i1` small
+> **Evidence** · 2 studies (4 entries) · 2 causal `r2`–`r3` · `q3` · `i1` small · n=199 seventh graders
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -27,12 +27,30 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: schmidt-et-al-2025
+    resource: "https://doi.org/10.3389/fpsyg.2025.1718397"
+    title: "Schmidt, K. J., Dukewich, K. R., Symonds, C. I., & Thrasher, A. V. (2025). When more isn't better: evidence for an instructional equivalence hypothesis in multimedia design. *Frontiers in Psychology, 16*, 1718397. [https://doi.org/10.3389/fpsyg.2025.1718397](https://doi.org/10.3389/fpsyg.2025.1718397)"
+    author: "Schmidt, K. J., Dukewich, K. R., Symonds, C. I., & Thrasher, A. V."
+    q: 4
+    i: 0
+    n: 65 adults recruited online
+    kind: causal
+    rigour: 3
+  - id: tarr-alicea-muñoz-2024
+    resource: "https://doi.org/10.1119/perc.2024.pr.tarr"
+    title: "Tarr, S. W., & Alicea-Muñoz, E. (2024). Reflecting to learn in a physics multimedia communication course. *2024 Physics Education Research Conference Proceedings*, 432-437. [https://doi.org/10.1119/perc.2024.pr.tarr](https://doi.org/10.1119/perc.2024.pr.tarr)"
+    author: "Tarr, S. W., & Alicea-Muñoz, E."
+    q: 2
+    i: "?"
+    n: 1033 quiz responses from two classes of 32 and 17 physics majors
+    kind: associational
+    rigour: 1
 ---
 
 # Multimedia design principles improve learning by g = 0.38 on average across the 11 largest reviews, an effect the authors call moderate, with large differences between principles
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q2`–`q3` · `i1` small
+> **Evidence** · 3 studies (4 entries) · 1 causal `r3`, 1 quant-synthesis `r3`, 1 associational `r1` · `q2`–`q4` · `i0`–`i1`
 > **Currency** · newest study 2022 · checked against its sources 2026-12-04 (automated, 2 of 2 entries) · not reviewed by a person
 
 <!-- title before 2026-10-14: Multimedia design principles produce a moderate average improvement in learning (g = 0.38), with large differences between principles -->
@@ -41,7 +59,7 @@ sources:
 `q3 i1` Across the 11 largest reviews, multimedia design principles had a statistically significant average effect on learning of g = 0.38, which the authors call moderate (small on this wiki's scale). [→ Noetel 2022](#noetel-2022)
 `q2 i?` The specific design principle explained most of the variance in learning outcomes, with some principles much larger than others. [→ Noetel 2022 (2)](#noetel-2022-2)
 `q4 i0` Lecture videos built on multimedia design principles taught no more than versions that broke them or had no visuals, in one preregistered experiment with online adults. [→ Schmidt et al. 2025](#schmidt-et-al-2025)
-`q2 i?` In student talks in a physics seminar, following a multimedia principle went with smaller gains than in laboratory studies, and two principles went with worse quiz answers. [→ Tarr & Alicea-Muñoz 2024](#tarr-alicea-muñoz-2024)
+`q2 i?` In student talks in a physics seminar, following a multimedia principle went with smaller gains than in laboratory studies, and two principles went with worse quiz answers. [→ Tarr & Alicea-Muñoz 2024](#tarr-alicea-munoz-2024)
 
 ## Evidence
 

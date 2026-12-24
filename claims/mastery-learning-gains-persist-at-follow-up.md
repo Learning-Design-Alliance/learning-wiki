@@ -19,12 +19,39 @@ sources:
     n: 11 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: slavin-1987
+    resource: "https://doi.org/10.3102/00346543057002175"
+    title: "Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)"
+    author: Slavin, R. E.
+    q: 3
+    i: "?"
+    n: 6 comparisons in 5 studies
+    kind: quant-synthesis
+    rigour: 2
+  - id: laney-et-al-1996
+    resource: "https://doi.org/10.1207/s15566935eed0703_4"
+    title: "Laney, J. D., Frerichs, D. K., Frerichs, L. P., & Pat, L. K. (1996). The effect of cooperative and mastery learning methods on primary grade students' learning and retention of economic concepts. *Early Education and Development, 7*(3), 253-276. [https://doi.org/10.1207/s15566935eed0703_4](https://doi.org/10.1207/s15566935eed0703_4)"
+    author: "Laney, J. D., Frerichs, D. K., Frerichs, L. P., & Pat, L. K."
+    q: 3
+    i: "?"
+    n: 120 first and second graders
+    kind: causal
+    rigour: 2
+  - id: jones-1974
+    resource: "https://eric.ed.gov/?id=ED099280"
+    title: "Jones, F. G. (1974). Mastery learning and geography; Effects upon achievement, retention, and time-to-completion. Paper presented at the National Council for the Social Studies Conference, Chicago. ERIC ED099280. [https://eric.ed.gov/?id=ED099280](https://eric.ed.gov/?id=ED099280)"
+    author: Jones, F. G.
+    q: 3
+    i: "?"
+    n: 20 seventh-grade classes
+    kind: causal
+    rigour: 2
 ---
 
 # Mastery learning gains persist at follow-up examinations about eight weeks after instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=11 studies
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4` · `i2` medium
 > **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 
 Durability of the achievement effect of mastery learning programs (PSI and LFM), measured on follow-up examinations.

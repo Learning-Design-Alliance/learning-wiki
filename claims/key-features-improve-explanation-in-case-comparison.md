@@ -19,12 +19,21 @@ sources:
     i: 2
     kind: causal
     rigour: 2
+  - id: wedde-et-al-2023
+    resource: "https://doi.org/10.3389/feduc.2023.1257681"
+    title: "Wedde, S., Busse, A., Bosse, D., & Gold, B. (2023). Comparing teaching examples: effects on the solution quality and learning outcomes of student teachers’ professional vision of classroom management. *Frontiers in Education, 8*, 1257681. [https://doi.org/10.3389/feduc.2023.1257681](https://doi.org/10.3389/feduc.2023.1257681)"
+    author: "Wedde, S., Busse, A., Bosse, D., & Gold, B."
+    q: 3
+    i: "?"
+    n: 127 and 54 first-semester student teachers
+    kind: causal
+    rigour: 2
 ---
 
 # Providing key features during case comparison improves student teachers' ability to explain teacher behavior with operant conditioning principles, but not lower levels of understanding
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium · n=127 and 54 first-semester student teachers
 > **Currency** · newest study 2023 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -2,7 +2,7 @@
 
 What published meta-analyses report for each teaching or learning approach, side by side and as the review prints it. **Nothing here is averaged or converted.** Pick a theme, then click an approach to open its estimates.
 
-**971 estimates** from **450 meta-analyses** across 45 approaches; 554 of them have a confidence interval on the claim page.
+**968 estimates** from **448 meta-analyses** across 45 approaches; 554 of them have a confidence interval on the claim page.
 
 *Favour it*: the interval lies on the approach's side of 0. *Unclear*: it includes 0, so the review did not establish a difference. The counts are not votes: reviews overlap, and one review can give several.
 
@@ -271,7 +271,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="scaffolding-and-guidance" markdown="1">
-<summary><strong>Scaffolding and guidance</strong> <span style="font-weight:400">· 6 reviews, 9 estimates: 4 favour it, 5 without an interval</span></summary>
+<summary><strong>Scaffolding and guidance</strong> <span style="font-weight:400">· 5 reviews, 8 estimates: 4 favour it, 4 without an interval</span></summary>
 
 **Knowledge or achievement**
 
@@ -288,7 +288,6 @@ What published meta-analyses report for each teaching or learning approach, side
 
 **Learning outcomes combined**
 
-- *d* = **0.51** (no interval; comparison not stated on the page)<br>[The expertise reversal effect is asymmetric: providing novices with assistance has a stronger effect than withholding assistance from experts](claims/expertise-reversal-asymmetric-provide-assistance.md), Leonard Tetzlaff 2025
 - *d* = **0.50** (0.37 to 0.62; comparison: see the claim page)<br>[Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](claims/guidance-improves-inquiry-learning-outcomes.md), Lazonder 2016
 
 </details>
@@ -477,10 +476,10 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="problem-and-case-based-learning" markdown="1">
-<summary><strong>Problem- and case-based learning</strong> <span style="font-weight:400">· 28 reviews, 64 estimates: 44 favour it, 6 unclear, 14 without an interval</span></summary>
+<summary><strong>Problem- and case-based learning</strong> <span style="font-weight:400">· 28 reviews, 63 estimates: 44 favour it, 6 unclear, 13 without an interval</span></summary>
 
 <details markdown="1">
-<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 18 reviews, 22 estimates: 15 favour it, 4 unclear, 3 without an interval</span></summary>
+<summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 18 reviews, 21 estimates: 15 favour it, 4 unclear, 2 without an interval</span></summary>
 
 - SMD = **2.03** † (1.53 to 2.53; compared with usual or lecture-based teaching; k = 30)<br>[PBL produces higher examination scores than LBL in undergraduate pharmacology education (SMD = 2.03)](claims/pbl-higher-examination-scores-pharmacology.md), Yang X 2024
 - SMD = **1.62** (1.14 to 2.10; compared with usual or lecture-based teaching)<br>[3D + PBL improves theoretical scores in orthopedic education](claims/3d-pbl-improves-theoretical-scores-orthopedics.md), Li Ting 2025
@@ -491,7 +490,6 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **1.18** (0.71 to 1.65; compared with usual or lecture-based teaching)<br>[3D + PBL improves understanding of orthopedic anatomical structures](claims/3d-pbl-improves-understanding-orthopedic-anatomy.md), Li Ting 2025
 - SMD = **1.17** (0.77 to 1.57; compared with usual or lecture-based teaching; k = 16)<br>[PBL is associated with higher theoretical examination scores than traditional lecture-based teaching in Chinese pharmacy education (SMD = 1.17)](claims/pbl-higher-theoretical-scores-chinese-pharmacy.md), Zhou Jiyin 2016
 - SMD = **1.10** (0.78 to 1.41; compared with usual or lecture-based teaching; k = 42)<br>[PBL teaching yields higher knowledge scores than traditional teaching in orthopaedics education](claims/pbl-higher-knowledge-scores-orthopaedics.md), Li Ting 2024
-- ES = **0.87** (no interval; compared with usual or lecture-based teaching; k = 11)<br>[Secondary students taught with PBL score higher in science achievement than conventionally taught students (pooled ES = .871, from quasi-experiments)](claims/pbl-large-positive-effect-secondary-science-achievement.md), Funa 2021
 - SMD = **0.82** (0.63 to 1.01; compared with usual or lecture-based teaching; k = 23)<br>[PBL yields higher course examination scores than LBL in introductory Chinese undergraduate medical courses](claims/pbl-higher-examination-scores-chinese-medical-courses.md), Zhang Yanqi 2015
 - SMD = **0.80** (0.52 to 1.08; compared with usual or lecture-based teaching; k = 21)<br>[Students taught with PBL score higher on examinations than students taught by lecture in Iranian undergraduate medical courses (pooled SMD=0.80)](claims/pbl-outperforms-lbl-iranian-undergraduate-smd-080.md), Sayyah Mehdi 2017
 - SMD = **0.76** (0.33 to 1.19; compared with usual or lecture-based teaching; k = 13)<br>[PBL improves knowledge scores in Chinese physical diagnostics education compared with traditional teaching (SMD = 0.76)](claims/pbl-knowledge-scores-chinese-physical-diagnostics-meta-analysis.md), Wang 2016
@@ -596,7 +594,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details id="simulation-mannequin-patient-or-computer" markdown="1">
-<summary><strong>Simulation (mannequin, patient or computer)</strong> <span style="font-weight:400">· 19 reviews, 56 estimates: 30 favour it, 12 unclear, 14 without an interval</span></summary>
+<summary><strong>Simulation (mannequin, patient or computer)</strong> <span style="font-weight:400">· 18 reviews, 55 estimates: 30 favour it, 12 unclear, 13 without an interval</span></summary>
 
 <details markdown="1">
 <summary><strong>Knowledge or achievement</strong> <span style="font-weight:400">· 10 reviews, 12 estimates: 9 favour it, 2 unclear, 1 without an interval</span></summary>
@@ -617,7 +615,7 @@ What published meta-analyses report for each teaching or learning approach, side
 </details>
 
 <details markdown="1">
-<summary><strong>Skills or performance</strong> <span style="font-weight:400">· 13 reviews, 21 estimates: 13 favour it, 3 unclear, 5 without an interval</span></summary>
+<summary><strong>Skills or performance</strong> <span style="font-weight:400">· 12 reviews, 20 estimates: 13 favour it, 3 unclear, 4 without an interval</span></summary>
 
 - SMD = **1.63** (0.49 to 2.77; compared with usual or lecture-based teaching)<br>[High-fidelity simulation outperforms traditional training in skill performance (SMD 1.63) and knowledge (SMD 0.69) immediately after training](claims/hf-vs-traditional-skill-knowledge-benefit.md), Huang Jichong 2019
 - SMD = **1.56** (1.11 to 2.01; compared with usual or lecture-based teaching; k = 14)<br>[Simulation-based learning improves practical skill test scores in endocrinology education compared with non-simulation-based learning](claims/sbl-improves-endocrinology-practical-skills.md), Wu Zeyu 2024
@@ -631,7 +629,6 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **0.96** (0.63 to 1.30; compared with another active method; k = 21; also read as learning outcomes combined)<br>[Simulation-based education compared to patient-based clinical teaching alone shows a large pooled advantage in objectively assessed outcomes in…](claims/sbe-vs-clinical-pooled-smd-0-96.md), Prothero 2026
 - SMD = **0.67** (0.27 to 1.07; compared with another active method; k = 12)<br>[Competency-based simulation training outperforms noncompetency-based simulation for procedural skill outcomes in health professionals (moderate…](claims/competency-simulation-beats-noncompetency-procedural-skills.md), Vermylen JH 2026
 - SMD = **0.64** (0.06 to 1.21; compared with another active method)<br>[High-fidelity simulation shows only small-to-moderate benefits over low-fidelity simulation in skill performance (SMD 0.64) and knowledge (SMD 0.39)](claims/hf-vs-lf-small-moderate-benefit.md), Huang Jichong 2019
-- *g* = **0.45** (no interval; compared with another active method)<br>[Virtual experiments produce a significant small-to-moderate positive effect on students' scientific inquiry skills relative to physical experiments](claims/virtual-experiments-inquiry-skills-pooled-effect.md), Hongwei Wu 2026
 - SMD = **−0.12** (−0.47 to 0.23; compared with another active method; k = 10)<br>[Virtual simulations and mannequins or real persons show no significant difference in improving procedural skills, with a conclusive trial…](claims/vs-mannequin-rp-no-difference-procedural-skills.md), Jiang N 2024
 - SMD = **−0.13** (−0.82 to 0.57; compared with another active method; lower is better)<br>[Simulation-based training shows no significant benefit over non-simulation based training for time-skill in airway management](claims/sbt-no-time-skill-benefit-airway.md), Sun Yanxia 2017
 - SMD = **0.63** (0.21 to 1.04; compared with mixed controls; k = 21)<br>[HF simulation improves ALS skill performance at course conclusion versus LF simulation and traditional training (pooled SMD = 0.63) with high…](claims/hf-simulation-improves-als-skill-course-conclusion.md), Zeng Qin 2023
@@ -831,7 +828,7 @@ What published meta-analyses report for each teaching or learning approach, side
 
 **Skills or performance**
 
-- *g* = **0.91** (0.41 to 1.42; compared with no treatment or waiting list; k = 24; also read as language or literacy)<br>[Peer Feedback Improves Writing](claims/peer-feedback-improves-writing.md), Huisman 2019
+- *g* = **0.91** (0.41 to 1.42; compared with no treatment or waiting list; k = 24; also read as language or literacy)<br>[Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](claims/peer-feedback-improves-writing.md), Huisman 2019
 - *g* = **0.31** (no interval; compared with no treatment or waiting list; also read as learning outcomes combined)<br>[Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](claims/peer-assessment-improves-performance.md), Double 2020
 - *d* = **0.29** (no interval; compared with no treatment or waiting list; k = 58)<br>[The quality of feedback students give peers predicts gains in their own work, but no recorded study isolates a causal benefit of the assessor role](claims/peer-assessment-benefits-assessor.md), Li 2020
 - *g* = **0.28** (no interval; compared with another active method; also read as learning outcomes combined)<br>[Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment](claims/peer-assessment-improves-performance.md), Double 2020
@@ -2145,7 +2142,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - ES = **0.84** (no interval; compared with usual or lecture-based teaching; k = 16)<br>[The learning stations technique has a large positive effect on academic achievement compared to traditional teaching](claims/learning-stations-large-effect-achievement.md), Mevlut AYDOGMUS 2019
 - *g* = **0.68** (0.49 to 0.88; compared with usual or lecture-based teaching; k = 15)<br>[Case-based learning yields significantly higher psychology exam scores than lecture-based teaching, with a pooled Hedges' g of 0.68 under a random…](claims/cbl-psychology-exam-scores-pooled-effect.md), Wu Fanghui 2023
 - SMD = **0.58** (0.39 to 0.77; compared with usual or lecture-based teaching)<br>[CBL produces significantly higher exam scores than LBL in pharmacy education (SMD = 0.58)](claims/cbl-higher-exam-scores-than-lbl-pharmacy.md), Chen Min 2025
-- ES = **0.52** (no interval; compared with usual or lecture-based teaching; k = 103)<br>[Mastery Learning Improves Outcomes](claims/mastery-learning-improves-outcomes.md), Kulik 1990
+- ES = **0.52** (no interval; compared with usual or lecture-based teaching; k = 103)<br>[Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests](claims/mastery-learning-improves-outcomes.md), Kulik 1990
 - SMD = **0.48** (0.34 to 0.62; compared with usual or lecture-based teaching; k = 29)<br>[Emerging teaching methods (PBL, CBL, FC) significantly improve dental students' exam scores compared to lecture-based learning](claims/emerging-methods-improve-dental-exam-scores.md), Pang Xuefei 2024
 - *d* = **1.03** (no interval; compared with no treatment or waiting list; k = 29)<br>[Instruction tailored to students' learning styles shows a large pooled random-effects effect on academic achievement (d = 1.029) across 29 Turkish…](claims/learning-styles-instruction-large-pooled-achievement-effect.md), Kanadlı 2016
 - *g* = **0.36** (no interval; compared with no treatment or waiting list; also read as learning outcomes combined)<br>[Drawing improves STEM learning by a small-to-moderate amount over not drawing and over other active study strategies, in one meta-analysis](claims/drawing-improves-learning.md), Zhang 2021
@@ -2348,6 +2345,6 @@ What published meta-analyses report for each teaching or learning approach, side
 
 ## What is left out
 
-2492 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 394 they labelled differently. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
+2492 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 394 they labelled differently; 31 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
 
 *Generated by `scripts/build_pooled_estimates.py`; do not edit by hand.*

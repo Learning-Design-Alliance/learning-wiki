@@ -26,13 +26,21 @@ sources:
     n: 67
     kind: causal
     rigour: "?"
+  - id: smart-bruning-1973
+    resource: "https://eric.ed.gov/?id=ED102502"
+    title: "Smart & Bruning 1973"
+    q: 3
+    i: 2
+    n: 150 undergraduate women, 30 a group
+    kind: causal
+    rigour: 2
 id: relevancy-of-emphasis-directs-attention
 ---
 
 # Test scores follow whether relevant or irrelevant text is underlined, though in one of two experiments irrelevant underlining hurt only when students did it themselves
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r?` · `q3` · `i2`–`i3`
+> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q3` · `i2`–`i3`
 > **Currency** · newest study 1985 · not yet checked against its sources · not reviewed by a person
 
 Emphasis cues such as underlining do not simply boost learning overall — they shift attention toward whatever is emphasized, so test performance follows the *relevancy* of the marked material rather than the mere presence of marking.

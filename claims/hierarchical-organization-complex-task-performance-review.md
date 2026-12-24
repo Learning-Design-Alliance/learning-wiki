@@ -46,5 +46,5 @@ The review reports Eylon and Reif's 1984 study in which students learned content
 
 ## Related Claims
 - [Teaching physics content with knowledge presented hierarchically improved students' subsequent task performance compared with sequential presentation](hierarchical-presentation-improves-problem-performance.md) — possibly the same claim (merge candidate)
-- [A hierarchical internal knowledge organization facilitates performance on complex recall and problem-solving tasks more than a single-level organization of the same knowledge](hierarchical-organization-improves-complex-task-performance.md) — a broader claim this one bears on
+- [In one physics experiment, learners trained on a hierarchical organization of the content did better on complex recall and problem-solving tasks than learners trained on a single-level organization](hierarchical-organization-improves-complex-task-performance.md) — a broader claim this one bears on
 - [Hierarchical versus single-level organization does not significantly affect performance on local tasks relying only on individual detailed steps](no-organization-effect-on-local-tasks.md) — related

@@ -4,7 +4,7 @@ title: "A systematic review argues that concrete materials aid mathematics and s
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: manipulatives-require-connection-to-concept
 aliases: [hands-on-without-conceptual-integration-insufficient, fading-advantages-beyond-sum]
 evidence_strength:
@@ -37,6 +37,9 @@ Physical or visual manipulatives are argued to support learning when learners ar
 `q3 i?` A systematic review argues that concrete materials aid learning when explicitly and gradually connected to the abstract symbols they represent ("concreteness fading"), rather than left as unconnected concrete or unconnected abstract instruction. [→ Fyfe et al. 2014](#fyfe-et-al-2014)
 
 `q3 i?` The article argues that concreteness fading provides advantages that go beyond the sum of the benefits of concrete and abstract materials considered independently. [→ Fyfe 2014](#fyfe-et-al-2014)
+`q3 i1` Explaining how blocks match written symbols helped second-graders on some regrouping tasks, but for place value it helped only when symbols came first. [→ Osana et al. 2017](#osana-et-al-2017)
+`q3 i0` In upper secondary physics, moving from concrete to abstract materials worked no better than the reverse order. [→ Kokkonen et al. 2022](#kokkonen-et-al-2022)
+`q3 i0` In upper secondary physics, fading from concrete to abstract materials worked no better than showing them all at once. [→ Lichtenberger et al. 2024](#lichtenberger-et-al-2024)
 
 ## Evidence
 
@@ -59,6 +62,36 @@ Theoretical argument in the review's abstract, concluding that "concreteness fad
 
 > "concreteness fading provides advantages that go beyond the sum of the benefits of concrete and abstract materials"
 -->
+
+### Osana et al. 2017
+
+Osana, H., Adrien, E., & Duponsel, N. (2017). Effects of instructional guidance and sequencing of manipulatives and written symbols on second graders’ numeration knowledge. *Education Sciences, 7*(2), 52. [https://doi.org/10.3390/educsci7020052](https://doi.org/10.3390/educsci7020052)
+
+`q3 · randomised classroom experiment` · `i1 · small effect, partial η2 = 0.05 for guidance on one regrouping task` · `n=87 second-graders` · `causal · r2`
+
+87 Canadian second-graders were randomly assigned to learn addition with regrouping using base-ten blocks and written symbols. The order varied (blocks first, symbols first, or alternating), and so did whether the instructor pointed out how blocks and symbols match. Pointing out the match improved regrouping on one symbols task (partial η2 = 0.05) and on one of two tasks that judged other pupils' solutions, in every order. For place value, blocks first helped only when the match was not explained, and symbols first helped only when it was.
+
+> "place value knowledge increased from pre-test to post-test when the base-ten blocks were presented before the symbols, but only when no instructional guidance was offered."
+
+### Kokkonen et al. 2022
+
+Kokkonen, T., Lichtenberger, A., & Schalk, L. (2022). Concreteness fading in learning secondary school physics concepts. *Learning and Instruction, 77*, 101524. [https://doi.org/10.1016/j.learninstruc.2021.101524](https://doi.org/10.1016/j.learninstruc.2021.101524)
+
+`q3 · randomised classroom experiment` · `i0 · negligible effect, partial η2 = 0.001` · `n=70 upper secondary students` · `causal · r2`
+
+70 Finnish upper secondary students learned about electromagnetic induction from a hands-on experiment, field-line drawings and formulas with graphs. Half went from concrete to abstract and half in the reverse order. Scores on the immediate post-test were almost the same (16.56 against 16.70, p = 0.901, partial η2 = 0.001). An equivalence test ruled out a difference as large as d = 0.5. Both groups got the same linking text, so the study tests the order, not whether links are needed.
+
+> "thus indicates that the two approaches were equally effective."
+
+### Lichtenberger et al. 2024
+
+Lichtenberger, A., Kokkonen, T., & Schalk, L. (2024). Learning with multiple external representations in physics: Concreteness fading versus simultaneous presentation. *Journal of Research in Science Teaching, 61*(9), 2258–2290. [https://doi.org/10.1002/tea.21947](https://doi.org/10.1002/tea.21947)
+
+`q3 · randomised classroom experiment` · `i0 · negligible effect, partial η2 = 0.004` · `n=187 students` · `causal · r2`
+
+187 eleventh-grade students in Switzerland learned Faraday's law from a hands-on experiment, field lines, and formulas with graphs. One group met them one after another, from concrete to abstract. The other met all three together. Posttest scores did not differ reliably (9.08 against 8.56 out of 16, p = 0.243, partial η2 = 0.004). An equivalence test ruled out a difference of d = 0.50 or more.
+
+> "Thus, the performance of both conditions in the posttest was equivalent with respect to the SESOI of d = 0.5."
 
 ## Studies bearing on this claim
 
@@ -93,6 +126,8 @@ Theoretical argument in the review's abstract, concluding that "concreteness fad
 Design responses include structuring the activity around explicit learning goals, adding prompts for prediction and explanation, and following activity with consolidation — e.g., through [activation](activation-improves-learning.md) of relevant prior ideas before the task, or [assessment for learning](assessment-for-learning-improves-achievement.md) that surfaces misconceptions afterward. Case-based and [anchored instruction](../patterns/anchored-instruction.md) approaches similarly pair experience with explicit conceptual framing.
 
 Open questions: how much guidance is optimal (over-guidance may trigger its own expertise-reversal problems — see [expertise reversal effect](../theories/expertise-reversal-effect.md)), and whether the effect differs across domains (physical science manipulatives vs. simulated environments). The claim is a negative/boundary claim: it does not assert that hands-on activity fails in general, only that it fails *without* conceptual integration, so supporting evidence would come from comparisons of guided versus unguided versions of the same activity.
+
+The review argues for explicit links and gradual fading together, and the newer experiments test those parts separately. With second-graders, explaining how blocks match symbols helped on some regrouping tasks but interacted with order for place value. In two upper secondary physics studies by one team, fading was equivalent to the reverse order and to showing everything at once. None of the three compared materials that are linked to symbols with materials that are never linked, so that part of the claim remains untested here.
 
 ## Related Claims
 

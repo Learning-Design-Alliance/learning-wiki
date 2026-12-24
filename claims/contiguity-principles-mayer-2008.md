@@ -26,12 +26,39 @@ sources:
     i: 3
     kind: theoretical
     rigour: 3
+  - id: beege-et-al-2019
+    resource: "https://doi.org/10.3389/feduc.2019.00086"
+    title: "Beege, M., Wirzberger, M., Nebel, S., Schneider, S., Schmidt, N., & Rey, G. D. (2019). Spatial continuity effect vs. spatial contiguity failure. Revising the effects of spatial proximity between related and unrelated representations. *Frontiers in Education, 4*, 86. [https://doi.org/10.3389/feduc.2019.00086](https://doi.org/10.3389/feduc.2019.00086)"
+    author: "Beege, M., Wirzberger, M., Nebel, S., Schneider, S., Schmidt, N., & Rey, G. D."
+    q: 3
+    i: 1
+    n: 98 and 85 German university students
+    kind: causal
+    rigour: 2
+  - id: liu-et-al-2022
+    resource: "https://doi.org/10.1007/s11423-021-10076-7"
+    title: "Liu, T.-C., Lin, Y.-C., & Paas, F. (2022). A new application of the temporal contiguity effect in designing narrated slideshows. *Educational Technology Research and Development, 70*(1), 59–72. [https://doi.org/10.1007/s11423-021-10076-7](https://doi.org/10.1007/s11423-021-10076-7)"
+    author: "Liu, T.-C., Lin, Y.-C., & Paas, F."
+    q: 3
+    i: 2
+    n: 99 undergraduates in Taiwan, 96 analysed
+    kind: causal
+    rigour: 2
+  - id: khacharem-et-al-2020
+    resource: "https://doi.org/10.3389/fpsyg.2020.00413"
+    title: "Khacharem, A., Trabelsi, K., Engel, F. A., Sperlich, B., & Kalyuga, S. (2020). The effects of temporal contiguity and expertise on acquisition of tactical movements. *Frontiers in Psychology, 11*, 413. [https://doi.org/10.3389/fpsyg.2020.00413](https://doi.org/10.3389/fpsyg.2020.00413)"
+    author: "Khacharem, A., Trabelsi, K., Engel, F. A., Sperlich, B., & Kalyuga, S."
+    q: 3
+    i: "?"
+    n: "40 adults analysed: 20 basketball novices and 20 professional players"
+    kind: causal
+    rigour: 2
 ---
 
 # Contiguity principles: near placement and simultaneous presentation of corresponding words and pictures improve transfer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2` · `q3` · `i3` large
+> **Evidence** · 4 studies (5 entries) · 3 causal `r2`, 1 review `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -27,12 +27,39 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 2
+  - id: galvao-et-al-2014
+    resource: "https://doi.org/10.1155/2014/578382"
+    title: "Galvao, T. F., Silva, M. T., Neiva, C. S., Ribeiro, L. M., & Pereira, M. G. (2014). Problem-based learning in pharmaceutical education: A systematic review and meta-analysis. *The Scientific World Journal, 2014*, 1-7. [https://doi.org/10.1155/2014/578382](https://doi.org/10.1155/2014/578382)"
+    author: "Galvao, T. F., Silva, M. T., Neiva, C. S., Ribeiro, L. M., & Pereira, M. G."
+    q: 3
+    i: "?"
+    n: 5 studies
+    kind: quant-synthesis
+    rigour: 1
+  - id: zhou-et-al-2016
+    resource: "https://doi.org/10.1186/s12909-016-0546-z"
+    title: "Zhou, J., Zhou, S., Huang, C., Xu, R., Zhang, Z., Zeng, S., & Qian, G. (2016). Effectiveness of problem-based learning in Chinese pharmacy education: a meta-analysis. *BMC Medical Education, 16*, 23. [https://doi.org/10.1186/s12909-016-0546-z](https://doi.org/10.1186/s12909-016-0546-z)"
+    author: "Zhou, J., Zhou, S., Huang, C., Xu, R., Zhang, Z., Zeng, S., & Qian, G."
+    q: 3
+    i: 3
+    n: 1826 pharmacy students in 16 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: nation-rutter-2015
+    resource: "https://doi.org/10.1016/j.cptl.2015.08.019"
+    title: "Nation, L. M., & Rutter, P. (2015). A comparison of pharmacy student attainment, progression, and perceptions using team- and problem-based learning: Experiences from Wolverhampton School of Pharmacy, UK. *Currents in Pharmacy Teaching and Learning, 7*(6), 884-891. [https://doi.org/10.1016/j.cptl.2015.08.019](https://doi.org/10.1016/j.cptl.2015.08.019)"
+    author: "Nation, L. M., & Rutter, P."
+    q: 2
+    i: "?"
+    n: 75 third-year pharmacy students
+    kind: associational
+    rigour: 1
 ---
 
 # In the RCT, PBL students obtained significantly better final exam grades than LBL students, but the meta-analysis found no significant final-exam difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q3`
+> **Evidence** · 4 studies (5 entries) · 3 quant-synthesis `r1`–`r3`, 1 associational `r1` · `q2`–`q3` · `i3` large
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

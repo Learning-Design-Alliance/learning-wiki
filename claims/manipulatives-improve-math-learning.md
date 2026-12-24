@@ -4,7 +4,7 @@ title: Manipulatives Improve Math Learning
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: manipulatives-improve-math-learning
 aliases: [hands-on-learning-improves-achievement]
 evidence_strength:
@@ -35,6 +35,8 @@ Physical or visual objects that learners manipulate (counters, base-ten blocks, 
 `q4 i?` A meta-analysis of 55 studies (N=7,237, kindergarten through college) found statistically significant small-to-moderate effects favoring concrete manipulatives over abstract-symbols-only instruction, moderated by instructional and methodological study characteristics. [→ Carbonneau et al. 2013](#carbonneau-et-al-2013)
 
 `q4 i?` A meta-analysis of 55 studies (N=7,237) finds small-to-moderate effects favoring concrete-manipulative (hands-on) mathematics instruction over abstract-symbol-only instruction, strongest for retention. [→ Carbonneau et al. 2013](#carbonneau-et-al-2013)
+`q3 i1` Across 14 studies from prekindergarten to grade 12, teaching with manipulatives gave a small average gain in mathematics achievement over usual teaching. [→ Holmes 2013](#holmes-2013)
+`q2 i?` One seventh-grade class using concrete materials scored higher on a circles test than one class taught traditionally. [→ Kontas 2016](#kontas-2016)
 
 ## Evidence
 
@@ -55,6 +57,26 @@ Carbonneau, K. J., Marley, S. C., & Selig, J. P. (2013). A meta-analysis of the 
 
 A systematic search identified 55 studies comparing mathematics instruction using concrete manipulatives against instruction using only abstract math symbols, across students from kindergarten to college level. Statistically significant effects in Cohen's *d* favored manipulatives overall, and separate outcome-specific analyses found moderate-to-large effects on retention (k=53, N=7,140) and small effects on problem solving (k=9, N=477), transfer (k=13, N=3,453), and justification (k=2, N=109). The authors also report that the benefit was moderated by both instructional and methodological characteristics of the studies, so the effect is not uniform across implementations.
 -->
+
+### Holmes 2013
+
+Holmes, A. B. (2013). Effects of manipulative use on PK-12 mathematics achievement: A meta-analysis. Paper presented at the Society for Research on Educational Effectiveness Spring 2013 Conference. ERIC ED563072. [https://eric.ed.gov/?id=ED563072](https://eric.ed.gov/?id=ED563072)
+
+`q3 · meta-analysis (conference report)` · `i1 · small effect, standardised mean difference 0.22` · `n=1126 students in 14 studies` · `quant-synthesis · r2`
+
+This meta-analysis pooled 14 studies (1126 students, prekindergarten to grade 12) that compared mathematics teaching with manipulatives, physical or virtual, to usual teaching without them. Students with manipulatives scored slightly higher on mathematics achievement (standardised mean difference 0.22, 95% interval 0.05 to 0.39). Five of the 14 studies had results below zero. The author notes some sign that randomised studies showed smaller effects. Both syntheses appeared in 2013, and this one covers studies from 1989 to 2012, so shared primary studies are likely. Carbonneau et al.'s list of studies was not read, so the overlap was not counted.
+
+> "students who used manipulatives during mathematics instruction had statistically significant higher mathematics achievement than students who did not use manipulatives during mathematics instruction"
+
+### Kontas 2016
+
+Kontas, H. (2016). The effect of manipulatives on mathematics achievement and attitudes of secondary school students. *Journal of Education and Learning, 5*(3), 10. [https://doi.org/10.5539/jel.v5n3p10](https://doi.org/10.5539/jel.v5n3p10)
+
+`q2 · quasi-experiment, two intact classes` · `i? · no effect size reported` · `n=48 seventh-graders` · `causal · r2`
+
+Two seventh-grade classes in Turkey, 48 students in all, studied circles for four weeks. One class used concrete materials and the other had traditional lessons. Pretest scores did not differ reliably. On the end test the manipulatives class averaged 77.00 and the traditional class 53.75 (p<.001). With one class in each condition, the gap could also reflect the class.
+
+> "This finding indicates that manipulatives are effective in increasing the achievement scores of the experiment group significantly."
 
 ## Studies bearing on this claim
 
@@ -97,6 +119,8 @@ The one meta-analysis recorded above (Carbonneau et al., 2013) supports a small-
 **Design implications.** Where hands-on formats are used, pair manipulation with prediction prompts, structured discussion, and reflection so that the physical experience is explicitly connected to the target concept. Scaffold procedures and materials to limit extraneous load, and fade that scaffolding as learners gain expertise — the same fading logic applied in [worked example](../elements/demonstration.md) sequences.
 
 **Open questions.** Whether the advantage stems from the physical manipulation itself or from the accompanying discussion, prediction, and reflection remains unresolved. Studies isolating enactment from guided sense-making are needed before the claim can be stated with confidence.
+
+Two separate meta-analyses agree on the direction. Carbonneau et al. compared concrete manipulatives with teaching by symbols alone, while Holmes compared physical or virtual manipulatives with usual teaching and found a small average gain of 0.22. They probably share some studies, so they are not fully separate confirmation. Individual classroom studies vary: a Turkish class gained a lot, and a United States Algebra I class using algebra blocks scored below its comparison class in a study that Holmes includes.
 
 ## Related Claims
 

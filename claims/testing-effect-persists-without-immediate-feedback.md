@@ -19,12 +19,30 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: greving-richter-2018
+    resource: "https://doi.org/10.3389/fpsyg.2018.02412"
+    title: "Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)"
+    author: "Greving, S., & Richter, T."
+    q: 3
+    i: "?"
+    n: 92 students in the short-answer analysis, 91 in the multiple-choice analysis
+    kind: causal
+    rigour: 2
+  - id: olde-bekkink-et-al-2011
+    resource: "https://doi.org/10.1007/s10459-011-9291-6"
+    title: "Olde Bekkink, M., Donders, R., van Muijen, G. N. P., & Ruiter, D. J. (2011). Challenging medical students with an interim assessment: a positive effect on formal examination score in a randomized controlled study. *Advances in Health Sciences Education, 17*(1), 27–37. [https://doi.org/10.1007/s10459-011-9291-6](https://doi.org/10.1007/s10459-011-9291-6)"
+    author: "Olde Bekkink, M., Donders, R., van Muijen, G. N. P., & Ruiter, D. J."
+    q: 3
+    i: 1
+    n: 404 medical and biomedical students
+    kind: causal
+    rigour: 2
 ---
 
 # Spaced recall quizzing improves long-term retention even when immediate feedback is not provided
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 > **Design limits** · Lindquist 2024: groups were assigned but students were analysed as independent (read from the study by two models, 2026-10-25)
 

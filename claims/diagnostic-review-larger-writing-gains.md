@@ -17,12 +17,39 @@ sources:
     i: 3
     kind: causal
     rigour: 2
+  - id: khojasteh-et-al-2025
+    resource: "https://doi.org/10.29140/tltl.v7n3.102626"
+    title: "Khojasteh, L., Soori, A., & Javed, F. (2025). Comparing teacher E-feedback, AI feedback, and hybrid feedback in enhancing EFL writing skills. *Technology in Language Teaching & Learning, 7*(3), 102626. [https://doi.org/10.29140/tltl.v7n3.102626](https://doi.org/10.29140/tltl.v7n3.102626)"
+    author: "Khojasteh, L., Soori, A., & Javed, F."
+    q: 2
+    i: "?"
+    n: 88 adult learners of English in three classes
+    kind: causal
+    rigour: 2
+  - id: han-wang-2026
+    resource: "https://doi.org/10.3390/bs16101837"
+    title: "Han, F., & Wang, Z. (2026). Revising with humans and AI: Effects of teacher-, GenAI-, and blended-feedback on EFL writing outcomes. *Behavioral Sciences, 16*(10), 1837. [https://doi.org/10.3390/bs16101837](https://doi.org/10.3390/bs16101837)"
+    author: "Han, F., & Wang, Z."
+    q: 2
+    i: 3
+    n: 109 first-year university students in three classes
+    kind: causal
+    rigour: 2
+  - id: monteros-campues-contreras-falcones-2026
+    resource: "https://doi.org/10.3389/feduc.2026.1978336"
+    title: "Monteros Campues, R., & Contreras-Falcones, A. (2026). When hybrid (ChatGPT and teacher) feedback does not outperform teacher-only feedback: Evidence from A2 EFL writing in Ecuador. *Frontiers in Education, 11*, 1978336. [https://doi.org/10.3389/feduc.2026.1978336](https://doi.org/10.3389/feduc.2026.1978336)"
+    author: "Monteros Campues, R., & Contreras-Falcones, A."
+    q: 2
+    i: 1
+    n: 41 elementary-level (A2) learners of English in two classes
+    kind: causal
+    rigour: 1
 ---
 
 # The Diagnostic Review class gained more writing points across three cycles than the Control class (Hedges' g = 1.12)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2` · `i3` large
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q2` · `i1`–`i3`
 > **Currency** · newest study 2026 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

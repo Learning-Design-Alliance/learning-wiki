@@ -145,8 +145,7 @@ Each question links a general claim that gathers the studies behind it and the n
 
 - [Segmenting multimedia instruction into learner-paced segments improves retention and transfer performance with small-to-medium effects](../claims/segmenting-improves-multimedia-learning.md) [+M]: the same Rey et al. (2019) finding as the claim cited above; a fold candidate.
 - [Cognitive Load Management](../claims/cognitive-load-management.md) [+M]: carries the Rey et al. meta-analysis beside a worked-examples meta-analysis.
-- [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]: the expertise reversal argument for multimedia supports in general, with no segmenting study.
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse](../claims/expertise-reversal-effect-compound.md) [~M]: the general prediction Rey et al.'s retention moderator runs against.
+- [Multimedia principles benefit novices](../claims/expertise-reversal-effect.md) [~M]: the expertise reversal argument for multimedia supports in general, with no segmenting study.; the general prediction Rey et al.'s retention moderator runs against.
 - [Animations appear to pacify learners](../claims/animations-pacify-learners-navigation-imbalance.md) [~M]: navigation counts by format in one small study.
 - [Students pause the video after a few sequences to consult a segment menu](../claims/students-pause-video-to-view-segment-menu.md) [~W]: a classroom design report; learners judged workload by the number of segments.
 - [Guo et al.: short videos, talking heads and Khan-style drawing were more engaging](../claims/guo-video-style-engagement-findings.md) [+W]: engagement, as reported in a review, not learning.

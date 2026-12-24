@@ -50,7 +50,7 @@ The review recommends treating CPR education as an ongoing, reinforcement-based 
 - [Reflective and cognitively oriented CPR approaches show potential for enhancing long-term skill retention, particularly at follow-up](../claims/reflective-practice-enhances-cpr-retention.md) [+W]
 - [Spaced CPR training is associated with improved skill retention compared with single-session massed instruction](../claims/spaced-cpr-training-improves-retention.md) [+W]
 - [Spaced Practice Improves Retention](../claims/spaced-practice-improves-retention.md) [+M]
-- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-outperforms-restudy.md) [+W]
+- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-improves-retention.md) [+W]
 - [Relearning-to-criterion designs confound distribution of practice with amount of second-session practice](../claims/relearning-confound-distributed-practice-designs.md) [~W]
 
 ## Related Strategies

@@ -38,7 +38,7 @@ The article identifies working memory depletion after cognitive effort and recov
 
 ## Claims
 
-- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-outperforms-restudy.md) [+M]
+- [Spacing out retrieval practice produces better long-term retention than massing it](../claims/spaced-retrieval-improves-retention.md) [+M]
 
 ## Related Strategies
 

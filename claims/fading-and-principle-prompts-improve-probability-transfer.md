@@ -19,18 +19,36 @@ sources:
     n: 78 (Experiment 1)
     kind: causal
     rigour: "?"
+  - id: große-2015
+    resource: "https://doi.org/10.30935/scimath/9444"
+    title: "Große, C. S. (2015). Fostering modeling competencies: Benefits of worked examples, problems to be solved, and fading procedures. *European Journal of Science and Mathematics Education, 3*(4), 364–375. [https://doi.org/10.30935/scimath/9444](https://doi.org/10.30935/scimath/9444)"
+    author: Große, C. S.
+    q: 3
+    i: "?"
+    n: 143 eighth-graders
+    kind: causal
+    rigour: 2
+  - id: miller-cotto-medrano-2026
+    resource: "https://doi.org/10.1111/bjep.12781"
+    title: "Miller-Cotto, D., & Medrano, J. (2026). Does working memory moderate the effect of fading on math performance? *British Journal of Educational Psychology, 96*(1), 108–126. [https://doi.org/10.1111/bjep.12781](https://doi.org/10.1111/bjep.12781)"
+    author: "Miller-Cotto, D., & Medrano, J."
+    q: 3
+    i: "?"
+    n: 114 sixth-graders
+    kind: causal
+    rigour: 2
 ---
 
 # Backward fading and principle prompts supported transfer in probability learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=78 (Experiment 1)
+> **Evidence** · 3 studies · 3 causal `r2` · `q3`
 > **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q3 i?` In Experiment 1, backward fading versus example–problem pairs and principle-identification prompts versus no prompts each improved near- and far-transfer performance; no interaction was detected. This does not establish a special combined synergy.
-`q3 i?` In eighth-grade modelling problems, backward fading did not beat example-problem pairs, which were better for translating situations into mathematics. [→ Große 2015](#große-2015)
+`q3 i?` In eighth-grade modelling problems, backward fading did not beat example-problem pairs, which were better for translating situations into mathematics. [→ Große 2015](#groe-2015)
 `q3 i?` In sixth-grade geometry homework, backward fading did not reliably differ from worked examples, its lead over problem solving was uncertain, and prompts added nothing detectable. [→ Miller-Cotto & Medrano 2026](#miller-cotto-medrano-2026)
 
 ## Evidence

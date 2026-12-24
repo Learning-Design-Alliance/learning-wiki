@@ -19,12 +19,39 @@ sources:
     n: 103 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: slavin-1987
+    resource: "https://doi.org/10.3102/00346543057002175"
+    title: "Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)"
+    author: Slavin, R. E.
+    q: 3
+    i: "?"
+    n: 16 studies emphasised
+    kind: quant-synthesis
+    rigour: 2
+  - id: contreras-1975
+    resource: "https://eric.ed.gov/?id=ED111739"
+    title: "Contreras, G. (1975). Mastery learning: The relation of different criterion levels and aptitude to achievement, retention, and attitude in a seventh grade geography unit (Doctoral dissertation, University of Georgia). ERIC ED111739. [https://eric.ed.gov/?id=ED111739](https://eric.ed.gov/?id=ED111739)"
+    author: Contreras, G.
+    q: 3
+    i: "?"
+    n: 24 seventh-grade classes
+    kind: causal
+    rigour: 2
+  - id: surber-et-al-1976
+    resource: "https://eric.ed.gov/?id=ED137149"
+    title: "Surber, C. F., Morris, E. K., & Bijou, S. W. (1976). Self-pacing versus pacing requirements: Criterion measures, student evaluations, and retention. Paper presented at the annual meeting of the American Psychological Association, Washington, DC. ERIC ED137149. [https://eric.ed.gov/?id=ED137149](https://eric.ed.gov/?id=ED137149)"
+    author: "Surber, C. F., Morris, E. K., & Bijou, S. W."
+    q: 3
+    i: "?"
+    n: 148 undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # Mastery learning effects are larger with a higher mastery standard, group-based pacing, local tests, and less feedback for the comparison group
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=103 studies
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4`
 > **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 
 Which features of a mastery learning program, and of the evaluation, go with larger achievement effects.

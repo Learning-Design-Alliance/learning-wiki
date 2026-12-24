@@ -19,12 +19,39 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: "?"
+  - id: kim-et-al-2016
+    resource: "https://doi.org/10.1186/s12909-016-0672-7"
+    title: "Kim, J., Park, J.-H., & Shin, S. (2016). Effectiveness of simulation-based nursing education depending on fidelity: A meta-analysis. *BMC Medical Education, 16*(1), 152. [https://doi.org/10.1186/s12909-016-0672-7](https://doi.org/10.1186/s12909-016-0672-7)"
+    author: "Kim, J., Park, J.-H., & Shin, S."
+    q: 3
+    i: "?"
+    n: 40 controlled studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: cho-kim-2024
+    resource: "https://doi.org/10.3389/fpsyt.2024.1351123"
+    title: "Cho, M.-K., & Kim, M. Y. (2024). The effect of virtual reality simulation on nursing students' communication skills: A systematic review and meta-analysis. *Frontiers in Psychiatry, 15*, 1351123. [https://doi.org/10.3389/fpsyt.2024.1351123](https://doi.org/10.3389/fpsyt.2024.1351123)"
+    author: "Cho, M.-K., & Kim, M. Y."
+    q: 3
+    i: 2
+    n: 10 studies of nursing students
+    kind: quant-synthesis
+    rigour: 2
+  - id: li-liang-2024
+    resource: "https://doi.org/10.1371/journal.pone.0316269"
+    title: "Li, J., & Liang, W. (2024). Effectiveness of virtual laboratory in engineering education: A meta-analysis. *PLOS ONE, 19*(12), e0316269. [https://doi.org/10.1371/journal.pone.0316269](https://doi.org/10.1371/journal.pone.0316269)"
+    author: "Li, J., & Liang, W."
+    q: 3
+    i: 2
+    n: 46 comparisons from 22 publications
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Simulation effects vary by complex skill: highest for technical performance, lowest for communication skills
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i2` medium
+> **Evidence** · 4 studies · 4 quant-synthesis `r2`–`r3` · `q3` · `i2` medium
 > **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -18,12 +18,39 @@ sources:
     n: 108 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: slavin-1987
+    resource: "https://doi.org/10.3102/00346543057002175"
+    title: "Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)"
+    author: Slavin, R. E.
+    q: 3
+    i: 0
+    n: 16 studies emphasised, 7 with standardized tests
+    kind: quant-synthesis
+    rigour: 2
+  - id: fleming-et-al-2018
+    resource: "https://doi.org/10.24059/olj.v22i3.1317"
+    title: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)"
+    author: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M."
+    q: 4
+    i: "?"
+    n: 914 undergraduates
+    kind: causal
+    rigour: 3
+  - id: masi-et-al-2015
+    resource: "https://doi.org/10.18260/p.23719"
+    title: "Masi, B., Watson, D., Bodek, A., Khaitan, D. A., & Garcell, E. (2015). Comparison of mastery learning and traditional lecture-exam models in a large enrollment physics course. *2015 ASEE Annual Conference and Exposition Proceedings*, 26.380.1-26.380.23. [https://doi.org/10.18260/p.23719](https://doi.org/10.18260/p.23719)"
+    author: "Masi, B., Watson, D., Bodek, A., Khaitan, D. A., & Garcell, E."
+    q: 2
+    i: 1
+    n: 311 undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # Mastery learning improves achievement on average, with larger effects on tests made for the course than on standardized tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=108 studies
+> **Evidence** · 4 studies · 2 causal `r2`–`r3`, 2 quant-synthesis `r2` · `q2`–`q4` · `i0`–`i2`
 > **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 
 When learners must demonstrate mastery of each unit before advancing, achievement improves relative to time-fixed, group-paced instruction. The mechanism is holding learning constant and varying time, rather than holding time constant and varying learning.

@@ -19,12 +19,39 @@ sources:
     n: 13 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: fuchs-et-al-1985
+    resource: "https://eric.ed.gov/?id=ED259307"
+    title: "Fuchs, L. S., Tindal, G., & Fuchs, D. (1985). A comparison of mastery learning procedures among high and low ability students. ERIC ED259307. [https://eric.ed.gov/?id=ED259307](https://eric.ed.gov/?id=ED259307)"
+    author: "Fuchs, L. S., Tindal, G., & Fuchs, D."
+    q: 3
+    i: "?"
+    n: 88 first graders
+    kind: causal
+    rigour: 2
+  - id: jones-1974
+    resource: "https://eric.ed.gov/?id=ED099280"
+    title: "Jones, F. G. (1974). Mastery learning and geography; Effects upon achievement, retention, and time-to-completion. Paper presented at the National Council for the Social Studies Conference, Chicago. ERIC ED099280. [https://eric.ed.gov/?id=ED099280](https://eric.ed.gov/?id=ED099280)"
+    author: Jones, F. G.
+    q: 3
+    i: "?"
+    n: 20 seventh-grade classes
+    kind: causal
+    rigour: 2
+  - id: fleming-et-al-2018
+    resource: "https://doi.org/10.24059/olj.v22i3.1317"
+    title: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)"
+    author: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M."
+    q: 4
+    i: "?"
+    n: 914 undergraduates
+    kind: causal
+    rigour: 3
 ---
 
 # Lower-aptitude students gained more than higher-aptitude students from mastery learning on average in one meta-analysis, but not significantly, and score spread was usually narrower in mastery classes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=13 studies
+> **Evidence** · 4 studies · 3 causal `r2`–`r3`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2` medium
 > **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 
 Who gains most from mastery learning programs: effects by prior aptitude, and on the spread of final examination scores.

@@ -18,12 +18,39 @@ sources:
     n: 95 (Experiment 1); n=102 (Experiment 2 classroom replication)
     kind: causal
     rigour: 2
+  - id: gonzález-cabañes-et-al-2020
+    resource: "https://doi.org/10.3390/su12187306"
+    title: "González-Cabañes, E., García, T., Rodríguez, C., Cuesta, M., & Núñez, J. C. (2020). Learning and Emotional Outcomes after the Application of Invention Activities in a Sample of University Students. *Sustainability, 12*(18), 7306. [https://doi.org/10.3390/su12187306](https://doi.org/10.3390/su12187306)"
+    author: "González-Cabañes, E., García, T., Rodríguez, C., Cuesta, M., & Núñez, J. C."
+    q: 3
+    i: 3
+    n: 43 first-year university students
+    kind: causal
+    rigour: 1
+  - id: glogger-frey-et-al-2022
+    resource: "https://doi.org/10.1007/s11251-022-09577-6"
+    title: "Glogger-Frey, I., Treier, A.-K., & Renkl, A. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. *Instructional Science, 50*(3), 451-473. [https://doi.org/10.1007/s11251-022-09577-6](https://doi.org/10.1007/s11251-022-09577-6)"
+    author: "Glogger-Frey, I., Treier, A.-K., & Renkl, A."
+    q: 3
+    i: 3
+    n: 45 pre-service teachers
+    kind: causal
+    rigour: 2
+  - id: saba-et-al-2025
+    resource: "https://doi.org/10.1007/s11251-025-09726-7"
+    title: "Saba, J., Kapur, M., & Roll, I. (2025). Learning about multivariable causality with interactive simulations: exploration before instruction may hurt immediate gains but benefits transfer. *Instructional Science, 53*(6), 1603-1632. [https://doi.org/10.1007/s11251-025-09726-7](https://doi.org/10.1007/s11251-025-09726-7)"
+    author: "Saba, J., Kapur, M., & Roll, I."
+    q: 3
+    i: 1
+    n: 71 undergraduates analysed of 87
+    kind: causal
+    rigour: 2
 ---
 
 # Invention Tasks Prepare Future Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · n=95 (Experiment 1); n=102 (Experiment 2 classroom replication)
+> **Evidence** · 4 studies · 4 causal `r1`–`r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2004 · not yet checked against its sources · not reviewed by a person
 
 Asking learners to invent solutions to problems before receiving canonical instruction prepares them to learn better from that subsequent instruction, even when their invented solutions are incorrect.
@@ -31,7 +58,7 @@ Asking learners to invent solutions to problems before receiving canonical instr
 ## Subclaims
 
 `q3 i?` Ninth-graders who attempted to invent their own statistical procedure before receiving a worked-example resource later transferred far better on a novel problem than students who had received direct "tell-and-practice" instruction, but only when a learning resource was present at test — the invention condition showed no advantage over direct instruction when no resource was given, revealing a benefit specific to future learning rather than immediate performance. [→ Schwartz & Martin 2004](#schwartz-martin-2004)
-`q3 i3` University students who invented variability measures before instruction gained more conceptual knowledge than those who began with a worked example, but not more transfer. [→ González-Cabañes et al. 2020](#gonzález-cabañes-et-al-2020)
+`q3 i3` University students who invented variability measures before instruction gained more conceptual knowledge than those who began with a worked example, but not more transfer. [→ González-Cabañes et al. 2020](#gonzalez-cabanes-et-al-2020)
 `q3 i3` Pre-service teachers who studied a worked example with contrasting cases before instruction transferred more than those who invented the criteria themselves, d = 1.24. [→ Glogger-Frey et al. 2022](#glogger-frey-et-al-2022)
 `q3 i1` Undergraduates who explored a simulation before instruction did no better on a same-topic task but transferred better to a new simulation. [→ Saba et al. 2025](#saba-et-al-2025)
 

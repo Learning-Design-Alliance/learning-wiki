@@ -18,12 +18,39 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 3
+  - id: smits-et-al-2003
+    resource: "https://doi.org/10.5271/sjweh.732"
+    title: "Smits, P. B., de Buisonjé, C. D., Verbeek, J. H., van Dijk, F. J., Metz, J. C., & ten Cate, O. J. (2003). Problem-based learning versus lecture-based learning in postgraduate medical education. *Scandinavian Journal of Work, Environment & Health, 29*(4), 280-287. [https://doi.org/10.5271/sjweh.732](https://doi.org/10.5271/sjweh.732)"
+    author: "Smits, P. B., de Buisonjé, C. D., Verbeek, J. H., van Dijk, F. J., Metz, J. C., & ten Cate, O. J."
+    q: 3
+    i: "?"
+    n: 118 physicians in training
+    kind: causal
+    rigour: 2
+  - id: zahid-et-al-2016
+    resource: "https://doi.org/10.5116/ijme.5749.80f5"
+    title: "Zahid, M. A., Varghese, R., Mohammed, A. M., & Ayed, A. K. (2016). Comparison of the problem based learning-driven with the traditional didactic-lecture-based curricula. *International Journal of Medical Education, 7*, 181-187. [https://doi.org/10.5116/ijme.5749.80f5](https://doi.org/10.5116/ijme.5749.80f5)"
+    author: "Zahid, M. A., Varghese, R., Mohammed, A. M., & Ayed, A. K."
+    q: 2
+    i: "?"
+    n: 69 (PBL) and 91 (lecture-based) medical students
+    kind: causal
+    rigour: 1
+  - id: sayyah-et-al-2017
+    resource: "https://doi.org/10.2147/amep.s143694"
+    title: "Sayyah, M., Shirbandi, K., Saki-Malehi, A., & Rahim, F. (2017). Use of a problem-based learning teaching model for undergraduate medical and nursing education: a systematic review and meta-analysis. *Advances in Medical Education and Practice, 8*, 691-700. [https://doi.org/10.2147/amep.s143694](https://doi.org/10.2147/amep.s143694)"
+    author: "Sayyah, M., Shirbandi, K., Saki-Malehi, A., & Rahim, F."
+    q: 3
+    i: 3
+    n: 21 comparisons in Iranian health-professions courses
+    kind: quant-synthesis
+    rigour: 3
 ---
 
 # Problem-based learning tends to help students apply and explain knowledge more than lectures do, while its effect on basic knowledge ranges from none or negative to positive across studies
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q3`
+> **Evidence** · 4 studies · 2 causal `r1`–`r2`, 1 quant-synthesis `r3`, 1 theoretical `r3` · `q2`–`q3` · `i3` large
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

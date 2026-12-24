@@ -18,12 +18,21 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: opfermann-et-al-2006
+    resource: "https://doi.org/10.65106/apubs.2006.2948"
+    title: "Opfermann, M., Gerjets, P., & Scheiter, K. (2006). How does hypermedia support learning? The role of different representational formats and varying levels of learner control for the applicability of multimedia design principles. *ASCILITE Publications*, 615-622. [https://doi.org/10.65106/apubs.2006.2948](https://doi.org/10.65106/apubs.2006.2948)"
+    author: "Opfermann, M., Gerjets, P., & Scheiter, K."
+    q: 2
+    i: "?"
+    n: 196 high-school pupils in seven groups; 16 to 25 per compared group
+    kind: causal
+    rigour: 1
 ---
 
 # Dual-mode (auditory plus visual) presentation of worked examples enhances subsequent problem-solving efficiency, except under high visual-search conditions without attention cues
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q2`
+> **Evidence** · 2 studies · 1 causal `r1`, 1 review `r3` · `q2` · n=196 high-school pupils in seven groups; 16 to 25 per compared group
 > **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

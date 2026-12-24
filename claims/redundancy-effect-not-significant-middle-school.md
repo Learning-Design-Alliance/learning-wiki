@@ -27,12 +27,30 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: knoopvan-campen-et-al-2018
+    resource: "https://doi.org/10.1002/dys.1585"
+    title: "Knoop‐van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy effects in multimedia learning in children with dyslexia. *Dyslexia, 24*(2), 140-155. [https://doi.org/10.1002/dys.1585](https://doi.org/10.1002/dys.1585)"
+    author: "Knoop‐van Campen, C. A. N., Segers, E., & Verhoeven, L."
+    q: 3
+    i: 1
+    n: 64 children aged about 11 (26 with dyslexia)
+    kind: causal
+    rigour: 2
+  - id: gambari-et-al-2014
+    resource: "https://doi.org/10.46504/09201407ga"
+    title: "Gambari, A. I., Yaki, A. A., Gana, E. S., & Ughovwa, Q. E. (2014). Improving secondary school students' achievement and retention in biology through video-based multimedia instruction. *InSight: A Journal of Scholarly Teaching, 9*, 78-91. [https://doi.org/10.46504/09201407ga](https://doi.org/10.46504/09201407ga)"
+    author: "Gambari, A. I., Yaki, A. A., Gana, E. S., & Ughovwa, Q. E."
+    q: 2
+    i: "?"
+    n: 120 secondary students in four groups of 30
+    kind: causal
+    rigour: 1
 ---
 
 # In one middle-school quasi-experiment, adding written text to spoken narration makes no significant difference to achievement with either abstract or concrete animation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 3 studies (4 entries) · 3 causal `r1`–`r2` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 

@@ -5,8 +5,8 @@ description: "Classes using open AI collaboration had the highest supported writ
 id: genai-supported-performance-independent-divergence
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-11
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
 sources:
@@ -27,6 +27,9 @@ sources:
 ## Subclaims
 `q2 i?` During supported assignments, observed writing means were highest in the open collaboration condition and increased across assignments in all conditions. [→ Chen X 2026](#chen-x-2026)
 `q2 i?` At the Week 8 independent no-AI assessment, the bounded-support condition had the highest observed means on all four outcomes. [→ Chen X 2026](#chen-x-2026)
+`q3 i1` Letting AI draft did not harm later unaided report writing when students had to evaluate and revise the draft; it beat an arrangement in which AI only commented on the student's own draft. [→ Fan & Chang 2026](#fan-chang-2026)
+`q3 i?` In novice programming, unrestricted and scaffolded AI gave similar supported products, but far fewer unrestricted users could repair their code once AI was removed. [→ Sankaranarayanan 2026](#sankaranarayanan-2026)
+`q3 i?` In high school mathematics, a hint-only AI tutor gave higher supported scores than an open chat, and on the unaided exam it avoided the open chat's loss without beating no AI. [→ Bastani et al. 2025](#bastani-et-al-2025)
 
 ## Evidence
 
@@ -52,7 +55,39 @@ Supervised Week 8 independent no-AI near-transfer essay scored blind by two rate
 > "The bounded condition had the highest observed Week 8 means (Table10)."
 -->
 
+### Fan & Chang 2026
+
+Fan, M., & Chang, P. (2026). Telling Students to Evaluate Does Not Make It Happen: Task Stage, Offloading Tendency, and Error Detection in AI-Assisted Student Writing. *Behavioral Sciences, 16*(9), 1671. [https://doi.org/10.3390/bs16091671](https://doi.org/10.3390/bs16091671)
+
+`q3 · randomised experiment` · `i1 · small effect, d = 0.35 for AI drafting over AI evaluating` · `n=639 undergraduates analysed at the main site (744 randomised)` · `causal · r2`
+
+Undergraduates were randomised to one of four ways of sharing report writing with AI over four weekly rounds, then wrote a new report without AI in Week 6. Students who evaluated and revised an AI draft (mean 16.01 of 24) and students who judged AI edits to their own draft (15.92) wrote better unaided reports than students whose own draft was only evaluated by AI (14.59) and students with no AI (14.60). The first group's advantage over the AI-evaluates group was d = 0.35 (95% CI 0.13 to 0.57). The test came straight after the last round, and the arms divided the work by stage, so they are not the same as open and bounded use.
+
+> "Having AI draft outperformed having AI evaluate, d = 0.35, 95% CI [0.13, 0.57], Holm-adjusted p = 0.004; likewise, having AI revise outperformed having AI evaluate, d = 0.36 [0.14, 0.58], p = 0.004"
+
+### Sankaranarayanan 2026
+
+Sankaranarayanan, S. (2026). Mitigating "Epistemic Debt" in Generative AI-Scaffolded Novice Programming using Metacognitive Scripts. arXiv. [https://doi.org/10.48550/arxiv.2602.20206](https://doi.org/10.48550/arxiv.2602.20206)
+
+`q3 · randomised experiment (preprint)` · `i? · no effect size reported` · `n=78 novice programmers recruited online` · `causal · r2`
+
+Novice programmers were randomised to build an app by hand, with unrestricted AI, or with AI that let code in only after they had explained it. The two AI groups did not differ in the quality of the supported product (92.4% and 89.1%, p = .64). When AI was then removed, 23.1% of the unrestricted group repaired a fault planted in their own app within 30 minutes, against 61.5% of the scaffolded group and 69.2% of the manual group. The task was coding, not writing, and the test followed at once.
+
+> "yet unrestricted AI users suffered a 77% failure rate in a subsequent 30- minute AI-black out maintenance task, compared to only 39% in the scaffolded group."
+
+### Bastani et al. 2025
+
+Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., & Mariman, R. (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. *Proceedings of the National Academy of Sciences, 122*(26), e2422633122. [https://doi.org/10.1073/pnas.2422633122](https://doi.org/10.1073/pnas.2422633122)
+
+`q3 · preregistered class-randomised trial` · `i? · no effect size reported` · `n=nearly 1,000 high school students in about fifty classes` · `causal · r3`
+
+Classes in a Turkish high school were randomised to practise mathematics with a standard GPT-4 chat, with a GPT-4 tutor limited to teacher-designed hints, or with books and notes only, and then sat an exam without help. The limited tutor, not the open chat, gave the highest supported scores: 0.361 above control on a 0 to 1 scale, against 0.137 for the open chat. On the unaided exam the open chat group scored 0.054 below control, while the limited tutor group did not differ from control (-0.004). So the unaided ranking fits the claim, the supported ranking does not, and limited AI was no better than no AI.
+
+> "These results imply that GPT Base and GPT Tutor would increase performance on the assisted practice sessions by 48% and 127%, respectively, on average relative to the control arm."
+
 ## Discussion
+
+The independent trials agree with only part of this pattern. In programming and in mathematics, unrestricted AI left learners weaker without AI than structured AI did, but unrestricted use did not give better supported work. In the writing trial, students who evaluated and revised AI drafts later wrote better unaided than students who only received AI comments, so what the student has to do with the AI text may matter more than how much text the AI supplies. All three tested unaided performance immediately or in the same session.
 
 ## Related Claims
 
@@ -69,3 +104,5 @@ Supervised Week 8 independent no-AI near-transfer essay scored blind by two rate
 - [Within the bounded condition, stronger coded reflective engagement predicted higher Week 8 independent higher-order thinking](reflective-engagement-predicts-independent-outcomes.md) — related
 - [Six of the 10 writing treatments tested in four or more independent comparisons improved students' writing performance](six-of-ten-writing-treatments-effective-grades-6-12.md) — a broader claim this one bears on
 - [Writing performance improved with a large effect across all feedback conditions in a digital writing tool](digital-writing-practice-improves-efl-writing-performance.md) — related
+- [Guardrails in the GPT Tutor largely eliminate the negative exam effect, though no positive exam effect is observed](gpt-tutor-exam-effect-null.md) — the same open-against-limited contrast in high school mathematics, with the limited tutor no better than no AI
+- [A scaffolded AI Study Coach produced no assignment-performance or concept-inventory advantage over unrestricted AI use in a master's programming course pilot](scaffolded-coach-no-assignment-performance-advantage.md) — a small pilot in which scaffolded AI gave no advantage over unrestricted AI

@@ -4,7 +4,7 @@ title: "Reflection interventions in higher education have a medium positive aver
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: reflective-practice-evidence-mixed-in-professional-education
 evidence_strength: weak
 newest_evidence: 2022
@@ -34,6 +34,9 @@ Structured reflection is widely embedded in professional education (teaching, nu
 ## Subclaims
 
 `q4 i2` A meta-analysis of 23 controlled studies (n=2,010) finds reflective interventions produce a significant medium-sized average effect on learning outcomes, but the effect size varies substantially by intervention duration, whether peer interaction is included, and the specific reflective activity used — showing that the average effect is positive but varies with how reflection is implemented. [→ Guo 2022](#guo-2022)
+`q3 i2` In one short online training session, adding written reflection prompts gave students a medium-sized advantage on an immediate knowledge quiz over the same training without reflection. [→ Hoang et al. 2025](#hoang-et-al-2025)
+`q2 i?` Reflecting during two writing sessions did not reliably improve the academic writing of first-year students compared with the same sessions without reflection. [→ van der Loo et al. 2019](#van-der-loo-et-al-2019)
+`q2 i?` In large lectures, brief reflection with peers led to multiple-choice scores no different from brief reflection alone, so the peer-interaction moderator did not show up in this setting. [→ Höbaus & Schmidmaier 2025](#höbaus-schmidmaier-2025)
 
 ## Evidence
 
@@ -44,6 +47,36 @@ Guo, L. (2022). How should reflection be supported in higher education? — A me
 `q4 · well-powered random-effects meta-analysis of controlled experimental designs` · `i2 · medium effect, g=0.56 (SE=0.06)` · `n=2010 (23 studies, 23 effect sizes)` · `quant-synthesis · r?`
 
 A meta-analysis of controlled experiments testing reflective interventions intended to promote learning outcomes in higher education, drawing on 23 studies with 2,010 participants total. Under a random-effects model the pooled effect was positive and medium-sized (g = 0.56), but moderator analyses showed the effect size depended on intervention duration, whether the reflection included peer interaction, and which specific reflective activity was used — i.e., the average effect masks considerable heterogeneity driven by how reflection is implemented, consistent with the point below that operationalization varies widely.
+
+### Hoang et al. 2025
+
+Hoang, A., Hepburn, S.-J., Morawska, A., & Sanders, M. R. (2025). The effect of self-reflection on the outcomes of online clinical skills training: a comparative study. *Advances in Health Sciences Education, 30*(5), 1621–1639. [https://doi.org/10.1007/s10459-025-10425-8](https://doi.org/10.1007/s10459-025-10425-8)
+
+`q3 · randomised controlled trial` · `i2 · medium effect, d = 0.59` · `n=88 health and social science students` · `causal · r2`
+
+Randomised trial with 88 health and social science students (44 per group) in one online session of about 70 minutes. Both groups watched the same recorded lecture on consultation skills; one group also answered reflection prompts and wrote reflections, while the other read and reviewed the materials. Straight after training the reflection group scored higher on the knowledge quiz, F(1,86) = 6.98, p <.05, d = 0.59, and on total interview skill, d = 0.46. Total procedural skill, self-efficacy and self-rated confidence did not differ reliably, and nothing was measured later.
+
+> "significant differences were shown for the Theoretical Knowledge Quiz, with the experimental group performing better than the control group, F(1,86) = 6.98, p <.05, with a medium effect size Cohen’s d = 0.59."
+
+### van der Loo et al. 2019
+
+van der Loo, J., Krahmer, E., & van Amelsvoort, M. (2019). Reflection in learning to write an academic text. How does reflection affect observational learning and learning-by-doing in a research synthesis task? *Frontiers in Education, 4*, 19. [https://doi.org/10.3389/feduc.2019.00019](https://doi.org/10.3389/feduc.2019.00019)
+
+`q2 · quasi-experiment, 2 × 2 design` · `i? · no effect size reported` · `n=111 first-year undergraduates` · `causal · r2`
+
+Quasi-experiment with 111 first-year communication students in the Netherlands, who learned over two sessions to write an academic synthesis text by watching models or by writing, each with or without reflection. On a later writing task scored from 0 to 15, students who had reflected averaged 8.33 and those who had not 7.26. The difference was not reliable, F(1, 105) = 1.85, p = 0.18, and reflection did not work differently with either method. A result that is not significant does not show that the groups were equal.
+
+> "Also no main effect for reflection was found, F(1, 105) = 1.85, p = 0.18."
+
+### Höbaus & Schmidmaier 2025
+
+Höbaus, C., & Schmidmaier, R. (2025). Individual and group reflection in lecture-based large groups lead to comparable learning success. *Wiener klinische Wochenschrift, 138*(5–6), 179–185. [https://doi.org/10.1007/s00508-025-02610-x](https://doi.org/10.1007/s00508-025-02610-x)
+
+`q2 · quasi-experiment, crossover of two student groups` · `i? · no effect size reported` · `n=656 medical students enrolled, 115 at follow-up` · `causal · r2`
+
+Quasi-experimental crossover with a year group of 656 fourth-year medical students in Vienna. In two case-based lectures, each topic was followed by a 2-min reflection phase, done alone in one lecture and with neighbours and the whole room in the other. Multiple-choice scores did not differ between individual and group reflection at the end of the lectures (p = 0.867 and p = 0.971) or 60 days later among the 115 students who took the voluntary test (p = 0.885 and p = 0.945). There was no group without reflection, so this tests the peer-interaction moderator only and says nothing about whether reflection helps.
+
+> "Memory retention was similar using both reflection methods at baseline (p = 0.867; p = 0.971) and follow-up (p = 0.885; p = 0.945)."
 
 ## Studies bearing on this claim
 
@@ -82,6 +115,8 @@ A meta-analysis of controlled experiments testing reflective interventions inten
 **Opportunity cost.** Reflection consumes instructional time that could go to direct instruction, feedback, or deliberate practice. Where reflection displaces these higher-yield activities without adding structure or external input, net effects on professional competence may be neutral or negative [-W].
 
 **Open questions.** Key unresolved issues include: how much structure is optimal, whether reflection benefits accumulate over longitudinal professional programs, for which professions and task types reflection pays off most, and whether the opportunity cost of reflection time outweighs its benefits relative to direct instruction or deliberate practice.
+
+Single trials outside the meta-analysis do not all reproduce its average. A short online trial found a medium-sized gain on an immediate knowledge quiz (Hoang et al. 2025), while two sessions of reflection in a writing course gave no reliable gain on a writing task (van der Loo et al. 2019). Very short reflection in large lectures worked no better with peers than alone (Höbaus & Schmidmaier 2025), which does not match the peer-interaction moderator, though that study had no group without reflection. Outcomes, doses and learners differ, so these studies fit a varied average and do not settle what drives the variation.
 
 ## Related Claims
 
@@ -131,3 +166,7 @@ A meta-analysis of controlled experiments testing reflective interventions inten
 - [Qualitative evidence indicates reflective self-assessment, peer feedback, and practice-oriented tasks mediated the translation of theoretical knowledge into professional action](qualitative-mechanisms-reflective-self-assessment-peer-feedback.md) — a narrower finding that bears on this claim
 - 90.9% of experimental students demonstrated medium or high reflective-evaluative competencies in self-assessment — a narrower finding that bears on this claim
 - [Medical students' reflective writing scores did not differ significantly after structured guiding questions or individual faculty feedback](guiding-questions-vs-feedback-reflective-writing-no-significant-difference.md) — a narrower finding that bears on this claim
+- [Self-reflection prompts improve post-training theoretical knowledge in a brief online asynchronous training module (medium effect)](self-reflection-improves-knowledge-quiz-gains.md) — the knowledge-quiz result of Hoang et al. 2025
+- [Individual and group reflection produce similar MCQ scores at the 60-day voluntary follow-up](ir-gr-similar-long-term-retention-60-days.md) — peer against individual reflection in lectures
+- [Feedback-integrated reflection produced significantly higher higher-order MCQ post-test scores than reflection alone in final-year medical students](feedback-integrated-reflection-higher-posttest-mcq.md) — reflection with feedback against reflection alone
+- [LLM-guided self-reflection after an assignment did not significantly improve exam scores two weeks later compared to no reflection (Study 1)](llm-reflection-exam-no-significant-gain-study1.md) — a field trial of reflection against none with no reliable exam gain

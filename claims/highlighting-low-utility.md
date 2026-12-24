@@ -19,12 +19,21 @@ sources:
     n: multiple primary studies (narrative synthesis; individual samples span Air Force trainees, children and undergraduates)
     kind: review
     rigour: 3
+  - id: roy-et-al-2021
+    resource: "https://doi.org/10.1145/3406522.3446025"
+    title: "Roy, N., Torre, M. V., Gadiraju, U., Maxwell, D., & Hauff, C. (2021). Note the Highlight: Incorporating Active Reading Tools in a Search as Learning Environment. *Proceedings of the 2021 Conference on Human Information Interaction and Retrieval*, 229–238. [https://doi.org/10.1145/3406522.3446025](https://doi.org/10.1145/3406522.3446025)"
+    author: "Roy, N., Torre, M. V., Gadiraju, U., Maxwell, D., & Hauff, C."
+    q: 3
+    i: "?"
+    n: 115 adults recruited online
+    kind: causal
+    rigour: 2
 ---
 
 # Highlighting shows low utility for improving learning outcomes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r3` · `q3` · n=multiple primary studies (narrative synthesis; individual samples span Air Force trainees, children and undergraduates)
+> **Evidence** · 2 studies · 1 causal `r2`, 1 review `r3` · `q3`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 Highlighting and underlining text is one of the most widely used study strategies, yet it shows little benefit for learning outcomes relative to simply reading.

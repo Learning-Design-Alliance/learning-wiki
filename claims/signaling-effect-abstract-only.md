@@ -26,12 +26,30 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: she-et-al-2024
+    resource: "https://doi.org/10.3390/bs14070560"
+    title: "She, L., Wang, Z., Tao, X., & Lai, L. (2024). The impact of color cues on the learning performance in video lectures. *Behavioral Sciences, 14*(7), 560. [https://doi.org/10.3390/bs14070560](https://doi.org/10.3390/bs14070560)"
+    author: "She, L., Wang, Z., Tao, X., & Lai, L."
+    q: 3
+    i: "?"
+    n: 78 university students in three groups
+    kind: causal
+    rigour: 2
+  - id: xie-et-al-2017
+    resource: "https://doi.org/10.1371/journal.pone.0183884"
+    title: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H. (2017). The more total cognitive load is reduced by cues, the better retention and transfer of multimedia learning: A meta-analysis and two meta-regression analyses. *PLOS ONE, 12*(8), e0183884. [https://doi.org/10.1371/journal.pone.0183884](https://doi.org/10.1371/journal.pone.0183884)"
+    author: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H."
+    q: 4
+    i: 1
+    n: 32 articles; 2,910 participants for retention and 3,204 for transfer
+    kind: quant-synthesis
+    rigour: 3
 ---
 
 # In one middle-school quasi-experiment, signaling written text went with higher achievement with abstract animation (d = .35), while the difference with concrete animation did not reach significance (p = .074)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2` · `i1` small
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q4` · `i1` small
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 5 design pages cite it; treat it as a lead to check, not an established finding.
 

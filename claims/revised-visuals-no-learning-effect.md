@@ -19,12 +19,30 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: eng-et-al-2020
+    resource: "https://doi.org/10.1038/s41539-020-00073-5"
+    title: "Eng, C. M., Godwin, K. E., & Fisher, A. V. (2020). Keep it simple: Streamlining book illustrations improves attention and comprehension in beginning readers. *npj Science of Learning, 5*(1), 14. [https://doi.org/10.1038/s41539-020-00073-5](https://doi.org/10.1038/s41539-020-00073-5)"
+    author: "Eng, C. M., Godwin, K. E., & Fisher, A. V."
+    q: 3
+    i: 3
+    n: 60 children in Grades 1 and 2
+    kind: causal
+    rigour: 2
+  - id: scharinger-2024
+    resource: "https://doi.org/10.1007/s00426-024-01939-8"
+    title: "Scharinger, C. (2024). Task-irrelevant decorative pictures increase cognitive load during text processing but have no effects on learning or working memory performance: An EEG and eye-tracking study. *Psychological Research, 88*(4), 1362-1388. [https://doi.org/10.1007/s00426-024-01939-8](https://doi.org/10.1007/s00426-024-01939-8)"
+    author: Scharinger, C.
+    q: 3
+    i: 1
+    n: 32 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Revising the visuals in an algebra lesson on several design principles made no statistically significant difference to middle-school students’ post-lesson test scores, though prior knowledge predicted performance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

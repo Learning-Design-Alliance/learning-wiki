@@ -19,12 +19,39 @@ sources:
     n: 20 studies (154 total effect sizes across the review; Grades 4–10)
     kind: quant-synthesis
     rigour: "?"
+  - id: macarthur-et-al-2022
+    resource: "https://doi.org/10.1037/edu0000705"
+    title: "MacArthur, C. A., Traga Philippakos, Z. A., May, H., & Compello, J. (2022). Strategy instruction with self-regulation in college developmental writing courses: Results from a randomized experiment. *Journal of Educational Psychology, 114*(4), 815–832. [https://doi.org/10.1037/edu0000705](https://doi.org/10.1037/edu0000705)"
+    author: "MacArthur, C. A., Traga Philippakos, Z. A., May, H., & Compello, J."
+    q: 3
+    i: 3
+    n: 207 community college students of 19 instructors
+    kind: causal
+    rigour: 3
+  - id: kim-et-al-2021
+    resource: "https://doi.org/10.1016/j.edurev.2021.100408"
+    title: "Kim, Y.-S. G., Yang, D., Reyes, M., & Connor, C. (2021). Writing instruction improves students’ writing skills differentially depending on focal instruction and children: A meta-analysis for primary grade students. *Educational Research Review, 34*, 100408. [https://doi.org/10.1016/j.edurev.2021.100408](https://doi.org/10.1016/j.edurev.2021.100408)"
+    author: "Kim, Y.-S. G., Yang, D., Reyes, M., & Connor, C."
+    q: 3
+    i: 3
+    n: 42 effect sizes for writing quality, from a review of 24 studies
+    kind: quant-synthesis
+    rigour: 3
+  - id: slavin-et-al-2019
+    resource: "https://eric.ed.gov/?id=ED612219"
+    title: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)"
+    author: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J."
+    q: 3
+    i: "?"
+    n: two randomised trials (23 and 84 primary schools)
+    kind: quant-synthesis
+    rigour: 1
 ---
 
 # Strategy Instruction Improves Writing Quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i3` large · n=20 studies (154 total effect sizes across the review; Grades 4–10)
+> **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r3`, 1 causal `r3` · `q3` · `i3` large
 > **Currency** · newest study 2007 · not yet checked against its sources · not reviewed by a person
 
 Explicit instruction in planning, revising, and editing strategies — including self-regulation of the writing process — improves the quality of students' written compositions.
@@ -139,7 +166,7 @@ Two newer sources agree with Graham and Perin (2007) and widen the range beyond 
 - [Most interviewees attributed writing improvement to explicit instruction, scaffolding and collaborative learning, and self-regulated writing, though some felt uncomfortable in pair work](gbsri-interview-attributions-and-pair-work-discomfort.md) — a narrower finding that bears on this claim
 - [Peer feedback improves university students' writing compared with no feedback; adding it to teacher feedback has given mixed results](peer-feedback-improves-writing.md) — related
 - [In one keystroke-logging study, spontaneous sentence production under minimal planning is associated with gains in writers' self-rated understanding and with lower initial text quality](spontaneous-sentence-production-in-synthetic-planning-increases-understanding.md) — related
-- [In one graduate service-learning course, guided written reflection contained more analytic and integrative paragraphs than free reflection](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
+- [In small studies, reflection guided by specific questions tended to reach higher levels than free or loosely prompted reflection, though the results are not uniform](guided-reflection-yields-more-higher-order-paragraphs-than-free.md) — a narrower finding that bears on this claim
 - [Metacognitive prompts improve learning](metacognitive-prompts-improve-learning.md) — prompts are a common delivery mechanism for SRL strategy instruction
 - [All types of regulation can be explicitly taught and improved with time, effort, and effective feedback](regulation-skills-can-be-taught.md) — related
 - [Contract grading yields more total work from students, especially skilled writers who previously skipped learning tasks](contract-yields-more-student-work.md) — related

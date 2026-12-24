@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: "?"
+  - id: wyssenbach-et-al-2025
+    resource: "https://doi.org/10.1007/s10055-025-01186-1"
+    title: "Wyssenbach, T., Kaufmann, K., & Schwaninger, A. (2025). Segmentation influences learning: A study of knowledge acquisition through virtual reality and 2D video with airport security screeners. *Virtual Reality, 29*(3), 107. [https://doi.org/10.1007/s10055-025-01186-1](https://doi.org/10.1007/s10055-025-01186-1)"
+    author: "Wyssenbach, T., Kaufmann, K., & Schwaninger, A."
+    q: 3
+    i: "?"
+    n: 130 airport security screeners in the four lesson groups
+    kind: causal
+    rigour: 2
 ---
 
 # Segmentation increases learning time
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3`
+> **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r?` · `q3` · n=130 airport security screeners in the four lesson groups
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

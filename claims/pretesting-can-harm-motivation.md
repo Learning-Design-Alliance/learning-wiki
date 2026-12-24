@@ -4,7 +4,7 @@ title: "Pre-tests reduced adult learners' persistence in a MOOC, though they imp
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: pretesting-can-harm-motivation
 evidence_strength: weak
 newest_evidence: 2021
@@ -34,6 +34,7 @@ Pretesting — attempting to answer questions about not-yet-learned material bef
 ## Subclaims
 
 `q3 i?` In a randomized experiment in a real massive open online course, exposure to pre-tests reduced learners' persistence relative to a no-pretest control (completion rates by condition are not recorded here), even though pre-tests improved post-test scores among the learners who did persist. [→ Janelli & Lipnevich 2021](#janelli-lipnevich-2021)
+`q4 i?` In regular classes, ungraded questions before a video made students slightly less likely to start it, although their later test scores were higher on average. [→ Motz et al. 2026](#motz-et-al-2026)
 
 ## Evidence
 
@@ -44,6 +45,16 @@ Janelli, M., & Lipnevich, A. A. (2021). Effects of pre-tests and feedback on per
 `q3 · randomized experiment (not pre-registered)` · `i? · no standardized effect size reported` · `n=399` · `causal · r?`
 
 399 adults who enrolled in the American Museum of Natural History's climate-change MOOC were randomly assigned to pre-tests without feedback, pre-tests with basic (correct/incorrect) feedback, pre-tests with elaborate feedback, or a no-pretest control. Pre-tests reduced persistence in the course. Across all students, pre-tests and feedback did not affect post-test learning; among those who completed the course, pre-tests improved it. Read as the article's abstract; completion rates by condition are reported in the authors' companion book chapter and are not recorded here.
+
+### Motz et al. 2026
+
+Motz, B. A., Chinni, A., de Leeuw, J. R., Jankowski, H. E., Aggarwal, A., Amato, M., Berlin, K., Britten, K., Brown, A., Cerchiaro, M. L., Evans, N. J., Findley, A., Gorman, R., Gregg, K. D., Hansen, K., Hollender, H., Hullinger, R. A., Larkin, P., Lion, M., ... Fyfe, E. R. (2026). ManyClasses 2: The effects of prequestions on media interactions and learning. *Journal of Educational Psychology, 118*(2), 153-175. [https://doi.org/10.1037/edu0000978](https://doi.org/10.1037/edu0000978)
+
+`q4 · pre-registered randomised crossover experiment in 30 classes` · `i? · no effect size reported` · `n=1,571 students in 30 classes` · `causal · r3`
+
+Students from sixth grade to college were assigned two online lecture videos, one of them preceded by ungraded multiple-choice questions without feedback, in random order. After the questions, 21.6% of students never started the video, against 16.5% without them, and students watched less of the video overall (64.5% against 69.2%). They still did better on later class test items about the video with questions (73.7% against 68.8%). Credit for completing the assignment did not differ in practice (89.6% against 90.1%). The outcome was starting one assigned video, not staying in a course.
+
+> "When students answered prequestions prior to the video, 21.6% of them did not initiate video playback, but when students watched the video without prequestions, only 16.5% of them did not initiate playback."
 
 ## Studies bearing on this claim
 
@@ -67,6 +78,8 @@ Janelli, M., & Lipnevich, A. A. (2021). Effects of pre-tests and feedback on per
 
 **Open questions.** The size, durability, and generality of the motivational harm remain unresolved. It is not established whether motivational effects translate into measurable differences in subsequent learning outcomes, or whether they dissipate once instruction begins. The one recorded study (Janelli & Lipnevich 2021) measured persistence, not motivation, and was read from its abstract; studies directly measuring motivation alongside retention in pretesting designs are still needed.
 
+Motz et al. 2026 found a similar pattern on a smaller scale: questions given first led some students to skip the video that followed, yet average learning improved. It measured one assignment in ordinary classes where watching counted for credit, not leaving a voluntary course, so it does not replicate the drop in course persistence. Neither study measured motivation directly.
+
 ## Related Claims
 
 - [Pretesting enhances learning](pretesting-enhances-learning.md) — the cognitive benefit that this motivational cost trades off against
@@ -89,3 +102,5 @@ Janelli, M., & Lipnevich, A. A. (2021). Effects of pre-tests and feedback on per
 - [Pre-test scores for perceived competence were lower among the intervention group than among the comparison groups, suggesting self-selection](lq-self-selection-lower-pretest-competence.md) — related
 - [Participant-level factors affecting MOOC completion include learners' motivation and engagement, background knowledge and skills, and time-management skills](mooc-participant-level-effectiveness-factors.md) — related
 - [High-stakes examinations reduce intrinsic motivation and harm student self-regulation](high-stakes-exams-reduce-intrinsic-motivation.md) — related
+- [Students reported low confidence and knowledge when answering prequestions, and rated prequestioning less comfortable than retrieval practice (p = .00042)](prequestioning-metacognitive-ratings.md) — students found prequestions less comfortable than retrieval practice
+- [Classroom pretesting improves high-stakes exam performance on pretested content by 8–9% over a multi-week course](classroom-pretesting-exam-gains.md) — the learning benefit that comes with the cost

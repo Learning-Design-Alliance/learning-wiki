@@ -26,12 +26,30 @@ sources:
     i: "?"
     kind: theoretical
     rigour: 3
+  - id: glogger-frey-et-al-2022
+    resource: "https://doi.org/10.1007/s11251-022-09577-6"
+    title: "Glogger-Frey, I., Treier, A.-K., & Renkl, A. (2022). How preparation-for-learning with a worked versus an open inventing problem affect subsequent learning processes in pre-service teachers. *Instructional Science, 50*(3), 451-473. [https://doi.org/10.1007/s11251-022-09577-6](https://doi.org/10.1007/s11251-022-09577-6)"
+    author: "Glogger-Frey, I., Treier, A.-K., & Renkl, A."
+    q: 3
+    i: 3
+    n: 45 pre-service teachers
+    kind: causal
+    rigour: 2
+  - id: lim-et-al-2023
+    resource: "https://doi.org/10.1007/s11251-023-09616-w"
+    title: "Lim, S., Jung, J. Y., & Kalyuga, S. (2023). Effectiveness of invention tasks and explicit instruction in preparing intellectually gifted adolescents for learning. *Instructional Science, 51*(6), 921-952. [https://doi.org/10.1007/s11251-023-09616-w](https://doi.org/10.1007/s11251-023-09616-w)"
+    author: "Lim, S., Jung, J. Y., & Kalyuga, S."
+    q: 3
+    i: 1
+    n: 199 seventh graders
+    kind: causal
+    rigour: 2
 ---
 
 # Guidance during initial problem solving does not translate into better learning from subsequent instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · theoretical `r3` · `q3`
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 theoretical `r3` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

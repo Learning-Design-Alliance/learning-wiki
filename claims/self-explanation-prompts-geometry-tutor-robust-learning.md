@@ -18,12 +18,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: fabic-et-al-2019
+    resource: "https://doi.org/10.1007/s40593-019-00184-0"
+    title: "Fabic, G. V. F., Mitrovic, A., & Neshatian, K. (2019). Evaluation of Parsons Problems with Menu-Based Self-Explanation Prompts in a Mobile Python Tutor. *International Journal of Artificial Intelligence in Education, 29*(4), 507-535. [https://doi.org/10.1007/s40593-019-00184-0](https://doi.org/10.1007/s40593-019-00184-0)"
+    author: "Fabic, G. V. F., Mitrovic, A., & Neshatian, K."
+    q: 3
+    i: 2
+    n: 63 programming students analysed (29 with prompts, 34 without)
+    kind: causal
+    rigour: 2
 ---
 
 # Static self-explanation prompts in the Geometry Cognitive Tutor produced greater gains on Reason and Not Enough Info test items than problem-solving practice alone
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i2` medium · n=63 programming students analysed (29 with prompts, 34 without)
 > **Currency** · newest study 2009 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

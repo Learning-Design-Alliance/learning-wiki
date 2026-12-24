@@ -1,12 +1,12 @@
 ---
 type: claim
-title: Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency
-description: Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency
+title: "A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults"
+description: "A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults"
 id: sr-interventions-improve-cognitive-regulation-young-adults
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-09-25
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2017
 source_checked: 2026-12-23
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency
+# A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
@@ -30,6 +30,8 @@ sources:
 
 ## Subclaims
 `q2 i?` Results from 60 studies of intervention with high schoolers and young adults show strong and consistent improvement in cognitive regulation, and small but significant improvements in health, mental health, and delinquency. [→ Murray 2017](#murray-2017)
+`q3 i2` Randomised trials show that universal programmes improve self-regulation in children and adolescents (d = 0.42), but high school students were under 1% of the participants. [→ Pandey et al. 2018](#pandey-et-al-2018)
+`q3 i1` Universal school mindfulness programmes did not reliably improve executive function, mental health or negative behaviour in adolescents across 22 randomised trials. [→ Galla et al. 2024](#galla-et-al-2024)
 
 ## Evidence
 
@@ -43,8 +45,29 @@ The brief summarizes its OPRE comprehensive review of self-regulation interventi
 
 > "results from 60 studies of intervention with high schoolers and young adults show: • Strong and consistent improvement in cognitive regulation • Small but significant improvements in health, mental health, and delinquency"
 
+### Pandey et al. 2018
+
+Pandey, A., Hale, D., Das, S., Goddings, A.-L., Blakemore, S.-J., & Viner, R. M. (2018). Effectiveness of Universal Self-regulation–Based Interventions in Children and Adolescents: A Systematic Review and Meta-analysis. *JAMA Pediatrics, 172*(6), 566. [https://doi.org/10.1001/jamapediatrics.2018.0232](https://doi.org/10.1001/jamapediatrics.2018.0232)
+
+`q3 · systematic review and meta-analysis of randomised trials` · `i2 · medium effect on self-regulation tasks, d = 0.42` · `n=49 randomised trials, 23 098 participants` · `quant-synthesis · r3`
+
+This systematic review found 49 randomised trials of universal programmes to improve self-regulation in people aged 2 to 17 years. In the 19 studies that used performance tasks, programmes improved self-regulation (d = 0.42, 95% CI 0.32 to 0.53). Health and social outcomes were counted rather than pooled: three studies found fewer conduct problems and 4 of 5 found less substance use. The median age was 6.0 years, only 201 participants (0.87%) were in high school, and there were no young adults, so it says little about the age group in this claim. The original is a narrative summary of an earlier review; some trials are probably in both. The lists were not compared.
+
+> "We found that the overall effect was statistically significant and favored the intervention (pooled effect size d = 0.42; 95% CI, 0.32-0.53)."
+
+### Galla et al. 2024
+
+Galla, B., Karanam, A., Pelakh, A., & Goldberg, S. B. (2024). Adolescents do not benefit from universal school-based mindfulness interventions: a reanalysis of Dunning et al. (2022). *Frontiers in Psychology, 15*, 1384531. [https://doi.org/10.3389/fpsyg.2024.1384531](https://doi.org/10.3389/fpsyg.2024.1384531)
+
+`q3 · meta-analysis of randomised trials (reanalysis of a published dataset)` · `i1 · executive function d = 0.26 at post-test, not significant; 0.00 at follow-up` · `n=22 randomised trials, 16,558 adolescents` · `quant-synthesis · r2`
+
+This study reanalysed 22 randomised trials (16,558 students, average age 14.20 years) of mindfulness programmes given to all students in a school. Compared with all control groups together, the programmes did not reliably improve executive function (d = 0.26, 95% CI -0.050 to 0.562), depression, anxiety or stress, or negative behaviour. At follow-up no outcome differed. Against active controls alone, anxiety or stress and wellbeing improved slightly. Mindfulness is only one kind of self-regulation programme, and the review covers universal school programmes, not targeted ones or young adults.
+
+> "When compared to all controls combined, mindfulness interventions did not significantly improve any outcome (ds = 0.01 to 0.26). No effects of mindfulness interventions were observed at follow-up assessment."
+
 ## Discussion
 
+Randomised trials support a benefit of self-regulation programmes in general, but almost all of that evidence comes from younger children. For adolescents, a meta-analysis of universal school mindfulness programmes found no reliable gain in executive function, mental health or negative behaviour. The kind of programme differs between these reviews, so they do not cancel each other out. No independent synthesis covering young adults could be read.
 
 ## Learner Variables
 - [Physical Well-Being](../learner-variables/physical-wellbeing.md) — outcome: instruction changes it
@@ -64,3 +87,5 @@ The brief summarizes its OPRE comprehensive review of self-regulation interventi
 - [Weak metacognitive-regulation capacities are associated with disengagement, aggression, and delinquency, while reflective scaffolding interventions improve psychosocial functioning](mr-weakness-delinquency-scaffolding-improves.md) — a narrower finding that bears on this claim
 - [Isolated school mindfulness programs show mixed results, with one multi-site trial showing no improvement and increased anxiety in some subgroups](school-mindfulness-mixed-results.md) — reports the opposite
 - [Mindfulness shows no significant direct relationship with school results or well-being in adolescents](mindfulness-no-direct-effect-school-results-well-being.md) — related
+- [Universal self-regulation interventions improve self-regulation in children and adolescents, with a pooled effect size of d = 0.42 (95% CI, 0.32-0.53) on task performance scores.](universal-sr-interventions-improve-sr-pooled-d-042.md) — the pooled result of the review added here, all ages
+- [Interventions were effective across all child and adolescent age groups, with no particular age group in which interventions were most effective.](sr-interventions-effective-across-all-age-groups.md) — same review: no age group stood out

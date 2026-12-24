@@ -47,6 +47,6 @@ Path analysis of the 597-adolescent sample. The article reports that "the relati
 ## Related Claims
 - [EI mediates the relationship between mindfulness and both well-being and school results](ei-mediates-mindfulness-well-being-achievement.md) — related
 - [A practice brief reviewing self-regulation interventions reports substantial benefits of mindfulness programs for cognitive and emotional regulation, stress and mental health in adolescents and young adults](mindfulness-programs-benefit-adolescent-regulation.md) — related
-- [Interventions with high schoolers and young adults show strong consistent improvement in cognitive regulation and small but significant improvements in health, mental health, and delinquency](sr-interventions-improve-cognitive-regulation-young-adults.md) — related
+- [A practice brief reports, without printed effects, that self-regulation programmes improve cognitive regulation in high school students and young adults](sr-interventions-improve-cognitive-regulation-young-adults.md) — related
 - [School-based mindfulness interventions produce small-to-moderate significant pre-post improvements in youth mental health and well-being compared to control groups](school-mindfulness-small-moderate-effect-youth-mental-health.md) — related
 - [No gender variations in the relationship between mindfulness and well-being](no-gender-moderation-mindfulness-well-being.md) — related

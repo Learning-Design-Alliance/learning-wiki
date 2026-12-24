@@ -19,17 +19,26 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 2
+  - id: guzmán-zambrano-2024
+    resource: "https://doi.org/10.3390/educsci14091035"
+    title: "Guzmán, J., & Zambrano R., J. (2024). Effects of Split-Attention and Task Complexity on Individual and Collaborative Learning. *Education Sciences, 14*(9), 1035. [https://doi.org/10.3390/educsci14091035](https://doi.org/10.3390/educsci14091035)"
+    author: "Guzmán, J., & Zambrano R., J."
+    q: 3
+    i: 1
+    n: 192 high school students, 64 alone and 128 in pairs
+    kind: causal
+    rigour: 2
 ---
 
 # The learning benefit of increasing integration is substantially larger for high element interactivity (complex) materials than for low element interactivity materials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
+> **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1`–`i2` · n=192 high school students, 64 alone and 128 in pairs
 > **Currency** · newest study 2006 · checked against its sources 2026-10-14 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Meta-analytic moderation testing shows effects coded as high element interactivity materials (d = 0.78) significantly exceed those for low element interactivity materials (d = 0.28), zcontrast = 3.09, p = 0.002. [→ Ginns 2006](#ginns-2006)
-`q3 i1` For high school students learning complex numbers, integrated material helped later performance with low, not high, element interactivity tasks. [→ Guzmán & Zambrano 2024](#guzmán-zambrano-2024)
+`q3 i1` For high school students learning complex numbers, integrated material helped later performance with low, not high, element interactivity tasks. [→ Guzmán & Zambrano 2024](#guzman-zambrano-2024)
 
 ## Evidence
 

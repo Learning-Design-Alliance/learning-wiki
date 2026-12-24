@@ -26,12 +26,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: wu-zhang-2026
+    resource: "https://doi.org/10.1186/s40359-026-05568-1"
+    title: "Wu, H., & Zhang, Z. (2026). The impact of virtual experiments on students’ scientific inquiry skills: evidence from a three-level meta-analysis. *BMC Psychology, 14*(1), 1963. [https://doi.org/10.1186/s40359-026-05568-1](https://doi.org/10.1186/s40359-026-05568-1)"
+    author: "Wu, H., & Zhang, Z."
+    q: 3
+    i: 0
+    n: 21 studies, 3,931 students; 4 studies on designing controlled experiments
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Fourth- and fifth-graders taught to design unconfounded experiments with physical or virtual materials did not differ reliably when the instruction was the same
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i0` negligible · n=21 studies, 3,931 students; 4 studies on designing controlled experiments
 > **Currency** · newest study 2003 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

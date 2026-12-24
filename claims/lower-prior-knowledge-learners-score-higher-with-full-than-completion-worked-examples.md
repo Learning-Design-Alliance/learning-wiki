@@ -26,12 +26,30 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: tithi-et-al-2026
+    resource: "https://doi.org/10.1145/3772318.3791631"
+    title: "Tithi, S. D., Tian, X., Limke, A., Chi, M., & Barnes, T. (2026). Exploring the design and impact of interactive worked examples for learners with varying prior knowledge. *Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems*, 1–16. [https://doi.org/10.1145/3772318.3791631](https://doi.org/10.1145/3772318.3791631)"
+    author: "Tithi, S. D., Tian, X., Limke, A., Chi, M., & Barnes, T."
+    q: 3
+    i: "?"
+    n: 155 undergraduates (26 per group with low prior knowledge in the comparison used here)
+    kind: causal
+    rigour: 2
+  - id: paas-1992
+    resource: "https://doi.org/10.1037/0022-0663.84.4.429"
+    title: "Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach. *Journal of Educational Psychology, 84*(4), 429–434. [https://doi.org/10.1037/0022-0663.84.4.429](https://doi.org/10.1037/0022-0663.84.4.429)"
+    author: Paas, F. G. W. C.
+    q: 3
+    i: "?"
+    n: 42 technical-school students analysed (46 took part)
+    kind: causal
+    rigour: 2
 ---
 
 # On difficult algebra tasks, lower-prior-knowledge learners scored higher on a posttest after full-worked than completion-worked examples (p = .05), while higher-prior-knowledge learners' non-significant advantage ran the other way
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
+> **Evidence** · 3 studies (4 entries) · 3 causal `r2` · `q3`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

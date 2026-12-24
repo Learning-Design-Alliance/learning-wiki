@@ -132,7 +132,7 @@ This pattern is scoped to sequencing organised content over a unit or course; it
 
 ## Claims
 
-- [Hierarchical top-down schema-based instruction improved transfer performance compared with single-level and control instruction](../claims/hierarchical-schema-instruction-transfer.md) [+W]
+- [One study reports that hierarchical top-down schema-based instruction improved novices' transfer more than single-level or conventional instruction](../claims/hierarchical-schema-instruction-transfer.md) [+W]
 
 ## Related Patterns
 - [Four-Component Instructional Design](4cid-four-component-instructional-design.md)

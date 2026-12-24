@@ -19,12 +19,39 @@ sources:
     i: 1
     kind: quant-synthesis
     rigour: 2
+  - id: schuster-et-al-2017
+    resource: "https://doi.org/10.1007/s11165-016-9573-3"
+    title: "Schuster, D., Cobern, W. W., Adams, B. A. J., Undreiu, A., & Pleasants, B. (2017). Learning of Core Disciplinary Ideas: Efficacy Comparison of Two Contrasting Modes of Science Instruction. *Research in Science Education, 48*(2), 389-435. [https://doi.org/10.1007/s11165-016-9573-3](https://doi.org/10.1007/s11165-016-9573-3)"
+    author: "Schuster, D., Cobern, W. W., Adams, B. A. J., Undreiu, A., & Pleasants, B."
+    q: 3
+    i: 0
+    n: 409 eighth graders in 20 classes
+    kind: causal
+    rigour: 2
+  - id: skene-et-al-2022
+    resource: "https://doi.org/10.1111/cdev.13730"
+    title: "Skene, K., O’Farrelly, C. M., Byrne, E. M., Kirby, N., Stevens, E. C., & Ramchandani, P. G. (2022). Can guidance during play enhance children’s learning and development in educational contexts? A systematic review and meta-analysis. *Child Development, 93*(4), 1162-1180. [https://doi.org/10.1111/cdev.13730](https://doi.org/10.1111/cdev.13730)"
+    author: "Skene, K., O’Farrelly, C. M., Byrne, E. M., Kirby, N., Stevens, E. C., & Ramchandani, P. G."
+    q: 3
+    i: 0
+    n: 39 studies reviewed; 21 in the comparison with direct instruction
+    kind: quant-synthesis
+    rigour: 2
+  - id: grenell-et-al-2024
+    resource: "https://doi.org/10.1080/10409289.2024.2360884"
+    title: "Grenell, A., Ernst, J. R., & Carlson, S. M. (2024). Preschool Children’s Science Learning: Instructional Approaches and Individual Differences. *Early Education and Development, 35*(8), 1891-1919. [https://doi.org/10.1080/10409289.2024.2360884](https://doi.org/10.1080/10409289.2024.2360884)"
+    author: "Grenell, A., Ernst, J. R., & Carlson, S. M."
+    q: 3
+    i: "?"
+    n: 93 children aged 4 and 5 (32 guided discovery, 31 explicit instruction, 30 no instruction)
+    kind: causal
+    rigour: 2
 ---
 
 # Enhanced discovery learning produces greater learning than other forms of instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i1` small
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q3`–`q4` · `i0`–`i1`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

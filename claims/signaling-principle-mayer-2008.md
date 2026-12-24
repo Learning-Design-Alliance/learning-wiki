@@ -18,19 +18,46 @@ sources:
     i: 2
     kind: review
     rigour: 2
+  - id: beege-et-al-2021
+    resource: "https://doi.org/10.1007/s10339-020-01002-5"
+    title: "Beege, M., Nebel, S., Schneider, S., & Rey, G. D. (2021). The effect of signaling in dependence on the extraneous cognitive load in learning environments. *Cognitive Processing, 22*(2), 209–225. [https://doi.org/10.1007/s10339-020-01002-5](https://doi.org/10.1007/s10339-020-01002-5)"
+    author: "Beege, M., Nebel, S., Schneider, S., & Rey, G. D."
+    q: 3
+    i: 1
+    n: 138 German university students
+    kind: causal
+    rigour: 2
+  - id: xie-et-al-2017
+    resource: "https://doi.org/10.1371/journal.pone.0183884"
+    title: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H. (2017). The more total cognitive load is reduced by cues, the better retention and transfer of multimedia learning: A meta-analysis and two meta-regression analyses. *PLOS ONE, 12*(8), e0183884. [https://doi.org/10.1371/journal.pone.0183884](https://doi.org/10.1371/journal.pone.0183884)"
+    author: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H."
+    q: 4
+    i: 1
+    n: 29 study-level effects on transfer, 3,204 participants
+    kind: quant-synthesis
+    rigour: 3
+  - id: désiron-et-al-2021
+    resource: "https://doi.org/10.3389/fpsyg.2020.592509"
+    title: "Désiron, J. C., Bétrancourt, M., & de Vries, E. (2021). Cross-representational signaling and cohesion support inferential comprehension of text–picture documents. *Frontiers in Psychology, 11*, 592509. [https://doi.org/10.3389/fpsyg.2020.592509](https://doi.org/10.3389/fpsyg.2020.592509)"
+    author: "Désiron, J. C., Bétrancourt, M., & de Vries, E."
+    q: 3
+    i: "?"
+    n: 91 prevocational school students and 47 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Signaling principle: highlighting essential words improves transfer from multimedia lessons
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3` · `i2` medium
+> **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r3`, 1 review `r2` · `q3`–`q4` · `i1`–`i2`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In 6 of 6 experiments, learners who received signaled lessons performed better on transfer tests than students who received nonsignaled lessons, median d = 0.52. [→ Richard E. Mayer 2008](#richard-e-mayer-2008)
 `q3 i1` Marking the main concepts of an online text in red improved transfer but not retention. [→ Beege et al. 2021](#beege-et-al-2021)
 `q4 i1` Across multimedia experiments, cues of any kind had a small average benefit for transfer that varied widely. [→ Xie et al. 2017](#xie-et-al-2017)
-`q3 i?` Signals linking text and picture helped prevocational students make inferences, but the result did not repeat with university students. [→ Désiron et al. 2021](#désiron-et-al-2021)
+`q3 i?` Signals linking text and picture helped prevocational students make inferences, but the result did not repeat with university students. [→ Désiron et al. 2021](#desiron-et-al-2021)
 
 ## Evidence
 

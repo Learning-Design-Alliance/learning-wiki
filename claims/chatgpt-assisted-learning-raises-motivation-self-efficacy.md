@@ -47,7 +47,7 @@ Mann-Whitney U comparison of questionnaire posttest scores (5 items each on 5-po
 
 ## Related Claims
 - [ChatGPT-integrated instruction produced significantly higher post-test writing motivation scores than conventional instruction among EFL learners, with a medium effect size](chatgpt-instruction-enhanced-efl-writing-motivation.md) — related
-- [Students who teach a ChatGPT teachable agent in natural language achieve greater knowledge gains than students who learn the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
+- [In one small programming study, students who taught a ChatGPT teachable agent achieved greater knowledge gains than students who learned the same material from online videos](chatgpt-teachable-agent-knowledge-gains.md) — related
 - [Learning with a ChatGPT-based flipped learning guiding approach significantly improves students’ performance, self-efficacy, learning attitudes, intrinsic motivation and creative thinking in a courseware project](chatgpt-flga-improves-performance-and-perceptions.md) — related
 - [The intervention raised students' self-reported perceived knowledge of ChatGPT usage and working mechanism but not of limitations](intervention-perceived-knowledge-manipulation-check.md) — related
 - [ChatGPT-based writing instruction improved learners' writing skills and motivation, and in one program teacher self-efficacy, relative to controls](chatgpt-instruction-improves-writing-skills-motivation.md) — related

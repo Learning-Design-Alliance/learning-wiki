@@ -19,12 +19,39 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 2
+  - id: xie-et-al-2017
+    resource: "https://doi.org/10.1371/journal.pone.0183884"
+    title: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H. (2017). The more total cognitive load is reduced by cues, the better retention and transfer of multimedia learning: A meta-analysis and two meta-regression analyses. *PLOS ONE, 12*(8), e0183884. [https://doi.org/10.1371/journal.pone.0183884](https://doi.org/10.1371/journal.pone.0183884)"
+    author: "Xie, H., Wang, F., Hao, Y., Chen, J., An, J., Wang, Y., & Liu, H."
+    q: 3
+    i: 1
+    n: 32 articles, 3,597 participants (retention 25 effects, transfer 29)
+    kind: quant-synthesis
+    rigour: 3
+  - id: beege-et-al-2019
+    resource: "https://doi.org/10.3389/feduc.2019.00086"
+    title: "Beege, M., Wirzberger, M., Nebel, S., Schneider, S., Schmidt, N., & Rey, G. D. (2019). Spatial continuity effect vs. spatial contiguity failure. Revising the effects of spatial proximity between related and unrelated representations. *Frontiers in Education, 4*, 86. [https://doi.org/10.3389/feduc.2019.00086](https://doi.org/10.3389/feduc.2019.00086)"
+    author: "Beege, M., Wirzberger, M., Nebel, S., Schneider, S., Schmidt, N., & Rey, G. D."
+    q: 3
+    i: 1
+    n: 98 and 85 university students
+    kind: causal
+    rigour: 2
+  - id: xu-et-al-2026
+    resource: "https://doi.org/10.1111/bjet.70006"
+    title: "Xu, K. M., Lin, L., Gorter, M., Schneider, S., Weidlich, J., Davis, R. O., Kreijns, K., & de Groot, R. (2026). Social presence: A key factor in embedding a pedagogical agent into online learning in primary education. *British Journal of Educational Technology, 57*(1), 227-242. [https://doi.org/10.1111/bjet.70006](https://doi.org/10.1111/bjet.70006)"
+    author: "Xu, K. M., Lin, L., Gorter, M., Schneider, S., Weidlich, J., Davis, R. O., Kreijns, K., & de Groot, R."
+    q: 3
+    i: 0
+    n: 132 primary pupils
+    kind: causal
+    rigour: 2
 ---
 
 # Signalling, integrated pictures and words, and pedagogical agents probably improve learning outcomes.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3`
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2`–`r3` · `q3` · `i0`–`i1`
 > **Currency** · newest study 2024 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

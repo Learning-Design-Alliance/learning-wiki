@@ -27,12 +27,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: stiller-et-al-2009
+    resource: "https://doi.org/10.14742/ajet.1149"
+    title: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia instructions can influence modality effects: A case of superiority of visual texts. *Australasian Journal of Educational Technology, 25*(2), 184-203. [https://doi.org/10.14742/ajet.1149](https://doi.org/10.14742/ajet.1149)"
+    author: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C."
+    q: 3
+    i: 1
+    n: 110 university students
+    kind: causal
+    rigour: 2
 ---
 
 # In one middle-school quasi-experiment, spoken text did not differ reliably from signaled written text, or from signaled written plus spoken text, with either abstract or concrete animation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
+> **Evidence** · 2 studies (3 entries) · 2 causal `r2` · `q2`–`q3` · `i1` small · n=110 university students
 > **Currency** · newest study 2020 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 6 design pages cite it; treat it as a lead to check, not an established finding.
 

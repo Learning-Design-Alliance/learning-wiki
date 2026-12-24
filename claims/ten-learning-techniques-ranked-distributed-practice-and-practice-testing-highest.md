@@ -20,12 +20,21 @@ sources:
     n: 242 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: ruitenburg-et-al-2026
+    resource: "https://doi.org/10.1007/s10648-026-10225-5"
+    title: "Ruitenburg, S. K., Goos, M., Lambert, G., Kirschner, P. A., Jarodzka, H., & Camp, G. (2026). A Meta-Analysis of the Effectiveness and Boundary Conditions of Retrieval Practice, Distributed Practice, and Interleaved Practice in Authentic School Classrooms. *Educational Psychology Review, 38*(1), 137. [https://doi.org/10.1007/s10648-026-10225-5](https://doi.org/10.1007/s10648-026-10225-5)"
+    author: "Ruitenburg, S. K., Goos, M., Lambert, G., Kirschner, P. A., Jarodzka, H., & Camp, G."
+    q: 4
+    i: 1
+    n: 53 classroom studies, 7,303 participants
+    kind: quant-synthesis
+    rigour: 3
 ---
 
 # Across ten learning techniques, distributed practice and practice testing have the largest effects and underlining and summarization the smallest
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i2` medium · n=242 studies
+> **Evidence** · 2 studies · 2 quant-synthesis `r3` · `q3`–`q4` · `i1`–`i2`
 > **Currency** · newest study 2021 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 Relative effectiveness of the ten learning techniques Dunlosky et al. (2013) reviewed, re-analysed as a meta-analysis of the studies they cited.

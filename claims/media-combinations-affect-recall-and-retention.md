@@ -15,6 +15,24 @@ sources:
     n: 37
     kind: causal
     rigour: "?"
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The effects of the multimedia, modality, and redundancy principles in a computer-based environment on adult learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49-59. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: 3
+    n: 145 undergraduates in six groups
+    kind: causal
+    rigour: 2
+  - id: fenesi-et-al-2015
+    resource: "https://doi.org/10.3389/fpsyg.2015.01076"
+    title: "Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J. (2015). One size does not fit all: Older adults benefit from redundant text in multimedia instruction. *Frontiers in Psychology, 6*, 1076. [https://doi.org/10.3389/fpsyg.2015.01076](https://doi.org/10.3389/fpsyg.2015.01076)"
+    author: "Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J."
+    q: 3
+    i: "?"
+    n: 101 undergraduates and 75 older adults
+    kind: causal
+    rigour: 2
 id: media-combinations-affect-recall-and-retention
 evidence_strength: moderate
 newest_evidence: 2002
@@ -24,7 +42,7 @@ source_checked: 2026-12-23
 # Learners score higher when words come with pictures than with words alone, as Dual Coding Theory predicts, though one experiment found no gain for older adults
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=37
+> **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i3` large
 > **Currency** · newest study 2002 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 89 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- title before 2026-10-15: Different media combinations significantly affect the recall and retention of information -->

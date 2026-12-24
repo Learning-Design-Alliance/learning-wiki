@@ -15,6 +15,15 @@ sources:
     n: multiple class-based studies
     kind: causal
     rigour: "?"
+  - id: paas-1992
+    resource: "https://doi.org/10.1037/0022-0663.84.4.429"
+    title: "Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-solving skill in statistics: A cognitive-load approach. *Journal of Educational Psychology, 84*(4), 429–434. [https://doi.org/10.1037/0022-0663.84.4.429](https://doi.org/10.1037/0022-0663.84.4.429)"
+    author: Paas, F. G. W. C.
+    q: 3
+    i: "?"
+    n: 42 technical-school students analysed (46 took part)
+    kind: causal
+    rigour: 2
 id: worked-examples-reduce-novice-search
 evidence_strength: moderate
 newest_evidence: 1985
@@ -23,7 +32,7 @@ newest_evidence: 1985
 # Worked examples reduce unnecessary search for novices.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=multiple class-based studies
+> **Evidence** · 2 studies · 2 causal `r2` · `q3`
 > **Currency** · newest study 1985 · not yet checked against its sources · not reviewed by a person
 
 When novices study a fully or partially solved example before independent problem solving, they spend less effort on blind search and can devote more attention to understanding structure and procedure.

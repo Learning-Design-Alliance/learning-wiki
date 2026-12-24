@@ -4,7 +4,7 @@ title: "Math anxiety has a small-to-moderate negative correlation with math achi
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-25
+  at: 2026-12-24
 id: math-anxiety-degrades-performance
 evidence_strength: moderate
 newest_evidence: 2021
@@ -35,6 +35,8 @@ Math anxiety — feelings of tension, apprehension, or dread when manipulating n
 ## Subclaims
 
 `q3 i2` A meta-analysis of 223 studies (747 effect sizes, 332 independent samples, ~385,441 participants, 1992–2018) finds a significant small-to-moderate negative correlation between math anxiety and math achievement (r = −.28), significant across nearly every moderator subgroup examined. [→ Barroso et al. 2021](#barroso-et-al-2021)
+`q2 i1` Across three international assessments, students who reported more math anxiety scored lower in mathematics in nearly every country. [→ Lau et al. 2022](#lau-et-al-2022)
+`q2 i?` Among Finnish primary pupils, early math anxiety did not predict later arithmetic after controlling for earlier arithmetic, while weak arithmetic predicted later anxiety about failure. [→ Sorvo et al. 2019](#sorvo-et-al-2019)
 
 ## Evidence
 
@@ -45,6 +47,26 @@ Barroso, C., Ganley, C. M., McGraw, A. L., Geer, E. A., Hart, S. A., & Daucourt,
 `q3 · meta-analysis of correlational studies` · `i2 · medium effect, r=-.28` · `n=332 independent samples (~385,441 participants) from 223 studies` · `quant-synthesis · r2`
 
 Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (published work and grey literature, plus 26 unpublished data sets and manuscripts), modeling 747 correlation coefficients from 332 independent samples (~385,441 participants) to account for non-independence among effect sizes from the same sample. The pooled correlation between math anxiety and math achievement was r = −.28 (small-to-moderate, negative, statistically significant), and the relation held for nearly every moderator subgroup tested (grade level, math-ability level, adolescent/adult anxiety scales, math topic of the anxiety scale, and assessment type), with the sole exception of anxiety and approximate-number-system tasks. Grade level, ability level, and scale/assessment type were significant moderators of the size of the relation, and effect sizes were somewhat weaker in grades 3–5 and postsecondary samples than at other ages.
+
+### Lau et al. 2022
+
+Lau, N. T. T., Hawes, Z., Tremblay, P., & Ansari, D. (2022). Disentangling the individual and contextual effects of math anxiety: A global perspective. *Proceedings of the National Academy of Sciences, 119*(7), e2115855119. [https://doi.org/10.1073/pnas.2115855119](https://doi.org/10.1073/pnas.2115855119)
+
+`q2 · multilevel analysis of three international assessments` · `i1 · small to medium effect, Δ = 0.390 to 0.524` · `n=1,175,515 students` · `associational · r3`
+
+This study analysed math anxiety and math scores for 1,175,515 students in the Grade 4 and Grade 8 TIMSS assessments and in PISA. Students who reported more math anxiety scored lower in all three (standardised coefficients −0.220, −0.169 and −0.150). The link was significant in every country in TIMSS and in every country but Albania in PISA. TIMSS measured anxiety with a single statement, “Mathematics makes me nervous,” and anxiety and achievement were measured at one time.
+
+> "we observed a robust negative effect between individual math anxiety and math achievement in all countries except one country."
+
+### Sorvo et al. 2019
+
+Sorvo, R., Koponen, T., Viholainen, H., Aro, T., Räikkönen, E., Peura, P., Tolvanen, A., & Aro, M. (2019). Development of math anxiety and its longitudinal relationships with arithmetic achievement among primary school children. *Learning and Individual Differences, 69*, 173–181. [https://doi.org/10.1016/j.lindif.2018.12.005](https://doi.org/10.1016/j.lindif.2018.12.005)
+
+`q2 · longitudinal study with cross-lagged models` · `i? · no effect size reported` · `n=1,321 pupils` · `associational · r2`
+
+Researchers followed 1,321 Finnish pupils in grades 2 to 5 from November 2013 to September 2014. They measured anxiety about math situations, anxiety about failing in math, and basic arithmetic at both times. Pupils with weaker arithmetic at the start had more anxiety about failure later. Neither kind of anxiety predicted later arithmetic once earlier arithmetic was taken into account.
+
+> "neither of the two math anxiety factors at T1 predicted arithmetic achievement at T2 when controlling for T1."
 
 ## Studies bearing on this claim
 
@@ -77,6 +99,8 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 **Design implications.** If the working-memory account holds (no entry here tests it), the impairment is load-driven rather than ability-driven, so instructional designs that reduce working memory demands — worked examples, externalized computation, untimed practice — should disproportionately benefit highly anxious learners. Timed testing and public performance of mathematics are the conditions most likely to widen anxiety-based gaps; designers using [Test-enhanced learning](retrieval-practice-improves-retention.md) should weigh retrieval-practice benefits against the evaluative pressure that can trigger impairment in anxious learners. Designers working within [Cognitive load management](cognitive-load-management.md) should treat anxiety as an additional source of extraneous load, not merely an affective side issue, and appraisal-focused approaches such as [Belonging interventions improve outcomes](belonging-interventions-improve-outcomes.md) address the evaluative concerns that drive the anxiety in the first place.
 
 **Open questions.** Effect sizes vary widely across age groups and task types; whether anxiety specifically harms arithmetic retrieval, procedural execution, or novel problem-solving to different degrees remains contested. The field also lacks strong causal identification for the working-memory account in classroom settings, where most evidence is correlational.
+
+The large international analysis agrees with the meta-analysis that math anxiety and achievement go together, but both describe scores taken together, not cause. In the Finnish longitudinal study, anxiety did not predict later basic arithmetic once earlier arithmetic was controlled, while weak arithmetic predicted later anxiety about failure. The association should not be read as showing that anxiety lowers achievement. That study tested only basic arithmetic in grades 2 to 5 over less than a year.
 
 ## Learner Variables
 - [Academic Anxiety](../learner-variables/academic-anxiety.md) — predictor: learners who differ on it differ in outcomes
@@ -131,3 +155,4 @@ Multilevel meta-analysis of 223 studies from research conducted 1992–2018 (pub
 - [Mathematics anxiety is more closely related to test anxiety than to academic performance, but is not reducible to test or general anxiety](math-anxiety-related-to-test-anxiety-not-reducible.md) — related
 - [Math anxiety correlates negatively with math achievement at precollege and college levels, with an unclear relation in children under about 10](math-anxiety-achievement-correlations-suarez-review.md) — a narrower finding that bears on this claim
 - [Interventions for mathematics anxiety moderately reduced anxiety and improved performance in a 50-study meta-analysis reviewed in the paper](math-anxiety-interventions-moderate-anxiety-and-performance-effects-review.md) — related
+- [After controlling for test anxiety, the negative MA-performance correlation remains significant only for girls](ma-performance-remains-after-ta-control-girls-only.md) — narrows the link once test anxiety is controlled

@@ -27,19 +27,37 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: racsmány-et-al-2020
+    resource: "https://doi.org/10.3758/s13421-020-01041-5"
+    title: "Racsmány, M., Szőllősi, Á., & Marián, M. (2020). Reversing the testing effect by feedback is a matter of performance criterion at practice. *Memory & Cognition, 48*(7), 1161–1170. [https://doi.org/10.3758/s13421-020-01041-5](https://doi.org/10.3758/s13421-020-01041-5)"
+    author: "Racsmány, M., Szőllősi, Á., & Marián, M."
+    q: 3
+    i: "?"
+    n: 29, 30 and 24 undergraduates in three experiments
+    kind: causal
+    rigour: 2
+  - id: fiechter-benjamin-2017
+    resource: "https://doi.org/10.3758/s13423-017-1366-9"
+    title: "Fiechter, J. L., & Benjamin, A. S. (2017). Diminishing-cues retrieval practice: A memory-enhancing technique that works when regular testing doesn’t. *Psychonomic Bulletin & Review, 25*(5), 1868–1876. [https://doi.org/10.3758/s13423-017-1366-9](https://doi.org/10.3758/s13423-017-1366-9)"
+    author: "Fiechter, J. L., & Benjamin, A. S."
+    q: 3
+    i: "?"
+    n: about 60 to 184 online adults per experiment
+    kind: causal
+    rigour: 2
 ---
 
 # A review reports that retrieval practice effects grow more robust as initial retrieval success rises, especially above 75%, and separately that giving more retrieval cues yields smaller effects
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`–`q3`
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 <!-- title before 2026-10-15: Retrieval practice effects become more robust as initial retrieval success increases, especially above 75%, while retrieval made too easy yields smaller effects -->
 
 ## Subclaims
 `q3 i?` The chapter reports that in Rowland's (2014) meta-analysis retrieval practice effects become more robust as initial retrieval success increases, especially when it is greater than 75%. [→ Karpicke 2017](#karpicke-2017)
 `q2 i?` The chapter reports that more initial retrieval cues lead to smaller retrieval practice effects and that massed retrieval immediately after study produces very little learning relative to spaced retrieval. [→ Karpicke 2017 (2)](#karpicke-2017-2)
-`q3 i?` In three experiments with word pairs, the one-week advantage of testing over restudy was d = 0.43 when about a quarter of practice recalls succeeded, d = 1.33 at about 70% and d = 1.71 at about 80%. [→ Racsmány et al. 2020](#racsmány-et-al-2020)
+`q3 i?` In three experiments with word pairs, the one-week advantage of testing over restudy was d = 0.43 when about a quarter of practice recalls succeeded, d = 1.33 at about 70% and d = 1.71 at about 80%. [→ Racsmány et al. 2020](#racsmany-et-al-2020)
 `q3 i?` In online word-pair experiments, testing gave no benefit over restudy when a quarter of first recalls succeeded and a slight one at 66%, but showing letters of the answer as cues improved later recall instead of reducing the benefit. [→ Fiechter & Benjamin 2017](#fiechter-benjamin-2017)
 
 ## Evidence

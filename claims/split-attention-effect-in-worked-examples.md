@@ -26,18 +26,27 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: guzmán-zambrano-2024
+    resource: "https://doi.org/10.3390/educsci14091035"
+    title: "Guzmán, J., & Zambrano R., J. (2024). Effects of Split-Attention and Task Complexity on Individual and Collaborative Learning. *Education Sciences, 14*(9), 1035. [https://doi.org/10.3390/educsci14091035](https://doi.org/10.3390/educsci14091035)"
+    author: "Guzmán, J., & Zambrano R., J."
+    q: 3
+    i: 1
+    n: 192 high school students (64 alone, 128 in pairs)
+    kind: causal
+    rigour: 2
 ---
 
 # Split-attention worked examples lose their advantage over conventional practice, while integrated formats restore it
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r3` · `q2`
+> **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 review `r3` · `q2`–`q3` · `i1` small · n=192 high school students (64 alone, 128 in pairs)
 > **Currency** · newest study 2000 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Geometry worked examples requiring learners to mentally integrate separate diagram and text sources showed no advantage over conventional problem solving, and conventional practice was faster on posttest time-to-solution. [→ Atkinson 2000](#atkinson-2000)
 `q2 i?` Restructuring worked examples by integrating verbal explanations into the diagram enhanced learning relative to both conventional problem solving and split-source worked examples. [→ Atkinson 2000 (2)](#atkinson-2000-2)
-`q3 i1` For complex-number problems, integrating the steps of partly worked examples helped on a test eight days later but had no significant main effect a day after learning. [→ Guzmán & Zambrano 2024](#guzmán-zambrano-2024)
+`q3 i1` For complex-number problems, integrating the steps of partly worked examples helped on a test eight days later but had no significant main effect a day after learning. [→ Guzmán & Zambrano 2024](#guzman-zambrano-2024)
 
 ## Evidence
 

@@ -5,8 +5,8 @@ description: In a randomized experiment on fraction problems, participants who u
 id: ai-assistance-impairs-unassisted-fraction-performance-exp1
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-11
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
 source_checked: 2026-12-23
@@ -39,6 +39,8 @@ sources:
 ## Subclaims
 `q3 i2` After AI removal, the AI condition had a lower unassisted solve rate than controls (Cohen's d = -0.45). [→ Grace Liu 2026](#grace-liu-2026)
 `q3 i1` The AI condition also skipped more test problems than controls (Cohen's d = 0.27), indicating reduced persistence. [→ Grace Liu 2026 (2)](#grace-liu-2026-2)
+`q3 i?` In a preregistered experiment on fraction problems, access to a language model assistant during practice did not reliably lower unaided test scores. [→ Maier et al. 2026](#maier-et-al-2026)
+`q3 i?` In an online experiment, an AI tutor that gave hints after the learner's own attempt raised unassisted maths scores over practice with no feedback. [→ Kumar et al. 2026](#kumar-et-al-2026)
 
 ## Evidence
 
@@ -62,7 +64,29 @@ Same RCT; skipping was a deliberate decision not to engage since there was no pe
 
 > "Additionally, participants in the AI condition had a higher skip rate (mean 0.20, s.d. 0.36) than participants in the control condition (mean 0.11, s.d. 0.28; t(303) =2.34, P= 0.020; Cohen's d= 0.27, 95% CI [0.04, 0.51])."
 
+### Maier et al. 2026
+
+Maier, S., Schwabe, K., Schneider, M., & Feuerriegel, S. (2026). Designing Against Deskilling: Metacognitive Feedback Reduces Cognitive Offloading to LLM Assistants. arXiv. [https://doi.org/10.48550/arxiv.2609.20143](https://doi.org/10.48550/arxiv.2609.20143)
+
+`q3 · preregistered randomised experiment` · `i? · no effect size reported` · `n=283 adults in the two groups compared (704 in five groups)` · `causal · r3`
+
+Adults in the UK recruited online practised 10 fraction problems and then took six new fraction problems without help. This entry compares the 137 people who could ask a language model assistant for help with the 146 who had none. The assistant gave a full solution only when asked, and everyone saw the correct answer after each practice item. Unaided scores were similar and not reliably different (M = 0.62 with the assistant, 0.65 without; OR = 0.80, 95% CI 0.42 to 1.51, one-sided p = .244). Skipping was not tested as an outcome, and the wide interval does not rule out harm.
+
+> "AI-only participants did not have significantly lower odds of answering a final test item correctly than control participants"
+
+### Kumar et al. 2026
+
+Kumar, H., Mu, J., Vincentius, J., & Anderson, A. (2026). Human Thinking under Plural LLM Assistance: Mathematical Problem Solving and Open-Ended Writing. arXiv. [https://doi.org/10.48550/arxiv.2604.02677](https://doi.org/10.48550/arxiv.2604.02677)
+
+`q3 · randomised online experiment` · `i? · no effect size reported` · `n=315 adults in four groups` · `causal · r2`
+
+315 adults in the United States worked on two mathematics problems of college-entrance level and then solved two matching problems without help after a short break. After answering each practice problem, one group discussed it with an AI tutor that gave hints and feedback and did not supply solutions directly; the control group moved on with no feedback. The tutor group got more test problems right (about 59% against about 42%, χ2(1) = 8.27, p = .004). The planned analysis did not run, so the authors call this test exploratory. The tutor came after the person's own attempt, unlike the assistant in the fraction experiment, and the control had no feedback.
+
+> "the tutor effect was significant (Control vs. Tutor Only"
+
 ## Discussion
+
+Two experiments used fraction practice with an optional assistant followed by an unaided test, and they do not agree. The first found lower scores and more skipping after the assistant was removed. The second found a small difference in the same direction that was not reliable. In the second study people saw the correct answer after every practice item, and the assistant gave full solutions only on request, which may have limited the harm; neither study tested this. A third experiment used a tutor that gave hints after the learner's own attempt and found higher unassisted scores. How the assistant is used and what it gives away appear to matter more than access alone.
 
 ## Related Claims
 
@@ -79,3 +103,5 @@ Same RCT; skipping was a deliberate decision not to engage since there was no pe
 - [In a within-subjects study (N=24), learners using DBox achieved significantly higher correctness scores on unassisted test problems than learners using freely chosen baseline tools](dbox-higher-test-correctness-than-baseline.md) — reports the opposite
 - [RL-timed GenAI access yields higher objective post-test scores than unrestricted access in higher education students](rl-timed-genai-access-beats-always-allow-posttest.md) — related
 - [DeepSeek-R1 assistance significantly improved junior anesthesiologists' decision scores versus unassisted juniors across accuracy, comprehensiveness, and safety](deepseek-r1-improved-junior-decision-scores.md) — related
+- [Access to an LLM assistant during practice did not significantly lower subsequent unaided test performance](llm-access-no-significant-lower-unaided-performance.md) — a near replication with fraction problems and no reliable drop
+- [Greater answer offloading during learning is associated with lower subsequent unaided performance (exploratory)](answer-offloading-associated-lower-unaided-performance-exploratory.md) — asking for more answers went with lower unaided scores in the near replication

@@ -15,6 +15,15 @@ sources:
     n: N/A
     kind: theoretical
     rigour: "?"
+  - id: costa-et-al-2022
+    resource: "https://doi.org/10.1007/s10984-021-09373-y"
+    title: "Costa, J. M., Miranda, G. L., & Melo, M. (2022). Four-component instructional design (4C/ID) model: A meta-analysis on use and effect. *Learning Environments Research, 25*(2), 445–463. [https://doi.org/10.1007/s10984-021-09373-y](https://doi.org/10.1007/s10984-021-09373-y)"
+    author: "Costa, J. M., Miranda, G. L., & Melo, M."
+    q: 3
+    i: 2
+    n: 12 studies
+    kind: quant-synthesis
+    rigour: 2
 id: whole-task-performance-improves-transfer
 evidence_strength: strong
 newest_evidence: 2006
@@ -24,7 +33,7 @@ source_checked: 2026-12-04
 # Courses built around whole tasks with the 4C/ID model raised performance on average in one meta-analysis, but no study recorded here isolates whole-task practice as the cause of better transfer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r?` · `q2` · n=N/A
+> **Evidence** · 2 studies · 1 quant-synthesis `r2`, 1 theoretical `r?` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2006 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Whole-task performance improves transfer of complex skills to real-world settings. -->
 

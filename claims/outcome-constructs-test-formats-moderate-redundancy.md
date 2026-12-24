@@ -18,12 +18,30 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 3
+  - id: fenesi-et-al-2015
+    resource: "https://doi.org/10.3389/fpsyg.2015.01076"
+    title: "Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J. (2015). One size does not fit all: Older adults benefit from redundant text in multimedia instruction. *Frontiers in Psychology, 6*, 1076. [https://doi.org/10.3389/fpsyg.2015.01076](https://doi.org/10.3389/fpsyg.2015.01076)"
+    author: "Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J."
+    q: 3
+    i: "?"
+    n: 101 undergraduates and 75 adults over 65 recruited
+    kind: causal
+    rigour: 2
+  - id: knoop-van-campen-et-al-2018
+    resource: "https://doi.org/10.1002/dys.1585"
+    title: "Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy effects in multimedia learning in children with dyslexia. *Dyslexia, 24*(2), 140–155. [https://doi.org/10.1002/dys.1585](https://doi.org/10.1002/dys.1585)"
+    author: "Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L."
+    q: 3
+    i: 1
+    n: 64 Dutch primary pupils aged about 11, 26 of them with dyslexia
+    kind: causal
+    rigour: 2
 ---
 
 # Spoken–written advantages are larger for retention outcomes and multiple-choice test formats than for transfer or mixed formats
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i2` medium
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q3` · `i1`–`i2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

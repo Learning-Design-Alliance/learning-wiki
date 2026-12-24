@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: sidney-et-al-2015
+    resource: "https://doi.org/10.1016/j.learninstruc.2015.07.006"
+    title: "Sidney, P. G., Hattikudur, S., & Alibali, M. W. (2015). How do contrasting cases and self-explanation promote learning? Evidence from fraction division. *Learning and Instruction, 40*, 29-38. [https://doi.org/10.1016/j.learninstruc.2015.07.006](https://doi.org/10.1016/j.learninstruc.2015.07.006)"
+    author: "Sidney, P. G., Hattikudur, S., & Alibali, M. W."
+    q: 3
+    i: "?"
+    n: 81 undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # Contrasting cases without explicit guidance on their use showed no significant effect on conceptual understanding or solution-attempt quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · n=81 undergraduates
 > **Currency** · newest study 2020 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

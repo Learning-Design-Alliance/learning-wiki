@@ -1,12 +1,12 @@
 ---
 type: claim
-title: On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning
-description: On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning
+title: "In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction"
+description: "In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction"
 id: its-on-demand-features-significant-effects
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-11-01
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2025
 source_checked: 2026-12-23
@@ -21,7 +21,7 @@ sources:
     rigour: 3
 ---
 
-# On-demand ITS features (worked-out examples, on-demand hints) show significant effects, suggesting student choice enhances learning
+# In one meta-analysis of U.S. K-12 studies, tutoring systems that offer worked examples or on-demand hints outperform classroom instruction
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r3` · `q3`
@@ -29,6 +29,8 @@ sources:
 
 ## Subclaims
 `q3 i?` ITS providing worked-out examples (g=0.324) and on-demand hints (g=0.316) showed statistically significant effect sizes; just-in-time hints (g=0.337) did not. [→ Walter L. Leite 2025](#walter-l-leite-2025)
+`q3 i?` Adding worked examples to a chemistry tutor did not raise learning gains over tutored problems alone in three experiments, though it saved time. [→ McLaren et al. 2008](#mclaren-et-al-2008)
+`q3 i1` In an equation-solving tutor, letting students choose practice levels with coaching on how to choose gave larger gains than system-chosen problems (d = .30), but no lasting advantage. [→ Long 2015](#long-2015)
 
 ## Evidence
 
@@ -42,8 +44,29 @@ Subgroup meta-regression across six ITS support types (Table 6). Worked-out exam
 
 > "The effect sizes were similar for g=0.337 for just-in-time hints, worked-out examples (g=0.324), and on-demand hints (g=0.316). In contrast, effect sizes were lower for motivation support (g=0.265), reading materials (g=0.247), and video sequences (g=0.243)."
 
+### McLaren et al. 2008
+
+McLaren, B. M., Lim, S.-J., & Koedinger, K. R. (2008). When Is Assistance Helpful to Learning? Results in Combining Worked Examples and Intelligent Tutoring. *Intelligent Tutoring Systems, Lecture Notes in Computer Science*, 677-680. [https://doi.org/10.1007/978-3-540-69132-7_75](https://doi.org/10.1007/978-3-540-69132-7_75)
+
+`q3 · three between-subjects experiments, short conference paper` · `i? · no effect size reported` · `n=204 chemistry learners across three studies` · `causal · r2`
+
+Three experiments with 63, 60 and 81 participants used a web-based intelligent tutor for high school chemistry. One group solved 10 tutored problems (15 in the first study); the other alternated between studying a worked example and solving a matching tutored problem. Both groups learned, but the group with examples did not learn more than the group with tutored problems alone. It took 21% less time over the same problems, and its learning efficiency was reliably higher in two of the three studies. The examples were assigned, not chosen, and the comparison was the same tutor without examples, not classroom teaching.
+
+> "On the other hand, the students in the Examples Conditions did not learn more than those in the Problems Conditions, contrary to previous findings such as [7]."
+
+### Long 2015
+
+Long, Y. (2015). *Supporting Learner-Controlled Problem Selection in Intelligent Tutoring Systems* [Doctoral dissertation, Carnegie Mellon University]. [https://doi.org/10.1184/r1/6723413](https://doi.org/10.1184/r1/6723413)
+
+`q3 · randomised classroom experiment, doctoral dissertation` · `i1 · small effect on equation-solving gains, d = .30` · `n=200 students in grades 6 to 8` · `causal · r2`
+
+In a classroom experiment with 200 middle school students, an equation-solving tutor either let students pick the level to practise, with features that encouraged them to move on once a level was mastered, or chose every problem for them. Learning gains were larger with supported choice (F (1, 192) = 4.486, p = .035, d = .30). Pre-test scores were close to ceiling and overall scores did not rise. In a later unit without the supporting features, the conditions did not differ. The choice was of practice problems, not of hints or worked examples, and it was combined with coaching on how to choose.
+
+> "variable revealed that the main effect of condition is significant (F (1, 192) = 4.486, p = .035, d = .30)."
+
 ## Discussion
 
+The meta-analysis shows that tutors with these features beat classroom teaching; it does not isolate the features. Three experiments that did isolate worked examples found no extra learning over tutored problems, only a saving of time. One classroom experiment found a small benefit of letting students choose practice levels, but the choice came with coaching and the benefit did not carry over to the next unit.
 
 ## Related Claims
 - [Students rarely request on-demand hints in this tutor, with no significant differences between conditions or proficiency groups](on-demand-hint-requests-rare-and-equivalent.md) — related

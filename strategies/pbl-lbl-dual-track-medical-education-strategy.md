@@ -43,7 +43,7 @@ The article recommends administering problem-based learning together with lectur
 
 ## Claims
 
-- [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](../claims/pbl-lbl-increases-comprehensive-ability-scores.md) [+W]
+- [PBL+LBL significantly increases comprehensive ability scores compared with LBL alone](../claims/pbl-lbl-hybrid-better-comprehensive-ability.md) [+W]
 - [PBL+LBL significantly increases knowledge scores compared with LBL alone in Chinese medical education](../claims/pbl-lbl-increases-knowledge-scores-china.md) [+W]
 - [PBL+LBL significantly increases medical writing scores compared with LBL alone](../claims/pbl-lbl-increases-medical-writing-scores.md) [+W]
 - [PBL+LBL significantly increases skill scores compared with LBL alone](../claims/pbl-lbl-increases-skill-scores.md) [+W]

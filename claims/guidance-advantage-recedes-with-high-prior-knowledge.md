@@ -19,12 +19,30 @@ sources:
     i: "?"
     kind: review
     rigour: "?"
+  - id: tetzlaff-et-al-2025
+    resource: "https://doi.org/10.1016/j.learninstruc.2025.102142"
+    title: "Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G. (2025). A cornerstone of adaptivity – A meta-analysis of the expertise reversal effect. *Learning and Instruction, 98*, 102142. [https://doi.org/10.1016/j.learninstruc.2025.102142](https://doi.org/10.1016/j.learninstruc.2025.102142)"
+    author: "Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G."
+    q: 4
+    i: 3
+    n: 60 studies, 5924 participants
+    kind: quant-synthesis
+    rigour: 3
+  - id: he-et-al-2025
+    resource: "https://doi.org/10.1007/s10648-025-09993-3"
+    title: "He, C.-W., Fiorella, L., & Lemons, P. P. (2025). Does instruction-first or problem-solving-first depend on learners’ prior knowledge? *Educational Psychology Review, 37*(1), 18. [https://doi.org/10.1007/s10648-025-09993-3](https://doi.org/10.1007/s10648-025-09993-3)"
+    author: "He, C.-W., Fiorella, L., & Lemons, P. P."
+    q: 3
+    i: 1
+    n: 367 and 138 undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # The advantage of guidance begins to recede only when learners have sufficiently high prior knowledge to provide internal guidance
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q2`
+> **Evidence** · 3 studies · 1 causal `r2`, 1 quant-synthesis `r3`, 1 review `r?` · `q2`–`q4` · `i1`–`i3`
 > **Currency** · newest study 2006 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

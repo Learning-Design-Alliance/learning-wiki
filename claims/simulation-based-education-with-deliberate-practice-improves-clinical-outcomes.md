@@ -19,12 +19,39 @@ sources:
     n: 14 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: de-mol-et-al-2024
+    resource: "https://doi.org/10.1002/wjs.12439"
+    title: "De Mol, L., Van Herzeele, I., Van de Voorde, P., Vanommeslaeghe, H., Konge, L., Desender, L., & Willaert, W. (2024). A structured simulation-based mastery learning curriculum in chest tube insertion results in superior skills compared to traditional training programs. *World Journal of Surgery, 49*(1), 89–97. [https://doi.org/10.1002/wjs.12439](https://doi.org/10.1002/wjs.12439)"
+    author: "De Mol, L., Van Herzeele, I., Van de Voorde, P., Vanommeslaeghe, H., Konge, L., Desender, L., & Willaert, W."
+    q: 3
+    i: "?"
+    n: 17 junior residents
+    kind: causal
+    rigour: 2
+  - id: udani-et-al-2014
+    resource: "https://doi.org/10.1155/2014/659160"
+    title: "Udani, A. D., Macario, A., Nandagopal, K., Tanaka, M. A., & Tanaka, P. P. (2014). Simulation-based mastery learning with deliberate practice improves clinical performance in spinal anesthesia. *Anesthesiology Research and Practice, 2014*, 1–10. [https://doi.org/10.1155/2014/659160](https://doi.org/10.1155/2014/659160)"
+    author: "Udani, A. D., Macario, A., Nandagopal, K., Tanaka, M. A., & Tanaka, P. P."
+    q: 3
+    i: "?"
+    n: 21 anesthesia residents
+    kind: causal
+    rigour: 2
+  - id: peltan-et-al-2015
+    resource: "https://doi.org/10.1097/sih.0000000000000096"
+    title: "Peltan, I. D., Shiga, T., Gordon, J. A., & Currier, P. F. (2015). Simulation improves procedural protocol adherence during central venous catheter placement: A randomized controlled trial. *Simulation in Healthcare, 10*(5), 270–276. [https://doi.org/10.1097/sih.0000000000000096](https://doi.org/10.1097/sih.0000000000000096)"
+    author: "Peltan, I. D., Shiga, T., Gordon, J. A., & Currier, P. F."
+    q: 3
+    i: "?"
+    n: 52 interns, 87 catheter placements
+    kind: causal
+    rigour: 2
 ---
 
 # Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i3` large · n=14 studies
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3` · `i3` large
 > **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- title before 2026-11-05 (the meta-analysis measured trainees' clinical skill acquisition, not patient-level clinical outcomes): Simulation Based Education With Deliberate Practice Improves Clinical Outcomes -->
 

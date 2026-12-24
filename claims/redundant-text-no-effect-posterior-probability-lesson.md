@@ -18,12 +18,39 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: rop-et-al-2018
+    resource: "https://doi.org/10.1002/acp.3445"
+    title: "Rop, G., Schüler, A., Verkoeijen, P. P. J. L., Scheiter, K., & Van Gog, T. (2018). The effect of layout and pacing on learning from diagrams with unnecessary text. *Applied Cognitive Psychology, 32*(5), 610-621. [https://doi.org/10.1002/acp.3445](https://doi.org/10.1002/acp.3445)"
+    author: "Rop, G., Schüler, A., Verkoeijen, P. P. J. L., Scheiter, K., & Van Gog, T."
+    q: 3
+    i: "?"
+    n: 225 online adults and 122 university students
+    kind: causal
+    rigour: 2
+  - id: micallef-et-al-2012
+    resource: "https://doi.org/10.1109/tvcg.2012.199"
+    title: "Micallef, L., Dragicevic, P., & Fekete, J.-D. (2012). Assessing the effect of visualizations on Bayesian reasoning through crowdsourcing. *IEEE Transactions on Visualization and Computer Graphics, 18*(12), 2536-2545. [https://doi.org/10.1109/tvcg.2012.199](https://doi.org/10.1109/tvcg.2012.199)"
+    author: "Micallef, L., Dragicevic, P., & Fekete, J.-D."
+    q: 3
+    i: "?"
+    n: 480 online workers in four groups (Experiment 2)
+    kind: causal
+    rigour: 2
+  - id: ottley-et-al-2016
+    resource: "https://doi.org/10.1109/tvcg.2015.2467758"
+    title: "Ottley, A., Peck, E. M., Harrison, L. T., Afergan, D., Ziemkiewicz, C., Taylor, H. A., Han, P. K. J., & Chang, R. (2016). Improving Bayesian reasoning: The effects of phrasing, visualization, and spatial ability. *IEEE Transactions on Visualization and Computer Graphics, 22*(1), 529-538. [https://doi.org/10.1109/tvcg.2015.2467758](https://doi.org/10.1109/tvcg.2015.2467758)"
+    author: "Ottley, A., Peck, E. M., Harrison, L. T., Afergan, D., Ziemkiewicz, C., Taylor, H. A., Han, P. K. J., & Chang, R."
+    q: 3
+    i: "?"
+    n: 377 online workers in six groups, 330 analysed
+    kind: causal
+    rigour: 2
 ---
 
 # Repeating a diagram's frequency information in the lesson text made no statistically significant difference to posttest accuracy or difficulty ratings
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 4 studies · 4 causal `r2` · `q3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

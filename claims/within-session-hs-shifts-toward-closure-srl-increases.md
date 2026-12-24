@@ -5,8 +5,8 @@ description: "Within a single LLM session, students' help-seeking shifts toward 
 id: within-session-hs-shifts-toward-closure-srl-increases
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-10
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
 source_checked: 2026-10-16
@@ -38,6 +38,7 @@ sources:
 ## Subclaims
 `q2 i?` Help-seeking shifted away from conceptual and procedural assistance toward answer- and verification-seeking as the interaction progressed (population slope = -.40, p < .001). [→ Abdelghani 2026](#abdelghani-2026)
 `q2 i?` SRL functions shifted modestly away from request-dominated interaction toward greater explicit planning, monitoring, or evaluation (population slope = .26, p < .001). [→ Abdelghani 2026 (2)](#abdelghani-2026-2)
+`q2 i?` In university programming tasks, students' requests to an AI assistant were mostly for debugging from the first turn and tended to stay the same kind, with little reflection. [→ Ma et al. 2026](#ma-et-al-2026)
 
 ## Evidence
 
@@ -61,7 +62,19 @@ Same mixed-effects analysis of within-session position for SRL functions. The au
 
 > "In contrast, SRL functions shifted modestly away from request-dominated interaction toward greater explicit planning, monitoring, or evaluation (population slope=.26,p < .001)."
 
+### Ma et al. 2026
+
+Ma, B., Li, H., Li, G., Chen, L., Shimada, A., & Konomi, S. (2026). AI-Assisted Help-Seeking Trajectories in Programming Education from an SRL-Informed Perspective. arXiv. [https://doi.org/10.48550/arxiv.2606.22809](https://doi.org/10.48550/arxiv.2606.22809)
+
+`q2 · observational analysis of chat and submission logs, preprint` · `i? · no effect size reported` · `n=71 university students, 1,290 prompts in 635 sessions` · `associational · r2`
+
+Researchers coded 1,290 prompts that 71 Japanese university students sent to an AI assistant while solving Python tasks, and looked at the order of requests within each task. Requests for help with errors, code correction or checking made up 67.0% of prompts and were the largest group from the first turn onward. Students tended to repeat the same kind of request, and moves from conceptual to debugging requests were rarer than expected by chance (z = −3.9). Reflective requests were only 1.6% of prompts. Over half of the sessions (53.1%) had a single prompt. The study did not test a trend over the session, and the categories, task and age group differ from the mathematics study.
+
+> "Debugging dominated from the first turn and remained the largest stream throughout later turns"
+
 ## Discussion
+
+The one independent study found on the order of requests within a session does not show the same drift. University programming students asked mainly for help with errors from the start and tended to repeat the same kind of request. Some requests in that group, such as asking the AI to check code, resemble the verification-seeking seen in the mathematics study, but the two coding schemes do not match. The programming sessions were also very short, and no trend across turns was tested. The shift toward answers and checking, and the small rise in self-regulation, therefore rest on one study of Grade 9 mathematics.
 
 ## Learner Variables
 - [Self-Regulation](../learner-variables/self-regulation.md) — outcome: instruction changes it
@@ -103,3 +116,4 @@ Same mixed-effects analysis of within-session position for SRL functions. The au
 - [Think-aloud statements or requests for explanations of physical meaning, absent in earlier discussion sessions, appeared in 25% of end-of-term assignment dialogue episodes](think-aloud-explanation-requests-emerged-end-of-term.md) — related
 - [Student-GPT-5 dialogue episodes shifted from predominantly procedural answer-making requests in discussion sessions to more sensemaking-oriented interactions on the end-of-term assignment.](dialogue-episodes-shift-answer-making-to-sensemaking.md) — related
 - [IRF-like dialogue patterns with GPT-5 emerged only when students initiated episodes with their own ideas or assumptions rather than closed-ended answer requests.](irf-dialogue-emerges-when-students-initiate-ideas.md) — related
+- [Next-turn recovery from impasses declines steadily as impasse depth increases, with help-seeking impasses declining most sharply](recovery-declines-with-impasse-depth.md) — another within-conversation change, in how often students recover from being stuck

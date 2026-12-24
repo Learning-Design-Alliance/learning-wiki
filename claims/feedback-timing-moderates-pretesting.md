@@ -5,8 +5,8 @@ description: "A review reports that in three cued-recall studies pretesting help
 id: feedback-timing-moderates-pretesting
 status: review
 generated:
-  by: "process:wiki-ingest"
-  at: 2026-10-13
+  by: claude/unspecified
+  at: 2026-12-24
 evidence_strength: mixed
 newest_evidence: 2023
 source_checked: 2026-12-23
@@ -40,6 +40,8 @@ sources:
 ## Subclaims
 `q2 i?` In three paired-associate studies the review describes (Grimaldi & Karpicke 2012; Vaughn & Rawson 2012; Hays et al. 2013), only immediate correct-answer feedback yielded a pretesting effect over a non-testing control on cued-recall posttests, and delaying feedback nullified it. [→ Steven C. Pan 2023](#steven-c-pan-2023)
 `q2 i?` With trivia facts, pre-instruction testing enhanced learning even when feedback was delayed up to 24 hours. [→ Steven C. Pan 2023 (2)](#steven-c-pan-2023-2)
+`q3 i2` Guessing before seeing weakly related word pairs beat reading them even when the correct answers came 24 or 48 hours later. [→ Mera et al. 2025](#mera-et-al-2025)
+`q3 i1` Guessing helped learning of related word pairs with delayed feedback only when the feedback brought back the context of the guess. [→ Zawadzka et al. 2023](#zawadzka-et-al-2023)
 
 ## Evidence
 
@@ -63,6 +65,26 @@ The review reports that across three Kornell (2014) experiments with trivia fact
 
 > "pre-instruction testing enhanced learning regardless of whether feedback was withheld until other intervening items had been encountered or even 24 h after participants had finished practice testing on all to-be-learned items"
 
+### Mera et al. 2025
+
+Mera, Y., Dianova, N., & Marin-Garcia, E. (2025). The Pretesting Effect: Exploring the Impact of Feedback and Final Test Timing. *Journal of Cognition, 8*(1), 41. [https://doi.org/10.5334/joc.455](https://doi.org/10.5334/joc.455)
+
+`q3 · two experiments, the first randomised between students, the second within students` · `i2 · with delayed feedback, d = 0.82 at 24 hours and 0.63 at 48 hours` · `n=64 and 25 undergraduates` · `causal · r2`
+
+Students guessed the second word of weakly related Spanish word pairs, or simply read the pairs for the same total time. Correct answers came straight after the guess or after 24 hours (Experiment 1, 64 students) or 48 hours (Experiment 2, 25 students). With delayed answers, guessing still beat reading on cued recall: 55.39% against 46.48% at 24 hours and 64.29% against 51.80% at 48 hours. The benefit was larger in size with immediate answers, but the interaction with timing was not significant. When both the answers and the final test were delayed by a day, the difference was not reliable (p = .128).
+
+> "For immediate feedback, a large effect was found, d = 1.24, p <.001, 95% CI [0.69, 1.78], with a smaller effect for delayed feedback, d = 0.82, p = 002, 95% CI [0.30, 1.34]."
+
+### Zawadzka et al. 2023
+
+Zawadzka, K., Zaborowska, O., Butowska, E., Piątkowski, K., & Hanczakowski, M. (2023). Guessing can benefit memory for related word pairs even when feedback is delayed. *Memory & Cognition, 51*(5), 1235-1248. [https://doi.org/10.3758/s13421-022-01385-0](https://doi.org/10.3758/s13421-022-01385-0)
+
+`q3 · two within-student experiments` · `i1 · small effects, d = 0.31 and 0.41 with delayed feedback in the same picture context` · `n=120 students, 60 in each of two experiments` · `causal · r2`
+
+Students read weakly related word pairs or guessed the second word first; all pairs were shown over unrelated photographs. In the delayed condition the answer came on average 40 to 50 trials later in the same session. Guessing with delayed answers beat reading when the answer appeared over the same photograph as the guess (67% against 62% in Experiment 1; 72% against 67% in Experiment 2). When the photograph changed, delayed answers gave no benefit over reading.
+
+> "performance levels did not differ significantly between the delayed-novel and read conditions, t < 1, thus replicating the usual lack of benefits of guessing with delayed feedback"
+
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
@@ -82,6 +104,7 @@ The review reports that across three Kornell (2014) experiments with trivia fact
 
 ## Discussion
 
+The later studies weaken the word-pair half of this claim. Mera et al. 2025 found a benefit of guessing with answers delayed by one or two days, and Zawadzka et al. 2023 found one within a session when the answer came back in the same context as the guess, but none when the context changed. In Mera et al. the read group also saw the pairs again after the delay, and the samples were small. Neither study used trivia facts, so that half still rests on the review.
 
 ## Related Claims
 - [Providing feedback after initial multiple-choice tests cut lure intrusions on final short-answer tests roughly in half, with immediate and delayed feedback equally effective](feedback-after-multiple-choice-tests-halves-lure-intrusions.md) — related

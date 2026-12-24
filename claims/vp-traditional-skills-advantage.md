@@ -20,12 +20,30 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 3
+  - id: yang-et-al-2023
+    resource: "https://doi.org/10.2196/43763"
+    title: "Yang, H., Xiao, X., Wu, X., Fu, X., Du, Q., Luo, Y., Li, B., Zeng, J., & Zhang, Y. (2023). Virtual standardized patients versus traditional academic training for improving clinical competence among traditional Chinese medicine students: Prospective randomized controlled trial. *Journal of Medical Internet Research, 25*, e43763. [https://doi.org/10.2196/43763](https://doi.org/10.2196/43763)"
+    author: "Yang, H., Xiao, X., Wu, X., Fu, X., Du, Q., Luo, Y., Li, B., Zeng, J., & Zhang, Y."
+    q: 2
+    i: "?"
+    n: 84 medical students
+    kind: causal
+    rigour: 2
+  - id: blanié-et-al-2020
+    resource: "https://doi.org/10.1186/s12909-020-1939-6"
+    title: "Blanié, A., Amorim, M.-A., & Benhamou, D. (2020). Comparative value of a simulation by gaming and a traditional teaching method to improve clinical reasoning skills necessary to detect patient deterioration: A randomized study in nursing students. *BMC Medical Education, 20*(1), 53. [https://doi.org/10.1186/s12909-020-1939-6](https://doi.org/10.1186/s12909-020-1939-6)"
+    author: "Blanié, A., Amorim, M.-A., & Benhamou, D."
+    q: 3
+    i: "?"
+    n: 146 nursing students
+    kind: causal
+    rigour: 2
 ---
 
 # Virtual patients more effectively improve skills than traditional education (pooled SMD=0.90)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i3` large
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

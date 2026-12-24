@@ -6,11 +6,11 @@ What the wiki's evidence adds up to. Every number counts **distinct studies**, k
 
 ## In short
 
-The wiki holds **25,468 distinct studies** behind 106,167 claims. What they add up to (the sections below have the detail):
+The wiki holds **25,568 distinct studies** behind 106,164 claims. What they add up to (the sections below have the detail):
 
 - **Few studies can show a cause.** 33% are experiments or systematic reviews (`q3` or `q4`); only 1% are pre-registered trials or well-powered meta-analyses (`q4`). 58% are quasi-experiments, observational studies or narrative reviews, and 9% are case studies, opinion or theory.
-- **Few print an effect size.** 7,080 of 25,468 studies (28%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
-- **Strong work is not only trials.** 2,719 studies are rated `r3`, done well for their kind; 1,799 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
+- **Few print an effect size.** 7,124 of 25,568 studies (28%) report one for the finding the wiki cites; the rest report a significance test, a description, or nothing that says how large an effect was.
+- **Strong work is not only trials.** 2,725 studies are rated `r3`, done well for their kind; 1,799 of them are qualitative, design, theoretical or review work, which the design tier alone would rank low.
 - **Most findings stand alone.** 98% of claims rest on one study; a finding reported once, in one setting, has not been shown to hold elsewhere.
 - **Not all research reaches design.** 78% of studies, and 53% of claims, are cited by a principle, pattern, element, strategy or design; the rest are recorded but not connected to a design decision, either because none has been written or because the finding does not bear on one.
 - **Principles and patterns.** Of 306 pages written in the conditional format, 188 have research testing their central relationship, at least in part, and 118 carry a labelled default design because nothing in the wiki tests it. Their citations of claims are 2% strong, 35% moderate and 62% weak, and 55% supporting, 39% conditional and 5% against.
@@ -21,21 +21,21 @@ These figures describe two things at once: what education research has produced,
 
 | | |
 |---|---|
-| Claims | 106,167 |
-| Evidence entries | 128,904 |
-| Distinct studies | 25,468 |
-| Claims resting on one study | 104,391 (98%) |
+| Claims | 106,164 |
+| Evidence entries | 129,123 |
+| Distinct studies | 25,568 |
+| Claims resting on one study | 104,285 (98%) |
 | Claims with no coded evidence | 0 |
-| Studies reporting an effect size | 7,080 of 25,468 (28%) |
+| Studies reporting an effect size | 7,124 of 25,568 (28%) |
 
 **Studies by kind and rigour** (rigour is judged against the standard of the study's own kind, so an `r3` interview study and an `r3` trial are each strong for what they are; `r?` means the text available could not show it):
 
 | kind | r3 | r2 | r1 | r? | all |
 |---|---|---|---|---|---|
-| causal | 251 | 5,546 | 3,879 | 539 | 10,215 |
-| quant-synthesis | 344 | 624 | 111 | 157 | 1,236 |
-| review | 509 | 1,461 | 204 | 180 | 2,354 |
-| associational | 325 | 2,940 | 1,621 | 317 | 5,203 |
+| causal | 255 | 5,610 | 3,897 | 539 | 10,301 |
+| quant-synthesis | 346 | 630 | 113 | 157 | 1,246 |
+| review | 509 | 1,462 | 204 | 180 | 2,355 |
+| associational | 325 | 2,941 | 1,623 | 317 | 5,206 |
 | qualitative | 631 | 742 | 116 | 131 | 1,620 |
 | design | 303 | 2,607 | 580 | 83 | 3,573 |
 | theoretical | 356 | 717 | 99 | 94 | 1,266 |
@@ -45,9 +45,9 @@ These figures describe two things at once: what education research has produced,
 
 | q1 case / opinion / theory | q2 quasi-experiment, observational, narrative review | q3 experiment or systematic review | q4 pre-registered RCT or well-powered meta-analysis |
 |---|---|---|---|
-| 2,313 (9%) | 14,695 (58%) | 8,146 (32%) | 314 (1%) |
+| 2,313 (9%) | 14,722 (58%) | 8,212 (32%) | 321 (1%) |
 
-**Studies per claim:** 0: 0, 1: 104,391, 2: 1,572, 3: 173, 4 or more: 31.
+**Studies per claim:** 0: 0, 1: 104,285, 2: 1,602, 3: 205, 4 or more: 72.
 
 Most claims rest on one study because of how the wiki grows: an extraction turns one article into claims, so every new claim starts with exactly one source, and gains a second only when a later article is merged into it. The single-study share measures how much merging remains, as much as it measures the literature.
 
@@ -57,7 +57,7 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 
 | Study | q | Claims citing it | Resting on it alone |
 |---|---|---|---|
-| [Karpicke, J. D. (2017). Retrieval-Based Learning: A Decade of Progress. Learning and Memory: A Comprehensive …](claims/adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) | q2 | 34 | 31 |
+| [Karpicke, J. D. (2017). Retrieval-Based Learning: A Decade of Progress. Learning and Memory: A Comprehensive …](claims/adding-explanation-prompts-to-free-recall-retrieval-has-mixed-effects.md) | q2 | 34 | 29 |
 | [Delbene Lara, Mezini Sara, Cacciabue Camilla, Watson Roger, Aleo Giuseppe, Di Nitto Marco, Zanini Milko, …](claims/active-shooter-simulation-improved-preparedness-triage.md) | q2 | 30 | 29 |
 | [Kyriakoulis Konstantinos, Patelarou Athina, Laliotis Aggelos, Wan Andrew C, Matalliotakis Michail, Tsiou …](claims/allied-health-course-knowledge-gains.md) | q3 | 28 | 28 |
 | [ClassWide Peer Tutoring: WWC Intervention Report. (2007). What Works Clearinghouse, U.S. Department of …](claims/cwpt-ctbs-effect-significance-discrepancy.md) | q3 | 25 | 25 |
@@ -74,9 +74,9 @@ The studies the most claims rest on. A study that many claims *rest on alone* is
 | [WWC Intervention Report: ALAS. (2006). What Works Clearinghouse, U.S. Department of Education. …](claims/alas-progressing-completing-null-follow-up.md) | q3 | 14 | 14 |
 | [Frith Chris D. (2012). The role of metacognition in human social interactions. Philosophical Transactions of …](claims/agency-responsibility-altruistic-punishment.md) | q2 | 14 | 14 |
 | [Singh, C. (2016). Student Difficulties with Quantum Mechanics Formalism. …](claims/confounding-physical-space-hilbert-space-qm.md) | q2 | 14 | 13 |
+| [Li, T., Hu, Y., Song, R., Liu, H., Gao, X., Wang, F., Xiao, C., & Liu, X. (2025). Unveiling the ultimate …](claims/3d-pbl-greatest-communication-skills-gains.md) | q2 | 14 | 13 |
 | [Drovandi Aaron, Sheader Elizabeth, Kingston Margaret. (2026). Integrated Team-Based Learning in a UK …](claims/female-students-more-negative-overall-tbl-experience.md) | q3 | 14 | 14 |
 | [Dowker A 2016](claims/affective-dimension-more-negative-achievement-correlation.md) | q2 | 14 | 5 |
-| [Kok Maryse C, Dieleman Marjolein, Taegtmeyer Miriam, Broerse Jacqueline EW, Kane Sumit S, Ormel Hermen, Tijm …](claims/chw-characteristics-performance-associations.md) | q2 | 13 | 13 |
 
 ## Citation load against evidence base
 
@@ -92,7 +92,7 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist …](claims/self-efficacy-predicts-academic-persistence.md) | 332 pages | 2 | q2 | 0 of 2 |
 | [Self-regulated learning models treat self-monitoring as a core process through which …](claims/self-monitoring-improves-self-regulation.md) | 309 pages | 2 | q3 | 0 of 2 |
 | [Comparing cases side by side improves learning and transfer by a moderate average amount, …](claims/comparing-contrasting-cases-improves-learning.md) | 248 pages | 5 | q3–q4 | 3 of 5 |
-| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 232 pages | 6 | q1–q3 | 0 of 6 |
+| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 233 pages | 9 | q1–q4 | 1 of 9 |
 | [Belonging Interventions Improve Outcomes](claims/belonging-interventions-improve-outcomes.md) | 229 pages | 2 | q3 | 0 of 2 |
 | [Active Learning Improves Exam Performance](claims/active-learning-improves-exam-performance.md) | 219 pages | 4 | q2–q4 | 3 of 4 |
 | [Assessment for learning improves achievement](claims/assessment-for-learning-improves-achievement.md) | 212 pages | 3 | q2–q3 | 2 of 3 |
@@ -104,13 +104,13 @@ The claims the rest of the wiki cites most, beside what they rest on. A claim ci
 | [Learners invest more effort in tasks they perceive as interesting, personally important, …](claims/task-value-increases-motivation-and-engagement.md) | 132 pages | 2 | q2–q3 | 0 of 2 |
 | [Process goals lead to better skill acquisition for novices than outcome goals.](claims/process-goals-outperform-outcome-goals-for-novices.md) | 106 pages | 2 | q3 | 0 of 2 |
 | [Worked-example guidance becomes less effective as learner expertise increases.](claims/worked-examples-less-effective-with-expertise.md) | 99 pages | 2 | q3 | 0 of 2 |
-| [In one 37-student classroom experiment, learning scores differ across media combinations …](claims/media-combinations-affect-recall-and-retention.md) | 91 pages | 1 | q3 | 0 of 1 |
+| [Learners score higher when words come with pictures than with words alone, as Dual Coding …](claims/media-combinations-affect-recall-and-retention.md) | 91 pages | 3 | q3 | 1 of 3 |
 | [In school studies, cooperative and peer-learning methods that reward groups on every …](claims/cooperative-learning-group-rewards-and-individual-accountability.md) | 89 pages | 3 | q2–q3 | 2 of 3 |
 | [Interesting but irrelevant details can impair comprehension and transfer, with effects …](claims/seductive-details-effect.md) | 87 pages | 6 | q2–q3 | 1 of 6 |
 | [Adding relevant pictures or graphics to text improves learning from it, with a small …](claims/dual-coding-improves-learning.md) | 86 pages | 3 | q2–q4 | 1 of 3 |
 | [Building Empathy Improves Intergroup Attitudes](claims/building-empathy-improves-intergroup-attitudes.md) | 81 pages | 3 | q3–q4 | 0 of 3 |
 
-Of the 42 claims cited from 50 or more pages, **5 rest on one study or none**: [In one 37-student classroom experiment, learning scores differ across …](claims/media-combinations-affect-recall-and-retention.md), [Part-task practice reduces cognitive load for absolute novices during …](claims/part-task-practice-reduces-load-for-novices.md), [Relevancy of emphasized text directs attention and influences test …](claims/relevancy-of-emphasis-directs-attention.md), [A training-design argument, not tested by any study recorded here, …](claims/whole-task-performance-improves-transfer.md), [Worked examples reduce unnecessary search for novices.](claims/worked-examples-reduce-novice-search.md).
+Of the 42 claims cited from 50 or more pages, **0 rest on one study or none**.
 
 ## Contested claims
 
@@ -127,7 +127,7 @@ Claims cited as support on some pages and as counter-evidence on others (`[+]` a
 | [Chunking reduces working memory load by grouping information into fewer, more meaningful …](claims/chunking-reduces-working-memory-load.md) | 488 | 66 | 17 | 3 |
 | [Learning Styles Matching Does Not Improve Learning](claims/learning-styles-matching-does-not-improve-learning.md) | 5 | 1 | 15 | 4 |
 | [Coherence Principle Irrelevant Material Hurts Learning](claims/coherence-principle-irrelevant-material-hurts-learning.md) | 23 | 7 | 11 | 4 |
-| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 10 | 212 | 10 | 6 |
+| [Instructional guidance that helps novices can become redundant or counterproductive as …](claims/expertise-reversal-effect.md) | 10 | 213 | 10 | 9 |
 | [Learners' task-specific self-efficacy beliefs predict whether they initiate, persist …](claims/self-efficacy-predicts-academic-persistence.md) | 298 | 24 | 10 | 2 |
 | [Praise for intelligence, rather than for effort, after success undermines children's …](claims/feedback-praise-reduces-learning.md) | 5 | 7 | 8 | 3 |
 | [Example-based sequences outperform problem-only practice for novices, and fading support …](claims/worked-examples-with-practice-improve-transfer.md) | 44 | 1 | 8 | 2 |
@@ -147,12 +147,12 @@ Each page that cites claims carries its own profile under its title. Summarised 
 
 | Kind | Pages | Citing a claim | Median studies behind a citing page | Citing pages whose claims have no studies |
 |---|---|---|---|---|
-| [principles](principles/index.md) | 175 | 175 | 37 | 0 |
+| [principles](principles/index.md) | 175 | 175 | 40 | 0 |
 | [elements](elements/index.md) | 1,086 | 827 | 2 | 0 |
 | [patterns](patterns/index.md) | 131 | 131 | 25 | 0 |
 | [strategies](strategies/index.md) | 21,106 | 15,598 | 1 | 0 |
 | [processes](processes/index.md) | 18 | 17 | 13 | 0 |
-| [methods](methods/index.md) | 37 | 22 | 1.5 | 0 |
+| [methods](methods/index.md) | 37 | 22 | 2.5 | 0 |
 | [theories](theories/index.md) | 1,368 | 930 | 1 | 0 |
 | [learner-variables](learner-variables/index.md) | 75 | 75 | 136 | 0 |
 | [designs](designs/index.md) | 7,778 | 5,022 | 1 | 0 |
@@ -161,7 +161,7 @@ Each page that cites claims carries its own profile under its title. Summarised 
 
 ## Published pooled estimates
 
-[Published Pooled Estimates](pooled-estimates.md) sets **971 pooled effects from 450 meta-analyses** side by side, by teaching approach, as each review prints them. 554 carry a confidence interval.
+[Published Pooled Estimates](pooled-estimates.md) sets **968 pooled effects from 448 meta-analyses** side by side, by teaching approach, as each review prints them. 554 carry a confidence interval.
 
 The wiki does not pool effects itself. A pool needs studies chosen by a systematic search, and the wiki holds the ones it happens to have read; published reviews also overlap, so averaging them would count the same studies twice. The `i` codes are not a substitute either: they are bins, and averaging them would state a precision nobody measured.
 

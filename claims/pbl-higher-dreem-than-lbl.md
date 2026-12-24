@@ -18,12 +18,30 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 1
+  - id: alquliti-et-al-2019
+    resource: "https://doi.org/10.21608/ejhm.2019.26607"
+    title: "Alquliti, A., Abd Elmoneim, E., Albouq, N., Aboonq, M., Jalali, K., Arabi, S., & Alshamrani, A. (2019). Students' approaches to learning and perception of learning environment: A comparison between traditional and problem based learning medical curricula. *The Egyptian Journal of Hospital Medicine, 74*(6), 1242-1250. [https://doi.org/10.21608/ejhm.2019.26607](https://doi.org/10.21608/ejhm.2019.26607)"
+    author: "Alquliti, A., Abd Elmoneim, E., Albouq, N., Aboonq, M., Jalali, K., Arabi, S., & Alshamrani, A."
+    q: 2
+    i: "?"
+    n: 101 third-year medical students
+    kind: associational
+    rigour: 1
+  - id: gustin-et-al-2018
+    resource: "https://doi.org/10.1080/10872981.2018.1489690"
+    title: "Gustin, M.-P., Abbiati, M., Bonvin, R., Gerbase, M. W., & Baroffio, A. (2018). Integrated problem-based learning versus lectures: a path analysis modelling of the relationships between educational context and learning approaches. *Medical Education Online, 23*(1), 1489690. [https://doi.org/10.1080/10872981.2018.1489690](https://doi.org/10.1080/10872981.2018.1489690)"
+    author: "Gustin, M.-P., Abbiati, M., Bonvin, R., Gerbase, M. W., & Baroffio, A."
+    q: 2
+    i: 2
+    n: 1394 medical students
+    kind: associational
+    rigour: 2
 ---
 
 # PBL is associated with higher student ratings of the medical educational environment (DREEM) than LBL across six Chinese trials, three of them not properly randomised
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r1` · `q3`
+> **Evidence** · 3 studies · 2 associational `r1`–`r2`, 1 quant-synthesis `r1` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

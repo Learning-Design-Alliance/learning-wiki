@@ -18,12 +18,30 @@ sources:
     i: 1
     kind: quant-synthesis
     rigour: 2
+  - id: funa-prudente-2021
+    resource: "https://doi.org/10.29333/iji.2021.1445a"
+    title: "Funa, A. A., & Prudente, M. S. (2021). Effectiveness of Problem-Based Learning on Secondary Students’ Achievement in Science: A Meta-Analysis. *International Journal of Instruction, 14*(4), 69-84. [https://doi.org/10.29333/iji.2021.1445a](https://doi.org/10.29333/iji.2021.1445a)"
+    author: "Funa, A. A., & Prudente, M. S."
+    q: 3
+    i: 3
+    n: 11 studies, 1422 secondary students
+    kind: quant-synthesis
+    rigour: 2
+  - id: mensour-et-al-2025
+    resource: "https://doi.org/10.36834/cmej.77394"
+    title: "Mensour, E. A., Tran, C., Li, T., Mallawaarachchi, I., Shaw, J., & Blissett, S. (2025). Evaluating the outcomes of problem-based learning in postgraduate medical education: a systematic review and meta-analysis. *Canadian Medical Education Journal*. [https://doi.org/10.36834/cmej.77394](https://doi.org/10.36834/cmej.77394)"
+    author: "Mensour, E. A., Tran, C., Li, T., Mallawaarachchi, I., Shaw, J., & Blissett, S."
+    q: 2
+    i: "?"
+    n: 3 controlled studies in the pooled analysis
+    kind: quant-synthesis
+    rigour: 1
 ---
 
 # The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2` · `i1` small
+> **Evidence** · 3 studies · 3 quant-synthesis `r1`–`r2` · `q2`–`q3` · `i1`–`i3`
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

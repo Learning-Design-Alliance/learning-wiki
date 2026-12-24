@@ -19,12 +19,30 @@ sources:
     n: 5 experiments
     kind: review
     rigour: 2
+  - id: zeitlhofer-et-al-2026
+    resource: "https://doi.org/10.1007/s10212-026-01176-0"
+    title: "Zeitlhofer, I., Zumbach, J., & Schwartz, N. (2026). Effects of task complexity and pre-training on problem solving: A cognitive load perspective. *European Journal of Psychology of Education, 41*(3), 117. [https://doi.org/10.1007/s10212-026-01176-0](https://doi.org/10.1007/s10212-026-01176-0)"
+    author: "Zeitlhofer, I., Zumbach, J., & Schwartz, N."
+    q: 3
+    i: 2
+    n: 80, 84 and 111 adults, mostly graduate students
+    kind: causal
+    rigour: 2
+  - id: jiang-et-al-2026
+    resource: "https://doi.org/10.3389/fpsyg.2026.1692135"
+    title: "Jiang, D., Zhou, J., Ma, M., & Kalyuga, S. (2026). Exploring the pretraining effect in learning classical Chinese reading skills. *Frontiers in Psychology, 17*, 1692135. [https://doi.org/10.3389/fpsyg.2026.1692135](https://doi.org/10.3389/fpsyg.2026.1692135)"
+    author: "Jiang, D., Zhou, J., Ma, M., & Kalyuga, S."
+    q: 2
+    i: "?"
+    n: "280 pupils: 129 in Year 6 and 151 in Year 8"
+    kind: causal
+    rigour: 1
 ---
 
 # Pretraining principle: pre-lessons on names, locations, and characteristics of key components improve transfer
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3` · `i3` large · n=5 experiments
+> **Evidence** · 3 studies · 2 causal `r1`–`r2`, 1 review `r2` · `q2`–`q3` · `i2`–`i3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

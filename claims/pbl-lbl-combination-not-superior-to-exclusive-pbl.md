@@ -19,12 +19,30 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: salari-et-al-2018
+    resource: "https://doi.org/10.1186/s12909-018-1305-0"
+    title: "Salari, M., Roozbehi, A., Zarifi, A., & Tarmizi, R. A. (2018). Pure PBL, Hybrid PBL and Lecturing: which one is more effective in developing cognitive skills of undergraduate students in pediatric nursing course? *BMC Medical Education, 18*(1), 195. [https://doi.org/10.1186/s12909-018-1305-0](https://doi.org/10.1186/s12909-018-1305-0)"
+    author: "Salari, M., Roozbehi, A., Zarifi, A., & Tarmizi, R. A."
+    q: 3
+    i: "?"
+    n: 95 third-year nursing students (30 pure PBL, 30 hybrid PBL, 35 lecture)
+    kind: causal
+    rigour: 2
+  - id: ishizuka-et-al-2023
+    resource: "https://doi.org/10.1371/journal.pone.0279554"
+    title: "Ishizuka, K., Shikino, K., Tamura, H., Yokokawa, D., Yanagita, Y., Uchida, S., Yamauchi, Y., Hayashi, Y., Kojima, J., Li, Y., Sato, E., Yamashita, S., Hanazawa, N., Tsukamoto, T., Noda, K., Uehara, T., & Ikusaka, M. (2023). Hybrid PBL and Pure PBL: Which one is more effective in developing clinical reasoning skills for general medicine clerkship? A mixed-method study. *PLOS ONE, 18*(1), e0279554. [https://doi.org/10.1371/journal.pone.0279554](https://doi.org/10.1371/journal.pone.0279554)"
+    author: "Ishizuka, K., Shikino, K., Tamura, H., Yokokawa, D., Yanagita, Y., Uchida, S., Yamauchi, Y., Hayashi, Y., Kojima, J., Li, Y., Sato, E., Yamashita, S., Hanazawa, N., Tsukamoto, T., Noda, K., Uehara, T., & Ikusaka, M."
+    q: 3
+    i: "?"
+    n: 99 fifth-year medical students in 20 clerkship groups
+    kind: causal
+    rigour: 2
 ---
 
 # Combining PBL with lectures has not been shown to work better than PBL alone for medical and nursing students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q2`
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q2`–`q3`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-10 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

@@ -19,12 +19,21 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 2
+  - id: weimer-1974
+    resource: "https://eric.ed.gov/?id=ED106108"
+    title: "Weimer, R. C. (1974). A Critical Analysis of the Discovery Versus Expository Research Studies Investigating Retention or Transfer Within the Areas of Science, Mathematics, Vocational Education, Language, and Geography from 1908 to the Present. Doctoral dissertation, University of Illinois at Urbana-Champaign. [https://eric.ed.gov/?id=ED106108](https://eric.ed.gov/?id=ED106108)"
+    author: Weimer, R. C.
+    q: 2
+    i: "?"
+    n: experiments from 1908 to the early 1970s, seven of them in language or geography
+    kind: review
+    rigour: 2
 ---
 
 # The advantage of explicit instruction over unassisted discovery is largest in the verbal/social skills domain
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
+> **Evidence** · 2 studies · 1 quant-synthesis `r2`, 1 review `r2` · `q2`–`q3` · `i3` large · n=experiments from 1908 to the early 1970s, seven of them in language or geography
 > **Currency** · newest study 2011 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

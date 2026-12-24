@@ -19,12 +19,21 @@ sources:
     i: 3
     kind: causal
     rigour: 2
+  - id: candido-et-al-2026
+    resource: "https://doi.org/10.1002/jcal.70185"
+    title: "Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No news is good news: Testing modality and redundancy in immersive augmented reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)"
+    author: "Candido, V., Lam, F., Petko, D., & Cattaneo, A."
+    q: 3
+    i: "?"
+    n: 104 male vocational students in Switzerland
+    kind: causal
+    rigour: 2
 ---
 
 # In an immersive VR learning environment, visual-only text yields higher recall than audio-visual text (reverse modality effect)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3` · `i3` large
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i3` large · n=104 male vocational students in Switzerland
 > **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

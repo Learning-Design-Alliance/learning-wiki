@@ -19,12 +19,39 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 3
+  - id: la-cerra-et-al-2019
+    resource: "https://doi.org/10.1136/bmjopen-2018-025306"
+    title: "La Cerra, C., Dante, A., Caponnetto, V., Franconi, I., Gaxhja, E., Petrucci, C., Alfes, C. M., & Lancia, L. (2019). Effects of high-fidelity simulation based on life-threatening clinical condition scenarios on learning outcomes of undergraduate and postgraduate nursing students: A systematic review and meta-analysis. *BMJ Open, 9*(2), e025306. [https://doi.org/10.1136/bmjopen-2018-025306](https://doi.org/10.1136/bmjopen-2018-025306)"
+    author: "La Cerra, C., Dante, A., Caponnetto, V., Franconi, I., Gaxhja, E., Petrucci, C., Alfes, C. M., & Lancia, L."
+    q: 3
+    i: 2
+    n: 33 studies of nursing students
+    kind: quant-synthesis
+    rigour: 2
+  - id: li-liang-2024
+    resource: "https://doi.org/10.1371/journal.pone.0316269"
+    title: "Li, J., & Liang, W. (2024). Effectiveness of virtual laboratory in engineering education: A meta-analysis. *PLOS ONE, 19*(12), e0316269. [https://doi.org/10.1371/journal.pone.0316269](https://doi.org/10.1371/journal.pone.0316269)"
+    author: "Li, J., & Liang, W."
+    q: 3
+    i: 2
+    n: 46 comparisons from 22 publications
+    kind: quant-synthesis
+    rigour: 2
+  - id: tong-et-al-2024
+    resource: "https://doi.org/10.1186/s12912-024-02069-7"
+    title: "Tong, L. K., Li, Y. Y., Au, M. L., Ng, W. I., Wang, S. C., Liu, Y., Shen, Y., Zhong, L., & Qiu, X. (2024). The effects of simulation-based education on undergraduate nursing students' competences: A multicenter randomized controlled trial. *BMC Nursing, 23*(1), 400. [https://doi.org/10.1186/s12912-024-02069-7](https://doi.org/10.1186/s12912-024-02069-7)"
+    author: "Tong, L. K., Li, Y. Y., Au, M. L., Ng, W. I., Wang, S. C., Liu, Y., Shen, Y., Zhong, L., & Qiu, X."
+    q: 3
+    i: 1
+    n: 239 nursing students
+    kind: causal
+    rigour: 2
 ---
 
 # Simulation-based learning has a large positive overall effect on complex skills in higher education (g = 0.85)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i3` large
+> **Evidence** · 4 studies · 3 quant-synthesis `r2`–`r3`, 1 causal `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

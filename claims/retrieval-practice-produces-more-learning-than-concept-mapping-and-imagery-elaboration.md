@@ -27,12 +27,30 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: mayrhofer-et-al-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1258359"
+    title: "Mayrhofer, R., Kuhbandner, C., & Frischholz, K. (2023). Re-examining the testing effect as a learning strategy: the advantage of retrieval practice over concept mapping as a methodological artifact. *Frontiers in Psychology, 14*, 1258359. [https://doi.org/10.3389/fpsyg.2023.1258359](https://doi.org/10.3389/fpsyg.2023.1258359)"
+    author: "Mayrhofer, R., Kuhbandner, C., & Frischholz, K."
+    q: 3
+    i: "?"
+    n: 230 participants, mostly young adults
+    kind: causal
+    rigour: 2
+  - id: jaeger-et-al-2024
+    resource: "https://doi.org/10.3758/s13421-024-01671-z"
+    title: "Jaeger, A., Martins, T. H. P. G., Rodrigues, J. P. P., Muniz, B. F. B., da Silveira Fonseca, A. L. S., & de Oliveira Gonçalves, A. (2024). The benefits of elaborative encoding over retrieval practice for associative learning. *Memory & Cognition, 53*(5), 1592–1607. [https://doi.org/10.3758/s13421-024-01671-z](https://doi.org/10.3758/s13421-024-01671-z)"
+    author: "Jaeger, A., Martins, T. H. P. G., Rodrigues, J. P. P., Muniz, B. F. B., da Silveira Fonseca, A. L. S., & de Oliveira Gonçalves, A."
+    q: 3
+    i: 3
+    n: 52 and 23 undergraduates in the two imagery experiments
+    kind: causal
+    rigour: 2
 ---
 
 # Retrieval practice beat concept mapping and imagery strategies in experiments one review reports, but a pre-registered repeat found no difference from concept mapping once concept mappers had equal time to memorise
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
+> **Evidence** · 3 studies (4 entries) · 2 causal `r2`, 1 review `r2`–`r3` · `q2`–`q3` · `i3` large
 > **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 2 of 2 entries) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Retrieval practice produces more learning than elaborative study techniques, including concept mapping and imagery-based strategies such as the keyword mnemonic -->
 

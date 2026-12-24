@@ -18,12 +18,48 @@ sources:
     i: 3
     kind: theoretical
     rigour: 3
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The effects of the multimedia, modality, and redundancy principles in a computer-based environment on adult learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49-59. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates
+    kind: causal
+    rigour: 2
+  - id: kim-lombardino-2019
+    resource: "https://doi.org/10.26803/ijlter.18.1.6"
+    title: "Kim, S., & Lombardino, L. J. (2019). Multimedia learning: Contributions of learners' verbal abilities and presentation modalities. *International Journal of Learning, Teaching and Educational Research, 18*(1), 76-91. [https://doi.org/10.26803/ijlter.18.1.6](https://doi.org/10.26803/ijlter.18.1.6)"
+    author: "Kim, S., & Lombardino, L. J."
+    q: 3
+    i: "?"
+    n: 292 college students analysed in two studies
+    kind: causal
+    rigour: 2
+  - id: zander-et-al-2017
+    resource: "https://doi.org/10.3389/fpsyg.2017.02202"
+    title: "Zander, S., Wetzel, S., Kühl, T., & Bertel, S. (2017). Underlying processes of an inverted personalization effect in multimedia learning: An eye-tracking study. *Frontiers in Psychology, 8*, 2202. [https://doi.org/10.3389/fpsyg.2017.02202](https://doi.org/10.3389/fpsyg.2017.02202)"
+    author: "Zander, S., Wetzel, S., Kühl, T., & Bertel, S."
+    q: 3
+    i: 1
+    n: 37 university students
+    kind: causal
+    rigour: 1
+  - id: kurt-2011
+    resource: "https://eric.ed.gov/?id=EJ944963"
+    title: "Kurt, A. A. (2011). Personalization principle in multimedia learning: Conversational versus formal style in written word. *Turkish Online Journal of Educational Technology, 10*(3), 185-192. ERIC EJ944963. [https://eric.ed.gov/?id=EJ944963](https://eric.ed.gov/?id=EJ944963)"
+    author: Kurt, A. A.
+    q: 2
+    i: "?"
+    n: 45 university students in two groups
+    kind: causal
+    rigour: 1
 ---
 
 # Generative processing principles: words with pictures and conversational-style words improve transfer over words alone and formal style
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · theoretical `r3` · `q3` · `i3` large
+> **Evidence** · 5 studies · 4 causal `r1`–`r2`, 1 theoretical `r3` · `q2`–`q3` · `i1`–`i3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

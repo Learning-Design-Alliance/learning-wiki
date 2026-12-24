@@ -19,12 +19,39 @@ sources:
     n: 69 effect sizes (64 research reports)
     kind: quant-synthesis
     rigour: "?"
+  - id: fuchs-et-al-2016
+    resource: "https://doi.org/10.1037/edu0000073"
+    title: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R. S., Gersten, R., & Changas, P. (2016). Supported self-explaining during fraction intervention. *Journal of Educational Psychology, 108*(4), 493–508. [https://doi.org/10.1037/edu0000073](https://doi.org/10.1037/edu0000073)"
+    author: "Fuchs, L. S., Malone, A. S., Schumacher, R. F., Namkung, J., Hamlett, C. L., Jordan, N. C., Siegler, R. S., Gersten, R., & Changas, P."
+    q: 3
+    i: 2
+    n: 212 at-risk fourth graders
+    kind: causal
+    rigour: 2
+  - id: beege-ploetzner-2025
+    resource: "https://doi.org/10.1007/s11251-024-09693-5"
+    title: "Beege, M., & Ploetzner, R. (2025). Learning from interactive video: the influence of self-explanations, navigation, and cognitive load. *Instructional Science, 53*(1), 99–119. [https://doi.org/10.1007/s11251-024-09693-5](https://doi.org/10.1007/s11251-024-09693-5)"
+    author: "Beege, M., & Ploetzner, R."
+    q: 3
+    i: "?"
+    n: 128 university students
+    kind: causal
+    rigour: 2
+  - id: van-peppen-et-al-2018
+    resource: "https://doi.org/10.3389/feduc.2018.00100"
+    title: "van Peppen, L. M., Verkoeijen, P. P. J. L., Heijltjes, A. E. G., Janssen, E. M., Koopmans, D., & van Gog, T. (2018). Effects of Self-Explaining on Learning and Transfer of Critical Thinking Skills. *Frontiers in Education, 3*, 100. [https://doi.org/10.3389/feduc.2018.00100](https://doi.org/10.3389/feduc.2018.00100)"
+    author: "van Peppen, L. M., Verkoeijen, P. P. J. L., Heijltjes, A. E. G., Janssen, E. M., Koopmans, D., & van Gog, T."
+    q: 3
+    i: 1
+    n: 79 first-year students at a university of applied sciences
+    kind: causal
+    rigour: 2
 ---
 
 # Prompting learners to self-explain, one generative strategy, improves learning by a moderate average amount; other generative activities are not tested by the evidence recorded here
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=69 effect sizes (64 research reports)
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i1`–`i2`
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Generative processing improves learning -->
 

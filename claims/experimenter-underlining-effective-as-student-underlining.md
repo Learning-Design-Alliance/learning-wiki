@@ -19,12 +19,21 @@ sources:
     n: 67
     kind: causal
     rigour: "?"
+  - id: schnell-rocchio-1974
+    resource: "https://eric.ed.gov/?id=ED099821"
+    title: "Schnell, T. R., & Rocchio, D. J. (1974). A Study of the Relative Effectiveness of Various Underlining Strategies on Reading Comprehension. Paper presented at the Annual Meeting of the College Reading Association, Bethesda, Maryland. [https://eric.ed.gov/?id=ED099821](https://eric.ed.gov/?id=ED099821)"
+    author: "Schnell, T. R., & Rocchio, D. J."
+    q: 2
+    i: "?"
+    n: 88 high school students (78 at the delayed test)
+    kind: causal
+    rigour: 1
 ---
 
 # Evidence on whether underlining a text yourself beats reading a pre-underlined one is mixed: one college experiment found no significant difference, and one high school study found an advantage on an immediate test only
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=67
+> **Evidence** · 2 studies · 2 causal `r1` · `q2`–`q3`
 > **Currency** · newest study 1985 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 13 design pages cite it; treat it as a lead to check, not an established finding.
 <!-- deprecated title (2026-10-05, overstated its evidence): Experimenter-generated underlining is as effective as student-generated underlining for test performance -->

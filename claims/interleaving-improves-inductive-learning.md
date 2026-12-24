@@ -19,12 +19,39 @@ sources:
     n: 59 studies (238 effect sizes, 158 samples)
     kind: quant-synthesis
     rigour: "?"
+  - id: donenfeld-et-al-2026
+    resource: "https://doi.org/10.3758/s13423-026-02944-1"
+    title: "Donenfeld, J., Kaldy, Z., & Blaser, E. (2026). Testing the interleaving effect without response bias: A forced-choice reevaluation of Kornell and Bjork (2008). *Psychonomic Bulletin & Review, 33*(6), 179. [https://doi.org/10.3758/s13423-026-02944-1](https://doi.org/10.3758/s13423-026-02944-1)"
+    author: "Donenfeld, J., Kaldy, Z., & Blaser, E."
+    q: 4
+    i: 2
+    n: 288 and 276 adults aged 18 to 30
+    kind: causal
+    rigour: 3
+  - id: rohrer-et-al-2020
+    resource: "https://doi.org/10.1037/edu0000367"
+    title: "Rohrer, D., Dedrick, R. F., Hartwig, M. K., & Cheung, C.-N. (2020). A randomized controlled trial of interleaved mathematics practice. *Journal of Educational Psychology, 112*(1), 40–52. [https://doi.org/10.1037/edu0000367](https://doi.org/10.1037/edu0000367)"
+    author: "Rohrer, D., Dedrick, R. F., Hartwig, M. K., & Cheung, C.-N."
+    q: 4
+    i: 3
+    n: 787 seventh-grade students in 54 classes
+    kind: causal
+    rigour: 3
+  - id: park-et-al-2023
+    resource: "https://doi.org/10.3389/fpsyg.2023.1199682"
+    title: "Park, J., Varma, K., & Varma, S. (2023). The role of executive function abilities in interleaved vs. blocked learning of science concepts. *Frontiers in Psychology, 14*, 1199682. [https://doi.org/10.3389/fpsyg.2023.1199682](https://doi.org/10.3389/fpsyg.2023.1199682)"
+    author: "Park, J., Varma, K., & Varma, S."
+    q: 2
+    i: "?"
+    n: 94 eighth-grade students
+    kind: causal
+    rigour: 1
 ---
 
 # Interleaving category examples improves inductive category learning for visual and mathematical materials, but not for expository texts or word categories
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i2` medium · n=59 studies (238 effect sizes, 158 samples)
+> **Evidence** · 4 studies · 3 causal `r1`–`r3`, 1 quant-synthesis `r?` · `q2`–`q4` · `i2`–`i3`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence; the precise title came from interleaved-practice-improves-retention, folded in): Interleaving Improves Inductive Learning -->
 

@@ -19,12 +19,39 @@ sources:
     i: "?"
     kind: review
     rigour: "?"
+  - id: sinha-kapur-2021
+    resource: "https://doi.org/10.3102/00346543211019105"
+    title: "Sinha, T., & Kapur, M. (2021). When Problem Solving Followed by Instruction Works: Evidence for Productive Failure. *Review of Educational Research, 91*(5), 761-798. [https://doi.org/10.3102/00346543211019105](https://doi.org/10.3102/00346543211019105)"
+    author: "Sinha, T., & Kapur, M."
+    q: 4
+    i: 1
+    n: 166 comparisons
+    kind: quant-synthesis
+    rigour: 3
+  - id: salehi-et-al-2015
+    resource: "https://doi.org/10.1119/perc.2015.pr.068"
+    title: "Salehi, S., Keil, M., Kuo, E., & Wieman, C. E. (2015). How to structure an unstructured activity: Generating physics rules from simulation or contrasting cases. *2015 Physics Education Research Conference Proceedings*, 291-294. [https://doi.org/10.1119/perc.2015.pr.068](https://doi.org/10.1119/perc.2015.pr.068)"
+    author: "Salehi, S., Keil, M., Kuo, E., & Wieman, C. E."
+    q: 3
+    i: 2
+    n: 79 community college students
+    kind: causal
+    rigour: 2
+  - id: he-et-al-2025
+    resource: "https://doi.org/10.1007/s10648-025-09993-3"
+    title: "He, C.-W., Fiorella, L., & Lemons, P. P. (2025). Does Instruction-First or Problem-Solving-First Depend on Learners’ Prior Knowledge? *Educational Psychology Review, 37*(1), 18. [https://doi.org/10.1007/s10648-025-09993-3](https://doi.org/10.1007/s10648-025-09993-3)"
+    author: "He, C.-W., Fiorella, L., & Lemons, P. P."
+    q: 3
+    i: 1
+    n: 367 introductory biology and 138 biochemistry undergraduates
+    kind: causal
+    rigour: 2
 ---
 
 # Problem solving before instruction tends to help more when it uses contrasting cases or when the instruction builds on student solutions, but the evidence does not show that these features are required or enough
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q3`
+> **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r3`, 1 review `r?` · `q3`–`q4` · `i1`–`i2`
 > **Currency** · newest study 2017 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

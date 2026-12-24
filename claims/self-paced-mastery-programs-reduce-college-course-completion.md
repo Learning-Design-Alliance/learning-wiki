@@ -19,12 +19,39 @@ sources:
     n: 32 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: schaumburg-1973
+    resource: "https://eric.ed.gov/?id=ED081409"
+    title: "Schaumburg, G. F. (1973). An evaluation of a self-paced approach to elementary chemistry instruction. Cerritos College, Office of Institutional Research. ERIC ED081409. [https://eric.ed.gov/?id=ED081409](https://eric.ed.gov/?id=ED081409)"
+    author: Schaumburg, G. F.
+    q: 2
+    i: "?"
+    n: 214 community college students
+    kind: causal
+    rigour: 1
+  - id: abadir-et-al-1993
+    resource: "https://eric.ed.gov/?id=ED358167"
+    title: "Abadir, L., Anglin, L., & Gooden, C. (1993). Effects of mastery learning strategies on community college mathematics students' achievement and success rate. Paper presented at the American Educational Research Conference, Atlanta, GA. ERIC ED358167. [https://eric.ed.gov/?id=ED358167](https://eric.ed.gov/?id=ED358167)"
+    author: "Abadir, L., Anglin, L., & Gooden, C."
+    q: 2
+    i: "?"
+    n: 377 community college students
+    kind: causal
+    rigour: 1
+  - id: fleming-et-al-2018
+    resource: "https://doi.org/10.24059/olj.v22i3.1317"
+    title: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M. (2018). Increasing undergraduate success: A randomized controlled trial of U-Pace instruction. *Online Learning, 22*(3). [https://doi.org/10.24059/olj.v22i3.1317](https://doi.org/10.24059/olj.v22i3.1317)"
+    author: "Fleming, R., Pedrick, L. E., Stoiber, L., Kienzler, S., Fleming, R. R., & Reddy, D. M."
+    q: 4
+    i: "?"
+    n: 914 undergraduates
+    kind: causal
+    rigour: 3
 ---
 
 # Self-paced mastery programs (PSI) reduce college course completion, though not by enough to explain their examination advantage
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=32 studies
+> **Evidence** · 4 studies · 3 causal `r1`–`r3`, 1 quant-synthesis `r?` · `q2`–`q4`
 > **Currency** · newest study 1990 · not yet checked against its sources · not reviewed by a person
 
 A cost of self-paced mastery learning (Keller's Personalized System of Instruction) in college courses.

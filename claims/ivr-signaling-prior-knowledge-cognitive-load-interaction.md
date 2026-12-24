@@ -48,6 +48,5 @@ A 2×2 between-subjects ANOVA with 40 undergraduates (10 per cell) learning a lo
 ## Related Claims
 - [The signaling × prior knowledge interaction is not significant for intrinsic motivation or learning performance in an IVR laboratory](ivr-signaling-interaction-null-motivation-performance.md) — related
 - [Signaling has no significant main effect on cognitive load, intrinsic motivation, or learning performance in an IVR laboratory](ivr-signaling-no-main-effect.md) — related
-- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect-compound.md) — a broader claim this one bears on
+- [Expertise reversal: cognitive load effects for novices decrease, disappear, and can reverse as expertise increases](expertise-reversal-effect.md) — a broader claim this one bears on
 - [Worked-example guidance becomes less effective as learner expertise increases.](worked-examples-less-effective-with-expertise.md) — a broader claim this one bears on
-- [Instructional guidance that helps novices can become redundant or counterproductive as expertise grows.](expertise-reversal-effect.md) — a broader claim this one bears on

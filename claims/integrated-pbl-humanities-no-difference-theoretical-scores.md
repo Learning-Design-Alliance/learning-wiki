@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: dai-et-al-2026
+    resource: "https://doi.org/10.1038/s41598-026-53552-x"
+    title: "Dai, D., Fan, Y., Zhang, W., & Wei, Q. (2026). The effect of narrative medicine-based education on academic performance and humanistic communication in residency training: a systematic review and meta-analysis. *Scientific Reports, 16*(1), 22240. [https://doi.org/10.1038/s41598-026-53552-x](https://doi.org/10.1038/s41598-026-53552-x)"
+    author: "Dai, D., Fan, Y., Zhang, W., & Wei, Q."
+    q: 3
+    i: "?"
+    n: 9 trials, 321 residents taught with narrative medicine and 322 with lectures
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Integrated PBL and medical humanities teaching produced no significant between-group difference in post-intervention theoretical examination scores compared with LBL
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 2 studies · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · n=9 trials, 321 residents taught with narrative medicine and 322 with lectures
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

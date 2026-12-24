@@ -27,12 +27,30 @@ sources:
     i: 2
     kind: causal
     rigour: 3
+  - id: kaiser-mayer-2019
+    resource: "https://doi.org/10.3389/feduc.2019.00104"
+    title: "Kaiser, I., & Mayer, J. (2019). The Long-Term Benefit of Video Modeling Examples for Guided Inquiry. *Frontiers in Education, 4*, 104. [https://doi.org/10.3389/feduc.2019.00104](https://doi.org/10.3389/feduc.2019.00104)"
+    author: "Kaiser, I., & Mayer, J."
+    q: 2
+    i: "?"
+    n: 174 sixth and seventh graders; 89 in the comparison of inquiry products
+    kind: causal
+    rigour: 1
+  - id: solé-llussà-et-al-2022
+    resource: "https://doi.org/10.46328/ijemst.2158"
+    title: "Solé-Llussà, A., Aguilar, D., & Ibáñez, M. (2022). The Effect of an Instructional Intervention Based on the Use of Video-Worked Examples to Promote Elementary Students’ Science Process Skills. *International Journal of Education in Mathematics, Science and Technology, 10*(3), 753-772. [https://doi.org/10.46328/ijemst.2158](https://doi.org/10.46328/ijemst.2158)"
+    author: "Solé-Llussà, A., Aguilar, D., & Ibáñez, M."
+    q: 2
+    i: "?"
+    n: 44 fifth and sixth graders
+    kind: causal
+    rigour: 1
 ---
 
 # Video modeling examples improve hypothesis and argumentation quality in an inquiry training task compared to unguided inquiry
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r3` · `q3` · `i2` medium
+> **Evidence** · 3 studies (4 entries) · 3 causal `r1`–`r3` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2022 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 > **Design limits** · Omarchevska 2022 (2): the intervention came bundled with another change (read from the study by two models, 2026-10-25)
 
@@ -40,7 +58,7 @@ sources:
 `q3 i2` Participants in the VMP and VM conditions produced higher-quality hypotheses than the control group in the training task (d = 0.49). [→ Omarchevska 2022](#omarchevska-2022)
 `q3 i2` Participants in the VMP and VM conditions produced higher-quality argumentation than the control group in the training task (d = 0.52). [→ Omarchevska 2022 (2)](#omarchevska-2022-2)
 `q2 i?` When the inquiry itself was guided by prompts and feedback, a video modeling example did not reliably improve the experimental plans and method discussions that school students wrote. [→ Kaiser & Mayer 2019](#kaiser-mayer-2019)
-`q2 i?` In a small two-class study of primary pupils, video worked examples went with gains in identifying variables and planning investigations, but not in forming hypotheses. [→ Solé-Llussà et al. 2022](#solé-llussà-et-al-2022)
+`q2 i?` In a small two-class study of primary pupils, video worked examples went with gains in identifying variables and planning investigations, but not in forming hypotheses. [→ Solé-Llussà et al. 2022](#sole-llussa-et-al-2022)
 
 ## Evidence
 

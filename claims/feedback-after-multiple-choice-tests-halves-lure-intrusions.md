@@ -6,7 +6,7 @@ id: feedback-after-multiple-choice-tests-halves-lure-intrusions
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: weak
 newest_evidence: 2017
 source_checked: 2026-12-23
@@ -29,6 +29,8 @@ sources:
 
 ## Subclaims
 `q2 i?` The chapter reports, citing Butler and Roediger (2008) and Butler et al. (2007), that feedback cut lure intrusions from 20% to roughly 10%, and immediate and delayed feedback were equally effective. [→ Karpicke 2017](#karpicke-2017)
+`q3 i3` With second graders, hearing the correct answer right after each multiple-choice question brought lure answers a few minutes later down to about the level of untested questions. [→ Marsh et al. 2012](#marsh-et-al-2012)
+`q3 i?` After true/false tests, false details came back far less often when feedback gave the correct fact, but only a little less when it just said true or false. [→ James & Storm 2025](#james-storm-2025)
 
 ## Evidence
 
@@ -42,8 +44,31 @@ The chapter reports studies where students restudied correct answers after multi
 
 > "On ﬁnal short-answer tests, providing initial feedback cut the rate of lure intrusions in half (e.g., it was reduced from 20% to roughly 10% in Butler et al., 2007 ). Both immediate and delayed feedback formats were equally effective at reducing lure intrusions."
 
+### Marsh et al. 2012
+
+Marsh, E. J., Fazio, L. K., & Goswick, A. E. (2012). Memorial consequences of testing school-aged children. *Memory, 20*(8), 899-906. [https://doi.org/10.1080/09658211.2012.708757](https://doi.org/10.1080/09658211.2012.708757)
+
+`q3 · experiment, feedback varied between children` · `i3 · large effect, partial eta squared = .37 for the feedback by testing interaction` · `n=36 second graders` · `causal · r2`
+
+Second graders answered a multiple-choice general knowledge test aloud. Fourteen got no feedback and 22 were told the correct answer straight after each question. On a short-answer test a few minutes later, children without feedback gave multiple-choice lures on 18% of tested questions, against 3% of new questions. With feedback the rates were 5% and 4%. The study did not test delayed feedback.
+
+> "Critically, this negative testing effect was limited to the control no-feedback condition, where participants answered 18% of previously tested items with multiple-choice lures, as compared to only 3% of new questions, t(13) = 4.47, SED = .04, d = 1.59."
+
+### James & Storm 2025
+
+James, K. K., & Storm, B. C. (2025). Sorry, Am I Intruding? Comparing Performance and Intrusion Rates for Pretested and Posttested Information. *Behavioral Sciences, 15*(8), 1060. [https://doi.org/10.3390/bs15081060](https://doi.org/10.3390/bs15081060)
+
+`q3 · three within-student experiments; type of feedback varied between experiments` · `i? · no effect size reported` · `n=408 undergraduates across three experiments` · `causal · r2`
+
+Undergraduates read two passages and took a true/false test before or after each one, then a cued-recall test. For false statements seen on the test after reading, the false detail came back on 19% of answers with no feedback (Experiment 1), 15% when students were told only "true" or "false" (Experiment 2) and 4% when they were also told the correct fact (Experiment 3). Even then the rate stayed slightly above untested items (2%, p = 0.027). The tests were true/false, not multiple-choice, and feedback was compared across separate experiments.
+
+> "Specifically, intrusion rates were still higher for False-Tested items (M = 0.04, SD = 0.10) than they were for either True-Tested items (M = 0.00, SD = 0.02), t(139) = 4.62, p < 0.001, d = 0.39, 95% CI [0.22, 0.56], BF01 = 0.001, or Untested items (M = 0.02, SD = 0.05), t(139) = 2.23, p = 0.027, d = 0.19, 95% CI [0.02, 0.36], BF01 = 1.307."
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: src_001.txt is cut off at about 120,000 characters, partway through section 2.27.6.2, so the sections behind classroom-quizzing-improves-exam-performance-across-grades-and-content, students-report-classroom-retrieval-practice-helps-learning-and-reduces-exam-nervousness, whether-element-interactivity-limits-retrieval-practice-effects-is-contested and two entries of retrieval-practice-benefits-extend-to-nonverbal-spatial-and-differently-structured-text-materials could not be read; those were checked only against the sentences the pages quote.
+
+The added studies agree that feedback lowers intrusions but not on the size. The drop was from 18% to 5% in second graders (Marsh et al. 2012), more than the halving the chapter reports. In James & Storm 2025 being told only that a statement was false left most of the intrusions in place, so the correct answer itself seems to matter. Neither study compared immediate with delayed feedback, so that part of the claim still rests on the chapter.
 
 ## Related Claims
 

@@ -19,12 +19,39 @@ sources:
     n: 2,305 students across 19 studies
     kind: quant-synthesis
     rigour: "?"
+  - id: ebbes-et-al-2026
+    resource: "https://doi.org/10.1007/s11409-026-09485-x"
+    title: "Ebbes, R., Zee, M., Jansen, B. R. J., Koomen, H. M. Y., & Schuitema, J. A. (2026). The role of self-assessment in self-regulated learning in elementary education. *Metacognition and Learning, 21*(1), 36. [https://doi.org/10.1007/s11409-026-09485-x](https://doi.org/10.1007/s11409-026-09485-x)"
+    author: "Ebbes, R., Zee, M., Jansen, B. R. J., Koomen, H. M. Y., & Schuitema, J. A."
+    q: 3
+    i: "?"
+    n: 187 Dutch elementary school children
+    kind: causal
+    rigour: 2
+  - id: beekman-et-al-2021
+    resource: "https://doi.org/10.3389/feduc.2021.746819"
+    title: "Beekman, K., Joosten-Ten Brinke, D., & Boshuizen, E. (2021). Sustainability of developed self-regulation by means of formative assessment among young adolescents: A longitudinal study. *Frontiers in Education, 6*, 746819. [https://doi.org/10.3389/feduc.2021.746819](https://doi.org/10.3389/feduc.2021.746819)"
+    author: "Beekman, K., Joosten-Ten Brinke, D., & Boshuizen, E."
+    q: 3
+    i: "?"
+    n: 695 sixth graders in 17 schools
+    kind: causal
+    rigour: 2
+  - id: fathi-et-al-2017
+    resource: "https://doi.org/10.5296/jsr.v8i2.11252"
+    title: "Fathi, J., Mohammad Yousefi, L., & Sedighravesh, M. (2017). The impact of self-assessment and peer-assessment in writing on the self-regulated learning of Iranian EFL students. *Journal of Sociological Research, 8*(2), 1. [https://doi.org/10.5296/jsr.v8i2.11252](https://doi.org/10.5296/jsr.v8i2.11252)"
+    author: "Fathi, J., Mohammad Yousefi, L., & Sedighravesh, M."
+    q: 2
+    i: "?"
+    n: 69 university students in three classes
+    kind: causal
+    rigour: 1
 ---
 
 # Self Assessment Improves Self Regulated Learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=2,305 students across 19 studies
+> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r?` · `q2`–`q4` · `i1` small
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 When learners appraise the quality of their own work against criteria, they gain the evaluative information needed to plan, monitor, and adjust their studying — the core operations of [self-regulated learning](../theories/self-regulated-learning.md).

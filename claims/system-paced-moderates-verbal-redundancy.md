@@ -18,12 +18,48 @@ sources:
     i: 1
     kind: quant-synthesis
     rigour: 3
+  - id: fenesi-et-al-2015
+    resource: "https://doi.org/10.3389/fpsyg.2015.01076"
+    title: "Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J. (2015). One size does not fit all: Older adults benefit from redundant text in multimedia instruction. *Frontiers in Psychology, 6*, 1076. [https://doi.org/10.3389/fpsyg.2015.01076](https://doi.org/10.3389/fpsyg.2015.01076)"
+    author: "Fenesi, B., Vandermorris, S., Kim, J. A., Shore, D. I., & Heisz, J. J."
+    q: 3
+    i: 3
+    n: 101 undergraduates and 75 adults over 65 recruited
+    kind: causal
+    rigour: 2
+  - id: van-der-zee-et-al-2017
+    resource: "https://doi.org/10.1027/1864-1105/a000208"
+    title: "van der Zee, T., Admiraal, W., Paas, F., Saab, N., & Giesbers, B. (2017). Effects of subtitles, complexity, and language proficiency on learning from online education videos. *Journal of Media Psychology, 29*(1), 18–30. [https://doi.org/10.1027/1864-1105/a000208](https://doi.org/10.1027/1864-1105/a000208)"
+    author: "van der Zee, T., Admiraal, W., Paas, F., Saab, N., & Giesbers, B."
+    q: 4
+    i: 0
+    n: 125 non-native English speakers, tested online
+    kind: causal
+    rigour: 3
+  - id: toh-et-al-2010
+    resource: "https://doi.org/10.14742/apubs.2010.1995"
+    title: "Toh, S. C., Munassar, W. A. S., & Yahaya, W. A. J. W. (2010). Redundancy effect in multimedia learning: A closer look. *ASCILITE Publications*, 988–998. [https://doi.org/10.14742/apubs.2010.1995](https://doi.org/10.14742/apubs.2010.1995)"
+    author: "Toh, S. C., Munassar, W. A. S., & Yahaya, W. A. J. W."
+    q: 2
+    i: 2
+    n: 209 first-year college students in Yemen
+    kind: causal
+    rigour: 1
+  - id: knoop-van-campen-et-al-2018
+    resource: "https://doi.org/10.1002/dys.1585"
+    title: "Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L. (2018). The modality and redundancy effects in multimedia learning in children with dyslexia. *Dyslexia, 24*(2), 140–155. [https://doi.org/10.1002/dys.1585](https://doi.org/10.1002/dys.1585)"
+    author: "Knoop-van Campen, C. A. N., Segers, E., & Verhoeven, L."
+    q: 3
+    i: 1
+    n: 64 Dutch primary pupils aged about 11, 26 of them with dyslexia
+    kind: causal
+    rigour: 2
 ---
 
 # The spoken–written advantage over spoken-only presentation appears for system-paced but not learner-paced materials
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i1` small
+> **Evidence** · 5 studies · 4 causal `r1`–`r3`, 1 quant-synthesis `r3` · `q2`–`q4` · `i0`–`i3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

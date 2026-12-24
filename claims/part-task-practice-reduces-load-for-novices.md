@@ -15,6 +15,24 @@ sources:
     n: unspecified
     kind: causal
     rigour: "?"
+  - id: sass-2016
+    resource: "https://doi.org/10.17077/etd.bilmdkma"
+    title: "Sass, K. J. (2016). Use of the isolated elements effect to teach observational gait analysis: The effects on cognitive load and learning outcomes (Doctoral dissertation). The University of Iowa. [https://doi.org/10.17077/etd.bilmdkma](https://doi.org/10.17077/etd.bilmdkma)"
+    author: Sass, K. J.
+    q: 2
+    i: "?"
+    n: 72 physical therapy students
+    kind: causal
+    rigour: 2
+  - id: huang-2018
+    resource: "https://doi.org/10.29333/ejmste/90264"
+    title: "Huang, Y.-H. (2018). Influence of instructional design to manage intrinsic cognitive load on learning effectiveness. *EURASIA Journal of Mathematics, Science and Technology Education, 14*(6), 2653–2668. [https://doi.org/10.29333/ejmste/90264](https://doi.org/10.29333/ejmste/90264)"
+    author: Huang, Y.-H.
+    q: 3
+    i: "?"
+    n: 99 sixth-graders analysed (105 took part)
+    kind: causal
+    rigour: 2
 id: part-task-practice-reduces-load-for-novices
 evidence_strength: moderate
 newest_evidence: 2002
@@ -23,7 +41,7 @@ newest_evidence: 2002
 # Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=unspecified
+> **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3`
 > **Currency** · newest study 2002 · not yet checked against its sources · not reviewed by a person
 
 For learners with very low prior knowledge, the complexity of a whole task can exceed working memory capacity, making isolated practice of critical sub-skills beneficial before integration.

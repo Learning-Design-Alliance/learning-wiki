@@ -18,12 +18,39 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: slavin-karweit-1982
+    resource: "https://doi.org/10.1037/e454282004-001"
+    title: "Slavin, R. E., & Karweit, N. L. (1982). Student teams and mastery learning: A factorial experiment in urban math nine classes. Johns Hopkins University. ERIC ED215904. [https://doi.org/10.1037/e454282004-001](https://doi.org/10.1037/e454282004-001)"
+    author: "Slavin, R. E., & Karweit, N. L."
+    q: 2
+    i: "?"
+    n: 49 ninth-grade classes
+    kind: causal
+    rigour: 1
+  - id: slavin-1987
+    resource: "https://doi.org/10.3102/00346543057002175"
+    title: "Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)"
+    author: Slavin, R. E.
+    q: 3
+    i: "?"
+    n: 1 study within the review
+    kind: quant-synthesis
+    rigour: 2
+  - id: jerrim-vignoles-2016
+    resource: "https://doi.org/10.1016/j.econedurev.2015.11.003"
+    title: "Jerrim, J., & Vignoles, A. (2016). The link between East Asian 'mastery' teaching methods and English children's mathematics skills. *Economics of Education Review, 50*, 29-44. [https://doi.org/10.1016/j.econedurev.2015.11.003](https://doi.org/10.1016/j.econedurev.2015.11.003)"
+    author: "Jerrim, J., & Vignoles, A."
+    q: 3
+    i: 0
+    n: 90 primary and 50 secondary schools
+    kind: causal
+    rigour: 2
 ---
 
 # Teachers trained in mastery learning reported covering as much material as in prior years, though other studies found mastery classes took longer or spent more days on tests
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r2` · `q2`–`q3` · `i0` negligible
 > **Currency** · newest study 1985 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

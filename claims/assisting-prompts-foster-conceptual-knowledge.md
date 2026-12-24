@@ -19,18 +19,36 @@ sources:
     i: "?"
     kind: causal
     rigour: "?"
+  - id: joo-et-al-2020
+    resource: "https://doi.org/10.26803/ijlter.19.11.6"
+    title: "Joo, H., Lee, J., & Kim, D. (2020). Advancing the Design of Self-Explanation Prompts for Complex Problem-Solving. *International Journal of Learning, Teaching and Educational Research, 19*(11), 88–108. [https://doi.org/10.26803/ijlter.19.11.6](https://doi.org/10.26803/ijlter.19.11.6)"
+    author: "Joo, H., Lee, J., & Kim, D."
+    q: 3
+    i: 1
+    n: 199 high school students
+    kind: causal
+    rigour: 2
+  - id: rexhäuser-et-al-2026
+    resource: "https://doi.org/10.1007/s11412-026-09468-9"
+    title: "Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S. (2026). Effects of specificity of self-explanation prompts for worked examples on computer-supported learning of collaborative diagnostic reasoning. *International Journal of Computer-Supported Collaborative Learning, 21*(3), 369-415. [https://doi.org/10.1007/s11412-026-09468-9](https://doi.org/10.1007/s11412-026-09468-9)"
+    author: "Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S."
+    q: 3
+    i: "?"
+    n: 102 trainees in the two prompt groups (51 pairs)
+    kind: causal
+    rigour: 2
 ---
 
 # Assisting self-explanation prompts particularly foster conceptual knowledge, an effect mediated by self-explanations on the rationale of a principle
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q2`
+> **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2009 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Conceptual knowledge was particularly fostered by assisting self-explanation prompts, mediated by self-explanations on the rationale of a principle. [→ Berthold 2009](#berthold-2009)
 `q3 i1` Fill-in-the-blank prompts followed by an open question beat open questions alone on conceptual knowledge straight after learning, but not overall a week later. [→ Joo et al. 2020](#joo-et-al-2020)
-`q3 i?` Specific prompts brought no reliable learning advantage over general prompts when trainee car mechanics studied worked examples in pairs. [→ Rexhäuser et al. 2026](#rexhäuser-et-al-2026)
+`q3 i?` Specific prompts brought no reliable learning advantage over general prompts when trainee car mechanics studied worked examples in pairs. [→ Rexhäuser et al. 2026](#rexhauser-et-al-2026)
 
 ## Evidence
 

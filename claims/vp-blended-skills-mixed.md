@@ -20,12 +20,30 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: he-et-al-2026
+    resource: "https://doi.org/10.2196/92486"
+    title: "He, Y., Chen, C., Yin, R., Zhang, W., Chang, H., Yang, W., Li, F., Li, X., Xia, Z., Xie, X., Huang, J., Zeng, Q., Yang, G., & Wu, J. (2026). Effect of large language model–powered virtual standardized patients on history-taking among undergraduate medical students: Propensity-matched cohort study. *JMIR Medical Education, 12*, e92486. [https://doi.org/10.2196/92486](https://doi.org/10.2196/92486)"
+    author: "He, Y., Chen, C., Yin, R., Zhang, W., Chang, H., Yang, W., Li, F., Li, X., Xia, Z., Xie, X., Huang, J., Zeng, Q., Yang, G., & Wu, J."
+    q: 3
+    i: 2
+    n: 80 matched medical students
+    kind: causal
+    rigour: 2
+  - id: plackett-et-al-2020
+    resource: "https://doi.org/10.1186/s12909-020-02168-4"
+    title: "Plackett, R., Kassianos, A. P., Kambouri, M., Kay, N., Mylan, S., Hopwood, J., Schartau, P., Gray, S., Timmis, J., Bennett, S., Valerio, C., Rodrigues, V., Player, E., Hamilton, W., Raine, R., Duffy, S., & Sheringham, J. (2020). Online patient simulation training to improve clinical reasoning: A feasibility randomised controlled trial. *BMC Medical Education, 20*(1), 245. [https://doi.org/10.1186/s12909-020-02168-4](https://doi.org/10.1186/s12909-020-02168-4)"
+    author: "Plackett, R., Kassianos, A. P., Kambouri, M., Kay, N., Mylan, S., Hopwood, J., Schartau, P., Gray, S., Timmis, J., Bennett, S., Valerio, C., Rodrigues, V., Player, E., Hamilton, W., Raine, R., Duffy, S., & Sheringham, J."
+    q: 3
+    i: "?"
+    n: 264 medical students, 148 analysed on the skill test
+    kind: causal
+    rigour: 2
 ---
 
 # Virtual patients blended with traditional education show moderate positive skills effects, but the pooled interval crosses zero
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r3` · `q3` · `i2` medium
 > **Currency** · newest study 2019 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

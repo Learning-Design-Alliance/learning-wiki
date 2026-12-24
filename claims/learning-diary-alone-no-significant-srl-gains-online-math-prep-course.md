@@ -6,7 +6,7 @@ id: learning-diary-alone-no-significant-srl-gains-online-math-prep-course
 status: review
 generated:
   by: claude/unspecified
-  at: 2026-09-24
+  at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2022
 source_checked: 2026-12-04
@@ -29,6 +29,7 @@ sources:
 
 ## Subclaims
 `q3 i?` Groups C and D showed no statistically significant increases in any dependent variable in the planned gain contrasts. [→ Bellhäuser 2022](#bellhauser-2022)
+`q3 i3` In a weekly journal with strategy prompts but no other training, self-reported strategy use rose over four weeks and then fell, and self-efficacy did not improve. [→ Gentner et al. 2024](#gentner-et-al-2024)
 
 ## Evidence
 
@@ -42,8 +43,21 @@ Planned pre-to-post gain contrasts in the randomized four-group trial: "Groups C
 
 > "Groups C and D showed no statistically significant increases in any dependent variable."
 
+### Gentner et al. 2024
+
+Gentner, N. M., Respondek, L., & Seufert, T. (2024). Effects of short- and long-term prompting in learning journals on strategy use, self-efficacy, and learning outcomes. *Instructional Science, 52*(6), 919-950. [https://doi.org/10.1007/s11251-024-09671-x](https://doi.org/10.1007/s11251-024-09671-x)
+
+`q3 · randomised comparison of two journal conditions; the changes over time have no control group without a journal` · `i3 · rise in self-reported metacognitive strategy use over four weeks, ηp² = 0.30 (within one group)` · `n=74 university students` · `causal · r2`
+
+Seventy-four university students training as teachers kept a compulsory weekly online learning journal for eight weeks, with no separate self-regulation course. All journals had strategy prompts in the first four weeks, and a randomly chosen group of 40 kept them afterwards. In the first four weeks self-reported metacognitive strategy use rose (ηp² = 0.30), while self-efficacy did not change (p = .09). In the second four weeks self-reported strategy use and self-efficacy fell in both groups, and exam grades did not differ (p = .60). No group went without a journal, and the journals asked students to write about lecture content with prompts, so this is not a plain daily diary.
+
+> "Analysis indicated no main effect of time, F(2.72,198.68) = 2.27, p = .09, ηp² = 0.03. The results indicate no change in learners’ self-reported self-efficacy during unit 1, see Fig. 6."
+
 ## Discussion
+
 Problems in the article itself, found on checking this page against it: The time-investment contrast between Groups D and TD is printed as p = 0.02, but means of 28.23 h (SD 14.13, n 28) and 29.32 h (SD 17.79, n 40) differ by 1.09 h, which cannot be significant; C versus D (p < 0.01) is also not reproducible from the printed means and SDs.
+
+A second study limits this result. In a weekly journal that prompted specific strategies, students reported using more strategies for the first four weeks, then less, and their self-efficacy did not improve. The difference may lie in the prompts, but that study had no group without a journal, so it cannot show that the journal caused either change.
 
 ## Related Claims
 
@@ -105,3 +119,6 @@ Problems in the article itself, found on checking this page against it: The time
 - [Feedback-enhanced reflective journaling produced higher post-test perceived performance beliefs than journaling alone](feedback-enhanced-journaling-perceived-performance-taekwondo.md) — related
 - [Feedback-enhanced reflective journaling produced higher post-test self-reported self-regulation than reflective journaling alone among Taekwondo athletes](feedback-enhanced-journaling-self-regulation-taekwondo.md) — related
 - [University students who watched a self-regulated learning modeling video gained more SRL strategy knowledge than those who watched a control video](modeling-video-increases-strategy-knowledge.md) — related
+- [Short-term prompting in weekly learning journals increases university students' self-reported metacognitive strategy use over time](short-term-journal-prompts-increase-metacognitive-strategy-use.md) — a prompted weekly journal did go with more reported strategy use
+- [University students' self-efficacy showed no significant change during a unit of short-term prompting in learning journals](short-term-prompts-do-not-change-self-efficacy.md) — same null on self-efficacy with a prompted journal
+- [Diary keeping has no significant effect on cognitive strategies such as rehearsal, elaboration, organization, and critical thinking](diaries-no-effect-cognitive-strategies.md) — narrower: diary keeping and cognitive strategies in student teachers

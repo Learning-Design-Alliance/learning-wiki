@@ -19,12 +19,30 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 2
+  - id: stiller-et-al-2009
+    resource: "https://doi.org/10.14742/ajet.1149"
+    title: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia instructions can influence modality effects: A case of superiority of visual texts. *Australasian Journal of Educational Technology, 25*(2). [https://doi.org/10.14742/ajet.1149](https://doi.org/10.14742/ajet.1149)"
+    author: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C."
+    q: 3
+    i: 1
+    n: 110 university students
+    kind: causal
+    rigour: 2
+  - id: haavisto-et-al-2023
+    resource: "https://doi.org/10.1016/j.compedu.2023.104775"
+    title: "Haavisto, M., Jaakkola, T., & Lepola, J. (2023). Video outperforms illustrated text: Do old explanations for the modality effect apply in a learner-paced fifth-grade classroom context? *Computers & Education, 199*, 104775. [https://doi.org/10.1016/j.compedu.2023.104775](https://doi.org/10.1016/j.compedu.2023.104775)"
+    author: "Haavisto, M., Jaakkola, T., & Lepola, J."
+    q: 3
+    i: 1
+    n: 54 fifth graders
+    kind: causal
+    rigour: 2
 ---
 
 # Presentation pacing moderates the modality effect: large under system-paced conditions and not significant under self-paced conditions, where it may disappear or reverse
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2005 · checked against its sources 2026-10-15 (automated, 1 of 1 entry) · not reviewed by a person
 
 <!-- title before 2026-10-14: Presentation pacing moderates the modality effect: strong under system-paced conditions, reversed under self-paced conditions -->

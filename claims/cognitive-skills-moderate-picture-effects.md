@@ -27,12 +27,21 @@ sources:
     i: "?"
     kind: review
     rigour: 3
+  - id: schewior-lindner-2024
+    resource: "https://doi.org/10.1007/s10648-024-09883-0"
+    title: "Schewior, L., & Lindner, M. A. (2024). Revisiting picture functions in multimedia testing: A systematic narrative review and taxonomy extension. *Educational Psychology Review, 36*(2), 49. [https://doi.org/10.1007/s10648-024-09883-0](https://doi.org/10.1007/s10648-024-09883-0)"
+    author: "Schewior, L., & Lindner, M. A."
+    q: 2
+    i: "?"
+    n: 62 articles on pictures in test and problem-solving items
+    kind: review
+    rigour: 3
 ---
 
 # Cognitive skills are the most probable student characteristic to modify picture effects: low math performers do better without representational pictures, low reading-comprehension students better with them
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r2` · `q2`
+> **Evidence** · 2 studies (3 entries) · 1 quant-synthesis `r2`, 1 review `r3` · `q2` · n=62 articles on pictures in test and problem-solving items
 > **Currency** · newest study 2026 · checked against its sources 2026-12-10 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

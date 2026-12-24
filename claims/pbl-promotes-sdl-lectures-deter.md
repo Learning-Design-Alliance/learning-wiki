@@ -18,12 +18,39 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: chen-et-al-2024
+    resource: "https://doi.org/10.1371/journal.pone.0314017"
+    title: "Chen, T., Zhao, Y.-J., Huang, F.-Q., Liu, Q., Li, Y., Alolga, R. N., Zhang, L., & Ma, G. (2024). The effect of problem-based learning on improving problem-solving, self-directed learning, and critical thinking ability for the pharmacy students: A randomized controlled trial and meta-analysis. *PLOS ONE, 19*(12), e0314017. [https://doi.org/10.1371/journal.pone.0314017](https://doi.org/10.1371/journal.pone.0314017)"
+    author: "Chen, T., Zhao, Y.-J., Huang, F.-Q., Liu, Q., Li, Y., Alolga, R. N., Zhang, L., & Ma, G."
+    q: 3
+    i: "?"
+    n: 57 third-year pharmacy students
+    kind: causal
+    rigour: 1
+  - id: zou-et-al-2026
+    resource: "https://doi.org/10.1186/s12909-026-08602-3"
+    title: "Zou, Y., Xie, W., Huang, H., Liu, D., Zhou, Q., Yi, Q., Tong, X., & Mao, P. (2026). The effects of case-based, problem-based, and team-based learning on nursing students’ problem-solving, self-directed learning, and communication skills: a systematic review and meta-analysis. *BMC Medical Education, 26*(1), 270. [https://doi.org/10.1186/s12909-026-08602-3](https://doi.org/10.1186/s12909-026-08602-3)"
+    author: "Zou, Y., Xie, W., Huang, H., Liu, D., Zhou, Q., Yi, Q., Tong, X., & Mao, P."
+    q: 3
+    i: 2
+    n: 3 studies of PBL among 6 studies and 815 nursing students
+    kind: quant-synthesis
+    rigour: 3
+  - id: manuaba-et-al-2022
+    resource: "https://doi.org/10.1371/journal.pone.0277339"
+    title: "Manuaba, I. B. A. P., -No, Y., & Wu, C.-C. (2022). The effectiveness of problem based learning in improving critical thinking, problem-solving and self-directed learning in first-year medical students: A meta-analysis. *PLOS ONE, 17*(11), e0277339. [https://doi.org/10.1371/journal.pone.0277339](https://doi.org/10.1371/journal.pone.0277339)"
+    author: "Manuaba, I. B. A. P., -No, Y., & Wu, C.-C."
+    q: 3
+    i: "?"
+    n: 3 studies of self-directed learning
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # A scoping review reports that PBL and active learning support self-directed learning while lectures and tests do not, though evidence is inconsistent
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q2`
+> **Evidence** · 4 studies · 2 quant-synthesis `r2`–`r3`, 1 causal `r1`, 1 review `r2` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

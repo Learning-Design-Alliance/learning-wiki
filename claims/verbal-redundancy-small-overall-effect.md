@@ -18,12 +18,39 @@ sources:
     i: 0
     kind: quant-synthesis
     rigour: 3
+  - id: ramsin-2022
+    resource: "https://doi.org/10.58837/chula.pasaa.63.1.1"
+    title: "Ramsin, A. (2022). The effects of multimedia-enhanced instruction on knowledge gain and retention of ESL learners: An assessment of Mayer's redundancy principle. *PASAA, 63*(1), 1-34. [https://doi.org/10.58837/chula.pasaa.63.1.1](https://doi.org/10.58837/chula.pasaa.63.1.1)"
+    author: Ramsin, A.
+    q: 2
+    i: 2
+    n: 214 undergraduates in 11 classes
+    kind: causal
+    rigour: 1
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The effects of the multimedia, modality, and redundancy principles in a computer-based environment on adult learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49-59. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates in six groups
+    kind: causal
+    rigour: 2
+  - id: kim-lombardino-2019
+    resource: "https://doi.org/10.26803/ijlter.18.1.6"
+    title: "Kim, S., & Lombardino, L. J. (2019). Multimedia learning: Contributions of learners' verbal abilities and presentation modalities. *International Journal of Learning, Teaching and Educational Research, 18*(1), 76-91. [https://doi.org/10.26803/ijlter.18.1.6](https://doi.org/10.26803/ijlter.18.1.6)"
+    author: "Kim, S., & Lombardino, L. J."
+    q: 3
+    i: "?"
+    n: 123 college students in the two groups compared
+    kind: causal
+    rigour: 2
 ---
 
 # Verbal redundancy (spoken–written presentation) yields a small overall learning benefit with large between-study heterogeneity
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3` · `i0` negligible
+> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q2`–`q3` · `i0`–`i2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -19,19 +19,37 @@ sources:
     n: 32 (16 per condition)
     kind: causal
     rigour: "?"
+  - id: ganaiem-roll-2025
+    resource: "https://doi.org/10.1007/s11251-025-09750-7"
+    title: "Ganaiem, E., & Roll, I. (2025). Investigating the order of example-problem sequences when learning experimental design and graphing competencies. *Instructional Science, 53*(6), 1663–1690. [https://doi.org/10.1007/s11251-025-09750-7](https://doi.org/10.1007/s11251-025-09750-7)"
+    author: "Ganaiem, E., & Roll, I."
+    q: 3
+    i: 0
+    n: 156 middle-school students (113 and 120 analysed in the two topics)
+    kind: causal
+    rigour: 2
+  - id: große-2015
+    resource: "https://doi.org/10.30935/scimath/9444"
+    title: "Große, C. S. (2015). Fostering modeling competencies: Benefits of worked examples, problems to be solved, and fading procedures. *European Journal of Science and Mathematics Education, 3*(4), 364–375. [https://doi.org/10.30935/scimath/9444](https://doi.org/10.30935/scimath/9444)"
+    author: Große, C. S.
+    q: 3
+    i: "?"
+    n: 143 eighth-graders (35 and 36 in the two groups compared here)
+    kind: causal
+    rigour: 2
 ---
 
 # Identical example–problem pairs showed an early order advantage but no detected final-test difference
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3` · n=32 (16 per condition)
+> **Evidence** · 3 studies · 3 causal `r2` · `q3` · `i0` negligible
 > **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
 
 `q3 i?` For identical repeated tasks, EP outperformed PE during learning, but the difference was not detected on the test after PE learners had studied the example twice.
 `q3 i0` For middle-school inquiry skills, example-first and problem-first order gave no detected difference on a test one week later. [→ Ganaiem & Roll 2025](#ganaiem-roll-2025)
-`q3 i?` With non-identical modelling problems, example-first pairs beat problem-first pairs on one of the outcomes of an immediate test. [→ Große 2015](#große-2015)
+`q3 i?` With non-identical modelling problems, example-first pairs beat problem-first pairs on one of the outcomes of an immediate test. [→ Große 2015](#groe-2015)
 
 ## Evidence
 

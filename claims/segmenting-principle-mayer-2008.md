@@ -18,12 +18,30 @@ sources:
     i: 3
     kind: review
     rigour: 2
+  - id: tabbers-de-koeijer-2010
+    resource: "https://doi.org/10.1007/s11251-009-9119-4"
+    title: "Tabbers, H. K., & de Koeijer, B. (2010). Learner control in animated multimedia instructions. *Instructional Science, 38*(5), 441-453. [https://doi.org/10.1007/s11251-009-9119-4](https://doi.org/10.1007/s11251-009-9119-4)"
+    author: "Tabbers, H. K., & de Koeijer, B."
+    q: 3
+    i: 2
+    n: 52 university students
+    kind: causal
+    rigour: 2
+  - id: stiller-et-al-2011
+    resource: "https://doi.org/10.14742/ajet.945"
+    title: "Stiller, K. D., Petzold, K., & Zinnbauer, P. (2011). Presentation time concerning system-paced multimedia instructions and the superiority of learner pacing. *Australasian Journal of Educational Technology, 27*(4), 693-708. [https://doi.org/10.14742/ajet.945](https://doi.org/10.14742/ajet.945)"
+    author: "Stiller, K. D., Petzold, K., & Zinnbauer, P."
+    q: 3
+    i: 1
+    n: 142 students
+    kind: causal
+    rigour: 2
 ---
 
 # Segmenting principle: learner-paced segments of narrated animation improve transfer over continuous presentation
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r2` · `q3` · `i3` large
+> **Evidence** · 3 studies · 2 causal `r2`, 1 review `r2` · `q3` · `i1`–`i3`
 > **Currency** · newest study 2008 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

@@ -20,12 +20,39 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: haavisto-et-al-2023
+    resource: "https://doi.org/10.1016/j.compedu.2023.104775"
+    title: "Haavisto, M., Jaakkola, T., & Lepola, J. (2023). Video outperforms illustrated text: Do old explanations for the modality effect apply in a learner-paced fifth-grade classroom context? *Computers & Education, 199*, 104775. [https://doi.org/10.1016/j.compedu.2023.104775](https://doi.org/10.1016/j.compedu.2023.104775)"
+    author: "Haavisto, M., Jaakkola, T., & Lepola, J."
+    q: 3
+    i: 1
+    n: 54 fifth graders
+    kind: causal
+    rigour: 2
+  - id: stiller-et-al-2009
+    resource: "https://doi.org/10.14742/ajet.1149"
+    title: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C. (2009). How pacing of multimedia instructions can influence modality effects: A case of superiority of visual texts. *Australasian Journal of Educational Technology, 25*(2), 184-203. [https://doi.org/10.14742/ajet.1149](https://doi.org/10.14742/ajet.1149)"
+    author: "Stiller, K. D., Freitag, A., Zinnbauer, P., & Freitag, C."
+    q: 3
+    i: 1
+    n: 110 university students
+    kind: causal
+    rigour: 2
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The effects of the multimedia, modality, and redundancy principles in a computer-based environment on adult learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49-59. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates in six groups
+    kind: causal
+    rigour: 2
 ---
 
 # Voice-based multimedia settings (animation+voice and picture+voice) produce better learning performance than picture+text
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q2`
+> **Evidence** · 4 studies · 4 causal `r2` · `q2`–`q3` · `i1` small
 > **Currency** · newest study 2007 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

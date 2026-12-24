@@ -19,12 +19,30 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 2
+  - id: jerrim-vignoles-2016
+    resource: "https://doi.org/10.1016/j.econedurev.2015.11.003"
+    title: "Jerrim, J., & Vignoles, A. (2016). The link between East Asian 'mastery' teaching methods and English children's mathematics skills. *Economics of Education Review, 50*, 29-44. [https://doi.org/10.1016/j.econedurev.2015.11.003](https://doi.org/10.1016/j.econedurev.2015.11.003)"
+    author: "Jerrim, J., & Vignoles, A."
+    q: 3
+    i: 0
+    n: 90 primary and 50 secondary schools
+    kind: causal
+    rigour: 2
+  - id: slavin-1987
+    resource: "https://doi.org/10.3102/00346543057002175"
+    title: "Slavin, R. E. (1987). Mastery learning reconsidered. *Review of Educational Research, 57*(2), 175-213. [https://doi.org/10.3102/00346543057002175](https://doi.org/10.3102/00346543057002175)"
+    author: Slavin, R. E.
+    q: 3
+    i: "?"
+    n: 16 studies emphasised
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Achievement effects of group-based mastery learning are larger for elementary students than for high school or college students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r2` · `q3` · `i0`–`i2`
 > **Currency** · newest study 1985 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 

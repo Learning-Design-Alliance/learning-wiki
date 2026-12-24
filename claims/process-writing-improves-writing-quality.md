@@ -20,12 +20,30 @@ sources:
     n: 29 studies (grades 1-12)
     kind: quant-synthesis
     rigour: "?"
+  - id: slavin-et-al-2019
+    resource: "https://eric.ed.gov/?id=ED612219"
+    title: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J. (2019). *Writing approaches in Years 3 to 13: Evidence review*. Education Endowment Foundation. [https://eric.ed.gov/?id=ED612219](https://eric.ed.gov/?id=ED612219)"
+    author: "Slavin, R. E., Lake, C., Inns, A., Baye, A., Dachet, D., & Haslam, J."
+    q: 3
+    i: 0
+    n: four studies of two programmes
+    kind: quant-synthesis
+    rigour: 1
+  - id: ngo-trinh-2011
+    resource: "https://eric.ed.gov/?id=EJ1071038"
+    title: "Ngo, C. M., & Trinh, L. Q. (2011). Lagging behind writing pedagogical developments: The impact of implementing process-based approach on learners' writing in a Vietnamese secondary education context. *i-manager's Journal of English Language Teaching, 1*(3). [https://eric.ed.gov/?id=EJ1071038](https://eric.ed.gov/?id=EJ1071038)"
+    author: "Ngo, C. M., & Trinh, L. Q."
+    q: 2
+    i: "?"
+    n: 57 tenth graders in two classes
+    kind: causal
+    rigour: 2
 ---
 
 # Process Writing Improves Writing Quality
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=29 studies (grades 1-12)
+> **Evidence** · 3 studies · 2 quant-synthesis `r1`, 1 causal `r2` · `q2`–`q4` · `i0`–`i1`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 Teaching writing as a recursive process — planning, drafting, revising, and editing with explicit strategy instruction and peer/teacher feedback — produces stronger written compositions than traditional focus on grammar and product alone.

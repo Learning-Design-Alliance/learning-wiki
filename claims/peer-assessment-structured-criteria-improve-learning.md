@@ -19,12 +19,30 @@ sources:
     n: 54 studies, k=141 effect sizes
     kind: quant-synthesis
     rigour: 2
+  - id: yan-et-al-2022
+    resource: "https://doi.org/10.1016/j.edurev.2022.100484"
+    title: "Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M. (2022). Effects of self-assessment and peer-assessment interventions on academic performance: A meta-analysis. *Educational Research Review, 37*, 100484. [https://doi.org/10.1016/j.edurev.2022.100484](https://doi.org/10.1016/j.edurev.2022.100484)"
+    author: "Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M."
+    q: 4
+    i: "?"
+    n: 99 studies (338 effect sizes) comparing peer assessment with a control
+    kind: quant-synthesis
+    rigour: 2
+  - id: gielen-de-wever-2015
+    resource: "https://doi.org/10.1016/j.compedu.2015.07.012"
+    title: "Gielen, M., & De Wever, B. (2015). Scripting the role of assessor and assessee in peer assessment in a wiki environment: Impact on peer feedback quality and product improvement. *Computers & Education, 88*, 370–386. [https://doi.org/10.1016/j.compedu.2015.07.012](https://doi.org/10.1016/j.compedu.2015.07.012)"
+    author: "Gielen, M., & De Wever, B."
+    q: 3
+    i: "?"
+    n: 125 first-year university students in 27 groups
+    kind: causal
+    rigour: 2
 ---
 
 # Structured criteria in peer assessment are not shown to improve its effect on academic performance over freeform review
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q4` · `i0` negligible · n=54 studies, k=141 effect sizes
+> **Evidence** · 3 studies · 2 quant-synthesis `r2`, 1 causal `r2` · `q3`–`q4` · `i0` negligible
 > **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-09-30, overstated its evidence): Peer Assessment Structured Criteria Improve Learning -->
 

@@ -20,12 +20,39 @@ sources:
     n: 54 studies (k=141 effect sizes)
     kind: quant-synthesis
     rigour: "?"
+  - id: yan-et-al-2022
+    resource: "https://doi.org/10.1016/j.edurev.2022.100484"
+    title: "Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M. (2022). Effects of self-assessment and peer-assessment interventions on academic performance: A meta-analysis. *Educational Research Review, 37*, 100484. [https://doi.org/10.1016/j.edurev.2022.100484](https://doi.org/10.1016/j.edurev.2022.100484)"
+    author: "Yan, Z., Lao, H., Panadero, E., Fernández-Castilla, B., Yang, L., & Yang, M."
+    q: 4
+    i: 2
+    n: 99 studies (338 effect sizes) comparing peer assessment with a control
+    kind: quant-synthesis
+    rigour: 2
+  - id: erman-aslanoğlu-2022
+    resource: "https://doi.org/10.21449/ijate.1127815"
+    title: "Erman Aslanoğlu, A. (2022). Examining the effect of peer and self assessment practices on writing skills. *International Journal of Assessment Tools in Education, 9*(Special Issue), 179–196. [https://doi.org/10.21449/ijate.1127815](https://doi.org/10.21449/ijate.1127815)"
+    author: Erman Aslanoğlu, A.
+    q: 2
+    i: "?"
+    n: 102 ninth graders in three classes of 34
+    kind: causal
+    rigour: 2
+  - id: weidlich-et-al-2025
+    resource: "https://doi.org/10.1016/j.caeo.2025.100300"
+    title: "Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Maag Merki, K. (2025). Teacher, peer, or AI? Comparing effects of feedback sources in higher education. *Computers and Education Open, 9*, 100300. [https://doi.org/10.1016/j.caeo.2025.100300](https://doi.org/10.1016/j.caeo.2025.100300)"
+    author: "Weidlich, J., Gotsch, F., Schudel, K., Marusic-Würscher, C., Mazzarella, J., Bolten, H., Bütler, D., Luger, S., Wohlfender, B., & Maag Merki, K."
+    q: 4
+    i: "?"
+    n: 90 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Peer assessment improves academic performance by a small average amount relative to no assessment or to teacher assessment
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · `i1` small · n=54 studies (k=141 effect sizes)
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2` · `q2`–`q4` · `i1`–`i2`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, overstated its evidence): Peer Assessment Improves Performance -->
 
@@ -35,7 +62,7 @@ When learners evaluate one another's work, their subsequent academic performance
 
 `q4 i1` A meta-analysis of 54 experimental/quasi-experimental control-group studies (k = 141) finds peer assessment produces a small-to-medium improvement in students' academic performance (essay writing, tests, and practical skills) relative to no assessment, and a comparable improvement relative to teacher assessment. [→ Double et al. 2020](#double-et-al-2020)
 `q4 i2` Across 99 studies peer assessment had a positive average effect on academic performance (g = 0.613), and a small one (g = 0.290) in the studies that compared groups. [→ Yan et al. 2022](#yan-et-al-2022)
-`q2 i?` In one quasi-experiment, a ninth-grade class that practised peer assessment for 7 weeks wrote better at posttest than a class assessed only by the teacher. [→ Erman Aslanoğlu 2022](#erman-aslanoğlu-2022)
+`q2 i?` In one quasi-experiment, a ninth-grade class that practised peer assessment for 7 weeks wrote better at posttest than a class assessed only by the teacher. [→ Erman Aslanoğlu 2022](#erman-aslanoglu-2022)
 `q4 i?` In a randomised experiment with 90 university students, revisions made after peer feedback and after teacher feedback did not differ reliably in quality. [→ Weidlich et al. 2025](#weidlich-et-al-2025)
 
 ## Evidence

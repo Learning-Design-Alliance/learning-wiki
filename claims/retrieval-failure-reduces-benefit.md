@@ -18,12 +18,39 @@ sources:
     n: 159 effect sizes (61 studies)
     kind: quant-synthesis
     rigour: "?"
+  - id: racsmány-et-al-2020
+    resource: "https://doi.org/10.3758/s13421-020-01041-5"
+    title: "Racsmány, M., Szőllősi, Á., & Marián, M. (2020). Reversing the testing effect by feedback is a matter of performance criterion at practice. *Memory & Cognition, 48*(7), 1161–1170. [https://doi.org/10.3758/s13421-020-01041-5](https://doi.org/10.3758/s13421-020-01041-5)"
+    author: "Racsmány, M., Szőllősi, Á., & Marián, M."
+    q: 3
+    i: "?"
+    n: 29, 30 and 24 undergraduates in three experiments
+    kind: causal
+    rigour: 2
+  - id: fiechter-benjamin-2017
+    resource: "https://doi.org/10.3758/s13423-017-1366-9"
+    title: "Fiechter, J. L., & Benjamin, A. S. (2017). Diminishing-cues retrieval practice: A memory-enhancing technique that works when regular testing doesn’t. *Psychonomic Bulletin & Review, 25*(5), 1868–1876. [https://doi.org/10.3758/s13423-017-1366-9](https://doi.org/10.3758/s13423-017-1366-9)"
+    author: "Fiechter, J. L., & Benjamin, A. S."
+    q: 3
+    i: "?"
+    n: about 60 to 184 online adults per experiment
+    kind: causal
+    rigour: 2
+  - id: greving-richter-2018
+    resource: "https://doi.org/10.3389/fpsyg.2018.02412"
+    title: "Greving, S., & Richter, T. (2018). Examining the Testing Effect in University Teaching: Retrievability and Question Format Matter. *Frontiers in Psychology, 9*, 2412. [https://doi.org/10.3389/fpsyg.2018.02412](https://doi.org/10.3389/fpsyg.2018.02412)"
+    author: "Greving, S., & Richter, T."
+    q: 3
+    i: "?"
+    n: 92 students in the short-answer analysis, 91 in the multiple-choice analysis
+    kind: causal
+    rigour: 2
 ---
 
 # Retrieval Failure Reduces Benefit
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q4` · n=159 effect sizes (61 studies)
+> **Evidence** · 4 studies · 3 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 When learners attempt retrieval practice but fail to successfully retrieve the target information, the learning benefit of the retrieval attempt is reduced compared with successful retrieval. The claim concerns the *quality* of the retrieval attempt, not the presence of failure per se — see Discussion for boundary conditions.
@@ -31,7 +58,7 @@ When learners attempt retrieval practice but fail to successfully retrieve the t
 ## Subclaims
 
 `q4 i?` Across the testing-effect literature, the memory benefit of a retrieval attempt scales with how often retrieval succeeds: without corrective feedback, initial recall performance at or below 50% produced no reliable testing effect, while effects grew significantly larger as retrieval success rose toward and beyond 75%. [→ Rowland 2014](#rowland-2014)
-`q3 i?` In three experiments without feedback during practice, the one-week advantage of testing over restudy was d = 0.43 when about a quarter of recalls succeeded, against d = 1.33 and d = 1.71 when about 70% and 80% did. [→ Racsmány et al. 2020](#racsmány-et-al-2020)
+`q3 i?` In three experiments without feedback during practice, the one-week advantage of testing over restudy was d = 0.43 when about a quarter of recalls succeeded, against d = 1.33 and d = 1.71 when about 70% and 80% did. [→ Racsmány et al. 2020](#racsmany-et-al-2020)
 `q3 i?` In online word-pair experiments, retrieval practice without feedback gave no benefit over restudy when a quarter of first attempts succeeded, but a clear one (d = 0.78) on similarly difficult pairs when the answer was shown after each attempt. [→ Fiechter & Benjamin 2017](#fiechter-benjamin-2017)
 `q3 i?` In a university lecture, short-answer practice without feedback beat rereading only for points that 46 to 81% of students could recall in practice; the pattern did not appear for multiple-choice questions. [→ Greving & Richter 2018](#greving-richter-2018)
 

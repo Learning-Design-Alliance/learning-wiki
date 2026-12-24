@@ -19,12 +19,39 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: 3
+  - id: belland-et-al-2016
+    resource: "https://doi.org/10.3102/0034654316670999"
+    title: "Belland, B. R., Walker, A. E., Kim, N. J., & Lefler, M. (2016). Synthesizing Results From Empirical Research on Computer-Based Scaffolding in STEM Education: A Meta-Analysis. *Review of Educational Research, 87*(2), 309-344. [https://doi.org/10.3102/0034654316670999](https://doi.org/10.3102/0034654316670999)"
+    author: "Belland, B. R., Walker, A. E., Kim, N. J., & Lefler, M."
+    q: 4
+    i: 2
+    n: 144 studies (333 outcomes)
+    kind: quant-synthesis
+    rigour: 2
+  - id: halmo-et-al-2020
+    resource: "https://doi.org/10.1187/cbe.19-11-0260"
+    title: "Halmo, S. M., Sensibaugh, C. A., Reinhart, P., Stogniy, O., Fiorella, L., & Lemons, P. P. (2020). Advancing the Guidance Debate: Lessons from Educational Psychology and Implications for Biochemistry Learning. *CBE—Life Sciences Education, 19*(3), ar41. [https://doi.org/10.1187/cbe.19-11-0260](https://doi.org/10.1187/cbe.19-11-0260)"
+    author: "Halmo, S. M., Sensibaugh, C. A., Reinhart, P., Stogniy, O., Fiorella, L., & Lemons, P. P."
+    q: 3
+    i: 3
+    n: 189 undergraduates (42 unscaffolded, 28 scaffolded guided inquiry)
+    kind: causal
+    rigour: 2
+  - id: fukuda-et-al-2024
+    resource: "https://doi.org/10.3389/feduc.2024.1446941"
+    title: "Fukuda, M., Nesbit, J. C., & Winne, P. H. (2024). Effects of just-in-time inquiry prompts and principle-based self-explanation guidance on learning and use of domain texts in simulation-based inquiry learning. *Frontiers in Education, 9*, 1446941. [https://doi.org/10.3389/feduc.2024.1446941](https://doi.org/10.3389/feduc.2024.1446941)"
+    author: "Fukuda, M., Nesbit, J. C., & Winne, P. H."
+    q: 3
+    i: 1
+    n: 80 university students
+    kind: causal
+    rigour: 2
 ---
 
 # Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q4` · `i2` medium
+> **Evidence** · 4 studies · 2 causal `r2`, 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i1`–`i3`
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

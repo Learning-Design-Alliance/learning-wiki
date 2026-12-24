@@ -26,12 +26,21 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: "?"
+  - id: sao-pedro-et-al-2014
+    resource: "https://eric.ed.gov/?id=ED614547"
+    title: "Sao Pedro, M. A., Gobert, J. D., & Baker, R. S. (2014). The Impacts of Automatic Scaffolding on Students’ Acquisition of Data Collection Inquiry Skills. Conference paper, ERIC ED614547. [https://eric.ed.gov/?id=ED614547](https://eric.ed.gov/?id=ED614547)"
+    author: "Sao Pedro, M. A., Gobert, J. D., & Baker, R. S."
+    q: 3
+    i: "?"
+    n: 123 eighth graders for designing experiments and 95 for testing hypotheses, of 299 taking part
+    kind: causal
+    rigour: 2
 ---
 
 # Guidance during inquiry learning produces a medium-to-large improvement in learners' use of inquiry skills during the inquiry
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · quant-synthesis `r?` · `q4` · `i2` medium
+> **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r?` · `q3`–`q4` · `i2` medium · n=123 eighth graders for designing experiments and 95 for testing hypotheses, of 299 taking part
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims

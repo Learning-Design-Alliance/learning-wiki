@@ -27,12 +27,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: wang-et-al-2025
+    resource: "https://doi.org/10.1186/s40594-025-00554-2"
+    title: "Wang, X.-M., Wang, J.-L., Xu, S.-Y., & Xu, S.-J. (2025). Concept mapping in STEM education: a meta-analysis of its impact on students’ achievement (2004–2023). *International Journal of STEM Education, 12*(1), 30. [https://doi.org/10.1186/s40594-025-00554-2](https://doi.org/10.1186/s40594-025-00554-2)"
+    author: "Wang, X.-M., Wang, J.-L., Xu, S.-Y., & Xu, S.-J."
+    q: 3
+    i: "?"
+    n: 37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # Studying model concept maps after worked/completion example pairs yields higher post-test conceptual knowledge than self-explaining or concept map completion in novice physiotherapy students
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
+> **Evidence** · 2 studies (3 entries) · 1 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i2` medium · n=37 effect sizes, of which 12 used teacher-made maps and 7 maps students made alone
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: loibl-et-al-2020
+    resource: "https://doi.org/10.1007/s11251-020-09504-7"
+    title: "Loibl, K., Tillema, M., Rummel, N., & van Gog, T. (2020). The effect of contrasting cases during problem solving prior to and after instruction. *Instructional Science, 48*(2), 115-136. [https://doi.org/10.1007/s11251-020-09504-7](https://doi.org/10.1007/s11251-020-09504-7)"
+    author: "Loibl, K., Tillema, M., Rummel, N., & van Gog, T."
+    q: 3
+    i: 0
+    n: 181 secondary students, mean age 14.53
+    kind: causal
+    rigour: 2
 ---
 
 # Timing of instructional input (before vs. after case comparison) did not significantly affect conceptual knowledge acquisition
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i0` negligible · n=181 secondary students, mean age 14.53
 > **Currency** · newest study 2023 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

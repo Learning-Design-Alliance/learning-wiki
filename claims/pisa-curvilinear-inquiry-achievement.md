@@ -27,12 +27,21 @@ sources:
     i: "?"
     kind: review
     rigour: 2
+  - id: oliver-et-al-2019
+    resource: "https://doi.org/10.1007/s11165-019-09901-0"
+    title: "Oliver, M., McConney, A., & Woods-McConney, A. (2019). The Efficacy of Inquiry-Based Instruction in Science: a Comparative Analysis of Six Countries Using PISA 2015. *Research in Science Education, 51*(S2), 595-616. [https://doi.org/10.1007/s11165-019-09901-0](https://doi.org/10.1007/s11165-019-09901-0)"
+    author: "Oliver, M., McConney, A., & Woods-McConney, A."
+    q: 2
+    i: "?"
+    n: 4,520 to 20,058 students in each of six countries
+    kind: associational
+    rigour: 2
 ---
 
 # The relation between frequency of inquiry activities and science achievement is curvilinear, with the highest gains where inquiry combines with direct teacher-based instruction
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
+> **Evidence** · 2 studies (3 entries) · 1 review `r2`–`r3`, 1 associational `r2` · `q2` · n=4,520 to 20,058 students in each of six countries
 > **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims

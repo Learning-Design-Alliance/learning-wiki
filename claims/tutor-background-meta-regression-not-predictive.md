@@ -20,12 +20,39 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 2
+  - id: peets-et-al-2010
+    resource: "https://doi.org/10.1186/1472-6920-10-70"
+    title: "Peets, A. D., Cooke, L., Wright, B., Coderre, S., & McLaughlin, K. (2010). A prospective randomized trial of content expertise versus process expertise in small group teaching. *BMC Medical Education, 10*(1), 70. [https://doi.org/10.1186/1472-6920-10-70](https://doi.org/10.1186/1472-6920-10-70)"
+    author: "Peets, A. D., Cooke, L., Wright, B., Coderre, S., & McLaughlin, K."
+    q: 3
+    i: "?"
+    n: 151 first-year medical students
+    kind: causal
+    rigour: 2
+  - id: de-rijdt-et-al-2011
+    resource: "https://doi.org/10.1007/s11251-011-9173-6"
+    title: "De Rijdt, C., van der Rijt, J., Dochy, F., & van der Vleuten, C. (2011). Rigorously selected and well trained senior student tutors in problem based learning: student perceptions and study achievements. *Instructional Science, 40*(2), 397-411. [https://doi.org/10.1007/s11251-011-9173-6](https://doi.org/10.1007/s11251-011-9173-6)"
+    author: "De Rijdt, C., van der Rijt, J., Dochy, F., & van der Vleuten, C."
+    q: 1
+    i: "?"
+    n: first-year students in four courses over two years (56 to 124 per course)
+    kind: causal
+    rigour: 2
+  - id: chng-et-al-2011
+    resource: "https://doi.org/10.1007/s10459-011-9282-7"
+    title: "Chng, E., Yew, E. H. J., & Schmidt, H. G. (2011). Effects of tutor-related behaviours on the process of problem-based learning. *Advances in Health Sciences Education, 16*(4), 491-503. [https://doi.org/10.1007/s10459-011-9282-7](https://doi.org/10.1007/s10459-011-9282-7)"
+    author: "Chng, E., Yew, E. H. J., & Schmidt, H. G."
+    q: 2
+    i: "?"
+    n: 223 polytechnic students and 7 tutors
+    kind: associational
+    rigour: 2
 ---
 
 # In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q2`
+> **Evidence** · 4 studies · 2 causal `r2`, 1 quant-synthesis `r2`, 1 associational `r2` · `q1`–`q3`
 > **Currency** · newest study 2023 · checked against its sources 2026-12-06 (automated, 1 of 1 entry) · not reviewed by a person
 <!-- deprecated title (2026-10-05, covered only one of the two findings after the fold): In a dummy-coded meta-regression of PBL tutor background, no tutor expertise category significantly predicts student learning -->
 

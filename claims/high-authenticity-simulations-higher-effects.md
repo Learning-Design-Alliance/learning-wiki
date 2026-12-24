@@ -19,12 +19,39 @@ sources:
     i: 2
     kind: quant-synthesis
     rigour: "?"
+  - id: huang-et-al-2019
+    resource: "https://doi.org/10.1186/s12909-019-1763-z"
+    title: "Huang, J., Tang, Y., Tang, J., Shi, J., Wang, H., Xiong, T., Xia, B., Zhang, L., Qu, Y., & Mu, D. (2019). Educational efficacy of high-fidelity simulation in neonatal resuscitation training: A systematic review and meta-analysis. *BMC Medical Education, 19*(1), 323. [https://doi.org/10.1186/s12909-019-1763-z](https://doi.org/10.1186/s12909-019-1763-z)"
+    author: "Huang, J., Tang, Y., Tang, J., Shi, J., Wang, H., Xiong, T., Xia, B., Zhang, L., Qu, Y., & Mu, D."
+    q: 3
+    i: 2
+    n: 3 randomised trials for each outcome
+    kind: quant-synthesis
+    rigour: 2
+  - id: massoth-et-al-2019
+    resource: "https://doi.org/10.1186/s12909-019-1464-7"
+    title: "Massoth, C., Röder, H., Ohlenburg, H., Hessler, M., Zarbock, A., Pöpping, D. M., & Wenk, M. (2019). High-fidelity is not superior to low-fidelity simulation but leads to overconfidence in medical students. *BMC Medical Education, 19*(1), 29. [https://doi.org/10.1186/s12909-019-1464-7](https://doi.org/10.1186/s12909-019-1464-7)"
+    author: "Massoth, C., Röder, H., Ohlenburg, H., Hessler, M., Zarbock, A., Pöpping, D. M., & Wenk, M."
+    q: 3
+    i: "?"
+    n: 135 medical students
+    kind: causal
+    rigour: 2
+  - id: beal-et-al-2017
+    resource: "https://doi.org/10.1097/sih.0000000000000189"
+    title: "Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L. (2017). The effectiveness of medical simulation in teaching medical students critical care medicine: A systematic review and meta-analysis. *Simulation in Healthcare, 12*(2), 104–116. [https://doi.org/10.1097/sih.0000000000000189](https://doi.org/10.1097/sih.0000000000000189)"
+    author: "Beal, M. D., Kinnear, J., Anderson, C. R., Martin, T. D., Wamboldt, R., & Hooper, L."
+    q: 4
+    i: 3
+    n: 130 medical students in 2 pooled trials
+    kind: quant-synthesis
+    rigour: 1
 ---
 
 # High authenticity simulations show higher effects than low authenticity simulations
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r?` · `q3` · `i2` medium
+> **Evidence** · 4 studies · 3 quant-synthesis `r1`–`r2`, 1 causal `r2` · `q3`–`q4` · `i2`–`i3`
 > **Currency** · newest study 2020 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

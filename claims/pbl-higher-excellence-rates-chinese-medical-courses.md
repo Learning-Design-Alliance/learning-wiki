@@ -19,12 +19,39 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: li-et-al-2023
+    resource: "https://doi.org/10.54337/ojs.jpblhe.v11i3.7779"
+    title: "Li, Q., Wang, W., Mi, Y., Dai, Y., Luo, Y., Ling, Y., & Li, J. (2023). Improved PBL hybrid with LBL is benificial to fundamental knowledge acquisition in a large class prior to medical internship. *Journal of Problem Based Learning in Higher Education, 11*(3), 145-156. [https://doi.org/10.54337/ojs.jpblhe.v11i3.7779](https://doi.org/10.54337/ojs.jpblhe.v11i3.7779)"
+    author: "Li, Q., Wang, W., Mi, Y., Dai, Y., Luo, Y., Ling, Y., & Li, J."
+    q: 3
+    i: "?"
+    n: 189 third-year medical students
+    kind: causal
+    rigour: 2
+  - id: song-shen-2023
+    resource: "https://doi.org/10.1186/s12909-023-04678-3"
+    title: "Song, P., & Shen, X. (2023). Application of PBL combined with traditional teaching in the Immunochemistry course. *BMC Medical Education, 23*(1), 690. [https://doi.org/10.1186/s12909-023-04678-3](https://doi.org/10.1186/s12909-023-04678-3)"
+    author: "Song, P., & Shen, X."
+    q: 2
+    i: "?"
+    n: 62, 45 and 48 undergraduates in three year groups
+    kind: causal
+    rigour: 1
+  - id: zahid-et-al-2016
+    resource: "https://doi.org/10.5116/ijme.5749.80f5"
+    title: "Zahid, M. A., Varghese, R., Mohammed, A. M., & Ayed, A. K. (2016). Comparison of the problem based learning-driven with the traditional didactic-lecture-based curricula. *International Journal of Medical Education, 7*, 181-187. [https://doi.org/10.5116/ijme.5749.80f5](https://doi.org/10.5116/ijme.5749.80f5)"
+    author: "Zahid, M. A., Varghese, R., Mohammed, A. M., & Ayed, A. K."
+    q: 2
+    i: "?"
+    n: 69 (PBL) and 91 (lecture-based) medical students
+    kind: causal
+    rigour: 1
 ---
 
 # PBL yields higher course examination excellence rates than LBL in introductory Chinese undergraduate medical courses
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 4 studies · 3 causal `r1`–`r2`, 1 quant-synthesis `r3` · `q2`–`q3`
 > **Currency** · newest study 2015 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

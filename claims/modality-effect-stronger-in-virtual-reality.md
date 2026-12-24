@@ -19,12 +19,30 @@ sources:
     i: 3
     kind: quant-synthesis
     rigour: 2
+  - id: albus-seufert-2023
+    resource: "https://doi.org/10.1007/s11251-022-09611-7"
+    title: "Albus, P., & Seufert, T. (2023). The modality effect reverses in a virtual reality learning environment and influences cognitive load. *Instructional Science, 51*(4), 545–570. [https://doi.org/10.1007/s11251-022-09611-7](https://doi.org/10.1007/s11251-022-09611-7)"
+    author: "Albus, P., & Seufert, T."
+    q: 3
+    i: 3
+    n: 61 adults, 55 of them students
+    kind: causal
+    rigour: 2
+  - id: candido-et-al-2026
+    resource: "https://doi.org/10.1002/jcal.70185"
+    title: "Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No news is good news: Testing modality and redundancy in immersive augmented reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)"
+    author: "Candido, V., Lam, F., Petko, D., & Cattaneo, A."
+    q: 3
+    i: "?"
+    n: 104 male vocational students in Switzerland
+    kind: causal
+    rigour: 2
 ---
 
 # In one meta-analysis, modality-effect studies using virtual reality head-mounted displays show larger effects than studies using computer screens or audio-tapes
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i3` large
+> **Evidence** · 3 studies · 2 causal `r2`, 1 quant-synthesis `r2` · `q3` · `i3` large
 > **Currency** · newest study 2005 · checked against its sources 2026-10-18 (automated, 1 of 1 entry) · not reviewed by a person
 
 <!-- title before 2026-10-14: The modality effect is particularly strong for students learning through virtual reality media -->

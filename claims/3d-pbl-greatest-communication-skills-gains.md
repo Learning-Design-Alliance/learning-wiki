@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: quant-synthesis
     rigour: 3
+  - id: li-et-al-2025
+    resource: "https://doi.org/10.1186/s12909-025-06654-5"
+    title: "Li, T., Hu, Y., Song, R., Liu, H., Gao, X., Wang, F., Xiao, C., & Liu, X. (2025). Unveiling the ultimate advantage: a meta-analysis of 3D visualization and problem-based learning in orthopedic education. *BMC Medical Education, 25*(1), 60. [https://doi.org/10.1186/s12909-025-06654-5](https://doi.org/10.1186/s12909-025-06654-5)"
+    author: "Li, T., Hu, Y., Song, R., Liu, H., Gao, X., Wang, F., Xiao, C., & Liu, X."
+    q: 2
+    i: 3
+    n: 340 participants in 6 trials
+    kind: quant-synthesis
+    rigour: 2
 ---
 
 # 3D-PBL showed the greatest improvement in communication skills versus lecture-based learning, rated high-quality evidence
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · quant-synthesis `r3` · `q3`
+> **Evidence** · 2 studies · 2 quant-synthesis `r2`–`r3` · `q2`–`q3` · `i3` large · n=340 participants in 6 trials
 > **Currency** · newest study 2026 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims

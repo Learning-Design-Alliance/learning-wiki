@@ -19,12 +19,21 @@ sources:
     i: "?"
     kind: causal
     rigour: 2
+  - id: coolen-et-al-2012
+    resource: "https://doi.org/10.1155/2012/709569"
+    title: "Coolen, E. H. A. J., Draaisma, J. M. T., Hogeveen, M., Antonius, T. A. J., Lommen, C. M. L., & Loeffen, J. L. (2012). Effectiveness of high fidelity video-assisted real-time simulation: A comparison of three training methods for acute pediatric emergencies. *International Journal of Pediatrics, 2012*, 1-8. [https://doi.org/10.1155/2012/709569](https://doi.org/10.1155/2012/709569)"
+    author: "Coolen, E. H. A. J., Draaisma, J. M. T., Hogeveen, M., Antonius, T. A. J., Lommen, C. M. L., & Loeffen, J. L."
+    q: 3
+    i: "?"
+    n: 43 medical students
+    kind: causal
+    rigour: 2
 ---
 
 # In one study of seventh and eighth graders, a problem-based group gained significantly more content knowledge than a simulation group, which made no knowledge gains
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r2` · `q3`
+> **Evidence** · 2 studies · 2 causal `r2` · `q3` · n=43 medical students
 > **Currency** · newest study 2008 · checked against its sources 2026-12-23 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 

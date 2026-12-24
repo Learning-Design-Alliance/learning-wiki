@@ -20,12 +20,39 @@ sources:
     n: "63 studies (44 in the narration+on-screen-text \"scenario 4\")"
     kind: review
     rigour: "?"
+  - id: pastore-et-al-2019
+    resource: "https://doi.org/10.6025/jmpt/2019/10/2/49-59"
+    title: "Pastore, R., Asino, T. I., & Briskin, J. (2019). The Effects of the Multimedia, Modality, and Redundancy Principles in a Computer-Based Environment on Adult Learners. *Journal of Multimedia Processing and Technologies, 10*(2), 49. [https://doi.org/10.6025/jmpt/2019/10/2/49-59](https://doi.org/10.6025/jmpt/2019/10/2/49-59)"
+    author: "Pastore, R., Asino, T. I., & Briskin, J."
+    q: 3
+    i: "?"
+    n: 145 undergraduates across six conditions
+    kind: causal
+    rigour: 2
+  - id: candido-et-al-2026
+    resource: "https://doi.org/10.1002/jcal.70185"
+    title: "Candido, V., Lam, F., Petko, D., & Cattaneo, A. (2026). No News Is Good News Testing Modality and Redundancy in Immersive Augmented Reality. *Journal of Computer Assisted Learning, 42*(1), e70185. [https://doi.org/10.1002/jcal.70185](https://doi.org/10.1002/jcal.70185)"
+    author: "Candido, V., Lam, F., Petko, D., & Cattaneo, A."
+    q: 3
+    i: "?"
+    n: 104 male vocational students across three conditions
+    kind: causal
+    rigour: 2
+  - id: ramsin-2022
+    resource: "https://doi.org/10.58837/chula.pasaa.63.1.1"
+    title: "Ramsin, A. (2022). The Effects of Multimedia-Enhanced Instruction on Knowledge Gain and Retention of ESL Learners: An Assessment of Mayer's Redundancy Principle. *PASAA, 63*(1), 1-34. [https://doi.org/10.58837/chula.pasaa.63.1.1](https://doi.org/10.58837/chula.pasaa.63.1.1)"
+    author: Ramsin, A.
+    q: 2
+    i: 2
+    n: 214 university second-language learners in 11 classes
+    kind: causal
+    rigour: 2
 ---
 
 # Redundant on-screen text can impair learning when it competes with a visualization, though written text duplicating narration alone can help
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · review `r?` · `q3` · n=63 studies (44 in the narration+on-screen-text "scenario 4")
+> **Evidence** · 4 studies · 3 causal `r2`, 1 review `r?` · `q2`–`q3` · `i2` medium
 > **Currency** · newest study 2023 · checked against its sources 2026-12-04 (automated, 1 of 1 entry) · not reviewed by a person
 
 Adding on-screen text that duplicates narration to a narrated animation or diagram, or adding redundant text to an already comprehensible graphic, is thought to overload working memory and has typically lowered learning outcomes relative to narration-plus-graphics alone. Without a visualization, written text added to narration is the opposite case: the review below reports positive effects there.
