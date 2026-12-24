@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Knowing the instructional routines of their classes helps students learn effectively by providing clear teacher expectations and helping them manage time and workload. [→ Viki M. Young 2026](#viki-m-young-2026)
-`q2 i?` Pacing is a barrier when teachers move on before students master content; in many courses, especially Advanced Placement courses, time pressure leads teachers to move too quickly with little opportunity to address errors. [→ Viki M. Young 2026 (2)](#viki-m-young-2026-2)
+`q2 i?` In focus groups, students said that knowing the routines of their classes helps them learn, because it makes teacher expectations clear and helps them manage their time and workload. [→ Viki M. Young 2026](#viki-m-young-2026)
+`q2 i?` Students described pacing as a barrier when teachers move on before students master content; in many courses, especially Advanced Placement courses, time pressure leads teachers to move too quickly with little opportunity to address errors. [→ Viki M. Young 2026 (2)](#viki-m-young-2026-2)
 
 ## Evidence
 

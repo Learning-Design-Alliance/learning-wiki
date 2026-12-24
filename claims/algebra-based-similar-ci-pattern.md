@@ -45,6 +45,6 @@ Problem A numerical analysis for the algebra-based course (Table 2 and Figure 2)
 
 
 ## Related Claims
-- [In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)](correct-choice-incorrect-explanation-common-in-fr-formats.md) — possibly the same claim (merge candidate)
+- [On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation](correct-choice-incorrect-explanation-common-in-fr-formats.md) — possibly the same claim (merge candidate)
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — a broader claim this one bears on
 - [CI responses decreased dramatically when the quiz used a Ranking Task problem requiring explicit ranking, and the straight-calculation version also showed no significant percentage of CI answers](explicit-ranking-task-reduces-ci-responses.md) — related

@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Many teachers found that student-generated questions matched or exceeded what they would have asked, while also discovering students lacked experience in questioning, sensemaking, and independent research. [→ Iwatani 2020](#iwatani-2020)
+`q2 i?` Many teachers said that asking students to do more of the questioning worked out better than expected, and one said the students' questions were basically those a teacher would ask; several also found that students lacked experience in questioning, sensemaking, and secondary research. [→ Iwatani 2020](#iwatani-2020)
 
 ## Evidence
 

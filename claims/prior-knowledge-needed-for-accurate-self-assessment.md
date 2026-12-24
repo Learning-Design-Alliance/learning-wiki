@@ -95,7 +95,7 @@ Open questions: how much prior knowledge is "enough" for calibration in a given 
 
 ## Related Claims
 
-- [In two secondary-school writing studies, peer reviewers' own performance predicted how helpful their feedback was but not how accurately it identified problems](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
+- [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) — the general claim this finding bears on, with the studies behind it
 
 - [Activation improves learning](activation-improves-learning.md) — activating prior knowledge is the entry point for building the schemas self-assessment depends on
 - [Assessment for learning improves achievement](assessment-for-learning-improves-achievement.md) — external feedback scaffolds the calibration that self-assessment alone cannot provide

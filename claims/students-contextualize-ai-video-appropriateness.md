@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones
-description: Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones
+title: "Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable"
+description: "Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable"
 id: students-contextualize-ai-video-appropriateness
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.28203"
     title: "Esse Ciego, Shubbhi Taneja, Wilson Wong, and Amanpreet Kapoor. (2026). Student Perceptions and Preferences Regarding AI-Generated Instructional Videos in Computing Education. https://arxiv.org/abs/2607.28203 [doi:10.48550/arxiv.2607.28203](https://doi.org/10.48550/arxiv.2607.28203)"
     author: Esse Ciego, Shubbhi Taneja, Wilson Wong, and Amanpreet Kapoor
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
 ---
 
-# Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones
+# Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Thematic analysis of 163 open-ended responses identified appropriate avenues (simple topics, visualizations, summaries, supplemental material) and inappropriate avenues (complex topics, subjective topics, replacing lectures, interactive learning). [→ Esse Ciego 2026](#esse-ciego-2026)
+`q1 i?` Thematic analysis of 163 open-ended responses identified appropriate avenues (simple topics, visualizations, summaries, supplemental material) and inappropriate avenues (complex topics, subjective topics, replacing lectures, interactive learning); no single avenue was named by more than 31% of respondents. [→ Esse Ciego 2026](#esse-ciego-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Esse Ciego, Shubbhi Taneja, Wilson Wong, and Amanpreet Kapoor. (2026). Student Perceptions and Preferences Regarding AI-Generated Instructional Videos in Computing Education. https://arxiv.org/abs/2607.28203 [doi:10.48550/arxiv.2607.28203](https://doi.org/10.48550/arxiv.2607.28203)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Inductive thematic analysis of open-ended survey responses from 163 students. Appropriate themes included simple topics (n=44, 27%), topics with visualizations (n=24, 15%), topic summaries (n=20, 12%), and supplemental material (n=20, 12%); inappropriate themes included complex topics (n=50, 31%) and replacing lectures (n=26, 16%).
 

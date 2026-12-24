@@ -38,7 +38,6 @@ In the OSP how-to pattern, students typically work in pairs to investigate a phy
 
 ### Claims
 
-- [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](../claims/osp-overcomes-ict-barriers.md) [+W]
 
 ## Related Patterns
 - 

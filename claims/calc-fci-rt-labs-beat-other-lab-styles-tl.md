@@ -48,7 +48,7 @@ Pre/post FCI assessment of calculus-based large lecture sections across four lab
 ## Related Claims
 - [Replacing traditional labs with Real Time Physics labs plus recitations doubled algebra-based FCI normalized gain even under traditional lecture, but gains stayed below the interactive-engagement region](rt-labs-double-fci-gain-traditional-lecture.md) — related
 - [Awarding small amounts of credit for post-test performance coincided with a significant pre/post-Fall-2010 difference in RT/TL FCI gains but not RT/PERL gains](credit-incentive-affected-rt-tl-but-not-rt-perl-gains.md) — related
-- [Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
+- [Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
 - [An honors section taught with integrated PER-informed lab and lecture methods achieved an FCI normalized gain of 0.5, well above the large lecture sections](honors-integrated-per-perl-fci-gain-0-5.md) — related
 - [On the algebra-based MBT, in-class RT/PERL scores significantly exceeded RT/TL scores (p < 0.003) and INQ scores (p < 0.002), while online scores ran 10-15 percentage points lower](mbt-algebra-based-rt-perl-significantly-higher.md) — related
 - [Calculus-based classes with traditional labs and traditional lecture had the lowest, practically zero, post-test and gain scores on the electrostatics problem](traditional-labs-lecture-lowest-free-response-scores.md) — related

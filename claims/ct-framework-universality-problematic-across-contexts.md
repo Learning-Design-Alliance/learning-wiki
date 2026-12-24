@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The universality of a single computational thinking framework is problematic when applying it to a different context
-description: The universality of a single computational thinking framework is problematic when applying it to a different context
+title: "Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class"
+description: "Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class"
 id: ct-framework-universality-problematic-across-contexts
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# The universality of a single computational thinking framework is problematic when applying it to a different context
+# Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q1`

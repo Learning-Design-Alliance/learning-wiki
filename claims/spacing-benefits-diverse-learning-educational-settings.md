@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2012 · checked against its sources 2026-10-19 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Multiple types of learning benefit from spaced study, and these benefits have been demonstrated in educational settings. [→ Carpenter 2012](#carpenter-2012)
+`q2 i?` Spaced study has benefited vocabulary, facts, grammar, mathematics problem solving, reading and motor skills, and the benefit has been shown in elementary and middle school classes. [→ Carpenter 2012](#carpenter-2012)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Carpenter, S.K., Cepeda, N.J., Rohrer, D., Kang, S.H.K., & Pashler, H. (2012). U
 
 `q2 · i?` · `review · r?`
 
-The review's stated scope covers "the types of learning that benefit from spaced study" and "demonstrations of these benefits in educational settings". The preview text does not print the specific learning types or demonstration studies, so this claim is coded at the level of the review's own summary.
+The review's stated scope covers "the types of learning that benefit from spaced study" and "demonstrations of these benefits in educational settings". Beyond word lists and facts, it cites benefits for grammar rules, spelling, reading, biology, a mathematics task and microsurgical skills. Its classroom examples are fifth graders' word definitions after five weeks (20.8% with a seven-day gap against 7.5% with none), eighth graders' history facts nine months after a review (12.2% for a delayed review against 8% for an immediate one) and first graders' reading skills (a gain of 8.3 points against 1.3). The review notes that the vast majority of spacing studies were done in the laboratory with simple verbal material.
 
 > "we review research findings of the types of learning that benefit from spaced study, demonstrations of these benefits in educational settings, and recent research on the time intervals during which spaced study should occur"
 

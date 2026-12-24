@@ -41,7 +41,6 @@ The article lays out a step-by-step recipe for students or tutors creating their
 
 ## Claims
 
-- [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](../claims/ejs-u-tube-simulation-positive-survey-feedback.md) [+W]
 
 ## Related Patterns
 - [Use-Modify-Create Progression](../patterns/use-modify-create-progression.md): carries out Create

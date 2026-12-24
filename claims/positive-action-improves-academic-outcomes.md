@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys"
-description: "Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys"
+title: "Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys"
+description: "Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys"
 id: positive-action-improves-academic-outcomes
 status: review
 generated:
@@ -15,37 +15,37 @@ sources:
     title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674"
     author: Brian R. Flay, D.Phil
     q: 3
-    i: 3
+    i: 2
     kind: causal
     rigour: 2
   - id: brian-r-flay-2014-2
     resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
     title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674"
     author: Brian R. Flay, D.Phil
-    q: 2
-    i: 3
+    q: 3
+    i: 1
     kind: causal
     rigour: 2
   - id: brian-r-flay-2014-3
     resource: "https://clinicaltrials.gov/ct2/show/NCT01025674"
     title: "Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674"
     author: Brian R. Flay, D.Phil
-    q: 2
+    q: 3
     i: 1
     kind: causal
     rigour: 2
 ---
 
-# Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys
+# Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · causal `r2` · `q2`–`q3` · `i1`–`i3`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i3` In Hawai'i, growth-curve models showed significant effects on reading and math on both state (HCPS) and nationally-standardized (Terra Nova) tests (HCPS ESs .65 and 1.1; Terra Nova ESs .54 and .52). [→ Brian R. Flay 2014](#brian-r-flay-2014)
-`q2 i3` In Chicago, reading effects were not significant overall (ES=.22) but were large for the grade 7-8 value-added score (ES=.83) and for African American students (ES=.50), especially African American boys (ES=1.50). [→ Brian R. Flay 2014 (2)](#brian-r-flay-2014-2)
-`q2 i1` Chicago students in PA schools reported less disaffection with learning (ES=-.19), and teachers rated academic motivation (ES=.39) and performance (ES=.19) higher. [→ Brian R. Flay 2014 (3)](#brian-r-flay-2014-3)
+`q3 i2` In Hawai'i, growth-curve models showed significant effects on reading and math on both state (HCPS) and nationally-standardized (Terra Nova) tests (HCPS ESs .65 and 1.1; Terra Nova ESs .54 and .52), although the summary table marks only the state tests as significant at p < .05. [→ Brian R. Flay 2014](#brian-r-flay-2014)
+`q3 i1` In Chicago, reading effects were not significant overall (ES=.22) but were large for the grade 7-8 value-added score (ES=.83) and for African American boys (ES=1.50). [→ Brian R. Flay 2014 (2)](#brian-r-flay-2014-2)
+`q3 i1` Chicago students in PA schools reported less disaffection with learning (ES=-.19), and teachers rated academic motivation (ES=.39) and performance (ES=.19) higher. [→ Brian R. Flay 2014 (3)](#brian-r-flay-2014-3)
 
 ## Evidence
 
@@ -53,9 +53,9 @@ sources:
 
 Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674
 
-`q3 · i3` · `causal · r2`
+`q3 · i2` · `causal · r2`
 
-School-level standardized test score archival data in the Hawai'i matched-pair cluster-randomized trial, analyzed with growth-curve models. The article reports these significant effects for both reading and math on both test families.
+School-level standardized test score archival data in the Hawai'i matched-pair cluster-randomized trial, analyzed with growth-curve models. The article's text reports significant effects for both reading and math on both test families. Its summary table, for the end of grade 5, gives state test effects of .72 in reading and .69 in math (both p < .05), and nationally standardized effects of .58 in reading (p < .10) and .50 in math (not significant).
 
 > "Growth-curve models demonstrated significant effects for both reading and math on both the HCPS (ESs of .65 and 1.1, respectively) and the Terra Nova (ES of .54 and .52, respectively)"
 
@@ -63,9 +63,9 @@ School-level standardized test score archival data in the Hawai'i matched-pair c
 
 Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674
 
-`q2 · i3` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
-School-level academic outcomes in the Chicago trial were weaker than in Hawai'i, but subgroup patterns emerged. Gender or ethnicity did not moderate the math effects; the reading subgroup effects listed are as printed.
+School-level academic outcomes in the Chicago trial were weaker than in Hawai'i, but subgroup patterns emerged. The overall math effect was at most marginal (ES=.38; p = .15 in the summary table), and gender or ethnicity did not moderate it. The text calls the reading effect for all African American students significant (ES=.50), but the summary table gives it p = .20; the effect for African American boys is significant in both.
 
 > "Although the overall effect (for grades 3-8 combined) on reading was not significant (ES=.22), there were marginal effects for boys (ES=.33), large and significant effects for cohort students transitioning between grades 7 and 8 (that is, the value-added score,  ES=.83) and for African American students (ES=.50), especially African American boys (ES=1.50)"
 
@@ -73,14 +73,14 @@ School-level academic outcomes in the Chicago trial were weaker than in Hawai'i,
 
 Brian R. Flay, D.Phil. (2014). Replication of effects of the Positive Action program in randomized trials in Hawai'i and Chicago schools. SREE Spring 2014 Conference Abstract. https://clinicaltrials.gov/ct2/show/NCT01025674
 
-`q2 · i1` · `causal · r2`
+`q3 · i1` · `causal · r2`
 
 Student-level academic measures in the Chicago trial at grade 8. The article reports these as significant program effects on self-report and teacher-rating outcomes.
 
 > "In Chicago, significant program effects were also observed for student self-reports of disaffection with learning (ES=-.19) and teacher ratings of student academic motivation (ES=.39) and performance (ES=.19)"
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Text and Table 1 disagree: the text calls reading for African American students (ES .50), empathy (.26) and Terra Nova reading and maths significant, while Table 1 gives p = .20, .10, .10 and ns; Hawai'i effect sizes also differ (HCPS .65/1.1 in text, .72/.69 in table). The author discloses that his spouse has a financial interest in the program.
 
 ## Related Claims
 - [In the Hawaii randomized trial, Positive Action showed no statistically significant effects on state standardized test scores in reading and math](positive-action-no-significant-effect-state-test-scores.md) — reports the opposite

@@ -48,4 +48,4 @@ Statement of method in the introduction: video data from in-class interactions b
 - [Computational activities can provide fertile ground for student sensemaking, as an existence proof from one case](computation-fertile-ground-sensemaking.md) — possibly the same claim (merge candidate)
 - [The sensemaking idea that drew most heavily on computational knowledge proved the most fruitful](computational-knowledge-most-fruitful-sensemaking.md) — a narrower finding that bears on this claim
 - [Thinking computationally about implementing a better model is the key to resolving the accuracy-realism inconsistency](thinking-computationally-key-resolution.md) — related
-- [The universality of a single computational thinking framework is problematic when applying it to a different context](ct-framework-universality-problematic-across-contexts.md) — related
+- [Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class](ct-framework-universality-problematic-across-contexts.md) — related

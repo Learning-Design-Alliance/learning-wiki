@@ -40,7 +40,6 @@ Because climate-change lectures often present problems without solutions, studen
 - independent investigation of environmental physics problems
 
 ### Claims
-- [High Student Ratings Project Component](../claims/high-student-ratings-project-component.md) [+M]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

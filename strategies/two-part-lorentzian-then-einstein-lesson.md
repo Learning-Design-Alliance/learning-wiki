@@ -41,8 +41,8 @@ The article prescribes a concrete teaching sequence: "The lesson should consist 
 
 ## Claims
 
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
-- [Textbook derivations typically fail to indicate which parts of the Lorentz derivation rest on which postulate](../claims/textbooks-fail-postulate-attribution.md) [+W]
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](../claims/conventional-relativity-introduction-damages-conceptual-hierarchy.md) [+W]
+- [Textbook derivations of the Lorentz transformation often do not show which parts rest on which postulate](../claims/textbooks-fail-postulate-attribution.md) [+W]
 - [None of the reviewed textbooks use the geometric approach, and nearly all order the derivation relativity-principle-first](../claims/textbooks-order-relativity-first-no-geometry.md) [+W]
 
 ## Related Strategies

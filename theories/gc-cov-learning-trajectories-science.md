@@ -42,7 +42,7 @@ The report articulates two learning trajectories framing mathematics in OpenSciE
 ### Claims
 
 - [Gc Consistent Cov Varied Across Lessons](../claims/gc-consistent-cov-varied-across-lessons.md) [+M]
-- [Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and sensemaking activities were strongly associated with open-ended questioning](../claims/data-routine-sensemaking-least-common-open-questioning.md) [+W]
+- [Teachers varied in Data Routine enactment, with Sensemaking about the Data least common, and activities with sensemaking more often used open-ended questioning](../claims/data-routine-sensemaking-least-common-open-questioning.md) [+W]
 - [Delayed Treatment teachers more frequently simplified GC/CoV-lean lessons in ways that removed opportunities for figuring out, while Treatment teachers added graphing-skill opportunities](../claims/lesson-modifications-differed-by-group.md) [+W]
 - [The two teacher groups did not differ on released-math tasks; both groups made pretest-to-posttest gains, suggesting math-in-science-context tasks better capture OpenSciEd math reasoning](../claims/released-math-tasks-no-group-difference.md) [+W]
 - [Many teachers' knowledge of students' GC and CoV increased in sophistication over the school year, and teachers reported the professional learning and just-in-time supports were helpful](../claims/teacher-knowledge-and-pl-supports-grew.md) [+W]

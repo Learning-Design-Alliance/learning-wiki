@@ -109,7 +109,7 @@ This is a course-level architecture. It is not a lesson routine, and it needs pl
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [Students in the Physics 180 course all improved their understanding of electricity and magnetism, with mean pre-test 54% and post-test 74% and an average individual gain of 51% (N=13, p<0.001)](../claims/physics180-prepost-conceptual-gains.md) [+M]
+- [All 13 students in the Physics 180 course on teaching and learning physics scored higher on an electricity and magnetism test after ten weeks (mean 54% before, 74% after; one group, no comparison group)](../claims/physics180-prepost-conceptual-gains.md) [+M]
 - [Pre-service primary teachers who took an interdisciplinary science-and-technology course showed significant short- and long-term content knowledge gains, while a non-randomised group that did not take it showed no significant change](../claims/interdisciplinary-course-significant-ck-gains.md) [+M]
 - [A practical, experiential course emphasis is the best predictor of effective research integrity training across learning outcomes](../claims/rcr-experiential-emphasis-best-predictor.md) [+M]
 - [Seven students in one course reported that the interactive elements, especially the computer exercises and the research proposal, increased their interest in lecture-related research questions and showed them how lecture content is applied in research](../claims/interactive-elements-raise-research-interest.md) [+M]

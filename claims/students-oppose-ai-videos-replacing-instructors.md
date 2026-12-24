@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information
-description: Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information
+title: "Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information"
+description: "Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information"
 id: students-oppose-ai-videos-replacing-instructors
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2607.28203"
     title: "Esse Ciego, Shubbhi Taneja, Wilson Wong, and Amanpreet Kapoor. (2026). Student Perceptions and Preferences Regarding AI-Generated Instructional Videos in Computing Education. https://arxiv.org/abs/2607.28203 [doi:10.48550/arxiv.2607.28203](https://doi.org/10.48550/arxiv.2607.28203)"
     author: Esse Ciego, Shubbhi Taneja, Wilson Wong, and Amanpreet Kapoor
-    q: 2
+    q: 1
     i: "?"
     kind: associational
     rigour: 1
 ---
 
-# Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information
+# Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2026 · checked against its sources 2026-10-30 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 68% of 170 students disagreed they would prefer AI videos over instructor or course staff recordings, and 62% disagreed they would trust AI video information as much as human-presented information. [→ Esse Ciego 2026](#esse-ciego-2026)
+`q1 i?` 68% of 170 students disagreed they would prefer AI videos over instructor or course staff recordings, and 62% disagreed they would trust AI video information as much as human-presented information. [→ Esse Ciego 2026](#esse-ciego-2026)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Esse Ciego, Shubbhi Taneja, Wilson Wong, and Amanpreet Kapoor. (2026). Student Perceptions and Preferences Regarding AI-Generated Instructional Videos in Computing Education. https://arxiv.org/abs/2607.28203 [doi:10.48550/arxiv.2607.28203](https://doi.org/10.48550/arxiv.2607.28203)
 
-`q2 · i?` · `associational · r1`
+`q1 · i?` · `associational · r1`
 
 Likert items on future inclusion of AI videos in coursework, from the same post-survey of 170 students. Comfort with AI videos as instructional material was nearly evenly split (46% agreeing, 39% disagreeing, 𝜇= 3.00), while these two items drew clear opposition.
 

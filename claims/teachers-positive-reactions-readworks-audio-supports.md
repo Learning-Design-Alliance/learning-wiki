@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers
-description: Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers
+title: "Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers"
+description: "Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers"
 id: teachers-positive-reactions-readworks-audio-supports
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers
+# Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r2` · `q1`
@@ -37,7 +37,7 @@ Tare, M., Nobles, S., & Xiao, W. (2018). Partnerships that work: Tapping researc
 
 `q1 · i?` · `qualitative · r2`
 
-Qualitative interview study of three Midwestern K-3 teachers using the redesigned ReadWorks platform, interviewed in September and December 2017. The report states reactions were "unanimously positive" and audio was offered to all students.
+Qualitative interview study of three Midwestern K-3 teachers using the redesigned ReadWorks platform, interviewed in September and December 2017. The report states reactions were "unanimously positive" and that the teachers often offered audio to all students. It describes the three as enthusiastic, leading-edge users of technology who had explored the website on their own.
 
 > "Teacher reactions to this feature were unanimously positive, and they often provided the audio option to all students, not just to readers who they felt needed extra supports."
 

@@ -45,7 +45,7 @@ Independent-samples t-tests on pre-test DCT scores established group comparabili
 
 
 ## Related Claims
-- [Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related
+- [Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels](explicit-apology-instruction-improves-pragmatic-appropriateness.md) — related
 - [L2 proficiency level significantly influences Iranian EFL learners' overall appropriateness of apology speech act production](l2-proficiency-influences-apology-appropriateness.md) — related
 - [Before instruction, the experimental and control groups did not differ significantly in request speech act use](pretest-equivalence-request-groups.md) — related
 - [Explicit metapragmatic instruction on requests raises request speech act awareness of intermediate EFL learners relative to regular institute instruction](explicit-metapragmatic-instruction-improves-request-awareness.md) — related

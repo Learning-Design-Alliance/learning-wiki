@@ -45,6 +45,6 @@ Post-survey item administered after perception ratings, with students not told a
 
 
 ## Related Claims
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
-- [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — related
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable](students-contextualize-ai-video-appropriateness.md) — related
 - [Computing students rate short AI-generated Markdown videos favorably across quality, comprehension, and accuracy dimensions](students-rate-ai-markdown-videos-favorably.md) — related

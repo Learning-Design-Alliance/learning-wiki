@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q2 i?` Student teachers who perceived their mentors modeled effective teaching practices felt better prepared. [→ Gordon 2018](#gordon-2018)
 `q2 i?` Mentors' coaching with constructive feedback, domain-specific support, a safe space for risk, and job search assistance was associated with greater preparedness. [→ Gordon 2018 (2)](#gordon-2018-2)
-`q2 i?` When mentors coached student teachers in domain-specific instructional areas, the student teachers were more effective in their first year. [→ Gordon 2018 (3)](#gordon-2018-3)
+`q2 i?` When mentors coached student teachers in domain-specific instructional areas, the student teachers received higher REACH observation ratings in their first year of teaching. [→ Gordon 2018 (3)](#gordon-2018-3)
 
 ## Evidence
 

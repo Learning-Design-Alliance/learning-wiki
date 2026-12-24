@@ -45,7 +45,7 @@ The author's concluding practitioner assessment of KSP as a physics sandbox base
 
 
 ## Related Claims
-- [Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections](ksp-project-student-reflections.md) — a narrower finding that bears on this claim
+- [An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers](ksp-project-student-reflections.md) — a narrower finding that bears on this claim
 - [Playing in KSP's accurate orbital sandbox enables intuitive, real-time discovery of Kepler's laws with more direct control than traditional applets](ksp-sandbox-intuitive-kepler-discovery.md) — possibly the same claim (merge candidate)
 - [The answer-until-correct procedure is asserted to let students learn from their mistakes in real time by correcting initially inaccurate responses](answer-until-correct-real-time-learning.md) — related
 - [Virtual dissection tables allow students to practice procedures in a low-risk environment where errors can be recognized and virtually reverted without consequences](vdt-low-risk-error-recovery-practice.md) — related

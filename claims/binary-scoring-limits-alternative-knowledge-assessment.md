@@ -46,7 +46,7 @@ The article's methodological argument that binary scoring 'greatly limits the ca
 
 ## Related Claims
 - [A relatively high percentage of correct-choice-incorrect-explanation (CI) answers appeared across many problems, revealing false positives invisible to answer-only scoring](high-percentage-ci-answers-free-response.md) — a narrower finding that bears on this claim
-- [In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)](correct-choice-incorrect-explanation-common-in-fr-formats.md) — a narrower finding that bears on this claim
+- [On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation](correct-choice-incorrect-explanation-common-in-fr-formats.md) — a narrower finding that bears on this claim
 - [Even students who choose the wrong answer on a multiple-choice physics question can generate the correct explanation when prompted for alternatives](wrong-answer-students-generate-correct-explanations.md) — related
 - [Model analysis quantifies students' alternative knowledge and the probabilities of using it across equivalent contexts](model-analysis-quantifies-alternate-knowledge-probabilities.md) — related
 - [Knowledge Tracing and Performance Factors Analysis use binary correctness input, which the article argues continuous partial credit may represent better](kt-pfa-binary-correctness-input.md) — a narrower finding that bears on this claim

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Preliminary informal-education experience indicates weather stations have strong potential for developing students' data collection, graphing, and interpretation skills"
-description: "Preliminary informal-education experience indicates weather stations have strong potential for developing students' data collection, graphing, and interpretation skills"
+title: "The authors judge, from informal physics teaching and without a test, that simple digital weather stations could develop students' skills in collecting data, working with graphs and interpreting measurements"
+description: "The authors judge, from informal physics teaching and without a test, that simple digital weather stations could develop students' skills in collecting data, working with graphs and interpreting measurements"
 id: weather-station-preliminary-data-skills-potential
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 1
 ---
 
-# Preliminary informal-education experience indicates weather stations have strong potential for developing students' data collection, graphing, and interpretation skills
+# The authors judge, from informal physics teaching and without a test, that simple digital weather stations could develop students' skills in collecting data, working with graphs and interpreting measurements
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -38,7 +38,7 @@ M Hruška and M Plesch. (2025). The use of a simple digital weather station (not
 
 `q1 · i?` · `design · r1`
 
-The authors' own preliminary experience from informal physics education at their workplace, reported as an interpretation rather than a tested result. They state the stations have "strong potential for developing students' skills in data collection, working with graphs and interpreting real-world measurements". No study, sample, or effect size is reported.
+The authors' own preliminary experience from informal physics education at their workplace, reported as an interpretation rather than a tested result. They state the stations have "strong potential for developing students' skills in data collection, working with graphs and interpreting real-world measurements". No study, sample, or effect size is reported, and trials in real classrooms were still being planned.
 
 > "Our preliminary experience, particularly from informal physics education organised at the authors' workplace, indicates that such weather stations have strong potential for developing students' skills in data collection, working with graphs and interpreting real-world measurements."
 

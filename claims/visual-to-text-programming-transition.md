@@ -45,7 +45,7 @@ Classroom study (Sengupta et al., 2015b) in an 8th grade classroom using ViMAP's
 
 
 ## Related Claims
-- [Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size](vimap-acceleration-spirals-continuous-change.md) — related
+- [In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size](vimap-acceleration-spirals-continuous-change.md) — related
 - [Across Phase II, students' ViMAP models and graphs became increasingly accurate and their programming commands increasingly sophisticated, as scored on a 0–3 scale](vimap-model-quality-increase-phase-ii.md) — related
 - [Students shifted from canonical representations toward invented, visually communicative models of acceleration, using co-variation of turtle variables such as pen-width with step-size](invented-communicative-models-covariation.md) — related
 - [Elementary students using ViMAP agent-based programming with graphing can begin to understand motion as continuous change](vimap-agent-programming-continuous-change.md) — related

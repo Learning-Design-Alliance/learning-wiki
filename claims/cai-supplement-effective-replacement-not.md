@@ -49,4 +49,4 @@ Moderator analysis of supplement versus replacement (Table 2 within-group Q = 36
 - [CAI benefits introductory statistics students more than intermediate/advanced students](cai-introductory-benefits-more-than-advanced.md) — related
 - [CAI has a moderate positive effect on student achievement in postsecondary statistics education (d = 0.566)](cai-moderate-positive-effect-postsecondary-statistics.md) — a broader claim this one bears on
 - [MI Write's automated feedback is most useful to students when it supplements, not replaces, teacher feedback](automated-feedback-supplements-not-replaces-teacher-feedback.md) — a broader claim this one bears on
-- [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — a broader claim this one bears on
+- [Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable](students-contextualize-ai-video-appropriateness.md) — a broader claim this one bears on

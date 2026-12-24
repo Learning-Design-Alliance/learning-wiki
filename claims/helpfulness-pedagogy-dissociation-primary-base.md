@@ -47,5 +47,5 @@ Pre-registered within-base experiment on the Claude Sonnet 4.6 primary base with
 ## Related Claims
 - [The ConvTutor–PedTutor helpfulness ordering is judge-contingent, reversing between the Opus and Sol judges on two of three tutor bases](helpfulness-ordering-judge-contingent.md) — related
 - [In the Opus-only ablation, a prompt-only Socratic instruction outscores the full routed policy on judged pedagogy at near-tied helpfulness](socratic-prompt-only-matches-routed-pedagogy.md) — related
-- [On the primary base, a turn that leaks the answer predicts a higher Opus helpfulness rating and less next-turn independent student work](per-turn-leakage-coupling-primary-base.md) — related
+- [With a simulated student, tutor turns that leaked the answer were rated more helpful by an LLM judge and were followed by less independent student work, on the primary tutor model](per-turn-leakage-coupling-primary-base.md) — related
 - [The leakage manipulation fires: ConvTutor leaks far more than PedTutor on the primary base, while probe accuracy saturates and cannot distinguish conditions](leakage-manipulation-check-probe-ceiling.md) — related

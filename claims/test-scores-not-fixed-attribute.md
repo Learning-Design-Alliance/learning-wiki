@@ -50,4 +50,4 @@ Authors' interpretation (type e) drawn from their single-institution outcome dat
 ## Related Claims
 - [Predominantly Hispanic and schools serving large numbers of African American and Hispanic students have lower standardized test scores than predominantly White schools even after adjusting for socioeconomic factors](school-level-achievement-gap-beyond-ses.md) — related
 - [Black and Hispanic students attained postsecondary readiness and success outcomes at substantially lower rates than White students](black-hispanic-lower-postsecondary-outcomes.md) — related
-- [Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys](positive-action-improves-academic-outcomes.md) — related
+- [Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys](positive-action-improves-academic-outcomes.md) — related

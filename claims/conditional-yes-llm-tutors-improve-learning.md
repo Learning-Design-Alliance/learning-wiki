@@ -83,7 +83,7 @@ The review reports large-scale deployment evidence, citing two NBER working pape
 
 
 ## Related Claims
-- [Almost no model-and-harness combination sustains tutoring over the full 30-day horizon, as learning plateaus within 5–10 days](educlaw-bench-plateau-within-days.md) — related
+- [In a benchmark with simulated learners, almost no combination of model and agent harness sustained tutoring gains over 30 virtual days, as accuracy plateaued within 5–10 days](educlaw-bench-plateau-within-days.md) — related
 - [RL-trained tutors discover pedagogical moves not named in the reward: push-for-justification more than doubles while support fading is trained out](rl-discovery-push-for-justification-doubles-support-fading-trained-out.md) — related
 - [Ped. Think Reward achieves the best tutoring performance among trained models, and Thinking Reward is most effective when combined with pedagogical prompting](thinking-reward-needs-pedagogical-prompting.md) — related
 - [Reasoning-mode effects are task-dependent: thinking improves MathTutorBench but degrades OpenLearnLM and sharply degrades in-domain leak control, across both training-free and RL paradigms](task-dependent-reasoning-mode-effect-tutoring.md) — related

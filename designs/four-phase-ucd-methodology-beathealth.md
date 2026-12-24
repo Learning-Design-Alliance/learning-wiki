@@ -38,7 +38,7 @@ The article describes a four-phase iterative user-centered design methodology dr
 
 ### Claims
 
-- [User testing led students to refine both software and hardware, making final drawing-machine designs more generative and communicative](../claims/claim-user-testing-generative-communicative-designs.md) [+W]
+- [After user testing, most elementary students' drawing-machine designs let users draw several shapes instead of one, a change the authors attribute to user feedback](../claims/claim-user-testing-generative-communicative-designs.md) [+W]
 
 ## Patterns Used
 - [Design-Based Learning (Iterative Design Cycle)](../patterns/design-based-learning.md): running the team's work on the gait training system as an iterative design cycle — investigating users and context, co-designing concepts with stakeholders, building prototypes, and testing/revising them with end-users against usability and acceptance criteria

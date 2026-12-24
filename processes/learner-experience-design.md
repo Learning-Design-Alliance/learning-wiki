@@ -67,7 +67,7 @@ LXD inherits the empathize-and-test moves from [Design Thinking](design-thinking
 
 - [Teachers reported that a science game was slow to load but that second graders navigated it without significant problems once it had loaded](../claims/hero-elementary-game-loading-time-navigation-issues.md) [~W]
 - [In a usability study, 12 U.S. STEM teachers rated all generated learning interactives 7 or above for usability, averaging above 8.1, with 3 of 36 requests deemed too low quality to present](../claims/teacher-usability-study-average-rating-above-8-1.md) [+W]
-- [Making year-over-year change salient helped users identify which schools improved most but lowered usability and satisfaction ratings](../claims/year-over-year-salience-mixed-effects.md) [~W]
+- [Showing year-over-year change on school report cards slightly raised the share of users who identified the most improved school but lowered usability ratings and willingness to recommend the site](../claims/year-over-year-salience-mixed-effects.md) [~W]
 - [The Bloom classification UI shows low perceived workload and high usability in a 50-participant user study](../claims/bloom-ui-low-workload-high-usability.md) [+W]
 - [Several teachers of second graders found a science programme's eBooks not user friendly because images covered the text](../claims/hero-elementary-ebooks-not-user-friendly-images-covering-text.md) [-W]
 - [Usability testing with educators and developers identified chatbot strengths for independent challenge-solving but limited feedback for low-participation learners](../claims/usability-test-strengths-and-limits.md) [~W]

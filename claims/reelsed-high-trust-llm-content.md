@@ -43,7 +43,7 @@ Trust questionnaire (16 items adapted from Jian et al.'s trust in automation sca
 
 
 ## Related Claims
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Before instruction, physics students show skepticism about LLM learning impacts, agreeing that over-reliance risks dependence, false confidence, and reduced conceptual understanding](pre-instruction-skepticism-llm-learning-impacts.md) — related
 - [The member check did not resolve the dissensus: the distrust item (C4) was the weakest-endorsed confirmatory item, with participants reframing what distrust meant](member-check-c4-weakest-endorsed.md) — related
 - [In a vignette experiment, university students rated an AI-generated summary as more trustworthy, and said they were more likely to use it, when the instructor endorsed it (d = 0.29 to 0.79)](teacher-endorsement-raises-trust-ai-content.md) — related

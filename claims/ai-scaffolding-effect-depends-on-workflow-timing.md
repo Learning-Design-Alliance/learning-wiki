@@ -45,7 +45,7 @@ Timing moderation within the 14-day crossover field study: counterbalanced group
 
 
 ## Related Claims
-- [AI-generated questions instead of draft text significantly reduce actors' cognitive burden during character journaling](generative-refusal-reduces-cognitive-burden-journaling.md) — related
+- [Actors reported less cognitive burden when journaling in character with AI-generated questions than when freewriting unassisted](generative-refusal-reduces-cognitive-burden-journaling.md) — related
 - [Question-driven AI journaling increases intrinsic motivation and acting confidence among actors](question-driven-ai-journaling-raises-motivation-confidence.md) — related
 - [Error timing and stakes shape trust in AI systems: later errors may be more damaging, early errors may matter more, and trust recovers quickly after good post-error performance, with high-stakes errors causing abrupt collapse](error-timing-and-stakes-shape-trust.md) — related
 - [Governance model shaped AIAS adoption: rapid central rollout generated momentum but curtailed reflection, while department-led adoption built ownership but fragmented strategy](governance-models-shape-aias-adoption.md) — related

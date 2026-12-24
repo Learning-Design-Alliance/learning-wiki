@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.17.020125"
     title: "Emily Alicea-Muñoz, Carol Subiño Sullivan, and Michael F. Schatz. (2021). Transforming the Preparation of Physics GTAs: Curriculum Development. [doi:10.1103/physrevphyseducres.17.020125](https://doi.org/10.1103/physrevphyseducres.17.020125)"
     author: Emily Alicea-Muñoz, Carol Subiño Sullivan, and Michael F. Schatz
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2024**: local conditions change quickly
 
 ## Subclaims
-`q2 i?` Mapping the Fall 2013 pilot course topics onto the 3P Framework revealed a large gap in the Physics aspect, while the Fall 2019 mapping showed no gaps. [→ Emily Alicea-Muñoz 2021](#emily-alicea-munoz-2021)
+`q1 i?` Mapping the Fall 2013 pilot course topics onto the 3P Framework revealed a large gap in the Physics aspect, while the Fall 2019 mapping showed no gaps. [→ Emily Alicea-Muñoz 2021](#emily-alicea-munoz-2021)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Emily Alicea-Muñoz, Carol Subiño Sullivan, and Michael F. Schatz. (2021). Transforming the Preparation of Physics GTAs: Curriculum Development. [doi:10.1103/physrevphyseducres.17.020125](https://doi.org/10.1103/physrevphyseducres.17.020125)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Curriculum mapping analysis reported in the article's Section II C: the authors classified each pilot lesson (e.g., Group Work as pedagogy, policies and time management as professional development) and found "a large gap in the Physics aspect of the framework." Figure 3 shows the Fall 2019 mapping with no gaps.
 

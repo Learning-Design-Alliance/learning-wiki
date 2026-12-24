@@ -16,7 +16,7 @@ sources:
     title: "Marcos Abreu, Alvaro Suárez, Cecilia Stari, Arturo C. Marti. (2026). Exploring the potential of ChatGPT for feedback and evaluation in experimental physics. [doi:10.1088/1361-6552/ae8110](https://doi.org/10.1088/1361-6552/ae8110)"
     author: Marcos Abreu, Alvaro Suárez, Cecilia Stari, Arturo C. Marti
     q: 2
-    i: 3
+    i: "?"
     kind: design
     rigour: 2
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i3` The Spearman rank correlation between AI and instructor scores was ρ = 0.38, indicating a weak association in the relative ordering of reports. [→ Marcos Abreu 2026](#marcos-abreu-2026)
+`q2 i?` The Spearman rank correlation between AI and instructor scores was ρ = 0.38, indicating a weak association in the relative ordering of reports. [→ Marcos Abreu 2026](#marcos-abreu-2026)
 `q2 i?` The AI assigned lower scores on average than instructors (7.91 vs. 8.63) with a mean absolute error of 1.01. [→ Marcos Abreu 2026](#marcos-abreu-2026)
 
 ## Evidence
@@ -37,7 +37,7 @@ sources:
 
 Marcos Abreu, Alvaro Suárez, Cecilia Stari, Arturo C. Marti. (2026). Exploring the potential of ChatGPT for feedback and evaluation in experimental physics. [doi:10.1088/1361-6552/ae8110](https://doi.org/10.1088/1361-6552/ae8110)
 
-`q2 · i3` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Quantitative comparison in the Results section of AI batch grading versus official instructor grading of 57 randomly sampled reports from 150 submissions, using the same 10-point rubric. The study reports "a weak association between both grading systems" with ρ = 0.38, means of 7.91 (AI) vs. 8.63 (instructors), and MAE = 1.01.
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students
-description: The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students
+title: "Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge"
+description: "Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge"
 id: ssml-advantage-significant-only-middle-mpk
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 2
 ---
 
-# The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students
+# Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q2`
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In the middle MPK category the SSML enhancement is significantly higher than CL (N-Gain 0.431 vs 0.331). [→ Murni 2013](#murni-2013)
-`q2 i?` In the upper and low MPK categories there is no significant difference between SSML and CL enhancement (N-Gain 0.569 vs 0.332 upper; 0.310 vs 0.243 low). [→ Murni 2013 (2)](#murni-2013-2)
+`q2 i?` Overall, students taught with soft-skill-based metacognitive learning (SSML) gained more than conventionally taught (CL) students (N-Gain 0.442 vs 0.313); among students with middle prior knowledge (MPK) the gap was also significant (0.431 vs 0.331). [→ Murni 2013](#murni-2013)
+`q2 i?` Taken separately, the upper and low prior-knowledge groups showed no significant difference (N-Gain 0.569 vs 0.332 upper; 0.310 vs 0.243 low), but the interaction between teaching approach and prior knowledge was not significant (F = 1.701, p = 0.186), so the study does not show that the advantage depends on prior knowledge. [→ Murni 2013 (2)](#murni-2013-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhanc
 
 `q2 · i?` · `causal · r2`
 
-Table 1 reports middle MPK N-Gain of 0.431 for PMSS versus 0.331 for PK, marked "Significantly SSML different from CL" in this quasi-experimental study of 135 students.
+Table 1 reports middle MPK N-Gain of 0.431 for PMSS versus 0.331 for PK, marked "Significantly SSML different from CL" in this quasi-experimental study of 135 students in two schools, where whole classes were given one approach or the other.
 
 > "In the middle MPK, there are difference about enhancement MPSA significantly between students who received SSML approach to students who got CL  approach.  Significantly, the enhancement MPSA students who received SSML approach is higher than those who got CL approach."
 
@@ -56,7 +56,7 @@ Murni, A., Sabandar, J., Kusumah, Y. S., & Kartasamita, B. G. (2013). The Enhanc
 
 `q2 · i?` · `causal · r2`
 
-Table 1 marks upper MPK (PMSS 0.569 vs PK 0.332) and low MPK (PMSS 0.310 vs PK 0.243) as "There is no significant difference" between the learning approaches.
+Table 1 marks upper MPK (PMSS 0.569 vs PK 0.332) and low MPK (PMSS 0.310 vs PK 0.243) as "There is no significant difference" between the learning approaches. The upper group had the largest gap of the three, and Table 3 reports no significant interaction.
 
 > "In the high and low MPK, there are no differences about the enhancement MPSA students significantly between both learning approaches."
 

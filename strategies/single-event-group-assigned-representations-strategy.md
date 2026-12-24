@@ -41,7 +41,6 @@ A concrete implementation recipe drawn from the lesson: open by physically tossi
 
 ## Claims
 
-- [In an A-level mechanics revision lesson using multiple representations, the majority of the 25 surveyed students agreed the lesson deepened their understanding and recommended the strategy](../claims/mr-mechanics-revision-lesson-positive-feedback.md) [+W]
 - [A student confounded a quantity decreasing with its rate of decrease, mistaking a linear v-t graph for 'velocity decreasing at a decreasing rate'](../claims/student-confusion-slope-versus-height-of-graphs.md) [~W]
 
 ## Related Strategies

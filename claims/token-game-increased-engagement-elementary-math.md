@@ -85,5 +85,5 @@ Omnibus Friedman test across intervention and control groups at pre- and post-me
 
 ## Related Claims
 - [Token Game Improved Math Correctness](token-game-improved-math-correctness.md)
-- [Daily 20-minute use of Nintendo DS handheld game consoles with Dr Kawashima's Brain Training produced significantly greater improvement in mental-maths automaticity than traditional classroom instruction over a 10-week term](hgc-brain-training-improves-mental-maths-automaticity.md) — related
+- [Classes using Dr Kawashima's Brain Training on Nintendo DS consoles for 20 minutes a day gained more in mental-maths speed and accuracy over a 10-week term than classes taught by traditional methods](hgc-brain-training-improves-mental-maths-automaticity.md) — related
 - [Number Board Games Improve Numerical Knowledge](number-board-games-improve-numerical-knowledge.md) — related

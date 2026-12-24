@@ -39,7 +39,7 @@ The article recommends, based on graduate students' own remarks, that identifyin
 
 ## Claims
 
-- [Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties](../claims/group-work-improves-gs-pck-tugk.md) [+M]
+- [Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty](../claims/group-work-improves-gs-pck-tugk.md) [+M]
 - [First-year physics TAs performed better than random guessing at identifying introductory student difficulties on the TUG-K, but only on eight of the 17 questions with common difficulties](../claims/gs-pck-tugk-better-than-random-but-incomplete.md) [+W]
 - [Graduate students found the task of thinking from an introductory student's point of view challenging, but reported it made them more aware of introductory students' patterns of reasoning](../claims/pck-task-raised-gs-awareness-reasoning.md) [+W]
 - [Graduate students performed worse at identifying introductory students' major kinematics-graph difficulties than moderate ones (48% vs 61% average PCK score)](../claims/major-difficulties-identified-worse-than-moderate.md) [+W]

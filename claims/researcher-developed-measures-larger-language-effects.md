@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types
-description: Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across mea...
+title: "Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable"
+description: "Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable"
 id: researcher-developed-measures-larger-language-effects
 status: review
 generated:
@@ -36,7 +36,7 @@ sources:
     rigour: 2
 ---
 
-# Language and early writing interventions showed larger effects on researcher-developed than standardized outcome measures, while phonological awareness, print knowledge, and decoding effects were comparable across measure types
+# Language interventions showed larger effects on researcher-developed than on standardized measures, and early writing interventions a significant effect only on researcher-developed ones, while phonological awareness, print knowledge and decoding effects were comparable
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · quant-synthesis `r2` · `q3` · `i1`–`i2`
@@ -45,7 +45,7 @@ sources:
 ## Subclaims
 `q3 i2` The weighted effect size for language was significantly larger on researcher-developed measures than standardized ones (0.43 versus 0.12). [→ Sarah Herrera 2021](#sarah-herrera-2021)
 `q3 i?` Phonological awareness effects were statistically comparable across measure types (0.43 researcher-developed versus 0.28 standardized). [→ Sarah Herrera 2021 (2)](#sarah-herrera-2021-2)
-`q3 i?` Early writing improved significantly on researcher-developed measures (0.36) but the standardized effect (0.23) was not statistically significant. [→ Sarah Herrera 2021 (3)](#sarah-herrera-2021-3)
+`q3 i1` Early writing improved significantly on researcher-developed measures (0.36) but the standardized effect (0.23) was not statistically significant. [→ Sarah Herrera 2021 (3)](#sarah-herrera-2021-3)
 
 ## Evidence
 
@@ -75,7 +75,7 @@ Sarah Herrera, Beth M. Phillips, Yi-Chieh Newton, Jennifer L. Dombek, and James 
 
 `q3 · i1` · `quant-synthesis · r2`
 
-Comparison across 11 early writing interventions (7 researcher-developed, 4 standardized measures) in figure 9. The researcher-developed weighted effect size was 0.36, equivalent to a 14 percentile point increase; the standardized effect of 0.23 was not statistically significant.
+Comparison across 11 early writing interventions (7 researcher-developed, 4 standardized measures) in figure 9. The researcher-developed weighted effect size was 0.36, equivalent to a 14 percentile point increase; the standardized effect of 0.23 was not statistically significant. The report does not test the difference between the two measure types for early writing.
 
 > "interventions that taught early writing significantly improved early writing performance on researcher-developed outcome measures, among the 11 interventions evaluated in high-quality impact studies and included at least one effect size estimate (weighted effect size of 0.36; figure 9; see also table B18"
 

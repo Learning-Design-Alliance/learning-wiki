@@ -48,7 +48,7 @@ Qualitative analysis of questionnaire responses from the 45-student main study f
 ## Related Claims
 - [Students apply the Principle of Equivalence correctly outside but fail inside a gravitational field](equivalence-principle-fails-inside-gravitational-field.md) — related
 - [Students who possess the basic formulas answer routine questions correctly yet still fail on questions eliciting intuitive responses, and heuristic use recurs across questions](knowledge-present-heuristics-persist.md) — related
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
 - [The solved example mainly helps students invoke the correct principles (especially conservation of momentum), but invoking principles is not enough—students still fail to apply them correctly across connected sub-problems](invoking-versus-applying-principles.md) — a broader claim this one bears on
-- [Textbook derivations typically fail to indicate which parts of the Lorentz derivation rest on which postulate](textbooks-fail-postulate-attribution.md) — related
+- [Textbook derivations of the Lorentz transformation often do not show which parts rest on which postulate](textbooks-fail-postulate-attribution.md) — related
 - [After learning from the solved isomorphic problem, students could invoke the relevant principles but were often unable to apply them correctly when application details changed](invoke-but-not-apply-principles-isomorphic-transfer.md) — a broader claim this one bears on

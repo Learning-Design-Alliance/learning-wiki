@@ -46,7 +46,7 @@ Benchmarking administration of the MCS to 42 first-year physics graduate student
 
 ## Related Claims
 - [Bellringer examinations across the three modalities showed respectable reliability (KR-20 averaging 0.785)](br-exam-kr20-respectable-reliability.md) — related
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](if-at-exams-good-reliability.md) — related
 - [The final exam multiple-choice set showed acceptable internal consistency (KR-20 = 0.63) and item-total correlations from 0.15 to 0.51](final-exam-kr20-reliability-063.md) — related
 - [The objective-based AI literacy assessment demonstrates psychometric stability with high reliability (KR-20 = 0.862) and approximate unidimensionality](ob-ai-literacy-assessment-psychometrically-stable.md) — related
 - [Students who used the tutorials significantly outperformed Honors students and upper-level undergraduates, but not first-year graduate students, on a cumulative test](tutorial-group-outperforms-honors-upperlevel-not-grads.md) — related

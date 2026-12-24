@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection"
-description: "Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection"
+title: "One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology"
+description: "One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology"
 id: student-epistemology-shifts-interdisciplinary-biology
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection
+# One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`–`q2`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q2 i?` Pre-course survey results suggest many introductory biology students do not see the connection between biology and math or physics. [→ Jessica Watkins 2011](#jessica-watkins-2011)
-`q1 i?` Interview case study of one student (Jenny) shows she initially viewed physics and math as completely separate from biology and reported that the course's use of physics to explain biological principles changed her view of what math and physics afford in biology. [→ Jessica Watkins 2011 (2)](#jessica-watkins-2011-2)
+`q1 i?` Interview case study of one student (Jenny) shows she initially viewed physics and math as completely separate from biology and reported that the course's use of physics to explain biological principles changed her view of what math and physics afford in biology; a second student (Ashlyn) still saw equations only as memory aids and as unappealing in biology. [→ Jessica Watkins 2011 (2)](#jessica-watkins-2011-2)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Jessica Watkins, Janet E. Coffey, Edward F. Redish, & Todd J. Cooke. (2011). Dis
 
 `q2 · i?` · `qualitative · r?`
 
-The article cites pre-course survey results from the studied course context, attributing the finding that many introductory biology students do not initially perceive biology-math-physics connections; it also notes textbook treatments often set math apart in side boxes.
+The article mentions pre-course survey results, without printing any figures, as suggesting that many introductory biology students do not see the connection between biology and math or physics; it also notes textbook treatments often set math apart in side boxes.
 
 > "Pre-course survey results suggest that many introductory biology students do not see the connection between biology and math or physics"
 
@@ -57,7 +57,7 @@ Jessica Watkins, Janet E. Coffey, Edward F. Redish, & Todd J. Cooke. (2011). Dis
 
 `q1 · i?` · `qualitative · r2`
 
-Qualitative case analysis of one videotaped interview with a sophomore ecology major who earned a B in the honors course. She reported being "really amazed at how many different physics principles" were involved and described physics as linked to the course's unity-and-diversity framework. The article presents her as representative of students after traditional instruction whose ideas shifted.
+Qualitative case analysis of one videotaped interview with a sophomore ecology major who earned a B in the honors course. She reported having "really been amazed at how many different physics principles" were involved and described physics as linked to the course's unity-and-diversity framework. The authors believe her initial view, that biology and physics are separate, is representative of many biology students after traditional instruction, and they chose her interview for the shift she described. They contrast her with Ashlyn, a freshman in the earlier spring course, who said the only function of equations is to "put the concept into words".
 
 > "What also made this really different from the AP biology course is that they've used physics and math a lot more."
 

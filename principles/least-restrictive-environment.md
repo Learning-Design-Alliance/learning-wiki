@@ -162,7 +162,7 @@ Placement, the instruction delivered in each setting, achievement, adjustment an
 - [Eleven struggling Chicago neighborhood high schools saw special education entry rise from 16 to 30 percent, while across the city's high schools ninth graders with learning disabilities were increasingly taught English in separate classrooms](../claims/cps-eleven-high-change-schools-concentration-and-separation.md) [-W]
 - [Special education students in treatment schools were more likely to be immersed in regular math classrooms, an association the authors link to ASSISTment use](../claims/assistments-associated-special-education-immersion.md) [+W]
 - [Data collectors reported that segregated settings differed from inclusive settings in curriculum challenge, paraeducator support style, and academic feedback/expectations](../claims/segregated-settings-lower-curriculum-support-expectations.md) [+W]
-- [Fully inclusive classrooms scored higher than less inclusive classrooms on observed peer membership and classroom climate](../claims/inclusive-classrooms-higher-membership-and-climate.md) [~W]
+- [Fully inclusive classrooms were rated higher than less inclusive ones on classroom climate and on having typical peers close by during instruction](../claims/inclusive-classrooms-higher-membership-and-climate.md) [~W]
 
 ## Related Principles
 - [Flexible Grouping](flexible-grouping.md) — temporary small groups inside a class are often how specially designed instruction can be delivered without removing a student from it

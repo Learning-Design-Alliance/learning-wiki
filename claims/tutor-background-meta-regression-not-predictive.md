@@ -59,8 +59,8 @@ The same article also compares tutor-background subgroups with a z test (carried
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
 | [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i? | this claim |
-| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
-| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In two secondary-school writing studies, peer reviewers' own performance predicted how hel](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Wu & Schunn 2023](https://doi.org/10.1037/edu0000768) | q2 · associational · r? | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
+| [Schunn et al. 2016](https://doi.org/10.1002/jaal.525) | q2 · associational · r2 | i? | [In one secondary-school study, peer reviewers' own writing performance predicted how helpful their feedback was but not how accurately it identified problems; in another, peer ratings were about as reliable in lower- as in higher-performing schools](peer-feedback-accuracy-depends-on-expertise.md) (qualifies) |
 | Gordon 2018 | q2 · associational · r2 | i? | [CPS mentor teachers were more qualified than other teachers, but their qualifications were](cps-mentor-teachers-more-qualified-qualifications-unrelated-to-outcomes.md) (supports) |
 <!-- synthesis:end -->
 

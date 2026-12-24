@@ -47,4 +47,4 @@ Reflective analysis of the peer-review stage of Phys 634, in which each section 
 ## Related Claims
 - [Writing-to-learn activities improve content learning in Grades 1–12, with effects in mathematics indistinguishable from those in science and social studies, in one meta-analysis](writing-improves-mathematical-understanding.md) — a broader claim this one bears on
 - [Peer tutors reported that tutoring developed their problem-solving, critical thinking, communication and patience skills, and some expressed interest in education roles](tutor-skill-development-peer-tutoring-nursing.md) — related
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related

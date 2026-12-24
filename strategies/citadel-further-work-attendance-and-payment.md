@@ -39,7 +39,7 @@ In its recommendations for further work, the article proposes two concrete exten
 ## Claims
 
 - [CITADEL was designed with flexibility, portability, usability, security, reusability and expansion in mind and is not platform dependent](../claims/citadel-platform-independent-design-goals.md) [+W]
-- [Edtech coaches frequently helped teachers use video conferencing tools, LMS platforms, and asynchronous instruction during closures](../claims/coach-support-to-teachers-closures.md) [+W]
+- [Edtech coaches reported frequently helping teachers use video conferencing tools, LMS platforms, and asynchronous instruction during closures](../claims/coach-support-to-teachers-closures.md) [+W]
 
 ## Related Strategies
 

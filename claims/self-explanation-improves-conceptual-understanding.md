@@ -12,7 +12,7 @@ sources:
     author: "Chi, M. T. H., Bassok, M., Lewis, M., Reimann, P., & Glaser, R."
     q: 2
     i: "?"
-    n: 10
+    n: 8
     kind: associational
     rigour: 1
   - id: rittle-johnson-2017
@@ -59,7 +59,7 @@ Generating explanations for oneself while studying worked examples or solving pr
 
 ## Subclaims
 
-`q2 i?` Students who generate more self-explanations while studying worked examples perform significantly better on subsequent problem-solving tasks. [→ Chi et al. 1989](#chi-et-al-1989)
+`q2 i?` Among eight students studying worked physics examples, those who later solved more problems had generated more self-explanations, and the number of physics explanations correlated with success on similar problems (r = .76). [→ Chi et al. 1989](#chi-et-al-1989)
 `q3 i?` Prompted self-explanation leads to moderate improvements in conceptual knowledge and procedural transfer in mathematics. [→ Rittle-Johnson 2017](#rittle-johnson-2017)
 
 `q4 i2` Across 69 effect sizes from 64 reports, prompting learners to self-explain while studying or solving problems improved learning outcomes by a moderate average amount (g = .55), across task types, subject areas and levels of education. [→ Bisra et al. 2018](#bisra-et-al-2018)
@@ -76,9 +76,9 @@ Primary evidence link: https://doi.org/10.1207/s15516709cog1302_1
 
 Chi, M. T. H., Bassok, M., Lewis, M., Reimann, P., & Glaser, R. (1989). Self-explanations: How students study and use examples in learning to solve problems. *Cognitive Science, 13*(2), 145–182. [https://doi.org/10.1207/s15516709cog1302_1](https://doi.org/10.1207/s15516709cog1302_1)
 
-`q2 · observational study of 10 students, no manipulated condition` · `i? · the abstract prints no effect size; the full text may` · `n=10` · `associational · r1`
+`q2 · observational study of 8 students, no manipulated condition` · `i? · no standardised group difference printed; a correlation of r = .76 is` · `n=8` · `associational · r1`
 
-The seminal study identifying the "self-explanation effect." High-achieving students were found to generate significantly more self-explanations (52 vs. 18) while studying physics examples, using them to connect steps to underlying principles and monitor their own understanding.
+The seminal study identifying the "self-explanation effect." Eight university students were split after the fact, at the median of their problem-solving scores, into four "good" and four "poor" solvers. While studying physics examples the good solvers produced more elaborating statements per example (51 vs. 18), of which 15.9 vs. 4.3 were explanations of the physics, and they noticed their own comprehension failures more often. Nobody was assigned to self-explain, so the study shows an association.
 
 ### Rittle-Johnson 2017
 
@@ -139,6 +139,7 @@ Fourteen eighth-grade students were asked, with no extensive training, to self-e
 <!-- synthesis:end -->
 
 ## Discussion
+Problems in the article itself, found on checking this page against it: Its figures (8 students, 51 vs. 18 statements, 15.9 vs. 4.3 explanations) may differ slightly from the journal version.
 
 The effectiveness of self-explanation can be limited by a learner's prior knowledge; if a learner lacks the necessary background to generate a correct explanation, they may reinforce misconceptions.
 

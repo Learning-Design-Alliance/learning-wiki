@@ -25,7 +25,7 @@ A publicly released dataset and code package containing field-study student resp
 - **ETH Zurich thermodynamics exam AI-grading dataset and GPT-4o/GPT-4-Turbo pipeline**: The study's dataset is a high-stakes thermodynamics exam for engineers covering energy, exergy, entropy, and enthalpy, with handwritten solutions graded by two teaching assistants against a detailed rubric. Of 434 exam takers, 252 consented to participate, turning in 3041 pages of handwritten solutions, an average of 12 pages per student. Handwritten pages were converted to LaTeX using GPT-4o as an OCR tool, then graded one problem part at a time by GPT-4-Turbo, at a token cost of approximately $7 per exam. (Gerd Kortemeyer et al. (2024))
 
 ### Claims
-- [AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load](../claims/ai-grading-accuracy-workload-tradeoff.md) [+M]
+- [On one thermodynamics exam, AI grades accepted only when the AI marked an item correct within set thresholds agreed with human grades at R² ≈ 0.91 for half of the items and R² ≈ 0.96 for one-fifth](../claims/ai-grading-accuracy-workload-tradeoff.md) [+M]
 
 ## Related Products and Programmes
 

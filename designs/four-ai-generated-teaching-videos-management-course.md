@@ -38,7 +38,7 @@ The study's materials are "four short teaching videos for a management course" d
 
 ### Claims
 
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](../claims/students-oppose-ai-videos-replacing-instructors.md) [-W]
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](../claims/students-oppose-ai-videos-replacing-instructors.md) [-W]
 - [Human-made teaching videos produce a statistically significant but small advantage over AI-generated videos in participants' learning experience ratings](../claims/human-made-videos-small-advantage-learning-experience.md) [-W]
 
 ## Sequence

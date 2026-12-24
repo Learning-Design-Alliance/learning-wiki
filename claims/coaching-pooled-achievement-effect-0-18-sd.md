@@ -69,7 +69,7 @@ Supplemental analysis restricted to the ten studies using state standardized tes
 |---|---|---|---|
 | [Kraft 2018](https://doi.org/10.3102/0034654318759268) | q2 / q4 · quant-synthesis · r2 | i0 · d=0.18 (below 0.2); i0 · d=0.12 (below 0.2); i? | this claim; [Coaching effects on instruction and achievement are positively correlated, but large instr](instruction-achievement-weak-link-coaching.md) (qualifies) |
 | Tina Ehsanipour & Florencia Gomez Zaccarelli 2017 | q3 · review · r2 | i? | [A practitioner review reports a meta-analysis of causal coaching studies as finding positi](coaching-meta-analysis-positive-effects-instruction-achievement.md) (supports) |
-| [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i1 | [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary an](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
+| [Philip Oreopoulos 2024](https://doi.org/10.3386/w32388) | q3 · causal · r2 | i1 | [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](cal-teacher-coaching-itt-math-gains-012-022-sd.md) (supports) |
 | [Darling-Hammond 2017](https://doi.org/10.54300/122.311) | q2 / q4 · review · r2 | i? | [Coaching and expert support appeared in 30 of 35 studies, with coached classrooms showing ](pd-coaching-expert-support-gains.md) (supports) |
 | Gall 1994 | q2 · review · r2 | i? | [Experimental staff development programs mostly raised student achievement relative to cont](experimental-staff-development-raises-student-achievement.md) (supports) |
 | Perry 2019 | q2 · design · r1 | i? | [Long Beach schools with assigned math coaches showed markedly and disproportionately risin](long-beach-coach-assigned-schools-caaspp-rose.md) (qualifies) |
@@ -81,7 +81,7 @@ Supplemental analysis restricted to the ten studies using state standardized tes
 
 - [Teacher coaching programs improve teachers' instructional practice by a pooled 0.49 SD across 43 causal studies](coaching-pooled-instruction-effect-0-49-sd.md) — the general claim this finding bears on, with the studies behind it
 -
-- [A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations](cal-teacher-coaching-itt-math-gains-012-022-sd.md) — a narrower finding that bears on this claim
+- [Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8](cal-teacher-coaching-itt-math-gains-012-022-sd.md) — a narrower finding that bears on this claim
 - [Coaching effects on instruction and achievement are positively correlated, but large instructional improvements are needed for modest achievement gains](instruction-achievement-weak-link-coaching.md) — related
 - [A practitioner review reports a meta-analysis of causal coaching studies as finding positive effects of coaching on teachers' instructional practice and student achievement, though one contrasting study found coached teachers no more effective](coaching-meta-analysis-positive-effects-instruction-achievement.md) — possibly the same claim (merge candidate)
 - [Math gains from the CAL program occur in classrooms with at least an average of 35 minutes of practice per week](cal-gains-require-35-minutes-weekly-practice.md) — a narrower finding that bears on this claim

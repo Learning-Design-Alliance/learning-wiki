@@ -49,6 +49,6 @@ In the springs-in-series problem, students Lizzie, Lelia, and Myra correctly con
 - [Novice students often treat physics equations as mathematical grammar rather than integrating them with physical meaning, leading to predictable errors](novices-reason-from-mathematical-grammar.md) — a broader claim this one bears on
 - [Students believe a physical quantity should have only one formula and treat intrinsic properties as depending on the variables in definitional equations](one-formula-belief-intrinsic-property-confusion.md) — related
 - [Students spontaneously used special case reasoning on the ellipse problem but needed prompting for extreme cases](ellipse-special-case-spontaneous-extreme-prompted.md) — related
-- [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related
+- [A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree](student-checks-math-against-physical-intuition.md) — related
 - [A student’s belief that intuition need not be reconciled with mathematical formalism may have prevented her from checking representational consistency](epistemological-beliefs-block-consistency-check.md) — related
 - [Some students abandon a correct analytical solution mid-way and revert to an intuitive proportional answer](mid-solution-abandonment-analytical-reasoning.md) — related

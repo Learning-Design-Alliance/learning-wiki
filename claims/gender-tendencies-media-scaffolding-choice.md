@@ -49,5 +49,5 @@ Descriptive percentage analysis of observations of 10 male and 10 female student
 
 ## Related Claims
 - [Male students reported less mental effort studying a video example with a male model than with a female model, and less than female students reported with the male model](gender-interaction-mental-effort-example-study.md) — related
-- [Media scaffolding increases fifth-grade students' understanding of geometry concepts more effectively than no media scaffolding](media-scaffolding-effective-geometry-concepts.md) — related
+- [A fifth-grade class taught with media scaffolding gained more in understanding of geometry concepts than a class taught without it](media-scaffolding-effective-geometry-concepts.md) — related
 - [Students preferred charts and props over visual media because they found them more practical and more helpful for understanding](students-prefer-charts-props-over-visual.md) — related

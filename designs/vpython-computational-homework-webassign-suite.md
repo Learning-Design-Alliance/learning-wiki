@@ -40,7 +40,7 @@ A suite of fourteen computational modeling homework questions delivered in WebAs
 ### Claims
 
 - [In a large introductory mechanics course, the majority of students (60.4%) successfully completed a proctored computational modeling evaluation on a novel central force problem after a semester of computational homework.](../claims/computational-evaluation-majority-success-intro-mechanics.md) [+M]
-- [After computational homework, many introductory mechanics students could model a new physical situation they had no prior experience with](../claims/computational-homework-novel-situation-modeling.md) [+M]
+- [After computational homework, about 60% of introductory mechanics students correctly modeled a new physical situation in a proctored programming assignment](../claims/computational-homework-novel-situation-modeling.md) [+M]
 - [Incorrect student VPython programs cluster into a few error patterns within three procedural areas: initial conditions, force calculation, and Newton's second law](../claims/student-program-errors-few-procedural-patterns.md) [+W]
 - [Students solved analytic and computational homework problems with similar success rates (84.6% vs 85.8%)](../claims/analytic-vs-computational-homework-equal-success.md) [+M]
 - [Prior programming experience did not predict success on the proctored computational evaluation.](../claims/prior-programming-experience-no-advantage.md) [~W]

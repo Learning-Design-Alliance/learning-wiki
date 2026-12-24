@@ -41,9 +41,8 @@ A concrete workflow for teacher designers: start from an existing simulation in 
 ## Claims
 
 - [A teacher reports that changing simulation source code deepened his own learning of computational physics and the physics concepts being modelled](../claims/remixing-simulation-source-code-deepens-teacher-physics-learning.md) [+W]
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](../claims/osp-community-remixed-75-ejs-models.md) [+W]
 - [Teachers can deepen their professional practice in physics education through informal professional learning with the Open Source Physics and Easy Java Simulation community, with remixing simulations as a form of self-directed professional learning](../claims/ejs-remixing-as-self-directed-professional-learning.md) [+W]
-- [Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their understanding](../claims/ejs-simulations-support-inquiry-learning.md) [+W]
+- [A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own](../claims/ejs-simulations-support-inquiry-learning.md) [+W]
 - [Elementary teachers review the remixed energy simulation positively, with all six agreeing the added features are useful](../claims/six-teachers-positive-review-remixed-energy-simulation.md) [+W]
 
 ## Related Patterns

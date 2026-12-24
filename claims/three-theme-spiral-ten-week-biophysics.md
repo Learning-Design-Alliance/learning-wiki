@@ -47,4 +47,4 @@ Design rationale from the author's account of the course (§3, type (e)). The au
 ## Related Claims
 - [Designing a physics course for life-science majors shifted content selection away from mathematically derivable canonical topics and toward phenomenologically introduced topics such as diffusion.](physics-content-selection-for-life-sciences.md) — related
 - [A biophysics instructor reported more cohesive, collaborative student teams when the first assignment needed each discipline's knowledge](discipline-interaction-improved-team-cohesion.md) — related
-- [Acceleration-based spiral activities help learners articulate continuous change as repeated discrete increments of step size](vimap-acceleration-spirals-continuous-change.md) — related
+- [In two small studies of the ViMAP programming environment, students used speed-up and slow-down commands to draw spirals and expressed continuous change as repeated, discrete changes in step size](vimap-acceleration-spirals-continuous-change.md) — related

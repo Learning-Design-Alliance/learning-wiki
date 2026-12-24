@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.51388/20.500.12265/264"
     title: "Karim, S., Liberman, B., & Trettin, S. (2025). Tech Talk: Co-Designing Youth Digital Well-Being Solutions. Digital Promise. https://doi.org/10.51388/20.500.12265/264"
     author: "Karim, S., Liberman, B., & Trettin, S."
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Youth designers emphasized setting ground rules before starting the game so participants know what to expect and feel safe to be vulnerable, with rules including honesty, confidentiality, non-judgmental listening, and temporarily disconnecting from devices. [→ Karim 2025](#karim-2025)
+`q1 i?` Youth designers emphasized setting ground rules before starting the game so participants know what to expect and feel safe to be vulnerable, with rules including honesty, confidentiality, non-judgmental listening, and temporarily disconnecting from devices. They also wanted the game to be flexible: played for points or simply as prompts, on a phone or with printed cards, and with or without tasks that need a phone. [→ Karim 2025](#karim-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Karim, S., Liberman, B., & Trettin, S. (2025). Tech Talk: Co-Designing Youth Digital Well-Being Solutions. Digital Promise. https://doi.org/10.51388/20.500.12265/264
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Design documentation from the co-design process: the game instructions reflect key components important to youth designers, including norm setting. The report states youth emphasized "setting ground rules before starting the game so that participants know what to expect and feel safe to be vulnerable," with ground rules covering honest sharing, confidentiality, and listening without assumptions or judgement.
+Design documentation from the co-design process: the game instructions reflect key components important to youth designers, including norm setting. The report states youth emphasized "setting ground rules before starting the game so that participants know what to expect and feel safe to be vulnerable," with ground rules covering honest sharing, confidentiality, and listening without assumptions or judgement. The effect of these features on players was not measured.
 
 > "Youth emphasized the importance of setting ground rules before starting the game so that participants know what to expect and feel safe to be vulnerable."
 

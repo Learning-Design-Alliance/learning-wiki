@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2608.06322"
     title: "Kaushik Dutta. (2026). From Precision Medicine to Precision Education: A Vision for AI-Powered Student Digital Twins, Preventive Student Success, and Career-Aligned Academic Pathways. arXiv preprint. https://arxiv.org/abs/2608.06322 [doi:10.48550/arxiv.2608.06322](https://doi.org/10.48550/arxiv.2608.06322)"
     author: Kaushik Dutta
-    q: 2
+    q: 1
     i: "?"
     kind: theoretical
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Georgia State reports that six-year graduation rates rose and graduation gaps by race, ethnicity, and income narrowed sharply after GPS Advising paired alerts with added advising capacity and Panther Retention Grants. [→ Kaushik Dutta 2026](#kaushik-dutta-2026)
+`q1 i?` Georgia State reports that six-year graduation rates rose and graduation gaps by race, ethnicity, and income narrowed sharply after GPS Advising paired alerts with added advising capacity and Panther Retention Grants. [→ Kaushik Dutta 2026](#kaushik-dutta-2026)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Kaushik Dutta. (2026). From Precision Medicine to Precision Education: A Vision for AI-Powered Student Digital Twins, Preventive Student Success, and Career-Aligned Academic Pathways. arXiv preprint. https://arxiv.org/abs/2608.06322 [doi:10.48550/arxiv.2608.06322](https://doi.org/10.48550/arxiv.2608.06322)
 
-`q2 · i?` · `theoretical · r3`
+`q1 · i?` · `theoretical · r3`
 
 The paper's review of the GPS Advising deployment, which tracks more than 40,000 undergraduates daily against roughly 800 risk factors, reports institution-reported outcomes. The system prompted more than 250,000 advisor meetings; alerts led to human contact within about 48 hours. No effect sizes are printed.
 

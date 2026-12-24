@@ -45,7 +45,7 @@ Pilot case study in an Italian vocational school for commercial and tourist serv
 
 
 ## Related Claims
-- [A successor vocational-school path connecting physics measures to a professional instrument fully achieved its aim of increasing students' attention on physics](professional-instrument-connection-raised-vocational-students-attention.md) — related
+- [Authors report that connecting physics measurements to an instrument from students' future profession met their aim of increasing attention to physics in a vocational school](professional-instrument-connection-raised-vocational-students-attention.md) — related
 - [Vocational students showed uneven mastery after the lab path: most used units correctly but very few handled calorimetry or error propagation](vocational-lab-uneven-measurement-skill-outcomes.md) — a narrower finding that bears on this claim
 - [Individuals with social anxiety disorder are less likely to be eligible for vocational or academic upper secondary programmes than the general population](sad-lower-upper-secondary-eligibility.md) — related
 - [Using the adapted device, a blind student participated fully in laboratory measurement for the first time, and the authors report that he felt much satisfaction](blind-student-first-full-measurement-participation.md) — related

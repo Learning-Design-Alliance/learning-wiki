@@ -143,10 +143,10 @@ Visible thinking, the teacher's accurate reading of it, a well-chosen move, the 
 - [Prompting learners to self-explain improves understanding and problem solving on immediate tests by a moderate average amount, with little evidence yet on delayed or classroom gains.](../claims/self-explanation-improves-conceptual-understanding.md) [+S]
 - [A training-design argument, not tested by any study recorded here, holds that practising whole complex tasks improves transfer of complex skills](../claims/whole-task-performance-improves-transfer.md) [~M]
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
-- [STEM PLC participation increases teachers' deliberation about students' mathematics or science thinking and shifts instruction toward attention to student reasoning and diverse problem-solving modes](../claims/stem-plc-instructional-practice-shifts.md) [~W]
+- [Studies in a 2010 synthesis reported that teachers in STEM PLCs deliberated more about students' mathematics or science thinking and gave more instructional attention to student reasoning and diverse problem-solving modes](../claims/stem-plc-instructional-practice-shifts.md) [~W]
 - [Discussion promotes more active thinking than lecture, though lecture is no worse for transmitting information](../claims/discussion-promotes-more-active-thought-than-lecture.md) [+M]
 - [Teacher responsiveness is uniquely related to substantive quality of first-grade written composition after accounting for child predictors and other instructional quality variables](../claims/teacher-responsiveness-predicts-substantive-quality.md) [+W] — attached 2026-10-17 from Kim et al. (2013), which proposed "Promote teacher responsiveness to students' inquiries and responses as a lever for improving beginning writing quality"; tests this page's relationship.
-- [High tutor use of Revoicing is associated with much higher assessment scores for students with low ITS mastery](../claims/revoicing-predictive-low-mastery-students.md) [+W] — attached 2026-11-20 from Mark Abdelshiheed et al. (2024), which proposed "Align tutor talk moves with student content-mastery level: press for reasoning with high-mastery students, revoice for low-mastery students"; tests this page's relationship.
+- [Among tutored 9th graders with low mastery on a math tutoring system, high tutor use of Revoicing is associated with higher math assessment scores](../claims/revoicing-predictive-low-mastery-students.md) [+W] — attached 2026-11-20 from Mark Abdelshiheed et al. (2024), which proposed "Align tutor talk moves with student content-mastery level: press for reasoning with high-mastery students, revoice for low-mastery students"; tests this page's relationship.
 
 ## Claims
 
@@ -453,7 +453,7 @@ The pattern is especially strong for building number sense, conceptual understan
 #### Contradicting
 
 - [Part-task practice reduces cognitive load for absolute novices during initial skill acquisition.](../claims/part-task-practice-reduces-load-for-novices.md) [~M]
-- [STEM PLC participation increases teachers' deliberation about students' mathematics or science thinking and shifts instruction toward attention to student reasoning and diverse problem-solving modes](../claims/stem-plc-instructional-practice-shifts.md) [~W]
+- [Studies in a 2010 synthesis reported that teachers in STEM PLCs deliberated more about students' mathematics or science thinking and gave more instructional attention to student reasoning and diverse problem-solving modes](../claims/stem-plc-instructional-practice-shifts.md) [~W]
 
 ## Design
 

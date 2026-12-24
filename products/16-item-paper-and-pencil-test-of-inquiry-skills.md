@@ -23,7 +23,7 @@ A 16-item paper-and-pencil assessment for upper-secondary students that measures
 - **16-item paper-and-pencil test of inquiry skills (Cα=.63)**: The research instrument is a test of inquiry skills updated from Ješková et al. (2016) and developed from existing tests such as ScInqLiT, TISP, TOSLS and TGSA. As the article states, "The test consisted of 16 items, it was administered in the paper-and-pencil form, and took 45 minutes." Items cover formulating hypotheses, designing experiments, transforming data into tables and graphs, determining relationships between variables, and identifying sources of errors, with at least two items per skill and a maximum of 14 points. (Mária Ganajová et al. (2021))
 
 ### Claims
-- [Teaching with FACTs produces significantly better inquiry-skill post-test results than teacher-centred teaching without FACTs in upper-secondary science](../claims/facts-improve-inquiry-skills-teacher-centred.md) [+M]
+- [Upper-secondary classes taught with formative assessment classroom techniques (FACTs) scored higher on an inquiry-skills post-test than classes taught by the same teachers without them](../claims/facts-improve-inquiry-skills-teacher-centred.md) [+M]
 
 ## Related Products and Programmes
 -

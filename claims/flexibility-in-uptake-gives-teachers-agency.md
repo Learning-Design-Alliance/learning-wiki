@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1016/j.tate.2024.104812"
     title: "Talafian, H., Lundsgaard, M., Mahmood, M., Shafer, D., Stelzer, T., & Kuo, E. (2025). Responsive professional development: A facilitation approach for teachers' development in a physics teaching community of practice. Teaching and Teacher Education, 153, 104812. https://doi.org/10.1016/j.tate.2024.104812"
     author: "Talafian, H., Lundsgaard, M., Mahmood, M., Shafer, D., Stelzer, T., & Kuo, E."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The program did not require immediate implementation of all university materials, and teachers valued the freedom to pick and choose resources at their own pace. [→ Talafian 2025](#talafian-2025)
+`q1 i?` The program did not require immediate implementation of all university materials, and teachers valued the freedom to pick and choose resources at their own pace. [→ Talafian 2025](#talafian-2025)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Talafian, H., Lundsgaard, M., Mahmood, M., Shafer, D., Stelzer, T., & Kuo, E. (2025). Responsive professional development: A facilitation approach for teachers' development in a physics teaching community of practice. Teaching and Teacher Education, 153, 104812. https://doi.org/10.1016/j.tate.2024.104812
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 The article describes how flexibility in uptake was a responsive feature added by attending to teachers' diverse backgrounds. Teachers commonly try a few lab activities in their first year, gradually increasing iOLab activities over time. A mid-career teacher described "the freedom and pace. You're just free to pick and choose."
 

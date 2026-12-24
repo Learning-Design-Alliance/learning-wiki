@@ -45,6 +45,6 @@ Analytical argument in the introduction: the author contends the one-postulate r
 
 
 ## Related Claims
-- [Textbook derivations typically fail to indicate which parts of the Lorentz derivation rest on which postulate](textbooks-fail-postulate-attribution.md) — a broader claim this one bears on
-- [Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
+- [Textbook derivations of the Lorentz transformation often do not show which parts rest on which postulate](textbooks-fail-postulate-attribution.md) — a broader claim this one bears on
+- [Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it](conventional-relativity-introduction-damages-conceptual-hierarchy.md) — related
 - [Students can derive time dilation Δt = γΔτ ≥ Δτ and the lightspeed limit on coordinate velocity from the two-clock definitions without Lorentz transforms](time-dilation-without-lorentz-transforms.md) — related

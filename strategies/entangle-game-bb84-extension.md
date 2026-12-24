@@ -40,7 +40,6 @@ The game extends to quantum cryptography: one student plays Alice, another Bob, 
 
 ## Claims
 
-- [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](../claims/entangle-game-high-acceptance-survey.md) [+W]
 
 ## Related Patterns
 - [Analog Enactment Game](../patterns/analog-enactment-game.md): carries out Enact the system

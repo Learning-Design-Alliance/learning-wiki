@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels"
-description: "Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels"
+title: "Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels"
+description: "Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels"
 id: explicit-apology-instruction-improves-pragmatic-appropriateness
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.7575/aiac.alls.v.6n.4p.53"
     title: "Shima Rajabi, Akbar Azizifar, & Habib Gowhary. (2015). Investigating the of Explicit Instruction of Apology Speech Act on Pragmatic Development of Iranian EFL Learners. Advances in Language and Literary Studies, 6(4). https://doi.org/10.7575/aiac.alls.v.6n.4p.53"
     author: "Shima Rajabi, Akbar Azizifar, & Habib Gowhary"
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
@@ -22,21 +22,21 @@ sources:
     resource: "https://doi.org/10.7575/aiac.alls.v.6n.4p.53"
     title: "Shima Rajabi, Akbar Azizifar, & Habib Gowhary. (2015). Investigating the of Explicit Instruction of Apology Speech Act on Pragmatic Development of Iranian EFL Learners. Advances in Language and Literary Studies, 6(4). https://doi.org/10.7575/aiac.alls.v.6n.4p.53"
     author: "Shima Rajabi, Akbar Azizifar, & Habib Gowhary"
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 2
 ---
 
-# Explicit instruction of the apology speech act significantly improves Iranian EFL learners' appropriate use of apology strategies at both intermediate and advanced proficiency levels
+# Iranian EFL classes given extra explicit instruction in apologies wrote more appropriate apologies than classes without it, at both intermediate and advanced levels
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Experimental groups showed significant pre-to-post gains in apology appropriateness at both proficiency levels, while control groups did not. [→ Rajabi et al. 2015](#rajabi-et-al-2015)
-`q3 i?` Post-test scores of experimental groups were significantly higher than control groups at both levels. [→ Rajabi et al. 2015 (2)](#rajabi-et-al-2015-2)
+`q2 i?` Experimental groups showed significant pre-to-post gains in apology appropriateness at both proficiency levels, while control groups did not. [→ Rajabi et al. 2015](#rajabi-et-al-2015)
+`q2 i?` Post-test scores of experimental groups were significantly higher than control groups at both levels. [→ Rajabi et al. 2015 (2)](#rajabi-et-al-2015-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Shima Rajabi, Akbar Azizifar, & Habib Gowhary. (2015). Investigating the of Explicit Instruction of Apology Speech Act on Pragmatic Development of Iranian EFL Learners. Advances in Language and Literary Studies, 6(4). https://doi.org/10.7575/aiac.alls.v.6n.4p.53
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
-Paired-samples t-tests comparing pre- and post-test DCT scores of the 73-participant pre-posttest experimental/control design. Experimental groups at intermediate (t=-8.074, p=.000) and advanced (t=-5.805, p=.000) levels improved significantly; "significant differences are observable at p=.000".
+Paired-samples t-tests comparing pre- and post-test DCT scores of 73 female students in four classes, one experimental and one control class at each level; written apologies were rated from 1 to 5 for appropriateness. Experimental groups at intermediate (t=-8.074, p=.000) and advanced (t=-5.805, p=.000) levels improved significantly; "significant differences are observable at p=.000".
 
 > "significant differences are observable at p=.000 which show that experimental groups at both levels showed significant differences at the post test in comparison to the pre-tests"
 
@@ -54,7 +54,7 @@ Paired-samples t-tests comparing pre- and post-test DCT scores of the 73-partici
 
 Shima Rajabi, Akbar Azizifar, & Habib Gowhary. (2015). Investigating the of Explicit Instruction of Apology Speech Act on Pragmatic Development of Iranian EFL Learners. Advances in Language and Literary Studies, 6(4). https://doi.org/10.7575/aiac.alls.v.6n.4p.53
 
-`q3 · i?` · `causal · r2`
+`q2 · i?` · `causal · r2`
 
 Independent-samples t-tests comparing post-test DCT scores between experimental and control groups at both levels (intermediate t=7.544, p=.000; advanced t=8.66, p=.000), showing "significant differences in performing apology speech act between experimental and control groups at both level".
 

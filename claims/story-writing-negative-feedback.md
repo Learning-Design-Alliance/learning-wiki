@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1403.2435"
     title: "Kontur, F. J. (2014). Writing Science Fiction Stories to Motivate Analysis of Journal Articles. mailto:frederick.kontur@usafa.edu. [doi:10.48550/arXiv.1403.2435](https://doi.org/10.48550/arXiv.1403.2435)"
     author: Kontur, F. J.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -22,7 +22,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1403.2435"
     title: "Kontur, F. J. (2014). Writing Science Fiction Stories to Motivate Analysis of Journal Articles. mailto:frederick.kontur@usafa.edu. [doi:10.48550/arXiv.1403.2435](https://doi.org/10.48550/arXiv.1403.2435)"
     author: Kontur, F. J.
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -35,8 +35,8 @@ sources:
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` End-of-semester survey comments about the project were overwhelmingly negative, with most students feeling it was not a good use of their time or appropriate for a physics course. [→ Kontur 2014](#kontur-2014)
-`q2 i?` After rubric and framing changes in spring 2013, feedback was substantially the same and 2 students did not turn in a final draft. [→ Kontur 2014 (2)](#kontur-2014-2)
+`q1 i?` End-of-semester survey comments about the project were overwhelmingly negative, with most students feeling it was not a good use of their time or appropriate for a physics course. [→ Kontur 2014](#kontur-2014)
+`q1 i?` After rubric and framing changes in spring 2013, feedback was substantially the same and 2 students did not turn in a final draft. [→ Kontur 2014 (2)](#kontur-2014-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Kontur, F. J. (2014). Writing Science Fiction Stories to Motivate Analysis of Journal Articles. mailto:frederick.kontur@usafa.edu. [doi:10.48550/arXiv.1403.2435](https://doi.org/10.48550/arXiv.1403.2435)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-End-of-semester survey in the fall 2012 offering; the article reports response themes and representative comments in Table II rather than coded counts. Comments described the activity as a waste of time and out of place in physics.
+End-of-semester survey in the fall 2012 offering; the article reports response themes and representative comments in Table II rather than coded counts. Comments described the activity as a waste of time and out of place in physics, although more than half of the 15 students also called it fun or interesting.
 
 > "student comments on an end-of-semester survey about the project were overwhelmingly negative. Table II gives a summary of the feedback."
 
@@ -54,7 +54,7 @@ End-of-semester survey in the fall 2012 offering; the article reports response t
 
 Kontur, F. J. (2014). Writing Science Fiction Stories to Motivate Analysis of Journal Articles. mailto:frederick.kontur@usafa.edu. [doi:10.48550/arXiv.1403.2435](https://doi.org/10.48550/arXiv.1403.2435)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Second iteration in spring 2013 after the author increased rubric emphasis on science understanding and gave pre-discussion talks about the activity's purpose. Negative feedback persisted and two students did not submit a final draft.
 
@@ -71,5 +71,5 @@ Second iteration in spring 2013 after the author increased rubric emphasis on sc
 - [Offering voluntary multiple-choice questions was associated with overwhelmingly positive student evaluation comments each semester](voluntary-mcqs-positive-student-evaluation-comments.md) — related
 - [An early-semester presentation on fluency and feeling of learning improved students' attitudes toward active learning](early-fluency-intervention-improved-attitudes.md) — related
 - [Anonymous student comments exposed a general feeling of unfairness with random assessment](rpbl-student-perceived-unfairness.md) — related
-- [Student feedback on the open-ended term projects raised concerns about time demands and scope](student-feedback-am-course-scope-concerns.md) — related
+- [Some students in an additive manufacturing course expressed concern about the time demands and scope of its open-ended term projects](student-feedback-am-course-scope-concerns.md) — related
 - [All student comments on the course's design elements were positive in final-exam reflections and course evaluations](positive-student-reflections-course-design-elements.md) — related

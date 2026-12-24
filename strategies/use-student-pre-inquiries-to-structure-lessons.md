@@ -45,7 +45,6 @@ This strategy has the teacher gather students' own questions about an upcoming u
 - [The pre-inquiry class produced higher overall science-related affective domain scores than the control class](../claims/pre-inquiry-lessons-improve-science-affective-domain.md) [+W]
 - [Science lessons built on students' meaningful pre-inquiries produce higher total science process skills than traditional textbook lessons in 6th-grade classes](../claims/pre-inquiry-lessons-improve-science-process-skills.md) [+W]
 - [The authors report no significant difference between groups in science and anxiety after pre-inquiry lessons](../claims/pre-inquiry-no-difference-science-anxiety.md) [~W]
-- [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](../claims/pre-inquiry-subskill-gains-measuring-inferencing.md) [+W]
 - [Sixth graders' pre-inquiries about 'Acid and Base' were mostly information-type questions, and 24 of 52 were selected as meaningful pre-inquiries](../claims/pre-inquiry-type-distribution-acid-base.md) [+W]
 
 ## Related Patterns

@@ -14,7 +14,7 @@ sources:
     resource: "http://sproc.org/ojs/index.php/cjes/"
     title: "Hursen, C., & Salaz, D. (2016). Investigating the effects of authentic childhood games in teaching English. Cypriot Journal of Educational Science. 11(2), 58-62. http://sproc.org/ojs/index.php/cjes/"
     author: "Hursen, C., & Salaz, D."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -22,7 +22,7 @@ sources:
     resource: "http://sproc.org/ojs/index.php/cjes/"
     title: "Hursen, C., & Salaz, D. (2016). Investigating the effects of authentic childhood games in teaching English. Cypriot Journal of Educational Science. 11(2), 58-62. http://sproc.org/ojs/index.php/cjes/"
     author: "Hursen, C., & Salaz, D."
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: 1
@@ -36,8 +36,8 @@ sources:
 > **Design limits** · Hursen 2016: no comparison group · Hursen 2016 (2): no comparison group (read from the study by two models, 2026-11-04)
 
 ## Subclaims
-`q2 i?` Six teachers who observed the experimental group stated that authentic childhood games motivated and entertained students, made them participate willingly, and helped learning English easier. [→ Hursen 2016](#hursen-2016)
-`q2 i?` Most teachers also mentioned that using authentic childhood games requires good classroom management and that planning should be done before using games. [→ Hursen 2016 (2)](#hursen-2016-2)
+`q1 i?` Six teachers who observed the experimental group stated that authentic childhood games motivated and entertained students, made them participate willingly, and helped learning English easier. [→ Hursen 2016](#hursen-2016)
+`q1 i?` Most teachers also mentioned that using authentic childhood games requires good classroom management and that planning should be done before using games. [→ Hursen 2016 (2)](#hursen-2016-2)
 
 ## Evidence
 
@@ -45,9 +45,9 @@ sources:
 
 Hursen, C., & Salaz, D. (2016). Investigating the effects of authentic childhood games in teaching English. Cypriot Journal of Educational Science. 11(2), 58-62. http://sproc.org/ojs/index.php/cjes/
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-Qualitative findings from observations and semi-structured interviews (15-20 minutes, recorded) with the same 6 teachers who evaluated each lesson with a researcher-prepared evaluation form over 6 weeks.
+Teachers' views from semi-structured interviews (15-20 minutes, recorded) with the 6 teachers who had watched and evaluated one experimental class of 22 five-year-olds over 6 weeks.
 
 > "The teachers, whom observed the experimental group for 6 weeks, stated that authentic childhood games motivated and entertained students and also made them participate willingly during lessons."
 
@@ -55,14 +55,14 @@ Qualitative findings from observations and semi-structured interviews (15-20 min
 
 Hursen, C., & Salaz, D. (2016). Investigating the effects of authentic childhood games in teaching English. Cypriot Journal of Educational Science. 11(2), 58-62. http://sproc.org/ojs/index.php/cjes/
 
-`q2 · i?` · `causal · r1`
+`q1 · i?` · `causal · r1`
 
-From the same teacher interviews: teachers expressed they could have lack of classroom management and that "planning should be done before using games and followed during procedure".
+From the same teacher interviews: teachers said they could lose control of the class when using the games and that "planning should be done before using games and followed during procedure".
 
 > "On the other hand, most of the teachers also mentioned that a teacher has to have a good classroom management when using authentic childhood games."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 1 prints a control pretest mean of 3.92 beside 46.16 for the experimental group with p = .604; the control mean must be a misprint.
 
 ## Related Claims
 - [Kindergarten students taught English vocabulary through authentic childhood games scored significantly higher on the post-test than students taught through traditional methods](authentic-childhood-games-improve-english-vocabulary-success.md) — related

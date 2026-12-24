@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Manual graph production is time-consuming, error-prone, and does not significantly contribute to understanding the studied problem
-description: Manual graph production is time-consuming, error-prone, and does not significantly contribute to understanding the studied problem
+title: "One physics laboratory instructor argues that when a graph is meant for data analysis, plotting it by hand is slow and error-prone and adds little to understanding, so the time is better spent discussing its meaning"
+description: "One physics laboratory instructor argues that when a graph is meant for data analysis, plotting it by hand is slow and error-prone and adds little to understanding, so the time is better spent discussing its meaning"
 id: manual-graphing-time-consuming-error-prone
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Manual graph production is time-consuming, error-prone, and does not significantly contribute to understanding the studied problem
+# One physics laboratory instructor argues that when a graph is meant for data analysis, plotting it by hand is slow and error-prone and adds little to understanding, so the time is better spent discussing its meaning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -37,7 +37,7 @@ Primoˇz Peterlin. (2009). Using R for data analysis and graphing in an introduc
 
 `q1 · i?` · `design · r1`
 
-Authors' interpretive argument in the Discussion (type e), not a tested result: manual graphing with grid paper is instructive when performed once or a few times, but the author concludes it is "time-consuming, error-prone" and of limited contribution to understanding.
+The author's argument, not a tested result: manual graphing with grid paper is instructive when performed once or a few times, but the author concludes it is "time-consuming, error-prone" and of limited contribution to understanding.
 
 > "the processes involved in a manual p roduction of a graph are time-consuming, error-prone, and do not contribute s ignificantly to a better understanding of the problem studied"
 

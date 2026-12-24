@@ -40,7 +40,7 @@ The article supports district and school use of ninth-grade GPA as an early warn
 
 ## Claims
 
-- [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](../claims/gpa-most-predictive-attainment-english-learners.md) [+W]
+- [Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP](../claims/gpa-most-predictive-attainment-english-learners.md) [+W]
 - [Freshman GPA is highly stable, correlating 0.87 with eleventh-grade GPA](../claims/freshman-gpa-stable-through-eleventh-grade.md) [+W]
 - [Ninth-grade GPA strongly predicts on-time high school graduation, with an especially large gap between F and D students](../claims/ninth-grade-gpa-predicts-graduation.md) [+W]
 - [Ninth-grade GPA predicts college enrollment and one-year college persistence in linear, incremental patterns](../claims/ninth-grade-gpa-predicts-college-enrollment-persistence.md) [+W]

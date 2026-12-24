@@ -85,8 +85,7 @@ Chi-square test of the disagreement quadrants in Figure 3 comparing gender diffe
 > "A chi squared test of independences indicated that these diﬀerences were statistically reliable, χ2(1) = 6 .10, p=0.013."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Nissen 2016' and 'Nissen et al. 2018' entries are the same article (arXiv:1612.09180, v2 dated 2018), so they are one study, not two. The article itself gives d favouring males in 22 of 43 courses in the results and 23 of 43 in the discussion.
 
 ## Related Claims
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results
-description: A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results
+title: "The developers of FACET, a multi-agent worksheet generator, report that extra refinement iterations did not improve results over a single learner, teacher and evaluator pass"
+description: "The developers of FACET, a multi-agent worksheet generator, report that extra refinement iterations did not improve results over a single learner, teacher and evaluator pass"
 id: facet-single-iteration-sufficient
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.1080/13511610.2026.2727110"
     title: "Jana Gonnermann-Müller, Jennifer Haase, Konstantin Fackeldey, Sebastian Pokutta. (2026). FACET: Teacher-Centred LLM-Based Multi-Agent Systems—Towards Personalized Educational Worksheets. Originally published 2025. [doi:10.1080/13511610.2026.2727110](https://doi.org/10.1080/13511610.2026.2727110)"
     author: Jana Gonnermann-Müller, Jennifer Haase, Konstantin Fackeldey, Sebastian Pokutta
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# A single learner→teacher→evaluator iteration yields sufficiently accurate output; additional refinement iterations did not improve results
+# The developers of FACET, a multi-agent worksheet generator, report that extra refinement iterations did not improve results over a single learner, teacher and evaluator pass
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Testing several iterative refinement schemes showed additional iterations did not improve results; one iteration was already sufficiently accurate. [→ Jana Gonnermann-Müller 2026](#jana-gonnermann-muller-2026)
+`q1 i?` The developers of FACET report that they tried several iterative refinement schemes, that additional iterations did not improve the results, and that a single iteration was already sufficiently accurate; they give no figures. [→ Jana Gonnermann-Müller 2026](#jana-gonnermann-muller-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jana Gonnermann-Müller, Jennifer Haase, Konstantin Fackeldey, Sebastian Pokutta. (2026). FACET: Teacher-Centred LLM-Based Multi-Agent Systems—Towards Personalized Educational Worksheets. Originally published 2025. [doi:10.1080/13511610.2026.2727110](https://doi.org/10.1080/13511610.2026.2727110)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-System-design test within the FACET multi-agent pipeline, reported in the Multi-Agent System section: the authors compared iterative refinement schemes against a single sequential pass and found no improvement from extra iterations.
+System-design test within the FACET multi-agent pipeline, reported in the Multi-Agent System section: the authors compared iterative refinement schemes against a single sequential pass and state that extra iterations brought no improvement. The article gives no figures for this comparison and does not say how accuracy was judged.
 
 > "The pipeline executes se- quentially (learner→teacher→evaluator); we tested sev- eral iterative refinement schemes, but additional iterations did not improve the results; a single iteration already yielded sufficiently accurate answers."
 

@@ -104,9 +104,9 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Graduate students' identification of introductory students' alternate conceptions on the FCI rose from the individual task to group discussion in one group with no comparison group](../claims/group-discussion-improves-pck.md) [~M]
 - [Graduate TAs identified students' common physics misconceptions better in groups than they had alone, and disagreements usually settled on the more common misconception](../claims/group-discussion-improves-graduate-fci-pck.md) [~M]
 - [Intervention 2 (solve the target problem first, then learn from the analogical solved problem) was among the most effective scaffolds in both courses, while intervention 1 was among the least effective](../claims/intervention-2-most-effective-scaffold.md) [~M]
-- [Rubric-guided revisions measurably shifted the inquiry-level composition of the three targeted laboratory classes toward higher levels](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [~M]
+- [Rewriting activities rated low on an inquiry rubric raised the share of points for guided or open inquiry in three geology laboratory classes](../claims/rubric-guided-revision-shifts-inquiry-proportions.md) [~M]
 - [After repeatedly instructed and graded comparison cycles in an introductory physics lab, over half of students kept proposing or making changes to their experimental methods once instructions were removed, against almost none in the previous year's cohort](../claims/comparison-cycles-sustained-method-changes.md) [~M]
-- [A class given a preliminary engineering tutorial showed an engineering error ratio about 20% smaller than the two classes without a tutorial](../claims/engineering-tutorial-reduces-engineering-errors.md) [+M]
+- [In a comparison of three thermal physics classes with different instructors, 52% of the class offered an engineering tutorial made engineering errors on a Stirling engine problem, against about 71% of the two classes without one](../claims/engineering-tutorial-reduces-engineering-errors.md) [+M]
 - [Physics graduate students' average score on questions asking them to work out the input signal from the output rose from roughly 40% before a simulation-based tutorial to over 80% after it](../claims/lockin-tutorial-predicting-input-gains.md) [+W]
 
 ## Related Patterns

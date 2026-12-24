@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` District leaders reported greater success when assessment emphasized student growth over time, self-evaluation, and actionable feedback rather than claims of proficiency. [→ Kyle Dunbar 2025](#kyle-dunbar-2025)
+`q2 i?` Districts said they had more success with future-ready skill assessment when it focused on student growth rather than proficiency; they also wanted assessments that give students actionable feedback and chances to evaluate themselves. [→ Kyle Dunbar 2025](#kyle-dunbar-2025)
 
 ## Evidence
 

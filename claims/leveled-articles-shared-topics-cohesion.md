@@ -47,5 +47,5 @@ Teacher interview comment illustrating finding passages on the same topic (water
 ## Related Claims
 - [Teachers reported that audio supports promoted inclusivity by letting all students access the same content and discuss it together](audio-supports-inclusivity-shared-discussion.md) — related
 - [Teachers who tried ReadWorks features reported high intent to assign more and higher-level articles (89% and 82%)](readworks-features-raise-teacher-assignment-ambitions.md) — related
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
 - [In the district study, teachers assigned articles above students' STAR Lexile levels (about 375 points higher on average), and greater STAR growth related to completing more, harder, and more accurate ReadWorks assignments](readworks-assignment-difficulty-growth-association.md) — related

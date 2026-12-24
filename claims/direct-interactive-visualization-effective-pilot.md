@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences
-description: Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences
+title: "In small pilot physics labs, the author judged activities that make invisible phenomena directly visible and open to manipulation effective for learning, without a comparison group or a reported learning measure"
+description: "In small pilot physics labs, the author judged activities that make invisible phenomena directly visible and open to manipulation effective for learning, without a comparison group or a reported learning measure"
 id: direct-interactive-visualization-effective-pilot
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1401.3047"
     title: "Vera Montalbano. (2014). Seeing and interacting with the invisible: A powerful tool for the learning of science. Originally published 2013. [doi:10.48550/arXiv.1401.3047](https://doi.org/10.48550/arXiv.1401.3047)"
     author: Vera Montalbano
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences
+# In small pilot physics labs, the author judged activities that make invisible phenomena directly visible and open to manipulation effective for learning, without a comparison group or a reported learning measure
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In pilot qualitative experiences with small groups, almost all lab activities allowing direct and interactive visualization of complex phenomena were judged effective or very effective for favoring the learning process. [→ Vera Montalbano 2014](#vera-montalbano-2014)
+`q1 i?` In pilot qualitative experiences with small groups, almost all lab activities allowing direct and interactive visualization of complex phenomena were judged by the author to be effective or very effective for favoring the learning process. [→ Vera Montalbano 2014](#vera-montalbano-2014)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Vera Montalbano. (2014). Seeing and interacting with the invisible: A powerful tool for the learning of science. Originally published 2013. [doi:10.48550/arXiv.1401.3047](https://doi.org/10.48550/arXiv.1401.3047)
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
 Pilot qualitative study with small groups of high-school students (15-18 years) and pre-service teachers in optional labs and a summer school; Table 2 reports participant numbers per activity (e.g. 5 + 8 for magnetic field activities) and evaluation judgments such as "very effective". The author reports the activities "seems to be very effective in favouring the learning process".
 

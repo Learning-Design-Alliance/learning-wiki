@@ -46,7 +46,7 @@ Analysis of five TUG-K items (1, 4, 10, 16, 18) requiring determination of areas
 
 
 ## Related Claims
-- [Graduate students' PCK performance on the TUG-K task was significantly better in groups than individually, and discussions tended to shift answers toward more common introductory difficulties](group-work-improves-gs-pck-tugk.md) — related
+- [Physics graduate students identified common introductory difficulties with kinematics graphs better in groups than when working alone just before, and groups that had disagreed more often settled on the more common difficulty](group-work-improves-gs-pck-tugk.md) — related
 - [Graduate students identified superficial verbal-description matching in straight-line graphs but not in more complex graphs, and their lowest PCK scores were on complex-graph questions 8 and 9](superficial-matching-complex-graphs-rarely-identified.md) — possibly the same claim (merge candidate)
 - [First-year physics TAs performed better than random guessing at identifying introductory student difficulties on the TUG-K, but only on eight of the 17 questions with common difficulties](gs-pck-tugk-better-than-random-but-incomplete.md) — a broader claim this one bears on
 - [Graduate students identified moderate introductory difficulties better than major ones on the TUG-K](major-difficulties-identified-worse-than-moderate.md) — related

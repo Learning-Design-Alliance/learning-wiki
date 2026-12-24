@@ -14,8 +14,8 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.21.010104"
     title: "Yangqiuting Li and Chandralekha Singh. (2025). Improving student understanding of quantum measurement in infinite-dimensional Hilbert space using a research-based multiple-choice question sequence. Originally published 2024. [doi:10.1103/physrevphyseducres.21.010104](https://doi.org/10.1103/physrevphyseducres.21.010104)"
     author: Yangqiuting Li and Chandralekha Singh
-    q: 2
-    i: "?"
+    q: 1
+    i: 3
     kind: causal
     rigour: 1
 ---
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After engaging with the MQS, students' average correctness improved from around 60% to around 90% on questions 2b, 4b, and 4c, which the authors classify as major improvements. [→ Yangqiuting Li and Chandralekha Singh 2025](#yangqiuting-li-and-chandralekha-singh-2025)
+`q1 i3` After engaging with the MQS, students' average correctness improved from around 60% to around 90% on questions 2b, 4b, and 4c, which the authors classify as major improvements (Cohen's d 0.90, 0.78 and 0.91). [→ Yangqiuting Li and Chandralekha Singh 2025](#yangqiuting-li-and-chandralekha-singh-2025)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Yangqiuting Li and Chandralekha Singh. (2025). Improving student understanding of quantum measurement in infinite-dimensional Hilbert space using a research-based multiple-choice question sequence. Originally published 2024. [doi:10.1103/physrevphyseducres.21.010104](https://doi.org/10.1103/physrevphyseducres.21.010104)
 
-`q2 · i?` · `causal · r1`
+`q1 · i3` · `causal · r1`
 
-Quasi-experimental pre/post comparison in a junior-/senior-level quantum mechanics course over two years, with combined data from both years (N=41). The article reports "an overall improvement in students’ performance from the pretest to post-test", with questions 2b, 4b, and 4c rising from around 60% to around 90% average correctness.
+Pre-test and post-test of one group, with no comparison group, in a junior-/senior-level quantum mechanics course over two years, with combined data from both years (N=41). The article reports "an overall improvement in students’ performance from the pretest to post-test", with questions 2b, 4b, and 4c rising from around 60% to around 90% average correctness (Table 2: 55% to 87%, 65% to 93% and 65% to 96%; Cohen's d 0.90, 0.78 and 0.91).
 
 > "Table 2 shows an overall improvement in students’ performance from the pretest to post-test. In particular, questions 2b, 4b, and 4c show major improvements. We note that the average correctness was around 60% for questions 2b, 4b, and 4c on the pretest, and it improved to around 90% on the post-test."
 

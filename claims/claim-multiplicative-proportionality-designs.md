@@ -69,4 +69,4 @@ Cross-case artifact analysis in the same study: "a total of three groups of stud
 ## Related Claims
 - [Machines controlling translational and vertical displacement via sensor readings supported learning of the Cartesian coordinate system](claim-cartesian-coordinate-designs.md) — related
 - [Instructor questioning combined with the AR app's virtual rows and columns supported students' shift to multiplicative reasoning](social-technological-scaffolding-synergy-area-reasoning.md) — related
-- [User testing led students to refine both software and hardware, making final drawing-machine designs more generative and communicative](claim-user-testing-generative-communicative-designs.md) — related
+- [After user testing, most elementary students' drawing-machine designs let users draw several shapes instead of one, a change the authors attribute to user feedback](claim-user-testing-generative-communicative-designs.md) — related

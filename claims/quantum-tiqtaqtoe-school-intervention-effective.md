@@ -45,4 +45,3 @@ Didactic experiment reported in Section 3.4, in which the Quantum TiqTaqToe vide
 
 
 ## Related Claims
-- [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related

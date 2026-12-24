@@ -47,6 +47,6 @@ Matched paired t-tests of school-level difference scores (one-year post trial mi
 ## Related Claims
 - [Year-by-condition interactions in random-intercept growth models showed significantly greater achievement gains in Positive Action schools through one-year post trial](pa-growth-curve-achievement-interactions.md) — a broader claim this one bears on
 - [In the Hawaii randomized trial, Positive Action showed no statistically significant effects on state standardized test scores in reading and math](positive-action-no-significant-effect-state-test-scores.md) — reports the opposite
-- [Positive Action improved academic outcomes in Hawai'i and selected academic outcomes in Chicago, with very large effects for African American boys](positive-action-improves-academic-outcomes.md) — a broader claim this one bears on
+- [Positive Action raised state reading and math test scores in Hawai'i schools; in Chicago overall test effects were not significant, with a large reading effect for African American boys](positive-action-improves-academic-outcomes.md) — a broader claim this one bears on
 - [Effect sizes for all examined school-level outcomes were moderate to large, with larger effects at one-year post trial](pa-moderate-large-effect-sizes.md) — a broader claim this one bears on
 - [Positive Action schools showed significantly lower absenteeism than control schools at posttest and one-year post trial](pa-school-absenteeism-reduction.md) — related

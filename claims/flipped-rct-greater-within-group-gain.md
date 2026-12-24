@@ -46,7 +46,7 @@ Within-group analyses in the 58-student RCT: the control group's paired-samples 
 
 ## Related Claims
 - [Flipped classroom produced significantly higher adjusted post-test knowledge scores than lecture-based learning in a fluids and electrolytes course (partial η² = 0.65)](flipped-classroom-higher-posttest-knowledge-nursing-rct.md) — related
-- [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
+- [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [Facial nerve anatomy scores rose after both flipped and traditional teaching, with no statistically significant difference between the groups](flipped-learning-facial-nerve-no-between-group-difference.md) — reports the opposite
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [Knowledge and performance scores rose significantly from pre-test to post-test in both gamified and lecture groups; the gamified group's knowledge gain was more than 2.5 times the lecture group's, and its performance gain was three times the lecture group's](within-group-gains-gamified-versus-lecture-over-time.md) — related

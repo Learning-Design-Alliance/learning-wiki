@@ -38,7 +38,7 @@ Students draw with a pencil while an elastic band wound around the pencil and th
 
 ## Claims
 
-- [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](../claims/informal-growing-understanding-detector-particles.md) [+W]
+- [The organisers of a visual art workshop on particle physics judged, from informal one-to-one discussions, that students' understanding of detectors, particle families and force carriers grew](../claims/informal-growing-understanding-detector-particles.md) [+W]
 - [Embodied and cognitive hands-on rely on different feedback sources and are not educationally equivalent](../claims/hands-on-forms-different-feedback-sources.md) [+W]
 
 ## Related Strategies

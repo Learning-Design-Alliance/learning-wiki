@@ -41,7 +41,7 @@ After the FDM and SLA labs, each student designs and prints a part to investigat
 
 - [FDM-printed phantoms showed smaller mean shape difference from the STL model (0.53 ± 0.46 mm) than PolyJet phantoms (0.98 ± 0.55 mm), with all measurements within limits of agreement](../claims/fdm-polyjet-phantom-accuracy-bland-altman.md) [+W]
 - [FDM hardness varies with printed thickness while PolyJet hardness is controlled by mixing Agilus and Vero, with higher Vero proportion yielding higher hardness](../claims/fdm-thickness-polyjet-mixing-hardness-control.md) [+W]
-- [Student feedback on the open-ended term projects raised concerns about time demands and scope](../claims/student-feedback-am-course-scope-concerns.md) [~W]
+- [Some students in an additive manufacturing course expressed concern about the time demands and scope of its open-ended term projects](../claims/student-feedback-am-course-scope-concerns.md) [~W]
 
 ## Related Strategies
 

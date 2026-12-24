@@ -38,7 +38,7 @@ A school schedule in which the instructional week is compressed into four days i
 
 ## Claims
 
-- [Four-day school weeks decrease per-pupil bullying incidents among high school students by approximately 39%](../claims/four-day-week-decreases-bullying-incidents.md) [+W]
+- [In Oklahoma districts that adopted a 4-day school week, high school bullying incidents fell by about 39% relative to comparison districts](../claims/four-day-week-decreases-bullying-incidents.md) [+W]
 - [Four-day school weeks decrease per-pupil fighting incidents among high school students by approximately 31%](../claims/four-day-week-decreases-fighting-incidents.md) [+W]
 - [Four-day school weeks have no detectable effect on high school students' ACT scores](../claims/four-day-week-no-effect-act-scores.md) [~W]
 - [Four-day school weeks have no detectable effect on high school attendance](../claims/four-day-week-no-effect-attendance.md) [~W]

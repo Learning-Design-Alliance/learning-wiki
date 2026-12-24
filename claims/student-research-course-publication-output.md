@@ -47,4 +47,4 @@ The authors report the scientific quality and authenticity of the course via pub
 
 ## Related Claims
 - [Undergraduate research from the CURE fed into peer-reviewed publications from the XENON, CMS, and Zwicky Transient Facility cohorts](cure-student-research-led-to-publications.md) — related
-- [A graduate course structured around producing a publishable review article led students to advance their mastery of a modern research topic and improve writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related
+- [An instructor reports that a graduate course built around producing a publishable review article deepened students' mastery of a research topic and improved their writing, discussion and presentation skills](publication-goal-graduate-course-learning-outcomes.md) — related

@@ -25,7 +25,6 @@ A 33-item Likert-style instrument developed by Andrew Mason and colleagues to me
 - **Attitudes and Approaches to Problem-Solving (AAPS) survey, Spanish-translated version**: The Attitudes and Approaches to Problem-Solving (AAPS) instrument measured students' attitudes, perceptions, and approaches to problem-solving before and after the 3D printing intervention. The article reports that "The Cronbach’s alpha for this instrument was determined to be 0.82, which is considered reasonable for test-design standards". It was translated into Spanish via forward- and backward-translation, administered as an electronic form at the beginning of weeks 7 and 17, and scored with +1 for favorable, −1 for unfavorable, and 0 for neutral responses. (Monroy-Peláez ÁR et al. (2025))
 
 ### Claims
-- [The Turkish AAPS translation showed robust internal consistency across all student groups, with Cronbach alpha ranging from 0.82 to 0.90](../claims/turkish-aaps-survey-reliability-validation.md) [+M]
 
 ## Related Products and Programmes
 -

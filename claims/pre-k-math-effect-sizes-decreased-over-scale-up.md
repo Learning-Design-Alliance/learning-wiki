@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1177/0193841x18786818"
     title: "Jaime Thomas, Thomas D. Cook, Alice Klein, Prentice Starkey, Lydia DeFlorio. (2018). The Sequential Scale-Up of an Evidence-Based Intervention: A Case Study. Evaluation Review, vol. 42, no. 3. https://www.mathematica.org/publications/the-sequential-scale-up-of-an-evidence-based-intervention-a-case-study [doi:10.1177/0193841x18786818](https://doi.org/10.1177/0193841x18786818)"
     author: Jaime Thomas, Thomas D. Cook, Alice Klein, Prentice Starkey, Lydia DeFlorio
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: "?"
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Comparing causal estimates from the state-level scale-up study to those from earlier, smaller pilot, efficacy, and effectiveness studies, effect sizes decreased over time, consistent with the authors' scale-up framework. [→ Jaime Thomas 2018](#jaime-thomas-2018)
+`q2 i?` Comparing causal estimates from the state-level scale-up study to those from earlier, smaller pilot, efficacy, and effectiveness studies, effect sizes decreased over time, consistent with the authors' scale-up framework. The studies also used different mathematics tests; on the one test shared by the four most recent studies the decline was more modest. [→ Jaime Thomas 2018](#jaime-thomas-2018)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Jaime Thomas, Thomas D. Cook, Alice Klein, Prentice Starkey, Lydia DeFlorio. (2018). The Sequential Scale-Up of an Evidence-Based Intervention: A Case Study. Evaluation Review, vol. 42, no. 3. https://www.mathematica.org/publications/the-sequential-scale-up-of-an-evidence-based-intervention-a-case-study [doi:10.1177/0193841x18786818](https://doi.org/10.1177/0193841x18786818)
 
-`q3 · i?` · `causal · r?`
+`q2 · i?` · `causal · r?`
 
-Cross-study comparison of causal estimates from the present state-level cluster RCT against causal estimates from earlier, smaller pilot, efficacy, and effectiveness studies of Pre-K Mathematics. The authors report that "effect sizes have decreased over time," a pattern they describe as consistent with their framework of scale-up dimensions.
+Cross-study comparison of causal estimates from the present state-level cluster RCT against causal estimates from earlier, smaller pilot, efficacy, and effectiveness studies of Pre-K Mathematics. The authors report that "effect sizes have decreased over time," a pattern they describe as consistent with their framework of scale-up dimensions. The outcome tests also changed, and effects were larger on tests better aligned with the program. On the TEMA-3, calculated the same way in the four most recent studies, effect sizes were 0.35, 0.45, 0.31 and, in the statewide study, 0.20.
 
 > "Using this framework, we compare the causal estimates from the present study to those from earlier, smaller studies. Consistent with our framework, we find that effect sizes have decreased over time."
 

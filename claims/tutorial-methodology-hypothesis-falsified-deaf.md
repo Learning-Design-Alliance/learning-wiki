@@ -1,7 +1,7 @@
 ---
 type: claim
-title: DEAF analysis of tutorial-based active instruction with 20 engineering students did not show the tutorial methodology as the most effective, falsifying the working hypothesis
-description: DEAF analysis of tutorial-based active instruction with 20 engineering students did not show the tutorial methodology as the most effective, falsifying the working hypothesis
+title: "Twenty engineering students taught with tutorials for six weeks made only slight, fluctuating progress in interpreting motion graphs, short of the high, uniform performance the authors expected"
+description: "Twenty engineering students taught with tutorials for six weeks made only slight, fluctuating progress in interpreting motion graphs, short of the high, uniform performance the authors expected"
 id: tutorial-methodology-hypothesis-falsified-deaf
 status: review
 generated:
@@ -14,20 +14,20 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1210.7358"
     title: "Paco Talero, César Mora, Orlando Organista, Luis Barbosa. (2012). Diagrama semi-cuantitativo sobre evolución temporal del aprendizaje de la física elemental: un estudio con alumnos de ingeniería. [doi:10.48550/arXiv.1210.7358](https://doi.org/10.48550/arXiv.1210.7358)"
     author: Paco Talero, César Mora, Orlando Organista, Luis Barbosa
-    q: 2
+    q: 1
     i: "?"
     kind: causal
     rigour: "?"
 ---
 
-# DEAF analysis of tutorial-based active instruction with 20 engineering students did not show the tutorial methodology as the most effective, falsifying the working hypothesis
+# Twenty engineering students taught with tutorials for six weeks made only slight, fluctuating progress in interpreting motion graphs, short of the high, uniform performance the authors expected
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r?` · `q2`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The working hypothesis that tutorial-based active instruction would produce evolution from low performance and low homogeneity to high performance and high homogeneity was falsified; DEAF results did not show the tutorial methodology as the most effective for this group. [→ Paco Talero 2012](#paco-talero-2012)
+`q1 i?` The working hypothesis that tutorial-based active instruction would produce evolution from low performance and low homogeneity to high performance and high homogeneity was falsified: performance rose slightly, fell back and fluctuated from class to class. [→ Paco Talero 2012](#paco-talero-2012)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 Paco Talero, César Mora, Orlando Organista, Luis Barbosa. (2012). Diagrama semi-cuantitativo sobre evolución temporal del aprendizaje de la física elemental: un estudio con alumnos de ingeniería. [doi:10.48550/arXiv.1210.7358](https://doi.org/10.48550/arXiv.1210.7358)
 
-`q2 · i?` · `causal · r?`
+`q1 · i?` · `causal · r?`
 
-DEAF analysis of 20 engineering students undergoing tutorial-based active instruction over 6 weeks with 10 consecutive test applications on graphical interpretation of uniform rectilinear motion. The authors conclude the results "no muestran la metodolog ´ ıa de tutoriales como la m´ as efectiva para este grupo" and state the working hypothesis was falsified.
+DEAF analysis of 20 engineering students undergoing tutorial-based active instruction over 6 weeks with 10 consecutive test applications on graphical interpretation of uniform rectilinear motion. The authors conclude the results "no muestran la metodolog ´ ıa de tutoriales como la m´ as efectiva para este grupo" and state the working hypothesis was falsified. No other teaching method was compared.
 
 > "El estudio realizado con DEAF aplicado en estudian- tes de ingenier ´ ıa de la Universidad Central arroj´ o re- sultados que no muestran la metodolog ´ ıa de tutoriales como la m´ as efectiva para este grupo."
 

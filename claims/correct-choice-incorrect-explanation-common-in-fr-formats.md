@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)
-description: In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)
+title: "On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation"
+description: "On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation"
 id: correct-choice-incorrect-explanation-common-in-fr-formats
 status: review
 generated:
@@ -21,7 +21,7 @@ sources:
     rigour: 2
 ---
 
-# In FR and MC/FR formats, a large share of introductory physics students choose the correct answer but cannot correctly explain their reasoning or show calculations (CI answers)
+# On an energy-conservation problem that asked for reasoning, a large share of introductory physics students chose the correct answer but could not correctly explain it or show their calculations; far fewer did so on part (a) of a second problem that asked for an explicit ranking or a calculation
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
@@ -38,7 +38,7 @@ Beth Thacker, Ganesh Chapagain, David Pattillo, Keith West. (2013). The Effect o
 
 `q2 · i?` · `causal · r2`
 
-Results section, Problem A numerical analysis for the calculus-based course across six administered formats. The article reports the CI percentage ranges verbatim: "about 25 – 60% in part (a)" and "around 60 – 70% in part (b)". No effect size or significance test is printed.
+Results section, Problem A numerical analysis for the calculus-based course across six administered formats. The article reports the CI percentage ranges verbatim: "about 25 – 60% in part (a)" and "around 60 – 70% in part (b)". On Problem B, an explicit ranking or calculation task given in a later semester, the article says the number of such answers "decreased dramatically". No effect size or significance test is printed.
 
 > "The most striking feature, however, in the FR formats is the number of students who can choose the correct answer, but not correctly explain their reasoning or show their calculations (CI). This ranges from about 25 – 60% in part (a) and is around 60 – 70% in part (b)."
 

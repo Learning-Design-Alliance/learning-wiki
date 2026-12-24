@@ -41,7 +41,7 @@ A concrete classroom procedure drawn from the treatment condition: for each verb
 
 ## Claims
 
-- [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](../claims/ddl-semantic-prosody-improves-vocabulary-choice.md) [+M]
+- [An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries](../claims/ddl-semantic-prosody-improves-vocabulary-choice.md) [+M]
 - [Most treatment-group learners improved their vocabulary choice appropriateness scores by 3 to 7 points, with only one student not improving](../claims/ddl-treatment-individual-score-gains.md) [+W]
 - [Traditional instruction of semantic prosody through dictionaries and intuition produced no significant improvement in vocabulary choice appropriateness](../claims/traditional-sp-instruction-no-significant-gain.md) [+M]
 - [EFL students taught verb-noun collocations with COCA concordance lines scored higher on a collocation recognition test than students taught with dictionary meanings and coursebook exercises](../claims/corpus-based-activities-improve-verb-noun-collocation-learning.md) [+M]

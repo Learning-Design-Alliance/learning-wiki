@@ -50,4 +50,4 @@ In the same mediational decomposition models of the matched ECLS-K sample, child
 ## Related Claims
 - [Academic convergence between preschool and informal-care groups occurs almost entirely in kindergarten and first grade](academic-convergence-concentrated-in-early-elementary.md) — related
 - [Preschool attendees outperform informal-care peers on academic achievement from kindergarten through early adolescence](preschool-academic-benefits-persist-through-adolescence.md) — related
-- [Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
+- [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related

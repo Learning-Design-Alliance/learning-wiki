@@ -48,7 +48,7 @@ The same Oklahoma difference-in-differences panel study reports "no detectable e
 - [No quantitative evidence that the four-day school week improved student attendance](four-day-week-no-attendance-evidence.md) — possibly the same claim (merge candidate)
 - [Four-day school weeks have no detectable effect on high school students' ACT scores](four-day-week-no-effect-act-scores.md) — related
 - [Four-day school weeks have no detectable effect on disciplinary incident types other than bullying and fighting](four-day-week-no-effect-other-incident-types.md) — related
-- [Four-day school weeks decrease per-pupil bullying incidents among high school students by approximately 39%](four-day-week-decreases-bullying-incidents.md) — related
+- [In Oklahoma districts that adopted a 4-day school week, high school bullying incidents fell by about 39% relative to comparison districts](four-day-week-decreases-bullying-incidents.md) — related
 - [Four-day school weeks decrease per-pupil fighting incidents among high school students by approximately 31%](four-day-week-decreases-fighting-incidents.md) — related
 - [Students on the four-day school week have lower English language arts and math test scores over time than peers on five-day schedules](four-day-week-lower-ela-math-scores.md) — related
 - [Nearly 90 percent of Chicago freshmen who miss less than a week of school per semester graduate, regardless of 8th grade test scores](low-freshman-absence-high-graduation.md) — related

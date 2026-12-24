@@ -34,7 +34,7 @@ A student survey battery combining LCAS discovery and iteration scales with the 
 - [The LCAS iteration scale differentiates CURE students from traditional lab students with a medium effect](../claims/lcas-iteration-differentiates-cures.md) [+M]
 - [The LCAS collaboration scale does not differentiate CURE students from traditional lab students](../claims/lcas-collaboration-no-group-difference.md) [~M]
 - [Items written to measure participation in science practices did not form a single unidimensional scale and were removed from the LCAS](../claims/science-practices-not-unidimensional-lcas.md) [-M]
-- [Students in an upper-division physics lab course with self-chosen group final projects show high levels of project ownership on POS items 1-10](../claims/pos-items-1-10-high-ownership-lasers-course.md) [+M]
+- [Twenty students in an upper-division lasers lab course with group final projects reported high project ownership on survey items 1-10, while their ratings on the emotive items were neutral](../claims/pos-items-1-10-high-ownership-lasers-course.md) [+M]
 - [Students' affective responses to project struggles and successes are complex, making POS emotive scale responses difficult to interpret](../claims/complex-affect-complicates-emotive-scales.md) [~M]
 - [Positive emotive scales of the POS show neutral responses and lower agreement than research-based biology courses, conflicting with items 1-10](../claims/pos-emotive-scales-neutral-conflicting.md) [+M]
 

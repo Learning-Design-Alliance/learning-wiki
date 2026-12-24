@@ -1,7 +1,7 @@
 ---
 type: claim
-title: In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies
-description: In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies
+title: "Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies"
+description: "Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies"
 id: online-tpack-program-shift-student-centered-strategies
 status: review
 generated:
@@ -15,13 +15,13 @@ sources:
     resource: "https://www.pmena.org/proceedings/"
     title: "Niess, M. L., & Roschelle, J. (2018). Transforming Teachers' Knowledge for Teaching Mathematics with Technologies through Online Knowledge-Building Communities. Proceedings of the 40th annual meeting of the North American Chapter of the International Group for the Psychology of Mathematics Education, Greenville, SC. https://www.pmena.org/proceedings/"
     author: "Niess, M. L., & Roschelle, J."
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 1
 ---
 
-# In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies
+# Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · qualitative `r1` · `q2`
@@ -29,7 +29,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 4 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` Teachers' primary approach prior to the program was teacher-centered instruction, and through the program they shifted to valuing student-centered instructional strategies for teaching with technologies. [→ Niess 2018](#niess-2018)
+`q1 i?` Most of the teachers' primary approach before the program was teacher-centered instruction, and the authors report that through the program they shifted to valuing student-centered instructional strategies for teaching with technologies. [→ Niess 2018](#niess-2018)
 
 ## Evidence
 
@@ -37,9 +37,9 @@ sources:
 
 Niess, M. L., & Roschelle, J. (2018). Transforming Teachers' Knowledge for Teaching Mathematics with Technologies through Online Knowledge-Building Communities. Proceedings of the 40th annual meeting of the North American Chapter of the International Group for the Psychology of Mathematics Education, Greenville, SC. https://www.pmena.org/proceedings/
 
-`q2 · i?` · `qualitative · r1`
+`q1 · i?` · `qualitative · r1`
 
-Qualitative analysis of teachers' artifacts, expressions and reflections in the program's culminating blended course, summarized across the studied teachers. The authors report the most significant shift was toward "student-centered instructional strategies for teaching with technologies." No effect size is reported; findings are descriptive case evidence.
+Qualitative analysis of teachers' artifacts, expressions and reflections in the program's culminating blended course, reported through three representative cases (an elementary, a ninth-grade and a high school teacher) that were purposefully selected. The authors report the most significant shift was toward "student-centered instructional strategies for teaching with technologies." No effect size is reported; findings are descriptive case evidence.
 
 > "The majority of the teachers' primary approach prior to this program involved teacher-centered instruction. Yet, through the program, they shifted to valuing student-centered instructional strategies for teaching with technologies."
 

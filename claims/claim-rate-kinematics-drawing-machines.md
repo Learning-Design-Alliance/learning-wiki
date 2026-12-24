@@ -64,5 +64,5 @@ Same case: "Neither student had any experience in calculating rates or speed pri
 
 
 ## Related Claims
-- [User testing led students to refine both software and hardware, making final drawing-machine designs more generative and communicative](claim-user-testing-generative-communicative-designs.md) — related
+- [After user testing, most elementary students' drawing-machine designs let users draw several shapes instead of one, a change the authors attribute to user feedback](claim-user-testing-generative-communicative-designs.md) — related
 - [Designing computational machines for authentic users deepened 4th-graders' mathematical explanations between two user-testing events](authentic-users-deeper-explanations.md) — related

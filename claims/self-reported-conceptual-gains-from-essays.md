@@ -45,7 +45,7 @@ Self-reported outcomes from the interview subset (10 + 12 interviews); students 
 
 
 ## Related Claims
-- [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related
+- [A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree](student-checks-math-against-physical-intuition.md) — related
 - [Multiple representations improve learning](multiple-representations-improve-learning.md) — related
 - [Undergraduate students learning electromagnetism created their own Maple routines for vector-calculus operators and explored the meaning of the operators by applying them to fields](undergraduates-create-maple-routines-vector-operators.md) — related
 - [Perceived conceptual understanding and general ability in astronomy improved, with only moderate and anecdotal evidence respectively](astrobites-reading-conceptual-ability-gains.md) — related

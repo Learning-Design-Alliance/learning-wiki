@@ -48,4 +48,4 @@ Problems in the article itself, found on checking this page against it: The arti
 - [Self-correction group outperformed peer-correction and teacher-correction groups in posttest pronunciation](self-correction-outperforms-peer-and-teacher-correction.md) — related
 - [EFL learners who corrected each other's pronunciation in pairs improved over a semester of narrative tasks and ended ahead of teacher-corrected learners](peer-correction-improves-efl-pronunciation.md) — related
 - [EFL learners who corrected their own pronunciation errors from the teacher's notes improved over a semester and ended ahead of peer- and teacher-corrected learners](self-correction-improves-efl-pronunciation.md) — related
-- [Combined teacher-plus-software instruction significantly outperformed software alone on pronunciation performance](combined-instruction-beats-software-alone.md) — related
+- [Students taught by teacher plus software gained more in pronunciation than software-only students on a planned contrast, but no more than teacher-only students, and the overall difference between modes was not significant](combined-instruction-beats-software-alone.md) — related

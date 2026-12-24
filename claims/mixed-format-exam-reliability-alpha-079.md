@@ -47,4 +47,4 @@ Reliability analysis of the two mixed-format final exams (three CR and three IT 
 
 ## Related Claims
 - [Integrated testlet and constructed-response scores correlate more closely with each other than ITs correlate among themselves, suggesting the formats measure the same construct](it-cr-measure-same-construct.md) — related
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](if-at-exams-good-reliability.md) — related
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](if-at-exams-good-reliability.md) — related

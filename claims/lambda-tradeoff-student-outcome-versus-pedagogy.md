@@ -65,4 +65,4 @@ The same λ experiment reports a saturation point: performance does not rise bet
 
 
 ## Related Claims
-- [Responsiveness and helpfulness trade off: always-answer adapters score lowest on helpfulness while withholding adapters score highest](educlaw-bench-responsiveness-helpfulness-tradeoff.md) — related
+- [In a benchmark with simulated learners, AI tutor agents on frontier models that answered nearly every help request were rated lowest on helpfulness, while agents that withheld some answers were rated highest](educlaw-bench-responsiveness-helpfulness-tradeoff.md) — related

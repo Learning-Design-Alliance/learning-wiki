@@ -47,5 +47,5 @@ Summary of the individual-level analyses of the microgenetic training experiment
 ## Related Claims
 - [Children with lower pre-test executive function and social cognition skills improve more, while attendance, teacher involvement, age and school year do not predict gains](lower-pretest-skills-greater-gains-moderators-null.md) — related
 - [Children with lower prior certainty beliefs benefited more from the intervention than those with higher prior certainty beliefs](lower-prior-certainty-benefited-more.md) — related
-- [Higher pretest cognitive flexibility predicted greater decoding gains and compensated for lower pretest alphabet knowledge](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) — related
+- [Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) — related
 - [Higher starting scores in vocabulary predicted greater gains in matrix reasoning and vice versa (bidirectional positive coupling)](bidirectional-coupling-vocabulary-reasoning-gains.md) — related

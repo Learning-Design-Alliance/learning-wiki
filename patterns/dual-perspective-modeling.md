@@ -102,7 +102,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [The tactile sky models were well accepted by sighted students and teachers in outreach activities](../claims/tactile-models-accepted-sighted-students-teachers.md) [+W]
 - [In model creation, experienced AIM-Bio instructors' overall goal was that students create explanatory models of their own ideas, supported by encouraging modeling as a cognitive tool and building a supportive classroom culture.](../claims/model-creation-goal-explanatory-models.md) [~M]
 - [Teachers reported improved mathematical and graphical understanding of motion and judged video modeling suitable for active and deep learning](../claims/teachers-report-improved-understanding-video-modeling.md) [~M]
-- [Direct and interactive visualization of complex invisible phenomena is reported effective for learning in pilot qualitative experiences](../claims/direct-interactive-visualization-effective-pilot.md) [~M]
+- [In small pilot physics labs, the author judged activities that make invisible phenomena directly visible and open to manipulation effective for learning, without a comparison group or a reported learning measure](../claims/direct-interactive-visualization-effective-pilot.md) [~M]
 - [The concept of the celestial sphere is identified as the content that would facilitate incorporating an intercultural perspective into physics teacher training programs](../claims/celestial-sphere-intercultural-entry-point.md) [+M]
 
 ## Related Patterns

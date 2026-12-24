@@ -29,7 +29,7 @@ The paper introduces a modeling approach that combines a regression discontinuit
 
 ### Claims
 - [Being a year older at kindergarten entry leads to higher initial achievement](../claims/older-entry-higher-initial-achievement.md) [+M]
-- [Older entrants show higher kindergarten growth rates but lower growth rates in 1st and 2nd grades](../claims/entry-age-growth-rate-tradeoff.md) [+M]
+- [Children who enter kindergarten a year older start ahead and grow faster in kindergarten, but grow more slowly in 1st and 2nd grades, so their lead narrows](../claims/entry-age-growth-rate-tradeoff.md) [+M]
 
 ## Related Research Methods
 -

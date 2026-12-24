@@ -66,7 +66,7 @@ Additional attribution in the same conceptual framework article, citing Wigfield
 
 ## Related Claims
 - [Learners invest more effort in tasks they perceive as interesting, personally important, or useful to their future goals.](task-value-increases-motivation-and-engagement.md) — a broader claim this one bears on
-- [Perceived instrumentality enhances student motivation only for students with a positive attitude toward their personal future; for students with a negative future outlook, high utility has the opposite effect](instrumentality-future-attitude-interaction.md) — related
+- [In one study of Grade 11 and 12 students, seeing schoolwork as important for the future went with higher motivation only among those with a positive attitude toward their personal future, and with lower motivation among those with a negative outlook](instrumentality-future-attitude-interaction.md) — related
 - [Different value components differentially predict outcomes: low cost for achievement, attainment value for effort, and utility value uniquely predicting none](value-components-differential-prediction-outcomes.md) — related
 - [Student-level achievement and aspirations positively predict subsequent expectancy and utility value, but not effort cost](achievement-aspirations-predict-beliefs-reciprocal.md) — related
 - [High SRL students report significantly more interest/enjoyment, effort/importance, and value/usefulness than Medium or Low SRL students](high-srl-higher-motivation-subscale-scores.md) — related

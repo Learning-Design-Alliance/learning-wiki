@@ -45,7 +45,6 @@ Observational self-report analysis across four homework assignments in a 12-stud
 
 
 ## Related Claims
-- [Post-course survey medians indicated maintained problem-solving independence despite LLM use and a positively impactful documentation requirement](survey-medians-ai-literacy-dimensions.md) — possibly the same claim (merge candidate)
 - [Reviewed literature reports risks of overreliance, AI errors in complex tasks, and students' uncritical acceptance of AI-generated outputs](ai-math-risks-overreliance-errors-uncritical-trust.md) — a broader claim this one bears on
 - [Documented GenAI-related challenges to active learning include cognitive debt, metacognitive laziness, unreflected acceptance, and overreliance on GenAI access](genai-risks-cognitive-debt-deskilling-overreliance.md) — a broader claim this one bears on
 - [Before instruction, physics students show skepticism about LLM learning impacts, agreeing that over-reliance risks dependence, false confidence, and reduced conceptual understanding](pre-instruction-skepticism-llm-learning-impacts.md) — related

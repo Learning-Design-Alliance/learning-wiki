@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect"
-description: "Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect"
+title: "In blended instruction, task-driven learning, role-playing, inquiry-based and case-based teaching have pooled effects above 0.8 and Q&A teaching no significant effect, but the differences among methods are not significant"
+description: "In blended instruction, task-driven learning, role-playing, inquiry-based and case-based teaching have pooled effects above 0.8 and Q&A teaching no significant effect, but the differences among methods are not significant"
 id: blended-instruction-teaching-methods-effect-differences
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: "?"
 ---
 
-# Task-driven learning, role-playing, inquiry-based, and case-based teaching show effects above 0.8 in blended instruction, while Q&A teaching shows no significant effect
+# In blended instruction, task-driven learning, role-playing, inquiry-based and case-based teaching have pooled effects above 0.8 and Q&A teaching no significant effect, but the differences among methods are not significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r?` · `q3`

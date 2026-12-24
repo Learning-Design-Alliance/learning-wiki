@@ -43,7 +43,7 @@ The program comprises three fully online technology education courses (SED 520 m
 
 ## Claims
 
-- [In-service mathematics teachers in the online TPACK program shifted from teacher-centered to valuing student-centered instructional strategies for teaching with technologies](../claims/online-tpack-program-shift-student-centered-strategies.md) [+W]
+- [Case studies of three mathematics teachers in an online TPACK program describe a shift from teacher-centered instruction to valuing student-centered strategies for teaching with technologies](../claims/online-tpack-program-shift-student-centered-strategies.md) [+W]
 - [Teachers reported that students needed dedicated time to learn and explore technologies before being expected to gain mathematics understanding from them](../claims/students-need-time-learn-technology-first.md) [+W]
 
 ## Related Elements

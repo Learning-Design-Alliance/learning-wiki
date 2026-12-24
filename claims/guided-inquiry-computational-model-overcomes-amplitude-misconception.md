@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.1109.3720"
     title: "Farr, Schelbert, & Trouille. (2011). Gravitational-wave science in the high school classroom. https://arxiv.org/abs/1109.3720 [doi:10.48550/arxiv.1109.3720](https://doi.org/10.48550/arxiv.1109.3720)"
     author: "Farr, Schelbert, & Trouille"
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2011 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` After the demonstration and guided-inquiry worksheet, over 80% of students were able to predict and explain why the frequency of the gravitational wave increases with time during inspiral, while only about half deduced that the amplitude also increases. [→ Farr 2011](#farr-2011)
+`q1 i?` After the demonstration and guided-inquiry worksheet, over 80% of students were able to predict and explain why the frequency of the gravitational wave increases with time during inspiral, while only about half deduced that the amplitude also increases. [→ Farr 2011](#farr-2011)
 
 ## Evidence
 
@@ -36,7 +36,7 @@ sources:
 
 Farr, Schelbert, & Trouille. (2011). Gravitational-wave science in the high school classroom. https://arxiv.org/abs/1109.3720 [doi:10.48550/arxiv.1109.3720](https://doi.org/10.48550/arxiv.1109.3720)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Classroom implementation across 8 mixed junior/senior, honors and non-honors classes of about 25 students. The authors report that "over 80% of students were able to predict and explain" the increasing frequency after the demonstration and guided inquiry worksheet, when only about half deduced that the amplitude also increases. The authors report that manipulating a computational model then let students with the constant-amplitude misconception recognise the increase, and that the rest understood its cause only after a final full-class discussion; these later stages are described, not counted. No statistical test is reported.
 

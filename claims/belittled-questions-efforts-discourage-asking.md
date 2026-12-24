@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.19.020125"
     title: "Yangqiuting Li and Chandralekha Singh. (2023). The impact of perceived recognition by physics instructors on women's self-efficacy and interest. [doi:10.1103/physrevphyseducres.19.020125](https://doi.org/10.1103/physrevphyseducres.19.020125)"
     author: Yangqiuting Li and Chandralekha Singh
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` 45% of interviewed women reported experiences coded under the subtheme feeling belittled for questions or efforts, including instructors calling material easy, trivial, or obvious and failing to acknowledge students' work. [→ Yangqiuting Li and Chandralekha Singh 2023](#yangqiuting-li-and-chandralekha-singh-2023)
+`q1 i?` 45% of interviewed women reported experiences coded under the subtheme feeling belittled for questions or efforts, including instructors calling material easy, trivial, or obvious and failing to acknowledge students' work. [→ Yangqiuting Li and Chandralekha Singh 2023](#yangqiuting-li-and-chandralekha-singh-2023)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Yangqiuting Li and Chandralekha Singh. (2023). The impact of perceived recognition by physics instructors on women's self-efficacy and interest. [doi:10.1103/physrevphyseducres.19.020125](https://doi.org/10.1103/physrevphyseducres.19.020125)
 
-`q2 · i?` · `qualitative · r2`
+`q1 · i?` · `qualitative · r2`
 
 Qualitative coding of the 38 interviews identified this subtheme in 17 of 38 students (45%). Students reported that comments using "easy", "trivial", and "obvious" made them hesitate to ask questions because they worried their questions would look stupid.
 

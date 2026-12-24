@@ -38,7 +38,7 @@ The study's policy takeaway is that "Schools do not need different systems of ea
 
 ## Claims
 
-- [Ninth grade GPAs are the single most predictive indicator of high school graduation, college enrollment, and degree completion for all English Learner groups](../claims/gpa-most-predictive-attainment-english-learners.md) [~W] — (also cited [+W])
+- [Ninth grade GPA is the best single predictor of high school graduation, college enrollment and degree completion for English Learners, except long-term English Learners with an IEP](../claims/gpa-most-predictive-attainment-english-learners.md) [~W] — (also cited [+W])
 - [Indicator performance differs across EL subgroups: former and late-arriving ELs had stronger ninth-grade GPAs and attendance than never ELs, while long-term ELs without IEPs had much lower GPAs](../claims/el-subgroup-indicator-distributions.md) [+W]
 
 ## Related Patterns

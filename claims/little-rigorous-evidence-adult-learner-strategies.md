@@ -15,7 +15,7 @@ sources:
     resource: "https://www.mathematica.org/publications/adult-education-strategies-identifying-and-building-evidence-of-effectiveness"
     title: "Kelley Borradaile, Alina Martinez, Peter Schochet. (2021). Adult Education Strategies: Identifying and Building Evidence of Effectiveness. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education, Evaluation, and Regional Assistance. https://www.mathematica.org/publications/adult-education-strategies-identifying-and-building-evidence-of-effectiveness"
     author: Kelley Borradaile, Alina Martinez, Peter Schochet
-    q: 2
+    q: 3
     i: "?"
     kind: review
     rigour: "?"
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-18 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` A systematic research review of adult education strategies finds that there is not yet much evidence to guide decision making around instructional and support strategies for adult learners. [→ Kelley Borradaile 2021](#kelley-borradaile-2021)
+`q3 i?` A systematic research review of adult education strategies finds that there is not yet much evidence to guide decision making around instructional and support strategies for adult learners. [→ Kelley Borradaile 2021](#kelley-borradaile-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Kelley Borradaile, Alina Martinez, Peter Schochet. (2021). Adult Education Strategies: Identifying and Building Evidence of Effectiveness. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education, Evaluation, and Regional Assistance. https://www.mathematica.org/publications/adult-education-strategies-identifying-and-building-evidence-of-effectiveness
 
-`q2 · i?` · `review · r?`
+`q3 · i?` · `review · r?`
 
-The report's systematic research review of adult education instructional and support strategies concludes there is "not yet much evidence to guide decision making" and that the field "suggests a need for more rigorous studies." No effect sizes or study counts are printed in the available text.
+The report's systematic research review of adult education instructional and support strategies concludes there is "not yet much evidence to guide decision making" and that the field "suggests a need for more rigorous studies." Of 54 eligible studies reviewed against What Works Clearinghouse standards, 22 met them: 11 without reservations (well-executed randomised trials) and 11 with reservations.
 
 > "This systematic research review suggests a need for more rigorous studies, as there is not yet much evidence to guide decision making around instructional and support strategies for adult learners."
 

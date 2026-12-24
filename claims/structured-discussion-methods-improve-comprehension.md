@@ -23,7 +23,7 @@ sources:
     resource: "https://doi.org/10.3102/0002831218771303"
     title: "Murphy, P. K., Greene, J. A., Firetto, C. M., Hendrick, B. D., Li, M., Montalbano, C., & Wei, L. (2018). Quality Talk: Developing students' discourse to promote high-level comprehension. *American Educational Research Journal, 55*(5), 1113–1160. [doi:10.3102/0002831218771303](https://doi.org/10.3102/0002831218771303)"
     author: "Murphy, P. K., Greene, J. A., Firetto, C. M., Hendrick, B. D., Li, M., Montalbano, C., & Wei, L."
-    q: 2
+    q: 1
     i: 3
     n: 35 students (2 fourth-grade classrooms)
     kind: causal
@@ -45,7 +45,7 @@ Structured discussion methods organize classroom talk around explicit norms, rol
 
 `q4 i?` A meta-analysis of classroom discussion approaches found that gains in text comprehension were not uniform across approaches, and comprehension/critical-thinking effects were moderated by study design, the outcome measure, and student academic ability — consistent with the idea that discourse quality, not discussion per se, is what predicts comprehension gains. [→ Murphy et al. 2009](#murphy-et-al-2009)
 
-`q2 i3` In a year-long, single-group study of the Quality Talk small-group discussion approach, students' written basic-comprehension scores rose over the intervention with an estimated growth effect of Cohen's d = 1.25 (large), and high-level comprehension scores also rose (d = 0.35, small-to-medium), alongside a documented shift from teacher-initiated to student-initiated critical-analytic talk (elaborated explanations, exploratory talk) — though with no control group, the design cannot isolate discussion quality from maturation or other classroom factors. [→ Murphy et al. 2018](#murphy-et-al-2018)
+`q1 i3` In a year-long, single-group study of the Quality Talk small-group discussion approach, students' written basic-comprehension scores rose across the ten later measurements that were modelled (d = 1.25, large), though the final mean stayed below the baseline mean; high-level comprehension scores also rose (d = 0.35, small-to-medium), alongside a documented shift from teacher-initiated to student-initiated critical-analytic talk (elaborated explanations, exploratory talk) — though with no control group, the design cannot isolate discussion quality from maturation or other classroom factors. [→ Murphy et al. 2018](#murphy-et-al-2018)
 
 ## Evidence
 
@@ -61,9 +61,9 @@ A meta-analysis synthesizing the empirical literature on classroom discussion ap
 
 Murphy, P. K., Greene, J. A., Firetto, C. M., Hendrick, B. D., Li, M., Montalbano, C., & Wei, L. (2018). Quality Talk: Developing students' discourse to promote high-level comprehension. *American Educational Research Journal, 55*(5), 1113–1160. [doi:10.3102/0002831218771303](https://doi.org/10.3102/0002831218771303)
 
-`q2 · single-group, time-series design (no control group)` · `i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35` · `n=35 students (2 fourth-grade classrooms)` · `causal · r1`
+`q1 · single-group, time-series design (no control group)` · `i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35` · `n=35 students (2 fourth-grade classrooms)` · `causal · r1`
 
-A year-long study of 35 fourth-graders across two classrooms implementing Quality Talk, a teacher-facilitated small-group discussion approach, with weekly text-based discussions preceded by mini-lessons on discourse elements (questioning, argumentation). Using multilevel growth models, basic comprehension scores rose by an average of .21 points per time point across 10 time points (d = 1.25, large), and high-level comprehension scores rose by .09 points per time point (d = 0.35, small-to-medium); both are within-group growth effects across the year, not differences from a comparison group. Videorecorded discourse showed teacher-initiated talk decreasing and student critical-analytic talk (elaborated explanations, exploratory talk) increasing over the same period. The authors are explicit that, absent a control group, the design cannot support causal claims about discussion quality driving the comprehension gains — only that the two trends co-occurred.
+A year-long study of 35 fourth-graders across two classrooms implementing Quality Talk, a teacher-facilitated small-group discussion approach, with weekly text-based discussions preceded by mini-lessons on discourse elements (questioning, argumentation). Using multilevel growth models, basic comprehension scores rose by an average of .21 points per time point across 10 time points (d = 1.25, large), and high-level comprehension scores rose by .09 points per time point (d = 0.35, small-to-medium); both are within-group growth effects, not differences from a comparison group. The ten time points are the fifth to the fourteenth; mean basic comprehension was 6.89 out of 8 at baseline, 4.00 at the fifth time point and 6.09 at the last, and the discussed texts differed each time. Videorecorded discourse showed teacher-initiated talk decreasing and student critical-analytic talk (elaborated explanations, exploratory talk) increasing over the same period. The authors are explicit that, absent a control group, the design cannot support causal claims about discussion quality driving the comprehension gains — only that the two trends co-occurred.
 
 <!-- merged duplicate entry 2026-10-14: two further copies of this entry (one restored 2026-10-05 from discussion-quality-drives-comprehension, one from structured-discussion-approaches-improve-comprehension) were identical to the one above except for the codes line, which read: `q2 · single-group, time-series design (no control group)` · `i3 · large effect on basic comprehension, d=1.25; small-to-medium on high-level comprehension, d=0.35` · `n=35 students (2 fourth-grade classrooms)` · `design · r2` -->
 

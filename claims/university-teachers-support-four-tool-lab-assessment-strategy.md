@@ -42,7 +42,7 @@ A "Questionnaire on Assessment Strategy" survey of "45 university faculty member
 > "a survey was carried out with 45 university faculty members, to study the acceptability and feasibility of using this strategy for larger number of students in universities."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: The article text carries no 2009 publication date; 2009 appears only as the year of a book by Khaparde and Pradhan that it cites, so "Originally published 2009" is not supported by the text.
 
 ## Related Claims
 - [The author reports the strategy is comprehensive, objective, valid and reliable as an achievement test based on student grades and feedback in special courses](four-tool-strategy-reported-valid-reliable-achievement-test.md) — related

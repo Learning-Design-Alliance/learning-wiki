@@ -44,7 +44,7 @@ The report presents this K-12 statistic alongside teachers ranking managing and 
 
 
 ## Related Claims
-- [Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle](teacher-technology-training-gap.md) — possibly the same claim (merge candidate)
+- [Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles](teacher-technology-training-gap.md) — possibly the same claim (merge candidate)
 - [Teachers who report more technology professional development, more technology use of their own, and stronger principal support also report greater use of and belief in the Grow data reports](tech-pd-own-use-influence-grow.md) — related
 - [Teachers had abundant student data but most needed help translating data into instructional steps](teachers-need-help-translating-data-to-instruction.md) — related
 - [Teachers' lack of ICT knowledge and skills is reported as a major obstacle to ICT implementation, pointing to the need for further teacher training](teacher-ict-knowledge-gap-obstacle.md) — possibly the same claim (merge candidate)

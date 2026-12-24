@@ -45,5 +45,5 @@ Quasi-experimental pre/post study of the RPQ group (N=91) using two 5-point Like
 
 
 ## Related Claims
-- [ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes](ed-outperforms-rpq-especially-concrete-thinkers.md) — related
+- [Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item](ed-outperforms-rpq-especially-concrete-thinkers.md) — related
 - [One semester of ED active learning shifts high-school students' positive attitudes toward physics developing logical thinking by 31.7% and creative thinking by 36.4%](ed-shifts-attitudes-logical-creative-thinking.md) — related

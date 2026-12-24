@@ -46,5 +46,5 @@ Problems in the article itself, found on checking this page against it: The PEOU
 
 ## Related Claims
 - [Most higher education practitioners surveyed reject the idea that AI can replace instructor expertise, while nearly all agree that it can support instructors](rejection-of-ai-replacing-instructor-expertise.md) — related
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
 - [Most ITS applications augment existing mathematics teaching practices rather than transform instruction, indicating technological sophistication does not independently determine pedagogical value](its-applications-augment-not-transform.md) — related

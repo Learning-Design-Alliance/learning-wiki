@@ -207,7 +207,7 @@ The expectation should weaken if comparisons with comparable novice learners, ho
 - [Realism can serve as signaling when a drastic contrast in shading and rendering highlights relevant parts](../claims/realism-signaling-drastic-contrast.md) [~W]
 - [DHH students' feedback suggests the signaling principle may be a valuable design consideration](../claims/dhh-signaling-principle-valuable.md) [+W]
 - [Signalling, integrated pictures and words, and pedagogical agents probably improve learning outcomes.](../claims/signalling-integrated-pictures-and-pedagogical-agents-probably-improve-learning.md) [+W]
-- [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](../claims/ssml-advantage-significant-only-middle-mpk.md) [~W]
+- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](../claims/ssml-advantage-significant-only-middle-mpk.md) [~W]
 - [Both color coding and labeling increase looks between text and corresponding table information](../claims/color-coding-and-labeling-increase-text-table-looks.md) [+W]
 
 ## Related Principles

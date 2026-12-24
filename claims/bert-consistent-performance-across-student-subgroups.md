@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups"
-description: "The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups"
+title: "A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility"
+description: "A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility"
 id: bert-consistent-performance-across-student-subgroups
 status: review
 generated:
@@ -16,7 +16,7 @@ sources:
     resource: "https://github.com/visortown/bert-self-affirm"
     title: "Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://github.com/visortown/bert-self-affirm"
     author: "Ye, C., Borman, T. H., & Borman, G. D."
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
@@ -24,13 +24,13 @@ sources:
     resource: "https://github.com/visortown/bert-self-affirm"
     title: "Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://github.com/visortown/bert-self-affirm"
     author: "Ye, C., Borman, T. H., & Borman, G. D."
-    q: 3
+    q: 2
     i: "?"
     kind: design
     rigour: 2
 ---
 
-# The fine-tuned BERT model's classification performance is consistent across stereotype-threatened and non-threatened students and other demographic subgroups
+# A fine-tuned BERT model classified self-affirmation essays about equally well for stereotype-threatened and non-threatened students, by gender, and by free or reduced-price lunch eligibility
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q3`
@@ -38,8 +38,8 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because a design page cites it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q3 i?` BERT maintained consistent performance across threatened (Black and Hispanic) and non-threatened students, unlike Naive Bayes which showed discrepancies. [→ Ye 2026](#ye-2026)
-`q3 i?` BERT showed no notable performance gaps by gender or FRPL eligibility, with accuracy clustering around 93–95%. [→ Ye 2026 (2)](#ye-2026-2)
+`q2 i?` BERT maintained consistent performance across threatened (Black and Hispanic) and non-threatened students, unlike Naive Bayes which showed discrepancies. [→ Ye 2026](#ye-2026)
+`q2 i?` BERT showed no notable performance gaps by gender or FRPL eligibility, with accuracy clustering around 93–95%. [→ Ye 2026 (2)](#ye-2026-2)
 
 ## Evidence
 
@@ -47,9 +47,9 @@ sources:
 
 Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://github.com/visortown/bert-self-affirm
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
-Subgroup analysis (Table 3) of classification performance by stereotype-threatened status. BERT scored F1 0.95 for threatened and 0.95 for non-threatened students, while Naive Bayes showed discrepancies between groups; the article calls BERT's classification more equitable.
+Subgroup analysis (Table 3) of classification performance by stereotype-threatened status. BERT scored F1 0.95 for both threatened and non-threatened students (accuracy 0.92 and 0.94), while Naive Bayes scored F1 0.90 and 0.87 (accuracy 0.88 and 0.86); the article calls BERT's classification more equitable.
 
 > "the BERT model maintained consistent performance across both groups."
 
@@ -57,7 +57,7 @@ Subgroup analysis (Table 3) of classification performance by stereotype-threaten
 
 Ye, C., Borman, T. H., & Borman, G. D. (2026). Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4. Journal of Educational Data Mining, Volume 18, No 1. https://github.com/visortown/bert-self-affirm
 
-`q3 · i?` · `design · r2`
+`q2 · i?` · `design · r2`
 
 Fairness analysis across gender and free or reduced-price lunch status found "no notable performance gaps"; the article states this analysis was not carried out for English learners and students with Individualized Educational Plans due to limited sample sizes.
 

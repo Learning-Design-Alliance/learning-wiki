@@ -46,7 +46,7 @@ Two intact fourth-grade classes with similar pre-test scores were randomly assig
 
 
 ## Related Claims
-- [Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills](cartoon-pbl-improves-problem-solving-perceptions.md) — related
+- [After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did](cartoon-pbl-improves-problem-solving-perceptions.md) — related
 - [Concept-cartoon-based teaching significantly increased seventh graders' critical thinking scores within the experimental group](concept-cartoons-increase-cct-x-experimental-group.md) — related
 - [Students in a large biochemistry course using tutor-less PBL showed a statistically significant ~13% improvement in generic problem-solving test scores over one term, while control courses without PBL showed no significant change](tutor-less-pbl-large-classroom-improves-generic-problem-solving.md) — related
 - [Visually-aided mathematics problems produced higher problem-solving success than the same problems without visuals among primary school 4th graders](visuals-aided-problems-improve-problem-solving-success.md) — related

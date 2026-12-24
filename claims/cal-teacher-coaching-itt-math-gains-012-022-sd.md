@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations
-description: A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations
+title: "Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8"
+description: "Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8"
 id: cal-teacher-coaching-itt-math-gains-012-022-sd
 status: review
 generated:
@@ -16,19 +16,19 @@ sources:
     title: "Philip Oreopoulos, Chloe Gibbs, Michael Jensen, and Joseph Price. (2024). Teaching Teachers To Use Computer Assisted Learning Effectively: Experimental and Quasi-Experimental Evidence. NBER Working Paper 32388. https://doi.org/10.3386/w32388"
     author: Philip Oreopoulos, Chloe Gibbs, Michael Jensen, and Joseph Price
     q: 3
-    i: 1
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# A teacher-coaching CAL program produces significant intent-to-treat gains in elementary and middle school math performance of 0.12-0.22 standard deviations
+# Weekly coaching of teachers in using computer-assisted learning raised grade 3-6 math scores by 0.12-0.17 standard deviations over a year, with no significant effect in grades 7-8
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3` · `i1` small
 > **Currency** · newest study 2024 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i1` Across two field experiments, the program significantly improved math performance, with intent-to-treat effects of 0.12-0.22 standard deviations. [→ Philip Oreopoulos 2024](#philip-oreopoulos-2024)
+`q3 i0` In a year-long trial that randomised 224 teachers, coaching raised state math test scores in grades 3-6 by 0.12 standard deviations with student controls (0.17 without), but had no significant effect in grades 7-8 or across grades 3-8 as a whole. [→ Philip Oreopoulos 2024](#philip-oreopoulos-2024)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Philip Oreopoulos, Chloe Gibbs, Michael Jensen, and Joseph Price. (2024). Teaching Teachers To Use Computer Assisted Learning Effectively: Experimental and Quasi-Experimental Evidence. NBER Working Paper 32388. https://doi.org/10.3386/w32388
 
-`q3 · i1` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
-Two field experiments evaluating the KWiK program in elementary and middle school mathematics report significant intent-to-treat effects on math performance; the printed effect sizes are 0.12 - 0.22 standard deviations, i.e. "0.12 - 0.22 standard deviations."
+Two field experiments evaluated the KWiK program, in which teachers get help using Khan Academy. In Arlington, 224 teachers were randomised by grade and school to a weekly coach for a year or to wait: the effect on state math scores was 0.171 standard deviations in grades 3-6 (0.122 with student controls), negative and not significant in grades 7-8 (-0.173 with controls), and not significant for grades 3-8 together (0.025). In Nashville, grade 6-8 students were randomised to practise one of two review topics for a week, and scored 0.22 standard deviations higher on the topic they practised; this tests a week of practice, not the coaching.
 
 > "Results from two field experiments indicate significant Intent To Treat effects on math performance of 0.12 - 0.22 standard deviations."
 

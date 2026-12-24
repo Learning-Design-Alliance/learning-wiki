@@ -61,7 +61,7 @@ Table 12 reports effect sizes by approach: ABMI d = 1.334 (k = 4), EG d = 1.280 
 > "It was  concluded that the activities based on multiple intelligence theory and the applications made with educational games had more effect on  mathematics academic achievement than other approaches ."
 
 ## Discussion
-
+Problems in the article itself, found on checking this page against it: Table 12 is internally inconsistent: QB = 28.190 with QW = 195.251 totals 223.4, while Table 5 totals 287.7 for the same effects (implying QB near 92); the text also prints p > 0.05 where the table prints 0.000. The approach difference is significant either way.
 
 ## Related Claims
 - [Instructional method does not significantly moderate Gen-AI's effect on HOT, though project-based learning shows the largest subgroup effect (ES = 0.717) and lecture-based instruction a small non-significant effect (ES = 0.396)](genai-instructional-method-moderator.md) — related

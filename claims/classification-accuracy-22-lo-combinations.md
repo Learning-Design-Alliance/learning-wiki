@@ -65,7 +65,7 @@ Within the same classification-accuracy analysis of 22 LO-assessment combination
 
 
 ## Related Claims
-- [Higher item noise, shared items among conceptually nested energy LOs, and smallest sample size explain the EMCS energy LOs' low classification accuracy](energy-lo-low-accuracy-sources.md) — related
+- [Noisier items, items shared among nested energy learning objectives, and the smallest sample are the authors' likely reasons for the EMCS's low classification accuracy on energy](energy-lo-low-accuracy-sources.md) — related
 - [The 14-LO attribute structure improved DINA model fit over MCD-v1's four-skill structure for all three RBAs](14-lo-structure-improved-fit-over-mcd-v1.md) — related
 - [DINA models fit FCI and EMCS posttest data well but fit FMCE data only marginally](dina-fit-fci-emcs-good-fmce-marginal.md) — related
 - [The combined FCI, FMCE, and EMCS item bank covers all 14 learning objectives with at least six items each, mostly single- or two-LO items](rba-item-bank-covers-14-los.md) — related

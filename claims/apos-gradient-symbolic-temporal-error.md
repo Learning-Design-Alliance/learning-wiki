@@ -47,4 +47,4 @@ In Question 1, six students showed a correct object conception of the symbolic r
 
 ## Related Claims
 - [Students show object and process conceptions of the temperature gradient vector representation but struggle with its linguistic description](apos-temperature-gradient-conceptions.md) — related
-- [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related
+- [A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree](student-checks-math-against-physical-intuition.md) — related

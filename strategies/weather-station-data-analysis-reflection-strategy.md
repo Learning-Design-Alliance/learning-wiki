@@ -40,7 +40,7 @@ After data collection, students use MS Excel to graph physical quantities over t
 
 ## Claims
 
-- [Preliminary informal-education experience indicates weather stations have strong potential for developing students' data collection, graphing, and interpretation skills](../claims/weather-station-preliminary-data-skills-potential.md) [+W]
+- [The authors judge, from informal physics teaching and without a test, that simple digital weather stations could develop students' skills in collecting data, working with graphs and interpreting measurements](../claims/weather-station-preliminary-data-skills-potential.md) [+W]
 - [Graph-recall and gradient-interpretation items (Q1-6) improved substantially after Tracker lessons, with gains of 16 to 33 percentage points](../claims/tracker-q1-6-positive-gains.md) [+W]
 
 ## Related Strategies

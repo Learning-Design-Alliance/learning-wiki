@@ -51,4 +51,3 @@ Bayesian network meta-analysis of method satisfaction degree reported in 2 studi
 - [For clinical thinking capacity in TACE teaching, PBL combined with CBL ranked best, followed by CBL alone](pbl-cbl-best-clinical-thinking-capacity-tace.md) — related
 - [For questionnaire-rated learning interest and efficiency in TACE teaching, PBL combined with TBL ranked best, followed by PBL combined with CBL, with PBL plus TBL tested in only one study](pbl-tbl-best-learning-interest-efficiency-tace.md) — related
 - [For practical skills examination scores in TACE teaching, PBL combined with TBL ranked best, followed by PBL alone, with PBL plus TBL tested in only one study](pbl-tbl-best-practical-skills-scores-tace.md) — related
-- [Students were satisfied with Learning Together at high to highest levels and ranked it the most suitable instruction method for the course](lt-student-satisfaction-high-french-literature.md) — related

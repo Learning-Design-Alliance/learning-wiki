@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.18.020143"
     title: "Mike Verostek, Molly Griston, Jes´us Botello, Benjamin Zwickl. (2022). Making expert processes visible: how and why theorists use assumptions and analogies in their research. [doi:10.1103/physrevphyseducres.18.020143](https://doi.org/10.1103/physrevphyseducres.18.020143)"
     author: Mike Verostek, Molly Griston, Jes´us Botello, Benjamin Zwickl
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Making and evaluating assumptions is an ongoing process spanning project direction-setting, mathematics, and troubleshooting, with 128 coded instances across 11 interviews. [→ Mike Verostek 2022](#mike-verostek-2022)
+`q1 i?` Making and evaluating assumptions is an ongoing process spanning project direction-setting, mathematics, and troubleshooting, with 128 coded instances across 11 interviews. [→ Mike Verostek 2022](#mike-verostek-2022)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Mike Verostek, Molly Griston, Jes´us Botello, Benjamin Zwickl. (2022). Making expert processes visible: how and why theorists use assumptions and analogies in their research. [doi:10.1103/physrevphyseducres.18.020143](https://doi.org/10.1103/physrevphyseducres.18.020143)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Qualitative interview study of 11 theoretical physicists using cognitive task analysis methods; the authors coded 128 instances of "assumptions" across 11 interviews and found "making and evaluating the assumptions in their model is an ongoing process."
 

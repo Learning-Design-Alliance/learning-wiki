@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students
-description: Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students
+title: "A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on a mathematics posttest than a comparison class that had started at the same level"
+description: "A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on a mathematics posttest than a comparison class that had started at the same level"
 id: dynamic-assessment-improves-elementary-math-achievement
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 1
 ---
 
-# Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students
+# A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on a mathematics posttest than a comparison class that had started at the same level
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i3` large
 > **Currency** · newest study 2015 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Exposure to dynamic assessment accounted for a significant amount of variance in posttest math performance (R2 = .12, F(1, 48) = 6.82, p < .05). [→ Nicoleta Laura Popa 2015](#nicoleta-laura-popa-2015)
+`q2 i?` Being in the dynamic assessment class accounted for a significant amount of variance in posttest math performance (R2 = .12, F(1, 48) = 6.82, p < .05). [→ Nicoleta Laura Popa 2015](#nicoleta-laura-popa-2015)
 `q2 i3` The experimental class showed a high practical significance of the pretest-posttest difference (d= .81), versus a small difference (d= .25) in the control class. [→ Nicoleta Laura Popa 2015 (2)](#nicoleta-laura-popa-2015-2)
 
 ## Evidence

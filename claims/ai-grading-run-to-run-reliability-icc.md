@@ -86,7 +86,7 @@ Same five-run reliability analysis computed at the rubric-cell (item×student) l
 - [AI-assisted grading achieves high precision for identifying passing exams but low recall, meaning failing grades still require human grading](high-precision-low-recall-ai-pass-fail.md) — related
 - [Psychometric measures can be used, without reference to ground truth, to iteratively improve an AI grading rubric by identifying outlier rubric items](psychometric-rubric-refinement-ai-grading.md) — related
 - [Self-consistency mode scores outperform individual grading runs for all three problems](self-consistency-mode-beats-individual-runs.md) — related
-- [AI-assisted grading of a high-stakes physics exam achieves R² ≈ 0.91 agreement with human grades when handling half of the grading load and R² ≈ 0.96 at one-fifth of the load](ai-grading-accuracy-workload-tradeoff.md) — related
+- [On one thermodynamics exam, AI grades accepted only when the AI marked an item correct within set thresholds agreed with human grades at R² ≈ 0.91 for half of the items and R² ≈ 0.96 for one-fifth](ai-grading-accuracy-workload-tradeoff.md) — related
 - [A configured AI agent produces highly consistent Angoff ratings across six repeated runs (Cronbach's α = 0.911, average-measure ICC = 0.963)](ai-agent-consistent-angoff-ratings-across-runs.md) — related
 - [Automated AI scoring shows strong agreement with independent human grading across communication, history taking, clinical reasoning, and total score](ai-consultant-scoring-strong-human-agreement.md) — related
 - [Repeat AI scoring of the same transcripts is stable for history taking and total score but less stable for communication](ai-scoring-repeat-stability-communication-weaker.md) — a narrower finding that bears on this claim

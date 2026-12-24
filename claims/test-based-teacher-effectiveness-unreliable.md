@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Standardized test data proved too statistically unreliable for determining individual teacher effectiveness, and support for its use is waning
-description: Standardized test data proved too statistically unreliable for determining individual teacher effectiveness, and support for its use is waning
+title: "A policy brief states that standardized test data are too statistically unreliable for judging individual teachers' effectiveness and that support for this use is waning"
+description: "A policy brief states that standardized test data are too statistically unreliable for judging individual teachers' effectiveness and that support for this use is waning"
 id: test-based-teacher-effectiveness-unreliable
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.51388/20.500.12265/104"
     title: "Berry, B., & Byrd, P. A. (2019). Micro-credentials and Education Policy in the United States: Recognizing Learning and Leadership for Our Nation's Teachers. Digital Promise. https://digitalpromise.dspacedirect.org/items/65a7d0ed-66b1-4d5b-ac51-6bcf25285dd3 [doi:10.51388/20.500.12265/104](https://doi.org/10.51388/20.500.12265/104)"
     author: "Berry, B., & Byrd, P. A."
-    q: 2
+    q: 1
     i: "?"
     kind: review
     rigour: 2
 ---
 
-# Standardized test data proved too statistically unreliable for determining individual teacher effectiveness, and support for its use is waning
+# A policy brief states that standardized test data are too statistically unreliable for judging individual teachers' effectiveness and that support for this use is waning
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`
 > **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2022**: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` The use of standardized test data to determine individual teacher effectiveness was proven to be too statistically unreliable, and political and practical support for its use has begun to wane. [→ Berry 2019](#berry-2019)
+`q1 i?` The brief states that the use of standardized test data to determine individual teacher effectiveness was proven to be too statistically unreliable, and that political and practical support for its use has begun to wane. [→ Berry 2019](#berry-2019)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Berry, B., & Byrd, P. A. (2019). Micro-credentials and Education Policy in the United States: Recognizing Learning and Leadership for Our Nation's Teachers. Digital Promise. https://digitalpromise.dspacedirect.org/items/65a7d0ed-66b1-4d5b-ac51-6bcf25285dd3 [doi:10.51388/20.500.12265/104](https://doi.org/10.51388/20.500.12265/104)
 
-`q2 · i?` · `review · r2`
+`q1 · i?` · `review · r2`
 
-The brief's account of teacher evaluation policy shifts, citing evaluation research including the RAND Intensive Partnerships study. It notes Hillsborough County abandoned much of its original test-based approach, now using teachers in supportive, non-evaluative roles.
+The brief's account of teacher evaluation policy shifts, citing evaluation research including the RAND Intensive Partnerships study. The brief prints no reliability figures. It notes Hillsborough County abandoned much of its original test-based approach, now using teachers in supportive, non-evaluative roles.
 
 > "The use of standardized test data to determine individual teacher effectiveness was proven to be too statistically unreliable, and political and practical support for its use has begun to wane."
 

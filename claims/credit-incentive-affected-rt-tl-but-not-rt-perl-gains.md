@@ -47,7 +47,7 @@ Chronological analysis of algebra-based FCI data split at Fall 2010, when small 
 ## Related Claims
 - [In calculus-based FCI data, RT labs with traditional lecture significantly outperformed T, IL and RT-T labs with traditional lecture (p < 0.0001), a lab-style difference not seen under PERL lecture](calc-fci-rt-labs-beat-other-lab-styles-tl.md) — related
 - [The inquiry-based algebra-based section achieved an FCI normalized gain of 0.34, not significantly different from large sections with both RT labs and PERL instruction](inquiry-section-fci-gain-comparable-rt-perl.md) — related
-- [Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
+- [Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
 - [On the algebra-based MBT, in-class RT/PERL scores significantly exceeded RT/TL scores (p < 0.003) and INQ scores (p < 0.002), while online scores ran 10-15 percentage points lower](mbt-algebra-based-rt-perl-significantly-higher.md) — related
 - [Students in Arduino-based lab sections scored unremarkably on standard physics pre/post inventories](arduino-lab-standard-inventory-scores-unremarkable.md) — related
 - [All three cohorts show high normalized FCI gains (46%, 61%, 47%), with MBT post-scores trailing FCI post-scores by 15, 21, and 19 percentage points](fci-gains-mbt-gap.md) — related

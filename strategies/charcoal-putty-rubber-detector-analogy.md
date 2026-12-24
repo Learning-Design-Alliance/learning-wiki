@@ -39,7 +39,7 @@ Students lay a charcoal ground across paper and use putty rubbers to draw by rem
 ## Claims
 
 - [Pilot workshop feedback indicates increased interest in physics among KS4 students after an art-based particle physics workshop](../claims/art-workshop-increased-physics-interest-ks4.md) [+W]
-- [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](../claims/informal-growing-understanding-detector-particles.md) [+W]
+- [The organisers of a visual art workshop on particle physics judged, from informal one-to-one discussions, that students' understanding of detectors, particle families and force carriers grew](../claims/informal-growing-understanding-detector-particles.md) [+W]
 
 ## Related Strategies
 

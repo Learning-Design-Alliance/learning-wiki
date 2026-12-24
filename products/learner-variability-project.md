@@ -75,7 +75,7 @@ The Learner Variability Project, developed by Digital Promise, provides the Lear
 - [Feature use was widespread across student groups (92% of students used at least one feature; 75% of assignments included feature use), with no differences by STAR score, special education status, or income, but substantial variation across teachers](../claims/readworks-feature-use-broad-equitable-teacher-variation.md) [+W]
 - [Using at least one feature raised students' multiple choice question attempt rate to 89 percent and eliminated the drop on hard assignments, with a significant feature-use × difficulty interaction](../claims/readworks-feature-use-engagement-attempts.md) [+W]
 - [Teachers who tried ReadWorks features reported high intent to assign more and higher-level articles (89% and 82%)](../claims/readworks-features-raise-teacher-assignment-ambitions.md) [+W]
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
 
 ## Related Products and Programmes
 
@@ -488,7 +488,7 @@ The report proposes a theory-of-change model linking implementation of a suite o
 - [Feature use was widespread across student groups (92% of students used at least one feature; 75% of assignments included feature use), with no differences by STAR score, special education status, or income, but substantial variation across teachers](../claims/readworks-feature-use-broad-equitable-teacher-variation.md) [+W]
 - [Using at least one feature raised students' multiple choice question attempt rate to 89 percent and eliminated the drop on hard assignments, with a significant feature-use × difficulty interaction](../claims/readworks-feature-use-engagement-attempts.md) [+W]
 - [Teachers who tried ReadWorks features reported high intent to assign more and higher-level articles (89% and 82%)](../claims/readworks-features-raise-teacher-assignment-ambitions.md) [+W]
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
 
 ## Related Theories
 - 

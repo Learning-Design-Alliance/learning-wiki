@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Higher item noise, shared items among conceptually nested energy LOs, and smallest sample size explain the EMCS energy LOs' low classification accuracy"
-description: "Higher item noise, shared items among conceptually nested energy LOs, and smallest sample size explain the EMCS energy LOs' low classification accuracy"
+title: "Noisier items, items shared among nested energy learning objectives, and the smallest sample are the authors' likely reasons for the EMCS's low classification accuracy on energy"
+description: "Noisier items, items shared among nested energy learning objectives, and the smallest sample are the authors' likely reasons for the EMCS's low classification accuracy on energy"
 id: energy-lo-low-accuracy-sources
 status: review
 generated:
@@ -29,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Higher item noise, shared items among conceptually nested energy LOs, and smallest sample size explain the EMCS energy LOs' low classification accuracy
+# Noisier items, items shared among nested energy learning objectives, and the smallest sample are the authors' likely reasons for the EMCS's low classification accuracy on energy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q2`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person · recheck by 2029: tool and model accuracy changes quickly
 
 ## Subclaims
-`q2 i?` EMCS items are noisier than FCI and FMCE items, with a mean DINA slipping parameter of 0.349 versus 0.138 and 0.136. [→ Vy Le 2026](#vy-le-2026)
+`q2 i?` EMCS items are noisier than FCI and FMCE items, with a mean DINA slipping parameter of 0.349 versus 0.138 and 0.136, but this noise alone does not explain why the energy LOs were classified less accurately than the momentum LOs. [→ Vy Le 2026](#vy-le-2026)
 `q2 i?` The three energy LOs share most of their items, preventing DINA from separating their mastery, while momentum LOs draw on largely separate items. [→ Vy Le 2026 (2)](#vy-le-2026-2)
 
 ## Evidence
@@ -47,7 +47,7 @@ Vy Le, Jayson M. Nissen, Jason W. Morphew, Hua Hua Chang, and Ben Van Dusen. (20
 
 `q2 · i?` · `design · r2`
 
-Authors' examination of DINA slipping and guessing parameters (and 3PL parameters) for every item found "The mean DINA slipping parameter is 0.349 on the EMCS versus 0.138 on the FCI and 0.136 on the FMCE," weakening each response's evidential value.
+Authors' examination of DINA slipping and guessing parameters (and 3PL parameters) for every item found "The mean DINA slipping parameter is 0.349 on the EMCS versus 0.138 on the FCI and 0.136 on the FMCE," weakening each response's evidential value. The momentum LOs reached acceptable to good accuracy with slipping parameters comparable to those of the energy items, so noise lowers accuracy across the EMCS rather than for energy alone.
 
 > "The mean DINA slipping parameter is 0.349 on the EMCS versus 0.138 on the FCI and 0.136 on the FMCE."
 

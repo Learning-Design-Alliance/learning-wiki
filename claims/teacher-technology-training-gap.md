@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle
-description: Most U.S.
+title: "Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles"
+description: "Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles"
 id: teacher-technology-training-gap
 status: review
 generated:
@@ -15,20 +15,20 @@ sources:
     resource: "https://doi.org/10.51388/20.500.12265/166"
     title: "Weaver, D'Andre J., Ph.D. (2022). Delivering on the Promise of Digital Equity. Digital Promise. https://digitalpromise.dspacedirect.org/items/38939984-18ea-4af0-8081-c787ac30d48d [doi:10.51388/20.500.12265/166](https://doi.org/10.51388/20.500.12265/166)"
     author: "Weaver, D'Andre J., Ph.D."
-    q: 3
+    q: 2
     i: "?"
     kind: review
     rigour: 1
 ---
 
-# Most U.S. schools report teachers are not sufficiently trained to use technology, and half of teachers cite lack of training as a major obstacle
+# Only 18 percent of U.S. schools strongly agree that their teachers are sufficiently trained to use technology, and half of teachers name lack of training as one of their greatest obstacles
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r1` · `q3`
 > **Currency** · newest study 2022 · not yet checked against its sources · not reviewed by a person · recheck by 2027: baselines and conditions change
 
 ## Subclaims
-`q3 i?` Only 18 percent of schools strongly agree teachers are sufficiently trained in how to use technology, 50 percent report the steep learning curve is a moderate or large challenge, and 50 percent of teachers report lack of training as a greatest obstacle to integrating technology. [→ Weaver 2022](#weaver-2022)
+`q2 i?` Only 18 percent of schools strongly agree teachers are sufficiently trained in how to use technology, 50 percent report the steep learning curve is a moderate or large challenge, and 50 percent of teachers report lack of training as one of the greatest obstacles to integrating technology. [→ Weaver 2022](#weaver-2022)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Weaver, D'Andre J., Ph.D. (2022). Delivering on the Promise of Digital Equity. Digital Promise. https://digitalpromise.dspacedirect.org/items/38939984-18ea-4af0-8081-c787ac30d48d [doi:10.51388/20.500.12265/166](https://doi.org/10.51388/20.500.12265/166)
 
-`q3 · i?` · `review · r1`
+`q2 · i?` · `review · r1`
 
-The report cites a National Center for Education Statistics survey: "only 18 percent of schools strongly agree that teachers 'are sufficiently trained in how to use technology'" and 50 percent report the steep teacher learning curve as a moderate or large challenge. The NETP is cited for 50 percent of teachers naming lack of training a greatest obstacle.
+The report cites a National Center for Education Statistics survey: "only 18 percent of schools strongly agree that teachers 'are sufficiently trained in how to use technology'" and 50 percent report the steep teacher learning curve as a moderate or large challenge. The NETP is cited for 50 percent of teachers naming lack of training as one of their greatest obstacles.
 
 > "A survey conducted by the National Center for Education Statistics shows that only 18 percent of schools strongly agree that teachers “are sufficiently trained in how to use technology” and have enough training to use it for teaching.” Fifty percent reported that the steep learning curve for teachers regarding the use of technology is a moderate or large challenge."
 

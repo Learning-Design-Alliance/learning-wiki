@@ -50,4 +50,4 @@ A four-condition ANCOVA on recognition post-test scores controlling for pre-test
 - [Individual recall items show statistically significant condition differences even though the overall recall test does not](recall-item-level-condition-differences.md) — related
 - [Adult learners report similar affect toward the human instructor video and the AI synthetic video](affect-similar-human-and-ai-video.md) — related
 - [Adult learners prefer learning from video formats over text materials](adult-learners-prefer-video-over-text.md) — related
-- [Students oppose preferring AI videos over instructor-recorded videos and distrust AI video information as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related
+- [Most surveyed computing students would not prefer AI-generated videos to instructor-recorded ones, or trust them as much as human-presented information](students-oppose-ai-videos-replacing-instructors.md) — related

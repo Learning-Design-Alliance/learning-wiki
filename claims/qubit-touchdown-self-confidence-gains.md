@@ -70,5 +70,4 @@ Friedman test on ordinal Likert responses to confidence questions Q2, Q4, and Q8
 ## Related Claims
 - [Students' self-reported interest in exploring quantum computing increased slightly after playing Qubit Touchdown (favorable shift 10.4%, p<0.05), in one uncontrolled pre-post study](qubit-touchdown-interest-increase.md) — related
 - [A kinesthetic game in which students play qubits and scientists is designed to let undergraduates meet quantum features first-hand and explain simulated measurement results](kinesthetic-qubit-game-first-hand-experience.md) — related
-- [Students report high enjoyment and perceived usefulness of the quantum mechanics game after a class test](entangle-game-high-acceptance-survey.md) — related
 - [Self-rated response confidence rose significantly from pre-test to both post-tests after instruction with visual qubit representations, remained stable between post-tests, and showed no significant group difference in one uncontrolled pre-post study.](confidence-increases-visual-qubit-instruction.md) — related

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.12.010133"
     title: "Lachlan P. McGinness and C. M. Savage. (2016). Developing an Action Concept Inventory. arXiv:1605.01786. [doi:10.1103/physrevphyseducres.12.010133](https://doi.org/10.1103/physrevphyseducres.12.010133)"
     author: Lachlan P. McGinness and C. M. Savage
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The correct explore all paths model and the incorrect single path model dominated students' thinking, and instruction was ineffective in shifting students towards the correct model. [→ Lachlan P. McGinness and C. M. Savage 2016](#lachlan-p-mcginness-and-c-m-savage-2016)
+`q1 i?` The correct explore all paths model and the incorrect single path model dominated students' thinking, and instruction was ineffective in shifting students towards the correct model. [→ Lachlan P. McGinness and C. M. Savage 2016](#lachlan-p-mcginness-and-c-m-savage-2016)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Lachlan P. McGinness and C. M. Savage. (2016). Developing an Action Concept Inventory. arXiv:1605.01786. [doi:10.1103/physrevphyseducres.12.010133](https://doi.org/10.1103/physrevphyseducres.12.010133)
 
-`q2 · i?` · `design · r3`
+`q1 · i?` · `design · r3`
 
 Model analysis of ACI response data on the explore all paths concept found the correct "explore all paths" model and the incorrect "single path" model dominated, and the authors judged their instruction "ineﬀective" at shifting students, indicating a need for teaching improvements.
 

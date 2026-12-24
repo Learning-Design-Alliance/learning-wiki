@@ -46,7 +46,7 @@ Yi Zhang, Qiang Fei, Munir Quddus, Carolyn Davis. (2014). An examination of the 
 
 `q2 · i?` · `causal · r1`
 
-Summary statistics (Table 1) from the matched-sample study of 128 at-risk students, of whom 26 (20.3%) sought advising; these are descriptive means, and the t-test confirmed a higher passing rate for advising students.
+Summary statistics (Table 1) from a study of 128 at-risk students in multi-section business-college classes, of whom 26 (20.3%) chose to seek advising; these are descriptive means, and the t-test confirmed a higher passing rate for advising students. Advised students also had higher prior GPAs and were more often women, and with GPA, gender, major and ethnicity controlled the advising effect was no longer significant at the 5% level (odds ratio 2.05, p=.107).
 
 > "The passing rate is much higher (57.7%) for students who received additional advising compared to students without the benefit of advising (33.3%)."
 

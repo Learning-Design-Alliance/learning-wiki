@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy
-description: Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy
+title: "Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy"
+description: "Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy"
 id: analogy-didactic-resources-verbal-video-images
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 2
 ---
 
-# Analogies in science teaching are implemented through verbal instructions, videos, and images or illustrations, often combined within one analogy
+# Analogies in science teaching are implemented through the teacher's verbal instructions, videos, and images or illustrations, and instructions and images can be used in the same analogy
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r2` · `q2`

@@ -50,7 +50,7 @@ Steven Glazerman, Sarah Dolfin, Martha Bleeker, Amy Johnson, Eric Isenberg, Juli
 
 `q3 · i?` · `causal · r?`
 
-First-year results from a large-scale randomized controlled study of two comprehensive teacher induction programs; the report found "any significant improvements in classroom practices" were absent in the first year. No effect size is printed on this page.
+First-year results from a large-scale randomized controlled study of two comprehensive teacher induction programs; schools were randomly assigned within 17 districts, and controls had their district's usual induction. In spring 2006 observations on a 5-point scale (342 treatment and 289 control teachers), the groups did not differ significantly in implementing literacy lessons (effect size 0.02), literacy lesson content (-0.01) or classroom culture (0.04).
 
 > "Intensive mentoring and professional development for teachers just entering the profession did not increase teacher retention or generate any significant improvements in classroom practices or student achievement during the first year of teaching."
 

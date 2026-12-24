@@ -46,7 +46,7 @@ Paired-samples t-test on the 14 experimental-group learners' pretest and post-te
 
 ## Related Claims
 - [Iranian intermediate EFL learners taught through dynamic assessment outperformed a non-dynamically taught control group on a reading comprehension post-test](da-outperformed-nda-reading-comprehension-posttest.md) — related
-- [Dynamic assessment procedures produce significant effects on mathematics achievement among elementary school students](dynamic-assessment-improves-elementary-math-achievement.md) — related
+- [A preparatory-grade class taught with dynamic assessment for eight weeks scored higher on a mathematics posttest than a comparison class that had started at the same level](dynamic-assessment-improves-elementary-math-achievement.md) — related
 - [Scores in all three experimental groups rose significantly from pretest to posttest, with gains between 25% and 35%](proof-blocks-within-group-induction-gains.md) — related
 - [Kozulin and Grab's dynamic assessment study found a negative high pretest-posttest correlation, reported as evidence that a static pretest cannot predict learners' potential](da-pretest-poor-predictor-of-potential-kozulin-grab.md) — related
 - [Dynamic assessment had a statistically significant immediate effect on EFL reading comprehension, with a large eta squared of 0.215](dynamic-assessment-immediate-effect-large-eta-squared.md) — related

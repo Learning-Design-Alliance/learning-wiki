@@ -162,8 +162,6 @@ Claims read against this model that bear on it only at the edges, or not at all.
 - [Fifteen graduate students in one advanced astronomy course each built an interactive educational software module as their term project](../claims/graduate-students-develop-interactive-modules-as-course-project.md) [~W] (not about this page). Read 2026-10-19: it is about learning by producing, not about delivering instruction on a digital medium.
 - [Emerging empirical studies report positive associations between generative AI use and international-student adaptation](../claims/ai-use-positive-adaptation-associations.md) [~W] (not about this page). Read 2026-10-19: second-hand, mostly cross-sectional, self-reported associations with sociocultural adaptation abroad, not learning from instruction.
 - [Tablet Demo Set Estimates Air Permeability](../claims/tablet-demo-set-estimates-air-permeability.md) [+M] (not about this page). Read 2026-10-19: from one physics demonstration paper (Lara et al. 2014), carried here when a fragment page was folded in. It reports how closely a tablet's magnetometer readings yield a physical constant, not anything learners learned; the demonstration set is listed under Examples.
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](../claims/osp-community-remixed-75-ejs-models.md) [+W]
-- [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](../claims/osp-overcomes-ict-barriers.md) [+W]
 - [Students' attitudes to physics improved in a class using interactive simulations hands-on, but not in a class taught with less interactive multimedia presentations](../claims/interactivity-hands-on-required-attitude-change.md) [+W] — attached 2026-11-03 from Záhorec et al. (2010), which proposed "Multimedia teaching materials must offer interactivity and hands-on student use to influence attitudes"; tests this page's relationship.
 - [Students given a Google Sites ECG learning pathway more often reported using the nine-step interpretation worksheet than students taught as usual](../claims/google-sites-increases-worksheet-use.md) [+W] — attached 2026-11-04 from El Ayech Boudiche Faten et al. (2026), which proposed "Embed the faculty-recommended structured worksheet within the digital learning pathway rather than leaving it as a standalone resource".
 - [Educators found AR presented more challenges than benefits for anatomy education, citing hardware instability and inadequate anatomical detail compared to cadaveric specimens](../claims/ar-more-challenges-than-benefits-anatomy.md) [+W] — attached 2026-11-04 from Williams A et al. (2026), which proposed "Match AR hardware delivery method to the intended learning benefit: mobile devices for individual learning, HMDs for collaborative and immersive benefits".
@@ -445,8 +443,6 @@ The article argues that open source licensing of educational computer models/sof
 
 ### Claims
 
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](../claims/osp-community-remixed-75-ejs-models.md) [+W]
-- [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](../claims/osp-overcomes-ict-barriers.md) [+W]
 
 ## Related Principles
 - 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback
-description: The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback
+title: "A proposed web-based tutor is designed to adapt content, presentation method and learner level during training from learner feedback; it was not tested"
+description: "A proposed web-based tutor is designed to adapt content, presentation method and learner level during training from learner feedback; it was not tested"
 id: dynamic-adaptation-during-training-feedback
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# The proposed system adapts content, presentation method and learner level dynamically during training based on learner feedback
+# A proposed web-based tutor is designed to adapt content, presentation method and learner level during training from learner feedback; it was not tested
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The proposed tutor changes learning style and method during the process using scientific and mental feedback, and updates the learner model step by step. [→ Hossein Movafegh Ghadirli and Maryam Rastgarpour 2012](#hossein-movafegh-ghadirli-and-maryam-rastgarpour-2012)
+`q1 i?` The proposed tutor is designed to change learning style and method during the process using scientific and mental feedback, and to update the learner model step by step; no trial with learners is reported. [→ Hossein Movafegh Ghadirli and Maryam Rastgarpour 2012](#hossein-movafegh-ghadirli-and-maryam-rastgarpour-2012)
 
 ## Evidence
 

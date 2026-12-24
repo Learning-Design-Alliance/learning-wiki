@@ -46,7 +46,7 @@ Intra-group correlational analysis (Table 5): group B r = 0.35, p = 0.16; group 
 
 
 ## Related Claims
-- [Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
+- [Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
 - [The self-diagnosis treatment produced no significant difference in presentation scores on the subsequent midterm problem, despite the rubric group's better performance on the self-diagnosis exercise itself](self-diagnosis-no-presentation-score-effect.md) — related
 - [For the conventional problem, only the minimal-support group showed the correlation pattern of a meaningful intervention (SD predicting transfer)](minimal-support-meaningful-self-diagnosis-quiz7.md) — reports the opposite
 - [Only the minimal-scaffolding group showed a positive correlation between physics self-diagnosis scores and midterm scores](positive-sd-midterm-correlation-only-minimal-scaffold-group.md) — reports the opposite

@@ -45,7 +45,7 @@ Background-literature attribution: the article reports, citing Al-Harbi and Alsh
 
 
 ## Related Claims
-- [Flipped ESL/EFL grammar instruction produced significant achievement gains on a grammar test while nonflipped in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
+- [ESL/EFL students in flipped classes gained significantly on a grammar test while students in nonflipped classes with in-class mini-lectures did not](flipped-classroom-grammar-achievement-gains-esl-efl.md) — related
 - [A significant group-by-time interaction shows grammar gains over the semester occurred only for the flipped groups](flipped-by-time-interaction-grammar-gains.md) — related
 - [Iraqi EFL sophomores in a flipped writing class scored higher on the post-test than those in a traditionally taught class](fci-improves-iraqi-efl-writing-posttest.md) — related
 - [EFL listening scores rose significantly in the flipped classroom group but not in the active-learning group, though the groups' adjusted means overlapped](flipped-efl-listening-significant-gain.md) — related

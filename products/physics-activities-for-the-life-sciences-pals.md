@@ -22,7 +22,7 @@ A collection of more than fifty collaborative, studio-based introductory physics
 <!-- A programme's own frameworks, tools, indicators and instruments, as its sources describe them -->
 
 ### Claims
-- [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](../claims/ipls-biological-focus-no-fci-decrease.md) [+M]
+- [FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content](../claims/ipls-biological-focus-no-fci-decrease.md) [+M]
 
 ## Related Products and Programmes
 -

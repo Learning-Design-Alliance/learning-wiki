@@ -23,7 +23,7 @@ EduClaw-Bench is a virtual benchmark environment developed by Lee et al. for eva
 
 ### Claims
 - [Tutoring quality belongs to the base model and agent harness together rather than either alone, as adapter rankings reorder across tiers](../claims/educlaw-bench-model-harness-interaction.md) [+M]
-- [Almost no model-and-harness combination sustains tutoring over the full 30-day horizon, as learning plateaus within 5–10 days](../claims/educlaw-bench-plateau-within-days.md) [+M]
+- [In a benchmark with simulated learners, almost no combination of model and agent harness sustained tutoring gains over 30 virtual days, as accuracy plateaued within 5–10 days](../claims/educlaw-bench-plateau-within-days.md) [+M]
 
 ## Related Products and Programmes
 

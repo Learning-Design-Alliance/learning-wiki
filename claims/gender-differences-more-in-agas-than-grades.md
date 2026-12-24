@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Gender differences were more pronounced in grade anomalies than in grades, with men having smaller grade penalties than women in most courses
-description: Gender differences were more pronounced in grade anomalies than in grades, with men having smaller grade penalties than women in most courses
+title: "Gender differences were more common in grade anomalies than in grades, with men having smaller grade penalties than women in about half of the courses"
+description: "Gender differences were more common in grade anomalies than in grades, with men having smaller grade penalties than women in about half of the courses"
 id: gender-differences-more-in-agas-than-grades
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: 1
 ---
 
-# Gender differences were more pronounced in grade anomalies than in grades, with men having smaller grade penalties than women in most courses
+# Gender differences were more common in grade anomalies than in grades, with men having smaller grade penalties than women in about half of the courses
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Before the pandemic, men had smaller grade penalties than women in six of the twelve courses studied, while women had smaller grade penalties in only one course, Genetics. [→ Alysa Malespina 2024](#alysa-malespina-2024)
+`q2 i?` Before the pandemic, men had smaller grade penalties than women in six of the twelve courses studied, while women had smaller grade penalties in only one course, Genetics; grades themselves differed by gender in two courses, both favoring women. [→ Alysa Malespina 2024](#alysa-malespina-2024)
 
 ## Evidence
 
@@ -37,7 +37,7 @@ Alysa Malespina, Fargol Seifollahi, Chandralekha Singh. (2024). Trends and gende
 
 `q2 · i?` · `associational · r1`
 
-Cross-sectional institutional-data analysis of grade anomalies by gender across twelve courses. The results section reports that before the pandemic men had smaller grade penalties than women in six of the twelve courses studied, while women had smaller penalties in only Genetics.
+Cross-sectional institutional-data analysis of grade anomalies by gender across twelve courses. The results section reports that before the pandemic men had smaller grade penalties than women in six of the twelve courses studied, while women had smaller penalties in only Genetics. Men had smaller penalties in six courses during remote instruction and in seven after it, and women in none. Grades differed significantly by gender in two courses before, one during and five after remote instruction.
 
 > "Before the pandemic, men had smaller grade penalties than women in six of the twelve of the courses studied, while women had smaller grade penalties in only one course, Genetics."
 

@@ -45,7 +45,7 @@ Two-way ANOVA on enhancement of MPSA by MPK category (Table 3): interaction F = 
 
 
 ## Related Claims
-- [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
+- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related
 - [There is no interaction between learning approach (SSML vs CL) and school level (high vs middle) on enhancement of MPSA](no-interaction-approach-school-level-mpsa.md) — related
 - [Overall, students receiving soft skill-based metacognitive learning show significantly higher enhancement of mathematical problem solving ability than students receiving conventional learning](ssml-higher-mpsa-enhancement-than-conventional.md) — related
 - [Prior knowledge significantly predicted algebra posttest scores and learning gains, with high-prior-knowledge students scoring higher and low-prior-knowledge students gaining more](prior-knowledge-moderates-algebra-outcomes.md) — related

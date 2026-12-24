@@ -68,5 +68,4 @@ Table 2 paired-samples results print an analysis effect size of 0.56 (Medium) an
 
 ## Related Claims
 - [A five-week video-mediated Telegram self-study program produced a statistically significant but low-level improvement in EFL students' total critical thinking test score (effect size 0.47)](cctst-total-score-low-effect-gain.md) — related
-- [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](pre-inquiry-subskill-gains-measuring-inferencing.md) — related
 - [Participants' induction and evaluation scores did not change from pre-test to post-test in one group after the video-mediated Telegram program](no-posttest-gains-induction-evaluation.md) — related

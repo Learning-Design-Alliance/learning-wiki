@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives
-description: Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives
+title: "Computing instructors at an online workshop reported moving learning outcomes compromised by AI use to proctored AI-free assessments, and rejected AI detectors after seeing many false positives"
+description: "Computing instructors at an online workshop reported moving learning outcomes compromised by AI use to proctored AI-free assessments, and rejected AI detectors after seeing many false positives"
 id: conditional-ai-free-assessment-detector-false-positives
 status: review
 generated:
@@ -28,14 +28,14 @@ sources:
     rigour: 2
 ---
 
-# Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives
+# Computing instructors at an online workshop reported moving learning outcomes compromised by AI use to proctored AI-free assessments, and rejected AI detectors after seeing many false positives
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · qualitative `r2` · `q1`
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Participants apply a conditional rule: where a learning outcome is compromised by AI use, that outcome moves to a proctored AI-free assessment, weighted most heavily early in a course. [→ Muhammad Sajjad Akbar 2026](#muhammad-sajjad-akbar-2026)
+`q1 i?` Several participants described a conditional rule: where a learning outcome is compromised by AI use, that outcome moves to a proctored AI-free assessment, which they said matters most early in a course. [→ Muhammad Sajjad Akbar 2026](#muhammad-sajjad-akbar-2026)
 `q1 i?` AI detectors were ruled out because participants who had used them reported many false positives, and AI-generated work is often indistinguishable from human work. [→ Muhammad Sajjad Akbar 2026 (2)](#muhammad-sajjad-akbar-2026-2)
 
 ## Evidence

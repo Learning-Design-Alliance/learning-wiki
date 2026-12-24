@@ -48,5 +48,5 @@ Meta-regression contrast of pretend play measure levels (amount vs. quality refe
 - [Children's age negatively moderates the pretend play–social competence relation, which weakens as children get older](age-negatively-moderates-pretend-play-social-competence.md) — related
 - [The pretend play–social competence relation does not differ significantly across types of social competence measures or between intervention and non-intervention studies](no-difference-by-competence-measure-or-design.md) — related
 - [Pretend play is positively related to social competence in children aged 3–8, with a small overall effect size](pretend-play-positive-relation-social-competence.md) — a broader claim this one bears on
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](pretend-play-facilitates-perspective-taking-abstract-thought.md) — related
 - [Studies measuring solitary pretend play amount yield lower correlations with social competence than studies measuring social pretend play amount](solitary-amount-lower-than-social-amount.md) — related

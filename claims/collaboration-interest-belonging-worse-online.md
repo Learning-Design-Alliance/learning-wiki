@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students most often rated collaboration opportunities, content interest, and class belonging as worse online
-description: Students most often rated collaboration opportunities, content interest, and class belonging as worse online
+title: "After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before"
+description: "After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before"
 id: collaboration-interest-belonging-worse-online
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Students most often rated collaboration opportunities, content interest, and class belonging as worse online
+# After STEM courses moved online in spring 2020, undergraduates most often rated collaboration opportunities, content interest, and class belonging as worse than before
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person · **overdue for a recheck since 2025**: baselines and conditions change
 
 ## Subclaims
-`q2 i?` 67% rated opportunities to collaborate with other students as worse or much worse online, and 59% rated keeping interested in the course content as worse or much worse. [→ Means 2020](#means-2020)
+`q2 i?` 67% rated opportunities to collaborate with other students as worse or much worse online, 59% rated keeping interested in the course content as worse or much worse, and 54% rated feeling included as a member of the class as worse or much worse. [→ Means 2020](#means-2020)
 
 ## Evidence
 
@@ -38,7 +38,7 @@ Means, B., & Neisler, J. (2020). Unmasking Inequality: STEM Course Experience Du
 
 `q2 · i?` · `associational · r2`
 
-Survey item comparing six course-experience facets before and after going online; the report lists collaboration (67%) and interest (59%) among aspects "half or more of the students perceived to suffer after moving to remote instruction."
+National survey item, answered by undergraduates taking a STEM course that moved online during the COVID-19 pandemic, comparing six course-experience facets before and after the move; the report lists collaboration (67%), interest (59%) and feeling included in the class (54%) as the aspects "half or more of the students perceived to suffer after moving to remote instruction."
 
 > "Opportunities to collaborate with other students on course work (67% thought opportunities were worse or much worse online), • Keeping you interested in the course content (59% thought worse or much worse online)"
 

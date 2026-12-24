@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills"
-description: "Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills"
+title: "After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did"
+description: "After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did"
 id: cartoon-pbl-improves-problem-solving-perceptions
 status: review
 generated:
@@ -29,15 +29,15 @@ sources:
     rigour: 1
 ---
 
-# Cartoon-supported problem-based learning improves fourth-grade students' perceptions of their problem-solving skills
+# After seven weeks of cartoon-supported problem-based learning, a fourth-grade class rated its own problem-solving skills higher than a comparison class did
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2022 · checked against its sources 2026-11-05 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` The experimental group's total problem-solving inventory scores increased significantly from pre-test to post-test, while the control group showed no change. [→ Tanrıkulu and Baysal 2022](#tanrkulu-and-baysal-2022)
-`q2 i?` The experimental group's post-test problem-solving scores were significantly higher than the control group's. [→ Tanrıkulu and Baysal 2022 (2)](#tanrkulu-and-baysal-2022-2)
+`q2 i?` The experimental group's total problem-solving inventory self-report scores increased significantly from pre-test to post-test, while the control group showed no change. [→ Tanrıkulu and Baysal 2022](#tanrkulu-and-baysal-2022)
+`q2 i?` The experimental group's post-test self-ratings of problem-solving were significantly higher than the control group's. [→ Tanrıkulu and Baysal 2022 (2)](#tanrkulu-and-baysal-2022-2)
 
 ## Evidence
 

@@ -55,4 +55,4 @@ Post-hoc LSD comparisons among the cooperative-group styles (Styles 2-5 plus the
 - [In one 8B tutor model, GRPO alignment cut Mathematical-Knowledge-for-Teaching sentences by about two thirds and raised Exploratory questions about fourfold](alignment-shifts-mkt-collapse-exploratory-surge.md) — related
 - [The computer-based implementation showed no significant difference from individual paper-based work with brief written answers](computer-based-no-better-than-individual-paper.md) — related
 - [CAI mode matters: tutorials show the largest effects while strictly online CAI shows negative effects](cai-mode-tutorial-best-online-negative.md) — related
-- [Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing](lecture-tutorial-answer-verification-resistance.md) — related
+- [About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief](lecture-tutorial-answer-verification-resistance.md) — related

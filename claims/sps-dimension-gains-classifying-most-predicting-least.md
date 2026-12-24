@@ -51,4 +51,3 @@ Paired-samples t-tests on each SPS dimension for the eco-hunt group (n = 63), al
 ## Related Claims
 - [Outdoor school ground lessons produce significantly higher post-test scientific curiosity than conventional teaching, while the control group's curiosity declined](outdoor-lessons-improve-scientific-curiosity.md) — related
 - [Outdoor school ground lessons produce significantly higher post-test science process skills than conventional classroom teaching in Year Five students](outdoor-lessons-improve-science-process-skills.md) — a broader claim this one bears on
-- [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](pre-inquiry-subskill-gains-measuring-inferencing.md) — related

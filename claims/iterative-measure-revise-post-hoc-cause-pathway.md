@@ -47,7 +47,7 @@ Qualitative analysis of think-aloud problem-solving interviews in which ten uppe
 
 ## Related Claims
 - [Students are often quick to identify discrepancies but do not initially propose probable causes, instead describing causes post hoc after iterative revisions and measurements](students-identify-discrepancies-but-delay-proposing-causes.md) — possibly the same claim (merge candidate)
-- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](instructors-identify-all-modeling-subtasks-important.md) — related
+- [Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)](instructors-identify-all-modeling-subtasks-important.md) — related
 - [Post hoc proposed causes are often not the exact reason for the discrepancy, even when students draw on correct concepts](post-hoc-causes-often-inexact.md) — possibly the same claim (merge candidate)
 - [All pairs of modeling subtasks occurred in close temporal proximity, with measurement-comparison, measurement-revision, and comparison-revision pairs most prevalent](all-adjacent-subtask-pairs-present-op-amp.md) — related
 - [Students often propose causes for circuit discrepancies that do not follow logically from the observed discrepancy, drawing on experiential knowledge](disconnected-proposed-causes-op-amp-discrepancies.md) — related

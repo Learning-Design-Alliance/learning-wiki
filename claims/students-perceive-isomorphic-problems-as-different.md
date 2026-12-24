@@ -46,7 +46,7 @@ An unpublished independent categorization study in which introductory-level stud
 
 
 ## Related Claims
-- [Introductory physics students given a diagnosis rubric and solution outline during in-class self-diagnosis performed significantly better on a subsequent isomorphic midterm problem than a control group](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
+- [Introductory physics students given a diagnosis rubric and solution outline for self-diagnosis scored higher than a control group on a later midterm problem (0.53 against 0.42), but the difference was not statistically significant (p = 0.112)](rubric-outline-self-diagnosis-better-midterm-physics.md) — related
 - [All groups performed better on the near-transfer midterm problem than on the quiz problem and performed roughly equivalently across scaffolding groups](near-transfer-midterm-better-than-quiz-all-groups.md) — reports the opposite
 - [Experts categorise problems by solution principles while novices categorise by surface features](experts-categorise-by-solution-novices-by-surface.md) — a broader claim this one bears on
 - [Introductory students, unlike faculty and Ph.D. students, create surface-feature categories such as ramps, pulleys, and categories named for requested quantities like speed](students-surface-feature-categories-ramps-pulleys.md) — related

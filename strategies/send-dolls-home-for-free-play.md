@@ -47,7 +47,7 @@ Children choose a few dolls with accessories and take them home. Parents "were i
 - [Children aged 4 to 8 use more language about others' internal states when playing with dolls than with creative tablet games](../claims/more-internal-state-language-in-doll-than-tablet-play.md) [+M]
 - [Children with more parent-reported peer problems show larger false belief gains after doll play, but not after tablet play](../claims/peer-problems-correlate-with-false-belief-gain-doll-play.md) [+M]
 - [Parent-reported amount and social context of play are not significantly related to children's false belief gains](../claims/play-amount-and-company-unrelated-to-false-belief-gain.md) [~W]
-- [High-quality pretend play is an important facilitator of perspective taking and later abstract thought](../claims/pretend-play-facilitates-perspective-taking-abstract-thought.md) [+W]
+- [A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them](../claims/pretend-play-facilitates-perspective-taking-abstract-thought.md) [+W]
 
 ## Related Strategies
 

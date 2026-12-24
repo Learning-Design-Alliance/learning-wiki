@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A maquete demonstrou ser um bom recurso didático, capaz de tornar palpáveis conceitos sobre o Sistema Solar
-description: A maquete demonstrou ser um bom recurso didático, capaz de tornar palpáveis conceitos sobre o Sistema Solar
+title: "Os autores consideram a maquete tátil com controle de temperatura um bom recurso didático para tornar palpáveis conceitos do Sistema Solar a alunos com deficiência visual, sem apresentar dados de aprendizagem"
+description: "Os autores consideram a maquete tátil com controle de temperatura um bom recurso didático para tornar palpáveis conceitos do Sistema Solar a alunos com deficiência visual, sem apresentar dados de aprendizagem"
 id: maquete-bom-recurso-didatico-palpavel
 status: review
 generated:
@@ -20,14 +20,14 @@ sources:
     rigour: "?"
 ---
 
-# A maquete demonstrou ser um bom recurso didático, capaz de tornar palpáveis conceitos sobre o Sistema Solar
+# Os autores consideram a maquete tátil com controle de temperatura um bom recurso didático para tornar palpáveis conceitos do Sistema Solar a alunos com deficiência visual, sem apresentar dados de aprendizagem
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r?` · `q1`
 > **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Os autores relatam que a maquete pode ser replicada com facilidade e demonstrou ser um bom recurso didático para tornar palpáveis conceitos do Sistema Solar. [→ Maurício S. Almeida 2020](#mauricio-s-almeida-2020)
+`q1 i?` Os autores avaliam, sem dados de aprendizagem, que a maquete tátil, com planetas aquecidos ou resfriados, pode ser replicada com facilidade e é um bom recurso didático para tornar palpáveis conceitos do Sistema Solar. [→ Maurício S. Almeida 2020](#mauricio-s-almeida-2020)
 
 ## Evidence
 

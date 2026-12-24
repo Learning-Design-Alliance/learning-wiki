@@ -48,4 +48,3 @@ Anonymous surveys at the end of the 2013–2014 course editions, with 30 questio
 - [Residents reported very high satisfaction with the team-based simulation course (96.3 ± 3.7 of 100)](high-resident-satisfaction-simulation.md) — related
 - [Participants rated the one-day workshop highly, with overall satisfaction averaging 4.78 out of 5](pa-workshop-satisfaction-478-of-5.md) — related
 - [Most students in a redesigned project-based physics lab reported satisfaction with their team's project achievements](project-lab-majority-satisfaction.md) — related
-- [Students rate the project component of the sustainable physics course very positively](high-student-ratings-project-component.md) — related

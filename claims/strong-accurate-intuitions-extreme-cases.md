@@ -50,4 +50,4 @@ Across problems including the half-Atwood machine, electric field on a ring of c
 - [Student repurposed extreme cases game from evaluating solutions to constraining unknown solutions](extreme-cases-repurposed-constraining-solutions.md) — a narrower finding that bears on this claim
 - [Students struggled to match correct physical intuition to equations in the springs-in-series problem despite extreme case reasoning](springs-series-intuition-equation-mismatch.md) — a narrower finding that bears on this claim
 - [Professors initially employed systematic problem-solving heuristics (visualizing, considering conservation laws, examining limiting cases) that students rarely used](expert-systematic-heuristics-under-intuition-failure.md) — related
-- [A student checked his algebraic results against physical expectations and explicitly connected coordinate system, equation, and physical situation.](student-checks-math-against-physical-intuition.md) — related
+- [A physics student who checked his algebra against the physical situation still put a wrong minus sign into Newton's second law to make the two agree](student-checks-math-against-physical-intuition.md) — related

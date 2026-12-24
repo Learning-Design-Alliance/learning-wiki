@@ -47,5 +47,5 @@ The author's recent studies introduced the concept of task complexity, developed
 
 ## Related Claims
 - [LLMs perform worse on complex, open-ended, or subjective assignments than on short, clearly formulated answers](llm-struggle-open-ended-subjective-tasks.md) — related
-- [Students view AI videos as appropriate for simple, visualizable, and supplemental learning contexts but inappropriate for complex, subjective, or interactive ones](students-contextualize-ai-video-appropriateness.md) — related
+- [Asked where AI-generated videos would and would not work, computing students most often named simple topics as suitable and complex topics as unsuitable](students-contextualize-ai-video-appropriateness.md) — related
 - [Five-year-olds struggle with memory-taxing serial motor tasks but perform nearly as well as nine-year-olds when the task is simple](serial-motor-task-complexity-age.md) — related

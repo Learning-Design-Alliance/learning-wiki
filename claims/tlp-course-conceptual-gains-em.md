@@ -46,7 +46,7 @@ Pre/post conceptual survey (35 items drawn from CSEM, ECCE, and two original que
 
 
 ## Related Claims
-- [Students in the Physics 180 course all improved their understanding of electricity and magnetism, with mean pre-test 54% and post-test 74% and an average individual gain of 51% (N=13, p<0.001)](physics180-prepost-conceptual-gains.md) — possibly the same claim (merge candidate)
+- [All 13 students in the Physics 180 course on teaching and learning physics scored higher on an electricity and magnetism test after ten weeks (mean 54% before, 74% after; one group, no comparison group)](physics180-prepost-conceptual-gains.md) — possibly the same claim (merge candidate)
 - [First-year physics TAs' performance on the Magnetism Conceptual Survey rose from an average individual score of 74% to an average group score of 94% after unguided peer collaboration, in one uncontrolled pre-post study](unguided-peer-collaboration-improves-ta-mcs-performance.md) — related
 - [On the Conceptual Survey of Electricity and Magnetism, LA-supported courses show no significant learning gap (no no-LA CSEM data available)](csem-no-significant-learning-gap-las.md) — related
 - [Per-item effect sizes for individual-to-group score changes on the CSEM in one single-group pre-post study ranged from 0.05 to 0.74, with only three items (Q19, Q21, Q31) exceeding d = 0.6](csem-item-effect-sizes-range-graduate-peer-interaction.md) — related

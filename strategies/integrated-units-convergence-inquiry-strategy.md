@@ -40,7 +40,7 @@ The article recommends integrated units as an educational-practice response to t
 ## Claims
 
 - [Connectivity among the high school subjects Physics, Mechanics and Energy, and Electromagnetism and Quantum is low](../claims/low-connectivity-high-school-physics-subjects.md) [+W]
-- [Integrated Science is weakly connected or disconnected from other science subjects, raising concerns it cannot fulfill its intended bridging role](../claims/integrated-science-weak-connectivity-bridging.md) [+W]
+- [In South Korea's 2022 curriculum, the achievement standards for Integrated Science connect weakly or not at all with those of earlier Science and high school physics subjects, so the subject may not bridge them as intended](../claims/integrated-science-weak-connectivity-bridging.md) [+W]
 - [Community detection yields 15 communities (modularity ≈ 0.600), but some conceptually related physics terms are not clustered together](../claims/physics-term-communities-modularity-0-600.md) [+W]
 - [The physics-term network has power-law exponent γ = 4.08, resembling a random network without prominent hub nodes](../claims/physics-term-network-gamma-4-08-random-like.md) [+W]
 - [Middle school Science serves as a core component connecting elementary school Science to high school physics subjects](../claims/middle-school-science-core-connector.md) [+W]

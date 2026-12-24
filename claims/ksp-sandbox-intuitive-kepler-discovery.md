@@ -45,5 +45,5 @@ The author's practitioner claim from his classroom use of KSP in college introdu
 
 
 ## Related Claims
-- [Students completing the KSP Mün-landing project express satisfaction, frustration at physics restrictions, and demonstrate deep understanding of their orbital maneuvers in reflections](ksp-project-student-reflections.md) — related
+- [An astronomy instructor reports that students' reflections on a Kerbal Space Program Mün-landing project showed satisfaction, frustration at the restrictions of physics, and a deep understanding of their orbital maneuvers](ksp-project-student-reflections.md) — related
 - [KSP lets students see orbital mechanics happen in real time, experiment with complex missions independently, and learn from mistakes in a low-stakes environment](ksp-real-time-sandbox-conclusion.md) — possibly the same claim (merge candidate)

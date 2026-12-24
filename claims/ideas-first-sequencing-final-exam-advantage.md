@@ -46,6 +46,6 @@ Regression comparison of sections I and II, taught by the same instructor with i
 
 
 ## Related Claims
-- [Introducing physics ideas largely qualitatively for the first six weeks before four weeks of computationally complicated practice raised final-exam scores over a control section organized topic-by-topic](qualitative-first-organization-higher-final-exam-scores.md) — possibly the same claim (merge candidate)
+- [A physics section that met ideas largely qualitatively for six weeks before four weeks of computationally complicated practice scored higher on the final exam than a section taught topic by topic](qualitative-first-organization-higher-final-exam-scores.md) — possibly the same claim (merge candidate)
 - [Ideas-first section outperformed combined control sections on final-exam problems 5-8 with higher than 99.9% confidence](treatment-beats-combined-controls-problems-5-8.md) — a narrower finding that bears on this claim
 - [The final-exam advantage of an ideas-first physics section was concentrated among students above the lowest concept-pretest tertile](treatment-effect-absent-lowest-fci-tertile.md) — a narrower finding that bears on this claim

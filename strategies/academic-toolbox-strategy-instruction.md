@@ -42,8 +42,8 @@ Within the SSC, after the diagnostic assessment component, instructors teach a s
 ## Claims
 
 - [The combined training-plus-diary condition improved specific SRL components: SRL knowledge, metacognitive strategies, cognitive strategies (elaboration, organisation, critical thinking), and resource management strategies (time-management, effort regulation)](../claims/combined-condition-improved-specific-srl-components.md) [+W]
-- [Students on academic probation showed significant pre- to post-course improvement on the LASSI learning strategies inventory after the Student Success Course](../claims/ssc-improved-lassi-learning-strategies.md) [+W]
-- [MSLQ learning strategy scores improved significantly pre- to post-course, with practice effects ruled out for cognitive and resource management strategies but possibly contributing to metacognitive strategy gains](../claims/ssc-improved-mslq-learning-strategies.md) [+W]
+- [Students on academic probation rated their own learning strategies significantly higher on the LASSI questionnaire after a 14-week Student Success Course than before it](../claims/ssc-improved-lassi-learning-strategies.md) [+W]
+- [Students' self-rated learning strategies on the MSLQ rose significantly from before to after a Student Success Course, though repeated testing may explain part of the metacognitive gain](../claims/ssc-improved-mslq-learning-strategies.md) [+W]
 - [After the Student Success Course, test anxiety significantly decreased while intrinsic goal orientation and self-efficacy significantly increased, but task value and control beliefs did not improve](../claims/ssc-motivation-changes-test-anxiety-self-efficacy.md) [+W]
 - [General academic procrastination declined significantly from pre- to post-course, and of the six procrastination patterns only the oppositional pattern significantly declined](../claims/ssc-decreased-academic-procrastination.md) [+W]
 - [Participants' GPA improved significantly over the school year, with 81% improving and 66% improving enough to have academic probation status removed](../claims/ssc-improved-gpa-and-removed-probation.md) [+W]

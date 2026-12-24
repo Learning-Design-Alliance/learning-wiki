@@ -45,6 +45,5 @@ SEM loading estimates from the student-rated survey identified the strongest man
 
 
 ## Related Claims
-- [The OSP approach helps users overcome barriers in creating, using and scaling up meaningful ICT use in education](osp-overcomes-ict-barriers.md) — related
 - [A preliminary iPad case study confirmed the creative potential of the elderly and tablets' potential to overcome ICT adoption challenges](ipad-case-study-elderly-creative-collaboration.md) — related
 - [Opportunity for practice and cognitive aspect were the dominant teaching effectiveness indicators in the student-rated SEM model](opportunity-practice-cognitive-aspect-dominant-effectiveness.md) — related

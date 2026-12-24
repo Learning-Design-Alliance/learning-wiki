@@ -54,6 +54,5 @@ Thematic analysis of anonymous open-ended responses from VRS participants, coded
 - [VR-based and physical OSCE stations testing identical emergency content show comparable item difficulty within the ideal reference range](vrs-item-difficulty-comparable.md) — related
 - [Students consider open-ended assignment grading fair but many find open-ended questions hard to answer](open-ended-assignments-fair-but-challenging.md) — related
 - [Thematic coding of open-ended feedback showed positive learning outcomes reported by 58.54%, 63.64%, and 100.00% of respondents across the three academic years](qlab-qualitative-thematic-positive-outcomes.md) — related
-- [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](ejs-u-tube-simulation-positive-survey-feedback.md) — related
 - [Most AI-student conversation comments were lexically positive, suggesting generally positive engagement with the simulator](sentiment-majority-positive-ai-conversations.md) — related
 - [Participants perceived the VRLE as helpful, but reported technical concerns and visual strain](vrle-subjective-experience-feedback.md) — related

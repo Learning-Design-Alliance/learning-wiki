@@ -46,7 +46,7 @@ Large-scale pre/post assessment of algebra-based introductory physics at Texas T
 
 ## Related Claims
 - [In calculus-based FCI data, RT labs with traditional lecture significantly outperformed T, IL and RT-T labs with traditional lecture (p < 0.0001), a lab-style difference not seen under PERL lecture](calc-fci-rt-labs-beat-other-lab-styles-tl.md) — related
-- [Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
+- [Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
 - [On the algebra-based MBT, in-class RT/PERL scores significantly exceeded RT/TL scores (p < 0.003) and INQ scores (p < 0.002), while online scores ran 10-15 percentage points lower](mbt-algebra-based-rt-perl-significantly-higher.md) — related
 - [Hake's survey found interactive-engagement courses achieved average normalized gains about two standard deviations greater than traditional courses, with overall gain–pretest correlation of +0.02](hake-ie-gains-two-sd-greater.md) — related
 - [Interactive engagement instruction yields significantly higher normalized learning gains than traditional lecture on both the FCI and FMCE](ie-higher-gains-than-lecture-physics-50k.md) — related

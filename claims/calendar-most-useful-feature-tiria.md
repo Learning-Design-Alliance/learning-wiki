@@ -45,6 +45,6 @@ Results from think-aloud sessions and thematic analysis of the six-participant p
 
 
 ## Related Claims
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](teachers-positive-reactions-readworks-audio-supports.md) — related
 - [Teachers most frequently identified access to instructional materials and sustained university support as the most salient features of the responsive PD program](teachers-value-materials-access-and-sustained-support-in-rpd.md) — related
 - [Physics TAs notice and value features that explicate an expert-like problem solving process, but the features they notice most are surface features such as diagrams, overviews and length](tas-notice-surface-features-of-problem-solutions.md) — related

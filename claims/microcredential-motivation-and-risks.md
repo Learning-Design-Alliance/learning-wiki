@@ -46,7 +46,7 @@ Zohal Shah, Marilys Galindo, Chioma Aso-Hernandez, Christina Luke Luna, Keun-woo
 
 `q2 · i?` · `review · r?`
 
-Landscape review, citing Hartnett (2021), describes micro-credentials as an external reward mechanism signaling progress; the report notes extrinsic and intrinsic motivation may affect perceived value. Review synthesis, quality capped at 2.
+The landscape review cites Hartnett (2021) for micro-credentials as recognition, a motivational aid and an assessment that tracks progress. It adds, without a citation or data, that they are an external reward that signals progress and supports self-efficacy, and notes that extrinsic and intrinsic motivation may affect perceived value. Review synthesis, quality capped at 2.
 
 > "Micro-credentials serve not only as recognition of learning and achievement but also as a motivational aid that encourages participation and as an assessment that tracks progress"
 

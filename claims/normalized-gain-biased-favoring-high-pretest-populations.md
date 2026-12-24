@@ -84,8 +84,7 @@ Correlational analysis of course-level effect sizes and test statistics from the
 > "These correlations between g and pretest statistics (0.43 and 0.44 respectively) indicated that approximately one ﬁfth of the variance in normalized gains was accounted for by the score distributions that stu- dents had prior to instruction."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: Nissen 2016' and 'Nissen et al. 2018' entries are the same article (arXiv:1612.09180, v2 dated 2018), so they are one study, not two. The article itself gives d favouring males in 22 of 43 courses in the results and 23 of 43 in the discussion.
 
 ## Related Claims
 

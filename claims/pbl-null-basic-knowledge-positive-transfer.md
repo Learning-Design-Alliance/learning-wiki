@@ -55,7 +55,7 @@ The article synthesizes meta-analytic comparisons of PBL with traditional direct
 | [Walker 2023](https://doi.org/10.14434/ijpbl.v17i2.35844) | q2 · quant-synthesis · r2 | i? | [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with ](pbl-overall-effect-modest-large-heterogeneity.md) (qualifies); [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive r](massive-range-pbl-outcome-effect-sizes.md) (qualifies) |
 | [Liang 2026](https://doi.org/10.3389/fneur.2026.1915268) | q2 · qualitative · r3 | i? | [Specialty nurses and their trainers reported that the closer training content is to authentic clinical scenarios, the smoother its translation into practice](contextualized-teaching-facilitates-transfer.md) (supports) |
 | [Thomas 2026](https://doi.org/10.48550/arxiv.2606.18617) | q3 · causal · r1 | i? | [In one single-group pretest-posttest study with no comparison group, tutors' pooled scores](scenario-lessons-pooled-74-percent-gain.md) (qualifies) |
-| Sutcher 2017 | q2 · review · r2 | i? | [Problem-based learning connecting coursework and practice is associated with stronger cand](problem-based-principal-preparation-self-efficacy.md) (supports) |
+| Sutcher 2017 | q2 · review · r2 | i? | [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) (supports) |
 <!-- synthesis:end -->
 
 ## Discussion
@@ -68,7 +68,7 @@ The article synthesizes meta-analytic comparisons of PBL with traditional direct
 - [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — related
 - [The problem-based group achieved significantly larger content-knowledge gains, while the simulation group made no knowledge gains](problem-based-larger-knowledge-gains.md) — a narrower finding that bears on this claim
 - [PBL is superior to conventional instruction for skill development and for satisfaction of students and teachers](pbl-superior-skill-development-satisfaction.md) — related
-- [Problem-based learning connecting coursework and practice is associated with stronger candidate skill development and self-efficacy](problem-based-principal-preparation-self-efficacy.md) — related
+- [A review of principal training describes problem-based learning that links coursework and practice as building candidates' skills and sense of self-efficacy](problem-based-principal-preparation-self-efficacy.md) — related
 - [Individual PBL outcome effect sizes in the tutor-background meta-analysis span a massive range, from g = -1.26 to g = 1.91](massive-range-pbl-outcome-effect-sizes.md) — related
 - [Problem-based learning shows a large positive pooled effect on academic achievement (REM ES = 1.560), with heterogeneous study effects](pbl-large-positive-effect-academic-achievement.md) — related
 - [The overall effect of PBL in the tutor-background meta-analysis is modest (g = 0.27) with large, statistically significant heterogeneity](pbl-overall-effect-modest-large-heterogeneity.md) — related

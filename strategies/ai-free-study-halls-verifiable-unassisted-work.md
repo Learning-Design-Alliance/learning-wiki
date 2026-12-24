@@ -38,7 +38,7 @@ The article proposes institutional interventions such as AI-free study halls: li
 
 ## Claims
 
-- [Educators run more proctored AI-free assessments conditionally on compromised outcomes, and reject AI detectors based on classroom experience of false positives](../claims/conditional-ai-free-assessment-detector-false-positives.md) [~W]
+- [Computing instructors at an online workshop reported moving learning outcomes compromised by AI use to proctored AI-free assessments, and rejected AI detectors after seeing many false positives](../claims/conditional-ai-free-assessment-detector-false-positives.md) [~W]
 
 ## Related Strategies
 

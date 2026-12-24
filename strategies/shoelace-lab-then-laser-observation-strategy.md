@@ -40,7 +40,7 @@ The authors prefer expanding the demonstration into a hands-on lab exercise in w
 
 ## Claims
 
-- [Students commonly hold four misconceptions about double-slit interference, the most damaging being that constructive interference requires both pathlengths to be integer multiples of the wavelength](../claims/four-double-slit-interference-misconceptions.md) [+W]
+- [Two physics instructors describe four common student misconceptions about double-slit interference, and judge the most damaging to be that constructive interference requires both pathlengths to be integer multiples of the wavelength](../claims/four-double-slit-interference-misconceptions.md) [+W]
 
 ## Related Strategies
 - 

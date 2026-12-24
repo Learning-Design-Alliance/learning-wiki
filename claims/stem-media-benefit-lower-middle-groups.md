@@ -69,4 +69,4 @@ Figure 3 plots mean final-test scores by learning model and ability group; the a
 - [Online learning with STEM-based media produced better final-test mathematics ability than ordinary online learning among vocational high school students](stem-media-online-math-ability-vhs.md) — related
 - [Mathematics ability differed across initial-ability groups, with lower and middle groups differing from the upper group but not from each other](initial-ability-group-differences-online-math.md) — related
 - [The groups * learningmodel interaction on final-test mathematics ability was not statistically significant](nonsignificant-group-learningmodel-interaction.md) — reports the opposite
-- [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
+- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related

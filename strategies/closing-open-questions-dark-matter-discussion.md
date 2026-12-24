@@ -40,7 +40,7 @@ At the end of the session students sit again in a circle and a discussion introd
 
 - [Students reported learning what is inside the atom and that particles can be created or disappear through interactions](../claims/particle-dance-atom-learning-outcomes.md) [+W]
 - [Pilot workshop feedback indicates increased interest in physics among KS4 students after an art-based particle physics workshop](../claims/art-workshop-increased-physics-interest-ks4.md) [+W]
-- [Informal one-to-one evaluation during the workshop showed growing student understanding of detector operation, particle families, and force carriers](../claims/informal-growing-understanding-detector-particles.md) [+W]
+- [The organisers of a visual art workshop on particle physics judged, from informal one-to-one discussions, that students' understanding of detectors, particle families and force carriers grew](../claims/informal-growing-understanding-detector-particles.md) [+W]
 - [Students were surprised at how physics and dance came together and valued the plushies, collaboration, and final end product](../claims/student-feedback-physics-dance-connection.md) [+W]
 - [Students showed increased confidence in expressing opinions and discussing what they learned by the end of the workshop](../claims/increased-confidence-after-particle-dance.md) [+W]
 

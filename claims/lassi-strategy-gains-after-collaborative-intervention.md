@@ -46,5 +46,5 @@ Wilcoxon pre/post comparison of LASSI scores in the same quasi-experimental stud
 
 ## Related Claims
 - [LASSI subscales beyond anxiety, attitude, selection of main ideas and test strategies showed no significant pre-post change](lassi-nonsignificant-subscales.md) — related
-- [Students on academic probation showed significant pre- to post-course improvement on the LASSI learning strategies inventory after the Student Success Course](ssc-improved-lassi-learning-strategies.md) — related
+- [Students on academic probation rated their own learning strategies significantly higher on the LASSI questionnaire after a 14-week Student Success Course than before it](ssc-improved-lassi-learning-strategies.md) — related
 - [Self-directed learning subscale scores—self-monitoring, motivation, self-control, and self-confidence—rose significantly from pre-test to post-test in one group with no comparison group after collaborative learning, with all pre-post effect sizes classified as large](collaborative-learning-raises-all-four-sdl-subscales.md) — related

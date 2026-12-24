@@ -50,4 +50,4 @@ Qualitative coding of weekly reflections using the Self-Efficacy category (75% a
 - [70% of students described at least one instance of intentionality in weekly project reflections](70-percent-intentionality-reflections.md) — related
 - [Students' affective responses to project struggles and successes are complex, making POS emotive scale responses difficult to interpret](complex-affect-complicates-emotive-scales.md) — related
 - [85% of students described at least three instances of peer interaction in their project reflections](85-percent-peer-interaction-reflections.md) — related
-- [Students in an upper-division physics lab course with self-chosen group final projects show high levels of project ownership on POS items 1-10](pos-items-1-10-high-ownership-lasers-course.md) — related
+- [Twenty students in an upper-division lasers lab course with group final projects reported high project ownership on survey items 1-10, while their ratings on the emotive items were neutral](pos-items-1-10-high-ownership-lasers-course.md) — related

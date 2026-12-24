@@ -50,4 +50,4 @@ Analysis of skill patterns across students and cases, illustrated in Fig. 3 with
 - [Process mining of WBA logs shows students typically start with Handwashing, then Pulse and History, with frequent looping back to basic clinical skills](process-mining-wba-learning-paths.md) — related
 - [Regulatory sequencing in synchronous CSCL: cognitive interactions initiate cycles, co-regulation iterates with task execution, and SSRL follows socio-emotional interactions](regulation-sequencing-pattern-synchronous-cscl.md) — related
 - [Expert problem-solving follows no consistent order of decisions: sequences vary, with flexible connections and repeated iterations between decisions](no-consistent-order-expert-decisions.md) — related
-- [Student teams need increased guidance for iterative problem framing in student-generated engineering design tasks](increased-guidance-iterative-problem-framing.md) — related
+- [After analysing 14 teams' self-written engineering design problems, researchers recommend more guidance for students in iterative problem framing](increased-guidance-iterative-problem-framing.md) — related

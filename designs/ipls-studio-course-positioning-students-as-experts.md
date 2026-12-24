@@ -41,7 +41,7 @@ The course is a first-semester introductory physics for life sciences course "ta
 
 - [Wound Healing Activity Lived Experience Relevance](../claims/wound-healing-activity-lived-experience-relevance.md) [+M]
 - [CSEM learning gains in the Lecture/Studio-format second-semester IPLS course were strikingly larger than any gains measured in the course's traditional format](../claims/csem-gains-lecture-studio-larger.md) [+W]
-- [Students in the reformed Lecture/Studio IPLS course perform at least at the same level on the FCI as interactive-engagement classes teaching traditional content, so the biological focus did not reduce fundamental physics understanding](../claims/ipls-biological-focus-no-fci-decrease.md) [+W]
+- [FCI gains in a reformed Lecture/Studio physics course with a biological focus were at least as high as in an earlier interactive-engagement semester teaching traditional content](../claims/ipls-biological-focus-no-fci-decrease.md) [+W]
 
 ## Sequence
 <!-- One line per phase: the element it uses (learning-design-spec resolves an element to the packs that realise it). Written by sequence_designs.py where two models agreed on the element. -->

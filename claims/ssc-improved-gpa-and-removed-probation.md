@@ -64,4 +64,4 @@ Outcome breakdown reported with the paired GPA analysis: most participants impro
 
 
 ## Related Claims
-- [Students on academic probation showed significant pre- to post-course improvement on the LASSI learning strategies inventory after the Student Success Course](ssc-improved-lassi-learning-strategies.md) — related
+- [Students on academic probation rated their own learning strategies significantly higher on the LASSI questionnaire after a 14-week Student Success Course than before it](ssc-improved-lassi-learning-strategies.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later
-description: Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later
+title: "Learners in both a digital-kitchen group and an ordinary-kitchen group scored significantly lower on a vocabulary test ten days after a cooking lesson than immediately after it"
+description: "Learners in both a digital-kitchen group and an ordinary-kitchen group scored significantly lower on a vocabulary test ten days after a cooking lesson than immediately after it"
 id: vocabulary-loss-delayed-post-test-both-groups
 status: review
 generated:
@@ -14,7 +14,7 @@ sources:
     resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
     title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
@@ -22,21 +22,21 @@ sources:
     resource: "https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
     title: "Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen"
     author: Nor Fadzlinda Ishak and Paul Seedhouse
-    q: 3
+    q: 2
     i: "?"
     kind: causal
     rigour: 1
 ---
 
-# Both groups lost a statistically significant number of learnt words between the immediate post-test and the delayed test ten days later
+# Learners in both a digital-kitchen group and an ordinary-kitchen group scored significantly lower on a vocabulary test ten days after a cooking lesson than immediately after it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q3`
 > **Currency** · newest study 2012 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The control group's post-test mean of 17.61 fell to 16.21 on the delayed test (t = 4.16, df = 25, p < .05). [→ Nor Fadzlinda Ishak and Paul Seedhouse 2012](#nor-fadzlinda-ishak-and-paul-seedhouse-2012)
-`q3 i?` The experimental group's post-test mean of 15.65 fell to 13.81 on the delayed test (t = 4.58, df = 27, p < .05). [→ Nor Fadzlinda Ishak and Paul Seedhouse 2012 (2)](#nor-fadzlinda-ishak-and-paul-seedhouse-2012-2)
+`q2 i?` In one group the mean fell from 17.61 on the immediate post-test to 16.21 on the delayed test; the article labels it the comparison group here but gives the same post-test mean to the experimental group elsewhere (t = 4.16, df = 25, p < .05). [→ Nor Fadzlinda Ishak and Paul Seedhouse 2012](#nor-fadzlinda-ishak-and-paul-seedhouse-2012)
+`q2 i?` In the other group the mean fell from 15.65 to 13.81 on the delayed test; the article labels it the experimental group here but gives the same post-test mean to the control group elsewhere (t = 4.58, df = 27, p < .05). [→ Nor Fadzlinda Ishak and Paul Seedhouse 2012 (2)](#nor-fadzlinda-ishak-and-paul-seedhouse-2012-2)
 
 ## Evidence
 
@@ -44,9 +44,9 @@ sources:
 
 Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Paired sample t-test comparing post- and delayed-test results for the control group. The article reports "the participants have lost some of the words that they have learnt."
+Paired sample t-test comparing post- and delayed-test results for the group labelled the comparison group. The article's earlier pre- to post-test comparison gives the post-test mean of 17.6 to the experimental group, so the group labels are uncertain. The article reports "the participants have lost some of the words that they have learnt."
 
 > "For the comparison group, it is significant ( t = 4.16, df = 25, p < .05) with a post-test mean of 17.61 as compared to 16.21 for the delayed test."
 
@@ -54,9 +54,9 @@ Paired sample t-test comparing post- and delayed-test results for the control gr
 
 Nor Fadzlinda Ishak and Paul Seedhouse. (2012). Interactive Digital Kitchen: The impact on Language learning. EUROCALL Conference, Gothenburg, Sweden, Proceedings. https://digitalinstitute.ncl.ac.uk/ilablearn/kitchen
 
-`q3 · i?` · `causal · r1`
+`q2 · i?` · `causal · r1`
 
-Paired sample t-test comparing post- and delayed-test results for the experimental group. The article states "both groups changed to a statistically significant extent."
+Paired sample t-test comparing post- and delayed-test results for the group labelled the experimental group. The article's earlier pre- to post-test comparison gives the post-test mean of 15.65 to the control group, so the group labels are uncertain. The article states "both groups changed to a statistically significant extent."
 
 > "The experimental group had significant results (t = 4.58, df = 27, p < .05), with a post-test mean of 15.65 and 13.81 for the delayed test."
 

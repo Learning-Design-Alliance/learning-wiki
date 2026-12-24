@@ -1,7 +1,7 @@
 ---
 type: claim
-title: High-quality pretend play is an important facilitator of perspective taking and later abstract thought
-description: High-quality pretend play is an important facilitator of perspective taking and later abstract thought
+title: "A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them"
+description: "A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them"
 id: pretend-play-facilitates-perspective-taking-abstract-thought
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 3
 ---
 
-# High-quality pretend play is an important facilitator of perspective taking and later abstract thought
+# A 2002 review concludes that high-quality pretend play probably supports perspective taking and later abstract thought, without an experiment showing that play causes them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
@@ -37,7 +37,7 @@ sources:
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on a source with no registered publication record (a web page, book or unpublished report). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims
-`q2 i?` The research on pretense and theory of mind suggests that high-quality pretend play facilitates perspective taking and later abstract thought. [→ Bergen 2002](#bergen-2002)
+`q2 i?` The review concludes that research on pretense and theory of mind suggests high-quality pretend play supports perspective taking and later abstract thought, while raising many questions that need further study. [→ Bergen 2002](#bergen-2002)
 
 ## Evidence
 
@@ -57,7 +57,7 @@ Bergen, Doris. (2002). The Role of Pretend Play in Children's Cognitive Developm
 
 `q2 · i? · the article prints no effect size for this finding` · `review · r3`
 
-The review reports, citing Jenkins and Astington, a longitudinal study in which children's theory of mind "predicted the extensiveness" of joint planning and role assignments during social pretense; theory of mind is described as a gradual acquisition from ages 2 to 6.
+The review reports, citing Jenkins and Astington, a longitudinal study in which children's theory of mind "predicted the extensiveness" of joint planning and role assignments during social pretense; this result runs from theory of mind to play, not from play to theory of mind. Theory of mind is described as a gradual acquisition from ages 2 to 6.
 
 > "In a longitudinal study, Jenkins and Astington (2000) observed children's joint planning and role assignments during social pretense and found that their level of TOM predicted the extensiveness of these abilities."
 

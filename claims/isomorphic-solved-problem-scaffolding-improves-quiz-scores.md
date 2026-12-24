@@ -37,7 +37,7 @@ Lin, S.-Y. and Singh, C. (2011). Using Isomorphic Problems to Learn Introductory
 
 `q3 · i?` · `causal · r2`
 
-Quasi-experiment in which 362 students in algebra-based and calculus-based courses were divided by recitation into a comparison group and three scaffolding interventions; ANOVA p-values (Table 4) show the named groups "significantly outperformed the co mparison group". No effect sizes are printed.
+Experiment in which 362 students (181 in an algebra-based and 181 in a calculus-based course) were, in the authors' words, randomly divided by recitation class into three scaffolded groups that studied a solved problem and a comparison group that solved the quiz problem with no solved problem or support; ANOVA p-values (Table 4) show the named groups "significantly outperformed the co mparison group". Average scores out of 10 were 3.5 for the comparison group against 7.3, 6.1 and 5.6 in the algebra-based course, and 6.8 against 7.5, 9.1 and 6.7 in the calculus-based course. The struggle-first group (intervention 2) was scored on its second attempt, made with the solved problem in hand. The quiz was taken in the same session, so later retention was not measured. No effect sizes are printed.
 
 > "The p-values presented in Table 4 show that all three intervention (Intv) groups in the algebra -based course and the intervention group 2 in the calculus -based course significantly outperformed the co mparison group"
 

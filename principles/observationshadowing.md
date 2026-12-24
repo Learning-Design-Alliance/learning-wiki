@@ -157,7 +157,7 @@ What the observer can describe, what they can explain, their confidence, their o
 
 ## Claims
 
-- [SQU ELT trainers encouraged peer observation and same-day feedback sessions, with 78.9% of trainees agreeing trainers encouraged class visits and 81.9% agreeing feedback came the same day as observation](../claims/squ-trainers-encouraged-peer-observation-and-same-day-feedback.md) [+W]
+- [In a survey of 90 student English teachers at Sultan Qaboos University, 78.9% agreed their trainers encouraged them to visit each other's classes and 81.9% agreed feedback came the same day as observation](../claims/squ-trainers-encouraged-peer-observation-and-same-day-feedback.md) [+W]
 - [Students who experienced both methods rate live video observation as less distracting for children and more convenient than onsite observation](../claims/wave2-paired-lvo-advantages.md) [~W]
 - [The association between structured perioperative observation and the primary outcome remained significant after adjustment for covariates in a linear mixed-effects model](../claims/mixed-effects-adjusted-structured-observation-effect.md) [+W]
 

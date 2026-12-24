@@ -24,7 +24,7 @@ sources:
     resource: "https://eric.ed.gov/?id=ED562786"
     title: "Jiang, J. Y., & Sporte, S. E. (2016). Teacher Evaluation in Chicago: Differences in Observation and Value-Added Scores by Teacher, Student, and School Characteristics. UChicago Consortium on School Research. https://eric.ed.gov/?id=ED562786"
     author: "Jiang, J. Y., & Sporte, S. E."
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 3
@@ -40,7 +40,7 @@ sources:
 
 `q2 i?` Teachers with more experience score higher on value-added and observations than new teachers; National Board Certification and advanced-degree differences appear only on observation scores, not value-added. [→ Jennie Y. Jiang 2016](#jennie-y-jiang-2016)
 
-`q3 i?` Differences between teachers with National Board Certification or advanced degrees and those without were found only on observation scores, not value added. [→ Jiang 2016](#jiang-2016)
+`q2 i?` Differences between teachers with National Board Certification or advanced degrees and those without were found only on observation scores, not value added. [→ Jiang 2016](#jiang-2016)
 
 ## Evidence
 
@@ -58,7 +58,7 @@ Key finding from the REACH Students observational analysis: "Teachers with more 
 
 Jiang, J. Y., & Sporte, S. E. (2016). Teacher Evaluation in Chicago: Differences in Observation and Value-Added Scores by Teacher, Student, and School Characteristics. UChicago Consortium on School Research. https://eric.ed.gov/?id=ED562786
 
-`q3 · i?` · `associational · r3`
+`q2 · i?` · `associational · r3`
 
 Analysis of 2013-14 REACH scores by teacher credentials, comparing teachers with National Board Certification or advanced degrees to those without, on both observation and value-added measures.
 

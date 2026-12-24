@@ -82,8 +82,7 @@ Johnson-Neyman probing located the transition point on the working-memory contin
 > "The effect favoring EXP over WP transitioned to nonsignificance at 1.09 SDs above the at-risk sample mean on working memory. Thus, consistent with expectations, a compensatory moderator effect was demonstrated."
 
 ## Discussion
-
-
+Problems in the article itself, found on checking this page against it: The article is inconsistent on its sample: abstract 212 randomised, participants section 236 randomised and 218 final, results table and ANOVA df 212.
 
 ## Learner Variables
 

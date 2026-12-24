@@ -68,7 +68,7 @@ Mann-Whitney test for the low prior ability group (Table 7c reports Asymp. Sig. 
 
 ## Related Claims
 - [There is no interaction between learning approach (SSML vs CL) and mathematical prior knowledge (upper, middle, low) on enhancement of MPSA](no-interaction-approach-mpk-mpsa.md) — related
-- [The SSML advantage in MPSA enhancement is significant for middle-MPK students but not for upper- and low-MPK students](ssml-advantage-significant-only-middle-mpk.md) — related
+- [Seventh-grade classes taught with soft-skill-based metacognitive learning gained more in mathematical problem solving than conventionally taught classes, with no significant interaction with prior knowledge](ssml-advantage-significant-only-middle-mpk.md) — related
 - [Students at all IMA levels report that GeoGebra based teaching fosters independence and confidence through visualization and retrying tasks](geogebra-interview-student-responses-ima.md) — related
 - [GeoGebra based teaching improves self-regulated learning at high, medium, and low initial mathematical ability levels](geogebra-self-regulated-across-ima-levels.md) — related
 - [A significant group-by-ability interaction on mathematics learning motivation, with high-ability students reporting higher motivation than medium-ability students](kara-module-motivation-group-ability-interaction.md) — related

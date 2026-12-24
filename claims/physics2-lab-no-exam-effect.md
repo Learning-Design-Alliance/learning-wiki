@@ -15,7 +15,7 @@ sources:
     resource: "https://doi.org/10.1119/1.4931717"
     title: "Carl Wieman and N.G. Holmes. (2015). Measuring the impact of an instructional laboratory on the learning of introductory physics. The American Journal of Physics. [doi:10.1119/1.4931717](https://doi.org/10.1119/1.4931717)"
     author: Carl Wieman and N.G. Holmes
-    q: 3
+    q: 2
     i: "?"
     kind: associational
     rigour: 2
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2015 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Students who took physics lab 2 showed no measurable advantage on lab-related final exam questions after normalization (difference between ratios -0.01 ± 0.07; t(201.81)=-0.15, p=.883). [→ Carl Wieman and N.G. Holmes 2015](#carl-wieman-and-ng-holmes-2015)
+`q2 i?` Students who took physics lab 2 showed no measurable advantage on lab-related final exam questions after normalization (difference between ratios -0.01 ± 0.07; t(201.81)=-0.15, p=.883). [→ Carl Wieman and N.G. Holmes 2015](#carl-wieman-and-ng-holmes-2015)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Carl Wieman and N.G. Holmes. (2015). Measuring the impact of an instructional laboratory on the learning of introductory physics. The American Journal of Physics. [doi:10.1119/1.4931717](https://doi.org/10.1119/1.4931717)
 
-`q3 · i?` · `associational · r2`
+`q2 · i?` · `associational · r2`
 
-Comparison on the physics 2 final exam between the 169 of 530 physics 2 students who self-selected into the lab and those who did not (Table II's column headings repeat the physics 1 counts, N=211 and N=360); a nonrandomised comparison, so it cannot show what taking the lab caused using ratios of lab-related (11 multiple-choice items) to non-lab-related (9 items) scores. The article reports "-0.01 ± 0.07; t(201.81)=-0.15, p= .883" — no effect size printed.
+Comparison on the physics 2 final exam between the 169 of 530 physics 2 students who self-selected into the lab and those who did not (Table II's column headings repeat the physics 1 counts, N=211 and N=360); the measure was each student's ratio of lab-related (11 multiple-choice items) to non-lab-related (9 items) scores, used to adjust for differences between the groups. Students were not randomly assigned, so the comparison cannot show what taking the lab caused. The article reports "-0.01 ± 0.07; t(201.81)=-0.15, p= .883" — no effect size printed.
 
 > "Difference between ratios     -0.01 ± 0.07; t(201.81)=-0.15, p= .883"
 

@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arxiv.2609.05719"
     title: "M. Mikhasenko, M. Stahl, I. Segal, D. Parmar, A. Zimmer, and A. Kazatsky. (2026). AI in Particle Physics Education: Research Problems and Foundational Skills. https://arxiv.org/abs/2609.05719 [doi:10.48550/arxiv.2609.05719](https://doi.org/10.48550/arxiv.2609.05719)"
     author: M. Mikhasenko, M. Stahl, I. Segal, D. Parmar, A. Zimmer, and A. Kazatsky
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Out of 42 active coursework records, 33 received positive credit on at least eight of the ten homework sheets and 24 received credit on all ten, alongside visible engagement beyond required work. [→ M. Mikhasenko 2026](#m-mikhasenko-2026)
+`q1 i?` Out of 42 active coursework records, 33 received positive credit on at least eight of the ten homework sheets and 24 received credit on all ten, alongside visible engagement beyond required work. [→ M. Mikhasenko 2026](#m-mikhasenko-2026)
 
 ## Evidence
 
@@ -35,9 +35,9 @@ sources:
 
 M. Mikhasenko, M. Stahl, I. Segal, D. Parmar, A. Zimmer, and A. Kazatsky. (2026). AI in Particle Physics Education: Research Problems and Foundational Skills. https://arxiv.org/abs/2609.05719 [doi:10.48550/arxiv.2609.05719](https://doi.org/10.48550/arxiv.2609.05719)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
-Administrative course record analysis of the KT1 course: of 42 active coursework records, "33 received positive credit on at least eight of the ten sheets and 24 received credit on all ten." Engagement also included reusable HW1 tools, a 15-page HW6 derivation, and ambitious podcasts.
+Administrative course record analysis of the KT1 course: of 42 active coursework records, "33 received positive credit on at least eight of the ten sheets and 24 received credit on all ten." Engagement also included reusable HW1 tools, a HW6 derivation of more than 15 pages, and ambitious podcasts.
 
 > "Such engagement was not confined to a few exceptional cases. Out of 42 active coursework records, 33 received positive credit on at least eight of the ten sheets and 24 received credit on all ten."
 

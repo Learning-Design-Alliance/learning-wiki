@@ -68,7 +68,7 @@ Within-group LME change for the Letter Training group over the two-week program;
 
 ## Related Claims
 - [No individual alphabetics outcome reached statistical significance in the WWC analysis](voyager-alphabetics-null-significance.md) — related
-- [Higher pretest cognitive flexibility predicted greater decoding gains and compensated for lower pretest alphabet knowledge](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) — related
+- [Kindergarteners with higher pretest cognitive flexibility made greater decoding gains in phonics tutoring, with the advantage apparent among those with lower alphabet knowledge](pretest-cognitive-flexibility-predicts-decoding-gains-compensates-alphabet.md) — related
 - [LSK training showed a significant interaction with time for letter-sound knowledge at p < .05, but the overall model was not significant](lsk-training-lsk-improvement-qualified.md) — related
 - [Only alphabet knowledge and decoding showed significant Training Type x Time interactions; phoneme matching, phoneme segmenting, vocabulary and narrative measures did not](null-interactions-other-behavioral-measures.md) — a narrower finding that bears on this claim
 - [Two weeks of Letter or Language training produced no statistically significant changes in FA or MD of 18 white matter pathways, despite high scan-rescan reliability](no-fa-md-white-matter-change-two-week-literacy-training.md) — related

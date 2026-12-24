@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis
-description: Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis
+title: "The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis"
+description: "The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis"
 id: tracker-video-modeling-iterative-self-invented-models
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 1
 ---
 
-# Tracker video modeling lets students incrementally and iteratively improve self-proposed models of real motion using evidence from video analysis
+# The author of a Grade 9 Tracker performance task argues that video modeling lets students improve their own models of real motion step by step, using evidence from video analysis
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
 > **Currency** · newest study 2014 · checked against its sources 2026-12-22 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` Students using Tracker video modeling discover from evidence and incomplete models they propose themselves, and incrementally and iteratively improve and self-invent a better model to predict and explain the motion of their chosen question. [→ Loo Kang WEE 2014](#loo-kang-wee-2014)
+`q1 i?` The author argues that Tracker video modeling lets students discover from evidence and from incomplete models they propose themselves, and incrementally and iteratively improve and self-invent a better model to predict and explain the motion of their chosen question. [→ Loo Kang WEE 2014](#loo-kang-wee-2014)
 
 ## Evidence
 

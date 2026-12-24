@@ -45,7 +45,7 @@ In its conclusion, the article recommends that curricula devote explicit space t
 
 - [Fifth-graders taught Social Studies with self-monitoring strategies differed significantly from a formal-curriculum group on a self-monitoring post-test, which the authors read as scores closer to the scale's ideal value](../claims/self-monitoring-strategies-improve-self-monitoring-levels.md) [+W]
 - [Self-monitoring strategies used during or at the end of Social Studies lessons significantly improved fifth-graders' academic achievement compared to formal curriculum teaching](../claims/self-monitoring-strategies-improve-achievement.md) [+M]
-- [Teachers and students reported that self-monitoring strategies supported academic self-monitoring but produced little behavioral change and were not used for self-regulation](../claims/qualitative-views-self-monitoring-strategies.md) [-W]
+- [Teachers saw self-monitoring strategies as academically helpful to fifth graders, but teachers and students reported little change in behavior](../claims/qualitative-views-self-monitoring-strategies.md) [-W]
 
 ## Related Strategies
 - 

@@ -46,5 +46,5 @@ Per-student score comparison plotted in Figure 2 for the 21-student treatment cl
 
 ## Related Claims
 - [Some DDL-treated learners outperformed native English speakers on the vocabulary choice appropriateness posttest](ddl-learners-surpass-native-speaker-judgments.md) — related
-- [Teaching semantic prosody of English verbs through the DDL approach significantly improves EFL learners' vocabulary choice appropriateness compared with traditional instruction](ddl-semantic-prosody-improves-vocabulary-choice.md) — a broader claim this one bears on
+- [An EFL class that learned the semantic prosody of English verbs from corpus lines (DDL) gained more in choosing appropriate verbs than a class that learned it from dictionaries](ddl-semantic-prosody-improves-vocabulary-choice.md) — a broader claim this one bears on
 - [Traditional instruction of semantic prosody through dictionaries and intuition produced no significant improvement in vocabulary choice appropriateness](traditional-sp-instruction-no-significant-gain.md) — related

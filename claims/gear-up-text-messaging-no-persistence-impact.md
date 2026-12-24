@@ -16,7 +16,7 @@ sources:
     title: "Alina Martinez, Tamara Linkow, Hannah Miller, Amanda Parsad, Cristofer Price. (2021). Study of College Transition Messaging in GEAR UP: Impacts on Enrolling and Staying in College. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance. https://www.mathematica.org/publications/study-of-college-transition-messaging-in-gear-up-impacts-on-enrolling-and-staying-in-college"
     author: Alina Martinez, Tamara Linkow, Hannah Miller, Amanda Parsad, Cristofer Price
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: "?"
 ---
@@ -28,7 +28,7 @@ sources:
 > **Currency** · newest study 2021 · checked against its sources 2026-10-20 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The messaging did not increase persistence through the first year and into a second year of college for GEAR UP students. [→ Alina Martinez 2021](#alina-martinez-2021)
+`q3 i0` The messaging did not increase persistence through the first year (60.2 versus 60.6 percent) or into a second year of college (50.8 percent in both groups) for GEAR UP students. [→ Alina Martinez 2021](#alina-martinez-2021)
 
 ## Evidence
 
@@ -36,9 +36,9 @@ sources:
 
 Alina Martinez, Tamara Linkow, Hannah Miller, Amanda Parsad, Cristofer Price. (2021). Study of College Transition Messaging in GEAR UP: Impacts on Enrolling and Staying in College. Washington, DC: U.S. Department of Education, Institute of Education Sciences, National Center for Education Evaluation and Regional Assistance. https://www.mathematica.org/publications/study-of-college-transition-messaging-in-gear-up-impacts-on-enrolling-and-staying-in-college
 
-`q3 · i?` · `causal · r?`
+`q3 · i0` · `causal · r?`
 
-The evaluation's findings section reports no persistence gain: the messaging "did not increase college enrollment" through the first year and into a second year, with no effect size printed for persistence.
+The study randomly assigned 4,803 students within their high schools: 2,819 received the messages on top of regular GEAR UP support and 1,984 received regular support only. Continuous enrollment through the year after high school was 60.2 versus 60.6 percent (impact −0.4 percentage points, p = .764), and continuous enrollment into the second fall was 50.8 percent in both groups (impact 0.0 points, p = .996).
 
 > "The messaging did not increase college enrollment in the fall after high school graduation or through the first year and into a second year of college."
 

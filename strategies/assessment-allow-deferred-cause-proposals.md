@@ -41,7 +41,7 @@ Because students generally experience difficulty with the Propose Cause subtask,
 - [Some students who cannot immediately propose a cause for an observed discrepancy converge on one post hoc through continuous, iterative measurements and revisions](../claims/iterative-measure-revise-post-hoc-cause-pathway.md) [+W]
 - [Post hoc proposed causes are often not the exact reason for the discrepancy, even when students draw on correct concepts](../claims/post-hoc-causes-often-inexact.md) [+W]
 - [Students are often quick to identify discrepancies but do not initially propose probable causes, instead describing causes post hoc after iterative revisions and measurements](../claims/students-identify-discrepancies-but-delay-proposing-causes.md) [+W]
-- [Instructors of optics and electronics labs, mostly upper-division, identify every Modeling Framework subtask as an important learning outcome](../claims/instructors-identify-all-modeling-subtasks-important.md) [~W]
+- [Each Modeling Framework subtask is named as an important learning outcome by several optics and electronics lab instructors, most often making measurements (80%) and least often enacting revisions (34%)](../claims/instructors-identify-all-modeling-subtasks-important.md) [~W]
 
 ## Related Strategies
 

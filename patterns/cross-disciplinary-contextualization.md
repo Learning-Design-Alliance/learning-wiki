@@ -108,7 +108,7 @@ Claims that bear on this pattern and that the model above does not yet use. Each
 - [Students mostly agree the methodology resembles job-market challenges and could extend to other disciplines, with reservations](../claims/survey-job-market-and-transferability-perceptions.md) [+M]
 - [The author of a Greek teaching experiment observes that, despite curricular intentions, schools rarely connect mathematics with other sciences](../claims/greek-school-interdisciplinarity-gap.md) [~W]
 - [In an interview study, 22 undergraduates generally engaged in math-science sensemaking at the same broad level in a physics and a chemistry scenario](../claims/mss-consistent-across-disciplinary-contexts.md) [~W]
-- [The universality of a single computational thinking framework is problematic when applying it to a different context](../claims/ct-framework-universality-problematic-across-contexts.md) [~W]
+- [Weller and colleagues argue that one computational thinking framework does not carry over well to a different context, such as an introductory physics class](../claims/ct-framework-universality-problematic-across-contexts.md) [~W]
 
 ## Related Patterns
 - [Anchored Instruction](../patterns/anchored-instruction.md): builds instruction around a shared rich scenario; this pattern draws its scenarios from a partner discipline and extends the context to groups, labs and assessment.

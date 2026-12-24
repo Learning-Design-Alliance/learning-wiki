@@ -32,7 +32,7 @@ A commercial scratch-and-reveal multiple-choice assessment form made by Epstein 
 
 ### Claims
 - [IF-AT exam scores correlate with constructed-response quiz scores (r = 0.67), supporting validity](../claims/if-at-exam-scores-correlate-with-cr-quiz-scores.md) [+M]
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](../claims/if-at-exams-good-reliability.md) [+W]
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](../claims/if-at-exams-good-reliability.md) [+W]
 - [Partial credit accounts for only a small proportion of IF-AT exam scores, though weaker students depend on it more](../claims/if-at-partial-credit-small-proportion-of-score.md) [+W]
 - [Polychotomously scored IF-AT physics exam items show excellent discrimination, with a mean item-total correlation of r′ = 0.41 ± 0.13 across 45 items](../claims/if-at-integrated-testlet-items-excellent-discrimination.md) [+M]
 - [Partial credit under the IF-AT is granted in a discriminating manner: top final-exam scorers earned 65% ± 23% of available partial credit versus 39% ± 10% for bottom scorers](../claims/if-at-partial-credit-discriminating.md) [+M]
@@ -74,7 +74,7 @@ The IF-AT is a commercially-available "scratch-and-reveal"-type MC answer form: 
 ### Claims
 <!- - Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] - ->
 - [IF-AT exam scores correlate with constructed-response quiz scores (r = 0.67), supporting validity](../claims/if-at-exam-scores-correlate-with-cr-quiz-scores.md) [+M]
-- [IF-AT-scored physics midterm and final exams yield good test reliability (α = 0.71 and 0.82; α50 = 0.86 and 0.90)](../claims/if-at-exams-good-reliability.md) [+W]
+- [In one introductory physics course, midterm and final exams of 20 and 25 multiple-choice questions scored with the IF-AT had Cronbach's alphas of 0.71 and 0.82](../claims/if-at-exams-good-reliability.md) [+W]
 - [Partial credit accounts for only a small proportion of IF-AT exam scores, though weaker students depend on it more](../claims/if-at-partial-credit-small-proportion-of-score.md) [+W]
 - [Polychotomously scored IF-AT physics exam items show excellent discrimination, with a mean item-total correlation of r′ = 0.41 ± 0.13 across 45 items](../claims/if-at-integrated-testlet-items-excellent-discrimination.md) [+M]
 - [Partial credit under the IF-AT is granted in a discriminating manner: top final-exam scorers earned 65% ± 23% of available partial credit versus 39% ± 10% for bottom scorers](../claims/if-at-partial-credit-discriminating.md) [+M]

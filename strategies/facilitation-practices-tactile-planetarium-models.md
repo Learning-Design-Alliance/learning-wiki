@@ -42,7 +42,7 @@ The article prescribes concrete facilitation practices for using the tactile mod
 - [BLV participants extracted the intended planetary characteristics from the tactile models when guided by facilitators](../claims/blv-participants-extracted-intended-lessons-tactile-models.md) [+W]
 - [Braille labels received mixed reactions, prompting a redesign with a tactile pointer nodule for North](../claims/braille-labels-mixed-reactions-pointer-nodule-redesign.md) [~W]
 - [Directed by a facilitator to compare tactile models, five blind and low vision adults were observed to grasp the difference between giant and rocky planets](../claims/tactile-contrast-giant-vs-rocky-planets.md) [+W]
-- [A pilot BVI-accessible astronomy show combining narration, sonifications and tactile models, with visuals excluded, was judged an overall success with positive feedback including from qualified teachers of visually impaired children](../claims/dark-tour-of-universe-pilot-success.md) [+W]
+- [After piloting an astronomy show for blind and vision impaired audiences, its makers concluded that visuals need not be excluded, sounds need context first, and tactile models should be optional](../claims/dark-tour-of-universe-pilot-success.md) [+W]
 
 ## Related Strategies
 - 

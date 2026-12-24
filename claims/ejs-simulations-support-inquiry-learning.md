@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their understanding
-description: Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their underst...
+title: "A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own"
+description: "A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own"
 id: ejs-simulations-support-inquiry-learning
 status: review
 generated:
@@ -20,7 +20,7 @@ sources:
     rigour: 1
 ---
 
-# Students can conduct inquiry learning of science using teacher-created computer simulations, with more ambitious tasks including students creating and remixing their own simulations as representations of their understanding
+# A physics educator argues from experience that students can learn science by inquiry with teacher-created simulations, and that more ambitious tasks have them create and remix their own
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r1` · `q1`
@@ -46,7 +46,6 @@ The author's first-person account, presented in the introduction against the Sin
 
 ## Related Claims
 - [Teachers can deepen their professional practice in physics education through informal professional learning with the Open Source Physics and Easy Java Simulation community, with remixing simulations as a form of self-directed professional learning](ejs-remixing-as-self-directed-professional-learning.md) — related
-- [A Singapore teacher community has remixed 75 EJS models and lesson packages toward a national digital library](osp-community-remixed-75-ejs-models.md) — a narrower finding that bears on this claim
 - [In a qualitative case study of two student pairs, creating computational literature was associated with computational literacy development even when code modification was minor](creating-computational-literature-develops-computational-literacy.md) — a narrower finding that bears on this claim
 - [In a case study of seven dyads in one class, collaborative learning with simulation programs was followed by conceptual change for students who were cognitively engaged and prepared to reflect on and reconstruct their conceptions](cscl-simulation-conceptual-change-cognitive-engagement.md) — related
 - [Open inquiry improves students' conceptual understanding of science, supported by seven reviewed studies](open-inquiry-improves-conceptual-understanding.md) — a broader claim this one bears on

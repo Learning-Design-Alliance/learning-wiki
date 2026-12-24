@@ -100,7 +100,6 @@ This pattern is scoped to a lesson built around observable outcomes that can be 
 
 ## Further evidence, not yet read against this model
 Claims that bear on this pattern and that the model above does not yet use. Each marker's direction is the writer's reading and its strength is capped by the claim's recorded evidence.
-- [The pre-inquiry class improved specific science process subskills — measuring, inferencing, controlling variables and generalization — but not observing, classifying or predicting](../claims/pre-inquiry-subskill-gains-measuring-inferencing.md) [~M]
 - [Analyzing contrasting cases before a lecture leads students to predict outcomes using the concepts exemplified in the cases they analyzed, in a crossover interaction](../claims/contrasting-cases-before-lecture-crossover-predictions.md) [~M]
 
 ## Related Patterns

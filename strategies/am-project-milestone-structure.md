@@ -40,7 +40,7 @@ A staged milestone schedule that pulls students into the capstone early. The art
 ## Claims
 
 - [At 1-year follow-up, the 10 groups produced 16 documented innovation outputs linked to course-developed projects, including 10 patent-submission activities](../claims/one-year-innovation-outputs-documented.md) [+W]
-- [Student feedback on the open-ended term projects raised concerns about time demands and scope](../claims/student-feedback-am-course-scope-concerns.md) [+W]
+- [Some students in an additive manufacturing course expressed concern about the time demands and scope of its open-ended term projects](../claims/student-feedback-am-course-scope-concerns.md) [+W]
 
 ## Related Strategies
 

@@ -45,7 +45,7 @@ Because biology students value resources like life-is-complex and function-impli
 
 - [Physics instructors and biology students have different go-to epistemological resources, creating instructional conflict](../claims/instructor-student-epistemological-stance-mismatch.md) [+W]
 - [Biology and physics faculty tend to hold dramatically different epistemological views of introductory knowledge, with biology favoring realistic systems and physics favoring idealized toy models.](../claims/physics-biology-epistemological-style-differences.md) [+W]
-- [Students' epistemologies about math-physics-biology connections can shift through biologically authentic instruction, though many introductory biology students initially see no connection](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
+- [One student reported that biologically authentic instruction changed how she saw physics and math in biology, while another still saw equations as separate from biology](../claims/student-epistemology-shifts-interdisciplinary-biology.md) [+W]
 
 ## Related Strategies
 

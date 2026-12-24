@@ -51,7 +51,7 @@ Quantitative analysis of 52 paired pre/post surveys; Table II reports Main Takea
 
 ## Related Claims
 - [Perceived conceptual understanding and general ability in astronomy improved, with only moderate and anecdotal evidence respectively](astrobites-reading-conceptual-ability-gains.md) — related
-- [Astrobites-based reading assignments significantly improved the perceived ability of undergraduates in astronomy-related courses to parse jargon in research literature](astrobites-reading-jargon-perception-improved.md) — related
+- [Undergraduates in astronomy-related courses rated their ability to parse jargon in research literature higher after an Astrobites-based reading assignment than before it](astrobites-reading-jargon-perception-improved.md) — related
 - [No evidence of change in students' perceived science communication ability or sense of belonging in astronomy](astrobites-reading-no-change-communication-belonging.md) — related
 - [Training in text structure improves college students' summaries, but summarizing has not been shown here to improve recall or writing more than rereading or other active reading](summarization-improves-learning.md) — related
 - [Within the OSCAR framework, the A-step (aiding patient understanding with audiovisual materials) showed the largest self-assessed improvement](oscar-a-step-largest-improvement.md) — related

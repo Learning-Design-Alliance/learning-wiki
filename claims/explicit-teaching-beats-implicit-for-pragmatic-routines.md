@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Explicit teaching of pragmatic routines was more effective than implicit teaching, with implicit-group scores decreasing from pre- to post-test
-description: Explicit teaching of pragmatic routines was more effective than implicit teaching, with implicit-group scores decreasing from pre- to post-test
+title: "English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead"
+description: "English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead"
 id: explicit-teaching-beats-implicit-for-pragmatic-routines
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# Explicit teaching of pragmatic routines was more effective than implicit teaching, with implicit-group scores decreasing from pre- to post-test
+# English learners taught pragmatic routines explicitly scored higher at post-test than learners taught them implicitly, though they had also started ahead
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2` · `i2` medium
 > **Currency** · newest study 2017 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i2` Explicit and implicit groups differed significantly at post-test (U=263.5, p=.000, d=0.5), with explicit groups scoring higher; the pre-test difference was small (U=441, p=.01, d=0.2). [→ Üstünbaş 2017](#ustunbas-2017)
-`q2 i?` Table 2 shows explicit-group scores increased at post-test while implicit-group scores decreased. [→ Üstünbaş 2017 (2)](#ustunbas-2017-2)
+`q2 i2` Explicit and implicit groups differed significantly at post-test (U=263.5, p=.000, d=0.5), with explicit groups scoring higher; the explicit group was already ahead at pre-test by a smaller margin (U=441, p=.01, d=0.2). [→ Üstünbaş 2017](#ustunbas-2017)
+`q2 i?` The author reports that explicit-group scores increased at post-test while implicit-group scores decreased, but the table gives only mean ranks, in which one group must fall when the other rises. [→ Üstünbaş 2017 (2)](#ustunbas-2017-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ sources:
 
 `q2 · i2` · `causal · r1`
 
-Mann-Whitney U test comparing the explicit (N=38) and implicit (N=35) teaching groups' pre- and post-test scores; the article reports that "explicit groups had higher scores in the post-test indicating that explicit teaching was more effective."
+Quasi-experiment with A2-level English learners at a Turkish university; random assignment is not reported. Mann-Whitney U tests compared the explicit (N=38) and implicit (N=35) teaching groups' pre- and post-test scores after five weeks of teaching; the article reports that "explicit groups had higher scores in the post-test indicating that explicit teaching was more effective."
 
 > "there was a significant difference between explicit and implicit groups in the post- test (U= 263.5, p=.000) with medium effect size (d= 0.5) (Cohen, 1988) whereas the difference between these groups was small in the pre-tests (U=441, p=.01, d=0.2)."
 
@@ -56,7 +56,7 @@ Mann-Whitney U test comparing the explicit (N=38) and implicit (N=35) teaching g
 
 `q2 · i?` · `causal · r1`
 
-Table 2 reports mean ranks (explicit post-test 47.57 vs implicit 25.53). The authors note this pattern is "in accordance with other findings in the literature" citing Fukuya & Zhang, House, Takahashi, and Tateyama et al.
+Table 2 reports mean ranks (explicit 42.89 at pre-test and 47.57 at post-test; implicit 30.60 and 25.53), not mean scores. The authors note this pattern is "in accordance with other findings in the literature" citing Fukuya & Zhang, House, Takahashi, and Tateyama et al.
 
 > "while there was an increase in the scores of the students in the explicit teaching group in the post-test, the scores of the students in the implicit teaching group decreased"
 

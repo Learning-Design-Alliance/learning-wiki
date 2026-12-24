@@ -65,7 +65,7 @@ The authors report convergence was "attributable to preexisting individual diffe
 
 ## Related Claims
 - [Convergence is attributed to nonattenders making greater gains in kindergarten than pre-K graduates](nonattenders-greater-kindergarten-gains-drive-convergence.md) — related
-- [Pre-K benefits at the start of kindergarten diminish by a little more than half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
+- [Pre-K attenders' advantage over non-attenders at the start of kindergarten shrank by a little over half during the kindergarten year](pre-k-benefits-diminish-by-half-during-kindergarten.md) — related
 - [Pre-K graduates outperform nonattending peers in achievement and executive functioning at the end of kindergarten](pre-k-graduates-outperform-nonattenders-end-of-kindergarten.md) — related
 - [Convergence between pre-K graduates and nonattenders is largest for more constrained skills such as letter-word identification](convergence-largest-for-more-constrained-skills.md) — related
 - [Pre-K benefits were studied among children from low-income homes in a large and diverse county (n = 2,581)](pre-k-benefits-study-low-income-county-sample-2581.md) — related

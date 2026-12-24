@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes"
-description: "ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes"
+title: "Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item"
+description: "Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item"
 id: ed-outperforms-rpq-especially-concrete-thinkers
 status: review
 generated:
@@ -28,15 +28,15 @@ sources:
     rigour: 1
 ---
 
-# ED produces significantly better attitude shifts than RPQ across reasoning levels, while RPQ concrete-operational thinkers show a -4.2% drop on creative-thinking attitudes
+# Students in Experimenting and Discussing (ED) classes shifted more toward positive attitudes than students in Reading, Presenting and Questioning (RPQ) classes at every reasoning level, and RPQ concrete-operational thinkers did not gain on the creative-thinking item
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1` · `q2`
 > **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Regarding students' level of scientific thinking, the ED method provides significantly better results than the RPQ method, with ED concrete thinkers making the largest shifts. [→ Marušić and Sliško 2014](#marusic-and-slisko-2014)
-`q2 i?` RPQ concrete-operational thinkers made no progress and their positive attitude toward creative thinking decreased by 4.2%. [→ Marušić and Sliško 2014 (2)](#marusic-and-slisko-2014-2)
+`q2 i?` The share of students agreeing that physics develops their logical and creative thinking rose more in the Experimenting and Discussing (ED) classes than in the Reading, Presenting and Questioning (RPQ) classes, with ED concrete-operational thinkers making the largest shifts; the classes were not randomised and studied different topics. [→ Marušić and Sliško 2014](#marusic-and-slisko-2014)
+`q2 i?` Among RPQ concrete-operational thinkers, agreement about logical thinking rose by only 4.1 percentage points and agreement about creative thinking fell by 4.2 points, about one student in a group of roughly 24. [→ Marušić and Sliško 2014 (2)](#marusic-and-slisko-2014-2)
 
 ## Evidence
 
@@ -46,7 +46,7 @@ Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Phy
 
 `q2 · i?` · `causal · r1`
 
-Comparison of post-pre attitude shifts by LCTSR reasoning level (Tables 4 and 5); ED concrete thinkers shifted 47.9% (logical) and 47.6% (creative), and all ED thinker groups achieved statistically significant positive shifts.
+Two attitude questions answered before and after one semester by 91 RPQ and 85 ED high-school seniors in Croatia, three class sections each; the groups differed at the pre-test. By reasoning level on the LCTSR (Tables 4 and 5), ED concrete thinkers shifted 47.9 points (logical) and 47.6 points (creative), and all ED thinker groups achieved statistically significant positive shifts.
 
 > "However, regarding to the students' level of scientific thinking, ED method provides significantly better results than the RPQ method. Concrete-operational thinkers in the ED group made the biggest progress of all thi nkers in this group and achieved the largest shift in the perception of the impact physics classes at school on their thinking skills."
 
@@ -56,7 +56,7 @@ Mirko Marušić & Josip Sliško. (2014). High-School Students Believe School Phy
 
 `q2 · i?` · `causal · r1`
 
-Within the RPQ group's by-reasoning-level analysis (Table 4), concrete thinkers' positive attitude toward the creative-thinking question fell from 16.7% to 12.5%, a negative shift of -4.2%.
+Within the RPQ group's by-reasoning-level analysis (Table 4), concrete thinkers' positive attitude toward the creative-thinking question fell from 16.7% to 12.5%, a shift of -4.2 percentage points. This subgroup was 26.4% of 91 students, about 24, so the drop is about one student. On the logical-thinking question the same subgroup rose from 41.7% to 45.8%.
 
 > "Surprisingly, concrete thinkers of the RPQ group show a drop in positive attitudes at the post -test in relation to the pre -test. This negative shift is -4.2%, which leaves the final percentage of their positive attitude towards the second exploratory question at 12.5%."
 

@@ -67,7 +67,7 @@ Non-parametric tests on sub-test gain scores (Table 3) confirmed significant dif
 - [Arithmetic Fact Retrieval](../learner-variables/arithmetic-fact-retrieval.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Daily 20-minute use of Nintendo DS handheld game consoles with Dr Kawashima's Brain Training produced significantly greater improvement in mental-maths automaticity than traditional classroom instruction over a 10-week term](hgc-brain-training-improves-mental-maths-automaticity.md) — related
+- [Classes using Dr Kawashima's Brain Training on Nintendo DS consoles for 20 minutes a day gained more in mental-maths speed and accuracy over a 10-week term than classes taught by traditional methods](hgc-brain-training-improves-mental-maths-automaticity.md) — related
 - [The intervention produced significant effects on the Addition/Subtraction Combinations, Place Value, and Number Sequences subtests but not on Magnitude Comparisons](temi-pm-subtest-effects-asc-pv-ns.md) — related
 - [Both an effective-instruction intervention and the same intervention plus alternative AC grouping produce significant pre-to-post gains in multiplication and division fact fluency for students with LD or MID](effective-instruction-improves-ac-fluency-ld-mid.md) — related
 - [Comparison classes that later received the HGC intervention showed greater improvement after using HGCs than during traditional instruction, replicating the initial finding](hgc-replication-crossover-classes.md) — related

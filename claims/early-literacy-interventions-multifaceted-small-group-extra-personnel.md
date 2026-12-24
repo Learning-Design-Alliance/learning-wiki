@@ -56,7 +56,7 @@ Elias Walsh, John Deke, Silvia Robles, Andrei Streke, and Dan Thal. (2023). Usin
 
 `q2 · i?` · `quant-synthesis · r?`
 
-Descriptive analysis of delivery configurations across the 29 studies (Figure 3 and accompanying text). The report also states teachers delivered alone in 38 percent of studies, with tutors alone or with support in 24 percent; percentages sum above 100 percent because interventions could include multiple configurations.
+Descriptive analysis of delivery configurations across the 29 studies (Figure 3 and accompanying text). The report also states teachers delivered alone in 38 percent of studies, with tutors alone or with support in 24 percent; the percentages for how students were grouped sum to more than 100 percent because an intervention could use more than one grouping.
 
 > "Across the studies, 72 percent of students participated in at least part of the intervention in small groups, 34 percent of students participated one on one with a teacher or other instructor, and 21 percent of students participated with their whole classrooms."
 

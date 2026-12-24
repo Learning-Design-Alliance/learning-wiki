@@ -41,7 +41,7 @@ Story mapping — a graphic organizer that makes a narrative's structure explici
 
 `q2 i?` Teaching heterogeneous groups of third/fourth graders (including learning-disabled and low-achieving students) to use a story map produced a significant, maintained rise in reading-comprehension question accuracy across a multiple-baseline design, though no standardized effect size was reported. [→ Idol 1987](#idol-1987)
 
-`q1 i?` In a single-subject ABC design, six third- and fourth-grade students with specific learning disabilities more than doubled their correct identification of story-grammar elements after story-map instruction, and the gain was maintained once the map was withdrawn; no standardized effect size was reported. [→ Boulineau et al. 2004](#boulineau-et-al-2004)
+`q1 i?` In a single-subject ABC design, six third- and fourth-grade students with specific learning disabilities on average more than doubled their correct identification of story-grammar elements after story-map instruction, and the gain was maintained once the map was withdrawn; no standardized effect size was reported. [→ Boulineau et al. 2004](#boulineau-et-al-2004)
 
 ## Evidence
 
@@ -51,7 +51,7 @@ Idol, L. (1987). Group story mapping: A comprehension strategy for both skilled 
 
 `q2 · quasi-experimental multiple-baseline-across-groups design` · `i? · no standardized effect size reported (F(4,21)=4.45, p<.05, on repeated-measures ANOVA of raw comprehension-question percentages)` · `n=22 (heterogeneous third/fourth-grade groups, including 5 identified learning-disabled or low-achieving students)` · `causal · r2`
 
-Heterogeneous groups of third/fourth graders were taught a story-mapping strategy (identifying setting, characters, problem, goal, events, resolution) using a model-lead-test paradigm, with a multiple-baseline design across two groups. Daily comprehension-question accuracy rose from baseline and was maintained above 80% correct once teacher support and the maps themselves were withdrawn; the low-achieving and learning-disabled students in the groups also improved and largely maintained gains. Improvements generalized to listening comprehension and spontaneous story writing but not consistently to standardized reading-test subtests.
+Heterogeneous groups of third/fourth graders were taught a story-mapping strategy (identifying setting, characters, problem, goal, events, resolution) using a model-lead-test paradigm, with a multiple-baseline design across two groups. Daily comprehension-question accuracy rose from baseline and was maintained above 80% correct once teacher support and the maps themselves were withdrawn; the low-achieving and learning-disabled students in the groups also improved and largely maintained gains. The questions asked about the parts of the story map. Listening comprehension rose in every group, but the five untaught classmates gained more than the normally achieving taught students, so that gain cannot be put down to story mapping. In journal stories taught students added three story parts on average against two for untaught classmates. On the standardized reading test only one word-part subtest differed between groups.
 
 ### Boulineau et al. 2004
 
@@ -59,7 +59,7 @@ Boulineau, T., Fore, C., III, Hagan-Burke, S., & Burke, M. D. (2004). Use of sto
 
 `q1 · single-subject descriptive ABC design (baseline/intervention/maintenance) with interrater and procedural reliability` · `i? · no standardized effect size reported (raw percent-correct scores: group mean rose from 31% at baseline to 84% during intervention)` · `n=6 (third- and fourth-grade students identified with specific learning disabilities)` · `causal · r1`
 
-Six students with specific learning disabilities were taught explicit story-grammar instruction using a story-grammar map (setting, time, characters, problem, solution, outcome, reaction, theme) across a baseline–intervention–maintenance sequence. Mean correct identification of story-grammar elements rose from 31% at baseline (range 25–35%) to 84% during story-map instruction (range 67–96%), with gains largely sustained once explicit instruction was withdrawn and non-overlapping data points between baseline and later phases for every student reported individually.
+Six students with specific learning disabilities were taught explicit story-grammar instruction using a story-grammar map (setting, time, characters, problem, solution, outcome, reaction, theme) across a baseline–intervention–maintenance sequence. Mean correct identification of story-grammar elements rose from 31% at baseline (range 25–35%) to 84% during story-map instruction (range 67–96%), with gains largely sustained once explicit instruction was withdrawn and no overlap between baseline and maintenance scores for five of the six students; the sixth fell from 80% to 59% in maintenance, with one overlapping point.
 
 ## Discussion
 

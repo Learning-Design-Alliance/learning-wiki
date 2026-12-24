@@ -39,7 +39,7 @@ The article's implementation of the FCP provided the experimental group with a l
 
 ## Claims
 
-- [FCP produced significantly higher post-test scores than CTM for rational expressions, while CTM produced significantly higher scores for factorization](../claims/fcp-beats-ctm-rational-expressions-loses-factorization.md) [~W]
+- [In a two-class comparison in college algebra, the flipped class scored higher than the conventionally taught class on rational expressions but lower on factorization](../claims/fcp-beats-ctm-rational-expressions-loses-factorization.md) [~W]
 - [Both FCP and CTM groups improved significantly from pre-test to post-test across all four college algebra topics (p < 0.001)](../claims/fcp-ctm-significant-gains-all-topics.md) [+W]
 - [Student journal feedback on the FCP was mixed but generally positive, with hindrances including lack of immediate help and internet connectivity problems](../claims/fcp-journal-feedback-mixed-positive.md) [~W]
 - [Students reported overwhelmingly favorable perceptions of the FCP, with 88–94% agreement across ten inventory items and the highest rating (94%) for promoting positive attitudes toward mathematics](../claims/fcp-perception-inventory-favorable.md) [+W]

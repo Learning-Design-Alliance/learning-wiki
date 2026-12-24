@@ -36,7 +36,7 @@ ReadWorks is a nonprofit digital platform that provides K–12 reading articles,
 ### Claims
 - [Teachers reported that audio supports promoted inclusivity by letting all students access the same content and discuss it together](../claims/audio-supports-inclusivity-shared-discussion.md) [+W]
 - [Teachers valued leveled articles on shared topics as supporting a cohesive classroom experience across reading levels](../claims/leveled-articles-shared-topics-cohesion.md) [+W]
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
 - [In the district study, teachers assigned articles above students' STAR Lexile levels (about 375 points higher on average), and greater STAR growth related to completing more, harder, and more accurate ReadWorks assignments](../claims/readworks-assignment-difficulty-growth-association.md) [+W]
 - [Changing the audio default from opt-in to opt-out raised audio availability from 72% to 99% of assignments and student audio use from 68% to 84%](../claims/readworks-audio-default-change-increased-use.md) [+W]
 - [Feature use related to a slight increase in multiple choice accuracy, larger for lower-Lexile students and for easier articles](../claims/readworks-feature-use-accuracy-gains.md) [+W]
@@ -83,7 +83,7 @@ ReadWorks is a nonprofit providing free K-12 resources including a library of cu
 
 - [Teachers reported that audio supports promoted inclusivity by letting all students access the same content and discuss it together](../claims/audio-supports-inclusivity-shared-discussion.md) [+W]
 - [Teachers valued leveled articles on shared topics as supporting a cohesive classroom experience across reading levels](../claims/leveled-articles-shared-topics-cohesion.md) [+W]
-- [Teachers reacted unanimously positively to new audio supports on the ReadWorks platform and offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
+- [Three teachers interviewed about new audio supports on the ReadWorks platform reacted positively and often offered them to all students, not only struggling readers](../claims/teachers-positive-reactions-readworks-audio-supports.md) [+W]
 
 ## Related Elements
 

@@ -48,4 +48,3 @@ The authors' report of informal student feedback from their own course implement
 - [Among RFETM-group students, 95.85% gave positive open-ended feedback, 3.63% neutral or uncertain, and 0.52% negative](rfetm-open-ended-comments-mostly-positive.md) — related
 - [wxMaxima fails to compute several rational-function integrals that Axiom and the commercial 3M software can compute](wxmaxima-fails-rational-function-integrals.md) — related
 - [Narrative MSF comments are predominantly positive and rarely constructive, and respondents use very polite language that can mask criticism](narrative-msf-comment-quality.md) — related
-- [Third-year physics majors and their teachers gave largely positive survey feedback on the EJS U-tube simulation](ejs-u-tube-simulation-positive-survey-feedback.md) — related

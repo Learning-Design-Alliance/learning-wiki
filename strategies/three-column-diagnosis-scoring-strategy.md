@@ -38,7 +38,6 @@ An implementable grading recipe: for each student, first diagnose the quiz solut
 
 ## Claims
 
-- [Raters using the rubric agree on at least 80% of grading decisions, with consistent reliability across about 200 students](../claims/rubric-inter-rater-reliability-above-80-percent.md) [+W]
 
 ## Related Strategies
 

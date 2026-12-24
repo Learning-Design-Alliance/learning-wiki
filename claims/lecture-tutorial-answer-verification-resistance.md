@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
-description: Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
+title: "About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief"
+description: "About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief"
 id: lecture-tutorial-answer-verification-resistance
 status: review
 generated:
@@ -29,7 +29,7 @@ sources:
     rigour: 2
 ---
 
-# Many students wanted Lecture-Tutorial answers provided, and instructors reported less resistance after adding explicit post-tutorial debriefing
+# About a third of students in one astronomy course wanted Lecture-Tutorial answers provided, and instructors reported less resistance after presenting the follow-up clicker questions as an explicit debrief
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · design `r2` · `q1`
@@ -37,7 +37,7 @@ sources:
 
 ## Subclaims
 `q1 i?` A peer instructor's end-of-class summary records that in Spring 2013, 18 of 53 students wanted LT answers and 20 of 53 disliked the Lecture-Tutorials; instructors reported less resistance after their explicit debriefing changes (an instructor report, not a measured outcome). [→ Sissi L. Li 2015](#sissi-l-li-2015)
-`q1 i?` After adding explicit clicker-question debriefs and public consensus checks, instructors reported less resistance to the tutorials with almost no added lecture time. [→ Sissi L. Li 2015 (2)](#sissi-l-li-2015-2)
+`q1 i?` After introducing the usual follow-up clicker questions explicitly as a debrief and having the class answer a key tutorial question aloud together, instructors reported less resistance to the tutorials with almost no added lecture time. [→ Sissi L. Li 2015 (2)](#sissi-l-li-2015-2)
 
 ## Evidence
 

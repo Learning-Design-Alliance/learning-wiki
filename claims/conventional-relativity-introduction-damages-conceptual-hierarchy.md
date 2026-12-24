@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it"
-description: "Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it"
+title: "Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it"
+description: "Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it"
 id: conventional-relativity-introduction-damages-conceptual-hierarchy
 status: review
 generated:
@@ -21,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it
+# Gürel and Gürel argue that deriving the Lorentz transformations directly from Einstein's postulates damages students' conceptual hierarchy of space and time without replacing it
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r2` · `q1`
 > **Currency** · newest study 2011 · checked against its sources 2026-12-05 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` In the usual derivation of the Lorentz transformations from Einstein's postulates, peculiarities of time are derived from the behavior of light velocity, damaging the student's existing conceptual hierarchy without fully deconstructing Galilean space and absolute time, so both frameworks coexist in students' minds. [→ Gürel 2011](#gurel-2011)
+`q1 i?` The authors argue that in the usual derivation of the Lorentz transformations from Einstein's postulates, peculiarities of time are derived from the behavior of light velocity, damaging the student's existing conceptual hierarchy without fully deconstructing Galilean space and absolute time, so both frameworks coexist in students' minds. [→ Gürel 2011](#gurel-2011)
 
 ## Evidence
 
@@ -47,7 +47,7 @@ Theoretical-pedagogical argument in the section on problems of the conventional 
 
 ## Related Claims
 - [The one-postulate derivation yields Lorentz transformations without the distracting sense of paradox of conventional presentations](one-postulate-derivation-avoids-paradox.md) — related
-- [Textbook derivations typically fail to indicate which parts of the Lorentz derivation rest on which postulate](textbooks-fail-postulate-attribution.md) — related
+- [Textbook derivations of the Lorentz transformation often do not show which parts rest on which postulate](textbooks-fail-postulate-attribution.md) — related
 - [Most textbooks do not justify the linearity of the Lorentz transformation, and many present invariance of transverse coordinates as obvious](textbooks-linearity-transverse-unjustified.md) — related
 - [None of the reviewed textbooks use the geometric approach, and nearly all order the derivation relativity-principle-first](textbooks-order-relativity-first-no-geometry.md) — related
 - [Standard textbook presentation of SHM as a differential equation is alien to most first-course students](shm-differential-equation-alien-to-introductory-students.md) — related

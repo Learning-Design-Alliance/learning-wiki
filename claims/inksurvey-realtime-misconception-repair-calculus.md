@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.48550/arXiv.1308.3727"
     title: "F.V. Kowalski, Gus Greivel, Todd Ruskell, Tracy Q. Gardner, S.E. Kowalski, Thomas J. Colling, J.V. Gutierrez Cuba, and Enrique Palou. (2013). USING INKSURVEY WITH PEN-ENABLED MOBILE DEVICES FOR REAL-TIME FORMATIVE ASSESSMENT I. APPLICATIONS IN DIVERSE EDUCATIONAL ENVIRONMENTS. arXiv. [doi:10.48550/arXiv.1308.3727](https://doi.org/10.48550/arXiv.1308.3727)"
     author: F.V. Kowalski, Gus Greivel, Todd Ruskell, Tracy Q. Gardner, S.E. Kowalski, Thomas J. Colling, J.V. Gutierrez Cuba, and Enrique Palou
-    q: 2
+    q: 1
     i: "?"
     kind: design
     rigour: 2
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2013 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In an 87-student Honors Calculus III class, 32 of 83 responses to a triple-integral inequality question showed all constant bounds; after an immediate projected discussion of student responses, on a follow-up variation question all students responded, only 4 still showed the misconception in one dimension, and none provided all constant bounds. [→ F.V. Kowalski 2013](#fv-kowalski-2013)
+`q1 i?` In an 87-student Honors Calculus III class, 32 of 83 responses to a triple-integral inequality question showed all constant bounds; after an immediate projected discussion of student responses, on a follow-up variation question all students responded, only 4 still showed the misconception in one dimension, and none provided all constant bounds. [→ F.V. Kowalski 2013](#fv-kowalski-2013)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 F.V. Kowalski, Gus Greivel, Todd Ruskell, Tracy Q. Gardner, S.E. Kowalski, Thomas J. Colling, J.V. Gutierrez Cuba, and Enrique Palou. (2013). USING INKSURVEY WITH PEN-ENABLED MOBILE DEVICES FOR REAL-TIME FORMATIVE ASSESSMENT I. APPLICATIONS IN DIVERSE EDUCATIONAL ENVIRONMENTS. arXiv. [doi:10.48550/arXiv.1308.3727](https://doi.org/10.48550/arXiv.1308.3727)
 
-`q2 · i?` · `design · r2`
+`q1 · i?` · `design · r2`
 
 Instructor report from a large lecture-based Honors Calculus III course of 87 first-term students using InkSurvey on pen-enabled devices. "32 out of 83 student responses showed all constant bounds"; the instructor then projected responses and discussed an appropriate approach in class. No statistical test or effect size is printed.
 

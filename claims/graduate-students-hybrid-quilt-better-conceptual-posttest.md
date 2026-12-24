@@ -46,4 +46,4 @@ Multi-year comparison at one US research university of matched pre/post conceptu
 
 ## Related Claims
 - [Graduate students who worked on the MZI tutorial significantly outperformed those who did not on DSE polarizer questions (p = 0.011, effect size 0.831), with no effect on other DSE questions](mzi-tutorial-significant-effect-dse-polarizer-questions-only.md) — related
-- [Undergraduate benefit from the hybrid versus conceptual QuILT differed across classes and depended on prior preparation, consistent with a cognitive-load interpretation](undergraduate-hybrid-quilt-benefit-depends-on-prior-preparation.md) — related
+- [One of two undergraduate classes using a tutorial that combined conceptual and quantitative reasoning outscored the conceptual-only class on most questions, and the class with weaker pre-test scores did not](undergraduate-hybrid-quilt-benefit-depends-on-prior-preparation.md) — related

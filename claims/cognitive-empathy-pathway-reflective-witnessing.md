@@ -14,7 +14,7 @@ sources:
     resource: "https://doi.org/10.1103/physrevphyseducres.20.020148"
     title: "Alia Hamdan, Ash Bista, Dina Newman, Scott Franklin. (2024). A Conceptual Framework for Understanding Empathy in Physics faculty. [doi:10.1103/physrevphyseducres.20.020148](https://doi.org/10.1103/physrevphyseducres.20.020148)"
     author: Alia Hamdan, Ash Bista, Dina Newman, Scott Franklin
-    q: 2
+    q: 1
     i: "?"
     kind: qualitative
     rigour: 3
@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Faculty narratives of cognitive empathy involve reflective witnessing — active listening, challenging assumptions, and self-differentiation — with shared experience and emotions moderating but not being essential to the process. [→ Alia Hamdan 2024](#alia-hamdan-2024)
+`q1 i?` Faculty narratives of cognitive empathy involve reflective witnessing — active listening, challenging assumptions, and self-differentiation — with shared experience and emotions moderating but not being essential to the process. [→ Alia Hamdan 2024](#alia-hamdan-2024)
 
 ## Evidence
 
@@ -35,7 +35,7 @@ sources:
 
 Alia Hamdan, Ash Bista, Dina Newman, Scott Franklin. (2024). A Conceptual Framework for Understanding Empathy in Physics faculty. [doi:10.1103/physrevphyseducres.20.020148](https://doi.org/10.1103/physrevphyseducres.20.020148)
 
-`q2 · i?` · `qualitative · r3`
+`q1 · i?` · `qualitative · r3`
 
 Constructivist grounded theory analysis of four rounds of faculty interviews; Results section defines the cognitive-pathway mediator. The paper states reflective witnessing is 'an explicitly cognitive process', and that shared experiences and emotions moderate it without being essential, as shown in Dylan's support of a neurodivergent student.
 

@@ -45,7 +45,7 @@ Pre/post FCI assessment of small honors/majors sections of the calculus-based co
 
 
 ## Related Claims
-- [Algebra-based FCI normalized gain reaches the interactive-engagement region (0.36) only when RT labs plus recitations are combined with PER-informed lecture instruction](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
+- [Large algebra-based physics lecture sections reached the interactive-engagement range on the FCI (normalized gain 0.36) only where RT labs and recitations were combined with PER-informed lectures](combined-rt-labs-perl-lecture-ie-region-fci.md) — related
 - [The inquiry-based algebra-based section achieved an FCI normalized gain of 0.34, not significantly different from large sections with both RT labs and PERL instruction](inquiry-section-fci-gain-comparable-rt-perl.md) — related
 - [In calculus-based FCI data, RT labs with traditional lecture significantly outperformed T, IL and RT-T labs with traditional lecture (p < 0.0001), a lab-style difference not seen under PERL lecture](calc-fci-rt-labs-beat-other-lab-styles-tl.md) — related
 - [CLASP students achieved an average normalized FCI gain of 0.39, above the traditional-course range and in the middle of the interactive-engagement range, despite only about a third of one quarter on mechanics](clasp-fci-normalized-gain.md) — related
