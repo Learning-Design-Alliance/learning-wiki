@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: garvin-brod-2021
     resource: "https://doi.org/10.1007/s10648-020-09571-9"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2`–`r3` · `q2`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Prediction generation improved learning relative to passive controls in children from second to seventh grade across text comprehension, physics, and facts learning. [→ Garvin Brod 2021](#garvin-brod-2021)
@@ -56,7 +57,7 @@ Garvin Brod. (2021). Generative Learning: Which Strategies for What Age? Educati
 
 `q2 · i?` · `review · r2`
 
-A study comparing fourth- and fifth-graders with university students learning trivia facts under prediction versus example generation found the strategies similarly effective for adults but predictions clearly superior for children, suggesting benefits beyond prior-knowledge activation.
+The review describes a study by Breitwieser and Brod (2020) that compared fourth- and fifth-graders with university students learning trivia facts under prediction versus example generation; it found the strategies similarly effective for adults but predictions clearly superior for children, suggesting benefits beyond prior-knowledge activation.
 
 > "Although these two GLSs were similarly effective for the university students, the children clearly gained more from generating predictions than from generating examples."
 

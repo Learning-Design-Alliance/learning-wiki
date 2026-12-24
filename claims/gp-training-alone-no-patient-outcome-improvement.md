@@ -45,7 +45,7 @@ Systematic review of RCTs; three studies with GP training as sole intervention (
 
 ## Related Claims
 
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
 - [More complex interventions including collaborative care show significant symptom changes](complex-interventions-significant-symptom-changes.md) — related
 - [Consultation-liaison supervision of GPs has not been shown effective for depressive symptoms](consultation-liaison-not-effective-depressive-symptoms.md) — related
 - [GP training alone does not improve care; training effects are more promising when combined with guideline implementation and collaborative care models](gp-training-alone-insufficient-combined-approach.md) — a broader claim this one bears on

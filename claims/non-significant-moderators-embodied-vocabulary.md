@@ -65,7 +65,7 @@ Between-subject meta-regressions found no significant moderation by target langu
 
 ## Related Claims
 - [In exploratory between-subject analyses, embodied learning showed larger effects against passive non-embodied controls (g = 0.43) than against active non-embodied controls (g = 0.86)](control-group-characteristics-moderate-embodied-effects.md) — related
-- [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — related
+- [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — related
 - [Instructional moderators: effects significant against passive controls and for researcher-delivered, high-dose, and experimenter-designed trained-item tasks, but moderator contrasts not significant](morphology-moderators-control-type-dose-instructor-task.md) — related
 - [Immersion significantly moderated within-subject effects, but the estimate rests on very few effect sizes and should be read as exploratory](immersion-within-subject-moderator-exploratory.md) — related
 - [Embodied learning significantly improves vocabulary learning outcomes compared with non-embodied conditions in between-subject designs (Hedges' g = 0.65)](embodied-learning-between-subject-vocabulary-g-0-65.md) — related

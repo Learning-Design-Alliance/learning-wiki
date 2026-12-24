@@ -50,4 +50,4 @@ Preliminary analyses within the field trial, in which the number of sessions eac
 - [No relationship was found between treatment dosage variables and students' response to the NS1 intervention](nsl1-no-dose-response-relationship.md) — related
 - [No moderator variable (intervention type, group size, grade level, implementer, or hours of intervention) significantly explained variance in Tier 2 intervention effects, though statistical power was limited](tier2-moderator-analyses-null-findings.md) — related
 - [Number of treatment sessions received was not associated with end-of-treatment performance](dosage-not-associated-with-outcomes.md) — related
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — related

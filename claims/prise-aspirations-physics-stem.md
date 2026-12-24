@@ -65,7 +65,7 @@ Same 2020 questionnaire: 69 ± 9% reported PRiSE made them more likely to contin
 
 ## Related Claims
 - [PRiSE students show lasting STEM confidence and skills effects and greater physics and STEM uptake at university three years later](prise-lasting-longitudinal-impacts.md) — related
-- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — a broader claim this one bears on
+- [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — a broader claim this one bears on
 - [One-off STEM engagement experiences are unlikely to have a lasting measurable effect on young people's aspirations](one-off-stem-engagement-limited-aspiration-impact.md) — related
 - [PRiSE students undertake physics and STEM degrees at significantly higher rates than national statistics for A-Level physics students](prise-physics-stem-degree-destinations.md) — related
 - [PRiSE is perceived considerably more positively than typical schools STEM engagement programmes](prise-more-positive-than-outreach-benchmark.md) — related

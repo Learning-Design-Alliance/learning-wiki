@@ -50,4 +50,4 @@ Problems in the article itself, found on checking this page against it: The text
 - [BPSL-trained students perform both procedural skills significantly faster than TRAD students immediately after training, and the time advantage persists at follow-up](bpsl-faster-performance-time.md) — related
 - [BPSL students are more often rated clinically competent on a global rating scale than TRAD students at all assessment times for both skills](bpsl-more-competent-global-rating.md) — related
 - [Skill complexity moderates the BPSL advantage: the more complex skill (IVC) shows a larger immediate benefit, while the simpler skill (NGT) benefits more in long-term retention](complexity-moderates-bpsl-advantage.md) — related
-- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — reports the opposite
+- [In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested](skill-decline-nearly-all-students.md) — reports the opposite

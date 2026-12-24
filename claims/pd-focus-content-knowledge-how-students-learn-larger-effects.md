@@ -9,6 +9,7 @@ generated:
   at: 2026-12-13
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: lynch-2019
     resource: "https://doi.org/10.3102/0162373719849044"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q4`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` Average effect sizes were larger when programs focused on improving teachers' content and pedagogical content knowledge and/or how students learned the content (+0.09 SD, p<0.05), holding in the final model. [→ Lynch 2019](#lynch-2019)
@@ -37,7 +38,7 @@ Lynch, K., Hill, H.C., Gonzalez, K., & Pollard, C. (2019). Strengthening the Res
 
 `q4 · i?` · `quant-synthesis · r2`
 
-Moderator analysis of professional development foci (Table 6) in the RVE meta-regression. Because content knowledge/PCK and knowledge of how students learn correlated at 0.40 or above, they were combined into a single predictor; the association was "+0.09 SD, p<0.05" and survived the joint model. No standardized effect size is printed, so impact is coded i? (no magnitude reported; not a null effect).
+Moderator analysis of professional development foci (Table 6) in the RVE meta-regression. Because content knowledge/PCK and knowledge of how students learn correlated at 0.40 or above, they were combined into a single predictor; the association was "+0.09 SD, p<0.05" and survived the joint model. The figure is the difference in average effect size (Hedges's g) between programs with and without this focus: 0.094 on its own and 0.096 in the joint model. It is not the effect of a program itself, so impact is coded i?.
 
 > "when they focused on improving teachers' content and pedagogical content knowledge and/or how students learned the content (+0.09 SD, p<0.05). Both of these associations remained significant and similar in size when all predictors were included in the model."
 

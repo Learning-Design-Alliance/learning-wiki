@@ -46,5 +46,5 @@ The article's characterization of Pollock and Finkelstein's (2008) published stu
 
 ## Related Claims
 - [Student learning gains vary by faculty background: PER-involved faculty post the highest gains, informed faculty higher than traditional-only](faculty-background-predicts-learning-gains.md) — related
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related
 - [Teaching methods may require thoughtful adaptation to succeed in very different contexts, while faithful implementation can succeed in similar contexts](teaching-method-adaptation-context-dependent.md) — related

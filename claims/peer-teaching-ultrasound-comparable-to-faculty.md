@@ -46,7 +46,7 @@ Systematic review synthesis of six comparative studies of peer- versus faculty-l
 
 ## Related Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Peer teaching effectiveness varies by ultrasound application and student prior knowledge, with faculty favored for complex applications and novices](peer-teaching-limits-complex-applications-novices.md) — reports the opposite
 - [Peer-assisted ultrasound teaching can produce long-term retention of knowledge and skills](peer-teaching-long-term-retention-ultrasound.md) — related
 - [In one randomised trial reported in a review, students in documentation workshops led by residents and by faculty did not differ in written H&P or OSCE HPI scores](near-peer-vs-instructor-workshop-equivalent-outcomes.md) — related

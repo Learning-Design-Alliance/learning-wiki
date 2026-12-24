@@ -48,4 +48,4 @@ Psychometric analysis of the two remote OBEs reported in the lessons-learned sec
 - [This was the first reported administration of a final-year high-stakes medical school examination both remotely and in open-book format](first-remote-high-stakes-open-book-medical-exam.md) — related
 - [Remote-access open-book final-year high-stakes medical school examinations showed psychometric outcomes comparable to the previous three years of closed-book examinations](remote-obe-psychometrics-comparable-cbe.md) — possibly the same claim (merge candidate)
 - [Internal reliability (Cronbach's alpha) remained similar across the unmodified 2019 and the modified 2020 and 2021 OSCEs](osce-reliability-stable-across-modified-formats.md) — related
-- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related
+- [Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related

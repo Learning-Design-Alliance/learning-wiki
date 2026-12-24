@@ -42,7 +42,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 3 causal `r2` · `q2`–`q3` · `i0`–`i1`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Conceptual knowledge was particularly fostered by assisting self-explanation prompts, mediated by self-explanations on the rationale of a principle. [→ Berthold 2009](#berthold-2009)
@@ -75,7 +75,7 @@ In a South Korean high school, 199 students studied worked examples on exchange 
 
 Rexhäuser, D., Radkowitsch, A., Richters, C., Glogger-Frey, I., Vogel-Blaschka, D., Meier, J., & Abele, S. (2026). Effects of specificity of self-explanation prompts for worked examples on computer-supported learning of collaborative diagnostic reasoning. *International Journal of Computer-Supported Collaborative Learning, 21*(3), 369-415. [https://doi.org/10.1007/s11412-026-09468-9](https://doi.org/10.1007/s11412-026-09468-9)
 
-`q3 · randomised experiment` · `i0 · negligible for most learning outcomes, partial eta squared from below .001 to .030, none significant` · `n=102 trainees in the two prompt groups (51 pairs)` · `causal · r2`
+`q3 · experiment, random assignment to conditions not stated` · `i0 · negligible for most learning outcomes, partial eta squared from below .001 to .030, none significant` · `n=102 trainees in the two prompt groups (51 pairs)` · `causal · r2`
 
 In nine vocational school classes in Germany, trainee car mechanics worked in pairs on diagnosing faults. Trainees were randomly paired within their classes, and the pairs were evenly distributed (the article does not say at random) across worked examples with specific prompts, which pointed them to concrete parts of the example (27 dyads), worked examples with general prompts (24 dyads), or problem solving. Specific and general prompts did not differ significantly on knowledge of strategies, use of the strategies, the quality of the diagnostic process or its outcome. In an exploratory analysis, learners given specific prompts did write better responses to the prompts (1.70 against 1.36, p < .001). The prompts varied in how specific they were and not in blanks to fill in.
 

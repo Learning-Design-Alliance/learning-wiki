@@ -48,7 +48,7 @@ Quasi-experimental pre-post study in which 20 dental undergraduates and 20 ortho
 ## Related Claims
 - [Both undergraduate and postgraduate participants rated the GVDC positively on usefulness, ease of use, and enjoyment, with no statistically significant differences between groups (P > 0.05).](gvdc-positive-perceptions-no-group-differences.md) — related
 - [Postgraduate entrants started with higher pre-knowledge than undergraduates (P = 0.041), but post-intervention scores and score improvements did not differ significantly between the groups.](gvdc-pg-pre-higher-post-equivalent.md) — related
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — a broader claim this one bears on
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — a broader claim this one bears on
 - [Virtual simulation improves skills demonstration (clinical performance show-how) compared with control groups](virtual-simulation-improves-skills-demonstration.md) — a broader claim this one bears on
 - [Both game-based blended learning and interactive lecture produce significant pre-to-post EBM competency gains](both-groups-significant-ebm-gains.md) — related
 - [In a crossover study, first-year dental students' oral histology cognitive skills scores rose significantly from pre-test to post-test on both topics, with changes measured within study groups](historm-improved-oral-histology-cognitive-skills.md) — related

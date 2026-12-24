@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend"
-description: "In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend"
+title: "In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend"
+description: "In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend"
 id: stages-of-concern-developmental-trend
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-09-27
 evidence_strength: moderate
 newest_evidence: 1977
+source_checked: 2026-12-24
 sources:
   - id: loucks-1977
     resource: "https://eric.ed.gov/?id=ED250163"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend
+# In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 1977 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 1977 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 > **Evidence quality** · No study behind this claim is a peer-reviewed article with a DOI: it rests on an ERIC document (a report, conference paper or thesis). It is kept because 2 design pages cite it; treat it as a lead to check, not an established finding.
 
 ## Subclaims

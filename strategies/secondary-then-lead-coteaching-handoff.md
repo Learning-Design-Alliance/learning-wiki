@@ -40,7 +40,7 @@ The article recommends a faculty-development pathway modeled on co-teaching: an 
 ## Claims
 
 - [Hand-off of Tutorials from one PER faculty member to another sustains statistically indistinguishable student learning gains](../claims/per-to-per-handoff-sustains-gains.md) [+W]
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+W]
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+W]
 - [A semester using the textbook's workbook materials with similar group-work practices produced gains comparable to Tutorials](../claims/workbook-gains-comparable-to-tutorials.md) [+W]
 
 ## Related Strategies

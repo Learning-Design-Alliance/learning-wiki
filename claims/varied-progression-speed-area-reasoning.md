@@ -53,4 +53,4 @@ Cross-case comparison of trajectory phases across the five tests in the multiple
 - [Students maintained phase-8 area measurement reasoning after AR activities and instructor support were withdrawn](area-reasoning-maintained-after-scaffolding-faded.md) — related
 - [Teacher concern development is better characterized as progression and retreat than linear stage movement](teacher-concern-progression-and-retreat.md) — related
 - [Children's tool use progresses from unspecific manual use to specific instrumental use governed by the tool's culturally established mode of acting](galperin-tool-use-developmental-study.md) — related
-- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — related
+- [In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — related

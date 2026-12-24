@@ -9,6 +9,7 @@ generated:
   at: 2026-12-24
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: kraft-2024
     resource: "https://doi.org/10.3102/00346543261446660"
@@ -32,7 +33,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q2`–`q4`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q4 i?` In the meta-analysis, pooled effect sizes fall from 0.55 SD (programs <100 students) to 0.32, 0.25, and 0.14 SD across larger size bins, the last not statistically significant. [→ Kraft 2024](#kraft-2024)

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE
-description: Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE
+title: "Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE"
+description: "Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE"
 id: modeling-videos-prompts-no-additional-vision-gains
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-28
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: janeczko-2026
     resource: "https://doi.org/10.1007/s11423-025-10546-2"
@@ -20,11 +21,11 @@ sources:
     rigour: 2
 ---
 
-# Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE
+# Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The enriched VLE with modeling videos and prompts did not produce greater gains in multiperspective professional vision than the basic VLE at posttest or follow-up; at posttest the basic VLE group scored higher on interpretations and generated alternative actions. [→ Janeczko 2026](#janeczko-2026)
@@ -37,7 +38,7 @@ Janeczko, J. M., Lehmkuhl, A., Junker, R., Zucker, V., Meschede, N., & Holodynsk
 
 `q3 · i?` · `causal · r2`
 
-Hierarchical regression analyses comparing the enriched VLE group with the basic VLE group found no significant differences on multiperspective professional vision at posttest or follow-up, with two exceptions that favoured the basic VLE group: posttest interpretations and generated alternative actions. The groups were cohorts from different semesters, not randomised. The authors attribute this to the additional cognitive load imposed by the support tools.
+Hierarchical regression analyses comparing the enriched VLE group with the basic VLE group found no significant differences on multiperspective professional vision at posttest or follow-up, with two exceptions that favoured the basic VLE group: posttest interpretations and generated alternative actions. The groups were cohorts from different semesters, not randomised. The authors suggest that the support tools may have added cognitive load, and call for this to be investigated.
 
 > "The additional support tools in the enriched virtual learning environment did increase preservice teachers' performance even more while training professional vision but not in the post- and follow-up tests."
 

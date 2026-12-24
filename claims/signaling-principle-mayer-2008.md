@@ -107,7 +107,7 @@ The nearest independent test agrees: marking the main concepts of a text improve
 
 ## Related Claims
 
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Test scores follow whether relevant or irrelevant text is underlined, though in one of the two studies recorded here irrelevant underlining hurt only when students did it themselves](relevancy-of-emphasis-directs-attention.md) — the general claim this finding bears on, with the studies behind it
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency"
-description: "In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency"
+title: "In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency"
+description: "In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency"
 id: behavior-change-requires-all-sc-levels-active-learning
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2010
+source_checked: 2026-12-24
 sources:
   - id: beidas-2010
     resource: "https://doi.org/10.1111/j.1468-2850.2009.01187.x"
@@ -20,14 +21,14 @@ sources:
     rigour: 3
 ---
 
-# In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency
+# In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q2`
-> **Currency** · newest study 2010 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2010 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Training alone, without addressing organizational support, therapist, and client variables and without active learning strategies, does not reliably produce therapist behavior change. [→ Beidas 2010](#beidas-2010)
+`q2 i?` In studies that addressed training and therapist variables but not organizational or client variables, rated skill improved in some but trainees often did not reach proficiency, although all the training included active learning; the review judges this approach not sufficient for dissemination and implementation. [→ Beidas 2010](#beidas-2010)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Beidas, R. S., & Kendall, P. C. (2010). Training Therapists in Evidence-Based Pr
 
 `q2 · i?` · `review · r3`
 
-The review's conclusion from studies addressing training plus therapist variables only: rated skill improved in some studies but participants scored below proficiency (knowledge 69%, skill 67% in the randomized suicide-prevention training study), supporting that training plus therapist measurement alone is insufficient for dissemination and implementation.
+The review's conclusion from studies addressing training plus therapist variables only: rated skill improved in some studies but participants often scored below proficiency (knowledge 69%, skill 67% in the randomized suicide-prevention training study), though nurses in one study were rated proficient at six months. The authors conclude that training plus therapist measurement alone is insufficient for dissemination and implementation.
 
 > "actual behavior change (e.g., rated skill) does not necessarily take place when studies provide training without taking into account the different facets of the SC model—providing training and measuring therapist variables are not sufficient for DI efforts."
 

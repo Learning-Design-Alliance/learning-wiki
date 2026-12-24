@@ -64,7 +64,7 @@ Post-laboratory class five assessment in which students identified samples in a 
 
 ## Related Claims
 
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Revised-section students scored significantly higher on the rock and mineral portion of the midterm exam despite identifying half as many samples](higher-inquiry-labs-improve-midterm-scores.md) — related
 - [Rewriting activities rated low on an inquiry rubric raised the share of points for guided or open inquiry in three geology laboratory classes](rubric-guided-revision-shifts-inquiry-proportions.md) — related
 - [Students in the revised geologic time laboratory scored significantly higher on the final exam Earth history question](revised-geologic-time-lab-improves-final-exam.md) — related

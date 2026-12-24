@@ -9,6 +9,7 @@ generated:
   at: 2026-10-09
 evidence_strength: weak
 newest_evidence: 2024
+source_checked: 2026-12-24
 recheck_by: 2029
 sources:
   - id: zohal-shah-2024
@@ -25,7 +26,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r?` · `q2`
-> **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person · recheck by 2029: baselines and conditions change
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2029: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Digital literacy skills impact e-learning acceptance, job performance, earnings, and economic prospects; workers with limited digital skills tend to earn lower incomes. [→ Zohal Shah 2024](#zohal-shah-2024)

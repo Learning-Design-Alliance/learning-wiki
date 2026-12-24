@@ -29,7 +29,7 @@ grain_size: lesson
 # Anchored Instruction
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 21 claims (8 for, 12 mixed, 1 against) · 49 studies (25 causal, 11 quant-synthesis, 6 review, 3 qualitative, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 16 of 49 report an effect size · 11 claims rest on one study
+> **Evidence** · 21 claims (8 for, 12 mixed, 1 against) · 49 studies (25 causal, 11 quant-synthesis, 6 review, 3 qualitative, 2 theoretical, 1 associational, 1 design), `q1`–`q4` · 17 of 49 report an effect size · 11 claims rest on one study
 
 ## Description and scope
 
@@ -105,7 +105,7 @@ No claim in the wiki tests an anchored unit against another format, so these row
 - *Does comparing analogous cases improve transfer more than studying cases one at a time?* [Comparing cases side by side improves learning and transfer by a moderate average amount, though in one algebra study it raised procedural knowledge and flexibility but not conceptual knowledge](../claims/comparing-contrasting-cases-improves-learning.md) [+M]
 - *Does moving from concrete to iconic to abstract, with explicit links, beat starting abstract or staying concrete?* [A systematic review argues that concrete materials aid mathematics and science learning when they are explicitly and gradually connected to the abstract symbols they represent](../claims/manipulatives-require-connection-to-concept.md) [~M]
 - *Does teaching a topic through a real-life context raise achievement over the usual teaching?* [In controlled studies from Turkish theses, students taught through context-based learning achieve more than control groups (g = 0.97)](../claims/cbl-positive-overall-effect-academic-achievement.md) [+M]
-- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [~W]
+- *Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](../claims/primary-knowledge-framing-efficiency-motivation.md) [~W]
 
 ## Phases and elements
 <!-- One line per phase: the element it uses. learning-design-spec resolves an element to the packs and components that realise it. Written by sequence_designs.py --patterns where two models agreed on the element; each phase is quoted from this page's sequence. -->

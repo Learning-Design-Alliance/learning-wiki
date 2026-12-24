@@ -45,7 +45,7 @@ Six true-or-false instructor-created comprehension questions were administered t
 
 ## Related Claims
 
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 
 - [Most students reported using the Wordcloud for group discussion, and Wordcloud use showed a marginally non-significant advantage on content comprehension but no difference on vocabulary gain](wordcloud-use-survey-and-outcome-comparison.md)
 - [Group summary scores did not differ significantly between algorithm-formed and randomly formed groups on content, vocabulary, or grammar rubrics](group-summary-scores-no-significant-difference.md) — related

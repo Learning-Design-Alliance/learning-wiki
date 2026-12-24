@@ -55,5 +55,5 @@ Descriptive eye-tracking findings from the multimedia animation study: in the si
 - [Among two objects with the same signalling, participants focused more on the arrow-cued object, and the change occurred in the un-cued object](cueing-outcompetes-signalling-alone-for-attention.md) — related
 - [Changes were detected more easily on screens presenting fewer objects (66.66%)](fewer-objects-easier-change-detection.md) — related
 - [In a multimedia animation, participants focused more on signalled objects and detected fewer changes in other screen areas](signalling-focuses-attention-reduces-change-detection-elsewhere.md) — related
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on
 - [A practice-oriented article reports that the signaling studies it cites found higher learning outcomes with signaled multimedia (illustrations with labeled text) than without](signaling-principle-increased-learning-outcomes.md) — related

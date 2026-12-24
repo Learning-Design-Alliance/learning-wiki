@@ -64,6 +64,6 @@ Figure 4 (right panel) subset analysis excluding questions with partial marks, c
 
 
 ## Related Claims
-- [Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
+- [Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
 - [Individual students participate more in group-exam discussions on questions they answered correctly in the solo phase](solo-correct-students-participate-more-group-exam.md) — related
 - [Group participation is highest on questions where at least one but no more than half of the group answered correctly in the solo phase](two-phase-exam-participation-peaks-mixed-correctness.md) — related

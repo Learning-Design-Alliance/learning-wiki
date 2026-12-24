@@ -23,7 +23,7 @@ A Theory of Change approach, initially developed to evaluate complex initiatives
 - **Theory-of-change framework linking in-service professional development to teacher knowledge and practice change and, in turn, to student and child learning**: The article's organizing framework, based on Desimone (2009) and Guskey (2002) and shown in Figure 1, posits a three-step chain: professional development that includes key characteristics and core features is expected to increase or improve teacher knowledge, skills, and practices and, in turn, be related to improved student and child outcomes. The metasynthesis used this framework as its theory-of-change, with each research synthesis treated as a case in a multiple-case replication-logic design testing the hypothesized relationships. (Carl J. Dunst et al. (2015))
 
 ### Claims
-- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+M]
+- [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+M]
 - [The metasynthesis could not determine whether changes in teacher learning were associated with improvements in student outcomes, a stated limitation](../claims/pd-teacher-student-link-not-established.md) [-W]
 
 ## Related Research Methods

@@ -47,7 +47,7 @@ Quasi-experimental study with a historical control: an extra pretraining scenari
 
 - [Simulation games are effective as a supplement to other instruction but not as standalone instruction, where comparison groups learned slightly more (a difference not statistically significant)](simulation-games-as-supplement-not-standalone.md) — the general claim this finding bears on, with the studies behind it
 
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [The pretraining skills advantage from serious-game preparation disappears after the 2-week classroom training](game-preparation-advantage-disappears-after-training.md) — related
 - [Residents preparing with the serious game spent 2.5 extra hours on self-study compared with manual-only preparation](game-preparation-increased-self-study-time.md) — related
 - [Game-based preparation reduces variability in residents' clinical competency levels before classroom training](game-preparation-reduced-competency-variability.md) — related

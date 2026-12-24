@@ -7,7 +7,7 @@ group: Motivation and behaviour
 
 ## The short answer
 
-Only a little, and not for everyone. Teaching students that ability can grow has [a weak effect on school results on average](../claims/growth-mindset-improves-achievement.md). In the biggest careful trial, a short online session raised the grades of lower-achieving 14- and 15-year-olds by [about a tenth of a grade point](../claims/growth-mindset-improves-achievement.md). Researchers disagree about whether it works at all: one review of many studies found a small gain, and [another found none it could be sure of](../claims/growth-mindset-intervention-meta-analyses-mixed.md).
+Only a little, and not for everyone. Teaching students that ability can grow has [a weak effect on school results on average](../claims/growth-mindset-improves-achievement.md). In one large, careful trial, a short online session raised the grades of lower-achieving 14- and 15-year-olds by [about a tenth of a grade point](../claims/growth-mindset-improves-achievement.md). Researchers disagree about whether it works at all: one review of many studies found a small gain, and [another found none it could be sure of](../claims/growth-mindset-intervention-meta-analyses-mixed.md).
 
 ## What to do
 

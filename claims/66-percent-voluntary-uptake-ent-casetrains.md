@@ -45,7 +45,7 @@ Descriptive evaluation of usage statistics from the CaseTrain-Manager for the 15
 
 ## Related Claims
 
-- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
+- [At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
 - [A subgroup of students repeatedly completed the same e-learning cases, consistent with using them to recapitulate lecture content](subgroup-repeated-casetrain-completion.md) — related
 - [Use of the voluntary e-learning cases tended to decline over the course of the semester](casetrain-usage-declines-over-semester.md) — related
 - [Perceived quality of case-based e-learning correlated significantly with motivation to complete cases and interest in otorhinolaryngology](elearning-quality-correlates-motivation-interest.md) — related

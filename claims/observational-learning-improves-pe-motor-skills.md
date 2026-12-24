@@ -61,7 +61,7 @@ Systematic review of 18 studies using best evidence synthesis; six of eleven pos
 | [Stevens 2017](https://doi.org/10.1177/0022219416638028) | q2 · review · r3 | i? | [Providing a model of fluent reading (adult, proficient peer, or video self-modeling) impro](fluent-reading-modeling-improves-rr.md) (supports) |
 | [Kim M. Mitchell 2023](https://doi.org/10.1007/s10648-023-09798-2) | q2 · review · r3 | i? | [Writing interventions had variable effects on writing self-efficacy and performance, with ](writing-interventions-variable-effects-coping-model.md) (qualifies) |
 | [Raaijmakers 2018](https://doi.org/10.1007/s11251-017-9434-0) | q2 · causal · r2 | i? | [Screen-recording video modeling examples were ineffective for training self-regulated lear](modeling-example-design-affects-training-success.md) (qualifies) |
-| [Janeczko 2026](https://doi.org/10.1007/s11423-025-10546-2) | q3 · causal · r2 | i? | [Adding modeling videos and prompts during video analysis does not improve posttest or foll](modeling-videos-prompts-no-additional-vision-gains.md) (counts against) |
+| [Janeczko 2026](https://doi.org/10.1007/s11423-025-10546-2) | q3 · causal · r2 | i? | [Adding modeling videos and prompts during video analysis brought no reliable gain in postt](modeling-videos-prompts-no-additional-vision-gains.md) (counts against) |
 <!-- synthesis:end -->
 
 ## Discussion

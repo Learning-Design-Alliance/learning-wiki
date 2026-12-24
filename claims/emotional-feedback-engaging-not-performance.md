@@ -47,7 +47,7 @@ The article reports this result from its own lab's study (Okonkwo and Vassileva 
 
 - [In a meta-analysis of scaffolding, motivation scaffolds were the only type whose effect on learning was not significantly greater than zero](scaffolding-design-features-no-moderation.md) — the general claim this finding bears on, with the studies behind it
 
-- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 
 - [Learning with multimedia pedagogical agents is more effective than learning without these agents, with a small overall effect (g+ = 0.20)](pedagogical-agents-small-overall-learning-benefit.md) — the general claim this finding bears on, with the studies behind it
 

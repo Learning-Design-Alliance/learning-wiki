@@ -48,4 +48,4 @@ Comparison of psychometric analyses of two final-year remote OBEs against writte
 - [This was the first reported administration of a final-year high-stakes medical school examination both remotely and in open-book format](first-remote-high-stakes-open-book-medical-exam.md) — related
 - [Reliability of remote open-book high-stakes examinations remained above 0.80 Cronbach's alpha, similar to prior closed-book examinations](remote-obe-cronbach-alpha-above-080.md) — possibly the same claim (merge candidate)
 - [A high-stakes gastroenterology licencing examination was conducted with a remotely delivered viva voce during the COVID-19 pandemic while retaining its usual format](covid-remote-viva-licensing-exam-conducted.md) — related
-- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related
+- [Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — related

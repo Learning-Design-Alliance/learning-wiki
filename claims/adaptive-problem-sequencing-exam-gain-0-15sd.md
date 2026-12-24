@@ -49,6 +49,6 @@ Intention-to-treat OLS analysis of a pre-registered field randomized controlled 
 - [Increased engagement mediates the exam performance gains from personalized problem sequencing](engagement-mediation-of-sequencing-gains.md) — related
 - [Personalized sequencing gains are larger for beginners and for students in lower-tier schools](sequencing-gains-larger-for-beginners-and-lower-tier-schools.md) — a narrower finding that bears on this claim
 - [AI access raises immediate unaided test scores by 7.2 percentage points (0.28 SD) after a timed learning phase](genai-access-raises-immediate-test-scores.md) — related
-- [Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — related
+- [Papers citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal](gpt4-access-harms-learning-after-withdrawal.md) — related
 - [Performance gains from personalized sequencing are not explained by completing more practice problems](sequencing-does-not-increase-problem-completion.md) — related
 - [Assignment to a six-week teacher-guided generative tutoring package raised overall assessment scores by 0.310 SD in resource-limited urban Nigerian secondary schools](generative-tutoring-package-overall-assessment-gain-nigeria.md) — related

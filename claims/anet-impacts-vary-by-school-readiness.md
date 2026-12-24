@@ -46,6 +46,6 @@ Exploratory analysis of a trial in which one school of each matched pair was ran
 
 
 ## Related Claims
-- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](anet-no-overall-achievement-impact-two-years.md) — related
+- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools that gave other interim assessments under ordinary district practice](anet-no-overall-achievement-impact-two-years.md) — related
 - [Giving grade 5 teachers interim assessment reports three times a year produced no detected change in the first year in their self-reported maths content coverage, grouping, or remedial and enriched instruction](acuity-no-significant-content-coverage-contrast.md) — related
 - [Schools whose teachers reported using data more often to inform instruction had higher adjusted math and reading scores, while time spent reviewing data had no reliable association once use was held constant](teacher-data-use-frequency-predicts-achievement.md) — related

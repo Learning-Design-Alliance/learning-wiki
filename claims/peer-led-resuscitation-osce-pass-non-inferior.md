@@ -64,7 +64,7 @@ Design-stage power calculation for the same randomised trial established the tri
 
 ## Related Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [Student evaluation ratings of resuscitation teaching did not differ significantly between the peer-led trial year and the previous expert-led year](evaluation-ratings-peer-vs-expert-year-not-significant.md) — related
 - [Whether peer-led training yields as many High Pass OSCE grades as expert-led training is inconclusive; the expert-led advantage could exceed the 20% boundary](high-pass-peer-vs-expert-inconclusive.md) — related
 - [Peer-led advanced resuscitation training with modified low-energy defibrillators produced no unsafe defibrillation incidents](peer-led-defibrillation-training-no-safety-incidents.md) — related

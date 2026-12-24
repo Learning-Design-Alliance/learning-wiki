@@ -45,7 +45,7 @@ Supplementary random-effects meta-analysis of structured or examination-based cl
 
 
 ## Related Claims
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
 - [Delayed retention shows no clear difference between LLM-based and traditional teaching (SMD 0.15)](llm-teaching-delayed-retention-no-clear-difference.md) — related
 - [LLM-based teaching is associated with higher post-course score-based outcomes than non-AI teaching in an exploratory pooled synthesis (SMD 0.90), with very high heterogeneity](llm-teaching-exploratory-post-course-score-advantage.md) — related
 - [Strict knowledge acquisition shows a smaller positive pooled signal for LLM-based teaching (SMD 0.80)](llm-teaching-strict-knowledge-acquisition-signal.md) — related

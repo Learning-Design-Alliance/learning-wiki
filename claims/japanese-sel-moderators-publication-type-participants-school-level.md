@@ -78,7 +78,7 @@ Facilitator-type comparison across the same 85 studies (Table 6): "no difference
 
 ## Related Claims
 - [SEL programs significantly improve SE skills, attitudes toward self and others, positive social behavior, conduct problems, and emotional problems (ES = 0.20–0.31) at post-intervention among Japanese children](japanese-sel-five-outcome-category-effects.md) — related
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — related
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — related
 - [In a meta-analysis of secondary-school SEL programmes, duration, insight building, practice and whole-staff involvement are associated with larger effects](sel-effects-moderators-implementation-delivery.md) — related
 - [Universal school-based SEL programs show a small significant overall effect (ES = 0.26) at post-intervention among Japanese children](japanese-sel-small-overall-post-intervention-effect.md) — related
 - [Intervention type moderates effects on positive social behavior: SST and CBT are significantly more effective than stress management education](intervention-type-moderates-positive-social-behavior.md) — related

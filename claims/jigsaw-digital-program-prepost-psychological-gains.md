@@ -45,7 +45,7 @@ Pretest–post-test comparison with a t-test for related samples in a quasi-expe
 
 ## Related Claims
 
-- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
+- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
 - [Ego motivational climate showed no significant change after the jigsaw and digitally supported task program](ego-motivational-climate-unchanged-jigsaw-program.md) — related
 - [Captains and non-captain group members showed no differences in any study variable after the program](no-captain-role-differences-jigsaw-groups.md) — related
 - [A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally](self-regulated-jigsaw-iv-achievement-gains.md) — related

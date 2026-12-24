@@ -1,13 +1,14 @@
 ---
 type: claim
-title: Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect
-description: Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect
+title: "When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision"
+description: "When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision"
 id: cognitive-forcing-reduces-overreliance-on-ai
 status: review
 generated:
   by: "process:wiki-ingest"
   at: 2026-12-13
 evidence_strength: moderate
+source_checked: 2026-12-24
 sources:
   - id: buçinca-et-al-2021
     title: Buçinca et al. 2021
@@ -23,11 +24,11 @@ sources:
     rigour: 2
 ---
 
-# Cognitive forcing functions significantly reduced overreliance on AI compared to simple explainable AI approaches when AI predictions were incorrect
+# When AI suggestions were wrong, cognitive forcing functions significantly reduced overreliance compared with simple explainable AI in identifying the main carbohydrate source, but not reliably in the overall decision
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q3` · `i1` small
-> **Currency** · no dated study recorded · not yet checked against its sources · not reviewed by a person
+> **Currency** · no dated study recorded · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i1` On incorrect AI predictions, participants in cognitive forcing function conditions overrelied significantly less and made significantly more correct decisions than participants in simple explainable AI conditions for carb source detection (d = .36 for overreliance, d = .66 for correctness). [→ Buçinca et al. 2021](#bucinca-et-al-2021)
@@ -41,7 +42,7 @@ Zana Buçinca, Maja Barbara Malaya, and Krzysztof Z. Gajos. 2021. To Trust or to
 
 `q3 · i1` · `causal · r2`
 
-Mixed between- and within-subjects experiment (N=199) on MTurk with a nutrition ingredient-replacement task and a simulated AI (75% accuracy). On incorrect AI predictions, carb source detection overreliance was 0.48 (CFF) vs 0.64 (SXAI), d = .36, p = .003; correctness 0.27 vs 0.08, d = .66, p < .0001. Participants "overrelied significantly less and made significantly more correct decisions" in CFF conditions.
+Mixed between- and within-subjects experiment (N=199) on MTurk with a nutrition ingredient-replacement task and a simulated AI (75% accuracy). On incorrect AI predictions, carb source detection overreliance was 0.48 (CFF) vs 0.64 (SXAI), d = .36, p = .003; correctness 0.27 vs 0.08, d = .66, p < .0001. For the overall decision, no reliable difference in overreliance was detected (0.26 vs 0.30, d = .12, n.s.). For carb source detection, participants "overrelied significantly less and made significantly more correct decisions" in CFF conditions.
 
 > "participants in cognitive forcing functions overrelied significantly less and made significantly more correct decisions than participants in simple explainable AI"
 
@@ -51,7 +52,7 @@ Zana Buçinca, Maja Barbara Malaya, and Krzysztof Z. Gajos. 2021. To Trust or to
 
 `q3 · i1` · `causal · r2`
 
-ANOVA on incorrect-prediction instances showed CFF outperformed SXAI on all four objective measures: overall performance d = .37, carb source detection d = .66, carb reduction d = .53, flavor similarity d = .53, all p < .0001. "Cognitive forcing functions improved the objective metrics" significantly more than SXAI.
+ANOVA on incorrect-prediction instances showed CFF outperformed SXAI on all four objective measures: overall performance d = .37, carb source detection d = .66, carb reduction d = .53, flavor similarity d = .53, all p < .0001. These measure how good the choices were, not how often participants followed the AI's wrong suggestion. "Cognitive forcing functions improved the objective metrics" significantly more than SXAI.
 
 > "cognitive forcing functions improved the objective metrics (i.e., overall performance, carb source detection performance, carb reduction and flavor similarity) significantly more compared to simple explainable AI"
 

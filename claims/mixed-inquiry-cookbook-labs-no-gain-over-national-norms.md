@@ -65,7 +65,7 @@ The authors state the impact of the six inquiry-based Real-Time Physics labs cou
 
 - [Students in courses using open-ended lab activities score significantly higher on postinstruction E-CLASS than students in guided-lab-only courses](open-ended-labs-higher-post-eclass.md) — the general claim this finding bears on, with the studies behind it
 
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Students in Traditional first-year physics labs show a significant negative shift in E-CLASS scores, while students in Transformed courses do not shift significantly](traditional-labs-negative-eclass-shift-transformed-none.md) — related
 - [Longitudinal students' E-CLASS scores in higher-level courses are statistically indistinguishable from the general population of those courses](longitudinal-students-indistinguishable-higher-level.md) — related
 - [First-year students in skills-focused lab courses had higher postinstruction overall E-CLASS scores than students in concepts-focused courses](skills-focused-labs-higher-post-eclas-scores.md) — related

@@ -43,7 +43,7 @@ The review's synthesis states "effects tend to diminish or reverse under functio
 
 ## Related Claims
 
-- [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Embodied action can harm learning when it adds motor demands, redundant cues, or irrelevant activity without improving understanding](action-hurts-when-adding-motor-demands.md) — a narrower finding that bears on this claim
 - [The modality effect may disappear or reverse for lengthy, complex spoken text](modality-effect-reversal-complex-spoken-text.md) — related
 - [Segmentation Benefits Shrink With Expertise](segmentation-benefits-shrink-with-expertise.md) — related

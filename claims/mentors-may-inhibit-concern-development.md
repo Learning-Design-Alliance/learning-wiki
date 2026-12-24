@@ -48,7 +48,7 @@ Problems in the article itself, found on checking this page against it: printed 
 
 ## Related Claims
 
-- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
+- [In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
 - [Teacher concern development is better characterized as progression and retreat than linear stage movement](teacher-concern-progression-and-retreat.md) — related
 - [First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%](unmentored-first-year-task-concerns-flat.md) — related
 - [High-quality induction and mentoring programs are reported to reduce new-teacher attrition, and early-career teachers without coaching are reported twice as likely to leave](mentoring-coaching-reduce-teacher-attrition.md) — reports the opposite

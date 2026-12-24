@@ -60,6 +60,6 @@ The review reports, citing Stecker et al. (2005), a research base showing CBM "p
 
 ## Related Claims
 
-- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools using their districts' own assessments](anet-no-overall-achievement-impact-two-years.md) — the general claim this finding bears on, with the studies behind it
+- [No reliable difference in state math or reading scores was detected after two years of a programme of interim assessments and data coaching (ANet), compared with schools that gave other interim assessments under ordinary district practice](anet-no-overall-achievement-impact-two-years.md) — the general claim this finding bears on, with the studies behind it
 - [Among students who started the year most at risk for reading difficulties, none of the three implementation features (timing, frequency, tutor qualifications) was associated with end-of-year literacy progress](ontrack-no-implementation-feature-progress-association.md) — related
 - [At its current predictive level of about 2% of variance, PGS adds very little to predicting end-of-year achievement beyond progress monitoring](pgs-2-percent-adds-little-variance-beyond-progress-monitoring.md) — related

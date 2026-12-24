@@ -45,4 +45,4 @@ Within-group paired t-tests in the quasi-experiment: experimental group mean ros
 ## Related Claims
 - [Sixth-graders in a Gen-AI integrated science reading class reported higher intrinsic reading motivation than a traditional reading class after adjusting for pretest (η2 = 0.080)](gen-ai-reading-significant-motivation-ancova.md) — related
 - [Students and their teacher described more interest, understanding, and personalized guidance in Gen-AI integrated reading, which the authors interpret as support for autonomy, competence, and relatedness](gen-ai-reading-sdt-needs-mechanisms.md) — related
-- [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — a broader claim this one bears on
+- [Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)](genai-learning-motivation-g081.md) — a broader claim this one bears on

@@ -46,7 +46,7 @@ Problems in the article itself, found on checking this page against it: abstract
 
 ## Related Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 
 - [In a re-analysis of PBL tutor-background data, neither a meta-regression nor subgroup comparisons found that tutor expertise predicts student learning](tutor-background-meta-regression-not-predictive.md) — the general claim this finding bears on, with the studies behind it
 - [Prior field experiments found no achievement differences between staff- and student-tutored groups](no-achievement-difference-staff-versus-student-tutoring.md) — a broader claim this one bears on

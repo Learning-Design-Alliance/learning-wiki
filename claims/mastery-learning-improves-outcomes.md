@@ -174,7 +174,7 @@ The studies agree that mastery students usually do better on exams written for t
 - [Adaptive Mastery Learning](../elements/adaptive-mastery-learning.md) — the element-level implementation of mastery gating
 - [Peer Tutoring Improves Achievement](peer-tutoring-improves-achievement.md) — related
 - [In one college biology class, students scored higher on exam questions about topics taught with case studies than about topics taught with lectures and reading](case-based-learning-improves-exam-performance.md) — related
-- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — related
+- [Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study](writing-to-learn-improves-understanding.md) — related
 - [School tutoring programmes that are more structured tend to show larger achievement effects than less structured ones](structured-peer-tutoring-outperforms-unstructured.md) — related
 - [A DataShop-derived cognitive model of problem-decomposition planning skills improved learner mastery when used to redesign a geometry cognitive tutor unit](datashop-model-improved-geometry-mastery.md) — a narrower finding that bears on this claim
 - [Implementation of competency-based progression was limited by a perceived need to emphasize grade-level content and external policy constraints](competency-progression-limited-grade-level-emphasis.md) — a narrower finding that bears on this claim

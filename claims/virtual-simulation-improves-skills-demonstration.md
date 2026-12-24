@@ -47,7 +47,7 @@ Random-effects meta-analysis of six RCTs (total 444 participants) using skills d
 
 - [Virtual patients improve clinical skills more than traditional education on average (pooled SMD 0.90), but results vary widely and some trials find no difference](vp-traditional-skills-advantage.md) — the general claim this finding bears on, with the studies behind it
 - [Virtual simulation improves applied knowledge (clinical reasoning know-how) compared with control groups](virtual-simulation-improves-applied-knowledge-clinical-reasoning.md) — related
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
 - [Simulation training improves self-perceived skills at six-month follow-up compared with active comparators, but shows no significant skill advantage at immediate post-test](simulation-skills-six-month-followup-suicide.md) — related
 - [Clinical medicine students showed the largest score gap, 89.88 versus 68.34, between virtual-simulation and control groups](clinical-medicine-largest-virtual-simulation-score-gap.md) — related
 - [Virtual patient simulations show mixed effects: improved diagnostic accuracy in one trial, no advantage over video teaching in another, and short-lived knowledge gains](virtual-patients-mixed-psychiatry.md) — related

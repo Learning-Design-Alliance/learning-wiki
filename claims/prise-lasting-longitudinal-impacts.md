@@ -64,7 +64,7 @@ The review reports the 3-year longitudinal comparison of PRiSE participants agai
 
 
 ## Related Claims
-- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — related
+- [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — related
 - [One-off STEM engagement experiences are unlikely to have a lasting measurable effect on young people's aspirations](one-off-stem-engagement-limited-aspiration-impact.md) — reports the opposite
 - [Skills decay over time: twelve level-3 studies fail to find lasting effects and reviewed studies show a predominant decrease in skills](procedural-skills-decay-after-cbe.md) — related
 - [A longitudinal small-group EBM intervention improved medical students' overall attitudes and skills scores across three assessment points over 15 months](longitudinal-small-group-attitudes-skills-gains.md) — related

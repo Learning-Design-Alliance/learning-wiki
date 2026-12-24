@@ -127,7 +127,7 @@ Two later studies outside the reviews found less. A preregistered experiment tha
 
 ## Related Claims
 - [Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality showing the largest effects](design-principles-improve-cognitive-load-management.md) — a narrower finding that bears on this claim
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — a narrower finding that bears on this claim
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — a narrower finding that bears on this claim
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — related
 - [2D pedagogical agents tended to be more effective than 3D agents (g+ = 0.38 vs. g+ = 0.11), as predicted by the redundancy effect and the coherence principle](2d-agents-tend-more-effective-than-3d.md) — related
 - [Pretraining principle: in a review of five experiments, pre-lessons on names, locations, and characteristics of key components improved transfer](pretraining-principle-mayer-2008.md) — a narrower finding that bears on this claim

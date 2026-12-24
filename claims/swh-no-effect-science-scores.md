@@ -45,5 +45,5 @@ Schools were randomly assigned, 24 to SWH and 24 to usual teaching, and a multil
 
 ## Related Claims
 
-- [Writing about content during instruction gives a small gain in achievement over conventional teaching](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
+- [Writing about content during instruction gives a small average gain in achievement over conventional teaching, with a medium-sized difference in one two-class study](writing-to-learn-improves-understanding.md) — the general claim this finding bears on, with the studies behind it
 - [Longer exposure to the Science Writing Heuristic approach in elementary science was associated with higher relative math and reading scores, which offset a lower start in the treatment schools](swh-math-scores-gain-per-quarter.md) — related

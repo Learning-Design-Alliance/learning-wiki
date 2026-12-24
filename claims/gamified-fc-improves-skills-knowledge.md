@@ -49,7 +49,7 @@ Repeated-measures ANOVA (n = 64 per group) on formative knowledge quizzes at thr
 - [Gamified flipped classroom significantly improved nursing students' confidence performing fundamental skills](gamified-fc-improves-skill-confidence.md) — related
 - [Gamified flipped classroom significantly increased nursing students' intensity of preparation before laboratory classes](gamified-fc-increases-preparation-intensity.md) — related
 - [Gamified clinical skill learning produces a large positive effect on knowledge acquisition in undergraduate nursing students](gamified-learning-large-knowledge-gains-nursing.md) — a broader claim this one bears on
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — related
 - [Gamified flipped classroom did not significantly improve nursing students' skills performance compared with conventional flipped classroom](gamified-fc-no-skills-performance-gain.md) — related
 - [Both groups improved significantly from pretest to posttest, but improvement was significantly greater in the flipped classroom condition](flipped-rct-greater-within-group-gain.md) — related
 - [Blended task-oriented flipped classroom students achieved significantly higher final-exam academic performance than traditional-lecture students in the Fundamentals of Nursing course](tfc-higher-academic-performance-nursing.md) — related

@@ -49,4 +49,4 @@ Study 1 quiz comparison: Table III reports PO-NS p values of 0.546 (problem 1) a
 - [Students given a partial diagram (empty tube) scored significantly worse on the standing-wave quiz than students prompted to draw a diagram or given no support](partial-diagram-intervention-worse-quiz-performance.md) — possibly the same claim (merge candidate)
 - [Neither prompting nor providing a diagram significantly affected performance on the two-dimensional electric force problem](no-intervention-effect-two-dimensional-problem.md) — related
 - [Within the no-support group, students who drew a diagram and those who did not performed similarly on problem 2](ns-group-drawing-null-difference.md) — related
-- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — related
+- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems](provided-diagrams-worse-electrostatics-quizzes.md) — related

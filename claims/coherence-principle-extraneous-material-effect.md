@@ -49,5 +49,5 @@ Summary in Table 6 of experimental tests conducted by the author's lab and colle
 - [Coherence Principle Irrelevant Material Hurts Learning](coherence-principle-irrelevant-material-hurts-learning.md) — possibly the same claim (merge candidate)
 - [Interesting but irrelevant details can impair comprehension and transfer, with effects that vary with the material and the learner](seductive-details-effect.md) — related
 - [Cognitive Overload Degrades Learning](cognitive-overload-degrades-learning.md) — a broader claim this one bears on
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — related
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — related
 - [CTML multimedia design principles show much smaller effects on quiz performance in an authentic physics classroom than in Mayer's laboratory studies](ctml-principles-muted-effects-physics-classroom.md) — related

@@ -64,4 +64,4 @@ Same questionnaire section on topic importance; the central venous pressure sess
 
 
 ## Related Claims
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — related
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — related

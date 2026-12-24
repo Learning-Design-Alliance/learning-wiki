@@ -44,7 +44,7 @@ The intervention presented four desirable feedback traits (rubric alignment, det
 
 ## Claims
 
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](../claims/feedback-guide-increases-spark-trait-presence.md) [+W]
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](../claims/feedback-guide-increases-spark-trait-presence.md) [+W]
 - [The guide increased co-occurrence of multiple S.P.A.R.K. traits within a single feedback comment](../claims/feedback-guide-increases-trait-co-occurrence.md) [+W]
 - [An instructional guide and examples led peer reviewers to write longer feedback comments, with a small effect size](../claims/feedback-guide-increases-comment-length.md) [+W]
 - [Even with the guide, few comments displayed all five S.P.A.R.K. traits, showing limited comprehensive feedback ability](../claims/comprehensive-feedback-remains-limited.md) [-W]

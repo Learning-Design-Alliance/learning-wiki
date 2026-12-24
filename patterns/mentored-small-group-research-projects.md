@@ -92,7 +92,7 @@ Ask for three facts when the brief omits them: **what learners can already do on
 
 Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
 
-- *Do research projects and other long science programmes raise young people's interest in studying or working in science?* [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+W]
+- *Do research projects and other long science programmes raise young people's interest in studying or working in science?* [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](../claims/deeper-programmes-measurable-aspiration-impacts.md) [+W]
 - *Do mentors themselves gain from mentoring?* [Nearly all surveyed teacher-residency mentors (94%) reported that mentoring residents made them more effective teachers](../claims/mentoring-residents-improves-mentor-practice.md) [+W]
 - *Do peer-led sessions added to a college course raise grades or exam scores?* [Face-to-face peer-led learning is associated with higher achievement in college courses than comparison conditions without it, with an average effect of g = 0.36 across 28 studies](../claims/pll-moderate-positive-effect-cognitive-achievement.md) [+M]
 

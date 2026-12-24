@@ -44,7 +44,7 @@ Pilot cluster-randomized controlled trial with 96 first-to-fourth graders; repea
 
 ## Related Claims
 
-- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
+- [Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Children receiving the Art of Learning intervention showed significantly greater improvement in global executive composite scores than controls over the study period](aol-greater-gec-improvement.md) — possibly the same claim (merge candidate)
 - [No significant change in teacher-rated executive function scores between the SEL intervention and control groups](sel-program-teacher-rated-ef-no-effect.md) — related
 - [Children in schools given an arts-based programme improved more in teacher-rated behavioural regulation than children in control schools, contrary to the authors' hypothesis](aol-greater-bri-improvement.md) — related

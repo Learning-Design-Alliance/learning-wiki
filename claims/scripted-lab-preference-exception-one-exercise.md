@@ -46,6 +46,6 @@ The review narrates the Basey and Francis (2011) exception to the positive-effec
 
 ## Related Claims
 - [Published undergraduate biology inquiry-based laboratory exercises are most often guided-inquiry exercises in molecular subdisciplines aimed at upper-level majors courses](biology-lab-exercises-mostly-guided-inquiry-upper-level.md) — related
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — related
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — related
 - [Effect sizes for inquiry-based biology labs appear greatest in introductory courses and course-based research experiences, with the largest gains in disciplinary content knowledge](inquiry-lab-effect-sizes-greatest-introductory-research.md) — related
 - [Precisely scripted demonstration laboratories offer little learning value and may foster less-expert beliefs, while inquiry elements promote expert-like beliefs](scripted-labs-little-added-value-inquiry-promotes-expert-beliefs.md) — related

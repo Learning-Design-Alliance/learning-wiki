@@ -915,7 +915,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - SMD = **1.20** (0.10 to 2.30; compared with usual or lecture-based teaching)<br>[GAI-assisted teaching significantly improves learning initiative compared with traditional teaching (SMD = 1.20; OR = 9.44)](claims/gai-teaching-improves-learning-initiative.md), Ma Xingming 2026
 - SMD = **1.18** (0.50 to 1.87; compared with usual or lecture-based teaching)<br>[GAI-assisted teaching significantly increases student satisfaction with teaching compared with traditional teaching (SMD = 1.52; OR = 5.58)](claims/gai-teaching-increases-student-satisfaction.md), Li Juan 2025
 - SMD = **0.75** (0.17 to 1.32; compared with usual or lecture-based teaching)<br>[GAI-assisted teaching significantly improves learning self-efficacy compared with traditional teaching (SMD = 0.75)](claims/gai-teaching-improves-learning-self-efficacy.md), Ma Xingming 2026
-- *g* = **0.76** (0.57 to 0.96; comparison not stated on the page; k = 56)<br>[GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](claims/genai-learning-motivation-g081.md), Fang L 2026
+- *g* = **0.76** (0.57 to 0.96; comparison not stated on the page; k = 56)<br>[Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)](claims/genai-learning-motivation-g081.md), Fang L 2026
 - *g* = **0.42** (0.06 to 0.78; comparison not stated on the page; k = 11)<br>[Integrated AI support shows a near-medium effect on affective experience (g = 0.42) and a small, non-significant effect on perception (g = 0.18)](claims/integrated-ai-support-affect-perception-effects.md), Heng Zhang 2025
 
 </details>
@@ -1248,7 +1248,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <summary><strong>Skills or performance</strong> <span style="font-weight:400">· 4 reviews, 5 estimates: 5 favour it</span></summary>
 
 - *g* = **0.30** (0.11 to 0.50; compared with another active method; also read as memory, attention or executive function)<br>[Action video game training causally improves cognitive skills relative to active control training (small effect, g = 0.30)](claims/avg-training-causal-improvement-g-030.md), Benoit Bediou 2023
-- SMD = **1.64** (0.96 to 2.32; comparison not stated on the page; k = 10)<br>[In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](claims/gamified-learning-skill-performance-largest-effect.md), Chen W.-L 2026
+- SMD = **1.64** (0.96 to 2.32; comparison not stated on the page; k = 10)<br>[In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](claims/gamified-learning-skill-performance-largest-effect.md), Chen W.-L 2026
 - SMD = **1.35** (0.60 to 2.11; comparison: see the claim page)<br>[In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero,…](claims/tgfu-se-nonlinear-functional-games-beat-control-under18.md), Tian Qi 2026
 - SMD = **1.05** (0.32 to 1.78; comparison: see the claim page)<br>[In the under-18 primary network, Hybrid TGfU-SE, Nonlinear, and Functional games are the only nodes whose estimates versus Control exclude zero,…](claims/tgfu-se-nonlinear-functional-games-beat-control-under18.md), Tian Qi 2026
 - *d* = **0.48** (0.35 to 0.60; comparison: see the claim page; k = 46; also read as memory, attention or executive function)<br>[True experiments with assigned video-game training show a small-to-medium positive effect on information-processing skills (d = 0.48)](claims/true-experiments-training-positive-d048.md), Powers 2013
@@ -1326,7 +1326,7 @@ What published meta-analyses report for each teaching or learning approach, side
 - *d* = **0.28** (−0.83 to 1.39; compared with another active method)<br>[Meta-analysis of three trials finds knowledge scores significantly improved following video demonstrations compared to live demonstrations…](claims/video-demonstration-knowledge-scores-dental-meta-analysis.md), Rawan N. AlKahtani 2025
 - *g* = **0.23** (no interval; compared with another active method; k = 140)<br>[Animation produces a small overall learning advantage over static graphics in multimedia instruction](claims/animation-small-overall-advantage-over-static-graphics.md), BERNEY 2016
 - *d* = **0.85** (0.68 to 1.02; comparison: see the claim page; k = 50; also read as learning outcomes combined)<br>[Cognitive Load Reduction Improves Learning](claims/cognitive-load-reduction-improves-learning.md), Ginns 2006
-- *g* = **0.43** (0.35 to 0.50; comparison: see the claim page; k = 209)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.43** (0.35 to 0.50; comparison: see the claim page; k = 209)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered…](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -1354,7 +1354,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Memory, attention or executive function</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
-- *g* = **0.39** (no interval; comparison: see the claim page)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.39** (no interval; comparison: see the claim page)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered…](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -1371,7 +1371,7 @@ What published meta-analyses report for each teaching or learning approach, side
 <details markdown="1">
 <summary><strong>Motivation, attitudes or satisfaction</strong> <span style="font-weight:400">· 1 review, 1 estimate: 1 without an interval</span></summary>
 
-- *g* = **0.13** (no interval; comparison: see the claim page)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.13** (no interval; comparison: see the claim page)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered…](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -1380,7 +1380,7 @@ What published meta-analyses report for each teaching or learning approach, side
 
 - *g* = **0.32** (0.16 to 0.48; compared with another active method; k = 132)<br>[Learning with more than two external representations in STEM has advantageous effects on students' cognitive load and performance compared to…](claims/more-than-two-representations-benefit-load-and-performance.md), Rexigel 2024
 - *g* = **0.22** (0.04 to 0.40; comparison not stated on the page; k = 68)<br>[Multimedia design interventions yield small average improvements in cognitive load management (g = 0.22), with personalisation and modality…](claims/design-principles-improve-cognitive-load-management.md), Noetel 2022
-- *g* = **0.25** (no interval; comparison: see the claim page; k = 27; lower is better)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](claims/signaling-improves-learning.md), Noetel 2022
+- *g* = **0.25** (no interval; comparison: see the claim page; k = 27; lower is better)<br>[Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered…](claims/signaling-improves-learning.md), Noetel 2022
 
 </details>
 
@@ -2421,6 +2421,6 @@ What published meta-analyses report for each teaching or learning approach, side
 
 ## What is left out
 
-2652 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 412 they labelled differently; 47 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
+2651 printed estimates that both models labelled a subgroup, sensitivity or non-teaching result, and 412 they labelled differently; 47 are not labelled yet. They are on their claim pages. Other statistics (odds ratios, correlations) are not on this page.
 
 *Generated by `scripts/build_pooled_estimates.py`; do not edit by hand.*

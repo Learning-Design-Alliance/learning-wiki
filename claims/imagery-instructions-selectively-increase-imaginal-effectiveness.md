@@ -48,4 +48,4 @@ Effectiveness analysis in the 515-subject experiment comparing the two instructi
 - [Imaginal mediators are more effective than verbal mediators, and all elaborative mediator types outrank repetition, which outranks no mediator](imaginal-mediators-more-effective-than-verbal.md) — related
 - [Subjects who did not increase imaginal mediator use under imagery instructions showed no recall increase, though imaginal mediator effectiveness rose equally in all compliance groups](noncompliance-imagery-instructions-no-recall-increase.md) — related
 - [Mediator availability under standard instructions depends on the imageability and relatedness of the noun pairs](mediator-availability-depends-on-pair-imageability-relatedness.md) — related
-- [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related
+- [Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related

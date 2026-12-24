@@ -48,7 +48,7 @@ Multiple meta-regression across the 53 included studies controlling for other mo
 
 ## Related Claims
 
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Dosage significantly predicts intervention effects in a linear model (β = 0.03 per hour), but the dosage main effect is no longer significant after controlling for moderators](dosage-slope-nonsignificant-with-moderators.md) — related
 - [Multi-session game interventions show significantly larger learning benefits than single-session interventions, while total play duration shows no association with effect size](multiple-sessions-moderator-games.md) — related
 - [Interventions providing more than 15 total hours significantly moderate mathematics outcomes for students with MD in grades 4–12](more-than-15-hours-moderates-math-outcomes.md) — related

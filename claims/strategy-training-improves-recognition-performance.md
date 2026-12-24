@@ -70,6 +70,6 @@ Separate ANOVAs by word-pair type in the same experiment. The strategy group rec
 - [Mnemonic Instruction Improves Recall For Students With Disabilities](mnemonic-instruction-improves-recall-for-students-with-disabilities.md) — a broader claim this one bears on
 - [Summarization, highlighting, the keyword mnemonic, imagery for text, and rereading receive low utility assessments](five-techniques-low-utility.md) — related
 - [Learners fail to recognize the benefits of pre-instruction testing, ranking it as least effective despite benefiting from it](metacognitive-illusion-pretesting-underrated.md) — related
-- [Imagery instructions substantially improve paired-associate recall of common concrete nouns relative to standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related
+- [Students recalled more pairs of common concrete nouns under imagery instructions than under standard instructions](imagery-instructions-improve-paired-associate-recall.md) — related
 - [Subjects who did not increase imaginal mediator use under imagery instructions showed no recall increase, though imaginal mediator effectiveness rose equally in all compliance groups](noncompliance-imagery-instructions-no-recall-increase.md) — related
 - [Torgesen's 1977 study found students with reading disabilities used fewer spontaneous strategies and recalled less, but strategy instruction raised recall to levels not significantly different from nondisabled peers](torgesen-1977-strategy-instruction-closed-recall-gap.md) — related

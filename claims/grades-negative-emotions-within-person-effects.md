@@ -77,7 +77,7 @@ Same RI-CLPM models: several paths did not reach significance. The article notes
 - [When enjoyment, boredom, and anxiety are modeled simultaneously, anxiety exerts the strongest predictive power for mathematics achievement](anxiety-strongest-predictor-when-emotions-modeled-together.md) — related
 - [Test performance predicts subsequent enjoyment, boredom, and anxiety in primary school students, but only anxiety relates reciprocally to performance](performance-predicts-subsequent-emotions.md) — related
 - [Negative affective reactions mediate the grades-to-emotional-engagement link but not the grades-to-behavioral-engagement link](negative-affect-mediation-emotional-only.md) — related
-- [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — reports the opposite
+- [One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies](negative-academic-emotions-sometimes-improve-learning.md) — reports the opposite
 - [EFL PsyCap is negatively associated with academic boredom and positively with behavioural engagement, and boredom negatively predicts engagement and achievement](psycap-boredom-engagement-paths.md) — related
 - [Positive academic emotions predict performance positively while negative emotions predict it negatively, with hope (β = 0.669) and hopelessness (β = −0.657) leading](academic-emotions-predict-performance-jiroft.md) — related
 - [Boredom and anxiety have negative reciprocal effects with math grades over time](boredom-anxiety-grades-negative-reciprocal.md) — related

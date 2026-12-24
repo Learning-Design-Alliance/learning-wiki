@@ -48,7 +48,7 @@ Group RCT with 105 teachers and 1817 students (K–3) in nine urban schools; thr
 - [Emotional Intelligence](../learner-variables/emotional-intelligence.md) — outcome: instruction changes it
 
 ## Related Claims
-- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](iy-tcm-increased-prosocial-and-social-competence.md) — related
+- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 to 0.14)](iy-tcm-increased-prosocial-and-social-competence.md) — related
 - [Teachers who received IY TCM significantly increased their use of proactive classroom management strategies over the year relative to control teachers](iytcm-teachers-more-proactive-strategies.md) — related
 - [Distributional re-analysis of the IY TCM trial reveals a general decrease in average disruptive behavior for at-risk students that the traditional mean-focused analysis did not detect](distributional-reanalysis-at-risk-decrease.md) — related
 - [Students with lower baseline social and academic competence benefited more from IY TCM than similar peers in control classrooms](iy-tcm-baseline-risk-moderation.md) — related

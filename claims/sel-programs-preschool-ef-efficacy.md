@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant"
-description: "Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant"
+title: "Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant"
+description: "Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant"
 id: sel-programs-preschool-ef-efficacy
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-22
 evidence_strength: moderate
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: rosalyn-a-muir-steven-j-howard-lisa-kervin-2023
     resource: "https://doi.org/10.1007/s10648-023-09740-6"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant
+# Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` SEL interventions produced at least one significant outcome in 75.0% of studies, and the four high-efficacy interventions targeted EFs exclusively and included metacognitive components. [→ Rosalyn A. Muir · Steven J. Howard · Lisa Kervin 2023](#rosalyn-a-muir-steven-j-howard-lisa-kervin-2023)
+`q3 i?` At least one significant outcome in executive function or self-regulation was reported in 75.0% of the SEL studies; the four high-efficacy interventions all targeted EFs exclusively, and three of the four included a metacognitive component. [→ Rosalyn A. Muir · Steven J. Howard · Lisa Kervin 2023](#rosalyn-a-muir-steven-j-howard-lisa-kervin-2023)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Rosalyn A. Muir · Steven J. Howard · Lisa Kervin. (2023). Interventions and Ap
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Synthesis of eight teacher-led SEL studies (average sample 296.13, the largest of all approaches). The review reports "Six of the studies (75.0%)" had at least one significant outcome and 11 of 23 effects (47.8%) were significant; four interventions were classified as high efficacy, all conducted in 2020.
+Synthesis of eight SEL studies (average sample 296.13, the largest of all approaches), aimed at executive function (4), self-regulation (2) or both (2). Seven were teacher-led and one was led by an external facilitator with the class teacher present. The review reports "Six of the studies (75.0%)" had at least one significant outcome and 11 of 23 effects (47.8%) were significant; four interventions were classified as high efficacy, all conducted in 2020.
 
 > "Six of the studies (75.0%) reported at least one significant outcome, with 23 effects evaluated across all studies (n = 11, or 47.8%, significant)."
 

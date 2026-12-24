@@ -47,7 +47,7 @@ Synthesis of the social inclusion theme (Section 3.1, fourth theme) across 11 st
 ## Related Claims
 
 - [Korean elementary students' perceptions, attitudes and behavior toward people with disabilities improved after disability simulation programs, with a pooled d of .80 drawn mostly from pre-post comparisons without a control group](disability-simulation-elementary-korea-overall-effect-d-080.md) — the general claim this finding bears on, with the studies behind it
-- [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — related
+- [Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — related
 - [A combined intervention of positive information about peers with disabilities plus imagined contact improved all measured outcomes in elementary school children](combined-information-imagined-contact-improves-attitudes-toward-peers-with-disabilities.md) — related
 - [Imagined contact improves academic behavioural intentions towards a hypothetical peer with Asperger syndrome, especially when combined with combined information](imagined-contact-improves-academic-intentions-as-peer.md) — related
 - [Both information-only and imagined-contact-only interventions were tested against a control for improving attitudes toward peers with disabilities](information-and-imagined-contact-interventions-tested-separately.md) — related

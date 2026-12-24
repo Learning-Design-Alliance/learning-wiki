@@ -45,6 +45,6 @@ A G-theory variance decomposition across 69 patient questionnaires and 70 fellow
 
 ## Related Claims
 
-- [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
+- [Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits](writing-traits-unifactor-halo-interpretation.md) — the general claim this finding bears on, with the studies behind it
 - [Trainee self-assessment scores are significantly lower than patient scores across all competencies](claim-self-scores-significantly-lower-than-patient-scores.md) — related
 - [In the feedback-provider discourse, patient assessment data is used to give trainees feedback rather than to make progression decisions](feedback-provider-discourse-formative-use.md) — related

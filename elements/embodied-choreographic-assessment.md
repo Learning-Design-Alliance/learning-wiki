@@ -45,7 +45,7 @@ Learners work in small groups to create a dance or movement sequence that repres
 
 ### Claims
 <!-- Claims bearing on this element, each a link to a claim page followed by its evidence tag, e.g. [+M] -->
-- [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](../claims/movement-meaning-congruency-moderates-vocabulary-learning.md) [~W]
+- [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](../claims/movement-meaning-congruency-moderates-vocabulary-learning.md) [~W]
 
 ## Related Elements
 - [Listening Palette](listening-palette.md) — a lighter-weight multimodal reflection task from the same study, often used earlier in a unit

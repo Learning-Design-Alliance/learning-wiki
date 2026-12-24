@@ -9,6 +9,7 @@ generated:
   at: 2026-11-09
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: bugaj-t-j-2016
     resource: "https://doi.org/10.3205/zma001062"
@@ -32,10 +33,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` In a randomized controlled trial, skills lab training of IV cannulation led to objectively and significantly higher rated transfer capacity for clinical skills, at the highest level of Kirkpatrick's hierarchy. [→ Bugaj T. J. 2016](#bugaj-t-j-2016)
+`q2 i?` A narrative review reports that in a randomized controlled trial by Lund et al., skills lab training of IV cannulation led to objectively and significantly higher rated transfer capacity for clinical skills, which the review equates with the highest level of Kirkpatrick's hierarchy. [→ Bugaj T. J. 2016](#bugaj-t-j-2016)
 `q2 i?` Of twelve studies in a systematic review that examined transfer of procedural skills to clinical reality, eleven found significantly improved performance for simulation-trained participants compared to controls. [→ Bugaj T. J. 2016 (2)](#bugaj-t-j-2016-2)
 
 ## Evidence

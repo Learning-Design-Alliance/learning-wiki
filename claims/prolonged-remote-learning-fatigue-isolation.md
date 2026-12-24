@@ -45,7 +45,7 @@ Time-based-effects theme from the two-round focus groups: entering students expr
 
 ## Related Claims
 
-- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
+- [Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
 - [Students reported stronger relationships with teachers and peers during the remote/hybrid year, especially high school students, but these gains did not persist after returning in person](stronger-teacher-peer-relationships-remote-year.md) — related
 - [Remote psychotherapy supervision showed comparable skill quality to face-to-face supervision but was less preferred](remote-psychotherapy-supervision-comparable-quality-less-preferred.md) — related
 - [In university students, walks or sitting in natural settings after cognitive fatigue improve some attention and working memory measures, with null results for others](green-exposure-university-cognitive-benefits.md) — related

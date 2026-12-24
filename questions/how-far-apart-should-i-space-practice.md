@@ -15,7 +15,7 @@ Leave about a day between sessions for a test next week, one to two weeks for a 
 - Split your time; you don't need extra. In one study, college students who did four maths problems over two sessions a week apart [scored better than those who did all four in one sitting](../claims/spaced-practice-improves-retention.md).
 - Make each return a quiz, then check the answers. [Spread-out quizzing beats quizzing in one go](../claims/spaced-retrieval-improves-retention.md).
 - Don't fuss over the pattern. Equal gaps are fine: gaps that grow each time (1, 3, 7 days) [have not reliably done better](../claims/expanding-versus-uniform-retrieval-no-difference.md).
-- After a one-off workshop, send short quizzes over the following weeks. In one study of a money-skills workshop, people quizzed this way [knew more about five months later](../claims/spaced-beats-massed-and-control-financial-knowledge.md) than those quizzed all at once.
+- After a one-off workshop, send short quizzes, spread out rather than all at once. In one study of a money-skills workshop, people quizzed this way [knew more about five months later](../claims/spaced-beats-massed-and-control-financial-knowledge.md) than those quizzed all at once.
 
 ## When this may not hold
 

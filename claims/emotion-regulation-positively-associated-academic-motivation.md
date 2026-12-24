@@ -9,6 +9,7 @@ generated:
   at: 2026-10-12
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: zhang-y-2026
     resource: "https://doi.org/10.3389/fpsyg.2026.1918525"
@@ -23,7 +24,7 @@ sources:
     title: "Zhang Y, Shi Y and Lu J (2026). The relationship between AI anxiety and academic motivation among university students: the mediating role of emotion regulation and the moderating role of gender. Front. Psychol. 17:1918525. https://doi.org/10.3389/fpsyg.2026.1918525"
     author: Zhang Y, Shi Y and Lu J
     q: 2
-    i: "?"
+    i: 3
     kind: associational
     rigour: 2
 ---
@@ -32,11 +33,11 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · associational `r2` · `q2` · `i3` large
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q2 i3` Emotion regulation correlates positively with academic motivation (r = 0.457). [→ Zhang Y 2026](#zhang-y-2026)
-`q2 i?` Emotion regulation remains positively associated with academic motivation when AI anxiety and daily AI use are controlled (B = 0.439). [→ Zhang Y 2026 (2)](#zhang-y-2026-2)
+`q2 i3` Emotion regulation remains positively associated with academic motivation when AI anxiety and daily AI use are controlled (standardized β = 0.439). [→ Zhang Y 2026 (2)](#zhang-y-2026-2)
 
 ## Evidence
 
@@ -54,9 +55,9 @@ Bivariate Pearson correlation analysis (Table 1) in the cross-sectional survey o
 
 Zhang Y, Shi Y and Lu J (2026). The relationship between AI anxiety and academic motivation among university students: the mediating role of emotion regulation and the moderating role of gender. Front. Psychol. 17:1918525. https://doi.org/10.3389/fpsyg.2026.1918525
 
-`q2 · i?` · `associational · r2`
+`q2 · i3` · `associational · r2`
 
-Regression path from PROCESS Model 4 (Table 2). With AI anxiety and daily AI use duration in the model, emotion regulation was positively associated with academic motivation (B = 0.439, p < 0.001). No standardized effect size is printed for this path.
+Regression path from PROCESS Model 4 (Table 2). With AI anxiety and daily AI use duration in the model, emotion regulation was positively associated with academic motivation (β = 0.439, p < 0.001). Table 2 labels the coefficient as standardized; the article's text writes it as B.
 
 > "When AI anxiety, emotion regulation, and daily AI use duration were entered simultaneously, emotion regulation was positively associated with academic motivation [B = 0.439, SE = 0.023, 95% CI (0.393, 0.485), p < 0.001]"
 

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts
-description: Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts
+title: "One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies"
+description: "One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies"
 id: negative-academic-emotions-sometimes-improve-learning
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: weak
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: tan-jing-2021
     resource: "https://doi.org/10.3390/ijerph18189678"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts
+# One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Some studies found negatively activating academic emotions such as confusion, anxiety and anger had a positive and significant effect on learning effects, while happiness and sadness showed no significant effect. [→ Tan Jing 2021](#tan-jing-2021)
+`q2 i?` A review reports a positive and significant effect of negatively activating academic emotions on learning in some studies: its tables show this for anxiety in two studies, anger in one and confusion in one. Its text reports no significant effect of happiness or sadness. [→ Tan Jing 2021](#tan-jing-2021)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Tan Jing, Mao Jie, Jiang Yizhang, Gao Ming. (2021). The Influence of Academic Em
 
 `q2 · i?` · `quant-synthesis · r2`
 
-The review attributes this to two included studies: an intervention study with graduate students (Marchand and Gutierrez, n = 185) and an observational study with high school students (Saito et al., n = 108). It reports the negative-emotion effect as "positive and significant".
+The review's text attributes this to two included studies: an intervention study with graduate students (Marchand and Gutierrez, n = 185) and an observational study with high school students (Saito et al., n = 108). Its tables show that neither measured confusion: the first measured hope, anxiety, anger and frustration, the second happiness and anxiety. Confusion predicted game score in Taub et al. (n = 61), and angry learners learned most in Ahn and Harley (n = 33). It reports the negative-emotion effect as "positive and significant".
 
 > "Marchand and Gutierrez [59] and Saito et al. [35] found that negatively activating academic emotions (e.g., confusion, anxiety, and anger) had a positive and significant effect on learning effects, but no significant effect on positively activating academic emotions (e.g., happiness) and passively passivating academic emotions (e.g., sadness and depression)."
 

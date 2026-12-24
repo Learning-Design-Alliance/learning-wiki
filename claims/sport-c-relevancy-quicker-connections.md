@@ -51,7 +51,7 @@ Self-reports from a focus group of three students in one mathematics class, code
 
 - [The paper reports that culturally responsive pedagogies are associated with more student engagement, agency, and responsibility for seeking information](crse-pedagogies-engagement-agency-claim.md) — the general claim this finding bears on, with the studies behind it
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Students perceive wellness course content as immediately applicable to daily life, which they describe as heightening motivation and sustained engagement](perceived-relevance-heightens-engagement.md) — a broader claim this one bears on
 - [Familiar instructors who knew participants' clinical context were perceived to improve learning outcomes compared with unknown instructors](familiar-instructors-improve-relevance-learning.md) — related
 - [Students experienced SLI-based experiments as making chemistry more relevant by connecting classroom theory to daily-life contexts.](sli-experiments-made-chemistry-relevant.md) — related

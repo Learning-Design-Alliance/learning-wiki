@@ -50,7 +50,7 @@ OLS models predicting the fall 2020 engagement index as a function of program el
 - [Motivation](../learner-variables/motivation.md) — outcome: instruction changes it
 
 ## Related Claims
-- [Among eligible students, Chicago Connected participation increased remote learning engagement for high pre-pandemic GPA students but decreased it for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
+- [Among eligible students, Chicago Connected participation was associated with higher remote learning engagement for high pre-pandemic GPA students but lower engagement for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-engagement-effects.md) — related
 - [Chicago Connected participation was associated with higher fall 2020 and spring 2021 GPAs for high pre-pandemic GPA students and lower GPAs for low pre-pandemic GPA students](chicago-connected-participation-heterogeneous-gpa-effects.md) — related
 - [Chicago Connected eligibility was associated with a slightly lower fall 2020 GPA in the full analytic sample, with no variation by pre-pandemic academic performance](chicago-connected-eligibility-lower-gpa-full-sample.md) — related
 - [Differences in engagement and achievement between high- and low-GPA students grew more sharply during the pandemic among Chicago Connected participants than among eligible non-participants](chicago-connected-participants-widening-gpa-disparities.md) — related

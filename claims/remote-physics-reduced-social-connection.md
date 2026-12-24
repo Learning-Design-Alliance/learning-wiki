@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture"
-description: "Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture"
+title: "Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture"
+description: "Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture"
 id: remote-physics-reduced-social-connection
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-19
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 recheck_by: 2026
 sources:
   - id: matthew-dew-2021
@@ -21,11 +22,11 @@ sources:
     rigour: 2
 ---
 
-# Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture
+# Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r2` · `q2`
-> **Currency** · newest study 2021 · not yet checked against its sources · not reviewed by a person · recheck by 2026: baselines and conditions change
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person · recheck by 2026: baselines and conditions change
 
 ## Subclaims
 `q2 i?` Over half of students reported feeling rarely or never connected or engaged with classmates during lecture, with similar responses for other course components. [→ Matthew Dew 2021](#matthew-dew-2021)
@@ -39,7 +40,7 @@ Matthew Dew, Jonathan Perry, Lewis Ford, Dawson Nodurft, and Tatiana Erukhimova.
 
 `q2 · i?` · `associational · r2`
 
-Likert-item survey of 708 summer 2020 remote introductory physics and astronomy students at two institutions. The article reports over half felt "rarely" or "never" connected or engaged with classmates during lecture, and similar responses across course components.
+Likert-item survey of 708 students in summer 2020 remote physics and astronomy courses at two institutions; the courses were introductory except for one sophomore-level modern physics course. The article reports over half felt "rarely" or "never" connected or engaged with classmates during lecture, and similar responses across course components.
 
 > "Over half of the students reported feeling “rarely” or “never” connected or engaged with classmates during lecture, Figure 3. These responses are similar for all components of the course that students were asked about."
 

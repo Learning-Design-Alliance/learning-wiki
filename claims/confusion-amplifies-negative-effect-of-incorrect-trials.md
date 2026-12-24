@@ -50,7 +50,7 @@ Exploratory affect modeling within the PFA-based logistic regression: confusion 
 
 ## Related Claims
 
-- [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
+- [One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies](negative-academic-emotions-sometimes-improve-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [Questions asked before instruction reduced adult learners' persistence in a MOOC and made students in regular classes less likely to start a video, though later test scores were higher among MOOC completers and in the classes](pretesting-can-harm-motivation.md) — the general claim this finding bears on, with the studies behind it
 

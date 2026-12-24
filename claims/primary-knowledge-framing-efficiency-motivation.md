@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing
-description: Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing
+title: "Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load"
+description: "Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load"
 id: primary-knowledge-framing-efficiency-motivation
 status: review
 generated:
@@ -9,25 +9,26 @@ generated:
   at: 2026-10-21
 evidence_strength: moderate
 newest_evidence: 2019
+source_checked: 2026-12-24
 sources:
   - id: florence-lespiau-2019
     resource: "https://doi.org/10.1007/s10648-019-09482-4"
     title: "Florence Lespiau, André Tricot. (2019). Using Primary Knowledge: an Efficient Way To Motivate Students and Promote the Learning of Formal Reasoning. Educational Psychology Review. https://doi.org/10.1007/s10648-019-09482-4"
     author: Florence Lespiau, André Tricot
     q: 3
-    i: "?"
+    i: 2
     kind: causal
     rigour: "?"
 ---
 
-# Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing
+# Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · causal `r?` · `q3`
-> **Currency** · newest study 2019 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · causal `r?` · `q3` · `i2` medium
+> **Currency** · newest study 2019 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Participants were more efficient, more motivated, more confident and experienced less cognitive load with primary knowledge than with secondary knowledge content. [→ Florence Lespiau 2019](#florence-lespiau-2019)
+`q3 i2` Participants performed better on problems with primary knowledge content (food, animals) than with secondary knowledge content (invented maths, grammar) in all three experiments; more enjoyment, motivation and confidence and lower cognitive load were found in two of the three. [→ Florence Lespiau 2019](#florence-lespiau-2019)
 
 ## Evidence
 
@@ -35,20 +36,20 @@ sources:
 
 Florence Lespiau, André Tricot. (2019). Using Primary Knowledge: an Efficient Way To Motivate Students and Promote the Learning of Formal Reasoning. Educational Psychology Review. https://doi.org/10.1007/s10648-019-09482-4
 
-`q3 · i?` · `causal · r?`
+`q3 · i2` · `causal · r?`
 
-Across two experiments, high school students (n=210) trained on syllogisms of unknown content framed either as primary knowledge (rules about invented food and animals) or secondary knowledge (fictitious mathematics and grammar rules). The article reports participants were "more efficient, more motivated, more confident and experienced less cognitive load" with primary content; no effect sizes are printed in the available text.
+In two experiments with high school students (n=210) and a third with university students (n=227), participants worked on syllogisms of unknown content framed either as primary knowledge (rules about invented food and animals) or secondary knowledge (fictitious mathematics and grammar rules). The article reports participants were "more efficient, more motivated, more confident and experienced less cognitive load" with primary content. Performance on the problems themselves was higher with primary content in all three experiments (partial eta squared .22, .18 and .02). Enjoyment, wish to find the correct answers, confidence and perceived cognitive load favoured primary content in Experiments 1 and 3 (.04 to .11), but no reliable difference in them was detected in Experiment 2, where students chose how long to practise. On the final test, no reliable difference was detected in Experiments 1 (p = .76) and 2 (p = .06); in Experiment 3, students who had started with primary content scored higher (68.60 against 59.13, partial eta squared .05).
 
 > "Results confirmed the positive influence of primary knowledge in a learning task: participants were more efficient, more motivated, more confident and experienced less cognitive load when confronted with primary knowledge compared to secondary knowledge."
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **12 distinct studies** (7 causal, 2 theoretical, 1 quant-synthesis, 1 qualitative, 1 associational), `q1`–`q3`, 2 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners reason better, or with less effort, when a problem is set in a familiar context than in an unfamiliar or abstract one?* This table gathers the studies behind this claim and the 14 narrower claims that bear on it: **12 distinct studies** (7 causal, 2 theoretical, 1 quant-synthesis, 1 qualitative, 1 associational), `q1`–`q3`, 3 of 12 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Florence Lespiau 2019](https://doi.org/10.1007/s10648-019-09482-4) | q3 · causal · r? | i? | this claim |
+| [Florence Lespiau 2019](https://doi.org/10.1007/s10648-019-09482-4) | q3 · causal · r? | i2 | this claim |
 | [Banerjee 2025](https://doi.org/10.1038/s41586-024-08502-w) | q3 · causal · r2 | i? | [Meaningfulness has opposite effects for the two groups: anchoring helps working children b](anchoring-helps-working-hurts-school-children.md) (qualifies); [Working children's accuracy declines as hypothetical problems become less familiar and req](familiarity-gradient-market-problems.md) (supports) |
 | [T. Vessonen 2024](https://doi.org/10.1007/s10648-024-09954-2) | q3 · quant-synthesis · r? | i? | [No general association found between a familiar situational narrative or the required oper](no-association-familiarity-required-operation.md) (counts against) |
 | [Bergman 2015](https://doi.org/10.1186/s12909-015-0416-0) | q3 · causal · r2 | i1 | [A familiar paper-patient context led to better posttest performance than an unfamiliar con](familiar-context-better-performance.md) (supports) |

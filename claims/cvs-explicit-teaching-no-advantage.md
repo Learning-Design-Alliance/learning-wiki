@@ -47,7 +47,7 @@ The review quotes the Schwichow et al. (2016) meta-analysis of CVS instruction, 
 
 - [Explicit CVS training combined with probe questions increased children's use of unconfounded experimental designs across hands-on phases, with transfer gains sustained in both transfer tasks.](cvs-training-probe-improves-cvs-use.md) — the general claim this finding bears on, with the studies behind it
 - [Guidance during inquiry learning improves post-inquiry learning outcomes (d = 0.50)](guidance-improves-inquiry-learning-outcomes.md) — related
-- [In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test](explicit-reasoning-instruction-preliminary-large-gains.md) — related
+- [In one class of about 15 students, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test, against 0.11 in earlier similar courses without them](explicit-reasoning-instruction-preliminary-large-gains.md) — related
 - [Cognitive inquiry skills are positively intercorrelated, but the functional thinking–CVS correlation diminishes when controlling for content knowledge](cognitive-skill-intercorrelations-conditional.md) — related
 - [Explicit strategy instruction, unlike implicit strategy instruction, is associated with a gain in student performance](explicit-strategy-instruction-associated-with-performance-gain.md) — reports the opposite
 - [The thesis reports, citing Klahr and Nigam (2004), that discovered and explicitly taught science knowledge did not differ in quality](klahr-nigam-discovery-knowledge-quality-no-difference-cited.md) — related

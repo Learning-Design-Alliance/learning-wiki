@@ -45,7 +45,7 @@ Cluster randomized clinical trial of 205 physicians and 2017 patients; intention
 
 ## Related Claims
 
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The HbA1c control advantage of role-playing–based physician training persisted at 12 months](roleplay-physician-training-hba1c-control-12-months.md) — related
 - [The intervention effect on 6-month HbA1c control was consistent across physician subgroups but appeared greater among physicians with a bachelor's degree, junior or intermediate titles, or secondary-hospital settings](roleplay-training-effect-subgroup-heterogeneity.md) — related
 - [At 12 months, patients of intensively trained physicians reported some healthier lifestyle behaviors than patients of regularly trained physicians (fewer current drinkers, higher fruit and vegetable intake), but exercise adherence did not improve significantly](roleplay-training-patient-lifestyle-behaviors.md) — related

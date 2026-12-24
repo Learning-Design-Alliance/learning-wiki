@@ -46,4 +46,4 @@ Self-reported learning time collected by questionnaire in the randomized three-g
 
 ## Related Claims
 - [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related
-- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — related
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected](game-engagement-higher-without-learning-gain.md) — related

@@ -46,4 +46,4 @@ SEM outcome models from the cluster randomized trial (N = 285): five of eight pr
 - [Preschool PATHS improved children's emotional knowledge relative to wait-list control in a Swedish cluster randomized trial](paths-preschool-emotional-knowledge-gain.md) — related
 - [Preschool PATHS improved 4–5-year-olds' working memory relative to wait-list control in a Swedish cluster randomized trial](paths-preschool-working-memory-gain.md) — related
 - [Preschool PATHS was associated with an unexpected increase in teacher-rated hyperactivity/impulsivity relative to control](paths-preschool-hyperactivity-increase.md) — related
-- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — related
+- [Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — related

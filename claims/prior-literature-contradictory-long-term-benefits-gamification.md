@@ -45,7 +45,7 @@ The review attributes this contradictory finding to a prior systematic review, c
 
 ## Related Claims
 
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Gamified design and interactive AI features sustain learners' motivation for oral practice (Motivational Propensity Pathway)](ai-enhances-motivation-gamified-features.md) — related
 - [Prior gamification studies show mixed long-term effects, with some reporting declining motivation over time and competition potentially harming satisfaction](mixed-long-term-gamification-motivation-evidence.md) — possibly the same claim (merge candidate)
 - [Evidence on learning effects of generative AI is contradictory, whereas studies on learning with smartphone experiments alone are coherently positive](contradictory-generative-ai-learning-evidence.md) — related

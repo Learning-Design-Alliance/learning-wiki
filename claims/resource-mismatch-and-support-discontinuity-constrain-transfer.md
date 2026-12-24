@@ -46,7 +46,7 @@ Barrier subtheme from manager and trainee interviews; participants also cited eq
 
 ## Related Claims
 
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
 
 - [CPD programs extending beyond short-term interventions, with follow-up sessions and embedded support, are more likely to impact teaching practices](cpd-long-term-engagement-impact.md) — the general claim this finding bears on, with the studies behind it
 - [Transfer of advanced competencies is limited by institutional case exposure, technical platforms, and multidisciplinary maturity rather than training deficiencies](advanced-competency-transfer-limited-by-institutional-resources.md) — related

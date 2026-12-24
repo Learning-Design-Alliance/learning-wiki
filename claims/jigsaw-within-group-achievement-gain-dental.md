@@ -47,7 +47,7 @@ Paired t-test within the jigsaw group comparing pre- and post-test MCQ achieveme
 ## Related Claims
 - [Jigsaw Tutorial Posttest Achievement Dental](jigsaw-tutorial-posttest-achievement-dental.md)
 - [Both jigsaw and traditionally taught groups showed statistically significant pre-test to post-test gains, with a larger gain in the jigsaw group](jigsaw-and-control-both-gain-significantly-pre-to-post.md) — related
-- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](jigsaw-tutorial-academic-motivation-postintervention.md) — related
+- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline](jigsaw-tutorial-academic-motivation-postintervention.md) — related
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related
 - [Sixth graders' science achievement scores rose significantly from pre-test to post-test in the experiment group taught with Jigsaw IV](jigsaw-iv-significant-pre-post-gain.md) — related
 - [Both conventional tutorials and the jigsaw peer learning module significantly improved first-year medical students' pre-to-post test scores](plm-and-ct-both-improve-pre-post-scores.md) — reports the opposite

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)
-description: GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)
+title: "Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)"
+description: "Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)"
 id: genai-learning-motivation-g081
 aliases: [genai-positive-average-effect-learning-motivation-g-0764]
 status: review
@@ -29,11 +29,11 @@ sources:
     rigour: 3
 ---
 
-# GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)
+# Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r2`–`r3` · `q3`–`q4` · `i2`–`i3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
 
 ## Subclaims
 

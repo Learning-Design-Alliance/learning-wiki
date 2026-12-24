@@ -45,7 +45,7 @@ Mixed-effects moderator analyses across the four meta-analyses tested interventi
 
 
 ## Related Claims
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — possibly the same claim (merge candidate)
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — possibly the same claim (merge candidate)
 - [No significant moderators of effects among research design features or intervention characteristics](integrated-instruction-no-significant-moderators.md) — related
 - [No instruction characteristic (dosage, program availability, literacy domain) significantly moderated effects, though phonics and spelling instruction approached significance descriptively favoring treatments that included them](no-instruction-moderators-phonics-spelling-marginal.md) — related
 - [No study or participant characteristic (publication type, research design, sample size, grade level, reading difficulties) significantly moderated effects of technology-delivered literacy instruction](no-study-participant-moderators.md) — related

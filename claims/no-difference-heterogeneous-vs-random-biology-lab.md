@@ -1,7 +1,7 @@
 ---
 type: claim
-title: A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.
-description: A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.
+title: "In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups"
+description: "In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups"
 id: no-difference-heterogeneous-vs-random-biology-lab
 aliases: [overall-lab-grade-null-group-formation]
 status: review
@@ -10,6 +10,7 @@ generated:
   at: 2026-11-04
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: de-jesus-m-m-2026
     resource: "https://doi.org/10.1187/cbe.25-07-0154"
@@ -29,15 +30,15 @@ sources:
     rigour: 2
 ---
 
-# A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.
+# In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 causal `r2` · `q2`–`q3`
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 
-`q2 i?` A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups. [→ De Jesus M. M. 2026](#de-jesus-m-m-2026)
+`q2 i?` An essay on group work reports, citing Navlekar et al. (2025), that a recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups. [→ De Jesus M. M. 2026](#de-jesus-m-m-2026)
 
 `q3 i?` The group formation variable was absent from the best-fitting models for overall lab grade in both biology 1 and biology 2. [→ Navlekar Anisha S. 2025](#navlekar-anisha-s-2025)
 
@@ -49,7 +50,7 @@ De Jesus M. M., Hobbs K. S., Adams P. E., Ammamoo E., Costello R. A., Cotner S.,
 
 `q2 · i?` · `causal · r?`
 
-The essay's forming-groups section cites a study attributing this to Navlekar et al. (2025). The essay states "a recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups." No statistically significant difference; equivalence was not tested.
+This is an essay, not a test of the two grouping methods: its section on forming groups reports the result second-hand from Navlekar et al. (2025). The essay states "a recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups." It prints no statistics for the result.
 
 > "a recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups (Navlekar et al., 2025)"
 

@@ -9,13 +9,14 @@ generated:
   at: 2026-10-17
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: valiente-carlos-2011
     resource: "https://doi.org/10.1080/10409289.2010.505259"
     title: "Valiente Carlos, Eisenberg Nancy, Haugen Rg, Spinrad Tracy L., Hofer Claire, Liew Jeffrey, Kupfer Anne. (2011). Children's Effortful Control and Academic Achievement: Mediation Through Social Functioning. Early Education and Development, 22(3), 411-433. https://doi.org/10.1080/10409289.2010.505259"
     author: Valiente Carlos, Eisenberg Nancy, Haugen Rg, Spinrad Tracy L., Hofer Claire, Liew Jeffrey, Kupfer Anne
     q: 3
-    i: "?"
+    i: 1
     kind: associational
     rigour: 2
 ---
@@ -23,11 +24,11 @@ sources:
 # Social competence is positively and externalizing problems negatively prospectively related to academic achievement
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study · associational `r2` · `q3`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Evidence** · 1 study · associational `r2` · `q3` · `i1` small
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Zero-order correlations showed social competence positively and externalizing problems negatively prospectively related to later achievement. [→ Valiente Carlos 2011](#valiente-carlos-2011)
+`q3 i1` Zero-order correlations showed social competence positively (r = .25 to .31) and externalizing problems negatively (r = -.08 to -.20, three of four significant) related to academic achievement four years later. [→ Valiente Carlos 2011](#valiente-carlos-2011)
 
 ## Evidence
 
@@ -35,20 +36,20 @@ sources:
 
 Valiente Carlos, Eisenberg Nancy, Haugen Rg, Spinrad Tracy L., Hofer Claire, Liew Jeffrey, Kupfer Anne. (2011). Children's Effortful Control and Academic Achievement: Mediation Through Social Functioning. Early Education and Development, 22(3), 411-433. https://doi.org/10.1080/10409289.2010.505259
 
-`q3 · i?` · `associational · r2`
+`q3 · i1` · `associational · r2`
 
-Zero-order correlations (Table 1) in the 6-year longitudinal sample supported the mediation requirements: reported and observed EC were positively related to social competence, negatively related to externalizing problems, and positively related to achievement measures. No standardized effect sizes are printed for these prospective paths.
+Zero-order correlations (Table 1) in the 6-year longitudinal sample supported the mediation requirements: reported and observed EC were positively related to social competence, negatively related to externalizing problems, and positively related to achievement measures. Parent- and teacher-reported social competence correlated with child- and teacher-reported achievement four years later at r = .25 to .31; for externalizing problems the correlations were -.08 (not significant), -.20, -.16 and -.15.
 
 > "In addition, social competence (positively) and externalizing problems (negatively) were prospectively related to academic achievement."
 
 ## Studies bearing on this claim
 
 <!-- synthesis:start -->
-*Do learners with stronger social and emotional skills go on to achieve more in school?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (6 associational, 1 theoretical), `q2`–`q3`, 2 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
+*Do learners with stronger social and emotional skills go on to achieve more in school?* This table gathers the studies behind this claim and the 8 narrower claims that bear on it: **7 distinct studies** (6 associational, 1 theoretical), `q2`–`q3`, 3 of 7 with an effect size coded. One row per study, codes as each entry records them; no effect is averaged and no verdict is drawn. Built by `scripts/synthesize_claim.py` from `eval/synthesis/`; a row that looks wrong is fixed on the claim it comes from.
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Valiente Carlos 2011](https://doi.org/10.1080/10409289.2010.505259) | q3 · associational · r2 | i? | this claim |
+| [Valiente Carlos 2011](https://doi.org/10.1080/10409289.2010.505259) | q3 · associational · r2 | i1 | this claim |
 | [Carpendale 2025](https://doi.org/10.1111/bjep.12735) | q2 · associational · r3 | i?; i0 | [Self-reported Self-Awareness and Self-Management in Year 6 remain significantly and positi](sel-competencies-predict-attainment-covariate-adjusted.md) (supports); [Students' self-reported Social Awareness, Relationship Skills and Responsible Decision-Mak](interpersonal-sel-competencies-no-meaningful-association.md) (counts against) |
 | [Torres 2015](https://doi.org/10.1016/j.appdev.2015.04.008) | q3 · associational · r2 | i3; i1 | [Preschool emotion knowledge predicts kindergarten academic achievement one year later](preschool-emotion-knowledge-predicts-kindergarten-achievement.md) (supports); [Positive preschool interpersonal relationships predict kindergarten academic achievement c](preschool-relationships-predict-kindergarten-achievement.md) (supports) |
 | [Ursache 2020](https://doi.org/10.1111/cdev.13432) | q3 · associational · r2 | i? | [Higher emotion knowledge at the end of pre-K predicts higher math and reading achievement ](prek-ek-predicts-math-reading-achievement-children-of-color.md) (supports) |

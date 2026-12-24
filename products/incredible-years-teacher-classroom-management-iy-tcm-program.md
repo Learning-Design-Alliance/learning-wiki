@@ -27,7 +27,7 @@ A six-day universal teacher-training and coaching programme developed by The Inc
 - [IY TCM intervention teachers were more likely to rate parents in the most adaptive involvement profiles at follow-up compared to control teachers](../claims/iy-tcm-increases-adaptive-parent-involvement-profiles.md) [+M]
 - [IY TCM teachers implement higher rates of proactive classroom management strategies over time than control teachers](../claims/iytcm-teachers-more-proactive-strategies.md) [+M]
 - [The IY TCM program reduced teacher-reported student emotional dysregulation compared to control classrooms (d = −0.14)](../claims/iy-tcm-reduced-emotional-dysregulation.md) [+M]
-- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](../claims/iy-tcm-increased-prosocial-and-social-competence.md) [+M]
+- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 to 0.14)](../claims/iy-tcm-increased-prosocial-and-social-competence.md) [+M]
 - [Children's teacher-rated social and emotional skills rose significantly from baseline to post-intervention in a single-group pre-post study of the IY-TCM program, with small effect sizes](../claims/iy-tcm-teacher-rated-social-emotional-gains.md) [+M]
 - [Children's teacher-rated behavior problems decrease significantly after IY-TCM, with the smallest effect found (d = 0.18)](../claims/iy-tcm-behavior-problems-reduction.md) [+M]
 

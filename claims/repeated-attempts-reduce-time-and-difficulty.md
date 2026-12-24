@@ -45,7 +45,7 @@ Within-participant Wilcoxon signed-rank comparison of first vs second attempts a
 
 ## Related Claims
 
-- [Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students](labot-second-attempt-improvement-learning-curve.md) — the general claim this finding bears on, with the studies behind it
+- [On a second attempt at one simple laparoscopic simulator task half an hour later, students had lower times and fewer errors, while residents reliably improved only in time](labot-second-attempt-improvement-learning-curve.md) — the general claim this finding bears on, with the studies behind it
 - [Model A had the highest incidence of tooth injury in both attempts, uniquely incorporating an auditory alarm for tooth contact](model-a-tooth-injury-highest.md) — related
 - [No significant differences in intubation time or success rate were found across physician training levels](no-training-level-difference-time-success.md) — related
 - [Model C, with the highest difficulty score (4.430), had the longest intubation time and lowest first-attempt success rate among the four manikins](model-c-highest-difficulty-score-longest-time-lowest-success.md) — related

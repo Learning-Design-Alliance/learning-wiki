@@ -57,7 +57,7 @@ The article's synthesis of research on dual coding theory in education reports t
 | [Jaeger et al. 2024](https://doi.org/10.3758/s13421-024-01671-z) | q3 · causal · r2 | i3 · large effect in favour of imagery, d = 0.89 on associative memory in Experiment 1 | [Retrieval practice beat concept mapping and imagery strategies in experiments one review r](retrieval-practice-produces-more-learning-than-concept-mapping-and-imagery-elaboration.md) (counts against) |
 | [Kalyuga 2003](https://doi.org/10.1207/s15326985ep3801_4) | q2 · review · r2 | i? | [The review reports that the isolated-elements mixed instructional method benefits novices ](expertise-reversal-isolated-elements-and-imagination-review.md) (qualifies) |
 | darch-simpson-1990 | q3 · causal · r2 | i3 | [Spelling Mastery produced statistically significant positive effects on all three writing ](spelling-mastery-significant-vs-visual-imagery.md) (counts against) |
-| [Richardson 1998](https://doi.org/10.3758/bf03208837) | q3 · causal · r1 | i? | [Imagery instructions substantially improve paired-associate recall of common concrete noun](imagery-instructions-improve-paired-associate-recall.md) (supports) |
+| [Richardson 1998](https://doi.org/10.3758/bf03208837) | q3 · causal · r1 | i? | [Students recalled more pairs of common concrete nouns under imagery instructions than unde](imagery-instructions-improve-paired-associate-recall.md) (supports) |
 | [von der Linden et al. 2015](https://doi.org/10.14786/flr.v3i4.196) | q3 · causal · r2 | i2 | [A short visual-imagery strategy training improves paired-associate recognition performance](strategy-training-improves-recognition-performance.md) (supports) |
 <!-- synthesis:end -->
 

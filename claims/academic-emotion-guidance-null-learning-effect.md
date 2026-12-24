@@ -45,5 +45,5 @@ The review reports two studies [38,54] with null effects on learning performance
 
 
 ## Related Claims
-- [Negative activating academic emotions (confusion, anxiety, anger) can positively affect learning in some observational and intervention contexts](negative-academic-emotions-sometimes-improve-learning.md) — related
+- [One review reports that negative activating academic emotions (anxiety, anger, confusion) went with better learning in a few small studies](negative-academic-emotions-sometimes-improve-learning.md) — related
 - [Adaptive versus non-adaptive ITS condition showed no significant differences in mental effort, subjective difficulty, or enjoyment](adaptive-its-no-difference-cognitive-load-enjoyment.md) — related

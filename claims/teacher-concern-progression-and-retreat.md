@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: printed 
 
 ## Related Claims
 
-- [In one year-long study of thirty elementary teachers using a new science curriculum, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
+- [In one year-long study of thirty elementary teachers trained in a new science curriculum, not all of whom were using it, concerns showed a general developmental trend](stages-of-concern-developmental-trend.md) — the general claim this finding bears on, with the studies behind it
 - [In a small volunteer study, unmentored teachers voiced impact concerns by the end of the year more often than mentored ones, but only among teachers returning to the job, not first-year teachers](mentors-may-inhibit-concern-development.md) — related
 - [First-year teachers without mentors showed fewer self concerns and more impact concerns over the year, while task concerns stayed at 50%](unmentored-first-year-task-concerns-flat.md) — related
 - [Progress in evidence-based solution development is not always linear; evidence determines phase movement](evidence-determines-nonlinear-phase-movement.md) — related

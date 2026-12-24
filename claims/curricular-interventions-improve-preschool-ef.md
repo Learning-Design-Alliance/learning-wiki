@@ -47,6 +47,6 @@ The report reviews intervention studies including Tools of the Mind, which showe
 ## Related Claims
 - [Tools of the Mind and Montessori curricula improve children's EFs, with Tools children outperforming controls especially on more EF-demanding conditions](tools-montessori-curricula-improve-efs.md) — related
 - [Curriculum add-ons PATHS and CSRP improve children's EFs and related outcomes in regular classrooms, with CSRP's academic gains mediated largely via EF improvement](paths-csrp-addon-ef-improvement.md) — a narrower finding that bears on this claim
-- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — a broader claim this one bears on
+- [Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — a broader claim this one bears on
 - [Those with the poorest EFs consistently gain the most from any program that improves EFs](poorest-efs-gain-most-from-ef-programs.md) — a narrower finding that bears on this claim
 - [Tools of the Mind produced marked EF benefits only when embedded in the all-day curriculum, not as an add-on](tools-of-the-mind-allday-versus-addon-benefits.md) — related

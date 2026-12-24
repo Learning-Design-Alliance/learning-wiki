@@ -7,7 +7,7 @@ group: Online learning, video and AI
 
 ## The short answer
 
-For adults and university students, usually close to it. Reviews that pool many studies find [either no difference or a small one](../claims/online-vs-presence-half-no-effect.md). But at one large US university, students who took a course online instead of in person [got lower grades, then and in later courses](../claims/online-course-lower-grades-current-and-future.md). For school pupils, one big search up to 2008 found [very little good research](../claims/few-rigorous-k12-online-studies.md), and a later study of online schools was discouraging (see below). What you do in the course seems to matter more than [whether it happens on a screen](../principles/digital-learning.md).
+For adults and university students, usually close to it. Reviews that pool many studies mostly find [either no difference or a small one](../claims/online-vs-presence-half-no-effect.md). But in one study of college students who could choose either, those who took a course online [got lower grades, then and in later courses](../claims/online-course-lower-grades-current-and-future.md). For school pupils, one big search up to 2008 found [very little good research](../claims/few-rigorous-k12-online-studies.md), and a later study of online schools was discouraging (see below). What you do in the course seems to matter more than [whether it happens on a screen](../principles/digital-learning.md).
 
 ## What to do
 

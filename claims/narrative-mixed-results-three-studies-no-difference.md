@@ -64,7 +64,7 @@ Same narrative synthesis. The review attributes conditional differences to "the 
 
 
 ## Related Claims
-- [Meta-analysis shows open-book exams yield higher STEM exam scores than closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — reports the opposite
+- [Meta-analysis shows STEM students scored higher in open-book than in closed-book exams, with an overall mean difference of 5.91 despite very high heterogeneity](obe-higher-scores-than-cbe-meta-analysis.md) — reports the opposite
 - [Sub-group analysis: observational studies show a larger OBE advantage (MD 6.89) than quasi-experimental studies (MD 3.79), with no statistically significant difference between designs](obe-subgroup-observational-versus-quasi-experimental.md) — related
 - [The authors argue that LLMs such as GPT-3 threaten OBE validity by enabling answers without deep understanding, particularly in unproctored settings](llms-threaten-obe-validity-argument.md) — related
 - [Students prefer open-book exams, citing reduced stress and less intrusive oversight, and OBEs offer institutions logistical advantages](student-preference-and-logistical-advantages-of-obe.md) — related

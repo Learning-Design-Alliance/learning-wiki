@@ -9,6 +9,7 @@ generated:
   at: 2026-12-05
 evidence_strength: moderate
 newest_evidence: 2013
+source_checked: 2026-12-24
 sources:
   - id: rau-et-al-2013
     resource: "https://doi.org/10.1016/j.learninstruc.2012.07.003"
@@ -48,10 +49,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (4 entries) · causal `r2` · `q3` · `i1`–`i2`
-> **Currency** · newest study 2013 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2013 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i2` A hierarchical linear model showed a significant main effect of practice-schedule condition on representational effectiveness (partial η² = .07). [→ Rau et al. 2013](#rau-et-al-2013)
+`q3 i2` A hierarchical linear model showed a significant main effect of practice-schedule condition on representational effectiveness (partial η² = .07 in the text, .11 in Table 4). [→ Rau et al. 2013](#rau-et-al-2013)
 `q3 i1` The condition effect was qualified by a significant condition × test-time interaction on representational effectiveness (partial η² = .03). [→ Rau et al. 2013 (2)](#rau-et-al-2013-2)
 `q3 i?` At the immediate posttest, int-types significantly outperformed int-reps on representational effectiveness (d = .09 in the text, .37 in Table 4). [→ Rau et al. 2013 (3)](#rau-et-al-2013-3)
 `q3 i?` At the delayed posttest, int-types significantly outperformed int-reps on representational effectiveness (d = .21 in the text, .88 in Table 4). [→ Rau et al. 2013 (4)](#rau-et-al-2013-4)
@@ -64,7 +65,7 @@ Martina A. Rau, Vincent Aleven, Nikol Rummel. (2013). Interleaved practice in mu
 
 `q3 · i2` · `causal · r2`
 
-Hierarchical linear model analysis of representational effectiveness scores from the classroom experiment, with posttests nested within students, classes, and schools. The printed effect size for the condition main effect is partial η² = .07 (printed as "partial h2 ¼ .07"), a medium effect by the article's conventions.
+Hierarchical linear model analysis of representational effectiveness scores from the classroom experiment, with posttests nested within students, classes, and schools. The printed effect size for the condition main effect is partial η² = .07 (printed as "partial h2 ¼ .07"), but Table 4 prints .11 for this outcome, with the effectiveness and efficiency rows swapped; both are medium effects by the article's conventions.
 
 > "We found a significant main effect for condition on representational effectiveness, F(1, 100) ¼ 18.28, p < .01, partial h2 ¼ .07."
 

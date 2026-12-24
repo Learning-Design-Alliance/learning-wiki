@@ -48,7 +48,7 @@ Two-sample longitudinal study: motivation measured in class at T1, grades collec
 
 ## Related Claims
 
-- [Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
+- [Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together](self-belief-constructs-stronger-reciprocity.md) — the general claim this finding bears on, with the studies behind it
 - [Within SDT, intrinsic motivation predicts intended effort most strongly, followed by identified regulation, with introjected regulation much weaker](sdt-path-strengths-effort.md) — related
 - [The relation of autonomous motivation to grades is curvilinear, with grades accelerating at higher autonomous motivation](curvilinear-autonomous-motivation-grades.md) — related
 - [Controlled motivation negatively predicts school grades and does not compensate for low autonomous motivation](controlled-motivation-negative-no-compensation.md) — related

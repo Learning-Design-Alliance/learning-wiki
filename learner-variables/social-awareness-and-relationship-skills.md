@@ -13,7 +13,7 @@ generated:
 # Social Awareness and Relationship Skills
 
 > **Learner Variable** · [All learner variables](index.md)
-> **Evidence** · 392 claims (254 show a difference, 81 mixed, 57 no difference) · 278 studies (126 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 6 design, 4 theoretical), `q1`–`q4` · 82 of 278 report an effect size · 381 claims rest on one study
+> **Evidence** · 392 claims (254 show a difference, 81 mixed, 57 no difference) · 278 studies (126 causal, 53 review, 50 associational, 21 quant-synthesis, 18 qualitative, 6 design, 4 theoretical), `q1`–`q4` · 83 of 278 report an effect size · 381 claims rest on one study
 
 ## Description
 Social awareness is the ability to take another person's perspective, read their feelings and understand the social norms of a setting; relationship skills are the ability to make and keep positive relationships, cooperate, communicate clearly and handle conflict. They are usually measured by parent, teacher and self-report rating scales of social-emotional competence, and by self-report scales of empathy and of how well a learner feels they fit in.
@@ -217,7 +217,7 @@ The page overlaps with [emotional intelligence](emotional-intelligence.md), whic
 - [FSS-PSV implementation did not produce a group difference in social skills: both experimental and control groups increased significantly](../claims/fss-psv-no-social-skill-group-effect.md) [-M] — instruction changes it
 - [Social–emotional functioning of intervention infants rose numerically from the high to the very superior range after the programme, which the authors attribute to added parent stimulation](../claims/numbers-in-nappies-social-emotional-increase.md) [~M] — instruction changes it
 - [Students with lower baseline social and academic competence benefited more from IY TCM than similar peers in control classrooms](../claims/iy-tcm-baseline-risk-moderation.md) [~M] — an instructional effect differs with it
-- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](../claims/iy-tcm-increased-prosocial-and-social-competence.md) [+M] — instruction changes it; measured as an outcome of the instruction studied
+- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 to 0.14)](../claims/iy-tcm-increased-prosocial-and-social-competence.md) [+M] — instruction changes it; measured as an outcome of the instruction studied
 - [Within the experimental group, social skill scores increased significantly from pretest to posttest and follow-up](../claims/fss-psv-experimental-group-social-skill-increase.md) [+M] — instruction changes it
 - [Experimental-group students improved on all four measured prosocial-tolerance qualities, with the largest gain in courage in upholding position (~20%) and the smallest in independence (~10%)](../claims/eg-gains-four-tolerance-qualities.md) [+M] — instruction changes it
 - [Control-group children also improved significantly on social adaptation and skills, but their gains included negative-rank changes unlike the study group](../claims/control-group-gains-mixed-ranks.md) [~M] — instruction changes it

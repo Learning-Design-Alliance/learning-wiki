@@ -45,5 +45,5 @@ Retrospective survey of 307 former IAYC participants (58 nationalities, ages 16-
 
 ## Related Claims
 
-- [Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — the general claim this finding bears on, with the studies behind it
+- [One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes](deeper-programmes-measurable-aspiration-impacts.md) — the general claim this finding bears on, with the studies behind it
 - [Most USEQIP alumni report the program strongly influenced their academic or career path, with in-person cohorts reporting the most influence](useqip-alumni-survey-career-influence.md) — related

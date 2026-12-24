@@ -45,7 +45,7 @@ Longitudinal Polish study of students without disabilities in 108 classrooms, an
 
 ## Related Claims
 
-- [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — the general claim this finding bears on, with the studies behind it
+- [Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes](inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) — the general claim this finding bears on, with the studies behind it
 - [Growth of students without disabilities does not differ between inclusive classrooms with co-teaching and inclusive classrooms without co-teaching](co-teaching-no-growth-advantage.md) — related
 - [Including individual students with disabilities in regular classrooms with limited special support does not decrease achievement of students without disabilities](individual-inclusion-limited-support-no-achievement-loss.md) — related
 - [Mathematics achievement improved significantly over time only for students in general education classrooms, not in either inclusive form](math-slope-significant-only-general-classrooms.md) — reports the opposite

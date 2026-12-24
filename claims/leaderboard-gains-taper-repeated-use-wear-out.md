@@ -64,7 +64,7 @@ Classroom reports and syntheses cited by the review note brief quiz cycles "can 
 
 ## Related Claims
 
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [Pupils' use of a gamified Hijaiyah letter app peaked in week 3, when weekly leaderboard competitions were introduced, with diminishing returns afterwards](weekly-leaderboard-competition-engagement-peak.md) — related
 - [Students across competitive-preference levels reported enjoying the Kahoot activities consistently throughout the semester, with no detectable wear-out effect](kahoot-enjoyment-stable-across-groups-and-time.md) — reports the opposite
 - [Quiz grades stayed similar after gamification, suggesting students engaged meaningfully rather than gaming the leaderboard](meaningful-engagement-quiz-grades-similar.md) — related

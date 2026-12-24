@@ -40,13 +40,13 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 3 studies · 1 quant-synthesis `r?`, 1 review `r?`, 1 theoretical `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · 2 of 3 entries checked against their sources (automated) · not reviewed by a person
 
 Instructional or motivational self-talk — verbalizing task-relevant cues or encouragement to oneself — can improve attention, technique, and performance on learning and motor tasks.
 
 ## Subclaims
 
-`q3 i2` A meta-analysis of 32 studies found self-talk interventions produced a positive, moderate effect on sport task performance, with instructional self-talk especially effective for fine-motor and novel tasks. [→ Hatzigeorgiadis et al. 2011](#hatzigeorgiadis-et-al-2011)
+`q3 i2` A meta-analysis of 32 studies found self-talk interventions produced a positive, moderate effect on sport task performance, with larger effects on fine-motor and on novel tasks, and with instructional self-talk more effective than motivational self-talk on fine-motor tasks. [→ Hatzigeorgiadis et al. 2011](#hatzigeorgiadis-et-al-2011)
 
 `q3 i?` A systematic review of 47 studies confirmed beneficial effects of positive, instructional, and motivational self-talk on performance, but found negative self-talk did not impede performance — qualifying the common assumption that self-talk valence alone determines its effect. [→ Tod et al. 2011](#tod-et-al-2011)
 

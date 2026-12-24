@@ -45,7 +45,7 @@ Piecewise linear mixed-model analysis of the post-training segment (immediate po
 
 ## Related Claims
 
-- [Procedural skill performance declines in nearly all students within 3 to 6 months regardless of teaching method](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
+- [In one randomised trial, nearly all first-year medical students performed nasogastric tube insertion and intravenous cannulation on manikins less well 3 to 6 months after training, under both teaching methods tested](skill-decline-nearly-all-students.md) — the general claim this finding bears on, with the studies behind it
 - [Previous IMCI training shows no significant effect on knowledge acquisition or retention from SCL-aHIT](imci-training-no-effect-scl-ahit-outcomes.md) — related
 - [SCL-aHIT significantly increases provider knowledge of recognition and treatment of serious childhood illness immediately after training](scl-ahit-increases-provider-knowledge-acquisition.md) — related
 - [Neonatal resuscitation knowledge and skills deteriorate significantly in the months following NRP certification](nrp-knowledge-skills-decay-months-after-certification.md) — a broader claim this one bears on

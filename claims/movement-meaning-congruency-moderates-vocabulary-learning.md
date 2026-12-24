@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies"
-description: "Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies"
+title: "Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies"
+description: "Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies"
 id: movement-meaning-congruency-moderates-vocabulary-learning
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: moderate
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: xiaoxuan-li-julia-chatain-fan-wang-manu-kapur-2026
     resource: "https://doi.org/10.1007/s10648-026-10194-9"
@@ -28,15 +29,15 @@ sources:
     rigour: 3
 ---
 
-# Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies
+# Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · quant-synthesis `r3` · `q3` · `i2` medium
-> **Currency** · newest study 2026 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` In between-subject designs, congruent movements yielded larger effects (g = 0.74) than non-congruent movements (g = 0.38). [→ Xiaoxuan Li · Julia Chatain · Fan Wang · Manu Kapur 2026](#xiaoxuan-li-julia-chatain-fan-wang-manu-kapur-2026)
-`q3 i2` In within-subject designs, congruent movements yielded larger gains (g = 0.41) than non-congruent movements (g = −0.17). [→ Xiaoxuan Li · Julia Chatain · Fan Wang · Manu Kapur 2026 (2)](#xiaoxuan-li-julia-chatain-fan-wang-manu-kapur-2026-2)
+`q3 i2` In within-subject designs, congruent movements were associated with larger gains (g = 0.41) than non-congruent movements (g = −0.17). [→ Xiaoxuan Li · Julia Chatain · Fan Wang · Manu Kapur 2026 (2)](#xiaoxuan-li-julia-chatain-fan-wang-manu-kapur-2026-2)
 
 ## Evidence
 
@@ -56,7 +57,7 @@ Xiaoxuan Li · Julia Chatain · Fan Wang · Manu Kapur. (2026). From Body to Wor
 
 `q3 · i2` · `quant-synthesis · r3`
 
-Within-subject meta-regression of movement-meaning congruency. Congruent movements (g = 0.41) outperformed non-congruent movements (g = −0.17), significant at F = 22.66, p < .001.
+Within-subject meta-regression of movement-meaning congruency. Congruent movements (g = 0.41) were associated with larger gains than non-congruent movements (g = −0.17), a significant moderation (F = 22.66, p < .001). The analysis compares effect sizes across studies and conditions, so it shows an association and does not prove that congruency caused the difference.
 
 > "movement-meaning congruency was identified as a significant moderator ( F = 22.66, p < .001), with congruent movements ( g = 0.41, 95% CI [0.25, 0.57]) associated with larger learning gains compared with non-congruent movements ( g = −0.17, 95% CI [−0.41, 0.07])."
 

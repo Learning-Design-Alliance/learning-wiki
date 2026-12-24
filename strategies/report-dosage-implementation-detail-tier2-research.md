@@ -40,7 +40,7 @@ The authors recommend that future intervention publications provide more precise
 
 ## Claims
 
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](../claims/tier2-moderators-not-significant.md) [+M]
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](../claims/tier2-moderators-not-significant.md) [+M]
 - [No instruction characteristic (dosage, program availability, literacy domain) significantly moderated effects, though phonics and spelling instruction approached significance descriptively favoring treatments that included them](../claims/no-instruction-moderators-phonics-spelling-marginal.md) [+W]
 - [Dosage significantly predicts intervention effects in a linear model (β = 0.03 per hour), but the dosage main effect is no longer significant after controlling for moderators](../claims/dosage-slope-nonsignificant-with-moderators.md) [+M]
 

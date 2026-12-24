@@ -9,6 +9,7 @@ generated:
   at: 2026-11-17
 evidence_strength: moderate
 newest_evidence: 2014
+source_checked: 2026-12-24
 sources:
   - id: e-f-redish-2014
     resource: "https://doi.org/10.1119/1.4870386"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · design `r2` · `q2`
-> **Currency** · newest study 2014 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2014 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students' acceptance of mathematical modeling in biology depends on their perception of authentic relevance to biology, in interviews prior to and during NEXUS/Physics. [→ E. F. Redish 2014](#e-f-redish-2014)
+`q2 i?` In many interviews before and during NEXUS/Physics, students welcomed physical and mathematical modeling when they saw it as relevant to the biology they were learning, and resisted it when they saw little or no relevance. [→ E. F. Redish 2014](#e-f-redish-2014)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ E. F. Redish, C. Bauer, K. L. Carleton, T. J. Cooke, M. Cooper, C. H. Crouch, B.
 
 `q2 · i?` · `design · r2`
 
-Interview-based study by the UMD BERG and PERG of students in biology and physics classes, including a case (Ashlyn) who resisted the diffusion scaling argument but responded enthusiastically to a model-horse scaling example once its relevance was clear. "very accepting, and indeed enthusiastic" occurred only when applications were perceived as relevant to biology.
+Interview-based study by the UMD BERG and PERG of students in biology and physics classes, including a case (Ashlyn) who resisted the diffusion scaling argument but responded enthusiastically to a model-horse scaling example from the same biology class. In many of the interviews, students were "very accepting, and indeed enthusiastic" about modeling when they saw the applications as relevant to biology, and dismissive when they saw little or no relevance. The authors describe biology students' resistance to physics and mathematics as a tendency, not a rule.
 
 > "students were very accepting, and indeed enthusiastic, about physical and mathematical modeling when they perceived that applications had authentic relevance to the biology they were learning, but were dismissive and resistant when they perceived them as having little or no implications for biology."
 

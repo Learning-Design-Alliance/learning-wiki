@@ -19,7 +19,7 @@ Yes, on average, but the gain is modest. Across 57 studies, students who played 
 
 ## When this may not hold
 
-- Fun isn't proof of learning. In one classroom study, pupils enjoyed an algebra game more, but [those using a plainer practice program did better on the test](../claims/intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md).
+- Fun isn't proof of learning. In one classroom study, pupils enjoyed an algebra game more, but [those using a computer tutor did better on the test](../claims/intelligent-tutor-lynnette-outperformed-dragonbox-on-test.md).
 - Don't expect a general brain boost. Gains from Tetris [show up mostly on tests that look like Tetris](../claims/tetris-gains-test-resemblance-only.md), and a year of chess lessons [didn't raise maths scores](../claims/chess-primary-schools-no-impact-ks2-maths.md) in a trial across 100 English primary schools.
 - Subject may matter. Pooled studies of maths video games found [only a very small gain over ordinary lessons](../claims/gbl-math-small-positive-overall-effect.md), though [a review covering science and technology too](../claims/games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) found a larger one.
 - Age may matter. In science and maths, [secondary pupils gained less than primary pupils](../claims/school-level-moderates-game-cognitive-effects.md).

@@ -13,7 +13,7 @@ It can, but it is less certain than its fans suggest. A review of 30 articles fo
 
 - Build the project around what students must learn. In the trial that found a gain, [the projects were built around the exam content](../claims/project-based-learning-improves-achievement.md). In the other, in England, projects ran across subjects and pupils sat a general English test. That contrast is a clue, not proof.
 - Give plenty of help early on, such as [short explanations, a worked example and a plan to fill in](../patterns/project-based-learning.md). [Beginners learn less when left to discover things alone](../claims/minimal-guidance-less-effective-for-novices.md).
-- Split the work into clear steps with a check at each one. In one computing project, students [responded best to real-life tasks with manageable milestones](../claims/student-engagement-authenticity-clear-sequence.md).
+- Split the work into clear steps with a check at each one. In one set of computing projects, students [responded best to real-life tasks with manageable milestones](../claims/student-engagement-authenticity-clear-sequence.md).
 - Check each student on their own, for example by asking them to explain one decision. The [project page](../patterns/project-based-learning.md) warns that a polished product does not show who learned what.
 - In group work, make success depend on everyone learning, for example by adding up each member's own quiz score. School studies found [this raised results more than marking one shared product](../claims/cooperative-learning-group-rewards-and-individual-accountability.md).
 

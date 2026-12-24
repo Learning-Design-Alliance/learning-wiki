@@ -9,10 +9,11 @@ generated:
   at: 2026-12-13
 evidence_strength: strong
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: galante-julieta-2018
     resource: "https://doi.org/10.1016/s2468-2667(17)30231-1"
-    title: "Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1)30231-1"
+    title: "Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1"
     author: Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B.
     q: 4
     i: 2
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r3` · `q4` · `i2` medium
-> **Currency** · newest study 2018 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q4 i2` In the intention-to-treat analysis, examination-period distress scores were on average 0·44 SDs lower in the MSS group than in the support as usual group, which the article calls a moderate effect size. [→ Galante Julieta 2018](#galante-julieta-2018)
@@ -33,7 +34,7 @@ sources:
 
 ### Galante Julieta 2018
 
-Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1)30231-1
+Galante Julieta, Dufour Géraldine, Vainre Maris, Wagner Adam P, Stochl Jan, Benton Alice, Lathia Neal, Howarth Emma, Jones Peter B. (2018). A mindfulness-based intervention to increase resilience to stress in university students (the Mindful Student Study): a pragmatic randomised controlled trial. The Lancet Public Health. https://doi.org/10.1016/s2468-2667(17)30231-1
 
 `q4 · i2` · `causal · r3`
 

@@ -48,4 +48,4 @@ Based on a few additional comments received, the signaling principle appears to 
 - [The CTML segmenting principle appears strongly applicable to DHH students' e-learning](ctml-segmenting-strongly-applicable-dhh.md) — related
 - [DHH students' feedback suggests the coherence principle is important to reduce visual distraction](dhh-coherence-principle-visual-distraction.md) — related
 - [Signaling principle: highlighting essential words improves transfer from multimedia lessons](signaling-principle-mayer-2008.md) — a broader claim this one bears on
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — a broader claim this one bears on

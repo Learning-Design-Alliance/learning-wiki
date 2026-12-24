@@ -45,7 +45,7 @@ Descriptive comparison of usage tables for the two years (Tables 5 and 6). The a
 
 ## Related Claims
 
-- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
+- [At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once](low-voluntary-tutor-adult-adoption-rate.md) — the general claim this finding bears on, with the studies behind it
 - [A student cohort whose online formative cases came with mandatory graded mini-tests improved about twice as much as the previous year's voluntary-use cohort (38.5% vs 19%)](summative-component-doubles-improvement-scores.md) — related
 - [Introducing a mandatory practice module and a dedicated summative rhythm strip exam was associated with a 9-fold increase in student practice volume compared with voluntary practice without an exam](mandatory-module-summative-exam-ninefold-practice-increase.md) — related
 - [Subject area is significantly associated with EVS usage patterns including number of modules, students' experience, and level of summative use](evs-subject-area-usage-association.md) — related

@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information
-description: Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting...
+title: "University students taught with cooperative learning techniques improved in self-reported teamwork social skills, while students in traditionally organised group work declined slightly in total score and self-assertion"
+description: "University students taught with cooperative learning techniques improved in self-reported teamwork social skills, while students in traditionally organised group work declined slightly in total score and self-assertion"
 id: cooperative-learning-improves-teamwork-social-skills-university
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2018
+source_checked: 2026-12-24
 sources:
   - id: mendo-lázaro-s-2018
     resource: "https://doi.org/10.3389/fpsyg.2018.01536"
@@ -23,20 +24,20 @@ sources:
     title: "Mendo-Lázaro S, León-del-Barco B, Felipe-Castaño E, Polo-del-Río M-I and Iglesias-Gallego D (2018). Cooperative Team Learning and the Development of Social Skills in Higher Education: The Variables Involved. Front. Psychol. 9:1536. https://doi.org/10.3389/fpsyg.2018.01536"
     author: Mendo-Lázaro S, León-del-Barco B, Felipe-Castaño E, Polo-del-Río M-I and Iglesias-Gallego D
     q: 3
-    i: "?"
+    i: 0
     kind: causal
     rigour: 2
 ---
 
-# Cooperative learning techniques in university classrooms improve teamwork social skills overall, while students in traditionally organised group work significantly decline in total score, self-assertion and imparting information
+# University students taught with cooperative learning techniques improved in self-reported teamwork social skills, while students in traditionally organised group work declined slightly in total score and self-assertion
 
 > **Claim** · [All claims](index.md)
-> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2018 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Evidence** · 1 study (2 entries) · causal `r2` · `q3` · `i0`–`i2`
+> **Currency** · newest study 2018 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Experimental-group students improved significantly from pre-test to post-test in total CHSEA and all three factors, with medium effect sizes in total and self-assertion scores. [→ Mendo-Lázaro S 2018](#mendo-lazaro-s-2018)
-`q3 i?` Control-group students working in traditional teams showed a significant reduction in total score and in self-assertion and imparting information skills. [→ Mendo-Lázaro S 2018 (2)](#mendo-lazaro-s-2018-2)
+`q3 i0` Control-group students working in traditional teams showed a small but significant reduction in total score (d = −0.14) and in self-assertion (d = −0.19); no reliable change was detected in imparting or receiving information. [→ Mendo-Lázaro S 2018 (2)](#mendo-lazaro-s-2018-2)
 
 ## Evidence
 
@@ -54,9 +55,9 @@ Intra-group t-tests for related samples in a quasi-experimental pre-test/post-te
 
 Mendo-Lázaro S, León-del-Barco B, Felipe-Castaño E, Polo-del-Río M-I and Iglesias-Gallego D (2018). Cooperative Team Learning and the Development of Social Skills in Higher Education: The Variables Involved. Front. Psychol. 9:1536. https://doi.org/10.3389/fpsyg.2018.01536
 
-`q3 · i?` · `causal · r2`
+`q3 · i0` · `causal · r2`
 
-The same quasi-experimental study's 126 control students, who worked in traditional teamwork with no cooperative structure, showed "a signiﬁcant reduction ( p < 0.05) between the pre-test and post-test scores"; Table 1 reports d = −0.14 for total CHSEA. No effect size beyond the printed d values is interpreted.
+The same quasi-experimental study's 126 control students, who worked in traditional teamwork with no cooperative structure, showed "a signiﬁcant reduction ( p < 0.05) between the pre-test and post-test scores"; Table 1 reports d = −0.14 for total CHSEA (p = 0.001) and d = −0.19 for self-assertion (p < 0.001). The article's text also names imparting information as reduced, but Table 1 shows that change was not significant (d = −0.06, p = 0.173).
 
 > "within the control group, there was a signiﬁcant reduction ( p < 0.05) between the pre-test and post-test scores, in the total score and factors 1 (self-assertion skills) and 3 (imparting information skills) of the CHSEA."
 
@@ -67,7 +68,7 @@ The same quasi-experimental study's 126 control students, who worked in traditio
 
 | Study | Design | Effect as recorded | Bears on this claim through |
 |---|---|---|---|
-| [Mendo-Lázaro S 2018](https://doi.org/10.3389/fpsyg.2018.01536) | q2 / q3 · causal · r2 | i2; i?; i3 | this claim; [Students who worked cooperatively for a full academic year reported greater gains in teamw](cooperative-learning-duration-continuity-effect.md) (qualifies) |
+| [Mendo-Lázaro S 2018](https://doi.org/10.3389/fpsyg.2018.01536) | q2 / q3 · causal · r2 | i2; i0; i3 | this claim; [Students who worked cooperatively for a full academic year reported greater gains in teamw](cooperative-learning-duration-continuity-effect.md) (qualifies) |
 | [Premo Joshua 2018](https://doi.org/10.1187/cbe.17-08-0176) | q3 · causal · r2 | i? | [Prosocial behavior grew over the intervention in cooperative-learning classrooms but not i](prosocial-behavior-grows-only-in-intervention.md) (supports) |
 | [Zagni 2026](https://doi.org/10.1111/bjep.70102) | q3 · causal · r2 | i? | [A structured, tech-supported Cooperative Learning intervention produced greater improvemen](tech-supported-cl-increases-observed-cooperative-behaviour.md) (supports) |
 | [Feng Wanyun 2026](https://doi.org/10.3389/fpubh.2026.1829856) | q3 · causal · r3 | i? | [Cooperative learning swimming teaching produced the best social adaptability outcomes, esp](cooperative-learning-swimming-social-adaptability.md) (supports) |

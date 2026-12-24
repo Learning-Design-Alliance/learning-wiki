@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: moderate
 newest_evidence: 2015
+source_checked: 2026-12-24
 sources:
   - id: yu-et-al-2015
     resource: "https://eric.ed.gov/?id=EJ1101071"
@@ -32,10 +33,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r1`–`r2` · `q2`
-> **Currency** · newest study 2015 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2015 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q2 i?` Students taught in the planetarium gained 17.4 percentage points from pre-quiz to the quiz soon after instruction, against 6.7 with the same visualizations on a flat classroom screen and 4.4 with no visualizations; at the later quiz, typically 6 weeks on, the gains were 20.9, 3.4 and 16.7 points. [→ Yu et al. 2015](#yu-et-al-2015)
+`q2 i?` Students taught in the planetarium gained 17.4 percentage points from pre-quiz to the quiz soon after instruction, against 6.7 with the same visualizations on a flat classroom screen and 4.4 with textbook diagrams on slides and a physical globe instead (the authors' no-visualization group); at the later quiz, typically 6 weeks on, the gains were 20.9, 3.4 and 16.7 points. [→ Yu et al. 2015](#yu-et-al-2015)
 `q2 i?` Soon after instruction the planetarium group's 95% confidence interval did not overlap either other group's (p<0.01 by the authors' reading); at the later quiz it still did not overlap the classroom-screen group's, but no reliable difference from the no-visualization group was detected (that group's interval, n=39, enclosed the planetarium group's). [→ Yu et al. 2015 (2)](#yu-et-al-2015-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Yu, K. C., Sahami, K., Sahami, V., & Sessions, L. C. (2015). Using A Digital Pla
 
 `q2 · i?` · `causal · r2`
 
-Quasi-experimental comparison of 17 introductory astronomy classes at one US university, not randomised: 9 taught in the planetarium (Group III), 5 with a classroom screen (Group II) and 3 with no visualizations (Group I, all in the first year). Two instructors taught in all three groups from the same lecture outline. The printed effect sizes are each group's own pre-to-post gain, not differences between groups. The planetarium group started lower (47.5% on the pre-quiz against 57.8% and 51.5%), and the three groups' scores soon after instruction were close (64.8%, 63.8% and 64.0%), so part of its larger gain may reflect the lower start. Quiz reliability was low (KR20 0.43 to 0.59), and the analysis did not allow for students being grouped in classes.
+Quasi-experimental comparison of 17 introductory astronomy classes at one US university, not randomised: 9 taught in the planetarium (Group III), 5 with a classroom screen (Group II) and 3 without the digital visualizations, shown two textbook diagrams on slides and a demonstration with a physical globe instead (Group I, the authors' no-visualization group, all in the first year). Two instructors taught in all three groups from the same lecture outline. The printed effect sizes are each group's own pre-to-post gain, not differences between groups. The planetarium group started lower (47.5% on the pre-quiz against 57.8% and 51.5%), and the three groups' scores soon after instruction were close (64.8%, 63.8% and 64.0%), so part of its larger gain may reflect the lower start. Quiz reliability was low (KR20 0.43 to 0.59), and the analysis did not allow for students being grouped in classes.
 
 > "The value of immersive visualizations is evident since the Group III gains (ES=0.696 for Cont-Pre; ES=0.741 for Post-Pre gains) are larger than comparable gains in Groups I (ES=0.174; ES=0.556) and II (ES=0.270; ES=0.125)."
 

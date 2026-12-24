@@ -1,7 +1,7 @@
 ---
 type: claim
-title: No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects
-description: No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects
+title: "No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them"
+description: "No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them"
 id: tier2-moderators-not-significant
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: wanzek-2016
     resource: "https://doi.org/10.1007/s10648-015-9321-7"
@@ -20,14 +21,14 @@ sources:
     rigour: 2
 ---
 
-# No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects
+# No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` Intervention effectiveness did not differ significantly by intervention type, instructional group size, grade level, implementer, or number of intervention hours. [→ Wanzek 2016](#wanzek-2016)
+`q3 i?` Where enough studies were available to test it, no reliable difference in effectiveness was detected by intervention type, instructional group size, grade level, implementer, or number of intervention hours; many of these tests had low statistical power. [→ Wanzek 2016](#wanzek-2016)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Wanzek, J., Vaughn, S., Scammacca, N., Gatlin, B., Walker, M. A., & Capin, P. (2
 
 `q3 · i?` · `quant-synthesis · r2`
 
-Mixed-effects moderator analyses across the four meta-analyses of 72 studies, testing intervention type, group size (1:1, 2–3, 4–5), grade level, implementer (researcher vs. school personnel), and total hours. No moderator reached significance on any outcome type.
+Mixed-effects moderator analyses within three of four meta-analyses covering 72 studies. All five moderators (intervention type, group size, grade level, implementer and total hours) were tested only for standardized foundational skills. For non-standardized foundational measures only intervention type, group size and implementer could be tested; for standardized language and comprehension measures all but hours could be; for non-standardized language and comprehension measures (six studies) none could be. No tested moderator reached significance, and the authors warn that statistical power was below .90 for many of the analyses.
 
 > "No statistically significant differences were found between groups based on any moderator variable, meaning there was no evidence that intervention effectiveness differed by intervention type, size of instructional group, grade level, implementer, or the number of hours of intervention."
 

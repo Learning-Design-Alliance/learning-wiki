@@ -46,7 +46,7 @@ Question-by-question comparison of pre/post average scores for SQI versus tradit
 
 ## Related Claims
 
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [SQI labs produce a statistically significant, medium effect on post-instruction PLIC scores controlling for pre-scores](sqi-labs-significant-medium-ancova-effect.md) — related
 - [Following instruction, SQI-lab students favor the residual-distribution expert response much more than traditional-lab students](sqi-students-favor-residual-distribution-response.md) — related
 - [PLIC scores show no statistically significant pre- to post-instruction gains for students in FY, BFY, or graduate labs overall](no-significant-plic-gains-following-instruction.md) — related

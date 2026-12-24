@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes"
-description: "Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes"
+title: "One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes"
+description: "One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes"
 id: deeper-programmes-measurable-aspiration-impacts
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-18
 evidence_strength: moderate
 newest_evidence: 2021
+source_checked: 2026-12-24
 sources:
   - id: martin-archer-2021
     resource: "https://doi.org/10.14324/rfa.05.1.07"
@@ -28,14 +29,14 @@ sources:
     rigour: 2
 ---
 
-# Deeper engagement programmes over months to years measurably impact young people's STEM aspirations and related outcomes
+# One review cites evaluations in which engagement programmes lasting months to years were followed by gains in young people's STEM aspirations and related outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · review `r2` · `q2`–`q3`
-> **Currency** · newest study 2021 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2021 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q3 i?` The Science Capital Teaching Approach, implemented over a school year, produced a statistically significant increase in students' science capital scores, aspirations to study science post-16, and improved attitudes to science. [→ Martin Archer 2021](#martin-archer-2021)
+`q3 i?` The Science Capital Teaching Approach, implemented over a school year, was followed by a statistically significant increase in students' science capital scores; the review also reports higher aspirations to study science post-16 and improved attitudes to science, without saying whether those changes were significant. [→ Martin Archer 2021](#martin-archer-2021)
 `q2 i?` Over the first three years of the NUSTEM primary partnerships, the gender difference in career aspirations between girls and boys decreased significantly. [→ Martin Archer 2021 (2)](#martin-archer-2021-2)
 
 ## Evidence
@@ -46,7 +47,7 @@ Martin Archer, Jennifer DeWitt, Carol Davenport, Olivia Keenan, Lorraine Coghill
 
 `q3 · i?` · `review · r2`
 
-The review attributes this to research on the Science Capital Teaching Approach (L. Archer et al., 2018), co-developed with 43 secondary science teachers over four years and experienced by students ongoing across a school year. Only significance is printed, no effect size.
+The review attributes this to research on the Science Capital Teaching Approach (L. Archer et al., 2018), co-developed with 43 secondary science teachers over four years and experienced by students ongoing across a school year. Significance is stated for the science capital score only, and no effect size is printed.
 
 > "Research on the approach found a statistically significant increase in the science capital score of young people whose teachers had participated in the project, as well as an increase in aspirations to study science post-16 and improved attitudes to science."
 

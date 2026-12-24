@@ -52,4 +52,4 @@ The review cites critics including Hanus and Fox [20] on the risk of extrinsic r
 - [A paper on assessing maker education argues, citing Kohn, that grading can diminish interest, encourage easier paths and reduce quality of thinking](grading-harms-maker-education-outcomes.md) — related
 - [Functionally superfluous extrinsic incentives undermine later interest in activities of initial intrinsic interest](superfluous-extrinsic-incentives-undermine-later-interest.md) — possibly the same claim (merge candidate)
 - [Detrimental effects of extrinsic rewards on strategy use persist after rewards are removed](reward-induced-strategy-effects-persist-without-rewards.md) — related
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](gamification-novelty-effect-short-term-gains.md) — a narrower finding that bears on this claim

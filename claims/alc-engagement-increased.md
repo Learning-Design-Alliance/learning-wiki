@@ -45,6 +45,6 @@ Review synthesis of five studies measuring engagement by questionnaire or observ
 
 ## Related Claims
 
-- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 - [Classroom physical activity increases children's on-task behaviour, with mixed results on attention and other cognitive tests](classroom-physical-activity-improves-attention.md) — related
 - [SEL programs improve students' engagement and academic performance, with an 11-percentile-point achievement gain in the Durlak meta-analysis](sel-programs-improve-academic-performance.md) — related

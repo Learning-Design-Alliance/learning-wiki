@@ -40,7 +40,7 @@ The article identifies cueing as "emphasizing relevant regions of an animation i
 
 - [Among two objects with the same signalling, participants focused more on the arrow-cued object, and the change occurred in the un-cued object](../claims/cueing-outcompetes-signalling-alone-for-attention.md) [+W]
 - [In a multimedia animation, participants focused more on signalled objects and detected fewer changes in other screen areas](../claims/signalling-focuses-attention-reduces-change-detection-elsewhere.md) [+W]
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](../claims/signaling-improves-learning.md) [+M]
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](../claims/signaling-improves-learning.md) [+M]
 
 ## Related Strategies
 

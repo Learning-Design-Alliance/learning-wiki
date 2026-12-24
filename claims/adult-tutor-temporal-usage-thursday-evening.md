@@ -47,7 +47,7 @@ Descriptive usage analysis of logged tutor transactions by day of week and time 
 ## Related Claims
 - [Platform chat activity follows a structured pattern, peaking at 5 PM and dropping nearly to zero by 9 PM](hourly-chat-activity-peak-evening.md) — reports the opposite
 - [CS1 students mostly work during daylight hours, contradicting the night-owl programmer stereotype](cs1-students-not-night-owls.md) — reports the opposite
-- [Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once](low-voluntary-tutor-adult-adoption-rate.md) — related
+- [At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once](low-voluntary-tutor-adult-adoption-rate.md) — related
 - [Chatbot usage analytics show substantial after-hours demand, with 36.8% of interactions occurring outside standard working hours](chatbot-after-hours-usage-demand.md) — related
 - [Voluntary tutor usage is positively correlated with Unit 1 assessment grades among adult learners (Transactions coefficient 0.26, p < 0.001)](tutor-transactions-positive-grade-correlation.md) — related
 - [Tutor usage concentrates in the course unit with the highest tutor-topic coverage, exceeding combined usage of all other units](tutor-usage-concentrates-highest-coverage-unit.md) — related

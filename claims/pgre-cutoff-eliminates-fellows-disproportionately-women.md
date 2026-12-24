@@ -47,6 +47,6 @@ Problems in the article itself, found on checking this page against it: The arti
 
 ## Related Claims
 
-- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — the general claim this finding bears on, with the studies behind it
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — the general claim this finding bears on, with the studies behind it
 - [PGRE score shows no statistically significant correlation with first-author papers published during or exiting graduate school among prize fellows](pgre-no-correlation-graduate-publications.md) — related
 - [Admissions predictions show a rough physics GRE cutoff around 700 that high GPA can partially compensate below](rough-physics-gre-cutoff-700-gpa-compensation.md) — related

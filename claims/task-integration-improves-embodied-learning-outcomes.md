@@ -45,7 +45,7 @@ Narrative review attributing this finding to Mavilidi et al. (2015), a language 
 
 ## Related Claims
 
-- [Movements that match the meaning of the words bring larger embodied vocabulary learning effects than movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Embodied vocabulary learning effects are larger for movements that match the meaning of the words than for movements that do not, in both between- and within-subject studies](movement-meaning-congruency-moderates-vocabulary-learning.md) — the general claim this finding bears on, with the studies behind it
 - [Motor activities combined with high integration and high relevance produce the largest positive effects on memory, per a meta-analysis cited by the review](high-integration-relevance-motor-activity-memory-effects.md) — related
 - [Higher bodily engagement does not in all cases lead to better learning outcomes than lower bodily involvement](high-bodily-engagement-not-always-better-learning.md) — related
 - [Cognitively engaging physical activity shows tentative benefits for executive function, but acute-study evidence is equivocal](cognitively-engaging-exercise-ef-mixed-evidence.md) — related

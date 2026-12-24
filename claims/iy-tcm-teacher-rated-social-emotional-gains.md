@@ -51,7 +51,7 @@ Pre- to post-intervention paired t-tests (Table 2) of teacher-rated outcomes in 
 - [Children whose mothers had basic or secondary education gained more self-management/compliance from IY-TCM than children of university-educated mothers](iy-tcm-mother-education-moderation.md) — a narrower finding that bears on this claim
 - [Children's social problem-solving strategies improve significantly after IY-TCM, with small effect sizes ranging from 0.19 to 0.25](iy-tcm-problem-solving-strategy-gains.md) — related
 - [Children's teacher-rated behavior problems decrease significantly after IY-TCM, with the smallest effect found (d = 0.18)](iy-tcm-behavior-problems-reduction.md) — related
-- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 each)](iy-tcm-increased-prosocial-and-social-competence.md) — related
+- [The IY TCM program increased teacher-reported prosocial behavior and overall social competence (d = 0.13 to 0.14)](iy-tcm-increased-prosocial-and-social-competence.md) — related
 - [Preschool children showed larger gains in peer-relations/empathy after IY-TCM than primary school children](iy-tcm-preschool-greater-gains-than-primary.md) — related
 - [IY-TCM effects did not differ significantly by training level (university vs local community) or by whether delivery was by teachers or other school-based professionals](iy-tcm-effective-regardless-training-background.md) — related
 - [Students with lower baseline social and academic competence benefited more from IY TCM than similar peers in control classrooms](iy-tcm-baseline-risk-moderation.md) — related

@@ -65,7 +65,7 @@ Problems in the article itself, found on checking this page against it: The text
 
 ## Related Claims
 - [In direct writing assessments, score reliability tends to be lower, often markedly lower, than rater reliability](claim-score-reliability-lower-than-rater-reliability.md) — related
-- [Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error](writing-traits-unifactor-halo-interpretation.md) — related
+- [Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits](writing-traits-unifactor-halo-interpretation.md) — related
 - [The conjunctive strategy produced higher fail rates and lower decision agreement than either compensatory strategy](conjunctive-strategy-higher-fail-rates.md) — related
 - [A count of stations passed has lower reliability than a total test score, so the MNSP is best treated as a secondary hurdle employed only if reliable enough to add information](stations-passed-lower-reliability.md) — related
 - [Adding more tests moves overall passing rates in opposite directions depending on the decision rule](more-tests-passing-rates-vary-by-rule.md) — related

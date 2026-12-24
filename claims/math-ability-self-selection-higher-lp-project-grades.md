@@ -45,7 +45,7 @@ Linear regression analysis of pooled AGEC501 group grades (Fall 2014 and Fall 20
 
 ## Related Claims
 
-- [A recent study showed no difference in undergraduate biology lab performance between maximally heterogeneous groups and randomly assigned groups.](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
+- [In an undergraduate biology lab study, no reliable difference in performance was detected between maximally heterogeneous groups and randomly assigned groups](no-difference-heterogeneous-vs-random-biology-lab.md) — the general claim this finding bears on, with the studies behind it
 - [On the AGEC501 regression project, math-ability-based and self-selected groups outperformed GPA-based groups, and self-selection outperformed math-ability-based formation](math-ability-self-selection-beat-gpa-groups-regression-project.md) — related
 - [Self-selection group formation yielded a statistically higher grade than random assignment on the later AGEC501 regression term project, supporting H3](self-selection-higher-regression-project-grades.md) — related
 - [On the second AGEC599 strategic plan project, GPA-based, math-ability-based, and self-selected groups all significantly outperformed random assignment](all-treatments-beat-random-agec599-strategic-plan-grades.md) — related

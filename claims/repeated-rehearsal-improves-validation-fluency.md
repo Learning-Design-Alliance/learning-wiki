@@ -45,7 +45,7 @@ Case-vignette evidence from Supervision Session 2: four successive role-play att
 
 ## Related Claims
 
-- [Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students](labot-second-attempt-improvement-learning-curve.md) — the general claim this finding bears on, with the studies behind it
+- [On a second attempt at one simple laparoscopic simulator task half an hour later, students had lower times and fewer errors, while residents reliably improved only in time](labot-second-attempt-improvement-learning-curve.md) — the general claim this finding bears on, with the studies behind it
 - [In this case, DP supervision of a therapist delivering Behavioral Activation coincided with improved client outcomes, with BDI falling from 31 at intake to 15 at final assessment](dp-supervision-case-bdi-improvement.md) — related
 - [Simulation Based Education With Deliberate Practice Improves Clinical Skill Acquisition](simulation-based-education-with-deliberate-practice-improves-clinical-outcomes.md) — a broader claim this one bears on
 - [Novices' and residents' scores on vitreoretinal surgery simulators rose over repeated attempts, while experienced surgeons' scores did not improve in two small studies](vrs-simulator-performance-curves-improve.md) — related

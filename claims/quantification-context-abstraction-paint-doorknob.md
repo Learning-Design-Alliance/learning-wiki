@@ -45,7 +45,7 @@ Isomorphic-pair comparison in the large-N multiple-choice assessment of freshman
 
 ## Related Claims
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [On isomorphic ratio item pairs, student performance was slightly stronger on the physics-context version than the everyday-context version, only marginally significant](physics-context-marginally-stronger-than-everyday-context.md) — reports the opposite
 - [Relational reasoning shifts by grade level and object familiarity in students grades 1 to 12](relational-reasoning-varies-by-grade-and-familiarity.md) — related
 - [Recurring comprehension difficulties with ITEM involved nonspecific referents such as \"activity\" and \"technology\", unfamiliar or abstract terminology, negative wording, temporal ambiguity, and contextual relevance](item-comprehension-difficulty-categories.md) — related

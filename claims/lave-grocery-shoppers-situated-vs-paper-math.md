@@ -71,7 +71,7 @@ The article reports Lave, Murtaugh, and de la Rocha's (1984) study, in which res
 
 ## Related Claims
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 
 - [Across everyday-mathematics studies, individuals tended to score higher on tasks linked to their everyday practices than on school-format versions of the same questions](everyday-practice-tasks-scored-higher-than-school-format.md) — a broader claim this one bears on
 - [Standard 3 curriculum knowledge gained through the maths tablet intervention generalized to a paper-and-pencil test](s3-maths-tablet-ckg-generalization.md) — related

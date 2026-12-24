@@ -9,6 +9,7 @@ generated:
   at: 2026-11-02
 evidence_strength: moderate
 newest_evidence: 2011
+source_checked: 2026-12-24
 sources:
   - id: xanthou-2011
     resource: "https://eric.ed.gov/?id=EJ962609"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q2`
-> **Currency** · newest study 2011 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2011 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` With two small quasi-experiments combined, sixth-graders taught science through English (content and language integrated learning, CLIL) scored higher on an English vocabulary test than those taught in Greek (p = .001); taken separately, the post-test difference was reliable in the second experiment (mean difference 7.23, p = .002) but not in the first (6.24, p = .094). [→ Xanthou 2011](#xanthou-2011)
@@ -37,7 +38,7 @@ Xanthou, M. (2011). The impact of CLIL on L2 vocabulary development and content 
 
 `q2 · i?` · `causal · r2`
 
-Four intact Grade 6 classes in two schools in Cyprus (77 pupils aged 11). In each experiment one teacher taught the same three 80-minute science lessons to one class in English and to another in Greek. The test asked for the Greek equivalent of 100 English words related to the unit, so it measures recognition of word meaning, soon after teaching (four days after the last lesson in the first experiment). Within classes, the CLIL groups gained on vocabulary (mean gains 9.06 and 6.24, both p = .000) and no reliable gain was detected in the Greek-taught groups (1.86, p = .079; 0.38, p = .463). No effect size is printed, classes were not randomly assigned, there was no delayed test, and pupils' private English lessons were not controlled.
+Four intact Grade 6 classes in two schools in Cyprus (77 pupils aged 11). In each experiment one teacher taught the same three 80-minute science lessons to one class in English and to another in Greek. The test asked for the Greek equivalent of 100 English words related to the unit, so pupils had to supply each word's meaning (receptive vocabulary) rather than pick it out or use the English word themselves, and it was given soon after teaching (four days after the last lesson in the first experiment). Within classes, the CLIL groups gained on vocabulary (mean gains 9.06 and 6.24, both p = .000) and no reliable gain was detected in the Greek-taught groups (1.86, p = .079; 0.38, p = .463). No effect size is printed, classes were not randomly assigned, there was no delayed test, and pupils' private English lessons were not controlled.
 
 > "Results showed that CLIL instruction was significantly better (p= .001) than teaching through L1, in promoting L2 vocabulary development."
 

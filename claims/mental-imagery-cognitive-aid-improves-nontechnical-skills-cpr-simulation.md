@@ -45,7 +45,7 @@ Prospective comparative study in two French university hospitals: 24 first-year 
 
 ## Related Claims
 
-- [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
+- [Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
 - [Mental imagery training showed no significant difference in technical skills (ACAT1) between the groups](mental-imagery-no-technical-skills-difference-acat1.md) — related
 - [Self-reported stress before the final simulation was lower in the mental imagery group but not significantly](mental-imagery-lower-stress-vas-not-significant.md) — related
 - [Preoperative mental practice and mental imagery enhance MIS surgical performance](mental-practice-enhances-mis-performance.md) — a broader claim this one bears on

@@ -45,7 +45,7 @@ OSCE performance comparison one week after training among 51 OR technology stude
 
 ## Related Claims
 
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Game-based virtual training with PlaSurIn yields fewer OSCE setup errors than lecture-based virtual training among OR novices](plasurin-game-fewer-osce-errors-than-lecture.md) — related
 - [Game-based virtual training with PlaSurIn yields longer remained time for OSCE setup completion than lecture-based virtual training among OR novices](plasurin-game-longer-remained-time-than-lecture.md) — related
 - [Game-based virtual training with the PlaSurIn serious game yields higher post-training theoretical knowledge test scores than lecture-based virtual training among OR novices](plasurin-game-higher-post-training-knowledge-than-lecture.md) — related

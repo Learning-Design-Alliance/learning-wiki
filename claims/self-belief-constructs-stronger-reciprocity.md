@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect
-description: Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect
+title: "Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together"
+description: "Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together"
 id: self-belief-constructs-stronger-reciprocity
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-02
 evidence_strength: moderate
 newest_evidence: 2024
+source_checked: 2026-12-24
 sources:
   - id: vu-et-al-2024
     title: Vu et al. 2024
@@ -24,14 +25,14 @@ sources:
     rigour: 3
 ---
 
-# Reciprocal motivation–achievement effects are confined to self-belief constructs; non-self-belief motivation shows no motivation-to-achievement effect
+# Reciprocal motivation–achievement effects are stronger for self-belief constructs; no reliable motivation-to-achievement effect was detected for non-self-belief motivation taken together
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 2 studies · 2 quant-synthesis `r3` · `q4` · `i1` small
-> **Currency** · newest study 2024 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2024 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
-`q4 i1` For the motivation-to-achievement direction, the effect was significant for self-belief constructs (standardised beta b = 0.157) but absent for non-self-belief constructs (b = −0.002). [→ Vu et al. 2024](#vu-et-al-2024)
+`q4 i1` For the motivation-to-achievement direction, the effect was significant for self-belief constructs (standardised beta b = 0.157), but no reliable effect was detected for non-self-belief constructs taken together (b = −0.002, 95% CI −0.037 to 0.034). [→ Vu et al. 2024](#vu-et-al-2024)
 `q4 i1` For the achievement-to-motivation direction, effects were larger for self-belief (standardised beta b = 0.227) than non-self-belief constructs (b = 0.091), though the latter remained positive. [→ Vu et al. 2024 (2)](#vu-et-al-2024-2)
 
 ## Evidence
@@ -42,7 +43,7 @@ Tuong Van Vu, Aurelia Lilly Scharmer, Elise van Triest, Nienke van Atteveldt & M
 
 `q4 · i1` · `quant-synthesis · r3`
 
-Subgroup analysis within the three-level meta-analysis of the motivation-to-achievement pathway (16 self-belief vs 6 non-self-belief study categories). Self-belief studies showed a small standardised effect size "b ¼ 0.157" while non-self-belief studies showed b = −0.002, a significant subgroup difference, F(1,145) = 92.533, p < .001.
+Subgroup analysis within the three-level meta-analysis of the motivation-to-achievement pathway (16 self-belief vs 6 non-self-belief study categories). Self-belief studies showed a small standardised effect size "b ¼ 0.157" while non-self-belief studies showed b = −0.002, a significant subgroup difference, F(1,145) = 92.533, p < .001. The accompanying review names individual studies that did find reciprocal relations for a non-self-belief construct, such as mastery goals or interest.
 
 > "the effect was significantly larger (F1,145 ¼ 92.533, p < . 001) for studies using self-belief motivation constructs (b ¼ 0.157, 95% CI [0.124, 0.189]) than those using non-self-belief constructs (b ¼ −0.002, 95% CI [–0.037, 0.034])"
 

@@ -32,7 +32,7 @@ sources:
 # Cognitive Load Theory
 
 > **Principle** · [All principles](index.md)
-> **Evidence** · 93 claims (47 for, 43 mixed, 3 against) · 108 studies (64 causal, 20 review, 14 theoretical, 6 quant-synthesis, 2 associational, 2 qualitative), `q1`–`q4` · 31 of 108 report an effect size · 70 claims rest on one study
+> **Evidence** · 93 claims (47 for, 43 mixed, 3 against) · 108 studies (64 causal, 20 review, 14 theoretical, 6 quant-synthesis, 2 associational, 2 qualitative), `q1`–`q4` · 32 of 108 report an effect size · 70 claims rest on one study
 
 ## Conditional relationship
 
@@ -154,7 +154,7 @@ A learning-phase efficiency gain, immediate performance, near transfer, delayed 
 - [Studies of whether exploration or explicit instruction should come first give inconsistent results, and task complexity has been proposed as the explanation](../claims/exploration-first-versus-instruction-first-sequencing-mixed.md) [~W]
 - [The worked example effect failed to replicate for geometry and kinematics problems, and was reinstated when worked examples were restructured to reduce split attention](../claims/worked-example-effect-split-attention-replication-history.md) [~W]
 - [Tracing along a poster displaying a cycle reduced extraneous cognitive load and improved learning outcomes](../claims/tracing-water-cycle-reduces-extraneous-load.md) [+W]
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](../claims/primary-knowledge-framing-efficiency-motivation.md) [~W]
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](../claims/primary-knowledge-framing-efficiency-motivation.md) [~W]
 - [Gesturing while explaining problem solving reduces cognitive load](../claims/gesturing-reduces-cognitive-load.md) [+W]
 - [On the immediate test, novices showed a worked example effect (high guidance superior) while more knowledgeable learners showed a generation effect (low guidance superior)](../claims/immediate-test-guidance-expertise-interaction-worked-example-generation.md) [~W]
 - [CLT-based instructional design is applied to very high element interactivity material (per Pollock, Chandler, & Sweller)](../claims/clt-design-very-high-element-interactivity.md) [+W]

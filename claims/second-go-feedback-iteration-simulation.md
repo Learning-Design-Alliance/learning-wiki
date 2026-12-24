@@ -46,7 +46,7 @@ Review synthesis in the Results outcomes section. Yuksel and Unver held three si
 
 ## Related Claims
 
-- [Repeating laparoscopic simulator tasks half an hour later cut time more for students than for residents, and cut errors reliably only for students](labot-second-attempt-improvement-learning-curve.md) — the general claim this finding bears on, with the studies behind it
+- [On a second attempt at one simple laparoscopic simulator task half an hour later, students had lower times and fewer errors, while residents reliably improved only in time](labot-second-attempt-improvement-learning-curve.md) — the general claim this finding bears on, with the studies behind it
 - [Two included studies were Deaf-led or user-centred, developing simulation content from data gathered with Deaf communities from the start](deaf-led-user-centred-simulation-development.md) — related
 - [Face-to-face learning enabled direct educator feedback and skill practice, and one online clinical tool showed less value in clinical placement than classroom use](face-to-face-benefits-placement-integration.md) — related
 - [Graduate SLP students perceive the learning mode of computer-based simulation as highly beneficial because it allows unlimited attempts without grade penalty](simucase-learning-mode-perceived-beneficial.md) — related

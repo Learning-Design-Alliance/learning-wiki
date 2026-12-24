@@ -49,7 +49,7 @@ Problems in the article itself, found on checking this page against it: Abstract
 
 - [A 1993 case-study paper on culturally aware teachers asserts, without data of its own, that instruction incorporating students' life experiences, language and skills improves academic performance](incorporating-home-culture-improves-academic-performance.md) — the general claim this finding bears on, with the studies behind it
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Students in the culturally familiar context reported higher engagement, clarity and confidence and lower cognitive load than unfamiliar-context peers](familiar-contexts-lower-cognitive-load-higher-clarity.md) — related
 - [Culturally familiar word problems predict higher self-reported engagement, lower self-reported anxiety and greater perceived relevance](cultural-familiarity-predicts-engagement-anxiety-relevance.md) — related
 - [The benefit of culturally familiar word problems varied with language proficiency, but the article contradicts itself on which students gained more](language-proficiency-moderates-cultural-familiarity-effect.md) — related

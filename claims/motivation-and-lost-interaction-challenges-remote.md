@@ -65,7 +65,7 @@ Thematic analysis of open-ended greatest-challenge responses found motivation, m
 
 ## Related Claims
 
-- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
+- [Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — the general claim this finding bears on, with the studies behind it
 - [Hispanic and low-income students reported more challenges and technology problems after the shift online than non-Hispanic White and higher-income peers; rural students did not differ](equity-gaps-online-transition-challenges.md) — related
 - [The number of challenges a student experienced was strongly associated with post-COVID course satisfaction: 81 percent satisfaction with no challenges versus 32 percent with four or more](challenge-count-associated-satisfaction.md) — related
 - [Personal instructor messages and reflective assignments showed the largest individual associations with online course satisfaction, and personal messages with fewer motivation problems](personal-messages-largest-satisfaction-effect.md) — related

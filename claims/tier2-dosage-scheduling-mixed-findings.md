@@ -88,7 +88,7 @@ The review reports this randomized first-grade scheduling study comparing three 
 
 ## Related Claims
 
-- [No moderator (intervention type, group size, grade level, implementer, or hours) significantly explained variance in Tier 2 intervention effects](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
+- [No reliable difference in Tier 2 reading intervention effects was detected by intervention type, group size, grade level, implementer or hours, where there were enough studies to test them](tier2-moderators-not-significant.md) — the general claim this finding bears on, with the studies behind it
 - [Both a scripted direct-instruction program and a more flexible small-group first-grade intervention outperformed typical practice on multiple reading indicators](flexible-and-scripted-first-grade-interventions-both-effective.md) — related
 - [No specific coaching dosage is established as necessary; coaching outcomes appear more sensitive to coaching quality than dosage, with sustained duration favoring comprehensive coaching](coaching-dosage-quality-over-quantity.md) — related
 - [Spaced Retrieval Improves Retention](spaced-retrieval-improves-retention.md) — related

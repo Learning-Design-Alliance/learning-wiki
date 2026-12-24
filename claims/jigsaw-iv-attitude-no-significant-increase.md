@@ -45,7 +45,7 @@ Independent samples t-test on attitude gain scores in the same quasi-experiment 
 
 ## Related Claims
 
-- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no baseline difference between groups](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
+- [Post-intervention academic motivation was significantly higher for dental students taught with the jigsaw method than for those taught with tutorials, with no statistically significant difference between the groups at baseline](jigsaw-tutorial-academic-motivation-postintervention.md) — the general claim this finding bears on, with the studies behind it
 - [Jigsaw I produced no significant difference in attitudes toward the Turkish course compared with conventional teaching](jigsaw-i-no-attitude-difference-turkish-course.md) — related
 - [A university EFL class taught a grammar unit with self-regulated jigsaw IV gained more on the achievement test than a class taught traditionally](self-regulated-jigsaw-iv-achievement-gains.md) — related
 - [Both groups improved significantly on the achievement test from pre-test to post-test, with the experimental group reaching a much higher post-test mean](jigsaw-iv-within-group-achievement-gains.md) — related

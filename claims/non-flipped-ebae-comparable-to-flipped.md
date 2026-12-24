@@ -49,4 +49,4 @@ Authors' comparison in the discussion section of the one interactive non-flipped
 - [Normalized gains on conceptual surveys are largest in EBAE courses compared with lecture-based courses of the same type](normalized-gain-largest-ebae-courses.md) — related
 - [Students in EBAE introductory physics courses outperform students in lecture-based courses on conceptual survey posttests despite no pretest difference](ebae-outperform-lb-conceptual-posttests.md) — related
 - [EBAE instruction benefits students at all pretest performance levels, with higher gains in every pretest third](ebae-benefits-all-pretest-levels.md) — related
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — related

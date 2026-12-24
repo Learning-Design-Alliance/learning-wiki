@@ -65,7 +65,7 @@ The article's normalized-gain analysis, defined as (%<post-test> − %<pretest>)
 
 ## Related Claims
 
-- [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
+- [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](tutorials-beat-traditional-recitations.md) — the general claim this finding bears on, with the studies behind it
 - [Introductory physics students hold common difficulties with charging conductors and insulators via induction, grounding, and rubbing, identified during tutorial and test development](common-difficulties-charging-conductors-insulators.md) — related
 - [Before college instruction, students who had taken high school physics performed similarly on a conductors-and-insulators pretest to those who had not, in both tutorial and nontutorial groups](no-pretest-advantage-from-high-school-physics.md) — related
 - [In a controlled study, introductory students taught with tutorials performed significantly better on post-tests than traditionally taught students, who showed no significant improvement from pre-test to post-test](tutorials-improve-conductor-insulator-posttest-performance.md) — a broader claim this one bears on

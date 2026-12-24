@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once"
-description: "Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once"
+title: "At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once"
+description: "At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once"
 id: low-voluntary-tutor-adult-adoption-rate
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-11-21
 evidence_strength: moderate
 newest_evidence: 2025
+source_checked: 2026-12-24
 sources:
   - id: adit-gupta-and-christopher-maclellan-2025
     resource: "https://doi.org/10.48550/arXiv.2502.16613"
@@ -20,11 +21,11 @@ sources:
     rigour: 1
 ---
 
-# Only a minority of adult learners voluntarily adopt optional tutors, with 14.81% using them at least once
+# At one two-year technical college, 14.81% of College Algebra students voluntarily used optional intelligent tutors at least once
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · associational `r1` · `q2`
-> **Currency** · newest study 2025 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2025 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Of 3,510 unique students, 520 (14.81%) voluntarily used the tutors at least once, and 214 (41.15% of users) used Unit 1 tutors. [→ Adit Gupta and Christopher MacLellan 2025](#adit-gupta-and-christopher-maclellan-2025)
@@ -37,7 +38,7 @@ Adit Gupta and Christopher MacLellan. (2025). Intelligent Tutors Beyond K-12: An
 
 `q2 · i?` · `associational · r1`
 
-Descriptive adoption statistics from the two-year deployment where tutors were offered as optional supplemental resources integrated into Blackboard and Canvas via LTI standards.
+Descriptive adoption statistics from a two-year deployment in the College Algebra course of one 2-year state technical college, where tutors were offered as optional supplemental resources integrated into Blackboard and Canvas via LTI standards.
 
 > "2,990 (85.18% of 3,510) did not use the tutors, and 520 (14.81% of 3,510) students voluntarily used the tutors at least once. Of those 520 students, 214 (41.15% of 520) unique students used the platform at least once during Unit 1 of the College Algebra course."
 

@@ -22,7 +22,7 @@ The S.P.A.R.K. mnemonic, from Gardner (2019), presents five recommended traits o
 - **Adapted S.P.A.R.K. model for coding peer feedback quality**: The S.P.A.R.K. mnemonic, from Gardner (2019), presents five recommended traits of feedback: "it should be Specific, Prescriptive, Actionable, Referenced, Kind." Because the original points were memorization suggestions rather than a coding scheme, the authors adapted the definitions — revising the overlapping "prescriptive" and "actionable" criteria for a tighter distinction — and used the adapted scheme in NVIVO to code sampled comments. Double coding of 30% of comments per group yielded a Cohen's Kappa of 0.83 with 95.2% inter-rater agreement. (George Gyamfi et al. (2024))
 
 ### Claims
-- [Students trained to give feedback wrote a higher percentage of comments with traits of high-quality feedback than untrained students, though no test of the difference is reported](../claims/feedback-guide-increases-spark-trait-presence.md) [+M]
+- [Students given a guide and examples for writing feedback wrote a higher percentage of comments with traits of high-quality feedback than students without them](../claims/feedback-guide-increases-spark-trait-presence.md) [+M]
 - [Specific feedback was the most common trait and actionable feedback the least common in both trained and untrained groups](../claims/specific-most-actionable-least-trait.md) [+M]
 - [The guide increased co-occurrence of multiple S.P.A.R.K. traits within a single feedback comment](../claims/feedback-guide-increases-trait-co-occurrence.md) [+M]
 

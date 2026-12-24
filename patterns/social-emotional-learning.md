@@ -22,7 +22,7 @@ sources:
 # Social Emotional Learning
 
 > **Pattern** · [All patterns](index.md)
-> **Evidence** · 124 claims (76 for, 35 mixed, 13 against) · 109 studies (57 causal, 22 quant-synthesis, 18 review, 7 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 40 of 109 report an effect size · 105 claims rest on one study
+> **Evidence** · 124 claims (76 for, 35 mixed, 13 against) · 109 studies (57 causal, 22 quant-synthesis, 18 review, 7 associational, 3 design, 1 qualitative, 1 theoretical), `q1`–`q4` · 41 of 109 report an effect size · 105 claims rest on one study
 
 ## Description and scope
 
@@ -120,7 +120,7 @@ Do not rank SEL against academic instruction from these claims: none compares th
 - *Does the school's climate limit what SEL lessons can achieve?* [SEL requires educative, inclusive environments](../claims/sel-requires-educative-inclusive-environments.md) [~W]; [belonging interventions](../claims/belonging-interventions-improve-outcomes.md) [~M], carried from college entry
 - *Do the gains from an SEL programme last after it ends?* [Social-emotional learning benefits persist at follow-up](../claims/sel-benefits-persist-follow-up.md) [+M]
 - *Do SEL programmes help the learners who start with more difficulties or fewer resources more than others?* [SEL program effects vary by student risk level, sometimes larger for those least at risk and sometimes larger for those most at risk](../claims/sel-effects-vary-by-risk-level.md) [~W]
-- *Do SEL programmes improve children's executive function?* [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](../claims/sel-programs-preschool-ef-efficacy.md) [+W]
+- *Do SEL programmes improve children's executive function?* [Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant](../claims/sel-programs-preschool-ef-efficacy.md) [+W]
 - *Does teaching an SEL programme improve the climate and quality of the classroom?* [Only three reviewed SEL studies measured classroom-level outcomes, and effects on CLASS-measured classroom environments ranged from moderate to large](../claims/sel-classroom-level-class-effects.md) [~W]
 - *Do learners with stronger social and emotional skills go on to achieve more in school?* [Social competence is positively and externalizing problems negatively prospectively related to academic achievement](../claims/social-competence-positive-externalizing-negative-achievement.md) [+W]
 - *Does an emotional intelligence programme raise learners' emotional intelligence scores?* [An emotional intelligence program significantly increased adolescent emotional intelligence (attention, clarity, repair) relative to control](../claims/ei-program-increases-adolescent-ei.md) [+W]

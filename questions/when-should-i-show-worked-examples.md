@@ -27,6 +27,6 @@ Show them at the start, when learners are new to a type of problem and there is 
 ## What this rests on
 
 - [Worked Examples](../principles/worked-examples.md): what to change for different learners and goals.
-- [Beginners: examples or problems?](../claims/worked-examples-with-practice-improve-transfer.md) A table of 26 studies, some of them on showing and modelling more broadly.
-- [Examples and experience](../claims/worked-examples-less-effective-with-expertise.md): a table of 19 studies on how the benefit changes.
+- [Beginners: examples or problems?](../claims/worked-examples-with-practice-improve-transfer.md) A table of more than 30 studies, some of them on showing and modelling more broadly.
+- [Examples and experience](../claims/worked-examples-less-effective-with-expertise.md): a table of about 25 studies on how the benefit changes.
 - [Example first or problem first](../claims/worked-example-problem-sequences.md): two experiments, with 96 and 185 students.

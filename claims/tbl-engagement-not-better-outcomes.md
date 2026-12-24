@@ -47,7 +47,7 @@ Systematic review synthesis of engagement and outcome measures across the includ
 
 - [Health learners respond positively to team-based learning, and in one non-randomised study medical students were more engaged in it than an earlier group was in lectures](tbl-improves-engagement.md) — the general claim this finding bears on, with the studies behind it
 
-- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
+- [The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected](game-engagement-higher-without-learning-gain.md) — the general claim this finding bears on, with the studies behind it
 - [In Chinese neurology education, TBL alone or combined with other methods is associated with improved self-study ability, communication skills, and teamwork ability versus LBL](tbl-improves-self-study-communication-teamwork.md) — reports the opposite
 - [In a review of six studies, TBL was favoured over lectures on some competencies in one trial, while results for problem-solving were mixed](tbl-competency-effects-mixed.md) — related
 - [Students' self-rated attitudes toward team-based learning rose significantly from pre-test to post-test after a TBL course, except satisfaction with group member evaluation, in one uncontrolled pre-post study](tbl-improves-teamwork-attitudes-except-peer-assessment.md) — related

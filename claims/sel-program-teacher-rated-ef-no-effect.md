@@ -61,7 +61,7 @@ Main effect of time in the same ANCOVA: teacher ratings showed "a non-significan
 
 ## Related Claims
 
-- [Six of eight studies of teacher-led SEL programmes find at least one gain in executive function, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
+- [Six of eight studies of preschool SEL programmes, all but one teacher-led, find at least one significant outcome in executive function or self-regulation, with about half of all effects significant](sel-programs-preschool-ef-efficacy.md) — the general claim this finding bears on, with the studies behind it
 - [Caregiver-rated executive function scores improved over time in the SEL intervention group compared to the control group in a pilot cluster-randomized trial](sel-program-caregiver-rated-ef-gains-pilot-rct.md) — related
 - [Teacher-rated executive functioning improved significantly more over four weeks for the Student Strengths Safari intervention group than for waitlist control peers](ef-interaction-strengths-safari-nd-young-children.md) — reports the opposite
 - [Teacher-rated executive functioning improved across both groups over the four weeks, a trend the authors attribute to the schoolwide social skills curriculum](ef-main-effect-time-both-groups.md) — related

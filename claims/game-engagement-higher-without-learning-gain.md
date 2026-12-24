@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills"
-description: "The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills"
+title: "The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected"
+description: "The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected"
 id: game-engagement-higher-without-learning-gain
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-01
 evidence_strength: moderate
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: dankbaar-2016
     resource: "https://doi.org/10.1007/s10459-015-9641-x"
@@ -28,11 +29,11 @@ sources:
     rigour: 2
 ---
 
-# The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but engagement did not translate into more study time or better skills
+# The high-fidelity simulation game raised students' engagement more than text-based cases or the e-module alone, but its students did not study longer than those given text-based cases, and no gain in skills was detected
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (2 entries) · causal `r2` · `q3`
-> **Currency** · newest study 2016 · 1 of 2 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 2 of 2 entries) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` The game group experienced higher engagement than both the cases and control groups (both p < 0.001), with large effect sizes. [→ Dankbaar 2016](#dankbaar-2016)
@@ -46,7 +47,7 @@ Dankbaar, M. E. W., Alsma, J., Jansen, E. E. H., van Merrienboer, J. J. G., van 
 
 `q3 · i?` · `causal · r2`
 
-Nine-item motivation questionnaire (engagement and feedback constructs, 5-point Likert) completed by the three randomized groups. The article reports the engagement contrast with p < 0.001 and large effect sizes but prints no standardized effect size value in this sentence.
+Nine-item motivation questionnaire (engagement and feedback constructs, 5-point Likert) completed by the three randomized groups; the control group answered eight of the items, without the one on how challenging the cases were. The article reports the engagement contrast with p < 0.001 and large effect sizes but prints no standardized effect size value in this sentence.
 
 > "The game group experienced higher engagement than both the cases and control groups (both p < 0.001), with large effect sizes."
 
@@ -83,7 +84,7 @@ Pearson correlation between engagement scores and game time in the game group. T
 
 - [Game-based learning in primary and early secondary STEM education shows moderate positive effects on cognition, motivation, and behaviour compared to traditional classrooms](games-stem-moderate-positive-effects-cognition-motivation-behaviour.md) — the general claim this finding bears on, with the studies behind it
 
-- [In ten randomised trials with nursing students, serious games have a very large average effect on clinical skill that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
+- [In ten randomised trials with nursing students, gamified learning has a large average effect on skill performance that varies widely between trials](gamified-learning-skill-performance-largest-effect.md) — the general claim this finding bears on, with the studies behind it
 - [Adding open patient cases, whether low-fidelity text-based or high-fidelity game-based, did not improve novice medical students' emergency care skills over an e-module alone](open-cases-no-skill-gain-novices-emergency-care.md) — related
 - [The high-fidelity simulation game produced higher intrinsic and germane cognitive load than low-fidelity text-based cases, with comparable extraneous load](game-higher-intrinsic-germane-load-than-cases.md) — related
 - [Increased perceptual fidelity fails to reliably improve serious game learning outcomes (the fidelity fallacy)](fidelity-fallacy-serious-games.md) — a broader claim this one bears on

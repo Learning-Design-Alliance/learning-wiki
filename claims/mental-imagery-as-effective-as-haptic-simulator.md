@@ -45,7 +45,7 @@ The review cites recent work by Lim and colleagues, a randomized comparative stu
 
 ## Related Claims
 
-- [Mental practice improves surgical technical and non-technical performance in the majority of primary studies synthesised in systematic reviews](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
+- [Most of the experimental reports covered by six systematic reviews (51 of 73) report positive impacts of mental practice on surgical performance](mp-improves-surgical-performance-majority.md) — the general claim this finding bears on, with the studies behind it
 - [Novice anesthesia residents who were assigned repeated mental imagery of a cognitive aid scored higher on non-technical skills, but not technical skills, in simulated resuscitation at 6 months than a non-randomised control group](mental-imagery-cognitive-aid-improves-nontechnical-skills-cpr-simulation.md) — related
 - [Self-reported stress before the final simulation was lower in the mental imagery group but not significantly](mental-imagery-lower-stress-vas-not-significant.md) — related
 - [Mental imagery training showed no significant difference in technical skills (ACAT1) between the groups](mental-imagery-no-technical-skills-difference-acat1.md) — related

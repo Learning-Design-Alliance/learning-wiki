@@ -45,7 +45,7 @@ Steinberg and Sabella asked engineering physics students at the University of Ma
 
 ## Related Claims
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Student answers depend on the representational format and context of FMCE questions](fmce-representational-contextual-dependence.md) — possibly the same claim (merge candidate)
 - [Novelty of quantum measurement and probability-distribution tasks may explain fragile, context-dependent reasoning after instruction](novel-quantum-tasks-explain-fragile-context-dependent-reasoning.md) — a broader claim this one bears on
 - [The Multimodal Interference Effect: mapping visual representations to physical concepts degrades LLM performance even on non-visual problem aspects](multimodal-interference-effect-llms.md) — a broader claim this one bears on

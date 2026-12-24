@@ -64,7 +64,7 @@ Authors' interpretation of the quasi-experimental pattern: 'These findings suppo
 
 ## Related Claims
 
-- [In longitudinal studies, activity in gamified settings is high at first and drops once the novelty wears off](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
+- [A review suggests that gamification can motivate students in the short term and lose its pull once the novelty wears off, though most of its studies reported higher motivation](gamification-novelty-effect-short-term-gains.md) — the general claim this finding bears on, with the studies behind it
 - [After the decline, the gamified cohorts' lead over a non-gamified cohort grew again with no change to the gamification, roughly a U-curve in an exploratory analysis, which the authors call the familiarization effect](gamification-familiarization-effect-u-curve-recovery.md) — reports the opposite
 - [Gamified cohorts' lead in IDE usage over an earlier non-gamified cohort was large at the first two time-points and small at the remaining ones, only marginally significant at time-point five](gamification-ide-usage-effect-varies-over-time.md) — a narrower finding that bears on this claim
 - [Gamified cohorts' lead in system access over an earlier non-gamified cohort was large and statistically significant at all seven time-points, despite a decrease at time-point four](gamification-system-access-effect-varies-over-time.md) — related

@@ -7,7 +7,7 @@ group: Reading, writing and maths
 
 ## The short answer
 
-A mix: study common words on purpose, meet lots of the language in reading, video and talk, have grammar explained, and get your mistakes corrected. Most parts have good support from reviews that pooled many others, for example on [spreading out practice](../claims/distributed-practice-limits-l2.md) and on [correcting mistakes](../claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md). The best mix is less certain. In one experiment with 30 adults, a word list plus reading [beat either one alone](../claims/combined-intentional-incidental-greater-gains.md), though it also took more time. Nobody has settled [how to split the time](../principles/combine-intentional-and-incidental-vocabulary-learning.md).
+A mix: study common words on purpose, meet lots of the language in reading, video and talk, have grammar explained, and get your mistakes corrected. Most parts have good support from reviews that pooled many others, for example on [spreading out practice](../claims/distributed-practice-limits-l2.md) and on [correcting mistakes](../claims/corrective-feedback-effect-on-l2-development-is-significant-and-durable.md). The best mix is less certain. In one experiment with 30 adults, a word list plus reading [beat either one alone](../claims/combined-intentional-incidental-greater-gains.md), though it also took more time. We found no study that settles [how to split the time](../principles/combine-intentional-and-incidental-vocabulary-learning.md).
 
 ## What to do
 

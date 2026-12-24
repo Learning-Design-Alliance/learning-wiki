@@ -80,7 +80,7 @@ Same crossover study's daily survey measure of acting confidence. The article re
 
 ## Related Claims
 
-- [GenAI-assisted education produces significantly higher learning motivation than non-GenAI approaches (g = 0.81)](genai-learning-motivation-g081.md) — the general claim this finding bears on, with the studies behind it
+- [Two meta-analyses find higher learning motivation with GenAI-assisted education than without it (g = 0.76 and 0.81)](genai-learning-motivation-g081.md) — the general claim this finding bears on, with the studies behind it
 - [The tool's effect differs by timing: early AI acts as a momentum starter, later AI as a deepener raising narrative transportation](ai-scaffolding-effect-depends-on-workflow-timing.md) — related
 - [Actors reported less cognitive burden when journaling in character with AI-generated questions than when freewriting unassisted](generative-refusal-reduces-cognitive-burden-journaling.md) — related
 - [Tablet-PC-supported peer-assisted learning reduced EFL learners' anxiety and promoted motivation and confidence in collaborative reading](tablet-pc-peer-assisted-learning-reduces-anxiety.md) — related

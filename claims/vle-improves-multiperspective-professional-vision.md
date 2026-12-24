@@ -64,5 +64,5 @@ Quasi-experimental pre-post-follow-up study with 145 preservice teachers in elem
 
 ## Related Claims
 - [The enriched VLE group achieved higher training efficiency but required fewer video analyses to reach expert agreement](enriched-vle-higher-training-efficiency-fewer-analyses.md) — related
-- [Adding modeling videos and prompts during video analysis does not improve posttest or follow-up professional vision outcomes beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — related
+- [Adding modeling videos and prompts during video analysis brought no reliable gain in posttest or follow-up professional vision beyond the basic VLE](modeling-videos-prompts-no-additional-vision-gains.md) — related
 - [Effective classroom management is a necessary but insufficient condition for cognitive activation and instructional support](cm-necessary-insufficient-for-cognitive-activation.md) — related

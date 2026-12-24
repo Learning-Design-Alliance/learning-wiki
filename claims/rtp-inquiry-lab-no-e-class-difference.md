@@ -48,7 +48,7 @@ Linear model of matched pre/post E-CLASS responses across the four-semester stud
 
 - [Students in courses using open-ended lab activities score significantly higher on postinstruction E-CLASS than students in guided-lab-only courses](open-ended-labs-higher-post-eclass.md) — the general claim this finding bears on, with the studies behind it
 
-- [Inquiry-based biology laboratory courses produce significantly higher learning gains than non-inquiry laboratory courses, with a mean effect size of 0.73 in controlled studies](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
+- [In controlled studies, inquiry-based biology laboratory courses show higher learning gains than non-inquiry courses, with a mean effect size of 0.73 across 40 assessments from the 10 studies with sufficient data](inquiry-labs-significantly-higher-learning-gains.md) — the general claim this finding bears on, with the studies behind it
 - [RealTime Physics + Reflections predicted an advantage over the Traditional curriculum on the 5-item E-CLASS subset aligned with the reflection questions](reflection-aligned-e-class-subset-advantage.md) — related
 - [Adding reflection questions to a conceptual inquiry-based physics lab was associated with a statistically significant increase in post E-CLASS attitude scores](reflection-questions-e-class-post-score-increase.md) — related
 - [Post-course E-CLASS scores were indistinguishable from national norms, indicating the cookbook/inquiry admixture had no effect different from cookbook labs](mixed-inquiry-cookbook-labs-no-gain-over-national-norms.md) — related

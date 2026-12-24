@@ -9,6 +9,7 @@ generated:
   at: 2026-10-31
 evidence_strength: moderate
 newest_evidence: 2020
+source_checked: 2026-12-24
 sources:
   - id: nurullah-sahin-and-ismail-coban-2020
     resource: "https://eric.ed.gov/?id=EJ1274516"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · quant-synthesis `r2` · `q3` · `i2` medium
-> **Currency** · newest study 2020 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2020 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i2` Across 94 effect sizes from 45 studies, lessons taught with digital story applications show an average effect size of 0.750 on students' academic achievement, in favor of the digital story group (95% CI 0.637 to 0.862), with large variation between studies (I² = 78.6%). [→ Nurullah Sahin and İsmail Coban 2020](#nurullah-sahin-and-ismail-coban-2020)
@@ -37,7 +38,7 @@ Nurullah Sahin & İsmail Coban (2020). The effect of digital story applications 
 
 `q3 · i2` · `quant-synthesis · r2`
 
-Meta-analysis of 94 effect sizes from 45 articles and dissertations (2000 to 2020, in Turkish or English; 74 of the effects from Turkey) comparing digital story lessons with other teaching methods, analyzed with CMA software under a random effects model. The average effect size was 0.750 (SE 0.057), with a 95% CI of 0.637 to 0.862, which the authors call a high impact. Several effects from one study were counted as separate studies, which makes the interval too narrow, and the quality of the included studies was not appraised. The authors found slight funnel plot asymmetry; trim and fill raised the estimate to 0.822.
+Meta-analysis of 94 effect sizes from 45 articles and dissertations (2000 to 2020, in Turkish or English; 74 of the effects from Turkey) comparing digital story lessons with other teaching methods, analyzed with CMA software under a random effects model. The average effect size was 0.750 (SE 0.057), with a 95% CI of 0.637 to 0.862, which the authors call a high impact. When one study measured several areas of achievement, each area was counted as a separate study, and the quality of the included studies was not appraised. The authors found slight funnel plot asymmetry; trim and fill raised the estimate to 0.822.
 
 > "When Table 4 is examined, as a result of the analysis performed according to random effects model, the average effect size value was calculated as 0.750 and the standard error was calculated as 0.057."
 

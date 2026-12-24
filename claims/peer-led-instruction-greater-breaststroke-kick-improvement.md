@@ -62,5 +62,5 @@ Problems in the article itself, found on checking this page against it: Printed 
 
 ## Related Claims
 
-- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, with exceptions for full-time faculty and expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
+- [Educated peers or non-physicians teach most basic practical skills as effectively as physicians, though one study favoured expert teaching of bladder catheterization](peer-and-non-physician-instructors-equally-effective.md) — the general claim this finding bears on, with the studies behind it
 - [200-m freestyle performance improved in both groups over 10 weeks, with no significant group × time interaction attributable to the intervention](swim-performance-both-groups-no-interaction.md) — related

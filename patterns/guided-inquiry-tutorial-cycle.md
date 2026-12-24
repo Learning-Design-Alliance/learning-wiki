@@ -89,7 +89,7 @@ Ask for three facts when the brief omits them: **whether a documented difficulty
 
 Each question links a general claim whose page gathers the studies behind it in one table, a row per distinct study, with those that count against it. No effect is averaged.
 
-- *Do students who work through guided-inquiry tutorials understand physics better than students taught by lecture or ordinary recitation?* [All semesters using research-based Tutorials in recitation produced higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+W]
+- *Do students who work through guided-inquiry tutorials understand physics better than students taught by lecture or ordinary recitation?* [All semesters using research-based Tutorials in recitation had higher learning gains than any semester with traditional recitations](../claims/tutorials-beat-traditional-recitations.md) [+W]
 - *Do scores rise from before to after a tutorial, in classes with no comparison group?* [Scores rose from pre-test to post-test after research-based tutorials on Coulomb's law, superposition, symmetry and Gauss's law in calculus-based introductory physics courses (no comparison group for these gains)](../claims/electrostatics-tutorials-pre-post-gains.md) [+W]
 
 ## Elements and limits

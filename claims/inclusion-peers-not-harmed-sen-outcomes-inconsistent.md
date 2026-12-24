@@ -1,7 +1,7 @@
 ---
 type: claim
-title: "Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect"
-description: "Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect"
+title: "Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes"
+description: "Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes"
 id: inclusion-peers-not-harmed-sen-outcomes-inconsistent
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-23
 evidence_strength: mixed
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: stephen-hay-and-wendi-beamish-2026
     resource: "https://doi.org/10.3390/educsci16050794"
@@ -20,11 +21,11 @@ sources:
     rigour: 3
 ---
 
-# Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect
+# Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · review `r3` · `q3`
-> **Currency** · newest study 2026 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q3 i?` Two reviews found that inclusive placements yielded neutral or statistically insignificant differences in academic and psychosocial outcomes for students with SEN compared to segregated settings, while one meta-analysis reported a large positive effect on overall learning outcomes. [→ Stephen Hay and Wendi Beamish 2026](#stephen-hay-and-wendi-beamish-2026)
@@ -38,7 +39,7 @@ Stephen Hay and Wendi Beamish. (2026). Inclusive Education for Students with Spe
 
 `q3 · i?` · `review · r3`
 
-Synthesis of the 'outcomes of inclusion and effective inclusive practices' theme (Section 3.1, second theme), drawing on 15 studies. The review reports countervailing findings: two reviews found neutral/insignificant differences versus segregated settings; one meta-analysis (Elaldi et al., 2021) reported a large positive effect. No effect size values printed in this review.
+Synthesis of the 'outcomes of inclusion and effective inclusive practices' theme (Section 3.1, second theme), drawing on 15 studies. The review reports countervailing findings: two reviews found neutral/insignificant differences versus segregated settings; one meta-analysis (Elaldi et al., 2021) reported a large positive effect of inclusive practices on overall learning outcomes, and the synthesis does not say what they were compared with. No effect size values printed in this review.
 
 > "Two reviews found that inclusive placements yielded neutral or statistically insignificant differences in academic and psychosocial outcomes for students with SEN compared to segregated settings"
 

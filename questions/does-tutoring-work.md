@@ -20,7 +20,7 @@ Yes. Tutoring is one of the better-tested ways to help school pupils: across 265
 ## When this may not hold
 
 - Big programmes do less. Those with 1,000 pupils or more showed [about a quarter of the gain of the smallest ones](../claims/tutoring-effects-decline-with-program-scale.md), too little to be sure it was real.
-- More is not always better. In one study, kindergartners seen four times a week did better than those seen twice. But first graders given 16 weeks of sessions four times a week [did no better than those given half as many](../claims/tier2-dosage-scheduling-mixed-findings.md).
+- More is not always better. In one study, kindergartners seen four times a week pulled ahead of untutored classmates in reading, while those seen twice a week barely did. But first graders given 16 weeks of sessions four times a week [did no better than those given half as many](../claims/tier2-dosage-scheduling-mixed-findings.md).
 - Most trials involved young children. In one review of 96, only [7% of programmes included pupils in sixth grade or above](../claims/grade-level-moderates-tutoring-effects.md).
 
 ## What this rests on

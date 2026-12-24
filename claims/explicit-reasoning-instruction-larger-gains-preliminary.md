@@ -45,7 +45,7 @@ Preliminary informal observation from the authors' most recent conceptual physic
 
 
 ## Related Claims
-- [In one class of about 15 students with no comparison group, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test](explicit-reasoning-instruction-preliminary-large-gains.md) — possibly the same claim (merge candidate)
+- [In one class of about 15 students, inquiry physics with explicit reasoning activities was followed by a normalised gain of 0.68 on a scientific reasoning test, against 0.11 in earlier similar courses without them](explicit-reasoning-instruction-preliminary-large-gains.md) — possibly the same claim (merge candidate)
 - [In physics-based courses for non-science majors taught with active-engagement pedagogy, normalized gains were 0.38–0.42 on content tests but 0.06 on a scientific-reasoning test](reformed-pedagogy-content-gains-but-no-reasoning-gains.md) — related
 - [Productive discourse practices correlate with improved performance on standardized tests of reasoning](discourse-practices-correlate-reasoning-tests.md) — related
 - [Practising argumentation with peers, online or in dialogue, is followed by moderately better arguments and content understanding](argumentation-improves-reasoning.md) — related

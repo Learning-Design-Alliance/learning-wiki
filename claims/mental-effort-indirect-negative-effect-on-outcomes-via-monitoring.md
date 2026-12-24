@@ -27,7 +27,7 @@ sources:
 > **Currency** · newest study 2024 · not yet checked against its sources · not reviewed by a person
 
 ## Subclaims
-`q3 i0` The indirect effect of perceived mental effort on learning outcomes via monitoring judgments is negative and significant but small (β = -0.05), indicating effort is routed through monitoring as a cue. [→ Louise David 2024](#louise-david-2024)
+`q3 i0` The indirect association between perceived mental effort and learning outcomes via monitoring judgments is negative and significant (β = -0.05, which the authors call moderate), consistent with learners using effort as a cue when they judge their learning. [→ Louise David 2024](#louise-david-2024)
 
 ## Evidence
 

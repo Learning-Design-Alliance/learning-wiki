@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal
-description: Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal
+title: "Papers citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal"
+description: "Papers citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal"
 id: gpt4-access-harms-learning-after-withdrawal
 aliases: [gpt4-practice-gains-exam-loss-cognitive-debt, unrestricted-chatgpt-worse-exam-scores, guarded-ai-placement-prevents-unaided-exam-harm, gpt-access-supported-practice-poorer-unaided-test, offloading-to-ai-costs-learning, unrestricted-gpt4-practice-gains-exam-decline-guardrail-mitigates, ai-performance-mastery-decoupling-review-report, ai-assistant-short-term-gains-harm-durable-learning, learning-performance-paradox-ai]
 status: review
@@ -10,6 +10,7 @@ generated:
   at: 2026-10-11
 evidence_strength: weak
 newest_evidence: 2026
+source_checked: 2026-12-24
 sources:
   - id: mutlu-cukurova-2026
     resource: "https://orcid.org/0000-0001-5843-4854"
@@ -45,11 +46,11 @@ sources:
     rigour: 3
 ---
 
-# Reviews citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal
+# Papers citing one randomised trial (Bastani et al. 2025) report that unrestricted GPT-4 access in high-school mathematics raised assisted practice performance but left students worse off after withdrawal
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 4 studies · 2 theoretical `r3`, 1 review `r2`, 1 qualitative `r1` · `q1`–`q2`
-> **Currency** · newest study 2026 · 3 of 4 entries checked against their sources (automated) · not reviewed by a person
+> **Currency** · newest study 2026 · checked against its sources 2026-12-24 (automated, 4 of 4 entries) · not reviewed by a person
 
 ## Subclaims
 
@@ -69,9 +70,9 @@ sources:
 
 `q1 i?` The review reports, citing Bastani et al. (2025), that relative to traditional instruction, generative AI raised students' immediate performance but impaired delayed exam scores when AI access was removed (the review's wording; the trial's exam was the closing test of the same session). [→ Zemin Guo 2026](#zemin-guo-2026)
 
-`q2 i?` Students given access to an AI assistant in high school mathematics showed improved problem-solving during learning but significant harm to durable independent learning once the AI was removed (the review's wording; the trial's exam was the closing test of the same session). [→ Khosravi 2026](#khosravi-2026)
+`q2 i?` Students given access to an AI assistant in high school mathematics showed improved problem-solving during learning but significant harm to durable independent learning once the AI was removed (the paper's wording; the trial's exam was the closing test of the same session). [→ Khosravi 2026](#khosravi-2026)
 
-`q2 i?` In a large randomised high school mathematics experiment, students with AI access improved problem-solving during learning but showed significant harm to durable independent learning after AI removal (the review's wording; the trial's exam was the closing test of the same session). [→ Khosravi 2026](#khosravi-2026)
+`q2 i?` In a large randomised high school mathematics experiment, students with AI access improved problem-solving during learning but showed significant harm to durable independent learning after AI removal (the paper's wording; the trial's exam was the closing test of the same session). [→ Khosravi 2026](#khosravi-2026)
 
 ## Evidence
 

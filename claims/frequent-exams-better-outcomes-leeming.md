@@ -9,6 +9,7 @@ generated:
   at: 2026-10-19
 evidence_strength: weak
 newest_evidence: 2023
+source_checked: 2026-12-24
 sources:
   - id: dillon-h-murphy-2023
     resource: "https://doi.org/10.1007/s10648-023-09808-3"
@@ -24,7 +25,7 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · theoretical `r3` · `q2`
-> **Currency** · newest study 2023 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2023 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
 `q2 i?` Students in exam-a-day classes achieved significantly better grades, were less likely to drop the class, and performed better on a later test than students in classes with only a few exams. [→ Dillon H. Murphy 2023](#dillon-h-murphy-2023)
@@ -37,7 +38,7 @@ Dillon H. Murphy, Jeri L. Little, Elizabeth L. Bjork. (2023). The Value of Using
 
 `q2 · i?` · `theoretical · r3`
 
-The commentary reports, citing Leeming (2002), a classroom comparison of exam-a-day classes versus classes with only a few exams for the same material; the review reports that "students in the exam-a-day classes achieved significantly better grades" and were less likely to drop the class. No effect size is printed.
+The commentary reports, citing Leeming (2002), a classroom comparison of exam-a-day classes versus classes with only a few exams for the same material; it reports that "students in the exam-a-day classes achieved significantly better grades" and were less likely to drop the class. No effect size is printed.
 
 > "students in the exam-a-day classes achieved significantly better grades, were less likely to drop the class, and performed better on a later test"
 

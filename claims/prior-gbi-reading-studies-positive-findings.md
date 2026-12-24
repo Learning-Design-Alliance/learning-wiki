@@ -9,6 +9,7 @@ generated:
   at: 2026-11-01
 evidence_strength: weak
 newest_evidence: 2016
+source_checked: 2026-12-24
 sources:
   - id: rezvan-adelnia-2016
     resource: "https://doi.org/10.7575/aiac.alls.v.7n.4p.187"
@@ -24,10 +25,10 @@ sources:
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study · causal `r2` · `q1`
-> **Currency** · newest study 2016 · not yet checked against its sources · not reviewed by a person
+> **Currency** · newest study 2016 · checked against its sources 2026-12-24 (automated, 1 of 1 entry) · not reviewed by a person
 
 ## Subclaims
-`q1 i?` The article's literature review reports that genre-based instruction or genre awareness was associated with improved reading comprehension in several prior studies (Haria & Midgette 2014; Rozimela 2014; Sadeghi et al. 2013; Shabani Minaabad & Fallahe Khoshkholgh 2012). [→ Rezvan Adelnia 2016](#rezvan-adelnia-2016)
+`q1 i?` The article's literature review reports that genre-based instruction or genre awareness was associated with better reading comprehension in three prior studies (Rozimela 2014; Sadeghi et al. 2013; Shabani Minaabad & Fallahe Khoshkholgh 2012), and with better identifying and summarizing of arguments in a fourth (Haria & Midgette 2014). [→ Rezvan Adelnia 2016](#rezvan-adelnia-2016)
 
 ## Evidence
 
@@ -37,7 +38,7 @@ Rezvan Adelnia, Hadi Salehi. (2016). Improving Iranian High School Students' Rea
 
 `q1 · i?` · `causal · r2`
 
-Narrative review attributing this finding to Rozimela (2014), a study of 34 EFL students given genre-recognition, genre-knowledge and reading-comprehension tests. The review also reports significant effects from Sadeghi et al. (2013) with 116 ESP students and Shabani Minaabad and Fallahe Khoshkholgh (2012) with 150 computer engineering students.
+The article is an experiment with 80 Iranian high-school learners; its literature section attributes this finding to Rozimela (2014), a study of 34 EFL students given genre-recognition, genre-knowledge and reading-comprehension tests. That section also reports significant effects from Sadeghi et al. (2013) with 116 ESP students and Shabani Minaabad and Fallahe Khoshkholgh (2012) with 150 computer engineering students.
 
 > "His study illustrated that there is a meaningful relationship between genre awareness and reading comprehension of EFL students. Furthermore, the results of his study showed that the students with higher genre awareness significantly outperformed on reading comprehension."
 

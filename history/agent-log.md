@@ -5,6 +5,11 @@ a session changed across the wiki, why, and the numbers that justified it. `CLAU
 standing rules these entries produced; read the entry before changing one of them. New entries go
 at the top, under this paragraph.
 
+## 2026-12-24 · Question pages checked a second time; the flagged general claims settled
+
+- **Question pages:** a second fact check of 855 statements on the 52 pages found 36 wrong, one of them misleading (the first check had found 30 misleading in about 900). All are fixed.
+- **The 105 study entries the judge flagged on general claims** were read against their articles: 78 corrected (44 claims retitled), 27 dismissed because the page was right. One citation carried a DOI with its ending written twice.
+
 ## 2026-12-24 · Deploys publish in under a minute instead of 80
 
 - **A deploy failed and the next waited three hours.** The publishing action empties a checkout with `git rm -r *`, which takes 75 minutes at 300,000 files. A PR preview written to gh-pages in that window made GitHub refuse

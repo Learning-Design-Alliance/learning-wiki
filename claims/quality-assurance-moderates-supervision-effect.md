@@ -45,7 +45,7 @@ Subgroup multilevel regression comparing facilities that implemented quality ass
 
 ## Related Claims
 
-- [In a review of therapist training studies, training that addressed only the therapist improved rated skill in some studies but left trainees below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
+- [In a review of therapist training studies, training that addressed only therapist variables improved rated skill in some studies, but trainees often scored below proficiency](behavior-change-requires-all-sc-levels-active-learning.md) — the general claim this finding bears on, with the studies behind it
 - [The positive effect of supervision alone is largest when both quality assurance and data collection systems are present](both-organisational-contexts-largest-supervision-effect.md) — related
 - [Supervision alone is positively associated with clinical quality in facilities with data collection systems](data-collection-systems-moderate-supervision-effect.md) — related
 - [Supervision alone is not significantly associated with clinical quality in sick child healthcare](supervision-alone-not-associated-with-clinical-quality.md) — related

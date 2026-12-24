@@ -93,4 +93,4 @@ Observational note from the synchronous spring 2021 semester: classroom response
 - [Direct interaction with the lecturer was a key decision criterion for choosing the face-to-face format](lecturer-interaction-drives-face-to-face-choice.md) — related
 - [Fewer questions were asked of the instructor in webcast conditions, suggesting greater transactional distance for webcast and chat media](fewer-webcast-questions-transactional-distance.md) — related
 - [Online chat and polls encouraged students, including shy students, to express misconceptions without fear of disrupting the class](chat-and-polls-encourage-misconception-expression.md) — reports the opposite
-- [Over half of surveyed students in summer 2020 remote introductory physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — related
+- [Over half of surveyed students in summer 2020 remote physics and astronomy courses report rarely or never feeling connected with classmates during lecture](remote-physics-reduced-social-connection.md) — related

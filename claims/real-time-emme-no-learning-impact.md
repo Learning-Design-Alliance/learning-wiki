@@ -47,7 +47,7 @@ Problems in the article itself, found on checking this page against it: The prin
 
 ## Related Claims
 
-- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, but can hinder learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
+- [Signaling cues in multimedia lessons improve learning by a small to medium amount on average, though in one field study added cues hindered learners with high prior knowledge](signaling-improves-learning.md) — the general claim this finding bears on, with the studies behind it
 - [In pre-recorded video instruction, showing where the teacher is looking guides learners' attention, but its effects on learning are inconsistent](pre-recorded-video-emme-eased-following-and-learning.md) — reports the opposite
 - [In a digital classroom, showing the teacher's eye movements in real time made students look closer to where the teacher was looking](real-time-emme-increased-gaze-following.md) — related
 - [The three groups did not differ significantly in prior knowledge, working memory capacity, spatial ability, learning motivation, or baseline eye-movement measures](control-variables-no-group-differences.md) — related

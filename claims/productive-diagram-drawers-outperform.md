@@ -47,7 +47,7 @@ Comparison pooling all intervention groups on both problems (table 6: problem 1,
 ## Related Claims
 - [Within the no-support group, students who drew a diagram and those who did not performed similarly on problem 2](ns-group-drawing-null-difference.md) — related
 - [Among comparison-group students on problem 2, those who drew diagrams scored better but not significantly so](drawing-diagrams-null-difference-comparison-group.md) — reports the opposite
-- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems, with large effect sizes](provided-diagrams-worse-electrostatics-quizzes.md) — related
+- [Students provided with diagrams performed significantly worse than prompted and no-support students on two electrostatics quiz problems](provided-diagrams-worse-electrostatics-quizzes.md) — related
 - [A higher level of relevant detail in a student's diagram corresponds to better problem-solving performance, but the detail gradient differs between the one-dimensional and two-dimensional problems](relevant-diagram-detail-corresponds-to-better-performance.md) — related
 - [Explicitly prompting students to draw a diagram significantly increased the percentage who drew a productive diagram on the one-dimensional electrostatics problem, while providing a diagram did not](prompting-increases-productive-diagram-drawing-1d-problem.md) — related
 - [Spontaneous drawing in the control group was not associated with the negative effects of instructed drawing](spontaneous-drawing-not-negative.md) — reports the opposite

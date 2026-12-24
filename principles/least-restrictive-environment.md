@@ -129,7 +129,7 @@ Populations, outcomes and designs differ across these claims (children with spec
 ## The evidence by question
 
 - *Does placing children with special educational needs in inclusive rather than segregated settings change their learning and psychosocial adjustment?* [Inclusion in general is very unlikely to increase or decrease learning and psychosocial adjustment of children with special needs](../claims/inclusion-general-no-increase-or-decrease-learning-psychosocial.md) [~M]
-- *Does including students with disabilities hold back their classmates?* [Reviews of inclusion disagree about its outcomes compared with segregated settings: some find no significant difference and one reports a large positive effect](../claims/inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) [+M]
+- *Does including students with disabilities hold back their classmates?* [Reviews of inclusion disagree about its outcomes: two find no significant difference from segregated settings, and one reports a large positive effect of inclusive practices on learning outcomes](../claims/inclusion-peers-not-harmed-sen-outcomes-inconsistent.md) [+M]
 - *Does where a student with disabilities is placed depend on district and state policy rather than on the student?* [Initial kindergarten placement was driven by district-level policy rather than children's developmental level, with no correspondence between preschool outcome quartile and placement](../claims/placement-stability-district-policy-driven.md) [~W]
 
 ## Further evidence, not yet read against this model

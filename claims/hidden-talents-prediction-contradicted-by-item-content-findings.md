@@ -49,7 +49,7 @@ Authors' account of their preregistered pilot analyses (20 ecologically relevant
 
 ## Related Claims
 
-- [Framing formal logical problems in primary knowledge contexts makes learners more efficient, more motivated, more confident and lowers cognitive load compared with secondary knowledge framing](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
+- [Students solved logic problems better when the content was food or animals than invented maths or grammar, and in two of three experiments they also reported more motivation and confidence and less cognitive load](primary-knowledge-framing-efficiency-motivation.md) — the general claim this finding bears on, with the studies behind it
 - [Items with low-SES ecologically relevant content show Differential Item Functioning to the disadvantage of low-SES students more often than neutral items](dif-disadvantage-for-ecologically-relevant-items.md) — a narrower finding that bears on this claim
 - [Contrary to the hidden-talents hypothesis, low-SES students scored 18% lower on mathematics items of real-world importance](real-world-math-items-lower-low-ses-scores.md) — possibly the same claim (merge candidate)
 - [Low-SES students have a lower chance of correctly answering math items with money, food, or social-interaction content than expected given their average math performance](low-ses-students-disadvantaged-by-ecologically-relevant-math-content.md) — a narrower finding that bears on this claim

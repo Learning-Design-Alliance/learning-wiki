@@ -46,7 +46,7 @@ Observational analysis of admissions database records for 2007–2012 (n = 2945 
 
 ## Related Claims
 
-- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — the general claim this finding bears on, with the studies behind it
+- [GRE score gaps by race, gender, and citizenship, combined with cutoff use, can select against underrepresented groups in physics admissions](gre-cutoffs-select-against-underrepresented-groups.md) — the general claim this finding bears on, with the studies behind it
 - [Traditional graduate admissions measures, particularly the GRE and Physics GRE, disproportionately exclude underrepresented groups and are poor predictors of PhD completion](gre-pgre-exclude-urm-poor-predictors.md) — a broader claim this one bears on
 - [A 700 QGRE cutoff would reject nearly three quarters of Hispanic physical-sciences test takers, more for other minority groups, and filter out women at a higher rate than men](qgre-cutoff-700-diversity-filter.md) — related
 - [Implementing multitiered holistic review significantly increased the proportion of URM applicants reviewed by the admissions committee, driven especially by female URM applicants](holistic-review-increased-urm-applicants-reviewed.md) — related

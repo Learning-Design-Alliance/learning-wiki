@@ -1,7 +1,7 @@
 ---
 type: claim
-title: Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error
-description: Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error
+title: "Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits"
+description: "Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits"
 id: writing-traits-unifactor-halo-interpretation
 status: review
 generated:
@@ -9,6 +9,7 @@ generated:
   at: 2026-12-12
 evidence_strength: moderate
 newest_evidence: 1999
+source_checked: 2026-12-24
 recheck_by: 2002
 sources:
   - id: haladyna-and-hess-1999
@@ -37,11 +38,11 @@ sources:
     rigour: "?"
 ---
 
-# Factor, correlation, and ANOVA analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error
+# Factor and correlation analyses of six-trait writing ratings supported a unifactor interpretation with strong rater halo error, while an ANOVA gave weak evidence for separate voice and conventions traits
 
 > **Claim** · [All claims](index.md)
 > **Evidence** · 1 study (3 entries) · associational `r1` · `q2`
-> **Currency** · newest study 1999 · 1 of 3 entries checked against their sources (automated) · not reviewed by a person · **overdue for a recheck since 2002**: tool and model accuracy changes quickly
+> **Currency** · newest study 1999 · checked against its sources 2026-12-24 (automated, 3 of 3 entries) · not reviewed by a person · **overdue for a recheck since 2002**: tool and model accuracy changes quickly
 
 ## Subclaims
 `q2 i?` Principal components factor analysis of trait ratings loaded on raters rather than analytic traits, supporting a unifactor interpretation with a halo effect for all raters. [→ Haladyna and Hess 1999](#haladyna-and-hess-1999)
@@ -76,7 +77,7 @@ Thomas Haladyna and Robert Hess (1999). An Evaluation of Conjunctive and Compens
 
 `q2 · i?` · `associational · r?`
 
-A repeated-measures ANOVA across the six traits, each rated once by each of three raters; the article reports the trait means as statistically significantly different and prints standardized mean differences of .235 and .146 (voice) and .115 and .152 (conventions), which it calls very small effects.
+A repeated-measures ANOVA across the six traits, each rated once by each of three raters; the article reports the trait means as statistically significantly different and prints standardized mean differences of .235 and .146 (voice) and .115 and .152 (conventions), which it calls very small effects that still offer some evidence for interpreting these two traits separately.
 
 > "Computing effect sizes (standardized mean differences), Trait 3, voice, had a slightly higher mean than the overall (.235 and .146), and conventions mean was slightly lower than the overall (.115 and .152) for the 8th-grade sample."
 
